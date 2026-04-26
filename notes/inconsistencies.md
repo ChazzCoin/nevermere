@@ -181,6 +181,33 @@ brainwashed her, she eventually saw Andrew in Clay and *remembered*
 who she really was. Hark's needle is the bridge; Andrew picks her up
 on the other side.
 
+### Reveal-cadence rules
+
+Locked drafting disciplines for the show. Full version in
+`bible/melancholia.md`; summary in `bible/macro.md`.
+
+1. **The catastrophe is never named.** Biblical-scale only.
+2. **Melancholia does not exist in Seasons 1 or 2** (no name on
+   screen). Reveal lands Season 3.
+3. **Where Melancholia was — never known.**
+4. **The train track never confirms.**
+5. **The Stone of Melancholia's origin never confirms.**
+
+### Sophie's path simplified
+
+Resolved. Sophie was raised in Melancholia under two Royal
+guardians. Melancholia fell. Guardians died during the Fall so she
+could escape. She traveled to ~1998 Nevermere. The earlier "1200s AD
+meeting Hark / 1998 escape via that route" sequence is dropped.
+
+### Clay's parents = his guardians
+
+Resolved. Mr. and Mrs. Brun are Clay's **assigned guardians** —
+Godricks, original travelers, structural mirror to Sophie's Aretha
++ second-guardian pair. Both guardian-couples were placed by Hark.
+Both guardian-couples die: Sophie's during the Fall of Melancholia,
+Clay's on May 9 2002. Hark engineers each handoff.
+
 ---
 
 ## Open

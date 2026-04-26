@@ -45,8 +45,11 @@ but strange. Ritualistic. Beautiful enough to envy.
   canals or covered slips beneath the house itself.
 - **Teenagers travel dock to dock.** Groups gather in floating commons.
   This is how social life moves.
-- **A train track** runs into one of the towns but has never been seen in
-  use. (Mystery — kept open for later use.)
+- **A train track** runs into Tuxedo and **disappears into the
+  woods.** No one knows where it goes. There is reason in Nevermere
+  to believe it once led to **Melancholia** — but it is **never
+  confirmed**, never ridden on-screen, never resolved. It lands as a
+  permanent hint, never an answer. (See `bible/melancholia.md`.)
 - **Technology is uneven.** The world is a fantasy-light blend: 2002 social
   texture (high school, football, parties, Walkmans, smoking) layered over
   technology that is, in places, far ahead of our 2002.

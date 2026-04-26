@@ -155,16 +155,123 @@ Not treasure. Not a weapon. Not a throne.
 Clay and Sophie are not just victims of a hunt. They are the
 **continuity keys** for everything Nevermere was built to protect.
 
-## Open
+---
 
-- **What was the catastrophic end-of-world event?** Bacterial crisis
-  alone, or paired with a war? Nuclear? Climate? The Plot Overview
-  PDF gives the bacteria. Pin down whether the bacteria *was* the
-  apocalypse or part of a compound collapse.
-- **When did Melancholia fall?** "About 100 years ago" (matches the
-  one-death lie) — so ~1900–1910? Specify a year. Connects to the
-  1913 outside-police note.
-- **Where was Melancholia geographically?** Sister site to Nevermere
-  — same continent, different one, different timeline branch?
-- **The train track.** Was it the Nevermere–Melancholia rail
-  connection? When did service stop?
+## Reveal-cadence rules — *non-negotiable drafting discipline*
+
+These are the rules the show holds to. Break any of them and the
+mythology cracks early.
+
+### 1. The catastrophe is never named
+
+The end-of-world event is **biblical in scale** — flood, rapture,
+plague, judgment. The audience may infer that register. **The show
+never specifies what it was.** No character explains it. No flashback
+shows it. No document spells it out. The vague biblical weight is the
+texture; specificity would destroy it.
+
+### 2. Melancholia does not exist in Seasons 1 and 2
+
+For the first two seasons of the show, **Melancholia is not
+mentioned, not referenced by name, not visible in any document Clay
+or the audience encounters.** Distress fragments may surface as
+*unintelligible* radio static or scraps that read like noise — but
+the word "Melancholia" never lands until Season 3. The reveal that
+Nevermere is an ark and that there was a paired site is **the
+Season 3 mythos break.** This includes the gang, the Board, even
+Clay's parents' files: nothing says "Melancholia."
+
+The audience experiences it the way Clay does: sudden, late, total.
+
+### 3. Where Melancholia was is never known
+
+No one ever says, no one ever finds out, no character knows where
+Melancholia existed geographically. Not on a map. Not in a record.
+Not in a Hark monologue. The *fact* of Melancholia is the reveal;
+the *location* of Melancholia is permanently lost.
+
+### 4. The train track never confirms
+
+The train track that runs into Tuxedo and disappears into the woods
+**is never confirmed** to go anywhere. The characters have reason to
+believe it went to Melancholia. They do not prove it. The track is
+**a hint, not an answer**. Resist the temptation to ride it
+on-screen.
+
+### 5. The Stone of Melancholia's origin is never confirmed
+
+The walling stone *alludes* to Melancholia as a place. The most
+likely truth — that the stone was quarried or created in Melancholia
+— is **never on-screen verified**, because the records that would
+prove it were destroyed when Melancholia fell. The wall remains a
+present-day artifact whose origin is unrecoverable.
+
+---
+
+## Pinned canon
+
+### When the historical fall happened
+
+Melancholia fell **before 1888.** Hark's founding of the
+**Poinsettias (1888)** and **the Machine (1895)** is his **post-fall
+lockdown of Nevermere** — building the surviving ark's defensive
+society architecture into the city's daily life so it could survive
+Bishop and any future ETA push. The "one death about a hundred years
+ago" Board cover story is the public residue of the fall.
+
+> Likely period for the actual fall: mid-to-late 1800s, before 1888.
+> A specific year can be pinned later when needed.
+
+### Sophie's path through Melancholia
+
+This is the **load-bearing personal layer** of the Melancholia story:
+
+- Originally Hark separated the two children. **Sophie was placed in
+  Melancholia. Clay was placed in Nevermere.** Two arks, two children.
+- Sophie was raised in Melancholia under the protection of two
+  **Royal** guardians (her wing of the Sacred Society — including
+  **Aretha**).
+- **Melancholia fell to Bishop.**
+- Sophie's guardians **died during the fall, sacrificing themselves
+  so she could escape forward.** The pair Sophie loses are her family
+  in every meaningful sense.
+- Sophie traveled forward to ~**1998 Nevermere**, found Clay's town,
+  embedded as the Laswell daughter, met Clay.
+- For the world, the fall is "100 years ago" public memory.
+- **For Sophie, the fall is recent** — measured in subjective months
+  to a few years. She arrived in Nevermere only four years before the
+  show starts. She is a Titanic survivor whose ship just went down,
+  carrying that on top of her embedded, ordinary teen life.
+
+This is why Sophie's composure reads slightly *off* in Season 1 — she
+isn't performing maturity, she is *grief in suspension.*
+
+### What the reveal opens up (Season 3)
+
+When Melancholia surfaces, it explains:
+- Nevermere is an **ark and fortress** — built not just to protect
+  Clay, but to **preserve humanity** itself.
+- Sophie has lived through one ark's fall. She is the only person who
+  has seen the architecture stress-tested to failure.
+- Hark's secret-society lockdown was post-fall hardening.
+- The Board's secrecy and the "one death" lie are cover for the
+  catastrophe.
+- The unused train track may have led to Melancholia — never
+  confirmed.
+- The Stone of Melancholia is a relic of a place no one can find.
+
+---
+
+## Distress fragments — how they reach the show
+
+The Melancholia signals can land through any combination of:
+
+- **Radio signals / recordings** — old equipment in tunnels, the
+  Captive Mind back rooms, Hark's archive, Mr. Panorama's home.
+- **Letters** — surviving correspondence found in Clay's parents'
+  secret room, the Brun's quarry stash, Hark's dossiers.
+- Anything else the show needs.
+
+In Seasons 1 and 2, the audience hears them as static, unsigned
+notes, garbled phrases — **never as clearly attributed to
+Melancholia.** Season 3 makes them legible.

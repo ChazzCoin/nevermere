@@ -79,12 +79,22 @@ weight.
 - **Mr. Wittle** — Fake's father; former Machine president; Board
   president. Killed Wed Dec 11.
 - **Mr. Fisher** — Board vice president. Dies.
-- **Mr. Brun & Mrs. Brun** — Clay's parents. **Original travelers**
-  on Andrew's and Hark's side; **Godricks** (the Clay-side wing of
-  the Sacred Society). Killed in their home **May 9, 2002** by Lamar
-  and other ETA agents. Raised Clay; restored Hillside Manor; built
-  the Fon Brun. *(Open: their first names, their original traveler
-  codenames, which line of the 22 they belong to — see
+- **Mr. Brun & Mrs. Brun** — Clay's parents. **Godricks** (the
+  Clay-side wing of the Sacred Society) and **original travelers** on
+  Andrew's and Hark's side. **Assigned by Hark to protect Clay** —
+  they are Clay's structural mirror to Sophie's Royal guardians
+  (Aretha + the second). Both guardian-couples were placed by Hark to
+  raise the children inside their respective arks. Killed in their
+  home **May 9, 2002** by Lamar and other ETA agents.
+
+  In life: raised Clay; restored Hillside Manor; built the Fon Brun;
+  named the Artare Suite. In structure: their death is the
+  Clay-side parallel to the Fall of Melancholia — Clay's guardians
+  fell on May 9; Sophie's guardians fell when Melancholia fell. Both
+  children lose their guardians; Hark engineers each handoff.
+
+  *(Open: their first names, their original traveler codenames,
+  which line of the 22 they belong to — see
   `notes/open-questions.md`.)*
 - **Mr. Mart & Mrs. Mart** — Pete's parents. Both deceased pre-show.
 - **Mr. Taylor & Mrs. Taylor** — Whitney's parents.

@@ -332,6 +332,30 @@ understands.
   control.
 - Week 3 reveals that the lie was architecture.
 
+## Reveal-cadence rules — *non-negotiable*
+
+These are the show's locked drafting disciplines. Full version in
+`bible/melancholia.md`. Summary:
+
+1. **The catastrophe is never named.** Biblical scale (flood,
+   rapture, plague, judgment) is the *register*; never the
+   *content*. No flashback, no document, no character spells it out.
+2. **Melancholia does not exist in Seasons 1 and 2.** The word
+   "Melancholia" never lands until Season 3. Distress fragments may
+   surface as static / unsigned scraps; the audience reads them as
+   noise. The reveal that Nevermere is an ark and that there was a
+   paired site is the **Season 3 mythos break.**
+3. **Where Melancholia was is never known.** Geographic location
+   permanently lost.
+4. **The train track never confirms.** Vanishes into the woods.
+   Believed Melancholia. Never proven, never ridden on-screen.
+5. **The Stone of Melancholia's origin is never confirmed.**
+   Characters may speculate. Records that would prove it were
+   destroyed.
+
+These rules are why Season 1 reads as a coming-of-age mystery and
+not a science-fiction premise. Hold them.
+
 ## The prism architecture — long-term plan
 
 The long-term plan is **not a traditional sequel**. It's a **prism**: the

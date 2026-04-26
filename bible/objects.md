@@ -21,16 +21,24 @@ Sophie wears the **matching ring** around her neck.
 
 ## The Stone of Melancholia
 
-The megalithic stone the giant wall around **Laurel Park** is made of —
-massive, ancient, carrying its own atmosphere. The stone is referred to
-as *the Stone of Melancholia*, named for a place it was brought from or
-originated from. The place itself is unrecorded — that is part of the
-mystery.
+The megalithic stone the giant wall around **Laurel Park** is made
+of — massive, ancient, carrying its own atmosphere. The stone is
+referred to as *the Stone of Melancholia*, named for a place it
+came from.
 
-The wall, the village (**Melancholia Village**, inside Laurel Park), and
-Sophie's hilltop fortress all share this stone in different proportions.
-The Season 1 / Book 1 title — **Stone of Melancholia** — points at all of
-these together.
+The most likely truth — that the stone was **quarried or created in
+Melancholia itself** — is **never on-screen verified**. The records
+that would prove it were destroyed when Melancholia fell. The wall
+remains a present-day artifact whose origin is *unrecoverable*.
+
+The wall, the village (**Melancholia Village**, inside Laurel Park),
+and Sophie's hilltop fortress all share this stone in different
+proportions. The Season 1 title — **Stone of Melancholia** — points
+at the shared material named for the place that died.
+
+> **Drafting rule:** the stone's origin is never confirmed in
+> dialogue or narration. Characters may speculate. They never know.
+> See `bible/melancholia.md` for the reveal-cadence rules.
 
 ## The vault door — and the library beyond
 

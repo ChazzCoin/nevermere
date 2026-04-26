@@ -268,30 +268,37 @@ He has:
 
 ## Sophie = the aligned girl + the Melancholia survivor
 
-**Sophie is the girl** Hark saved from the same 3,000 BC rubble. But
-her life is more complicated than Clay's, because she was raised
-**inside Melancholia** — Nevermere's paired ark — and was the **only
-person transferred forward when Melancholia fell**.
+**Sophie is the girl** Hark saved from the 3,000 BC rubble. Her path
+is more complicated than Clay's because she was raised **inside
+Melancholia** — Nevermere's paired ark — under the protection of two
+**Royal** guardians (her wing of the Sacred Society):
+
+- **Aretha** — original BC Royal-side guardian.
+- **A second guardian** *(name pending — see open questions)*.
+
+**Melancholia fell to Bishop.** Both of Sophie's Royal guardians
+**died during the Fall, sacrificing themselves so she could escape
+forward.** She traveled ahead to **~1998 Nevermere**, embedded as
+the Laswell family's daughter, and found Clay there.
 
 She is **Subject S-01** in Melancholia's final transmissions:
 *"the girl is through."*
 
-After the transfer, two guardians have kept her alive across time:
-- **Aretha** — original BC Royal-side traveler.
-- **A second guardian** *(name pending — see open questions)*.
-
-Sophie and Hark eventually meet in the **early 1200s AD**. Hark
-accidentally tells Sophie where Clay is being hidden. ETA finds their
-location. Sophie runs alone — travels to **1998 AD** — and finds
-Clay. She has been near him in Nevermere ever since.
+For the world, the Fall of Melancholia is "a hundred years ago"
+public memory — compressed under the Board's "one death" lie. **For
+Sophie, it is recent** — subjective months to a few years. She
+arrived in Nevermere only four years before the show begins, carrying
+Melancholia like a Titanic survivor whose ship just went down.
 
 In the present timeline she is **The Joel** of the Poinsettias — the
 real power on the water — though she carries herself as the quiet
-girl in the back. **She has watched one paradise die.** She is afraid
-Nevermere will become the second.
+girl in the back. Clay does not know who she is until Fri Dec 13. He
+does not know what Melancholia *was* until Season 3.
 
-Clay does not know who she is until Fri Dec 13. He does not know what
-Melancholia *was* until Season 3.
+> *Earlier draft material had Sophie meeting Hark in the 1200s AD
+> and traveling forward to 1998 by an unrelated route. That is
+> dropped. The escape from Melancholia **is** the escape into
+> Nevermere.*
 
 ## Eve Laswell — Sophie's adult self
 

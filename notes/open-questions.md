@@ -4,25 +4,26 @@ Things the source material leaves blank or ambiguous that will need
 decisions before drafting reaches them. Add to this freely; remove items
 only when they're truly resolved.
 
-## The Fall of Melancholia *(NEW — pin down)*
+## The Fall of Melancholia *(largely resolved — see below)*
 
-**The event** at which Sophie's two guardians both die, leaving Clay
-as her last protection. Likely a Season 3 beat. Open:
+**Resolved:** the Fall of Melancholia is a **historical event** —
+Bishop's takedown of Nevermere's paired ark, before 1888. Sophie was
+raised in Melancholia; her two Royal guardians died during the Fall
+to let her escape; she traveled forward to ~1998 Nevermere. For the
+world, this is "a hundred years ago" public memory; for Sophie, it
+is recent. Hark's society-founding work (Poinsettias 1888, Machine
+1895) was his post-fall lockdown of Nevermere. See
+`bible/melancholia.md`.
 
-- **What is it specifically?** Possibilities:
-  - The ETA breach of Laurel Park's megalithic wall.
-  - An attack on Sophie's hilltop fortress.
-  - The Day of Days (Thu Dec 19) itself, or part of it.
-  - Something at Melancholia Village (the village inside Laurel Park).
-  - A separate distinct event with its own day.
-- **When does it happen?** Tied to S3E5 (Thu Dec 19, Day of Days)? Or
-  earlier, e.g., Tue Dec 17 when ETA storms Clay's house?
-- **Who is Sophie's second guardian** (besides Aretha)? Needs a name.
-- **Who kills the guardians** — Bishop, Mr. Votolato, Oasii (in his
-  cover role), generic ETA agents?
-- **Why "Melancholia"?** Connects to the megalithic Stone of
-  Melancholia (the wall around Laurel Park). Is the Fall the wall
-  failing, the Stone losing some property, or symbolic only?
+**Reveal-cadence rule:** the audience does not learn Melancholia
+exists until Season 3. See the cadence rules in
+`bible/melancholia.md`.
+
+Still open:
+- **Sophie's second Royal guardian** (besides Aretha) — name needed.
+- **Specific year** of the Fall (mid-to-late 1800s, before 1888).
+- **Distress-fragment delivery scenes** — which radios, which
+  letters, which rooms. Drafting decision.
 
 ## Identity & cosmology
 

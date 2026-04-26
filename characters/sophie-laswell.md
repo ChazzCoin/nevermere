@@ -20,24 +20,47 @@ first naturally **aligned** humans of her generation (see
 `bible/alignment.md`). Her alignment differs from Clay's by a single
 protein pair: **enhanced brain activity**.
 
-She was raised inside **Melancholia** — Nevermere's paired ark site.
-When Melancholia fell, she was the **only person transferred forward**
-to Nevermere as humanity's last resort. She is **Subject S-01** in
-Melancholia's final transmissions: *"the girl is through."* (See
-`bible/melancholia.md`.)
-
-She has been hunted her entire life. Two guardians have kept her
-alive across time:
+She was raised inside **Melancholia** — Nevermere's paired ark site —
+under the protection of two **Royal** guardians (her wing of the
+Sacred Society):
 
 - **Aretha** — original BC Royal-side guardian.
 - **A second guardian** — *(name pending; see
   `notes/open-questions.md`)*.
 
-**Both guardians die during *the Fall of Melancholia*** — the event
-that ends Sophie's protection from outside hands. After they die,
-**Clay is her last hope of protection.** That handover — from her
-ancient guardians to the boy she has loved from a distance her whole
-life — is the heart of Season 3.
+**Melancholia fell to Bishop.** Both of Sophie's Royal guardians
+**died during the Fall, sacrificing themselves so she could escape
+forward.** She traveled ahead to **~1998 Nevermere**, embedded as
+the Laswell family's daughter, found Clay, and has been near him
+ever since.
+
+She is **Subject S-01** in Melancholia's final transmissions:
+*"the girl is through."* (See `bible/melancholia.md`.)
+
+### Time asymmetry — the load-bearing emotional layer
+
+For the world, the Fall of Melancholia is "a hundred years ago"
+public memory. **For Sophie, it is recent** — measured in subjective
+months to a few years. She arrived in Nevermere only four years
+before the show begins.
+
+She is a Titanic survivor whose ship just went down, carrying that
+on top of her ordinary embedded teen life. Her Royal guardians — her
+family in every meaningful sense — died for her to be standing where
+she stands. **Clay is her last protection now.**
+
+(Earlier draft material had Sophie running from the early 1200s AD
+and arriving in 1998 via an unrelated escape. That is dropped. The
+escape from Melancholia *is* her escape into Nevermere.)
+
+### What Clay is, to her, that he does not know
+
+Clay is the boy she was always told she would find. He is also the
+boy whose ark held when hers didn't. **Both feelings live in every
+scene she has with him.** She loves him for who he is. She loves him
+because he is proof a paradise can still be standing.
+
+She does not tell him any of this until Sat Dec 21 on her back patio.
 
 ## What she carries (the Titanic-survivor register)
 
