@@ -212,15 +212,23 @@ present-day artifact whose origin is unrecoverable.
 
 ### When the historical fall happened
 
-Melancholia fell **before 1888.** Hark's founding of the
-**Poinsettias (1888)** and **the Machine (1895)** is his **post-fall
-lockdown of Nevermere** — building the surviving ark's defensive
-society architecture into the city's daily life so it could survive
-Bishop and any future ETA push. The "one death about a hundred years
-ago" Board cover story is the public residue of the fall.
+**Melancholia fell in 1889.**
 
-> Likely period for the actual fall: mid-to-late 1800s, before 1888.
-> A specific year can be pinned later when needed.
+The defensive timeline around it:
+- **1888** — Hark founds the **Poinsettias**. This is *pre-fall*
+  defensive architecture — Hark anticipating the threat against
+  Nevermere from Bishop and ETA, hardening the surviving ark before
+  the worst landed.
+- **1889** — Melancholia falls to Bishop. Sophie's two Royal
+  guardians (Aretha and Alicia) die during the Fall, sacrificing
+  themselves so she can escape forward to ~1998 Nevermere.
+- **1895** — Hark founds the **Machine**. This is *post-fall*
+  hardening — the direct response to losing the paired ark, building
+  another layer of defensive society into Nevermere's daily life.
+
+The Board's "one death about a hundred years ago" cover story is the
+public residue of 1889. From 2002, that's 113 years — close enough
+to "a hundred years" for civic memory to round into.
 
 ### Sophie's path through Melancholia
 
@@ -229,8 +237,8 @@ This is the **load-bearing personal layer** of the Melancholia story:
 - Originally Hark separated the two children. **Sophie was placed in
   Melancholia. Clay was placed in Nevermere.** Two arks, two children.
 - Sophie was raised in Melancholia under the protection of two
-  **Royal** guardians (her wing of the Sacred Society — including
-  **Aretha**).
+  **Royal** guardians (her wing of the Sacred Society): **Aretha**
+  and **Alicia**.
 - **Melancholia fell to Bishop.**
 - Sophie's guardians **died during the fall, sacrificing themselves
   so she could escape forward.** The pair Sophie loses are her family

@@ -17,6 +17,11 @@ member from every major business, the police, the courts, state government,
 and the wealthiest seats next to him. Slow start by design — small things,
 mostly nothing at all, until they were embedded everywhere.
 
+> *Context: the Machine's founding in 1895 is **post-Fall hardening.**
+> Melancholia fell in **1889**. Hark had already founded the Poinsettias
+> in 1888 as anticipatory defense; the Machine in 1895 is the direct
+> response to losing the paired ark.*
+
 - **1914** — Laurel Park High School is built. Hark seeds a Machine order
   inside the school.
 - **1914–1932** — LPHS is the biggest Machine runner; nearly every

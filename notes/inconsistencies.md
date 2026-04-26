@@ -181,6 +181,29 @@ brainwashed her, she eventually saw Andrew in Clay and *remembered*
 who she really was. Hark's needle is the bridge; Andrew picks her up
 on the other side.
 
+### Sophie's guardians, named
+
+**Aretha** and **Alicia.** Both Royal-side guardians. Both die at
+the Fall of Melancholia (1889) so Sophie can escape forward.
+
+### Fall of Melancholia year
+
+**1889.** Hark's Poinsettias (1888) was anticipatory defense; the
+Machine (1895) was post-Fall hardening.
+
+### Brother Joel = the audience / God
+
+The journal addresses **"you"** directly. *Brother Joel* is the
+reader/viewer and, simultaneously, a near-divine listener.
+Confessional / prayer register. Clay confesses on the page to a
+brother who is also somehow holy. See `CLAUDE.md` and `notes/
+style-guide.md`.
+
+### Bruns' first names
+
+Intentionally unnamed for now. Drafting can refer to them as
+**Mr. Brun** and **Mrs. Brun** until the user pins names.
+
 ### Reveal-cadence rules
 
 Locked drafting disciplines for the show. Full version in

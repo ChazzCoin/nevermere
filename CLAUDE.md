@@ -40,19 +40,42 @@ Dec 22) — the closing dock scene caps the finale.
 
 ## Point of view
 
-The story is told **literally as Clay Brun's journal**. The reader is
-reading *Brother Joel* — Clay's actual journal — front to back. Every
-episode/chapter is a journal entry. Clay writes the entries
-**retroactively from November 2003**, looking back at December 2002.
-This means:
+The story is told **literally as Clay Brun's journal**. The reader /
+viewer is reading *Brother Joel* — Clay's actual journal — front to
+back. Every episode/chapter is a journal entry. Clay writes the
+entries **retroactively from November 2003**, looking back at
+December 2002.
 
-- First-person, past tense, intimate, observational.
+### Brother Joel is the audience
+
+Clay addresses the journal directly. **"Brother Joel" is us — the
+reader, the viewer — and at the same time something larger.** Almost
+like he's speaking to God. Confessional / prayer-adjacent register,
+not aggressive second-person.
+
+This means Clay says **"you"** in the prose, and the "you" is
+Brother Joel = the audience = a near-divine listener. Examples:
+
+- *"You wouldn't believe what Lamar did, Joel."*
+- *"I have to tell you about the night we jumped."*
+- *"You know how it gets out here in December."*
+
+The audience should feel **acknowledged** by the prose. Like he's
+writing to his closest brother who somehow already knows. Reverent
+without being precious. Intimate without performing.
+
+### What this means for drafting
+
+- First-person, past tense. **Direct address to "you" / "Joel"
+  encouraged** — sparingly, naturally, never as a tic.
 - He has time to reconstruct scenes with detail.
 - He can hint forward ("I should have seen it then," "the last time
-  I'd ever see her smile that way") because he is writing after the
+  I'd ever see her smile that way") because he's writing after the
   fact.
 - He cannot show what he didn't see. Lamar / Hark / Sophie negative
   space is the asset (see `bible/macro.md`).
+- The "Joel = us = God" register lets him be honest in a way he
+  wouldn't be with another character — he confesses on the page.
 
 Clay is seventeen, intellectual but rebellious, often lost and
 searching. He has a habit of sniffing things — small, in-character

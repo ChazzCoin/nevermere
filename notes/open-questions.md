@@ -20,10 +20,13 @@ exists until Season 3. See the cadence rules in
 `bible/melancholia.md`.
 
 Still open:
-- **Sophie's second Royal guardian** (besides Aretha) — name needed.
-- **Specific year** of the Fall (mid-to-late 1800s, before 1888).
 - **Distress-fragment delivery scenes** — which radios, which
   letters, which rooms. Drafting decision.
+
+Closed this round:
+- Sophie's second Royal guardian: **Alicia.**
+- Year of the Fall: **1889.** Hark's Poinsettias (1888) = pre-fall
+  anticipatory defense; Machine (1895) = post-fall hardening.
 
 ## Identity & cosmology
 

@@ -274,7 +274,7 @@ Melancholia** — Nevermere's paired ark — under the protection of two
 **Royal** guardians (her wing of the Sacred Society):
 
 - **Aretha** — original BC Royal-side guardian.
-- **A second guardian** *(name pending — see open questions)*.
+- **Alicia** — Sophie's second Royal guardian.
 
 **Melancholia fell to Bishop.** Both of Sophie's Royal guardians
 **died during the Fall, sacrificing themselves so she could escape

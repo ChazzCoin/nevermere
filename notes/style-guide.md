@@ -40,14 +40,12 @@ generic description:
   Use sparingly, never as a spoiler.
 - **He cannot narrate what he didn't witness.** Negative space is
   preserved (see `bible/macro.md`).
-- **Address to "Brother Joel":** *(open — pin down before drafting.)*
-  Does Clay address the journal as "you," or write into it neutrally?
-  Two options:
-  - **(a)** Direct address — *"Joel, you wouldn't believe what
-    happened today."* Intimate, more conversational, lets Clay
-    apostrophize the journal as a real second person.
-  - **(b)** Neutral — *"It happened on a Sunday."* Standard memoir.
-  Pick before drafting Episode 1.
+- **Address:** **Direct.** Clay says "you" to **Brother Joel.**
+  Brother Joel is **the audience** — and, at the same time, almost
+  God. Confessional / prayer-adjacent register. The "you" is reverent
+  without being precious; intimate without performing. He confesses
+  on the page in a way he wouldn't to any other character.
+  Use sparingly and naturally — never as a tic.
 
 ## Prose preferences
 

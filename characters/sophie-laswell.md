@@ -25,8 +25,7 @@ under the protection of two **Royal** guardians (her wing of the
 Sacred Society):
 
 - **Aretha** — original BC Royal-side guardian.
-- **A second guardian** — *(name pending; see
-  `notes/open-questions.md`)*.
+- **Alicia** — Sophie's second Royal guardian.
 
 **Melancholia fell to Bishop.** Both of Sophie's Royal guardians
 **died during the Fall, sacrificing themselves so she could escape
