@@ -5,16 +5,22 @@ weight.
 
 ## Allies & adjacent
 
-- **Arcadia Snider** — Rachel's brother. Comes home with his girlfriend
+- **Arcadia Snyder** — Rachel's brother. Comes home with his girlfriend
   Dev to visit Rachel; ends up staying when he gets pulled into
   investigating his parents' deaths. Suspects Lamar. Killed by Lamar
   Saturday Dec 7 (his body found at the after-party of the Poinsettia
-  Ball). Note: spelling drifts between "Snider" and "Snyder" — pick one.
+  Ball).
 - **Dev (Lavoie)** — Arcadia's girlfriend. Tells Clay on Wed Dec 11 that
   Arcadia had told her to only trust Clay if anything happened.
-- **Huron** — one of Clay's Abyss. Brings Clay news about an "imported"
-  girl (Mon Dec 2). Bursts in on Fri Dec 13 to announce Lamar killed
+- **Huron** — one of Clay's Abyss. Brings Clay news of McWaters' death
+  on Mon Dec 2 morning. Bursts in on Fri Dec 13 to announce Lamar killed
   Arcadia.
+- **Vance** — freshman. Machine/Board liaison checking in with Clay.
+  Rides with Clay to school Mon Dec 2; gives him the working suspect
+  list (Arcadia, Kennedy + her father, Mrs. Zanaty, Van Buuren, Lamar).
+- **Billy, Neko, Dash** — Clay's inner circle of school-side Machine
+  loyalists. With Clay in the school back room Mon Dec 2 after
+  McWaters' death.
 - **Page Pinker** — named Pinker. At Clay's house Tue Dec 17 to defend
   Sophie. Closing dock crew Sun Dec 22.
 - **Billy Pond** — present on the closing dock Sun Dec 22.
@@ -47,8 +53,10 @@ weight.
 - **Mr. Wittle** — Fake's father; former Machine president; Seat
   Member. Killed Wed Dec 11.
 - **Sam Lovato** — killed Wed Dec 11.
-- **McWaters** — killed Sun Dec 8 (the news lands at school Thu Dec 5
-  in the source — date ordering is a known inconsistency).
+- **McWaters** — Principal of the high school. Killed **Sun Dec 1** at
+  night; news lands at school **Mon Dec 2** morning when **Huron** runs
+  into Clay's first-period chemistry class. Has a son, **Donnie**, in
+  middle school.
 
 ## The Machine, by suburb
 

@@ -15,11 +15,11 @@ only when they're truly resolved.
 - **The Andrew Copeland / Pete kidnap scene.** Is Pete's abduction
   on-page? Does the reader meet Andrew through Pete's eyes? Or do we
   only see Pete after the fact?
-- **The five-thousand-year-old man math.** Source variously says Hark is
-  10,000 / 14,000 years removed. Pin down the actual age and stick to it.
-- **The Stone of Laymeer.** Is "Stone of Laymeer" a working title for
-  the book, a chapter title, or the in-world name of the synthetic
-  stone? Possibly all three.
+- **The five-thousand-year-old man math.** Resolved to ~3,000 years.
+  The "5,000-year-old man" is folk legend, not deep canon. See
+  `bible/mythology.md` for the legend-vs-canon note.
+- **Stone of Melancholia.** Resolved as the Book 1 / Season 1 title
+  AND the in-world megalithic stone of the wall around Laurel Park.
 
 ## World
 
@@ -32,31 +32,34 @@ only when they're truly resolved.
   it in the secret room?
 - **The dam where Clay and Lamar first met.** Worth a detail-rich beat
   on Dec 3 even though it's nostalgia, not active.
-- **Vestavia.** The place Clay goes for a Board sub-meeting Mon Dec 2.
-  One of the seven suburbs? A neighborhood inside one? Pin down.
+- **Vestavia.** Resolved as the Board's mansion next to the high
+  school. Used Thu Dec 5.
 - **The Brook.** Where Oasii is held. Inside which suburb?
 
 ## Society
 
-- **Bridgewater's status.** It has a Machine rep (Graham Canova) and a
-  beach, and one source line frames it as a town distinct from the
-  seven suburbs. Either it's an eighth town or it's part of one. Decide.
+- **Bridgewater's status.** Resolved as an eighth town, separate from
+  Laymeer's seven suburbs but on the lake-wide Machine network.
 - **Junior Board.** Mentioned as where Lamar runs to on Mon Dec 2.
   What is it, who's on it, what does it do?
+- **Howl.** The Poinsettias were started in 1888 by Hark drawing on
+  "ideas from Howl." Howl is undefined — a person? a prior society? a
+  text? a place? Pin down. Howl predates the Poinsettias by definition.
 
 ## Characters
 
-- **Clay's ring origin.** Parents (timeline / premise) or grandfather
-  (character profile). Pick.
-- **Fake's sacrifice.** When and how does it happen, and is he on the
-  Sun Dec 22 dock or not?
-- **Ron's death.** Wed Dec 11 ambush, or Fri Dec 20? Pick or merge.
-- **Pete's kidnapping date.** Fri Dec 6 (Honey and the Pot) or Tue Dec
-  10? Pick.
-- **McWaters' death date.** News lands Thu Dec 5; also chapter-headed
-  Sun Dec 8. Pick.
-- **Mr. Panorama vs. The Panorama family.** Is he the only one, or are
-  there others? Are any others alive?
+- **Clay's ring origin.** Resolved: parents.
+- **Fake's sacrifice.** Resolved: Tue Dec 10 shooting, survives.
+- **Ron's death.** Resolved: wounded Dec 11, killed Dec 20.
+- **Pete's kidnapping.** Resolved: taken Dec 6, realized missing Dec 10.
+- **McWaters' death date.** Resolved: Sun Dec 1 night / Mon Dec 2
+  morning announcement.
+- **Mr. Panorama vs. The Panorama family.** Hark is the only known
+  member. Are there others alive? Open.
+- **Howl** — resolved as Laurel Lay's original name. But the
+  Poinsettias' charter cites "ideas from Howl" — was she a thinker / did
+  she leave writings, or is "Howl's ideas" the colloquial name for her
+  contributions Hark formalized? Pin down.
 
 ## Plot mechanics
 

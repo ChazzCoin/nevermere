@@ -1,6 +1,8 @@
-# Part I — *Who's the Girl?*
+# Book 1 / Season 1 — *Stone of Melancholia*
 
-**Dec 1–7, 2002. One week. Setup.**
+## Part I — *Who's the Girl?*
+
+**Dec 1–7, 2002. One week. Seven episodes (~60 pages each). Setup.**
 
 > *In Part I it is more of a love story of Clay and Lamar, along with a
 > drama of the teenagers of Laymeer — mainly Laurel Park, with small ties
@@ -23,52 +25,109 @@ ETA. Sophie is the girl ETA is hunting. Mr. Panorama is Hark.
 
 ## Sunday, December 1, 2002 — *Initiation (Jump Into the Fog)*
 
-Cold open at the Dock. The freshman Machine class jumps off the rock into
-the water below — the timing is dawn, when fog hides the surface. The
-gang is gathered on Clay's stone dock for their Sunday end-of-week / start-
-of-week hangout. Things are hinted at by everyone, but no one is willing
-to say much yet about the murders.
+Cold open: Clay standing behind a group of about seven freshmen at the
+ledge of a cliff. Below: an abyss of fog they can't see beyond. Snow
+pouring around them, forest fading to black behind. Clay gives **the
+Jump speech** (verbatim canon — see `bible/jump-speech.md` once it lands).
+Theme: let go of fear, take the step, trust action over words. They jump.
+Bottom: hot spring. Screaming, laughter.
 
-A boat pulls up — the community police / patrol. They tell the gang that
-Laymeer / Laurel Park has always been a police-less community — *except*
-for a few months in 1913 when The Board ordered outside police in to
-patrol. Why? Because there was a murder spree on the water, kept hush,
-wiped from the records. By the time outside police arrived, it had
-already stopped.
+Clay leaves on his **dinghy** — the small custom-tiller 100MPH boat
+designed to fly through the canals unnoticed — and heads back to his
+dock through Flat Rock.
 
-**Foreshadowing:** Arcadia and his girlfriend Dev show up. Their presence
-should land as ominous in retrospect.
+**Clay's stone dock.** Ritual gathering. Present: **Clay, Lamar, Rachel,
+Pete, Kennedy, Matt, Arcadia.** They tell the **legend of the
+five-thousand-year-old man**: how the lake began, who Hark is in folk
+memory, the founding families (**Snyder, Stone, Zanaty, Wittle, Taylor**)
+named in the records. (Treat the legend as half-true; the deep version
+lives in `bible/mythology.md`.) They talk football, social calendar,
+school tomorrow, the murders.
 
-**Kennedy:** mentions she needs to be home before her parents find out
-she's gone.
+**Arcadia arrives late.** Hops off his boat, warms his hands at the
+fire. *"McWaters is dead. Water-wide curfew."* It's been signed by The
+Board. **Pinkerton Law** is being called in — train load arriving in
+**Tuxedo within 3–5 days.** The Board moved fast and quietly so no one
+could prepare.
+
+**Kennedy:** has to be home before her parents notice — a small recurring
+beat in Part I that takes on weight once we know what her father is.
+
+**Boat ride home in the Fon Brun.** The submersible top-of-the-line
+FonFon Clay's parents had built for his graduation. He doesn't take it
+out often, but the gang loves it. Drop-offs:
+- **Panorama Cove** — Kennedy's home; Matt's boat is waiting for him.
+- **South Cove** — Rachel's home; Pete has his boat waiting.
+- Home through the **Limerock Channel** — the main beautiful canal
+  through the heart of Laurel Park.
+
+**Clay and Lamar in his bedroom.** The ring hangs on his dresser. Lamar
+asks why he never wears it. He tells her it was the last thing his
+parents ever handed him, the night before they died, and he hasn't been
+able to bring himself to it. She tells him to trust his heart and wait
+until he's ready. She closes the blinds against the rising sun bouncing
+off the water, fixes the sheets, turns on a scary movie. They strip down
+and fall asleep.
+
+**Kept canon from prior framing:**
+- The 1913 outside-police interlude as a reference point — the only
+  prior time Laurel Park was policed. *(Open thread; possibly a prior
+  ETA attempt.)*
+- Arcadia's affect should land as ominous in retrospect.
 
 ---
 
 ## Monday, December 2, 2002 — *Oh Hark!*
 
 Clay's full day, dawn to night. Wake-up routine. School. After-school.
-Nightly meetings. Lamar sleeps over.
+Cafe Mondamin. Machine HQ.
 
-- Wakes up with Lamar. They shower. She skips breakfast for a Junior
-  Board meeting on the Park Walk theme.
-- Clay eats alone on the porch.
-- Heads to **Vestavia** for a Board meeting. Heated debate over reports
-  that money is being diverted to "unknown" things. One of the Abyss
-  comes in with evidence of a girl who was "imported" — no name, age, or
-  ethnicity ever recorded.
-- The Board's teen rep checks in on him about his parents' deaths,
-  giving the reader the first sense that The Board is the real
-  governing body.
-- Drives his Fon to school, parks in his named spot, walks up through
-  the quad.
-- Class to class through the day. Lunch. Study hall. PE. **This is the
-  immersion chapter** — the reader gets the texture of school, the social
-  hierarchy, the bits of history strewn throughout.
-- After school: stadium. Watch the football team train. Smoke. Speculate
-  on Friday's game. Set the betting line.
+- Wakes up with Lamar on the balcony, watching everyone boat in for
+  school. She leaves early for a "project meeting" (cover; possibly
+  Junior Board, possibly an ETA contact).
+- **Vance** — a freshman, Machine/Board liaison — arrives at Clay's
+  house to check in. They take Clay's Fon Brun to school together.
+- The long boat-ride dialogue: Vance walks Clay through his working
+  suspect list — **Arcadia, Kennedy + her father, Mrs. Zanaty, Van
+  Buuren, and finally Lamar.** Vance hesitates on Lamar; Clay presses;
+  Vance gives it. The reader registers the suspicion early.
+- Senior dock: park. Long walk through the school's grand entrance —
+  American flag and Laurel Park flags overhead, Board monitors at every
+  entrance, hundreds of kids in the halls.
+- A school reporter stops Clay to ask about Friday's game. Asks if the
+  Machine actually rigs the games. A passing girl chimes in that they
+  do; Clay deflects, offers her in on the betting.
+- First period chemistry. Settling in when **Huron bursts in:**
+  **Mr. McWaters has been found dead in his home this morning.** Clay
+  tells Huron to go check on McWaters' son **Donnie** in middle school,
+  then power-walks to the back room.
+- Back room: **Billy, Neko, Dash, Vance.** They discuss what to do.
+  Clay tells everyone to get back to class — appear normal, no one
+  raises suspicion.
+- After school, the stadium with **Billy, Page Pinker, Neko, Pete,
+  Matt, Fake**. Friday's game, how to rig it, gossip.
+- **Cafe Mondamin in Melancholia Village.** Clay arrives first, orders
+  coffee, takes the upper deck overlooking the slough. An old woman at
+  the next table starts whispering *"Hark"* — louder, louder — until
+  she has a seizure. Paramedics carry her out. Sophie texts that she
+  can't make it. Clay leaves for Flat Rock.
+- **The Machine HQ — the Captive Mind.** Clay docks his dinghy in the
+  president's slip in the indoor canal. Long basement table. Reps
+  present: **Evan Stone, Graham Canova, Ben Lee, Shin Fisher, Matt
+  Aurthur.** Topics: football, money, social events, drama,
+  suspicions, the murders (entering week 5).
+- After the meeting: a freshman bursts in. They've discovered a tunnel
+  under the house, leading to a giant metal door. Clay walks down with
+  them. **The door does not open.** *(He left the ring at home that
+  morning when he and Lamar were together. The ring is the key.)*
 
-The chapter title — *Oh Hark!* — points to the first time the name comes
-up in conversation. Don't have it explained. Plant it.
+The episode title — *Oh Hark!* — points to the cafe scene; the name
+lands in the reader's ear before anyone explains it. Plant, don't
+explain.
+
+(The Board meeting that originally lived here has moved to **Thu Dec 5**
+— the Board's mansion next to the high school, sometimes called
+*Vestavia*.)
 
 ---
 
@@ -96,44 +155,49 @@ reader's grief over Friday Dec 13 is paid for here.
 
 ## Wednesday, December 4, 2002 — *Machine Meeting*
 
-The first on-page Machine meeting.
+The second on-page Machine meeting (Mon Dec 2 was the first — the door
+discovery). This is the regular weekly meeting.
 
 - Quick walk through morning, school, the stadium gathering.
 - Drink with friends in Five Points.
-- Travel to **Flat Rock** for the meeting at the **Captive Mind** — the
-  first time we see this house and how it's set up. Old, dark, buried
-  back in a neighborhood. A long basement table, one seat per suburb.
+- Travel to **Flat Rock** for the meeting at the **Captive Mind.**
 - The murders dominate. People are scared. Clay tries to remind them
   that no teenager has been killed yet. Clay believes the killer is
   someone from outside the waters; some suburbs disagree, believing it's
   someone who has always been here. *In the end, both are right.*
 - An Abyss member hands Clay papers on **Lamar and her family.** (Make
   this long. Let the reader notice.)
-- The freshman class is finally initiated — *Jumping into the Fog.*
-  Reference: Clay was the only person ever initiated pre-freshman year
-  and the first to make president by sophomore year.
-- After: Clay sneaks teens out in his Fon. Smoking, drinking, the night.
+- *(Note: the freshman initiation Jump happened Sun Dec 1 — the cold
+  open. Earlier draft language placed it here; that was a slip. Don't
+  re-jump them.)*
+- After: Clay sneaks teens out in the Fon Brun. Smoking, drinking, the
+  night.
 
 ---
 
 ## Thursday, December 5, 2002 — *Board Meeting, Meet Sophie*
 
-Tension grows after word spreads that **McWaters** has been murdered.
-*(Note: the source also lists McWaters' death on Sunday Dec 8 — see
-`notes/inconsistencies.md`. Pick a day.)*
+Tension is at a high after McWaters' death (Mon Dec 2) and the
+Pinkerton Law arrival.
 
-- **Huron** comes into Clay's class minutes before the school's
-  announcement of the death. Clay walks out with pace.
-- **The Board** has summoned him. He walks the paths to the mansion next
-  to the school. Meets with everyone.
-- **Then** — for the first time in the story — he goes to **Sophie**.
-  Long, dark chapter. Travels to her house. Hides the boat. Hikes up the
-  hill. Sees her glowing maroon window. *(Chalk wall.)* Climbs in.
+- **The Board** summons Clay. He walks to the mansion next to the high
+  school — sometimes called **Vestavia** — and meets with **Mr. Wittle,
+  Mr. Fisher, Mr. Laswell, Mr. Smith, and both Taylors.** They tell
+  him security is escalating: Pinkers are taking over martial law for
+  Laurel Park, and Flat Rock and the major three are doing the same.
+  A train full of soldiers will be arriving soon.
+- **Then** — for the first time in the story — he goes to **Sophie.**
+  Long, dark chapter. Hides the boat at the bottom of South Cove edge.
+  Long hike up the mountain through the woods. Sees her glowing maroon
+  window. *(Chalk wall.)* Climbs in.
 - Sophie is in her bed watching her favorite show, *Enemies*. They talk
   about it — she over-analyzes a particular scene to explain the show
   itself.
-- They go out to the rock porch. Fire pit. Loveseat. Smoke. Overlook
-  the lake from one of the highest points in Laymeer.
+- They go out to the back rock porch. Fire pit. Loveseat. Smoke a blunt.
+  Overlook the entire lake from one of the highest points in Laymeer.
+  Long discussion of the state of everything: why she's been out of
+  school, who Mr. Panorama is, what the Poinsettias think, what the
+  Board will do.
 - **The reader's first sense of Sophie:** in hiding inside her own
   fortress (built years earlier by Hark, in waiting for her to need it).
   Travels in only for school, and as of December has stopped attending
@@ -141,19 +205,23 @@ Tension grows after word spreads that **McWaters** has been murdered.
 
 ---
 
-## Friday, December 6, 2002 — *The Zirconia Game / Honey and the Pot / Pete is Taken*
+## Friday, December 6, 2002 — *Bridgewater / Melancholia Cafe with Sophie / Honey and the Pot / Pete is Taken*
 
 Football night.
 
+- Daytime: Clay finally meets Sophie in person at **Cafe Mondamin** in
+  Melancholia (the meet-up they missed on Mon Dec 2). Slough deck,
+  upper level, coffee. The first on-page Sophie–Clay scene in public.
 - Extended gang meets up at Clay's dock — drinking, smoking, watching
   boats arrive. Travel in a pontoon to the school's private wooden
   dock. Walk the path: lights brighter, band louder, crowd louder. The
   stadium holds 10–20 thousand. Roman-arena scale.
+- **Bridgewater game.** Win.
 - **Honey and the Pot** — long-running tradition: a private island on
   the lake that no one owns. Teens took it over generations ago. Every
   Bridgewater win, the party.
-- **Pete is taken** that night. By Andrew Copeland.
-  *(Source disagreement: also listed Tue Dec 10. Resolve.)*
+- **Pete is taken that night** — by Andrew Copeland. The gang doesn't
+  realize he's missing until Tue Dec 10; Saturday's chaos masks it.
 
 ---
 

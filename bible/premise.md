@@ -16,6 +16,29 @@ In December of 2002, **Clay Brun** stumbles into a millennia-old quandary
 that will test everything he is made of — to protect the one girl he'd never
 guess.
 
+## The engine
+
+> A golden, nostalgic teenage lake-world where everyone is trying to have
+> the best December of their lives, while an ancient time-war is quietly
+> detonating beneath them.
+
+The contrast is the engine. See `bible/macro.md` for the full read.
+
+## Genre layers
+
+The book is a layered hybrid, not a single genre:
+
+- **Coming-of-age drama** — Clay, Lamar, Sophie, Rachel, Pete; dock, school, grief.
+- **Southern gothic mystery** — murders, old families, hidden histories, no police.
+- **Teen social epic** — The Machine, Poinsettias, Park Walk, rival suburbs.
+- **Mythic science-fiction** — time travel, Hark, Bishop, Andrew, alternate selves.
+- **Romance tragedy** — Clay/Lamar first, then Clay/Sophie as destiny.
+- **Secret-society thriller** — ETA, Royals, Godricks, The Board, Pinkers, Abyss.
+
+Closer structural comparison than "Harry Potter meets Friday Night Lights":
+**Friday Night Lights** + **Outer Banks** + **The Secret History** +
+**Dark**.
+
 ## The hook
 
 A group of wealthy socialite teenagers from Laurel Park find themselves dead

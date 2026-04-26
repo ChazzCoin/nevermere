@@ -1,19 +1,25 @@
 # Bishop
 
-**Role:** Leader of the ETA. Antagonist of the book.
+**Role:** Leader of ETA after the Oust. Antagonist of the book.
 
 ## Real history
 
-One of Andrew Copeland's recruits at B.C. Inc. He turned on Andrew —
-**The Oust** — in an attempt to seize control of the C-gene research and,
-with it, control of life-extension and time travel. He succeeded
-operationally. Killed Laurel Lay. Shot Hark and time-flung him 10,000
-years backward, assuming he was dead.
+One of Andrew Copeland's recruits at **ETA** (founded by Andrew in 2,540
+AD). He turned on Andrew in **2,555 AD** — **The Oust** — an internal
+takeover seizing control of the C-gene research and, with it, control
+of life-extension and time travel. He succeeded operationally.
 
-Then renamed B.C. Inc. → **ETA** and began the centuries-long hunt for
-Andrew. After centuries of hide-and-seek, his spies eventually located
+The takeover stranded **Hark** in the deep past (Hark had been sent back
+on research mission in 2,548 AD; ETA simply stopped supporting his
+return) and stranded **Howl** in the past with him after she'd been sent
+to retrieve him. **Andrew** escaped with the infant **Sophie**, whose
+existence Bishop didn't know about.
+
+Bishop kept the **ETA** name and flipped its goals. Centuries later he
+sent assassins back to **1807** to kill Howl, believing Hark was already
+dead. After more centuries of hide-and-seek, his spies eventually located
 the *young* Andrew, hidden in this timeline as **Clay Brun** in 2002
-Laymeer.
+Laurel Park.
 
 ## What he believes
 

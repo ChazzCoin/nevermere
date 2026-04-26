@@ -21,8 +21,9 @@ left vague in the source. **Open creative space.** See
 - Group beats through Part I.
 - **Wed Dec 11** — killed in the English Lane ambush after a Cherokee
   Bend gathering. She, Clay, Ron, Kennedy, and Matt are walking back
-  when they're jumped. Whitney is murdered. Ron is also killed (or
-  fatally wounded — see Ron's file for the death-date conflict).
+  when they're jumped. Whitney is murdered. Ron is gravely wounded but
+  survives — her death is what flips him against the ETA. (Ron is
+  killed Fri Dec 20.)
 
 ## Why her death matters
 

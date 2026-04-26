@@ -2,10 +2,7 @@
 
 **Role:** Visionary, athlete, caregiver. Comes from a wealthy Laurel Park
 family.
-**Relationships:** Dating Pete Mart. Sister of Arcadia Snider.
-
-(Note: source spells the brother's surname as both "Snider" and "Snyder."
-Pick one. See `notes/inconsistencies.md`.)
+**Relationships:** Dating Pete Mart. Sister of Arcadia Snyder.
 
 ## Surface
 

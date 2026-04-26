@@ -16,12 +16,19 @@ a fictional Southern American canal city in December 2002.
 
 ## Naming convention (IMPORTANT)
 
-The project is called **Nevermere**. The place inside the story is called
-**Laymeer**. These are different — Nevermere is the working title of the book;
-Laymeer is the city the characters live in. Earlier draft material sometimes
-used "Nevermeer" interchangeably with "Laymeer" — that was a slip. In the
-manuscript, use **Laymeer** for the city and the river. Use **Nevermere** only
-when referring to the book itself or in metadata.
+- **Series title:** **Nevermere**. The whole work — three books / three
+  seasons.
+- **Season 1 / Book 1 title:** **Stone of Melancholia**. Subtitle / Part I
+  framing: *Who's the Girl?* The "Stone of Melancholia" is the megalithic
+  stone that forms the giant wall around Laurel Park — a stone whose
+  origin is itself a mystery, said to come from a place called
+  Melancholia. The Season 1 title points at the wall, the village
+  (Melancholia Village), and Sophie's hidden fortress.
+- **City inside the story:** **Laymeer**. Used for both the city and the
+  river. Earlier draft material used "Nevermeer" — slip; drop it.
+- **Format:** 3 books / 3 seasons. Each book = one week. Each day = one
+  episode / chapter, ~60 pages. The full story runs Sun Dec 1 → Sun
+  Dec 22, 2002.
 
 ## Point of view
 

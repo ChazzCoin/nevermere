@@ -26,14 +26,17 @@ that night and the prior days. See `notes/inconsistencies.md`.)
 
 ---
 
-## Sunday, December 8, 2002 — *McWater's Dies, The Dock, Rachel "Red Bricks" Clay*
+## Sunday, December 8, 2002 — *The Dock, Rachel "Red Bricks" Clay*
 
-- McWaters' death lands here per this listing. (Source also dates the
-  news to Thu Dec 5. Resolve.)
+(McWaters' death is canonized to **Sun Dec 1 night / Mon Dec 2 morning**
+and no longer lives in this episode.)
+
+- The Sunday dock ritual returns — but the texture is different. Arcadia
+  is dead. The first death the reader saw. The gang gathers anyway.
 - Lamar sleeps over.
-- Rachel **"Red Bricks"** Clay — meaning unspecified in the source.
+- **Rachel "Red Bricks" Clay** — meaning unspecified in the source.
   Likely a Laymeer-specific phrase: a public callout, a confrontation, a
-  shaming ritual. Worth defining now and using as recurring slang.
+  shaming ritual. *(Open question — see `notes/open-questions.md`.)*
 
 ---
 
@@ -66,12 +69,18 @@ This is the last good day. Make it good.
 
 The cracks become visible.
 
-- **Arcadia goes to Clay** about Lamar. Clay finally begins to realize
-  she isn't who she says she is. They don't yet know who she works for.
+- *(Note: "Arcadia goes to Clay about Lamar" was an artifact of an
+  earlier draft. Arcadia is dead — killed Saturday Dec 7. The
+  investigative pressure on Lamar now comes from Rachel and from the
+  Abyss papers Clay was handed Wed Dec 4.)*
 - Mrs. Smith (Matt's mother) dies.
-- Fake and Kennedy are shot and taken to the hospital.
-- The "Pete is taken" listing also appears here (timeline conflict with
-  Friday Dec 6).
+- **Fake and Kennedy are shot.** Fake takes a bullet meant for someone
+  else (Kennedy or Clay) — this is his sacrifice. Both are taken to
+  the hospital. Both survive.
+- **Pete is realized to be missing.** He was actually taken Friday Dec 6
+  at Honey and the Pot — the chaos of Saturday's ball, Arcadia's
+  death, and the Sunday aftermath has masked his absence for three
+  days. Today is the day someone finally notices.
 
 ---
 
@@ -87,9 +96,10 @@ Treat it as an act-break inside Part II.
 The bloodiest day.
 
 - After a gathering at **Cherokee Bend**, Clay, Whitney, Ron, Kennedy,
-  and Matt are walking **English Lane** when they're jumped. **Whitney**
-  is murdered. **Ron** is also killed in the source — but see his file
-  for the death-date conflict (also listed Dec 20).
+  and Matt are walking **English Lane** when they're jumped. **Whitney
+  is murdered.** **Ron is gravely wounded — left for dead — but
+  survives.** Whitney's death is what flips Ron against the ETA.
+  (Ron is killed Fri Dec 20.)
 - **Machine Meeting** the same evening.
 - **Dev Lavoie** comes to find Clay at the meeting — tells him Arcadia
   had told her to only trust Clay if anything happened.
@@ -169,10 +179,11 @@ The reveal.
   - Bishop is hunting his birthplace; killing young Andrew destroys
     Bishop's time machine. Clay was hidden in this timeline by Hark.
   - Sophie is the parallel — a baby Hark also took out of that moment.
-  - The C-gene people. The Oust. The 14,000 years.
+  - The C-gene people. The Oust of 2,555 AD. Hark's ~3,000 years.
   - **Time as a god.** Long, passionate, philosophical. Meant to make
     the reader think about living that long.
-  - Hark's history. ETA / B.C. origins. Clay's place in it.
+  - Hark's history. ETA's origin (founded by Andrew in 2,540, taken
+    over by Bishop in 2,555). Clay's place in it.
 
 ---
 

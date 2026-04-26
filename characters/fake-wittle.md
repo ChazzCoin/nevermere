@@ -12,12 +12,11 @@ Loyal. The most reliable of the five. The one you put at your back.
 ## Hidden weight
 
 Learns at some point that his family is ETA-affiliated. Chooses Clay
-anyway. Sacrifices himself for him.
-
-The exact moment of his sacrifice is not specified in the source. Best
-candidate: Tuesday Dec 10 — "Fake and Kennedy get shot and taken to the
-hospital." Open question whether he survives that or it's the wound that
-kills him later. (See `notes/inconsistencies.md`.)
+anyway. **Resolved:** the sacrifice is **Tuesday Dec 10** — Fake takes
+the bullet meant for someone else (most likely Kennedy or Clay) during
+the shooting that puts him and Kennedy in the hospital. He survives,
+gravely wounded, and is on the closing dock Sun Dec 22. The "sacrifice"
+is the choice in the moment, not a death.
 
 ## Voice quirks
 
@@ -32,9 +31,7 @@ loyalty land harder when it lands.
 ## Across the book
 
 - Group beats throughout Part I.
-- **Tue Dec 10** — shot, hospitalized, alongside Kennedy.
-- The "sacrifice for Clay" moment lands somewhere in Part II or III.
-  Pin this down with the user.
-- **Sun Dec 22** — listed on the closing dock. So if he sacrifices
-  himself, either that's a survivor's appearance after grave wounds, or
-  it is the user's call to remove him from that final scene. Flagged.
+- **Tue Dec 10** — shot taking a bullet for someone else, hospitalized,
+  alongside Kennedy. This is the sacrifice. He survives.
+- **Sun Dec 22** — present on the closing dock, healed enough to be
+  there.

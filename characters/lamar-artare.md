@@ -37,7 +37,7 @@ takes herself out.
   to fracture in plain sight.
 - **Rachel Snyder** — actively suspicious of Lamar through Part I and II.
   Drives much of the unraveling.
-- **Arcadia (Snider)** — investigates her at his sister's prompting.
+- **Arcadia Snyder** — investigates her at his sister's prompting.
   She kills him.
 - **Hark** — co-conspirator on her exit. He arranges the cover; she takes
   the dose.
@@ -68,8 +68,11 @@ takes herself out.
   can't live with herself. Drops a needle from her hand and falls to the
   floor. She has time to gasp out final words. (Per the timeline: tells
   Clay to fight back, kill them all, avenge his parents.)
-- **Thu Dec 12 (post-mortem letter)** — the letter she leaves for Clay
-  is found by Clay and Rachel together. Small details, the night his
-  parents died, the imperative to fight back. (Note: timeline orders
-  Letter Found on Thursday Dec 12 *before* her on-page death Friday
-  Dec 13. This needs reconciling — see `notes/inconsistencies.md`.)
+- **Thu Dec 12 (pre-mortem letter, found ahead)** — the letter she
+  leaves for Clay is found by Clay and Rachel together one day before
+  her on-page death. **Resolved:** Lamar wrote and planted the letter
+  preemptively, knowing what she was going to do. Hark's exit-cover
+  arrangement included planting the letter for Clay to find before her
+  death — so that her dying words on Fri Dec 13 are not a confession
+  but a confirmation, and so that Clay and Rachel have time to begin
+  acting on what's in the letter before she's gone.

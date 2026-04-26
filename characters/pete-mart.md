@@ -25,12 +25,12 @@ picture from the outside.
 ## Across the book
 
 - **Sun Dec 1** — present at the dock.
-- **Fri Dec 6** — the Zirconia football game; the post-game party at
-  Honey and the Pot on the unnamed island. Pete is taken that night.
-- **Tue Dec 10** — listed again as "Pete's Taken" in the timeline. Open
-  question whether Dec 6 is the foreshadowed disappearance and Dec 10
-  the confirmed one, or whether the dates conflict. See
-  `notes/inconsistencies.md`.
+- **Fri Dec 6** — the Bridgewater football game; the post-game party at
+  Honey and the Pot on the unnamed island. **Pete is taken that night.**
+- **Tue Dec 10** — the gang finally **realizes Pete is missing.** The
+  chaos of Saturday's Poinsettia Ball, Arcadia's death, and the Sunday
+  funeral aftermath has masked his absence for three days. This is the
+  beat where the realization lands.
 - **Mon Dec 16** — returns with Mr. Taylor, Mr. Bruce, and a couple of
   Pinkers to break Clay out of the white room.
 - **Sun Dec 22** — present on the dock for the closing scene.

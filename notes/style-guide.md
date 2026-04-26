@@ -4,6 +4,31 @@ This is a placeholder for the user to fill in. Once it's set, Claude will
 follow it on every draft. To make Claude actually use it, paste a short
 summary of these rules into `CLAUDE.md` so it loads automatically.
 
+## Tonal target
+
+> December on a lake that behaves like summer.
+
+A bright, nostalgic teenage lake-world running in parallel with an ancient
+time-war detonating underneath. Teenagers partying, falling in love,
+smoking on docks, watching football — while season, murders, fog, cold
+water, grief, and old houses pull the story into darkness. Keep both. The
+contradiction *is* the texture. Don't soften the southern-gothic edge with
+generic YA voice.
+
+## Translation grammar
+
+When a scene needs imagery, translate through the story's grammar — not
+generic description:
+
+- **Water** = infrastructure, memory, danger.
+- **Boats** = freedom, status, escape, pursuit.
+- **Docks** = social living rooms.
+- **Fog** = initiation, secrecy, the unknown.
+- **Old houses** = inherited power.
+- **Windows** = hidden identity — especially Sophie.
+- **The lake** is beautiful; **the tunnels** are the truth.
+- **Teen rituals** mirror **ancient rituals** without the teens knowing it.
+
 ## Voice & POV
 
 - **POV:** First person, Clay Brun. The whole book is his journal,

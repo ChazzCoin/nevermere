@@ -21,18 +21,17 @@ Ron has been ETA-aligned for some time, quietly. When the ETA kills
 **Whitney** — the girl he loves — he turns against them. They kill him
 for it.
 
-## Death — the timeline conflict
+## Death
 
-The source material lists Ron's death twice:
+Resolved: he is **severely wounded — left for dead** in the **Wed Dec 11**
+English Lane ambush after Cherokee Bend, but survives. Whitney is killed
+in the same ambush. Whitney's death is what flips Ron against the ETA.
 
-- **Wed Dec 11** — "Whitney and Ron are murdered" in the English Lane
-  ambush after Cherokee Bend.
-- **Fri Dec 20** — chapter title literally reads "Ron Zanaty Dies."
-
-These cannot both be his death. One option: he is severely wounded /
-left for dead Wed Dec 11 but survives, then dies of injuries (or by ETA
-hand once they realize he's defected) on Fri Dec 20. This needs the
-user's decision. See `notes/inconsistencies.md`.
+He is **finished off by ETA agents on Fri Dec 20** once they realize he
+has defected. The Dec 20 death lands during Sunset Arrival / Park Walk
+preparations, after the Day of Days but before Clay and Sophie's first
+kiss at the Fairway. The contrast — the celebration of survival on top
+of his murder — is the right note for the day.
 
 ## Across the book
 

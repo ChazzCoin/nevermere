@@ -1,157 +1,179 @@
-# Inconsistencies in the Source Material
+# Inconsistencies
 
-Things that contradict each other across the three uploaded docs (Premise,
-Characters, Timeline). Resolve before drafting touches them.
+This file tracks what's been resolved and what's still open. Resolutions
+move down to the *Closed* section once decided.
 
-## Naming
+---
 
-### Nevermere vs. Laymeer vs. Nevermeer
+## Closed (resolved 2026-04-26)
 
-- **Premise** uses "Nevermere" (city) and "Nevermeer River."
-- **Timeline** uses "Laymeer" for both city and river, consistently.
-- **Project name** is Nevermere.
+### Project naming
 
-**Provisional decision (used throughout this scaffolding):** the project /
-working title is **Nevermere**. The city and river inside the story are
-**Laymeer**. "Nevermeer" is treated as a draft slip and dropped. Confirm
-or override.
+- **Series:** *Nevermere*. Working title for the whole work.
+- **Book 1 / Season 1:** *Stone of Melancholia* — Part I (*Who's the
+  Girl?*) is the subtitle.
+- **City inside the story:** **Laymeer** (city + river). "Nevermeer" was
+  a draft slip; dropped.
+- **Format:** 3 books / 3 seasons; 1 week = 1 book; 1 day = 1 episode
+  / chapter, ~60 pages.
 
 ### Snyder vs. Snider
 
-- Rachel is consistently **Snyder.**
-- Her brother Arcadia is rendered both **Snider** and **Snyder.**
+**Snyder.** Both Rachel and Arcadia.
 
-Pick one and apply to both.
+### Votolato
 
-### Votolato vs. Vo-tola-to
-
-- Character profile renders Kennedy's surname **Vo-tola-to** — almost
-  certainly a typo or pronunciation guide.
-- Timeline uses **Votolato.**
-
-Standardized on **Votolato.**
+Standard. (Was already.)
 
 ### Fon vs. FonFon
 
-Clay's boat is called both. Pick one.
+- **FonFon** — the boat brand/line.
+- **Fon Brun** — Clay's specific named submersible (parents' graduation
+  gift).
+- **The dinghy** — his small custom 100MPH wooden 8-foot canal-runner.
+  Used most of the time.
 
-## Death dates
+### Ron Zanaty's death
 
-### Ron Zanaty
-
-- Wed Dec 11 — listed as murdered in the English Lane ambush after
-  Cherokee Bend.
-- Fri Dec 20 — chapter title literally reads "Ron Zanaty Dies."
-
-Cannot both be his death. Suggested resolutions:
-
-1. He's badly wounded Dec 11 and dies of injuries on Dec 20.
-2. He survives Dec 11 and is killed Dec 20 by ETA after they realize
-   he's defected.
-3. The Dec 20 listing is an error.
+Wounded Wed Dec 11 in the English Lane ambush; survives. Whitney's
+death in the same ambush flips him against the ETA. ETA finishes him
+off **Fri Dec 20**.
 
 ### McWaters
 
-- News of his death lands at school **Thu Dec 5** (Clay walks out of
-  class).
-- The chapter title for **Sun Dec 8** also lists "McWater's Dies."
+Killed **Sun Dec 1 night.** News lands at school **Mon Dec 2 morning**
+when **Huron** runs into Clay's first-period chemistry class. Has a
+son, **Donnie**, in middle school.
 
-Pick a death date.
+### Pete Mart's kidnapping
 
-### Whitney Taylor
+**Taken Fri Dec 6** by Andrew Copeland at Honey and the Pot. Absence
+**realized Tue Dec 10** — Saturday's ball, Arcadia's death, and the
+Sunday aftermath masked it for three days.
 
-- Character profile says she dies (no date).
-- Timeline puts the death in the Wed Dec 11 ambush.
+### The ring
 
-This one is consistent — flagged only because the character profile
-doesn't anchor it.
+**Parents.** Last thing they handed Clay the night before they died.
+Functions as the key to the Captive Mind vault door (and to the time
+machine). Grandfather version dropped.
 
-## Pete's kidnapping
+### Fake's sacrifice
 
-- **Fri Dec 6** — chapter title says "Pete is taken."
-- **Tue Dec 10** — chapter title also says "Pete's Taken."
+**Tue Dec 10.** Takes a bullet meant for someone else (Kennedy or Clay).
+Hospitalized; survives. On the closing dock Sun Dec 22.
 
-Either pick one or split into "abducted on the 6th, finally noticed
-missing on the 10th." The latter is plausible given the chaos of the
-weekend.
+### Lamar's letter timing
 
-## The ring
+Written **preemptively** by Lamar; planted as part of Hark's exit-cover
+arrangement. Found by Clay and Rachel **Thu Dec 12**, one day before
+her on-page death **Fri Dec 13**.
 
-- **Character profile:** "given to him by his grandfather."
-- **Timeline / Premise:** "his parents gave to him just before they
-  died."
+### Bridgewater
 
-Pick one. Both have narrative use, but they imply different family
-backstories. The parents version sits more naturally with the rest of
-the parents-as-Royals plot.
+**Eighth town**, separate from Laymeer's seven suburbs, on the same
+lake. Has a Machine rep (Graham Canova) because the Machine is
+lake-wide. Football rival on Fri Dec 6 (the Bridgewater win triggers
+Honey and the Pot tradition that night).
 
-## Lamar's letter vs. Lamar's death
+### Hark's age / depth in the past
 
-- **Lamar's on-page death:** Friday December 13.
-- **Lamar's letter found by Clay and Rachel:** Thursday December 12.
+**~3,000 years** old in the present. Sent back from 2,548 AD to 1,001
+BC. Earlier "10,000 years" / "14,000 years" framing is dropped.
 
-The letter has to have been written before the death. The framing in
-the source seems to be "she wrote it preemptively, knowing she was
-going to do it." That works — but the ordering needs to land cleanly.
-Either Clay finds the letter on Dec 12 because she planted it
-preemptively, or the find has to move to Dec 13.
+### Howl/Laurel murder year, second-assassin year, return year
 
-## Arcadia's death — Part I or Part II?
+- **Howl killed 1807** (per timeline). Paragraph form's "1827" is
+  draft drift.
+- **Second ETA assassin killed 1989** (per timeline). Paragraph
+  form's "1990" is draft drift.
+- Hark **back in Laurel Park by 2002.** Paragraph form's "2003" is
+  treated as a typo.
 
-- **Saturday December 7 (end of Part I)** — the gang finds Arcadia's
-  body at the after-party.
-- **Part II structural summary** says: *"Arcadia ... comes home with
-  his girlfriend to see Rachel ... but suddenly he is soon deciding to
-  stay and do some digging into his parents' deaths."*
+### B.C. Inc. retconned
 
-This isn't a hard contradiction — Arcadia could decide to stay on Dec
-1 (he's on the dock then) and be killed Dec 7 — but the Part II prose
-reads as if his investigation arc starts in Part II. Reconcile: he
-investigates *across* Sun Dec 1 → Sat Dec 7, and his death is the
-Part I closer.
+The original organization Andrew founded was **ETA** (founded 2,540
+AD). Bishop's 2,555 AD takeover keeps the name. "B.C. Inc." is no
+longer canon — drop it on sight.
 
-## Bridgewater
+### Royals / Godricks
 
-- Listed as a "Football rival" beach (Bridgewater Beach, where Clay and
-  Lamar catch a sunset on Mon Dec 9, and after the Bridgewater win at
-  Honey and the Pot on Fri Dec 6).
-- The Machine has a **Bridgewater Rep** (Graham Canova) — implying
-  Bridgewater is one of the suburbs.
-- But the seven suburbs are: Laurel Park, Plantation Walk, Flat Rock,
-  Tuxedo, Zirconia, Valley Hill, Five Points. Bridgewater isn't in
-  that list.
+**Royal Godricks** is the **ancient civilization** Hark was sent back
+to research. The present-day **Royals** are Andrew's post-2555
+loyalists, named after the ancient civilization. **Godricks** as a
+present-day faction is dropped — it now exists only as the ancient
+research target.
 
-Either Bridgewater is the eighth suburb (and the "seven" framing needs
-adjusting), or it's a neighborhood inside one of them. Pick.
+### Vestavia
 
-## Fake Wittle
+Resolved as the Board's mansion location next to the high school.
+Used **Thu Dec 5**, not Mon Dec 2.
 
-- Character profile says he sacrifices himself for Clay.
-- Closing dock list (Sun Dec 22) includes "Fake."
+### Naming spelling notes
 
-If he sacrifices himself, he's not on the dock. If he is on the dock,
-the sacrifice didn't happen yet. Resolve.
+- **Van Buuren** — standardized (the docx variant "Van Buuran" is
+  draft drift).
+- **Bishop** — no leading "The" by default; "the Bishop" is
+  Pinker-side gossip register only.
+- **The Captive Mind** — capitalized.
+- **Brother Joel** — italicized as a title.
+- **Enemies** — italicized (Sophie's show).
 
-## Numbers
+### Source artifact
 
-- Hark is variously time-flung **10,000** years (mythology section) and
-  the time-jump is "**14,000**-year" old (intro section).
-- Andrew is "thousands of years before Christ" — pick a millennium.
-- The C-gene people's age ranges aren't pinned down.
+Tab/whitespace from the original timeline export was a docx artifact;
+all canon files are clean.
 
-Lock in one timeline so longevity references stop drifting.
+---
 
-## Spelling / capitalization standardization
+## Open
 
-These are all small but worth a project-wide search-and-fix once:
+### Identity & cosmology
 
-- **Bishop** vs. **The Bishop** — pick a default.
-- **The Captive Mind** — once described, sometimes lowercase.
-- **Brother Joel** — Clay's journal — sometimes italicized, sometimes
-  not. Italicize everywhere as a title.
-- **Enemies** — Sophie's favorite show — italicize.
+- **The 1913 outside-police interlude.** Established in Sun Dec 1
+  patrol-boat dialogue (in the existing Part I file) — implied to be a
+  prior ETA attempt that fizzled. Keep as a thread, develop later.
+- **Howl/Laurel murder paragraph vs. timeline (1807 vs 1827).** Going
+  with 1807; flag if it should be 1827.
+- **Andrew's exact age.** "Thousands of years before Christ" is loose.
+  Pin a millennium when Hark or Andrew next appears on-page.
 
-## Source artifact: tab/whitespace
+### Plot mechanics
 
-The original timeline doc was indented with massive tab runs (an export
-artifact). All re-typed text in the scaffolding files is clean.
+- **Arcadia's investigation arc location (Part I summary vs. Part II
+  prose).** Resolved as: he investigates across Sun Dec 1 → Sat Dec 7
+  and dies at the Sat after-party. Flag remains for Part II prose
+  language that read as if his investigation started in Part II — needs
+  cleaning when drafting that section.
+- **What "the door" actually opens to.** Time machine room is
+  described. Anything else behind it we want to set up earlier?
+- **Andrew's "games with Bishop" across time.** On-page hint or
+  implication-only?
+
+### Characters
+
+- **Lamar's "Junior Board" project meeting (Mon Dec 2 cover).** Is the
+  Junior Board real, partly cover, fully cover? Decide.
+- **Whitney's contribution to Clay's investigation.** Form unspecified
+  in source.
+- **Mr. Panorama vs. The Panorama family.** Hark is the only known
+  member. Are there others?
+
+### World
+
+- **The unused train track.** Tuxedo's only rail. Surfaces with
+  Pinkerton Law's arrival in early Part I — but its origin and longer
+  story are open.
+- **"Red Bricks" as a verb.** Rachel "Red Bricks" Clay on Sun Dec 8.
+  Define.
+- **The Brook.** Where Oasii is held. Inside which suburb?
+- **Howl** = Laurel Lay's original name (resolved). But the
+  Poinsettias' charter cites "ideas from Howl" — was she a thinker /
+  did she leave writings, or is "Howl's ideas" the colloquial name for
+  her contributions Hark formalized? Pin down.
+
+### Endings & sequel hooks
+
+- **Park Walk** as a closing image. Final paragraph leans toward
+  *forever, in time*?
+- **The waterfall.** Whole city ends at one. Appears in Book 1 or
+  saved?

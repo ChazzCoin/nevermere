@@ -6,6 +6,11 @@ sits high in the mountains and ends at a waterfall.
 
 ## Defining traits
 
+- **The megalithic wall around Laurel Park.** The entire LP suburb is
+  walled in by a massive ancient stone wall — built into the city's
+  founding. The stone is **the Stone of Melancholia** (see
+  `bible/objects.md`); origin unrecorded, named for a place it was
+  brought from. The wall is not a security perimeter — it is a presence.
 - **No cars.** Only boats. Boats range from utilitarian to highly advanced —
   faster, sleeker, and stranger than anything in the real 2002.
 - **No police.** Laymeer is a police-less community by design. Disputes are
@@ -47,15 +52,27 @@ Added late 1800s:
 7. **Five Points** — the downtown of Laymeer. A Venice-like suburb in the
    center of the lake. Stick boats, restaurants, the village.
 
-Other named places:
+## Bridgewater (separate town)
 
-- **Bridgewater** — a beach. Football rival in some sources (Bridgewater
-  Beach gets a sunset scene in Part II). Note: a "Bridgewater Rep" sits on
-  the Machine, suggesting Bridgewater is a town distinct from the seven
-  above OR is folded into one of them. Flagged in `notes/inconsistencies.md`.
-- **Melancholia Village** — inside Laurel Park. Stone alleys.
-- **English Rock / English Lane** — inside Laurel Park. Coffee at The Rock
-  Cafe ("the best coffee on the water"), built into the rock side.
+**Bridgewater** is a separate town on the lake — **not** one of Laymeer's
+seven suburbs. It has its own beach (Bridgewater Beach, sunset scene
+Mon Dec 9), and it is a football rival (the Friday Dec 6 game is
+**Zirconia**, the Saturday Dec 7 win that triggers Honey and the Pot is
+the Bridgewater game — pin which is which when drafting; the post-win
+party is held on a private island).
+
+It has a Machine rep (Graham Canova) because the Machine is **lake-wide**
+— it does not stop at Laurel Park's wall. Bridgewater being a Machine
+node is consistent with that.
+
+## Other named places
+
+- **Melancholia Village** — inside Laurel Park. Stone alleys. The
+  village's **Cafe Mondamin** sits on the water in a secluded slough; a
+  stairwell from the canal lets boaters dock and climb to a deck just
+  above the surface. *(Not the same as The Rock Cafe in English Rock.)*
+- **English Rock / English Lane** — inside Laurel Park. Coffee at **The
+  Rock Cafe** ("the best coffee on the water"), built into the rock side.
 - **Cherokee Bend** — within Laurel Park; a gathering spot.
 - **Hillside Manor** — said to be the first home built in Laurel Park. The
   Brun family bought it long before Clay was born and restored it as a
@@ -68,13 +85,29 @@ Other named places:
 - **The unnamed private island** — site of *Honey and the Pot*, a
   long-running post-Bridgewater-victory party.
 
+## Canals and coves
+
+- **Limerock Channel** — the main canal through the heart of Laurel Park.
+  Beautiful, wealthy, lined with weeping willows that drape the water.
+  Clay's regular route home.
+- **Panorama Cove** — Kennedy Votolato's home dock.
+- **South Cove** — Rachel Snyder's home dock. **Sophie's hilltop fortress
+  sits at the edge of Laurel Park on the South Cove side**, hidden in
+  the woods above the water; Sophie travels in and out by hidden boat
+  and a long hike.
+
 ## Society structure
 
 - **The Board** — the lake-wide governing body. Ancient families. Controls
   politics and finance. There are no police and no court system; The Board
-  handles everything that doesn't get handled by a society.
+  handles everything that doesn't get handled by a society. Their mansion
+  sits **next to the high school** and is sometimes called *Vestavia*.
 - **The Pinkers** — an elite military / enforcement group under The Board's
   hand. Page Pinker is the closest individual ally seen in the timeline.
+- **Pinkerton Law** — outside enforcement called in by The Board in
+  extraordinary circumstances. Arrives by **train into Tuxedo** (the only
+  suburb the train track reaches). Called in early Dec 2002 in response
+  to the murder spree; arrival is 3–5 days out from Sun Dec 1.
 - **High School athletics** is the unifying social ritual that the surface
   community organizes around. Stadiums hold 10,000–20,000 — old, elaborate,
   modeled on Roman arenas.

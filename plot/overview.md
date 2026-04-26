@@ -1,7 +1,17 @@
 # Plot Overview
 
-The book covers three weeks: **Sunday December 1, 2002** to
-**Sunday December 22, 2002**. Three parts, one per week (roughly).
+**Series:** *Nevermere*. Three books / three seasons.
+**Format:** each book = one week of in-story time. Each day = one
+episode / chapter, ~60 pages. Twenty-two episodes total.
+
+The story covers three weeks: **Sunday December 1, 2002** to **Sunday
+December 22, 2002**.
+
+- **Book 1 / Season 1:** *Stone of Melancholia* — Part I, *Who's the
+  Girl?* (Dec 1–7)
+- **Book 2 / Season 2:** Part II, *Death of the First Crusade* (Dec
+  8–14)
+- **Book 3 / Season 3:** Part III, *Forever, in Time* (Dec 15–22)
 
 ## Structural beats from the source
 
@@ -67,7 +77,10 @@ her back patio. Closing dock scene Dec 22.
 
 - **Pacing:** the source explicitly says Part I should feel slow.
   *Fun is the key.* Don't rush the world. The reader is supposed to
-  fall for these kids before things break.
+  fall for these kids before things break. The ancient/time-war layer
+  should feel like **pressure under the floorboards** in Part I — Part
+  II ruptures the social story, Part III reveals the mythic structure.
+  See `bible/macro.md`.
 - **Murders by week:** Week 1 of in-story time = 1 death (Arcadia).
   Week 2 (Part II) = several. Week 3 (Part III) = the most. The lead-in
   pattern (1, then 2, then 3, then 4 in prior weeks before the book

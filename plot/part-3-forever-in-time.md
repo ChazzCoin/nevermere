@@ -98,6 +98,11 @@ This is the climax. Treat it that way.
 ## Friday, December 20, 2002 — *Ron Zanaty Dies / Sunset Arrival / Park Walk*
 
 - The dead are buried. There is a ceremony.
+- **Ron is killed today.** He was gravely wounded on Wed Dec 11 in the
+  English Lane ambush but survived; ETA finishes him off today once
+  they realize he has defected after Whitney's death. The contrast —
+  the celebration of survival on top of his murder — is the right note
+  for the day.
 - The survivors prepare for **Park Walk** — they all know it's what
   the dead would have wanted.
 - They attend the **Sunset Arrival** ceremonies. Enjoy the view
@@ -107,9 +112,6 @@ This is the climax. Treat it that way.
   first kiss. Clay realizes she isn't who he thought she was — she is
   **far more powerful and special than anyone originally thought.
   Together, they will become greatness.**
-
-(Note: this chapter title also lists Ron Zanaty's death, but his death
-is also placed Wed Dec 11. See his file and `notes/inconsistencies.md`.)
 
 ---
 
@@ -137,5 +139,5 @@ the high school they so dearly dread.
 
 End of book.
 
-(Note: Fake is on this dock list. If he sacrifices himself for Clay
-earlier in Part III, that needs reconciling. See `notes/inconsistencies.md`.)
+(Fake's sacrifice was the Tue Dec 10 shooting — he survived. He's on
+the dock.)
