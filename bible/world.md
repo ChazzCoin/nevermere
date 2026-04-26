@@ -1,8 +1,33 @@
 # The World — Nevermere
 
-A fictional Southern American city built on the lakes and canals of the
-Nevermere River. Picturesque, wealthy, idyllic on the surface. The whole city
-sits high in the mountains and ends at a waterfall.
+A fictional Southern American city built on the lakes and canals of
+the Nevermere River. Picturesque, wealthy, idyllic on the surface.
+The whole city sits high in the mountains and ends at a waterfall.
+
+## What Nevermere actually is
+
+**Nevermere is a sealed ark.** Built (by Andrew, Hark, Howl, and the
+original BC travelers) in the deep past, to preserve humanity after a
+catastrophic end-of-world event. Its beauty, traditions, isolation,
+governance, walled Laurel Park, no cars, no police, the Board, the
+secret societies, the tunnels, the unused train track — **all
+remnants of survival architecture.**
+
+It had a paired ark — **Melancholia** — that did not survive. See
+`bible/melancholia.md`. The Stone of Melancholia walling Laurel Park
+is named for that lost sister.
+
+**The audience should not learn this in Season 1.** The discovery is
+Season 3 material. Season 1 is "fall in love with the world."
+Season 2 is "the surface begins to crack." Season 3 is "the mythos
+takes over." See `bible/macro.md`.
+
+## Visual / regional inspiration
+
+Old-money Southern. **North Carolina mountain-lake** inspired —
+Lake Summit, Lake Lure, Smoky Mountain lake culture. Plantation
+canals, old boathouses, private docks, hidden water garages. Wealthy
+but strange. Ritualistic. Beautiful enough to envy.
 
 ## Defining traits
 

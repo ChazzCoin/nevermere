@@ -28,7 +28,7 @@ earlier. The ultimate protector.
 
 The first **fully immortal** human BC ever found. Cells don't die —
 they hibernate. The only way to kill him is to remove his head and
-keep the head and body permanently separated. His perpetuator gene was
+keep the head and body permanently separated. His Alignment was
 implanted into him as the first test of BC's village-derived genetic
 research; it took flawlessly.
 
@@ -45,13 +45,13 @@ past survival from 3,000 BC forward, plus his pre-Oust travel time).
   becomes immortal.
 - Travels with Andrew. Together they create the rules and laws of
   what traveling becomes.
-- Discovers the **village of perpetuators** at 3,000 BC. Befriends
+- Discovers the **aligned village** at 3,000 BC. Befriends
   them over decades. Returns one day to find the village destroyed —
   takes the surviving **boy and girl** (~2 years old) back with him.
 - Recruits **Howl** (Laurel Lay, 1264 AD Rome). They become partners.
 - Recruits **Bishop** (Dale Plackers, 2365 AD). They travel together
   for hundreds of years.
-- Bishop turns. Tries to kidnap the perpetuator children for his own
+- Bishop turns. Tries to kidnap the aligned children for his own
   research. Hark intercepts, takes the babies away, hides them.
 - **The Oust** (a.k.a. *the Barq*): Bishop captures Hark, strips his
   travel, ports him to **3,000 BC** to die. Bishop takes BC over. BC
@@ -149,7 +149,7 @@ viewing.
 - **Howl / Laurel Lay** — his wife. Roamed the world with him for
   ~2,000 years. Killed 1807 AD.
 - **Bishop** — once Hark's protégé and travel partner. The break is
-  ideological: the perpetuator gene as gift versus weapon.
+  ideological: full Alignment as gift versus weapon.
 - **Sophie** — built her fortress, taught her to embed, has watched
   over her since infancy in this timeline.
 - **Clay** — described as "a protector of Clay's spirit." Has been

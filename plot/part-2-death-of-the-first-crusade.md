@@ -201,7 +201,7 @@ The reveal.
   - Bishop is hunting his birthplace; killing young Andrew destroys
     Bishop's time machine. Clay was hidden in this timeline by Hark.
   - Sophie is the parallel — a baby Hark also took out of that moment.
-  - The C-gene people. The Oust of 2,555 AD. Hark's ~3,000 years.
+  - The aligned people. The Oust of 2,555 AD. Hark's ~3,000 years.
   - **Time as a god.** Long, passionate, philosophical. Meant to make
     the reader think about living that long.
   - Hark's history. ETA's origin (founded by Andrew in 2,540, taken

@@ -7,7 +7,7 @@ Public-facing identity: Sophie's **aunt** in the Laswell family.
 ## What she is
 
 The Sophie/Eve relationship is the structural mirror of the Clay/
-Andrew relationship: a young perpetuator and their adult self existing
+Andrew relationship: a young aligned and their adult self existing
 in the same timeline simultaneously, the elder back to protect the
 younger.
 

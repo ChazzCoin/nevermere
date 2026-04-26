@@ -32,25 +32,71 @@ Sophie's hilltop fortress all share this stone in different proportions.
 The Season 1 / Book 1 title — **Stone of Melancholia** — points at all of
 these together.
 
-## The Time Machine (under the lake)
+## The vault door — and the library beyond
 
-Built before the Oust (2,555 AD) by Andrew, Howl/Laurel, and Hark as the
-Nevermere contingency. Hidden under the lake, accessed via the tunnel system
-beneath the Captive Mind in Flat Rock. The Machine teens spend years
-probing the tunnels; **Mon Dec 2** they finally find the giant metal door
-at the end (Clay had left the ring at home — door does not open). **Wed
-Dec 11** they get back to it; with the ring, the door **engages and
-unlocks itself**.
+Beneath Nevermere's walls is a sealed door. The Machine teens spend
+years probing the tunnels under the **Captive Mind** in Flat Rock.
+**Mon Dec 2** they finally find the giant metal door at the end — but
+it does not open (Clay had left the ring at home). **Wed Dec 11**
+Clay returns wearing the ring, and the door **engages and unlocks
+itself.**
 
-Inside: a huge machine that fills the room, with a vent leaving through
-the rock wall.
+Behind the first door: **the time-machine chamber** — a huge machine
+that fills the room, with a vent leaving through the rock wall.
+Built before the Oust by Andrew, Howl, and Hark as Nevermere's
+contingency reserve. This is Sophie's transfer-forward apparatus and
+the ark's outer mechanism.
+
+**Beyond a second, deeper threshold** lies the real inheritance:
+**the library.**
+
+### The library
+
+Not treasure. Not a weapon. Not a throne.
+
+**A library** — the preserved knowledge of humanity. The reason the
+arks were built.
+
+Contents:
+- Human history.
+- Medicine.
+- Engineering.
+- Agriculture.
+- Languages.
+- Maps.
+- Genetic records.
+- Temporal research.
+- **Records of Melancholia** (its fall, its final transmissions, its
+  archive).
+- Records of other possible refuges.
+- The truth about Andrew, Hark, Bishop, Howl/Laurel, Clay, and
+  Sophie.
+- Instructions for rebuilding civilization.
+- Warnings about what destroyed the world.
+
+The final inheritance is not power. It is **memory.**
+
+### How the deeper threshold opens
+
+The first door responds to **Clay's ring**.
+
+The second, deeper threshold — the one that opens to the library —
+responds to **Clay and Sophie together in Alignment.** Not the ring
+alone. Not Clay alone. Not Sophie alone. **Both, present, in
+resonance.** See `bible/alignment.md`.
+
+This means the library is structurally inaccessible until the two of
+them are together, willing, and aware enough of what they are to step
+across the threshold side by side. That moment is the Season 3
+finale's mythic climax.
 
 ## The "Other" Time Machines
 
-Bishop holds a time machine of his own — but it was conceptually invented
-by Andrew, which is what makes Andrew's continued existence load-bearing
-for Bishop's. Only time machines that exist independently of Andrew's
-contribution survive Andrew's death. (Plot lever for the endgame logic.)
+Bishop holds a time machine of his own — but it was conceptually
+invented by Andrew, which is what makes Andrew's continued existence
+load-bearing for Bishop's. Only time machines that exist independently
+of Andrew's contribution survive Andrew's death. (Plot lever for the
+endgame logic.)
 
 ## Clay's boats
 

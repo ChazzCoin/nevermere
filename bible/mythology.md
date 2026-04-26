@@ -1,57 +1,61 @@
 # Mythology & Deep Backstory
 
-The arc the murder spree is the surface of. Most of this is not revealed
-until Season 3. Hold it close.
+The arc the murder spree is the surface of. Most of this is not
+revealed until Season 3. Hold it close.
 
-> **Authoritative sources:** *THE CHARACTERS* PDF + *Plot Overview* PDF.
-> When earlier files contradict, those PDFs win. The 22 Original
-> Travelers list lives in `bible/22-travelers.md`.
+> **Authoritative sources:** *THE CHARACTERS* PDF + *Plot Overview*
+> PDF + the user's ark/Alignment direction. The 22 Original Travelers
+> list lives in `bible/22-travelers.md`. Alignment is defined in
+> `bible/alignment.md`. The ark mythology is in `bible/melancholia.md`.
 
 ---
 
-## The bacteria, the village, the babies
+## The end of the world
 
-### The bacteria threat (~2,500 AD onward)
+A catastrophic end-of-world event ended humanity as we know it. The
+Plot Overview PDF emphasizes a **deadly bacterial pandemic** — beyond
+medical treatment, killing 70% of the world's population and rising
+every year. The bacteria may be the apocalypse on its own; it may be
+one component of a compound collapse including war and ecological
+breakdown. *(Pin down — see `bible/melancholia.md`.)*
 
-A deadly bacteria has developed beyond medical treatment, killing 70% of
-the world's population and rising every year. No cure can be found
-through normal medicine. This existential threat is the political
-context for everything that follows.
+This existential threat is the political context for everything that
+follows.
 
-### The village of perpetuators (3,000 BC)
+## The aligned village (3,000 BC)
 
 Deep in the past, in **3,000 BC**, there is a small village of people
-with a genetic code that lets them live indefinitely — "perpetuators."
+in **Alignment** — humans whose bodies resonate with the universal
+flow of time, entropy, biology, and energy, granting indefinite life.
 A handful of the elders are over **600 years old**, still in great
 condition. They keep to themselves; never fight, never grab new land.
+
 Hark discovers them on a research trip, befriends them, returns often
-over decades.
+over decades. On his last visit he finds the village destroyed. Wiped
+off the map. But in the rubble: a **two-year-old boy and a two-year-
+old girl**, barely alive. He takes them with him.
 
-On his last visit he finds the village destroyed. Wiped off the map.
-But in the rubble: a **two-year-old boy and a two-year-old girl**,
-barely alive. He takes them with him.
+These two children eventually become **Clay** and **Sophie** in the
+2002 timeline.
 
-### The first Genetically Evolved Homo Sapiens (~2,500 AD)
+> *Earlier draft files used "aligned people" and "perpetuators." Both
+> terms are folded under **Alignment** — see `bible/alignment.md`.*
 
-In the year **~2,500 AD**, two babies are born to a research-protected
-mother only a couple of months apart. A boy, then a girl. While in the
-womb both are discovered to have a "unique" genetic code — derived from
-what BC learned by studying the village survivors. They are dubbed the
-**first Genetically Evolved Homo Sapiens.**
+## BC's research and the first transfers
 
-- **The boy** can live indefinitely as long as good fortune allows.
-  Immune to all known health problems — including the bacteria.
-- **The girl**, born a couple of months later, has a nearly identical
-  code with one pair of proteins different — yielding **"enhanced
-  brain activity."**
+Back at BC (~2,829 AD onward), the children are studied. The aligned
+state is partly a function of biology, partly resonance — and BC
+discovers it can be **transferred**, with difficulty. The first
+external transfer goes into **Hark himself** (Francis Chap), curing
+him of the bacteria and granting full immortality. (See
+`characters/hark.md`.)
 
-When the discovery surfaces, the public reacts with panic. People riot.
-Some call the babies an unwanted change to evolution. Others believe
-their code can save humanity. Promises to kill the babies are made
-publicly. The babies are put into hiding immediately.
-
-These two babies are who become **Clay** and **Sophie** in the present
-timeline.
+Subsequent transfers to other adults yield mixed results. The
+children's natural alignment remains the cleanest version. The boy
+and girl are the **first true aligned humans of their generation** —
+hidden under tightening pressure from a hostile public and from
+Bishop's faction, which believes the discovery is *wrong* (see
+Bishop's ideology, below).
 
 ---
 
@@ -82,11 +86,11 @@ becomes **Hark Back** (later just **Hark**), after his ability to "hark
 back" to anything experienced.
 
 Francis is also chosen as the test subject for the first genetic
-transfer of the perpetuator code from the village survivors. The shift
+transfer of the alignment state from the village survivors. The shift
 takes flawlessly — curing him of the bacteria, saving his life, making
 him **fully immortal**. Cells don't die; they hibernate. The only known
 way to kill him is to remove his head and keep the head and body
-permanently separated. He swears to the perpetuator boy's parents that
+permanently separated. He swears to the aligned boy's parents that
 he will protect the child for as long as time allows him.
 
 (Note: BC's research found the genetic shift could not be passed
@@ -136,7 +140,7 @@ research — ancient civilizations, languages, religions. **Dale Plackers
 (Bishop)**, born 2,365 AD, is a later recruit. Hark himself recruits
 Bishop into BC. Hark and Bishop travel together for hundreds of years.
 
-Both are present when Hark finds the village of perpetuators. Both
+Both are present when Hark finds the aligned village. Both
 realize the true power of what they've found.
 
 - **Hark** wants to use the genetic code for good — possibly to cure the
@@ -145,7 +149,7 @@ realize the true power of what they've found.
   rule the world, even leave Earth.
 
 In Bishop's older traveler age, watching rulers and kings control and
-slaughter, he convinces himself that with the perpetuator code he could
+slaughter, he convinces himself that with the alignment state he could
 *rule forever*. That this is right. Hark disagrees. They separate.
 
 ### The kidnap and the Barq (the Oust)
@@ -173,8 +177,8 @@ same event). BC becomes **ETA**.
 
 ### The Royals — original meaning
 
-Backstory thread: the perpetuator little girl Hark saved grew up in
-hiding. From her descended a "royal bloodline of perpetuators." That
+Backstory thread: the aligned little girl Hark saved grew up in
+hiding. From her descended a "royal bloodline of aligned descendants." That
 bloodline decided never to share the ability — fear of too many
 immortals. A couple hundred years later, one of the **Royals** decides
 to sell the gene. **They didn't know Hark had it himself**, and as part
@@ -244,39 +248,50 @@ working back to the present.
 
 ---
 
-## Clay = young perpetuator boy
+## Clay = the aligned boy
 
-In Andrew's eventual reveal: **Clay is the perpetuator boy** Hark saved
-from the village rubble in 3,000 BC, brought forward to BC for the
-genetic-research period, then hidden by Hark in **1990s Nevermere** as
-**Clay Brun** with no memory and no idea of any of it.
+**Clay is the boy** Hark saved from the village rubble in 3,000 BC,
+brought forward to BC for the alignment-research period, then hidden
+by Hark in **1990s Nevermere** as **Clay Brun** with no memory and no
+idea of any of it.
 
 He has:
-- The **perpetuator gene** — fully expressed.
+- **Full natural Alignment** (see `bible/alignment.md`).
 - No conscious knowledge of any of it until Fri Dec 13.
 
-> The earlier "Clay = young Andrew Copeland's alternate self" framing
-> still lands as the final reveal — Clay is, in this sense, also
-> Andrew's "other self" because Andrew is the alternate-life adult
-> version of the same line. The mythology is layered: Clay is the
-> rescued perpetuator child *and* the alternate-self of the man who
-> rescued him. The reveal scene resolves both at once.
+> The "Clay = young Andrew Copeland's alternate self" framing still
+> lands as a final-reveal layer — Clay is, in this sense, also
+> Andrew's "other self," because Andrew is the alternate-life adult
+> version of the same aligned line. The mythology is layered: Clay
+> is the rescued aligned child *and* the alternate-self of the man
+> who rescued him. The reveal scene resolves both at once.
 
-## Sophie = young perpetuator girl
+## Sophie = the aligned girl + the Melancholia survivor
 
-Same pattern. Sophie is the perpetuator girl Hark saved from the same
-3,000 BC rubble. Hidden by Hark with **Howl** and a guardian named
-**Aretha** — an original BC traveler who has kept Sophie safe across
-time. Sophie ran her **entire life**.
+**Sophie is the girl** Hark saved from the same 3,000 BC rubble. But
+her life is more complicated than Clay's, because she was raised
+**inside Melancholia** — Nevermere's paired ark — and was the **only
+person transferred forward when Melancholia fell**.
+
+She is **Subject S-01** in Melancholia's final transmissions:
+*"the girl is through."*
+
+After the transfer, two guardians have kept her alive across time:
+- **Aretha** — original BC Royal-side traveler.
+- **A second guardian** *(name pending — see open questions)*.
 
 Sophie and Hark eventually meet in the **early 1200s AD**. Hark
 accidentally tells Sophie where Clay is being hidden. ETA finds their
-location. Sophie runs alone — travels to **1998 AD** — and finds Clay.
-She has been near him in Nevermere ever since.
+location. Sophie runs alone — travels to **1998 AD** — and finds
+Clay. She has been near him in Nevermere ever since.
 
 In the present timeline she is **The Joel** of the Poinsettias — the
-real power on the water — though she carries herself as the quiet girl
-in the back. Clay does not know who she is until Fri Dec 13.
+real power on the water — though she carries herself as the quiet
+girl in the back. **She has watched one paradise die.** She is afraid
+Nevermere will become the second.
+
+Clay does not know who she is until Fri Dec 13. He does not know what
+Melancholia *was* until Season 3.
 
 ## Eve Laswell — Sophie's adult self
 
@@ -306,18 +321,35 @@ Aunt-niece is the public framing.)
 - **December 2002** is when Clay finally catches a break. Where the
   story begins.
 
-## Bishop's logic
+## Bishop's ideology
 
-Bishop wants Clay and Sophie dead because in the future, the two of
-them together unlock something humanity isn't supposed to wield —
-immortality, godhood, the unmaking of time. He believes himself the
-rational adult preventing catastrophe: *"That this is playing God."*
+Bishop is not power-hungry in the cackling-villain sense. His
+ideology is **theological**:
 
-The catch: killing the *young* perpetuator boy might destroy the time
-machines Bishop himself uses, since the boy's genetic code (and
-Andrew's contribution) are load-bearing for Bishop's own immortality
+> Humanity already ended because it deserved to end. Nevermere is an
+> illegal appeal.
+
+He believes:
+- The catastrophe was **judgment**.
+- Time travel is **blasphemy** — defiance of the universe's verdict.
+- Prolonging humanity is defiance of God / nature / time.
+- **Clay and Sophie are not saviors.** They are loopholes.
+- Alignment must be stopped.
+- The library must never open.
+- Nevermere should not continue.
+
+His most dangerous argument — delivered to Clay in Season 3:
+
+> *"Your parents did not save the world, Clay. They prolonged the
+> crime that destroyed it."*
+
+He should be wrong, but not stupid. His philosophy should shake Clay.
+
+The mechanical catch: killing **the young aligned boy** might destroy
+the time machines Bishop himself uses, since the boy's body and
+Andrew's contribution are load-bearing for Bishop's own immortality
 research. Only time machines built independently of that lineage
-survive.
+survive. (Plot lever for the endgame logic.)
 
 ## The Prophecy
 

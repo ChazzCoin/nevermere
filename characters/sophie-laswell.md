@@ -1,6 +1,6 @@
 # Sophie Laswell
 
-**Role:** "The girl" everyone is looking for. The perpetuator girl
+**Role:** "The girl" everyone is looking for. The aligned girl
 Hark saved from the village rubble at 3,000 BC. Hidden across time
 since infancy.
 **Society:** Leader of the **Poinsettias** — referred to as **The
@@ -14,11 +14,17 @@ publicly; her own future self, secretly). See
 
 ## Identity (the layered version)
 
-A girl who, at age 2, was rescued by Hark from her destroyed
-perpetuator village in 3,000 BC. Brought forward to BC. Studied. Born
-genetically as the second of the **first Genetically Evolved Homo
-Sapiens** — the female counterpart to Clay. Her code differs from his
-by a single protein pair: **enhanced brain activity**.
+A girl who, at age 2, was rescued by Hark from her destroyed aligned
+village in 3,000 BC. Brought forward to BC. Studied as one of the
+first naturally **aligned** humans of her generation (see
+`bible/alignment.md`). Her alignment differs from Clay's by a single
+protein pair: **enhanced brain activity**.
+
+She was raised inside **Melancholia** — Nevermere's paired ark site.
+When Melancholia fell, she was the **only person transferred forward**
+to Nevermere as humanity's last resort. She is **Subject S-01** in
+Melancholia's final transmissions: *"the girl is through."* (See
+`bible/melancholia.md`.)
 
 She has been hunted her entire life. Two guardians have kept her
 alive across time:
@@ -32,6 +38,30 @@ that ends Sophie's protection from outside hands. After they die,
 **Clay is her last hope of protection.** That handover — from her
 ancient guardians to the boy she has loved from a distance her whole
 life — is the heart of Season 3.
+
+## What she carries (the Titanic-survivor register)
+
+Sophie has watched **one paradise die.** She is afraid Nevermere will
+become the second.
+
+She carries Melancholia like a Titanic survivor carries the sinking:
+**not by talking about it, but through silence, reactions, avoidance,
+and impossible composure.**
+
+Her emotional shape:
+- Calm.
+- Controlled.
+- Unreadable.
+- Quietly wounded.
+- Not visibly dramatic.
+- Someone dying underneath but refusing to show it.
+- A mystery of emotion and action.
+
+Because Season 1 is Clay's perspective, the audience only sees what
+Sophie wants Clay to see. **She should not overexplain herself.** The
+discipline: she sometimes reacts to a word, a sound, a song fragment,
+and the audience doesn't know why. Later, in Season 3, they do — it
+was a Melancholia echo.
 
 Sophie and Hark eventually meet in the **early 1200s AD**. Hark
 accidentally tells Sophie where Clay is hidden. ETA finds their

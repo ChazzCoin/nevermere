@@ -3,7 +3,7 @@
 **Role:** Founder of **Born Curious Inc. (BC)** in **2,829 AD**.
 Inventor of the first time machine (built by his team called *The
 Abyss*). Clay's "other self" — Clay is Andrew's alternate-life
-perpetuator child, brought forward and hidden in this timeline.
+aligned child, brought forward and hidden in this timeline.
 **Present-day persona:** "A man in a white suit and a green tie." He
 appears in Season 2 to take **Pete** and teach him the ways of a
 traveler.
@@ -21,14 +21,14 @@ in 1453 AD Rome. Together they create the rules and laws of traveling.
 Andrew eventually recruits a total of **22 travelers** (see
 `bible/22-travelers.md`).
 
-Andrew is a member of the perpetuator line — long-lived, possibly
+Andrew is a member of the aligned line — long-lived, possibly
 indefinitely. He helps establish BC's research on the village of
-perpetuators (3,000 BC), including the genetic shift that produces
+aligned (3,000 BC), including the genetic shift that produces
 **Clay** and **Sophie** as the first Genetically Evolved Homo Sapiens.
 
 ## The Oust (the Barq)
 
-When **Bishop** turns on BC and tries to kidnap the perpetuator
+When **Bishop** turns on BC and tries to kidnap the aligned
 babies, **Hark** intercepts and saves them. Bishop captures Hark and
 ports him to 3,000 BC to die. Bishop takes BC over. BC becomes ETA.
 
@@ -39,7 +39,7 @@ Hark when possible.
 ## Andrew = Clay's other self
 
 Andrew is the alternate-life adult version of the same line as Clay.
-This is why killing the *young* perpetuator boy (Clay) destroys
+This is why killing the *young* aligned boy (Clay) destroys
 Bishop's machines: the conceptual line that built them is load-
 bearing. Only machines built independently of the lineage survive.
 

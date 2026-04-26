@@ -10,7 +10,7 @@ in 1807.
 
 A girl Andrew Copeland saved from a massacre during one of his time-
 travels back, around the relative future ~AD 3,000. He brought her with
-him and unlocked the C-gene in her so she would live on.
+him and unlocked the alignment state in her so she would live on.
 
 Sent back later by Andrew to **find Hark** in the deep past — under
 rendezvous coordinates Andrew and Hark had check-marked years before her

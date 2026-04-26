@@ -142,7 +142,7 @@ people went underground — they become the present-day **Royals** and
 ## The ETA
 
 What BC became after Bishop's takeover. Same name retained for
-operational continuity; goals flipped. Find the perpetuator boy and
+operational continuity; goals flipped. Find the aligned boy and
 girl (Clay and Sophie) and kill them both before the prophecy fulfills.
 
 - ETA agents wear SWAT-like uniforms with **"ETA"** lettered on each
@@ -162,7 +162,7 @@ girl (Clay and Sophie) and kill them both before the prophecy fulfills.
 ## The Royal Godricks — a Sacred Society
 
 The deepest-rooted order in the mythology. **Not "secret" — sacred.**
-Deeper than secret. A society formed around the perpetuator children
+Deeper than secret. A society formed around the aligned children
 and the duty to protect them across time.
 
 Over time the Sacred Society **split into two halves**:
@@ -179,14 +179,14 @@ both wings.
 
 ### Royals (Sophie's side)
 
-Members protect the female perpetuator's life and movement across
+Members protect the female aligned child's life and movement across
 time. **Aretha** is the original Royal-side guardian who has kept
 Sophie alive across centuries. **Eve Laswell** is Sophie's adult self
 working from the Royal-side adult network in present-day Nevermere.
 
 ### Godricks (Clay's side)
 
-Members protect the male perpetuator's life and movement across time.
+Members protect the male aligned child's life and movement across time.
 
 - **The Bruns** (Mr. and Mrs. Brun) — Clay's parents. **Original
   travelers** on Andrew's and Hark's side. Raised Clay; named Hillside

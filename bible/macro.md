@@ -1,25 +1,47 @@
 # Macro Read — The Spine
 
-This is the top-level read on what the story *is*. When a drafting choice is
-ambiguous, come back here. Premise, world, mythology, and style guide all
-extend from this.
+This is the top-level read on what the story *is*. When a drafting
+choice is ambiguous, come back here. Premise, world, mythology, and
+style guide all extend from this.
+
+## The north star
+
+> *A group of teenagers think they live in the most beautiful town in
+> America. They slowly discover America may no longer exist — and that
+> their lake city was built as humanity's last ark.*
+
+The audience should feel, in order:
+
+1. *"I want to live in Nevermere."*
+2. *"Something is wrong under the water."*
+3. *"This paradise survived because another paradise drowned."*
+4. *"These kids are not just coming of age. They are inheriting the
+   last memory of humanity."*
 
 ## Core read on the story world
 
 Nevermere is a wealthy, enclosed Southern water-city built around
-canals, lakes, old villages, and inherited power. It has the surface texture
-of an idyllic coming-of-age setting: football, parties, old money, secret
-docks, girls' balls, private islands, school politics, and teen social
-hierarchies. But underneath that, it is a controlled historical machine: no
-police, no cars, hidden tunnels, ancient families, water-wide governance,
-and secret societies operating under the adult world and the teen world
-simultaneously.
+canals, lakes, old villages, and inherited power. It has the surface
+texture of an idyllic coming-of-age setting: football, parties, old
+money, secret docks, girls' balls, private islands, school politics,
+and teen social hierarchies.
+
+But underneath that, **Nevermere is a sealed ark** — built to preserve
+humanity after a catastrophic end-of-world event. Its beauty,
+traditions, isolation, governance, tunnels, train mystery, and secret
+societies are **all remnants of survival architecture.**
+
+It had a paired ark — **Melancholia** — that did not survive. See
+`bible/melancholia.md`. The Stone of Melancholia walling Laurel Park
+is named for that lost sister. Sophie is the last person from it,
+transferred forward when it fell.
 
 The strongest premise is the contrast:
 
-> A golden, nostalgic teenage lake-world where everyone is trying to have
-> the best December of their lives, while an ancient time-war is quietly
-> detonating beneath them.
+> A golden, nostalgic teenage lake-world where everyone is trying to
+> have the best December of their lives, while a buried catastrophic
+> truth — an ark of last resort, a sister site that drowned, a war
+> erased into "one death" — is quietly detonating beneath them.
 
 That contrast is the engine.
 
@@ -96,24 +118,40 @@ and Clay is asking the wrong version of the question. The deeper question:
 
 That gives the escalation.
 
-## The time-travel mythology (compressed)
+## The mythology (compressed)
 
-Full version in `mythology.md`. Compressed:
+Full version in `bible/mythology.md`, `bible/alignment.md`, and
+`bible/melancholia.md`. Compressed:
 
-- Andrew Copeland is the original time-machine creator, from an ancient
-  long-lived (C-gene) human line.
-- Bishop betrays Andrew, takes over / corrupts the original organization,
-  forms the ETA.
-- Hark is thrown thousands of years into the past, survives, becomes a
-  hidden ancient guardian.
-- Clay is an alternate hidden version of Andrew, placed in 2002 Nevermere.
-- Sophie is also displaced from her true time and hidden.
-- Nevermere was built as a traveler safe haven, with a time machine buried
-  beneath it.
-- The city's beauty and wealth are partly the residue of ancient temporal
-  engineering.
+- A catastrophic end-of-world event ends humanity as we know it.
+- Andrew Copeland founds Born Curious Inc. (BC) in 2,829 AD; invents
+  time travel; recruits 22 travelers; builds **two paired arks** in
+  the deep past — **Nevermere and Melancholia** — to preserve
+  humanity.
+- The travelers discover an ancient village of **aligned** people —
+  humans whose biology resonates with the universal energy flow,
+  living indefinitely. Two children survive the village's
+  destruction: a boy and a girl.
+- **Melancholia falls.** The girl (*Subject S-01*) is transferred
+  forward to Nevermere as the ark's last resort. Nevermere seals
+  itself. The Board erases the war. The public version: "one death,
+  about a hundred years ago." The reality: a massacre.
+- Bishop carries out the **Oust** of BC; BC becomes ETA. Bishop
+  ideologically opposes Nevermere's continued existence — he sees
+  the arks as defiance of a judgment humanity earned.
+- Hark is stranded in the deep past; lives ~5,000 years forward to
+  the present, embedded as **Mr. Panorama** in Nevermere, silently
+  chessmastering events.
+- **Clay** is the boy from the destroyed village, hidden in 1990s
+  Nevermere with no memory.
+- **Sophie** is the girl, the Melancholia survivor, hidden in 2002
+  Nevermere with full knowledge.
+- Together, in **Alignment**, Clay and Sophie can open the deepest
+  vault beneath Nevermere — and find **the library**: the preserved
+  knowledge of humanity, the real reason the arks were built.
 
-> Nevermere is not just the setting. Nevermere is part of the mechanism.
+> Nevermere is not just the setting. **Nevermere is the ark.**
+> The library is the inheritance. Clay and Sophie are the keys.
 
 ## Structural insight — pacing the layers
 
@@ -142,6 +180,26 @@ murders, fog, cold water, grief, and old houses keep pulling the story
 into darkness.
 
 Keep both. The contradiction *is* the texture.
+
+## The ending direction
+
+The story should not end with the mystery solved or the villain
+defeated alone. It ends with **Clay and Sophie opening the door
+beneath Nevermere and discovering the library**.
+
+The thesis:
+
+> They were not hidden to survive the world.
+> They were hidden so the world could survive through them.
+
+The story then **returns to the dock**. The Week 1 ritual reprises —
+Clay, Sophie, and the remaining friends hitting golf balls across the
+water toward the school — but now it carries grief, memory, and
+responsibility.
+
+Final feeling:
+
+> *Paradise survived, but innocence did not.*
 
 ## Translation grammar — what objects mean
 

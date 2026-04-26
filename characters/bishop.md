@@ -11,19 +11,19 @@ of ETA in the present-day organizational sense.
 Recruited into BC by **Andrew Copeland and Hark** — among the most
 powerful travelers, learning the ways of all cultures and languages.
 He and Hark traveled together for hundreds of years. He was there when
-Hark discovered the **village of perpetuators** at 3,000 BC.
+Hark discovered the **aligned village** at 3,000 BC.
 
 Both saw the true power in the village's genetic code. Hark wanted to
 use it for good. Bishop wanted to **harness** it — to create a super
 species that could take on the world in a way no one had seen.
 
 In his older traveler age, watching rulers and kings control and
-slaughter, Bishop convinced himself that with the perpetuator code he
+slaughter, Bishop convinced himself that with the alignment state he
 could **rule forever**. Even leave Earth. He believed it was right.
 
 Once Hark realized what was coming, the two began separating. Bishop
 went to attack the village. He arrived as the village was being
-burned. While loading the surviving perpetuator boy and girl into his
+burned. While loading the surviving aligned boy and girl into his
 time machine, Hark intercepted and took the babies away.
 
 When Hark went to tell Andrew what was happening, Bishop captured
@@ -37,14 +37,31 @@ Oust** (some sources also call it *the Barq*). BC was renamed
 
 ## What he believes
 
-He is not a cackling villain. He believes — and says, in the Season
-3 confrontation — that Clay and Sophie's continued existence will
-unleash something humanity isn't supposed to wield. *"That this is
-playing God."*
+He is not a cackling villain. His ideology is **theological**:
 
-He is the prophecy's *unchosen one*. He thinks he is preventing
-catastrophe. The show should honor that he believes himself the
-rational adult in the room. He is wrong, but he isn't lying.
+> Humanity already ended because it deserved to end. Nevermere is an
+> illegal appeal.
+
+His tenets:
+- The catastrophe was **judgment** — a verdict the species earned.
+- Time travel is **blasphemy** — defiance of that verdict.
+- Prolonging humanity through arks is defiance of God / nature /
+  time.
+- **Clay and Sophie are not saviors.** They are loopholes.
+- **Alignment** must be stopped.
+- The library must never open.
+- Nevermere should not continue.
+
+His most dangerous argument — delivered to Clay in Season 3, before
+the trap closes — is the line that should leave the audience genuinely
+uncertain for a beat:
+
+> *"Your parents did not save the world, Clay. They prolonged the
+> crime that destroyed it."*
+
+He is wrong. He isn't lying. The show should honor that he believes
+himself the rational adult in the room — and that his philosophy
+should *shake* Clay.
 
 ## Across the show
 

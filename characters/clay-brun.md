@@ -7,13 +7,36 @@
 
 ## Identity (the layered version)
 
-On the surface: a charming, charismatic, intellectual rebel — a "royal" of
-Laurel Park. Recently orphaned. Often lost, often searching.
+On the surface: a charming, charismatic, intellectual rebel — a
+"royal" of Laurel Park. Recently orphaned. Often lost, often
+searching.
 
-Underneath: an alternate-life version of **Andrew Copeland**, the inventor
-of the original time machine. Hidden in this timeline by Hark on Andrew's
-orders to keep him out of Bishop's reach. Doesn't know any of this until
-Friday December 13.
+Underneath: the **aligned boy** Hark saved from the destroyed village
+at 3,000 BC, brought forward through BC's research, hidden in 1990s
+Nevermere with no memory of any of it. He is also, in the deepest
+layered sense, **an alternate-life version of Andrew Copeland** —
+the same aligned line, made young again. Doesn't know any of this
+until Friday December 13.
+
+## The arc
+
+The shape of his whole show, in one sentence:
+
+> *A grieving teenage king of a beautiful artificial paradise
+> discovers that the world he thought he ruled was built to hide him.*
+
+He begins asking:
+
+> *"Who killed my parents?"*
+
+By the end, the real question becomes:
+
+> *"What am I willing to protect, now that I know what they died
+> protecting?"*
+
+He shifts from social ruler / grieving son / boyfriend / investigator
+→ **guardian**, **continuity key**, **inheritor of Nevermere's buried
+purpose.**
 
 ## Surface presentation
 
