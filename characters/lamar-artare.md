@@ -21,10 +21,19 @@ suite after — and did. (The **Artare Suite**, upstairs in his house.)
 
 ### Underneath
 
-ETA. Sent to Nevermere on assignment to find the prophecy-girl
-(Sophie). She did not know going in that ETA was looking for a *boy*
-too — and she did not know she had been dating him for three years
-without realizing it.
+ETA. Sent to Nevermere on assignment to find **Sophie** — that's it.
+At first, the mission was Sophie-only. She did not know Clay was the
+boy. She didn't even know there *was* a boy on this lake until much
+later. **She was just after Sophie.**
+
+The realization that Clay is the boy lands during her senior year,
+through her parents'-house investigation and Hark's intervention.
+By the time she figures it out, she has been dating him for three
+years.
+
+**The inciting condition of the entire show is Lamar's report to
+ETA that Sophie was here.** That report is what triggered the
+murder spree. (See `bible/macro.md`.)
 
 ## Real history
 

@@ -35,12 +35,43 @@ ETA. Sophie is the girl ETA is hunting. Mr. Panorama is Hark.
 
 ## Sunday, December 1, 2002 — *Initiation (Jump Into the Fog)*
 
-Cold open: Clay standing behind a group of about seven freshmen at the
-ledge of a cliff. Below: an abyss of fog they can't see beyond. Snow
-pouring around them, forest fading to black behind. Clay gives **the
-Jump speech** (verbatim canon — see `bible/jump-speech.md` once it lands).
-Theme: let go of fear, take the step, trust action over words. They jump.
-Bottom: hot spring. Screaming, laughter.
+### Cold-open texture — what Clay is juggling
+
+Episode 1 should establish, in the texture of the cold open, that
+Clay is **carrying weight**:
+
+- **President of the Machine** — running new initiatives, pressure
+  from reps, a freshman class to initiate, money flowing through him
+  from sources he doesn't yet know are the Poinsettias.
+- **Three years deep with Lamar** — he is in love. She is the still
+  point in his day. The morning before the jump, the post-jump dock
+  ride, and the late-night bedroom scene all set the relationship as
+  the **emotional anchor of the show**.
+- **Grieving** — his parents murdered seven months ago. He maintains
+  the public story (car accident) while privately hunting clues.
+- **Social weight** — the dock ritual, friend management, the gang's
+  expectations of him as the natural center.
+- **Physical fatigue** — December in the mountains, late nights,
+  back-to-back obligations.
+
+The audience meets Clay **already in motion.** He should look like a
+boy doing too much — competent, charismatic, slightly tired around
+the eyes. The Jump speech is one of perhaps six things he has to
+handle before sundown.
+
+### The Jump itself
+
+Clay standing behind a group of about seven freshmen at the ledge of
+a cliff. Below: an abyss of fog they can't see beyond. Snow pouring
+around them, forest fading to black behind. Clay gives **the Jump
+speech** (verbatim canon — see `bible/jump-speech.md`). Theme: let go
+of fear, take the step, trust action over words. They jump. Bottom:
+hot spring. Screaming, laughter.
+
+The journal renders the speech *reflectively* — Clay-from-November-
+2003 pulling the lines that mattered, not transcribing — addressed
+to Brother Joel. See `bible/jump-speech.md` for the journal-prose
+discipline.
 
 Clay leaves on his **dinghy** — the small custom-tiller 100MPH boat
 designed to fly through the canals unnoticed — and heads back to his

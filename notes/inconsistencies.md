@@ -204,6 +204,35 @@ style-guide.md`.
 Intentionally unnamed for now. Drafting can refer to them as
 **Mr. Brun** and **Mrs. Brun** until the user pins names.
 
+### Inciting condition
+
+Resolved. **Lamar reported Sophie's presence to ETA.** That report
+triggered the murder spree. Lamar was after Sophie only at first —
+she did not know Clay was the boy until later. See `bible/macro.md`
+and `characters/lamar-artare.md`.
+
+### Sophie's Season 1 triggers
+
+Resolved structurally. Triggers:
+
+1. **The Stone of Melancholia wall** — the same wall ringed
+   Melancholia. Visible from most of Nevermere; she's triggered
+   constantly.
+2. **The pattern of the spree** — escalating murders, unrest, Board
+   composure layered over alarm — replays Melancholia's fall.
+3. **Specific words** — *(pinned per scene during drafting)*.
+4. **The name Melancholia spoken aloud** — slightly heavier than a
+   neutral place name should be.
+
+See `characters/sophie-laswell.md`.
+
+### Jump speech
+
+**Written and committed as canon.** See `bible/jump-speech.md`. Verbatim
+text plus journal-prose framing rules. The journal renders the speech
+reflectively — Clay-from-Nov-2003 selecting and pondering, addressed
+to Brother Joel.
+
 ### Reveal-cadence rules
 
 Locked drafting disciplines for the show. Full version in

@@ -81,9 +81,58 @@ Her emotional shape:
 
 Because Season 1 is Clay's perspective, the audience only sees what
 Sophie wants Clay to see. **She should not overexplain herself.** The
-discipline: she sometimes reacts to a word, a sound, a song fragment,
-and the audience doesn't know why. Later, in Season 3, they do — it
-was a Melancholia echo.
+discipline: she reacts to small things and the audience doesn't know
+why. Later, in Season 3, they do — Melancholia echo.
+
+### Her concrete triggers (drafting reference)
+
+These are the recurring beats. Plant them. Use them. Don't *explain*
+them in Season 1 — only Season 3.
+
+**1. The Stone of Melancholia wall.** **The same megalithic stone
+walls that surround Laurel Park surrounded Melancholia.** Every time
+Sophie sees Laurel Park's wall, she is looking at her dead home. The
+wall is *visible from most of Nevermere*. This means **she is
+triggered constantly** — at the dock, on boats, walking school paths,
+on her own hilltop. Every wide shot in Season 1 is, for Sophie, a
+ghost shot.
+
+Drafting cue: in scenes where the wall is on-screen and Sophie is
+present, give her a half-beat of stillness, a held breath, a slight
+turn of the head. Never call it out. The audience won't know.
+
+**2. The pattern of the spree.** The murders, the unrest, the
+escalating death-week-by-week, the Board's public composure layered
+over private alarm — **this is exactly how Melancholia fell.** Sophie
+recognizes the *shape* of the events as they unfold. She is watching
+her ark's fall replay in this one. She knows what's next because she
+has lived it.
+
+Drafting cue: Sophie's reactions to plot escalations should land a
+half-beat before the rest of the gang's. She isn't faster — she has
+already seen this episode.
+
+**3. Specific words.** Words Sophie heard in Melancholia's last days
+that surface in Nevermere now. *(Specific words to be pinned per
+scene during drafting — flag in `notes/open-questions.md`.)* The
+audience may notice she flinches when one lands.
+
+**4. The Stone of Melancholia as a *name*.** Hearing it spoken aloud
+— "the Stone of Melancholia," "the Melancholia wall," even just
+"Melancholia Village" — should hit her a fraction harder than a
+neutral place name should. The Sun Dec 1 dock-fire legend skirts
+this register; Sophie isn't there for that scene, but the *word*
+itself is in the cultural air.
+
+### What this means for every Season 1 Sophie scene
+
+She is, to borrow the Titanic register: the survivor at the
+breakfast table years later, who flinches when someone scrapes a
+fork on a plate the wrong way. **The trauma is structural, not
+narrated.** The audience builds a feeling of *something is off with
+her* without ever putting words to it. By Season 3, when she finally
+tells Clay on her back patio, the audience realizes they've been
+watching Melancholia haunt her in plain sight the entire time.
 
 Sophie and Hark eventually meet in the **early 1200s AD**. Hark
 accidentally tells Sophie where Clay is hidden. ETA finds their

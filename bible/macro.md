@@ -332,6 +332,40 @@ understands.
   control.
 - Week 3 reveals that the lie was architecture.
 
+## The inciting condition — *why this December*
+
+Why does the ETA close in *now* and not last December or next
+December? **Lamar reported.**
+
+By her senior year (2002), Lamar's school-records dig and field work
+in Nevermere finally produced what ETA had been waiting for: solid
+evidence that **Sophie was in this era and on this lake.** She told
+them. **She was after Sophie only at first** — she did not yet know
+Clay was the boy.
+
+That report is what triggers the murder spree. ETA agents move into
+Nevermere through the spring and summer of 2002:
+
+- **May 9, 2002** — Lamar and other ETA agents kill Clay's parents.
+  This is partly a fishing operation for boy intel. Lamar finds a
+  document in Hark's handwriting in the Brun home that night and
+  takes it.
+- **Through 2002** — Lamar gradually puts together that **Clay is
+  the boy.** The realization is not telegraphed; the audience
+  watches Lamar know without showing.
+- **August → November 2002** — the murder spree opens publicly:
+  prominent people across the lake. The pattern escalates week by
+  week.
+- **December 2002** — story begins. Five weeks into the spree.
+
+> The writer must know this from page one. Clay does not — and may
+> never fully — but every Season 1 scene's pressure depends on it.
+
+The inciting condition is also why **Lamar's love for Clay is
+catastrophic** for her arc: she didn't realize she was dating the
+target until well into the relationship. By the time she did, she
+had already turned in Sophie.
+
 ## Reveal-cadence rules — *non-negotiable*
 
 These are the show's locked drafting disciplines. Full version in
