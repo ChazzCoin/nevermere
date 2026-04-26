@@ -19,13 +19,18 @@ Bridge documents translate framework → story.
 
 ### Source material (preserve verbatim)
 
-- **[paper-01-original-2025-06-15.md](paper-01-original-2025-06-15.md)** — Original Alignment Framework paper (CKR 06-15-2025). 21 pages, sections on Measurement, Geometry, Duality, Infinity. The foundation. Do not paraphrase — quote.
+- **[paper-01-original-2025-06-15.md](paper-01-original-2025-06-15.md)** — Original Alignment Framework paper (CKR 06-15-2025). 21 pages. Foundation: Measurement / Geometry / Duality / Infinity.
+- **[paper-02-b360-resonance-geometry.md](paper-02-b360-resonance-geometry.md)** — *B360: Resonance Geometry.* The mathematics of resonance. Universal constants (π, φ, √2, √3, e, τ, √5) in base-360. The **Resonance Alphabet of the Universe**: ratios as words, numbers as grammar, forms as letters. The **D₃₆₀ Divisor Law**. The **Phase Lock**.
+- **[paper-03-a360-geometric-cavities.md](paper-03-a360-geometric-cavities.md)** — *A360: Geometric Cavities.* Sacred geometry as **engineered resonance technology**. Platonic solids as harmonic cavities. Merkaba as dual-mode resonator. Connections across geometry / biology / sound / cosmology / consciousness / quantum equations. The Rosetta-Stone synthesis.
+- **[protocol-01-quasicrystal-golden.md](protocol-01-quasicrystal-golden.md)** — *Quasicrystal Golden Resonance Chamber.* A practical ritual specification — group coherence + Penrose tiling + Fibonacci frequencies + EM fields → "hyper-context." **In Nevermere terms, this is the engineering specification behind the city's group rituals (Jump Into the Fog, Poinsettia Ball, Park Walk, the dock fire) — passed down without understanding.**
+- **[reference-sacred-shapes.md](reference-sacred-shapes.md)** — Reference list. Every sacred geometric form (Vesica Piscis, Flower of Life, Metatron's Cube, Merkaba, Platonic solids, Sri Yantra, Borromean Rings, etc.) with its minimal generators, lattice, and key ratio.
+- **[reference-phase-arrays.csv](reference-phase-arrays.csv)** — Engineering parameters for each shape as a phase-array resonator: lattice, phase step, canonical modes, preferred ratios, preferred frequency harmonics, optimal energy use. Lookup table for set-design and mythology decisions.
 
 ### Reference (for drafting)
 
-- **[vocabulary.md](vocabulary.md)** — Quick-reference glossary. *Substrate, alignment, misalignment, resonance, spiral, vortex, defect, 1 is 360, the veil, hall of mirrors* — all defined as canon for in-story use.
-- **[motifs-visual.md](motifs-visual.md)** — The visual language: spirals, vortices, golden ratio, mirror geometry, hall of mirrors, Möbius. Where each shows up in Nevermere.
-- **[manifestations-in-nevermere.md](manifestations-in-nevermere.md)** — The bridge document. How the framework shows up in story: the wall as resonance amplifier, the vault door as alignment lock, the Fall as symmetry-break, Hark's voice as framework register. **This is the toolbox to reach into when a scene calls for the science.**
+- **[vocabulary.md](vocabulary.md)** — Quick-reference glossary.
+- **[motifs-visual.md](motifs-visual.md)** — The visual language: where each motif shows up in Nevermere.
+- **[manifestations-in-nevermere.md](manifestations-in-nevermere.md)** — The bridge document. How the framework shows up in story. **This is the toolbox to reach into when a scene calls for the science.**
 
 ---
 
@@ -33,17 +38,21 @@ Bridge documents translate framework → story.
 
 | Existing canon | Framework explanation |
 |---|---|
-| Alignment (Clay/Sophie state) | Resonance with the substrate; their bodies in tune with the lattice |
-| Two-body Alignment door key | Combined frequency; their paired bio-fields produce a vortex pattern the door's geometry recognizes |
-| The Stone of Melancholia | A material cut from a region where the substrate was cleanly tuned — the wall is a hundred-foot resonance amplifier |
-| The 100-foot wall | A symmetry preserver — built to maintain the substrate's harmony inside the perimeter |
-| Hark's immortality | External transfer brought his body into substrate-resonance; cells "hibernate" because they don't fall out of tune |
-| Time travel | Time is a spiral, not a line; aligned bodies can move along it without losing resonance |
-| The Fall of Melancholia | Local substrate symmetry was broken; the misalignment couldn't reabsorb |
-| Bishop's ideology | Humanity itself is parity violation; the catastrophe was the substrate "healing"; Nevermere is an "illegal appeal" against reabsorption |
-| The library | A catalog of substrate-knowledge encoded in the universal language |
-| The universal language | The notation of substrate geometry — spirals, ratios, glyphs, frequencies |
-| Sophie's triggers | She is sensitive to misalignment; she felt Melancholia's symmetry break and recognizes the same pattern starting in Nevermere |
+| Alignment (Clay/Sophie state) | Bodies in deep substrate-resonance; tuned to D₃₆₀ harmonics |
+| Two-body Alignment door key | Combined frequency; paired bio-fields produce a vortex pattern phase-locked to the door's geometry |
+| The Stone of Melancholia | Substrate-resonant material; a hundred-foot **D₃₆₀ phase-array** holding Penrose / golden-ratio mortar coursing |
+| The 100-foot wall | A symmetry preserver and resonance amplifier; per A360, a citywide "geometric cavity" |
+| Hark's immortality | External transfer to substrate-resonance; cells hibernate because they hold harmonic phase |
+| Time travel | Time is a spiral; aligned bodies traverse cycles without losing resonance |
+| The Fall of Melancholia | Local D₃₆₀ symmetry broken; the substrate reabsorbed unevenly |
+| Bishop's ideology | Humanity itself is parity violation; the catastrophe was the substrate healing; Nevermere is an "illegal appeal" against reabsorption |
+| The library | A catalog of the substrate's notation — encoded in the **Resonance Alphabet** (ratios=words, numbers=grammar, forms=letters) |
+| The universal language | The Resonance Alphabet of the Universe (per B360). Glyph, sound, ratio, equation — same truth in different media |
+| Sophie's triggers | Measurement-grade sensitivity to local D₃₆₀ misalignment; she felt Melancholia's symmetry break and recognizes the pattern starting again |
+| The Jump Into the Fog | A group resonance ritual — the Quasicrystal Golden Protocol passed down as teen tradition |
+| The Poinsettia Ball | Same. Group coherence + lit geometry + Fibonacci-paced sound |
+| Park Walk | Citywide D₃₆₀ activation; an annual phase-lock event |
+| The dock fire | Small-scale resonance circle; ritual grounding by the canal water |
 
 ---
 

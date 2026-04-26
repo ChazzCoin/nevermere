@@ -184,3 +184,107 @@ The infinite that returns. The very large echoes the very small.
   substrate's geometry. The universal language is the *notation*
   that reads them. Different layer. (See
   `manifestations-in-nevermere.md`.)
+
+---
+
+## Extended motifs from A360 / B360 / Quasicrystal Protocol
+
+The framework's later papers add specific phase-array structures
+worth placing in Nevermere atmospherically.
+
+### The wall as Penrose-tile / hexagonal phase-array
+
+**Per A360:** the wall around Laurel Park is, structurally, a
+**citywide geometric cavity**. The mortar coursing follows
+**hexagonal close packing** at the unit-stone level (Flower of Life
+pattern in cross-section) and a **Penrose tiling overlay** at the
+mid-scale that only resolves into pattern when seen from altitude.
+
+When Clay walks the wall in a future episode, he should notice he
+cannot read the mortar's logic at eye-level — but a glimpse from a
+boat far enough out shows him *something*.
+
+### Sacred symbols carved into the world
+
+Specific shapes from `reference-sacred-shapes.md` placed in
+Nevermere atmospherically — never explained:
+
+- **Vesica Piscis** in the dock fire pit's iron basket (two
+  overlapping circles in the cutout pattern).
+- **Triquetra** on the Brun family seal, the Pinker livery, and the
+  Machine ring (three interlaced arcs).
+- **Flower of Life** as the inset on Sophie's hilltop fortress
+  front door — Hark put it there.
+- **Metatron's Cube** as a pattern on the floor of the Captive
+  Mind's basement chamber (the long table sits at its center).
+- **Sri Yantra** carved into the lintel above the vault door.
+- **Pentagram** worked into the Poinsettia Ball Country Club's
+  coffered ceiling.
+- **Borromean Rings** on the Pinkers' field insignia (three
+  interlocked circles signifying the family's interlock with
+  Hark and the Royals).
+- **Ankh** in the Lay Estate's original ironwork.
+
+Drafting rule: only deploy when the camera or Clay's eye actually
+*lands* on the symbol. Never list them as set dressing in dialogue.
+
+### Specific frequencies — the hum of Nevermere
+
+Per A360 and the Quasicrystal Protocol:
+
+- **136.1 Hz (OM)** — the lake's ambient hum at dusk. Sophie hums
+  this without knowing.
+- **432 Hz** — the tone the Pinkers' bell rings on Sunset Arrival.
+- **528 Hz** — the chord the Poinsettia Ball opens on.
+- **7.83 Hz (Schumann)** — the standing wave in the canal water
+  beneath the Captive Mind. The Machine teens have always called
+  this *the breath.*
+
+### D₃₆₀ numbers in the world
+
+Specific numbers worth seeding without explanation:
+
+- **360** — degrees in a circle, days in the city's traditional
+  calendar (Nevermere ignores 5 days a year for "the Settled
+  Days" — a folk tradition Clay has not yet questioned).
+- **12 / 24 / 30 / 60** — recurring counts. 12 chambers in the
+  library. 24 nodes in the Pinkers' watch rotation. 30 stones in
+  the Step's lower course. 60-minute hours felt unusually
+  permanent.
+- **22** — the original travelers. **A forbidden-prime adjacent
+  number (22 = 2 × 11).** This is humanity's foundational team
+  carrying a small misalignment in its very count. Plant for late
+  reveal.
+- **377 / 89 / 144** — Fibonacci numbers. Surface in dates,
+  chapter counts, addresses, room numbers when the show wants the
+  audience to notice without explanation.
+
+### The ring as a glyph (extended)
+
+The Brun ring isn't only a spiral. Per the framework's letters
+mechanic, it carries:
+
+- A **circle** (unity) outer rim.
+- An inscribed **pentagon** (golden growth, φ).
+- A **single etched spiral** (one half of a paired geometry).
+
+Sophie's matching ring is the **mirror-image** version. When the
+two are held together, they form a Borromean-style interlock —
+three circles even though there are two rings, because the
+combined geometry creates a third. (Plant for the vault-door
+reveal.)
+
+### The Step / the Cup as a Vesica Piscis
+
+**Per A360 / Sacred Shapes:** the Step (the granite shelf above
+the Cup) and the Cup (the kettle of warm water below) form a
+**Vesica Piscis** when seen in cross-section — two overlapping
+geometries at √3 ratio. The fog rising vortex-wise from the Cup is
+the substrate revealing the lens.
+
+The Jump Into the Fog is a freshman ritual that is also,
+unbeknownst to its participants, an **engineered initiation
+through a Vesica Piscis gateway** — the framework's "transition"
+geometry. They are crossing a substrate threshold every December.
+
+Hark designed it that way in 1895.

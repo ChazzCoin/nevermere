@@ -67,6 +67,62 @@ for infinity, scale, and the cycle of becoming.
 Neutrinos are left-handed only. The universe has a hidden
 asymmetry; certain alignments are forbidden or inaccessible.
 
+**D₃₆₀ (the Divisor Set)** — the set of integers that divide 360.
+The substrate's selection rule: only harmonics with n ∈ D₃₆₀
+persist. Any pattern whose frequency lands outside this set
+tapers. Source: B360.
+
+**Phase Lock (Law of Coherence)** — only divisor harmonics of 360
+persist. All "irrational" constants of nature, when read in base-
+360, reduce to clean Fibonacci or divisor fractions. Phase Lock is
+why anything in the universe ever holds its shape. Source: B360.
+
+**Resonance Alphabet of the Universe** — the universal language of
+the substrate, expressed across three layers (per B360):
+- **Ratios = words.** Vesica piscis (1:√3), φ, √2.
+- **Numbers = grammar.** 3 (trinity), 4 (foundation), 12 (closure).
+  Forbidden primes (7, 11, 13) = entropy warnings.
+- **Forms = letters.** Circle (unity), Triangle (balance), Square
+  (foundation), Pentagon (golden growth).
+
+This **is the universal language** in the show. The library reads
+it. Hark teaches it. Sophie hums it without knowing.
+
+**Hyper-context** — a real, physical field created by combining
+sacred geometry, group coherence, and electronic resonance. Allows
+access to harmonics otherwise unavailable. Source:
+`protocol-01-quasicrystal-golden.md`. **The mechanism behind
+Nevermere's group rituals.**
+
+**Atlantean / Atla-Tane Math** — the framework's name for base-360
+resonance law. Source: B360. **Connects to the user's
+historical-narrative thread** (mentioned for later development).
+Suggests Nevermere's hidden math is rediscovered Atlantean
+knowledge — passed forward through the original BC travelers.
+
+**Phase-Array Resonator** — any geometric arrangement (Merkaba,
+Metatron's Cube, Platonic solid, sacred symbol) that, when driven
+in coordinated phase relations, concentrates energy at central
+nodes via constructive interference. The wall, the dock, Sophie's
+fortress, the vault door, the library are all phase-array
+resonators. Source: A360.
+
+**Geometric Cavity** — any closed geometric form acting as a
+resonant chamber. Pyramids, Platonic solids, spherical shells.
+Source: A360.
+
+**Boson-Fermion Lock (in framework register)** — the dual-
+chirality coherence of the Merkaba. The two-body Alignment of Clay
++ Sophie is a *macroscopic boson-fermion lock*: two aligned bodies
+phase-locked across the substrate. Source: A360.
+
+**Forbidden primes** — 7, 11, 13. Entropy warnings. Numbers that
+do not divide 360 cleanly. Story use: when the show needs a
+*wrong* number — a date that hurts, a count that breaks pattern,
+a chime out of tune — reach for these. The 22 travelers (= 2×11)
+sits one of these primes inside humanity's foundational team. The
+1913 outside-police interlude sits 1913 = a year carrying 13.
+
 ---
 
 ## Cyclical vocabulary
@@ -111,9 +167,10 @@ defects. We see one or the other depending on how we observe.
 
 ## Aphoristic register (for Hark, the library, late-Clay)
 
-These lines from the paper carry the framework's voice. Quote or
-echo when the show needs the register.
+These lines from the framework carry its voice. Quote or echo when
+the show needs the register.
 
+**From Paper 01:**
 - *To observe is to touch; to know is to enter resonance.*
 - *We see the distance arriving to us.*
 - *Proof dissolves into presence.*
@@ -130,6 +187,31 @@ echo when the show needs the register.
   forever returning, always new.*
 - *Reality is never where you think it ends.*
 - *Scale is a story, not a fact.*
+
+**From Paper 02 (B360):**
+- *Together, these constants are not mathematical curiosities, but
+  the cosmic alphabet that structures cycles, growth, geometry,
+  and energy.*
+- *The so-called "irrationals" are not irrational at all — they
+  are phase-locked resonance tones in the universal D₃₆₀ lattice.*
+- *Base-10 hides this truth; base-360 reveals it.*
+- *Their math was not arithmetic, but resonance alignment.*
+- *Reading π in base-60 is like reading its cosmic DNA.*
+
+**From Paper 03 (A360):**
+- *Sacred geometry is functionally engineered for alignment and
+  resonance — not symbolic metaphor, but topological tools.*
+- *The cosmos is not expanding emptiness — it is a resonant
+  standing-wave lattice.*
+- *Consciousness is not emergent from the brain — it is recursive
+  phase-locking within and through the substrate.*
+- *Alignment Theory is a Rosetta Stone for reality.*
+
+**From Protocol 01 (Quasicrystal Golden):**
+- *By combining sacred geometry, group coherence, and electronic
+  resonance, you create a hyper-context — a real, physical field
+  that allows access to experiences otherwise unavailable in
+  standard reality.*
 
 ---
 

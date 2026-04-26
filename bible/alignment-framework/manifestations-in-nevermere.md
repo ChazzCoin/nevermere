@@ -282,3 +282,176 @@ honor the symmetry of their disagreement.
    they speak in the city's vernacular.
 
 The framework is the iceberg. **Show the tip, never the mass.**
+
+---
+
+## Extensions from B360 / A360 / Quasicrystal Protocol
+
+The framework's later papers add specific manifestations worth
+holding in mind.
+
+### The Universal Language — defined more concretely
+
+Per B360, the language is the **Resonance Alphabet of the
+Universe**:
+
+- **Ratios = words.** Vesica piscis (1:√3) means *gateway*. φ
+  means *organic growth*. √2 means *doubling*.
+- **Numbers = grammar.** 3 = trinity. 4 = foundation. 12 =
+  closure. **Forbidden primes (7, 11, 13)** mark entropy
+  warnings.
+- **Forms = letters.** Circle = unity. Triangle = balance. Square
+  = foundation. Pentagon = golden growth.
+
+A reader of the language **sees a glyph and reads its rendered
+ratio**. Sees a number sequence and reads its grammar. Sees a
+form and reads its letter. The same statement can be expressed
+in any of the three media.
+
+Sophie hums the language. Clay's parents wrote it on every wall
+of his house in proportions he cannot see. Hark *speaks* it; his
+diction is permanently substrate-tuned, which is why he sounds
+older than he is.
+
+The library is the **dictionary, the grammar, and the catalog of
+every sentence ever written in this language**.
+
+### The wall, recontextualized — a citywide phase-array resonator
+
+Per A360, the wall is a **geometric cavity at city scale**. A
+hundred-foot perimeter of Stone of Melancholia, mortared in
+hexagonal close packing with a Penrose tile overlay, ringed
+around Laurel Park as the cavity's resonance shell.
+
+It is a **Flower of Life sphere-packing in cross section**. It
+is a **harmonic filter**: only D₃₆₀ patterns persist inside it.
+
+This explains:
+
+- **Why aligned bodies thrive inside the wall** — the cavity
+  preferentially amplifies their resonance.
+- **Why the catastrophe could destroy the rest of the world but
+  Nevermere held** — the cavity rejected the misalignment that
+  consumed everywhere else.
+- **Why the Stone of Melancholia is unrecoverable** — the same
+  stone built Melancholia's cavity, which collapsed; you cannot
+  cut more from a place that no longer holds the substrate.
+
+### The Jump Into the Fog as an engineered ritual
+
+Per the **Quasicrystal Golden Protocol** combined with the
+Vesica-Piscis geometry of the Step + the Cup:
+
+The Jump is a **group resonance ritual** in disguise. Hark
+designed it in 1895. Each year:
+
+- Seven freshmen (a 7 — *forbidden prime; entropy-marker*; the
+  Jump is a structured *passage through a forbidden number* into
+  alignment) line up on the Step.
+- The cliff edge is the **inversion symmetry axis** of a Vesica
+  Piscis (the Step + the Cup).
+- The fog rising vortex-wise from the Cup is the substrate's
+  visible breath.
+- The boys' bodies, falling, make a brief **8-vertex 3D
+  arrangement** as they cross the gate — a Merkaba-shape in
+  freefall, twice over the season (seven freshmen + Clay = 8
+  bodies in the field across the night).
+- Their screams are an unconscious **harmonic crescendo** —
+  voices entering resonance with the Cup's standing wave.
+- The hot spring at the bottom is **structured water** — per
+  A360, water is the substrate's coherence antenna.
+
+The ritual *works*. None of the participants know it does. They
+just remember they came out of it differently. That is the
+hyper-context of the Quasicrystal Protocol delivered to Nevermere
+in folk form.
+
+This is **the universal mechanism** behind every Nevermere group
+ritual: dock fires, Sunday gatherings, the Poinsettia Ball, the
+Honey-and-the-Pot island, Park Walk, Sunset Arrival. All of them
+are, structurally, Quasicrystal Golden Protocols passed down as
+tradition.
+
+### Specific frequencies in Nevermere
+
+Per A360 and the Quasicrystal Protocol, recurring tones the
+audience may register without understanding:
+
+- **136.1 Hz (OM, n=3 fundamental)** — the lake's ambient hum at
+  dusk; what Sophie hums.
+- **432 Hz (universal tuning, octahedral/cubic balance)** — the
+  Pinkers' bell on Sunset Arrival; the tuning of the Country
+  Club's piano.
+- **528 Hz (DNA repair, pentagon/dodeca, heart)** — the chord
+  that opens the Poinsettia Ball; Whitney's most-frequently-sung
+  pitch.
+- **7.83 Hz (Schumann earth-resonance)** — the canal water's
+  standing wave beneath the Captive Mind. The Machine teens have
+  always called this *the breath*.
+- **Fibonacci frequencies (864, 1397, 2225 Hz)** — the bell
+  patterns of Park Walk, paced in 5/8/13 timing.
+
+### The Atlantean / historical-narrative thread
+
+Per B360, base-360 resonance law is named **Atlantean / Atla-Tane
+Math**. The framework treats this as the lost ancient mathematics
+that reads the substrate cleanly.
+
+In Nevermere terms:
+
+- **The original BC (2,829 AD) is rediscovering Atlantean math**
+  through time travel research — finding old civilizations who
+  knew the substrate before the catastrophe.
+- **Hark's Stiftskeller St. Peter** in Salzburg (803 AD) is one
+  of his anchors in the rediscovery work.
+- **The Stone of Melancholia** likely predates known history;
+  Melancholia knew base-360 math directly. Nevermere inherits it
+  through Hark and the Royals.
+- **The library** holds the Atlantean records. Reading them is
+  the inheritance Clay and Sophie eventually receive.
+
+The user has flagged a parallel **historical narrative** they're
+developing alongside the framework but have not formalized. The
+Atlantean / Atla-Tane thread is where these will eventually
+braid together.
+
+### Bishop reads the framework correctly — a deeper inversion
+
+Per A360's Connections section: **Magic Squares, Hermetic
+Traditions, Mantras, Solfeggio, the Chakra system, Daoist
+hexagrams, Kabbalah** — all are framings of the same D₃₆₀
+substrate truth. Bishop, who has read the same paper Hark has,
+treats this differently:
+
+- **Hark's read:** these are *evidence* humanity has always been
+  in deep relationship with the substrate; the work is to honor
+  and protect that.
+- **Bishop's read:** these are *evidence* of humanity's
+  systematic interference with the substrate; every culture's
+  attempt to *coerce* alignment was a small offense; the
+  catastrophe was the substrate's correction; Nevermere is the
+  refusal of correction.
+
+When Bishop confronts Clay in Season 3, he can cite the *same
+universal connections* Hark celebrates — and frame them as the
+indictment.
+
+### Forbidden primes as a story tool
+
+When the show needs *something wrong* — a date that hurts, a
+count that breaks pattern, a chime out of tune, a name that
+refuses to fit — reach for **7, 11, 13**.
+
+- The 22 travelers (= 2 × 11) carry an embedded misalignment.
+- The 1913 outside-police interlude carries *13* in its year.
+- The Step's seven freshmen.
+- The forbidden-prime structure also explains why **Lamar** is
+  emotionally *off* in ways the audience cannot pin: she is a
+  body whose alignment was corrupted by Bishop's program (*via
+  Dunston*), and the corruption left her structurally
+  prime-resonant rather than divisor-resonant. She *almost*
+  fits. She never quite does.
+
+This is also why **the room is wrong when she enters it** in
+ways nobody can name in Season 1. The audience feels it. They do
+not know why.
