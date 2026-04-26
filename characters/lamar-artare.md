@@ -21,11 +21,42 @@ without ever telling him the truth directly. She kills Arcadia first
 (because he had been investigating her and was getting close). Then she
 takes herself out.
 
+## How she reads to Clay (negative-space discipline)
+
+**Do not write Lamar as visibly broken or obviously suspicious.** That is
+the failure mode. From Clay's POV she should read as **too composed —
+almost impossibly functional**. He sees:
+
+- The person who always knows what to do.
+- The one who calms him down.
+- The one who can read a room instantly.
+- The one who never gets caught off guard.
+- The one whose love feels mature beyond their age.
+- The one who seems emotionally invincible.
+
+The hidden truth is that she is not invincible — she is **compartmen-
+talized**. Her survival mechanism is *elegance*, not breakdown. She
+edits herself: timing, facial expression, physical distance, tone of
+voice, information. Clay only sees the version of Lamar she allows to
+exist in front of him.
+
+> Lamar is dying underneath, but her survival mechanism is elegance.
+
+This makes her a **negative-space character** in Book 1. The audience
+should sense missing hours, private calls, pauses, unexplained
+decisions, emotional transitions Clay cannot account for. Her mystery
+lives in **small discontinuities**, not visible cracks. (See
+`bible/macro.md` for the prism architecture and the Clay-sees /
+actually-happening table — those discontinuities are Book 2 material.)
+
+**Drafting rule:** when Clay can't see why she did something, the
+prose should not explain it for him. The unknown is the asset.
+
 ## Voice / behavior quirks
 
 - Always has a contingency plan. Never reveals what it is.
-- "Dark secrets she carries" — visible to people who look closely (Rachel
-  is the one who looks).
+- "Dark secrets she carries" — visible only to people who look very
+  closely. Rachel looks. Clay does not.
 - Confident, self-possessed, sexually present without it being the only
   thing about her.
 - Quietly observant of time and people.

@@ -157,3 +157,188 @@ the story's grammar:
 - **The lake** is beautiful, but **the tunnels** are the truth.
 - **Teen rituals** mirror **ancient rituals** without the teens realizing
   it.
+
+## The escalation curve — three weeks, three modes
+
+The structure is one controlled curve, not three episodes-of-the-week. Each
+week has a surface function, a hidden function, and an audience experience.
+Hold the discipline for each — *especially* Week 1.
+
+| Week | Surface | Hidden | Audience |
+| --- | --- | --- | --- |
+| **Week 1** (Dec 1–7) | Normal Laymeer life | Concealed systems quietly moving | Immersion, charm, unease |
+| **Week 2** (Dec 8–14) | Social order collapses | Truth breaches the surface | Dread, suspicion, rupture |
+| **Week 3** (Dec 15–22) | Mythos takes over | Ancient conflict becomes visible | Revelation, siege, destiny |
+
+### Week 1 — The World Above Water
+
+Deceptively normal. The audience should fall for the lie.
+
+The audience should understand:
+- Clay is socially powerful.
+- Lamar is his girlfriend and emotional anchor.
+- The ensemble has clean teen-world roles (Pete, Matt, Ron, Fake, Rachel,
+  Kennedy, Whitney, Sophie).
+- Laymeer has unusual customs, but the characters treat them as normal.
+- The murders are background noise.
+- The secret societies feel like elite teenage tradition, not existential
+  machinery.
+
+The deeper truth should appear **only as behavioral residue**, never as
+exposition. First-time readers register it as atmosphere; second-time
+readers register it as evidence:
+
+- Lamar checks exits without drawing attention.
+- Sophie says something slightly too precise.
+- Hark appears to know Clay's route before Clay chooses it.
+- The Board reacts too calmly to murder.
+- A parent changes subject when the ETA is implied.
+- A boat appears in the background twice.
+- A teen lies about where they were and nobody notices.
+- Clay's ring opens or reacts to something he rationalizes.
+- The Machine's rituals feel old-fashioned, but not yet ancient.
+
+**Discipline: do not explain Week 3 in Week 1.**
+
+### Week 2 — Death of the First Crusade
+
+The camera starts catching what Clay missed. The shift is from *Laymeer
+has secrets* to *everyone Clay loves has a private version of the story*.
+
+Key changes:
+- Deaths move closer to the core group.
+- Lamar's composure begins to look unnatural.
+- Rachel and Arcadia start puncturing the truth.
+- Sophie stops feeling like an odd friend; starts feeling central.
+- The Machine stops being a social institution; becomes a survival
+  network.
+- Adult power becomes visibly sinister.
+- Clay's parents become *more* mysterious, not less.
+- Hark moves from rumor to active force.
+
+Tone: betrayal, not melodrama. The social fabric itself is lying to him.
+
+### The midpoint — Lamar's suicide (Fri Dec 13)
+
+This is the **structural midpoint of the entire three-week story**, not
+just the midpoint of Week 2. Before this beat, the story can still pass
+as a teen mystery-drama. After it, the story cannot go back.
+
+The title — *Death of the First Crusade* — reframes her: she was not just
+Clay's girlfriend. She was a mission, a campaign, a weapon sent into
+Nevermere. She became human inside the world she was meant to penetrate.
+
+The midpoint must do three things at once:
+
+| Layer | What breaks |
+| --- | --- |
+| Emotional | Clay loses Lamar |
+| Social | the friend group cannot pretend normal life exists |
+| Mythic | the enemy is no longer theoretical |
+
+Clay's worldview inverts here:
+
+> Lamar was not hiding darkness from Clay because she did not love him.
+> She was hiding it because she did.
+
+### Week 3 — Forever, In Time
+
+Mythos takeover. The Harry-Potter-late-books gear shift — school world
+gives way to war, prophecy, death, identity, history.
+
+**Guardrail:** the teen-world emotional stakes must stay active even as
+the ancient story takes over. The danger is not too much mythology — the
+danger is mythology arriving before the emotional anchoring is set.
+
+Week 3 is not just *Hark explains, ETA attacks, Sophie is protected,
+Bishop appears.* It is:
+
+- Clay realizing Lamar was the first casualty of a war he didn't know
+  he was in.
+- Sophie becoming a person, not just an answer.
+- Pete returning changed.
+- Kennedy confronting her father.
+- Ron breaking.
+- Fake's loyalty becoming costly.
+- The Machine becoming real brotherhood, not pageantry.
+- Hark's calm starting to look less like omniscience and more like
+  grief management.
+
+The mythos must land on characters the reader already emotionally
+understands.
+
+### The discipline, in one line
+
+- Week 1 makes the audience fall for the lie.
+- Week 2 makes them realize the lie was built out of love, fear, and
+  control.
+- Week 3 reveals that the lie was architecture.
+
+## The prism architecture — long-term plan
+
+The long-term plan is **not a traditional sequel**. It's a **prism**: the
+same three weeks, the same timeline, the same events — re-told from a
+different character's perspective. Each retelling is morally inverted
+without changing a single fact. Same scenes; different causal layer.
+
+Book 1 is **Clay's story**. Two more books are planned:
+
+| Order | POV | Genre | Core feeling |
+| --- | --- | --- | --- |
+| Book 1 | **Clay** | Coming-of-age mystery thriller | "My world is not what I thought it was." |
+| Book 2 | **Lamar** | Romantic tragedy / spy collapse | "I loved him before I was allowed to." |
+| Book 3 | **Hark** | Strategic / mythic / immortal-fixer | "How much suffering do I allow today to prevent catastrophe tomorrow?" |
+| (Later, possibly) | **Sophie** | Hidden-soul / mythic intimacy | "How do you live like a normal girl when your entire personality is engineered around not being found?" |
+
+### Why this order
+
+- **Clay first** — the reader needs the visible story before the lie can
+  be inverted.
+- **Lamar second** — re-breaks the reader emotionally after Clay's
+  version. Same romance, now seen from inside the surveillance.
+- **Hark third** — expands the entire mechanism. The chessboard. Clooney
+  / Pitt / Gandalf old-fixer register: someone who can change a room's
+  physics without raising his voice.
+- **Sophie later, if at all** — her silence is more powerful when
+  preserved. Don't open the box too soon.
+
+### How each retelling reframes the same scene
+
+Clay's POV is limited. Anything Clay doesn't see becomes *negative space*
+in Book 1 — and that negative space becomes the *content* of Books 2/3.
+
+Examples in the Lamar layer:
+
+| Clay sees | What may actually be happening |
+| --- | --- |
+| Lamar suddenly wants to skip school | She needs to control Clay's location that day |
+| Lamar seems extra affectionate | She is saying goodbye without saying goodbye |
+| Lamar avoids a question | She is preventing herself from confessing |
+| Lamar appears calm after bad news | She already knew worse news |
+| Lamar gives Clay hope | She is borrowing it because she has none |
+| Lamar disappears briefly | She is reporting, covering tracks, or breaking down privately |
+| Lamar seems perfect | She is performing perfection to survive |
+
+Same logic applies for Hark (the chessboard is invisible to Clay) and
+Sophie (the embedded girl is unreadable to Clay).
+
+### What this means for drafting Book 1 *now*
+
+- **Leave the negative space deliberate, not accidental.** Every Lamar /
+  Hark / Sophie absence, hesitation, or off-camera moment in Book 1
+  should be a place a future book can land an entire chapter.
+- **Don't fill silence with explanation.** When Clay can't see why
+  someone did something, the prose shouldn't explain it for him. The
+  unknown is the asset.
+- **Track what Clay misses.** When drafting a scene, note (in comments
+  or a side log) what Lamar, Hark, or Sophie are *actually* doing in
+  the same moment. Those notes become Book 2/3 material.
+
+### The architecture, in one line
+
+> The same three weeks are not one story. They are a prism. Clay's
+> version is the visible story. Lamar's version is the emotional lie
+> beneath it. Hark's version is the strategic machine behind it.
+> Sophie's version is the hidden soul at the center.
+
+That fits Laymeer itself: surface beauty, hidden systems, deeper time.

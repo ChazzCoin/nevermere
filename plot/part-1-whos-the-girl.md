@@ -4,6 +4,16 @@
 
 **Dec 1–7, 2002. One week. Seven episodes (~60 pages each). Setup.**
 
+### Tone discipline (Week 1 — *The World Above Water*)
+
+Deceptively normal. The audience should fall for the lie. Hidden
+systems show only as **behavioral residue** — never exposition.
+First-time readers register it as atmosphere; second-time readers
+register it as evidence.
+
+**Do not explain Week 3 in Week 1.** See `bible/macro.md` for the full
+escalation curve and the negative-space rules for Lamar / Hark / Sophie.
+
 > *In Part I it is more of a love story of Clay and Lamar, along with a
 > drama of the teenagers of Laymeer — mainly Laurel Park, with small ties
 > to Flat Rock and Plantation Walk. The first few days are mainly the

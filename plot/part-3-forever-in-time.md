@@ -1,6 +1,18 @@
-# Part III — *Forever, in Time*
+# Book 3 — *Forever, in Time*
 
-**Dec 15–22, 2002. One week. War, then quiet.**
+**Dec 15–22, 2002. One week. Eight episodes. War, then quiet.**
+
+### Tone discipline (Week 3)
+
+Mythos takeover. The Harry-Potter-late-books gear shift — school world
+gives way to war, prophecy, death, identity, history.
+
+**Guardrail:** the teen-world emotional stakes must stay active even as
+the ancient story takes over. The danger is not too much mythology —
+it's mythology arriving before the emotional anchoring is set. Mythos
+must land on characters the reader already emotionally understands.
+
+See `bible/macro.md` for the full escalation curve.
 
 > *Oasii, the ETA agent, releases more than enough information to
 > understand what they are dealing with.*

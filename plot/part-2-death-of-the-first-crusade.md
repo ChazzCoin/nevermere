@@ -1,6 +1,26 @@
-# Part II — *Death of the First Crusade*
+# Book 2 — *Death of the First Crusade*
 
-**Dec 8–14, 2002. One week. Collapse.**
+**Dec 8–14, 2002. One week. Seven episodes. Collapse.**
+
+### Tone discipline (Week 2)
+
+The camera starts catching what Clay missed. Shift from *Laymeer has
+secrets* → *everyone Clay loves has a private version of the story.*
+Tone: betrayal, not melodrama. The social fabric itself is lying to him.
+
+### The structural midpoint of the entire story — Fri Dec 13
+
+Lamar's suicide is the midpoint of the **whole three-week story**, not
+just of Week 2. Before this beat, the story can pass as a teen
+mystery-drama. After it, the story cannot go back. The title — *Death
+of the First Crusade* — reframes her: she was a mission, a campaign, a
+weapon sent into Nevermere. She became human inside the world she was
+meant to penetrate.
+
+> Lamar was not hiding darkness from Clay because she did not love him.
+> She was hiding it because she did.
+
+See `bible/macro.md` for the full escalation curve.
 
 > *Clay knows the girl everything is linked to is Sophie. He doesn't
 > understand how, and wonders who else knows this. Arcadia, Rachel's
