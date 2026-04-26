@@ -123,6 +123,64 @@ Used **Thu Dec 5**, not Mon Dec 2.
 Tab/whitespace from the original timeline export was a docx artifact;
 all canon files are clean.
 
+### Journal frame
+
+**Literal journal.** The entire show / book is *Brother Joel* — Clay's
+actual journal. The reader is reading the journal. Clay writes
+retroactively from **November 2003**, looking back at December 2002.
+First-person, past tense, retroactive narration allowed. He cannot
+narrate what he didn't see — negative space preserved. (See `CLAUDE.md`
+and `notes/style-guide.md`.)
+
+### The Red Bricks
+
+The red-brick cobble stone path between **Laurel Park and Flat Rock**.
+Historic dispute-resolution / truth-telling route. Verb form: "to be
+red bricked." Sun Dec 8: Rachel red bricks Clay over Lamar.
+
+### TV format
+
+3 seasons × 7 episodes = 21 total. Each episode = one in-story day.
+The final episode (S3E7) covers both Sat Dec 21 and Sun Dec 22.
+
+### The Royal Godricks — Sacred Society
+
+Reframed as a **Sacred Society** (deeper than secret), now split into
+two wings:
+- **Royals** — Sophie's side.
+- **Godricks** — Clay's side (his parents the Bruns are Godricks).
+
+Most members are dead or have walked away in fear of dying from the
+cause. See `bible/factions.md`.
+
+### Junior Board
+
+A real institution — the Board's official "junior" body of teenagers
+learning to govern. Lamar is a legitimate member; the Mon Dec 2
+meeting is real, with the ETA-contact layer hidden under it.
+
+### Stop Digging post-it
+
+**Hark planted it.** Part of his broader chessmastering — he was
+watching Lamar dig too deep in her junior year and gave her a chance
+to stop. She ignored it; he kept watching.
+
+### Hark as chessmaster
+
+Critical drafting note: Hark is not just a guardian. He is silently
+**puppeting events** across the entire story — engineering Lamar's
+exit, recruiting Whitney, building Sophie's fortress, positioning
+Andrew to take Pete, etc. The Clooney/Pitt/Gandalf register. See
+`characters/hark.md`.
+
+### Lamar's "as Andrew Copeland" path
+
+**Andrew brings her in personally.** Andrew was her original
+recruiter (Revolutionary War). After Bishop's program (via Dunston)
+brainwashed her, she eventually saw Andrew in Clay and *remembered*
+who she really was. Hark's needle is the bridge; Andrew picks her up
+on the other side.
+
 ---
 
 ## Open

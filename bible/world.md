@@ -81,6 +81,14 @@ node is consistent with that.
 - **Red Hills** — overlook reachable through English Rock passage.
 - **The Dam** — where Clay and Lamar first met years ago.
 - **The Fairway** — Flat Rock. Where Clay and Sophie first kiss.
+- **The Red Bricks** — a red-brick cobble stone path running between
+  **Laurel Park and Flat Rock**. Historically the place where
+  Nevermere people went to **lay down the truth and handle disputes**
+  — face-to-face confrontations resolved on foot, walking the path.
+  The phrase **"to be red bricked"** comes from the path: "you'll be
+  red bricked" = "you're going to be taken there and made to face it."
+  Used in the Sun Dec 8 episode when Rachel red bricks Clay over what
+  he isn't seeing about Lamar.
 - **Rabbit Island** — a small island outside Tuxedo with a breakfast place.
 - **The unnamed private island** — site of *Honey and the Pot*, a
   long-running post-Bridgewater-victory party.

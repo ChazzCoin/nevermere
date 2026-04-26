@@ -159,47 +159,82 @@ girl (Clay and Sophie) and kill them both before the prophecy fulfills.
   **Reveal:** he is actually a **Godrick** all along, doubling as ETA.
 - **Bishop** (Dale Plackers) leads ETA. President and CEO.
 
-## The Royals
+## The Royal Godricks — a Sacred Society
 
-Andrew Copeland's loyalists — the people who stayed with him after
-**Bishop's Oust**. Sworn to protect the perpetuator children and the
-alternate selves. Hark is silently leading the Royals in the present
-day. Clay's parents were Royals.
+The deepest-rooted order in the mythology. **Not "secret" — sacred.**
+Deeper than secret. A society formed around the perpetuator children
+and the duty to protect them across time.
 
-> The name has a deeper history — see `bible/mythology.md` for the
-> "corrupted Royals" / perpetuator-bloodline thread. The present-day
-> Royals took the name back, redeeming it.
+Over time the Sacred Society **split into two halves**:
 
-## The Godricks
+- **The Royals** — the wing devoted to **Sophie**. Protect her
+  lineage and her destiny.
+- **The Godricks** — the wing devoted to **Clay**. Protect his
+  lineage and his destiny.
 
-The other Andrew-side present-day faction. Where Royals are largely
-born-into (parents were Royals; lineage matters), **Godricks are
-recruited operatives** — agents Hark and Howl pulled in across time
-from the early days of BC. Godricks tend to be field operatives,
-spies, and double-agents.
+Most Sacred Society members are dead or have walked away, in fear of
+dying from the cause. The order has thinned to a handful of present-
+day operatives on each side. **Hark** silently leads what remains of
+both wings.
 
-Named members:
-- **Whitney Taylor** — recruited by Hark at the Park Walk sky box just
-  before this story begins. Hark's eyes and ears on the lake. Killed
-  Wed Dec 11.
-- **Mr. Oasii** — long-tenured Godrick (originally **"Spittin
-  Jeffery,"** a wild west rebel recruited by Hark and Howl). Spent
-  hundreds of years traveling. Doubles as an ETA agent in the
-  present, gathering intel from Bishop's inner circle.
-- The "ADULTS 1" group from the *Characters* PDF — Mr. Wittle,
-  Mr. Fisher, Eve Laswell, the Brun parents, Mr. Bruce, Mrs. Taylor,
-  Mr. Taylor, Mrs. Smith, the Pinker family — are listed as **all
-  Royals & Godricks**. The two groups overlap at adult-faction level.
+### Royals (Sophie's side)
 
-> Earlier scaffolding files briefly dropped Godricks as a present-day
-> faction. That decision is reversed: **Godricks are present-day,
-> active, and on Andrew's side.**
+Members protect the female perpetuator's life and movement across
+time. **Aretha** is the original Royal-side guardian who has kept
+Sophie alive across centuries. **Eve Laswell** is Sophie's adult self
+working from the Royal-side adult network in present-day Nevermere.
+
+### Godricks (Clay's side)
+
+Members protect the male perpetuator's life and movement across time.
+
+- **The Bruns** (Mr. and Mrs. Brun) — Clay's parents. **Original
+  travelers** on Andrew's and Hark's side. Raised Clay; named Hillside
+  Manor; built the Fon Brun. Killed May 9, 2002 in their home by Lamar
+  and other ETA agents.
+- **Whitney Taylor** — recruited by Hark at the Park Walk sky box.
+  Hark's eyes and ears on the lake; Clay's nearest active guardian.
+  Killed Wed Dec 11.
+- **Mr. Oasii** — long-tenured Godrick doubling as Bishop's right-hand
+  man inside ETA. Originally **"Spittin Jeffery,"** recruited by Hark
+  and Howl.
+
+### Where Clay puts the name together
+
+Thursday Dec 12, in his parents' secret room, Clay realizes "**Royal**"
+is the name of an organization, not a description of his family. He
+gets it half-right. The deeper truth — that his parents were
+**Godricks**, the Clay-side wing of the Sacred Society called the
+**Royal Godricks** — lands when Hark tells him everything Fri Dec 13.
+
+### The "ADULTS 1" group
+
+The *Characters* PDF lists a group of present-day adults as "all
+Royals & Godricks" — meaning the Sacred Society as a whole, both
+wings together: Mr. Wittle, Mr. Fisher, Eve Laswell, the Brun
+parents, Mr. Bruce, Mrs. Taylor, Mr. Taylor, Mrs. Smith, the Pinker
+family. They coordinate as one network in present-day Nevermere even
+though they belong to specific wings.
 
 ## The Board
 
-The lake-wide governing body. All seven suburbs feed into it. Run by the
-ancient families. Has its own teen rep who comes to check in on Clay after
-his parents' deaths.
+The lake-wide governing body. All seven suburbs feed into it. Run by
+the ancient families. Has its own teen rep who comes to check in on
+Clay after his parents' deaths. Its mansion sits next to the high
+school — sometimes called *Vestavia*.
+
+### The Junior Board
+
+The Board's official **junior** body — a group of teenagers learning
+to govern alongside the Board itself. Selected seniors who shadow
+adult Board members, run civic projects (Park Walk theme planning,
+suburb committees, events scaffolding), and prep to inherit Board
+seats over time. **A real institution**, not a fabrication.
+
+**Lamar is a member.** Her early-morning "project meeting" Mon Dec 2
+is a real Junior Board meeting on the Park Walk theme. She uses real
+meetings as cover for ETA contacts — the meeting itself is genuine,
+the layered second life is what's hidden.
 
 ## The Pinkers
 

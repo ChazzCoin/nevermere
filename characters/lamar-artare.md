@@ -76,12 +76,39 @@ without realizing it.
   can protect Clay is to kill herself.** He winks. He goes on to tell
   her she will be kept safe until everything blows over — but that
   she **isn't allowed to see Clay for many years**, because she has a
-  **new path** to take that involves helping Clay in a different time,
-  *as Andrew Copeland.* (Whether this means Andrew Copeland personally
-  takes her in, or that her new path *becomes* an Andrew-Copeland-
-  style mentor role across time, is the open question. See
-  `notes/open-questions.md`. Most of this is **not told here in this
-  story** — it sits in Book 2's Lamar-perspective season.)
+  **new path** to take. **Andrew Copeland brings her in personally**
+  after the staged death. Andrew is the one who originally found her
+  in the Revolutionary War; Andrew is the one who takes her back now.
+  (Most of this is **not told in Book 1** — it lives in Book 2's
+  Lamar-perspective season.)
+
+## The arc Lamar runs (Sacred-Society POV)
+
+The shape of her whole life, in order:
+1. **Andrew brings her in.** Revolutionary War orphan, found and
+   recruited into BC. Trained for hundreds of years under Andrew and
+   Hark. M83 dose to slow her aging.
+2. **Bishop manipulates her.** After the Oust, **Dunston** brainwashes
+   her under Bishop's program. She comes out of it convinced Hark is
+   the enemy, the cause is just, and BC is finished.
+3. **She is sent to Nevermere** to find the prophecy-girl. Doesn't
+   know there is also a boy.
+4. **She falls in love with Clay.** This is what they didn't account
+   for. The work was always supposed to be the journey; love wasn't
+   in the plan.
+5. **She realizes Andrew was always right.** The signal — quiet,
+   slow, undeniable — is that **she sees Andrew in Clay**. The man
+   she once knew is in the boy she now loves. Through that, she
+   *remembers*. Her real self, her original allegiance, her actual
+   recruiter wakes up underneath the brainwashing.
+6. **The Hark needle.** She agrees to die to protect Clay. Her last
+   act on the surface.
+7. **Andrew brings her in (again).** Picks her up after the death.
+   New path. The arc closes where it began — with Andrew.
+
+This is **Lamar's whole show** in Book 2. Book 1 only sees the
+surface of it; the audience won't understand what Lamar's "wait"
+really means until the second telling.
 
 ## How she reads to Clay (negative-space discipline)
 

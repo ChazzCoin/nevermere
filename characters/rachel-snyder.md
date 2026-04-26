@@ -24,9 +24,11 @@ locks onto something — and she locks onto Lamar early.
 ## Across the book
 
 - **Sun Dec 1** — present on the dock.
-- **Sun Dec 8** — "Red Bricks" Clay (term unexplained in source — looks
-  like a Nevermere-specific phrase, maybe a public callout or shaming
-  ritual). Open question.
+- **Sun Dec 8** — **red bricks Clay.** Takes him out to **The Red
+  Bricks** — the red-brick cobble stone path between Laurel Park and
+  Flat Rock — and walks him down the path while laying down the truth
+  about what he isn't seeing with Lamar. The historic dispute-
+  resolution ritual; she's invoking it on him.
 - Through Part II — actively investigates Lamar.
 - **Wed Dec 11** — comes to Clay with the news that Arcadia has been
   murdered. Sleeps in his bed (platonically) that night; she won't let

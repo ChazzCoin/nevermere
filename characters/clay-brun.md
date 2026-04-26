@@ -33,7 +33,9 @@ in the narration; just let him do it.
 ## Drives
 
 - Find out who killed his parents. (ETA — but he doesn't know that yet.)
-- Find out who his parents really were. (Royals — Andrew's allies.)
+- Find out who his parents really were. (**Godricks** — the
+  Clay-side wing of the Sacred Society called the **Royal Godricks**.
+  See `bible/factions.md`.)
 - Run the Machine, manage Laurel Park's underground social life, deal with
   water-wide politics on top of all of this.
 - As the story develops: protect Sophie at all costs.

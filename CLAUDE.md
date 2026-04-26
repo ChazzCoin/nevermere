@@ -40,10 +40,23 @@ Dec 22) — the closing dock scene caps the finale.
 
 ## Point of view
 
-The story is told as **Clay Brun's journal entries**. His journal is named
-"Brother Joel." First-person, past tense, intimate, observational. Clay is
-seventeen, intellectual but rebellious, often lost and searching. He has a
-habit of sniffing things — small, in-character beat to keep alive in prose.
+The story is told **literally as Clay Brun's journal**. The reader is
+reading *Brother Joel* — Clay's actual journal — front to back. Every
+episode/chapter is a journal entry. Clay writes the entries
+**retroactively from November 2003**, looking back at December 2002.
+This means:
+
+- First-person, past tense, intimate, observational.
+- He has time to reconstruct scenes with detail.
+- He can hint forward ("I should have seen it then," "the last time
+  I'd ever see her smile that way") because he is writing after the
+  fact.
+- He cannot show what he didn't see. Lamar / Hark / Sophie negative
+  space is the asset (see `bible/macro.md`).
+
+Clay is seventeen, intellectual but rebellious, often lost and
+searching. He has a habit of sniffing things — small, in-character
+beat to keep alive in prose.
 
 ## Tone and setting baseline
 

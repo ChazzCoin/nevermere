@@ -54,9 +54,11 @@ and no longer lives in this episode.)
 - The Sunday dock ritual returns — but the texture is different. Arcadia
   is dead. The first death the reader saw. The gang gathers anyway.
 - Lamar sleeps over.
-- **Rachel "Red Bricks" Clay** — meaning unspecified in the source.
-  Likely a Nevermere-specific phrase: a public callout, a confrontation, a
-  shaming ritual. *(Open question — see `notes/open-questions.md`.)*
+- **Rachel red bricks Clay.** She takes him out to **The Red Bricks**
+  — the red-brick cobble stone path between Laurel Park and Flat Rock
+  (see `bible/world.md`) — and walks the path with him, laying down
+  the truth about what he isn't seeing with Lamar. The historic
+  dispute-resolution ritual, deployed on Clay by his best friend.
 
 ---
 

@@ -79,8 +79,13 @@ weight.
 - **Mr. Wittle** — Fake's father; former Machine president; Board
   president. Killed Wed Dec 11.
 - **Mr. Fisher** — Board vice president. Dies.
-- **Mr. Brun & Mrs. Brun** — Clay's parents. Killed in their home
-  **May 9, 2002** by Lamar and other ETA agents.
+- **Mr. Brun & Mrs. Brun** — Clay's parents. **Original travelers**
+  on Andrew's and Hark's side; **Godricks** (the Clay-side wing of
+  the Sacred Society). Killed in their home **May 9, 2002** by Lamar
+  and other ETA agents. Raised Clay; restored Hillside Manor; built
+  the Fon Brun. *(Open: their first names, their original traveler
+  codenames, which line of the 22 they belong to — see
+  `notes/open-questions.md`.)*
 - **Mr. Mart & Mrs. Mart** — Pete's parents. Both deceased pre-show.
 - **Mr. Taylor & Mrs. Taylor** — Whitney's parents.
 - **Mrs. Ozark** — Emily Ozark's mother.

@@ -20,9 +20,18 @@ genetically as the second of the **first Genetically Evolved Homo
 Sapiens** — the female counterpart to Clay. Her code differs from his
 by a single protein pair: **enhanced brain activity**.
 
-She has been hunted her entire life. Hark hid her with **Howl** at
-first, then with **Aretha** — a fellow original BC traveler who has
-served as her travel guardian, keeping her safe across time.
+She has been hunted her entire life. Two guardians have kept her
+alive across time:
+
+- **Aretha** — original BC Royal-side guardian.
+- **A second guardian** — *(name pending; see
+  `notes/open-questions.md`)*.
+
+**Both guardians die during *the Fall of Melancholia*** — the event
+that ends Sophie's protection from outside hands. After they die,
+**Clay is her last hope of protection.** That handover — from her
+ancient guardians to the boy she has loved from a distance her whole
+life — is the heart of Season 3.
 
 Sophie and Hark eventually meet in the **early 1200s AD**. Hark
 accidentally tells Sophie where Clay is hidden. ETA finds their

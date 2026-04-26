@@ -105,6 +105,42 @@ When he finally talks — Friday Dec 13 — his philosophy lands hardest:
 His tone should be careful, patient, and a little tired. He has been
 patient for a very long time.
 
+## The chessmaster — *(critical drafting note)*
+
+Hark is **not** just a guardian who reacts. He is **silently
+puppeting events** — pushing people to do or not do things as he
+needs the plot to work. He is the chessmaster behind nearly every
+major movement in the story.
+
+Examples of Hark engineering, not reacting:
+
+- **The "Stop Digging" post-it** Lamar finds in her junior year on a
+  tampered school file. Hark planted it. He was watching her; he
+  wanted to give her a chance to stop before going further. (When she
+  ignored it, he kept watching.)
+- **Lamar's exit** in the Artare Suite. Not just an escape route —
+  Hark is the one who shows up at the right moment, chooses the
+  needle, hands it to her, and arranges Andrew's pickup on the other
+  side. He has been positioning her for this for years.
+- **Whitney's recruitment** at the Park Walk sky box. Hark choosing
+  who comes onto the board.
+- **Sophie's hilltop fortress** built years before she would need it.
+- **The Pinkers' alliance** — long-standing, his to call on.
+- **The Captive Mind tunnels** — the Machine's freshmen "discover"
+  the giant vault door at the end on Mon Dec 2 — but only because
+  the path has been there all along, waiting for Clay to be ready
+  with the ring.
+
+The Clooney / Pitt / Gandalf register: someone who can walk into a
+room and change its physics without raising his voice. Always two
+steps ahead. The audience should sense this — that he is *moving
+people* — long before they understand he's the one doing it.
+
+**Drafting rule:** when a character does something that turns out to
+matter, ask whether Hark could plausibly have engineered it. Most of
+the time, yes — and the audience finds out only on the second
+viewing.
+
 ## Relationships
 
 - **Andrew Copeland** — oldest friend, original recruiter. Co-

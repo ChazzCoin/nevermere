@@ -31,12 +31,23 @@ generic description:
 
 ## Voice & POV
 
-- **POV:** First person, Clay Brun. The whole book is his journal,
-  *Brother Joel*.
-- **Tense:** [past / present — pick one]
-- **Address:** Does Clay write *to* "Brother Joel" (i.e., does he say
-  "you" to the journal?), or does he write into it neutrally? This
-  changes everything. Pick one.
+- **POV:** First person, Clay Brun. The whole show / book is **literally
+  his journal**, *Brother Joel*. The reader is reading the journal.
+- **Tense:** **Past.** Clay writes from November 2003 looking back at
+  December 2002.
+- **Retroactive narration is allowed.** He can hint forward — "I
+  should have seen it," "looking back" — because he's writing later.
+  Use sparingly, never as a spoiler.
+- **He cannot narrate what he didn't witness.** Negative space is
+  preserved (see `bible/macro.md`).
+- **Address to "Brother Joel":** *(open — pin down before drafting.)*
+  Does Clay address the journal as "you," or write into it neutrally?
+  Two options:
+  - **(a)** Direct address — *"Joel, you wouldn't believe what
+    happened today."* Intimate, more conversational, lets Clay
+    apostrophize the journal as a real second person.
+  - **(b)** Neutral — *"It happened on a Sunday."* Standard memoir.
+  Pick before drafting Episode 1.
 
 ## Prose preferences
 
@@ -85,8 +96,12 @@ ones:
   The Royals** all take "the" and capitalization.
 - **The Joel** (Sophie's title) and **Brother Joel** (Clay's journal)
   echo each other on purpose.
-- "**Red Bricks**" is Nevermere-specific slang. Pin down its meaning here
-  before using it.
+- "**The Red Bricks**" is the red-brick cobble stone path between
+  Laurel Park and Flat Rock — the historic dispute-resolution route
+  (see `bible/world.md`). The verb form **"to be red bricked"** =
+  taken to the path and confronted with the truth. Capitalize as a
+  proper noun when referring to the path itself; lowercase verb form
+  when used colloquially ("she red bricked him").
 - "**Honey and the Pot**" is a recurring tradition; treat as a proper
   noun.
 - "**Jumping into the Fog**" — same.
