@@ -12,7 +12,7 @@ move down to the *Closed* section once decided.
 - **Series:** *Nevermere*. Working title for the whole work.
 - **Book 1 / Season 1:** *Stone of Melancholia* — Part I (*Who's the
   Girl?*) is the subtitle.
-- **City inside the story:** **Laymeer** (city + river). "Nevermeer" was
+- **City inside the story:** **Nevermere** (city + river). "Nevermeer" was
   a draft slip; dropped.
 - **Format:** 3 books / 3 seasons; 1 week = 1 book; 1 day = 1 episode
   / chapter, ~60 pages.
@@ -70,7 +70,7 @@ her on-page death **Fri Dec 13**.
 
 ### Bridgewater
 
-**Eighth town**, separate from Laymeer's seven suburbs, on the same
+**Eighth town**, separate from Nevermere's seven suburbs, on the same
 lake. Has a Machine rep (Graham Canova) because the Machine is
 lake-wide. Football rival on Fri Dec 6 (the Bridgewater win triggers
 Honey and the Pot tradition that night).

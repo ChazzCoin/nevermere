@@ -4,7 +4,7 @@
 
 ### Tone discipline (Week 2)
 
-The camera starts catching what Clay missed. Shift from *Laymeer has
+The camera starts catching what Clay missed. Shift from *Nevermere has
 secrets* → *everyone Clay loves has a private version of the story.*
 Tone: betrayal, not melodrama. The social fabric itself is lying to him.
 
@@ -55,7 +55,7 @@ and no longer lives in this episode.)
   is dead. The first death the reader saw. The gang gathers anyway.
 - Lamar sleeps over.
 - **Rachel "Red Bricks" Clay** — meaning unspecified in the source.
-  Likely a Laymeer-specific phrase: a public callout, a confrontation, a
+  Likely a Nevermere-specific phrase: a public callout, a confrontation, a
   shaming ritual. *(Open question — see `notes/open-questions.md`.)*
 
 ---

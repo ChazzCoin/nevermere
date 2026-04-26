@@ -85,7 +85,7 @@ ones:
   The Royals** all take "the" and capitalization.
 - **The Joel** (Sophie's title) and **Brother Joel** (Clay's journal)
   echo each other on purpose.
-- "**Red Bricks**" is Laymeer-specific slang. Pin down its meaning here
+- "**Red Bricks**" is Nevermere-specific slang. Pin down its meaning here
   before using it.
 - "**Honey and the Pot**" is a recurring tradition; treat as a proper
   noun.

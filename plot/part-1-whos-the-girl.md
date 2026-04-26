@@ -15,7 +15,7 @@ register it as evidence.
 escalation curve and the negative-space rules for Lamar / Hark / Sophie.
 
 > *In Part I it is more of a love story of Clay and Lamar, along with a
-> drama of the teenagers of Laymeer — mainly Laurel Park, with small ties
+> drama of the teenagers of Nevermere — mainly Laurel Park, with small ties
 > to Flat Rock and Plantation Walk. The first few days are mainly the
 > story of Lamar, drawing the audience in to fall for their love for one
 > another. Their love is pure, unbreakable; most say perfect. On December
@@ -204,7 +204,7 @@ Pinkerton Law arrival.
   about it — she over-analyzes a particular scene to explain the show
   itself.
 - They go out to the back rock porch. Fire pit. Loveseat. Smoke a blunt.
-  Overlook the entire lake from one of the highest points in Laymeer.
+  Overlook the entire lake from one of the highest points in Nevermere.
   Long discussion of the state of everything: why she's been out of
   school, who Mr. Panorama is, what the Poinsettias think, what the
   Board will do.

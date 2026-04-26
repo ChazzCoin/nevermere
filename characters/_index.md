@@ -20,13 +20,22 @@ One file per character. Update these as canon evolves.
 
 ## Adults & Antagonists
 
-- [Hark / Mr. Panorama](hark.md) — the man in plain sight
+- [Hark / Mr. Panorama / Van Buuren](hark.md) — the man in plain sight
 - [Bishop](bishop.md) — leader of the ETA
-- [Andrew Copeland](andrew-copeland.md) — Clay's "other self"
-- [Laurel Lay](laurel-lay.md) — Andrew's love, killed in the Oust
+- [Andrew Copeland](andrew-copeland.md) — Clay's "other self,"
+  white-suit man
+- [Howl / Laurel Lay](laurel-lay.md) — Hark's wife, killed 1807
+- [Eve Laswell](eve-laswell.md) — Sophie's adult self, Treasurer of
+  the Board
 
 ## Supporting (open files as needed)
 
-- [Supporting cast](supporting.md) — Arcadia, Dev, Huron, Page Pinker, Evan
-  Stone, Stephen Wittle, Mr. Votolato, Simone Westgrey, Oasii, the
-  prophet, etc.
+- [Supporting cast](supporting.md) — Arcadia, Dev, Huron, Page Pinker,
+  Evan Stone, Stephen Wittle, Mr. Votolato, Simone Westgrey, Oasii,
+  the prophet, the Pinkers, Aretha, Dunston, etc.
+
+## The 22 Original Travelers
+
+Many present-day characters are descendants/incarnations of original
+BC travelers. See [bible/22-travelers.md](../bible/22-travelers.md)
+for the full canonical roster.

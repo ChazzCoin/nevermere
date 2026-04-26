@@ -25,7 +25,7 @@ locks onto something — and she locks onto Lamar early.
 
 - **Sun Dec 1** — present on the dock.
 - **Sun Dec 8** — "Red Bricks" Clay (term unexplained in source — looks
-  like a Laymeer-specific phrase, maybe a public callout or shaming
+  like a Nevermere-specific phrase, maybe a public callout or shaming
   ritual). Open question.
 - Through Part II — actively investigates Lamar.
 - **Wed Dec 11** — comes to Clay with the news that Arcadia has been

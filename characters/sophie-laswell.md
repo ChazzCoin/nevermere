@@ -1,41 +1,65 @@
 # Sophie Laswell
 
-**Role:** "The girl" everyone is looking for. Hidden in plain sight on
-Laymeer since before the story begins.
-**Society:** Leader of The Poinsettias — referred to as **The Joel**.
+**Role:** "The girl" everyone is looking for. The perpetuator girl
+Hark saved from the village rubble at 3,000 BC. Hidden across time
+since infancy.
+**Society:** Leader of the **Poinsettias** — referred to as **The
+Joel.**
+**Surface:** ROYAL, INTELLECTUAL, CREATIVE. The shy senior in the
+back. The cutest girl out of the bunch — not the hottest. Something
+wholesome about her. Just pure.
+**Adult self in present-day:** **Eve Laswell** (Sophie's aunt-figure,
+publicly; her own future self, secretly). See
+`characters/eve-laswell.md`.
 
 ## Identity (the layered version)
 
-A girl who, in her original timeline, was killed in the same massacre that
-ended Andrew Copeland's people. Andrew rescued her as a baby and named her
-Sophie. Hark hid her in the present-day Laymeer in an alternate life,
-parallel to how he hid Clay.
+A girl who, at age 2, was rescued by Hark from her destroyed
+perpetuator village in 3,000 BC. Brought forward to BC. Studied. Born
+genetically as the second of the **first Genetically Evolved Homo
+Sapiens** — the female counterpart to Clay. Her code differs from his
+by a single protein pair: **enhanced brain activity**.
 
-She's the prophecy-girl. The one with "the ability to unlock everything."
-Without her, the unchosen one (Bishop) destroys time.
+She has been hunted her entire life. Hark hid her with **Howl** at
+first, then with **Aretha** — a fellow original BC traveler who has
+served as her travel guardian, keeping her safe across time.
+
+Sophie and Hark eventually meet in the **early 1200s AD**. Hark
+accidentally tells Sophie where Clay is hidden. ETA finds their
+location. Sophie runs alone — travels to **1998 AD** — and finds Clay.
+She has lived in Nevermere as the Laswell family's daughter ever
+since, finally finding peace, until December 2002.
+
+She is the prophecy-girl. Without her, the unchosen one (Bishop)
+destroys time.
 
 ## Surface presentation
 
-- Quiet. Rarely smiles — except around Clay.
+- Quiet. Doesn't smile often — only when around Clay.
 - Hums to herself.
 - Sleeps with music on.
-- Embeds. The trick she learned from Hark: when she does want to be
-  noticed, she fits in seamlessly. When she doesn't, no one sees her.
+- **Embeds.** The trick she learned from Hark: when she does want to
+  be noticed, she fits in seamlessly. When she doesn't, no one sees
+  her.
 - Royal, intellectual, creative.
+- Wears a ring around her neck that matches Clay's.
 
 ## Voice / behavior quirks
 
-- Wears a ring around her neck that matches Clay's.
-- Watches a favorite show called **"Enemies"** — overanalyzes individual
-  scenes to read the show as a whole. (Use this in dialogue. She is the
-  kind of person who can pull thirty minutes of conversation out of a
-  three-second beat.)
-- Lives in a hilltop fortress home built by Hark years before she would
-  need it. Maroon / glowing window from the outside. A fire pit on a back
-  rock porch overlooks the highest point in Laymeer.
-- "Chalk wall" — her bedroom has one (note in source). Could be a
-  recurring visual.
+- Watches a favorite show called **Enemies** — overanalyzes individual
+  scenes to read the show as a whole. (Use this in dialogue. She is
+  the kind of person who can pull thirty minutes of conversation out
+  of a three-second beat.)
+- Lives in a hilltop fortress home built by Hark years before she
+  would need it. **Maroon / glowing window** from the outside. A fire
+  pit on a back rock porch overlooks the highest point in Nevermere.
+- **Chalk wall** in her bedroom. (Recurring visual.)
 - In December she withdraws from school entirely on Hark's request.
+
+## Drives
+
+- Fear. Hope. The drive to find the life she has always been told
+  Clay will bring her. A future. Freedom. The end of the madness.
 
 ## Knowledge asymmetry
 
@@ -43,26 +67,36 @@ Without her, the unchosen one (Bishop) destroys time.
 - Clay knows nothing.
 - She has to keep all of it from him until Hark tells him directly.
 
-This is one of the most important things in the book: the texture of
-their early scenes is *her holding back*. Don't accidentally let her hint
-too much.
+This is one of the most important things in the show: the texture of
+their early scenes is *her holding back*. **Drafting rule for Season
+1:** don't accidentally let her hint too much. Her silence is the
+asset.
 
 ## Relationships
 
-- **Clay** — close friend through Parts I–II, romantic in Part III. First
-  kiss at the Fairway in Flat Rock on December 20.
-- **Hark** — her guardian, hidden architect of her life. The fortress is
-  his work. The skill of disappearing is his teaching.
+- **Clay** — close friend through Seasons 1–2, romantic in Season 3.
+  First kiss at the Fairway in Flat Rock on Dec 20.
+- **Hark** — her guardian, hidden architect of her life. The fortress
+  is his work. The skill of disappearing is his teaching.
+- **Aretha** — her travel guardian. Has kept Sophie alive across
+  time.
+- **Eve Laswell** — her adult self come back to support her. (Public
+  framing: aunt.)
 - **The Poinsettias** — she leads. Ball is December 7.
 
-## Across the book
+## Across the show
 
-- **Part I:** Clay visits her for the first time on Thursday Dec 5. Long
-  dark chapter. Boat hidden, hike up the hill, climbs in the maroon
-  window. They watch *Enemies*, then sit on the back rock porch by the
-  fire pit overlooking the lake, smoking. The introduction.
-- **Part II:** referenced; Clay is told *she's* the girl on Dec 13.
-- **Part III:** brought to Clay's house Tuesday Dec 17 to be defended.
-  Captured when ETA storms the house. Recovered after the Day of Days.
-  Her real reveal — what she knows, who Clay is, her side of the story —
-  lands Saturday Dec 21 on her back patio over a stub.
+- **Mon Dec 2** — supposed to meet Clay at Cafe Mondamin. Cancels via
+  text.
+- **Thu Dec 5** — Clay visits her hilltop home for the first time.
+  Long, dark episode. Climbs into the maroon window. Watches *Enemies*
+  with her. Back rock porch, fire pit, smoke a blunt, discuss the
+  state of the lake.
+- **Fri Dec 6** — meets Clay at Cafe Mondamin in the daytime; first
+  on-page Sophie–Clay public scene.
+- **Season 2** — referenced; Clay is told *she's* the girl on Fri
+  Dec 13.
+- **Season 3** — brought to Clay's house Tue Dec 17 to be defended.
+  Captured when ETA storms the house. Recovered after the Day of
+  Days. Her real reveal — what she knows, who Clay is, her side of
+  the story — lands **Sat Dec 21** on her back patio over a stub.

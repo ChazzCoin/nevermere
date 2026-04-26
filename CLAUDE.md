@@ -1,7 +1,12 @@
 # Nevermere — Project Instructions
 
-This is a fiction project, not a codebase. You are helping write a novel set in
-a fictional Southern American canal city in December 2002.
+This is a fiction project, not a codebase. You are helping develop a TV
+show set in a fictional Southern American canal city in December 2002.
+
+The show is intended as 3 seasons × 7 episodes = 21 episodes total.
+Each episode covers one day of the story (Sun Dec 1 → Sun Dec 22,
+2002). The final episode of Season 3 covers two days (Sat Dec 21 + Sun
+Dec 22) — the closing dock scene caps the finale.
 
 ## What this repo is
 
@@ -24,11 +29,14 @@ a fictional Southern American canal city in December 2002.
   origin is itself a mystery, said to come from a place called
   Melancholia. The Season 1 title points at the wall, the village
   (Melancholia Village), and Sophie's hidden fortress.
-- **City inside the story:** **Laymeer**. Used for both the city and the
+- **City inside the story:** **Nevermere**. Used for both the city and the
   river. Earlier draft material used "Nevermeer" — slip; drop it.
-- **Format:** 3 books / 3 seasons. Each book = one week. Each day = one
-  episode / chapter, ~60 pages. The full story runs Sun Dec 1 → Sun
-  Dec 22, 2002.
+- **Format:** **TV show.** 3 seasons. **7 episodes per season.** Each
+  episode covers one in-story day. Total: **21 episodes.** The full
+  story runs Sun Dec 1 → Sun Dec 22, 2002 (22 days). The final episode
+  (Season 3, Episode 7) covers **both Sat Dec 21 (Park Walk) and Sun
+  Dec 22 (the closing dock scene)** — the closing dock is the final
+  act of the season finale.
 
 ## Point of view
 
@@ -41,7 +49,7 @@ habit of sniffing things — small, in-character beat to keep alive in prose.
 
 - **Time:** December 2002. No smartphones. Period-appropriate music, clothes,
   references.
-- **Place:** Laymeer is built on lakes and canals — no cars, only boats, often
+- **Place:** Nevermere is built on lakes and canals — no cars, only boats, often
   highly advanced ones. Set high in the mountains, ending at a waterfall.
 - **Vibe:** A picturesque idyllic surface with deep secrecy underneath. Old
   southern wealth, ancient families, secret societies. Police-less by design.

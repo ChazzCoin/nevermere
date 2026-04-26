@@ -6,7 +6,7 @@ extend from this.
 
 ## Core read on the story world
 
-Laymeer / Nevermere is a wealthy, enclosed Southern water-city built around
+Nevermere is a wealthy, enclosed Southern water-city built around
 canals, lakes, old villages, and inherited power. It has the surface texture
 of an idyllic coming-of-age setting: football, parties, old money, secret
 docks, girls' balls, private islands, school politics, and teen social
@@ -41,7 +41,7 @@ Closer structural comparison than "Harry Potter meets Friday Night Lights":
 + **The Secret History** elite societies + **Dark** time-mythology
 underneath.
 
-## What Laymeer feels like visually
+## What Nevermere feels like visually
 
 - Old-money Southern Venice, but in the mountains.
 - Boats replace cars, docks replace driveways, canals define status.
@@ -106,14 +106,14 @@ Full version in `mythology.md`. Compressed:
   forms the ETA.
 - Hark is thrown thousands of years into the past, survives, becomes a
   hidden ancient guardian.
-- Clay is an alternate hidden version of Andrew, placed in 2002 Laymeer.
+- Clay is an alternate hidden version of Andrew, placed in 2002 Nevermere.
 - Sophie is also displaced from her true time and hidden.
-- Laymeer was built as a traveler safe haven, with a time machine buried
+- Nevermere was built as a traveler safe haven, with a time machine buried
   beneath it.
 - The city's beauty and wealth are partly the residue of ancient temporal
   engineering.
 
-> Laymeer is not just the setting. Laymeer is part of the mechanism.
+> Nevermere is not just the setting. Nevermere is part of the mechanism.
 
 ## Structural insight — pacing the layers
 
@@ -166,7 +166,7 @@ Hold the discipline for each — *especially* Week 1.
 
 | Week | Surface | Hidden | Audience |
 | --- | --- | --- | --- |
-| **Week 1** (Dec 1–7) | Normal Laymeer life | Concealed systems quietly moving | Immersion, charm, unease |
+| **Week 1** (Dec 1–7) | Normal Nevermere life | Concealed systems quietly moving | Immersion, charm, unease |
 | **Week 2** (Dec 8–14) | Social order collapses | Truth breaches the surface | Dread, suspicion, rupture |
 | **Week 3** (Dec 15–22) | Mythos takes over | Ancient conflict becomes visible | Revelation, siege, destiny |
 
@@ -179,7 +179,7 @@ The audience should understand:
 - Lamar is his girlfriend and emotional anchor.
 - The ensemble has clean teen-world roles (Pete, Matt, Ron, Fake, Rachel,
   Kennedy, Whitney, Sophie).
-- Laymeer has unusual customs, but the characters treat them as normal.
+- Nevermere has unusual customs, but the characters treat them as normal.
 - The murders are background noise.
 - The secret societies feel like elite teenage tradition, not existential
   machinery.
@@ -202,7 +202,7 @@ readers register it as evidence:
 
 ### Week 2 — Death of the First Crusade
 
-The camera starts catching what Clay missed. The shift is from *Laymeer
+The camera starts catching what Clay missed. The shift is from *Nevermere
 has secrets* to *everyone Clay loves has a private version of the story*.
 
 Key changes:
@@ -341,4 +341,4 @@ Sophie (the embedded girl is unreadable to Clay).
 > beneath it. Hark's version is the strategic machine behind it.
 > Sophie's version is the hidden soul at the center.
 
-That fits Laymeer itself: surface beauty, hidden systems, deeper time.
+That fits Nevermere itself: surface beauty, hidden systems, deeper time.

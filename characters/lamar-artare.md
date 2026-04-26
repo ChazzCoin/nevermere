@@ -1,31 +1,93 @@
 # Lamar Artare
 
-**Role:** Clay's girlfriend of three years. Secretly an ETA infiltrator.
-Eventually a defector — through suicide, by her own design and Hark's
-arrangement.
+**Birth name:** Sylvie Shaman.
+**Born:** 1756 AD.
+**Traveler codename:** Lamar Artare (a.k.a. **Mar**).
+**Role today:** Clay's girlfriend of three years. Secretly an ETA
+infiltrator sent to find Sophie and the boy. Eventually a defector,
+through suicide — by her own design and Hark's arrangement.
+**Visual:** Blonde, skinny, gorgeous — one of the most southern-
+looking girls but also one of the most beautiful.
+**Theme song reference:** *Wait* by M83 (used as her musical motif).
 
 ## Identity (the layered version)
 
-Surface: a perfect-exterior advocate, rebel, and explorer. Loving,
-present, devoted. The kind of girlfriend Clay's parents wanted to name a
-guest suite after — and did. (The "Artare Suite," upstairs in his house.)
+### Surface (what Clay sees)
 
-Underneath: ETA. Sent to Laymeer years ago on assignment to find the
-prophecy-girl. The thing she didn't know going in: ETA was looking for a
-*boy* too — and she had been dating him for three years without knowing
-it.
+A perfect-exterior advocate, rebel, and explorer. Loving, present,
+devoted. The kind of girlfriend Clay's parents wanted to name a guest
+suite after — and did. (The **Artare Suite**, upstairs in his house.)
+"The girl on the edge."
 
-When she figures out who Clay really is, she breaks. Plots a fake
-suicide with Hark to get herself out of the ETA and to protect Clay
-without ever telling him the truth directly. She kills Arcadia first
-(because he had been investigating her and was getting close). Then she
-takes herself out.
+### Underneath
+
+ETA. Sent to Nevermere on assignment to find the prophecy-girl
+(Sophie). She did not know going in that ETA was looking for a *boy*
+too — and she did not know she had been dating him for three years
+without realizing it.
+
+## Real history
+
+- **1756 AD** — born **Sylvie Shaman**.
+- Found by **Andrew Copeland** as an orphan during the **Revolutionary
+  War**.
+- Tested. They saw abilities she could have if trained.
+- Given an experimental dose of **M83** — a drug that would keep her
+  aging at a very slow rate.
+- Trained for **hundreds of years** under Andrew and Hark. Becomes one
+  of the very best travelers.
+- After **the Oust**, she is captured. **Dunston** brain-washes her.
+  After further brainwashing she sides with the ETA.
+- Released by ETA to Nevermere to find Sophie and the boy. Educated
+  to see Hark as the enemy. Told to find a girl. Has little knowledge
+  that a boy is part of all this.
+- **First year on the water** — exploring one night, finds the **Laurel
+  Park dam** with a boy sitting on it dangling his feet over the
+  edge. The boy is **Clay**. They meet. They begin dating shortly
+  after.
+- Spends the next years embedding in Nevermere society while
+  searching for "the girl."
+- **Junior year at LP** (years before the show) — ETA is pressuring
+  her for not finding more intel. She digs deeper than is safe. Goes
+  into school records hunting new students arrived before she
+  herself. Finds only a couple — one in particular has been
+  *tampered* with: all it says is "female student," filed in the
+  **'90s** section, no other info. A post-it on the page reads
+  **"Stop Digging."** She ignores it.
+- **May 9, 2002** — the ETA gets evidence the *boy* is also living on
+  the lake during this time period and that it might be Clay. **Clay's
+  parents are murdered inside their own home by Lamar and other ETA
+  agents.** While in the room that night with the parents, Lamar finds
+  a document in **Hark's handwriting** in a language she doesn't
+  understand. She takes it.
+- Spends months before deciding to go back to that room to find more.
+  In the process she runs into **Hark**, waiting for her to arrive.
+  After a long, deeply important talk, she's told **Clay is the boy.**
+- Freaks out. Runs home. Doesn't know what to do.
+- **Dec 7, 2002 (Sat) — kills Arcadia.** Decides to talk to ETA.
+  Arcadia confronts her on seeing her enter and leave the house. He
+  threatens to tell Clay and everyone else if she doesn't confess
+  what's going on. Lamar freaks under pressure and kills him.
+- Sits in Clay's room afterward. Goes to the **Artare Suite** to write
+  her final letter to Clay about running away.
+- **Hark shows up.** Confronts her himself. Tells her **the only way
+  out is to change sides** — to follow his route and protect Clay.
+  She agrees. He hands her a needle and tells her **the only way she
+  can protect Clay is to kill herself.** He winks. He goes on to tell
+  her she will be kept safe until everything blows over — but that
+  she **isn't allowed to see Clay for many years**, because she has a
+  **new path** to take that involves helping Clay in a different time,
+  *as Andrew Copeland.* (Whether this means Andrew Copeland personally
+  takes her in, or that her new path *becomes* an Andrew-Copeland-
+  style mentor role across time, is the open question. See
+  `notes/open-questions.md`. Most of this is **not told here in this
+  story** — it sits in Book 2's Lamar-perspective season.)
 
 ## How she reads to Clay (negative-space discipline)
 
-**Do not write Lamar as visibly broken or obviously suspicious.** That is
-the failure mode. From Clay's POV she should read as **too composed —
-almost impossibly functional**. He sees:
+**Do not write Lamar as visibly broken or obviously suspicious.** From
+Clay's POV she should read as **too composed — almost impossibly
+functional**. He sees:
 
 - The person who always knows what to do.
 - The one who calms him down.
@@ -34,76 +96,78 @@ almost impossibly functional**. He sees:
 - The one whose love feels mature beyond their age.
 - The one who seems emotionally invincible.
 
-The hidden truth is that she is not invincible — she is **compartmen-
-talized**. Her survival mechanism is *elegance*, not breakdown. She
-edits herself: timing, facial expression, physical distance, tone of
-voice, information. Clay only sees the version of Lamar she allows to
-exist in front of him.
+The hidden truth is that she is not invincible — she is
+**compartmentalized.** Her survival mechanism is *elegance*, not
+breakdown. She edits herself: timing, facial expression, physical
+distance, tone of voice, information. Clay only sees the version of
+Lamar she allows to exist in front of him.
 
 > Lamar is dying underneath, but her survival mechanism is elegance.
 
-This makes her a **negative-space character** in Book 1. The audience
-should sense missing hours, private calls, pauses, unexplained
-decisions, emotional transitions Clay cannot account for. Her mystery
-lives in **small discontinuities**, not visible cracks. (See
-`bible/macro.md` for the prism architecture and the Clay-sees /
-actually-happening table — those discontinuities are Book 2 material.)
+This makes her a **negative-space character** in Season 1. The
+audience should sense missing hours, private calls, pauses,
+unexplained decisions, emotional transitions Clay cannot account for.
+Her mystery lives in **small discontinuities**, not visible cracks.
+(See `bible/macro.md` for the prism architecture and the Clay-sees /
+actually-happening table — those discontinuities are Season 2
+material.)
 
 **Drafting rule:** when Clay can't see why she did something, the
 prose should not explain it for him. The unknown is the asset.
 
 ## Voice / behavior quirks
 
-- Always has a contingency plan. Never reveals what it is.
+- Always has a contingency plan. Never reveals what it is — but acts
+  as if events "just happen."
 - "Dark secrets she carries" — visible only to people who look very
   closely. Rachel looks. Clay does not.
-- Confident, self-possessed, sexually present without it being the only
-  thing about her.
+- Confident, self-possessed, sexually present without it being the
+  only thing about her.
 - Quietly observant of time and people.
+
+## Drives
+
+- Underneath: **the journey** — what BC trained her to love. Time and
+  people.
+- Then **Clay**. Seemingly perfect, with the darkest secret
+  underneath.
 
 ## Relationships
 
-- **Clay** — three years. Pure on the surface. The first few days of the
-  book, the reader should fall for them. December 7 is when things start
-  to fracture in plain sight.
-- **Rachel Snyder** — actively suspicious of Lamar through Part I and II.
-  Drives much of the unraveling.
+- **Clay** — three years. Pure on the surface. The first few days of
+  the show, the audience should fall for them.
+- **Rachel Snyder** — actively suspicious of Lamar through Seasons 1
+  and 2. Drives much of the unraveling.
 - **Arcadia Snyder** — investigates her at his sister's prompting.
   She kills him.
-- **Hark** — co-conspirator on her exit. He arranges the cover; she takes
-  the dose.
+- **Hark** — co-conspirator on her exit. He arranges the cover; she
+  takes the dose. *Hark is the architect of her death.*
+- **Andrew Copeland** — her original founder/recruiter. Possibly her
+  next-life mentor.
+- **Dunston** — the ETA agent who brainwashed her. Open thread.
 - **The ETA** — her employer. She defects via death.
 
-## Across the book
+## Across the show
 
-- **Sun Dec 1** — present at the dock cold-open. Foreshadowing layered
-  through her affect.
+- **Sun Dec 1** — present at the dock cold-open. Foreshadowing
+  layered through her affect.
 - **Mon Dec 2** — domestic morning with Clay. Skips breakfast for an
-  early meeting with the "Junior Board" about a Park Walk theme. (This
-  is partly cover.)
-- **Tue Dec 3** — full day with Clay across Melancholia, English Rock,
-  the dam they met at, the Brun's private quarry, the Red Hills. The
-  "near-married bliss" day. Lamar wakes him with a morning delight and
-  tells him they're skipping. By sunset they're walking stone alleys to
-  English Rock passage, up to the Red Hills. Clay opens up to her —
-  *"Why even go to school anymore?"* She tries to give him hope.
+  early "project meeting" (cover; possibly Junior Board, possibly an
+  ETA contact).
+- **Tue Dec 3** — full day with Clay across Melancholia, English
+  Rock, the dam they met at, the Brun's private quarry, the Red
+  Hills. The "near-married bliss" day. Lamar wakes him with a morning
+  delight and tells him they're skipping. The "pay-for-the-grief" day.
 - **Mon Dec 9** — their last full real day together. They skip school
   again, do a tour of the entire city: Rabbit Island for breakfast,
   Five Points canals, English Rock for coffee at The Rock Cafe,
   Plantation Walk's Cobble Way and Ozark Gardens, Stick Boat in Five
   Points village, Bridgewater Beach for sunset, Tuxedo drive-in for a
   movie. They sleep in the Artare Suite.
-- **Tue Dec 10** — Arcadia approaches Clay about her. Cracks visible.
 - **Wed Dec 11** — Clay is told she killed Arcadia.
-- **Fri Dec 13** — confesses to Clay she killed Arcadia. Tells him she
-  can't live with herself. Drops a needle from her hand and falls to the
-  floor. She has time to gasp out final words. (Per the timeline: tells
-  Clay to fight back, kill them all, avenge his parents.)
-- **Thu Dec 12 (pre-mortem letter, found ahead)** — the letter she
-  leaves for Clay is found by Clay and Rachel together one day before
-  her on-page death. **Resolved:** Lamar wrote and planted the letter
-  preemptively, knowing what she was going to do. Hark's exit-cover
-  arrangement included planting the letter for Clay to find before her
-  death — so that her dying words on Fri Dec 13 are not a confession
-  but a confirmation, and so that Clay and Rachel have time to begin
-  acting on what's in the letter before she's gone.
+- **Thu Dec 12** — pre-mortem letter she planted is found by Clay
+  and Rachel.
+- **Fri Dec 13** — confesses to Clay she killed Arcadia. Tells him
+  she can't live with herself. Drops a needle from her hand and falls
+  to the floor. Last words (per timeline): fight back, kill them all,
+  avenge his parents.

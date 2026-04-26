@@ -26,7 +26,7 @@ only when they're truly resolved.
 - **The unused train track.** What is it? Where does it go? Who built
   it? When does it surface in the plot?
 - **"Red Bricks" as a verb.** What does it mean to "Red Bricks" someone
-  in Laymeer? (Rachel "Red Bricks" Clay on Dec 8.)
+  in Nevermere? (Rachel "Red Bricks" Clay on Dec 8.)
 - **The 1913 murder spree.** Established in Sun Dec 1 dialogue. Who did
   it? Was that the ETA's previous attempt? Should there be a fragment of
   it in the secret room?
@@ -39,7 +39,7 @@ only when they're truly resolved.
 ## Society
 
 - **Bridgewater's status.** Resolved as an eighth town, separate from
-  Laymeer's seven suburbs but on the lake-wide Machine network.
+  Nevermere's seven suburbs but on the lake-wide Machine network.
 - **Junior Board.** Mentioned as where Lamar runs to on Mon Dec 2.
   What is it, who's on it, what does it do?
 - **Howl.** The Poinsettias were started in 1888 by Hark drawing on

@@ -35,7 +35,7 @@ these together.
 ## The Time Machine (under the lake)
 
 Built before the Oust (2,555 AD) by Andrew, Howl/Laurel, and Hark as the
-Laymeer contingency. Hidden under the lake, accessed via the tunnel system
+Nevermere contingency. Hidden under the lake, accessed via the tunnel system
 beneath the Captive Mind in Flat Rock. The Machine teens spend years
 probing the tunnels; **Mon Dec 2** they finally find the giant metal door
 at the end (Clay had left the ring at home — door does not open). **Wed
@@ -57,7 +57,7 @@ contribution survive Andrew's death. (Plot lever for the endgame logic.)
 Clay has two:
 
 - **The Fon Brun** — a **FonFon**, the top-of-the-line custom water-craft
-  brand on Laymeer. Each FonFon is custom-built to its owner's spec.
+  brand on Nevermere. Each FonFon is custom-built to its owner's spec.
   Clay's was made by his parents as his upcoming graduation gift and
   named *Fon Brun*. It can submerge half its body into the water, has a
   roomy cabin with a bathroom and kitchenette, satellite TV, the works.
@@ -65,7 +65,7 @@ Clay has two:
   in it. He does **not** like to take it out often — too much attention.
 - **A wooden 8-foot dinghy** — looks small, crappy, nearly worthless. Has
   a custom tiller-controlled 100HP outboard. Tops out at almost 100 MPH.
-  Built specifically to fly through the small canals of Laymeer's
+  Built specifically to fly through the small canals of Nevermere's
   suburbs without bringing attention. This is what he actually uses
   most of the time.
 

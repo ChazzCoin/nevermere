@@ -3,7 +3,7 @@
 **Original name:** Howl. (Used during her ~2,000-year roam with Hark.)
 **Settled name:** Laurel Lay. (Taken after they arrived at the Lay Estate
 in 1754. The name the city is named for.)
-**Role:** Hark's wife. Co-founder of Laymeer. Killed by ETA assassins
+**Role:** Hark's wife. Co-founder of Nevermere. Killed by ETA assassins
 in 1807.
 
 ## Real history
@@ -23,7 +23,7 @@ together in 1989.
 
 Roamed the world with Hark from **244 BC to 1754 AD** — nearly two
 thousand years together. Settled with him at the **Lay Estate** in the
-Laymeer area in 1754. Took the name **Laurel Lay** there. Hark built her
+Nevermere area in 1754. Took the name **Laurel Lay** there. Hark built her
 a mansion on the estate in 1758 — it still stands.
 
 ## The widowing
@@ -51,7 +51,7 @@ during the Fri Dec 13 reveal chapter — is up to the user. See
 
 ## Naming note for drafting
 
-In present-day Laymeer she is referred to as **Laurel Lay** (the public,
+In present-day Nevermere she is referred to as **Laurel Lay** (the public,
 historical name). When Hark talks about her in private — especially in
 the Fri Dec 13 reveal — he is more likely to call her **Howl**. That
 shift in name *is* the intimacy.

@@ -36,14 +36,55 @@ weight.
 ## Antagonists / ETA-side
 
 - **Mr. Votolato** — Kennedy's father. ETA. Reveal lands Tue Dec 17.
-  Killed by Kennedy on Thu Dec 19.
-- **Oasii** — captured ETA agent. Caught trying to get into the room at
-  the end of the tunnel. Becomes a key intel source from Sun Dec 15
-  onward.
-- **Van Buuren** — appears once, on Fri Dec 13. Kills the man trying to
-  abduct Sophie on the Flat Rock canals chase. Hands Sophie back to
-  Clay. The only time he shows his face. Affiliation: ambiguous in the
-  source — implied ally. Open question.
+  Killed by Kennedy on Thu Dec 19. Traveler-line: **Jefferson
+  Votolato (1209 AD), codename Cherub.**
+- **Mr. Oasii** — long-tenured **Godrick** (originally "Spittin
+  Jeffery") doubling as Bishop's right-hand man inside ETA. Caught
+  trying to get into the room at the end of the tunnel; "captured"
+  status is Bishop's read, not the truth. Becomes a key intel source
+  from Sun Dec 15 onward.
+- **Van Buuren** — operational alias used inside Clay's Abyss.
+  **Van Buuren is Hark.** Clay only sees him once, Fri Dec 13, when
+  he saves Sophie from the Flat Rock chase. (Reveal lands later that
+  night when Clay realizes Hark and Van Buuren are the same man.)
+- **Dunston** — the ETA agent who brainwashed Lamar after the Oust.
+  Open thread; appears only by reference.
+
+## Pinkers (family)
+
+- **Juztin Pinker** — oldest male. Goes with Clay to Hark's house
+  Fri Dec 13.
+- **Willason Pinker**, **Roytoy Pinker**, **Tinanthony Pinker** —
+  males.
+- **Page Pinker** — only Pinker girl, usually plays guard duty. Close
+  to Rachel. Dating Billy Pond.
+
+## Travelers / Royals / Godricks (adults)
+
+- **Aretha** — Sophie's travel guardian, an original BC traveler.
+  Has kept Sophie safe across time. Pre-1998 only. Open: which
+  traveler codename is hers?
+- **Eve Laswell** — Sophie's adult self come back through time;
+  publicly Sophie's aunt. **Treasurer of the Board.** See
+  [eve-laswell.md](eve-laswell.md).
+- **Mr. Bruce** — original traveler **Brandon Lavoie (1980 BC),
+  codename Mr. Bruce.** Dev Lavoie's father. School superintendent;
+  in charge of the Laurel Park Board, member of the Nevermere Board.
+- **Audrey Stone** — Evan Stone's sister. Most popular girl from
+  Plantation Walk. Said to be the most beautiful girl on the water.
+  Dating a parent (revealed later); both turn out to be **guardians**
+  and Audrey isn't as young as she appears. Traveler-line: **Emily
+  Stoner (1112 AD), codename Hummingbird.**
+- **Mrs. Smith** — Matt's mother. Killed Tue Dec 10.
+- **Mr. Wittle** — Fake's father; former Machine president; Board
+  president. Killed Wed Dec 11.
+- **Mr. Fisher** — Board vice president. Dies.
+- **Mr. Brun & Mrs. Brun** — Clay's parents. Killed in their home
+  **May 9, 2002** by Lamar and other ETA agents.
+- **Mr. Mart & Mrs. Mart** — Pete's parents. Both deceased pre-show.
+- **Mr. Taylor & Mrs. Taylor** — Whitney's parents.
+- **Mrs. Ozark** — Emily Ozark's mother.
+- **Mrs. Zanaty** — Ron's mother.
 
 ## Adults of weight
 

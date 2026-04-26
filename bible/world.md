@@ -1,7 +1,7 @@
-# The World — Laymeer
+# The World — Nevermere
 
 A fictional Southern American city built on the lakes and canals of the
-Laymeer River. Picturesque, wealthy, idyllic on the surface. The whole city
+Nevermere River. Picturesque, wealthy, idyllic on the surface. The whole city
 sits high in the mountains and ends at a waterfall.
 
 ## Defining traits
@@ -13,7 +13,7 @@ sits high in the mountains and ends at a waterfall.
   brought from. The wall is not a security perimeter — it is a presence.
 - **No cars.** Only boats. Boats range from utilitarian to highly advanced —
   faster, sleeker, and stranger than anything in the real 2002.
-- **No police.** Laymeer is a police-less community by design. Disputes are
+- **No police.** Nevermere is a police-less community by design. Disputes are
   handled by the society itself, by the secret organizations, or by **The
   Board**.
 - **Homes on water.** All homes have docks. Wealthier homes have private
@@ -49,12 +49,12 @@ Added late 1800s:
 6. **Valley Hill** — largest, all rolling farmlands. Has an old, supposedly
    haunted mansion that is in fact a well-kept hideout used by allies in
    Part III.
-7. **Five Points** — the downtown of Laymeer. A Venice-like suburb in the
+7. **Five Points** — the downtown of Nevermere. A Venice-like suburb in the
    center of the lake. Stick boats, restaurants, the village.
 
 ## Bridgewater (separate town)
 
-**Bridgewater** is a separate town on the lake — **not** one of Laymeer's
+**Bridgewater** is a separate town on the lake — **not** one of Nevermere's
 seven suburbs. It has its own beach (Bridgewater Beach, sunset scene
 Mon Dec 9), and it is a football rival (the Friday Dec 6 game is
 **Zirconia**, the Saturday Dec 7 win that triggers Honey and the Pot is

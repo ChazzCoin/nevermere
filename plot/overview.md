@@ -1,17 +1,19 @@
 # Plot Overview
 
-**Series:** *Nevermere*. Three books / three seasons.
-**Format:** each book = one week of in-story time. Each day = one
-episode / chapter, ~60 pages. Twenty-two episodes total.
+**Series:** *Nevermere*. **TV show.** Three seasons. **Seven episodes
+per season. Twenty-one episodes total.** Each episode = one in-story
+day (the final episode covers two — Sat Dec 21 + Sun Dec 22).
 
 The story covers three weeks: **Sunday December 1, 2002** to **Sunday
 December 22, 2002**.
 
-- **Book 1 / Season 1:** *Stone of Melancholia* — Part I, *Who's the
-  Girl?* (Dec 1–7)
-- **Book 2 / Season 2:** Part II, *Death of the First Crusade* (Dec
-  8–14)
-- **Book 3 / Season 3:** Part III, *Forever, in Time* (Dec 15–22)
+- **Season 1:** *Stone of Melancholia* — *Who's the Girl?*
+  Episodes 1–7 = Sun Dec 1 → Sat Dec 7.
+- **Season 2:** *Death of the First Crusade*
+  Episodes 1–7 = Sun Dec 8 → Sat Dec 14.
+- **Season 3:** *Forever, in Time*
+  Episodes 1–6 = Sun Dec 15 → Fri Dec 20. Episode 7 = Sat Dec 21
+  (Park Walk) + Sun Dec 22 (closing dock).
 
 ## Structural beats from the source
 
@@ -39,7 +41,7 @@ The user's structure notes laid these out as logical arcs:
 
 A love story between Clay and Lamar with a teen-drama wrapping. The
 murder spree is in the background. The reader needs a full week to
-absorb Laymeer — the suburbs, the Machine, the Poinsettias, the Board,
+absorb Nevermere — the suburbs, the Machine, the Poinsettias, the Board,
 the Pinkers, the social texture.
 
 **Subgoal in Clay's POV:** find out who the girl is. Set up the mystery

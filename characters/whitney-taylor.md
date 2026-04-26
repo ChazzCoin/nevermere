@@ -10,11 +10,19 @@ when she sings.
 
 ## Hidden role
 
-Helping Clay with his investigation in some unspecified way. She is
-described as harboring feelings for him; she's also one of his quiet
-allies. The exact mechanism — what she contributes, what she knows — is
-left vague in the source. **Open creative space.** See
-`notes/open-questions.md`.
+**Whitney is a Godrick.** Recruited by Hark himself at the **Park Walk
+sky box** just before the start of the show. She is **Hark's eyes and
+ears on the lake** — does much of his recon. Consults with Hark daily
+on what to do next.
+
+She is described publicly as harboring feelings for Clay and helping
+him; that helping *is* her Godrick role, channeled through romantic-
+adjacent proximity. She is at the top of the ETA's wanted list because
+of how close she has been to Clay.
+
+The audience does not learn she is a Godrick until **after she dies**
+(Wed Dec 11). The reveal lands as part of the post-mortem investigation
+trail.
 
 ## Across the book
 

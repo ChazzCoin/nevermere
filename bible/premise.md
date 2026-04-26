@@ -1,7 +1,7 @@
 # Premise
 
 Beneath the serene façade of a picturesque Southern American city — built on
-the winding canals of the Laymeer River — lies a hidden world of deception
+the winding canals of the Nevermere River — lies a hidden world of deception
 and intrigue. Seven luxurious suburbs make up this idyllic haven, renowned
 for their captivating village designs, their absence of automobiles, and a
 distinct police-less society. On the surface, the community is held together

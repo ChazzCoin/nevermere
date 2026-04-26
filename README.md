@@ -1,6 +1,6 @@
 # Nevermere
 
-A novel project. Working title: *Nevermere*. In-world setting: **Laymeer**.
+A novel project. Working title: *Nevermere*. In-world setting: **Nevermere**.
 
 ## Quick orientation
 

@@ -11,10 +11,18 @@ who isn't trying to be.
 
 ## Hidden role
 
-Kidnapped by **Andrew Copeland** himself in Part II. Through that
-encounter Pete learns about time travel and his role in protecting Clay
-and Sophie. He returns in Part III as someone who has seen the full
-picture from the outside.
+Kidnapped by **Andrew Copeland** himself on Fri Dec 6 — by **a man in
+a white suit and bright green tie** who shows up out of nowhere at
+Honey and the Pot. Through Andrew, Pete learns about time travel and
+his role in protecting Clay and Sophie. He returns Mon Dec 16 with
+Mr. Taylor, Mr. Bruce, and a couple of Pinkers to break Clay out of
+the white room.
+
+Pete is connected to the original travelers via the **Neely Mart**
+line (see `bible/22-travelers.md`). His parents (Mr. and Mrs. Mart,
+both deceased) carried the Mart-line traveler heritage. Andrew is
+activating Pete because he's a traveler descendant who can be brought
+into the fight.
 
 ## Voice quirks
 

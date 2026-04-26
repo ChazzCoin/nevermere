@@ -1,6 +1,6 @@
 # Factions & Secret Societies
 
-Laymeer runs on overlapping organizations. Some are public-facing wealth
+Nevermere runs on overlapping organizations. Some are public-facing wealth
 structures. Some are teen-only. Some are millennia old. Many overlap.
 
 ## The Machine
@@ -87,53 +87,113 @@ household through their teenage sons.
 This means Sophie — *The Joel* — sits above Clay in the secret-society
 hierarchy. Clay does not know this in Part I. Sophie does.
 
-## The Abyss
+## The Abyss (two senses)
 
-Clay's own creation. A small group of his most trusted hidden spies on the
-water, reporting only to him. Members named in the source: Huron, Dev
-(Lavoie), and likely others. Clay seeded it himself.
+### Original Abyss (~2,829 AD)
+
+The team of scientists, led by **Andrew Copeland**, that invented the
+first time machine and founded BC. The original Abyss is the seed
+crystal of the entire mythology.
+
+### Clay's Abyss (present day)
+
+A highly elite set of brilliant minds that work for Clay under the
+Machine's money. They are the masterminds behind Clay's knowledge.
+Reporting only to Clay (and through Hark / Van Buuren).
+
+Named members:
+- **Huron** (Laurel Park) — Clay's most-trusted member. The face Clay
+  sees most; Huron synthesizes everything from the rest and brings it
+  to Clay.
+- **Calvin** (Plantation Walk) — the spy. Can get any kind of
+  information.
+- **Kango** (Valley Hill) — twin to Kongo. Engineer / master tradesman.
+  Animated, energetic.
+- **Kongo** (Valley Hill) — twin to Kango. Engineer / designer. Helps
+  Kango build new tools.
+- **Van Buuren** (Flat Rock) — the brains. Plots, plans, disguises.
+  The mastermind no one ever sees, including Clay. Wants to stay
+  hidden. Clay sees him **once** in the entire show — Fri Dec 13, when
+  Sophie has been taken. **Van Buuren is Hark.** (Clay does not know
+  this until the reveal.)
+
+The naming overlap (BC's original Abyss → Clay's present Abyss) is
+deliberate. Hark seeded it.
+
+## Born Curious Inc. (BC) — *the original organization*
+
+Founded by **Andrew Copeland in 2,829 AD**, partly funded by the
+government given the bacterial crisis. BC sent travelers (eventually
+**22 of them** — see `bible/22-travelers.md`) across history in pursuit
+of "ultimate discovery and enlightenment." Hark (Francis Chap) was the
+first recruit. The first time machine was built by **The Abyss**, BC's
+science team led by Andrew.
+
+BC ran until **the Oust** (sometimes spelled *the Barq* in earlier
+drafts), when **Bishop** turned on Andrew and took the organization
+over. Bishop renamed it **ETA**. From that point forward, BC's original
+people went underground — they become the present-day **Royals** and
+**Godricks** (see below).
+
+> *Earlier scaffolding files briefly retconned BC out of canon; that
+> retcon is reversed. BC is canonical. ETA is what BC becomes after the
+> Oust.*
+
+## The ETA
+
+What BC became after Bishop's takeover. Same name retained for
+operational continuity; goals flipped. Find the perpetuator boy and
+girl (Clay and Sophie) and kill them both before the prophecy fulfills.
+
+- ETA agents wear SWAT-like uniforms with **"ETA"** lettered on each
+  one — this is what Clay saw the night his parents were murdered.
+- They have spies embedded across the globe and across time. They
+  finally tracked the children to Nevermere in winter 2002.
+- **Lamar Artare** (Sylvie Shaman) is an ETA infiltrator brainwashed
+  by **Dunston** after the Oust. Sent to Nevermere to find the girl.
+  She didn't know the boy from the prophecy was also being hunted,
+  and she didn't know she had been dating him for three years.
+- **Mr. Votolato** (Kennedy's father) is also ETA. Reveal lands in
+  Season 3.
+- **Mr. Oasii** — doubles as an ETA agent and Bishop's right-hand man.
+  **Reveal:** he is actually a **Godrick** all along, doubling as ETA.
+- **Bishop** (Dale Plackers) leads ETA. President and CEO.
 
 ## The Royals
 
 Andrew Copeland's loyalists — the people who stayed with him after
-**Bishop's takeover of ETA in 2,555 AD** (the Oust). Sworn to protect the
-prophecy-child and the alternate-self boy. Hark is silently leading the
-Royals in the present day.
+**Bishop's Oust**. Sworn to protect the perpetuator children and the
+alternate selves. Hark is silently leading the Royals in the present
+day. Clay's parents were Royals.
 
-The name comes from the **Royal Godricks**, an ancient civilization Hark
-was sent back to research as part of his original ETA mission. Andrew's
-loyalists adopted the name after the schism, in honor of the people Hark
-had spent decades documenting. (The Godricks themselves are a long-dead
-ancient people, not a present-day faction. See `bible/mythology.md`.)
+> The name has a deeper history — see `bible/mythology.md` for the
+> "corrupted Royals" / perpetuator-bloodline thread. The present-day
+> Royals took the name back, redeeming it.
 
-Clay's parents were Royals; the Royals are the organization Clay starts
-to put a name to in his parents' secret room on Thu Dec 12.
+## The Godricks
 
-## The ETA
+The other Andrew-side present-day faction. Where Royals are largely
+born-into (parents were Royals; lineage matters), **Godricks are
+recruited operatives** — agents Hark and Howl pulled in across time
+from the early days of BC. Godricks tend to be field operatives,
+spies, and double-agents.
 
-The original organization, founded by **Andrew Copeland in 2,540 AD** as a
-research lab for "ultimate discovery and enlightenment" — sending
-researchers back through time to study the foundations of human history.
-Hark was one of the first members. *(Earlier drafts called the original
-org "B.C. Inc." — that name has been retconned out. The original was
-ETA.)*
+Named members:
+- **Whitney Taylor** — recruited by Hark at the Park Walk sky box just
+  before this story begins. Hark's eyes and ears on the lake. Killed
+  Wed Dec 11.
+- **Mr. Oasii** — long-tenured Godrick (originally **"Spittin
+  Jeffery,"** a wild west rebel recruited by Hark and Howl). Spent
+  hundreds of years traveling. Doubles as an ETA agent in the
+  present, gathering intel from Bishop's inner circle.
+- The "ADULTS 1" group from the *Characters* PDF — Mr. Wittle,
+  Mr. Fisher, Eve Laswell, the Brun parents, Mr. Bruce, Mrs. Taylor,
+  Mr. Taylor, Mrs. Smith, the Pinker family — are listed as **all
+  Royals & Godricks**. The two groups overlap at adult-faction level.
 
-In **2,555 AD**, **Bishop** — one of Andrew's recruits — carries out an
-internal takeover. The **Oust**. The name *ETA* persists; the goals
-flip. Bishop's people hunt Andrew's people. Find the prophecy-child and
-the alternate-self boy and kill them both before the prophecy fulfills.
-
-- ETA agents wear SWAT-like uniforms with **"ETA"** lettered on each one
-  — this is what Clay saw the night his parents were murdered.
-- They have spies embedded across the globe and across time. They have
-  finally tracked the children to Laymeer in winter 2002.
-- **Lamar Artare** is an ETA infiltrator — sent to find the girl. She
-  didn't know the boy from the prophecy was also being hunted, and she
-  didn't know she had been dating him for three years.
-- **Mr. Votolato** (Kennedy's father) is also ETA. Reveal lands in
-  Part III.
-- **Oasii** — captured ETA agent. Becomes a key intel source after Part III
-  begins.
+> Earlier scaffolding files briefly dropped Godricks as a present-day
+> faction. That decision is reversed: **Godricks are present-day,
+> active, and on Andrew's side.**
 
 ## The Board
 
@@ -143,8 +203,43 @@ his parents' deaths.
 
 ## The Pinkers
 
-Elite military / enforcement group operating under The Board.
-**Page Pinker** is the named individual.
+A family of certified, gun-slinging enforcers. They don't fuck around
+when it comes to fucking shit up. Operate under The Board's hand.
+Long-standing alliance with Hark.
+
+Clay calls on them on **Dec 19** for the Day of Days. The Pinkers are
+the ones who end up killing everyone around the ETA Estate in
+Plantation Walk, helping Clay and Oasii get out of the house alive.
+They personally escort Clay home at the end.
+
+Named members:
+- **Juztin Pinker** — oldest male. Goes with Clay to Hark's house Fri
+  Dec 13.
+- **Willason Pinker** — male.
+- **Roytoy Pinker** — male.
+- **Page Pinker** — the only Pinker girl. Usually plays guard duty.
+  Very close to Rachel. Dating **Billy Pond**.
+- **Tinanthony Pinker** — male.
+
+## The Poinsettias' real reach
+
+Per the *Social Structure* PDF: the Poinsettias **founded both The
+Board and The Machine** to control the school systems and the men.
+The Board oversees the school systems openly. The Machine controls
+the teenagers inside them. The Machine receives its funding from the
+Poinsettias — the Machine President is the only person who knows where
+the money comes from. The Poinsettias themselves have **no permanent
+HQ**; they meet at locations chosen by *the Joel* and the era.
+
+This means the present-day power hierarchy, top-down:
+
+1. **The Poinsettias** — the apex. Sophie (the Joel) sits here.
+2. **The Board** — public-facing government, founded by the
+   Poinsettias.
+3. **The Machine** — teen-run, funded by the Poinsettias via the
+   President.
+
+Clay does not know this in Season 1.
 
 ## Mr. Panorama / The Panorama family
 
