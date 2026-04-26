@@ -1,11 +1,17 @@
-# Alignment
+# Alignment — In-Story Reference
 
 The mythology's central concept. Replaces earlier draft terms
 *"C-gene"* and *"perpetuator gene"* — both retconned in favor of
 **Alignment**.
 
-> *This file is the reference document. When Alignment shows up in
-> any other file, link here.*
+> **This file is the in-story summary.** It tells you what
+> Alignment *means* inside the show. For the **underlying science**
+> — the foundational physics, vocabulary, motifs, and bridge to the
+> world — see the **Alignment Framework** at
+> [bible/alignment-framework/](alignment-framework/_index.md).
+>
+> The framework is the source of truth. This file is a quick
+> reference. When in doubt, defer to the framework.
 
 ---
 
