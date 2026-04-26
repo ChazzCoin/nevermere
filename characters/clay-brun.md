@@ -1,0 +1,75 @@
+# Clay Brun
+
+**Age:** 17
+**Role:** Protagonist, narrator (the story is his journal — *Brother Joel*)
+**Suburb:** Laurel Park
+**Society:** President of The Machine
+
+## Identity (the layered version)
+
+On the surface: a charming, charismatic, intellectual rebel — a "royal" of
+Laurel Park. Recently orphaned. Often lost, often searching.
+
+Underneath: an alternate-life version of **Andrew Copeland**, the inventor
+of the original time machine. Hidden in this timeline by Hark on Andrew's
+orders to keep him out of Bishop's reach. Doesn't know any of this until
+Friday December 13.
+
+## Surface presentation
+
+- Charismatic, well-liked, elected president of a male-only secret society
+  at a historically unprecedented age.
+- An intellectual underneath the social polish — reads, thinks, asks
+  questions other people don't.
+- Rebellious enough to skip school, smoke, sneak out friends in his boat,
+  and run an off-the-books spy network of his own.
+
+## Voice quirk (always honor)
+
+**Clay sniffs everything.** Doors, hands, food, books, people. Use it
+sparingly but consistently — once or twice a chapter. Don't comment on it
+in the narration; just let him do it.
+
+## Drives
+
+- Find out who killed his parents. (ETA — but he doesn't know that yet.)
+- Find out who his parents really were. (Royals — Andrew's allies.)
+- Run the Machine, manage Laurel Park's underground social life, deal with
+  water-wide politics on top of all of this.
+- As the story develops: protect Sophie at all costs.
+
+## Relationships
+
+- **Lamar Artare** — girlfriend of three years. Pure love on the surface,
+  perfect to outside eyes. She's been ETA the whole time. She does
+  genuinely fall for him. Dies Friday Dec 13.
+- **Sophie Laswell** — close friend at the start. The girl everyone is
+  hunting. By Dec 20 they share a first kiss at the Fairway in Flat Rock.
+- **Pete Mart** — best friend. Disappears in Part II ("taken by Andrew
+  Copeland"), returns in Part III.
+- **Rachel Snyder** — Pete's girlfriend; Arcadia's sister. Sleeps in his
+  bed (platonically) the night Arcadia's death lands.
+- **Hark** — guardian, mentor, infodump giver in Part II. Reveals
+  everything Friday Dec 13.
+- **The Machine** — his presidency. Fellow members are political and
+  personal: Evan Stone, Stephen Wittle, Graham Canova, Ben Lee,
+  Shin Fisher, Matt Aurthur.
+- **The Abyss** — his own creation. Spies who report only to him: Huron,
+  Dev, others.
+
+## Possessions
+
+- **The Ring** — worn around his neck. Acts as a key to secret passages
+  and to the time machine. (Source disagreement on whether it came from
+  his parents or his grandfather — see `bible/objects.md`.)
+- **The Fon / FonFon** — his boat. Slot reserved for him at school.
+
+## What changes for him over the book
+
+- Part I: a kid in love with his girlfriend, grieving his parents, running
+  his social world.
+- Part II: the kid whose entire framework collapses. Lamar is the killer
+  of Arcadia. Lamar dies. Hark tells him everything.
+- Part III: kidnapped, tortured, freed; loses Simone Westgrey, who dies
+  saving him. Sees Bishop. Watches Kennedy kill her own father and Bishop.
+  Falls for Sophie. Survives.

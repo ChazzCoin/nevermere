@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Word/Office artifacts (in case original drafts get dropped in)
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Local scratch — anything in a folder named _scratch is ignored
+_scratch/
+
+# Exports / builds
+build/
+out/
+*.pdf
+*.epub
+!**/cover.pdf
+
+# Claude Code local state
+.claude/

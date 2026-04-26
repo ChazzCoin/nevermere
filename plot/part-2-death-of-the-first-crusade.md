@@ -1,0 +1,187 @@
+# Part II — *Death of the First Crusade*
+
+**Dec 8–14, 2002. One week. Collapse.**
+
+> *Clay knows the girl everything is linked to is Sophie. He doesn't
+> understand how, and wonders who else knows this. Arcadia, Rachel's
+> brother, comes home with his girlfriend to see Rachel, originally
+> claiming he is only staying the night, but suddenly deciding to stay
+> and do some digging into his parents' deaths. When he finally finds
+> out who Lamar really is, she is already in the process of taking her
+> own life. Once she dies, Clay mourns over the new void and yet also
+> falls deeper into what's going on. Digging in his parents' office, he
+> comes across a secret room that leads him to speak to Mr. Panorama —
+> who, what he doesn't see coming, was already waiting for him.
+> Revealing himself as the man named "Hark" who everyone speaks about.
+> The man who has lived forever, they say. Hark finally tells him the
+> girl is Sophie. It clicks. He immediately goes to see her — to find
+> her being taken. Suddenly, a break: a captured ETA agent. Awaiting
+> interrogation.*
+
+(Note: the user's structural summary of Part II places Arcadia's
+investigation here. The day-by-day timeline places Arcadia's death at the
+end of Part I. They don't fully agree. Treat the source-of-truth as: he
+is killed at the Saturday Dec 7 after-party, having investigated through
+that night and the prior days. See `notes/inconsistencies.md`.)
+
+---
+
+## Sunday, December 8, 2002 — *McWater's Dies, The Dock, Rachel "Red Bricks" Clay*
+
+- McWaters' death lands here per this listing. (Source also dates the
+  news to Thu Dec 5. Resolve.)
+- Lamar sleeps over.
+- Rachel **"Red Bricks"** Clay — meaning unspecified in the source.
+  Likely a Laymeer-specific phrase: a public callout, a confrontation, a
+  shaming ritual. Worth defining now and using as recurring slang.
+
+---
+
+## Monday, December 9, 2002 — *Clay and Lamar's last real day together*
+
+A second skip-school day, but this one is the **city tour** — readers see
+the entire place in one chapter, mirroring the Tuesday Dec 3 Laurel-Park
+day.
+
+- Wake early. Rabbit Island for breakfast (a small island outside Tuxedo).
+- Walk the canals of Five Points.
+- Already-prepared breakfast on the deck overlooking the lake. Shower
+  together.
+- English Rock for coffee at **The Rock Cafe** — *the best coffee on the
+  water.* Built into the rock side.
+- Plantation Walk: walk down the **Cobble Way**, into the **Ozark
+  Gardens.**
+- Five Points: **Stick Boat** around the town. Late lunch in the
+  village.
+- Bridgewater Beach for sunset.
+- Tuxedo drive-in for a movie.
+- Back to his house. Sleep upstairs in **the Artare Suite** — the room
+  Lamar loves; his parents named it after her.
+
+This is the last good day. Make it good.
+
+---
+
+## Tuesday, December 10, 2002 — *Mrs. Smith Dies, Fake & Kennedy shot, Pete Taken*
+
+The cracks become visible.
+
+- **Arcadia goes to Clay** about Lamar. Clay finally begins to realize
+  she isn't who she says she is. They don't yet know who she works for.
+- Mrs. Smith (Matt's mother) dies.
+- Fake and Kennedy are shot and taken to the hospital.
+- The "Pete is taken" listing also appears here (timeline conflict with
+  Friday Dec 6).
+
+---
+
+## (The halfway point.)
+
+The source explicitly marks a halfway-point divider after Tuesday Dec 10.
+Treat it as an act-break inside Part II.
+
+---
+
+## Wednesday, December 11, 2002 — *Mr. Wittle, Sam Lovato, Whitney Dies / Machine Meeting / Night of the Red Hills*
+
+The bloodiest day.
+
+- After a gathering at **Cherokee Bend**, Clay, Whitney, Ron, Kennedy,
+  and Matt are walking **English Lane** when they're jumped. **Whitney**
+  is murdered. **Ron** is also killed in the source — but see his file
+  for the death-date conflict (also listed Dec 20).
+- **Machine Meeting** the same evening.
+- **Dev Lavoie** comes to find Clay at the meeting — tells him Arcadia
+  had told her to only trust Clay if anything happened.
+- The Machine is gathered around something at the meeting — they take
+  Clay into the tunnels. To **a large vault door**. Teens running tests.
+  Clay walks up to it. The door **engages, unlocking itself.** Inside:
+  a huge machine that fills the room. A vent leaving through the rock.
+- A Pinker bursts in:
+
+  > *"Clay. We need to talk."*
+  > *"Say it."*
+  > *"I really don't know how to tell you that your girlfriend murdered
+  > Arcadia."*
+  > *"How do you know this?"*
+  > *"Arcadia knew she was up to something. He had us follow not only
+  > him, but her as well. Leading them to the same place on Saturday. I
+  > don't know what Arcadia saw. But Lamar came after him because of
+  > it. We were told not to intervene — Arcadia believed something
+  > bigger than his life or her life was worth it."*
+
+- Clay decides to confront Lamar. Takes Pinkers; heads to his house.
+- **Rachel** comes to Clay first with the news that **Arcadia has been
+  murdered.** Clay puts the Pinkers on full alert. Takes Rachel to his
+  bedroom and puts her in his bed. She won't let him leave. They fall
+  asleep together.
+
+---
+
+## Thursday, December 12, 2002 — *Day of Mourning / Kennedy Comes to Clay*
+
+- Clay and Rachel find **Lamar's letter**, written before she killed
+  herself. Small details. The night Clay's parents died. *Last words:
+  fight back with everything. Kill them all. Avenge them.*
+  *(Note timing: the letter is dated to Thu Dec 12, but Lamar's
+  on-page death is Fri Dec 13. The letter is written ahead. Reconcile
+  in narration.)*
+- Clay rummages through his parents' office. Finds a **secret passage**
+  into a room he's never been in. The room is full of files — every
+  friend, every friend's family. A database of the entire lake.
+- Clay realizes "**Royal**" is the name of an organization. Sworn to
+  protect a young girl who is living on the lake.
+- Single page on a man with a research dead-end. Theory: this is **Hark**.
+  Theory: Hark is the leader of the ETA. (Wrong on the second.)
+- **Kennedy** comes to Clay with evidence about her father. Clay does
+  two things: has Kennedy followed from then on, and takes her on a
+  scout mission to find out for sure.
+
+---
+
+## Friday, December 13, 2002 — *Tuxedo / Lamar Dies / Clay Goes to Hark / Flat Rock*
+
+The reveal.
+
+- Clay calls **Juztin** and they go to find Mr. Panorama. They find him
+  already waiting. What they don't see coming: the entire Pinker family
+  is there too, surrounding him.
+- Hark looks at Clay and tells him a family secret — a "safe question"
+  Clay's parents had taught him. Clay confirms. The Pinkers laugh —
+  they already knew, they wanted to see what Clay would do.
+- Hark tells Clay who the girl is. **Sophie.** Tells him to protect her
+  at all costs.
+- Clay calls Sophie. She doesn't pick up. Clay heads out with the
+  Pinkers to her house.
+- Boat is leaving as they pull up. Clay chases it out of Laurel Park
+  into the windy canals of **Flat Rock**.
+- Clay finally stops the boat. Finds **Van Buuren** killing one of the
+  guys onboard, and Sophie tied up. Van Buuren hands her over. The only
+  time he shows his face.
+- Clay takes her back to his house. Rachel, Kennedy, and Page Pinker
+  are waiting. **Huron bursts in** — Lamar is in danger and *killed
+  Arcadia.*
+- **Lamar confesses** to Clay. Tells him she can't live with herself.
+  Drops a needle from her hand and falls to the ground, taking her
+  last breaths.
+- **Hark and partner tell Clay everything** here:
+  - Clay is the alternate-life of Andrew Copeland.
+  - Bishop is hunting his birthplace; killing young Andrew destroys
+    Bishop's time machine. Clay was hidden in this timeline by Hark.
+  - Sophie is the parallel — a baby Hark also took out of that moment.
+  - The C-gene people. The Oust. The 14,000 years.
+  - **Time as a god.** Long, passionate, philosophical. Meant to make
+    the reader think about living that long.
+  - Hark's history. ETA / B.C. origins. Clay's place in it.
+
+---
+
+## Saturday, December 14, 2002 — *Midnight Ball / Emergency Machine Meeting*
+
+- Clay calls everyone together for an emergency meeting at his house.
+  He won't risk moving the girls.
+- He sets the team to find out more about the ETA.
+- Clay takes a group down to the end of the tunnel — the Abyss claims
+  they have **finally opened the door.**
+
+End of Part II.
