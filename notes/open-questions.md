@@ -19,14 +19,17 @@ is recent. Hark's society-founding work (Poinsettias 1888, Machine
 exists until Season 3. See the cadence rules in
 `bible/melancholia.md`.
 
-Still open:
-- **Distress-fragment delivery scenes** — which radios, which
-  letters, which rooms. Drafting decision.
-
 Closed this round:
 - Sophie's second Royal guardian: **Alicia.**
 - Year of the Fall: **1889.** Hark's Poinsettias (1888) = pre-fall
   anticipatory defense; Machine (1895) = post-fall hardening.
+
+Closed 2026-05-04:
+- **Distress-fragment delivery** — landed at the **Captive Mind
+  radio room** (see `bible/captive-mind.md`). Fragments arrive as
+  static and unsigned scraps in S1/S2; members on rotation file
+  them without knowing what they are. The archive becomes
+  load-bearing in S3.
 
 ## Identity & cosmology
 
@@ -39,9 +42,12 @@ Closed this round:
 - **The Andrew Copeland / Pete kidnap scene.** Is Pete's abduction
   on-page? Does the reader meet Andrew through Pete's eyes? Or do we
   only see Pete after the fact?
-- **The five-thousand-year-old man math.** Resolved to ~3,000 years.
-  The "5,000-year-old man" is folk legend, not deep canon. See
-  `bible/mythology.md` for the legend-vs-canon note.
+- **The five-thousand-year-old man math.** **Updated 2026-05-04:**
+  resolved to **~5,000 years from his 3,000 BC arrival forward**
+  (per `bible/mythology.md`). The dock-fire legend is folk memory
+  and approximately right. The earlier "~3,000 years" framing here
+  was stale — drop on sight if encountered. The 5,000-year-old man
+  is *approximately right*, not folk-only.
 - **Stone of Melancholia.** Resolved as the Book 1 / Season 1 title
   AND the in-world megalithic stone of the wall around Laurel Park.
 
@@ -84,10 +90,15 @@ Closed this round:
   morning announcement.
 - **Mr. Panorama vs. The Panorama family.** Hark is the only known
   member. Are there others alive? Open.
-- **Howl** — resolved as Laurel Lay's original name. But the
-  Poinsettias' charter cites "ideas from Howl" — was she a thinker / did
-  she leave writings, or is "Howl's ideas" the colloquial name for her
-  contributions Hark formalized? Pin down.
+- ~~**Howl** — resolved as Laurel Lay's original name. But the
+  Poinsettias' charter cites "ideas from Howl" — was she a thinker /
+  did she leave writings, or is "Howl's ideas" the colloquial name
+  for her contributions Hark formalized? Pin down.~~ **Closed
+  2026-05-04:** Howl was the **architect of Nevermere**; her design
+  lives in a real journal-form artifact (held by Hark, see
+  `bible/objects.md`). Hark is the **builder** who knows how to
+  execute her design exactly. The Poinsettias guard the outer
+  principles; Hark guards the journal.
 
 ## Plot mechanics
 

@@ -32,7 +32,7 @@ One file per character. Update these as canon evolves.
 
 - [Supporting cast](supporting.md) — Arcadia, Dev, Huron, Page Pinker,
   Evan Stone, Stephen Wittle, Mr. Votolato, Simone Westgrey, Oasii,
-  the prophet, the Pinkers, Aretha, Dunston, etc.
+  the prophet, the Pinkers, Aretha, etc.
 
 ## The 22 Original Travelers
 

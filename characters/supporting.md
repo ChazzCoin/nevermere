@@ -47,8 +47,6 @@ weight.
   **Van Buuren is Hark.** Clay only sees him once, Fri Dec 13, when
   he saves Sophie from the Flat Rock chase. (Reveal lands later that
   night when Clay realizes Hark and Van Buuren are the same man.)
-- **Dunston** — the ETA agent who brainwashed Lamar after the Oust.
-  Open thread; appears only by reference.
 
 ## Pinkers (family)
 
@@ -61,9 +59,14 @@ weight.
 
 ## Travelers / Royals / Godricks (adults)
 
-- **Aretha** — Sophie's travel guardian, an original BC traveler.
-  Has kept Sophie safe across time. Pre-1998 only. Open: which
-  traveler codename is hers?
+- **Aretha** — Sophie's travel guardian. **Not** one of the 22 BC
+  travelers — she is from **Andrew Copeland's pre-cycle cohort**,
+  the same deep-time origin (pre-Younger-Dryas / possibly
+  Atlantean; see `bible/mythology.md` for the writer-side spec).
+  She is older than BC. Has kept Sophie safe across time. Pre-1998
+  only — died at the Fall of Melancholia (1889) so Sophie could
+  escape forward. Her role is the structural mirror of Andrew's
+  role for Clay.
 - **Eve Laswell** — Sophie's adult self come back through time;
   publicly Sophie's aunt. **Treasurer of the Board.** See
   [eve-laswell.md](eve-laswell.md).

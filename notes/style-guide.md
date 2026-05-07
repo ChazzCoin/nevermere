@@ -15,6 +15,59 @@ water, grief, and old houses pull the story into darkness. Keep both. The
 contradiction *is* the texture. Don't soften the southern-gothic edge with
 generic YA voice.
 
+## The Atlas Shrugged structural rule — *non-negotiable*
+
+The show is written so that **first-watch you don't see the pattern;
+second-watch you can't unsee it.** Per the master spine
+(`bible/coherence.md`), the show's master key is **alignment**: if
+you understand alignment, coherence, harmony, vibration, you
+understand everything. Without it, the show is a beautiful set of
+mostly-random events.
+
+Drafting discipline:
+
+- **Every significant element should read two ways.** Once as
+  surface (teen drama, charismatic villain, weird customs). Once
+  as coherence physics (decoherence node, harmony engineer,
+  resonance ritual). Most details should do both.
+- **No detail is only-decorative.** If it's in the show, it's doing
+  one of two jobs — surface texture or coherence-layer evidence.
+  Most should do both.
+- **Don't lecture.** The audience earns the second read by paying
+  attention. The show never says "here's the pattern." The show
+  *is* the pattern.
+- **Misunderstood unless you understand alignment.** Once you do,
+  it all clicks. Until then, it's strange, beautiful, and seemingly
+  random. *That experience is Clay's experience.* The audience and
+  Clay are decoding the same world together.
+
+Reference comparison: **Atlas Shrugged.** *"Why are all of these
+people going missing?"* → eventually, *"Oh, that's why."* Pattern
+hidden in plain sight; once seen, everything connects.
+
+### Canonical worked example — *the water*
+
+The water is the master example. It's in **every scene** — kids
+can't move without crossing it, sitting beside it, looking out at
+it. First watch: setting and infrastructure. Second watch: the
+city's **memory battery, the deep connecting stabilizing
+substrate between everyone.** The audience cannot see the water
+the same way the second time.
+
+When drafting, use the water as the test: *if I describe this lake
+/ canal / dock scene with first-watch eyes only, am I leaving the
+second-watch read on the floor, or is it already in the prose
+implicit?*
+
+Per the existing translation grammar above (water = infrastructure,
+memory, danger), the *memory* sense is now load-bearing canon.
+Don't drop it.
+
+Full table of two-reads (lake, dock, boats, the hot spring at the
+Jump, Sophie's water-reactions, the closing dock) lives in
+[bible/coherence.md](../bible/coherence.md) — keep it open while
+drafting any water-adjacent scene.
+
 ## Translation grammar
 
 When a scene needs imagery, translate through the story's grammar — not
@@ -92,8 +145,12 @@ ones:
   Walk, Flat Rock, Tuxedo, Zirconia, Valley Hill, Five Points.
 - **The Machine, The Poinsettias, The Board, The Pinkers, The Abyss,
   The Royals** all take "the" and capitalization.
-- **The Joel** (Sophie's title) and **Brother Joel** (Clay's journal)
-  echo each other on purpose.
+- **The Howl** is Sophie's title (Poinsettias' leader), named for
+  Howl (the architect of Nevermere — see `bible/mythology.md`).
+  Capitalize. Earlier draft used *The Joel*; that has been retired —
+  do not let "The Joel" appear in prose. **Brother Joel** (Clay's
+  journal title and the audience-addressee) is **a separate name**
+  with no relationship to Sophie's title; the two no longer rhyme.
 - "**The Red Bricks**" is the red-brick cobble stone path between
   Laurel Park and Flat Rock — the historic dispute-resolution route
   (see `bible/world.md`). The verb form **"to be red bricked"** =

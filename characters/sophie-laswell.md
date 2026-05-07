@@ -4,7 +4,9 @@
 Hark saved from the village rubble at 3,000 BC. Hidden across time
 since infancy.
 **Society:** Leader of the **Poinsettias** — referred to as **The
-Joel.**
+Howl** (named for Howl, the architect of Nevermere; see
+`bible/mythology.md`. Earlier draft called the title *The Joel*;
+renamed to honor Howl directly).
 **Surface:** ROYAL, INTELLECTUAL, CREATIVE. The shy senior in the
 back. The cutest girl out of the bunch — not the hottest. Something
 wholesome about her. Just pure.
@@ -108,9 +110,19 @@ recognizes the *shape* of the events as they unfold. She is watching
 her ark's fall replay in this one. She knows what's next because she
 has lived it.
 
+This is **physical pattern recognition** in the coherence sense
+(see `bible/coherence.md`). Sophie is one of the few people on the
+lake who *understands alignment* well enough to read the city's
+harmonic. She is watching Bishop's decoherence playbook activate
+node-by-node — bloodline scrambling, institutional decay, social
+uncertainty — exactly as she watched it activate on Melancholia
+in 1889. Her recognition is not intuition. It is **reading the
+signal.**
+
 Drafting cue: Sophie's reactions to plot escalations should land a
 half-beat before the rest of the gang's. She isn't faster — she has
-already seen this episode.
+already seen this episode. **And she can feel the city detuning.**
+She is the most coherence-literate person in the show.
 
 **3. Specific words.** Words Sophie heard in Melancholia's last days
 that surface in Nevermere now. *(Specific words to be pinned per

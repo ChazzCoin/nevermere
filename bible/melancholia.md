@@ -86,6 +86,30 @@ when drafting the reveal scene):
 This makes the wall *itself* a recurring monument the characters
 walk past every day without knowing what it is.
 
+### The wall as part of the inscription
+
+The wall is also part of **Howl's design** — the city as 10,000-year
+transmission medium (see `bible/mythology.md` — Howl, the architect).
+It is **likely** that the stone carries glyphs / inscribed
+vibrational language — surface-weathered, patina-hidden, only
+legible to those who know what to look for. Per cadence rule #5,
+this is **never confirmed on screen**: the records that would prove
+it were destroyed when Melancholia fell. Characters may speculate;
+they never know. The audience walks past the script the same way
+the characters do.
+
+### The wall as the tuning antenna
+
+The stone is **quartz-bearing**. Quartz is piezoelectric and
+obelisk-grade tuning material. This makes the wall (and Melancholia
+Village's stone alleys, and Sophie's fortress walls) the **broadcast
+antennas** that hold Nevermere's harmonic. **Stone tunes the water;
+water holds the memory; society lives the harmonic.** The wall is
+the first leg of Nevermere's three-leg coherence stack. Same
+material was used at both arks; Melancholia's broadcast went silent
+when the city fell, Nevermere's still holds. Full spec in
+`bible/coherence.md`.
+
 ## Sophie — the survivor of Melancholia
 
 Sophie is the **last living person from Melancholia.** When the ark

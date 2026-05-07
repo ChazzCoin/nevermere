@@ -30,9 +30,12 @@ them.
 4. **Sylvie Shaman** (1756 AD) → **Lamar Artare** *(a.k.a. Mar)*
    *Found by:* Andrew. Revolutionary War orphan. Given experimental
    M83 to slow her aging. Trained for hundreds of years under Andrew
-   and Hark; one of the very best travelers. Brainwashed by **Dunston**
-   after the Oust; sides with ETA. Sent to Nevermere to find Sophie
-   and the boy.
+   and Hark; one of the very best travelers. Brainwashed by **Dale
+   Plackers** (Bishop's birth name — he ran the program personally,
+   under his given name rather than his ETA codename) after the Oust;
+   sides with ETA. Sent to Nevermere to find Sophie and the boy.
+   *(Earlier draft credited a separate handler "Dunston"; retconned —
+   Dale Plackers / Bishop did the work himself.)*
 
 5. **Kaiya Acio** (1829 BC) → **Ronos Talman Ticgia**
    *Found by:* Andrew.
@@ -116,9 +119,19 @@ death is a *traveler-kin* event, not just a romantic one.
 
 - **"Found by"** is incomplete for several entries (8, 9, 13, 14, 15,
   16, 18, 19). Pin down when relevant.
-- **Aretha** (Sophie's travel guardian) is named as "from the original
-  BC" but is not on this 22 list. Either she is a 23rd traveler or one
-  of the 22 by another name. Possibility: Aretha = Lucy Thrash's
-  *December* codename? Or one of the unfilled "found by" gaps. Flag.
-- **Dunston** (Lamar's ETA brainwasher) — not on this list. Who?
-  Possibly an ETA-recruited operative outside the 22. Flag.
+
+## Resolved
+
+- **Aretha** (Sophie's travel guardian) is **not** on the 22 and never
+  was. She is from **Andrew Copeland's pre-cycle cohort** — the
+  same deep-time origin as Andrew (pre-Younger-Dryas, possibly
+  Atlantean; see `bible/mythology.md` for the writer-side spec).
+  She is older than BC; she predates the recruited body of travelers
+  entirely. Her role as Sophie's deep-time Royal-side guardian is
+  the structural mirror of Andrew's role as Clay's deep-time mentor.
+- **Dunston** is no longer canon. Lamar's brainwashing was run by
+  **Dale Plackers** (Bishop's birth name — he did the work himself,
+  using his given name rather than his ETA codename). "Dunston" was
+  draft drift, collapsed back into Dale Plackers. Drop on sight;
+  replace with **Dale Plackers** wherever it appears in narrative
+  context describing the brainwasher specifically.
