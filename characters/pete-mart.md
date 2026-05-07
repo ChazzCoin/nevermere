@@ -3,6 +3,13 @@
 **Role:** Clay's best friend. "Captain of Laurel Park."
 **Type:** Rebel, caregiver, explorer. Athletic. All-rounder.
 **Relationships:** Dating Rachel Snyder.
+**Volume of the Book of Alignment:** ***The Book of Return*** — the
+view from across the line. Pete was taken by Andrew Copeland on Fri
+Dec 6, 2002, brought through time, and returned changed on Mon Dec
+16. What he saw of Bishop's machinery and the ETA's interior is
+content most other volumes cannot supply. The "what was happening
+behind the scenes" answer in the archive. (See
+`bible/book-of-alignment.md`.)
 
 ## Surface
 

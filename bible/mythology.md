@@ -278,6 +278,33 @@ outline.** Sophie's title — **The Howl** (see below; was previously
 the woman whose design the city is. The Poinsettias are matriarchal
 because the design is matriarchal. *(See `bible/factions.md`.)*
 
+#### Howl as prophet — the witness directive
+
+Howl is not only the architect. She is **the show's
+architect-prophet.** She designed the ark *because* she saw what was
+coming — the abstract prophecy Andrew received from the ancient
+tribe's prophet (see *The Prophecy* below) and her own forward
+reading of how it would have to be survived. She **materialized** the
+prophecy in stone, geometry, and society. Clay and Sophie are part
+of *the prophecy laid out by Howl* because her design includes them
+by name; the ark protects them, and the library is for them to open.
+
+Her prophet status is **architectural, not mystical.** She did not
+channel the future. She designed for it.
+
+Before her death in 1807, she also gave Hark a second directive that
+extends the design forward in time:
+
+> *When the events come, the witnesses must record their accounts.
+> Each in their own voice. While memory is fresh.*
+
+Hark held that directive nearly two centuries. After winter 2002, he
+went to every survivor he could reach and asked them to write. The
+multi-volume archive that resulted is **The Book of Alignment** (see
+`bible/book-of-alignment.md`). **Howl's own volume is the library
+itself** — the architecture is her testimony. The audience does not
+realize this until the closing image of the series.
+
 ### Hark and Bishop's research
 
 After his early missions, Hark begins using his travel for personal

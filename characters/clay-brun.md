@@ -4,6 +4,10 @@
 **Role:** Protagonist, narrator (the story is his journal — *Brother Joel*)
 **Suburb:** Laurel Park
 **Society:** President of The Machine
+**Volume of the Book of Alignment:** ***The Book of Coherence*** —
+written from November 2003. The visible story; the volume new readers
+of the archive come in through. The TV show as planned IS this volume
+in dramatized form. (See `bible/book-of-alignment.md`.)
 
 ## Identity (the layered version)
 
