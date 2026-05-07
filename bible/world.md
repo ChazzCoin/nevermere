@@ -17,6 +17,50 @@ It had a paired ark — **Melancholia** — that did not survive. See
 `bible/melancholia.md`. The Stone of Melancholia walling Laurel Park
 is named for that lost sister.
 
+### Nevermere as 10,000-year transmission medium
+
+Nevermere is not just an ark — it is a **message in stone.** The
+city was designed by **Howl** (see `bible/mythology.md` — Howl, the
+architect of Nevermere) to transmit universal knowledge across deep
+time, on the model of the pyramids at Giza: stone lasts; vibrational,
+human-glyph-encoded language lasts. Every wall, canal, suburb
+arrangement, and altitude choice is part of the inscription. The
+Stone of Melancholia wall is the most legible fragment; the rest of
+the city is the quieter script. The full design lives in **Howl's
+journal**, held by Hark (see `bible/objects.md`).
+
+The audience never gets confirmation of any of this in Season 1.
+The city's strangeness reads as *style* until much later, when it
+re-reads as *script*.
+
+### The three-leg coherence stack — *why Nevermere is powerful*
+
+Nevermere's power comes from a three-leg coherence stack. Full spec
+in **[bible/coherence.md](coherence.md)** — the spine document for
+the city-scale resonance layer. Summary:
+
+1. **Stone — the tuner.** The Stone of Melancholia is
+   **quartz-bearing**. Quartz is piezoelectric and obelisk-grade
+   tuning material. The wall is a **broadcast antenna** holding a
+   steady harmonic into the city. The stone tunes the water, the
+   air, and the geometry.
+2. **Water — the memory battery.** The lakes, canals, and the
+   Nevermere river are the city's **substrate coherence antenna**
+   (per the alignment-framework's A360 paper). Structured water
+   holds memory in molecular geometry. The city is built on moving
+   water and held water in dialogue with the stone.
+3. **Society — the conscious harmonic.** Group rituals (Jumping
+   Into the Fog, the Poinsettia Ball, Park Walk, Honey and the
+   Pot, the dock-fire legend, the closing dock golf-balls) are
+   **coherence engines.** The kids who participate are tuning the
+   city without knowing it.
+
+**Stone tunes the water. Water holds the memory. Society lives the
+harmonic.** Take any leg out and the structure decoheres. This is
+the actual reason Nevermere's beauty works the way it does — and
+why **Hark = harmony** and **Bishop = entropy** is the show's
+spine. See `bible/coherence.md`.
+
 **The audience should not learn this in Season 1.** The discovery is
 Season 3 material. Season 1 is "fall in love with the world."
 Season 2 is "the surface begins to crack." Season 3 is "the mythos

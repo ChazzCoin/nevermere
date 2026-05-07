@@ -45,8 +45,12 @@ murder spree. (See `bible/macro.md`.)
   aging at a very slow rate.
 - Trained for **hundreds of years** under Andrew and Hark. Becomes one
   of the very best travelers.
-- After **the Oust**, she is captured. **Dunston** brain-washes her.
-  After further brainwashing she sides with the ETA.
+- After **the Oust**, she is captured. **Dale Plackers** (Bishop's
+  birth name — he runs this program himself, under his given name
+  rather than his ETA codename) brain-washes her. After further
+  reinforcement she sides with the ETA. *(Earlier draft credited a
+  separate handler "Dunston"; retconned — Dale Plackers did the
+  work himself.)*
 - Released by ETA to Nevermere to find Sophie and the boy. Educated
   to see Hark as the enemy. Told to find a girl. Has little knowledge
   that a boy is part of all this.
@@ -97,9 +101,14 @@ The shape of her whole life, in order:
 1. **Andrew brings her in.** Revolutionary War orphan, found and
    recruited into BC. Trained for hundreds of years under Andrew and
    Hark. M83 dose to slow her aging.
-2. **Bishop manipulates her.** After the Oust, **Dunston** brainwashes
-   her under Bishop's program. She comes out of it convinced Hark is
-   the enemy, the cause is just, and BC is finished.
+2. **Bishop manipulates her.** After the Oust, **Dale Plackers**
+   (Bishop's birth name) runs the brainwashing program on her —
+   under his given name rather than his ETA codename. She comes out
+   of it convinced Hark is the enemy, the cause is just, and BC is
+   finished. The fact that he did this work *with his own hands*,
+   under his own name, rather than delegating — is part of why the
+   corruption took so deep: he was personally invested in turning
+   her.
 3. **She is sent to Nevermere** to find the prophecy-girl. Doesn't
    know there is also a boy.
 4. **She falls in love with Clay.** This is what they didn't account
@@ -118,6 +127,23 @@ The shape of her whole life, in order:
 This is **Lamar's whole show** in Book 2. Book 1 only sees the
 surface of it; the audience won't understand what Lamar's "wait"
 really means until the second telling.
+
+## Lamar = the embodied decoherence weapon — *the spine read*
+
+Lamar is the embodied ETA tactic. Three lives running in parallel
+inside one body (ETA agent, BC traveler, Clay's girlfriend) is
+**internal decoherence walking around.** Her "elegance" is **false
+coherence** — she looks coherent but is internally fractured. Per
+the alignment-framework's prime-resonance note: she *almost* fits,
+never quite does, and the room is wrong when she enters it in ways
+nobody can name.
+
+Bishop ran her brainwashing personally (under his given name, **Dale
+Plackers**) because corrupting an aligned-trained traveler into a
+walking decoherence weapon required intimate work. She is, in the
+spine read, **Bishop's most precise decoherence injection into
+Nevermere** — placed inside Clay's emotional life, the most
+load-bearing relationship in the show. See `bible/coherence.md`.
 
 ## How she reads to Clay (negative-space discipline)
 
@@ -180,7 +206,11 @@ prose should not explain it for him. The unknown is the asset.
   takes the dose. *Hark is the architect of her death.*
 - **Andrew Copeland** — her original founder/recruiter. Possibly her
   next-life mentor.
-- **Dunston** — the ETA agent who brainwashed her. Open thread.
+- **Bishop / Dale Plackers** — also her brainwasher. He ran the
+  program personally after the Oust, under his given name **Dale
+  Plackers** rather than his ETA codename. The relationship is
+  therefore deeper and uglier than ETA-leader-to-asset: he made her
+  what she was, and he did it as the man, not the codename.
 - **The ETA** — her employer. She defects via death.
 
 ## Across the show

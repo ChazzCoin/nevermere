@@ -105,6 +105,27 @@ When he finally talks — Friday Dec 13 — his philosophy lands hardest:
 His tone should be careful, patient, and a little tired. He has been
 patient for a very long time.
 
+## Hark = harmony — *the spine read*
+
+Hark and Bishop are in a **5,000-year thermodynamic war.** Hark
+creates order; Bishop creates disorder. Same physics, inverted.
+Every Hark structure in canon (Laurel Park 1865, Poinsettias 1888,
+Machine 1895, Sophie's fortress, the Captive Mind, Whitney's
+recruitment, Lamar's exit) is a **counter-tuning move** against
+Bishop's slow detune of Nevermere. **He knows exactly what he is
+doing.** He carried Howl's design for ~185 years; he understands
+alignment as deeply as anyone alive (BC's first alignment-transfer
+subject); the *original* city blueprint is Howl's, but the
+185-year *extension* (the societies, the fortress, the recruitment
+moves) is Hark's own coherence work — applying Howl's harmonic
+principles to threats Howl never saw. He is **a master harmonist
+executing his master architect's design, and extending it.**
+
+When in doubt drafting Hark, ask: **what coherence node is he tuning,
+recruiting, building, or counter-deploying right now?** Most of the
+time the question has an answer. See `bible/coherence.md` for the
+full spine.
+
 ## The chessmaster — *(critical drafting note)*
 
 Hark is **not** just a guardian who reacts. He is **silently

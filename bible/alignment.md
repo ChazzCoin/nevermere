@@ -10,6 +10,12 @@ The mythology's central concept. Replaces earlier draft terms
 > world — see the **Alignment Framework** at
 > [bible/alignment-framework/](alignment-framework/_index.md).
 >
+> For **alignment at scale** — the city-scale, group-scale, and
+> civilizational coherence layer — see **[bible/coherence.md](coherence.md)**.
+> Coherence is alignment scaled up. Hark = harmony, Bishop = entropy,
+> Nevermere as a three-leg coherence stack (stone + water + society)
+> — that whole spine lives in coherence.md.
+>
 > The framework is the source of truth. This file is a quick
 > reference. When in doubt, defer to the framework.
 
@@ -114,3 +120,25 @@ the species is overstepping. His ideology:
 > illegal appeal. Clay and Sophie are not saviors — they are loopholes.
 
 His goal is to ensure the door beneath Nevermere never opens.
+
+## Vibration as the universal language
+
+Alignment is **bio-field resonance.** Aligned bodies produce
+endogenous frequency signatures — see the framework at
+[bible/alignment-framework/_index.md](alignment-framework/_index.md)
+for the full physics layer.
+
+The same principle is the **carrier of Howl's design** for Nevermere
+(see `bible/mythology.md` — Howl, the architect). Vibrational,
+glyph-based human-encoded language is what survives 10,000 years of
+cultural drift. **The stone is tuned. The geometry is tuned. The
+biology is tuned.** All three are dialects of one universal language.
+
+This is the structural reason the **deepest threshold** beneath
+Nevermere requires Clay and Sophie *together in Alignment* to open
+(see `bible/objects.md`). It is not "destiny" demanding it. It is
+**resonance match required to read the deepest layer of the
+architecture.** The pair's combined frequency is the only key the
+deepest doors recognize, because the architect tuned them to that
+exact key — and that exact key did not exist on Earth in 2002 until
+Clay and Sophie were both standing in Nevermere.

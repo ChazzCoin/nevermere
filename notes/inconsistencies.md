@@ -77,8 +77,12 @@ Honey and the Pot tradition that night).
 
 ### Hark's age / depth in the past
 
-**~3,000 years** old in the present. Sent back from 2,548 AD to 1,001
-BC. Earlier "10,000 years" / "14,000 years" framing is dropped.
+**Updated 2026-05-04:** the canonical numbers are now **~5,000 years
+from his 3,000 BC arrival forward** (per `bible/mythology.md`). The
+dock-fire legend that calls him "the 5,000-year-old man" is folk
+memory and approximately right. The earlier "~3,000 years / sent
+from 2,548 AD to 1,001 BC" framing is **stale** — drop on sight if
+encountered.
 
 ### Howl/Laurel murder year, second-assassin year, return year
 
@@ -89,19 +93,25 @@ BC. Earlier "10,000 years" / "14,000 years" framing is dropped.
 - Hark **back in Laurel Park by 2002.** Paragraph form's "2003" is
   treated as a typo.
 
-### B.C. Inc. retconned
+### BC Inc. — *retcon was reversed*
 
-The original organization Andrew founded was **ETA** (founded 2,540
-AD). Bishop's 2,555 AD takeover keeps the name. "B.C. Inc." is no
-longer canon — drop it on sight.
+**Updated 2026-05-04:** the original organization Andrew founded
+*is* **Born Curious Inc. (BC)** — founded **2,829 AD**. **ETA** is
+what BC becomes after **Bishop's takeover (the Oust)**. The earlier
+"originally ETA / founded 2,540 AD" framing was a brief retcon that
+itself got reversed. **BC is canon.** ETA = post-Oust BC. See
+`bible/mythology.md` and `bible/factions.md`.
 
-### Royals / Godricks
+### Royals / Godricks — *reversed*
 
-**Royal Godricks** is the **ancient civilization** Hark was sent back
-to research. The present-day **Royals** are Andrew's post-2555
-loyalists, named after the ancient civilization. **Godricks** as a
-present-day faction is dropped — it now exists only as the ancient
-research target.
+**Updated 2026-05-04:** Godricks **are** a present-day faction —
+they are the **Clay-side wing of the Sacred Society called the
+Royal Godricks**. The Bruns (Clay's parents) are Godricks. Whitney
+was recruited as a Godrick. Mr. Oasii is a long-tenured Godrick
+doubling as ETA. The earlier "Godricks as present-day faction is
+dropped" framing was reversed when the Sacred Society / two-wing
+structure landed. See the *Royal Godricks — Sacred Society* entry
+below and `bible/factions.md`.
 
 ### Vestavia
 
@@ -176,10 +186,11 @@ Andrew to take Pete, etc. The Clooney/Pitt/Gandalf register. See
 ### Lamar's "as Andrew Copeland" path
 
 **Andrew brings her in personally.** Andrew was her original
-recruiter (Revolutionary War). After Bishop's program (via Dunston)
-brainwashed her, she eventually saw Andrew in Clay and *remembered*
-who she really was. Hark's needle is the bridge; Andrew picks her up
-on the other side.
+recruiter (Revolutionary War). After Bishop's program (run by
+**Dale Plackers** — Bishop's birth name; he did the work himself,
+under his given name) brainwashed her, she eventually saw Andrew in
+Clay and *remembered* who she really was. Hark's needle is the
+bridge; Andrew picks her up on the other side.
 
 ### Sophie's guardians, named
 
@@ -262,6 +273,154 @@ Clay's on May 9 2002. Hark engineers each handoff.
 
 ---
 
+## Closed (resolved 2026-05-04)
+
+### Howl is the architect of Nevermere
+
+**Howl** (Laurel Lay) is **the architect** of Nevermere. Hark is the
+**builder** — he knows exactly how to execute her design, line by
+line, but the design itself is hers. Every wall, canal, suburb,
+altitude, and stone choice is hers. The city is her vision realized.
+This reframes Hark's whole post-1807 arc: ~185 years of executing his
+dead wife's blueprint. Grief made architecture. See
+`bible/mythology.md` (Howl, the architect of Nevermere).
+
+### The journal — Howl's design as object
+
+Howl's design lives in **a real artifact: a journal.** Bound, kept,
+literal. Inside: the architectural blueprint of Nevermere + a story
+of everything (science, history, universal language) + the
+discipline for transmitting universal knowledge across **10,000
+years**. Modeled on the pyramids at Giza — stone outlasts paper, and
+vibrational glyph-based language outlasts cultural drift. **Hark
+holds the journal — only Hark.** Sophie is closest to it next; she
+is the natural inheritor when ready, but does not yet hold it in
+2002. The Poinsettias guard the *outer principles* of the design,
+not the journal itself. See `bible/objects.md`.
+
+### Nevermere as 10,000-year transmission medium
+
+The city is built from a **stone foundation by design** — the city
+itself is the message in the medium that lasts. Vibrational, glyph-
+encoded, human-language inscription. The Stone of Melancholia wall
+is the most legible fragment of that intention; the rest of the city
+is the quieter script. Audience-facing this lands as *style* in
+Season 1 and re-reads as *script* in S3 onward. See `bible/world.md`
+and `bible/melancholia.md`.
+
+### The Joel → The Howl
+
+Sophie's title in the Poinsettias was **The Joel**; renamed to
+**The Howl** to honor Howl as the architect of Nevermere. The
+earlier *Joel/Joel* rhyme with *Brother Joel* is dropped — the two
+no longer share a name. **Brother Joel** stays as Clay's journal
+title and audience-addressee. Drop "The Joel" on sight; replace with
+"The Howl." See `notes/style-guide.md`.
+
+### Dunston removed — Dale Plackers ran the program himself
+
+**Dunston** is no longer canon. Lamar's brainwashing was run by
+**Dale Plackers** (Bishop's birth name — he did the work himself,
+under his given name rather than his ETA codename). Drop "Dunston"
+on sight; replace with **Dale Plackers** in narrative context
+describing the brainwasher specifically. The character is the same
+person as Bishop; the name choice is deliberate — when he is doing
+this personal work, the bible names him by the man, not the
+codename. See `bible/22-travelers.md`, `bible/factions.md`,
+`characters/lamar-artare.md`.
+
+### The catastrophe — pole shift (writer-side)
+
+The end-of-world event is, at the writer level, a **geomagnetic
+pole shift** — axial / crustal cataclysm with cascading
+consequences (climate, sea level, ecosystem collapse, ancient
+pathogen release, immunity collapse). The **bacterial pandemic** is
+preserved as the **visible layer** humans experience and try to
+cure. The audience never gets confirmation of the deeper truth —
+this is writer-side spec. See `bible/mythology.md`.
+
+### Andrew Copeland — pre-cycle / Atlantean (writer-side)
+
+Andrew is from **before the previous cycle ended** (~12,800 years
+ago / Younger Dryas event). Possibly Atlantean. The Thoth pattern
+fits him. He survived; he has been moving through history since,
+playing a long game. In 2,829 AD he doesn't *invent* time travel —
+he **recovers** it. Audience never gets confirmation in this story.
+This is **Book 3 / Hark's POV** territory at the earliest. See
+`bible/mythology.md`.
+
+### Aretha — Andrew's pre-cycle cohort
+
+Aretha is **not** on the 22 BC travelers and never was. She is from
+**Andrew's pre-cycle cohort**, same deep-time origin as Andrew.
+Older than BC. Sophie's Royal-side guardian; structural mirror to
+Andrew's role for Clay. Died at the Fall of Melancholia (1889) so
+Sophie could escape forward. See `bible/22-travelers.md`,
+`bible/mythology.md`, `characters/supporting.md`.
+
+### Captive Mind — multi-room operation
+
+The Machine's HQ in Flat Rock is a **sprawling multi-room operation**,
+not just a meeting hall. Inventory now includes (but is not limited
+to): basement table, radio room, interrogation room, tech room,
+experiment lab, war room, map room, common room, kitchen, bunk
+rooms, bunker, library, archives, storage rooms, vault corridor.
+"Almost magical in itself." Real-world inspiration: **the Machine
+at the University of Alabama** (writer-note, never on-page). The
+**radio room** is also where **Melancholia distress fragments**
+land in S1/S2 as static and unsigned scraps — the answer to the old
+"how do distress fragments reach the audience" question. Full spec
+in **`bible/captive-mind.md`** (new file).
+
+### War of Coherence — *the spine*
+
+The show's central conflict is **a war of coherence.** Hark =
+harmony, Bishop = entropy. They have been moving in inverse for
+~5,000 years, neither raising his voice. **Same physics, inverted.**
+
+Nevermere's power comes from a **three-leg coherence stack**:
+- **Stone** (quartz-bearing Stone of Melancholia) — the tuner;
+  piezoelectric, obelisk-grade broadcast antenna.
+- **Water** (lakes, canals, river) — the memory battery; substrate
+  coherence antenna per the alignment-framework's A360 paper.
+- **Society** (Machine, Poinsettias, Royals/Godricks, Park Walk,
+  the dock fire, Honey and the Pot, the Jump) — coherence engines
+  per protocol-01. The kids tuning the rituals are tuning the city.
+
+Bishop's mechanism is **decoherence injection** — bloodline
+scrambling (the murder spree), institutional decay, social
+uncertainty, emotional decoherence (Lamar). He fell Melancholia in
+1889 with this exact playbook. He is running it on Nevermere now.
+
+**Clay and Sophie are the dual-coherence pair** — alone, half-
+beacons; together, the city's biological coherence center. Their
+proximity raises the city's local coherence; their alignment opens
+the deepest threshold because they *are* the matched-frequency
+biological key the architect tuned the door to.
+
+**Political metaphor (writer-side only):** Bishop's tactics map
+onto modern entropy generators — the apparatus that muddies truth,
+divides communities, attacks meaningful institutions, manufactures
+fear, demands compliance, gaslights memory. The show **enacts** the
+metaphor; the show **never explains it.** No on-page references to
+real-world politics. Same cadence as the catastrophe never being
+named.
+
+**The Atlas Shrugged structural rule:** first watch you don't see
+the pattern; second watch you can't unsee it. Every significant
+element reads two ways — surface and coherence-physics. Master key
+to the show is **alignment**: with it, every event is a node in a
+single connected pattern; without it, beautiful but random.
+
+Full spec: **`bible/coherence.md`** (new file). Cross-cuts updates
+to `bible/world.md`, `bible/objects.md`, `bible/melancholia.md`,
+`bible/mythology.md` (Bishop section), `bible/alignment.md`,
+`bible/factions.md`, `characters/sophie-laswell.md`,
+`characters/hark.md`, `characters/lamar-artare.md`,
+`notes/style-guide.md`.
+
+---
+
 ## Open
 
 ### Identity & cosmology
@@ -303,10 +462,13 @@ Clay's on May 9 2002. Hark engineers each handoff.
 - **"Red Bricks" as a verb.** Rachel "Red Bricks" Clay on Sun Dec 8.
   Define.
 - **The Brook.** Where Oasii is held. Inside which suburb?
-- **Howl** = Laurel Lay's original name (resolved). But the
+- ~~**Howl** = Laurel Lay's original name (resolved). But the
   Poinsettias' charter cites "ideas from Howl" — was she a thinker /
   did she leave writings, or is "Howl's ideas" the colloquial name for
-  her contributions Hark formalized? Pin down.
+  her contributions Hark formalized? Pin down.~~ **Closed 2026-05-04:**
+  Howl was the **architect of Nevermere**; her design lives in a
+  real journal-form artifact held by Hark. See `bible/objects.md`
+  and `bible/mythology.md`.
 
 ### Endings & sequel hooks
 

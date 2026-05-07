@@ -447,10 +447,11 @@ refuses to fit — reach for **7, 11, 13**.
 - The Step's seven freshmen.
 - The forbidden-prime structure also explains why **Lamar** is
   emotionally *off* in ways the audience cannot pin: she is a
-  body whose alignment was corrupted by Bishop's program (*via
-  Dunston*), and the corruption left her structurally
-  prime-resonant rather than divisor-resonant. She *almost*
-  fits. She never quite does.
+  body whose alignment was corrupted by Bishop's program (run
+  by **Dale Plackers** — Bishop's birth name; he did the
+  brainwashing himself, under his given name), and the corruption
+  left her structurally prime-resonant rather than
+  divisor-resonant. She *almost* fits. She never quite does.
 
 This is also why **the room is wrong when she enters it** in
 ways nobody can name in Season 1. The audience feels it. They do

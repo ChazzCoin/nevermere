@@ -3,6 +3,13 @@
 Nevermere runs on overlapping organizations. Some are public-facing wealth
 structures. Some are teen-only. Some are millennia old. Many overlap.
 
+> **Spine note:** every secret society and group ritual in this file
+> is, at the writer level, a **coherence engine** for the city — the
+> third leg of the three-leg coherence stack (stone + water +
+> society). The members do not know that's what they're doing. They
+> are tuning the city. See **[bible/coherence.md](coherence.md)** for
+> the spine; this file lays out the institutions themselves.
+
 ## The Machine
 
 Male-only secret society, teen-run, lake-wide.
@@ -52,29 +59,43 @@ the Machine.
   rock into cold water at first light, when fog blocks any sight of the
   surface below. Done as part of the Sunday Dec 1 cold-open.
 - **Meeting house:** an old dark home buried back in a Flat Rock
-  neighborhood, called *the Captive Mind*. Long basement table, one seat
-  per suburb. A tunnel system runs beneath it — investigated for years by
-  the Machine. At the end of Week 1 they discover a very large door.
+  neighborhood, called **the Captive Mind** — a sprawling
+  multi-room operation, not just a meeting hall. Long basement
+  table, one seat per suburb. A tunnel system runs beneath it —
+  investigated for years by the Machine. At the end of Week 1 they
+  discover a very large door. **Full room-by-room spec lives in
+  [bible/captive-mind.md](captive-mind.md).**
+
+> *Real-world inspiration:* the Machine is loosely modeled on **the
+> Machine at the University of Alabama** — the long-running real
+> Southern secret society — adapted to a teen-coastal-water context,
+> punching well above weight class because the Poinsettias' funding
+> and Hark's strategic hand back it. The U. Alabama reference is a
+> writer's note, not on-page.
 
 ## The Poinsettias
 
 Female-only secret society, teen-run *in name only* — actually
-multigenerational. The real power on the water.
+multigenerational. The real power on the water. The **standing
+keepers of Howl's design** for Nevermere (see
+`bible/mythology.md` — Howl, the architect of Nevermere).
 
-- **Leader:** Sophie Laswell, referred to as **The Joel**.
+- **Leader:** Sophie Laswell, referred to as **The Howl** (was
+  previously *The Joel* in earlier drafts; renamed to honor Howl as
+  Nevermere's architect — see `bible/mythology.md`).
 - The **Poinsettia Ball** is the coming-of-age event for prominent senior
   girls. Each suburb has its own ball; Laurel Park's is at the LP Country
   Club House. Two to five of the ~50 girls per night are inducted into the
   society.
-- (Clay's journal is called *Brother Joel*. The naming overlap with Sophie's
-  title — *The Joel* — is deliberate. Don't accidentally normalize one
-  out of existence.)
 
 ### History
 
 Started in **1888** by **Hark**, drawing on ideas from **Howl** (his
 wife — by then publicly remembered as **Laurel Lay**, killed by ETA
-assassins in 1807). Founded in her memory.
+assassins in 1807). Founded in her memory. The Poinsettias are the
+keeper-class for the **outer principles** of Howl's design — they
+guard the city's matriarchal architecture even though the journal
+itself stays with Hark.
 
 Unlike the Machine, the Poinsettias have **only one central location**.
 You can be a member for life — **age does not matter.** It is not slotted
@@ -89,7 +110,7 @@ household through their teenage sons.
 > everything. In reality, the Poinsettias run everything, including the
 > Machine.
 
-This means Sophie — *The Joel* — sits above Clay in the secret-society
+This means Sophie — *The Howl* — sits above Clay in the secret-society
 hierarchy. Clay does not know this in Part I. Sophie does.
 
 ## The Abyss (two senses)
@@ -155,9 +176,13 @@ girl (Clay and Sophie) and kill them both before the prophecy fulfills.
 - They have spies embedded across the globe and across time. They
   finally tracked the children to Nevermere in winter 2002.
 - **Lamar Artare** (Sylvie Shaman) is an ETA infiltrator brainwashed
-  by **Dunston** after the Oust. Sent to Nevermere to find the girl.
-  She didn't know the boy from the prophecy was also being hunted,
-  and she didn't know she had been dating him for three years.
+  by **Dale Plackers** (Bishop's birth name — he ran the program
+  himself, using his given name rather than his ETA codename) after
+  the Oust. Sent to Nevermere to find the girl. She didn't know the
+  boy from the prophecy was also being hunted, and she didn't know
+  she had been dating him for three years. *(Earlier draft credited
+  a separate handler "Dunston"; retconned — Dale Plackers / Bishop
+  did the work himself. See `notes/inconsistencies.md`.)*
 - **Mr. Votolato** (Kennedy's father) is also ETA. Reveal lands in
   Season 3.
 - **Mr. Oasii** — doubles as an ETA agent and Bishop's right-hand man.
@@ -269,11 +294,11 @@ The Board oversees the school systems openly. The Machine controls
 the teenagers inside them. The Machine receives its funding from the
 Poinsettias — the Machine President is the only person who knows where
 the money comes from. The Poinsettias themselves have **no permanent
-HQ**; they meet at locations chosen by *the Joel* and the era.
+HQ**; they meet at locations chosen by *The Howl* and the era.
 
 This means the present-day power hierarchy, top-down:
 
-1. **The Poinsettias** — the apex. Sophie (the Joel) sits here.
+1. **The Poinsettias** — the apex. Sophie (The Howl) sits here.
 2. **The Board** — public-facing government, founded by the
    Poinsettias.
 3. **The Machine** — teen-run, funded by the Poinsettias via the

@@ -12,12 +12,41 @@ revealed until Season 3. Hold it close.
 
 ## The end of the world
 
-A catastrophic end-of-world event ended humanity as we know it. The
-Plot Overview PDF emphasizes a **deadly bacterial pandemic** — beyond
-medical treatment, killing 70% of the world's population and rising
-every year. The bacteria may be the apocalypse on its own; it may be
-one component of a compound collapse including war and ecological
-breakdown. *(Pin down — see `bible/melancholia.md`.)*
+### Visible layer — what humans see
+
+A **deadly bacterial pandemic** — beyond medical treatment, killing
+70% of the world's population and rising every year. This is what BC
+is funded to cure. This is what the public, the governments, and most
+travelers think is killing them. The bacteria is the threat that
+appears in records, that drives policy, that motivates BC's research,
+and that justifies the arks.
+
+### The truth beneath — *writer-side only*
+
+The bacteria is a **symptom**. The actual catastrophe is a
+**geomagnetic pole shift** — an axial / crustal cataclysm whose
+cascading consequences include the bacterial bloom (weakened magnetic
+field → ozone damage → ecosystem stress → ancient pathogens released
+→ immunity collapse), climate destabilization, sea-level shifts, and
+mass extinction. Only specific geographies survive: high mountain
+interiors, sheltered water systems, certain elevations. Coastal
+civilizations and low plains go down. **Nevermere is high in the
+mountains, ringed by stone, built around interior lake water, by
+design.**
+
+This is not the first time the cycle has run. The previous one
+ended **the world Andrew came from** (see Andrew's section below).
+The pattern repeats.
+
+### Cadence rule
+
+The audience never gets confirmation of the pole-shift truth. They
+feel the biblical-scale weight — flood, judgment, plague — and infer
+biblically. The catastrophe is **never named on screen** (see the
+reveal-cadence rules in `bible/melancholia.md`). The bacterial layer
+is what the audience and most characters discuss, debate, and try to
+cure. The pole-shift truth is for the writer, and surfaces in fragments
+only — and even then never confirmed.
 
 This existential threat is the political context for everything that
 follows.
@@ -64,15 +93,55 @@ Bishop's ideology, below).
 ### Founding (2,829 AD)
 
 In **2,829 AD**, a team of scientists called **The Abyss**, led by
-**Andrew Copeland**, invents the first time machine. Shortly after,
-Andrew founds **Born Curious Inc.** (BC) — an organization to travel the
-times of Earth in search of "ultimate discovery and enlightenment." BC
-is partly funded by the government, given the bacterial crisis: the
-hope is that time travel might find a cure.
+**Andrew Copeland**, builds the first time machine of the modern era.
+Shortly after, Andrew founds **Born Curious Inc.** (BC) — an
+organization to travel the times of Earth in search of "ultimate
+discovery and enlightenment." BC is partly funded by the government,
+given the bacterial crisis: the hope is that time travel might find a
+cure.
 
 > *Earlier drafts (and earlier scaffolding files) called this org
 > "ETA from the start." Retconned. The original is BC. **ETA** is what
 > BC becomes after Bishop's takeover (the Barq).*
+
+### Andrew's deep origin — *writer-side only*
+
+Andrew is **not from 2,829 AD.** He is from **before** — from the
+human cycle that ended in the previous pole-shift cataclysm, ~12,800
+years ago (the Younger Dryas event). Possibly **Atlantean.** The
+Thoth pattern fits him: keeper of wisdom, record of time, witness to
+civilizational fall.
+
+He survived. He has been moving through history since, playing a long
+game to give humanity another chance — knowing the cycle is repeating,
+knowing the next pole shift is coming, knowing the arks have to be
+built before it lands.
+
+In 2,829 AD he doesn't *invent* time travel. He **recovers** it.
+The principles are deep-time inheritance from his original world; The
+Abyss builds the machine to his spec. BC is his vehicle for getting
+the arks built before the cycle closes again. The "scientists led by
+Andrew" framing is the surface story; the truth is that Andrew already
+held the knowledge and was waiting for the moment to surface it.
+
+> **Cadence:** the audience **never gets confirmation** of any of
+> this in the show. Stays inference. Hark may *imply* it once in S3
+> ("Andrew was already old when he found me, and he wasn't from
+> anywhere I could find on a map.") — never more. The Atlantean /
+> pre-cycle layer is **Book 3 / Hark's POV** territory at the
+> earliest. This is the writer's spec, not the audience's revelation.
+
+This reframes everything down-stream:
+- BC's "founding mission" (cure the bacteria) is what BC's *people*
+  think they're doing. Andrew is doing something else: building arks
+  ahead of a catastrophe he already knows the shape of.
+- The 22 travelers are recruited toward both missions at once — most
+  of them serve the surface mission (cure bacteria); a few serve the
+  deeper one (build the arks, preserve knowledge, transmit forward).
+- **Aretha** is from Andrew's cohort — same pre-cycle origin. She is
+  not on the 22 because she was never part of BC's recruited body.
+  She is older than BC. Her role as Sophie's deep-time guardian is
+  the Royal-side mirror of Andrew's role as Clay's.
 
 ### The first traveler — Francis Chap (Hark)
 
@@ -127,11 +196,87 @@ are these traveler bloodlines.
 
 ## Hark and Howl — the long love
 
-### Howl
+### Howl, the architect of Nevermere
 
 **Laurel Lay**, born **1264 AD** in **Rome**, traveler codename
 **Howl**. Found by Hark and recruited into BC. They become travel
 buddies, partners, eventually husband and wife.
+
+**She is the architect of Nevermere.**
+
+This is the load-bearing reframe. Hark did not dream up Nevermere. He
+**built** it — exactly, line by line, stone by stone — to a design
+Howl had drawn over their long forward journey through history.
+Nevermere is *her vision*; Hark is the executor.
+
+#### The journal — the design as object
+
+Howl's design lives in a real artifact: **a journal.** Not a
+metaphor. A bound, kept document. Inside it: the architectural
+blueprint of Nevermere — every wall, canal, suburb, alley, the wall
+around Laurel Park, the placement of the lakes, the height in the
+mountains, the relationship to the waterfall. But also more: a
+**story of everything** — science, history, a universal language —
+and the discipline for transmitting that knowledge across **10,000
+years.**
+
+The model Howl is working from is the deep-past pattern:
+
+> How do you pass universal knowledge to a culture 10,000 years in
+> the future? What lasts that long, and what language survives the
+> intervening time?
+
+The pyramids at Giza, with hieroglyphs engraved in stone, are her
+working answer — the proof of concept that came before her. **Stone
+lasts. Vibrational, glyph-based human-encoded language lasts.**
+Nevermere is built from a **stone foundation by design** — the city
+itself is a 10,000-year transmission medium. The Stone of Melancholia
+wall is the most legible fragment of that intention; the suburbs and
+canals are quieter parts of the same script.
+
+Vibration is the carrier. Alignment (see `bible/alignment.md` and
+`bible/alignment-framework/_index.md`) is the same principle in
+biological form — bio-field resonance, endogenous frequency,
+universal flow. Howl's design encodes the same principle in
+architecture: stone tuned to carry knowledge, geometry tuned to
+hold meaning, scale tuned to survive cycles.
+
+#### Who holds the journal
+
+**Hark.** Only Hark. He has carried it since Howl's death in 1807
+and has been building from it ever since.
+
+**Sophie is closest to it next** — the natural inheritor, when she
+is ready. She does not yet hold it in 2002. The Poinsettias —
+founded by Hark in 1888 *in Howl's memory, drawing on her ideas* —
+are the standing keepers of the design's outer principles, even
+though they do not possess the journal itself.
+
+#### Why this changes Hark's whole post-1807 arc
+
+Every milestone in Hark's history that follows Howl's death is
+**execution of her design.** This is grief made architecture. He is
+not building a city; he is building **her**.
+
+- **1865** — develops Laurel Park (her plan).
+- **1888** — founds the Poinsettias (her ideas, named in her memory).
+- **1895** — founds the Machine (post-Fall extension of her
+  defensive layer).
+- **1992 →** — embedded as Mr. Panorama, watching the design hold.
+
+Hark is the man who knows exactly how to build every aspect of his
+dead wife's dream. The brilliance everyone attributes to him is real
+— but it is **execution genius**, not design genius. The design
+genius is hers.
+
+#### Why this changes the Poinsettias
+
+Founded in 1888 "in Howl's memory drawing on her ideas" now reads
+literally: founded as **standing keepers of the architect's
+outline.** Sophie's title — **The Howl** (see below; was previously
+*The Joel*) — is the keeper-of-the-design title, named directly for
+the woman whose design the city is. The Poinsettias are matriarchal
+because the design is matriarchal. *(See `bible/factions.md`.)*
 
 ### Hark and Bishop's research
 
@@ -290,10 +435,17 @@ Sophie, it is recent** — subjective months to a few years. She
 arrived in Nevermere only four years before the show begins, carrying
 Melancholia like a Titanic survivor whose ship just went down.
 
-In the present timeline she is **The Joel** of the Poinsettias — the
-real power on the water — though she carries herself as the quiet
-girl in the back. Clay does not know who she is until Fri Dec 13. He
-does not know what Melancholia *was* until Season 3.
+In the present timeline she is **The Howl** of the Poinsettias — the
+real power on the water, named for the woman whose design the city
+is — though she carries herself as the quiet girl in the back. Clay
+does not know who she is until Fri Dec 13. He does not know what
+Melancholia *was* until Season 3.
+
+> *Earlier draft: her title was "The Joel," echoing Clay's journal
+> *Brother Joel*. Renamed to **The Howl** to honor Howl as the
+> architect of Nevermere. The Joel/Joel rhyme is dropped; Sophie's
+> title is now its own load-bearing name pointing back to the
+> architect.*
 
 > *Earlier draft material had Sophie meeting Hark in the 1200s AD
 > and traveling forward to 1998 by an unrelated route. That is
@@ -357,6 +509,82 @@ the time machines Bishop himself uses, since the boy's body and
 Andrew's contribution are load-bearing for Bishop's own immortality
 research. Only time machines built independently of that lineage
 survive. (Plot lever for the endgame logic.)
+
+## Bishop = entropy. Hark = harmony. *(The spine.)*
+
+Read this section together with `bible/coherence.md` — the spine
+document for the city-scale resonance layer. Brief here:
+
+> **Hark and Bishop are in a 5,000-year thermodynamic war.** Same
+> physics, inverted. Hark creates order; Bishop creates disorder.
+> They have been moving in inverse for centuries, neither one ever
+> raising his voice.
+
+### Bishop's mechanism — *decoherence injection*
+
+Bishop is not violating the rules of coherence — he is **using them
+in reverse.** He has been injecting decoherence into Nevermere for
+~113 years, since he successfully fell Melancholia in 1889 by running
+the same playbook to fatal completion.
+
+Tactics:
+
+- **Bloodline scrambling** — the murder spree is not random. Each
+  victim is a resonance node, typically a traveler-line descendant
+  (Snyder, Stone, Zanaty, Wittle, Taylor — the "founding families"
+  per the dock-fire legend, half-true). Each killing detunes a
+  carrier in the city's harmonic. Sophie's recognition of "the
+  shape of the spree" is **physical pattern recognition** — she
+  watched Melancholia decohere in this rhythm in 1889.
+- **Emotional decoherence** — Lamar is the embodied ETA tactic.
+  Three lives running in parallel inside one body is internal
+  decoherence walking around. Her "elegance" is *false coherence.*
+- **Institutional decay** — destroying ancient structures, scrambling
+  archives, killing wisdom-keepers, breaking intergenerational
+  handoffs.
+- **Social uncertainty** — manufactured fear and division. Murders
+  that look like anyone could've done them. ETA infiltrators inside
+  trusted institutions. Lies in the historical record. Fear-based
+  control: *fall in line, do not investigate, do not gather, do not
+  remember out loud.*
+
+### The political metaphor — *writer-side*
+
+Bishop's tactics map directly onto **modern entropy generators.** At
+the writer level he represents the apparatus that, in our world,
+muddies truth, divides communities, attacks meaningful institutions,
+manufactures fear, demands compliance, and gaslights collective
+memory. *Government, mega-rich, big corporations, deep state — the
+machinery that lies to society and directs it in the wrong direction
+to keep humanity from the truth, dividing us against each other and
+causing fear unless you fall in line.*
+
+**Cadence rule:** the show enacts the metaphor; the show **never
+explains it.** No 2026 references. No character monologues. The
+political resonance is invisible on first watch and unmistakable on
+second. Same discipline as the catastrophe never being named.
+
+### Hark's mechanism — *coherence engineering*
+
+Every Hark structure is a counter-tuning move. The whole post-1807
+build *is the defense:*
+
+- 1865 Laurel Park — stone perimeter + suburb geometry
+- 1888 Poinsettias — group-coherence engine #1 (anticipatory)
+- 1895 Machine — group-coherence engine #2 (post-Fall hardening)
+- Sophie's fortress — tuning chamber for the inheritor
+- Whitney recruitment — Godrick node placement
+- The Captive Mind tunnels — coherence center under the city
+- Lamar's exit — removing a decoherence node
+
+Hark didn't *consciously* design these as resonance work in the
+simple sense. Howl's design knew. Hark is the executor. (See
+`bible/mythology.md` — Howl, the architect of Nevermere, and
+`bible/coherence.md`.)
+
+> **One-line read:** *Hark is harmony. Bishop is entropy. The whole
+> show is one round of their long war over whether Nevermere stays
+> coherent.*
 
 ## The Prophecy
 

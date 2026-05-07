@@ -19,6 +19,54 @@ he and Lamar were together. The door later opens when he wears it.
 
 Sophie wears the **matching ring** around her neck.
 
+## Howl's Design Journal — *the design*
+
+The most foundational object in the show. Almost no one knows it
+exists.
+
+A bound, kept journal authored by **Howl** (Laurel Lay) over her ~2,000-
+year forward journey with Hark. Inside it: the **architectural
+blueprint of Nevermere** — every wall, canal, suburb, alley, the
+megalithic wall around Laurel Park, the lake placement, the mountain
+altitude, the relationship to the waterfall. But it is not only a
+blueprint. It also contains:
+
+- A **story of everything** — science, history, mythology, civilizational
+  patterns — distilled to first principles.
+- A **universal language** — vibrational, glyph-based, human-encoded —
+  designed to remain legible to a culture 10,000 years removed.
+- The **transmission discipline**: how to carry knowledge across deep
+  time. The model is the pyramids at Giza — stone outlasts paper,
+  language, religion, and empire. Vibration outlasts decay.
+
+The journal *is* the design. **Nevermere itself** — the executed
+form, in stone — is the design realized in the world. The journal is
+the seed; the city is the message in the medium that lasts.
+
+### Who holds it
+
+**Hark.** Only Hark. He has carried it since Howl's death in 1807
+and has been building from it, line by line, for ~185 years.
+
+**Sophie is closest to it next** — the natural inheritor when she is
+ready. She does not yet hold it in 2002. The Poinsettias guard the
+*outer principles* of the design (the Poinsettias' founding charter
+is "Howl's ideas") but they do not possess the journal itself.
+
+### Drafting rules
+
+- **The journal does not appear on-page in Season 1.** Like
+  Melancholia, it is not named or shown until the show is ready to
+  reveal it.
+- Hark may **carry it without the audience knowing** — a notebook
+  glimpsed, a private object on a desk, never explained.
+- When it surfaces, it surfaces with weight. It is a Season 3+
+  artifact at earliest. The journal's first proper appearance is not
+  a Book 1 beat.
+- **Sophie's title — "The Howl"** — is the on-page echo of the
+  journal's name and the architect's. The name itself is the only
+  hint Season 1 carries.
+
 ## The Stone of Melancholia
 
 The megalithic stone the giant wall around **Laurel Park** is made
@@ -35,6 +83,39 @@ The wall, the village (**Melancholia Village**, inside Laurel Park),
 and Sophie's hilltop fortress all share this stone in different
 proportions. The Season 1 title — **Stone of Melancholia** — points
 at the shared material named for the place that died.
+
+The stone is **also part of the inscription** — see Howl's Design
+Journal above and `bible/mythology.md` (Howl, the architect of
+Nevermere). The wall is likely glyph-bearing; surface weathering
+hides the script. **The wall is not just a wall — it is part of
+the message.** Characters walking past it daily are walking past
+written knowledge they cannot read. Per cadence rule #5, this is
+never confirmed on screen.
+
+### Quartz — the tuning material
+
+The Stone of Melancholia is **quartz-bearing**. Quartz is
+piezoelectric, vibration-stable, obelisk-grade tuning material.
+This makes the wall, the village's stone alleys, and Sophie's
+fortress walls **broadcast antennas** holding a steady harmonic
+into the city. The stone is the *tuner* in Nevermere's three-leg
+coherence stack (stone + water + society). It tunes the water it
+sits beside; it tunes the air around it; it tunes the geometric
+relationships of the suburbs to one another.
+
+This is **why Melancholia and Nevermere were built from the same
+material** — it's the only stone that holds the harmonic at ark
+scale. Melancholia's broadcast went silent when the city fell.
+Nevermere's still holds.
+
+> **Drafting cue:** the wall has a presence in scenes beyond what
+> its visible mass warrants. A held attention. A slight
+> ear-pressure. Sophie reacts to it; she knows what it is. Most
+> everyone else feels it as *atmosphere* without putting words to
+> it. Per the Atlas Shrugged structural rule, this reads as
+> *texture* on first watch and *coherence physics* on second.
+
+See `bible/coherence.md` for the full spec on the three-leg stack.
 
 > **Drafting rule:** the stone's origin is never confirmed in
 > dialogue or narration. Characters may speculate. They never know.
