@@ -8,6 +8,16 @@ permanently.
 **Present-day identities:** **Mr. Panorama** (the public face nobody
 sees) and **Van Buuren** (the operational alias inside Clay's Abyss —
 the brains, plots, plans, disguises; only seen on Fri Dec 13).
+**Volume of the Book of Alignment:** ***The Book of the Eternal*** —
+the longest of the volumes. Hark carried ~5,000 years of history;
+his back-story dwarfs the events themselves, and the December 2002
+events appear as one chapter among many. The volume that supplies
+the deep-time context no one else can. **Hark also commissioned the
+entire archive** on a directive Howl gave him before her death in
+1807: when the events came, the witnesses must record their
+accounts. He held the directive nearly two centuries. After winter
+2002, he went to every survivor he could reach and asked them to
+write. (See `bible/book-of-alignment.md`.)
 
 ---
 

@@ -458,3 +458,28 @@ Sophie (the embedded girl is unreadable to Clay).
 > Sophie's version is the hidden soul at the center.
 
 That fits Nevermere itself: surface beauty, hidden systems, deeper time.
+
+### *2026-05-07 — the prism is now in-world canon*
+
+What this section originally framed as a writer's long-term plan —
+multiple POV books, optional sequels — is now formalized as a single
+in-world artifact: **The Book of Alignment** (see
+`bible/book-of-alignment.md`). The prism is no longer a sequel
+architecture. It is the artifact the show is *one volume of*.
+
+- Clay's volume = **The Book of Coherence**. The show as currently
+  planned is this volume in dramatized form.
+- Lamar's volume = **The Book of Entropy**.
+- Hark's volume = **The Book of the Eternal**.
+- Sophie's volume = **The Book of Silence**. Rare and short.
+- Pete's volume = **The Book of Return**.
+- Howl's "volume" is **the library itself** — architecture as
+  testimony. The macro close of the show.
+
+Howl gave Hark the directive before her death in 1807: when the
+events came, the witnesses must record. Hark commissioned the
+accounts in 2003. The closing image of the series reveals the
+framing — a future Laurel Park student in the library, finishing
+Clay's volume, looking up at the shelves around them.
+
+The phrase *Book of Alignment* is never spoken on screen.

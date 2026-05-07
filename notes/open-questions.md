@@ -111,8 +111,16 @@ Closed 2026-05-04:
 
 ## Endings & sequel hooks
 
-- **Park Walk** as a closing image. The book ends on a dock with kids
-  and golf balls — should there be a final paragraph that leans toward
-  *forever, in time* (the Part III title) and a possible sequel?
+- ~~**Park Walk** as a closing image. The book ends on a dock with
+  kids and golf balls — should there be a final paragraph that leans
+  toward *forever, in time* (the Part III title) and a possible
+  sequel?~~ **Closed 2026-05-07:** the Sun Dec 22 dock scene remains
+  the in-story close, but the series finale **pulls back to a second
+  image**: a future Laurel Park student in the library beneath
+  Nevermere, finishing Clay's volume of the Book of Alignment, with
+  other volume spines visible on the shelves around them. The
+  framing device is revealed entirely visually; "Book of Alignment"
+  is never spoken on screen. See `bible/book-of-alignment.md` and
+  `plot/part-3-forever-in-time.md`.
 - **The waterfall.** The whole city ends at one. Does it appear in this
   book or is it being saved?

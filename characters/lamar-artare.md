@@ -9,6 +9,13 @@ through suicide — by her own design and Hark's arrangement.
 **Visual:** Blonde, skinny, gorgeous — one of the most southern-
 looking girls but also one of the most beautiful.
 **Theme song reference:** *Wait* by M83 (used as her musical motif).
+**Volume of the Book of Alignment:** ***The Book of Entropy*** —
+written from after Andrew brings her in following the staged death.
+Inverts Clay's volume scene by scene: every romantic moment doubled
+by what she was doing behind it; the love story she lived alongside
+the surveillance she was conducting; the fragmentation Bishop made of
+her, and the alignment Clay's love returned her to. She names her
+state plainly. (See `bible/book-of-alignment.md`.)
 
 ## Identity (the layered version)
 

@@ -149,7 +149,50 @@ They tell stories of the ones they loved. They enjoy each other's
 company. They strike golf balls across the water — forever trying to hit
 the high school they so dearly dread.
 
-End of book.
-
 (Fake's sacrifice was the Tue Dec 10 shooting — he survived. He's on
 the dock.)
+
+---
+
+### The closing image — *the library*
+
+The camera pulls back from the dock and we cut, without explanation,
+to the **library beneath Nevermere** — generations later, no date
+specified.
+
+A **future Laurel Park student** sits with a worn volume open on
+their lap. They are finishing the last page. The volume's spine
+reads, in plain stone-cut lettering: ***The Book of Coherence — Clay
+Brun.***
+
+The student closes the book. Sets it down. Looks up at the shelves
+around them.
+
+The camera lifts. **Other volumes are visible** on those shelves —
+spines passing through frame: ***The Book of Entropy*** (Mar), ***The
+Book of the Eternal*** (Hark), ***The Book of Silence*** (Laswell),
+***The Book of Return*** (Mart). Other volumes whose authors are
+half-readable, debated, rumored. The library extends beyond the
+student in every direction.
+
+The student's hand rests for a moment on the closed volume. They
+breathe out. The shot holds.
+
+Cut to black.
+
+> **The phrase *Book of Alignment* is never spoken.** The audience
+> realizes what they have been reading — and what shape the larger
+> archive takes — entirely from the visual reveal. Hard-discipline:
+> nobody on screen names the artifact.
+
+> **What this image does.** It recasts the entire show in one shot.
+> The audience has been reading Clay's volume; the library exists;
+> the volume is in it; other volumes are too. The "Brother Joel"
+> address resolves into its third meaning — the future student is
+> Joel, and so was the audience all along. Nevermere held. The ark
+> survived. The inheritance is open.
+
+End of book.
+
+See `bible/book-of-alignment.md` for the full canon of the artifact
+and the volume-name conventions.

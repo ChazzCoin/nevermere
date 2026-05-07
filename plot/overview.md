@@ -73,6 +73,12 @@ Days: Bishop on-page, Kennedy kills her father and Bishop. Survivors
 bury the dead and walk into Park Walk. Sophie tells Clay everything on
 her back patio. Closing dock scene Dec 22.
 
+The series finale closes on a **second image** — a future Laurel Park
+student reading Clay's volume in the library beneath Nevermere,
+revealing the show's framing artifact: **The Book of Alignment.** See
+`plot/part-3-forever-in-time.md` for the closing image and
+`bible/book-of-alignment.md` for the full canon of the artifact.
+
 → See `plot/part-3-forever-in-time.md`.
 
 ## Structural notes for drafting

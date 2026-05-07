@@ -85,20 +85,44 @@ generic description:
 ## Voice & POV
 
 - **POV:** First person, Clay Brun. The whole show / book is **literally
-  his journal**, *Brother Joel*. The reader is reading the journal.
-- **Tense:** **Past.** Clay writes from November 2003 looking back at
-  December 2002.
-- **Retroactive narration is allowed.** He can hint forward — "I
-  should have seen it," "looking back" — because he's writing later.
-  Use sparingly, never as a spoiler.
+  his journal**, *Brother Joel* — formally, his contribution to **The
+  Book of Alignment** (see `bible/book-of-alignment.md`). His volume
+  is titled **The Book of Coherence**. **Hark commissioned it**, on a
+  directive Howl gave him before her death in 1807: when the events
+  came, the witnesses must record their accounts, each in their own
+  voice, while memory was fresh. The reader is reading Clay's volume.
+- **Tense:** **Past.** Clay writes from **November 2003** looking back
+  at December 2002. Six months after the funerals; fall.
+- **The voice is testimony, not diary.** Clay is writing for canon —
+  for someone to read this in the library beneath Nevermere
+  generations later. Every page is considered. The tone is
+  confessional, but the structure is deliberate.
+- **Retroactive narration is allowed; knowledge curve is strict.** He
+  can hint forward — "I should have seen it," "looking back" —
+  because he's writing later. He **reveals on the page only what he
+  had learned by the date of the entry he is writing.** Forward hints
+  are allowed; spoilers are not. He cannot say *"and three weeks
+  later I would learn that..."* Knowledge by date controls what makes
+  the page; knowledge by time-of-writing controls only the tonal
+  weight he can carry.
 - **He cannot narrate what he didn't witness.** Negative space is
-  preserved (see `bible/macro.md`).
-- **Address:** **Direct.** Clay says "you" to **Brother Joel.**
-  Brother Joel is **the audience** — and, at the same time, almost
-  God. Confessional / prayer-adjacent register. The "you" is reverent
-  without being precious; intimate without performing. He confesses
-  on the page in a way he wouldn't to any other character.
-  Use sparingly and naturally — never as a tic.
+  preserved (see `bible/macro.md`). Other survivors' testimonies
+  belong in their own volumes of the Book of Alignment, not stolen
+  into his.
+- **Address:** **Direct.** Clay says "you" to **Brother Joel.** The
+  address is **layered three ways**:
+    - Brother Joel is **the audience** — the reader holding the
+      volume.
+    - Brother Joel is something **near-divine** — confessional,
+      prayer-adjacent; the listener who somehow already knows.
+    - Brother Joel is, in the closing reveal of the series, the
+      **literal future student** reading the volume in the library
+      beneath Nevermere. The audience and the future reader are
+      the same person all along.
+  Use sparingly and naturally — never as a tic. Reverent without
+  being precious; intimate without performing. He confesses on the
+  page in a way he wouldn't to any other character — because he is
+  writing for someone he trusts to read with care.
 
 ## Prose preferences
 

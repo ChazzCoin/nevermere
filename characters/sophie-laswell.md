@@ -13,6 +13,15 @@ wholesome about her. Just pure.
 **Adult self in present-day:** **Eve Laswell** (Sophie's aunt-figure,
 publicly; her own future self, secretly). See
 `characters/eve-laswell.md`.
+**Volume of the Book of Alignment:** ***The Book of Silence*** —
+rare, short, hard to read because of the pain. The volume where
+**Melancholia** is named and described: the Fall, who she lost, what
+was done to her. Her register is **faith maintained through
+suffering** — she watched the worst happen and kept waiting for the
+prophecy she trusted. She doesn't dwell. She names what she has to
+name, and stops. The shortness is a discipline, not a lack. The only
+volume that can speak to Howl from inside love (see below). (See
+`bible/book-of-alignment.md`.)
 
 ## Identity (the layered version)
 
@@ -37,6 +46,14 @@ ever since.
 
 She is **Subject S-01** in Melancholia's final transmissions:
 *"the girl is through."* (See `bible/melancholia.md`.)
+
+She **knew Howl and Hark personally before Howl's death in 1807** —
+not as distant elders but as a presence in her early life. The
+architects of her ark visited her there. Howl was real to Sophie in
+a way she has been real to no one else still alive. Sophie's volume
+of the Book of Alignment (***The Book of Silence***) is the only
+testimony in the archive that can speak to Howl from inside love.
+(See `bible/book-of-alignment.md`.)
 
 ### Time asymmetry — the load-bearing emotional layer
 
@@ -145,12 +162,6 @@ narrated.** The audience builds a feeling of *something is off with
 her* without ever putting words to it. By Season 3, when she finally
 tells Clay on her back patio, the audience realizes they've been
 watching Melancholia haunt her in plain sight the entire time.
-
-Sophie and Hark eventually meet in the **early 1200s AD**. Hark
-accidentally tells Sophie where Clay is hidden. ETA finds their
-location. Sophie runs alone — travels to **1998 AD** — and finds Clay.
-She has lived in Nevermere as the Laswell family's daughter ever
-since, finally finding peace, until December 2002.
 
 She is the prophecy-girl. Without her, the unchosen one (Bishop)
 destroys time.

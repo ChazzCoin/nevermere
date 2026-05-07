@@ -421,6 +421,106 @@ to `bible/world.md`, `bible/objects.md`, `bible/melancholia.md`,
 
 ---
 
+## Closed (resolved 2026-05-07)
+
+### The Book of Alignment — in-world archive frame
+
+The show is, formally, **one volume of a multi-volume in-world
+archive**. Multi-witness scripture format (Gospels-style: same events,
+multiple authors, none complete on their own). Each volume is named
+for the alignment-state through which the survivor witnessed events.
+Hark commissioned the writing in 2003 on a directive Howl gave him
+before her death in 1807. **The phrase "Book of Alignment" is never
+spoken on screen.** Framing device revealed only in the closing image
+of the series finale. Full spec: **`bible/book-of-alignment.md`**.
+
+### Volume designations — the named volumes
+
+| Survivor | Volume |
+|---|---|
+| Clay Brun | ***The Book of Coherence*** |
+| Lamar Artare | ***The Book of Entropy*** |
+| Hark | ***The Book of the Eternal*** |
+| Sophie Laswell | ***The Book of Silence*** |
+| Pete Mart | ***The Book of Return*** |
+| Howl | the library itself (architecture as testimony) |
+
+Volumes named by their authors. Concept-as-lens, not surname. Apocrypha
+exists — Hark went to every survivor he could reach; some wrote, some
+refused, some are rumored. No one is sure exactly who is in the
+canon.
+
+### Howl upgraded — architect-prophet
+
+Extends the 2026-05-04 architect closure. Howl is now also the show's
+**prophet** — she designed the ark *because* she saw what was coming.
+Her prophet status is **architectural, not mystical**: she did not
+channel the future, she designed for it. Downstream of the ancient
+tribe's prophecy Andrew received; she materialized it in stone,
+geometry, society, and (via Hark) the witness directive.
+
+**Howl's "volume" of the Book of Alignment is the library itself.**
+Architecture as testimony. The library beneath Nevermere is her
+volume in built form. To read Howl is to read the city.
+
+### Closing image — future student in the library
+
+The series finale's closing image: pull back from the Sun Dec 22 dock
+scene to a **future Laurel Park student** in the library beneath
+Nevermere, finishing Clay's volume, looking up at the shelves around
+them. Other volume spines visible: *Book of Entropy*, *Book of the
+Eternal*, *Book of Silence*, *Book of Return*. The student is unnamed.
+Generations later. No date specified. Cut to black.
+
+The library remained **open** after the events of the show — anyone
+can read. The inheritance is everyone's.
+
+### Journal frame — testimony, not diary
+
+Refines the prior "Brother Joel = audience / God" closure. Clay's
+journal is **his contribution to canon** — testimony for the Book of
+Alignment, written from **November 2003** (six months after the
+funerals; fall). Not a private diary. Hark commissioned it.
+
+**Brother Joel address now layers three meanings**:
+1. The audience (the reader holding the volume).
+2. The near-divine listener (confessional / prayer-adjacent).
+3. The literal future student reading the volume in the library —
+   revealed in the closing image.
+
+The audience and the future reader are the same person all along.
+
+**Knowledge curve discipline locked in**: Clay reveals on the page
+only what he had learned by the date of the entry he is writing.
+Forward hints allowed; spoilers not. He cannot say *"three weeks
+later I would learn..."* — that breaks the contract. Knowledge by
+date controls what makes the page; knowledge by time-of-writing
+controls only the tonal weight he can carry. See `notes/style-guide.md`.
+
+### Sophie's 1200s-meeting passage retired
+
+Sophie's character file had residual text describing her meeting Hark
+in the early 1200s AD and traveling forward to 1998 from there — a
+draft path already retconned in the same file's earlier note (the
+escape from Melancholia *is* her escape into Nevermere). The
+residual passage is removed. Sophie also **knew Howl and Hark
+personally before Howl's death in 1807** — they were a real presence
+in her early life, not distant elders. Her *Book of Silence* is the
+only volume in the archive that can speak to Howl from inside love.
+
+### Part I — Week 1 spine document
+
+New companion file to `plot/part-1-whos-the-girl.md`:
+**`plot/part-1-week-spine.md`**. Tracks the Clay/Lamar love arc and
+Lamar's negative-space track across all seven days, with two-peaks
+design (Tue spoken peak, Fri unspoken peak), per-day blocks, drafting
+notes. The first season is, in the user's frame, a teen
+coming-of-age love story between Clay and Lamar; the spine ensures
+the love arc has a beat in every day even when Lamar is absent from
+Clay's frame.
+
+---
+
 ## Open
 
 ### Identity & cosmology
