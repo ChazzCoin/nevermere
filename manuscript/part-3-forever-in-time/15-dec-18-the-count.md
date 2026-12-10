@@ -26,8 +26,11 @@ Not here, and alive, and in my house: Sophie. Rachel. Page.
 Not here: Willason Pinker, in the slip. Mr. Fisher, under the window.
 
 Not here and never going to be: Whitney, Lamar, Mrs. Smith, Arcadia,
-Mr. McWaters, Mr. Wittle. I am putting them in the count because they
-were in the house in the sense that matters, which is that every
+Mr. McWaters, Mr. Wittle, Sam Lovato. And Simone Westgrey, who I left
+off that list the first time I made it, in the hall, two days after
+she died in my arms, and I am putting her back on it with my own hand
+and telling you that I left her off. I am putting them all in the count because
+they were in the house in the sense that matters, which is that every
 person standing in that hall was carrying one of them.
 
 Not here, and in a bed across the lake: Fake, who would have lost
@@ -218,8 +221,8 @@ have a notebook full of not knowing what you told them. I am saying
 that the men who came into my house on Tuesday knew it the way only
 one person outside my family has ever known it, and I am saying that
 they went straight to the door with your name on it, and that the
-girl they came for was *behind* that door, and that you had put her
-in my life, and that you were in the ground, and that I stood in a
+girl they came for was *behind* that door, and that you were the one
+who had told them she was here, and that you were in the ground, and that I stood in a
 hall on Wednesday morning and wanted to drag you out of it and make
 you tell me which of those nights you were counting the boards.
 
@@ -287,10 +290,8 @@ knew it, and that they were leaving it to me. So I said it the second
 time, to the room, the way I had said *at all costs* to her, and Eve
 Laswell at the end of the long table with her hands folded on the
 wood did not say it either, and did not look at me, and her face did
-the thing it had done on Tuesday in my mother's chair, and I am going
-to name it this time because I have had a year.
-
-It was patience.
+the thing it had done on Tuesday in my mother's chair, and I am not
+going to name it. I have had a year and I still have not.
 
 "That's all of them," I said. "Eat. Sleep if you can. The reps come
 at dark."

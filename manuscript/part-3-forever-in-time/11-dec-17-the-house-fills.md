@@ -253,8 +253,8 @@ three things in it now and I have not named it.)
 ---
 
 Nobody said *we swear*. This is not that kind of water. Pete said,
-"Hear him," low, the way he had said it on the boat when Whitney
-sang, and the Pinkers along the wall did not move, which from
+"Hear him," low, the way he had said it at the table in Five Points
+on the fourth, and the Pinkers along the wall did not move, which from
 Pinkers is the oath, and Eve Laswell looked at me from my mother's
 chair with the glasses folded in her hand and said nothing at all,
 and her face did a thing I am going to describe once and not read:
