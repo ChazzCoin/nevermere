@@ -113,3 +113,6 @@ Not run against Book 3 ch 1 (same narrator, per the item).
 
 ## Post-review fix (2026-12-10, silence-drafter-2, lead's note after #88)
 02:85 "Down at the small house he was never there" -> "never in it": Hark washes at the water and kneels in the grass (02:71-75), so R76 holds indoors with him out of the house. 02:73 stone-age line kept (ruling 92, agreement with p2/21:108). Title stands as the H1 (ruling 92; overview row updated by the lead).
+
+## Post-review fix 2 (2026-12-10, silence-drafter-2, lead's note with reopen #93)
+02:73 "these four years" -> "these four years and a half" (spring 2003 after autumn 1998). Five-gram rerun against p3/27, p3/10, p2/21, p1/19: 0.

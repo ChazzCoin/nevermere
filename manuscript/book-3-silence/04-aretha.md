@@ -46,7 +46,7 @@ She said: We do not stay anywhere past a season. She said it in the small house,
 
 We had been there a year by then. We stayed two more. I did not understand that until I was much older, and when I did I asked her, and she said the rule was for me. She said she had broken it twice in her life and both times for a house I loved, and that I was not to take that as permission.
 
-I have kept it since, mostly. I am in the fourth year of breaking it now. I know whose permission I am doing it on, and it is not hers.
+I have kept it since, mostly. I am in the fifth year of breaking it now. I know whose permission I am doing it on, and it is not hers.
 
 ---
 

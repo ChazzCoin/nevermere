@@ -7,7 +7,7 @@ Alicia lit it), 80 (the interior floor and the never-list; "the table", never a 
 only), 96 ("the other city" = Melancholia until named here; named after), 72/72a. Spine options taken as recommended: 5-A
 (a) no train; 5-B (a) Sophie always her name (no other name said); 5-C (a) no Hark. Q7: Aretha and Alicia named freely
 (24 each in prose).
-Prose words (headers and HTML comments stripped): **4,514** (target 4,500-5,000). Whole file by `wc -w`: 4,917.
+Prose words (headers and HTML comments stripped): **4,511** after reopen #93 (was 4,514; target 4,500-5,000). Whole file by `wc -w`: 4,918.
 
 ## What it holds
 The frame: the porch, Laurel Park's wall in front of her while she writes about the other one. **The name**, said plainly
@@ -25,21 +25,20 @@ water at the bottom of every street down, the wall at the top of every street up
 where the water came from and went not known. **The school**: Alicia took her and stopped in the door for her; the back
 row by the window with the wall in it; the unnamed teacher ("I am not going to spend a third [name]"); reading, writing,
 "the names of things", the words themselves refused (rule 3); birthdays (ch 4); two mothers; no friends. **The water**:
-Alicia's flat boat, rowed standing and facing forward (Aretha sat and rowed backward: "the difference between them ... in
+Alicia's flat boat, rowed seated and facing forward (Aretha rowed backward: "the difference between them ... in
 one picture"); learning to row at eight, "Again"; into the water once, "Again tomorrow"; the lamp from the boat at dusk,
-"There we are"; she rows that way now and the boy noticed. **The weather**: wet, fog most mornings, rain, a cold part
+"There we are". **The weather**: wet, fog most mornings, rain, a cold part
 (frost on the step, a cloth under the lamp), a warm part (windows open); "A great many cities have that weather. None of
-them is the one." **The bread**: food bought from boats at the bottom of the streets; the basket from eight; the bread
+them is the one." **The bread**: food bought from boats at a landing at the bottom of the street; the basket from eight; the bread
 woman who knew her name. **Aretha, there**: out in the day, back at dusk before the lamp; what she did not known or guessed;
-people stepped aside for her, touched their hats to Alicia; the two women known to each other before, not touching, not
-needing to. **My room**: bed under the roof slope, chair, wooden sill; the two women heard through the floor as from the
-loft; the door-look of her own room each night and the turn to look at the shut door ("Nobody taught me the second part");
+people stepped aside for her, stopped for Alicia; the two women known to each other before, not touching, not
+needing to. **My room**: bed under the roof slope, chair, wooden sill; the two women heard through the floor as over her head at Laurel's long table; the door-look of her own room each night and the turn to look at the shut door ("Nobody taught me the second part");
 the only wooden sill she has had. **The wall**: "You know the wall. You drew it"; round the whole city, down to the water at
 the bottom of her street; her hand on it every time going down, the second stone after the small house's step; "the same
 stone as this. I am saying the same. I am not saying anything else about it"; nobody said where it came from; never saw
 the top or the outside. **The door under it**: every child told; "under"; "for later"; none taken; Aretha's look at the
 floor, "not for here". **The families**: old names, big houses on the water, boats with two rowers; they met at "the
-table" in a house she never entered; the women not of it; a man from the table touched his hat to Alicia, "Because of what
+table" in a house she never entered; the women not of it; a man from the table stopped to speak to Alicia, "Because of what
 I am": **"I am a Royal. So is Aretha. So are you, in a way that is not ours"**, said at the stove, meaning left for ch 6.
 **Alicia and the tune**: hummed for her at about nine, too fast then right; "not a tune from that city"; "Then it is yours";
 the second of ch 1's three. **The years** as places; Alicia's evenings reading, "Let it come"; "It was Melancholia, and I was
@@ -83,7 +82,7 @@ child's size or allowance matters ("perhaps seven", "about eight", "perhaps nine
   (ch 7's board three, planted only as a look).
 - Alicia did not know the tune (ch 1's second of three; required). "Not a tune from that city" (texture).
 - Alicia's character (all texture, CANON?): asked and waited; listened with her whole face; laughed; cooked and talked at
-  once; rowed standing, facing forward; taught the child to row ("Again"; "Again tomorrow"; "Let it come"); read aloud at
+  once; rowed seated, facing forward; taught the child to row ("Again"; "Again tomorrow"; "Let it come"); read aloud at
   the table from the city's books (contents refused); knew the families by first name and was greeted by them; "had been
   told what I was" and never showed it.
 - Aretha in the city: out by day, back at dusk; people stepped aside for her; the two women known to each other before,
@@ -94,7 +93,6 @@ child's size or allowance matters ("perhaps seven", "about eight", "perhaps nine
   decided". Ruling 80 (never a Board).
 - Her room and the nightly door-look plus the turn to the shut door (ch 3's fear). Texture.
 - The bread woman. Texture.
-- Sophie rows standing now and "the boy noticed" (Book 1 does not show her rowing; reversible).
 - The hand on the wall at about eleven, flat, fingers apart: the second of the three. Spine's closing image.
 - Melancholia said twice in prose (the naming, the summary line); "the other city" not used after the naming (ruling 96).
 
@@ -113,15 +111,13 @@ child's size or allowance matters ("perhaps seven", "about eight", "perhaps nine
   "She said:"; no quotation marks in the chapter, as ch 3-4).
 - Address "you" to Laurel: the opening, the wall ("You know the wall. You drew it" is ch 1's own line, same narrator),
   the loft, the sill, the fingers apart.
-- Names in prose: Melancholia 2; Aretha 24; Alicia 24; the Bricks (frame, Nevermere's own name, allowed); the boy 2 (the
-  rowing; Aretha's telling). Joel, Nevermere, Clay, Sophie, Hark, Bishop, Andrew, Eve, ETA, Machine, Board, Pinker, train,
+- Names in prose: Melancholia 2; Aretha 24; Alicia 24; the Bricks (frame, Nevermere's own name, allowed); the boy 1 (Aretha's telling). Joel, Nevermere, Clay, Sophie, Hark, Bishop, Andrew, Eve, ETA, Machine, Board, Pinker, train,
   count, quarry: 0 (grep).
 - No reasoning on a table; the one-wrong-thing method appears as Aretha going in every time and as her own nightly look.
 - Feeling as weather ("the way you look at weather you are glad of"; the weather section itself); love as attention (Alicia
   listening, Aretha stepping out of the room for Laurel in ch 4, here the three at the table).
 - Punctuation as ch 1-4: em dashes 0; numerals in prose 0; semicolons 2; `---` breaks 18; H1 only.
-- Deferrals: Royal's meaning ("the next part"); the floor look ("not for here"); "the next part is where it starts". Three
-  pointers, two of them to ch 6/7 and one a refusal; within the spirit of the budget, flagged below.
+- Deferrals: Royal's meaning ("the next part"); "the next part is where it starts". Two (reopen #93 cut the third).
 
 ## Ruling 72 run (72a)
 Script: crew folder `files/fivegram.py` (five-word runs after lowercasing, stripping punctuation, you/your/yours/I/me/my/
@@ -144,13 +140,12 @@ used to put my hand on it" is her Dec 21 line's shape and became "My hand went o
 quoted line. Survivors: none.
 
 ## Open
-- **Three forward pointers** (Royal's meaning, the floor look, "where it starts") against the two-deferral budget. Cut "That
-  is not for here" if the lead wants two.
-- **"The boy noticed" her standing row**: Book 1 has no rowing scene for Sophie; reversible to "Nobody has asked where it
-  came from".
 - **The teacher** is a third adult in Melancholia beyond the women (unnamed; P-7 allows a school). Cut the paragraph if the
   lead wants the women alone.
 - **"Six years" / "seven years"**: six of nothing wrong (to 1888), seven in the house (to 1889). Both deliberate; flag in
   case the lead wants one figure.
 - **Alicia "had been told what I was"**: implies the Royals' knowledge of the child's nature inside Melancholia (FA:193-216
   supports: the wing devoted to her). Reversible by cutting the paragraph.
+
+## Reopen #93 (2026-12-10, silence-drafter-2, lead's finding and ruling 99)
+(1) 05:113 the loft memory re-pointed: "the way I had heard you and Aretha over my head at your long table on the up days" (ch 2:17 gives one room and a curtain; Aretha left when Laurel came, 2:29, 4:23). Ruling 99: (a) Alicia rows seated, facing forward (the one-picture difference kept; "Standing" cut from the lesson, the rescue and the mornings; one sentence added, "She said you should look at the thing you were going towards"); bread and fish sold from boats at a landing at the bottom of the street, not at house steps; the hats dropped (men "stopped and spoke to her" / "did not stop for her"). (b) 05:61 "the way they go on it here" cut (2002 Nevermere is outboards and launches). (c) 05:11 "the village past the Bricks" -> "the village in the oldest corner of the Park" (world.md:142; p1/07:13). (d) 05:89 "I row that way now. The boy noticed" cut (Book 3 asserts no scene Book 1 did not record). (e) "That is not for here" cut; two deferrals. Five-gram rerun against p3/27, p1/19, p3/10: 0 / 0 / 0. Prose words after: 4,511. Same commit: ch 4 04:49 "fourth year" -> "fifth year"; ch 2 02:73 "these four years" -> "these four years and a half" (spring 2003 after autumn 1998).

@@ -137,3 +137,6 @@ Survivors: none. The added passages were run as part of the final pass (0).
   permission; reversible by cutting the two sentences.
 - Hark is never named in this chapter ("he", "his"); ch 2 and 3 name him. Fine for the register (this is her chapter);
   flag in case the lead prefers the name once.
+
+## Post-review fix (2026-12-10, silence-drafter-2, lead's note with reopen #93)
+04:49 "I am in the fourth year of breaking it now" -> "fifth year" (spring 2003 after autumn 1998). Five-gram rerun against p3/27, p3/10: 0. Prose words 3,512.

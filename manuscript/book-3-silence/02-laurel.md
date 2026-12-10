@@ -70,7 +70,7 @@ What he was building I never knew, and I have never asked. I was too small to go
 
 He came up at the end of the day. Before he came up the path he went down to the water and washed his hands in it, every time, crouched at the edge with his sleeves pushed back, and the grey went off his hands into the water in a cloud and the cloud went out and thinned and was gone. I watched that from the small house more times than I can tell you. It was the most careful thing I had ever seen anyone do. It still might be.
 
-When he spoke to me he got down. Not bent, down, on his knees in the grass, so that his face was where mine was. He looked then the way he looks now. I have looked for a difference, these four years, the way you look at someone you have not seen since you were small to find the person you remember, and I have not found one. He was not young then and he is no older now. He was the age the stone is.
+When he spoke to me he got down. Not bent, down, on his knees in the grass, so that his face was where mine was. He looked then the way he looks now. I have looked for a difference, these four years and a half, the way you look at someone you have not seen since you were small to find the person you remember, and I have not found one. He was not young then and he is no older now. He was the age the stone is.
 
 He gave me chips. Pieces of stone too small to be any use to him, broken off the edge of whatever he was setting, and he would put one in my hand, and close my hand on it with his, and go up. I kept them on the window of the small house in a row. By the end there were a good many. They were all the same grey, but no two were the same shape, and I knew which was which.
 
