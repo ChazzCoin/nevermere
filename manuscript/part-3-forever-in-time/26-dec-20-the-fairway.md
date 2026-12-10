@@ -175,7 +175,7 @@ look, the third of the day, and said, "Okay."
 
 "Okay."
 
-This is not a space. I said on the nineteenth that I had left the
+This is not a space. I said on the fifteenth that I had left the
 last one for her in this notebook, and I had. This is a thing that
 happened and I am writing it down.
 
