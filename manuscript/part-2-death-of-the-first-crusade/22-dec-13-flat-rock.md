@@ -171,8 +171,6 @@ said:
 
 "Take her. Go home. Don't stop."
 
-<!-- CANON? Van Buuren's words and his act (killing one of the men, handing Sophie over) follow the beat-out (plot/part-2:188-192; bible/factions.md:140-144, "the only time he shows his face"); the words are the drafter's. He is not named on the page: Clay does not know the name Van Buuren here (Clay's Abyss knows him as a name only, factions.md:140); the realization is scene 4's. -->
-
 ---
 
 Sophie.

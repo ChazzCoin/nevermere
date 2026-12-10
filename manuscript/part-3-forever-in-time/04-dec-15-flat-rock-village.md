@@ -302,15 +302,14 @@ put my thumb under the band and this time it came off.
 Here is what I knew before I opened it that I had not known on the
 fourth, and it is the whole of why I could.
 
-The hand on the tab. The block capitals I would know anywhere and
-had never seen attached to a wrist. I had seen the wrist on Friday,
-in a house I am not going to give you. The fifth man in the thing I
-built, the one who asked through Huron not to be met, the one whose
-name a boy from the Board had said on my boat on the second with no
-face to put to it: I had the face now, and it was old, and it was the
-face of a man a legend on my dock says cannot leave this water, and
-he had sent me a folder about my girlfriend on the fourth, in my
-hand, and I had carried it unopened for eleven days.
+The folder had come to me from the fifth man in the thing I built, the
+one who asked through Huron not to be met, the one whose name a boy
+from the Board had said on my boat on the second with no face to put
+to it, and on Friday, in a house I am not going to give you, I had
+been given the face. It was old, and it was the face of a man a legend
+on my dock says cannot leave this water, and he had sent me a folder
+about my girlfriend on the fourth, in my hand, and I had carried it
+unopened for eleven days.
 
 I knew whose it was. That is why I could open it.
 
