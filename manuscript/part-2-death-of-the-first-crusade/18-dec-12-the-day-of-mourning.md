@@ -61,9 +61,11 @@ and told Fake himself. I thought you'd want to know somebody had."
 I had been going to go. I want that on the page. I had the letter in
 my shirt and I had been going to go to the hospital first, before
 anything, before the names, and sit with Fake and say the thing I
-had not said the night before, and a Board vice president in a
-dinner jacket had done it for me at eight o'clock while I was reading
-a letter in a wardrobe, and he had done it right, Page said, he had
+had not said the night before, and a Board vice president had done
+it for me at eight o'clock while I was reading a letter in a
+wardrobe, and in my head he was still in the dinner jacket he had
+worn on Saturday, because that is the last way I had seen him and I
+had not been to a place since where a man wears a coat, and he had done it right, Page said, he had
 sat an hour, and Fake had asked him where his keys were.
 
 I did not go to the hospital on Thursday either. I am putting it in
