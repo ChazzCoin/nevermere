@@ -26,33 +26,22 @@ why. Whitney did not sing.
 
 The Pinkers were at the dock.
 
-I will give them to you once and not again tonight, because they
-were exactly what they had been at the stadium: two to a door, the
+They were exactly what they had been at the stadium: two to a door, the
 long grey coats, beside the Board's men in the shorter grey, taking
 nothing, reading faces. A launch off the point with its light going
 bow to stern down the line of boats coming in. I did not count the
-men. I was not going to spend the Ball counting the furniture. I am
-recording that I chose not to.
-
-(Flag: *I chose not to count.* The only night I made that choice.)
+men. I was not going to spend the Ball counting the furniture. It
+is the only night I made that choice.
 
 ---
 
-I tied the Fon Brun at the Club dock myself — not badly; I want
-that on the page against what comes later — and I came round to
+I tied the Fon Brun at the Club dock myself, not badly, and I came
+round to
 her side and she put her shoes on in the boat, sitting, one hand
 on my shoulder, and stood up in them, and was for the first time
 in three years nearly my height.
 
 We went up the dock between the lanterns.
-
-I have given you six days of a boy who flags things. He is going
-to flag things again before this entry is done, more than he ever
-has. But he is not going to flag the walk up the Club dock with
-Lamar Artare on his arm, because I was there, and I am the only one
-who was, and I am not going to let the investigation have it.
-
-So.
 
 ---
 
@@ -68,11 +57,11 @@ seen the time before — the line of her jaw with the hair up off it,
 the long tendon at the side of her neck, the one bare shoulder where
 the coat had slipped — so that going up that dock was like being
 handed the same girl eleven times and finding her new eleven times,
-and I have not, Joel, in a year of trying, been able to make that
-sound like less than it was.
+and I have not, in a year of trying, been able to make that sound
+like less than it was.
 
 The whole Park was on that dock and I did not see one of them. I
-want to be exact. I know they were there because I have been told
+know they were there because I have been told
 since who was there, and I believe it, but in the memory I have
 there is a dock and a girl and lanterns, and the lake lying black
 behind her with every light in Nevermere laid on it like something
@@ -80,8 +69,8 @@ spilled, and the long white face of the Club coming down to meet
 her, and that is all. That is the frame. There is nobody else in
 it.
 
-She was not from here. I have told you that. I have made a flag out
-of it and put it on a shelf and been a boy about it for a week. On
+She was not from here. I had made a flag out of it and put it on a
+shelf and been a boy about it for a week. On
 the Club dock on the seventh of December it was the plainest thing
 about her and the best. Everything on that dock had been born
 inside the wall and been walking up to that door since it could
@@ -94,9 +83,6 @@ that dock in white like she had built it, and I was on her arm, and
 the Park made room for her the way the lantern path makes room for
 Pete, without looking to see who it was making room for.
 
-I have one more and then I am going to stop, and I am not going to
-take it back.
-
 At the top of the dock, where the stair goes up to the doors, she
 stopped, and I thought it was the shoes. It was not the shoes. She
 turned round, with her back to the Club and the lit doors and the
@@ -108,15 +94,11 @@ said, "Alright," to herself, not to me, and turned, and we went in.
 
 I was the luckiest man on the water. I knew it going up those
 steps. I am writing it down on a cold morning a year on, knowing
-what I know, and I am telling you, brother, I was not wrong about
-that. I was not wrong.
+what I know, and I was not wrong about that. I was not wrong.
 
 ---
 
-Inside, the Ball.
-
-I will give you the room, because you are going to need it later,
-and because it is the last room in the first week.
+Inside, the Ball. The room, because you are going to need it later.
 
 The ballroom runs the length of the water face, with the columns
 outside and the windows between them, so that the whole lake side
@@ -139,9 +121,7 @@ and have not smelled since without stopping where I stand.
 And at the far end, on the low dais under the biggest of the gilt
 squares, the long table.
 
-I am going to call it the top table because that is what the Park
-calls it, and I am going to tell you who sat at it, because the
-notebook is for that. The old women. Not the mothers — the mothers
+The Park calls it the top table. The old women. Not the mothers — the mothers
 sit with their daughters until the walk — the *old* women, the ones
 the mothers stand up for, eleven of them in black and dark green
 with their hands in their laps, and among them, at the center, in
@@ -153,11 +133,8 @@ And beside her, in white, Sophie.
 
 ---
 
-I want to give you Sophie at the top table plainly, because I have
-given you Sophie on a hill and Sophie in a cafe and both times she
-was alone, and this was the first time I had seen her placed.
-
-She was placed. Not seated — placed, the way you put a thing where
+I had seen Sophie on a hill and Sophie in a cafe, and both times she
+was alone. This was the first time I had seen her placed. Not seated — placed, the way you put a thing where
 it goes. At her aunt's right hand, at the center of the top table,
 under the biggest square of gilt in the ceiling, among eleven old
 women none of whom was looking at her and all of whom, I would
@@ -173,23 +150,15 @@ the smile for three people and I was not getting it across a
 ballroom. She lifted her chin, a quarter inch. *You came.* I lifted
 mine. *You said every senior girl.* She looked away first, back to
 the room, and that was Sophie at the Ball, the whole of what passed
-between us all night, and I am recording it so you will have it
-when I cannot give you the rest.
-
-(Flag: *the top table. Her aunt's right hand. The old women knew
-where she was.* Six old people at a brazier knew her name. Eleven
-old women at the top of the Ball knew her place. I have two rooms
-now in which the old of this Park know the girl from the hill and I do not
-know why, and I am putting them in the same drawer and closing it,
-because the band had started.)
+between us all night. Six old people at a brazier knew her name.
+Eleven old women at the top of the Ball knew her place. Two rooms
+now in which the old of this Park knew the girl from the hill, and
+I did not know why, and I put them in the same drawer and closed
+it, because the band had started.
 
 ---
 
 The band started on a chord.
-
-I am going to tell you about the chord because I did not understand
-it on Saturday and I am not sure I understand it now, and that is
-the kind of thing this notebook is for.
 
 The Club has a piano older than the building and a band that comes
 every year from somewhere and plays the same opening, and the
@@ -206,27 +175,21 @@ your hand goes to a rail. I saw it. I thought: *she always lands
 there.* When Whitney sings coming up the canal, with no words in
 it, that is the note she comes to rest on, and I had known that
 for ten years without knowing I knew it until a piano in a
-candlelit room played it on purpose.
-
-(Flag: *the chord, and Whitney's mouth.* It goes with the bowl
-standing up early: the drawer for things a room knows before it is
-told.)
+candlelit room played it on purpose. It goes in the drawer with the
+bowl standing up early: things a room knows before it is told.
 
 ---
 
 The first dance is before the walk. It is for everyone; the walk is
 for the girls. We danced.
 
-I am going to give it to you, and I am going to give it to you
-long, and I am not going to apologize at the end of it.
-
 She put her hand on my shoulder where my mother's hem showed and
 her other hand in mine and we went out onto the pale wood under the
 gilt, with the candles going on the glass and the lake black behind
 the glass, and she danced the way she had come up the dock — inside
 the dress, straight, as though the cloth were water and she were
-the thing the water went down — and I am not a dancer, Joel, I am a
-boy who holds on, and I held on, and she moved us. She always moved
+the thing the water went down — and I am not a dancer, I am a boy
+who holds on, and I held on, and she moved us. She always moved
 us. I have never once led her anywhere and I have told myself for
 three years I did.
 
@@ -259,9 +222,8 @@ I have had that face in front of me every night since. It is the
 one I keep. It is not the one from the rock or the one from the
 channel; it is this one, lit from under, with nothing in it but me.
 
-That is the dance. I said I would give it to you long and I have,
-and I said I would not take it back and I am not. I was happy. I
-loved her. On the seventh of December in a candlelit room with a
+That is the dance. I am not taking it back. I was happy. I loved
+her. On the seventh of December in a candlelit room with a
 star over my head I was the luckiest man on the water and I knew
 it, and I am leaving that sentence exactly where it fell, because
 it is true, and because the next thing is not.
@@ -277,11 +239,9 @@ stopped room does with its eyes. And the floor, with the dancers
 standing still on it instead of moving, had a pattern in it I had
 been dancing on my whole life and never seen, pale wood on paler,
 going out from the center under the star in a shape I am not going
-to try to draw for you tonight. I will draw it. Not tonight.
-
-(Flag: *the floor, when the music stops.* Boxed, and the box
-underlined, and I am going to leave it there because a woman at
-the top table had stood up, and the walk was beginning.)
+to try to draw for you tonight. I will draw it. Not tonight,
+because a woman at the top table had stood up, and the walk was
+beginning.
 
 ---
 

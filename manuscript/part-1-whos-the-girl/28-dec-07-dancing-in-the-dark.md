@@ -4,13 +4,8 @@
 
 ---
 
-Joel.
-
-I have to tell you about the boathouse.
-
-I have put it off for four scenes and a month, and I am going to do
-it now the way I did the Captive Mind, slowly, with the room first,
-because the room is the only part of it I can do slowly.
+The boathouse. I have put it off for four scenes and a month. The
+room first, because the room is the only part of it I can do slowly.
 
 ---
 
@@ -43,9 +38,9 @@ that.
 
 ---
 
-We went down the stair together. I had her hand.
+We went down the stair together. I had Mar's hand.
 
-I want that plain, because of what comes after it. The last time I
+The last time I
 had her hand was the stone stair down to the boathouse at a few minutes past midnight on the eighth of December
 by the clock and the seventh by the Park, which does not change
 the day until you have slept. I had her hand on the stair. I had
@@ -72,8 +67,7 @@ minute. There is her, and then there is Ron saying my name.
 Ron does not say my name.
 
 Ron Zanaty has stood at the edge of every room I have been in
-since the eighth grade, with the earphones in and nothing in them,
-and in all that time I can count on one hand the times he has said my name without
+since the eighth grade, and in all that time I can count on one hand the times he has said my name without
 being spoken to first. He watches. He was the only one of us in
 that boathouse to *see*, because he had not come down the stair to
 be in the dark; he had come down to watch four hundred people be in
@@ -131,8 +125,7 @@ not going anywhere. I had my hand on his neck under the jaw where
 you put a hand, and there was nothing
 under my fingers, and the nothing was cold, and I knew, on my knees
 on the planks with Fake's wrong lighter going a foot above us, two
-things at once, and I am going to give them to you in the order
-they came.
+things at once.
 
 He had been dead for hours.
 
@@ -147,10 +140,8 @@ cold through the walk and the names and the first dance and the
 second, under the floor I was dancing on, under the star, the whole
 fucking time I was the luckiest man on the water. That is the order
 of it. I danced on him. I am not going to dress that. I am going to
-leave it there in the words it came in.
-
-(Flag: *cold. Hours.* He did not die at the dark. He died in the
-day. Boxed. I am going to need this and I do not want it.)
+leave it there in the words it came in. He did not die at the dark.
+He died in the day. I am going to need that and I do not want it.
 
 ---
 
@@ -244,10 +235,8 @@ sentences for two days as though it were a game, and the last one
 had just been said over a dead boy by the Vice President of the
 Board, in a dinner jacket, breathing through his mouth, and it was
 word for word, and I was on a floor, and the count was finished.
-
-(Flag: *unprecedented.* Fisher, the boathouse, the eighth by the
-clock. Her word. The last of them. I have nothing to put under this
-flag. I have put the flag down and I am sitting beside it.)
+Her word. The last of them. I have nothing to put under it. I have
+set it down and I am sitting beside it.
 
 ---
 
@@ -261,10 +250,8 @@ I said — I was on the floor and I said it up at the nearest grey
 coat — "Where are you taking him," and the coat did not stop and
 did not look down and did not answer, and nobody in that room knew,
 and nobody in that room asked again, and I have asked since and I
-have not been told.
-
-(Flag: *where they take everybody.* Second time. The first was a
-Monday, on a deck, and I did not know then either.)
+have not been told. Where they take everybody: the second time I had
+not known. The first was a Monday, on a deck.
 
 The launch went off the dock without a light on it. The stereo on
 the other boat had stopped at some point; I did not hear it stop.
@@ -277,14 +264,10 @@ send people home.
 
 That is where I am going to leave it, Joel. On the floor.
 
-The next hours are arithmetic:
-who went in what boat, and when, and who did not. I am going to
-give you the arithmetic, every number of it, because the arithmetic
-is the chain and I have promised you the chain. But it is the
-second week's arithmetic. It belongs to the entry after this one,
-and that entry is going to be a different kind of entry, written
-by a different kind of boy, and I am not going to start it on this
-page.
+The next hours are arithmetic: who went in what boat, and when, and
+who did not. That is the second week's arithmetic. It belongs to the
+entry after this one, and that entry is going to be a different kind
+of entry, written by a different kind of boy.
 
 This page is the first week, and the first week ends on the oiled
 planks of a boathouse with the lights just come on, with Rachel
@@ -295,14 +278,13 @@ nothing in his ears, and Fake with a lighter that was nobody's
 still burning in his hand because nobody had told him he could put
 it out.
 
-I have flagged what I saw and I have left the flags alone, most of
-them, the way I promised. There is a name in me from the back of
+There is a name in me from the back of
 a room that I have written once tonight as a drunk boy said it and
 am not going to write again as my own. There is a girl who was
 against my neck and then was not. There is a boy on a floor who
 had a thing to tell me and told the planks instead.
 
-That is the first week, brother.
+That is the first week.
 
 I was the luckiest man on the water. I am leaving that where it
 fell too.

@@ -4,12 +4,8 @@
 
 ---
 
-The walk, then. The girls.
-
-I am going to give it to you the way the Park gives it, which is
-without explanation, because nobody in Laurel Park has ever
-explained the walk to anybody and I am not going to be the first.
-You stand at the sides of the room. The floor is cleared. A woman
+The walk, then. The girls. Nobody in Laurel Park has ever explained
+the walk to anybody, and I am not going to be the first. You stand at the sides of the room. The floor is cleared. A woman
 at the top table stands, and she is never the same woman two years
 running and she is never young, and she says nothing — there is no
 speech, there has never been a speech — and the first girl comes
@@ -39,8 +35,7 @@ you in two years.
 
 Rachel walked alone.
 
-I want to be exact about that, because I am going to have to be
-exact about everything from here. Rachel Snyder came through the
+Rachel Snyder came through the
 doors in white with nobody behind her, and walked the floor to the
 top table with nobody behind her, and stopped, and the old women
 looked at her — and I will tell you that the room, which does not
@@ -54,8 +49,7 @@ old women with her chin up and her hands at her sides and let them
 look at a Snyder with no Snyders behind her, and then she turned,
 and walked back, and did not run.
 
-I have never been prouder of anyone. I am putting that on the page
-because it is true.
+I have never been prouder of anyone.
 
 ---
 
@@ -71,9 +65,8 @@ the floor to the top table.
 
 Nobody behind her.
 
-Two girls in one night. I have told you about the first and I am
-not going to tell you about the second the same way, because the
-second was mine and the room did not do the thing it had done for
+Two girls in one night. I am not going to tell you about the
+second the same way, because the second was mine and the room did not do the thing it had done for
 Rachel. It did not know to. Whatever that room knew about the
 Snyders, it had known for years, and it did not need telling.
 Lamar's — I did not know what stood behind Lamar, or did not. I
@@ -82,10 +75,8 @@ had a girl in my bed for three years whose family was a name on a
 boat and a suite in my house, and I had never once asked her who
 would stand behind her at the Ball, and she walked the floor alone
 with her chin exactly where Rachel's had been, and the old women
-looked at her, and Lamar turned, and walked back, and did not look at me on the way.
-
-(Flag: *two girls walked alone. I had only ever thought about one
-of them.* The flag is on me. They are all on me tonight.)
+looked at her, and Lamar turned, and walked back, and did not look at me on the way. I had only ever thought about one
+of them. That is on me. They are all on me tonight.
 
 ---
 
@@ -134,7 +125,7 @@ open it until she is home. She did not look at her mother. She
 looked at Ron, who was standing where he always stands, at the
 edge of things, with the earphones in, and Ron took one out.
 
-I am recording that. I do not know what drawer.
+I do not know what drawer that goes in.
 
 The other three names I knew and am not going to give you; they
 have their own volumes. Not Rachel. Not Lamar. I noticed the two
@@ -144,9 +135,7 @@ who were not read, and the rule is that I write what I noticed.
 
 Then the Ball went back to being a Ball, and I went to the back of
 the room, because that is where the boys go after the walk, and
-that is where it happened, and I am going to give it to you slowly
-now, because it is the last thing in this entry that I understood
-at the time, and I did not understand it.
+that is where it happened.
 
 The back of the Club ballroom is where the windows stop and the
 bar begins, and it is dark the way the top of the room is light,
@@ -175,9 +164,6 @@ telling a story.
 
 ---
 
-I am going to give you the story as he told it. I have promised you
-I record what was said.
-
 He was talking to two other boys, not to us, and he was leaning on
 the bar with the glass going, and he said — I am cleaning up the
 order, not the words —
@@ -205,8 +191,8 @@ I caught it the way you catch a glass that has gone off a table —
 without deciding to, with the hand that was nearest, and then
 standing there holding it and not knowing why your hand moved.
 
-I want to be exact about what I caught, Joel, because I have been
-inexact about it since and the inexactness has cost me.
+What I caught, Joel, I have been inexact about since, and the
+inexactness has cost me.
 
 I did not catch a fact. I had had coffee with her on Friday. I knew the hill. I knew the back of the room; I had put
 her there myself, in this notebook, in the second entry — *the
@@ -225,19 +211,14 @@ score.
 That is what I caught. The shape of my own sentence in somebody
 else's mouth, pointed at somebody else.
 
-I did not do anything with it. I want that plain. I stood at the
-back of the Ball with a glass in my hand and the shape in my chest
-and I did not turn it over, because I did not know yet that it was
-a thing you could turn over. I put it where I put things. I have
-told you I built a shelf for Lamar's name. This did not go on the
-shelf. It is not hers. It went somewhere I had not built yet, and I
-have been building it since.
-
-(Flag: *the name, eighth grade, the fall, the back of the
-room.* A drunk boy's love story. I am recording that I caught it,
-and that I did not know what I had caught, and that the question
-it left in me was not *who is she* — I knew who she was; I had her
-number in my coat — but *who else in that room caught it.*)
+I did not do anything with it. I stood at the back of the Ball with
+a glass in my hand and the shape in my chest and I did not turn it
+over, because I did not know yet that it was a thing you could turn
+over. It did not go on the shelf I had built for Lamar's name. It
+is not hers. It went somewhere I had not built yet, and I have been
+building it since. The question it left in me was not *who is she*;
+I knew who she was; I had her number in my coat. It was *who else in
+that room caught it.*
 
 ---
 
@@ -247,8 +228,7 @@ The top table was empty at the center. Eve Laswell's chair and the
 one at her right hand, both pushed in, both neat, while the ten
 old women round them had not moved. I had not seen them go. The
 walk had been twenty minutes before. They had been there for the
-names and they were not there for the story, and I am recording
-that I looked, and that is all I am recording about it.
+names and they were not there for the story. I looked. That is all.
 
 The two boys were laughing. The boy was laughing. Nobody at the
 back of the room had heard anything but a drunk boy in love.
@@ -258,8 +238,7 @@ Lamar had heard it.
 I know because her glass stopped. She had been drinking and she was
 not, and the glass was at the height of her collarbone and stayed
 there, and she did not look at the boy and she did not look at me.
-I do not know what she heard. I have told you the flags are all on
-me tonight and this one is too: I had a girl against my side who
+I do not know what she heard. This one is on me too: I had a girl against my side who
 had stopped moving at a name, and I had a shape in my chest from
 the same name, and I did not put the two together, because I was
 seventeen and happy and the band was playing and she said, into my
@@ -267,9 +246,8 @@ shoulder, a second later, "Dance with me," and I did.
 
 ---
 
-We danced again. I am not going to give you that one. It was good
-and it was ordinary and I have the first one, and the first one is
-the one I keep.
+We danced again. It was good and it was ordinary and I have the
+first one, and the first one is the one I keep.
 
 The band played until midnight. At midnight the chord came a third
 time, held, and the room stopped, and the oldest woman stood at the
