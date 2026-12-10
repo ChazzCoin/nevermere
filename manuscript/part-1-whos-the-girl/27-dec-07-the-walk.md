@@ -215,8 +215,7 @@ standing there holding it and not knowing why your hand moved.
 I want to be exact about what I caught, Joel, because I have been
 inexact about it since and the inexactness has cost me.
 
-I did not catch a fact. I had had coffee with Sophie Laswell on
-Friday. I knew the hill. I knew the back of the room; I had put
+I did not catch a fact. I had had coffee with her on Friday. I knew the hill. I knew the back of the room; I had put
 her there myself, in this notebook, in the second entry — *the
 quiet one in the back of every room she has ever been in* — and
 thought I was describing her. What I caught was a *shape*. A boy
@@ -227,7 +226,8 @@ fall. Nobody knew from where. The one thing that did not belong.*
 I had said it about men on a train. He said it about a girl, and
 he said it with his glass going and his whole face soft, and he
 said it about the girl who had sat across a brazier from me
-twenty-four hours before and told me I could stop keeping score.
+thirty hours before, near enough, and told me I could stop keeping
+score.
 
 That is what I caught. The shape of my own sentence in somebody
 else's mouth, pointed at somebody else.
@@ -240,7 +240,7 @@ told you I built a shelf for Lamar's name. This did not go on the
 shelf. It is not hers. It went somewhere I had not built yet, and I
 have been building it since.
 
-(Flag: *Sophie Laswell, eighth grade, the fall, the back of the
+(Flag: *the name, eighth grade, the fall, the back of the
 room.* A drunk boy's love story. I am recording that I caught it,
 and that I did not know what I had caught, and that the question
 it left in me was not *who is she* — I knew who she was; I had her

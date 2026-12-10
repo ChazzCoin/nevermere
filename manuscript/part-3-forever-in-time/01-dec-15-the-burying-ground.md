@@ -35,8 +35,8 @@ eyes open, and there were three of them.
 
 <!-- CANON? The Board buries on Sundays, in one burying ground inside Laurel Park reached up the Limerock past the school water; R1 §42 fixes which three are buried Dec 15 (Lamar, Whitney, Mrs. Smith), and no file gives the rest of Nevermere's funeral mechanics or where "they take everybody" (Ep 2, Ep 8). -->
 
-I asked you on the second where they take everybody, and again on
-the eighth. Here it is. You go up the Limerock past the school water
+I asked you on the second where they take everybody, and on the
+seventh, and again on the eighth. Here it is. You go up the Limerock past the school water
 and you keep going, past the last dock you have ever had a reason to
 tie at, and the willows give out, and the Park's ground comes up on
 the right in a long grass slope with a stone wall around it that is
