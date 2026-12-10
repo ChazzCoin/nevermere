@@ -6,16 +6,14 @@
 
 Joel.
 
-I have been writing toward this one for a week and pretending to
-you that I was not, and you have let me, and I am going to stop
-pretending now, in the first line, so that the rest of the entry
-does not have to carry it.
+I have been writing toward this one for a week and pretending I was
+not. I am going to stop pretending in the first line, so that the
+rest of the entry does not have to carry it.
 
 I kissed her. On a golf course. In the dark, in December, above
 the place where I caught a grey boat a week before to the day
-with her in the bottom of it. I am giving you the fact first, the
-way I gave you the wall, so that we can read it together and I do
-not have to sneak up on it.
+with her in the bottom of it. The fact first, so that I do not have
+to sneak up on it.
 
 Now the evening, in order.
 
@@ -73,16 +71,15 @@ there.
 
 From the top of the first rise you can see the Park.
 
-I am going to give you that once. Across the lake, the whole of it:
-the Limerock's mile, lit, both banks, a street of lanterns laid on
-black water with the willows bare over them, and the school on its
-hill lit, and the wall, Joel. The wall from across the water with
-the lanterns under it, a hundred feet of dark stone with a line of
-small lights at its foot the way you put candles at the foot of a
-thing in a church, and I stood on a golf course in Flat Rock with
-my hands in my coat and understood that I had never once seen the
-Park from outside with its lights on, because I had always been
-inside it, being the light.
+Across the lake, the whole of it: the Limerock's mile, lit, both
+banks, a street of lanterns laid on black water with the willows bare
+over them, and the school on its hill lit, and the wall. The wall from
+across the water with the lanterns under it, a hundred feet of dark
+stone with a line of small lights at its foot the way you put candles
+at the foot of a thing in a church, and I stood on a golf course in
+Flat Rock with my hands in my coat and understood that I had never
+once seen the Park from outside with its lights on, because I had
+always been inside it, being the light.
 
 She gave it the half-beat. I watched her do it from a yard away in
 the dark, the head turning toward the wall across the water and
@@ -102,11 +99,10 @@ yard off and did not shiver. Page and Billy were a shape at the edge
 of the range. And then the others were forty yards off and further,
 and nobody had said a word about it, and the air did the thing.
 
-I have told you a dozen times in this notebook what the thing is and
-I have never once told you what it is, because I did not know, and
-on Friday night I knew what it was and did not have the word, and the
-not having the word was the last thing between us, and I knew that
-too.
+I have called it the thing a dozen times in this notebook and never
+said what it is, because I did not know, and on Friday night I knew
+what it was and did not have the word, and the not having the word
+was the last thing between us.
 
 Quieter. The lake behind us and the town behind that and a thousand
 lanterns across the water and all of it a room away, the way it has
@@ -115,8 +111,8 @@ already looking at me.
 
 ---
 
-I am going to try to give you her, once, the way I gave you Lamar
-in the first week, and fail differently.
+Her, once, and I am going to fail at it differently than I failed at
+Lamar in the first week.
 
 A small girl in a buttoned coat on a brown hill in the dark with the
 lights of a city on her face from across a mile of water, and her
@@ -132,10 +128,8 @@ calling it quiet.
 
 I am sorry, Joel. That is not investigation.
 
-I am not going to try again. I have tried again at every one of these
-for three weeks and the trying again was the cowardice, and I am
-leaving the sentence where it fell, because it is true, and because
-I have had eleven months and it is still the best I have.
+I am not going to try again. The trying again was the cowardice. I
+have had eleven months and it is still the best I have.
 
 ---
 
@@ -144,8 +138,8 @@ cold. Frost. The brown grass. The lake behind us, iron under
 everything. And her, under the cold and the wool of the coat: chalk,
 and the burnt-sweet thing from a room with a maroon lamp, and under
 both of them the thing I have had since the fifth and have no word
-for, and that I have put in a column with no heading, and that I am
-now going to tell you is not a smell. It is the way a place smells
+for, and that I have put in a column with no heading, and that is
+not a smell. It is the way a place smells
 when you have come back to it. That is the closest I can get. She
 smelled like coming back to a place.
 
@@ -165,38 +159,34 @@ and I had stopped reaching for the shelf, and I kissed her.
 
 ---
 
-I am going to give you that plainly and once.
-
 Cold. Her mouth was cold, the way her hands had been on my step, the
 way the ring is cold, and then it was not. Her hands came out of her
-pockets and one of them found the chain at my neck through my coat
-and held it there, flat, the way she had put her hand flat on
-Whitney's stone to feel whether it was warm, and the other did not
-go anywhere; it stayed at her side with the wrapping showing under
-the sleeve. She did not close her eyes. I know because I did not
-close mine, and I am recording that neither of us did, and I am not
-reading it. It was not long. It was long enough that the lights
-across the water had time to be there the whole time, and I knew
-they were, and they were a room away.
+pockets and one of them found the chain at my neck through my coat and
+held it there, flat, the way she had put her hand flat on Whitney's
+stone to feel whether it was warm, and the other did not go anywhere;
+it stayed at her side with the wrapping showing under the sleeve. She
+did not close her eyes. I know because I did not close mine, and I am
+not reading that. It was not long. It was long enough that the lights
+across the water had time to be there the whole time, and I knew they
+were, and they were a room away.
 
 Then she stepped back the half step, and looked at me, the short
 look, the third of the day, and said, "Okay."
 
 "Okay."
 
-(Flag: nothing. There is no flag. I told you on the nineteenth that
-I had left the last space for her in this notebook, and I had, and
-this is not a space. This is a thing that happened and I am writing
-it down.)
+This is not a space. I said on the nineteenth that I had left the
+last one for her in this notebook, and I had. This is a thing that
+happened and I am writing it down.
 
 ---
 
-Now the other thing, because it is the other thing, and the kiss is
-not the entry. The kiss is what the boy did. This is what he knew.
+The kiss is not the entry. The kiss is what the boy did. This is what
+he knew.
 
 I had thought I knew what she was.
 
-Hear me. I had been told. An old man in a door at the head of a cove
+I had been told. An old man in a door at the head of a cove
 had said *the girl is Sophie Laswell* and *she is the thing they are
 here for*, and I had carried her across water and put her on a step
 and lost her and walked a quarter mile of stone to get her back, and
@@ -218,8 +208,8 @@ that together we were going to be —
 
 I had a word. I had it on the Fairway and I have it now and I am
 not going to write it. It is a big word and the boy did not earn it.
-He felt it. I am recording that he felt it, and that it frightened
-him more than Bishop had, and that he did not step back.
+He felt it. It frightened him more than Bishop had, and he did not
+step back.
 
 She knew I knew. She watched me know it, the way she had watched me
 draw a line in my front room with a coat in my hands, and let me do
@@ -233,8 +223,8 @@ her anything, and I was not going to spend it on a hill.
 
 "Okay," I said.
 
-(Flag: *tomorrow.* Under *not today*. The column has a heading now.
-It is the first one of hers I have been given and I did not take it.)
+*Tomorrow.* Under *not today*. The column has a heading now. It is
+the first one of hers I have been given and I did not take it.
 
 ---
 
@@ -247,24 +237,23 @@ and we went down to them.
 
 I did not go home. I did not have one.
 
-I am going to give you the end of the twentieth in the order it came
-and I am going to keep most of it, the way I kept the channel in the
-first week, because some things I cannot investigate and keep at the
-same time and this one I mean to keep.
+The end of the twentieth, in the order it came, and I am keeping most
+of it, the way I kept the channel in the first week: some things I
+cannot investigate and keep at the same time, and this one I mean to
+keep.
 
 South Cove, past the Snyder dock dark, to where the houses stop and
 the pine comes down to the water. The leaning pine. The cut stair
 with its iron rail worn smooth by a hand I had never thought about,
 and that I thought about on Friday, going up it behind her in the
 dark with her boots on the stone above me and her hand coming back
-once for mine on the steep part, cold, sure, and I took it, and I am
-recording that I thought of the other stair, and that it did not
-hurt the way it had on the nineteenth, and that I noticed that it did
-not, and that I am not reading it.
+once for mine on the steep part, cold, sure, and I took it, and I
+thought of the other stair, and it did not hurt the way it had on the
+nineteenth, and I noticed that it did not, and I am not reading it.
 
 The window. From below, maroon. Up close, a lamp.
 
-Her room, which you have, from the fifth: the lamp, the low bed
+Her room, from the fifth: the lamp, the low bed
 against the rock, the chalk wall. I did not try to read the wall. I
 sat on the edge of her bed in my coat with my father's boots on her
 warm stone floor and looked at a wall of chalk I could have read in
@@ -277,23 +266,21 @@ off me the way Rachel had on the eleventh, one sleeve and then the
 other, and hung it on the one chair, with the earphones in the
 pocket, and I let her.
 
-I am not giving you the rest of the room. It is the hour I am
-keeping. I will tell you that I slept, the second night in a row,
-and that I had not slept two nights in a row since the twelfth,
-and that I woke once in the dark with the music still going and the
-ring warm and her back against my chest the way another back had
+The rest of the room is the hour I am keeping. I slept, the second
+night in a row, and I had not slept two nights in a row since the
+twelfth, and I woke once in the dark with the music still going and
+the ring warm and her back against my chest the way another back had
 been in another room on the second of December with a different sun
-coming, and that I lay there and had the two of them side by side
-in my head, the two rooms, and that for the first time in this
-notebook I did not do anything with it because there was nothing to
-do. They were two rooms. One of them I had been in and one of them I
-was in.
+coming, and I lay there and had the two of them side by side in my
+head, the two rooms, and for the first time in this notebook I did not
+do anything with it because there was nothing to do. They were two
+rooms. One of them I had been in and one of them I was in.
 
 I went back to sleep.
 
 ---
 
-That is the twentieth, brother.
+That is the twentieth.
 
 A Friday funeral. A fourth cut with its cloth on, and I was wrong by
 one. Four lines from an old man at a wall. A canal of lanterns going

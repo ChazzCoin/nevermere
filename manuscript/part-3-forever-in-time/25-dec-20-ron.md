@@ -4,40 +4,35 @@
 
 ---
 
-Joel.
-
-Short. I have earned the right to say that about a scene and I am
-using it here, because Ron would have wanted it short, because Ron
-never once, in all the years I had him, took up more of a room than
+Short, because Ron would have wanted it short, because Ron never
+once, in all the years I had him, took up more of a room than
 the corner he was standing in.
 
 ---
 
-The building. I gave it to you once, on the tenth, and said I would
-not give you the smell again, and I am keeping to that. A long low
-grey thing with its feet in the lake and four slips, two of them
-with launches in and their lights off. The side door, the one I went
-through on the morning of the eleventh to stand outside Fake's room
-for twenty minutes and not go in. I went through it on Friday with Matt
-ahead of me, and I let the corridor through my nose once at the door,
-and it was the same corridor, sharp over something and iron under
-both, and I did not turn my face from it this time. I am recording
-that. It is the only piece of investigation in this entry and it is
+The building. A long low grey thing with its feet in the lake and four
+slips, two of them with launches in and their lights off. The side
+door, the one I went through on the morning of the eleventh to stand
+outside Fake's room for twenty minutes and not go in. I went through
+it on Friday with Matt ahead of me, and I let the corridor through my
+nose once at the door, and it was the same corridor, sharp over
+something and iron under both, and I did not turn my face from it this
+time. It is the only piece of investigation in this entry and it is
 not one.
 
 Six days.
 
-I want the number on the page by itself, because it is mine. Ron
+The number by itself, because it is mine. Ron
 Zanaty lay in a bed in that building from the night of the eleventh to
 the afternoon of the twentieth with a hole in him and his earphones in
 my coat, and I went once. The fourteenth. I sat an hour with Fake and
 then I stood in Ron's door and did not go in, because there was
-nothing to go in for, I told you, and I went home. Not the Sunday,
-when I buried the girl he had loved from a corner and said to you
-*there is no place at a graveside for a corner* and went home and did
+nothing to go in for, I said, and I went home. Not the Sunday, when
+I buried the girl he had loved from a corner and wrote *there is no
+place at a graveside for a corner* and went home and did
 not go to the corner. I put *I did not go* on this page three days
 running and then *I went* once, and stood in a door, and I am not
-going to name it a third way. I am going to give you the number. Six.
+going to name it a third way. The number is six.
 
 ---
 
@@ -55,13 +50,12 @@ The door was open. Hospital doors are. I stood in it.
 
 ---
 
-I am going to give you the room after. That is what I have; I was
-told so on my dock and it was true. Not the killing. I was a mile
+The room after. That is what I have. Not the killing: I was a mile
 away on my own dock with my hand in my coat when it was done, and
-nobody I have asked saw anyone, and I have asked, and I am going to
-give you the one thing I was told and then stop asking on this page:
-a woman in white went in with a tray at four, the nurse said, and
-came out without it, and nobody knew her, and nobody knows her now.
+nobody I have asked saw anyone, and I have asked. The one thing I was
+told, and then I stop asking on this page: a woman in white went in
+with a tray at four, the nurse said, and came out without it, and
+nobody knew her, and nobody knows her now.
 
 That is the whole of it. A tray. I have a column for the things
 nobody on this water saw, and it is longer than the column for the
@@ -69,7 +63,7 @@ things they did, and I put the tray at the bottom of it and I am not
 going to read it for you, because there is nothing under it to read.
 They came for him because of what he told me on a street with my
 hand inside him, and they came quietly, the way they do, and that is
-what the ETA is, Joel, and I have known what it is since a gutter on
+what the ETA is, and I have known what it is since a gutter on
 the eleventh and I knew it again in a door on the twentieth, and
 knowing it twice did not make it smaller.
 
@@ -82,8 +76,8 @@ it, turned a little toward the window, which gave onto the lake and
 the lights coming on across it on the Park side, one and then three,
 being tried. His eyes shut. His hair wrong, combed by someone who had
 not known how he wore it. Nothing else. I did not look for anything
-else and I am not going to pretend to you that I looked and am
-withholding it. I did not look. I had put my hand on Fake's chest
+else and I am not going to pretend that I looked and am withholding
+it. I did not look. I had put my hand on Fake's chest
 because I was told where, and on Ron's stomach because Kennedy told
 me where, and nobody told me on Friday, and I stood in the door with
 my hands at my sides the way I had stood on English Lane, and I have
@@ -103,12 +97,11 @@ was never in the face. It was in the corner, listening, and the
 corner was empty.
 
 His mother had been and gone, or had not come. I was not told and I
-did not ask, and I am not giving you a woman I did not see.
+did not ask, and I am not going to invent a woman I did not see.
 
 ---
 
-Here is what I did, and it is the only thing I did, and then I am
-going to go.
+The only thing I did.
 
 I took the earphones out of my coat.
 
@@ -139,24 +132,23 @@ I put them on the table. I meant to. I put them down on the table
 by the bed where a cup was, and I looked at them there with the cord
 over the edge, and I picked them up again.
 
-I am not going to tell you why. I know why. I am going to tell you
-that I put them back in my coat, and that they are in the drawer of
-this desk, where I told you on the eleventh they were, and that I
-have taken them out while writing this and put them back, and that
-there is nothing in them, and that I am going to leave it there.
+I am not going to tell you why. I know why. I put them back in my
+coat. They are in the drawer of this desk, where I said on the
+eleventh they were, and I have taken them out while writing this and
+put them back, and there is nothing in them, and I am going to leave
+it there.
 
 ---
 
 Fake.
 
-One thing, through a door, because Matt was still standing in it
-when I came back down the corridor, and because it is Fake's and I
-owe him a line.
+One thing, through a door, because it is Fake's and I owe him a
+line.
 
 He was awake. Propped, grey, thinner, with a shape under the sheet
 on the right side that was not the shape of him, and he saw me in
 the door past Matt's shoulder and his hand came off the sheet and
-reached, Joel, across six feet of hospital air, the way Fake reaches,
+reached, across six feet of hospital air, the way Fake reaches,
 too close from a bed, and I went and let him have my wrist. That is
 three on the eleventh and one on the twentieth, and the fourth was Fake.
 
@@ -183,9 +175,8 @@ I'm not missing the Walk for a hole."
 "Then carry me." Which is Fake. Which is the whole of Fake, in a bed,
 ten days from a bullet, with his father in the ground and his best
 friend dead down a corridor, planning to be carried to a party so he
-would not be left out of it. I said yes. I am recording that I said
-yes to a thing I had no idea how to do, and that we will get to it,
-and that it is one of the few promises in this notebook I know the
+would not be left out of it. I said yes to a thing I had no idea how
+to do, and it is one of the few promises in this notebook I know the
 end of.
 
 ---
@@ -209,8 +200,8 @@ shot her, and told them he was done, through me, and they heard him.
 They always hear. That is the thing about them. I have no earphones
 to explain it with.
 
-Goodnight, brother. There is one more and it is the one I have been
-trying not to want for a week, and I am going to go and want it.
+There is one more, and it is the one I have been trying not to want
+for a week.
 
 ---
 

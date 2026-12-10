@@ -10,9 +10,7 @@ Joel.
 
 I slept.
 
-I am putting that first because it is the first thing that happened
-on the twentieth and because I have made you carry the other number
-for a week. Four hours, on a floor in Valley Hill, with my back
+Four hours, on a floor in Valley Hill, with my back
 against a wall and a girl's hand in mine until one of us moved, and
 I do not know which. When I woke the hand was gone and there was a
 blanket over me that I had not put there and the lamps were out and
@@ -21,17 +19,13 @@ chest and did not know what day it was.
 
 Friday. The twentieth. A week to the day.
 
-I am not going to say since what. You know since what. I counted
-it, lying on a stranger's floor, before I counted anything else,
-and I did not like that I had, and I got up.
+I counted it, lying on a stranger's floor, before I counted anything
+else, and I did not like that I had, and I got up.
 
 ---
 
-The Board buries on Sundays.
-
-I gave you that on the fifteenth as a thing I had not known. Here
-is the next thing I did not know, and I had it by Friday noon,
-standing on the same slope: the Board buries on Sundays unless it
+The Board buries on Sundays. That was the fifteenth's lesson.
+Friday's, on the same slope: the Board buries on Sundays unless it
 has a reason, and then it buries when it likes.
 
 It buried on a Friday.
@@ -41,11 +35,8 @@ could stand on a cold hill in the morning and hang its lanterns by
 dark. Nobody said so. Nobody had to. I did the arithmetic the way I
 do, and the arithmetic was: *they wanted them down before the Walk*.
 Not out of cruelty. Out of the thing the Board has instead of
-cruelty, which is a calendar.
-
-(Flag: *a Friday.* Beside *Sundays*. I have two of the Board's rules
-now that turned out to be the Board's habits, and I am starting a
-column for them, and I know how that goes.)
+cruelty, which is a calendar. Two of the Board's rules now that had
+turned out to be the Board's habits.
 
 ---
 
@@ -54,9 +45,8 @@ The water.
 Across the lake from the Hill in the grey, the long way again, the
 farm boats and the Pinker hulls and Dash's six and Evan's, a flotilla
 going to a funeral at a walking pace with nobody talking in it. No
-wall for an hour. Then the wall. I have told you what the wall does
-to me coming up out of the dark and I am not going to tell you
-again, except that on Friday I watched her instead of it.
+wall for an hour. Then the wall. On Friday I watched her instead of
+it.
 
 She was in my boat. In the cabin door, where everyone stands, with
 her coat buttoned again against the water and her wrists wrapped
@@ -68,22 +58,20 @@ turned round and looked at me watching her do it.
 Not the long look. A short one. *I know you saw that.* And then she
 looked at the water.
 
-I am not reading it. I am telling you it is the first time she has
-ever let me see her see me, and that I have put it in the column,
-and that the column is a page and a half.
+It is the first time she has ever let me see her see me. Into the
+column, which is a page and a half.
 
 ---
 
 The slope.
 
-I gave it to you on Sunday, so I am not going to give it again: the
-Limerock past the school water, the last dock, the willows giving
+The Limerock past the school water, the last dock, the willows giving
 out, the grass going up on the right inside a wall that is not *the*
 wall. The same thousand people, or near enough, in the same dark
 coats on the same cold grass, five days later, so that I had the two
 Sundays in my head at once and could not keep them apart.
 
-Here is the difference, and it is the whole of the morning.
+The difference is the whole of the morning.
 
 On Sunday there was a fourth cut open at the end of the new row,
 with its cloth on, *for nobody yet*. I wrote that down and I
@@ -111,8 +99,8 @@ Mr. Fisher. Tuesday, under my window.
 Willason Pinker. Tuesday, on my dock, in the same wave as Mr. Fisher
 and before him, and carried into my boathouse by his brother.
 
-I want you to hear the Board put its own man before the Pinker, and
-the Pinkers not remark on it, standing in a line at the third cut
+The Board put its own man before the Pinker, and the Pinkers did not
+remark on it, standing in a line at the third cut
 with their coats open and their faces doing weather. I remarked on
 it. Nobody else on that slope did, and that is a fact about this
 water I had been standing on top of for seventeen years, and it was
@@ -141,8 +129,7 @@ those two beside each other. They go.
 
 The first box had nobody.
 
-I want you to have that exactly the way I had it, because I had it
-on Sunday too, and on Sunday I was on the other side of it.
+I had it on Sunday too, and on Sunday I was on the other side of it.
 
 A box at the front of a crescent of a thousand people, and the
 square of grass in front of it *empty*. No mother. No father. No
@@ -159,7 +146,7 @@ Across the trampled grass in front of a thousand people to the
 front of a box with a stranger in it and stood there. And Sophie
 came with me.
 
-Beside me. I am recording the preposition. Not a step behind and a
+Beside me. Not a step behind and a
 half step left, where she had stood for Lamar, where I could feel
 her and not see her. *Beside*. Her shoulder an inch off mine in the
 cold, where I could see her without turning, and she did not look
@@ -174,31 +161,29 @@ Matt a step behind her, bare-headed. Then the Pinkers moved, the
 whole line, a yard, so that the yard of grass the Park had left
 them was between them and the Park and not between them and us.
 
-That is who stood for Simone Westgrey. I am giving you the whole
-roster because she would have counted it.
+That is who stood for Simone Westgrey. The whole roster, because she
+would have counted it.
 
 ---
 
 I carried.
 
-I want that on the page beside Sunday, where I let six boys I
-command carry a girl I had loved to a hole and did not help. On
-Friday I took a corner. Pete took the one across from me, and Mr.
-Taylor the one behind him, who had taken her shoulders on a shore
-in the dark, and Juztin the fourth, who had not known her, and did it
-because it was a thing to do with his hands on a morning when his
-brother was in the next box.
+Set that beside Sunday, where I let six boys I command carry a girl I
+had loved to a hole and did not help. On Friday I took a corner. Pete
+took the one across from me, and Mr. Taylor the one behind him, who
+had taken her shoulders on a shore in the dark, and Juztin the fourth,
+who had not known her, and did it because it was a thing to do with
+his hands on a morning when his brother was in the next box.
 
-She did not weigh anything. That is the sentence I have and I am
-not going to improve on it. I carried her forty feet on Monday and I
+She did not weigh anything. I carried her forty feet on Monday and I
 carried her forty feet on Friday and the second forty was lighter
 than the first, and I have thought about that for eleven months and
 I have nothing to tell you about it.
 
 The green cloth came off the earth. The earth went in. I did not
 look away. I had looked away on Sunday from the lid and I did not
-look away on Friday from the clay going onto the lid, and I am
-recording the difference and I am not reading it.
+look away on Friday from the clay going onto the lid, and I am not
+reading the difference.
 
 ---
 
@@ -210,20 +195,17 @@ grass stops and the stone starts, an old man in grey, with his hands
 folded, standing the way the Pinkers stand on his slab, as if the
 morning had been arranged and he was waiting for the rest of it.
 
-Nobody looked at him. I want to be careful with that sentence,
-because it is the sentence this water is made of. A thousand people
-on a slope, and the one man every one of them had heard of all their
-lives and none of them had seen, standing in plain sight at the top
-of it with the wall at his back, and not one head turned. Not
-because they did not see him. Because the Park has arranged, over a
-hundred years, not to. I have told you what Sophie can do in a
-crowd. I watched a thousand people do it to him instead.
+Nobody looked at him. That is the sentence this water is made of. A
+thousand people on a slope, and the one man every one of them had
+heard of all their lives and none of them had seen, standing in plain
+sight at the top of it with the wall at his back, and not one head
+turned. Not because they did not see him. Because the Park has
+arranged, over a hundred years, not to. I have watched Sophie do it in
+a crowd. I watched a thousand people do it to him instead.
 
-I looked. I had been in his door. I had the right.
-
-(Flag: *the Park does not see Mr. Panorama.* Beside *my eye went
-past her. Twice.* I am not drawing the line. It is drawn. I am
-telling you I can see it.)
+I looked. I had been in his door. I had the right. The Park does not
+see Mr. Panorama. That goes beside *my eye went past her. Twice.* I
+am not drawing the line. It is drawn.
 
 ---
 
@@ -234,7 +216,7 @@ where she was, with Rachel, and I understood that she was not
 going to walk up to that man with a thousand people going past, and
 that it was not fear, and I did not ask her what it was.
 
-Four lines. You know the rule.
+Four lines.
 
 ---
 
@@ -258,8 +240,7 @@ that he does that. That he has everyone's.
 
 The second.
 
-I am going to give you his face first, because I had read it wrong
-on the thirteenth and I want you to have the correction.
+His face first, because I had read it wrong on the thirteenth.
 
 In his door at the head of Panorama Cove I had seen a man who had
 stopped remarking on weather, and I had read the stillness as a man
@@ -315,8 +296,7 @@ the gate where nobody was.
 
 That was all. He went along the wall with his hands behind his back
 like a man walking a garden, and nobody on the slope watched him go,
-and I did, and at the gate he was not there, and I have stopped
-flagging that.
+and I did, and at the gate he was not there.
 
 ---
 
@@ -341,8 +321,7 @@ down ahead of us to hang its lanterns, and the fourth cut at the end
 of the row had its cloth on in the wind, and I did not look at it
 going past, and I was wrong by one.
 
-Goodnight, brother. The dock is next, and a sentence I am going to
-make you wait for, because I had to.
+The dock is next, and a sentence I had to wait for.
 
 ---
 
