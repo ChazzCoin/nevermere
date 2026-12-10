@@ -215,7 +215,7 @@ place has been waiting for, I had the sentence —
 
 I have just read that back. The dock did not do any of it. I did. I
 am leaving it so you can see how far I got before I noticed, which
-was further than I would have got on Wednesday and not as far as I
+was further than I would get by the eleventh and not as far as I
 would have got on the first.
 
 Rachel —

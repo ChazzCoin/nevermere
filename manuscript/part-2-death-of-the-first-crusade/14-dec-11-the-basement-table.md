@@ -182,7 +182,7 @@ to give it twice.
 
 The superintendent's daughter, which in our Park means something
 and did not mean anything to her at the bottom of the stairs; she looked like a girl who had come across the
-lake alone in the dark on the third day after and had been told at
+lake alone in the dark on the fourth day after and had been told at
 the boathouse door that this was a meeting, and had come down
 anyway.
 

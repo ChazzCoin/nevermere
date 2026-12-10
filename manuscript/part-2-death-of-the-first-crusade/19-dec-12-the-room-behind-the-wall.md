@@ -133,26 +133,25 @@ Whitney's was different. I want that on the page exactly as it was.
 Every other box I opened that afternoon was years deep, the paper
 going yellow at the back. Whitney Taylor's family had its box like
 the others, deeds and boats and a marriage, and then Whitney's own
-folder inside it, and Whitney's folder had one sheet in it, and the sheet
-had a date at the top in the last week of November, this November,
-three weeks before she died, and the date was not in my father's hand
-and not in my mother's.
+folder inside it, and Whitney's folder had one sheet in it, and the
+sheet had her name at the top in my father's capitals and no date and
+nothing under the name.
 
-I read that sentence back. I have read it back for two nights. A date
-written in that room six months after the two people who kept it were
-in the ground, by a hand I did not know.
+I read that back. I have read it back for two nights. One sheet, for
+one girl, with nothing on it, in a room where every other person on
+this water had a page.
 
 I did not understand it on Thursday. I do not understand it tonight.
-I am recording that somebody had been in my parents' room since May,
-and had written one date on one sheet for one girl, and nothing else,
-no word, no line, and that I put it back exactly where it was and
-shut the box and stood in a two-foot room and could not breathe for a
-while.
+I am recording that my father had started a page on Whitney Taylor
+and had written nothing on it, and that I put it back exactly where
+it was and shut the box and stood in a two-foot room and could not
+breathe for a while.
 
-(Flag: *Whitney's sheet.* The date. The hand. I have put this flag by
-itself on a page with nothing else on it, and I am turning the page.)
+(Flag: *Whitney's sheet.* Her name and nothing. I have put this flag
+by itself on a page with nothing else on it, and I am turning the
+page.)
 
-<!-- CANON? Whitney's file (Q12.7 a): unlike the others, one sheet dated late November 2002 in a hand that is neither parent's, so somebody has kept the room since May 9. The post-mortem trail (whitney-taylor.md:23-25) is the canon; the unknown hand is the drafter's and is left unexplained for the Week 3 read-through. Cut to an undated sheet if the lead wants no second mystery. -->
+<!-- CANON? Whitney's file (Q12.7, as ruled under #101 / ruling 64 extended): one undated sheet in the father's hand with her name and nothing under it. The dated sheet in an unknown hand (somebody keeping the room since May 9) was cut: no unowned plant. The post-mortem trail (whitney-taylor.md:23-25) is the canon and is not touched here. -->
 
 ---
 
