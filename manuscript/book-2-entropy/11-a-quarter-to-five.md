@@ -30,7 +30,7 @@ You were already on the slope with your arms round him. I had never seen you do 
 
 A boy standing still in the cold with his hands open wants them held before he wants a word said to him. I learned that a long way from this water, in a war, and that is the fifteenth chapter's and not this one's. On your dock on the Tuesday I only did it. I held his hands and let him look at me, and his face gave way in a manner it had not for you, and I will leave his face where you left it.
 
-You were watching me. I saw you, past his shoulder. Something came into your face that had not been in it in three years, a question, and I would guess the question was where, because that is the question I would have asked, watching a girl do that. I gave it no answer on the dock. I am answering it now, as far as the fifteenth chapter will let me. Somebody taught me. You were right about that.
+You were watching me. I saw you, past his shoulder. Something came into your face that had not been in it in three years, a question, and I would guess the question was where, because that is the question I would have asked, watching a girl do that. I gave it no answer on the dock. I am answering it now, as far as I can here. Somebody taught me. You were right about that.
 
 ---
 
@@ -128,7 +128,7 @@ Mr. Wittle at seven, off the Board's launch, down the corridor like a man who ha
 
 He looked at me.
 
-A short look, and I gave him back one the same length. I will tell you what I saw in his. He looked at me as a man looks at a piece of work when he knows the trade it was done in. Not surprise. Recognition. What he was, that night, I had no notion, and I did not ask myself, because I had one boy behind a door and another gone home with a sling and you with your hands clean beside me, and that was all I had room for. In that corridor he was a tall man who looked at me and knew, and said his word to you, and went.
+A short look, and I gave him back one the same length. What I saw in his was a man looking at a piece of work when he knows the trade it was done in. Not surprise. Recognition. What he was, that night, I had no notion, and I did not ask myself, because I had one boy behind a door and another gone home with a sling and you with your hands clean beside me, and that was all I had room for. In that corridor he was a tall man who looked at me and knew, and said his word to you, and went.
 
 ---
 

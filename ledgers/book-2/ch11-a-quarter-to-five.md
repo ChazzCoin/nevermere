@@ -203,3 +203,45 @@ manuscript/part-2-death-of-the-first-crusade/15-dec-11-the-door.md 0
 manuscript/part-2-death-of-the-first-crusade/16-dec-11-the-room-over-the-canal.md 1
    X X looked at X
 ```
+
+Second rerun after the pointer fix (11:33 "as far as I can here"; four pointers remain) and one generic reword (11:131):
+
+```
+manuscript/part-2-death-of-the-first-crusade/09-dec-10-the-smith-house.md 0
+manuscript/part-2-death-of-the-first-crusade/10-dec-10-the-dock-at-dusk.md 29
+   X arm out you're going
+   X it went through outside
+   X kennedy you're going to
+   X said let them X
+   arm out you're going to
+   at X it went through
+   at X kennedy you're going
+   be fine look at X
+   don't let X move X
+   fine look at X kennedy
+   going to be fine look
+   harder than that don't let
+   it there harder than that
+   it went through outside of
+   keep it there harder than
+   kennedy you're going to be
+   let X move X hand
+   look at X it went
+   look at X kennedy you're
+   of X arm out you're
+   out you're going to be
+   outside of X arm out
+   than that don't let X
+   that don't let X move
+   there harder than that don't
+   through outside of X arm
+   to be fine look at
+   went through outside of X
+   you're going to be fine
+manuscript/part-2-death-of-the-first-crusade/11-dec-10-the-hospital.md 1
+   X said where's pete nobody
+manuscript/part-2-death-of-the-first-crusade/12-dec-10-the-count.md 0
+manuscript/part-2-death-of-the-first-crusade/13-dec-11-english-lane.md 0
+manuscript/part-2-death-of-the-first-crusade/15-dec-11-the-door.md 0
+manuscript/part-2-death-of-the-first-crusade/16-dec-11-the-room-over-the-canal.md 0
+```
