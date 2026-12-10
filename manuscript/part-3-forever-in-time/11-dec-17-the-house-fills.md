@@ -85,6 +85,8 @@ some hour in the night and had not said how, and who stood at the
 boathouse door with his hands in his pockets and his eyes on the
 willows. He is sixteen, Joel. I am recording that he is sixteen.
 
+<!-- CANON? Huron is sixteen; characters/supporting.md:15 gives no age. Texture; it also sets the Bunker's under-sixteen cutoff below. -->
+
 *The kitchen.* Kennedy, in Rachel's sweater still, making coffee for
 people who had not asked, which was Whitney's job, and I saw her
 know it was Whitney's job while she did it. Matt beside her in long
@@ -226,8 +228,7 @@ not need more.
 Nobody said anything. That was the answer.
 
 "They've been killing this water for six weeks to find her. They
-killed my parents in May for her, I think, though nobody has told me
-so in words. They have taken one of us already and given him back
+have taken one of us already and given him back
 changed, and they have a man in a chair across the lake who told me
 to my face they are not a boat. They are here. They will come here.
 And when they come, nobody in this house gives her up. Not for me.
