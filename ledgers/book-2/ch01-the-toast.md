@@ -1,7 +1,7 @@
 # Book 2, chapter 1 — *The Toast* — continuity sheet
 
 Drafted 2026-12-10 by the lead (benchmark chapter for the Book 2 voice). File `manuscript/book-2-entropy/01-the-toast.md`.
-Prose words: 4371. CANON? flags: 3. Joel references: 0 (must stay 0; she does not address him).
+Prose words: 4189. CANON? flags: 3. Joel references: 0 (must stay 0; she does not address him).
 
 ## Confession at the center
 She had decided, before the toast on Dec 1, to leave Clay that morning with a packed bag, and could not.
@@ -47,3 +47,8 @@ dawn (bedroom: ring, clasp, "wait", the hand) → Dec 2 dawn (kitchen, balcony, 
 ## Open
 - Whether the "I was going to take it" admission belongs in ch 1 or should be held for ch 6.
 - Her claims that Clay said aloud two things Book 1 has only in the journal (the hour he would not apologize for; the metronome line). Acceptable as her memory; flag if Chazz prefers she not echo journal lines.
+
+## Revision (2026-12-10, lead, per files/R1-ch1-review.md and ruling 34)
+Reopens fixed: (1) sleep order now matches p1/04:183-187: she performs the real sleep while Clay is awake, he sleeps after, "Marmar" comes then; the sheet's "did not sleep" stands. (2) The clasp line is hers again at the close; the italic quote is now exact (p1/04:129-130). (3) "a man you have never met and will" → "a man you had not yet met". (4) Journal echoes cut to two deliberate, slightly wrong ones (the clock for the metronome; "closing a book" removed, "not tonight" added instead); invented aloud-speech (Pete/boathouse, the hour to the dark, "another living person") removed. (5) Clay is "the other half of what I was sent here to find", never the thing itself.
+Notes taken: deferrals cut from 13 to 4 (the room, the first sentence, the ring's chapter, the closing summary); May 9 leak vaguer ("a room I had no business in"); bag CANON? reconciled with p2/08:80-86; the channel now doubles "Not tonight" (p1/03:126-150) as her exit not taken turned inside out, with the tiller going slack after it; date line off the page; "three winters" trimmed to one, the dam is "three summers before"; Arcadia named, not "the boy in his sister's coat".
+Prose words after revision: 4189.
