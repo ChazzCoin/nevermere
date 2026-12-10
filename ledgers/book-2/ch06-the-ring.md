@@ -148,3 +148,49 @@ east-room window and writing-table sentences, "nothing of mine in it", "with eve
 mine", "stopped at the dresser", "I have thought about that more than", "going to tell you why", "never once in three years", "not for ... not
 for", "could not do the clasp" (narration only), "in front of a woman", "in front of a card", "the room they made me" in narration (dialogue
 kept), "in the room with my name on it". Prose words after: 4066.
+
+## Ruling 72a: the five-gram run, pasted (ruling 72's normalised check; the reviewer cannot run it)
+Run against p2/08, p1/04, p1/12, p2/17.
+Before (hits per Book 1 file, first run): p2/08 41, p1/04 6, p1/12 5, p2/17 28 (80).
+After (the run as it stands at this commit, every surviving hit listed):
+```
+manuscript/part-2-death-of-the-first-crusade/08-dec-09-the-artare-suite.md 8
+   X name on it X
+   has X name on it
+   in front of X X
+   in room they made X
+   it has X name on
+   one night before X stopped
+   sleep in room they made
+   to sleep in room they
+manuscript/part-1-whos-the-girl/04-dec-01-bedroom.md 2
+   X mother took it off
+   mother took it off X
+manuscript/part-1-whos-the-girl/12-dec-03-the-suite.md 3
+   X said no sir it
+   has X name on it
+   it has X name on
+manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 21
+   X could not hear from
+   X hand over it said
+   X mother took it off
+   X neck at table closed
+   at table closed X hand
+   closed X hand over it
+   could not hear from door
+   hand over it said something
+   in room they made X
+   it off X neck at
+   it said something X could
+   mother took it off X
+   neck at table closed X
+   off X neck at table
+   over it said something X
+   said something X could not
+   something X could not hear
+   table closed X hand over
+   to tell X to wait
+   took it off X neck
+   wrong to tell X to
+```
+Every surviving hit is a quoted line: "It has my name on it" (p2/08, p1/12), "I want to sleep in the room they made me. One night. Before" (p2/08), "No sir" (p1/12), the letter sentence given verbatim and "your mother took it off" (p2/17, p1/04).

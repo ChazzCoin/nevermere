@@ -114,3 +114,41 @@ foot of the bed → stop, before he comes up the stairs (ch 9's).
 - Ch 9 inherits: what the orders did to her; the Suite and the letter; "You're here" / "Where else" / "You smell like the boathouse" / "Zip me"
   (p1/25:139-175); the dancing over him; Hark at the Suite door; the small hours.
 - Ch 18 inherits: why the house had no before (ruling 71's cover paper).
+
+## Ruling 72a: the five-gram run, pasted (ruling 72's normalised check; the reviewer cannot run it)
+Run against p1/22, p1/24, p1/25, p1/28, p2/15, p2/23, p2/02, p3/04, p1/12.
+Before (hits per Book 1 file, first run): p1/22 10, p1/24 9, p1/25 16, p1/28 9, p2/15 5, p2/23 34, p2/02 6, p3/04 8, p1/12 0 (97).
+After (the run as it stands at this commit, every surviving hit listed):
+```
+manuscript/part-1-whos-the-girl/22-dec-06-the-dock.md 0
+manuscript/part-1-whos-the-girl/24-dec-06-honey-and-the-pot.md 0
+manuscript/part-1-whos-the-girl/25-dec-07-the-morning.md 0
+manuscript/part-1-whos-the-girl/28-dec-07-dancing-in-the-dark.md 0
+manuscript/part-2-death-of-the-first-crusade/15-dec-11-the-door.md 0
+manuscript/part-2-death-of-the-first-crusade/23-dec-13-the-front-room.md 20
+   X X could not have
+   X could not have X
+   X go into house come
+   X saw X go into
+   X was going to tell
+   come out of it X
+   could not have X told
+   go into house come out
+   going to tell X X
+   have X told by X
+   house come out of it
+   into house come out of
+   it X was going to
+   not have X told by
+   of it X was going
+   out of it X was
+   saw X go into house
+   tell X X could not
+   to tell X X could
+   was going to tell X
+manuscript/part-2-death-of-the-first-crusade/02-dec-08-the-red-bricks.md 0
+manuscript/part-3-forever-in-time/04-dec-15-flat-rock-village.md 0
+manuscript/part-1-whos-the-girl/12-dec-03-the-suite.md 1
+   not once in three years
+```
+Every surviving hit is inside the quoted Dec 13 sentence (p2/23:116-118), given verbatim as her own line.

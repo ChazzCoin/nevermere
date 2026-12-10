@@ -132,3 +132,27 @@ his coat; (9) Ch:55 three autumns; (10) the Wednesday-night asker cut altogether
   the lead wants ch 7 blind to the Saturday, those two and Ch:147 change and the chapter stands on the autumn alone.
 - Ch 9 inherits: the hour she made the thermos; the coat; the Dec 8 room (p2/04).
 - Ch 8 inherits: Arcadia's Wednesday-night following and what he kept; her back to him on the Friday as the last time she saw him on a dock.
+
+## Ruling 72a: the five-gram run, pasted (ruling 72's normalised check; the reviewer cannot run it)
+Run against p2/03, p1/22, p1/23, p1/24, p2/02, p1/16, p1/02, p1/21, p2/01, p1/18.
+Before (hits per Book 1 file, first run): p2/03 8, p1/22 5, p1/23 5, p1/24 9, p2/02 3, p1/16 3, p1/02 3, p1/21 6, p2/01 1, p1/18 3 (46), on the first rewrite; the pre-reopen draft was not run under ruling 72.
+After (the run as it stands at this commit, every surviving hit listed):
+```
+manuscript/part-2-death-of-the-first-crusade/03-dec-08-the-dock.md 0
+manuscript/part-1-whos-the-girl/22-dec-06-the-dock.md 0
+manuscript/part-1-whos-the-girl/23-dec-06-bridgewater.md 0
+manuscript/part-1-whos-the-girl/24-dec-06-honey-and-the-pot.md 6
+   X did not see X
+   did not see X again
+   go to bed mr president
+   not see X again that
+   said go to bed mr
+   see X again that night
+manuscript/part-2-death-of-the-first-crusade/02-dec-08-the-red-bricks.md 0
+manuscript/part-1-whos-the-girl/16-dec-04-the-night-run.md 0
+manuscript/part-1-whos-the-girl/02-dec-01-the-dock.md 0
+manuscript/part-1-whos-the-girl/21-dec-06-mondamin.md 0
+manuscript/part-2-death-of-the-first-crusade/01-dec-08-south-cove.md 0
+manuscript/part-1-whos-the-girl/18-dec-05-south-cove.md 0
+```
+Every surviving hit is the kept echo two ("You did not see me again that night", four grams) or the quoted "Go to bed, Mr. President" (two grams).
