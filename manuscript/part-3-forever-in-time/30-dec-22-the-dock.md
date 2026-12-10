@@ -175,10 +175,10 @@ fingers came off Pete's shoulder for one pass and touched mine, and
 went back, and that is a thing Rachel Snyder does not do without a
 reason, and I am not reading it.
 
-That is Lamar. That is the last of her on these pages, and the last
-of Mar, which is what I called her. I said it once,
-and she is in the ground on a slope inside the wall, and I was
-seventeen, and I am leaving all three sentences where they are.
+That is Lamar. That is the last of her on these pages. I said it
+once, and she is in the ground on a slope inside the wall, and I was
+seventeen, and I am leaving all three sentences where they are. Mar.
+Once more, and not again.
 
 ---
 

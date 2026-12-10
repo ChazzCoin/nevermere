@@ -99,8 +99,9 @@ was not the shelf being bare. It was that I had understood by the
 third sentence that if I spoke she would stop to answer me, and
 every stop was a thing she would have to start again, and I have
 watched her start things. So I pulled when I had to and otherwise I
-let her go. Close to her words, in her order, and not numbered the
-way his were. She was a foot away with a blanket over her knees.
+let her go. Close to her words, in her order, and not numbered. I
+numbered his because he was a man I had to hold at arm's length to
+hear. She was a foot away with a blanket over her knees.
 
 "The same stone," she said. "The same hundred feet of it through. I
 used to put my hand on it when I was small the way you put yours on
