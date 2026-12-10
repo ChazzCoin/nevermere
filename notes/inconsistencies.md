@@ -1693,6 +1693,23 @@ after the freeze* under Open (R1 §102); no scene file opened. The first
 two (the twins at the battery; "four men in no coats whom I knew by
 face") are the ones worth the writer's eye.
 
+### Ep 20 fold finds and the lead's freeze exceptions (R1 §107, ledger Q245)
+
+**Decided:** Q245's items go to *Known rough edges after the freeze*
+under Open (R1 §102); no scene file opened by a member. Worth the
+writer's eye: the fire-layer alive on the slope (`p3/24:130-132`)
+against Page's "Willason laid this fire" (Ep 21 `p3/30:136`).
+
+**Freeze exceptions, lead only:** before the PR the lead applies, in
+**one commit**, only fixes the earlier page or canon settles by grep
+in a minute (a number, a name, a day); anything needing judgment stays
+on the rough-edges list. Candidates so far: Ep 17 `11:222` "six weeks"
+(seven: Ep 15 `03:261`, Ep 2 `08:96-101`); Ep 17 `12:239-243` "two
+days" (three, to the twentieth); the fire-layer line once Ep 15 02
+settles who laid it. The commit is listed in the PR body; its fixes
+are struck from the rough-edges list when it lands. Amends R1 §102 for
+the lead only.
+
 ---
 
 ## Open
@@ -1702,6 +1719,10 @@ face") are the ones worth the writer's eye.
 Seams found after the prose froze at 6d34133. Not fixed in the draft
 (R1 §102); listed in the PR body for the writer's next pass. Later
 fold finds are added here.
+
+The lead may apply one-word fixes the earlier page settles by grep in a
+single commit before the PR (R1 §107); those are struck from this list
+when it lands.
 
 - **Ep 14, from ledger Q239 (keeper-2's fold; R1 §106):**
   - **Worth the writer's eye:** the twins stay with their battery all
@@ -1775,6 +1796,23 @@ fold finds are added here.
     (`p3/18:50-57`).
   - The twins' lantern lights the cellar party (`p3/18:94-95`) while
     the twins go with Kennedy (`p3/18:138`, `p3/20:22`).
+- **Ep 20, from ledger Q245 (keeper-2's fold; R1 §107):**
+  - **Worth the writer's eye:** "the Pinker who laid it on Sunday was
+    in a line on a slope with his brother in the ground"
+    (`p3/24:130-132`) has the Dec 15 fire-layer alive, while Ep 21
+    `p3/30:136` has Page say Willason (dead Dec 17) laid it; Ep 15
+    `p3/02:19-23` says only "one of the brothers".
+  - Mr. Bruce told the Board "on Wednesday night" (`p3/23:124-126`)
+    against Ep 18's leaving at nine (`p3/15:46-60`).
+  - No page carries the party from the hospital (`p3/24:247-250`) to
+    Flat Rock by seven in the Fon Brun (`p3/26:36-41`), which was left
+    at the Brun dock.
+  - Mr. Votolato's and Bishop's bodies are absent from a second day of
+    burials (the three boxes are Simone, Mr. Fisher, Willason; Ep 19
+    `p3/22:41-43`).
+  - "The Park has arranged, over a hundred years, not to" see Hark
+    (`p3/23:218-220`) against Hark embedded as Mr. Panorama from 1992
+    (`characters/hark.md`).
 
 ### Identity & cosmology
 
