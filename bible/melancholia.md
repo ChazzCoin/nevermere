@@ -182,9 +182,13 @@ page may say; no year of the Fall is written for 1998 (ruling 103, M2-2).
   the city, put on her by the women and kept under her dress; at the door she was told it was the one thing not to lose.
   It matches Clay's; how or why is not said in Movement II. She kept the ring hidden four years; the chain shows
   (p1/26:138-142), the ring never does.
-- **The passage (P-21).** Through the door alone and awake with the bag; the dark for a time she could not count; out of
-  a hole in a mountain on a cold autumn morning in 1998, thirteen. The hole is unplaced and she never went back. Never a
-  train, never Book 1's time machine, never a Flat Rock door or the fortress seam.
+- **The passage (P-21, amended by ruling 108, CANON? for Chazz).** In through the door under Melancholia, alone and awake
+  with the bag; the dark for a time she could not count. Out of the apparatus in the warm room under Flat Rock, which she
+  does not know or describe, and out by the vent through the rock wall: Clay's "hole in a mountain" (p3/29:85-88: "I came
+  out of this one"; `bible/objects.md` § The time-machine chamber, "Sophie's transfer-forward apparatus", "a vent leaving
+  through the rock wall"). Never the metal door, which opens to Clay's ring (Dec 11). Then a path up, with Eve at the top,
+  on a cold autumn morning in 1998, thirteen. Never a train. Rule 3 unchanged: no route, direction or distance for
+  Melancholia; the hole in the mountain is on the Nevermere end only. She never went back.
 - **Eve at the top of the path (P-22, P-23).** Eve waited at the top because she had come up that path herself, and knew
   the girl's name and the bag. In the first winter Eve tells her once, at a table, what she is. "Aunt" is true
   (p3/27:186-188). On the water the Laswell family is Eve alone: a name with papers and money, one woman and one girl; the
@@ -192,7 +196,8 @@ page may say; no year of the Fall is written for 1998 (ruling 103, M2-2).
   No other Laswells and no invented dead parents. Sophie never asks Eve about the tune.
 - **The room (P-24).** Built by Hark before she needed it, the deed the aunt's. She came into it in the first weeks (late
   1998) and lit the red-shaded lamp at the first dusk; it was lit every night until Dec 17, 2002. The chalk wall begun the
-  first winter. The floor's warmth unexplained; no reason given for the lamp's colour (ruling 79).
+  first winter; the chalk mark is Laurel's bird's foot, three lines from a point, which Sophie learned off her and put
+  on the wall when frightened: "something like *still here*" (p3/29:217-220; ruling 108, amending M2-12). The floor's warmth unexplained; no reason given for the lamp's colour (ruling 79).
 - **What the water told her (P-25).** In her first weeks Hark and Eve told her what the water remembered: one death a
   hundred years ago, the law of 1913 for a few months, the village and the stone named for her city, a track into the woods
   nobody rides. She says the one death was a lie because she was there for what it covered. No count of the dead of 1889.

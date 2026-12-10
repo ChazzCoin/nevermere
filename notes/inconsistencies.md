@@ -1856,6 +1856,19 @@ no further canon file.
 
 **Binds:** Book 3 ch 8-14; Book 2 ch 8's header and prose.
 
+### The passage out and the chalk mark amended to Book 1 (2026-12-10)
+
+**Resolved 2026-12-10 (R1 ruling 108; canon-editor; CANON? for Chazz):** `bible/melancholia.md` P-21 said the passage was
+never Book 1's time machine and the hole unplaced; Book 1 contradicts it (p3/29:85-88, "I came out of this one";
+`bible/objects.md:134-137`, "Sophie's transfer-forward apparatus", "a vent leaving through the rock wall"). Rewritten: in
+through the door under Melancholia; out of the apparatus in the warm room under Flat Rock, which she does not know or
+describe; out by the vent through the rock wall (Clay's "hole in a mountain"), never the metal door; a path up; Eve at the
+top. Rule 3 unchanged. M2-12 amended: the chalk mark is Laurel's bird's foot, "something like *still here*"
+(p3/29:217-220), no longer unexplained. `bible/objects.md` and `characters/sophie-laswell.md` already agree and are not
+edited. Also `characters/sophie-laswell.md:47` "daughter" softened (ruling 103, M2-10; d3dff8f).
+
+**Binds:** Book 3 ch 11 and 13; amends the Movement II entry above (P-21, M2-12).
+
 ---
 
 ## Open
