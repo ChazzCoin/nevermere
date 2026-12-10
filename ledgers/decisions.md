@@ -786,6 +786,96 @@ decided, this is where to look.
 - **Promoted to:** read-through (pending)
 - **Notes:** Q132-Q138 decided; the rest parked.
 
+### 2026-12-10 — Ruling 81: Ep 19 reopen (review #89), cuts only
+
+- **Category:** plot
+- **Decision:** Prose at 10,797 words. (1) `22:155-173` Sophie's "He was wrong." is cut. (2) `18:99-123` the quarry: Clay was told it at length on Dec 3 (Ep 3 `10:297-346`), inside the wall, as `bible/world.md:154` has it; "I have told you nothing about it" becomes a back-reference to that page and the CANON? comment goes. (3) `18:187-195` the Week 1 page he quotes is English Rock going up (Ep 3 `11-dec-03:43-64`), not under Flat Rock going down; quote it right. (4) `19:223` and `19:312-313` do not name Bishop as the one who killed his parents or sent the May men; ruling 76 holds the killers unknown; Clay may suspect in a clause but nobody tells him. (5) `19:283-284` (the two children in a contract and the court) cut; `19:270-272` "raised you inside it" cut: who Clay is comes from Sophie on Dec 21 (ruling 2). The eleven notes: Godrick is on the page (Ep 13 `24:50`); `20:27-29` is Lamar; Bishop's death stays implied; count slips fixed; ECHO markers added where the review names them. Re-review after.
+- **Why:** 19-D RULED holds Sophie silent on Bishop until Dec 21, and `19:331-336` in the same episode says so; ruling 76 holds the killers unknown; ruling 2 puts "who Clay is" on Dec 21.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose cuts pending in the Ep 19 lane; re-review
+- **Notes:** Settles no question in this ledger's `open-questions.md` (Ep 19 is not folded here). For the Ep 19 fold.
+
+### 2026-12-10 — Ruling 82: Claim files by name, never a folder
+
+- **Category:** process
+- **Decision:** Standards rule 14, from the manager's recommendation after the second folder-claim collision. Member cards' claim globs stay as the ceiling; the claim itself is the files.
+- **Why:** Two collisions from folder claims.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** Crew standards, rule 14 (commit 97cb2b2)
+- **Notes:** Process only.
+
+### 2026-12-10 — Ruling 83: Ep 11 and Ep 12 review notes left for the lead
+
+- **Category:** voice
+- **Decision:** Ep 11 note 5: Ron "allows everything / says mine too / puts his mother to bed before he sneaks out" stays as Ep 11 texture; the `13:387` callback "Ron mine too" is lightened at the read-through so it does not lean on a page the reader never had; no plant added earlier. Ep 11 note 6: the missing ECHO markers (`13:165-170` to Ep 3 `11:66`; `15:9-13`, `15:47`, `15:109` to Ep 2 `08:196-253`) are the read-through's, added to #100's list. Ep 12 note 5: `18:65` the vice president's dinner jacket at eight in the morning gets the one clause that makes it a Saturday image. Ep 12 note 6: ruling 64 extends to all three weeks. No unowned plants. The Whitney sheet in an unknown hand (`19:137-150`) takes the undated cut the drafter offered.
+- **Why:** A mystery no episode pays is debt, not texture.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** read-through (pending; item #100); one clause at Ep 12 `18:65`; the undated cut at Ep 12 `19:137-150`
+- **Notes:** Settles Q163 (Ep 11 notes 5 and 6; decided, parked for the read-through). The Ep 12 items belong to the Ep 12 fold.
+
+### 2026-12-10 — Ruling 84: Two Week 2 one-liners the fixer flagged, as their own item
+
+- **Category:** process
+- **Decision:** Ep 8 `03:217` "Wednesday" reads as Dec 4 where Dec 11 is meant: "by the eleventh" (the Nov-2003 writer may point forward; the reader must know where). Ep 11 `14:185` "the third day after" is the fourth (Arcadia died Dec 7). Plus the two Ep 12 lines of ruling 83.
+- **Why:** Arcadia died Sat Dec 7; Dec 11 is the fourth day after.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** Week 2 fixer's item #101 (prose pending)
+- **Notes:** Settles Q164. The ledgers carry the prose as written until the one-liner lands (`p2/14:185` still reads "third").
+
+### 2026-12-10 — Ruling 85: Ep 14 sheet (s2e07-dec-14.md), all ten CANON? accepted as drafted
+
+- **Category:** plot
+- **Decision:** Q2: what Clay gives the Machine on Dec 14 (the ETA, Bishop in the Oust, "Mr. Panorama is a man I have met", his parents' room) stands; what he keeps (Sophie, Ron's name, the drawn line) stands. The keeper's fold (#98) greps Ep 15-21 for any line that has the Machine ignorant of those four things and flags it; the Week 3 line changes, not Dec 14. Q3: the door's weak point stands (one cold square, a boat battery and a coil, slow, no sound, no light, and the ring did not move; the door knowing the difference between being opened and being made to is the point). Q4: the door is open to the Abyss at the end of Dec 14 (spine END-STATE) while the current holds; the keeper reconciles against the door lines in Ep 15-17 (17-B both bunkers) and flags drift, Week 3 wins. Q7: the funerals are decided at the read-through (#100) with Ep 15's opening on the other screen (if Ep 15 has Clay hear of Sunday's burials on Dec 15, Dec 14 stays silent; if Ep 15 assumes he knew, Graham gets "the Board's burying them tomorrow" in `26` and the Dec 14 knowledge row gains it). Q11: the Pinkerton at Ron's door stands and is owned (Pinkerton Law is the Board's, `world.md:189`; the Board watches the wounded boy; Ep 20 may use it or let it stand as the Board's habit, no payoff owed). Q8, Q9, Q10 belong to Week 3 as drafted; the fold checks them. Q13: the twins in the tunnels since twelve stand (14-B A). Q14: the VOTOLATO box and the ARTARE folder unopened: the read-through confirms Week 3 opens them or has Clay say by Dec 21 that he never did.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** keeper's Ep 14 fold (#98); read-through (#100)
+- **Notes:** Touches Ep 11: "Ron's name" is among what Clay keeps from the Machine, and on the Dec 11 page he tells nobody what Ron said (K-1211-13, -14). The open vault door at the end of Dec 14 is read against Ep 11's open door with Evan at it (Q158, Q166). Settles no question in this ledger's `open-questions.md` (Ep 14 is not folded here).
+
+### 2026-12-10 — Ruling 86: Ep 10 drift (keeper fold f867590), reopened for the fixer
+
+- **Category:** process
+- **Decision:** Earlier pages win. Q149 `p2/12:36-38` (Ron's earphones): Ep 7 `28:84-103` has both out at the Ball and one out at `22:91`, `23:172`, `27:142`; recast the "never once in company" line to what is true (rarely, and never both for long), and the s2e03 sheet's "first time in company" with it. Q150 `p2/09:167` Arcadia is a sophomore (ruling 14; Ep 7 `28:213-215`), not seventeen. Q151.1 `p2/12:42-43` the kitchen that went still was the Snyders' (`p2/01:326-340`), not the Smiths' at the Bricks. Q151.4 `p2/12:157-158` Rachel's "third Okay in three days": she has said it once (`p2/02:362`); the kitchen Okay was Clay's; make the count true or drop it. Q151.8 the boats left at the Smith dock at dusk (`p2/10:111-114`) and used that night (`p2/12:167`, `p2/12:205`): one clause fetches them, and Fake's boat joins the dusk list or is said to be elsewhere. Riders from re-review #102: `s2e06-dec-13.md:202` marks "Not you ... stop being true" cut, like `:196` and `:198`; Ep 13 `24:70` "The ones who did this" gets the word that ties it to tonight's dead, not the parents. Parked for #100: Q151.3 (eyes open, `p2/12:218` against `09:26-44`), Q151.5 (sun at seven against grey all day), the small counts (brother ~3 days dead at `p2/12:131` and `09:272`; "five nights" `11:190`; Tuesday school unremarked; "The Abyss ... not tonight" `12:179-180` though Ep 4 told it), and Ep 11 `15:259` "Saturday" on the Pinkers' lips (editor's note c). CANON? Q146 (the Smith house), Q147 (the hospital), Q148 (Pete alone) accepted as drafted.
+- **Why:** Earlier pages win.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** the fixer's reopen of the Ep 10 lane; read-through (#100) for the parked items
+- **Notes:** Settles Q146, Q147, Q148 (accepted), Q149 and Q150 (decided; recast), Q151 (decided in part: items 1, 4, 8 reopened; items 3, 5 and the small counts parked). The Ep 11 `15:259` "Saturday" item is carried at Q162 item 15, parked for the read-through.
+
+### 2026-12-10 — Ruling 87: Ron's burial: Sunday morning, Dec 22, the Board's day, off the page
+
+- **Category:** plot
+- **Decision:** Ep 15 made Sunday the Board's day and Ep 20 showed its one exception; Ron takes the rule. The nine are on the slope that morning, and Clay gives it in one paragraph at the top of the Dec 22 dock scene, not as a scene: he has given Joel the slope twice (Dec 15, Dec 20) and says he will not give it a third time. The dock follows the burial the same day; Ron's story on the dock is one of the stories of the dead. The Dec 22 scene budget stays as the spine rules it (the dock ~2,300, the coda under 400); no sixth scene. The earphones are not in the box: they are in Clay's coat on Sophie's chair and in his desk drawer in Nov 2003 (Ep 11, Ep 20 bind).
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** Ep 21's Dec 22 scene (pending)
+- **Notes:** Binds Ep 11's earphones: in Clay's coat pocket at the door and in the boathouse (`p2/15:92`, `p2/15:359-360`) and "in the drawer of this desk" in Nov 2003 (`p2/13:379-380`); K-1211-15; FS-56. Ep 11 holds. Settles no question in this ledger.
+
+### 2026-12-10 — Ruling 88: Ep 20 sheet (s3e06-dec-20.md): nine CANON? accepted as drafted
+
+- **Category:** plot
+- **Decision:** Accepted: the Friday burials as the Board's exception, Mr. Bruce reads, Hark's words at Simone's grave, Park Walk eve lanterns, the Trust's men on the repairs, Matt tells Clay, the woman in white with a tray, the Bunker opened Dec 20 with the eleven sent home, the first night at Sophie's. Writer questions: Q4 Hark's commission stays bare (cut Clay's paragraph after the third line, six lines; the frame waits for the coda, ruling 28). Q5 the theme never known holds into Ep 21. Q6 at most one cuss a day. Q7 the kiss after dark stands. Q8 Fake carried is a plant Ep 21 pays: Fake reaches the Walk and the dock, how is the drafter's. Q9 Juztin at Simone's corner stands. Q10 "Tomorrow" stays. Q11 the Q4 cut comes first; if the prose is still over 10,000, trim the Bunker passage (`26:30-62`), do not cut it: the Ep 18 echo needs the Bunker opened. One contradiction to fix with the review's lines: `25-dec-20-ron.md` "nine days unvisited" and the ECHO at `25:40`. Ep 14 (`25-dec-14-the-house-full.md:125-176`) has Clay at both beds on Dec 14; the count is six days, since the fourteenth, and the clause becomes "I went on the fourteenth and not since." These cuts go into the review #91 reopen so Ep 20 is opened once.
+- **Why:** The Ep 18 echo needs the Bunker opened; Ep 14 has Clay at both beds on Dec 14.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** the review #91 reopen (Ep 20 lane)
+- **Notes:** Settles no question in this ledger's `open-questions.md` (Ep 20 is not folded here).
+
+### 2026-12-10 — Ruling 89: Ep 14 reopen (review #97, #91 addendum)
+
+- **Category:** plot
+- **Decision:** Ep 14 `p2/26:221-223` Huron's "you found her instead" recast or cut (rulings 74, 76); `p2/26:190-192` "died" becomes "found" (ruling 62); Rachel registers the confession once at `p2/25:92-99` or `p2/26:57`; the recalled porch line is Sophie's (Ep 5 `20:232-235`), sheet rebuilt and ECHO added; earphones recast (Clay has them since Dec 11, ruling 87); one dry clause names the Midnight Ball as the Board's third curfew exception (`p2/27:38-43`); `p2/28:43, 151` "seven" made true to six walkers. Keeper at the Ep 14 fold: the Abyss knows the ring's role from Dec 14 (check Ep 15 Oasii); Q2 stands per ruling 85; Ep 15's opening must not pay "for one more night" as a promise about the dark.
+- **Why:** Review #97.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 14)
+- **Notes:** Keeper items for the Ep 14 and Ep 15 folds.
+
+### 2026-12-10 — Ruling 90: Ep 20 reopen (review #91), with ruling 88's cuts
+
+- **Category:** plot
+- **Decision:** Ep 20 `p3/23:309-315` cut, Hark's words bare; the unvisited count corrected to Ep 14 (Clay sat an hour with Fake on the 14th, stood in Ron's door); the side door was the morning of Dec 11; "ten years" is since the eighth grade (ruling 73; Ep 7 `28:77` goes to #100); no death in a canal off the school dock (McWaters died at home); trim the Bunker passage only if over 10,000; ruling 46 governs foreknowledge not feeling; Dec 17 deaths order per Ep 17 `p3/12:119-164` (Willason first, Fisher second); Sophie's music date dropped or learned Dec 20; six missing ECHO markers added. Ep 19 deviation accepted: the quarry CANON? narrowed to the iron door under the lip.
+- **Why:** Review #91.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 20)
+- **Notes:** For the Ep 19-20 folds.
+
 ---
 
 ## Promoted to canon

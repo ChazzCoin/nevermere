@@ -198,6 +198,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   (K-1209-30, -31; FS-03). Knowledge tension on the page: Clay lists the Dec 3 stops and the day's one stop and writes "I am not drawing the line"; he still does not know what she is or that the ring opens a door (K-1209-08, -27). Nov 2003 Clay: "I looked ... for fourteen hours ... a girl having the best day of her life ... If it was there, she put it where I could not reach it"
   (`p2/07:208-225`). The pair sleeps in the Suite, not his room: the first night in the east room, and by the spine the last night they share a bed (`plot/part-2-week-spine.md:365-366`; not marked on the page).
 - Ep 10 (Tue Dec 10; paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`): the day she is everything and he starts to count. She is at the window at the engine, "It's Matt", before he is up (`p2/09:40-44`); she ties off Matt's boat, cuts the engine, puts his coat on him "the way you put a coat on a child" and takes Matt's hands (`p2/09:87-95`). **The register fails on the page**: he reaches for the Week 1 sentence for her and "it did not hold"; "Where did she learn to do that? ... *that is a thing somebody taught her*" (`p2/09:99-134`, asked "without a flag"). She drives the Fon Brun ("Lamar drove. I want that on the page.", `p2/09:177-179`). On the dock: the coat as a pillow, his hand pressed over Fake's, the Pinkers sent, the blanket, Kennedy's arm bound (`p2/10:149-177`; Clay: "four things in forty seconds"); "the sentence I used to have for her did not come, and what came instead was a question, and the question was *where*" (`p2/10:179-187`). At the hospital she knows where the sink is and washes Fake off his hands finger by finger; he counts eleven things she has done (`p2/11:56-76`); her nod at "He's going to live" is "recorded, not read" (`p2/11:102-106`). She says nothing on the page when Wittle looks at her (`p2/11:178-180`) or when Rachel asks about Pete. Three hours on a bench, shoulder against his arm: "I could account for every minute of her ... It is the last day I can say that about" (`p2/11:226-241`). Home at midnight, she drives; the east room, in their clothes; her face over the ring; "every hour of her accounted for" (`p2/12:201-252`). Knowledge tension on the page: he holds the question and the number and "I am not reading any of them. I am telling you I had them" (`p2/12:221`); he does not link *eleven* to the Board's list, Rachel's case or Wittle's look. The spine's "last ordinary sighting" (Q10.4 a) is met and the Nov-2003 line is its edge. FS-01; FS-53; FS-52.
+- Ep 11 (Wed Dec 11; paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`): **absent**, and the first day he counts her. She is gone before he wakes; the quilt "turned back, not thrown back"; the lamp moved to the far side again; her small boat gone from inside the dinghy (`p2/13:16-39`). In his socks on the dock: "*the eighth, gone before I woke. The ninth, there all day. The tenth, there all day. The eleventh, gone before I woke.* I counted her ... the way I count rooms ... I did not like it ... and I have not stopped" (`p2/13:44-52`). He is "glad" nobody at the Bend asks (`p2/13:109-116`); thinks *not without her* and then *where is she, then, that I would have to* (`p2/13:172-177`). At the vault door, a yard from the metal, he notices she "never once asked me what toward" and that he has not told her of the door in nine days: "I am not drawing the line ... That is the eleventh" (`p2/15:94-101`, `p2/15:175-186`). Juztin Pinker says in front of the Machine that she murdered Arcadia; Clay "set it down" and asks "Where is she" (`p2/15:248-316`); he is given the 4:45 sighting and nothing else (`p2/15:322-332`). In his bed, "for the first time, what I had not done to Lamar Artare in three years. I did the flags": the column, hated, unfinished; the Pinker's sentence "where I keep the papers ... Not believed. Not refused. Kept" (`p2/16:165-212`). He has no "where": every place he knows is "a place she had taken *me*"; "I had called that love, and I had been proud of it" (`p2/16:86-99`). He sleeps six hours (`p2/16:220-233`). Knowledge tension on the page: he is told the worst thing and does not hunt her; he does not know what she is. Q11.1-Q11.6 and 11-A (A) held; Dec 13's confession is the first time he knows (ruling 1). FS-01; FS-57.
 
 ### Clay ↔ Pete
 
@@ -304,6 +305,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **Knowledge tension:** Canon: her father is ETA, revealed Dec 17
   (`characters/supporting.md:38`). On the page, nothing.
 - **Notes:** —
+- Ep 11 note: Kennedy goes and stands by Matt on the Bend wall "and neither of them said anything" (`p2/13:134-135`); on the Lane she has him by the collar and pulls "and Matt was not coming" (`p2/13:257-259`); "Matt went on the launch, because Kennedy told him to. Kennedy went with Matt." (`p2/13:373-374`).
 
 ### Rachel ↔ Arcadia
 
@@ -367,6 +369,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **Knowledge tension:** Canon: Arcadia suspects Lamar
   (`characters/supporting.md:8-12`). Not on the page Dec 1.
 - **Notes:** Canon: dead Sat Dec 7.
+- Ep 11 note: Arcadia's October instruction reaches Clay through Dev: "*you go to Clay Brun. Only Clay. He's the only one on this water who'll hear it and not already know what he thinks about it*" (`p2/14:211-217`; CANON?-flagged `p2/14:236`, Q157). Clay: "I don't know what I think about it. About any of it. He was right about that much." (`p2/14:242-243`). Juztin gives Arcadia's last order to the Pinkers in front of Clay: "He was a Snyder, and he asked right ... He'd rather be dead and have it known than alive and have it kept." (`p2/15:277-281`). Dev: "He'd have wanted to see this." (`p2/15:218`). FS-02; FS-59; FS-60.
 
 
 ### Clay ↔ Vance
@@ -580,6 +583,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - Ep 9 note: Rachel is not on the page. Lamar says "Rachel is not going to be at school. Nobody from South Cove is going to be at school" (`p2/05:53-54`); Clay answers "I should be there." He recalls her line on the Bricks, "you are going to go home tonight and she is going to be in your bed and you are not going to look either", and answers it for the record:
   "I looked" (`p2/07:200-228`). He does not call, send word or go to South Cove on Dec 9. "The last stair" is loose: the line is said on the brick path (`p2/02:317-319`; Q144).
 - Ep 10 note: Rachel does not look at Clay or Lamar at the Smith house (`p2/09:267-269`); she is on Kennedy on the dock (`p2/10:138-145`), walks the corridor and asks "Where's Pete?" (`p2/11:248-264`). At the end of her walk she stops in front of Clay: "I *told* Clay he was giving me room"; "she looked at me the way she had looked at me on the last brick, waiting for the word I was allowed, and I did not have it then either, and she said, very quietly, 'Okay,' for the third time in three days" (`p2/12:150-158`; Rachel's own *okay* is on the page once, `p2/02:362`: Q151 item 4). Clay: "I did not say anything. I had nothing to say that was not worse than nothing." She goes home with Page, not with Clay (`p2/12:204`). Knowledge tension on the page: she does not repeat her case against Lamar; she does not look at her.
+- Ep 11 note: the night. Rachel is at his mother's table in her father's coat when he comes up the bank saying Lamar's name; Page told her at six; she has sat four hours "with the lights on so you'd see them from the water" and does not say *her* (`p2/16:26-52`). "You're not going out on that water tonight." She cannot be argued with and he has no "where": "She left here ... I am not losing one more person on that water tonight. I'm not. I can't. I don't care what she did or didn't do. I don't care what you believe." (`p2/16:70-116`; CANON?-flagged `p2/16:118`, Q160). She takes his coat off the way Lamar put it on, takes his wrist, "Upstairs", puts him in his own bed, takes his boots off, lies on top of the blankets in her clothes and holds his wrist until light (`p2/16:120-161`). "Three people held my wrist on the eleventh and not one of them was her" (`p2/16:159-161`). "Whitney made me a cup of coffee on Sunday ... I didn't drink it either." Platonic; his keeper. Dev reads *Okay* as "the Snyder word" (`p2/14:249-250`). Sleepwalking: not on the page (held to Dec 12, ruling 59). FS-24; FS-38.
 
 ### Ron ↔ Whitney
 
@@ -612,6 +616,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **Notes:** Dec-2002 Clay saw "two friends"; the triangle is the room's
   view (`14:138-140`).
 - Ep 10 note: Ron puts his hand on the back of Whitney's neck at the nurse's news, "which I had never once seen him do, and left it there" (`p2/11:100-102`). They arrive together at nine with Mrs. Zanaty's bread (`p2/09:256-258`), go together to the Mart house (`p2/12:167-173`) and home together with Matt (`p2/12:203-204`). Whitney "talking to him low, the way she sings" at Fake's side while Ron counts the launch (`p2/10:208-216`). The page does not mark it; it is the first touch. Canon: Whitney dies Dec 11 (not on the page).
+- Ep 11 note: Ron charges three men "with nothing in his hands" after Whitney goes down (`p2/13:242-250`); he is hit, and says "Not this. Not her. They said it was never going to be —" and "Is she —" (`p2/13:323-336`); Clay: "a girl he had loved since before he could say so" (`p2/13:352-356`, Nov 2003). Whitney's death is the turn (ruling 13; ruling 38). Ron's hand on the back of her neck on Dec 10 (`p2/11:100-102`) is the only touch on the page; this is its end. FS-04; FS-56.
 
 ### Clay ↔ Whitney
 
@@ -636,6 +641,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   - Ep 7 / Ball: her mouth goes to the shape of the opening chord, "she always lands there" (`26:203-209`); she walks fourth with Mrs. Taylor (`27:30-35`); inducted, the second name, with "the face of a girl who has been handed a note in class and told not to open it until she is home" (`27:132-140`). She does not speak to Clay on the page.
 - **Knowledge tension:** Canon: Whitney dies Dec 11 (`FS-04`).
 - **Notes:** "Where it cannot look like an alibi" (`14:127-128`).
+- Ep 11 note: her last day. She puts a coat on Matt, makes coffee for forty "a hand on the back of a neck here and a shoulder there", has the idea ("Let's go up"), sings "the low thing with no words" up English Lane (`p2/13:92-102`, `p2/13:141-157`, `p2/13:207-209`). Clay was "last", "looking at the back of one girl's head and thinking about another" (`p2/13:203-205`). She is the first down; he goes to her first, takes the thermoses off her fingers and sets them in a row, and does not look for the wound (`p2/13:283-297`). "I do not have her ... the only thing I have is the singing" (`p2/13:384-392`). He tells the table her death as the first line of the agenda (`p2/14:124-125`). Rachel: "Whitney made me a cup of coffee on Sunday" (`p2/16:56-60`). FS-04 payoff drafted; FS-43.
 
 ### Clay ↔ the Abyss (Huron, Van Buuren)
 
@@ -661,6 +667,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   Fri Dec 13 (`bible/factions.md:140-145`). On the page, no link.
 - **Notes:** Huron is not on the page Dec 4 (`15:205`, `15:300`).
 - Ep 10 note: Clay telephones Huron at his house at eleven at night, four words, "Pete Mart. Since Friday"; "yes sir" and he hangs up (`p2/12:175-180`; ECHO `p2/12:182`). He says "the Abyss is mine to tell you about and not tonight". What Huron does is off the page; Van Buuren (Hark, writer-side) is the Abyss's fifth and is not on the page.
+- Ep 11 note: Huron is "out since eleven the night before with three of the Abyss and nothing" (`p2/14:128-129`); Juztin says "Yes sir" "the way Huron says it" (`p2/15:340`). Huron is not on the page.
 
 ### Clay ↔ the Board (Mr. Wittle presiding)
 
@@ -695,6 +702,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **Notes:** The Board has not told the liaison its purpose (`17:44-46`). Wittle
   knows the Fon Brun's sit-down habit (Q75).
 - Ep 10 note: the Board is at the Smith house by seven (Matt: "The Board's there", `p2/09:81-83`; the grey launch, `p2/09:187`), "Page told the Board, I suppose" about Pete at night (`p2/12:184`), and Mr. Wittle comes to the hospital by Board launch at seven. He stands in front of Clay and says "My son tells me you kept your hand on him" and "This is unprecedented ... The Board will be saying so tonight. I wanted you to hear it from me first." and "Go home, Mr. Brun. The water after dark is not the Machine's this week" (`p2/11:154-216`). Clay says "Yes sir" twice and does not go home (`p2/11:218`); he runs the Fon Brun at midnight "against a Board president's word to my face" (`p2/12:205-208`). He re-files *Mr. Smith does not look* and *he did not ask who* under the Board and "I do not like how heavy that column is getting" (`p2/09:236-237`; `p2/11:148-150`). Pinkers: two armed at the Smith bank "who had not been able to keep a woman alive in her own kitchen" (`p2/09:203-205`). Mr. Wittle's short look at Lamar (ruling 51) is the one thing the page puts between the Board and her. FS-52; FS-45.
+- Ep 11 note: the Board's men "found him at four" (`p2/14:64-65`); Mr. Wittle, who told Clay on Dec 10 to go home, is dead; the Seat Member's chair is empty; "The Board said they'd send someone" to Fake and nobody had gone by nine (`p2/14:109-111`). The Board has men "on the Park's docks since last night" and "on every dock" at eleven, none of whom stop Clay (`p2/15:322-323`, `p2/16:17-19`). A Board man's sighting of the 4:45 boat goes to Juztin (`p2/15:323-326`). Clay runs the dinghy to Flat Rock after dark again, "against a Board president's word" (`p2/14:9-13`). He no longer counts the Board's chairs: *adults with chairs* is struck (`p2/14:93-105`). FS-52 closed by his death; FS-45; FS-33.
 
 ### Clay ↔ Eve Laswell
 
@@ -785,6 +793,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   Drives). On the page: nothing she knows.
 - **Notes:** Whitney's singing ends it (`22:293-295`).
 - Ep 10 note: Rachel "did not look at me and she did not look at Lamar" when she comes up the Smith bank (`p2/09:267-268`); she goes to Matt. No speech passes between them on the page all day. Lamar binds Kennedy's arm "before Rachel had finished saying her name" (`p2/10:167-169`), and Rachel is with Kennedy through the stitches (`p2/11:40-42`). Rachel's case (Dec 8) is not repeated; Clay's "I could account for every minute of her" is the only counter on the page (`p2/11:233-241`). FS-24; FS-38.
+- Ep 11 note: Rachel does not say *her*; "I saw her not say it" (`p2/16:50-52`). "She left here" (`p2/16:107`). "I don't care what she did or didn't do" (`p2/16:115-116`). No exchange on the page.
 
 ### Sophie ↔ the old people of Cafe Mondamin
 
@@ -823,6 +832,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   - Ep 10 / Dock at dusk: the step and two shots; Fake down, Kennedy down behind him (`p2/10:69-96`); she sits up, hand over her arm, saying "he stepped" until Lamar's "Look at me" (`p2/10:138-177`). She "looked back at the dock once, at the place on the boards where Fake had been, and then she went in" (`p2/10:232-233`). She looks back at the others once from the hospital doors (`p2/11:143-145`). They are behind different doors (`p2/11:38-42`).
 - **Knowledge tension:** On the page, none. Canon: the bullet was meant for her (ruling 12); the page never says whom it was meant for (Q10.1 a).
 - **Notes:** Fake's mechanism is the habit the book has played as a joke: standing too close.
+- Ep 11 note: Kennedy sat an hour with Fake that morning, "I looked at his face a whole hour, Clay, and I couldn't tell you one thing about it I didn't already know ... I noticed him. That's what I've got." She repeats his words on the boat, "*where's Clay* and then *where's my*, and he never says what" (`p2/13:122-132`). Fake is asleep and not told of his father (`p2/14:107-118`).
 
 ### Fake ↔ Mr. Wittle
 
@@ -832,8 +842,10 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **History:** Mr. Wittle is the Board's president (`17:106`; ruling 6) and Fake's father; he had "never lost a key" (`p2/11:161-163`), Fake loses everything.
 - **Trajectory:**
   - Ep 10 / Hospital: twenty minutes with Fake; a short look at Lamar; "This is unprecedented"; "Go home" (`p2/11:154-218`). Ruling 51: the look is a plant, the night before he dies (ruling 43; Fake learns on Dec 11 that Mr. Wittle was Sacred Society). Not on the page: the death, the reason, anything Fake says to him.
+  - Ep 11 / the table: Mr. Wittle is found dead at four; "the Board's men found him"; Page brought it to the Flat Rock boathouse at six; where and how unsaid (`p2/14:64-77`). Fake is asleep in the hospital; "Does Fake know" / "No. Nobody's gone. The Board said they'd send someone." (`p2/14:107-111`). Clay: "his son is in a bed and does not know" (`p2/14:104-105`); "nobody who loved him came to tell him his father was dead" (`p2/14:115-118`). At midnight Clay thinks Fake is "not knowing, I thought then, that his father was dead" (`p2/16:224-226`). Ruling 43: Fake learns on Dec 11, when his father dies, that Mr. Wittle was Sacred Society; the telling is off the page, the night of Dec 11 (ruling 59). FS-52 closed; FS-04.
 - **Knowledge tension:** Writer-side: ruling 43. On the page, none.
 - **Notes:** FS-52.
+- Ep 11 note: Mr. Wittle is dead at the Dec 11 table (`p2/14:64`). Clay's last sight of him is the Dec 10 corridor (`p2/14:81-87`: "he was dead, and I was not"). Not on the page: how, where, who tells Fake, and what Fake is told.
 
 ### Clay ↔ Matt
 
@@ -845,6 +857,44 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   - Ep 10 / Dock, kitchen, Smith house, hospital: held on the bank; "Here. Here's where." (`p2/09:85`); his father's chair in the Brun kitchen (`p2/09:140-142`); "He'd have been the first one up the bank" (`p2/12:191-197`). He looks at the water "like his father" (`p2/10:199-202`).
 - **Knowledge tension:** None on the page; Mrs. Smith's Sacred Society tie is writer-side.
 - **Notes:** Matt's cold tolerance (`characters/matt-smith.md:13-16`).
+- Ep 11 / Bend and Lane: Matt "at the Bend, and where Matt was, we were" (`p2/13:82-85`); in a coat Whitney put on him; goes down with her arm through his and holds her, "a sound I will not write down" (`p2/13:240`, `p2/13:287-288`); Clay "stood with my hands at my sides" (`p2/13:260-266`). Matt boards the launch on Kennedy's word (`p2/13:373`). His mother is dead the day before; Whitney the next afternoon.
+
+### Clay ↔ Ron Zanaty
+
+- **Current status:** Friends since "the first grade" on the Ep 11 page (`p2/13:352-353`, `p2/15:304`; Ep 10 has "since the second grade", `p2/12:34`: Q162). Ron has told Clay, wounded, that he was "with them" since the summer and is done.
+- **Public face:** Ron, earphones in, "standing where he could see the water" (`p2/13:96-97`); "who allows everything, who says *mine too* and puts his mother to bed before he sneaks out" (`p2/13:244-245`; Q163); the dead earphones since the eighth grade (ruling 73).
+- **Real dynamic:** Writer-side: ETA-aligned, the earphones are what he listened with; Whitney's death turns him (rulings 13, 38). On the page: Clay is the one he tells.
+- **History:** Ron "took them out in company" once at the Ball and again to say Pete's name (`28:84-103`; `p2/12:31-40`); his hand on the back of Whitney's neck (`p2/11:100-102`).
+- **Trajectory:**
+  - Ep 11 / English Lane: Ron goes past Clay "up the middle of the street at the three men with nothing in his hands" while Clay stands "with my hands at my sides" (`p2/13:242-266`). Down in the gutter, earphones out. Clay puts his hand where Kennedy had hers; Ron: "Clay." / "I've got you." / "Is she —" (`p2/13:305-326`).
+  - Ep 11 / Ron's words: "I was with them. ... *Them.* ... The ones. Doing this. Since the summer. I told them things. Where we were. Who was where. Not this. Not her ... I'm done. Tell them I'm done. Whoever you tell ... I heard everything anybody said. All of you. For years. I was going to tell you what I heard." (`p2/13:327-348`; CANON?-flagged `p2/13:350`, Q155). Clay: "I am not reading it for you" (`p2/13:352`); at the door he sets it down beside Juztin's sentence (`p2/15:300-308`). He takes the earphones from the stone; "I have them. They are in the drawer of this desk. There has never been anything in them." (`p2/13:374-380`). He holds them in his fist at the door (`p2/15:92`, `p2/15:359-360`).
+  - Ep 11 / the table: "Ron Zanaty at the hospital, through the side, alive at six" (`p2/14:126`). Clay tells nobody what Ron said.
+- **Knowledge tension:** Clay knows Ron was "with them" and not who they are; Kennedy was within reach of the words; nobody else on the page knows. Writer-side: ETA (ruling 13). K-1211-13, -14.
+- **Notes:** FS-56. The Dec 14 end state includes Ron (ruling 38).
+
+### Clay ↔ the Pinkers (Juztin, Page and her brothers)
+
+- **Current status:** The Pinkers take an order from Clay: "Yes sir." They come home with him and hold his dock and boathouse through the night (`p2/15:339-341`, `p2/16:16-19`, `p2/16:152-153`).
+- **Public face:** "Juztin Pinker. The oldest of them" (`p2/15:232`); Page "stands where she can see the way in" (`p2/16:38-39`).
+- **Real dynamic:** Juztin tells Clay in front of the Machine, "on purpose, I think now, so the Machine would hear it and not only me" (`p2/15:244-246`), that the girlfriend murdered Arcadia. The Pinkers watched Arcadia and Lamar on Saturday on Arcadia's order and "were told not to intervene" (`p2/15:258-282`). The Board has them on the Park (`p2/15:326-327`).
+- **History:** The Pinkers are at both dead houses on Dec 7 and 10 (`p2/09:195-197`); Page fired four on the Smith dock (`p2/10:100-104`).
+- **Trajectory:**
+  - Ep 11 / the vault corridor: Juztin comes down a quarter mile unheard (`p2/15:224-230`); looks past Clay into the room "and his face did not do anything" (`p2/15:234-236`); "Clay. We need to talk." / "Say it." (`p2/15:238-242`); the canon lines (`p2/15:248-282`); "Where is she." / "We don't know." / the 4:45 sighting (`p2/15:316-332`); "Yes sir," "the way Huron says it" (`p2/15:339-341`). The ring and way-down lines are cut (ruling 59).
+  - Ep 11 / Clay's dock: the Pinkers' launch behind the dinghy; Page on the dock outside the kitchen window; her brothers in the boathouse; Page told Evan at six and Rachel at six (`p2/14:71`; `p2/16:43`; Q162).
+- **Knowledge tension:** The Pinkers' standing down on Dec 7 is Juztin's account only. Whether they know Hark is not on the page (cut).
+- **Notes:** FS-60; FS-36; FS-07.
+
+### Clay ↔ Dev Lavoie
+
+- **Current status:** Dev has come to him with Arcadia's instruction and does not yet trust it: "He said *trust only Clay*. I'm here. I don't know if I do." (`p2/14:233-234`).
+- **Public face:** The superintendent's daughter (`p2/14:183`); the first girl ever down the Basement stairs during the table (`p2/14:189-191`).
+- **Real dynamic:** Arcadia's girlfriend, in Arcadia's sister's coat; she waited three days because "Everybody says you're hers" and came because "Whitney's dead" (`p2/14:221-231`). She tests him: "You didn't ask him if it was true." (`p2/15:353`).
+- **History:** Clay saw her three times in December: his dock Dec 6, the cat at Honey and the Pot, the end of the Ball (`p2/14:174-181`; ECHO `p2/14:181`).
+- **Trajectory:**
+  - Ep 11 / the stairs and the kitchen: "I need Clay." He leaves the agenda for her (`p2/14:193-199`); "I don't know what I think about it ... He was right about that much." / "Okay." (`p2/14:242-247`).
+  - Ep 11 / the corridor: Clay takes her down without asking the table (`p2/15:24-28`); "He'd have wanted to see this." (`p2/15:218`); she hears Juztin and stands six feet from him; Clay "did not look at her" (`p2/15:265-269`). Boathouse: "I don't know if that's a good thing, Clay. I think he thought it was." (`p2/15:368-370`).
+- **Knowledge tension:** Dev knows Arcadia's October words and not what he found; she has heard Juztin's account. Writer-side: her father is Mr. Bruce (a traveler) and "your father" is on Arcadia's list (Q157).
+- **Notes:** FS-59.
 
 ---
 
@@ -886,6 +936,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   arrival "rearranged" the dock (`p2/03:198-205`). Nobody counts the empty places; the Ep 1 template is held by the order of arrival (`p2/03:9-10`). Pete's "tonight" (`p2/02:276`) does not happen and is not remarked.
 - Ep 9: the gang is not on the page. Clay and Lamar alone all day; Rachel named by Lamar ("not going to be at school") and recalled on the sand; Pete named once as the legend's teller (`p2/05:53-54`; `p2/07:72`, `p2/07:200-204`). Nobody else is mentioned: Matt, Kennedy, Whitney, Ron, Fake and Dev are off the page (the sheet: "their own Monday"). The dock is not visited.
 - Ep 10: eight of the gang's nine (Clay, Lamar, Matt, Kennedy, Fake, Whitney, Ron, Rachel) are in one room from ten in the morning, and the count is one short: Pete. Two of them are shot on the dock (Fake, Kennedy); Rachel, then the whole corridor, "discovering at the same moment that they had each been standing on a hole for four days and calling it floor" (`p2/12:16-19`). Matt: "He'd have been the first one up the bank" (`p2/12:191-197`). Lamar is the only one who is not shown in any way undone. The gang's hole is now named; its cause is not.
+- Ep 11: five at Cherokee Bend (Clay, Matt, Kennedy, Ron, Whitney) with forty others; Rachel "at South Cove with her own house to be in", Fake "in a bed", Lamar not there and nobody asks, Pete "not anywhere" (`p2/13:90-116`). Whitney is killed on English Lane and Ron is wounded; Matt and Kennedy go with Ron to the hospital; Clay goes to the table (`p2/13:213-380`). Rachel is at Clay's table by seven (`p2/16:47`). By midnight the gang on the page is: Clay, Rachel (with him); Matt, Kennedy (at the hospital with Ron); Fake (asleep, untold); Lamar and Pete absent; Whitney dead. "Whitney ... Ron ... Kennedy's hair ... Matt's shorts in the frost" (`p2/13:386-390`).
 
 ### The Machine (Clay, the Basement Table, the school circle, Sunday's seven)
 
@@ -911,6 +962,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   to speak to them before Friday's game and he says he will (`17:323-325`). Eve:
   "six suburbs' worth of boys at a table under a house in Flat Rock every
   Wednesday" (`17:290-292`; Q58).
+- Ep 11: the standing night (ruling 35; `p2/14:15-17`). Forty along the wall, six chairs, the Seat Member's chair empty; Evan looks at it first; Mr. Wittle and Sam Lovato "found at four"; Clay's theory struck; the agenda in four lines; Graham: "That's two days." (`p2/14:30-161`). Dev walks down the stairs during the table, the first girl ever (`p2/14:165-199`). The freshmen and Evan have been going down to the door nightly since Dec 2 with the table's leave; tonight it opens for Clay, and eleven see it (`p2/14:264-301`; `p2/15:9-139`). Juztin Pinker walks the corridor unbrought and speaks "in front of the Machine" (`p2/15:224-249`): the first entry of anyone the Machine did not bring (`p3/05:38-40` calls it "a different thing" from a breach: Q165). Evan, Shin and two freshmen stay at the open door (`p2/15:346-347`). The Machine's order for tonight is Clay's: no one their age walks; boats with lights, two to a boat (`p2/14:148-153`).
 
 ---
 - Ep 6 / School office and game: Clay carries the Board's three sentences to Evan, Shin and

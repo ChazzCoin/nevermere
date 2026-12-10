@@ -2489,6 +2489,170 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 - **Mr. and Mrs. Brun:** the smell "in May, in my own house" (`p2/09:219-222`); his mother washing clay off him (`p2/11:62-63`).
 - **Not on the page and not mentioned:** Hark, Eve Laswell, Van Buuren (but "the folder ... with her name on it", `p2/12:227-229`), Andrew, Vance, Evan, Shin, Ben, Graham, Dev, Mr. Taylor, Mrs. Taylor.
 
+## Ep 11 — Wed Dec 11 (end of day; last scene 16-dec-11-the-room-over-the-canal)
+
+Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (`p2/13` to `p2/16`); Week 1 files are cited bare `NN:lines`. Each character as of their last scene that day. On the page: Clay all day; Kennedy, Matt, Ron and Whitney (scene 1; Whitney until she is killed); Evan, Graham, Ben Lee, Shin, Matt Aurthur, the freshmen and the forty along the wall (scenes 2-3); Dev (scenes 2-3, to the launch); Juztin Pinker (scene 3); Rachel (scene 4); Page Pinker a shape on the dock outside the kitchen window (scene 4), her brothers named in the boathouse. Lamar is not on the page. Thirteen character blocks carry state; walk-ons are grouped; one "Mentioned only" block follows. Recorded as shown; nothing is projected into Dec 12. Forward hints are Nov-2003 Clay's and are marked. Clay wears the ring all day (third night). 11-A (A), 11-B (A), Q11.1 (a) to Q11.4 (a), Q11.5 (ruling 38), Q11.6 (a) and Q-W4 (a) are taken.
+
+### Clay Brun — as of Ep 11 / Scene 4 (his own room over the canal, in his bed, boots off, clothes on, asleep, Rachel's hand closed on his wrist, grey in the window)
+
+- **Location:** His own bed in the room over the canal where he grew up, "not the Suite" (he went left at the fork, `p2/16:131-139`); Rachel on top of the blankets facing him (`p2/16:141-145`). Whether he is under or on the blankets is not stated. His coat is over the back of his father's chair in the kitchen, Whitney's blood on it (`p2/16:120-124`, `p2/16:223-224`). The dinghy is in the slip at his dock with the Pinkers' launch (`p2/16:16-24`); Ron's earphones were last "in my fist in my pocket" at the boathouse (`p2/15:359-360`), i.e. in the coat now on the chair; not placed after. The folder and bag are on the floor of his own room (recalled `p2/16:207-210`: "in the back pocket of a bag, behind a chemistry book, with a grey rubber band around it"); the page does not place the bag in the room he now lies in, which is his own. The Fon Brun is at his dock "where she had left it" (`p2/16:21-22`).
+- **Emotional state:** The story he could tell himself ended Dec 10 (`p2/12:270`); on the eleventh he "did the flags" on her for the first time and "hated it" (`p2/16:165-203`); "I did not have a where" (`p2/16:99`); "I am not drawing the line ... That is the eleventh" (`p2/15:182-186`); relief at the struck theory and shame at the relief (`p2/14:93-105`); "Where is she" in "the voice that arrives early, the one I do not trust" (`p2/15:313-316`); "I was wrong both times" (`p2/14:154-155`). He sets down Ron's *them* and the Pinker's sentence "the way you set down a thing too hot to hold" (`p2/15:310-313`). Nov 2003: "I fell asleep" (`p2/16:220`).
+- **Physical state:** Woke grey before sunrise, about six (`p2/15:329`); awake and moving all day; Whitney's blood "drying on my sleeve" (`p2/14:293`) and on the coat; Ron's wound under his hand on English Lane (`p2/13:307-309`); no injury noted. **The ring is on its chain on his chest**, "warm all day" (`p2/14:298-299`), "moved once" at the door (`p2/15:113-115`). Boots taken off by Rachel (`p2/16:141-143`). He slept about six hours (`p2/16:231-233`; the sheet's "by about one" is not on the page). The coat is off him (`p2/16:120-123`). Last meal not noted.
+- **Knowledge update:** see ledgers/knowledge.md, K-1211-00 to K-1211-45. New: Whitney dead and Ron wounded (saw); Ron "with them" since the summer (Ron); Mr. Wittle and Sam Lovato dead (Evan); Arcadia told Dev to trust only Clay (Dev); the door opened and the first room (saw); a Pinker says Lamar murdered Arcadia and the Pinkers stood down on Arcadia's order (Juztin); Lamar left at 4:45 a.m., unlit (Juztin; Rachel). Not known: who the three men were, what *them* is, where Lamar is, what the ring has to do with the door, where Sam Lovato fits, that Mr. Wittle was Sacred Society.
+- **Pending decision:** The Pinker's sentence "where I keep the papers ... Not believed. Not refused. Kept" (`p2/16:205-210`). The column on Lamar, "I did not finish the column" (`p2/16:212`). The folder unopened. Fake does not know his father is dead (as Clay believes, `p2/16:224-226`). The door open with Evan at it (`p2/15:346-347`). Ron's words, unread and unshared. The standing order (boats with lights, two to a boat, `p2/14:148-153`). Huron's search; Pete. Whether to go looking for her (Rachel's hold).
+- **Plans:** None stated that night beyond "I'm going home to find out which one I am" (`p2/15:362-364`). Nov 2003 sign-off: "I am going to go and look at what the column says in daylight." (`p2/16:263`).
+- **Open with:** Rachel: her hand on his wrist, "you are not going anywhere, Clay Brun" (`p2/16:151-155`). Lamar: gone; "She'll come back to the house" (`p2/15:334-337`). Dev: "I don't know if I do" (`p2/14:233-234`); the launch. Evan: stays at the door. Juztin and the Pinkers: "Yes sir"; at his house. Kennedy, Matt: at the hospital with Ron. Fake: asleep; Clay did not go. Ron: "I've got you."
+- **Notes:** Nose to the thing, Ep 1 form, **twice**: the Tuesday's smell on English Lane (`p2/13:189-195`) and "iron, and under it old oil and something warm" at the door (`p2/15:72-83`). Counts: the eighth to the eleventh in his socks (`p2/13:44-47`); eleven of us; eleven minutes (Kennedy's); eight hours; nine nights; nine days; four lines; a quarter to five; six hours of sleep. Opens every scene "Joel." (`p2/13:9`; `p2/14:7`; `p2/15:7`; `p2/16:7`); "Say it" three times (Vance, Evan, Juztin; `p2/14:57-62`, `p2/15:242`); restart moves: one per scene or none. Cusses once, as self-judgment (`p2/16:235`). "I am sorry": none; "I regret" once (`p2/15:268-269`). Flags: *the eleventh, gone before I woke* (beside the eighth); *they went up the passage*; *adults with chairs* struck; *I was wrong both times*; *not the Board, not his sister, not her father*; *oil, under the iron*; *she never asked*; *Rachel's hand on my wrist*. Hands in his pockets at the door (`p2/15:91-101`). The President of the Machine "being the chair" (`p2/14:24-26`, `p2/14:117-118`). Stands with his hands at his sides on the Lane (`p2/13:260-266`).
+
+### Rachel Snyder — as of Ep 11 / Scene 4 (Clay's bed, on top of the blankets in her clothes, asleep, her hand closed on his wrist, grey in the window)
+
+- **Location:** In Clay's bed in the room over the canal, on top of the blankets on the other side, facing him, her hand "still closed on" his wrist (`p2/16:141-145`, `p2/16:231-232`). Page is on the dock and her brothers in the boathouse (`p2/16:152-153`). Her father's canvas coat: taken off beside the boots, place not stated (`p2/16:142-143`). The cup of coffee she made and did not drink is on his mother's table (`p2/16:36-38`, `p2/16:107-109`).
+- **Emotional state:** Afraid; "I am not losing one more person on that water tonight. I'm not. I can't." Her voice "did the thing, the first time, the only time" (`p2/16:113-116`). "That's what I've got, Clay. That's the whole thing I've got about Wednesday." (`p2/16:58-60`). She did not say *her* and Clay "saw her not say it" (`p2/16:50-52`). "It was the cruelest thing anyone said to me in December and she said it quietly" (`p2/16:107-109`).
+- **Physical state:** Sat four hours at his table "with the lights on so you'd see them from the water" (`p2/16:47-50`); in clothes, boots off, no coat; asleep by light (`p2/16:231-232`). Cannot sit still but sat. Not hurt.
+- **Knowledge update:** Whitney dead (Page, "At six", `p2/16:43`); Page told her "what her brother was going to tell you" before he went down (`p2/16:74-76`); Lamar left "at a quarter to five" in the dark with no light (Page's brother, via Page, `p2/16:108-111`); Arcadia dead; Pete gone (`p2/16:112-113`). Not shown: what she believes of Lamar ("I don't care what she did or didn't do"); that Ron said *them*.
+- **Pending decision:** Hold him until it is light; "if you get up I'm getting up" (`p2/16:151-155`).
+- **Plans:** "I'm going to hold on to you until it's light" (`p2/16:151`).
+- **Open with:** Clay: she takes his coat off the way Lamar put it on (`p2/16:120-124`), takes his boots off, "Go to sleep" / "Then lie there. I don't care." (`p2/16:147-155`). Page: on the dock where she can see the way in. Dev: "the Snyder word" (*Okay*) is Rachel's (`p2/14:249-250`). Lamar: not named; "*her*" unsaid.
+- **Notes:** Her father's canvas coat on (`p2/16:36`; Ep 10 `p2/09:267`). *Okay* as her word is Dev's observation (`p2/14:249-250`). Does not look away. Whitney's coffee on Sunday (`p2/16:56-60`; Ep 8). **Sleepwalking: not on the page** (held to Dec 12, ruling 59). Page Pinker's closeness carries her to the house (`bible/factions.md:289`).
+
+### Whitney Taylor — as of Ep 11 / Scene 1 (dead, English Lane, the narrow place two hundred yards short of the English Rock passage; final state)
+
+- **Location:** On her back on the shine of the stone, head in Matt's lap, eyes open, the thermoses on the fingers of her left hand (`p2/13:290-293`); taken after Ron, "a different way" (`p2/13:370-371`), by the launch crew or others; the page does not say where.
+- **Emotional state:** Last on the page alive: singing, "the low thing with no words ... not for anyone" (`p2/13:207-209`); "Let's go up" (`p2/13:151`); "I don't want to do it alone and I don't want to go home yet, and neither does he" (`p2/13:155-157`).
+- **Physical state:** Dead at about a quarter past four (`p2/14:124-125`); one flat sound; down "the way a coat slides off a chair" (`p2/13:231-238`). Clay did not look for the wound (`p2/13:295-297`).
+- **Knowledge update:** None; dead.
+- **Pending decision:** None.
+- **Plans:** None.
+- **Open with:** Matt: her arm through his; "Matt was still holding her arm. He went down with it." (`p2/13:240`). Ron: not shown with her except "Not her." (`p2/13:334-335`). Clay: sets the thermoses "in a row" (`p2/13:293`).
+- **Notes:** Coffee for forty out of four thermoses, "a hand on the back of a neck here and a shoulder there" (`p2/13:97-100`); a coat on Matt "because he had not thought to" (`p2/13:394`); the singing "does not go on a page" (`p2/13:392`). "That is the last day of her ... and the Park buried the rest" (`p2/13:397-398`). Her Godrick role is not on the page.
+
+### Ron Zanaty — as of Ep 11 / Scene 1 (on a board on the medical launch from English Lane; the hospital by inference)
+
+- **Location:** Taken from English Lane on a board by two men in white (`p2/13:366-368`); "at the hospital, through the side, alive at six; Kennedy and Matt with him" per the table (`p2/14:126-127`). The hospital's name and ward are not on the page.
+- **Emotional state:** "I'm done. Tell them I'm done. Whoever you tell." (`p2/13:340`); eyes shut for the last of it, his hand on Clay's wrist (`p2/13:342-348`); "Not this. Not her." (`p2/13:334-335`).
+- **Physical state:** Hit once by the second sound; down in the gutter, on his side then on his back (Kennedy turned him), breathing "with a catch in it"; blood going dark on the stone under him; Kennedy's hand and Clay's below the ribs (`p2/13:250-256`, `p2/13:299-309`). "Through the side" (`p2/14:126`). Earphones out on the stone, now in Clay's coat (`p2/13:254-255`, `p2/13:376-377`). Conscious through the last words.
+- **Knowledge update:** Whitney dead: he "read" it from Clay's face (`p2/13:323-326`). He tells Clay what he was (K-1211-13).
+- **Pending decision:** "Tell them I'm done." (`p2/13:340`).
+- **Plans:** None stated.
+- **Open with:** Clay: his hand on Clay's wrist; "I've got you" (`p2/13:321`). Kennedy: her hand over Clay's. Matt: "his eyes going past me to where Matt was and coming back" (`p2/13:316-317`). Whitney: "a girl he had loved since before he could say so" (Nov-2003 Clay, `p2/13:355-356`).
+- **Notes:** Earphones: with nothing in them; "I had them in the whole time. I heard everything anybody said." (`p2/13:346-348`; FS-56). Goes at three men "with nothing in his hands and his earphones still in" (`p2/13:246-247`). "Ron was the one who counted" the launch's minutes (`p2/13:363-364`). Dead earphones since the eighth grade (ruling 73). Clay: "who allows everything, who says *mine too* and puts his mother to bed before he sneaks out" (`p2/13:244-245`; Q163).
+
+### Kennedy Votolato — as of Ep 11 / Scene 1 (on the medical launch with Matt, to the hospital)
+
+- **Location:** On the launch with Matt after Ron (`p2/13:373`); "with him" at the hospital per the table at about eight (`p2/14:126-127`).
+- **Emotional state:** "I'm done waiting for people to notice me. I noticed him. That's what I've got." (`p2/13:130-132`). On English Lane: pulling Matt by the collar, then at Ron with her weight on the wound; "Clay. Here. Your hand here." (`p2/13:257-259`, `p2/13:305`).
+- **Physical state:** Right arm in a sling under her coat, the sleeve pinned (ruling 12; the eleven stitches); "walked up the bank holding the arm against her like a thing she was carrying for someone else" (`p2/13:93-96`); one-handed. Her hair is out of her mouth, second day: "Her good hand came up, and went down again, because the hair was out of reach, or because she had decided" (`p2/13:130-132`). Not hurt again.
+- **Knowledge update:** Whitney dead; Ron wounded (witnessed). Within reach of Ron's words (K-1211-13), not shown reacting. Fake: she sat an hour with him that morning (`p2/13:126-129`).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Matt: "Kennedy told him to" board the launch (`p2/13:373`); she stood beside him at the Bend, "and they stood there" (`p2/13:134-135`). Ron: her hand. Clay: her hand on his. Fake: "He asked for you. On the boat." (`p2/13:126`).
+- **Notes:** "Told her parents she was going to school" (`p2/13:93-95`; her parents saw her shot on Dec 10, K-1210-20; Q162). "Walks like she is late" (`p2/13:199-200`). Learned the pressure "on a dock twenty-four hours before" from Lamar (`p2/13:301-303`). Counted the launch's eleven minutes (`p2/13:362-364`). Hair chewing: not on the page.
+
+### Matt Smith — as of Ep 11 / Scene 1 (on the medical launch with Kennedy; Whitney's body behind him on English Lane)
+
+- **Location:** On the launch to the hospital (`p2/13:373`), with Ron and Kennedy per the table (`p2/14:127`). Whitney's body is taken after, "a different way". His father is "in the chair by the window" at the Smith house (`p2/13:82-84`; not on the page).
+- **Emotional state:** "Making a sound I will not write down" (`p2/13:287-288`); he looks at Whitney "the way he had looked at the water from the Smith bank" (`p2/13:159-160`). His mother died Dec 10; Whitney is dead the next afternoon.
+- **Physical state:** Bareheaded and bald, in a coat Whitney put on him (`p2/13:92-93`); went down with Whitney's arm through his and held her; Kennedy pulled him by the collar (`p2/13:240`, `p2/13:257-259`). Not hurt; Whitney's blood on him is not stated.
+- **Knowledge update:** Whitney dead (witnessed); Ron wounded.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Whitney: arm through his; her head in his lap. Kennedy: stood beside him at the Bend; told him to board. Clay: sets the thermoses down beside him.
+- **Notes:** "Matt would not be in the Smith house with the Board's men in the kitchen" (`p2/13:82-83`). "Where Matt was, we were" (`p2/13:84`). Matt's cold tolerance and his father (K-1210-14; orphan).
+
+### Dev Lavoie — as of Ep 11 / Scene 3 (the Flat Rock boathouse, stepping into the Pinkers' launch)
+
+- **Location:** At the Flat Rock boathouse, getting into the Pinkers' launch coming round the point with no light (`p2/15:350-352`, `p2/15:368-369`). How she came across the lake and where her own boat is are not stated; where the launch takes her is not on the page.
+- **Emotional state:** "She did not cry and she did not sit" (`p2/14:205-206`); "I don't know if I do [trust only Clay]" (`p2/14:233-234`); "I don't know if that's a good thing, Clay. I think he thought it was." (`p2/15:368-370`). Said one thing under the mountain: "He'd have wanted to see this." (`p2/15:216-218`).
+- **Physical state:** In Arcadia's sister's coat "too big for her with the collar up" (`p2/14:170-172`); hands came out of the pockets "empty" (`p2/14:232-233`); "Arcadia's sister's coat ... she was not going to take it off for the Board or for anybody" (`p2/14:249-253`). Walked the corridor with the eleven, six feet from Juztin when he spoke (`p2/15:265-268`).
+- **Knowledge update:** Whitney dead; Clay did not ask if it was true (she asked). She has heard Juztin say Lamar murdered Arcadia and that the Pinkers watched. Not shown what she believes.
+- **Pending decision:** Whether she trusts Clay (open on her own words).
+- **Plans:** None stated.
+- **Open with:** Clay: gave him Arcadia's instruction; "You didn't ask him if it was true." Arcadia: "He'd have wanted to see this." Rachel: "Everybody says you're hers"; "the Snyder word" (`p2/14:249`).
+- **Notes:** Says less than Arcadia did (`p2/14:173-174`); sentences "rehearsed across a lake" (`p2/14:207-209`). The first girl ever down the basement stairs during the table (`p2/14:189-191`). The only person not Machine to walk the corridor, Clay "that I know of" (`p2/15:24-26`). "Superintendent's daughter" (`p2/14:183`).
+
+### Juztin Pinker — as of Ep 11 / Scene 3 (the Flat Rock boathouse; then behind Clay's dinghy up the Limerock at eleven in the Pinkers' launch)
+
+- **Location:** In the Pinkers' launch coming round the point with no light (`p2/15:350-351`), and "behind" the dinghy up the Limerock at eleven (`p2/16:16-17`). Whether he is at Clay's house or on the dock is not stated; Page is on the dock and "her brothers are in the boathouse" (`p2/16:152-153`).
+- **Emotional state:** Flat: "The flat voice the Pinkers have for a thing they have decided to say" (`p2/15:260-261`); his face "did not do anything" at the open door (`p2/15:234-236`); "like weather" (`p2/15:322-323`). Did not look away (`p2/15:278`).
+- **Physical state:** "A man with a gun under his coat," boots; came a quarter mile down the corridor unheard (`p2/15:226-230`). Stands "the way Page stands, where he can see every way in" (`p2/15:232-234`).
+- **Knowledge update:** Told Clay what the Pinkers saw (K-1211-33). Knows the 4:45 sighting and "I do [know whose]" (`p2/15:325-326`). Took an order from a boy: "Yes sir" (`p2/15:339-341`).
+- **Pending decision:** Coming to Clay's house "all of you the Board can spare" (`p2/15:334-335`).
+- **Plans:** Stay with Clay; the Board has the Pinkers on the Park (`p2/15:326-327`).
+- **Open with:** Clay: "Say it." / "I really don't know how to tell you ..." Page: his sister. Dev: stood six feet from her. Huron: "Yes sir" "the way Huron says it".
+- **Notes:** "The oldest of them" (`p2/15:232`). "I don't know what *it* is, Clay." (`p2/15:279-280`). The ring and way-down lines are cut (ruling 59); "somebody told me a long time ago" is not on the page. He said the sentence "in front of the Machine ... on purpose" (`p2/15:244-246`).
+
+### Page Pinker and her brothers — as of Ep 11 / Scene 4 (Page on Clay's dock where she can see the way in; brothers in the boathouse)
+
+- **Location:** Page: on Clay's dock behind Rachel's window, "where she had put herself to see the way in" (`p2/16:38-39`, `p2/16:152`). Her brothers: in Clay's boathouse (`p2/16:152-153`; the page does not show them). Juztin is among "her brothers" only by inference.
+- **Emotional state:** Not shown. Told Rachel at six (`p2/16:43`); told Evan at the Flat Rock boathouse at six about Mr. Wittle (`p2/14:71`): "she didn't say".
+- **Physical state:** Armed (Ep 10). Not described.
+- **Knowledge update:** Mr. Wittle and Sam Lovato dead (via the Board); Whitney dead; what Juztin would say to Clay before he went down (`p2/16:74-76`); the 4:45 sighting ("Page's brother told Page", `p2/16:109`).
+- **Pending decision:** None stated.
+- **Plans:** Stay on the dock through the night (`p2/16:152`).
+- **Open with:** Rachel: brought her to Clay's house and told her at six (`p2/16:43`, `p2/16:47-48`); Evan: told at six (`p2/14:71`). Clay: no dialogue.
+- **Notes:** "Page Pinker's shape outside the window" (`p2/16:38`). She "put herself" on the dock; stands where she can see the way in (Ep 10). Page told Evan and Rachel "at six", one at the Flat Rock boathouse and one at South Cove: Q162.
+
+### Evan Stone — as of Ep 11 / Scene 3 (the open vault door, with Shin and two freshmen)
+
+- **Location:** At the open door of the vault under Flat Rock, the room dark behind it, with Shin Fisher and two freshmen, "because somebody had to" (`p2/15:346-347`). Hour not given (after nine).
+- **Emotional state:** "Evan Stone, who says *you did well* and means it, who had nothing to say to me the Wednesday before" (`p2/14:52-54`); "I thought it should be you. And you were on English Lane" (`p2/14:111`); "very quietly, 'Clay'" at the door (`p2/15:190`).
+- **Physical state:** Hands in his lap at the oak (`p2/14:72`); lantern in the corridor. Not hurt.
+- **Knowledge update:** Mr. Wittle dead (Page, at six, `p2/14:71`); the door opened for Clay; Juztin's sentence in front of him (`p2/15:244-249`).
+- **Pending decision:** The open door: who guards it, the table's leave to the freshmen (`p2/14:276-281`).
+- **Plans:** None stated.
+- **Open with:** Clay: "What did you do." / "Nothing. I walked up to it." Shin, the freshmen: at the door with him. Graham: at the oak.
+- **Notes:** Looks at the empty Seat Member's chair first (`p2/14:50`). Gave the freshmen leave to go down since Dec 2 (`p2/14:276-280`). "You did well" withheld (`p2/14:52-55`). Sits at Clay's right (`p2/14:42`).
+
+### Shin Fisher — as of Ep 11 / Scene 3 (the open vault door, with Evan and two freshmen)
+
+- **Location:** At the open door of the vault with Evan and two freshmen (`p2/15:346-347`). The Flat Rock house is his: "He is Flat Rock, it is his house, and he has manners" (`p2/14:269-270`).
+- **Emotional state:** "had the grace to look at the floor" (`p2/14:276-277`); "could not hold it" (`p2/14:287-288`): "It hums, Clay."
+- **Physical state:** Carried an unlit lantern to the stair-top at nine (`p2/14:264-267`). Not hurt.
+- **Knowledge update:** The door opens for Clay; Juztin's sentence.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: at the stair-top ("They want to show you something"). Evan, freshmen: at the door.
+- **Notes:** The Basement Table's host; manners; says the true thing he cannot hold in. Sat at the oak at Clay's table (`p2/14:42`).
+
+### Graham Canova — as of Ep 11 / Scene 3 (the vault corridor, going up with Clay; not placed after)
+
+- **Location:** In the corridor party of eleven (`p2/15:18`); "We went up. Evan stayed at the open door with Shin and two freshmen" (`p2/15:346-347`): Graham is not at the door; he goes up with Clay by inference. Not placed after.
+- **Emotional state:** "That's two days." / "That's not a list of adults with chairs." (`p2/14:131-135`); "He did not say *I told you*" (`p2/14:139-141`). Clay: "Graham, if you ever hold this book: you were right" (`p2/14:141-142`).
+- **Physical state:** Put his hand on the door an hour before the table and "took it off like a stove" (`p2/14:288-290`). Not hurt.
+- **Knowledge update:** The door opens; Juztin's sentence; Mr. Wittle dead.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: the first person to say the true thing at the table, and let him find it out himself. Evan, Shin: at the oak.
+- **Notes:** Says the true sentence once and does not repeat it (`p2/14:131-141`).
+
+### Ben Lee and Matt Aurthur — as of Ep 11 / Scene 2 (the oak at Flat Rock; not in the corridor party)
+
+- **Location:** At the oak (`p2/14:42-44`). Not named among the eleven in the corridor (`p2/15:17-21`): they are not at the door.
+- **Emotional state:** Ben Lee "had his hands flat on the oak in front of him, the way the old woman had put hers, and did not know he was doing it" (`p2/14:43-44`; `08:226`). Clay looks at his hands during the dock fund (`p2/14:168-169`).
+- **Physical state:** Seated; not hurt.
+- **Knowledge update:** Mr. Wittle dead; Whitney dead; the standing order (`p2/14:148-155`). Not shown what either said.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: at the oak. Evan: next to Clay.
+- **Notes:** Matt Aurthur is named once (`p2/14:42`).
+
+### Walk-ons — as of Ep 11
+
+- **Location / notes:** The forty at Cherokee Bend, "in coats, with thermoses and nothing to say" (`p2/13:84-87`), "going home by twos and threes" by four (`p2/13:146-147`); the three men on English Lane, "in coats", "not Park", "stood wrong", who went up the passage toward the Red Hills "not running" (`p2/13:221-225`, `p2/13:272-275`); a woman's voice from a mountain kitchen and "a woman with her hands under her apron looking at me" (`p2/13:272-273`, `p2/13:375-376`); somebody "in a kitchen" with a radio (`p2/13:362`); two men in white with a board (`p2/13:366`); the forty boys along the wall at the Captive Mind (`p2/14:35-40`, `p2/14:197`); the four freshmen who found the door (the one who knocked on Dec 2 answers "We needed to know if it was the same all over", `p2/15:47-48`) and two more who have come since (`p2/15:18-19`), two of whom stay at the open door; a Board man who "saw a small boat with no light go out the mouth of the Limerock at a quarter to five" (reported, `p2/15:323-325`); the Board's men "on every dock" at eleven (`p2/16:17-19`). None carries state forward.
+
+### Mentioned only: Lamar Artare, Fake Wittle, Mr. Wittle, Sam Lovato, Huron, Pete Mart, Arcadia Snyder, Mrs. Smith, Mr. Smith, Hark, Sophie, Vance, the Taylors
+
+- **Lamar Artare:** Not on the page. Gone before Clay woke; quilt turned back, boots and coat gone, lamp on the far side, her small boat gone from inside the dinghy (`p2/13:16-39`); a small boat with no light out the mouth of the Limerock at 4:45 a.m. per a Board man (`p2/15:322-327`); "the morning after she slept in the room with her name on it" (`p2/16:111-112`). Her quilt "turned back on one side, and a lamp on the wrong side of a table" at the Suite door (`p2/16:136-138`).
+- **Fake Wittle:** Asleep in the hospital when Clay stood at his door twenty minutes (`p2/13:61-63`); Kennedy sat an hour with him, "I looked at his face a whole hour" (`p2/13:128-129`); "where's Clay" and "where's my" on the launch Dec 10 (`p2/13:126-127`). "In a bed with a hole through him" and not told (`p2/14:115-118`); at midnight Clay thinks he does not know (`p2/16:224-226`).
+- **Mr. Wittle (Stephen):** Dead; "found him at four" by the Board's men (`p2/14:64-65`); "had the President's chair before any of us" (`p2/14:89`). His corridor words to Clay on Dec 10 recalled (`p2/14:81-87`).
+- **Sam Lovato:** Dead, found with Mr. Wittle; "nobody at this table knows" who he is (`p2/14:73-75`).
+- **Huron:** Out "since eleven the night before with three of the Abyss and nothing" (`p2/14:128-129`); "Yes sir" "the way Huron says it" (`p2/15:340`).
+- **Pete Mart:** "Pete was not anywhere" (`p2/13:105`); "Pete Mart, since Friday" (`p2/14:128`); "Pete's gone" (`p2/16:112-113`).
+- **Arcadia Snyder:** Dead; his October words to Dev (`p2/14:211-217`); "he was a Snyder, and he asked right" (`p2/15:277`).
+- **Mrs. Smith, Mr. Smith:** "A woman under a sheet the day before" (`p2/13:87-88`); "his father in the chair by the window" (`p2/13:83`).
+- **Hark, Sophie, Vance, the Taylors:** Not mentioned except Vance's list (`p2/15:296-298`, `p2/16:193`). Sophie: not named.
+- **Not on the page and not mentioned:** Mrs. Zanaty, the Votolatos, Eve Laswell, Van Buuren, Andrew, Mr. Bruce (by name), the Board's president, the train.
+
 ---
 
 ## Drift warnings
