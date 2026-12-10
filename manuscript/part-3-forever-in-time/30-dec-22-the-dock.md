@@ -97,7 +97,7 @@ Fake in his chair at the basket with a towel from my boathouse over
 his knees in place of the blanket, which he lost twice.
 
 Sophie on the bench beside me, at the fire, with the rest, where she
-had never sat.
+had sat once before, on the fifteenth.
 
 And me.
 
