@@ -137,6 +137,8 @@ should not say how long the carrying took her body. Recommend: no time passed fo
 
 ## Chapter by chapter
 
+> **Lead ruling 85 (2026-12-10):** book order is ch 2 *Laurel*, ch 3 *The Rubble* (M1-2 swap accepted). Section numbers below are the spine's original order; files are `02-laurel.md`, `03-the-rubble.md`. Rulings 74-88 in the crew folder `files/R1-rulings.md` rule P-1..P-16 and M1-1..M1-5.
+
 ### Ch 1 — *Two Walls* (drafted, reviewed, revised; the benchmark)
 
 **What it holds.** `ledgers/book-3/ch01-two-walls.md` § What it holds. The frame (spring 2003, the rock porch, the
