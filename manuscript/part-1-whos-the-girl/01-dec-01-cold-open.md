@@ -18,7 +18,7 @@ first link I can verify is not the night my parents were killed.
 
 It is not the morning I found them.
 
-It is a Sunday a few weeks ago, in December, on a granite shelf
+It is a Sunday last December, on a granite shelf
 above the Cup, with seven boys waiting to step off the lip of it,
 and the fog so thick it had begun to occupy the architecture of my
 own thinking.
@@ -92,7 +92,7 @@ enjoy it.
 
 There is a part of me that wants to write *do not enjoy* in italics
 on the page so you can see how unpleasant it is to do this with my
-mother seven months in the ground.
+mother a year and a half in the ground.
 
 ---
 
@@ -118,7 +118,7 @@ That is the project. That is what this notebook is.
 
 So. The Step. The snow. The seven boys.
 
-The Machine has called this stretch of granite *the Step* since
+This stretch of granite has been called *the Step* since
 sometime before the Civil War. I want to flag the name.
 
 Nevermere has a habit of giving hard things soft names and then
@@ -186,32 +186,40 @@ been asked.
 
 I had wanted the walk. I had needed it.
 
-Mr. McWaters had been found dead at his house before sunrise.
+And here I have to be careful, brother. There is a version of
+this entry where I tell you I already knew, that morning, what the
+day was going to cost. I did not. I want to be accurate with you
+even where accuracy makes me look slow.
 
-That sentence is the one we used to one another all morning.
+What I had was arithmetic. One killing on the water a month
+before. Two the week after. Three the week after that. Four the
+week after that. I had been keeping the count the way you keep a
+count you are praying will break its own pattern.
 
-It is no longer enough.
+I did not yet have the number for that week.
 
-*Found dead at his house.* The phrase is doing too much work and
-admitting too little of it. It works on every level except the
-forensic.
+I would have it before the night was out — at my own fire pit,
+from a boy in his sister's coat, with a train coming somewhere
+behind him. But I am ahead of us again. I promised you I would do
+this in order, and I will get there.
 
-The Board was drafting a curfew before sundown. Pinkertons were on
-a train somewhere east of us, in livery I would recognize three
-days later when they came up off the Tuxedo platform like a
-deliberate sentence arriving at a deliberate destination.
+What I want to flag now is not the fifth name. It is the silence
+around the first four.
 
-The Board does not call in Pinkertons for one death.
+Four dead on the water in a month, brother, and the Board saying
+nothing. No statement. No name read out. That silence is the thing
+I should have read and did not.
 
-The Board has not called in Pinkertons in my lifetime.
+The Board does not go quiet for one death.
+
+The Board has not gone quiet in my lifetime.
 
 I will say to you what I have not said to anyone.
 
-That means either *more than one death is coming*. Or *more than
-one death has already happened, and someone has decided I am not
-going to be told about all of them.*
+That means either *more is coming*. Or *more has already happened,
+and someone has decided which of it I am allowed to know.*
 
-Either option is the link. I am asking you to hold both with me.
+Either one is the link. I am asking you to hold both with me.
 
 ---
 

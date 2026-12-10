@@ -204,6 +204,10 @@ Clay has two:
   suburbs without bringing attention. This is what he actually uses
   most of the time.
 
+**Usage rule:** Clay runs the **dinghy** when he is **alone** — which
+is most of the time — and takes the **Fon Brun** when he is carrying
+**anyone else**.
+
 Naming convention going forward: **the Fon Brun** when referring to the
 specific boat. **a FonFon** when referring to the brand. **the dinghy**
 for the small one.
