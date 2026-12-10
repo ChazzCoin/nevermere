@@ -116,8 +116,8 @@ of my dock looking at me. I raised a hand. He raised one back. It
 was the hand you raise to a car.
 
 Lamar had her back to him. She had her back to him the whole time
-he was on that dock, and I did not count that, because I had
-decided not to count her.
+he was on that dock. I saw nothing in it. A girl stands where the
+fire is warm.
 
 (Flag: *Arcadia, the house end, forty feet, looking.* I have told
 you I took it as me. I am leaving it as I took it. Rule Number
@@ -231,9 +231,8 @@ either, and handed the club to Lamar.
 
 Lamar hit one.
 
-I am going to give you one sentence about it and then I am going
-to stop, because I have gone back to it and I do not trust what I
-find there.
+I am going to give you one sentence about it, because one is what
+it needs.
 
 She took the club in both hands with the hood still up and set her
 feet the way my father set his, which she could only have learned
@@ -242,10 +241,12 @@ and low and even, and she watched it the whole way until the dark
 took it, and she said, quiet, to nobody, "Water," before Pete
 could.
 
-That is the sentence. There was nothing in it that night. There
-was a girl hitting a golf ball off her boyfriend's dock. I am
-leaving it on the page the way I would leave a thing on a table
-whose use I did not yet know, which is to say I am not touching it.
+That is the sentence. A girl hitting a golf ball off her
+boyfriend's dock in his father's stance, and calling the water
+before anyone else could, the way she called everything, a half
+second ahead of the rest of us, so that you never once caught her
+guessing. I loved that about her. I am putting it down plainly and
+not under a flag.
 
 Then Pete, who goes last so he can say *we're still here*, who hit
 his the way he does everything, with no weight on the front and

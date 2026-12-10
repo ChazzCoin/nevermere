@@ -59,15 +59,15 @@ I want to flag this and I want to be careful how. A girl on a
 mountain had told me the night before: *they'll stand men at the
 doors and the men won't check anything.* And here were the men, and
 here were the doors, and they were checking nothing. I was
-seventeen and I had been handed a prediction and I had watched it
-come true in under twelve hours, and the thing I felt, Joel, was
-not wonder. It was closer to the thing you feel when you have
-guessed the end of a film in the first reel. A small cold
-satisfaction and under it a smaller colder question: *who else
-guessed it.*
+seventeen and a girl had told me the night before what the morning
+would look like, and the morning looked like it. I did not feel
+wonder. I felt the small cold thing you feel when somebody finishes
+your sentence for you.
 
-(Flag: *men at the doors. Checked nothing. Thursday night she said
-it.* I am going to keep a count of her sentences and what they do.)
+(Flag: *men at the doors. Checked nothing. She said it Thursday.* I
+am going to keep a count of her sentences, the way I keep a count
+of monitors. It is a strange thing to be counting and I am counting
+it.)
 
 ---
 
@@ -120,7 +120,7 @@ Nine steps. The brazier was going on the upper deck and the old
 people were at it, six of them, in the chairs they have held since
 before I was born, and I took the corner table with my back to the
 wall and the slough in front of me where I had sat on Monday and
-been handed a telephone with a girl's regret on it.
+read a girl's regret off my own telephone.
 
 Daylight on the slough is a different animal than dusk. The pewter
 tongue I gave you Monday was a long grey road with the sky laid
