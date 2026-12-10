@@ -1,6 +1,6 @@
 # Book 3 — *Forever, in Time*
 
-**Dec 15–22, 2002. One week. Eight episodes. War, then quiet.**
+**Dec 15–22, 2002. One week. Seven episodes. War, then quiet.**
 
 ### Tone discipline (Week 3)
 
