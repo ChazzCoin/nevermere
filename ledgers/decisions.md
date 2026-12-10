@@ -768,6 +768,24 @@ decided, this is where to look.
 - **Promoted to:** none
 - **Notes:** —
 
+### 2026-12-10 — Ruling 79: Ep 9 and the curfew (Q140)
+
+- **Category:** plot
+- **Decision:** Nothing exempts Lamar's boat or the Suite. Clay breaks the Board's ask on Dec 9 knowingly, with her, and says so in one line at the read-through. No reopen now.
+- **Why:** Week 2: the Board's word weighs less on him than she does.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** read-through (pending)
+- **Notes:** Closes Q140.
+
+### 2026-12-10 — Ruling 80: Ep 9 small drift parked for the read-through
+
+- **Category:** process
+- **Decision:** Q134, Q139, Q142, Q143, Q144, Q145 (for the Ep 12 fold) parked; CANON? Q132-Q138 accepted as drafted. The read-through item holds the list; the Read-through heading in `ledgers/open-questions.md` is its source.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** read-through (pending)
+- **Notes:** Q132-Q138 decided; the rest parked.
+
 ---
 
 ## Promoted to canon
