@@ -96,9 +96,10 @@ The cracks become visible.
   investigative pressure on Lamar now comes from Rachel and from the
   Abyss papers Clay was handed Wed Dec 4.)*
 - Mrs. Smith (Matt's mother) dies.
-- **Fake and Kennedy are shot.** Fake takes a bullet meant for someone
-  else (Kennedy or Clay) — this is his sacrifice. Both are taken to
-  the hospital. Both survive.
+- **Fake and Kennedy are shot.** Fake takes the bullet meant for
+  Kennedy — this is his sacrifice. Fake is taken to the hospital;
+  Kennedy's wound is light, seen to, and she is home the same night
+  (R1 §12). Both survive.
 - **Pete is realized to be missing.** He was actually taken Friday Dec 6
   at Honey and the Pot — the chaos of Saturday's ball, Arcadia's
   death, and the Sunday aftermath has masked his absence for three
@@ -144,18 +145,19 @@ The bloodiest day.
 
 - Clay decides to confront Lamar. Takes Pinkers; heads to his house.
 - **Rachel** comes to Clay first with the news that **Arcadia has been
-  murdered.** Clay puts the Pinkers on full alert. Takes Rachel to his
-  bedroom and puts her in his bed. She won't let him leave. They fall
+  murdered.** *(Cut per R1 §1: the gang found the body Dec 7; see the
+  Week 2 spine 11-A for why she comes.)* Clay puts the Pinkers on full
+  alert. Takes Rachel to his bedroom and puts her in his bed. She won't let him leave. They fall
   asleep together.
 
 ---
 
 ## Thursday, December 12, 2002 — *Day of Mourning / Kennedy Comes to Clay*
 
-- Clay and Rachel find **Lamar's letter**, written before she killed
-  herself. Small details. The night Clay's parents died. *Last words:
-  fight back with everything. Kill them all. Avenge them.*
-  *(Note timing: the letter is dated to Thu Dec 12, but Lamar's
+- Clay and Rachel find **Lamar's letter**, written Sat Dec 7 (R1 §31).
+  It reads as a farewell, not a confession (R1 §1). Small details.
+  The night Clay's parents died. *Last words: fight back with everything. Kill them all. Avenge them.*
+  *(Note timing: the letter is found Thu Dec 12, but Lamar's
   on-page death is Fri Dec 13. The letter is written ahead. Reconcile
   in narration.)*
 - Clay rummages through his parents' office. Finds a **secret passage**
@@ -197,15 +199,20 @@ The reveal.
   Drops a needle from her hand and falls to the ground, taking her
   last breaths.
 - **Hark and partner tell Clay everything** here:
+  *(Ruled R1 §2: Hark speaks of time, the Alignment and the Oust in
+  fragments and stops short of Melancholia, the ark and who Clay is;
+  who Clay is lands Sat Dec 21, from Sophie. The identity bullets below
+  are Dec 21 material.)*
   - Clay is the alternate-life of Andrew Copeland.
   - Bishop is hunting his birthplace; killing young Andrew destroys
     Bishop's time machine. Clay was hidden in this timeline by Hark.
   - Sophie is the parallel — a baby Hark also took out of that moment.
-  - The aligned people. The Oust of 2,555 AD. Hark's ~3,000 years.
+  - The aligned people. The Oust. Hark's ~5,000 years.
   - **Time as a god.** Long, passionate, philosophical. Meant to make
     the reader think about living that long.
-  - Hark's history. ETA's origin (founded by Andrew in 2,540, taken
-    over by Bishop in 2,555). Clay's place in it.
+  - Hark's history. ETA's origin (Born Curious, founded by Andrew in
+    2,829; ETA is BC after Bishop's takeover, the Oust). Clay's place
+    in it.
 
 ---
 
