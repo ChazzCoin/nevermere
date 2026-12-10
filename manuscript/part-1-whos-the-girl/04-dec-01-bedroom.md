@@ -11,8 +11,8 @@ I have to tell you about the room.
 I left us in the channel last entry, under the willows, and I am
 going to let it stay there. Some things I cannot investigate and
 keep at the same time, and the channel I mean to keep. This is the
-room at the top of the stairs. This is the last hour of December
-the first and the first hour of the second, and it is the hour I
+room at the top of the stairs. This is the night of December the
+first running out into the dawn of the second, and it is the hour I
 have gone back to more than any other since.
 
 I want to be careful with it.
@@ -74,7 +74,7 @@ on a table she trusted to be there.
 
 Here is where I have to be honest, because Rule Number One does
 not adjourn just because it is late and I am warm. I had held that
-same ring up to seven freshmen not eight hours before, on the
+same ring up to seven freshmen not thirteen hours before, on the
 Step, in the snow, and said out loud, in the voice the rock pulls
 out of me, that it was the key to it all — and then asked them, as
 though I were a man who already knew the answer and was only being
@@ -95,7 +95,7 @@ So I told her the true thing.
 either of them ever put in my hand. My mother took it off my
 father's neck and closed my fingers over it and did not make it a
 big thing, because she did not know it was the last thing. Neither
-of them knew. It was just a Tuesday. And I have not been able to
+of them knew. It was just a Wednesday. And I have not been able to
 put it on since. I got it halfway once, in June — I could not do
 the clasp, Joel. I could not do the clasp, because she did that
 clasp for him every morning for twenty years and now nobody does
@@ -132,7 +132,7 @@ that's the morning. Not before. Waiting isn't the same as being
 afraid. Some things you're supposed to wait for."
 
 I want to flag for both of us, Joel, that I had stood on a rock
-nine hours earlier and told seven boys the exact opposite. *Don't
+thirteen hours earlier and told seven boys the exact opposite. *Don't
 wait until you're ready. You may never be ready.* I believed it
 when I said it. And the girl who never waited for anything in her
 life looked at me in my own bed and told me to wait.

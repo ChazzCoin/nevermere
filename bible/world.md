@@ -147,8 +147,10 @@ node is consistent with that.
   Rock Cafe** ("the best coffee on the water"), built into the rock side.
 - **Cherokee Bend** — within Laurel Park; a gathering spot.
 - **Hillside Manor** — said to be the first home built in Laurel Park. The
-  Brun family bought it long before Clay was born and restored it as a
-  historical monument.
+  Brun family has held it for generations: Clay's great-grandfather
+  built the dock in 1908 and hung the balcony; Clay's parents restored it
+  as a historical monument. It is also the **Brun family home**: restored
+  and lived in, the house Clay grew up in (R1 §16, §30).
 - **The Brun's private quarry** — somewhere in Laurel Park.
 - **Red Hills** — overlook reachable through English Rock passage.
 - **The Dam** — where Clay and Lamar first met years ago.

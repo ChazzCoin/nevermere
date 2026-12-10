@@ -35,7 +35,8 @@ and pushes through when she shouldn't be able to.
 
 - **Sun Dec 1** — dock cold-open. Mentions needing to be home before her
   parents catch her gone.
-- **Tue Dec 10** — shot alongside Fake. Hospitalized.
+- **Tue Dec 10** — Fake takes the bullet meant for her. Her wound is
+  light; she is seen to and home the same night, not hospitalized (R1 §12).
 - **Thu Dec 12** — comes to Clay with evidence about her father. Clay
   has her followed and takes her on a scout mission.
 - **Sun Dec 15** — Votolato investigation. They tail him; he disappears

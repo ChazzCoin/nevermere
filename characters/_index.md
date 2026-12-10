@@ -12,7 +12,7 @@ One file per character. Update these as canon evolves.
 
 ## Core Five Girls
 
-- [Sophie Laswell](sophie-laswell.md) — the girl in the purple window
+- [Sophie Laswell](sophie-laswell.md) — the girl in the maroon window
 - [Lamar Artare](lamar-artare.md) — Clay's girlfriend, ETA infiltrator
 - [Rachel Snyder](rachel-snyder.md) — Pete's girlfriend, Arcadia's sister
 - [Kennedy Votolato](kennedy-votolato.md) — sophomore, ETA-adjacent father

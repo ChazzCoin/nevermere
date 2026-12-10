@@ -227,8 +227,11 @@ office. Contains:
 
 ## Lamar's letter
 
-Found by Clay and Rachel together on Thursday Dec 12 — written before
-Lamar killed herself the night before. Includes:
+Found by Clay and Rachel together on Thursday Dec 12 — written by Lamar
+on Sat Dec 7, ahead of her Fri Dec 13 death, and planted as part of
+Hark's exit-cover arrangement (R1 §31; `notes/inconsistencies.md §
+Lamar's letter timing`). It reads as a farewell, not a confession
+(R1 §1). Includes:
 
 - Small details about what's going on.
 - An account of the night Clay's parents died.

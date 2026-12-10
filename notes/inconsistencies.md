@@ -479,8 +479,8 @@ can read. The inheritance is everyone's.
 
 Refines the prior "Brother Joel = audience / God" closure. Clay's
 journal is **his contribution to canon** — testimony for the Book of
-Alignment, written from **November 2003** (six months after the
-funerals; fall). Not a private diary. Hark commissioned it.
+Alignment, written from **November 2003** (eleven months on;
+fall). Not a private diary. Hark commissioned it.
 
 **Brother Joel address now layers three meanings**:
 1. The audience (the reader holding the volume).
@@ -554,6 +554,8 @@ drafts. Resolved this session:
   and Snyder again," and the death-hint corrected to "three of
   the five will lose someone before Christmas Eve" (Snyder/
   Arcadia Dec 7, Taylor/Whitney Dec 11, Zanaty/Ron Dec 20).
+  *(Superseded 2026-12-10: four of the five, adding Wittle/Mr.
+  Wittle Dec 11; R1 §11.)*
 
 ### Forward-hint register — ruling (Week 1)
 
@@ -573,11 +575,253 @@ arrival on the dinghy, group departure on the Fon Brun.
 
 ---
 
+## Closed (resolved 2026-12-10)
+
+Rulings from `files/R1-rulings.md` (crew finish-the-full-rough-a124).
+The writer adopted every lead recommendation: "Go with all your
+recommendations. Whatever works for the story." Standing delegation:
+canon gaps from here on are resolved by the lead for the story,
+recorded here and in `ledgers/decisions.md`; drafters still flag
+`<!-- CANON? -->`. Numbers below are the R1 ruling numbers.
+
+### Lamar knowledge sequence (R1 §1)
+
+Open: Clay is told Lamar killed Arcadia on Dec 11 (the Pinker) and
+again on Dec 13 (Huron, the confession), and the beat-out had Rachel
+bring "news that Arcadia has been murdered" Dec 11 after the gang
+found the body Dec 7. **Decided:** Dec 11, the Pinker's accusation is
+heard and set aside. Lamar is absent Dec 11-12 (Hark arranging the
+exit; never shown). Dec 12, the letter reads as **farewell, not
+confession**. Dec 13, the confession is the first time Clay knows.
+Rachel's stale news beat is **cut**. Binds Week 2 spine 11-A, 12-A,
+13-A; `plot/part-2-death-of-the-first-crusade.md` Dec 11 and Dec 12;
+`bible/objects.md § Lamar's letter`.
+
+### Who Clay is, and what Hark says Dec 13 (R1 §2)
+
+Open: whether Hark's Dec 13 telling is the full reveal. **Decided:**
+who Clay is lands **Sat Dec 21, from Sophie**. Hark on Dec 13 speaks
+of time, the Alignment and the Oust in fragments Clay pulls (the
+Jump-speech discipline) and **stops short of** Melancholia, the ark
+and Clay's identity. Stale numbers replaced: **BC founded 2,829 AD;
+ETA is BC after the Oust; Hark about 5,000 years** (see *Hark's age*
+and *BC Inc.* above). No year for the Oust is in canon. Binds Week 2
+spine 13-B (A); `characters/clay-brun.md`, `characters/hark.md`,
+`bible/mythology.md`, the beat-out's Dec 13.
+
+### The doors and the ring (R1 §3)
+
+**Decided:** Dec 11's door is the **time-machine vault door**. Dec
+14's "finally opened the door" is the Abyss getting into the vault by
+other means. Clay and Sophie open the **deepest door** and find the
+library **Sat Dec 21**. Clay begins wearing the ring **after Dec 7**:
+the spine's recommended ring option stands; if none is marked, Dec 9.
+
+### The staged death (R1 §4)
+
+**Decided:** Clay sees Lamar fall, is pulled away in the chaos, and
+never sees the body again. **Closed casket Dec 15.** Nov-2003 Clay does
+not know she lives. Week 2 spine 13-C.
+
+### The word Melancholia (R1 §5)
+
+**Decided:** place names (Melancholia Village, the Stone of
+Melancholia, the Cafe) are **exempt**: they are where Clay lives and
+carry no charge. The word's meaning (the lost place, the ark) lands
+**Sat Dec 21, from Sophie**. The Melancholia carve-out `CANON?` flags
+in Ep 2-3 come out at the next touch.
+
+### Board roster, Dec 5 (R1 §6)
+
+Open: `plot/part-1-whos-the-girl.md` seated "Mr. Laswell";
+`characters/supporting.md` had Mr. Wittle as both "Board president"
+and "Seat Member". **Decided:** **Eve Laswell (Treasurer)** replaces
+"Mr. Laswell". **Mr. Votolato** is at the table. **Mr. Wittle** is
+Board president (and, in the Machine, former president and Seat
+Member). **Mr. Fisher** is Board vice president. **Mr. Bruce** chairs
+the **Laurel Park Board**, a separate body. Recorded in
+`bible/factions.md § The Board`.
+
+### Midnight Ball, Dec 14 (R1 §7)
+
+**Decided:** real. A society ball held despite the emergency, the old
+families closing ranks, mirroring the Poinsettia Ball. Week 2 spine
+14-A.
+
+### Park Walk and Sunset Arrival (R1 §8)
+
+**Decided:** both **Sat Dec 21**.
+
+### Dec 17 and Dec 19 casualties (R1 §9, closed by §26)
+
+**Decided:** taken with Sophie on Dec 17: **Rachel** and **Page
+Pinker**. Dead in the Dec 17 assault: **Mr. Fisher** and one named
+Pinker brother, **Willason** (one, not two; named by the Week 3 spine
+17-A from `characters/supporting.md`). No new names invented.
+
+### Andrew Copeland on the page (R1 §10)
+
+**Decided:** **never**, in Book 1. Pete tells it on Dec 16.
+
+### Founding families: four, not three (R1 §11)
+
+Open: the 2026-08-24 sweep set Ep 1's dock line to "three of the five
+will lose someone before Christmas Eve"; Mr. Wittle's Dec 11 death
+makes four (Week 2 spine Q-W6). **Decided:** **four of the five**:
+Snyder (Arcadia), Taylor (Whitney), Wittle (Mr. Wittle), Zanaty (Ron).
+`02-dec-01-the-dock.md` "Three" → "Four". Supersedes the count in
+*Episode 1 pilot — canon sweep* above.
+
+### Kennedy, Dec 10 (R1 §12)
+
+Open: `characters/kennedy-votolato.md` had her hospitalized Dec 10,
+but the beat-out walks her down English Lane Dec 11. **Decided:**
+Fake took the bullet meant for **her**; her wound is light; she is
+seen to and home the same night, **not hospitalized**. Settles the
+"Kennedy or Clay" in *Fake's sacrifice* above: it was Kennedy.
+
+### Ron's ETA reveal (R1 §13)
+
+**Decided:** **Wed Dec 11**, as `characters/ron-zanaty.md` has it;
+Whitney's death is what flips him.
+
+### Arcadia's age (R1 §14)
+
+Open: `characters/supporting.md` had Arcadia "come home to visit
+Rachel"; Ep 1 has him a sophomore in his older sister's coat.
+**Decided:** **younger than Rachel**; the younger brother who lives at
+home.
+
+### The ring night (R1 §15)
+
+**Decided:** May 9, 2002 was a Thursday; the night before was a
+**Wednesday**. `04-dec-01-bedroom.md` "a Tuesday" → "a Wednesday".
+
+### Hillside Manor (R1 §16, amended by §30)
+
+**Decided:** the **Brun family home**: restored and lived in. Recorded
+in `bible/world.md` beside the monument line. Ep 3 stands; Ep 4 onward
+may name it. **Tenure (§30, amends §16's "bought before Clay was
+born"):** the family has held it for **generations**; Clay's
+great-grandfather built the dock in 1908 and hung the balcony; Clay's
+parents restored it. The Ep 3 prose line (`09-dec-03-the-morning.md:182-183`,
+"my parents bought the house" → "my family") is the drafter's.
+
+### Bedroom clock (R1 §17, ledger Q17)
+
+Open: `04-dec-01-bedroom.md` placed the room in "the last hour of
+December the first and the first hour of the second", but they leave
+the dock past midnight and the scene ends at sunrise; the Step (the
+first hour after dusk) was "not eight hours" and "nine hours" back.
+**Decided:** the room spans the night to dawn; the hour counts are
+made consistent with dusk to dawn, about thirteen ("not thirteen
+hours before", "thirteen hours earlier"). The sleep arithmetic into
+Ep 2 is off by about an hour and **left as is** (R1 §29).
+
+### Matt's "brother-in-law-by-our-conventions" (R1 §18, ledger Q21)
+
+**Decided:** no referent in canon. Cut by the smallest edit that keeps
+the sentence: Matt's eyes are "on the canal and not on Arcadia".
+
+### Sophie's window (R1 §19)
+
+**Decided:** **maroon**. `characters/_index.md` "purple" corrected.
+
+### Aretha in `bible/mythology.md` (R1 §20)
+
+**Decided:** the Oust passage's "a fellow BC traveler" is brought into
+line with *Aretha — Andrew's pre-cycle cohort* above: she is of
+Andrew's pre-cycle cohort, never a BC traveler.
+
+### The vantage gloss (R1 §21)
+
+Open: see the Open entry *"Six months after the funerals" vs. November
+2003*. **Decided:** "six months after the funerals" is **dropped**
+wherever it appears; the vantage is **November 2003, eleven months
+on**. Applied in `notes/style-guide.md` and *Journal frame — testimony,
+not diary* above.
+
+### Mr. Wittle: ETA or Sacred Society (R1 §22, Week 2 spine Q-W5)
+
+Open: `characters/fake-wittle.md` said "The family is part of the
+ETA"; `bible/factions.md § The "ADULTS 1" group` lists Mr. Wittle in
+the Sacred Society's adult network. **Decided:** `bible/factions.md`
+is the authority on faction membership. Mr. Wittle is **Sacred
+Society**; `factions.md` names no wing for him. Fake's file is brought
+into line. What Fake learns about his family, and when, is not set by
+any file: logged Open.
+
+### Week 3 research conflicts (R1 §23, closed by §27)
+
+**Decided:** Dec 19 fight at **Clay's house** (19-A). **Both bunkers
+exist**: the Captive Mind's opens Dec 17 and Clay's house has its own
+(17-B). **Oasii comes along Dec 19** as the man who knows the ETA
+(19-B). **Bishop speaks doctrine only** on Dec 19, never the ark
+premise: no "humanity already ended", no "illegal appeal" (19-C). The
+girls are the bait in the room (19-D). **Hark on-page at Simone's
+burial** (20-C). The golf-ball ritual is planted Dec 6 or 7 and
+reprised Dec 15 and Dec 22. "(Mar)" on the *Book of Entropy* is the
+Artare slip: read **Lamar Artare**. Sophie's wall-is-the-stone line
+(`characters/sophie-laswell.md:111-113`) is a **Dec 21** line, not
+earlier.
+
+### The dam and the Park's height (R1 §24)
+
+**Decided:** the dam holds an **upper pool at the Park's south end**;
+the Limerock, the coves and the Brun water stay at lake level, so
+every drafted boat route survives. The lip, the pin, the spillway,
+"older than the wall" and the tool marks survive. The Ep 3 prose recast
+(`10-dec-03-the-dam.md:91-99`) is the drafter's.
+
+### Two Mr. Fishers (R1 §25)
+
+**Decided:** the Board vice president is **Mr. Fisher** (§6) and
+**dies Tue Dec 17** (Week 3 spine 17-A). The freshman **Shin Fisher**
+is addressed as **Shin**, never "Mr. Fisher". The Ep 2 prose line
+(`08-dec-02-the-captive-mind.md:159`) is the drafter's.
+
+### Lamar's letter: written Dec 7 (R1 §31)
+
+**Decided:** the letter is **written Sat Dec 7** and **found Thu Dec
+12**. *Lamar's letter timing* above binds; the Week 1 spine's Dec 7 is
+the writing, not the finding. Applied in `bible/objects.md § Lamar's
+letter` and the beat-out's Dec 12.
+
+### Bishop's parents line, Dec 19 (R1 §32)
+
+**Decided:** the canon line (`characters/bishop.md:59-60`, "they
+prolonged the crime that destroyed it") **stays on Dec 19**. The
+drafter renders Clay hearing it as threat or riddle, not as history;
+the knowledge row keeps Melancholia and the ark unknown until Dec 21.
+
+### Week 3 spine CHOSEN marks (R1 §33)
+
+**Decided:** all confirmed as chosen: 15-A, 15-B (B), 16-B (A), 20-B
+(A), 21-D (B), and Q15.1b through Q20.2 as `plot/part-3-week-spine.md`
+marks them.
+
+### Founding families on the page (R1 §34)
+
+**Decided:** the five are **Snyder, Stone, Zanaty, Wittle, Taylor**
+(`bible/mythology.md`; `plot/part-1-whos-the-girl.md:83`). **Fisher is
+not one.** The Ep 4 prose line
+(`14-dec-04-five-points.md:100-104`) swaps Fisher for Wittle or Zanaty;
+that edit is the drafter's.
+
+### The closing image as a coda (R1 §28)
+
+**Decided:** the future student in the library (*Closing image*
+above) is written as a **coda after Clay's last entry, outside the
+journal**, and marked as such. Standards rule 7 governs Clay's
+entries; the coda is the one piece of the book that is not one.
+
+---
+
 ## Open
 
 ### Identity & cosmology
 
-- **"Six months after the funerals" vs. November 2003.** The
+- ~~**"Six months after the funerals" vs. November 2003.** The
   journal-frame canon and `voice/style-guide.md` gloss the writing
   vantage as "November 2003 (six months after the funerals; fall)."
   But the show's dead are buried around Dec 2002 / the finale, so
@@ -586,7 +830,9 @@ arrival on the dinghy, group departure on the Fon Brun.
   funerals" gloss is the outlier — reconcile it (drop the
   parenthetical, or re-date the funerals). Does not affect drafted
   prose (the ~18-month "a year and a half in the ground" figure is
-  correct regardless).
+  correct regardless).~~ **Closed 2026-12-10 (R1 §21):** the gloss
+  is dropped; the vantage is November 2003, eleven months on. See
+  *The vantage gloss* under Closed (resolved 2026-12-10).
 - **The 1913 outside-police interlude.** Established in Sun Dec 1
   patrol-boat dialogue (in the existing Part I file) — implied to be a
   prior ETA attempt that fizzled. Keep as a thread, develop later.
@@ -604,6 +850,9 @@ arrival on the dinghy, group departure on the Fon Brun.
   cleaning when drafting that section.
 - **What "the door" actually opens to.** Time machine room is
   described. Anything else behind it we want to set up earlier?
+  **Partly closed 2026-12-10 (R1 §3):** Dec 11's door is the
+  time-machine vault door; the deepest door opens on the library, Sat
+  Dec 21. What else to set up earlier stays open.
 - **Andrew's "games with Bishop" across time.** On-page hint or
   implication-only?
 
@@ -615,6 +864,20 @@ arrival on the dinghy, group departure on the Fon Brun.
   in source.
 - **Mr. Panorama vs. The Panorama family.** Hark is the only known
   member. Are there others?
+- **What Fake learns about his family (after R1 §22).** With Mr.
+  Wittle ruled Sacred Society, `characters/fake-wittle.md`'s "Learns at
+  some point that his family is ETA-affiliated. Chooses Clay anyway"
+  has no footing, and no file says what replaces it. The Week 3 spine
+  (Q18.3, CHOSEN (a)) lands the cost on the Dec 22 dock: his father,
+  killed Dec 11 for the side Fake took a bullet for. Needs a ruling
+  before the line in Fake's file is rewritten. (Logged 2026-12-10,
+  canon-editor.)
+- **Pete's "Sunday funeral aftermath" (Week 2 spine Q8.2).**
+  `characters/pete-mart.md` has "the Sunday funeral aftermath" masking
+  his absence Dec 8-10; the beat-out has no funeral Dec 8, and Dec 15
+  is titled *Funerals*. No ruling covers it; the spine leans (a), no
+  funeral Dec 8. Pete's line is left as is until ruled. (Logged
+  2026-12-10, canon-editor.)
 
 ### World
 

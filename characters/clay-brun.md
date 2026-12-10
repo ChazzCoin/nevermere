@@ -20,7 +20,7 @@ at 3,000 BC, brought forward through BC's research, hidden in 1990s
 Nevermere with no memory of any of it. He is also, in the deepest
 layered sense, **an alternate-life version of Andrew Copeland** —
 the same aligned line, made young again. Doesn't know any of this
-until Friday December 13.
+until Saturday December 21, from Sophie (R1 §2).
 
 ## The arc
 
@@ -78,8 +78,9 @@ in the narration; just let him do it.
   Copeland"), returns in Part III.
 - **Rachel Snyder** — Pete's girlfriend; Arcadia's sister. Sleeps in his
   bed (platonically) the night Arcadia's death lands.
-- **Hark** — guardian, mentor, infodump giver in Part II. Reveals
-  everything Friday Dec 13.
+- **Hark** — guardian, mentor in Part II. Speaks of time, the Alignment
+  and the Oust Friday Dec 13, in fragments; stops short of who Clay is
+  (R1 §2).
 - **The Machine** — his presidency. Fellow members are political and
   personal: Evan Stone, Stephen Wittle, Graham Canova, Ben Lee,
   Shin Fisher, Matt Aurthur.
@@ -89,8 +90,9 @@ in the narration; just let him do it.
 ## Possessions
 
 - **The Ring** — worn around his neck. Acts as a key to secret passages
-  and to the time machine. (Source disagreement on whether it came from
-  his parents or his grandfather — see `bible/objects.md`.)
+  and to the time machine. From his parents: the last thing they handed
+  him the night before they died (`notes/inconsistencies.md § The
+  ring`).
 - **The Fon / FonFon** — his boat. Slot reserved for him at school.
 
 ## What changes for him over the book
