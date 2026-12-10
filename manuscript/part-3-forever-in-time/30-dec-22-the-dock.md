@@ -8,29 +8,24 @@
 
 Joel.
 
-Ron first, in one paragraph, because I have given you the slope
-twice and I am not giving it a third time. The Board buries on
-Sundays. It buried on Sunday. The fourth cut at the end of the row
-had its cloth off at ten in the morning and Ron Zanaty went into it
-with the nine of us at the front of it and the Park behind us, and
-Mr. Bruce read the one name, and Fake sat in his chair at the edge
-of the grass with the arm that works over his eyes, and Pete and
-Matt and I carried, and Kennedy, who was the fourth corner, said
-nothing then or after. The earphones were not in the box. They were
-in my coat on a chair on a mountain, and they are in the drawer of
-this desk, and I have said all I am going to say about them. I was
-wrong by one on the twentieth, and here is the one I owe you: I looked
-at that cloth on Friday and put her under it, and it was him. On the
-twenty-second I was not wrong by anything, and that is Ron, and the
-Park went down to the boats, and so did we.
+Ron first, in one paragraph. The Board buries on Sundays. It buried on
+Sunday. The fourth cut at the end of the row had its cloth off at ten
+in the morning and Ron Zanaty went into it with the nine of us at the
+front of it and the Park behind us, and Mr. Bruce read the one name,
+and Fake sat in his chair at the edge of the grass with the arm that
+works over his eyes, and Pete and Matt and I carried, and Kennedy, who
+was the fourth corner, said nothing then or after. The earphones were
+not in the box. They were in my coat on a chair on a mountain, and
+they are in the drawer of this desk, and I have said all I am going to
+say about them. I was wrong by one on the twentieth, and here is the
+one I owe you: I looked at that cloth on Friday and put her under it,
+and it was him. On the twenty-second I was not wrong by anything, and
+that is Ron, and the Park went down to the boats, and so did we.
 
 ---
 
-The dock.
-
-I gave it to you on the first of December and I am giving it to you
-again, because you have been reading me for twenty-two days and I
-want you to see whether it is the same dock.
+The dock, again, the way I wrote it on the first of December, to see
+whether it is the same dock.
 
 A stone shelf at the south end of my parents' property that my
 great-grandfather built into the bank in 1908, inside the wall,
@@ -40,11 +35,10 @@ basket at the seaward end with three feet of clearance under it for
 the wind. A low bench round it. No roof. There has never been a
 roof. A man who needs a roof on his own dock has lost the argument.
 
-It is the most beautiful place I have ever stood. I gave you that
-line on the first and said I would not take it back, and I have had
-twenty-two days and a room under a mountain to take it back in, and
-I am giving it to you again. It is the same dock and I am not the
-same boy, and the dock does not mind.
+It is the most beautiful place I have ever stood. I wrote that line
+on the first and said I would not take it back, and I have had
+twenty-two days and a room under a mountain to take it back in. It is
+the same dock and I am not the same boy, and the dock does not mind.
 
 The house behind it with its windows boarded and no men on it,
 because it was Sunday. I did not go up.
@@ -181,7 +175,8 @@ fingers came off Pete's shoulder for one pass and touched mine, and
 went back, and that is a thing Rachel Snyder does not do without a
 reason, and I am not reading it.
 
-That is Lamar. That is the last of her on these pages. I said it once,
+That is Lamar. That is the last of her on these pages, and the last
+of Mar, which is what I called her. I said it once,
 and she is in the ground on a slope inside the wall, and I was
 seventeen, and I am leaving all three sentences where they are.
 
@@ -227,8 +222,8 @@ Pete looked at him a long second and said, "He'll do."
 
 Fake, from the chair. Pete and Matt wheeled him to the end and he
 swung sitting down with his face set, and missed, and swung again,
-and it went off the toe and struck the iron basket and *rang*, Joel,
-the way it had on the sixth, the ring going round the dock in the
+and it went off the toe and struck the iron basket and *rang*, the
+way it had on the sixth, the ring going round the dock in the
 cold like a struck bell, and nobody said anything for a second, and
 then everybody said something, and Fake sat with the club across his
 knees and the towel gone off them into the canal and his face doing
@@ -249,9 +244,8 @@ whose it was. She did not know she was doing it.
 Then she hit it, and it went where the others went, and the ring,
 and she watched the ring go all the way out until the water was
 glass, the way she had on the fifteenth, and I know now what she is
-watching, and I am not going to tell you, because you have been
-watching it too for twenty-two days and you will have it by now or
-you will not.
+watching. I am not writing it. It is in the twenty-two days or it is
+not.
 
 She handed the club back and sat down and buttoned the top button of
 her coat, which was done.
@@ -269,7 +263,7 @@ Then me.
 I do not hit until Pete has called load up. I hit mine after
 everybody has turned toward the boats, so nobody watches, and I do
 not watch either, and I have never once in four years heard the
-splash. I gave you that on the sixth.
+splash.
 
 On the twenty-second nobody turned toward the boats. There were no
 boats to turn toward; everyone was staying. So I stood at the seaward
@@ -293,8 +287,8 @@ One more thing, because I promised you on the eighth to record where
 things were. The box with the Votolatos' name on it, the one I said
 on the twelfth I would open tomorrow: I never did. It is where it was,
 and I never put a hand on it. I have had eleven months of tomorrows
-and I have not opened it, and I am recording that I have not, and I am
-not going to tell you why, because I do not know.
+and I have not opened it, and I am not going to tell you why, because
+I do not know.
 
 ---
 

@@ -4,13 +4,11 @@
 
 ---
 
-Joel.
-
 I have been walking downhill toward this for three weeks on these
 pages and four years before them, and the Machine for a hundred and
-seven, and on the night of the twenty-first I got there, and I am
-going to give it to you the way I gave you the wall on the first of
-December, which is badly, and once, and with my hand flat on it.
+seven, and on the night of the twenty-first I got there. Once, badly,
+with my hand flat on it, the way I wrote the wall on the first of
+December.
 
 ---
 
@@ -25,7 +23,7 @@ the air in the Machine's own front hall did the thing, which it had
 never done there, because she had never been in it.
 
 Two girls had come into that house in one month, by the boathouse
-steps, and I gave you both. This one came in by the front door, in a
+steps. This one came in by the front door, in a
 buttoned coat, without looking round, and the house let her.
 
 Down. The table, long, with nobody at it and the chairs pushed in,
@@ -46,8 +44,7 @@ Nothing. The wall's smell. I had had it under my hand on the hill
 three times in two weeks, cold, smelling of nothing, and I had it in
 a corridor a quarter mile under Flat Rock, warm, smelling of nothing,
 and I looked at her, and she said, "Yes," and that was the whole of
-it. I am not drawing the line. I am telling you there is one and
-that I did not need to.
+it. I am not drawing the line. There is one, and I did not need to.
 
 The air got warmer. It had on the second too, and I had said I would
 not think about why. On the twenty-first I did not have to.
@@ -57,28 +54,26 @@ not think about why. On the twenty-first I did not have to.
 The first door was open.
 
 The twins had left it the way they had made it open on the fourteenth,
-a boat battery across the one cold square, which I gave you then: the
-face of it gone back into the mountain in its pieces, and the room
-beyond, and the warmth coming out of the room onto my face like a
-stove across a kitchen.
+a boat battery across the one cold square: the face of it gone back
+into the mountain in its pieces, and the room beyond, and the warmth
+coming out of the room onto my face like a stove across a kitchen.
 
-I stopped at the threshold. I want you to have that I stopped, the way
-I had on the eleventh, with the same boots on the same stone a yard
+I stopped at the threshold, the way I had on the eleventh, with the
+same boots on the same stone a yard
 from the same warm dark. I had gone in on the fourteenth, with Rachel
 barefoot and Evan behind me, and walked the thing round, and stood at
 the edge of the light where the dark said *not yet*, and come out.
 
 She put her hand in mine. Where it goes.
 
-We went in together. The first step I have ever taken into that room
-with her, Joel, and I am recording that I had not wanted to on the
-eleventh, and had not been meant to on the fourteenth, and that both
-times I had been right.
+We went in together. The first step I had ever taken into that room
+with her. I had not wanted to on the eleventh, and had not been meant
+to on the fourteenth, and both times I had been right.
 
 ---
 
-The room. You have had it twice and I said I would not give it again.
-The thing in it, hand-warm, nothing lit, nothing moving. I walked
+The room, and only the thing in it, hand-warm, nothing lit, nothing
+moving. I walked
 along it with my lantern up and my hand six inches off it the whole
 way and never touched it.
 
@@ -160,15 +155,14 @@ before I felt it in my feet, and I am not reading it, because I do
 not have to; he gave me the word on the thirteenth and I wrote it on
 my hand.
 
-I am going to use the word once and put it away. The door opened on
-Alignment. It is not a thing you have. It is a thing two people are,
-standing a yard off a wall, and the wall knows.
+Once, and then put away. The door opened on Alignment. It is not a
+thing you have. It is a thing two people are, standing a yard off a
+wall, and the wall knows.
 
 The seams went grey, the lake at six in the morning, and the face of
 it went in and broke along the lines and folded back into the mountain
-the way the first one had on the eleventh, and I am not giving you
-that twice either, and there was a room on the other side, and it was
-lit.
+the way the first one had on the eleventh, and there was a room on
+the other side, and it was lit.
 
 <!-- CANON? The second threshold (bible/objects.md:168-180; alignment.md:66-74): rendered as a seamless face of the door's metal between the machine's pipes at the back of the chamber, answering neither of them alone and both together, with the ring's movement and the first door's sound and seams. No file gives its look. -->
 
@@ -195,10 +189,10 @@ reached, and the light was the room's own, the grey of the seams,
 from nowhere I could find. Bound things on the shelves, some of
 them, old, with the backs gone soft the way the grip on Pete's
 father's seven-iron has gone soft. Glass over some of it. A long
-table with maps under the glass that I did not look at, and I want
-you to notice that I did not, because on any other night of my life
-I would have had my nose on that glass in a second, and I stood a
-yard off and did not, because I knew what city would not be on them.
+table with maps under the glass that I did not look at. On any other
+night of my life I would have had my nose on that glass in a second,
+and I stood a yard off and did not, because I knew what city would
+not be on them.
 
 And the air. Once, in the middle of the room, and it is the only
 piece of investigation in the entry: dry, and paper, and stone, and
@@ -255,20 +249,12 @@ The wall was built *for* a memory. This is the memory. A hundred
 feet of stone laid in a ring round a city on a lake so that there
 would be a place in the world where a room like that could stay shut
 until two children were old enough to stand in front of it, and the
-children were the key, and the room was the point, and I had spent
-seventeen years thinking I was the thing being kept.
-
-I was not the thing being kept. Neither was she. We were the
-*keeping*. They did not hide us so that we would live. They hid us so
-that this would, and gave it two hands to open it with, and set the
-two hands down on two different waters and waited, and one of the
-waters went down and one of the hands walked out of it with a bag,
-and here we were.
-
-I had been reading that room since the first of December without
-knowing the language. I had been reading it my whole life from the
-water, the way you read a house from its dock, and I had thought it
-was mine.
+children were the key, and the room was the point. I was not the
+thing being kept. Neither was she. We were the *keeping*. They did
+not hide us so that we would live. They hid us so that this would,
+and gave it two hands to open it with, and set the two hands down on
+two different waters and waited, and one of the waters went down and
+one of the hands walked out of it with a bag, and here we were.
 
 ---
 
@@ -292,8 +278,7 @@ a mountain.
 
 "Okay."
 
-Goodnight, brother. There is one more day, and it is a Sunday, and
-Sunday is the dock.
+There is one more day, and it is a Sunday, and Sunday is the dock.
 
 ---
 

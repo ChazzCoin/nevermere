@@ -9,11 +9,10 @@
 Joel.
 
 I said I would need a day to write this and I have taken three. She
-said it in one morning. It took her less time to tell me what I am
-than it has taken me to find the first sentence about it, and she
-had four years to find hers and I have had eleven months.
+said it in one morning, and she had four years to find hers and I
+have had eleven months.
 
-Here is the first sentence.
+The first sentence.
 
 I woke up on the shortest day of the year in a room cut into a
 mountain with a girl's back against my chest, and by noon I knew
@@ -23,19 +22,17 @@ That is the twenty-first. The rest of this is how.
 
 ---
 
-The wall. Not that one. Hers. I have to correct a page, and you
-know how I feel about leaving a wrong page standing.
+The wall. Not that one. Hers. A page to correct first.
 
-I told you on the twentieth that I sat on the edge of her bed and
-looked at a wall of chalk I could have read in ten minutes and did
-not read, and that it was the last night I did not. I have gone back
-to the twentieth. I was wrong the way I am always wrong about her:
-I wrote down the thing I expected to see.
+On the twentieth I wrote that I sat on the edge of her bed and looked
+at a wall of chalk I could have read in ten minutes and did not read,
+and that it was the last night I did not. I was wrong the way I am
+always wrong about her: I wrote down the thing I expected to see.
 
 There was no chalk on that wall. She washed it on the sixteenth, the
 night Page told her I had not come back, and I stood in that room on
 the seventeenth with the bucket by the door and the pale streaks
-drying down the black and gave you the smell of it. Slate. A thing
+drying down the black and had the smell of it. Slate. A thing
 being put away. I had that page. And on the twentieth I sat under
 the same black wall in lamplight and called it chalk because I
 wanted there to be something left on it I had not read, so that I
@@ -71,22 +68,22 @@ burnt-sweet, faint, coming in under the door with the grey.
 
 ---
 
-The porch. You have it from the fifth. I am giving you only the
-light, because the light was the difference. On the fifth I saw the
+The porch, from the fifth. Only the light, because the light was the
+difference. On the fifth I saw the
 shape of Nevermere laid on black water with its lamps on. On the
 twenty-first I stood at that low wall at seven in the morning on the
 shortest day of the year with the sun not up and the whole lake the
 color of a knife,
 and the Park at my feet with a thousand lanterns on its docks, dead,
 waiting for dark, and the wall. The shape of it. Grey on grey. Not a
-circle. I have still not drawn it for you.
+circle. I have still not drawn it.
 
 She had laid the fire before I woke. She sat on the loveseat with the
 blanket over her knees and lit the thing she lights and held it out
 to me without looking, and I took it, and I sat down beside her, and
 the air did the thing.
 
-I am not going to flag the air anymore. I know what it is.
+I have stopped reading the air. I know what it is.
 
 ---
 
@@ -102,10 +99,8 @@ was not the shelf being bare. It was that I had understood by the
 third sentence that if I spoke she would stop to answer me, and
 every stop was a thing she would have to start again, and I have
 watched her start things. So I pulled when I had to and otherwise I
-let her go. I am giving it to you close to the words, in the order
-she gave it, and I am not going to number her lines. I numbered his
-because he was a man I had to hold at arm's length to hear. She was
-a foot away with a blanket over her knees.
+let her go. Close to her words, in her order, and not numbered the
+way his were. She was a foot away with a blanket over her knees.
 
 "The same stone," she said. "The same hundred feet of it through. I
 used to put my hand on it when I was small the way you put yours on
@@ -117,8 +112,7 @@ it going down the hill. It smelled of nothing there either."
 
 ---
 
-The boy on the loveseat stopped here, and I want you to have the
-stop.
+The boy on the loveseat stopped here.
 
 I have had the word my whole life. There is a village with it on the
 sign, past the Bricks, where the Cafe is, and I have eaten eggs
@@ -199,9 +193,7 @@ I have. It is the only line in the column with a reason on it.
 
 ---
 
-Then she told me what I am. I am going to give this part plain,
-Joel. I have tried it with the stops and the flags and it does not
-want them.
+Then she told me what I am.
 
 "Hark told you about the Oust. He stopped there. I'm going back
 further than he did, because I was there for the end of Melancholia and
@@ -338,8 +330,8 @@ so we'd know *why*."
 
 ---
 
-I did not ask the things I did not ask. I want them on the page so
-that you know I know the shape of what is missing.
+I did not ask the things I did not ask. They are here so that the
+shape of what is missing is.
 
 What ended. She shook her head once, small. "Nobody who knows says
 it. It's the one rule all of us keep. You'll keep it too." I have.
@@ -357,10 +349,7 @@ Whether the two people he trusted were the two in the ground up the
 Limerock. I did not ask. There is a folder under the floorboards of a
 boat I never got back, with her name on the tab, that I read on the
 fifteenth and still do not understand, and I put the question in with
-it.
-
-(Flag: nothing. I have put the last flag on the last space. There is
-no space.)
+it. There is no space under it.
 
 ---
 
@@ -390,7 +379,7 @@ The eye smile, the one that is gone before it comes.
 stuck and it's the only one you've got. The rest is where you've
 been."
 
-Goodnight, brother. The Walk is next. I am going to walk under her
+The Walk is next. I am going to walk under her
 theme with a girl beside me and not look up, and carry a boy with a
 hole in him to a party because I said I would.
 

@@ -4,13 +4,11 @@
 
 ---
 
-Joel.
-
-The Walk the way I gave you the ninth, as a list a boy carried,
-because that is how I carried it. I had been told at eight in the
-morning what I was and at noon I had a boy to fetch from a hospital,
-and the thing about being told what you are is that it does not
-fetch anyone. You still have to get in the boat.
+The Walk as a list a boy carried, because that is how I carried it. I
+had been told at eight in the morning what I was and at noon I had a
+boy to fetch from a hospital, and the thing about being told what you
+are is that it does not fetch anyone. You still have to get in the
+boat.
 
 In order.
 
@@ -54,21 +52,20 @@ said, "Well," and I did not go back for it.
 
 The Park.
 
-I have never given you Park Walk, because I have never looked at it.
-Seventeen of them and I had been inside every one the way you are
-inside a house. On the twenty-first I came up my own canal with a
-boy in a chair in the cabin door and the Park was *out*.
+I had never once looked at Park Walk. Seventeen of them and I had been
+inside every one the way you are inside a house. On the twenty-first I
+came up my own canal with a boy in a chair in the cabin door and the
+Park was *out*.
 
-Both banks of the Limerock, every dock, every path between the
-docks, the lawns going up to the houses with their doors open, and
-people on all of it, in coats, walking. That is the whole of the
-Walk. The Park walks. From the water gate to the school water and
-back, past every dock, and the docks have their lanterns on the
-posts and their boats wiped and their doors open, and you look at
-every one of them, and the people on the docks look back, and nobody
-says what it is for because everyone knows. I am writing it down.
-Once a year on the shortest day the Park goes out of its houses and
-walks past itself and sees that it is still there.
+Both banks of the Limerock, every dock, every path between the docks,
+the lawns going up to the houses with their doors open, and people on
+all of it, in coats, walking. That is the whole of the Walk. The Park
+walks. From the water gate to the school water and back, past every
+dock, and the docks have their lanterns on the posts and their boats
+wiped and their doors open, and you look at every one of them, and the
+people on the docks look back, and nobody says what it is for because
+everyone knows. Once a year on the shortest day the Park goes out of
+its houses and walks past itself and sees that it is still there.
 
 <!-- CANON? The form of Park Walk (bible/world.md:194-195 gives the date and that it is a celebration; coherence.md:94-95 a citywide coherence event): rendered as the whole Park walking both banks of the Limerock past every lanterned dock through the afternoon, with the lake's suburbs come in to walk it. The smallest form that lets the day move. -->
 
@@ -92,8 +89,8 @@ The theme.
 I said I would not look up and I did not. It was on every dock, on
 the posts, on the line between the posts, on the gates, and I walked
 under a mile of it on both banks with my eyes on the people and the
-water, and it cost something, and I paid it, and I am not going to
-tell you what it was like, because I did not look.
+water, and it cost something, and I paid it, and I cannot say what
+it was like, because I did not look.
 
 Rachel told me. Walking, two fingers on Pete's shoulder, going past:
 "You want to know what it is."
@@ -102,8 +99,8 @@ Rachel told me. Walking, two fingers on Pete's shoulder, going past:
 
 "I'm telling you anyway." And she did not. She went on past with her
 two fingers on his shoulder and kept whatever the four words were,
-which for Rachel Snyder is a gift, and I have the page where I said I
-would not know and I am keeping the page. It was hers, Joel. A girl
+which for Rachel Snyder is a gift, and I am keeping the page where I
+said I would not know. It was hers. A girl
 who had come up my water to hunt sat at a table at seven in the
 morning on the second of December and did her job, and the Park walked
 through it on the twenty-first and it was beautiful, and I did not
@@ -156,8 +153,8 @@ afternoon.
 "One each," Rachel said. "One of Page's brothers was on the
 scaffold."
 
-I counted them. You know I did. I am not going to give you the
-number, because I do not know whose was whose, and because the
+I counted them. The number stays off the page, because I do not know
+whose was whose, and because the
 Board's number and mine were not the same number and had not been
 since the first, and because one of them was for a girl I had
 carried forty feet twice whose name six people on that bank had
@@ -168,18 +165,16 @@ known, and I counted her anyway.
 Sophie did not give the wall the half-beat. I watched for it. She
 stood beside me at the foot of the stone her hand had been on in a
 city that fell, with a column of light going up it for our dead, and
-she looked at it the whole way up, and down, and then at me, and I
-am recording that the half-beat is gone and that she does not need
-it in front of me now.
+she looked at it the whole way up, and down, and then at me, and the
+half-beat is gone, and she does not need it in front of me now.
 
 ---
 
 Sunset Arrival.
 
 The thing I had seen seventeen times and never understood I was
-seeing. Once, plainly, and I am not going to tell you what it is for,
-because nobody on this water will, and because I know now and it is
-not mine to say.
+seeing. Once, plainly. What it is for, nobody on this water will
+say, and I know now, and it is not mine to say.
 
 The shortest day. The sun goes behind the west shore at a quarter
 past five and the light does not go down, it goes *out*, and at the
@@ -256,7 +251,7 @@ Brun was at the Board's dock where I had left her with a grey blanket
 gone out of her, and we went down to her through a thousand people,
 and not one of them saw the girl go, and every one of them saw me.
 
-Goodnight, brother. The door is next. I have been walking toward it
+The door is next. I have been walking toward it
 since the second of December with my hands in my pockets, and on the
 twenty-first I took them out.
 
