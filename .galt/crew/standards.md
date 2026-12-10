@@ -25,3 +25,5 @@ read "the check named in your member card". These lines replace base lines 4, 6 
     thousand: over it, the day is cut before it is done. Under six thousand only when the spine makes the day quiet.
 12. **One branch, one PR.** All work lands on the crew branch; the lead opens one PR at the finish. Nobody opens
     another.
+13. **The register arc is canon.** `voice/register-arc.md` says how Clay feels about Lamar and about Sophie week by
+    week; every entry follows it. Feeling follows the story date; facts still follow the knowledge curve.
