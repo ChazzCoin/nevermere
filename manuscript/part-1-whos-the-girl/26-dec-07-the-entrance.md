@@ -163,7 +163,7 @@ under the biggest square of gilt in the ceiling, among eleven old
 women none of whom was looking at her and all of whom, I would
 swear to you, knew to the inch where she was. She was in white like
 the walking girls, with the chain at her throat going down into the
-dress, and her hair down, which I had never seen, and she was not
+dress, and her hair down, as it had been on the hill, and she was not
 looking at anyone. She was looking at the room the way she had
 looked at her own chalk wall — like a thing she had stopped seeing
 and could not stop watching.

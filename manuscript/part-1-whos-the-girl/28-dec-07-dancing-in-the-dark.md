@@ -265,7 +265,8 @@ did not look down and did not answer, and nobody in that room knew,
 and nobody in that room asked again, and I have asked since and I
 have not been told.
 
-(Flag: *where they take everybody.* First time. Nobody knows.)
+(Flag: *where they take everybody.* Second time. The first was a
+Monday, on a deck, and I did not know then either.)
 
 The launch went off the dock without a light on it. The stereo on
 the other boat had stopped at some point; I did not hear it stop.
