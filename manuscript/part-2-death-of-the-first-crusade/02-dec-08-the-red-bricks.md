@@ -191,13 +191,13 @@ got her breath, and I walked on the right and said nothing, and you
 are going to have to be the one who answers her, Joel, because I
 could not and did not.
 
-"He came home in the fall because I asked him to. He told everybody
-it was a night, he and Dev, a night and then back, and it wasn't a
-night. I had called him and I had said, *something is wrong with
-Clay's girl and nobody on this water will look at it with me*, and
-he said, *I'll look*, and he came home, and he looked."
+"He'd been looking at her since the fall because I asked him to. He
+told everybody it was nothing, he and Dev, nothing. I had gone to
+him in the fall and I had said, *something is wrong with Clay's
+girl and nobody on this water will look at it with me*, and he
+said, *I'll look*, and he looked."
 
-<!-- ECHO: Ep 5-7 — anything the Week 1 lane put on the page about Arcadia's fall return and his reasons; Ep 2 has Vance's "came back onto the water in the fall and nobody's sure why" (05-dec-02-the-balcony.md). -->
+<!-- ECHO: Ep 5-7 — anything the Week 1 lane put on the page about Arcadia's fall and his reasons; Ep 2 has Vance's "came back onto the water in the fall and nobody's sure why" (05-dec-02-the-balcony.md). Ruling 14 (files/R1-rulings.md): Arcadia is the younger brother, living at home; no return from away. -->
 
 The bricks under the pines were almost dry. Herringbone, laid
 tight, every one of them the same red, and I was counting them, by
@@ -284,9 +284,10 @@ red stair with the roofs of Flat Rock coming up to meet you, and
 she said the rest of it on the stair, fast, the way you come down a
 stair.
 
-"He told me Friday. After the game, before the island. He got me by
-the arm on the school dock with everybody going past and he said,
-*I've got something. I'm not telling you. I'm telling him.
+"He told me Friday. Before the game, before we were on the pontoon.
+He got me by the arm at the house end of your dock, with everybody
+going down to the boat and you counting us, and he said it in my
+ear, *I've got something. I'm not telling you. I'm telling him.
 Saturday, after the ball, I'll find him and I'll tell him myself,
 because he won't hear it from you and he won't hear it from me, he
 has to hear it from somebody who isn't us.* I said *what is it*. He
@@ -294,7 +295,7 @@ said *Saturday*. He said *I'll find him*."
 
 <!-- CANON? Arcadia's words to Rachel on Fri Dec 6 (that he had "something" on Lamar and would tell Clay himself after the ball) are not in any file. Smallest choice under Q8.1 (a): suspicion without proof, Arcadia close and intending to tell Clay. -->
 
-<!-- ECHO: Ep 6 — the Friday game and the school dock; the Week 1 lane's prose governs the night. -->
+<!-- ECHO: Ep 6 — 22-dec-06-the-dock.md:306-311: Arcadia at the house end of Clay's dock before the pontoon loads, "the only thing he said on my dock that night" being that he would follow in the cat; Clay counting nine aboard. Rachel's aside is placed there, in her ear, unheard by Clay. Arcadia and Dev never came ashore at the game or the island (24:112-116). -->
 
 A step. Another.
 

@@ -49,7 +49,7 @@ the canal through the blinds to find the ring and leave it out for
 me. It hung on its chain in the dark, a small darker shape against
 the glass, and it had nothing to say to me that night, and I had
 nothing to say to it. I did not pick it up. It was where it had
-been for a year and a half, and I let it be, and I got into bed.
+been for seven months, and I let it be, and I got into bed.
 
 <!-- ECHO: Ep 4-7 — whether the ring moved off the mirror on any Week 1 night; the Week 2 spine keeps it on the mirror through Dec 8 (Q-W1). -->
 
