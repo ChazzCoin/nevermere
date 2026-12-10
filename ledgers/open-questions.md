@@ -4076,8 +4076,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   15. **"I knew it by the next Saturday"** (`p2/28:245-246`) and the above/below-the-line turn: no Dec 21 page says "a boy who did things" or "things happened to" (grep of `p3/27`-`p3/30` returns nothing); the turn is unlocated, not contradicted (FS-127).
   **Checked and holds (dropped):** Ep 14's opening against Ep 13's end state (Q201's ten constraints: see Q240); the coat and the father's jacket (Ep 7 `28:197` has the jacket); Graham "right about the Board since the second of December" (Nov-2003 reading of "Or it's always been here", `08:130`); Fisher's announcement at the Mourning (Ep 12 shows Clay leaving before the Board disperses); the weekdays and dates (Saturday Dec 14; "Friday", "Wednesday", "Thursday", "the second of December", "eight days" for Pete from Dec 6); Pete "missing" and "Lamar dead as far as Clay knows"; no reveal ahead of canon (no Hark, Van Buuren, Andrew, Melancholia, ark, Copeland in `p2/25`-`p2/28`; Votolato seen as "a father"; Lamar "dead"; the Sunday rule absent); the quirks (Clay sniffs twice; Kennedy's hair in and out; Fake loses things and stands too close; Rachel's arms; Ron's earphones in Clay's coat since Dec 11 and no music, ruling 73; Rachel's sleepwalking not on the page); Ep 16-21 back-references to Dec 14 (`p3/05:66-67`; `p3/25:30-40`, `p3/29:57-125` all match, the last by ruling 93).
 - **Options:** Items 1, 2, 4, 6, 8, 11, 13, 14: one word or clause each (not made; prose frozen). Items 3, 5, 7, 9, 10, 12, 15 hold.
-- **Status:** parked (to the "Known rough edges after the freeze" list under ruling 102; whether any item is worth a note to the writer is the lead's call)
-- **Decided:** —
+- **Status:** parked (ruling 106, 2026-12-10: Q239 goes to the "Known rough edges after the freeze" Open entry, items 1 and 2 being the two worth the writer's eye; items 3-15 as listed; no scene file opens)
+- **Decided:** ruling 106 (2026-12-10).
 - **Notes:** K-1214-00, -07, -10, -12, -24, -33, -37, -45, -48; K-1215-00 (Ep 14 check); Q229; Q234; FS-126; FS-127; ruling 102.
 
 ### Q240. Forward constraints Ep 14 sets on Ep 15 and later; Q201 checked
@@ -4237,7 +4237,145 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   15. **Hark after the gate:** "at the gate he was not there" (`p3/23:318-319`); his Park Walk sky box (canon alternative not taken) is Dec 21's only if the lead rules; not on the Dec 20 page.
 - **Options:** None needed.
 - **Status:** open
-- **Notes:** Q235 (Ep 19's list, answered at K-1220-00); Q242; Q244; Q245; FS-114; FS-128 to FS-133.
+- **Notes:** Q235 (Ep 19's list, answered at K-1220-00); Q242; Q244; Q245; FS-114; FS-128 to FS-133. Answered at Q252 (Ep 21 fold).
+
+### Q247. Ep 21 CANON? flags and ECHO markers
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 21 fold (`grep -n "CANON?\|ECHO"` over `p3/27`-`p3/31`; current text, frozen at 6d34133, ruling 102)
+- **Why it matters:** Nine CANON? comments remain; **no ECHO marker remains**. All nine are accepted under ruling 98 (7); none is a defect to fix; each is a reversible rendering the writer chose. Paths `p3/NN:lines`:
+  1. `p3/27:147`: Sophie's telling renders `bible/melancholia.md` (the paired ark, the 1889 fall, the time asymmetry) and `sophie-laswell.md:111-113` in her own words. Catastrophe unnamed; where Melancholia was is unsaid (`p3/27:341-349`).
+  2. `p3/27:230`: the 1908 dock made part of the boy's placing (ruling 30; ruling 60 keeps the Bruns protectors). Reversible to the dock without the purpose clause.
+  3. `p3/27:274`: Sophie on Lamar reaches only as far as `bible/macro.md:338-343` and the Dec 13 confession; nothing of Lamar living, nothing of the letter's contents (ruling 4).
+  4. `p3/27:314`: the prophecy, Andrew as the alternate self and Howl in Sophie's lines; Andrew's pre-cycle origin and Howl's journal not given.
+  5. `p3/28:73`: the form of Park Walk (the whole Park walking both banks past the lanterned docks).
+  6. `p3/28:166`: the lanterns up the face of the wall at the water gate, one for each of the month's dead (FS-136).
+  7. `p3/28:210`: Sunset Arrival: boats in through the water gate on the bell, a lantern at every bow; the bell's 5/8/13 (FS-136; sheet open question 6).
+  8. `p3/29:95`: Sophie's "I came out of this one" against `bible/objects.md:134-139` (the chamber as her transfer-forward apparatus).
+  9. `p3/29:173`: the second threshold rendered as a seamless face of the door's metal between the machine's pipes (`bible/objects.md:168-180`, `alignment.md:66-74`).
+  The coda's comment at `p3/31:5` is a frame note (R1 §28; "Book of Alignment" never written), not a flag; the ruling-97 (b) and ruling-98 (5) ECHO sections are headed and read in the ECHO read-through. The italic line at `p3/31:7` ("*After the last entry. Not in his hand.*") is the coda's mark.
+- **Options:** None needed.
+- **Status:** decided (ruling 98 (7): the nine flags stay)
+- **Decided:** ruling 98 (7) (2026-12-10)
+- **Notes:** Q248; K-1221-00; FS-136; FS-134.
+
+### Q248. The Ep 21 sheet's open questions (ten), dispositioned
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 21 fold (`ledgers/episodes/s3e07-dec-21.md`, "Open questions for the writer"; the sheet is read-only and its line numbers are stale: they point into pre-freeze files, e.g. "27:28-52" is now `p3/27:26-51`)
+- **Why it matters:** Each item against the current prose:
+  1. **Dec 20 end state:** match. `p3/26:265-308` against `p3/27:18-70`; the chalk wall is the one seam, corrected in prose (`p3/27:26-51`; ruling 93 N2).
+  2. **The episode header:** all five files carry "# Episode 21 — *Walk in the Park*" (`p3/27`-`p3/31` line 1); the coda is headed "Coda — *The Library*" (`p3/31:3`). Left as drafted; "the library" as a word appears only there.
+  3. **The coda's marker:** the comment at `p3/31:5` and the italic line at `p3/31:7`; no I, no Joel, no signature; 295 prose words (this fold's count). Left (ruling 28).
+  4. **"Four years ago"** (`p3/27:145`): stays; 1998 at `p3/27:185`; her age is not pinned on the page.
+  5. **Eve (21-D B):** `p3/27:191-196` stands; the sheet's cut "She's a great many things" was not taken.
+  6. **The bell's count (5/8/13):** `p3/28:184-193`: the numbers are given and the source clause is cut (#119); no earlier page gives the sequence (ruling 98 (6)); CANON? `p3/28:210`.
+  7. **The bird's-foot mark as Howl's and "still here":** `p3/29:214-226`; the Dec 5 and Dec 17 plants (`19:116-121`; `p3/10:121-122`) stand; the flag was stripped as decided (ruling 93). Reversible, two lines; FS-134.
+  8. **Clay hears the splash:** `p3/30:260-288`: the Dec 6 plant is paid (`22:255-258`; FS-34).
+  9. **Length:** the sheet says 10,960; ruling 98 and the #119 note say 10,964 and 10,973; this fold's count (non-heading, non-comment words, `p3/27` to `p3/31`) is **10,988** (3,155 / 2,243 / 2,493 / 2,802 / 295). All under the 11,000 ceiling; the count method differs; not a defect.
+  10. **The archive's name:** never written (`p3/30:307-308` "I was asked to put all of this down"; the coda's spine is *The Book of Coherence — Clay Brun*, `p3/31:25`; "Book of Alignment" is used nowhere; "Alignment" appears once, as a word, `p3/29:164`).
+- **Options:** None needed.
+- **Status:** decided (dispositioned)
+- **Decided:** rulings 28, 88 Q4, 93, 97, 98, 102
+- **Notes:** Q247; Q249; FS-129; FS-134; FS-136.
+
+### Q249. Ep 21 reopen rulings verified landed
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 21 fold (the sheet's Reopen sections; rulings 93, 96, 97 (a)-(c), 98, 100 (7)-(8); read against the current `p3/27`-`p3/31`)
+- **Why it matters:** Landed, with current lines:
+  1. **Ruling 93 / reopen item 1 (Dec 11 and Dec 14):** he stops at the threshold "the way I had on the eleventh", went in on the fourteenth "with Rachel barefoot and Evan behind me" to the edge of the light where the dark said *not yet* (`p3/29:66-80`); the twins' battery (`p3/29:58-62`); "Two girls had come into that house in one month ... This one came in by the front door" (`p3/29:27-30`; "the front steps with my key", `p3/29:20`, ruling 97 (b)). Landed.
+  2. **Ruling 93 / item 2 (the last paragraph):** "on that bench I was seventeen ... from this desk, eleven months off" (`p3/30:327-333`). Landed.
+  3. **Ruling 93 / item 3 (the theme stays unknown):** `p3/28:98-110`; "It was a good theme" gone (grep: none). Landed.
+  4. **Ruling 93 / item 4 and N3, ruling 97 (a), ruling 98 (1):** the not-asked line now reads "a folder under the floorboards of a boat I never got back, with her name on the tab, that I read on the fifteenth and still do not understand" (`p3/27:356-360`). Landed.
+  5. **Ruling 97 (b):** the Votolato paragraph: "It is where it was, and I never put a hand on it" (`p3/30:292-297`). Landed.
+  6. **Ruling 97 (c):** Fake's story "I could hear it down the corridor" (`p3/30:140-141`). Landed.
+  7. **Ruling 96 (read-through #119):** "wrong by one" paid in one sentence (`p3/30:19-23`, ruling 100 (7)); "since the sixteenth that anything had got that near" (`p3/28:43-44`) and "on the fifth I called it deliberate" (`p3/28:135`) are on the page; the bell clause cut (`p3/28:184-193`). Landed.
+  8. **Riders, ruling 98:** (1) folder under the floorboards (item 4 above); (2) "that is gone" cut (grep `p3/29`: none); Rachel "stopped walking, which she does not do" (`p3/28:231-234`); the ECHO section headed. Landed.
+  9. **Ruling 105:** Ep 19 `p3/22:130-133` is the first mention of Sophie's ring; Ep 21's ring lines (`p3/29:146-152`) agree.
+  10. **Ruling 106:** no Ep 21 line; recorded in `decisions.md`.
+- **Options:** None needed.
+- **Status:** decided (verified landed)
+- **Decided:** rulings 93, 96, 97, 98, 100, 102, 105, 106 (2026-12-10)
+- **Notes:** Q247; Q248; FS-130; FS-63; FS-23.
+
+### Q250. Ep 21 drift (keeper-3)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 21 fold (ruling 92: this fold runs no drift check of its own)
+- **Why it matters:** **No keeper-3 raw drift file for Ep 21 exists** (the keeper-3 raw files in `files/` cover Ep 19-20 and earlier; the "===== Ep 21 =====" section is not on file). So nothing is carried from keeper-3 for Ep 21; what follows is the sheet's own drift items plus the forward items keeper-3 raised on earlier episodes that Ep 21 touches:
+  1. **Dec 20 to Dec 21 seam:** match (Q248 item 1); the chalk wall is the correction (`p3/27:26-51`).
+  2. **Sheet drift item 1 (the chalk wall):** the lead's call stands (ruling 93 N2): `p3/26:265-272` is Clay's wrong page and `p3/27:26-51`, `p3/30:304-306` correct it. Holds.
+  3. **Sheet drift item 2 ("Nine days"):** reopened to six at ruling 88; Ep 21 repeats no count. Holds.
+  4. **Ep 18 `p3/14:212` "fourteen beds / the fourteenth chair"** (keeper-3's forward item): Ep 21 does not pay it ("fourteen" appears in no Ep 21 file, grep); allowed by ruling 94 C. Holds (FS-107).
+  5. **Ep 19 `p3/19:243-244` and the ruling-27 wall line:** Ep 21's wall lines (`p3/27:110-112`; `p3/29:42-50`; `p3/29:254-256`) do not contradict them; the ring gloss is Q251 item 6.
+  6. **The Willason/Pinker fire item, Q245 item 1 continuing:** Ep 20 `p3/24:130-132` has the Sunday fire laid by "the Pinker who laid it on Sunday ... in a line on a slope with his brother in the ground"; Ep 21 `p3/30:136-138` has Page say "Willason laid this fire on the fifteenth. Badly." Willason is the one in the ground, so the Dec 20 sentence has the layer alive. The seam continues; the page at `p3/30:136` is the clear one; the fix is one word at `p3/24:131` and goes to the PR body's known rough edges (ruling 102/105). Not new.
+- **Options:** Item 6: one word at `p3/24:131` (Q245 item 1). Items 1-5 hold.
+- **Status:** open (ruling 102: no scene file opens)
+- **Notes:** Q245; Q246; Q251; FS-97; FS-105; FS-107.
+
+### Q251. Seen while folding Ep 21 (not a drift pass: ruling 92 gives drift to keeper-3)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 21 fold; each item re-read at the lines named. Ranked by how much a reader's eye would catch it:
+  1. **Sophie on the fire bench "where she had never sat"** (`p3/30:99-100`): Ep 15 has her on the bench at the first fire, "smaller than the bench" (`p3/02:40-42`) and Clay "on the bench beside her after" (`p3/02:154-157`); Ep 20 has "the fire bench on Sunday with the rest of us" (`p3/24:125-127`). The Dec 22 line is the one that disagrees with two earlier pages. One phrase would close it ("where she had sat once"). The most likely catch.
+  2. **Word count:** see Q248 item 9 (10,988 here; 10,960 on the sheet; 10,973 in ruling 98). Under the ceiling any way. Not a defect.
+  3. **The night Page told her** (`p3/27:35-36`): Q222 item 4 carried: Ep 16 has Page moving Sophie at noon (`p3/09:67-69`); Ep 21's "the night Page told her I had not come back" puts the telling at night. Holds loosely; one clause.
+  4. **"I put her under it, and it was him"** (`p3/30:21-23`): "her" is the woman under the cloth in the cut Clay had last seen on Friday; she is unnamed on both pages (Ep 20 `p3/25:80-90`, the woman in white). "Her" is Clay's pronoun for the burial he imagined, not an identified person; the ledgers read it so. Holds; unnamed on the page.
+  5. **"In the nineties"** (`p3/27:225-228`): the boy placed "in the other city, in the nineties" against Clay's seventeen years in 2002 (the sheet's "canon's wrinkle"; untouched at ruling 93 notes; canon-editor). Not re-opened here.
+  6. **"A hundred feet of stone laid in a ring"** (`p3/29:254-256`) against "The shape of it. Grey on grey. Not a circle." (`p3/27:81-82`): "a ring round a city" is Clay's thesis; "Not a circle" is his description from the porch of the shape he cannot draw. The two are Clay's own and disagree on their face; one reads as geometry (a ring) and the other as outline (not round). Holds as Clay's own register; a reader may flag it.
+  7. **Page's "Willason"** (`p3/30:136`) against Q222 item 3 ("She has not said his name to me since", `p3/12:148-151`): Q222 item 3 continuing; Q245 item 1 is the layer of the fire. Holds if "to me" means addressed to Clay.
+  8. **Rachel's "that engine"** (`p3/30:116-119`): the cat's engine (Ep 6 `22:96`, `22:307`; Ep 17 `p3/10:52`) is given an origin ("built ... out of two dead ones. Sophomore year. In our boathouse"); a new fact, no earlier page says otherwise; not a conflict.
+  9. **"the mansion"** (`p3/28:80`: "Eve Laswell on the Board's dock below the mansion"): the word appears nowhere else in `manuscript/` (grep); which house is meant (the Hill's) is not given on the page. One word to name it; or leave as Clay's.
+  10. **The library on Dec 21** (`p3/29:203-237`) against Q246 item 3's "no archive, library or 'what you are holding is the answer' before the coda": the library is on the Dec 21 page, five scenes before the coda. The constraint was written to keep Hark's commission unlinked to the library; Ep 21 does not link them (`p3/30:307-308` "I was asked" has no object but the account). Met in part; see Q252 item 3.
+- **Options:** Item 1: one phrase. Item 9: one word. Items 3, 4, 5, 6, 7 hold or are known; 2, 8, 10 hold. Prose is frozen (ruling 102); any fix is the PR list's ("Known rough edges after the freeze").
+- **Status:** open (for keeper-3 to adopt or reject; ruling 102: no scene file opens)
+- **Notes:** Q222; Q245; Q250; Q252; FS-129; scene-state "Ep 21 /" blocks.
+
+### Q252. Forward constraints (Q246) audited, and the Dec 22 ending against the Nov 2003 vantage
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 21 fold (Q246 items 1-15 checked at the Ep 21 lines named, no more; the Dec 22 close checked against the frame)
+- **Why it matters:** **Q246, item by item:**
+  1. **Dec 21 opens on Sophie's low bed:** **met.** `p3/27:18-70`; the chalk wall corrected (`p3/27:26-51`).
+  2. **"Tomorrow." (the telling):** **met.** The telling is `p3/27:55-395`; "ark" is never written (grep); Clay asks "What's my name." (`p3/27:383`), not the questions the held list names (`p3/27:341-363`).
+  3. **Hark's commission, no library before the coda:** **met in part.** The coda pays "I was asked" (`p3/30:307-308`; ruling 28); the library is on the Dec 21 page (`p3/29:203-237`; Q251 item 10), and "what you are holding is the answer" is nowhere (grep).
+  4. **Fake:** **met.** `p3/28:19-51`, `p3/28:122-126`; the dock `p3/30:54-58`, `p3/30:140-147`.
+  5. **The Walk:** **met.** The theme stays unknown (`p3/28:98-110`); lanterns lit at the water gate (`p3/28:148-173`); Rachel did not cry (`p3/28:231`); Page's "We'll walk the bank" (`p3/24:170`) is not repeated by phrase in Ep 21 (the Pinkers' line on the bank, `p3/28:129`): not paid by phrase.
+  6. **Ron:** **met.** Burial the Board's Sunday (`p3/30:12-13`); earphones in the coat on a chair and in the drawer of this desk (`p3/30:19-22`); "wrong by one" paid (`p3/30:21-23`).
+  7. **The house:** **met in part.** The house behind it boarded with no men "because it was Sunday" (`p3/30:49-50`); the seven-iron and the "We will get to it on Sunday" are paid (`p3/30:190-288`); the front room is not mentioned on Dec 21 or 22 (grep).
+  8. **Kennedy and Matt:** **met.** Kennedy beside Matt, a foot off, "the first time since the seventeenth" (`p3/30:84-88`); Kennedy's father unmentioned in Ep 21 (grep: only the Votolatos' box, `p3/30:293`).
+  9. **Lamar alive canon-side, "Dec 21's reveal":** **not met, by ruling.** Lamar is dead on the page and in Clay's tense (`p3/30:164-186`); Sophie's telling gives only "She was sent for me" (`p3/27:255-263`); nothing of her living (CANON? `p3/27:274`; ruling 4).
+  10. **The ring and the chain:** **met.** `p3/29:146-152`; "the matching ring" is not named as such (ruling 105).
+  11. **The Park:** **met.** `p3/28:148-173`.
+  12. **The Bunker's eleven:** **not met, not owed.** Not on the Dec 21 or Dec 22 page (grep).
+  13. **Nights, cusses, counts:** **met.** Zero cusses (grep); the column carries "You can put that in your column" (`p3/27:196`) and "in a column" (`p3/29:136-137`).
+  14. **Vows and vantage lines:** **met.** "I am going to need a day to write it" is paid by the four-file day; "eleven months" (`p3/29:244`, `p3/30:296`, `p3/30:332`); "it was the last night I did not" is corrected (`p3/27:24-48`); "one of the few promises I know the end of" is kept ("You came." / "I said I would.", `p3/28:32-45`).
+  15. **Hark after the gate:** **met.** Not seen at the Walk; "I did not look for the old man at the gate" (`p3/28:84-86`).
+  **Count:** 12 met, 2 met in part (items 3, 7), 1 not met by ruling (item 9), plus item 12 not owed. (Item 5 is counted met with one phrase unpaid.)
+  **The Dec 22 ending against the Nov 2003 vantage:** the last page (`p3/30:292-335`) is written from the desk: "eleven months of tomorrows" (`p3/30:295`), "from this desk, eleven months off" (`p3/30:332-333`), "I was asked to put all of this down, in my own hand, in order, and I have" (`p3/30:307-308`), "I have not put down what I did not see ... what I was not told" (`p3/30:308-310`). **Met:** he reports only what he saw or was told; nothing he states past Dec 22 contradicts the Nov 2003 frame; the coda is outside the journal (present tense, no I, `p3/31:5`).
+- **Options:** None needed (items 3 and 7 hold).
+- **Status:** decided (audited)
+- **Decided:** none needed
+- **Notes:** Q246; Q251; FS-128 to FS-137; K-1222-00 to -17.
+
+### Q253. Chains unpaid at the end of the series (list only)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 21 fold (from the "Ep 21" payoff lines on the chains in `foreshadow.md`; this is a list, not a ruling; the chains' own text carries the cites; the full audit is the Audit summary's)
+- **Why it matters:** Unpaid on the page at the close of Ep 21 (some by design):
+  1. **FS-42** the drawing of the city ("Not a circle. I have still not drawn it for you", `p3/27:81-82`).
+  2. **FS-135** the one word on the plate, and the not-asked list (`p3/27:341-363`; `p3/29:228-237`), by design.
+  3. **FS-91** "Protect Clay and Sophie" and "the ways of a traveler" (grep: none).
+  4. **FS-85** the legend's list of five (the lanterns count the month's dead).
+  5. **FS-107** the fourteen beds / the fourteenth chair (ruling 94 C).
+  6. **FS-108**, **FS-115**, **FS-116**, **FS-133**, **FS-44**, **FS-55**, **FS-127**: no Ep 21 line pays each (the drain/hinge words, Oasii, Godrick, the tray, the red thing and the old women, "Where's my", "things happened to").
+  7. **FS-111** Lamar's life (held back, ruling 4), **FS-100** Eve (the "aunt" line, `p3/27:191-196`).
+  8. **FS-131** the Walk's theme (held to the last page).
+  9. **FS-137** the coda's four spines: Laswell and Mart unplaced on the page.
+- **Options:** None needed (list only; ruling 94 C and ruling 102 govern).
+- **Status:** open (list)
+- **Notes:** Q246; Q252; the Audit summary in `foreshadow.md`.
 
 ---
 
@@ -4334,6 +4472,7 @@ and its status: **holds** (checked against the Week 1 prose that exists), **pend
 - **Ep 18** (`ledgers/episodes/s3e04-dec-18.md`; paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`): **no ECHO marker remains** in `p3/14`-`p3/17` (`grep -n ECHO`, 2026-12-10, this fold). The sheet logged none ("None needed"): Pete's earlier "Hear him" is Ep 4 `14:214` (Dec 4, Five Points; the Dec 9 boat version was an error, review #66, and is gone from `p3/17:184-187` and Ep 17 `p3/11:248`), checked against the page; the Ep 2 leans (Ben Lee's farm hands folded on the oak, `08:54-56`; Matt Aurthur in a suit, `08:56`; Billy, Neko and Dash, `06:216-222`; the balcony, `05:28`) hold against Week 1 prose. Nothing to append. Q226; Q228.
 - **Ep 19** (`ledgers/episodes/s3e05-dec-19.md`; paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`): **no ECHO marker remains** in `p3/18`-`p3/22` (`grep -n ECHO`, 2026-12-10, this fold). The sheet logged nine (`p3/18:26` Ep 18's house and the hour; `p3/22:29` the keeper and Huron; and under #86 `p3/18:156` Ep 17 `p3/13:132`, `p3/19:103` Ep 17 `p3/13:205`, `p3/19:178` Ep 18 `p3/17:226`, `p3/20:42` Ep 18 `p3/16:155`, `p3/20:134` Ep 17 `p3/12:260-264`, `p3/21:101` Ep 17 `p3/13:178`, `p3/21:196` Ep 15 `p3/03:225`), all settled and removed by #100; keeper-3 checked the targets (`p3/13:132`, `13:205`, `13:178`, `12:260-264`, `16:155`, `17:226`: **hold**; `p3/22:29` and `p3/21:196`: fixed, Q233 B). Nothing to append. Q231; Q233.
 - **Ep 20** (`ledgers/episodes/s3e06-dec-20.md`; paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`): **no ECHO marker remains** in `p3/23`-`p3/26` (`grep -n ECHO`, 2026-12-10, this fold). The sheet logged eight (`p3/25:42` Ep 14 `p2/25:123-176`; under #87 `p3/23:116` Ep 17 `p3/12:119-164`, `p3/23:259` Ep 16 `p3/07:66-67`, `p3/23:314` Ep 13 `p2/24:105-112`, `p3/24:60` Ep 2 `05:113-116` and Ep 4 `13:83-85`, `p3/25:129` Ep 7 `28:83-91`, `p3/25:136` Ep 11 `p2/13:341-343`; and `p3/26:36` Ep 18 `p3/17:50-53`); all were settled and removed (#119, #129). Targets read by this fold: all exist and say what the marker cited, **holds**; keeper-3's one mismatch (the `p3/23:314` label "Hark in his door": the lines are in Clay's front room) is moot with the marker gone. Q241.
+- **Ep 21** (`ledgers/episodes/s3e07-dec-21.md`; paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`): **no ECHO marker remains** in `p3/27`-`p3/31` (`grep -n ECHO`, 2026-12-10, this fold; the one comment at `p3/31:5` is a frame note, not an ECHO). The sheet logged the markers at `p3/27:44`, `p3/29:31`, `:67`, `:82`, `:91`, `:181` (and `p3/29:238` the stripped bird's-foot comment); all were settled and removed at #119 or stripped by ruling 93. Whether the cited earlier pages agree was settled by keeper-3 and #119, not re-read line by line here beyond the lines Q249 item 1 cites. Nothing to append. Q247; Q249.
 
 
 ---

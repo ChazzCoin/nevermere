@@ -63,7 +63,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 ### FS-01 Lamar is ETA / the betrayal
 
 - **Payoff:** Ep 11 or Ep 13 (Dec 11 Pinker or Dec 13 confession,
-  open-questions Q1) — planned — **Ep 13 drafted** (Fri Dec 13): Huron's report of the Pinkers' public word (`p2/23:54-73`; ruling 74) and the confession in Lamar's own mouth, Arcadia only (`p2/23:121-138`; ruling 62; ruling 76 cut the boathouse clause and "The ETA killed your parents"). The Bruns' killers are **not** paid (see Notes).
+  open-questions Q1) — planned — **Ep 13 drafted** (Fri Dec 13): Huron's report of the Pinkers' public word (`p2/23:54-73`; ruling 74) and the confession in Lamar's own mouth, Arcadia only (`p2/23:121-138`; ruling 62; ruling 76 cut the boathouse clause and "The ETA killed your parents"). The Bruns' killers are **not** paid (see Notes). Ep 21 fold: Lamar is not on the page in person; Sophie names her in the past tense ("She was sent for me. She found you first and didn't know what she'd found. For a long time.", `p3/27:255-263`; CANON? `p3/27:274`), Clay calls her "a girl who had come up my water to hunt" (`p3/28:106-108`) and on the dock tells her once ("I loved her ... in the ground on a slope inside the wall", `p3/30:164-186`); nothing on the page says she lives (ruling 4).
 - **Payoff content:** Lamar is ETA and killed Arcadia (the Book 1
   reveal: Dec 13 confession is Arcadia only, `plot/part-2-death-of-the-first-crusade.md:196-198`).
   *Corrected 2026-12-10 per review #13: the earlier text added "and was
@@ -432,7 +432,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 - **Payoff:** Ep 2 (the Captive Mind door does not open without it,
   `plot/part-1-whos-the-girl.md:160-163`); the day he wears it is
-  unpinned (open-questions Q3) — planned — drafted (`p2/08:126-150`); the door: Ep 11 drafted (`p2/15:102-138`), the door opens as Clay stops a yard off with his hands in his pockets, the ring "moved. Once. Against me"; nobody says *the ring* and nothing is confirmed to him (11-B (A))
+  unpinned (open-questions Q3) — planned — drafted (`p2/08:126-150`); the door: Ep 11 drafted (`p2/15:102-138`), the door opens as Clay stops a yard off with his hands in his pockets, the ring "moved. Once. Against me"; nobody says *the ring* and nothing is confirmed to him (11-B (A)) Ep 21 drafted (Sat Dec 21): the ring "moved. Against my chest ... once" at the second face and Sophie's hand "to her own chain through her coat" (`p3/29:146-152`); the ring "warm from the room" (`p3/29:122`); the ring is not called a key on the page; the matching ring: ruling 105 (first page Ep 19 `p3/22:130-133`).
 - **Payoff content:** the ring opens the vault door and the time
   machine.
 - **Plants:**
@@ -494,6 +494,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 20, the Fairway, `p3/26:171-174`; `p3/26:210-212`; `p3/26:284` — medium
     - **Content:** Sophie's hand flat on "the chain at my neck through my coat"; "the ring warm against my chest under her flat hand"; "the ring warm" when he wakes.
     - **POV note:** Warm again (Q234 item 3 on the temperature); the matching ring is Dec 21's (ruling 3; Q234 item 2 on the Ep 19 "hers under her coat" line).
+  - Ep 21, the second face, `p3/29:146-152` — heavy
+    - **Content:** "The ring moved. Against my chest, the way it had on the eleventh, the needle and the knife, once, and her hand came up to her own chain through her coat and stopped there, flat, and I knew hers had moved too."
+    - **POV note:** The ring answers a door in company (Ep 11: alone, "no confirmation"); the ring is not called a key. FS-28; FS-125.
 - **Notes:** The "morning it's ready" line is a payoff promise. Whoever
   drafts the ring-on day should echo it. *Ep 9 (2026-12-10): echoed and answered in the text, "close enough" (`p2/08:146-150`); the beat is the night of Dec 9, not the morning. Ep 1's "that's the morning" (`04:127-132`) is answered.*
 
@@ -547,7 +550,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-05 Hark
 
-- **Payoff:** Ep 13 (Mr. Panorama is Hark; Van Buuren is Hark) — planned — **Ep 13 drafted** (Fri Dec 13): "They call him Hark." / "They do. We can have a beer sometime about why." (`p2/21:210-222`); Mr. Panorama is Hark (`p2/21:196-208`); "I have lived about five thousand years" (`p2/24:94-96`); Van Buuren is Hark: the grey man and the old man are "the same man" by Clay's nose, no alias on the page (`p2/24:225-267`; Q198). — Ep 20 drafted (Fri Dec 20): Hark on the page at Simone's burial, four lines, bare after the third (`p3/23:205-319`; ruling 27, 20-C; ruling 88 Q4).
+- **Payoff:** Ep 13 (Mr. Panorama is Hark; Van Buuren is Hark) — planned — **Ep 13 drafted** (Fri Dec 13): "They call him Hark." / "They do. We can have a beer sometime about why." (`p2/21:210-222`); Mr. Panorama is Hark (`p2/21:196-208`); "I have lived about five thousand years" (`p2/24:94-96`); Van Buuren is Hark: the grey man and the old man are "the same man" by Clay's nose, no alias on the page (`p2/24:225-267`; Q198). — Ep 20 drafted (Fri Dec 20): Hark on the page at Simone's burial, four lines, bare after the third (`p3/23:205-319`; ruling 27, 20-C; ruling 88 Q4). Ep 21 fold: Hark is named ("The second man was Hark. He hid them apart.", `p3/27:223`; "the old man has carried [Howl] since", `p3/27:283-285`) and not met; Clay does not look for him at the Walk (`p3/28:84-86`); *The Book of the Eternal* — Hark is on the coda's shelf (`p3/31:34`).
 - **Payoff content:** the legend's man is alive and in plain sight.
 - **Plants:**
   - Ep 1, Dock, `02:163-191` — medium
@@ -701,7 +704,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 - **Payoff:** none confirmed. The stone's origin and the catastrophe are
   never confirmed (`bible/macro.md § Reveal-cadence rules`) — planned
-  as a never-confirm
+  as a never-confirm Ep 21 drafted: Clay's Dec 1 thesis is corrected on the page: "I was wrong by a preposition. Not *against*. *For.*" (`p3/29:243-266`); Sophie: "The same stone. The same hundred feet of it through" (`p3/27:110-112`); the shape "Not a circle ... I have still not drawn it for you" (`p3/27:81-82`); the corridor stone "smelled of nothing ... The wall's smell" (`p3/29:42-50`); lanterns up its face (`p3/28:148-154`). The stone's origin and the catastrophe stay unsaid ("It's a loss", `p3/27:347-349`; "the ones who knew are in the ground", `p3/27:351-354`).
 - **Plants:**
   - Ep 1, Cold Open, `01:578-613` — heavy
     - **Content:** the wall around Laurel Park is about a hundred feet
@@ -742,6 +745,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 20, the Fairway, `p3/26:76-85` — medium
     - **Content:** The wall seen from outside with its lights on: "a hundred feet of dark stone with a line of small lights at its foot the way you put candles at the foot of a thing in a church"; "I had never once seen the Park from outside with its lights on, because I had always been inside it, being the light."
     - **POV note:** The image keeps the wall as a thing worshipped at its foot; no origin given. Sophie gives it the half-beat (`p3/26:87-91`); the Dec 20 flotilla gives it "no wall for an hour" (`p3/23:56-57`).
+  - Ep 21, the thesis, `p3/29:243-266` — heavy (payoff)
+    - **Content:** "I wrote one on the first of December ... *The wall was not built against an enemy. The wall was built against a memory.* ... I was wrong by a preposition. Not *against*. *For.*" "The wall was built *for* a memory. This is the memory."
+    - **POV note:** Clay's own gloss (the wall "laid in a ring", `p3/29:254-256`) against "Not a circle" (`p3/27:81-82`): Q251 item 6. The stone's origin stays unsaid. FS-42.
 - **Notes:** Thematic spine. It may stay open by design. Ep 3 adds the dam
   as an older cut stone (also FS-17) and moves the question from the wall to
   who held the water up first.
@@ -1128,7 +1134,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-12 Iron: the Step, the Cup, the door
 
-- **Payoff:** none planned — orphan
+- **Payoff:** none planned — orphan Ep 21 fold: the library air has "no iron. Not a trace. The first room under this water I have ever stood in that did not smell of blood" (`p3/29:203-208`); the slip "iron under everything" (`p3/29:283-285`).
 - **Plants:**
   - Ep 1, Cold Open, `01:288-305` — the rock chosen for its iron smell
     (listed in FS-09)
@@ -1270,7 +1276,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 - **Payoff:** none planned in `plot/` — orphan. Canon only gives it
   as "said to be the first home built in Laurel Park" and Clay's parents as
-  Hark's placed guardians who restored it (`characters/supporting.md:85-94`).
+  Hark's placed guardians who restored it (`characters/supporting.md:85-94`). Ep 21 (Dec 21) answers it in part: the house, "a house on a canal with a dock a great-grandfather had built in 1908 so that there would be a dock when the boy got there" (`p3/27:225-228`; CANON? `p3/27:230`, ruling 98 (7); ruling 30), was the boy's placing. Not given: who chose the Bruns, why a canal.
 - **Payoff content:** why the Bruns bought and restored this house.
 - **Plants:**
   - Ep 3, Morning, `09:179-223` — heavy
@@ -1307,6 +1313,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 19, the passage's end and the hinge, `p3/18:99-126`; `p3/18:214-220` — heavy
     - **Content:** "My family has a quarry."; the iron door under the lip, "a drain, Clay"; "why a man would spend ten years of Saturdays on his knees with a trowel in a cellar that did not need him. He was not restoring joints. He was keeping a hinge."
     - **POV note:** Still no payoff for "why this house"; the cellar, the passage and the quarry are now one built thing. FS-98; FS-115.
+  - Ep 21, the porch, `p3/27:223-228` — medium (payoff, in part)
+    - **Content:** "He gave the boy to two people he trusted, and they put him in the other city, in the nineties, in a house on a canal with a dock a great-grandfather had built in 1908 so that there would be a dock when the boy got there."
+    - **POV note:** CANON? `p3/27:230` (ruling 98 (7)); "in the nineties" against Clay's seventeen years: Q251 item 5. FS-99; FS-09 (1908).
 - **Notes:** Ties to Q36 (do the Bruns live there; the great-grandfather's
   1908 dock and balcony make the house older than "my parents bought the
   house"). Needs a payoff, a never-confirm ruling, or a cut.
@@ -1484,7 +1493,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 ### FS-23 The ARTARE folder: when it opens
 
 - **Payoff:** Week 3, after she is gone (`plot/part-2-week-spine.md:1299-1306`,
-  Q-W2 option (a), spine lean) — planned — **Dec 15 drafted**; **Dec 16 drafted** (`p3/05:204-208`, `p3/09:263-266`): the folder is hidden under the dinghy's stern floorboards and the boat is left adrift (ruling 60 accepted; ruling 98 (1): never recovered) (`p3/04:290-358`; Q15.3 (a); ruling 97 (a))
+  Q-W2 option (a), spine lean) — planned — **Dec 15 drafted**; **Dec 16 drafted** (`p3/05:204-208`, `p3/09:263-266`): the folder is hidden under the dinghy's stern floorboards and the boat is left adrift (ruling 60 accepted; ruling 98 (1): never recovered) (`p3/04:290-358`; Q15.3 (a); ruling 97 (a)) Ep 21 fold: the folder is "under the floorboards of a boat I never got back, with her name on the tab, that I read on the fifteenth and still do not understand" (`p3/27:356-360`; rulings 97 (a), 98 (1)); its meaning is not given.
 - **Payoff content:** what Van Buuren's folder on "Artare" holds.
 - **Plants:**
   - Ep 4, Tech Room, `15:239-291` — heavy
@@ -1581,7 +1590,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 ### FS-25 Mr. Panorama: the card and "a man, or there isn't"
 
 - **Payoff:** Fri Dec 13 (Mr. Panorama is Hark, `plot/part-2-week-spine.md:158`;
-  `plot/part-2-death-of-the-first-crusade.md:33, 180`) — planned — **Ep 13 drafted** (Fri Dec 13): "I am the card on the table. Yes." (`p2/21:198`); the house at the head of Panorama Cove (`p2/21:59-93`; Q185). — Ep 20 drafted: "the one man every one of them had heard of all their lives and none of them had seen" (`p3/23:213-220`); the flag *the Park does not see Mr. Panorama.* (`p3/23:224-226`).
+  `plot/part-2-death-of-the-first-crusade.md:33, 180`) — planned — **Ep 13 drafted** (Fri Dec 13): "I am the card on the table. Yes." (`p2/21:198`); the house at the head of Panorama Cove (`p2/21:59-93`; Q185). — Ep 20 drafted: "the one man every one of them had heard of all their lives and none of them had seen" (`p3/23:213-220`); the flag *the Park does not see Mr. Panorama.* (`p3/23:224-226`). Ep 21 fold: "I did not look for the old man at the gate. I knew where he was, which was everywhere a thousand people had agreed not to see" (`p3/28:84-86`).
 - **Payoff content:** the present-day "Mr. Panorama" is Hark, hiding in plain
   sight (`bible/factions.md:309-313`; `characters/hark.md:88-91`).
 - **Plants:**
@@ -1622,7 +1631,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
   `20:223-224`): the train, the schools open, the Ball held Sat Dec 7, "somebody
   our age will die", "unprecedented" — planned across Ep 6-12 but not yet tied to
   this line. The source of her seeing is Dec 21 (ruling 2, "Who Clay is, from
-  Sophie") — planned, unscheduled for this plant. — Ep 12 drafted: "complete" (`p2/18:29-42`): the train, the men at the doors who check nothing, the Ball, the death and "unprecedented", now the train in; Clay: "There is nothing left to add to it"
+  Sophie") — planned, unscheduled for this plant. — Ep 12 drafted: "complete" (`p2/18:29-42`): the train, the men at the doors who check nothing, the Ball, the death and "unprecedented", now the train in; Clay: "There is nothing left to add to it" Ep 21 drafted (Sat Dec 21): "I knew every board before he pulled it. I'd seen the boat go down." (`p3/27:160-162`); "You weren't talking about a television show." / "No, Clay. I was never talking about a television show." (`p3/27:169-171`); the cup's "you could always tell from the small ones" recalled (`p3/27:164-165`).
 - **Payoff content:** Sophie sees how things end because she has seen them end
   (Melancholia; time asymmetry, `characters/sophie-laswell.md:58`); Eve is
   her adult self (`characters/eve-laswell.md:1-20`).
@@ -1685,6 +1694,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 20, the water and the Fairway, `p3/23:61-73`; `p3/26:87-91`; `p3/26:224-229` — medium
     - **Content:** The half-beat at the wall twice; once she "turned round and looked at me watching her do it" ("the first time she has ever let me see her see me"); on the Fairway "she did not turn to see me see it"; "She knew I knew. She watched me know it ... and did not help" then "Tomorrow."
     - **POV note:** The column is "a page and a half", then "a heading now" (`p3/26:237`). FS-128; FS-114.
+  - Ep 21, the porch, `p3/27:152-171` — heavy (payoff)
+    - **Content:** "Because a man wanted it to ... I knew every board before he pulled it. I'd seen the boat go down." / "You weren't talking about a television show." / "No, Clay. I was never talking about a television show."
+    - **POV note:** The Dec 5 prediction was foreknowledge of a fall she had watched (ruling 46 holds for the pages before Dec 21).
 - **Notes:** (Ep 7 folded 2026-12-10: of the items still owed at the Ep 6 count, "somebody our age will die" and "unprecedented" are paid on the page at `28:113-153`, `28:235` and the Ball is held "as a point" (`26:116-137`); the train "in the dark" and "protected" with no names read remain owed or unrecorded, Q93.) Ep 6-12 must honor: the train in at night through Tuxedo; Pinkers
   hold the Park; "protected" and no names read; men at doors who check nothing;
   the schools stay open; the Ball is held on Sat Dec 7 "as a point"; somebody
@@ -1701,7 +1713,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 ### FS-27 The warm things: the door, the glass, the floor
 
 - **Payoff:** none planned — orphan. The drafter's sheet offers
-  `bible/coherence.md:143` (the fortress as "tuning chamber"; Q73).
+  `bible/coherence.md:143` (the fortress as "tuning chamber"; Q73). Ep 21 fold: the machine "hand-warm" (`p3/29:80-82`); the second face "the temperature of a hand" (`p3/29:123-125`); the corridor "warmer" (`p3/29:52-53`).
 - **Plants:**
   - Ep 2, The vault corridor, `08:197-198, 281-283` and the door "the
     temperature of a hand" (K-1202-13) — medium
@@ -1740,7 +1752,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 - **Payoff:** Not scheduled in Book 1. Canon: she wears a ring on a chain that
   matches Clay's (`characters/sophie-laswell.md:178`); the nearest ring beat is
-  the deepest door, Sat Dec 21 (ruling 3) — planned only by canon.
+  the deepest door, Sat Dec 21 (ruling 3) — planned only by canon. Ep 21 drafted (Dec 21): her hand "came up to her own chain through her coat and stopped there, flat" as the ring moves (`p3/29:148-150`); "I have never once asked her about the ring she wears and I am never going to have to" (`p3/29:150-152`); Sophie's ring was first mentioned at Ep 19 `p3/22:130-133` (ruling 105).
 - **Payoff content:** the chain carries the matching ring.
 - **Plants:**
   - Ep 5, Sophie's room, `19:44-45` — medium
@@ -1760,6 +1772,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 19, the night hall, `p3/22:131-132` — medium
     - **Content:** "the ring on its chain under my shirt and hers under her coat"
     - **POV note:** First on-page naming of a *ring* on Sophie's chain (earlier plants say only "the chain at her throat"); Q234. The ring beat is Dec 21 (ruling 3).
+  - Ep 21, the second face and the dock, `p3/29:146-152`; `p3/30:246-257` — medium
+    - **Content:** Her hand to her own chain through her coat; "the ring she wears"; on the dock "she watched the ring go all the way out until the water was glass" (the other ring: the ripple, Ep 15).
+    - **POV note:** The page never says what the chain holds beyond "her own chain"; FS-03; FS-32.
 - **Notes:** No ring is named on the Dec 5 page; the word occurs only as the
   mooring ring and the wall's shape "like a ring".
 
@@ -1786,7 +1801,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 ### FS-30 Eve Laswell: the question, the lavender, "two women who knew my answer"
 
 - **Payoff:** Sat Dec 21, the back patio (Sophie tells Clay Eve is her future
-  self, `characters/eve-laswell.md:41-44`) — planned (canon)
+  self, `characters/eve-laswell.md:41-44`) — planned (canon) Corrected 2026-12-10 per Ep 21 fold: the Dec 21 line is drafted in part, not as planned: "Eve is my aunt. She's a great many things. That one is true, and the rest is hers to tell you, and I'm not going to" (`p3/27:191-196`; 21-D (B)); Eve is on the Board's dock at the Walk (`p3/28:80-82`). That she is Sophie's future self is not on the page.
 - **Payoff content:** Eve is Sophie's adult self, on the Board to steer it.
 - **Plants:**
   - Ep 5, Vestavia, `17:115-129` — medium
@@ -1824,6 +1839,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 19, Valley Hill, `p3/22:26-27` — medium
     - **Content:** "Eve Laswell was at the end of the long table ... and Sophie went to her"
     - **POV note:** Sophie goes to Eve before Clay; no line from Eve. FS-100; FS-106.
+  - Ep 21, the porch and the Walk, `p3/27:185-198`; `p3/28:80-82` — heavy
+    - **Content:** "a woman at the top of a path who said she was my aunt" / "Eve is my aunt. She's a great many things. That one is true, and the rest is hers to tell you, and I'm not going to ... I'm keeping one thing and it isn't mine to keep." At the Walk Eve nods at the Fon Brun.
+    - **POV note:** 21-D (B); "It is the only line in the column with a reason on it" (`p3/27:198`). FS-100; FS-106.
 - **Notes:** `characters/eve-laswell.md:40`: "Clay does not register her
   significance." The page keeps him there.
   Ep 6: Eve is not on the page. "Friday's understanding" of her (`17:116-118`; Q80 item 3) is
@@ -1853,7 +1871,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 - **Payoff:** none in Book 1. Canon: Sophie (The Howl) sits at the apex; "Clay
   does not know this in Season 1" (`bible/factions.md:76-92, 312`) — planned for
-  Season 3.
+  Season 3. Ep 21 drafted (Dec 21): "Hers. His, after. The Machine after that, when mine fell and he needed another wall round this one that wasn't stone" (`p3/27:290-295`); "That's why they call me by her name. Not because I'm anything. Because I'm the only one still breathing who heard her do it." (`p3/27:285-288`).
 - **Payoff content:** Sophie is the Poinsettias' leader.
 - **Plants:**
   - Ep 5, The rock porch, `20:160-196` — medium
@@ -1867,6 +1885,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 7, the Club ballroom and the walk, `26:152-184`; `27:92-141` — medium
     - **Content:** Sophie at the center of the top table, "placed", among eleven old women who "knew to the inch where she was"; she walks last, from the top table, toward the doors and back, Eve behind her; the oldest woman, "known by sight at Mondamin", reads four names "off the air"; Whitney is the second.
     - **POV note:** "He does not know Sophie leads them": Clay puts "the top table" and "the brazier" in one drawer and does not name the Poinsettias on the page. CANON?-flagged (`27:8`, `27:128`; Q115, Q117, Q128).
+  - Ep 21, the porch, `p3/27:278-295` — heavy (payoff)
+    - **Content:** Howl drew the city and died in 1807; Sophie "heard her do it" (the humming); the Poinsettias "Hers. His, after"; the Machine built to keep him.
+    - **POV note:** CANON? `p3/27:314` (the prophecy, Howl); FS-134 (the mark); Sophie's hum at the dock (`p3/30:246-248`).
 - **Notes:** The Poinsettia Ball is Sat Dec 7 (Ep 7). (Ep 7 drafted: `26:116-289`.)
 
 ### FS-33 Who watches Clay's boat (the Board's eyes)
@@ -1901,7 +1922,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 - **Payoff:** Sun Dec 15, the dock (first reprise, `plot/part-3-week-spine.md:213-216`,
   `:314-316`) and Sun Dec 22, the closing dock (`bible/macro.md:195-198`;
-  `plot/part-3-forever-in-time.md:146-150`) — planned — **Dec 15 drafted** (`p3/02:99-150`; ruling 72)
+  `plot/part-3-forever-in-time.md:146-150`) — planned — **Dec 15 drafted** (`p3/02:99-150`; ruling 72) Sun Dec 22 drafted (Ep 21 `p3/30:190-288`): the bucket, the seven-iron, "Who's hit the school?", "Rule is", Rachel three, Matt, Kennedy "Absolutely not", Page one-handed, Billy "Water" ("He'll do"), Fake rings the basket, Sophie hums and watches the ring go out, Pete "Still here ... Load up", Clay hears his splash; Ep 20's "We will get to it on Sunday" is paid. Corrected 2026-12-10 per Ep 21 fold: "planned" for Dec 22 is drafted.
 - **Payoff content:** the rule from Dec 6, carried with grief: balls hit at the school
   that nobody has ever hit.
 - **Plants:**
@@ -1921,6 +1942,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 20, the boathouse and the Fairway, `p3/24:106-109`; `p3/26:57-62` — medium
     - **Content:** "Pete's father's seven-iron across the bucket where it has been since the sixth. I did not touch it. We will get to it on Sunday."; the Fairway "with a range at the near end where the Park's boys have stolen their buckets for a hundred years".
     - **POV note:** The Dec 22 reprise is promised ("Sunday"); the range is where Ep 6's "green Fairway range bucket" belongs.
+  - Ep 21, the Dec 22 dock, `p3/30:190-288` — heavy (payoff)
+    - **Content:** The round is played as planted; "On the twenty-second nobody turned toward the boats ... I set my feet the way my father set his, which I have never once done, and I hit it. I watched it ... And then I did the thing I have not done in four years of this. I listened. I heard it."
+    - **POV note:** Ep 6's "I have never once in four years heard the splash" (`22:255-258`) is paid; the school stays unhit. FS-130.
 - **Notes:** Items the reprises must carry or deliberately drop: the bucket and the seven-iron;
   "Water" and "That one's in the end zone" and "Still here ... Load up"; Clay last after "load
   up"; the splash he has never heard (a payoff on Dec 22 is open: he hears it, or hits the
@@ -2082,7 +2106,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-39 The name Clay will not write, and "who else in that room caught it" (Ep 8)
 
-- **Payoff:** Fri Dec 13 ("the shape is there, the click is held for Dec 13", `plot/part-2-week-spine.md:822-826`; knowledge.md End of Fri Dec 13: spine) and Sat Dec 21 (who she is, from Sophie) — planned
+- **Payoff:** Fri Dec 13 ("the shape is there, the click is held for Dec 13", `plot/part-2-week-spine.md:822-826`; knowledge.md End of Fri Dec 13: spine) and Sat Dec 21 (who she is, from Sophie) — planned Corrected 2026-12-10 per Ep 21 fold: "Sat Dec 21 (who she is, from Sophie) — planned" is drafted (`p3/27:93-395`; K-1221-05 to -20).
 - **Payoff content:** Clay learns what "the girl" is and who else knew.
 - **Plants:**
   - Ep 7, the back of the room, `27:171-240` — heavy (the spine-mandated source scene)
@@ -2123,7 +2147,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-42 The star in one line and the floor's pattern: "I will draw it. Not tonight." (Ep 7)
 
-- **Payoff:** none scheduled in the files read — owed. Clay "will draw it"; the coherence layer pairs it with the wall's shape (FS-08; the drawing promised and not made at `20:46-49`, Q70).
+- **Payoff:** none scheduled in the files read — owed. Clay "will draw it"; the coherence layer pairs it with the wall's shape (FS-08; the drawing promised and not made at `20:46-49`, Q70). Ep 21 fold: not paid: "Not a circle. I have still not drawn it for you." (`p3/27:81-82`); the drawing stays owed to the end of the series (Q70; Q253).
 - **Payoff content:** what the figure and the floor's pattern are; Clay draws them.
 - **Plants:**
   - Ep 7, the Club ballroom, `26:121-137` — subtle
@@ -2153,7 +2177,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-44 The walk: what the old women look at, and the red thing (Ep 7)
 
-- **Payoff:** none scheduled in the files read for the red thing or what the old women look at. Whitney's death is Dec 11 (FS-04); Sophie's place is Sat Dec 21 (FS-32).
+- **Payoff:** none scheduled in the files read for the red thing or what the old women look at. Whitney's death is Dec 11 (FS-04); Sophie's place is Sat Dec 21 (FS-32). Ep 21 fold: "Sophie's place is Sat Dec 21 (FS-32)" is drafted at `p3/27:278-295`; the red thing and what the old women look at are not paid (grep `p3/27`-`p3/31`).
 - **Payoff content:** what the induction is; what Whitney was given; what the old women see in each girl.
 - **Plants:**
   - Ep 7, the walk, `27:7-24` — medium
@@ -2185,7 +2209,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-46 Where the Board takes the dead: "where they take everybody" (Ep 2, Ep 7, Ep 8, Ep 15)
 
-- **Payoff:** Ep 15, the burying ground (`p3/01:28-48`) — drafted, per ruling 58 (nobody on the page is told before Dec 15; "I have since found out" at `p2/03:123` is the Nov-2003 withheld fact). Fri Dec 20 (Ep 20): the Board buries three on a Friday, "unless it has a reason, and then it buries when it likes" (`p3/23:30-48`; Q202) — drafted.
+- **Payoff:** Ep 15, the burying ground (`p3/01:28-48`) — drafted, per ruling 58 (nobody on the page is told before Dec 15; "I have since found out" at `p2/03:123` is the Nov-2003 withheld fact). Fri Dec 20 (Ep 20): the Board buries three on a Friday, "unless it has a reason, and then it buries when it likes" (`p3/23:30-48`; Q202) — drafted. Ep 21: Ron is buried on the Board's Sunday: "The Board buries on Sundays. It buried on Sunday." (`p3/30:12-13`).
 - **Payoff content:** where Nevermere's dead go.
 - **Plants:**
   - Ep 2, Cafe Mondamin, `07:175-183` — medium
@@ -2345,7 +2369,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-55 Fake's unfinished sentences: "I think I dropped —", "where's my —", and Clay's "Fake, you —" (Ep 10)
 
-- **Payoff:** none scheduled — orphan on the page; Fake's Dec 11 beat (ruling 43: he learns what his father was) is writer-side and does not answer them. — Ep 20: "'Where's my —' he said, and stopped, because it was the thing he says and he heard it" (`p3/25:163-165`); what Fake thinks he dropped is still unanswered.
+- **Payoff:** none scheduled — orphan on the page; Fake's Dec 11 beat (ruling 43: he learns what his father was) is writer-side and does not answer them. — Ep 20: "'Where's my —' he said, and stopped, because it was the thing he says and he heard it" (`p3/25:163-165`); what Fake thinks he dropped is still unanswered. Ep 21: "'Where's my —'" (`p3/28:38`) again; what Fake thinks he dropped is still unanswered.
 - **Payoff content:** what Fake thinks he dropped; what Clay was going to say.
 - **Plants:**
   - Ep 10, the dusk dock, `p2/10:118-136`; `p2/10:225-227` — medium
@@ -2366,7 +2390,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-56 Ron's earphones with nothing in them (Ep 2 to Ep 11)
 
-- **Payoff:** Ep 11, English Lane, `p2/13:322-343` — drafted (rulings 13, 38: Ron tells Clay himself, wounded, after Whitney dies) — Ep 20 reprise drafted (`p3/25:113-146`: the earphones in Clay's coat nine days "the way you move a key", taken out at the bed, put on the table by the cup, picked up again, "in the drawer of this desk"; `p3/26:275-278` in the pocket of the coat on Sophie's one chair; rulings 87, 90).
+- **Payoff:** Ep 11, English Lane, `p2/13:322-343` — drafted (rulings 13, 38: Ron tells Clay himself, wounded, after Whitney dies) — Ep 20 reprise drafted (`p3/25:113-146`: the earphones in Clay's coat nine days "the way you move a key", taken out at the bed, put on the table by the cup, picked up again, "in the drawer of this desk"; `p3/26:275-278` in the pocket of the coat on Sophie's one chair; rulings 87, 90). Ep 21 fold: "The earphones were not in the box. They were in my coat on a chair on a mountain, and they are in the drawer of this desk, and I have said all I am going to say about them." (`p3/30:19-22`; ruling 87).
 - **Payoff content:** The earphones "worn dead since the eighth grade so that people will say things near him they would not say near a boy who could hear" are how Ron listened: "I had them in the whole time. I heard everything anybody said. All of you. For years. I was going to tell you what I heard." He was "with them" since the summer; "Not this. Not her."
 - **Plants:**
   - Ep 2, the school stairs, `06:80-83` — medium
@@ -2396,6 +2420,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 20, the hospital and Sophie's room, `p3/25:113-146`; `p3/26:275-278` — heavy
     - **Content:** The earphones carried nine days "the way you move a key", held at the bed with "the cord hanging down the way it had hung down out of his fist", put on the table, picked up, back in the coat; on Sophie's chair in his coat; "in the drawer of this desk" (ruling 87).
     - **POV note:** "He was listening to us. That is what was in them." The chain's last stop is Nov 2003 (the drawer).
+  - Ep 21, the burial, `p3/30:19-22` — medium
+    - **Content:** "The earphones were not in the box. They were in my coat on a chair on a mountain, and they are in the drawer of this desk."
+    - **POV note:** The chain's last stop; ruling 87.
 - **Notes:** FS-04 (Zanaty loss Ep 20 stays planned; Ron lives through Dec 11). FS-21's static is an unlinked cousin. Ron's "who allows everything ... puts his mother to bed before he sneaks out" (`p2/13:239-240`) has no earlier plant (Q163). The ETA is never named on the page (ruling 38).
 
 ### FS-57 The empty east room: the quilt, the lamp, the boat, and the count (Ep 11)
@@ -2428,7 +2455,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-58 The open vault door and what was run (Ep 11)
 
-- **Payoff:** Dec 14 ("the Abyss getting into the vault by other means", ruling 3) and Week 3 (the deeper threshold, the library, Oasii at the tunnel's end) — planned; the first door and the room are drafted on Dec 11 (`p2/15:102-168`) — Dec 14 drafted (`p2/28:57-87`, the Abyss in by a boat battery across one cold square; `p2/28:112-167`, Clay, Rachel and Evan inside to the dark); Week 3 planned
+- **Payoff:** Dec 14 ("the Abyss getting into the vault by other means", ruling 3) and Week 3 (the deeper threshold, the library, Oasii at the tunnel's end) — planned; the first door and the room are drafted on Dec 11 (`p2/15:102-168`) — Dec 14 drafted (`p2/28:57-87`, the Abyss in by a boat battery across one cold square; `p2/28:112-167`, Clay, Rachel and Evan inside to the dark); Week 3 planned Ep 21 drafted (Dec 21): the deeper threshold and the library (`p3/29:99-237`); "Oasii at the tunnel's end" is not on the page.
 - **Payoff content:** What the machine in the room is (the time machine, writer-side, `bible/objects.md:124-134`); what "run" means; why "oil, and something warm" appears under the iron on the eleventh and not on the second; what the vent leads to.
 - **Plants:**
   - Ep 2, the vault door, `08:166-265` — heavy
@@ -2449,6 +2476,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 14, the shut door, the open door, the room, `p2/26:114-127`; `p2/28:57-87`; `p2/28:112-167` — heavy
     - **Content:** Shut: "Twenty minutes after you went up on Wednesday ... the pieces came out of the mountain and went together along the grey lines and the lines went dark and it was a door again." Open: no sound that came back; the pieces went into the mountain "slowly ... unwillingly ... with a sound like a boat dragging its keel"; the grey light did not come on; a boat battery, two leads, a coil. Inside: lanterns do not find the top; stove-warmth; the floor turns to dark metal ten paces in and rings; the pipes under the vent; past them dark.
     - **POV note:** The payoff for "the Abyss getting into the vault by other means" (ruling 3). Q4 (ruling 85): whether it closes when the current stops is not on the page.
+  - Ep 21, the chamber, `p3/29:57-171` — heavy (payoff)
+    - **Content:** The first door open, the machine hand-warm, the second face between two pipes, the library behind it.
+    - **POV note:** FS-124; FS-125; FS-134; FS-135.
 - **Notes:** FS-03; FS-27; FS-12. The door is left open with Evan, Shin and two freshmen at it; Dec 12-14 must say what the Machine does with an open vault (Q166).
 
 ### FS-59 Dev's October instruction: "not the Board, not my sister, not your father" (Ep 11)
@@ -2515,7 +2545,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-63 The VOTOLATO box, Kennedy's ticket and key, and the scout that confirmed nothing (Ep 12)
 
-- **Payoff:** Dec 15 (Votolato vanishes; the Flat Rock Village clothier, `plot/part-3-forever-in-time.md:31-34`) and Dec 17 (Votolato revealed ETA; the VOTOLATO box "stays as a plant for Dec 17", ruling 77; ruling 85 Q14: Week 3 opens it or Clay says by Dec 21 he never did) — planned — Dec 17: the reveal is drafted (`p3/12:210-232`); the box is not paid on the page (FS-80).
+- **Payoff:** Dec 15 (Votolato vanishes; the Flat Rock Village clothier, `plot/part-3-forever-in-time.md:31-34`) and Dec 17 (Votolato revealed ETA; the VOTOLATO box "stays as a plant for Dec 17", ruling 77; ruling 85 Q14: Week 3 opens it or Clay says by Dec 21 he never did) — planned — Dec 17: the reveal is drafted (`p3/12:210-232`); the box is not paid on the page (FS-80). Ep 21 drafted (ruling 85 Q14: Clay says by Dec 21 he never did): "I never did. It is where it was, and I never put a hand on it." (`p3/30:292-297`).
 - **Payoff content:** what the clothier's ticket and the brass boat key were (writer-side: the Votolato side of the ETA); what the Bruns kept on the Votolatos "years deep".
 - **Plants:**
   - Ep 12, the room, `p2/19:154-157`; `p2/20:204-226` — medium
@@ -2533,6 +2563,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 13, Kennedy's father, `p2/21:71-74`; `p2/23:29-31`; `p2/24:179-180` — subtle
     - **Content:** "her father's boat in the slip"; Kennedy "told her father she was going to Rachel's"; "*then she's at Rachel's*".
     - **POV note:** nothing of the VOTOLATO box on the page (FS-80); Neko on the dock behind her. Ruling 77: the box stays a plant for Dec 17.
+  - Ep 21, the last Sunday, `p3/30:292-297` — medium (payoff, held)
+    - **Content:** "The box with the Votolatos' name on it ... I never did. It is where it was ... I am not going to tell you why, because I do not know."
+    - **POV note:** Ruling 85 Q14; ruling 97 (b). FS-80.
 - **Notes:** FS-06. The key and the ticket are plants for a Dec 15-17 payoff the sheet leaves to Week 3 (sheet open question 9).
 
 ### FS-64 Rachel's sleepwalk, first seen: the fork, the Suite, the wardrobe (Ep 8 to Ep 12)
@@ -2563,12 +2596,15 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-66 ROYAL: *Sworn to the girl* and the mother's list of names (Ep 12)
 
-- **Payoff:** Dec 13 (Hark: "Royals and Godricks"; ruling 2; `plot/part-2-week-spine.md` Dec 13) and Dec 21 (the girl is Sophie; who Clay is, from Sophie) — planned. — **Ep 13 drafted** (Fri Dec 13): "Your parents were Godricks ... Royals and Godricks. One order. Two hands. One hand is sworn to her, and the other hand kept this house." (`p2/24:44-58`; Q194); Hark names Sophie (`p2/21:238`); Dec 21 (who Clay is) planned; Thu Dec 19: Juztin says "He's a Godrick, Mr. Brun. Like your father was." aloud on the Brun dock (`p3/21:200-205`) — drafted.
+- **Payoff:** Dec 13 (Hark: "Royals and Godricks"; ruling 2; `plot/part-2-week-spine.md` Dec 13) and Dec 21 (the girl is Sophie; who Clay is, from Sophie) — planned. — **Ep 13 drafted** (Fri Dec 13): "Your parents were Godricks ... Royals and Godricks. One order. Two hands. One hand is sworn to her, and the other hand kept this house." (`p2/24:44-58`; Q194); Hark names Sophie (`p2/21:238`); Dec 21 (who Clay is) planned; Thu Dec 19: Juztin says "He's a Godrick, Mr. Brun. Like your father was." aloud on the Brun dock (`p3/21:200-205`) — drafted. Corrected 2026-12-10 per Ep 21 fold: "Dec 21 (the girl is Sophie; who Clay is, from Sophie) — planned" is drafted: "Royals, the way the box in your father's room says Royal" (`p3/27:175-183`); "You're the boy, Clay." (`p3/27:232-234`).
 - **Payoff content:** the order's name and side; who is on the list ("a list of names on it that I knew and names that I did not"); who "the girl" is; whose hand wrote the old papers.
 - **Plants:**
   - Ep 12, the room, `p2/19:208-258` — heavy
     - **Content:** a box "alone, not alphabetical, not labelled with a family. One word on the spine in his capitals. ROYAL."; the Park's joke about "the royal family" he thought modesty; "Papers in a hand I did not know, old, and a sheet on top in my mother's hand, newer, with a list of names ... *Sworn to the girl. Until she is grown or until it is finished, whichever is first.*"; "An organization. Not a family."
     - **POV note:** CANON?-flagged `p2/19:231` (Q175): bible/factions.md:232-238 is the canon beat; the line and the list are the drafter's. No name on the list is given; "Melancholia" is not in the room. Clay carries the box to the drafting table and does not open it again (`p2/20:232-234`).
+  - Ep 21, the porch, `p3/27:175-183` — medium (payoff, in part)
+    - **Content:** "Aretha. Alicia. Royals, the way the box in your father's room says Royal. They were my mother, between them ... They died on the last day of it so that I could get to the door."
+    - **POV note:** "Sworn to the girl" is the girl's two mothers; the safe question stays unwritten (FS-75).
 - **Notes:** FS-26; FS-16; FS-01. The ROYAL line is a Dec 13 plant for "the day" Clay says he will tell Joel.
 
 ### FS-67 The man on the sheet: "he knew I had seen him, and he let me" (Ep 12)
@@ -2656,7 +2692,7 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 
 ### FS-73 *Alignment*: the word, the door, "you have felt it once" (Ep 13)
 
-- **Payoff:** Dec 20 (the Fairway; "Sophie is more than he thought, felt at the Fairway", `plot/part-3-week-spine.md:192`) and Dec 21 (Sophie tells him who he is, ruling 2) — planned; the tie to this line is unscheduled.
+- **Payoff:** Dec 20 (the Fairway; "Sophie is more than he thought, felt at the Fairway", `plot/part-3-week-spine.md:192`) and Dec 21 (Sophie tells him who he is, ruling 2) — planned; the tie to this line is unscheduled. Corrected 2026-12-10 per Ep 21 fold: "Dec 21 (Sophie tells him who he is) — planned" is drafted: "The door opened on Alignment. It is not a thing you have. It is a thing two people are" (`p3/29:163-165`); the Dec 20 felt beat is paid in the telling (`p3/27:55-395`).
 - **Payoff content:** what *Alignment* is (the book's own title word, `bible/book-of-alignment.md`); what it was at the door; "felt it twice".
 - **Plants:**
   - Ep 13, line Seven, `p2/24:130-148` — heavy
@@ -2671,11 +2707,14 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
   - Ep 17 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`), `p3/11:115-121`
     - **Content:** "on the thirteenth the old man had used it in his house ... and had used another word beside it that was my parents', and had not said much more." Alignment is not written ("the other word beside it"); ruling 94 Ep 17 (3): the Park-joke clause is cut.
     - **POV note:** The word Royal is given "half" and the other word is held.
+  - Ep 21, the second face, `p3/29:154-165` — heavy (payoff)
+    - **Content:** "Then the sound ... it did not come through the floor. It came through *her*, and through me ... he gave me the word on the thirteenth and I wrote it on my hand. I am going to use the word once and put it away. The door opened on Alignment."
+    - **POV note:** `bible/alignment.md:66-74`; the word used once (ruling 28 keeps *Book of Alignment* unwritten).
 - **Notes:** FS-58; FS-03; FS-27. The sheet's "felt it twice" is a forward hint (the second time is the Fairway, planned).
 
 ### FS-74 "Time is a god": "the ones who learn to stand where it is going to be" (Ep 13)
 
-- **Payoff:** none scheduled — orphan; canon asks the show to "let it land without irony and without rebuttal" (`characters/hark.md:106-116`). The Dec 13 sign-off option "Time is a god, or what Clay did with it" (`plot/part-2-week-spine.md:1098`) is not taken: the page's sign-off is "Turn the page."
+- **Payoff:** none scheduled — orphan; canon asks the show to "let it land without irony and without rebuttal" (`characters/hark.md:106-116`). The Dec 13 sign-off option "Time is a god, or what Clay did with it" (`plot/part-2-week-spine.md:1098`) is not taken: the page's sign-off is "Turn the page." Ep 21 fold: "The thing Hark told you was a god." (`p3/27:306`) names Time, in Sophie's account of what the unchosen would end; no irony, no rebuttal on the page.
 - **Payoff content:** what Clay did with it (the book's frame).
 - **Plants:**
   - Ep 13, line Six, `p2/24:109-128` — heavy
@@ -2695,7 +2734,7 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 
 ### FS-76 Born Curious, the year 2,829, Bishop and the Oust (Ep 13)
 
-- **Payoff:** Dec 19 (Bishop's parents line, ruling 32: "Your parents did not save the world, Clay. They prolonged the crime that destroyed it.", said kindly and heard as a riddle, `p3/19:281-309`) — drafted; Dec 21 (Sophie: who Clay is, Melancholia, the ark, ruling 2) — planned. The founder is not named (ruling 39).
+- **Payoff:** Dec 19 (Bishop's parents line, ruling 32: "Your parents did not save the world, Clay. They prolonged the crime that destroyed it.", said kindly and heard as a riddle, `p3/19:281-309`) — drafted; Dec 21 (Sophie: who Clay is, Melancholia, the ark, ruling 2) — planned. The founder is not named (ruling 39). Corrected 2026-12-10 per Ep 21 fold: "Dec 21 (Sophie: who Clay is, Melancholia, the ark, ruling 2) — planned" is drafted in part (`p3/27:98-312`): the Oust's front half (`p3/27:206-224`), Melancholia and 1889 (`p3/27:134-145`); the word *ark* is not on the page.
 - **Payoff content:** what BC was, who "the people who made it" were, what the ETA wants ("You would build a house on it").
 - **Plants:**
   - Ep 13, line Four, `p2/24:77-93` — heavy
@@ -2704,6 +2743,9 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
   - Ep 19, the seventh line, `p3/19:281-309` — heavy
     - **Content:** "Your parents did not save the world, Clay. They prolonged the crime that destroyed it."; Clay: "a riddle, the kind a man sets you before he kills you so that you die working it. A threat with a shape in it I could not read. I have read it since. I am not going to tell you what it says."
     - **POV note:** Ruling 32: threat or riddle, not history; no Born Curious, no 2,829, no Oust, no Melancholia or ark in Bishop's mouth (ruling 27, 19-C). Ruling 76: nobody names the killer. FS-113.
+  - Ep 21, the porch, `p3/27:206-224` — heavy (payoff, in part)
+    - **Content:** "Hark told you about the Oust. He stopped there. I'm going back further than he did ... Five thousand years. Pete's number. There was a village on a hill ... Two of them were two years old. A boy and a girl."
+    - **POV note:** Born Curious and 2,829 are not repeated; the second man is Hark; the first man is not named.
 - **Notes:** FS-22; FS-04; FS-05.
 
 ### FS-77 The Fon Brun can run: "what that says about my father" (Ep 13)
@@ -2748,7 +2790,7 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 
 ### FS-80 The broken "tomorrow": the VOTOLATO box on Dec 13 (Ep 12 to Ep 13)
 
-- **Payoff:** Dec 17 (Votolato revealed ETA; ruling 77: the box "stays as a plant for Dec 17"; ruling 85 Q14: Week 3 opens it or Clay says by Dec 21 he never did) — planned — **Dec 17 drafted without the box** (not mentioned in `p3/10`-`p3/13`; the only "box" word is `p3/11:165`, "I am boxing nothing"); ruling 93 N3 puts one clause in Ep 21's not-asked list. FS-63.
+- **Payoff:** Dec 17 (Votolato revealed ETA; ruling 77: the box "stays as a plant for Dec 17"; ruling 85 Q14: Week 3 opens it or Clay says by Dec 21 he never did) — planned — **Dec 17 drafted without the box** (not mentioned in `p3/10`-`p3/13`; the only "box" word is `p3/11:165`, "I am boxing nothing"); ruling 93 N3 puts one clause in Ep 21's not-asked list. FS-63. Ep 21 drafted: answered, not opened: "I never did." (`p3/30:292-297`).
 - **Payoff content:** what the Bruns kept on the Votolatos; why Clay did not keep his promise on Dec 13. Settled by ruling 97 (b): Clay never handled the box (Ep 12 `p2/19:151-153`, `p2/20:215-218`); "ten tomorrows" is counted from the Nov-2003 desk, not from Dec 22.
 - **Plants:**
   - Ep 12, `p2/20:224-226` — the promise: "I will open the box tomorrow. I am writing that so that you can hold me to it."
@@ -2788,7 +2830,7 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
 
 ### FS-82 The fourth cut "for nobody yet", the wall and the count of the row (Ep 15)
 
-- **Payoff:** Sun Dec 22, Ron's burial in the Board's day, off the page (ruling 87); the wall (Dec 21, `bible/macro.md:314-315`) — planned; the open cut is the "next". — Ep 20: the row at the end of the slope has "three new holes ... and a fourth, beyond those, with its cloth on" (`p3/23:88-100`, `p3/23:339-342`); "I was wrong by one" is paid in Ep 21 `p3/30:21-23` (ruling 100 (7)); Ron's burial "the twenty-second" is Clay's inference (`p3/25:195-198`; ruling 87).
+- **Payoff:** Sun Dec 22, Ron's burial in the Board's day, off the page (ruling 87); the wall (Dec 21, `bible/macro.md:314-315`) — planned; the open cut is the "next". — Ep 20: the row at the end of the slope has "three new holes ... and a fourth, beyond those, with its cloth on" (`p3/23:88-100`, `p3/23:339-342`); "I was wrong by one" is paid in Ep 21 `p3/30:21-23` (ruling 100 (7)); Ron's burial "the twenty-second" is Clay's inference (`p3/25:195-198`; ruling 87). Ep 21 fold: re-read: the fourth cut and "I looked at that cloth on Friday and put her under it, and it was him" (`p3/30:11-25`).
 - **Payoff content:** who goes into the fourth cut; what Sophie's half-beat at the wall past Arcadia's stone is.
 - **Plants:**
   - Ep 15, the row, `p3/01:265-285` — medium
@@ -2797,6 +2839,9 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
   - Ep 20, the row, `p3/23:88-100`; `p3/23:339-342` — heavy
     - **Content:** "On Friday the fourth cut had a name. And there were two more beside it ... and a fourth, beyond those, with its cloth on." "I was wrong by one and I will give you the one when I get to it."
     - **POV note:** Paid at Ep 21 `p3/30:21-23` ("I looked at that cloth on Friday and put her under it, and it was him"; ruling 100 (7)); Ron's burial is the Board's Sunday (ruling 87).
+  - Ep 21, the burial, `p3/30:11-25` — heavy (payoff)
+    - **Content:** "The fourth cut at the end of the row had its cloth off at ten in the morning and Ron Zanaty went into it ... I looked at that cloth on Friday and put her under it, and it was him."
+    - **POV note:** "her" is unnamed on both pages (Q251 item 4).
 - **Notes:** The fourth cut: no name on the page; Ron dies Dec 20 and is buried Dec 22 (ruling 87). The five legend families: Snyder, Wittle, Taylor with stones; Stone and Zanaty without (FS-85).
 
 ### FS-83 "Mr. Brun": Oasii knew Clay's father; "I did not understand it then" (Ep 15)
@@ -2836,7 +2881,7 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
 
 ### FS-85 The dock legend is the list: reading, not shopping (Ep 15)
 
-- **Payoff:** Dec 21 (what the list is for; the node list, `bible/coherence.md:163-174`) — planned; the page: "That's above the chair I'm in."
+- **Payoff:** Dec 21 (what the list is for; the node list, `bible/coherence.md:163-174`) — planned; the page: "That's above the chair I'm in." Ep 21 fold: not paid on the page: the lanterns' column counts the month's dead (`p3/28:148-173`), not the legend's five; grep `p3/27`-`p3/31` for "list" finds no use.
 - **Payoff content:** the five families (Snyder, Stone, Zanaty, Wittle, Taylor) as the ETA's nodes; why.
 - **Plants:**
   - Ep 1, the dock fire, `02:155-200` — medium
@@ -2852,7 +2897,7 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
 
 ### FS-86 "You can always tell from the small ones" (Ep 5 to Ep 15)
 
-- **Payoff:** Sun Dec 15, the doorway (`p3/04:122-124`) — drafted: "You can always tell from the small ones. Somebody told me that on a mountain, and I did not hear it until a girl said it to me in a doorway." (Kennedy's "He doesn't drink coffee".)
+- **Payoff:** Sun Dec 15, the doorway (`p3/04:122-124`) — drafted: "You can always tell from the small ones. Somebody told me that on a mountain, and I did not hear it until a girl said it to me in a doorway." (Kennedy's "He doesn't drink coffee".) Ep 21: recalled: "You said you could always tell from the small ones." (`p3/27:164-165`).
 - **Payoff content:** the small tell (the unneeded gas, the coffee never drunk, the paper unturned) is how a man gives himself away; Sophie's line is the second read of how things end (FS-26).
 - **Plants:**
   - Ep 5, the maroon window and the porch, `19:208-209`; `20:250`; `20:341` — heavy
@@ -2881,7 +2926,7 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
 
 ### FS-88 Sophie's "Yes" and the quiet air (Ep 15)
 
-- **Payoff:** Dec 21 (who Sophie is; the library) — planned; ruling 46: oddness, not foreknowledge. Fri Dec 20 (Ep 20): "the air did the thing" again, on the Fairway (`p3/26:103-114`) — drafted; the explanation stays Dec 21's (ruling 46).
+- **Payoff:** Dec 21 (who Sophie is; the library) — planned; ruling 46: oddness, not foreknowledge. Fri Dec 20 (Ep 20): "the air did the thing" again, on the Fairway (`p3/26:103-114`) — drafted; the explanation stays Dec 21's (ruling 46). Corrected 2026-12-10 per Ep 21 fold: "Dec 21 (who Sophie is; the library) — planned" is drafted: "the air did the thing. I am not going to flag the air anymore. I know what it is." (`p3/27:87-89`); the front hall "did the thing, which it had never done there, because she had never been in it" (`p3/29:24-25`).
 - **Payoff content:** how Sophie answers "He's gone" before she is told; the quiet "when it is the two of us".
 - **Plants:**
   - Ep 15, the graves, `p3/01:301-310`; the front room, `p3/04:279-282` — medium
@@ -2896,6 +2941,9 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
   - Ep 20, the Fairway, `p3/26:103-114` — medium
     - **Content:** "the air did the thing" after the others leave; "on Friday night I knew what it was and did not have the word, and the not having the word was the last thing between us."
     - **POV note:** Ruling 46: feeling, not foreknowledge; the explanation is Dec 21's.
+  - Ep 21, the porch and the hall, `p3/27:87-89`; `p3/29:24-25` — medium (payoff)
+    - **Content:** "the air did the thing. I am not going to flag the air anymore. I know what it is." / the Machine's front hall "did the thing, which it had never done there, because she had never been in it."
+    - **POV note:** Ruling 46 (feeling, not foreknowledge) holds to the telling. FS-125.
 - **Notes:** FS-26; FS-27; FS-28; Q207 item 5.
 
 
@@ -2944,7 +2992,7 @@ Ep 16 entries (Mon Dec 16) cite `manuscript/part-3-forever-in-time/` as `p3/05` 
 
 ### FS-91 "Protect Clay and Sophie," "the ways of a traveler," and Pete changed (Ep 16)
 
-- **Payoff:** Dec 21 (Sophie puts it together, spine 16-A "Implies"; ruling 2) — planned for the tie; Pete's ten days (where, what he learned, what he can do) are his own volume's (`bible/book-of-alignment.md:116-122`) — never on the page in Book 1.
+- **Payoff:** Dec 21 (Sophie puts it together, spine 16-A "Implies"; ruling 2) — planned for the tie; Pete's ten days (where, what he learned, what he can do) are his own volume's (`bible/book-of-alignment.md:116-122`) — never on the page in Book 1. Ep 21 fold: not paid on the page: Sophie's telling does not mention "Protect Clay and Sophie" or "the ways of a traveler"; grep "traveler" in `p3/27`-`p3/31` finds nothing; the coda's *The Book of Return* — Mart (`p3/31:38`) is the only trace.
 - **Payoff content:** what Andrew's order means; what "traveler" means; what Pete can do now.
 - **Plants:**
   - Ep 16, the cell door, `p3/08:15-37` — heavy
@@ -2965,7 +3013,7 @@ Ep 16 entries (Mon Dec 16) cite `manuscript/part-3-forever-in-time/` as `p3/05` 
 
 ### FS-92 "A boy" and "*so that's the boy*": the early reveal removed (Ep 16)
 
-- **Payoff:** Dec 21 (Sophie tells Clay who he is: the boy, Andrew's alternate self; ruling 2, 21-B) — planned.
+- **Payoff:** Dec 21 (Sophie tells Clay who he is: the boy, Andrew's alternate self; ruling 2, 21-B) — planned. Corrected 2026-12-10 per Ep 21 fold: "Dec 21 (Sophie tells Clay who he is) — planned" is drafted: "You're the boy, Clay." (`p3/27:232-234`); "a woman with grey hair against a pole saying *a boy*" and "so that's the boy" reread (`p3/27:246-253`).
 - **Payoff content:** the boy Lamar looked for and did not report is Clay; the woman's "Possibly Pete" and Clay's "so that's the boy" are both wrong readings that look right.
 - **Plants:**
   - Ep 16, the white room, `p3/06:204-248` — heavy
@@ -2980,6 +3028,9 @@ Ep 16 entries (Mon Dec 16) cite `manuscript/part-3-forever-in-time/` as `p3/05` 
     - **Content:** "*so that's the boy* ... Pete. The boy was Pete ... the question was closed. I closed it. I put it on the shelf"; "I am writing it exactly as big as the boy wrote it in his head, which was small, and closed, and certain, and I am asking you to look at it for longer than he did."
     - **POV note:** written once (spine 16-A); the doubt stands alone.
   - **Not planted (ruling 60, reopen #62):** `06:300` "a question about my own life"; `06:306-308` "in my life" and "I mean it the way she did"; `09:278` "who I was".
+  - Ep 21, the porch, `p3/27:232-253` — heavy (payoff)
+    - **Content:** "You're the boy, Clay." / "What went through me was a woman with grey hair against a pole saying *a boy* ... And then Pete at my mother's table with a cup, and me thinking *so that's the boy*."
+    - **POV note:** The early reveal removed in Ep 16 (ruling 60) is paid at the planned place.
 - **Notes:** FS-91; FS-84; FS-01; ruling 2; ruling 16-A; Q213.
 
 ### FS-93 The sabotaged dinghy: "under three Pinkers" (Ep 16)
@@ -3025,7 +3076,7 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
 
 ### FS-96 The washed wall and Sophie's new column (Ep 17)
 
-- **Payoff:** Sat Dec 21 (Clay corrects the page: Ep 21 `p3/27:24-48`, "She gave me the wall out loud instead"; ruling 93 N2) — drafted for the wall; the rest of the column (the missing half-beat, "I've done this before", *checking*, "not surprise") — planned for Dec 21 (Sophie's telling, ruling 2; `characters/sophie-laswell.md:111-113`). Fri Dec 20 (Ep 20): the chalk wall "unread", "the last night I did not" (`p3/26:265-272`) — drafted; stands (ruling 93 N2); Clay's corrected page is Ep 21 `p3/27:24-48`.
+- **Payoff:** Sat Dec 21 (Clay corrects the page: Ep 21 `p3/27:24-48`, "She gave me the wall out loud instead"; ruling 93 N2) — drafted for the wall; the rest of the column (the missing half-beat, "I've done this before", *checking*, "not surprise") — planned for Dec 21 (Sophie's telling, ruling 2; `characters/sophie-laswell.md:111-113`). Fri Dec 20 (Ep 20): the chalk wall "unread", "the last night I did not" (`p3/26:265-272`) — drafted; stands (ruling 93 N2); Clay's corrected page is Ep 21 `p3/27:24-48`. Corrected 2026-12-10 per Ep 21 fold: of the rest of the column, "the missing half-beat" is paid ("Sophie did not give the wall the half-beat ... the half-beat is gone", `p3/28:168-173`); "I've done this before", *checking* and "not surprise" are not glossed (grep `p3/27`-`p3/31`: none); the wall is washed because "if they took you they'd come here next" (Ep 17 `p3/10:131-134`), not retold by Sophie.
 - **Payoff content:** what Sophie knew and when; why she washed four years of chalk and left no wall "to read".
 - **Plants:**
   - Ep 17, the room, `p3/10:114-149` — heavy
@@ -3041,11 +3092,14 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
   - Ep 20, Sophie's room, `p3/26:265-272` — medium
     - **Content:** "the chalk wall. I did not try to read the wall ... a wall of chalk I could have read in ten minutes ... and it was the last night I did not."
     - **POV note:** Ep 17 had Sophie wash four years of chalk off (`p3/10:118-141`); the Dec 20 page has a chalk wall again; ruling 93 N2: Ep 21 `p3/27:24-48` is Clay's corrected page ("She gave me the wall out loud instead"). See Q244 A.1.
+  - Ep 21, the cold open, `p3/27:26-51` — heavy (payoff)
+    - **Content:** "There was no chalk on that wall. She washed it on the sixteenth ... She gave me the wall out loud instead. That is what the twenty-first is."
+    - **POV note:** Ep 20 `p3/26:265-272` is Clay's wrong page, corrected (ruling 93 N2; Q244 A.1).
 - **Notes:** FS-26; FS-88; FS-94; FS-100; FS-09 "Ep 17 additions"; Q217; K-1217-09 to -13, -28, -52, -63.
 
 ### FS-97 "Hold Willason on the bank" (Ep 17)
 
-- **Payoff:** Tue Dec 17, the second wave (`p3/12:119-154`) — drafted: "I had held him on the bank for you, Joel. With the weather face. That is where he went." (`p3/12:153-154`); Thu Dec 19 (Willason carried out of the slip, "I had asked you to hold him on the bank with the weather face, and you did, and I am releasing you", `p3/21:130-140`) — drafted; Page's "Willason laid this fire on the fifteenth. Badly." (`p3/30:136`, Dec 22) is the return. Fri Dec 20 (Ep 20): the third box, in the Board's order, "Tuesday, on my dock, in the same wave as Mr. Fisher and before him" (`p3/23:104-119`); Juztin carries Simone's corner "when his brother was in the next box" (`p3/23:188-190`) — drafted.
+- **Payoff:** Tue Dec 17, the second wave (`p3/12:119-154`) — drafted: "I had held him on the bank for you, Joel. With the weather face. That is where he went." (`p3/12:153-154`); Thu Dec 19 (Willason carried out of the slip, "I had asked you to hold him on the bank with the weather face, and you did, and I am releasing you", `p3/21:130-140`) — drafted; Page's "Willason laid this fire on the fifteenth. Badly." (`p3/30:136`, Dec 22) is the return. Fri Dec 20 (Ep 20): the third box, in the Board's order, "Tuesday, on my dock, in the same wave as Mr. Fisher and before him" (`p3/23:104-119`); Juztin carries Simone's corner "when his brother was in the next box" (`p3/23:188-190`) — drafted. Ep 21 fold: Page's "Willason laid this fire on the fifteenth. Badly." (`p3/30:136-138`).
 - **Payoff content:** the fourth Pinker brother, seen once on the Dec 13 slab, dies on Dec 17 (ruling 26; ruling 90: first).
 - **Plants:**
   - Ep 17, the bank, `p3/11:32-45` — heavy
@@ -3062,7 +3116,7 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
 
 ### FS-98 The cellar wall, the ring, "He said you'd have the ring" and "That's what this is for" (Ep 17)
 
-- **Payoff:** Tue Dec 17 (the wall opens to the ring, `p3/13:230-238`) — drafted; Wed Dec 18 (the night under stone in one paragraph, route withheld, `p3/14:18-35`) — drafted; Thu Dec 19 (Clay goes back in by the passage, `p3/18:162-276`) — drafted (the quarry end under the lip, `p3/18:114-126`, CANON? ruling 90); Pete's "He said" and "the other side" (`p3/13:218`, `p3/13:274-275`) — planned for Dec 21 (shelved unopened); "he" is Andrew, never named on the page (ruling 10; ruling 68).
+- **Payoff:** Tue Dec 17 (the wall opens to the ring, `p3/13:230-238`) — drafted; Wed Dec 18 (the night under stone in one paragraph, route withheld, `p3/14:18-35`) — drafted; Thu Dec 19 (Clay goes back in by the passage, `p3/18:162-276`) — drafted (the quarry end under the lip, `p3/18:114-126`, CANON? ruling 90); Pete's "He said" and "the other side" (`p3/13:218`, `p3/13:274-275`) — planned for Dec 21 (shelved unopened); "he" is Andrew, never named on the page (ruling 10; ruling 68). Ep 21: the ring answers the second door (`p3/29:146-165`); "That's what this is for" is not said on the page.
 - **Payoff content:** what the ring opens; why Pete knew it would; who "he" is; what "the other side" is.
 - **Plants:**
   - Ep 3, `09:206-207` and the Dec 3 cellar line — subtle
@@ -3093,7 +3147,7 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
 
 ### FS-100 Eve's "Not yet" and the pride "of whom I do not know" (Ep 17)
 
-- **Payoff:** Sat Dec 21, the back patio (Sophie tells Clay Eve is her future self; 21-D (B); `characters/eve-laswell.md:41-44`) — planned; the lines are not paid on the page by Dec 20 (grep of `p3/14`-`p3/26`).
+- **Payoff:** Sat Dec 21, the back patio (Sophie tells Clay Eve is her future self; 21-D (B); `characters/eve-laswell.md:41-44`) — planned; the lines are not paid on the page by Dec 20 (grep of `p3/14`-`p3/26`). Corrected 2026-12-10 per Ep 21 fold: "Sat Dec 21 (Sophie tells Clay Eve is her future self) — planned" is not drafted: Eve is "my aunt" (`p3/27:191-196`); Eve's "Not yet" and the pride "of whom I do not know" are not answered on the page.
 - **Payoff content:** why Eve is "proud" at the vow; what "Not yet" is said to; why she goes into the wall looking at it "the way you look at a door in your own house".
 - **Plants:**
   - Ep 17, the vow, `p3/11:247-254` — medium
@@ -3131,7 +3185,7 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
 
 ### FS-102 Kennedy's hair out of her mouth, "Okay" and the arming (Ep 17)
 
-- **Payoff:** Fri Dec 20, the dock (the hair back in her mouth, Ep 20 `p3/24:162-165`) — drafted by another lane; the arming's payoff is Dec 19 (Ep 19 `p3/20:80-167`: she comes down with Pete's gun and shoots her father and Bishop) — drafted; Pete's permission (`p3/12:268-271`) — judgment withheld ("I am leaving the kitchen exactly as it was", `p3/12:275-276`). — Ep 20 fold: drafted and re-read (`p3/24:162-168`: "it did not stop halfway this time; it got there, and took a piece, and put it in her mouth"; ruling 93 N1).
+- **Payoff:** Fri Dec 20, the dock (the hair back in her mouth, Ep 20 `p3/24:162-165`) — drafted by another lane; the arming's payoff is Dec 19 (Ep 19 `p3/20:80-167`: she comes down with Pete's gun and shoots her father and Bishop) — drafted; Pete's permission (`p3/12:268-271`) — judgment withheld ("I am leaving the kitchen exactly as it was", `p3/12:275-276`). — Ep 20 fold: drafted and re-read (`p3/24:162-168`: "it did not stop halfway this time; it got there, and took a piece, and put it in her mouth"; ruling 93 N1). Ep 21: hair in her mouth at the Walk and on the dock (`p3/28:118`, `p3/30:86`); "Okay," to the wall (`p3/28:238-239`); "Absolutely not." (`p3/30:216-220`).
 - **Payoff content:** Kennedy's turn against her father; whether a sophomore should be armed (Clay does not say).
 - **Plants:**
   - Ep 14, hair in and out, `p2/25:113-118`; `p2/25:152-155`; `p2/28:212-213` — subtle
@@ -3155,7 +3209,7 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
 
 ### FS-103 "Where's your boat ... The other one." and "I understand it now, and I am not telling you" (Ep 17)
 
-- **Payoff:** none scheduled — Sophie's reason for asking is never given (the sheet: "the dinghy and the folder, lead's call when"); the folder's end is ruling 98 (1) (Ep 21 `p3/27:358-361`, "a folder under the floorboards of a boat I never got back").
+- **Payoff:** none scheduled — Sophie's reason for asking is never given (the sheet: "the dinghy and the folder, lead's call when"); the folder's end is ruling 98 (1) (Ep 21 `p3/27:358-361`, "a folder under the floorboards of a boat I never got back"). Ep 21 fold: re-read at the current lines: `p3/27:356-360` (ruling 98 (1)).
 - **Payoff content:** why Sophie asks about the dinghy; what "I understand it now" is.
 - **Plants:**
   - Ep 17, the kitchen door, `p3/11:277-282` — heavy
@@ -3178,7 +3232,7 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
 
 ### FS-105 Page's silence on Willason's name (Ep 17)
 
-- **Payoff:** Sun Dec 22, the closing dock (Ep 21 `p3/30:136`: "Willason laid this fire on the fifteenth. Badly. Nothing else about her brother") — drafted by another lane; Thu Dec 19 (Page says "Willason" to Juztin, `p3/21:45`) — drafted. Fri Dec 20 (Ep 20): Page "at the front of [the line] with her right hand in a sling now, a proper one" (`p3/23:134-136`) and "We'll walk the bank." (`p3/24:170`); she does not say his name on the page — drafted.
+- **Payoff:** Sun Dec 22, the closing dock (Ep 21 `p3/30:136`: "Willason laid this fire on the fifteenth. Badly. Nothing else about her brother") — drafted by another lane; Thu Dec 19 (Page says "Willason" to Juztin, `p3/21:45`) — drafted. Fri Dec 20 (Ep 20): Page "at the front of [the line] with her right hand in a sling now, a proper one" (`p3/23:134-136`) and "We'll walk the bank." (`p3/24:170`); she does not say his name on the page — drafted. Ep 21 fold: re-read: Page says "Willason" at `p3/30:136`; see Q222's "has not said his name since" seam (Q251 item 7) and Q245 item 1 (the layer of the fire).
 - **Payoff content:** Page's grief, said once, in a Pinker's way.
 - **Plants:**
   - Ep 17, the slip, `p3/12:148-151` — heavy
@@ -3190,13 +3244,16 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
   - Ep 19, Page and Juztin, `p3/21:44-49` — heavy
     - **Content:** "'Where's Juztin' ... Juztin said 'Here' from the cove door, and she said, 'Willason,' and he said, 'I know,' and she went to him. She did not run."
     - **POV note:** The name said to Juztin on Dec 19; she still has not said it to Clay on the page. Q222 item 3.
+  - Ep 21, the dock, `p3/30:136-138` — medium (payoff)
+    - **Content:** "Willason laid this fire on the fifteenth. Badly." / "Nothing else about her brother, and Billy did not touch her, and that was a Pinker's story."
+    - **POV note:** Page says his first name aloud; Q245 item 1 (the layer of the Dec 15 fire); Q222 ("has not said his name since", `p3/12:148-151`).
 - **Notes:** FS-97; scene-state Page; K-1217-39.
 
 Ep 18 entries (Wed Dec 18) cite `manuscript/part-3-forever-in-time/` as `p3/14` to `p3/17`; Week 2 files `p2/NN:lines`; Week 1 files bare. (`p3/14` is Ep 18's cold open; Ep 14 of Dec 14 is `p2/25` to `p2/28`.) FS-106 to FS-112 are new at the Ep 18 fold; Ep 18 plants and payoffs on earlier chains are appended to those chains (FS-06, FS-30, FS-35, FS-64, FS-83, FS-84, FS-87, FS-88, FS-90, FS-91, FS-96, FS-97, FS-98, FS-100, FS-101, FS-102, FS-105, FS-09 "Ep 18 additions"). Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Ep 15 block. Line numbers are the current text after the #56 reopens (ruling 75; ruling 94 Ep 18 (1)-(3), 94 C), the #119 read-through (ruling 96) and the freeze (ruling 102). **Not planted (ruling 94 C):** the fourteenth chair at the long table ("He did not take the chair beside it ... the fourteenth ... nobody sat in it all day") is cut; Ep 21 does not pay it (grep of `p3/27`-`p3/31`: the only chairs line, `p3/29:33` "the chairs pushed in", is the Captive Mind basement); the fourteen beds (`p3/14:193-196`) stay (FS-107).
 
 ### FS-106 The Valley Hill house nobody keeps: Eve at the table, "a house nobody keeps", "a wall too" (Ep 18)
 
-- **Payoff:** none scheduled — orphan by design (Q18.2 (a): unstated; "Hark's hand is felt, never named", spine); nothing in `p3/18`-`p3/31` says who keeps it (grep: "kept" at `p3/22`-`p3/31` finds only the Dec 21 dock "thing being kept", unrelated). Dec 21 (Sophie's telling, 21-D (B)) may recast Eve's ease; not paid on the page.
+- **Payoff:** none scheduled — orphan by design (Q18.2 (a): unstated; "Hark's hand is felt, never named", spine); nothing in `p3/18`-`p3/31` says who keeps it (grep: "kept" at `p3/22`-`p3/31` finds only the Dec 21 dock "thing being kept", unrelated). Dec 21 (Sophie's telling, 21-D (B)) may recast Eve's ease; not paid on the page. Ep 21 fold: not recast: Eve is "my aunt" (`p3/27:191`); who keeps the Valley Hill house stays unsaid (grep `p3/27`-`p3/31`: none).
 - **Payoff content:** who made the house ready, why Eve sits as in her own house, what Oasii's "a lot of lanterns for a house nobody keeps" means, what "a wall too ... you just can't see ours" is.
 - **Plants:**
   - Ep 18, the arrival, `p3/14:140-238` — heavy
@@ -3214,7 +3271,7 @@ Ep 18 entries (Wed Dec 18) cite `manuscript/part-3-forever-in-time/` as `p3/14` 
 
 ### FS-107 Fourteen beds for thirteen (Ep 18; the fourteenth chair not planted)
 
-- **Payoff:** none — orphan by design (ruling 94 C: Ep 21 does not pay the plant, so the chair goes unremarked; "the beds stay").
+- **Payoff:** none — orphan by design (ruling 94 C: Ep 21 does not pay the plant, so the chair goes unremarked; "the beds stay"). Ep 21 fold: confirmed: "fourteen" appears in no Ep 21 file (grep); the chair goes unremarked (ruling 94 C).
 - **Payoff content:** why the house was made up for fourteen when Ben's word was "more than thirteen" and the count at the shore was thirteen; at most the Hill's own margin of one.
 - **Plants:**
   - Ep 18, the shore and the house, `p3/14:59-70`; `p3/14:193-196`; `p3/17:295-296` — subtle
@@ -3224,7 +3281,7 @@ Ep 18 entries (Wed Dec 18) cite `manuscript/part-3-forever-in-time/` as `p3/14` 
 
 ### FS-108 "Your father'd have done the same" (Ep 18)
 
-- **Payoff:** none scheduled — orphan; the sheet routed it to Dec 21 and `p3/27`-`p3/31` carry no line answering it (grep: "father'd" finds only this page).
+- **Payoff:** none scheduled — orphan; the sheet routed it to Dec 21 and `p3/27`-`p3/31` carry no line answering it (grep: "father'd" finds only this page). Ep 21 fold: confirmed: no line answers it (grep "father'd", `p3/27`-`p3/31`: none).
 - **Payoff content:** what the Flat Rock man means by "the same": opening the wall, leaving the house, "the Hill", standing there; a Royal's knowledge of Clay's father.
 - **Plants:**
   - Ep 18, the hall, `p3/15:73-85` — medium
@@ -3257,7 +3314,7 @@ Ep 18 entries (Wed Dec 18) cite `manuscript/part-3-forever-in-time/` as `p3/14` 
 
 ### FS-111 "You knew the bank, Lamar" (Ep 18)
 
-- **Payoff:** Sat Dec 21 (Lamar lives; the death was staged; Clay's page about what she told them and when) — planned (ruling 4; FS-01; FS-19; FS-61); the Dec 17-18 pair ("they knew the bank" and the address) is Clay's own suspicion only, never confirmed or corrected on the page by Dec 20 (grep of `p3/18`-`p3/26`).
+- **Payoff:** Sat Dec 21 (Lamar lives; the death was staged; Clay's page about what she told them and when) — planned (ruling 4; FS-01; FS-19; FS-61); the Dec 17-18 pair ("they knew the bank" and the address) is Clay's own suspicion only, never confirmed or corrected on the page by Dec 20 (grep of `p3/18`-`p3/26`). Ep 21 fold: not answered on the page: Lamar's life and "the bank" are unsaid; Sophie's "She found you first and didn't know what she'd found" (`p3/27:258-260`) is the nearest. Corrected 2026-12-10 per Ep 21 fold: "Sat Dec 21 (Lamar lives ...) — planned" is held back (ruling 4).
 - **Payoff content:** what Lamar told the ETA and when; who drew the house (FS-101 stays unsourced by the page).
 - **Plants:**
   - Ep 18, the count, `p3/15:194-227` — heavy
@@ -3270,7 +3327,7 @@ Ep 18 entries (Wed Dec 18) cite `manuscript/part-3-forever-in-time/` as `p3/14` 
 
 ### FS-112 The names said once, and "I am not saying them again until it is done" (Ep 18)
 
-- **Payoff:** none closing — the promise "Then we don't say them again until it's done" (`p3/15:241-242`) has no matching "it is done" line by name; the nearest are Dec 20's three boxes "in the order the Board said them" (`p3/23:100-111`, drafted by another lane) and the dock at Dec 22 (`p3/30`; names not re-said as a list).
+- **Payoff:** none closing — the promise "Then we don't say them again until it's done" (`p3/15:241-242`) has no matching "it is done" line by name; the nearest are Dec 20's three boxes "in the order the Board said them" (`p3/23:100-111`, drafted by another lane) and the dock at Dec 22 (`p3/30`; names not re-said as a list). Ep 21 fold: the dock's stories say Arcadia, Simone, Willason and Ron aloud (`p3/30:116`, `p3/30:130`, `p3/30:136`, `p3/30:140-143`); "until it is done" is not marked.
 - **Payoff content:** the dead and held as a roll; who has the standing to say Sophie's name (Clay alone, twice).
 - **Plants:**
   - Ep 18, the long room at noon, `p3/15:231-295` — heavy
@@ -3283,7 +3340,7 @@ Ep 19 entries (Thu Dec 19) cite `manuscript/part-3-forever-in-time/` as `p3/18` 
 
 ### FS-113 Bishop's seven lines: "the two of you", "a thing no man should touch", "a verdict", "loopholes" (Ep 19)
 
-- **Payoff:** Sat Dec 21 (Sophie's telling: who Clay is, why the two of them, Melancholia, the ark, the verdict and the crime; rulings 2, 27) — planned; nothing in `p3/18`-`p3/22` gives their content. Bishop never says the ark, Melancholia, the library, 1889, "humanity already ended" or "illegal appeal" (ruling 27, 19-C; grep of `p3/18`-`p3/22`: none).
+- **Payoff:** Sat Dec 21 (Sophie's telling: who Clay is, why the two of them, Melancholia, the ark, the verdict and the crime; rulings 2, 27) — planned; nothing in `p3/18`-`p3/22` gives their content. Bishop never says the ark, Melancholia, the library, 1889, "humanity already ended" or "illegal appeal" (ruling 27, 19-C; grep of `p3/18`-`p3/22`: none). Corrected 2026-12-10 per Ep 21 fold: "Sat Dec 21 (Sophie's telling ...) — planned" is drafted in part: "loophole" (`p3/27:308-312`) is glossed; "the two of you", "a thing no man should touch", "a verdict" and "the crime" are not.
 - **Payoff content:** why "the two of you"; what the thing "no man should touch" is; what the verdict and the crime are; why they are "loopholes".
 - **Plants:**
   - Ep 19, the front room, `p3/19:206-289` — heavy
@@ -3293,7 +3350,7 @@ Ep 19 entries (Thu Dec 19) cite `manuscript/part-3-forever-in-time/` as `p3/18` 
 
 ### FS-114 Sophie's silence, "Not today", and "it was not to answer him" (Ep 19)
 
-- **Payoff:** Sat Dec 21, the back patio (Sophie answers; 19-D, ruling 81: her silence holds to Dec 21) — planned; not paid on `p3/18`-`p3/22`. "Not today" on the step (`p3/21:88-94`) announces the silence rather than breaking it. Fri Dec 20 (Ep 20): "Tomorrow." (`p3/26:229`) is said under "Not today" and not yet a telling (`p3/26:236-237`) — drafted; the telling is Dec 21's.
+- **Payoff:** Sat Dec 21, the back patio (Sophie answers; 19-D, ruling 81: her silence holds to Dec 21) — planned; not paid on `p3/18`-`p3/22`. "Not today" on the step (`p3/21:88-94`) announces the silence rather than breaking it. Fri Dec 20 (Ep 20): "Tomorrow." (`p3/26:229`) is said under "Not today" and not yet a telling (`p3/26:236-237`) — drafted; the telling is Dec 21's. Corrected 2026-12-10 per Ep 21 fold: "Sat Dec 21, the back patio (Sophie answers) — planned" is drafted on the porch and loveseat (`p3/27:55-395`); her Dec 19 silence's reason is not given; "Tomorrow" is paid by the day.
 - **Payoff content:** what Sophie says about Bishop's lines and why she waited; what the "test" Clay passed was.
 - **Plants:**
   - Ep 19, the front room, `p3/19:313-332` — heavy
@@ -3308,11 +3365,14 @@ Ep 19 entries (Thu Dec 19) cite `manuscript/part-3-forever-in-time/` as `p3/18` 
   - Ep 20, the Fairway, `p3/26:224-237` — heavy
     - **Content:** "'Tomorrow.' ... (Flag: *tomorrow.* Under *not today*. The column has a heading now. It is the first one of hers I have been given and I did not take it.)"
     - **POV note:** Ruling 88 Q10 ("Tomorrow" stays).
+  - Ep 21, the porch, `p3/27:55-395` — heavy (payoff)
+    - **Content:** The telling, in her own lines; "I'm telling you everything of mine this morning."
+    - **POV note:** Her silence on Dec 19 and "Not today" are answered by the day; "Tomorrow" is paid. FS-128.
 - **Notes:** FS-26; FS-88; FS-96; K-1219-42, -58, -75.
 
 ### FS-115 "A drain, Clay" and "He was keeping a hinge" (Ep 19)
 
-- **Payoff:** none scheduled — orphan by design (CANON? `p3/18:126`, ruling 90: the mouth only). What the passage is for, who cut it, and why Clay's father kept the hinge are not given on `p3/18`-`p3/31` (the Dec 21 telling is Sophie's, not the father's).
+- **Payoff:** none scheduled — orphan by design (CANON? `p3/18:126`, ruling 90: the mouth only). What the passage is for, who cut it, and why Clay's father kept the hinge are not given on `p3/18`-`p3/31` (the Dec 21 telling is Sophie's, not the father's). Ep 21 fold: not paid: grep "hinge" and "drain" in `p3/27`-`p3/31` finds nothing.
 - **Payoff content:** why the family quarry has a door that opens to the Brun cellar; what Clay's father knew; who "cut it".
 - **Plants:**
   - Ep 19, the quarry, `p3/18:114-118` — heavy
@@ -3325,7 +3385,7 @@ Ep 19 entries (Thu Dec 19) cite `manuscript/part-3-forever-in-time/` as `p3/18` 
 
 ### FS-116 Oasii: "brought", "the one who sits nearest", "Godrick" (Ep 19)
 
-- **Payoff:** Dec 21 may touch the second read (the sheet's forward hint; the page of Dec 21 not re-read for this fold); "He's a Godrick, Mr. Brun. Like your father was." is said at `p3/21:205` — drafted (Q19.2 (a), ruling 33); what "the one who sits nearest" means for two men (Bishop; the old man) is not answered on `p3/18`-`p3/22`.
+- **Payoff:** Dec 21 may touch the second read (the sheet's forward hint; the page of Dec 21 not re-read for this fold); "He's a Godrick, Mr. Brun. Like your father was." is said at `p3/21:205` — drafted (Q19.2 (a), ruling 33); what "the one who sits nearest" means for two men (Bishop; the old man) is not answered on `p3/18`-`p3/22`. Ep 21 fold: Oasii is not on the page; "Godrick" is not said.
 - **Payoff content:** whose side Oasii is and for whom; what a Godrick is beyond Dec 13; what "a man who never sends just one of anything" means.
 - **Plants:**
   - Ep 19, the boat, `p3/18:50-73` — heavy
@@ -3369,7 +3429,7 @@ Ep 19 entries (Thu Dec 19) cite `manuscript/part-3-forever-in-time/` as `p3/18` 
 
 ### FS-120 "I am going to have to burn every chair in that room ... and the Trust owns the outside" (Ep 19)
 
-- **Payoff:** Fri Dec 20 (`p3/24:86`, "Men on my house. The Board's men, or the Trust's") — drafted by another lane (partial); Sat Dec 21 "house still being repaired" (`plot/part-3-forever-in-time.md:132-133`) — planned. Ep 20 fold: partial, re-read (`p3/24:86-104`: the Board's or the Trust's men carry the chairs out under a sheet; Clay "did not want to watch a stranger do the one thing I had promised myself, and I did not want to stop him either"; nothing burned by him).
+- **Payoff:** Fri Dec 20 (`p3/24:86`, "Men on my house. The Board's men, or the Trust's") — drafted by another lane (partial); Sat Dec 21 "house still being repaired" (`plot/part-3-forever-in-time.md:132-133`) — planned. Ep 20 fold: partial, re-read (`p3/24:86-104`: the Board's or the Trust's men carry the chairs out under a sheet; Clay "did not want to watch a stranger do the one thing I had promised myself, and I did not want to stop him either"; nothing burned by him). Ep 21: "The house behind it with its windows boarded and no men on it, because it was Sunday. I did not go up." (`p3/30:49-50`); "Sat Dec 21 'house still being repaired'" is not on the Dec 21 page.
 - **Payoff content:** who repairs Clay's house; why he cannot burn the chairs.
 - **Plants:**
   - Ep 19, the dock, `p3/21:147-150` — medium
@@ -3379,12 +3439,15 @@ Ep 19 entries (Thu Dec 19) cite `manuscript/part-3-forever-in-time/` as `p3/18` 
 
 ### FS-121 The first night without anger: "I know what it means and I am not writing it yet" (Ep 19)
 
-- **Payoff:** Dec 21-22 (the Lamar page; register settling) — planned; not verified on the Dec 21-22 pages for this fold. Fri Dec 20 drafted (the anger returns, "harder on the twentieth", `p3/24:62-76`); Dec 21-22 (the register settling) planned.
+- **Payoff:** Dec 21-22 (the Lamar page; register settling) — planned; not verified on the Dec 21-22 pages for this fold. Fri Dec 20 drafted (the anger returns, "harder on the twentieth", `p3/24:62-76`); Dec 21-22 (the register settling) planned. Corrected 2026-12-10 per Ep 21 fold: "Dec 21-22 (the Lamar page; register settling) — planned" is drafted: the anger "a fact about a room I had been in" (`p3/27:265-272`); "I loved her" once (`p3/30:175-177`).
 - **Payoff content:** what the tiredness means and why anger returns "tomorrow".
 - **Plants:**
   - Ep 19, Valley Hill, `p3/22:93-109` — heavy
     - **Content:** "he was not angry, Joel. For the first time since Sunday ... *tired*, and the tiredness was worse, because anger is a thing you can stand on and this was not."; "I am going to be angry again tomorrow ... it was the first night since the fifteenth, and ... I know what it means and I am not writing it yet."
     - **POV note:** "since Sunday" and "since the fifteenth" agree (the sheet's note 8). FS-111.
+  - Ep 21, the porch and the dock, `p3/27:265-272`; `p3/30:164-186` — medium (payoff)
+    - **Content:** The anger "a fact about a room I had been in"; "I loved her ... I'm leaving it on the dock."
+    - **POV note:** The register settles; the love named once, past tense.
 - **Notes:** FS-01; FS-111; K-1219-74.
 
 Ep 14 entries (Sat Dec 14) cite `manuscript/part-2-death-of-the-first-crusade/` as `p2/25` to `p2/28`; Week 3 files `p3/NN:lines`; Week 1 files bare. FS-122 to FS-128 are new at the Ep 14 fold (this keeper's late fold, after the Ep 15 to Ep 19 folds, so the later payoffs are already on the page); Ep 14 plants and payoffs on earlier chains are appended to those chains (FS-03, FS-04, FS-06, FS-07, FS-12, FS-26, FS-27, FS-30, FS-35, FS-46, FS-55, FS-56, FS-58, FS-62, FS-69, FS-72, FS-73, FS-80, FS-86, FS-102, FS-09 "Ep 14 additions"). Line numbers are the current text after the #97 reopen (ruling 89) and the freeze (ruling 102); no CANON? comment and no ECHO marker remains in the four files.
@@ -3432,7 +3495,7 @@ Ep 14 entries (Sat Dec 14) cite `manuscript/part-2-death-of-the-first-crusade/` 
 
 ### FS-124 The one cold square, the battery and "Finally" (Ep 11 to Ep 21)
 
-- **Payoff:** Sun Dec 15, the twins at the open door and Oasii's hands on the metal (`p3/03:37-51`) — drafted (the method recounted; one mismatch, the twins "gone down at seven", Q239 item 1); Sat Dec 21 (`p3/29:57-63`: "The twins had left it the way they had made it open on the fourteenth, a boat battery across the one cold square") — drafted. Who else can open the door by current: not on any page.
+- **Payoff:** Sun Dec 15, the twins at the open door and Oasii's hands on the metal (`p3/03:37-51`) — drafted (the method recounted; one mismatch, the twins "gone down at seven", Q239 item 1); Sat Dec 21 (`p3/29:57-63`: "The twins had left it the way they had made it open on the fourteenth, a boat battery across the one cold square") — drafted. Who else can open the door by current: not on any page. Ep 21 fold: re-read at the current lines (`p3/29:57-63`): holds.
 - **Payoff content:** the door has a weak point; a current across it answers; the ring does not move for it.
 - **Plants:**
   - Ep 11, the corridor, `p2/15:33-82` — heavy
@@ -3452,7 +3515,7 @@ Ep 14 entries (Sat Dec 14) cite `manuscript/part-2-death-of-the-first-crusade/` 
 
 ### FS-125 "Not yet": the dark past the machine and Sophie's "Good" (Ep 11 to Ep 21)
 
-- **Payoff:** Sat Dec 21, the back of the room (`p3/29:99-116`: "Past the machine, where the pipes go into the rock, I had stood on the fourteenth at the edge of six lanterns' light and seen dark, and the dark had said *not yet*"; the face of dark metal between two pipes) — drafted. Sophie's "Good" has no on-page explanation before Dec 21; `p3/29:90` "I came out of this one" is the nearest.
+- **Payoff:** Sat Dec 21, the back of the room (`p3/29:99-116`: "Past the machine, where the pipes go into the rock, I had stood on the fourteenth at the edge of six lanterns' light and seen dark, and the dark had said *not yet*"; the face of dark metal between two pipes) — drafted. Sophie's "Good" has no on-page explanation before Dec 21; `p3/29:90` "I came out of this one" is the nearest. Ep 21 fold: re-read at the current lines (`p3/29:99-112`): holds.
 - **Payoff content:** what the dark is (the deeper threshold, the library, `bible/objects.md:168-180`); why "not yet"; why Sophie says "Good".
 - **Plants:**
   - Ep 11, the first room, `p2/15:140-168` — medium
@@ -3482,7 +3545,7 @@ Ep 14 entries (Sat Dec 14) cite `manuscript/part-2-death-of-the-first-crusade/` 
 
 ### FS-127 "A boy things happened to": the line at the bottom of a part (Ep 13 to Ep 14)
 
-- **Payoff:** Sat Dec 21 ("I knew it by the next Saturday", `p2/28:245-246`) — unlocated: grep of `p3/27`-`p3/30` for "boy who did" and "things happened to" returns nothing; the Dec 21 turn (the Park Walk, the door) is the nearest.
+- **Payoff:** Sat Dec 21 ("I knew it by the next Saturday", `p2/28:245-246`) — unlocated: grep of `p3/27`-`p3/30` for "boy who did" and "things happened to" returns nothing; the Dec 21 turn (the Park Walk, the door) is the nearest. Ep 21 fold: still unlocated by phrase (grep "things happened to", "boy who did": none); Dec 21 is "the next Saturday" of Ep 14 `p2/28:245-246`, and the nearest lines are "by noon I knew who I was" (`p3/27:18-20`) and "We were the *keeping*" (`p3/29:261-262`).
 - **Payoff content:** the day Clay becomes a boy who does things; what he did.
 - **Plants:**
   - Ep 13, the midpoint, `p2/21:11-17` — heavy
@@ -3495,7 +3558,7 @@ Ep 14 entries (Sat Dec 14) cite `manuscript/part-2-death-of-the-first-crusade/` 
 
 ### FS-128 Clay's column for Sophie: *she had the coffee on*, *Go*, "Good" and the hand (Ep 1 to Ep 21)
 
-- **Payoff:** Fri Dec 20 (the first kiss, Ep 20, ruling 88 Q7) and Sat Dec 21 (Sophie tells him who he is, ruling 2) — planned; neither fold is made here. The unnamed hand on his head (`p2/28:215-220`): "I have written it three times this week under three names and I am not giving it a fourth." — Fri Dec 20 drafted (Ep 20 `p3/26:152-190`: "Clay.", the kiss, "Okay." / "Okay.", "(Flag: nothing. There is no flag.)"; the "big word" felt and withheld, `p3/26:219-222`); Dec 21 planned.
+- **Payoff:** Fri Dec 20 (the first kiss, Ep 20, ruling 88 Q7) and Sat Dec 21 (Sophie tells him who he is, ruling 2) — planned; neither fold is made here. The unnamed hand on his head (`p2/28:215-220`): "I have written it three times this week under three names and I am not giving it a fourth." — Fri Dec 20 drafted (Ep 20 `p3/26:152-190`: "Clay.", the kiss, "Okay." / "Okay.", "(Flag: nothing. There is no flag.)"; the "big word" felt and withheld, `p3/26:219-222`); Dec 21 planned. Corrected 2026-12-10 per Ep 21 fold: "Sat Dec 21 (Sophie tells him who he is, ruling 2) — planned" is drafted: "What's my name." / "Clay Brun" (`p3/27:383-391`); "so that I would have it in a column. I have it." (`p3/29:136-137`); the dock's "she was beside me with her coat buttoned to the chin" (`p3/30:328-329`).
 - **Payoff content:** what Clay feels for Sophie and what she is to him; the "column" resolves in a name.
 - **Plants:**
   - Ep 1 to Ep 8, the column of small sentences, `01:` to `08:` — medium
@@ -3516,13 +3579,16 @@ Ep 14 entries (Sat Dec 14) cite `manuscript/part-2-death-of-the-first-crusade/` 
   - Ep 20, the Fairway, `p3/26:121-138`; `p3/26:152-237` — heavy (payoff)
     - **Content:** The attempt to give her ("what was in it was *me*"), the nose, "Clay.", the kiss, "Okay." / "Okay.", "the largest thing on this water ... *waiting*", the word withheld; "the column has a heading now".
     - **POV note:** "I am not going to try again ... the trying again was the cowardice" (`p3/26:135-137`).
+  - Ep 21, the loveseat and the chamber, `p3/27:379-391`; `p3/29:127-137` — heavy (payoff)
+    - **Content:** "What's my name." / "Clay Brun ... The rest is where you've been."; "so that I would have it in a column. I have it."
+    - **POV note:** The column resolves in the telling, not in a word he writes; the Fairway's big word is still unwritten.
 - **Notes:** FS-26; FS-27; FS-96; FS-88; K-1214-02, -03, -25, -47, -48.
 
 Ep 20 entries (Fri Dec 20) cite `manuscript/part-3-forever-in-time/` as `p3/23` to `p3/26`; Week 2 files `p2/NN:lines`; Week 1 files bare. (`p3/23` is Ep 20's cold open.) FS-129 to FS-133 are new at the Ep 20 fold; Ep 20 plants and payoffs on earlier chains are appended to those chains (FS-03, FS-05, FS-08, FS-25, FS-26, FS-34, FS-46, FS-55, FS-56, FS-82, FS-88, FS-89, FS-96, FS-97, FS-102, FS-105, FS-114, FS-118, FS-119, FS-120, FS-121, FS-123, FS-126, FS-128, FS-09 "Ep 20 additions"). Line numbers are the current text after the #87 / #91 reopen (rulings 88 and 90), the #88 finale pass (ruling 97 (e)), the #119 read-through (ruling 96; review #126), #129 (ruling 100 (6)-(7)), ruling 101 (1) and the freeze (ruling 102); no CANON? comment and no ECHO marker remains. **Not planted (cut):** Clay's Nov-2003 paragraph after Hark's third line ("you know that I was asked, and by whom ... what you are holding is the answer") and the flag "You are the flag" (ruling 88 Q4, ruling 90 (1)); the nine-days-unvisited count and "Neither have you" (ruling 90 (2)); "fourth on the left; I had never known" and "through the wall" (ruling 97 (e)); "about the same hour" for Willason and Fisher; Sophie's music "from the fifth" (ruling 90 note 7); the Bunker's longer passage (ruling 90 (5): boat list, Evan's look, the lanterned town).
 
 ### FS-129 Hark's commission: "You will have to put all of this down one day ... You will know when you are asked" (Ep 13 to the coda)
 
-- **Payoff:** The coda (Nov 2003, ruling 28: the frame waits for the coda) — planned; not paid on `p3/23`-`p3/26`: Clay's paragraph "what you are holding is the answer" was cut (ruling 88 Q4; ruling 90 (1)). Whether Ep 21's coda says by whom or where: not verified for this fold.
+- **Payoff:** The coda (Nov 2003, ruling 28: the frame waits for the coda) — planned; not paid on `p3/23`-`p3/26`: Clay's paragraph "what you are holding is the answer" was cut (ruling 88 Q4; ruling 90 (1)). Whether Ep 21's coda says by whom or where: not verified for this fold. Corrected 2026-12-10 per Ep 21 fold: "The coda (Nov 2003, ruling 28) — planned" is drafted: "I was asked to put all of this down, in my own hand, in order, and I have." (`p3/30:307-308`); the coda shows a student reading *The Book of Coherence — Clay Brun* (`p3/31:18-27`); who asked and where it goes are not said; the phrase *Book of Alignment* is never written.
 - **Payoff content:** why Clay writes the journal "in my own hand" and who asked.
 - **Plants:**
   - Ep 13, the telling, `p2/24:105-112` — medium
@@ -3531,11 +3597,14 @@ Ep 20 entries (Fri Dec 20) cite `manuscript/part-3-forever-in-time/` as `p3/23` 
   - Ep 20, the slope, `p3/23:287-302` — heavy
     - **Content:** "You will have to put all of this down one day. All of it. Her, and the boy on the Lane, and what the man in your mother's chair said to you, and the order it came in. In your own hand." / "Why." / "Because you count ... The ones who do not count will be gone, and the ones who do will be asked." / "Asked by who." / "You will know when you are asked."
     - **POV note:** Nothing follows it (ruling 88 Q4); the phrase *Book of Alignment* is not said (20-C). Clay's Nov-2003 vantage ("what you are holding is the answer") is cut; the reader meets the line bare.
+  - Ep 21, the last page and the coda, `p3/30:307-312`; `p3/31:18-27` — heavy (payoff)
+    - **Content:** "I was asked to put all of this down, in my own hand, in order, and I have." / "***The Book of Coherence — Clay Brun.***"
+    - **POV note:** Passive; no asker named; *Book of Alignment* never written (ruling 28; ruling 88 Q4).
 - **Notes:** FS-05; K-1220-21, -69; Q241 item 3; ruling 28.
 
 ### FS-130 "Then carry me": Fake at the Walk (Ep 20 to Ep 21)
 
-- **Payoff:** Sat Dec 21 (Ep 21 `p3/28:122-125`: "Fake in the chair. Pete and Matt carried him up every set of dock steps, chair and all, and he reached for every person who came near him and got most of them by the wrist") — drafted (re-read at the line only for this fold; ruling 88 Q8: how it is done is the drafter's); Dec 22 the dock (Fake; `plot/part-3-week-spine.md`, Q18.3 (a)) — planned.
+- **Payoff:** Sat Dec 21 (Ep 21 `p3/28:122-125`: "Fake in the chair. Pete and Matt carried him up every set of dock steps, chair and all, and he reached for every person who came near him and got most of them by the wrist") — drafted (re-read at the line only for this fold; ruling 88 Q8: how it is done is the drafter's); Dec 22 the dock (Fake; `plot/part-3-week-spine.md`, Q18.3 (a)) — planned. Corrected 2026-12-10 per Ep 21 fold: "Dec 22 the dock (Fake) — planned" is drafted (`p3/30:54-58`, `p3/30:96-97`, `p3/30:140-147`, `p3/30:228-236`); Dec 21 re-read at `p3/28:19-51` and `p3/28:122-126`.
 - **Payoff content:** Clay's yes: "one of the few promises in this notebook I know the end of".
 - **Plants:**
   - Ep 20, Ron's room, `p3/25:178-189` — heavy
@@ -3544,11 +3613,14 @@ Ep 20 entries (Fri Dec 20) cite `manuscript/part-3-forever-in-time/` as `p3/23` 
   - Ep 20, Ron's room, `p3/25:156-161` — medium
     - **Content:** "his hand ... reached ... across six feet of hospital air ... I went and let him have my wrist. That is three on the eleventh and one on the twentieth, and the fourth was Fake."
     - **POV note:** Fake stands too close (FS-55); Ep 21 pays the wrist (`p3/28:122-125`).
+  - Ep 21, the hospital, the Walk and the dock, `p3/28:19-51`; `p3/28:122-126`; `p3/30:140-147`; `p3/30:228-236` — heavy (payoff)
+    - **Content:** "'You came.' / 'I said I would.'"; the wrist; the blanket twice; carried up every step; his story of Ron without reaching; the basket's ring.
+    - **POV note:** The promise "I know the end of" is kept.
 - **Notes:** FS-55; K-1220-49 to -51; Q242.
 
 ### FS-131 The Walk's theme: never known (Ep 2 to Ep 21)
 
-- **Payoff:** Sat Dec 21 (Ep 21 `p3/28:90-96`: "I said I would not look up and I did not") — drafted (re-read at the lines only); ruling 88 Q5 holds the theme unknown through Ep 21 (ruling 93 (3)).
+- **Payoff:** Sat Dec 21 (Ep 21 `p3/28:90-96`: "I said I would not look up and I did not") — drafted (re-read at the lines only); ruling 88 Q5 holds the theme unknown through Ep 21 (ruling 93 (3)). Ep 21 fold: held to the last page: Rachel "kept whatever the four words were" (`p3/28:103-106`); Clay never learns the theme.
 - **Payoff content:** Clay never learns what Lamar planned.
 - **Plants:**
   - Ep 2, the balcony, `05:113-116` — medium
@@ -3560,11 +3632,14 @@ Ep 20 entries (Fri Dec 20) cite `manuscript/part-3-forever-in-time/` as `p3/23` 
   - Ep 20, the dock, `p3/24:47-62` — heavy
     - **Content:** "I did not know what the theme was. I do not know now. It is going up on every dock in the Park and I am going to walk under it tomorrow with a girl beside me and I am not going to look up."
     - **POV note:** Addressed to Lamar; "You went to that meeting, Lamar. The morning after McWaters ... you planned a fucking party" (`p3/24:62-65`; the one cuss; rulings 69, 90 (4)).
+  - Ep 21, the Walk, `p3/28:90-110` — heavy (payoff, held)
+    - **Content:** "I said I would not look up and I did not ... Rachel told me ... 'I'm telling you anyway.' And she did not."
+    - **POV note:** Ruling 88 Q5; ruling 93 (3).
 - **Notes:** FS-01; FS-19; K-1220-27; Q242 item 5.
 
 ### FS-132 The Park does not see: Mr. Panorama and Sophie (Ep 15 to Ep 20)
 
-- **Payoff:** none scheduled — Clay: "I am not drawing the line. It is drawn. I am telling you I can see it." (`p3/23:224-226`); whether Dec 21's telling touches why the Park does not see Hark or Sophie: not verified for this fold.
+- **Payoff:** none scheduled — Clay: "I am not drawing the line. It is drawn. I am telling you I can see it." (`p3/23:224-226`); whether Dec 21's telling touches why the Park does not see Hark or Sophie: not verified for this fold. Ep 21: "I watched the Park not see her ... I knew what the trick was called and who had taught it to her and in what city" (`p3/28:134-141`); "everywhere a thousand people had agreed not to see" (`p3/28:84-86`); why the Park does not see Hark is unsaid.
 - **Payoff content:** what the arrangement is, and who made it ("the Park has arranged, over a hundred years, not to").
 - **Plants:**
   - Ep 15, the slope, `p3/01:148-154` — medium
@@ -3573,11 +3648,14 @@ Ep 20 entries (Fri Dec 20) cite `manuscript/part-3-forever-in-time/` as `p3/23` 
   - Ep 20, the slope, `p3/23:205-226` — heavy
     - **Content:** "Nobody looked at him ... a thousand people on a slope, and the one man every one of them had heard of all their lives and none of them had seen, standing in plain sight ... Because the Park has arranged, over a hundred years, not to. I have told you what Sophie can do in a crowd. I watched a thousand people do it to him instead."
     - **POV note:** The "hundred years" is the Park's habit; canon has Hark "embedded as Mr. Panorama" from 1992 (`characters/hark.md:88-89`): low-stakes (Q245).
+  - Ep 21, the Walk, `p3/28:84-86`; `p3/28:132-142` — medium
+    - **Content:** "I did not look for the old man at the gate ... I watched the Park not see her ... I knew what the trick was called and who had taught it to her and in what city."
+    - **POV note:** The trick's name is unsaid; "in what city" is Clay's inference from the telling.
 - **Notes:** FS-05; FS-25; FS-26; K-1220-16.
 
 ### FS-133 The woman with the tray, and "the column for the things nobody saw" (Ep 11 to Ep 20)
 
-- **Payoff:** none scheduled — a declared orphan: "A tray ... I put the tray at the bottom of it and I am not going to read it for you, because there is nothing under it to read." (`p3/25:66-69`); how Ron was killed is in no file (spine THIN; ruling 88: accepted).
+- **Payoff:** none scheduled — a declared orphan: "A tray ... I put the tray at the bottom of it and I am not going to read it for you, because there is nothing under it to read." (`p3/25:66-69`); how Ron was killed is in no file (spine THIN; ruling 88: accepted). Ep 21 fold: the tray is not returned to (grep "tray" in `p3/27`-`p3/31`: none).
 - **Payoff content:** how the ETA gets into a room: quietly, unseen, unnamed.
 - **Plants:**
   - Ep 11, English Lane, `p2/13:322-343` — medium
@@ -3590,6 +3668,59 @@ Ep 20 entries (Fri Dec 20) cite `manuscript/part-3-forever-in-time/` as `p3/23` 
     - **Content:** "a woman in white went in with a tray at four, the nurse said, and came out without it, and nobody knew her, and nobody knows her now ... they came quietly, the way they do, and that is what the ETA is, Joel."
     - **POV note:** Clay: "I have a column for the things nobody on this water saw, and it is longer than the column for the things they did." Reversible (ruling 88).
 - **Notes:** FS-118; FS-123; K-1220-42, -43; Q241 item 7.
+
+### FS-134 The bird's-foot mark: Howl's, "still here" (Ep 5 to the coda)
+
+- **Payoff:** Sat Dec 21 (Ep 21 `p3/29:214-226`: "a thing like a bird's foot, three lines from a point ... 'Hers. The woman who drew this ... Something like *still here*.'") — drafted; the coda's door frame (`p3/31:44-46`) — drafted.
+- **Payoff content:** the mark on Sophie's chalk wall is Howl's, cut round the first door's frame; "still here" is what it says; Pete's "Still here" (Ep 6 `22:250`; Ep 21 `p3/28:228`, `p3/30:260`) is the same words by another road, in the sheet's reading; the page does not say so.
+- **Plants:**
+  - Ep 5, the maroon window, `19:116-121` — medium
+    - **Content:** "a shape like a bird's foot that came back and back" on the black wall's chalk.
+    - **POV note:** FS-09 (`18:178-180`); the wall is read "in ten minutes" (Ep 20 `p3/26:263-266`).
+  - Ep 17, the washed wall, `p3/10:121-122` — medium
+    - **Content:** "the bird's foot that came back and back, was black. Wet black."
+    - **POV note:** FS-96.
+  - Ep 6, the dock, `22:249-250` — light
+    - **Content:** Pete's "Still here. Alright. Load up."
+    - **POV note:** Repeated at the Walk (`p3/28:228`) and on the Dec 22 dock (`p3/30:260`). The page does not connect Pete's phrase to the mark aloud; the sheet calls it "the strongest second-watch tie". Reversible to "marks I could not read" (sheet open question 7).
+- **Notes:** FS-32; FS-96; K-1221-41; ruling 93 (the flag stripped); Q248 item 7.
+
+### FS-135 The one word on the plate, and the not-asked list (Ep 21 to the coda)
+
+- **Payoff:** none, by design: "a plate on it in a hand I could read, one word, and the word was the one she had said to me on the loveseat that morning, and I am not writing it here" (`p3/29:228-237`); the coda's "one word on a plate" (`p3/31:15-16`) is unwritten again.
+- **Payoff content:** what the word is (not on the page), and why Sophie stands at that shelf with her hand on the stone.
+- **Plants:**
+  - Ep 21, the porch, `p3/27:341-363` — heavy (the held list)
+    - **Content:** What ended ("Nobody who knows says it"); where Melancholia was ("It's a loss"); the train; the stone ("the ones who knew are in the ground"); whether the two people Hark trusted "were the two in the ground up the Limerock"; "(Flag: nothing. I have put the last flag on the last space. There is no space.)".
+    - **POV note:** Each is unsaid by design; the telling's own wall: "It was the wall itself" (`p3/27:352-354`).
+  - Ep 21, the library, `p3/29:228-237` — heavy
+    - **Content:** "I did not read what was on the shelf. I am never going to. Some things in that room are hers."
+    - **POV note:** The word is "the one she had said to me on the loveseat that morning"; which word is not on the page.
+- **Notes:** FS-08; FS-42; K-1221-19, -42; Q253.
+
+### FS-136 Park Walk, the lanterns "one each", the bell and Sunset Arrival (Ep 20 to Ep 21)
+
+- **Payoff:** Sat Dec 21 (Ep 21 `p3/28:55-261`): the Park walks past itself; the lanterns up the water gate's face, "one each"; the bell at a quarter past five, five, eight, thirteen; the boats' bow lanterns; "Nobody said it was over." — drafted. What Sunset Arrival is for is withheld (`p3/28:179-182`); the number of lanterns is withheld (`p3/28:159-164`); the bell's sequence has no source on the page (ruling 98 (6)).
+- **Payoff content:** the Park's own form of mourning and of "still here".
+- **Plants:**
+  - Ep 20, the dock and the Fairway, `p3/24:16-39`; `p3/26:76-85` — medium
+    - **Content:** Lanterns and line on every Limerock dock, "green on the gates", the Board's men on a scaffold at the water gate "doing a thing to the stone"; "They light them tonight. All of them. To find the dead ones."; the wall seen from outside "with a line of small lights at its foot".
+    - **POV note:** FS-131; FS-08.
+  - Ep 21, the water gate, `p3/28:148-173` — heavy
+    - **Content:** "they had set lanterns up the face of it. Not at the foot ... *Up* it ... a column of light going up the grey" (CANON? `p3/28:166`); "One each ... One of Page's brothers was on the scaffold."
+    - **POV note:** "the Board's number and mine were not the same number and had not been since the first" (`p3/28:161-163`).
+  - Ep 21, the water, `p3/28:184-217` — heavy
+    - **Content:** "the Pinkers' bell rings on the wall ... Five. A silence. Eight. A silence. Thirteen. And again." Boats in on the thirteenth stroke; docks light "post by post". CANON? `p3/28:210`.
+    - **POV note:** "older than the Board. I think it is older than the wall." The coda's "docks pass from a boat at a walking pace" (`p3/31:29-30`) echoes it.
+- **Notes:** FS-46; FS-82; FS-132; K-1221-27 to -31; Q247 items 5-7.
+
+### FS-137 The coda's four spines: Entropy, the Eternal, Silence, Return (Ep 21 coda)
+
+- **Payoff:** The coda (`p3/31:32-38`): *The Book of Entropy* — Artare; *The Book of the Eternal* — Hark; *The Book of Silence* — Laswell; *The Book of Return* — Mart; "Others, further along, in hands harder to read. Some with no name. Some with a name half worn off by other hands." — drafted (ruling 28; Q22.2 / ruling 27: the Artare slip).
+- **Payoff content:** the spines name Artare, Hark, Laswell and Mart; which characters Laswell and Mart are is not stated on the page (Artare read Lamar per ruling 27); the Coherence spine is Clay's; the shelf continues past them.
+- **Plants:**
+  - none on the page before the coda. Canon-side: `notes/inconsistencies.md § Closing image`; ruling 27 ("(Mar)" on the Book of Entropy is the Artare slip, read Lamar Artare).
+- **Notes:** FS-129; FS-135; K-1222-14; Q253.
 
 ---
 
