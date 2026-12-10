@@ -212,7 +212,7 @@ since seven. He's listening to the water."
 
 He was. I went to the cove window and he was there, away from Page
 and away from the boats, on his heels with his hands in his pockets
-and his earphones in. He was turned toward the fog where the Board
+and his earphones in, with nothing in them. He was turned toward the fog where the Board
 launch had gone, and his head was very slightly moving, the way a
 man's head moves when he is following a sound none of the rest of
 us can hear. The kind one, out on a dock in a thaw, listening.
