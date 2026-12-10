@@ -64,14 +64,15 @@ of December to say *McWaters*.
 
 I stood.
 
-"She's — Clay, I've been looking for Pete for three days and I found
-*her*. Tuxedo. The cypress water. There's a — she's been at a house
-out there and they're —" He stopped. He got his breath. He looked at
-me, and he is a boy who says the thing, and he said it. "She killed
-Arcadia. She was there. I've got a man who saw it. I'm sorry. She
-killed him, and they know she did, and they're —"
+"She's — Clay, I've been looking for Pete for three days and I came
+in past the school dock this morning and the Pinkers were saying it.
+Out loud. On the dock, to anybody with a boat. They're saying she's
+—" He stopped. He got his breath. He looked at me, and he is a boy
+who says the thing, and he said it. "She killed Arcadia. They say
+they saw it. I'm sorry. She killed him, and they're saying so where
+the whole school can hear, and they're —"
 
-<!-- CANON? Huron's news (supporting.md:15-17; the beat-out: "Lamar is in danger and killed Arcadia"): Tuxedo as where he found her trace is the drafter's, giving the title's Tuxedo a hook (Q13.2) without placing Mr. Panorama there. The "man who saw it" is unnamed. -->
+<!-- CANON? Huron's news (supporting.md:15-17; the beat-out: "Lamar is in danger and killed Arcadia"): rendered per ruling 74, the Pinkers' public word that morning at the school dock, run by Huron as he ran McWaters on Dec 2; no eyewitness, no new character, no place for Lamar on Dec 11-12 (ruling 1). Tuxedo is the production title only. -->
 
 I had heard the sentence before.
 
@@ -128,10 +129,8 @@ giving you her sentences, because there are no more.
 
 "Lamar."
 
-"I killed him. Arcadia. On Saturday night, in the boathouse, under
-the floor where you were dancing. He saw me go into a house and come
-out of it and he was going to tell you, and I could not have you told
-by him." She said it the way she had said *there*. A thing done, said
+"I killed him. Arcadia. He saw me go into a house and come out of it
+and he was going to tell you, and I could not have you told by him." She said it the way she had said *there*. A thing done, said
 by the one who had done it. "I am what they are. I have been theirs
 since before the dam. I was sent here. I was not sent for you."
 
@@ -160,9 +159,9 @@ needle. The other kind.
 
 And she went down.
 
-<!-- CANON? The confession rendered per rulings 1 and 4 and option 13-A (A): the first time Clay knows; Arcadia only (FS-01: not the parents). Her words are the drafter's; "under the floor where you were dancing" leans on Ep 7 28-dec-07 (Arcadia found under the boathouse floor at the back slip; ECHO). Q13.4 (a): her last word is not the letter's line but the shortest unfinished sentence she ever stopped on. The needle is seen and named as what it is, not what it does. -->
+<!-- CANON? The confession rendered per rulings 1, 4 and 62 and option 13-A (A): the first time Clay knows; Arcadia only (FS-01: not the parents); no where, no when, no cause (the "boathouse, under the floor, Saturday night" clause was cut under ruling 76). Her words are the drafter's. Q13.4 (a): her last word is not the letter's line but the shortest unfinished sentence she ever stopped on. The needle is seen and named as what it is, not what it does. -->
 
-<!-- ECHO: Ep 7 — 28-dec-07-dancing-in-the-dark.md:169-176, Arcadia at the back slip, the cord; Lamar "out of frame with no minute" (28:62-70). -->
+<!-- ECHO: Ep 3 — 11-dec-03-the-red-hills.md:213, "Like I knew you. Before the dam": "theirs since before the dam" answers that line; it means the three years since she came, not centuries. -->
 
 ---
 

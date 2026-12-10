@@ -41,7 +41,8 @@ breath I thought it *was* the Board's, and then I saw that it had no
 name on it and no flag and that the three men in it were not in long
 coats, and that it was already moving, off the step, out into South
 Cove, with its bow coming round toward the mouth of the cove and the
-mouth of the Limerock beyond it and the wall's one gap beyond that.
+mouth of the Limerock beyond it and the gap in the wall where the
+water goes out beyond that.
 
 Three men. Standing. One at the wheel.
 
@@ -210,13 +211,15 @@ The long look. The one from the sill, the one from the porch, the one
 I have been trying to describe for a week and could not. I had it a
 foot from my face in the stern of my father's boat in a Flat Rock
 canal with a dead man in the next boat and I am going to tell you
-what was in it, because for once I knew.
+what was in it, which is less than you want.
 
-Nothing I did not know was coming.
+Not fear. Not relief.
 
-That is what was in it. Not fear. Not relief. A girl who has watched
-a thing happen that she had seen happen before it happened, looking
-at the boy who had done the part she had seen him do.
+That is what was in it. A girl who had just been cut loose in a boat
+with a dead man beside it, looking at the boy who had cut her loose,
+with neither of the two things in her face that should have been
+there, and I could not read what was there instead, and I am not
+going to pretend on this page that I could.
 
 "You came," Sophie said.
 
