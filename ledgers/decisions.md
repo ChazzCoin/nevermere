@@ -388,7 +388,7 @@ decided, this is where to look.
 - **Why:** —
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none yet
-- **Notes:** Closes Q44.
+- **Notes:** Closes Q44. Clarified (`files/R1-rulings.md`, "36 (clarified)"): her real age is seventeen; she *says* eighteen, and the pause before it is her tell. Ep 3 (`10:264`, `10:268`) and Ep 5 (`19:215`) read "eighteen" as said, not as true; Ep 9 `05:256` matches.
 
 ### 2026-12-10 — Ruling 37: Sophie's name
 
@@ -461,6 +461,96 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none yet
 - **Notes:** Bears on Q68.
+
+### 2026-12-10 — Ruling 45: Bridgewater and Zirconia
+
+- **Category:** canon
+- **Decision:** Bridgewater is Fri Dec 6 (the game that leads to Honey and the Pot); Zirconia is Sat Dec 7. `bible/world.md:131-134` is pinned that way.
+- **Why:** The world file puts Zirconia on Dec 6 and Bridgewater on Dec 7 and asks the drafter to pin it (`bible/world.md:131-134`); the plot and spine put Bridgewater on Dec 6.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose already reads this way (Ep 6, `21`-`24`); `bible/world.md` edit pending (canon-editor)
+- **Notes:** Closes Q87 (sheet s1e06 open question 3).
+
+### 2026-12-10 — Ruling 46: Sophie's foreknowledge on the page (Ep 5-6)
+
+- **Category:** voice
+- **Decision:** She knows everything and holds back; Clay must not read her. Dec-2002 Clay records her oddness as oddness. The Nov-2003 undertow may touch it at most once per scene. The eight-beat stack across Ep 5-6 is trimmed to that in the register pass.
+- **Why:** Story editor reviews #17 and #18 (Q67).
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** register pass (prose trim pending); FS-26
+- **Notes:** Closes Q67. The Ep 6 beats the pass looks at are listed in FS-26 Notes.
+
+### 2026-12-10 — Ruling 47: Sophie's absence from school
+
+- **Category:** canon
+- **Decision:** Since the start of December (`characters/sophie-laswell.md:190`; Ep 2 `07:84-85`), not since before Thanksgiving. `19-...:32` is recast.
+- **Why:** Q68: `19:32` says "since before Thanksgiving"; canon says December.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 5)
+- **Notes:** Closes Q68. Ep 6 does not explain her absence (sheet s1e06 item 6).
+
+### 2026-12-10 — Ruling 48: Ep 5 CANON? flags
+
+- **Category:** canon
+- **Decision:** Accepted: the Panorama card (Q64, `17:355`); the maroon window as a landmark (Q65, `18:77`). The chalk wall holds words, dates and marks only (Q66): `20:347-348` "map of the wall" is reworded.
+- **Why:** Standing delegation: the lead rules on the flags at each fold.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** canon-editor (pending); prose fix pending (`20:347-348`)
+- **Notes:** Closes Q64, Q65, Q66.
+
+### 2026-12-10 — Ruling 49: R2 runs on the one branch
+
+- **Category:** process
+- **Decision:** The register-arc work is done as R1 items on the crew branch; R2 is closed as a label, its canon (`voice/register-arc.md`) already on the branch.
+- **Why:** One branch, one stream.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** No question settled.
+
+### 2026-12-10 — Ruling 50: the length count
+
+- **Category:** process
+- **Decision:** Rule 11's numbers are the prose count: words after headers and HTML comments (CANON?, ECHO) are stripped. Drafters report both; the ceiling and the band are judged on prose.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** —
+
+### 2026-12-10 — Ruling 51: Mr. Wittle's look at Lamar (Ep 10)
+
+- **Category:** plot
+- **Decision:** Kept as a plant: a Sacred Society man seeing her for what she is, the night before he dies (ruling 43). No further owner needed in Book 1.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** For the Ep 10 fold.
+
+### 2026-12-10 — Ruling 52: Ep 15 plants accepted
+
+- **Category:** plot
+- **Decision:** Ron as Oasii's source for the boat song; the dock legend's five said aloud as "the list"; Page "I know the walk"; Sophie's hand on Whitney's stone. The legend-as-list edge stands.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** For the Ep 15 fold.
+
+### 2026-12-10 — Ruling 53: Arcadia and the adults-with-chairs theory (Ep 10)
+
+- **Category:** voice
+- **Decision:** Shown as denial, not counted: Clay leaves him out and the prose marks the omission once, in the Week 2 counting register (as Ep 8 `04:121-131` already refuses the arithmetic).
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** For the Ep 10 fold.
+
+### 2026-12-10 — Ruling 54: the old Sophie quote in the Week 2 spine
+
+- **Category:** plot
+- **Decision:** `plot/part-2-week-spine.md:1053-1054` replaced per rulings 2 and 5: Sophie tells him, on Dec 21, not Hark.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** plot/part-2-week-spine.md
+- **Notes:** —
 
 ---
 

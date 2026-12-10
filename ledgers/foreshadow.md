@@ -205,6 +205,27 @@ as "(Flag: …)" in the prose; most chains below start at one.
       the absence (spine, `plot/part-1-week-spine.md:308-310, 317-319`). The
       folder is carried to the Board and the mountain and not opened
       (FS-23).
+  - Ep 6, Clay's dock, `22:25-53` — medium
+    - **Content:** Lamar comes down the dock "from the dark house" in his old fleece,
+      hood up; "You lit it early." "You're here." "Where else."; Clay does not ask where
+      she was Thursday; the hood "beside the Sunday flag".
+    - **POV note:** "He had been easy to be for two days" (`22:44-46`): Clay chose not to
+      ask. No inference drawn.
+  - Ep 6, Clay's dock, `22:118-120`; `22:232-248`; `22:280-288` — medium
+    - **Content:** her back to Arcadia "the whole time he was on that dock"; her feet set
+      "the way my father set his" and "Water" before Pete: "I do not trust what I find
+      there"; "Here and there." "Your here or your there?"
+    - **POV note:** Dec-2002 Clay: "There was nothing in it that night."
+  - Ep 6, the pontoon, `22:314`; `23:40-42` — subtle
+    - **Content:** her hand in his coat pocket, then "had gone still" under the Pinker light.
+  - Ep 6, the game dock and the island, `23:234-246`; `24:130-170` — heavy
+    - **Content:** "We've got the fitting at eight. I'll come to the island after. An hour."
+      "Save me the rock." On the far rock: "Here." / "You're good, Clay. You were always
+      good." / "You're drunk." / "A little."; her hand over his on the stone; "Go to bed,
+      Mr. President," hand flat on his chest; "I did not see her again that night."
+    - **POV note:** The spine's unspoken peak (`plot/part-1-week-spine.md:390-393`);
+      Dec-2002 Clay reads it as love and "I have it. I keep it where I keep the channel".
+      Nov 2003 does not say what it was.
 - **Notes:** Week 1 continues on Dec 2 (Vance), Dec 4 (papers) and
   Dec 7 (absent at the body). See FS-03 for the ring beat.
   Canon, payoff **not scheduled**: Lamar was among the Bruns' killers
@@ -228,6 +249,11 @@ as "(Flag: …)" in the prose; most chains below start at one.
   Ep 5 count check: no heavy plant added; the day's Lamar plants are medium
   (the window checked twice, the made bed, "nobody in my bed") and the heavy
   count stays at five. A Dec 6-7 drafter should add none at heavy weight.
+  Ep 6 count check: the minute on the rock is the spine's mandated peak and is counted as
+  the sixth heavy plant by the end of Dec 6 (`02:312-332`, `05:377-438`, `11:255-270`,
+  `12:146-171`, `15:242-334`, `24:130-170`). The other Ep 6 Lamar plants are medium or
+  subtle. A Dec 7 drafter should add none at heavy weight. Dec-2002 Clay still half-knows
+  nothing on the page: the hood, "Water" and the minute are each read as love or not read.
 
 ### FS-02 Arcadia's death (Sat Dec 7)
 
@@ -252,7 +278,22 @@ as "(Flag: …)" in the prose; most chains below start at one.
       files it "under his name. Under Vance's name for him. I am building
       his column too and I did not want to be."
     - **POV note:** Clay shares the question; no inference.
+  - Ep 6, Clay's dock, `22:96-128` — medium
+    - **Content:** Arcadia and Dev in the cat, tied at the house end "forty feet from the
+      fire"; he "looked down the length of my dock at the people on it"; the hand raised
+      "to a car"; Lamar's back to him all night. Flag: "I have told you I took it as me.
+      I am leaving it as I took it."
+    - **POV note:** Dec-2002 Clay takes it as aimed at himself. Nov 2003 holds the line
+      and does not say what it was.
+  - Ep 6, the island, `24:112-117`; `24:195-198` — subtle
+    - **Content:** Arcadia and Dev in the cat, outside the raft, "face turned toward the
+      beach"; the cup not seen; Rachel leaves with him at midnight.
 - **Notes:** —
+  Ep 6: Arcadia is silent on the page except one sentence ("he would follow", `22:309-312`).
+  Ep 8 (`part-2-death-of-the-first-crusade/02-dec-08-the-red-bricks.md:287-297`) has Rachel
+  say he took her by the arm on the school dock after the game and said he had "something"
+  to tell Clay "Saturday, after the ball"; nothing in Ep 6 contradicts it and nothing
+  shows it (Q92).
 
 ### FS-03 The ring as key / when Clay wears it
 
@@ -394,12 +435,25 @@ as "(Flag: …)" in the prose; most chains below start at one.
       nothing."
     - **POV note:** Clay is told in a room; no Pinker on the water that
       night (`20:331-333`). The train is not yet here.
+  - Ep 6, the Limerock, senior dock, lake, gates, island, `21:39-56`; `23:26-50`;
+    `23:92-116`; `24:185-190` — medium (the Pinkers seen, not the train)
+    - **Content:** two grey launches in the Limerock, four on foot at the senior dock beside
+      the Board's monitors, a launch lighting each boat bow to stern, eight at the gates, a
+      launch twice round the island; "They did not check anything" (CANON?-flagged,
+      `21:56`; Q82). Clay: "I took it, Friday, as men off a train learning a town"
+      (`23:114-116`).
+    - **POV note:** a Dec-2002 simile; the train itself is not on the page.
 - **Notes:** Three to five days from Dec 1 puts the arrival at Dec 4-6.
   Ep 4-6 should account for it.
   Ep 5: the Board announces martial law and the train (`17:188-203`); the
   train has not arrived by midnight on Dec 5 and "Soon. Days." leaves its
   arrival to Ep 6 or later. The spine's "major three" is drafted as a
   three-way split (Q77).
+  Ep 6: the Pinkers are on the water from Friday morning, which meets the Ep 5 "as of
+  tonight" (`17:188-190`). The train is not mentioned on Dec 6; its arrival remains owed
+  (Sophie's "Tuxedo, in the dark", `20:224-225`). The curfew and Wittle's "no boy on the
+  water after dark" are not mentioned on a night when two hundred boats cross the lake
+  (Q93).
 
 ### FS-08 The wall: "built against a memory"
 
@@ -546,6 +600,26 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - Orphan flags: the window out and back (`20:328-329`), the other three of
       "four people" told about the pine (`19:57`), the drawing of the wall
       (`20:46-49`), the ring under the pine (`18:109-111`).
+  - Ep 6 additions:
+    - `21:32-35` — *the boats matter*: "I want that on the record in case it matters later
+      which boat was where ... this is going to be a story in which the boats matter" (the
+      Fon Brun on her lift, the dinghy taken). No payoff planned.
+    - `21:168-171` — *the old people know her; "Mornings"*: Sophie "has a life in the Park that
+      is not at the school". No payoff planned; Dec 21 may cover it.
+    - `21:307-320` — *two old coins*: Sophie pays with "old ones"; the waitress looks at them
+      "a half second longer than coins need". No payoff planned.
+    - `22:50-53` — *the hood, Friday* (FS-01).
+    - `23:48-50` — *the launch: "Men who check nothing are not useless"* (FS-36).
+    - `23:202-203` — *the bowl stood up early*: "I have made a new one [drawer]". Sheet:
+      coherence layer (`bible/coherence.md`). No payoff planned.
+    - `24:28-34` — *four grown men, four names for Honey and the Pot*, "I am not going to give
+      you any of them". The island: no chart name, no owner. No payoff planned.
+    - `24:106-111` — *Kennedy "about to say a thing she had been not-saying all week"*. The
+      sheet says Dec 10 or 12; no plot file read gives it.
+    - `24:88-91` — *"something into her hair"* (FS-35).
+    - `24:121-122` — *"a boy at the end of my dock I had not gone back to"* (FS-02).
+    - Orphan flags: the boats (`21:32-35`), the old coins (`21:307-320`), the early bowl
+      (`23:202-203`), the island's names (`24:28-34`), Kennedy's unsaid thing (`24:106-111`).
 - **Notes:** Clay's own frame says "there are no false flags in a
   study" (`01:131-133`; `04:160-161`), so some may stay open. Each
   needs a payoff, a deliberate never-confirm ruling, or a cut.
@@ -620,6 +694,14 @@ as "(Flag: …)" in the prose; most chains below start at one.
       that should have been cold" (the door under Flat Rock the first).
     - **POV note:** the count is now four irons and two warms; still no line
       drawn. Also FS-27 for the warms.
+  - Ep 6, Mondamin's step, `21:111-117` — medium
+    - **Content:** "the iron ring ... worn to a bright on its underside, where a thousand
+      lines have gone round it, and nowhere else. Somebody has tied to it every day since
+      before my grandfather. I had never looked. I was looking at iron that week."
+    - **POV note:** Clay is looking; still no line drawn. Ring (`21:171`) is also named in a
+      back-reference to Ep 5 that does not match its text (Q94). The golf club is iron
+      (`22:177-179`); Fake's ball strikes the iron basket and "rang" (`22:216-219`): not
+      counts.
 - **Notes:** Needs a payoff, a never-confirm ruling, or a cut.
 
 ### FS-13 Vance
@@ -668,6 +750,10 @@ as "(Flag: …)" in the prose; most chains below start at one.
       that does not belong"), "had said it twice in two days", and does not
       give it: "The Machine thinks what the Board tells it to think, ma'am."
     - **POV note:** Clay withholds his own theory from the Board; Eve reads it.
+  - Ep 6, the stadium, `23:151-166` — medium
+    - **Content:** Graham's two fingers to the temple, returned; "*Or it's always been here.*
+      He said that on Monday ... I am keeping them in the same drawer."
+    - **POV note:** Clay files it; no argument on the page.
 - **Notes:** The plot's verdict: "*In the end, both are right*"
   (`plot/part-1-whos-the-girl.md:208`). Stated on Dec 2, ahead of the plot's Dec 4 beat (sheet
   s1e02 open question 4). Lamar is "not from here" by Vance's account
@@ -776,6 +862,11 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **POV note:** love, to Dec-2002 Clay.
   - Ep 3, The Quarry, `10:306-317` — medium
     - **Content:** "If I could keep one day of all of them".
+  - Ep 6, the far rock, `24:130-170` — heavy (same lines as FS-01's Ep 6 plant)
+    - **Content:** "You're good, Clay. You were always good." "You're drunk." "A little."
+      "Go to bed, Mr. President."
+    - **POV note:** the unspoken peak; the "were always" is past tense. A drafter
+      paying off Dec 13 should echo "Here" and "always good".
 - **Notes:** Same lines as FS-01 viewed from the payoff end. A drafter
   paying off Dec 13 should echo "pointed one way ... another way".
 
@@ -828,6 +919,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 - **Notes:** The golf-ball dock ritual (`bible/macro.md:195-198`) is a
   separate plant, owed in Ep 6 or Ep 7 (ruling 27). The static is placed on
   Dec 4 only; the nights are Dec 2, 3 and 4.
+  Ep 6: the golf-ball plant is made (`22:160-262`; FS-34).
 
 ### FS-22 The Abyss: "Where did I get the word"
 
@@ -883,6 +975,12 @@ as "(Flag: …)" in the prose; most chains below start at one.
       "I put the bag on the chair. I did not open it."
     - **POV note:** the Ep 4 forward hint (`15:304-306`) is kept: not opened on
       Thursday.
+  - Ep 6, the kitchen and the island, `21:27-30`; `24:119-121` — medium
+    - **Content:** "I put the bag on the kitchen table and did not open it and took it with me
+      to school, because the other choice was to leave it in the house and I had stopped
+      liking the house with things in it I had not read"; at the island, "a folder in a bag on
+      a chair at home that I had not opened".
+    - **POV note:** the folder stays shut; the bag goes to school and home.
 - **Notes:** `15:301-302` quotes "*and her family*" with no source on the
   page: Q60. The bag recurs as a physical object each day through Dec 13 (the
   spine, `plot/part-2-week-spine.md:194-198`).
@@ -902,6 +1000,12 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** "Where's Lamar, Clay?" "Okay."; at her dock she stops, turns,
       looks "not at me, at the dark cabin door".
     - **POV note:** Dec 2002 Clay does not read the look.
+  - Ep 6, the dock and the beach, `22:280-304`; `24:195-198` — medium
+    - **Content:** Rachel stops in front of Lamar: "Where were you yesterday?" "Here and
+      there." "Your here or your there?" Clay: "Rach"; she: "I'm asking her, Clay"; he steps
+      between them. On the island: "Clay. Tell him I went with Arc"; she does not look back.
+    - **POV note:** Clay: "I did not do it for Lamar. I did it because I did not want to hear
+      her answer in front of Rachel Snyder." (Flag: *Rachel asked. I stepped in.*)
 - **Notes:** The sheet calls this "her Dec 8 red-bricking in miniature".
 
 ### FS-25 Mr. Panorama: the card and "a man, or there isn't"
@@ -967,10 +1071,32 @@ as "(Flag: …)" in the prose; most chains below start at one.
       Thursday ... I have decided twice and changed my mind both times"
       (`20:223-226`). Stacked four times in one day (`19:209`, `20:224`, `20:249`,
       `20:257`; Q67).
+  - Ep 6, the Limerock and the cafe, `21:58-70`; `21:187-204` — medium
+    - **Content:** the men at the doors who check nothing, "watched ... come true in under
+      twelve hours"; the schools open (`21:74-77`); "They won't."; "You can stop keeping
+      score, Clay. It's not a hard show to watch."
+    - **POV note:** "who else guessed it"; "I am going to keep a count of her sentences".
+      Two of the prediction's items are paid (`20:228-232`).
+  - Ep 6, the cafe, `21:291-313` — medium
+    - **Content:** "Tomorrow I am [every senior girl in the Park]"; "I won't be at the island
+      after. Don't look for me."; "Go win it anyway."
+    - **POV note:** the Ball is held (`20:233`): met by her saying she will go.
+  - Ep 6, the stadium and the close, `23:195-203`; `24:239-243` — subtle
+    - **Content:** the bowl knew "a half second before there was anything to rise for ...
+      because a girl in a cafe had told me I could stop keeping score"; "A girl in a cafe
+      told me to stop keeping score and I did not."
 - **Notes:** Ep 6-12 must honor: the train in at night through Tuxedo; Pinkers
   hold the Park; "protected" and no names read; men at doors who check nothing;
   the schools stay open; the Ball is held on Sat Dec 7 "as a point"; somebody
   Clay's age dies and the word is "unprecedented" (Arcadia, Dec 7; a sophomore).
+  Ep 6: two of the seven prediction items are now paid (men at the doors who check nothing,
+  `21:39-56`; the schools open, `21:74-77`) and one is set (the Ball, "Tomorrow I am"). Still
+  owed: the train "in the dark", "protected" and no names, "somebody our age will die",
+  "unprecedented" (`20:224-239`). Foreknowledge beats, Ep 6 by this ledger: `21:58-70`,
+  `21:75-77`, `21:194-200`, `21:303-313`, `23:198-200`, `24:242-243`. The story editor
+  (review #18) counts eight across Ep 5-6; ruling 46 trims the stack in the register pass:
+  Sophie knows everything and holds back, Clay records oddness as oddness, the Nov-2003
+  undertow touches it at most once per scene (Q67).
 
 ### FS-27 The warm things: the door, the glass, the floor
 
@@ -987,6 +1113,10 @@ as "(Flag: …)" in the prose; most chains below start at one.
       should not have been."
     - **POV note:** Clay is counting, as he counted iron (FS-12); no line drawn.
       The porch door lets in "the cold" (`19:260`).
+  - Ep 6, the cafe and the dock, `21:168-171`; `24:229-231` — subtle
+    - **Content:** Clay files "the warm floor" among his flags; the coals Pete banked are "still
+      warm under their two splits" at twenty past one.
+    - **POV note:** an ordinary warm; not counted. No new warm thing in the Ep 5 sense.
 - **Notes:** The warms are a second counted list beside the iron list. Needs a
   payoff, a never-confirm ruling, or a cut.
 
@@ -1004,6 +1134,10 @@ as "(Flag: …)" in the prose; most chains below start at one.
       named on the page (FS-03).
   - Ep 5, The porch door, `20:290-291` — subtle
     - **Content:** "the chain at her throat going down under the sweater."
+  - Ep 6, the cafe, `21:137-139`; `21:307` — subtle
+    - **Content:** "the chain at her throat going down into the sweater"; "buttoned the coat
+      to the throat".
+    - **POV note:** Clay does not set it beside his own chain.
 - **Notes:** No ring is named on the Dec 5 page; the word occurs only as the
   mooring ring and the wall's shape "like a ring".
 
@@ -1055,6 +1189,8 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** "Two women who knew my answer before I gave it."
 - **Notes:** `characters/eve-laswell.md:40`: "Clay does not register her
   significance." The page keeps him there.
+  Ep 6: Eve is not on the page. "Friday's understanding" of her (`17:116-118`; Q80 item 3) is
+  not paid on Dec 6.
 
 ### FS-31 "Someone I trust more than the Board"
 
@@ -1068,6 +1204,12 @@ as "(Flag: …)" in the prose; most chains below start at one.
       than the Board ... That's not an answer. I know it's not. It's the one I
       have." "Everyone on this lake is in danger. I'm just the one who was told."
     - **POV note:** "By whom, she did not say. I did not ask twice." Q72.
+  - Ep 6, the cafe, `21:229-244` — medium
+    - **Content:** "And then I was asked not to ... By the same person I told you about. I
+      don't argue with him on a Monday. I argued with him on a Thursday." "You came up the
+      hill. That answered it."
+    - **POV note:** the person is a "him" and unnamed; Clay: "The person she trusts more than
+      the Board is a person she can argue with ... I know it narrows something."
 - **Notes:** She rejects "your aunt" without a word: Clay does not read it.
 
 ### FS-32 Sophie leads the Poinsettias (The Howl)
@@ -1102,6 +1244,94 @@ as "(Flag: …)" in the prose; most chains below start at one.
       in Flat Rock every Wednesday", "you sit at the end of it and listen".
 - **Notes:** Ties to the Board's "eyes" ask (`17:216-219`) and the grey launches
   on the Flat Rock shore (K-1204-14).
+
+### FS-34 The golf-ball ritual (ruling 27)
+
+- **Payoff:** Sun Dec 15, the dock (first reprise, `plot/part-3-week-spine.md:213-216`,
+  `:314-316`) and Sun Dec 22, the closing dock (`bible/macro.md:195-198`;
+  `plot/part-3-forever-in-time.md:146-150`) — planned
+- **Payoff content:** the rule from Dec 6, carried with grief: balls hit at the school
+  that nobody has ever hit.
+- **Plants:**
+  - Ep 6, Clay's dock, `22:160-262` — heavy (the plant ruling 27 required)
+    - **Content:** Pete's rule "every game night since we were fourteen": a green Fairway
+      range bucket (Flat Rock), sixty-odd scuffed balls, Pete's late father's wooden-shafted
+      seven-iron; "nobody leaves this dock on a game night till somebody's hit the school. We've
+      never left. We're still here. Who's up."; Whitney "Water. Next."; Ron "That one's in the
+      end zone"; Fake off the iron basket, rang; Kennedy "Absolutely not"; Matt clean and bored;
+      Rachel three fast; Lamar "Water" before Pete; Pete "Still here. Alright. Load up."; Clay
+      last, unwatched, "I have never once in four years heard the splash".
+    - **POV note:** "Nobody had hit the school. Nobody ever has" (`22:168`). CANON?-flagged
+      (`22:186`; Q84). Dec-2002 Clay treats it as habit.
+- **Notes:** Items the reprises must carry or deliberately drop: the bucket and the seven-iron;
+  "Water" and "That one's in the end zone" and "Still here ... Load up"; Clay last after "load
+  up"; the splash he has never heard (a payoff on Dec 22 is open: he hears it, or hits the
+  school, or neither); the iron basket. Dec 15 is without Pete (missing until Dec 16, ruling 42)
+  and without Lamar (closed casket), so "Water" first and "Load up" have no owner; the Week 3
+  spine has "everyone ... the empty places counted" (`part-3-week-spine.md:213-216`). Dec 22 has
+  Pete on the dock (`characters/pete-mart.md`).
+
+### FS-35 Pete is taken (Fri Dec 6, off-page; unnoticed until Tue Dec 10)
+
+- **Payoff:** Tue Dec 10, the gang realizes (`notes/inconsistencies.md § Pete Mart's kidnapping`;
+  `characters/pete-mart.md:43-48`) — planned. Return Mon Dec 16 (ruling 42); the name Andrew
+  arrives with him (ruling 39); never on the page (ruling 10).
+- **Payoff content:** Pete Mart was taken at Honey and the Pot by Andrew Copeland, "a man in
+  a white suit and bright green tie" per `characters/pete-mart.md:21-23`; the page of Dec 6 has
+  nobody notice.
+- **Plants:**
+  - Ep 6, Clay's dock, `22:265-280`; `22:308-316` — subtle
+    - **Content:** Pete banks the fire, two splits across the coals "for the morning"; "He was
+      satisfied with the fire ... Pete Mart, on the sixth of December, satisfied with the fire";
+      nine counted aboard the pontoon, Pete one.
+    - **POV note:** the last complete count (`21:267-280` roll call; `22:308-316`).
+  - Ep 6, the stadium, `23:208-217`; `23:256` — medium
+    - **Content:** "Pete, on the rail, had both arms up to the towers ... and was not shouting";
+      "I do not know why I have that picture so clean. I did not know Friday that I was taking
+      it"; "I did not count us going aboard. You do not count at a win."
+    - **POV note:** the vantage line is Nov 2003; Dec-2002 Clay does not know.
+  - Ep 6, the island, `24:62-91` — heavy
+    - **Content:** Pete holds the center fire; "Drink that. Don't ask what's in it"; his hand on
+      the back of Clay's neck; "something into her hair that made her stop walking, which is the
+      only thing I have ever seen do that".
+    - **POV note:** the last on-page sight of Pete. Nothing on the page marks it as one.
+  - Ep 6, the island and the pontoon, `24:195-205`; `24:209-220` — heavy
+    - **Content:** "Pete stays ... until it is down to a bed ... you do not wait for Pete ... So
+      nobody waited for Pete. Nobody ever does"; five home, "Whitney was gone ... Lamar was
+      gone", the big fire still going "taller than a man"; Rachel with Arcadia, "Tell him I went
+      with Arc".
+    - **POV note:** a counting second-watch reader gets nine out, five home plus Rachel plus two
+      with the girls' boat, one short (Q86).
+  - Ep 6, Clay's dock, `24:229-231` — medium
+    - **Content:** "The coals Pete had banked were still warm under their two splits; I put my
+      hand over the basket and felt it."
+- **Notes:** The man in the white suit and green tie is not on the page. Clay must not know until
+  Dec 10; Nov-2003 Clay writes what he saw (Rule Number One, `22:122-126`). Q86 is the volume
+  question; Q91 owns what Pete said into Rachel's hair.
+
+### FS-36 The Pinkers count: "they are counting" (Ep 6)
+
+- **Payoff:** none scheduled — orphan. What the Board's men count, and for whom, is not in the
+  files read.
+- **Payoff content:** the Pinkers on the water and at the gates are counting, not checking.
+- **Plants:**
+  - Ep 6, the Limerock and the senior dock, `21:39-56` — medium
+    - **Content:** two launches, four men on foot; "They did not check anything. Not a bag. Not a
+      face."
+  - Ep 6, the lake, `23:26-50` — heavy
+    - **Content:** a launch's light across every boat "bow to stern" for a count of three;
+      "*they are not checking anything. They are counting.* I did not say it. I am saying it
+      now." (Flag: "Men who check nothing are not useless. They are doing a different job.")
+  - Ep 6, the gates, `23:92-116` — medium
+    - **Content:** eight Pinkers read faces "the way a man reads the numbers on houses on a
+      street he has been given an address on"; "men off a train learning a town".
+  - Ep 6, the island, `24:185-190` — medium
+    - **Content:** a launch twice round the island, "bow to stern", the music down; "men who are
+      counting a football game had come out to count a party".
+    - **POV note:** nobody says it; Pete goes uncounted on the page (FS-35). The link is the
+      reader's, not the page's.
+- **Notes:** FS-07 (the Pinkers), FS-26 (the prediction), FS-33 (the Board's eyes). Needs a
+  payoff, a never-confirm ruling, or a cut.
 
 ---
 

@@ -536,6 +536,188 @@ Ep 5 fold.
   `14:186-191`). (5) "The Ball was Saturday" (`20:173`) and "hold the Ball
   Saturday" (`20:233`) are Sat Dec 7, as the spine has it.
 
+### Day 6 — Fri Dec 6, 2002 (Ep 6, *Bridgewater / the Cafe with Sophie / Honey and the Pot / Pete is Taken*)
+
+Paths are `manuscript/part-1-whos-the-girl/`. Hours are given only where
+the prose gives them; the rest say "hour not given". Added 2026-12-10, Ep 6
+fold. The journal's header is "Bridgewater / Honey and the Pot"; the rest of
+the plot title is not on the page (open-questions Q85).
+
+- Nov 2003 frame, scene 1 opening: "Friday. December the sixth ... eleven
+  months on", "the cafe first, because the cafe was first" (`21:7-14`).
+  Scene 4 closes "Saturday is the Ball. You will have Saturday next. ...
+  Goodnight, brother. We won." (`24:246-249`).
+- Morning, hour not given, the Brun house: Clay wakes in his clothes, blinds
+  up, canal "the color of a knife"; "Nobody had come in. The other side of
+  the bed was the made side"; his own mug from Thursday on the drainboard,
+  nothing beside it, washed; coffee; the bag put on the kitchen table and
+  taken to school, unopened. The Fon Brun stays on her lift; he takes the
+  dinghy. Present: Clay. [`21:18-35`]
+- Morning, hour not given, the Limerock and the senior dock: two grey
+  unnamed launches at a walking pace, a man in the bow of each in a long
+  hull-grey coat; four more on foot at the senior dock, two to a side, beside
+  the Board's monitors; they check nothing. Present: Clay (on the water, then
+  at the dock). CANON?-flagged (`21:56`). [`21:39-70`]
+- Before second period, the school office, "the telephone in the office they
+  let the President use", a monitor outside the glass: Clay gives the Board's
+  three sentences to Evan Stone, Shin and Ben Lee ("all three said yes");
+  Matt Aurthur not raised; Graham not called. Present: Clay (the three by
+  telephone). [`21:74-99`]
+- Afternoon, "the last two periods", the school: formality; Clay leaves.
+  [`21:103-106`]
+- Ten past two, the dinghy leaves for Melancholia Village: snow meeting over
+  the alleys; the slough; the nine steps and the iron ring worn bright "on its
+  underside"; the corner table, back to the wall; six old people at the
+  upper-deck brazier. Present: Clay, the old people. [`21:105-131`]
+- Half past two ("at half past two on a Friday", `21:153`), Cafe Mondamin,
+  upper deck: Sophie comes down the alley on foot, long dark coat, grey sweater,
+  the chain at her throat; the old people look up, "Sophie"; the waitress sets
+  a pale sweet steaming drink before her unasked. "Mornings. Not this late. This
+  is for you." Present: Clay, Sophie, six old people, the waitress.
+  [`21:135-171`]
+- Same, the cafe: Sophie's eyes grey with green in daylight, a head under Clay
+  seated, coat kept on; "They won't [check anything]" / "You can stop keeping
+  score, Clay. It's not a hard show to watch"; the Monday question answered
+  (she asked "to know whether you'd come if you were asked", then "was asked not
+  to" by "the same person I told you about", "I argued with him on a
+  Thursday", "You came up the hill. That answered it"); chalk on her sweater
+  sleeve, Clay puts the air to his nose "once", she covers it; Clay lists who
+  will be on his dock tonight and she says "Hm" at Lamar; "Tomorrow I am"
+  [every senior girl at the Ball]; the cup's handle turned toward him; "I won't
+  be at the island after. Don't look for me." "Go win it anyway"; two old
+  coins; the waitress looks at them "a half second longer than coins need". Hour
+  of leaving not given. Present: Clay, Sophie, the old people, the waitress.
+  [`21:175-320`]
+- "By half past three" (`21:328`), Clay's dinghy back "up the slough": the
+  light amber on snow; a dock to light. [`21:324-336`]
+- "Going on four" (`22:7`), Clay's dock: the light amber; he lights the fire
+  early, pine split "last winter by my father"; the house dark behind him.
+  Present: Clay. [`22:7-21`]
+- Same, after he has lit it, hour not given: Lamar comes down the dock from the
+  house ("the dark house I had walked through twenty minutes before and found
+  nobody in"), in his old fleece, hood up. "You lit it early." / "You're
+  here." / "Where else." Clay does not ask where she was Thursday. Present:
+  Clay, Lamar. [`22:25-53`]
+- Same evening, hour not given, the dock, arrivals: Whitney and Ron in the
+  Zanaty runabout (Whitney sings, kisses Lamar and Clay, "They would"; Ron's
+  earphones, one out); Fake, lighter lost since Monday, then asks after his
+  ticket; Arcadia and Dev Lavoie in the cat, tied at the house end forty feet
+  from the fire, hand raised "like a car", Lamar's back to him; the Smiths'
+  pontoon with Matt driving, Kennedy, Pete and Rachel aboard (picked up at South
+  Cove, CANON?-flagged `22:140`). Present: Clay, Lamar, Whitney, Ron, Fake,
+  Arcadia, Dev, Matt, Kennedy, Pete, Rachel. [`22:57-168`]
+- Same, the golf-ball ritual: Pete's bucket and his late father's wooden-shafted
+  seven-iron; each hits one at the lit stadium a mile and a quarter off ("Who's
+  hit the school?"); Whitney, Ron, Fake, Matt, Rachel (three), Lamar (feet set
+  "the way my father set his"; "Water" before Pete), Pete ("Still here.
+  Alright. Load up"), Clay last, unwatched; Kennedy "Absolutely not". CANON?-
+  flagged (`22:186`). Present: all at the dock except Arcadia and Dev (who
+  watch). [`22:172-261`]
+- Same, before loading: Pete banks the fire, two splits across the coals,
+  "You alright, Clay" / "Yeah"; Rachel stops in front of Lamar: "Where were you
+  yesterday?" / "Here and there." / "Your here or your there?"; Clay steps
+  between. [`22:265-304`]
+- Same, loading: nine counted aboard the pontoon (Clay, Lamar, Pete, Rachel,
+  Matt, Kennedy, Fake, Ron, Whitney); Arcadia says he will follow in the cat;
+  Lamar's hand in his coat pocket; Whitney sings the unnamed song; Fake: "Did
+  anybody see where I put my ticket." The pontoon leaves the dock, coals banked
+  behind. [`22:308-329`]
+- "At six o'clock" (`23:16`), the lake: two hundred pairs of running lights going
+  one way; a grey Pinker launch puts its light on each boat bow to stern for a
+  count of three; "they are counting". Present: the nine on the pontoon (Arcadia
+  and Dev not on the page). [`23:14-50`]
+- Same, the game dock and the lantern path: the school's wooden game dock, the
+  boats rafted across the Lees' boat and a Flat Rock boat; Pete made room for;
+  Lamar's hood down, her arm through Clay's. [`23:54-88`]
+- Before kickoff (kickoff "at seven" per `21:86`; hour of arrival not given), the
+  stadium gates: eight Pinkers at four gates read faces; no tickets taken; Fake
+  walks in without his. [`23:92-116`]
+- Same, the bowl: the gang seated student side, eleven rows up (Pete at the
+  rail, Rachel standing with her flask); Graham Canova across the field at the
+  Bridgewater rail, two fingers to the temple, returned. [`23:119-166`]
+- The game, hours not given: down at the half; in the third an eighty-yard run by
+  an unnamed boy Clay has known since kindergarten, the bowl rising "a half
+  second before there was anything to rise for"; win by a touchdown; Lamar
+  screams into Clay's coat; Pete on the rail, arms up, not shouting. [`23:170-216`]
+- After the win, hour not given: "Honey and the Pot" goes down the bowl; Pete:
+  "Island. Load up"; at the top of the game dock Lamar, her hand flat on Clay's
+  chest: "I'm going with Whit and the girls. We've got the fitting at eight. I'll
+  come to the island after. An hour." / "Save me the rock." She goes with Whitney
+  and three senior girls on a girl's boat; the pontoon goes to the island; "I did
+  not count us going aboard." [`23:221-256`]
+- The island, hour not given: the lee-side stone beach, rafted boats, fire rings,
+  the Eminem song from the movie out of three boat stereos in a round; Clay across
+  a Five Points launch; Pete holds the center fire, hands Clay a cup ("Drink that.
+  Don't ask what's in it"), hand on his neck; Rachel takes Pete's other arm and he
+  says something into her hair that makes her stop. This is the last time Pete is
+  on the page. Present: Clay, Pete, Rachel and the island. [`24:22-91`]
+- "An hour of it" (Clay's phrase, `24:95`), the island: Fake's wrong lighter;
+  Ron on the stern of the Lees' boat ("Good night for it"); Matt in the lake to
+  his knees; Kennedy not saying the thing. "I was happy ... and I was a fucking
+  fool." [`24:95-126`]
+- "About ten" (`24:112`), the island: Arcadia and Dev in the cat, tied to the
+  outside of the raft, not ashore, Arcadia's face turned to the beach. [`24:112-117`]
+- "At eleven" (`24:130`), the island, the far rock: the girls' boat (Whitney at the
+  wheel, three senior girls, Lamar in the bow, hood up); Lamar takes her shoes off
+  on the rock: "Here." The one quiet minute: "You're good, Clay. You were always
+  good." / "You're drunk." / "A little." Her hand over his, flat on the rock.
+  Present: Clay, Lamar. [`24:130-159`]
+- "About midnight" (`24:163`), the island: Lamar goes with the girls' boat "the
+  fitting at eight"; barefoot, shoes in hand, her hand flat on his chest: "Go to
+  bed, Mr. President." Clay does not see her again that night. Present: Clay,
+  Lamar. [`24:163-172`]
+- Midnight on, the island comes apart: a pallet fire up twenty feet, a boy from
+  Flat Rock in the water, a Pinker launch twice round with its light across the
+  beach "bow to stern", music down while it passes, boats leaving; Rachel to
+  Clay: "Tell him I went with Arc" and goes with Arcadia's coat round her to the
+  cat. [`24:176-205`]
+- "About one" (`24:209`), the pontoon from the island: Matt, Kennedy (asleep),
+  Fake, Ron (facing the island's big fire "still going", taller than a man) and
+  Clay; Whitney and Lamar gone with the girls' boat. Not counted. [`24:209-227`]
+- "Twenty past one" (`24:229`), Clay's dock: Pete's banked coals "still warm under
+  their two splits"; the house dark; the bed made, nobody in it; he gets in with
+  his clothes off, blinds up, "the smoke of two fires in my hair", and sleeps "the
+  way I had not slept since the fall". Present: Clay (Matt put him on the dock).
+  [`24:229-235`]
+- [off-page] Pete Mart is taken at Honey and the Pot, after his last on-page
+  sight (`24:91`, in the island's first minutes; the hour is not given on the
+  page, the drafter's sheet says about ten). Clay does not see him again; the
+  center fire is still "taller than a man" at about one (`24:216-218`). By
+  Andrew Copeland per canon (`notes/inconsistencies.md § Pete Mart's
+  kidnapping`, Closed; ruling 10: never on the page); the page shows nobody
+  noticing and nobody waiting (`24:199-205`). Realized Tue Dec 10. See
+  `ledgers/negative-space.md` Unit 6.
+- [off-page] Lamar, Fri daytime: not at the cafe, not at school on the page, not
+  at the house when Clay walks through it twenty minutes before four
+  (`22:27-31`); where she came from is not on the page. Her answer to where she
+  was Thursday: "Here and there" (`22:286`).
+- [off-page] Lamar, Fri after midnight: gone with the senior girls' boat; not at
+  the Brun house at twenty past one (`24:233`). The fitting "at eight"
+  (`23:238`; `24:164`): clock open, Q90.
+- [off-page] Arcadia, Fri: after the game and before the island, per Rachel on Dec
+  8, he takes her by the arm "on the school dock" and says he has "something"
+  and will tell Clay himself "Saturday, after the ball"
+  (`part-2-death-of-the-first-crusade/02-dec-08-the-red-bricks.md:287-297`,
+  CANON?-flagged there). Not on the Ep 6 page; Q92.
+- [off-page] Sophie, after the cafe: leaves "down the alley into the blue"
+  (`21:315-316`); says she will be at the Ball and not at the island; nothing
+  else on the page.
+- [off-page] The Board's three sentences to the reps: what they said is not on the
+  page (`21:82`). The train into Tuxedo: not mentioned on Dec 6 (FS-07).
+- Clock notes inside Ep 6: (1) The cafe runs half past two (`21:153`) to Clay's
+  dinghy "by half past three" (`21:328`); "one hour" (`21:324`): holds. (2) The cafe ends by half
+  past three (`21:328`) and the fire is lit "going on four" (`22:7`); the
+  twenty minutes in which Clay walked the dark house (`22:27-29`) fall in that
+  half hour; holds. (3) The lake at "six
+  o'clock" (`23:16`) and kickoff "at seven" (`21:86`): holds. (4) "Six hours before" (`24:221`) for the hand in his pocket at the rail:
+  the hand is in the pocket at the dock (`22:314`) and on the lake at about six
+  (`23:41`); the pontoon leaves the island about one; within rounding. (5) The fitting "at eight"
+  (`23:238`) reads as tonight if "after" follows it and as Saturday morning at
+  `24:164`: Q90. (6) "About five hours" the day was a football game (`21:336`) is Nov-2003
+  rhetoric, not a clock. (7) The week spine's "the gang doesn't realize Pete is missing until Tue Dec
+  10" holds: nobody on the page notices, and no count home (`23:256`;
+  `24:209-220`).
+
 ---
 
 ## Off-page events of significance
@@ -681,6 +863,32 @@ As established on the page in Ep 1 (the bible holds the deep past):
     with the handle toward himself (`19:192-194`). Dates unstated.
   - Not dated: Vestavia's build year ("Nobody has ever told me a year for
     the house", `17:79-80`); the school is 1914.
+- Ep 6 additions (Fri Dec 6 prose; paths `manuscript/part-1-whos-the-girl/`):
+  - Freshman year (about autumn 1999; "every game night since we were
+    fourteen", `22:181-184`; "in four years", `22:259-260`): Pete's golf-ball
+    rule at Clay's dock begins; Clay has "never once ... heard the splash".
+    Pete's game-night island custom ("since we were fourteen", `24:199-201`)
+    starts the same year. CANON?-flagged (`22:186`).
+  - Before May 2002: Pete's father, Mr. Mart, dies; "in the ground longer than
+    my parents" (`22:179-181`). Agrees with `characters/supporting.md:104`
+    (both Marts deceased pre-show); no date.
+  - Since Clay was thirteen (about 1998): Pete's "You alright, Clay" / "Yeah"
+    (`22:271-273`); Clay stands when Pete stands (`23:177-178`).
+  - "Last winter" (winter 2001-02): Clay's father splits the dock pine
+    (`22:18-19`), alive then; dies May 9, 2002 (canon, `characters/supporting.md:90-91`).
+  - Since 1999 or after: Lamar learned Clay's father's golf stance "watching him
+    on that dock" (`22:238-240`); the Dec 1999 fix is `12:34-41`.
+  - Some year before Clay's grandfather was born: the island "decided" to be the
+    young people's; no owner, no chart name (`24:25-34`). Fire rings "older than
+    the fire rings at my dock" (`24:38-40`), so older than 1908.
+  - Since before Clay's father: no tickets taken at the stadium gate (`23:99-101`).
+  - About 1991 (Whitney at six, by her seventeen years; her age is not on the page): Fake has known Whitney "since she was six" (`22:90-91`).
+  - About 1998, since Sophie arrived (ruling 44): the old people at Mondamin "know
+    her by her first name"; she comes "mornings" (`21:139-170`). The page gives no
+    date.
+  - Nov 8, 2002 (outside the story): *8 Mile* released; the island plays "the
+    Eminem one from the movie that had come out that fall" (`24:53-56`).
+
 ---
 
 ## See also
