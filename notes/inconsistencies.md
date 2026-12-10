@@ -1756,6 +1756,22 @@ now says so. `bible/macro.md` order table updated (Lamar, Sophie, then Hark late
 
 **Binds:** Book 2 chapters, the Movement spines, the voice pass (the Mar/Marmar planting), and any later Book 3 work.
 
+### Lamar Artare character file: four stale lines (2026-12-10)
+
+**Resolved 2026-12-10 (crew voice-pass-and-entropy, R1 rulings 12 and 17; canon-editor):** `characters/lamar-artare.md`
+disagreed with the pages and with Closed entries in four places. Corrected:
+1. **Dec 13 last words.** The file said "fight back, kill them all, avenge his parents" as her last words. On the page
+   her last word is "Don't —" (`p2/23:151`); the words belong to the letter, which closes "Fight back with everything.
+   Kill them all. Avenge them." (`p2/17:184-186`).
+2. **Dec 9 breakfast.** "Rabbit Island for breakfast" is coffee only (`p2/05:192`); breakfast was on the balcony before
+   four (`p2/06:22-27`).
+3. **Arrival.** "First year on the water" is summer 1999 (`p1/10:170-187`); the dam night, Clay 14 (ruling 12).
+4. **Dec 2.** "possibly Junior Board, possibly an ETA contact" is the two layers Closed under Junior Board
+   (Junior Board entry, `notes/inconsistencies.md:166-170`): a real Junior Board member, and the seven o'clock
+   meeting is the off-calendar ETA contact.
+
+**Binds:** Book 2 chapters and any ledger that quotes the character file.
+
 ---
 
 ## Open

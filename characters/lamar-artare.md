@@ -62,7 +62,8 @@ murder spree. (See `bible/macro.md`.)
 - Released by ETA to Nevermere to find Sophie and the boy. Educated
   to see Hark as the enemy. Told to find a girl. Has little knowledge
   that a boy is part of all this.
-- **First year on the water** — exploring one night, finds the **Laurel
+- **Summer 1999** (Book 1, p1/10:170-187); the dam night, Clay 14 —
+  exploring one night, finds the **Laurel
   Park dam** with a boy sitting on it dangling his feet over the
   edge. The boy is **Clay**. They meet. They begin dating shortly
   after.
@@ -230,14 +231,15 @@ prose should not explain it for him. The unknown is the asset.
 - **Sun Dec 1** — present at the dock cold-open. Foreshadowing
   layered through her affect.
 - **Mon Dec 2** — domestic morning with Clay. Skips breakfast for an
-  early "project meeting" (cover; possibly Junior Board, possibly an
-  ETA contact).
+  early "project meeting" (cover; a real Junior Board member, and the
+  seven o'clock meeting is the off-calendar ETA contact).
 - **Tue Dec 3** — full day with Clay across Melancholia, English
   Rock, the dam they met at, the Brun's private quarry, the Red
   Hills. The "near-married bliss" day. Lamar wakes him with a morning
   delight and tells him they're skipping. The "pay-for-the-grief" day.
 - **Mon Dec 9** — their last full real day together. They skip school
-  again, do a tour of the entire city: Rabbit Island for breakfast,
+  again, do a tour of the entire city: Rabbit Island for coffee only
+  (p2/05:192; breakfast was on the balcony before four, p2/06:22-27),
   Five Points canals, English Rock for coffee at The Rock Cafe,
   Plantation Walk's Cobble Way and Ozark Gardens, Stick Boat in Five
   Points village, Bridgewater Beach for sunset, Tuxedo drive-in for a
@@ -247,5 +249,6 @@ prose should not explain it for him. The unknown is the asset.
   and Rachel.
 - **Fri Dec 13** — confesses to Clay she killed Arcadia. Tells him
   she can't live with herself. Drops a needle from her hand and falls
-  to the floor. Last words (per timeline): fight back, kill them all,
-  avenge his parents.
+  to the floor. Her last word on the page is "Don't —" (p2/23:151). The
+  letter closes "Fight back with everything. Kill them all. Avenge
+  them." (p2/17:184-186).
