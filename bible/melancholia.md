@@ -127,6 +127,43 @@ backstory) rather than replacing it: Sophie is a child of the
 deep-past village of aligned people, raised inside Melancholia,
 transferred forward when Melancholia fell. The two backstories chain.
 
+## Sophie's early life (ruled 2026-12-10, CANON? for Chazz)
+
+Written from R1 rulings 74-83 and 86, each from `plot/book-3-silence/movement-1-spine.md` § Proposed canon (P-1 to P-16).
+Every line below is CANON? (Chazz). Book 3 Movement I binds to it; the reveal-cadence rules below still govern what any
+page may say.
+
+- **The time chain (ruling 74, M1-1 Model A).** House years on the Lay Estate about 1804 to before 1807, ages two to
+  five. Carried forward asleep by Aretha: no machine, door, light or sound on the page (P-4). Melancholia about 1881-82
+  to 1889, ages about six to twelve going on thirteen. Nevermere from autumn 1998 at thirteen. Her body kept no count of
+  the gap. Ages per the spine § Ages (P-12), each still CANON? for Chazz.
+- **The small house (ruling 75, P-1).** Aretha and the child lived in a small house below the big one, near the water.
+  Laurel came down to them, and they went up on some days. No exterior, size or site of the big house on the page.
+- **The tune (ruling 76, P-2).** Laurel hummed it to the child at the sill when Hark was out at the building. Hark never
+  heard it (required by p3/27:277-281 with Hark's perfect recall). Sophie never asks Hark about it on the page.
+- **Aretha's teaching, in order (ruling 77, P-3).** Door-look; never past a season; one bag; own nothing you cannot
+  leave in a room; be the chair (Hark's lesson); the glass of water, at five. The hand on stone is Laurel's. No counting.
+- **Arrival at Melancholia (ruling 78, P-5).** About 1881-82, at night, by water, through a door into a room where
+  Alicia waited. No road, coast, view or season.
+- **The two women (ruling 79, P-6).** Aretha the carrier (did not age; the doorway look). Alicia of Melancholia, a Royal,
+  younger, waiting. The lamp in their window was red and Alicia lit it: the origin of the fortress lamp's colour
+  (p1/19:54-55), so Movement III gives Hark no other reason for it. The book never ranks the two. Neither is Eve.
+- **Melancholia's interior (ruling 80, P-7 to P-9).** The interior floor as written in the spine and its never-list
+  bind (no map, direction, distance, terrain, climate, language, route, stone origin or train). The old families met at
+  "the table", never a Board. No Poinsettias and no sister society at Melancholia: word of the 1888 founding came over
+  the line and a woman told the house. Hark never visits Melancholia on the page.
+- **The Royals (ruling 81, P-10).** The present-day sense only: the wing sworn to her, and another sworn to a boy, far
+  off, told not seen. The corrupted bloodline of `bible/mythology.md` is out of Book 3 and logged open in
+  `notes/inconsistencies.md`.
+- **The three boards (ruling 82, P-11).** Three, in her Dec 21 order (the old families; the people who kept the water;
+  the people who kept the door), each with Book 1's Dec 5 shape and none of Nevermere's names. p3/27:149-157 is quoted
+  exactly or not at all; Movement I quotes it not at all.
+- **Laurel's death, "Not yet", her name (ruling 83, P-13 to P-15).** Aretha tells Laurel's death in Melancholia in one
+  sentence ("men came, after we had gone"). "Not yet" is never explained in any chapter. Sophie from the start; Laswell
+  from 1998.
+- **"Protected" (ruling 86, M1-5).** The one Melancholia word. Book 2 and Movement II may not reuse it in Lamar's or the
+  ETA's mouth about Sophie.
+
 ## The "one death" lie
 
 Public Nevermere remembers **one death** about a hundred years ago —

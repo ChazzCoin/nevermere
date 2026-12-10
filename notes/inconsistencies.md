@@ -1832,9 +1832,30 @@ yellow paper and the May document are one hand, Van Buuren's on Book 1's page, w
 
 **Binds:** Book 2 Movement III chapters; Book 1 pages (p2/17:140-162, p2/19, p3/06:186-213) stand as written.
 
+### Book 3 Movement I: Sophie's early life ruled into bible/melancholia.md (2026-12-10)
+
+**Resolved 2026-12-10 (crew voice-pass-and-entropy, R1 rulings 74-88; canon-editor; CANON? for Chazz):** the Model A time
+chain, the small house, the tune Hark never heard, Aretha's teaching, the arrival at Melancholia, the two women and the red
+lamp, the interior floor and never-list, "the table", the present-day Royals, the three boards, Laurel's death in one
+sentence, "Not yet" never explained, Sophie/Laswell, and *protected* are written into `bible/melancholia.md` § Sophie's
+early life (ruled 2026-12-10), each marked CANON? (Chazz). `characters/sophie-laswell.md` "visited her there" (the Howl and
+Hark line) is now "were present in her early life" (ruling 84, P-16), since Melancholia cannot hold Howl under the time
+chain; one cross-reference line each in `characters/sophie-laswell.md` and `characters/hark.md`. Rulings 85 and 87-88 (the
+Ch 2/3 swap, cite drift, drafting opens) change no canon file.
+
+**Binds:** Book 3 Movement I chapters; Movement III may not give Hark another reason for the lamp's colour.
+
 ---
 
 ## Open
+
+### Corrupted Royals "descended from" the aligned girl vs Sophie at seventeen (opened 2026-12-10)
+
+`bible/mythology.md:351-363` (The Royals, original meaning) has the aligned little girl Hark saved grow up and found a
+bloodline, and "a couple hundred years later" one of that bloodline sends Hark back to 3,000 BC. With Sophie seventeen
+and the aligned girl, a bloodline descended from her cannot exist. **OPEN, not fixed (R1 ruling 81, P-10 / M1-4).** Book 3
+uses only the present-day sense of "Royal" and nobody drafts to the corrupted-bloodline passage until Chazz rules it.
+
 
 ### Glossary "Lamar" entry names a Lamar Brun with a sister (2026-12-10)
 

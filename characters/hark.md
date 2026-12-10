@@ -206,3 +206,6 @@ viewing.
   he speaks of time, the Alignment and the Oust, in fragments Clay
   pulls, and stops short of Melancholia, the ark and who Clay is (that
   lands Sat Dec 21, from Sophie). Long, philosophical, unhurried.
+
+> *Hark and the child Sophie in the house years (he works the stone outside; he never heard the tune; he never visits
+> Melancholia): `bible/melancholia.md` § Sophie's early life (ruled 2026-12-10, CANON? for Chazz; R1 rulings 75-76, 80).*

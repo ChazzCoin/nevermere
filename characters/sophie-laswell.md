@@ -23,6 +23,9 @@ name, and stops. The shortness is a discipline, not a lack. The only
 volume that can speak to Howl from inside love (see below). (See
 `bible/book-of-alignment.md`.)
 
+> *Early life (time chain, the small house, Aretha, Alicia, the red lamp): `bible/melancholia.md` § Sophie's early life
+> (ruled 2026-12-10, CANON? for Chazz; R1 rulings 74-86).*
+
 ## Identity (the layered version)
 
 A girl who, at age 2, was rescued by Hark from her destroyed aligned
@@ -49,7 +52,7 @@ She is **Subject S-01** in Melancholia's final transmissions:
 
 She **knew Howl and Hark personally before Howl's death in 1807** —
 not as distant elders but as a presence in her early life. The
-architects of her ark visited her there. Howl was real to Sophie in
+architects of her ark were present in her early life. Howl was real to Sophie in
 a way she has been real to no one else still alive. Sophie's volume
 of the Book of Alignment (***The Book of Silence***) is the only
 testimony in the archive that can speak to Howl from inside love.
