@@ -24,10 +24,16 @@ Everything in Laurel Park is granite.
 Read that again, brother, and check it against what I have given
 you so far. The dock: granite. The balcony: granite. The school,
 the stadium, the Trust's first house, the steps down into the
-quarry, the dam my girl tied up at when we were fourteen. The wall.
-Grey with the black fleck in it, cut and laid and left, so that if
-you were dropped into the Park blind and put your hand on the first
-made thing you touched, you would know where you were by the stone.
+quarry, the dam my girl tied up at when we were fourteen. Grey with
+the black fleck in it, cut and laid and left, so that if you were
+dropped into the Park blind and put your hand on the first made
+thing you touched, you would know where you were by the stone.
+
+Everything but the wall. I have told you about the wall. It is not
+our granite, it is something else, and nobody in this town will say
+what, and I am not going to pretend this morning that I know. Set
+it aside. It is the edge of the thing. I am talking about what is
+inside it.
 
 And then there is one path.
 
@@ -119,7 +125,9 @@ I have given you the wall as a thesis. A hundred feet of it, built
 against a memory. I have not taken any of that back. I am now
 telling you there is one hole in it.
 
-One. In the whole perimeter. I have walked the inside of that wall
+One. In the whole perimeter, on land; the mouth of the Limerock,
+where the boats go out, is water and was never stone, and I am not
+counting it. I have walked the inside of that wall
 end to end, twice, the second time with a lantern and a notebook,
 and there is one place in it that is not stone, and that place is
 the width of two people who are not speaking to each other, and it
@@ -299,8 +307,9 @@ said *Saturday*. He said *I'll find him*."
 
 A step. Another.
 
-"He didn't find you. You were there and he was there and he was
-going to find you and he didn't, Clay, he —"
+"He didn't find you. He said Saturday, and you were in that room
+all night, Saturday, and he never came and found you, Clay, he
+never —"
 
 She stopped talking. She did not stop walking. Her boots went down
 four more steps with nothing in her mouth and I have never in my

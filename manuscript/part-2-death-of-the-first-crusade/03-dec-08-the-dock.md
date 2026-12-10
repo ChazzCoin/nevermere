@@ -17,7 +17,8 @@ The house was empty when I got back from South Cove.
 Daylight-empty. Her boat was not at the foot of the bank. I went up
 the stairs and turned left, and I did not look right, and I changed
 out of the coat I had slept in, and the bag was on the chair where
-it had been since Wednesday with the papers in it I had not opened,
+I drop it, with the papers in it that had been in it since Wednesday
+and that I had not opened,
 and I looked at the bag the way you look at a bag, and I went back
 downstairs.
 
@@ -204,7 +205,7 @@ water under the dock, which had been slapping the pilings all evening
 the way it does in a thaw, went quiet, or I stopped hearing it, and
 the granite she came up was wet and black and she came up it the way
 she comes up everything, as if it had been put there for her, with
-her hood down and the fire finding the side of her face, and the
+her hood up and the fire finding what it could of her face, and the
 whole cold cove with its eleven boats and its dead boy seemed for the
 length of a breath to have been waiting all day for exactly this, for
 her to come up the granite with a thermos, so that it could be a
@@ -308,7 +309,7 @@ she stood and put her hand out for mine, and she said:
 
 Not permission. Just the weather.
 
-I banked the fire the way Pete would have wanted, which took longer
+I banked the fire the way Pete does it, which took longer
 than it should have because my hands were cold, and I followed her
 up the bank toward the one light I had left on.
 

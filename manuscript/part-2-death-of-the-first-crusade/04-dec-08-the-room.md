@@ -33,8 +33,7 @@ The bag was on the chair.
 She had her coat off and nowhere to put it, so I picked the bag up
 by the strap with the papers in it that I had not opened and set it
 on the floor against the wall under the window, and she laid her
-coat on the chair. It was not the first night I had moved that bag
-so that something of hers could have the chair.
+coat on the chair. My hands did it without my asking them to.
 
 I am recording that. It is a bag on a floor. I have promised to
 record where things were, and it was there.
