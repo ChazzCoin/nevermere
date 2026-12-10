@@ -286,7 +286,7 @@ that did not smell of this water and I was glad to have the smell
 back.
 
 She was humming. Low. The thing a dead woman hummed on a loveseat on
-a mountain that is gone.
+a mountain.
 
 "Okay," I said.
 
