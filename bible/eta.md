@@ -92,6 +92,43 @@ On the Suite's table: her weekly reports on the Brun household in her own hand, 
 her sentences names Clay as the boy. Which line was read above her as a reason is not shown and not guessed.
 *Fits:* ruling 13; p3/06:199-213; § The two lists above.
 
+## Dale's program, as a method (E-14, ruling 68)
+
+Run by Dale Plackers himself, in one room, under his own name. **Time taken:** no clock, no count; she does not know how
+long (ruling 64). **The account corrected:** she wrote each day what she did and thought; he read it with her and
+corrected it line by line until the account was his: the origin of the woman who edits herself and of the agent who
+reports. **The conclusion given, not the case:** Hark the enemy, the cause just, BC finished, with no argument she can
+recall. She returned to the room between assignments, shorter each time. The one word he did not find: *wait*. Nothing of
+the Oust's cause (ruling 23).
+*Fits:* `characters/bishop.md`; `bible/coherence.md` § Emotional decoherence; E-1 (the weekly report).
+
+## M83 as dosed, and the leash (E-15, ruling 69; see also § M83 from inside)
+
+Given by needle at the testing, as a child, and renewed at intervals through the training years. After the Oust the
+renewals were Dale's leash. Placed on the water in 1999 she was let come off it, the last renewal before that summer. The
+Dec 13 needle was M83 at a dose no one survives without being held (ruling 52).
+*Fits:* every Book 1 age (fourteen at the dam, p1/10; "eighteen" as a slip); Sylvie's birth year about 1767 (ruling 62).
+
+## May 9, 2002, as the ETA ran it (E-16, ruling 70)
+
+Four: she and three men who came onto the water from March, none named, none her handler, not Votolato, not Ron. The
+order was given at the Monday contact of May 6, for the night of Wednesday into Thursday: the two adults and the house's
+paper; the son not on it (ruling 45); the why withheld. Her part was the house: the way in that is not a door, which floor
+the son slept on, when the house slept. She ate at the table that evening and came back after midnight with them. The
+room is the office at the back of the ground floor. How the Bruns died is not on her page. They took the paper in the
+open; they did not read the plan under the clips or find the room behind the wall; nothing told them of a boy. She took
+one paper in the yellow-square hand, in a language she could not read, before the others saw it. They left before light by
+water; she came back alone to the dock at six and sat in the boat. The letter stands as written; Ch 20 says what it left
+out.
+*Fits:* the letter p2/17:140-162; p2/19 (the office and the wall room intact); p3/06:186-213; p1/04:82-92.
+
+## Her cover's paper (E-17, ruling 71)
+
+The school transfer and its stamp, the boat registered June 1999, the house leased that June to a name that was nobody's,
+a Park account "enough and no more", later the Junior Board seat. She knew every item because she was the item; she did
+not know who else had gathered them. The stamp's place is kept by both narrators.
+*Fits:* p3/04:309-318 (Clay: "a place I will not write because I do not believe it").
+
 ## Not yet ruled
 
-Dale's program and May 9 as an operation: Movement III.
+Nothing outstanding from Movements I to III. The Dec 7 orders and the two lists are above.

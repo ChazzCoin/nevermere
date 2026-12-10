@@ -1809,6 +1809,29 @@ edited (not the canon-editor's claim); logged here so no chapter builds on it.
 
 **Binds:** Book 2 Dec 7 chapters follow Book 1.
 
+### Sylvie Shaman's birth year: 1756 to about 1767 (2026-12-10)
+
+**Resolved 2026-12-10 (crew voice-pass-and-entropy, R1 ruling 62, M3-1 (a); canon-editor; CANON? for Chazz):** Open: 1756
+as birth year, a girl found in the Revolutionary War, and a body that is fourteen in 1999 under M83 (which slows the
+clock and does not reverse it) cannot all hold. Decided: born about 1767, found at about twelve (about 1779) in the war,
+first dose in the 1780s at a body of about thirteen; ruling 23 holds. Changed in `characters/lamar-artare.md` (Born line
+and Real history), `bible/22-travelers.md` #4, `bible/mythology.md` #4, each with a one-clause "was 1756" note;
+`voice/lamar-voice.md` already reads so (lead).
+
+**Binds:** `characters/lamar-artare.md`, `bible/22-travelers.md`, `bible/mythology.md`, Book 2 ch 15-16.
+
+### Book 2 Movement III: the ETA before the water, and May 9 (2026-12-10)
+
+**Resolved 2026-12-10 (R1 rulings 63-71; canon-editor):** E-14 to E-17 accepted and written into `bible/eta.md`: Dale's
+program as a method, M83 as dosed and the leash, May 9 as the ETA ran it, her cover's paper. § Not yet ruled is cleared.
+Rulings 63-67 change no canon file: her own lived age is the one number she cannot give (the program took the count;
+`voice/lamar-voice.md` drops "two hundred and forty-six", the lead's edit); she does not know how long the program took;
+Ch 6 owns the ring from the door on May 8 and Ch 20 owns why she was there; the autumn room is the Bruns' office; the
+yellow paper and the May document are one hand, Van Buuren's on Book 1's page, which Lamar learns in October is Hark's
+(Book 2 only).
+
+**Binds:** Book 2 Movement III chapters; Book 1 pages (p2/17:140-162, p2/19, p3/06:186-213) stand as written.
+
 ---
 
 ## Open

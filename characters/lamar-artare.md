@@ -1,7 +1,7 @@
 # Lamar Artare
 
 **Birth name:** Sylvie Shaman.
-**Born:** 1756 AD.
+**Born:** about 1767 AD (was 1756; moved so that a girl found in the Revolutionary War is a child and her body is fourteen in 1999 under M83 that slows but does not reverse; Book 2 ruling 62, CANON? for Chazz).
 **Traveler codename:** Lamar Artare (a.k.a. **Mar**; Clay's names for her are **Mar** and **Marmar**, and in
 Book 2 those are the only names she uses for herself; Chazz 2026-12-10).
 **Role today:** Clay's girlfriend of three years. Secretly an ETA
@@ -45,7 +45,7 @@ murder spree. (See `bible/macro.md`.)
 
 ## Real history
 
-- **1756 AD** — born **Sylvie Shaman**.
+- **About 1767 AD** — born **Sylvie Shaman** (was 1756; moved so that a girl found in the Revolutionary War is a child and her body is fourteen in 1999 under M83 that slows but does not reverse; Book 2 ruling 62, CANON? for Chazz).
 - Found by **Andrew Copeland** as an orphan during the **Revolutionary
   War**.
 - Tested. They saw abilities she could have if trained.

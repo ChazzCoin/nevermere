@@ -178,7 +178,7 @@ given a traveler codename. The full canonical list lives in
 - **#1 Francis Chap** (1453 AD Rome) → **Hark**
 - **#2 Dale Plackers** (2365 AD) → **Bishop** (later *Potent Bishop*)
 - **#3 Laurel Lay** (1264 AD Rome) → **Howl**
-- **#4 Sylvie Shaman** (1756 AD) → **Lamar Artare** (a.k.a. *Mar*)
+- **#4 Sylvie Shaman** (about 1767 AD (was 1756; moved so that a girl found in the Revolutionary War is a child and her body is fourteen in 1999 under M83 that slows but does not reverse; Book 2 ruling 62, CANON? for Chazz)) → **Lamar Artare** (a.k.a. *Mar*)
 - **#17 Brandon Lavoie** (1980 BC) → **Mr. Bruce**
 - **#19 Wazu Ozark** (328 AD) → **Oasii**
 
