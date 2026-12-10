@@ -4,15 +4,6 @@
 
 ---
 
-Joel.
-
-The last of the fifteenth. A man goes into a shop. I am going to give
-you the shop, and then I am going to go home and open a thing I have
-been carrying for eleven days, and then I am going to sleep, and so
-are you.
-
----
-
 Huron ran me back in the Brook's own boat, which I am not describing
 either, and put me on my dock at a quarter to four with the light
 already going out of the sky the way it goes in the third week of
@@ -37,8 +28,8 @@ I had been gone two hours with a man's voice in my head saying
 *where is she* and *good*, and I stood on my own dock and did not go
 up the bank to look at her, because if I went up I would not have
 come down, and Kennedy had her father at four. I am not going to
-explain the first half of that sentence. I am just going to keep
-writing it down until it explains itself.
+explain the first half of that sentence. I am going to keep writing
+it down until it explains itself.
 
 ---
 
@@ -66,11 +57,11 @@ on Sundays. He never needs it."
 
 Flat Rock Village.
 
-I have given you Melancholia Village, stone and blue at noon, and Five
-Points, a city with its chairs up. Flat Rock Village is neither. It is
-the one place on this water that looks like somewhere else: a street,
-Joel, an actual paved street, a quarter mile of it running up from the
-Village landing between shops with glass fronts, as though a town from
+Melancholia Village is stone and blue at noon. Five Points is a city
+with its chairs up. Flat Rock Village is neither. It is the one place
+on this water that looks like somewhere else: a street, an actual
+paved street, a quarter mile of it running up from the Village
+landing between shops with glass fronts, as though a town from
 the other side of the mountains had been set down on the Flat Rock
 shore and told to behave. On the third Sunday of December with
 Christmas ten days off every window on it was lit and the street had
@@ -118,16 +109,16 @@ window holding a cup he did not want, and his daughter beside me
 asking the only question, and I did the thing I do, which was
 nothing with my face, and said, "Wait."
 
-(Flag: *he doesn't drink coffee.* You can always tell from the small
-ones. Somebody told me that on a mountain, and I did not hear it
-until a girl said it to me in a doorway.)
+You can always tell from the small ones. Somebody had told me that
+on a mountain, and I did not hear it until a girl said it to me in a
+doorway.
 
 ---
 
 The figure.
 
-I am going to be careful here, because I did not see much, and what
-I did see I have been tempted since to see better than I did.
+I did not see much, and what I did see I have been tempted since to
+see better than I did.
 
 A man came up the street from the landing. Long coat. Hat. Nothing
 else I can give you with my hand on this notebook: not his height,
@@ -146,8 +137,8 @@ man in a hat stand beside a man in a window and speak for four
 minutes with neither of them looking at the other, the way two men
 talk who have done it before and do not need the faces, and then the
 man in the hat put one hand flat on the table beside the cup — flat,
-Joel, the way the old woman put hers on the deck at Mondamin, the
-way I put mine on the door — and lifted it, and went out, and up the
+the way the old woman put hers on the deck at Mondamin, the way I
+put mine on the door — and lifted it, and went out, and up the
 street past the top of it where the shops stop and the dark starts,
 and I did not send anyone after him, because I had three people and
 one of them was the daughter, and I would make that choice again.
@@ -159,8 +150,8 @@ Page said, very low, behind me, "I know the walk."
 "I don't know whose. I know the walk." She did not say more and I
 did not ask. A Pinker's eye is a Pinker's eye.
 
-(Flag: *the hand flat on the table.* Four of those now. Mondamin.
-The door. Sophie on Whitney's stone. A man in a hat.)
+Four hands flat on something now. Mondamin. The door. Sophie on
+Whitney's stone. A man in a hat.
 
 ---
 
@@ -169,9 +160,8 @@ cup he had not touched, and put his hat on, and came down the street
 toward us, toward the landing, and Kennedy went so still beside me
 that I put my hand on her arm without deciding to, and he went past
 our doorway close enough that I could have said his name, and he did
-not look at us, and he smelled — I am giving you this because it is
-what I have — of cold wool and the pipe tobacco he had not bought,
-and under it nothing. No coffee.
+not look at us, and he smelled of cold wool and the pipe tobacco he
+had not bought, and under it nothing. No coffee.
 
 He went four doors down. A clothier's. Men's. The kind with one good
 coat in the window on a form with no head and a brass rail inside
@@ -211,7 +201,7 @@ At six the clothier's lights went off.
 The window first: the coat on the form going from lit to a shape.
 Then the inside, the brass rail, the back. Then the wreath, which had
 a small light in it, out. The door did not open. The bell did not
-go. Nobody came out, Joel. Nobody came out before the lights and
+go. Nobody came out. Nobody came out before the lights and
 nobody came out after, and we stood in the doorway and watched a
 dark shop with a wreath on it for ten more minutes by Matt's watch,
 and nobody came out.
@@ -223,17 +213,16 @@ and said, "Nothing. No light. No back I can see from the front."
 
 There was an alley. Page and I went down it. Trash cans, a bicycle
 with no front wheel, a door with no handle on the outside, and I put
-my hand flat on it and it was cold, Joel, cold the way everything in
-this town is cold except the things that should not be, and I put my
-nose to the crack of it once and got nothing. Cold wood. Wet brick.
+my hand flat on it and it was cold, cold the way everything in this
+town is cold except the things that should not be, and I put my nose
+to the crack of it once and got nothing. Cold wood. Wet brick.
 No pipe tobacco. No wool.
 
 We went back round to the street. Kennedy had not moved.
 
 ---
 
-I am going to tell you what she did, and then I am going to stop,
-because it is hers.
+What she did next is hers, and I will not stay on it.
 
 She went across the street to the window of the clothier's, where
 Page had been, and she put both her hands flat on the glass, not
@@ -293,39 +282,35 @@ window and back on the chair. My father's leather school bag, the
 back pocket, behind the chemistry book, flat, with a grey rubber
 band on it doubled the long way.
 
-I have told you about my thumb under that band on the fourth. On the
-night of the fifteenth with Lamar in the ground and
+On the fourth my thumb had gone under that band and come away
+without it. On the night of the fifteenth with Lamar in the ground and
 Kennedy's father in a dark shop and a man in a chair saying *she was
 ours*, I sat on the edge of my bed and took the bag onto my knees and
 put my thumb under the band and this time it came off.
 
-Here is what I knew before I opened it that I had not known on the
-fourth, and it is the whole of why I could.
-
-The folder had come to me from the fifth man in the thing I built, the
-one who asked through Huron not to be met, the one whose name a boy
-from the Board had said on my boat on the second with no face to put
-to it, and on Friday, in a house I am not going to give you, I had
-been given the face. It was old, and it was the face of a man a legend
-on my dock says cannot leave this water, and he had sent me a folder
-about my girlfriend on the fourth, in my hand, and I had carried it
-unopened for eleven days.
-
-I knew whose it was. That is why I could open it.
+Here is what I knew that I had not known on the fourth, and it is
+the whole of why I could. The folder had come to me from the fifth
+man in the thing I built, the one who asked through Huron not to be
+met, the one whose name a boy from the Board had said on my boat on
+the second with no face to put to it. On Friday, in a house I am not
+going to give you, I had been given the face. It was old, and it was
+the face of a man a legend on my dock says cannot leave this water,
+and he had sent me a folder about my girlfriend on the fourth, in my
+hand, and I had carried it unopened for eleven days. I knew whose it
+was. That is why I could open it.
 
 ---
 
 Eleven pages. I counted.
 
-I am going to give you their shape, and I am going to be careful,
-because they are paper *about*, as I said on the fourth, and paper
-about is a thing I have learned this month to hold with two fingers.
+Paper *about*, the kind I had learned this month to hold with two
+fingers. This is their shape.
 
 A school record: Laurel Park, the fall of her first year, a transfer
 with a stamp on it from a place I will not write because I do not
 believe it. A boat: a little aluminum thing with a hand light clipped
 to the bow, registered in her name the June before, which I knew,
-Joel, which I had sat beside at the foot of a dam. A house, the one on
+which I had sat beside at the foot of a dam. A house, the one on
 the water I had run her home to a thousand times, leased that same
 June to a name that was not hers and was not anybody's. Money, in a
 Park account, opened that summer, enough and no more. The Junior
@@ -356,8 +341,6 @@ because Rule Number One does not permit a man to burn the part of
 the study he does not like. The band went back around the folder and
 the folder went back in the bag. Not this week.
 
-Here is what I had instead of a flag, and then I am going to sleep.
-
 She had tied up under my spillway in a boat registered in June in a
 name that began in June, and she had come up the stair cut in the
 face of the dam and sat down beside a boy she had been sent to look
@@ -373,10 +356,10 @@ and the only person who could tell me what the water said to her is
 in the ground up the Limerock under a stone I would not read, and
 there is no before.
 
-Goodnight, brother. Tomorrow there is a meeting across the water,
-and I am going to it, and I am going to tell you now, from where I
-sit, that I should not have gone alone. You will have it when it
-comes.
+Tomorrow there is a meeting across the water, and I am going to it,
+and I should not have gone alone.
+
+Goodnight.
 
 ---
 

@@ -4,13 +4,6 @@
 
 ---
 
-Joel.
-
-The Brook. I have been sitting with the pen over this page for an
-hour, and not because of the man. Because of where he was.
-
----
-
 I am not going to tell you where the Brook is.
 
 I have kept things from you before and told you I would come back to
@@ -61,20 +54,19 @@ I have turned that over more than anything the man said after. A
 grown man alone a quarter mile under a mountain, with the one door
 on this water that matters *open* in front of him and two boys
 behind him who had never held a prisoner in their lives, and he put
-his hands up and asked for me by my title.
-
-I did not understand it then. I am leaving it there.
+his hands up and asked for me by my title. I did not understand it
+then.
 
 ---
 
 The room has a chair.
 
-That is the thing to know about the Brook, and I will say it the way
-I would say it about the Interrogation Room at the Captive Mind,
-which I have been in four times in three years and hated all four:
-it is a room built around a chair, and you cannot stand in it
-without being on one side of the chair or the other. I have told you
-I say things well. In a room like that, saying things well is the
+That is the thing to know about the Brook, and I would say it the
+same way about the Interrogation Room at the Captive Mind, which I
+have been in four times in three years and hated all four: it is a
+room built around a chair, and you cannot stand in it without being
+on one side of the chair or the other. I say things well. In a room
+like that, saying things well is the
 whole weapon, and I know what I am when I pick it up.
 
 Huron was there. Of course he was. Evan. The twins against the wall,
@@ -86,9 +78,6 @@ coat open.
 And the man in the chair.
 
 ---
-
-I am going to give him to you plainly, because he gave himself to
-me plainly, and because I have promised not to improve things.
 
 Fifty, or near it. A good coat, dark, the kind the Board wears, with
 the collar turned down neat as though he had dressed for the chair.
@@ -119,8 +108,8 @@ was before you —"
 
 The Pinker looked at me a long time and then lifted his chin a
 quarter inch, which from a Pinker is a treaty. Nobody touched him
-again. I want that on the page before anything he said is on it. I
-have hated that room since, and I did not let anyone hit him. It is
+again. I have hated that room since, and I did not let anyone hit
+him. It is
 not much. It is what I have.
 
 ---
@@ -128,13 +117,11 @@ not much. It is what I have.
 "Oasii," he said, when I asked. "*Mister*, if you were raised that
 way. I hear you were."
 
-I am going to do with him what I did with the old man in the house
-on Friday, and with my own mouth on the Step. Not the transcript. I
-had him in that chair the better part of an hour, and most of it
+I had him in that chair the better part of an hour, and most of it
 was a boy asking the same question four ways and a man declining it
-four ways with the same patience. You need the lines that have come
-back to me since, in the order they have begun to recur, and what I
-did with each one, which was mostly nothing.
+four ways with the same patience. Not the transcript. Seven lines
+have come back to me since, in the order they began to recur, and
+what I did with each one, which was mostly nothing.
 
 ---
 
@@ -155,8 +142,8 @@ read them off my face like a date off a stone.
 
 "Then we can skip the part where I spell it," he said.
 
-(Flag: *he read it off my face.* Who else has been reading my face,
-Joel. I have been so proud of it.)
+He had read it off my face. Who else had been reading my face? I
+had been so proud of it.
 
 ---
 
@@ -171,17 +158,16 @@ in the fall with the wrong people in it. Nothing came up the lake.
 We've been on this water longer than your friend's legend has been
 telling it wrong at fires."
 
-I want to stop there, because I did.
+I stopped there.
 
-He knew about the fires. He knew about Pete. He knew that a boy on my
-dock stood up to tell a legend the way other men lay tile, and he
-knew the legend had the facts wrong, and there was exactly one
-person at that fire on the first of December who could have carried
-it to a man like this one.
+He knew about the fires. He knew about Pete, and he knew the legend
+had the facts wrong, and there was exactly one person at that fire
+on the first of December who could have carried it to a man like
+this one.
 
-I did not say her name in that room. You know whose fire it was and
-who was in a hood beside me, and you can do the arithmetic I did
-with my hands flat on the back of a chair.
+I did not say her name in that room. It was my fire, and she had sat
+beside me in a hood, and I did the arithmetic with my hands flat on
+the back of a chair.
 
 ---
 
@@ -201,9 +187,8 @@ watched me do it, and nodded, slowly, as though I had answered.
 *Good.* I have turned that word over for a week. A man tied to a
 chair asks me where the girl is that his people have been killing a
 city to find, and I do not tell him, and he says *good*, the way my
-father said it when I tied a knot right.
-
-(Flag: *good.* Boxed. I do not know what box it goes in.)
+father said it when I tied a knot right. I boxed it. I did not know
+what box it went in.
 
 ---
 
@@ -232,8 +217,6 @@ You're the president."
 
 The fifth.
 
-This is the one I came to this page for.
-
 I asked him why. Why these. Why a principal and a woman in her own
 kitchen and a girl who sang. I had said it
 at my own table on the fourth, in the chair at the end of the oak,
@@ -253,16 +236,15 @@ I did not answer. He did not need me to.
 "You told your table they weren't shopping for you," he said.
 "That was true. They were never shopping. They were *reading*."
 
-I am going to stop there, because that is where he stopped, and
-because I promised you what I had on the fifteenth and not what I have
-since. What I had was five names from a legend on my dock, and three
-of them with a stone in the ground, and a man in a chair telling me
+He stopped there. What I had on the fifteenth, and not what I have
+since, was five names from a legend on my dock, and three of them
+with a stone in the ground, and a man in a chair telling me
 the legend was a list, and I understood that I had been counting the
 dead by the week for seven weeks and they had been counting them by
 *name*.
 
-I did not understand what the list was *for*. I am not going to
-pretend I did. He did not say, and I asked, and he looked at me with
+I did not understand what the list was *for*. He did not say, and I
+asked, and he looked at me with
 something on his face that I did not have a word for in that room
 and will not put one on now, and said:
 
@@ -317,8 +299,8 @@ line who had just told me the woman I loved had been his for longer
 than she had been mine, and then he said he was sorry, and he said
 it like a man at a graveside, and I could not find the lie in it.
 
-I have told you about the one place on the hill where I cannot find
-the lie. Now there were two, and the second was in the mouth of the
+There was one place on the hill where I could not find the lie. Now
+there were two, and the second was in the mouth of the
 man who had sent her.
 
 I did not say anything to him. I stood at the wall and the twins
@@ -349,7 +331,7 @@ in a room after the room is quiet.
 
 I have heard it every night since. I am hearing it now.
 
-Goodnight, Joel. Flat Rock is next, and a man walking into a shop.
+Flat Rock is next, and a man walking into a shop.
 
 ---
 

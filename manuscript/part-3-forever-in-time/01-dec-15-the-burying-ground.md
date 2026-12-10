@@ -11,13 +11,10 @@ Joel.
 The third week.
 
 I read the third day again last night before I sat down to this.
-The dam. The hill. I am telling you that because you are going to
-hear it in the way I write her name this week, and I would rather
-you knew where the sound was coming from.
-
-I am not going to take any of it back. I said I would not and I am
-holding to it. But I am not the boy who wrote it, and I am done
-pretending for your comfort that I can get back into his coat.
+The dam. The hill. You are going to hear it in the way I write her
+name this week, and I would rather you knew where the sound was
+coming from. I am not taking any of it back. But I am not the boy
+who wrote it, and I am done pretending I can get back into his coat.
 
 ---
 
@@ -37,7 +34,7 @@ Pinker at my kitchen table, who thought I knew.
 So the fifteenth was the first funeral I have ever attended with my
 eyes open, and there were three of them.
 
-I asked you on the second where they take everybody, and on the
+I had asked on the second where they take everybody, and on the
 seventh, and again on the thirteenth. Here it is. You go up the
 Limerock past the school water and you keep going, past the last dock
 you have ever had a reason to tie at, and the willows give out, and
@@ -46,15 +43,10 @@ stone wall around it that is not *the* wall and is older than it has
 any right to be. I had passed it a thousand times in a boat and called
 it a field.
 
-That is the whole of Nevermere, Joel. You pass the answer a thousand
-times and call it a field.
+That is the whole of Nevermere. You pass the answer a thousand times
+and call it a field.
 
 ---
-
-I am not going to give you three funerals.
-
-I am going to give you the arithmetic, because the arithmetic is the
-chain and the rest is not.
 
 Three boxes. Three holes at the end of a row that already had new
 stones in it, cut Saturday by men I did not see, with the earth
@@ -89,10 +81,9 @@ the reason he had told it.
 Rachel stood on the slope without Pete. Her brother was already in
 the ground a row over, and she stood for Whitney and for Mrs. Smith
 with her arms crossed and nobody's arm around her. Pete was
-somewhere. I have told you that and I am going to keep telling you
-that until it is not true, and I am not going to tell you tonight
-how long it took, because the girl on the slope did not know, and
-neither did the boy beside her.
+somewhere. I am going to keep writing it that way until it stops
+being true. How long it took is not tonight's, because the girl on
+the slope did not know, and neither did the boy beside her.
 
 ---
 
@@ -103,7 +94,7 @@ Nobody stood for her.
 Hear that the way I heard it. Two boxes, and for each one a family
 in the front with their coats buttoned and their faces doing the
 thing, and the Park behind them in a crescent. And then the third
-box, and the front was *empty*, Joel. A square of trampled grass with
+box, and the front was *empty*. A square of trampled grass with
 nobody on it. No mother. No father. No aunt from away who had come
 in on the train. She had been on this water three and a half years
 and in my bed for three of them and there was not one grown person
@@ -121,8 +112,8 @@ loved for three years to a hole in the ground, and I did not help.
 
 The box was closed.
 
-I saw her fall on Friday. I have written that. I was pulled out of
-the room with her on the floor and I have not seen her face since,
+I saw her fall on Friday. I was pulled out of the room with her on
+the floor and I have not seen her face since,
 and on Sunday a box went by me at the height of six boys' shoulders
 with her in it, and the lid was down, and nobody said why, and I did
 not ask.
@@ -153,8 +144,6 @@ the way you find a word on a page you have already read. She had not
 moved. She had done something I do not have the mechanism to
 describe, and then undone it.
 
-(Flag: *my eye went past her. Twice.*)
-
 When the slope was ours she said, "Walk with me," and I flinched.
 Rachel had said it to me a week before in a dead boy's kitchen and
 it had meant the Bricks. Sophie said it on a slope of graves and it
@@ -179,21 +168,18 @@ Two dates under it.
 
 I am not going to write the second one. You know it.
 
-I am not going to write the first one either, and the why is the
-whole of this week. A week ago I would have put it down and
-underlined it, the way I underline dates, and started a column. On
-Sunday I stood in front of it and read it four times and did not
-believe it. I do not *know* that it is a lie. I know that I do not
-know that it is true. On the first of December those were the same
-sentence to me. On the fifteenth they were not, and the distance
-between them is what she did.
-
-Whatever the stone says, I am not carving it into this notebook too.
+I am not going to write the first one either. A week ago I would
+have put it down and underlined it, the way I underline dates, and
+started a column. On Sunday I read it four times and did not believe
+it. I do not *know* that it is a lie. I know that I do not know that
+it is true. On the first of December those were the same sentence to
+me. On the fifteenth they were not, and the distance between them is
+what she did. Whatever the stone says, I am not carving it into this
+notebook too.
 
 ---
 
-So here is the thing I came to the page to do, and I am going to do
-it once, to her, and then I am going to turn around.
+One thing, to her, and once. Then I turn around.
 
 You knew.
 
@@ -260,9 +246,8 @@ the second day of this notebook, and behind that one four more I did
 not stop at. I did not know their names in November. I know them
 now. I am not giving them to you. They have people.
 
-(Flag: *the row.* Three, and three, and one, and four. I had the
-number for every week since October and I had never once seen them
-in a line.)
+Three, and three, and one, and four. I had the number for every week
+since October and I had never once seen them in a line.
 
 ---
 
@@ -277,10 +262,9 @@ You can see it from everywhere. I did not look at it; I have looked
 at it enough for one notebook. She did. Once. A half-beat, going
 past Arcadia's stone, her head turning toward it and stopping and
 coming back, the way a boat checks on a line. Then she had her eyes
-on the grass again.
-
-(Flag: nothing. I am leaving the space again. I have left three
-spaces for her now and I am going to need a page for them.)
+on the grass again. I am not putting a word on that. It is the third
+space I have left for her in this notebook instead of a word, and I
+am going to need a page for them.
 
 ---
 
@@ -302,22 +286,16 @@ she did not say anything, and the air did the thing it does when it
 is the two of us and nobody else. Quieter. Not silent — the Limerock
 was going behind us and a man was still shoveling — but *quieter*,
 the way a room is quieter when somebody has turned off a thing you
-did not know was running. I have never had that with anyone. I had
-it with her at my parents' feet, and I knew it, and I did not know
-what it was.
+did not know was running.
 
-I did not say anything to them.
-
-I stood at my parents' graves with the ring they handed me on a chain
-against my chest, the first time I had ever stood there wearing it,
-and I did not say one word to them, out loud or in my head. Not *I
+I did not say anything to them. I stood at my parents' graves with
+the ring they handed me on a chain against my chest, the first time
+I had ever stood there wearing it, and I did not say one word to
+them, out loud or in my head. Not *I
 found the room*. Not the thing I have most wanted to say to them since
 Friday, which is *what did you know, and when were you going to tell
 me*. I was empty of all of it. There was nothing on the shelf. The
 shelf was gone.
-
-Here is what I had instead, and I am going to write it and not
-explain it, because I cannot.
 
 I wanted her hand.
 
@@ -331,8 +309,7 @@ way you want water.
 
 I do not know what that is, Joel. I am seventeen and I buried a girl
 on Sunday and I wanted another girl's hand before the earth was in.
-I am not going to make it better than it was or worse. I am writing
-it down because it was there and because you asked for all of it.
+I am not going to make it better than it was or worse.
 
 "Okay," she said behind me, after a long time. Not a question.
 
@@ -342,11 +319,7 @@ We went down to the boats.
 
 ---
 
-That is the ground, brother. The dock is next, and a boat coming in
-too fast, and I am going to need my hands steady for the room after
-that, so I am going to stop here and let them.
-
-Goodnight.
+That is the ground. The dock is next, and a boat coming in too fast.
 
 ---
 
