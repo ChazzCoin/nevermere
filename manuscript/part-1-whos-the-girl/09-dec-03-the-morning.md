@@ -8,38 +8,24 @@
 
 Joel.
 
-I have put this day off.
-
-I wrote the second day in one night and the first in three, and I
-have had this page open for most of a week now with nothing on it
-but the date. I want you to know that before we start. Not because
-the day was hard. Because it was not. It was the easiest day I have
-had in my life, and I have discovered that I do not know how to
-write an easy day for someone who is reading it to find out what
+I have put this day off. I have had this page open for most of a
+week with nothing on it but the date. Not because the day was hard.
+It was the easiest day I have had in my life, and I do not know how
+to write an easy day for someone who is reading to find out what
 went wrong.
 
-Nothing went wrong on Tuesday.
-
-That is the entry. That is the whole entry. We could stop here.
-
-We are not going to, because you did not come to this notebook for
-what went right, and because I have made you a promise about order,
-and because the day I am about to give you is the one I would hand
-you if you asked me what I was defending. I have said that about
-the channel. I am saying it again, larger. Tuesday is the whole
-case for the defense.
-
-So. Slowly. Let me try to earn it.
+Nothing went wrong on Tuesday. If you asked me what I was
+defending, this is the day I would hand you. I said that about the
+channel. Tuesday is the whole case for the defense.
 
 ---
 
 She woke me.
 
-I am not going to give you how. Some of it is hers, brother, and
-she is not here to say which, so I am going to err toward keeping
-all of it. What I will tell you is that I came up out of the only
-real sleep I had had since Saturday with her mouth at my ear, and
-the first full sentence I heard on the third of December was:
+How is hers, and she is not here to say which part, so I am keeping
+all of it. I came up out of the only real sleep I had had since
+Saturday with her mouth at my ear, and the first full sentence I
+heard on the third of December was:
 
 "We're not going."
 
@@ -47,8 +33,7 @@ the first full sentence I heard on the third of December was:
 
 "Anywhere. School. We're not going."
 
-I want you to understand what she was asking. I was the President
-of the Machine, the morning after six boys had stood in front of a
+I was the President of the Machine, the morning after six boys had stood in front of a
 door under a mountain and I had told them nobody speaks of it past
 the boathouse door. There was a curfew on the water. There was a train somewhere in the
 hills with men on it. A principal had been dead for a day and a
@@ -69,21 +54,15 @@ instead, where her fingers had been, and said, "Before it gets
 cold," and I let her have the sentence, because the room was warm
 and she was in it.
 
-(Flag: *I want it before.* I did not hear the gap then. I am writing
-the gap down now. I am not filling it.)
+I did not hear the gap then. I hear it now.
 
 ---
-
-I want to tell you about her in the morning, and I want to do it
-once, carefully. I have promised myself I would not make this
-notebook into the thing a boy writes about a girl. I am going to
-break that this morning, on purpose, and I am telling you when.
 
 She did not stretch. Everybody stretches. She came out of sleep the
 way she went into it, all at once and entirely, so that the woman
 with her fingers on my mouth was already the whole of her, no
 morning version to get past. She was up and across the room before
-I had my eyes open. She put the blinds up — *up*, Joel, after
+I had my eyes open. She put the blinds up — *up*, after
 closing them against the sun two mornings before — and the whole
 grey-gold weight of the canal came into the room at once and lay
 across the bed.
@@ -93,9 +72,6 @@ night and lay in the canal in long rotten islands, and the sun was
 coming through them from behind so that each one was lit at the
 edges, and she stood at the window in nothing with her arms folded
 and looked at it as though she were reading it.
-
-I am not going to put that plainer. I am leaving the method on the
-floor with my clothes and giving you the window.
 
 The light came off the water in that room the way it comes off
 nothing else — not down, *up*, off the glass, so that it lit her
@@ -145,36 +121,25 @@ I looked at where her finger had been.
 
 "It's the only one we've got."
 
-I want to flag that too. I am flagging it and I am not going to
-tell you what I think it means, because the boy at the table
-thought it meant *the only day we're skipping*, and he was
-reasonable to think so, and he kissed her over the chart.
+The boy at the table thought it meant *the only day we're
+skipping*, and he was reasonable to think so, and he kissed her
+over the chart.
 
 ---
 
-The boat.
-
-I want to be plain about this because I have told you the rule and
-I am not going to break it in the telling. Two of us means the Fon
-Brun. It does not matter that the Fon Brun is a stupid boat to run
-the Park's canals in, or that my father would have laughed to see
-her crawling the Limerock at idle two days in a row. The rule is
-the rule. You do not carry someone you love in a boat that is only
-big enough for your own mistakes.
-
-Lamar wanted the Fon Brun anyway. "Take the big one. I want the
-cabin." So we took the big one. I warmed her at the dock while
+Two of us means the Fon Brun, however my father would have laughed
+to see her crawling the Limerock at idle two days in a row. Lamar
+wanted her anyway. "Take the big one. I want the cabin." So we took
+the big one. I warmed her at the dock while
 Lamar stood on the stone with both hands around a mug and her
 breath going up, and the dinghy sat in the water beside us like a
 dog that knows it is not coming.
 
 ---
 
-And here, going out, is where I have to give you the house.
-
-I have been in it for every page of this notebook and I have not
-once told you what it is. That is not an accident. It is hard to
-describe a thing you have never stood outside of.
+Going out is the one place you see the house whole. It is hard to
+describe a thing you have never stood outside of, so here it is
+from the water.
 
 Hillside Manor.
 
@@ -184,12 +149,6 @@ of the bank with the two words on it, and under the words it says
 where a date would go, and there is no date.
 
 It is said to be the first home built in Laurel Park.
-
-I am going to do what I did with the wall, brother, and I am going
-to do it faster, because you know the move now and I do not want to
-wear it out on you.
-
-*The first home built in Laurel Park.*
 
 Built when? Nobody says. The Park has records going back further
 than any town this size has a right to, and the records do not have
@@ -210,17 +169,11 @@ outside and we owned the inside, and that a stranger can stand at
 the gate and read a brass plate about the house I learned to walk
 in.
 
-I used to think they loved old things.
-
-I am no longer sure what they loved.
-
-I am sure they knew more about that house than they ever told me,
-because I have been through every drawer in it since June and I
-have found the gloves and the trowels and a hundred photographs of
-mortar, and not one page that says *why this house*.
-
-(Flag: *why this house.* Under *1895*. Under *1908*. I am building
-a column.)
+I used to think they loved old things. I am no longer sure what
+they loved. I am sure they knew more about that house than they
+ever told me, because I have been through every drawer in it since
+June and I have found the gloves and the trowels and a hundred
+photographs of mortar, and not one page that says *why this house*.
 
 ---
 
@@ -243,19 +196,17 @@ canal in it.
 "It's just a house, Clay," she said. "Today it's just a house. Let
 it be a house for one day."
 
-I let it. I want that on the record. I turned the Fon Brun up the
+I let it. I turned the Fon Brun up the
 Limerock with Hillside Manor behind me doing whatever it does when
 I am not looking at it, and I let it be a house, and I was happy.
 
-I have not often written that word in here. I am writing it now.
-Hold it for me. I am going to need it back.
+I have not often written that word in here. I am going to need it
+back.
 
 ---
 
-That is the morning, Joel. The dam is next, and I have been afraid
-of the dam for a week.
-
-Goodnight, brother.
+That is the morning. The dam is next, and I have been afraid of the
+dam for a week.
 
 ---
 
