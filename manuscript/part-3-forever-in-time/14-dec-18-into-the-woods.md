@@ -192,7 +192,7 @@ hall and did not eat for an hour.
 
 Beds made up, Laila said, upstairs, fourteen. Fourteen. Laila had said
 on the shore that Ben said we would be more than thirteen, and I had
-said *we were* and she had said sit low, and someone  in this house
+said *we were* and she had said sit low, and someone in this house
 had already made the fourteenth bed.
 
 I turned round in the hall and looked at the thirteen coming in behind
