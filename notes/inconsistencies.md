@@ -1080,6 +1080,55 @@ himself** (`voice/register-arc.md`, Week 3 row). Ep 17's is on himself:
 degree, noted; **from Ep 18 on, it is hers.** Ep 16's Pete "last
 night" (ledger Q5) stays as drafted.
 
+### Sophie's name in Ep 7 (R1 §70, ledger Q118)
+
+**Decided:** Clay writes **"Sophie Laswell" once**, as the drunk said
+it (`27:222` area), and says so (`28:301-303`). `26:182` and `27:218`
+are recast to the shape, not the name (drafter's). *Sophie's name, Dec
+7-8 (R1 §37)* above holds: he has the name from Dec 7 and does not
+write it again until he knows what she is.
+
+### Ep 7 CANON? flags accepted (R1 §71)
+
+**Decided:** accepted as canon as drafted: **the Club look** (ledger
+Q113, `26:17`); **the pentagram seen** (Q114, `26:250`); **the walk
+form** (Q115, `27:9`); **the boathouse venue** (Q120, `28:31`). Shin
+heard the Board's fourth sentence **at home from Mr. Fisher** (Q119):
+one clause.
+
+### The golf-ball ritual (R1 §72)
+
+**Decided:** **Ep 6 (`22:160-262`) is the plant and binds**: Pete's
+late father's **seven-iron**, a custom **since freshman year**, **a
+mile and a quarter**. Ep 15 `p3/02:100-108` matches it. Refines the
+R1 §27 plant (*Week 3 research conflicts* above). No bible file
+records the ritual's details (`bible/macro.md`, `world.md`,
+`coherence.md` name it only), so no bible edit.
+
+### Ep 7 small fixes (R1 §73)
+
+**Decided:** Ron's earphones **since the eighth grade** (`06:82-84`),
+not ten years (`28:76-78`). `25:137` "never seen her sit still" yields
+to her minute on the rock (`24:134-147`). `28:130` the ring on the
+mirror is **past tense** (R1 §3, §40). Ledger Q125 counts reconciled
+(candles to heads, the brazier about thirty hours, sleeves after Flat
+Rock, one boy kneeling); **the Ball is the Board's own curfew
+exception**, one clause as Ep 6 has it (R1 §55). All prose, the
+drafter's.
+
+### Huron's Dec 13 source (R1 §74, Week 2 spine 12-B)
+
+**Decided:** **the Pinkers' public word that morning at the school
+dock**; Huron runs it as he ran McWaters on Dec 2. No new character.
+
+### Ep 18 and Oasii (R1 §75, ledger Q18)
+
+**Decided:** Oasii gives **the girls' location and Bishop's presence
+and nothing of the trap**: no "waits for Clay through his own door," no
+"the girl is bait" (19-D, R1 §27, is the reader's Dec 19 discovery).
+Pete's "Hear him" is **Dec 4** (Ep 4 `14:216`); Pete was gone Dec
+6-16. **The count of the dead includes Simone and Lovato.**
+
 ---
 
 ## Open
