@@ -860,6 +860,53 @@ Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Unit 15 block. Paths
 | Mr. Votolato, the Board, the Pinkertons | Not on the page | Dec 16 not mentioned; Mr. Votolato after 6:10 p.m. Dec 15 not mentioned (Kennedy silent about her father, `p3/09:56-60`, `p3/09:177`). Canon: reveal Dec 17 (spine) | — | FS-06; FS-87 | tentative |
 | Fake, Ron, Matt, Dev, Oasii's side | Not on the page | Fake and Ron hospital; Matt, Dev not mentioned | — | FS-04 | tentative |
 
+### Unit 17 — Ep 17, Tue Dec 17 (*Sophie!*)
+
+Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Unit 15 block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/10` to `p3/13`); Week 2 files `p2/NN:lines`; Week 1 files bare. Only what the prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page; "canon-side" means the spine or a character file, not a page. On the page: Clay all day; Sophie, Page, Rachel (until taken); Pete, Kennedy, Matt, the four Pinker brothers (Willason to the second wave), Mr. Taylor, Mr. Bruce, Mr. Fisher (to the second wave), Eve Laswell, two unnamed Royals, Huron; Mr. Votolato (the bow of the lead boat). Lamar (alive, canon-side), Hark, Bishop, Oasii, Andrew Copeland, Fake, Ron, Evan and the Machine's under-sixteens are not on the page in person.
+
+#### The girls after the hood: canon-side only
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Sophie, Rachel, Page, from the landing on | Not on the page. Clay saw them go "left, toward my room, toward the balcony, toward the way in" (`p3/13:201-202`) and no further (ruling 68). Canon-side: held by the ETA in the Brun house (`plot/part-3-week-spine.md:676-677`; the Dec 18 plan, Q18.1); the girls are the bait in the room Dec 19 (ruling 27, 19-D), the reader's Dec 19 discovery, not Clay's knowledge on Dec 17 | Hooded; Page's hand under a boot; Rachel carried; Sophie "did not fight" and "did not call my name". Who held them, who spoke to them, what they were told, whether Sophie spoke: not on the page. Whether Sophie wanted to be taken (the column: the washed wall, "I've done this before", "not surprise") is the Dec 21 telling's (FS-96); the page does not say | the ETA | FS-26; FS-96; FS-105 | tentative (canon-side only; the page ends at the left-hand hall) |
+| Sophie's bag | The floor of the Artare Suite (`p3/13:166-167`) | Left behind; what it holds, who finds it, when: not on the page | — | FS-18 | confirmed (the object); tentative (the rest) |
+
+#### Lamar and the staged death: canon-side only
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar, Tue Dec 17 | Not on the page. Canon: with Hark's people and Andrew Copeland (`characters/lamar-artare.md:93-103`) | Alive. Clay writes "she was in the ground" (`p3/13:227-228`) and "somebody else in that doorway" (`p3/10:239`); her hand on the passage steps (`p3/10:183-184`), her name on the door (`p3/11:60-62`), the fork (`p3/13:142-145`). Clay does not ask Pete whether he saw her (Ep 16). **Never on the page; Clay must not know** | Hark, Andrew (canon only) | FS-01; FS-81; FS-92 | tentative (canon only) |
+
+#### Hark, Bishop, Oasii, Andrew
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Hark ("the old man") | Not on the page; unplaced Dec 17 | "The old man said to." is Clay's reason for bringing the girl (`p3/11:153`); the iron ring at South Cove "worn to a shine by the old man's hand" (`p3/10:58-59`). Whether Hark knew the assault would come, whether his Pinkers' orders came from him ("the Pinkers had been told who she was before I had", `p3/11:51-52`), where he is when Willason dies: not on the page. Canon: Hark on the page Dec 20 (ruling 27, 20-C) | the Pinkers (canon) | FS-05; FS-89 | tentative |
+| Bishop, Oasii | Not on the page | Oasii at the Brook, not mentioned by name ("a man in a chair across the lake", `p3/11:224-225`); Bishop not mentioned. Canon: Oasii walks out Dec 19; Bishop dies Dec 19 (`bible/factions.md:275-278`); "the girls' location and Bishop's presence" are Oasii's Dec 18 (ruling 75; not on the Dec 17 page) | the ETA | FS-84 | tentative (canon only) |
+| Andrew Copeland | Not on the page, not named (ruling 10) | The source of Pete's "He said you'd have the ring" (`p3/13:218`): writer-side Andrew via Pete's ten days (ruling 39 is the name's arrival Dec 16, not tied to "he" on the page, ruling 68). Whether he is near the Brun house, whether he knew the assault: not on the page | Pete | FS-35; FS-91; FS-98 | tentative |
+| Pete, Dec 6 to Dec 16, again | Not on the page | What he learned about the cellar wall "and knew what to" (`p3/13:222-226`), when and from whom, whether he walked the passage before: not on the page | — | FS-91; FS-98 | tentative |
+
+#### The ETA, the assault and Mr. Votolato
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Mr. Votolato, Tue Dec 17 | The bow of the lead cove-side boat at the mouth of the Brun water, about 5:45 p.m. (`p3/12:204-214`); then off the page | "directing": hand flat, "holding the boats behind him *off*, waiting" (`p3/12:221-225`). Where he was between Dec 15's 6:10 p.m. (the clothier's) and Dec 17; whether he led the third wave; whether he went up to the house; whether he knew Kennedy was at the kitchen window: not on the page. Canon: with the ETA at the house (`plot/part-3-week-spine.md:676-677`); dies Dec 19 | the ETA | FS-06; FS-63; FS-87 | tentative (canon: with the ETA) |
+| The ETA's boats and the landing party | Limerock mouth (six hulls); the cove side (more); the pines "a hundred yards up the cove"; the Snyder bank; the landing | "somebody had drawn my house on a piece of paper" (`p3/12:21-23`); two waves (the first, the pause, the second), a third by land after full dark (`p3/13:16-37`); men up the 1908 balcony and through Clay's bedroom door (`p3/13:94-102`). Who drew the plan, who told them the bank and the balcony, how many boats, how many men, how many dead (one dead attacker on the gravel and one over the side of the third boat on the page), where the boats went after: not on the page | Mr. Votolato, the men in dark coats with the letters | FS-101; FS-99; FS-104 | tentative |
+| The dead attacker | The boathouse gravel (`p3/12:87-112`) | "Thirty. A jaw ... nobody." Left face up where Huron turned him with his boot. Whether the ETA retrieved the body, whether the Park's dead count includes him: not on the page | — | FS-104 | confirmed (left on the gravel); tentative (the rest) |
+| The ETA, Tue night | Clay's house (canon-side) | The house held after the thirteen go through the wall; what they find (two bodies, the kitchen, the front room's furniture down, the cellar wall shut); whether they find the passage; whether they take the Fon Brun, the Board launch, the three unknown boats; who sits with the girls: not on the page | the girls (canon) | FS-98; FS-96 | tentative |
+
+#### The Machine, the Captive Mind's Bunker and the cast not on the page
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The Captive Mind's under-sixteens, Shin Fisher | The Bunker "under the bunks" at the Captive Mind house (`p3/11:173-189`), from Tue Dec 17 | Ordered below by Clay's sentence "Open it. Shin has the key. Everyone under sixteen. Huron sends the word." Who went, how many, whether Shin was told Mr. Fisher is dead (Shin is not his kin, ruling 25), what the Bunker holds, who guards it after the ETA's wave: not on the page | Huron (the word) | FS-98 (the bunker's own passage is the house's, not this one); ruling 27 | tentative |
+| Evan Stone, the twins (Kango and Kongo), the Machine's other members | Not on the page | Not mentioned. The Dec 16 meeting at the Walk's second place did not happen with Clay; Evan's Dec 16-17 whereabouts: not on the page | — | FS-58; FS-33 | tentative |
+| Fake, Ron | Hospital (canon-side) | Not mentioned | — | FS-04 | tentative |
+| Mr. Taylor, Mr. Bruce, the two unknown Royals, Eve Laswell, Huron, Juztin, Roytoy, Tinanthony, Matt, Kennedy | The passage behind the cellar wall, from about 6:30 p.m. (`p3/13:240-255`) | Walk the passage "in the dark" with Pete and Clay (`p3/13:317-319`). What they say, how long it takes, where they come out, whether any are hurt, whether anyone talks about the girls: withheld to Dec 19 ("you will have it then", `p3/13:288-290`) and Dec 18's account | Pete, Clay | FS-98 | tentative |
+| The Board, the Pinkertons, the schools' superintendent's office | Not on the page | Mr. Fisher, the Board's president since the twelfth, is dead in a private house; whether the Board knows Tue night, who becomes president: not on the page. The Board launch (grey, canopy down, `p3/11:20-22`) tied at Clay's dock all day: whose crew, where it goes: not on the page | the Pinkertons (Ep 12) | FS-07; FS-69 | tentative |
+| Eve Laswell, before Dec 17 | Not on the page | Where she was at seven that morning, how she came to be at Clay's table "because a girl was coming" (`p3/11:123-128`), who told her; whether she told Sophie she would be there: not on the page. The sheet: Q17.2 (a), unexplained | the Royals | FS-30; FS-100 | tentative |
+| The Royals (Mr. Fisher, Mr. Bruce, the woman, the Flat Rock man, Eve) | Not on the page before the table | Who they are beyond the five and who called them; whether they have a standing and a name ("the Royals" as a word given in Clay's parents' hand, `p3/11:115-121`); spine THIN. Writer-side: the Sacred Society's adult network (`bible/factions.md:240-247`) | — | FS-66; FS-73 | tentative |
+
 ---
 
 ## Off-page arcs

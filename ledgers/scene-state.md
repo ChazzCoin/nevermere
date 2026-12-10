@@ -3227,6 +3227,190 @@ Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Ep 15 block. Paths a
 - **Whitney Taylor:** "Whitney under the clay since yesterday" (`p3/09:39`). **Mr. Fisher:** "the way Mr. Fisher read names on a slope" (`p3/06:93`). **Vance:** "the way Vance had said" (`p3/05:183`). **Clay's father:** the rule, the bag, "the place my father cut for the spare line" (`p3/05:205`); "Not my father's hand" (`p3/05:228`); "my father's rule" (`p3/06:115`).
 - **Not on the page and not mentioned:** Mr. Votolato, Matt Smith, Fake Wittle, Ron Zanaty, Evan Stone, Eve Laswell, Dev Lavoie, Kango and Kongo, Mrs. Votolato, Graham Canova.
 
+## Ep 17 — Tue Dec 17 (end of day; last scene 13-dec-17-the-passage)
+
+Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Ep 15 block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/10` to `p3/13`); Week 2 files are cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Line numbers are the current text after the #55 reopen (ruling 94 Ep 17), the ruling 96 rider, ruling 93 N1, ruling 68 and the #119 read-through; two CANON? comments remain (`p3/10:151`, `p3/11:42`). Each character as of their last scene that day, on-page only; nothing is projected into Dec 18. On the page: Clay all day; Sophie (the hill, the house, the landing); Page, Rachel, Pete, Kennedy, Matt; the four Pinker brothers (Juztin, Roytoy, Tinanthony; Willason until the second wave); Mr. Taylor, Mr. Bruce, Mr. Fisher (until the second wave), Eve Laswell, two unnamed Royals, Huron; Mr. Votolato (the bow of the lead boat, one beat). Seventeen character blocks carry state (Clay, Sophie, Page, Rachel, Pete, Kennedy, Matt, Eve, Mr. Fisher, Willason, Juztin, Roytoy, Tinanthony, Mr. Bruce, Mr. Taylor, Huron, Mr. Votolato); walk-ons are grouped; one "Mentioned only" block follows (nineteen blocks in all). Recorded as shown, not as the spine plans.
+
+### Clay Brun — as of Ep 17 / Scene 4 (inside the passage behind the Brun cellar's back wall, the wall shut behind him, his hand flat on the inside of it; the ring in his fist)
+
+- **Location:** In the passage behind the cellar wall of the Brun house, "my father's stone, and it was shut" (`p3/13:280-283`), thirteen in all with him; the house above him breached. Earlier the same day: his dock at five; South Cove; Sophie's room on the rock; the Fon Brun; the dock, the dining room, the front room, the kitchen, the cove-side kitchen window; the fourth step of the stairs; the cellar. The passage's route and mouth are withheld to Dec 19 (`p3/13:287-290`).
+- **Emotional state:** The vow unpaid: "she was the cost I had said *all* about, and I had not paid it" (`p3/13:265-267`); "I was so fucking *proud* of the speech" (`p3/13:306-307`); stopped in the wall "and it is not courage" (`p3/13:261`); Sophie admitted at the hill: "I was *glad*" (`p3/10:237`); "I have not decided what that means" of "She did not call my name" (`p3/13:314`); two sentences shelved unopened ("he said you'd have the ring", "that's what this is for", `p3/13:277-278`); the Kennedy kitchen "exactly as it was" (`p3/12:275-276`); the plan-sentence caught (`p3/10:207-210`); "I did not feel anything about that, and I am recording that I did not" of a man gone over the side (`p3/12:62-64`).
+- **Physical state:** No sleep: "That is three nights" at five a.m. (`p3/10:22`), and the page shows him asleep nowhere after it; cut at the corner of the mouth, "the side of the head" marked, "my face the colors it was" (`p3/10:86`, `p3/10:98-102`); needles on his coat (`p3/10:85`); his father's boots, a size too big, from the boathouse (`p3/10:25-26`); **no weapon**: he "had refused the thing Pete had tried to give me that morning" (`p3/13:129-131`); the ring on its chain out from under his shirt and "warm in my fist" (`p3/13:230`, `p3/13:308-309`); Pete's hand pulled him down four steps by the coat (`p3/13:199-201`). No new injury on the page.
+- **Knowledge update:** see ledgers/knowledge.md, K-1217-00 to K-1217-66. New: Votolato is ETA, by sight; the three letters written on the ETA's coats; Sophie, Rachel and Page taken, and why all three; Willason and Fisher dead; the house can be come at from the Snyder bank and the balcony; the cellar wall opens to the ring and Pete knew it would; Pete says "the other side". Not known: where the girls are taken; who told the ETA the bank; who "he" is; where the passage goes; that Lamar lives; Melancholia; the ark; who he is.
+- **Pending decision:** The girls: "You get her from the other side" (`p3/13:274-275`); "I am going to find out tomorrow where a passage goes" (`p3/13:317-319`, a Nov-2003 line); the two shelved sentences; what Sophie's look meant; the column.
+- **Plans:** None stated beyond tomorrow's passage (Nov 2003 vantage); "I went back in by it two days later" (`p3/13:288-289`).
+- **Open with:** Sophie: "You came yourself."; two fingers at his mouth; her hand back for his on the steep path; the long look; "She did not call my name." Pete: "Cellar."; "Clay." (twice); "Ring."; "That's what this is for." Kennedy: the kitchen door; "I am leaving the kitchen exactly as it was." Page: "You're going up the hill."; "Then I'm in the boat"; "I have not asked her" (Willason's name). Eve: "Sit down. You look like a boy who hasn't slept in three days and is about to make a speech." Rachel: stood still at the dock. Matt: "he did not touch her, because he had learned what I had learned about the one thing."
+- **Notes:** Nose beat rendered: the wall "smelling of nothing" (`p3/10:66`, `p3/10:190`), wet slate (`p3/10:129-130`), lavender before Eve's face (`p3/11:148`), "stone and iron and the dark" (`p3/13:237-238`). Counts: three nights, "twelve hours", "Two", thirteen, "four steps". The day's one cuss, on himself, `p3/13:306` (ruling 69). Opens every scene "Joel."; closes "Goodnight, brother." (`p3/10:250`), "Goodnight, Joel. Hold Willason on the bank." (`p3/11:306`), "Goodnight." (`p3/12:285`), "Goodnight, brother." (`p3/13:317`). Flags drawn: *she washed the wall*; *the aunt at my mother's table, unexplained*; *she was checking*; *both ways at once. Somebody drew the house.*; *three letters on a chest*; *(Flag: nothing.)* for Votolato; *they knew the bank*. Vantage: Nov 2003, "eleven months" (`p3/12:273`), after Dec 20 (`p3/12:242`).
+
+### Sophie Laswell — as of Ep 17 / Scene 4 (taken: hooded, held by the arm by a man in a dark coat on the landing at the Artare Suite door; last seen going left down the hall toward Clay's room and the balcony)
+
+- **Location:** Last seen "three hoods going left, toward my room, toward the balcony, toward the way in" (`p3/13:201-202`); taken "Out of the room with Lamar's name on it, down the left-hand hall, toward my room and the balcony ... That is as far as I saw them go" (`p3/13:296-300`). Where to: not seen (ruling 68). Her bag is on the floor of the Artare Suite behind where she stood (`p3/13:166-167`). Earlier: her house on the rock above South Cove (fog, the lamp, the washed wall); the Fon Brun's cabin doorway; the Brun dock; the bottom step of the front-room stairs at noon; the kitchen door at three; the Suite.
+- **Emotional state:** Gave nothing: "her face was the face, the one that gives you nothing" (`p3/10:163-164`); "All right." (`p3/10:164`, `p3/11:59`); at the Suite door, "not surprise ... the face of a girl watching a boy see a thing she had already seen" (`p3/13:183-185`); no word, no call. At the hill she said "I've done this before." to the cove (`p3/10:228`).
+- **Physical state:** Dark coat buttoned to the chin all day "as it had been at six that morning on a mountain" (`p3/13:163-165`); hair up, boots on (`p3/10:83-84`); a small bag, left behind; **hooded**; held by the arm by one man; "did not fight"; no injury shown; "a small girl on a step" (`p3/11:231-233`). Hands at her sides (`p3/13:167`).
+- **Knowledge update:** none on the page (Clay's eye only). Writer-side: she "knows what she is to them" (spine). She asked "Where's your boat ... The other one." (`p3/11:277-282`).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "You came yourself."; "The bag's packed."; "You ask once."; the half-beat given to her own house; "At all costs." (she nodded once, *checking*); the long look; no name called. Rachel: "You're in the east room. With me." Page: "Morning." / "Morning, Page." Eve: "my niece".
+- **Notes:** Quirks shown: the half-beat at the wall (withheld on the path, `p3/10:189-195`; given to the house, `p3/10:221-222`); hand flat on stone (`p3/10:157-159`); the long look (`p3/11:237`, `p3/13:175-178`); "All right"; coat buttoned to the chin; her question about "the other" boat; the washed chalk wall (`p3/10:118-127`); the lamp off (`p3/10:166-171`). Cuss: none.
+
+### Page Pinker — as of Ep 17 / Scene 4 (taken: hooded; down under two men on the floor of the right-hand hall, a boot on her open hand)
+
+- **Location:** Last seen on "the floor of the right-hand hall" with a man's boot on her open hand (`p3/13:203-204`); then taken, hooded, with Rachel and Sophie, "toward my room and the balcony" (`p3/13:187-202`, `p3/13:296-300`). Earlier: the Brun dock and the Fon Brun (the hill), the bow of the boat at the landing, the dock beside Clay at 4:15, the bank (her brother Willason), the foot of the stairs at noon, the upstairs, the right-hand hall door.
+- **Emotional state:** Silent on Willason: "she did not say one word, and she has not said his name to me since, and I have not asked her to" (`p3/12:148-151`); "That one shouldn't be on the water." (`p3/11:302`); "They've started." (`p3/11:24`); on the landing, "no sound at all" (`p3/13:154`).
+- **Physical state:** Coat buttoned to the throat (`p3/10:30`); "her hand out of her coat at last", used what was in it (`p3/13:150-152`); down under two men; "a man's boot on Page's hand where it had gone open" (`p3/13:203-204`); hooded; no wound shown.
+- **Knowledge update:** none on the page (she knew Sophie's move; Willason's death witnessed, `p3/12:144-148`).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "You're going up the hill." / "Then I'm in the boat."; "Inside."; she "did not run" to her brother (`p3/12:144`). Willason: her brother, her hands on his legs. Sophie: "Morning, Page."
+- **Notes:** She "plays guard" (`p3/13:114-116`): "Page had gone up after Willason" (`p3/13:112-114`; ruling 94 Ep 17 (2)); never runs (`p3/12:144-145`); looks "a long time" (`p3/10:40-44`). She is Willason's sister (`p3/12:144-146`, "her brother's legs"; ruling 26's one brother).
+
+### Rachel Snyder — as of Ep 17 / Scene 4 (taken: hooded, carried off her feet by a man's arm out of the Artare Suite door)
+
+- **Location:** Last "coming out of the door at a run ... *through* it, and a man's arm, and her feet off the floor" on the landing (`p3/13:156-159`); taken hooded left down the hall toward Clay's room and the balcony (`p3/13:187-202`). Earlier: the top of the Brun dock (took Sophie's bag), the front room at noon (walking "two steps and back"), upstairs with Sophie (the Artare Suite).
+- **Emotional state:** "who does not stand still, stood still" at the dock (`p3/11:56-57`); "Rachel Snyder who will not be talked over making a sound I am not going to write" (`p3/13:157-159`).
+- **Physical state:** Feet off the floor; carried; boots on (`p3/13:123`); hooded; no wound shown.
+- **Knowledge update:** none on the page.
+- **Pending decision:** None stated.
+- **Plans:** Claimed the east room for Sophie, "With me" (`p3/11:58-59`); the plan was the girls down "on Pete's word" (`p3/13:117-118`).
+- **Open with:** Sophie: "You're in the east room. With me." Pete: not on the page together (the Ep 16 yard that closed; the Suite). Clay: "Rachel, who does not stand still, stood still."
+- **Notes:** Quirks: does not stand still (stands still once, `p3/11:56-57`); walks "the only space the furniture had left her" (`p3/11:206-207`); "comes down a stair" as her way (`p3/13:156-157`); her "Arcadia" on Dec 1 is the model for Juztin's "Willason" (`p3/12:123-126`). The room: the Artare Suite ("the east room with Lamar's name painted on the door").
+
+### Pete Mart — as of Ep 17 / Scene 4 (in the passage behind the cellar wall; he spoke to Clay "very low" from the other side of the opening)
+
+- **Location:** The passage behind the cellar's back wall, "in the dark on the other side" (`p3/13:271-272`), with eleven others and Clay. Earlier: the front room (furniture moved), the cove door (the table on its side), the kitchen door behind Clay at the arming, the stairs below Clay with his hand in Clay's coat, the cellar.
+- **Emotional state:** "Hear him" low at the vow (`p3/11:247-248`); "looking at the room the way he used to look at a field before a game" (`p3/11:99-100`); "Cellar." (`p3/13:45`); "Clay." twice (`p3/13:195-199`); "*Go*." (`p3/13:238`); "very low, so the others would not hear it" (`p3/13:272-273`); did not say no to Kennedy's hand (`p3/12:268-269`).
+- **Physical state:** A "thing" he was loading (`p3/11:98-99`); "his hands empty for once" at noon (`p3/11:204`); backing from the cove door "a yard at a time" (`p3/13:89-92`); no injury noted; the coat Clay does not know is not mentioned today.
+- **Knowledge update:** On the page he knows the wall opens to the ring and that Clay wears it ("He said you'd have the ring", `p3/13:218`); he gave everyone a place (`p3/11:256-259`). "he" is unnamed (ruling 68).
+- **Pending decision:** The girls: "You get her from the other side. That's what this is for." (`p3/13:274-275`).
+- **Plans:** "That's what this is for." (the passage, the other side).
+- **Open with:** Clay: "Cellar."; held him on the stairs (twice: holding, then pulling); "Ring."; "I did not ask who." Kennedy: gave her one. Matt: looked at him before giving it. Rachel, Sophie, Page: not on the page with him.
+- **Notes:** "one-word commands" (`p3/13:45`, `p3/13:238`); "Your mother'd kill me." / "Good. Means she'd've been here." (`p3/11:100-102`); weapons unnamed ("a thing", "one"). Cuss: none.
+
+### Kennedy Votolato — as of Ep 17 / Scene 4 (in the passage behind the cellar wall, Matt's hand on her arm, a weapon in her other hand, hair out of her mouth)
+
+- **Location:** The passage behind the cellar wall; "Kennedy going without being pulled, with the thing in her hand and her eyes on the stair above us and the hair out of her mouth" (`p3/13:245-247`). Earlier: the kitchen (coffee), the stairs at noon, the cove-side kitchen window at a quarter to six (`p3/12:204`).
+- **Emotional state:** "Still. Kennedy does not stand still." (`p3/12:200-201`); "She did not make a sound" (`p3/12:245`); flat to the glass: "Okay." (`p3/12:255-258`); "Give me one." (`p3/12:265`); "her face doing nothing" (`p3/13:75`). She does not say "Daddy" (`p3/12:252-254`).
+- **Physical state:** Sophomore; in Rachel's sweater "still" (`p3/11:87`); hair taken out of her mouth with two fingers and "did not put it back for two days, not once" (`p3/12:236-243`; ruling 93 N1); a weapon Pete gave her; by Matt's hand on her arm; no injury.
+- **Knowledge update:** She saw her father in the bow of a boat, bareheaded, three letters on his chest (`p3/12:210-227`). "Okay": it is decided.
+- **Pending decision:** The word is decided; what follows is not on the page ("Once it's confirmed: kill him", `characters/kennedy-votolato.md:27-28`, not on the page).
+- **Plans:** None stated.
+- **Open with:** Matt: beside her, not touching. Pete: "Give me one." Clay: "I am leaving the kitchen exactly as it was." Mr. Votolato: the boat, the glass.
+- **Notes:** Quirk: hair in her mouth at noon (`p3/11:205-206`) and at the window (`p3/12:194`), out from `p3/12:236` on; "a sophomore" (`p3/12:248`). Cuss: none.
+
+### Matt Smith — as of Ep 17 / Scene 4 (in the passage behind the cellar wall, Kennedy by the arm)
+
+- **Location:** The passage; "Matt, with Kennedy by the arm" (`p3/13:245-246`). Earlier: the kitchen beside Kennedy; on one knee in the kitchen in the first wave; the stairs at noon.
+- **Emotional state:** "not touching her" (`p3/11:90`); "he did not touch her, because he had learned what I had learned about the one thing" (`p3/12:245-247`); looked at Pete across the kitchen before giving her one (`p3/12:266-267`).
+- **Physical state:** "bald head bare and no coat and the cold coming in through the broken cove window across him like water, not shivering" (`p3/12:71-73`); long pants (`p3/11:89`); a weapon Pete gave him, "held the way Pete had shown him in an afternoon" (`p3/12:70-71`). "Matt Smith who had buried his mother on Sunday" (`p3/12:69`).
+- **Knowledge update:** He saw Kennedy's father in the boat with her.
+- **Pending decision:** None stated. **Plans:** None stated.
+- **Open with:** Kennedy: at her side. Pete: the looked-at permission. Clay: the kitchen.
+- **Notes:** Cuss: none. His mother's death (Mrs. Smith) is the third funeral of Sunday.
+
+### Eve Laswell — as of Ep 17 / Scene 4 (in the passage behind the cellar wall; went in, looking at the opened wall "the way you look at a door in your own house", and did not look at Clay)
+
+- **Location:** The passage. "Eve Laswell, walking, who looked at the opened wall as she went into it the way you look at a door in your own house, and did not look at me." (`p3/13:241-243`). Earlier: at the end of Clay's mother's table in her chair; the dining room after Fisher; the hall at the foot of the stairs.
+- **Emotional state:** Dry, "amused in the way a person is amused who has read the last page" (`p3/11:142-144`); proud at the vow, "Not of me. I do not know of whom" (`p3/11:252-253`); face "doing nothing" over Fisher (`p3/12:175`); "Not yet." to nobody, looking up the stairs toward the right-hand hall (`p3/13:80-84`).
+- **Physical state:** Glasses pushed up in her hair, then folded in her hand through the day (`p3/11:155-156`, `p3/12:174`, `p3/13:79`); one hand flat on the table's wood after Fisher (`p3/12:174-175`); no injury.
+- **Knowledge update:** none on the page; "He read the names on Sunday." (`p3/12:176`); "You've brought my niece into a war." (`p3/11:150-151`).
+- **Pending decision:** None stated. **Plans:** None stated.
+- **Open with:** Clay: "Mr. Brun."; "Sit down."; "The old man said to." Sophie: "my niece". Fisher: "He read the names on Sunday."
+- **Notes:** The glasses in/out of her hair; lavender "before I had her face" (`p3/11:148`); not placed in the taking on the page. "Not yet" is not explained (Q17.2 (a); the sheet's open question 8).
+
+### Mr. Fisher — as of Ep 17 / Scene 3 (DEAD on the floor of the dining room under the cove window; left)
+
+- **Location:** On the dining-room floor under the cove window "with the glass over him", the Flat Rock man kneeling beside him (`p3/12:164-171`); left in the house.
+- **Emotional state:** (alive, earlier) stood when Clay came into the dining room, "I do not know why he stood up" (`p3/11:130-132`).
+- **Physical state:** **Dead**; a pistol "I did not know he owned" (`p3/12:166-167`); "breathes through his mouth" (alive, `p3/11:130-131`; `p3/12:165`); no wound described.
+- **Knowledge update:** none. "had read three names on a slope on Sunday" (`p3/11:131-132`).
+- **Pending decision:** None (dead). **Plans:** None (dead).
+- **Open with:** Clay: he stood up when Clay entered. Eve: "He read the names on Sunday." Mr. Bruce: told Clay.
+- **Notes:** The Board's president "since the twelfth" (`p3/11:130`; Q169, ruling 96); ruling 25 (a Mr. Fisher, not Shin Fisher); ruling 90 (second dead). Buried Dec 20 (spine; not on the page).
+
+### Willason Pinker — as of Ep 17 / Scene 3 (DEAD on the floor of the boathouse slip, eyes closed by Juztin; left)
+
+- **Location:** "on the floor of the slip where the dinghy should have been" (`p3/12:147`); left in the boathouse. Earlier: the bank at the landing, the end of the dock with Juztin.
+- **Emotional state:** (alive) "a face like a man checking the weather" (`p3/11:38-39`); nodded to Clay; "went back to looking at the mouth of the water" (`p3/11:40`).
+- **Physical state:** **Dead**: "Willason's weather face turned up to the sky with the weather gone out of it" (`p3/12:139-140`); "his boots going over the courses of my great-grandfather's stone" (`p3/12:140-142`); coat open before, held by Juztin by its front after; eyes closed with Juztin's thumb (`p3/12:148`). The wound is not seen.
+- **Knowledge update:** none. **Pending decision:** None. **Plans:** None.
+- **Open with:** Juztin: "*Willason.*"; Page: took his legs. Clay: "I had never spoken to him." (`p3/11:39-40`); "I want you to hold Willason on the bank."
+- **Notes:** The brother "who looks the most like their father" (`p3/11:37-38`; CANON? `p3/11:42`). Seen once before, on the Dec 13 slab (`p3/11:33-37`; Ep 13 `p2/21:98-106`). Ruling 26: the one named brother; ruling 90: first dead. Buried Dec 20 (spine).
+
+### Juztin Pinker — as of Ep 17 / Scene 4 (in the passage behind the cellar wall; looked back toward the slip where his brother lay)
+
+- **Location:** The passage. "Juztin, who came down the stair and stopped and looked back up it, toward the boathouse, toward the slip where his brother was on the floor, and Pete said his name, once, and Juztin came." (`p3/13:251-253`).
+- **Emotional state:** Said "*Willason*" once, "not loud" (`p3/12:123-128`); "with his own weapon slung and his back to the water and the light from the lead boat finding him and him not caring" (`p3/12:137-139`); looked back (`p3/13:251-253`).
+- **Physical state:** Dragged the dead attacker by the collar and Willason by the front of the coat (`p3/12:87-92`, `p3/12:135-139`); closed his brother's eyes "with his thumb" (`p3/12:148`); no injury noted.
+- **Knowledge update:** none. **Pending decision:** His brother left in the slip. **Plans:** None stated.
+- **Open with:** Willason: "his brother"; Page: laid him in the slip. Pete: said his name once. Clay: the escort ("Juztin took her up", `p3/10:36`).
+- **Notes:** On the dock end with Willason "like the men in the dock-fire legend" (`p3/12:34-38`). Cuss: none.
+
+### Roytoy Pinker — as of Ep 17 / Scene 4 (in the passage behind the cellar wall, through first, backward, firing up the cellar stair)
+
+- **Location:** The passage, "Roytoy and Tinanthony first, backward, firing up the cellar stair" (`p3/13:240-241`). Earlier: the kitchen corner (the first wave), the bank (the third wave's first word, `p3/13:35-36`).
+- **Emotional state:** None shown. **Physical state:** Armed (a weapon from Pete, `p3/12:68-69`; the thing in hand); no injury noted.
+- **Knowledge update:** "saying a word up the side of the house" (`p3/13:35-37`). **Pending decision / Plans:** None stated.
+- **Open with:** Tinanthony: at the kitchen corner and through the wall first.
+- **Notes:** Named by Clay only in the list (`p3/12:68`, `p3/13:35`, `p3/13:240`). His brother Willason is dead.
+
+### Tinanthony Pinker — as of Ep 17 / Scene 4 (in the passage behind the cellar wall, through first with Roytoy)
+
+- **Location:** The passage (`p3/13:240-241`). Earlier: the kitchen corner (`p3/12:68`), "back through the house firing behind them" (`p3/13:72-73`).
+- **Emotional state:** None shown. **Physical state:** Armed; no injury noted.
+- **Knowledge update / Pending decision / Plans:** none on the page.
+- **Open with:** Roytoy.
+- **Notes:** The young one; his brother Willason is dead.
+
+### Mr. Bruce — as of Ep 17 / Scene 4 (in the passage behind the cellar wall, with the two unknown Royals)
+
+- **Location:** The passage: "Mr. Bruce with the two I did not know" (`p3/13:241`). Earlier: the dining room (the Bunker proposal; the door of the dining room after Fisher fell).
+- **Emotional state:** "with the assembly face gone off him at last" (`p3/12:161-162`); "the assembly face" at the table (`p3/11:134`).
+- **Physical state:** No injury noted; a weapon not mentioned today (the Ep 16 pistol is not shown).
+- **Knowledge update:** On the page he told Clay what happened to Fisher (`p3/12:160-162`). "who had had the key" (`p3/11:134`).
+- **Pending decision:** The Captive Mind's Bunker: proposed (`p3/11:173-175`). **Plans:** None stated.
+- **Open with:** Clay: "Open it." Eve: through the wall after. Fisher: told Clay of his death.
+- **Notes:** Writer-side: a traveler (`characters/supporting.md:74-77`); not on the page. The superintendent; "the assembly face" (`p3/11:134`; `p3/12:161`).
+
+### Mr. Taylor — as of Ep 17 / Scene 4 (in the passage behind the cellar wall, last of the grown men, coat torn, shotgun)
+
+- **Location:** The passage; "Mr. Taylor, last of the grown men, coming down the cellar stair with the shotgun and his coat torn and nothing on his face, who had been on the balcony when they came up it, and who had come down through them, and I have not asked him how." (`p3/13:247-250`). Earlier: the Brun dock, the balcony in Clay's father's chair.
+- **Emotional state:** "nothing on his face" (`p3/13:249`).
+- **Physical state:** The shotgun; the coat torn; "the same coat" (`p3/11:82`; the burying coat, Ep 16 `p3/08:41-43`). No injury noted; hearing not mentioned today.
+- **Knowledge update:** none. **Pending decision / Plans:** None stated.
+- **Open with:** Clay: "I let him have" his father's chair (`p3/11:271-272`); has not asked how he got down.
+- **Notes:** His daughter Whitney buried Dec 15 (Ep 15). Cuss: none.
+
+### Huron — as of Ep 17 / Scene 4 (in the passage behind the cellar wall, sixteen, white in the face)
+
+- **Location:** The passage; "Huron, who had come down from the boathouse by a way I did not see, white in the face, sixteen." (`p3/13:243-245`). Earlier: the boathouse door, the gravel beside the dead attacker, the hall door at noon.
+- **Emotional state:** "white in the face" (`p3/13:244`); "Sir" (`p3/12:112`).
+- **Physical state:** Sixteen (`p3/11:85`, `p3/13:245`); no injury noted.
+- **Knowledge update:** On the page he gave the 4:15 word (`p3/11:288-290`); told "Huron sends the word" for the Bunker (`p3/11:182-183`).
+- **Pending decision:** The Bunker's word, not shown done. **Plans:** None stated.
+- **Open with:** Clay: "Huron sends the word."
+- **Notes:** "who had come up the Limerock at some hour in the night and had not said how" (`p3/11:82-84`); the Abyss's Huron (Ep 13 relationship). CANON? on his age stripped (ruling 94 C accepts `p3/11:88`).
+
+### Mr. Votolato — as of Ep 17 / Scene 3 (in the bow of the lead boat on the cove side at the mouth of the Brun water, bareheaded, hand up flat, with the ETA)
+
+- **Location:** "A man standing in the bow of it ... in the dark coat with the three white letters on it ... and no hat" (`p3/12:210-216`), the boat "into the edge of its own light" at the cove side; "holding the boats behind him *off*, waiting" (`p3/12:223-225`). Not seen after.
+- **Emotional state:** None shown. "a man who had done this before" (`p3/12:212-213`).
+- **Physical state:** Standing, legs apart, head bare, hand "up, flat, palm out" (`p3/12:211-224`); coat with three white letters, hand-sized, on the chest (`p3/12:94-96`, same coat).
+- **Knowledge update:** none on the page. **Pending decision:** None shown (the boats behind "held off, waiting"). **Plans:** None shown.
+- **Open with:** Kennedy: the glass and the boat; "Okay." Clay: knew "the stance before I knew the face".
+- **Notes:** Seen Dec 15 on the slope, at the cafe window, through the bell door (`p3/12:216-221`). He does not speak on the page.
+
+### Walk-ons — as of Ep 17
+
+- **Location / notes:** **The two unknown Royals at the table** (`p3/11:136-138`): "A woman my mother's age in a coat I had seen on the slope. A man with a Flat Rock look to him who did not meet my eye." The Flat Rock man knelt by Fisher (`p3/12:170-171`); both went through the wall with Mr. Bruce (`p3/13:241`, `p3/13:78-79`). **The dead attacker** on the boathouse gravel: "Thirty. A jaw." "nobody" (`p3/12:87-112`). **The ETA's boat crews** and the man who went over the side of the third boat (`p3/12:62-64`); six hulls, more on the cove side (`p3/12:16-21`). **The ETA men on the landing**: "Three. Four. Dark, with the letters" (`p3/13:147-154`), and the man who held Sophie by the arm; the hoods. **The men who walked the Snyder bank** (`p3/13:32-37`). **The three unknown boats at the Brun dock in the morning** (`p3/11:22`); the **Board launch** (grey, canopy down; its crew not shown, `p3/11:20-22`, `p3/11:295-296`). **The Machine's under-sixteens** and **Shin Fisher**: not on the page (the Bunker's key).
+- **Not placed:** the boats at the Brun dock after the landing; the Fon Brun (at the dock, left); the Board launch (at the dock, left); the three unknown boats.
+
+### Mentioned only: Lamar Artare, Hark ("the old man"), Oasii ("a man in a chair across the lake"), Simone Westgrey, Whitney Taylor, Mrs. Smith, Arcadia Snyder, Shin Fisher, Clay's parents, Clay's great-grandfather, "he" (Pete's), Bishop
+
+- **Lamar Artare:** the passage hand (`p3/10:183-184`), the room with her name on the door (`p3/11:60-65`, `p3/13:296`), the fork (`p3/13:143-145`), "somebody else in that doorway" on Dec 1 (`p3/10:238-241`), "the clasp in the Suite eight days before ... she was in the ground" (`p3/13:227-228`). "Lamar's hand ... in the passage" is Ep 3 (`11:314-315`). Dead on the page; nothing else.
+- **Hark ("the old man"):** "The old man said to." (`p3/11:153`); the iron ring "worn to a shine by the old man's hand, whose age I now knew" (`p3/10:58-59`); "the old man in his house" (`p3/11:119-121`). Not on the page.
+- **Oasii:** "a man in a chair across the lake who told me to my face they are not a boat" (`p3/11:224-225`). Not named. **Simone Westgrey:** "Simone had said so in the dark" (`p3/13:192`); her hand "open on the shore" (`p3/13:204`). **Whitney Taylor:** the stone Sophie touched (`p3/10:158-159`); "Whitney's job" (`p3/11:88`). **Mrs. Smith:** Matt "had buried his mother on Sunday" (`p3/12:69`). **Arcadia Snyder:** "Arcadia's cat-engine" (`p3/10:52`); Rachel's "Arcadia" across the fire on Dec 1 (`p3/12:124-126`). **Shin Fisher:** "Shin has the key" (`p3/11:182`). **Clay's parents:** the preserves label, the ring "they handed me" (`p3/13:308`), the cellar (`p3/13:52-63`), his mother's chair, chairs, table, radio. **Clay's great-grandfather:** the dock stone and the 1908 balcony (`p3/12:37`, `p3/13:96-98`). **"he":** Pete's "He said you'd have the ring" (`p3/13:218`); unnamed (ruling 68). **Bishop:** not mentioned.
+- **Not on the page and not mentioned:** Fake Wittle, Ron Zanaty, Evan Stone, Dev Lavoie, Kango and Kongo, Mrs. Votolato, Graham Canova, Billy Pond, Audrey Stone, Mr. Panorama as Hark's alias.
+
 ---
 
 ## Drift warnings
