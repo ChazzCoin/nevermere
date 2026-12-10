@@ -8,12 +8,8 @@
 
 Joel.
 
-Friday. December the sixth. I told you it had a football game in it
-and I was going to try to let it. I am going to try again now, on
-the page, eleven months on, and you will see how far I get.
-
-I am going to give you the day in the order it happened. The cafe
-first, because the cafe was first.
+Friday. December the sixth. I said it had a football game in it and
+I was going to try to let it.
 
 ---
 
@@ -31,10 +27,9 @@ and did not open it and took it with me to school, because the
 other choice was to leave it in the house and I had stopped liking
 the house with things in it I had not read.
 
-The Fon Brun stayed on her lift. I took the dinghy. I want that on
-the record in case it matters later which boat was where — I have
-started to think, brother, that this is going to be a story in
-which the boats matter.
+The Fon Brun stayed on her lift. I took the dinghy. I have started
+to think that this is going to be a story in which the boats
+matter.
 
 ---
 
@@ -55,26 +50,19 @@ boat between two colors of grey and under the flags.
 
 They did not check anything. Not a bag. Not a face.
 
-I want to flag this and I want to be careful how. A girl on a
-mountain had told me the night before: *they'll stand men at the
+A girl on a mountain had told me the night before: *they'll stand men at the
 doors and the men won't check anything.* And here were the men, and
 here were the doors, and they were checking nothing. I was
 seventeen and a girl had told me the night before what the morning
 would look like, and the morning looked like it. I did not feel
 wonder. I felt the small cold thing you feel when somebody finishes
-your sentence for you.
-
-(Flag: *men at the doors. Checked nothing. She said it Thursday.* I
-am going to keep a count of her sentences, the way I keep a count
-of monitors. It is a strange thing to be counting and I am counting
-it.)
+your sentence for you. I started a count of her sentences that
+morning, the way I keep a count of monitors. It is a strange thing
+to be counting.
 
 ---
 
-The school was open. She had said that too. I will stop telling you
-which of the things she said came true, because the honest answer
-through the following Thursday is all of them, and you will have it
-from my own entries as they fall.
+The school was open. She had said that too.
 
 I did the Board's business before second period. Mr. Wittle had
 asked me to speak to the reps before Friday's game and I spoke to
@@ -86,17 +74,14 @@ weather. Matt Aurthur I could not raise. Graham Canova I did not
 call. Bridgewater was coming to us at seven; I would see Graham
 across a field.
 
-I want to put one thing beside that, because it belongs with it. I
-had been handed three sentences by the Board and I had carried them
-to the Machine without changing a word, and I had told the Board
-on Thursday, in that room, in front of the only amused person at
-the table, that the Machine thinks what the Board tells it to
-think. I had meant it as a thing to say. On Friday morning it was
-a thing I had done.
-
-I noticed that. I noticed it and I did not stop. That is the
-truest sentence I have about myself in the first week of December,
-and I would like you to hold it against me.
+I had been handed three sentences by the Board and I had carried
+them to the Machine without changing a word, a day after telling
+the Board, in that room, in front of the only amused person at the
+table, that the Machine thinks what the Board tells it to think. I
+had meant it as a thing to say. On Friday morning it was a thing I
+had done. I noticed, and I did not stop. That is the truest
+sentence I have about myself in the first week of December, and I
+would like you to hold it against me.
 
 ---
 
@@ -104,13 +89,10 @@ The last two periods on a game Friday are a formality in our
 school, and the President is the one person the formality cannot
 be bothered to notice leaving. I was in the dinghy at ten past two
 with the light still high and white over the Park and the snow on
-the roofs of Melancholia Village meeting in the middle of the
-alleys, the way I told you it does, so that the whole village went
-blue at noon and stayed blue.
+the roofs of Melancholia Village meeting over the alleys.
 
-I came into the slough at idle. Brown water, slow, cold mud and
-other people's chimneys, and at the bottom of the nine steps the
-iron ring. Here is a thing about the ring on that step: it is worn
+I came into the slough at idle, and at the bottom of the nine steps
+was the iron ring. Here is a thing about the ring on that step: it is worn
 to a bright on its underside, where a thousand lines have gone
 round it, and nowhere else. Somebody has tied to it every day since
 before my grandfather. I had never looked. I was looking at iron
@@ -122,13 +104,12 @@ before I was born, and I took the corner table with my back to the
 wall and the slough in front of me where I had sat on Monday and
 read a girl's regret off my own telephone.
 
-Daylight on the slough is a different animal than dusk. The pewter
-tongue I gave you Monday was a long grey road with the sky laid
-flat on it, and a pair of coots working the cattails, and the
-stone houses on either side standing in their own reflections to
-the knee.
+Daylight on the slough is a different animal than dusk: a long grey
+road with the sky laid flat on it, and a pair of coots working the
+cattails, and the stone houses on either side standing in their own
+reflections to the knee.
 
-That is enough of that. I ordered black. I waited.
+I ordered black. I waited.
 
 ---
 
@@ -140,7 +121,7 @@ going down into the sweater, and she came through the door of
 Mondamin and onto the upper deck and the old people at the brazier
 looked up.
 
-I want to be exact about the looking. They did not look at her the
+They did not look at her the
 way our school looks at her, which is to say by not looking. They
 looked at her the way the old people of the Park look at one of
 their own. A man with a cane lifted his cup an inch. A woman I have
@@ -148,12 +129,8 @@ known by sight my whole life and never spoken to said, "Sophie,"
 with no question in it, the way you say a name to a person who
 belongs where she is standing.
 
-The girl who came, in all our years, to nothing. Who sat in the
-back. Who did not show. And six old people at a brazier at half
-past two on a Friday knew her by her first name and were not
-surprised to see her.
-
-I was. I am recording that I was.
+Six old people at a brazier at half past two on a Friday knew her
+by her first name and were not surprised to see her. I was.
 
 She sat down across from me and the girl who waits the upper deck
 put a cup in front of her without being asked, and it was not
@@ -165,15 +142,10 @@ her first name, and the girl went away.
 "Mornings." She put both hands around the cup. "Not this late.
 This is for you."
 
-(Flag: *Mornings. The waitress's name. The old people.* She has a life in the Park
-that is not at the school, and the old people are in it, and I am
-not. Filed with the warm floor and the ring at the pine stair,
-worn smooth where the lines have gone round it.)
+She has a life in the Park that is not at the school, and the old
+people are in it, and I am not.
 
 ---
-
-I am going to give you the cafe plainly, because it was the only
-plain hour in the day.
 
 She was smaller than I had let myself remember from Thursday —
 sitting down she was a head under me, and in daylight the grey of
@@ -199,8 +171,7 @@ school doors."
 toward her, and drank. "You can stop keeping score, Clay. It's not
 a hard show to watch."
 
-I was keeping score. I have told you I was keeping score. I did
-not stop, and she knew I would not, and she let me, and that was
+I did not stop, and she knew I would not, and she let me, and that was
 a kindness I did not have a name for at the time.
 
 ---
@@ -237,17 +208,10 @@ me then, straight, for the first time since she had sat down.
 "Whether you'd come."
 
 She went back to the slough. I let the coot come up twice more.
-
-(Flag: *she asked, she was told not to, she argued on Thursday and
-won.* Underline *argued.* The person she trusts more than the
-Board is a person she can argue with. I do not know what that
-narrows. I know it narrows something.)
+The person she trusts more than the Board is a person she can argue
+with. I do not know what that narrows. I know it narrows something.
 
 ---
-
-I want to tell you what the cafe smelled like, because I have told
-you about every other room that week and I will not have you think
-I spare her the method.
 
 Coffee, mine. Steam off hers, which was sweet and something like
 hay. The brazier, pine. The slough, mud. And on the sleeve of the
@@ -279,12 +243,6 @@ speaking to any of us this week."
 
 "Hm," Sophie said, and drank, and that was the whole of her
 opinion on Lamar Artare, then and for a long time after.
-
-I want to stop on that list, Joel, and I am not going to. I gave it
-to her the way I would have given it to anybody, in the order they
-came to me, and she took it the way you take a list, and I am
-putting it down here exactly as I said it because exactly as I
-said it is the only way I know how to keep a thing.
 
 ---
 
@@ -321,9 +279,9 @@ second longer than coins need, and went in.
 
 ---
 
-I am going to leave the cafe here. One hour, in daylight, in
-public, with a girl the whole Park had decided for four years not
-to see — and six old people who had seen her all along.
+One hour, in daylight, in public, with a girl the whole Park had
+decided for four years not to see, and six old people who had seen
+her all along.
 
 I had the dinghy back up the slough by half past three. The light
 was going amber on the snow. I had a dock to light and a game to
@@ -331,9 +289,9 @@ not play in, and the whole ordinary machinery of a Friday in
 December was coming up the canal toward me in nine boats, and I
 let it come.
 
-I have said I was going to try to let the day be a football game.
+I had said I would try to let the day be a football game.
 
-It was, Joel. For about five hours, it was.
+It was. For about five hours, it was.
 
 ---
 

@@ -6,16 +6,10 @@
 
 Joel.
 
-I have to tell you about the island, and I have been sitting with
-the pen over the page for longer than I sat over the Captive
-Mind, which is strange, because it was a party.
-
-I made you a promise in the first entry that this notebook would
-record what the witness saw and not what the witness would prefer,
-eleven months on, to have seen. I am going to keep it on the
-island. I am going to give you Friday night the way Friday night
-was, which is to say as a party, because that is what the boy on
-the rock saw.
+The island. I have sat with the pen over this page longer than I
+sat over the Captive Mind, which is strange, because it was a
+party. I am going to give you Friday night as a party, because that
+is what the boy on the rock saw.
 
 ---
 
@@ -61,9 +55,6 @@ launch, and then I let it be a party.
 
 Pete had the big fire.
 
-I am going to give you Pete on the island plainly, as he was, and
-then I am going to go on with the night.
-
 The big fire is the one in the center ring, and whoever holds it
 holds the island, and Pete held it the way he held the rail at the
 stadium, the way he held my dock, which is to say without once
@@ -91,9 +82,6 @@ which is the only thing I have ever seen do that, and I went up
 the beach with my cup.
 
 ---
-
-I am going to give you an hour of it fast, because an hour of it
-is what it was.
 
 Fake found me and stood too close and told me he had found his
 lighter, and showed me, and it was not my lighter, and he had no
@@ -137,9 +125,6 @@ beach, and sat, and took her shoes off and put her feet on the
 cold stone, and I went and found her there because she had told me
 to.
 
-I am going to give you this exactly and then I am going to stop,
-and I am asking you not to make me go on.
-
 "Here," she said, and moved over on the rock.
 
 I sat. We did not say anything for about a minute. The island was
@@ -168,8 +153,6 @@ dock, and said, "Go to bed, Mr. President," and went up the stone
 into the light, and I watched her until the light took her.
 
 I did not see her again that night.
-
-I am going to say that the way I said it and not another way.
 
 ---
 
@@ -247,10 +230,9 @@ We won. I was happy. A girl in a cafe told me to stop keeping
 score and I did not. A girl on a rock told me I was good and I
 believed her.
 
-I am leaving the day where it fell. Saturday is the Ball. You will
-have Saturday next.
+Saturday is the Ball.
 
-Goodnight, brother. We won.
+Goodnight. We won.
 
 ---
 

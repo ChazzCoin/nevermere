@@ -4,10 +4,7 @@
 
 ---
 
-The game. I said it was summary and it is going to be summary. I
-do not keep football the way I keep rooms, and you will have to
-forgive the entry for being, for about two thousand words, a boy
-at a football game.
+The game. I do not keep football the way I keep rooms.
 
 ---
 
@@ -46,18 +43,14 @@ still, and I looked at the launch going down the current of boats
 with its light going bow to stern, bow to stern, on each one, and I
 thought: *they are not checking anything. They are counting.*
 
-I did not say it. I am saying it now.
-
-(Flag: *the launch. Bow to stern, a count of three, every boat.*
-Men who check nothing are not useless. They are doing a different
-job.)
+I did not say it. I am saying it now. Men who check nothing are not
+useless. They are doing a different job.
 
 ---
 
 The school's game dock is wood.
 
-I want to set it apart from the senior dock, which is stone, and
-which you have walked up. The game dock is the old one, older than
+It is not the senior dock, which is stone. The game dock is the old one, older than
 the apron, a run of black timber piers on the stadium side of the
 hill that the school keeps for game nights and nothing else, and on
 a game night there are so many boats on it that the last hundred
@@ -70,22 +63,14 @@ Then the path.
 
 Lanterns on posts, up the hill through the pines, and the lights
 got brighter as you climbed, and the band got louder, and the
-crowd got louder, and I am giving it to you in that order because
-that is the order it comes in, every time, and because it is the
-one place in the Park where the louder it gets the less afraid I
-am. Pete was ahead of us. Pete is always ahead of us on that path.
+crowd got louder, in that order, every time, and it is the one
+place in the Park where the louder it gets the less afraid I am. Pete was ahead of us. Pete is always ahead of us on that path.
 People made room for him without looking to see who it was they
 were making room for, and then looked, and said his name, and he
 said theirs back, every one, the whole way up. Captain of Laurel
-Park. It is not a title anybody gave him. It is a thing the path
-does.
+Park. It is a thing the path does.
 
 Lamar had the hood down.
-
-I am going to stop the game here for a minute, Joel. Not the
-football game; mine. The one where I count grey coats and keep a
-girl's sentences in a drawer. I am setting it on a lantern post and
-I will pick it up at the gates.
 
 The lanterns were on her and she let them be on her. Hair down, the
 whole dark weight of it out of the hood and over the fleece collar,
@@ -128,7 +113,7 @@ and the Bridgewater people walk in, and it has been that way since
 my father walked in. Fake walked in without the ticket he had lost
 and nobody so much as turned.
 
-But I will tell you what the Pinkers did do, Joel. They watched
+But the Pinkers did do a thing. They watched
 our faces. Not our hands, not our bags. Every face that went past
 them, for the second it took to go past, the way a man reads the
 numbers on houses on a street he has been given an address on.
@@ -138,8 +123,7 @@ went past with his arms up, already shouting to someone inside,
 and the men in the long coats read him the way they read the rest
 of us, for a second, and let him go.
 
-I am recording that they read faces. I took it, Friday, as men off
-a train learning a town. I am leaving it as I took it.
+I took it, Friday, as men off a train learning a town.
 
 ---
 
@@ -154,17 +138,12 @@ across the field in their own color. Steps, not seats. You bring a
 blanket or you sit on the stone and the stone takes the heat out
 of you by the second quarter and you do not care.
 
-I am going to let myself have one sentence about it and then I am
-going to behave.
-
 Ten thousand people breathing in a granite bowl at twenty
 degrees is a weather of its own — the breath goes up white off
 every mouth and the towers catch it and you sit inside a lit cloud
 that the people around you are making, and you are making it too,
 and you cannot tell your breath from theirs once it is up in the
 light.
-
-That is not investigation. That is the stadium, and I have let it.
 
 We sat where we sit, down the student side, eleven rows up, with
 Pete on the rail below us running the section the way he runs a
@@ -196,8 +175,7 @@ drawer.
 
 The game.
 
-We were down at the half. I will not give you the plays; I did not
-keep them. I will tell you that Bridgewater had a boy at halfback
+We were down at the half. I did not keep the plays. I will tell you that Bridgewater had a boy at halfback
 who ran like a thing being chased, and that our line could not
 find him for two quarters, and that Pete, on the rail, kept the
 section on its feet the entire first half by sheer refusal to let
@@ -212,20 +190,17 @@ sound of a hit came up the bowl a half-beat behind the hit. And a
 boy I had known since kindergarten, who I will not name because he
 would not want it, took a handoff and went up the middle into a
 wall of Bridgewater and then — I do not know how, nobody knew how —
-was through it, and the bowl *knew* before he was through, Joel,
-the whole ten thousand of us rose on the same breath a half
+was through it, and the bowl *knew* before he was through, the
+whole ten thousand of us rose on the same breath a half
 second before there was anything to rise for, as though the bowl
 had seen it and we were just the bowl's way of standing up. He went
 eighty yards. I did not see the last forty. I was watching the
 people.
 
-I want to flag that and I am not sure what the flag is. Fifteen
-thousand people knew a thing a half second before it was true. I
-have been in that bowl a hundred nights and I had never noticed it
-before, and I noticed it Friday, and I do not know why Friday.
-
-(Flag: *the bowl stood up early.* I do not know what drawer this
-goes in. I have made a new one.)
+Fifteen thousand people knew a thing a half second before it was
+true. I have been in that bowl a hundred nights and had never
+noticed it before, and I noticed it Friday, and I do not know why
+Friday.
 
 We won by a touchdown. The clock went to nothing with Bridgewater
 on our twelve and the ball on the ground and one of ours on top of

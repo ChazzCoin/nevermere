@@ -7,18 +7,13 @@
 The dock, then. Friday, going on four, the light amber and the
 snow on the bench gone to glass where the sun had been on it.
 
-I have given you the dock once, in the first entry, and I am not
-going to build it again. Granite, 1908, forty feet, the iron basket
-at the seaward end with its three feet of clearance under for the
-wind. I lit it. I lit it early, before anyone could have been
+I lit it. I lit it early, before anyone could have been
 expected, because the house was dark behind me and I did not want
 to be in it, and because a fire on that dock is the one thing in
 Laurel Park I have never once had to ask permission for.
 
 Pine out of the boathouse, split last winter by my father, still
-his pine, resin and cold when it caught, and I am telling you that
-so you will know what the dock smelled like before the rest of them
-got there and brought their own.
+his pine, resin and cold when it caught.
 
 ---
 
@@ -36,28 +31,20 @@ hood up and her hands in the sleeves.
 
 "Where else."
 
-That was the whole exchange. I want you to have it as it was.
-I did not ask where she had been Thursday, or Thursday night, or
-where she had come in from while I was in the slough with a girl
-she had no opinion of. I did not ask because I had decided on
-Wednesday, on the way down from the Captive Mind with a folder in
+That was the whole exchange. I did not ask where she had been
+Thursday, or Thursday night, or where she had come in from while I
+was in the slough with a girl she had no opinion of. I had decided
+on Wednesday, on the way down from the Captive Mind with a folder in
 my bag, that I was going to be a person who did not ask her
 things, and I was still being him. He had been easy to be for two
 days. He got harder to be about now.
 
-She had the hood up.
-
-I noticed this time. I am putting the flag beside the Sunday flag
-and not saying anything else about it.
-
-(Flag: *the hood. Friday.*)
+She had the hood up. I noticed this time, and put it beside Sunday.
 
 ---
 
 They came the way they always come, one engine at a time out of
-the cold, and I am going to give you the arrivals the way I gave
-you Sunday's, as a photograph, because I have come to think the
-photograph is the only honest form I have for that dock.
+the cold.
 
 Whitney first, and you heard Whitney before you saw her — she sings
 coming up a canal the way other people run a light, not for anyone,
@@ -70,10 +57,8 @@ me on the other one, and I said, "Your parents send their love,"
 because I had been told to, and she said, "They would," and took
 the bench nearest the fire and did not sing again for a while.
 
-Ron tied off, with the earphones in. I had known for a year what
-was on Ron's earphones, which is nothing, and had never said so to
-him and never will, and I watched him come up the dock listening to
-the Park with the cord going down into his coat like a thing that
+Ron tied off, with the earphones in, and came up the dock listening
+to the Park with the cord going down into his coat like a thing that
 gave him permission.
 
 Fake, standing on the bow before the boat had stopped, so that the
@@ -97,8 +82,8 @@ Arcadia came in the cat.
 
 Same tuned Mercury, same small well-fed sound a quarter mile out,
 and this time there was a second shape in the boat under the
-sister's coat, and it was Dev. You have not met Dev. Dev Lavoie,
-Arcadia's. The superintendent's daughter, which in our Park means
+sister's coat, and it was Dev. Dev Lavoie, Arcadia's girl. The
+superintendent's daughter, which in our Park means
 something and in this entry means she stood where Arcadia stood
 and said less than he did, which is a thing I had not known was
 possible.
@@ -108,22 +93,14 @@ the fire — and he did not come to the fire. He stood by his boat
 with his hands in his pockets, and Dev stood by him, and he looked
 down the length of my dock at the people on it.
 
-I took it as me. I want to be honest about that. I was the
-President, and he had been at my fire alone on Sunday with the
+I took it as me. I was the President, and he had been at my fire alone on Sunday with the
 news, and I had not gone back to him the way I said I would, and I
 read a boy at the end of my dock looking at me as a boy at the end
 of my dock looking at me. I raised a hand. He raised one back. It
 was the hand you raise to a car.
 
-Lamar had her back to him. She had her back to him the whole time
-he was on that dock. I saw nothing in it. A girl stands where the
-fire is warm.
-
-(Flag: *Arcadia, the house end, forty feet, looking.* I have told
-you I took it as me. I am leaving it as I took it. Rule Number
-One has a clause for this: the entry records what the witness saw,
-not what the witness would prefer, eleven months on, to have
-seen.)
+Lamar had her back to him the whole time he was on that dock. I
+saw nothing in it. A girl stands where the fire is warm.
 
 ---
 
@@ -157,8 +134,7 @@ him, already walking the way she walks, already not sitting down.
 
 "Of course you did."
 
-He set the bucket down by the fire. It was the bucket. I will tell
-you about the bucket in a moment. First he put his hands over the
+He set the bucket down by the fire. It was the bucket. First he put his hands over the
 basket and warmed them, the way everyone does, and he looked round
 the ring of us the way a man looks round a room he has decided is
 his, and he said, "Alright. Who's hit the school?"
@@ -167,8 +143,7 @@ Nobody had hit the school. Nobody ever has.
 
 ---
 
-Here is the bucket, Joel, and I am going to need you to keep it,
-so I am going to be exact.
+Here is the bucket, Joel, and I am going to need you to keep it.
 
 A green plastic range bucket, from the Fairway over in Flat Rock,
 stolen or bought, with sixty-odd scuffed balls in it that had been
@@ -227,9 +202,6 @@ either, and handed the club to Lamar.
 
 Lamar hit one.
 
-I am going to give you one sentence about it, because one is what
-it needs.
-
 She took the club in both hands with the hood still up and set her
 feet the way my father set his, which she could only have learned
 by watching him on that dock, and she hit the ball out straight
@@ -237,12 +209,10 @@ and low and even, and she watched it the whole way until the dark
 took it, and she said, quiet, to nobody, "Water," before Pete
 could.
 
-That is the sentence. A girl hitting a golf ball off her
-boyfriend's dock in his father's stance, and calling the water
-before anyone else could, the way she called everything, a half
-second ahead of the rest of us, so that you never once caught her
-guessing. I loved that about her. I am putting it down plainly and
-not under a flag.
+A girl hitting a golf ball off her boyfriend's dock in his father's
+stance, and calling the water before anyone else could, the way she
+called everything, a half second ahead of the rest of us, so that
+you never once caught Mar guessing. I loved that about her.
 
 Then Pete, who goes last so he can say *we're still here*, who hit
 his the way he does everything, with no weight on the front and
@@ -254,15 +224,13 @@ Then me.
 I do not hit until Pete has called load up. That is my part of it.
 I hit mine after everybody has turned toward the boat, so nobody
 watches, and I do not watch either, and I have never once in four
-years heard the splash. I am recording that I did not hear it
-Friday.
+years heard the splash. I did not hear it Friday.
 
 ---
 
 Before we loaded, two things.
 
-Pete put the fire down. He always does; I have told you he cannot
-leave one badly tended. He broke the bed with the back of the
+Pete put the fire down. He always does. He broke the bed with the back of the
 seven-iron and raked the coals in to the center and set two
 splits across them for the morning, and I stood beside him while
 he did it, and he said, not looking up, "You alright, Clay," which
@@ -298,15 +266,13 @@ anyway. I did not do it for Lamar. I did it because I did not
 want to hear her answer in front of Rachel Snyder. There is a
 difference and it is not to my credit.
 
-(Flag: *Rachel asked. I stepped in.* The flag is on me.)
-
 ---
 
 We loaded. Nine on the pontoon: me, Lamar, Pete, Rachel, Matt at
 the wheel, Kennedy, Fake, Ron, Whitney. Arcadia would follow in
 the cat with Dev; he said so, from the house end, which was the
 only thing he said on my dock that night. I counted us as we went
-aboard. I count rooms. You know that by now. Nine.
+aboard. Nine.
 
 Lamar stood at the rail beside me with her hand in my coat pocket,
 which she had not done since the alleys on Tuesday, and the pontoon
@@ -315,8 +281,7 @@ behind the coals and went down our canal toward the mouth, toward
 the lights, and the cold came over the bow and nobody minded it.
 
 Whitney sang. Properly this time, with the words in, and I am not
-going to tell you the song because it would date us, and because
-it was hers.
+going to tell you the song, because it was hers.
 
 Fake said, over it, "Did anybody see where I put my ticket."
 
