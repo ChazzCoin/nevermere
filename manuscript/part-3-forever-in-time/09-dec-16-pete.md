@@ -68,9 +68,8 @@ there.
 me. "Noon. When you weren't on the Walk and Huron couldn't raise
 you. Juztin took her up the hill."
 
-The hill. Her house. The fortress the old man built her, on the rock
-above South Cove, with the maroon window the whole Park has been
-looking at for four years, and a wall of its own.
+The hill. Her house, on the rock above South Cove, with the maroon
+window the whole Park has been looking at for four years.
 
 "Whose call."
 
