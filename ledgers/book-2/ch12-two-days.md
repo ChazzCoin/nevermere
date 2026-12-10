@@ -76,8 +76,7 @@ manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 3
    right about more than X
    who walks in X sleep
 manuscript/part-2-death-of-the-first-crusade/21-dec-13-panorama-cove.md 0
-manuscript/part-2-death-of-the-first-crusade/23-dec-13-the-front-room.md 1
-   X did not ask X
+manuscript/part-2-death-of-the-first-crusade/23-dec-13-the-front-room.md 0
 manuscript/part-2-death-of-the-first-crusade/15-dec-11-the-door.md 0
 manuscript/part-2-death-of-the-first-crusade/14-dec-11-the-basement-table.md 0
 ```
