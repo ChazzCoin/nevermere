@@ -12,9 +12,9 @@ Loyal. The most reliable of the five. The one you put at your back.
 
 ## Hidden weight
 
-~~Learns at some point that his family is ETA-affiliated. Chooses Clay
-anyway.~~ *(Stale after R1 §22: his father is Sacred Society. What
-replaces it is open, `notes/inconsistencies.md` Open § Characters.)*
+Learns on **Wed Dec 11**, when his father dies, that Mr. Wittle was
+**Sacred Society** (`bible/factions.md`; R1 §43). His Week 2-3 beats
+follow from that and nothing else.
 **Resolved:** the sacrifice is **Tuesday Dec 10** — Fake takes
 the bullet meant for Kennedy during the shooting that puts him in the
 hospital; her wound is light and she is home that night (R1 §12). He
