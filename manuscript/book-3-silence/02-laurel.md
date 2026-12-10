@@ -82,7 +82,7 @@ This has to be said carefully, because I did not notice it then, and I have only
 
 When we were up, and the stone was going outside, you hummed at the sill. Your hand was on the stone of it and your face was to the glass and you hummed, the same thing, low and going up. And when the sound outside stopped, and there was the quiet that meant he had set the last one down for the day and was going to the water, you stopped too. Not after. A little before his step was on the path. As if you had heard him stop before he stopped.
 
-Down at the small house he was never there. You came down when he was at the building, and you went up before he was done.
+Down at the small house he was never in it. You came down when he was at the building, and you went up before he was done.
 
 I was there for a great many of those days and I never heard you do it with him in the room. Not once. Why, I have never asked him, and I will not. It was yours, and it went to one person, and I will not go and find out from him whether he knew. That would be asking him to hold something you did not hand him.
 

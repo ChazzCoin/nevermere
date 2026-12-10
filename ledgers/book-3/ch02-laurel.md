@@ -110,3 +110,6 @@ Not run against Book 3 ch 1 (same narrator, per the item).
 - **New assertion 6** (the woman in the door turning her back to the house only for Laurel) gives Aretha a trait Ch 4 should either keep or let lie; flag for the Ch 4 drafter.
 - **The chips left on the small window** and **the shut back room**: texture only; no later chapter should pay them off without a ruling.
 - Laurel's "Stone lasts" here is to the child; Ch1:103 says "You told him that". Kept both ("You said them to him too, I think ... because he built a city out of them").
+
+## Post-review fix (2026-12-10, silence-drafter-2, lead's note after #88)
+02:85 "Down at the small house he was never there" -> "never in it": Hark washes at the water and kneels in the grass (02:71-75), so R76 holds indoors with him out of the house. 02:73 stone-age line kept (ruling 92, agreement with p2/21:108). Title stands as the H1 (ruling 92; overview row updated by the lead).
