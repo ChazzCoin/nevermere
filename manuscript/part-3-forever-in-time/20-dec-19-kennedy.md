@@ -68,8 +68,9 @@ his hands before I had understood whose hands it had been in.
 So the stairs were clear. He had crossed my mother's room to stand
 at the right hand of the man in her chair, and when the boot came
 down on the iron he cleared the stairs. I have put those two things
-side by side for eleven months and they do not sit. The box has a
-name now and I am going to let somebody else say it.
+side by side for eleven months and they do not sit. The cleared
+stairs, boxed with his hands untied. The box has a name now and I am
+going to let somebody else say it.
 
 ---
 

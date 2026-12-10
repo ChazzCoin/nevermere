@@ -184,11 +184,11 @@ the first week as a thing to love about her, and I have that page
 open beside this one, and the boy who wrote it thought he was
 recording a girl who was good at stairs.
 
-She fucking knew every step on this water. She knew the Snyder bank.
-I said on Tuesday I would not say the name I was not thinking, and I
-have had two more days, and here it is in my own hand: I believe
-they came up the bank because she told them they could. I have no
-paper. I have stopped needing paper for her.
+Lamar fucking knew every step on this water. She knew the Snyder
+bank. I said on Tuesday I would not say the name I was not thinking,
+and I have had two more days, and here it is in my own hand: I
+believe they came up the bank because she had told them she could. I
+have no paper. I have stopped needing paper for her.
 
 That is the quarter mile. I am done being sorry on this page for
 things I felt in the right order.
