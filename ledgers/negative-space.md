@@ -310,6 +310,59 @@ is the Brun door on Wed morning (`13:71-92`) and, at a distance, at school
 | Sophie, after Clay leaves | Her room (`20:289-291`) | Not seen after the window | — | FS-26 | tentative |
 | Pinkers on the water | None seen on the run home (`20:331-333`) | Not stated | — | FS-07 | confirmed (Clay saw none); tentative (where they are) |
 
+### Unit 6 — Ep 6, Fri Dec 6 (*Bridgewater / the Cafe with Sophie / Honey and the Pot / Pete is Taken*)
+
+Paths are `manuscript/part-1-whos-the-girl/`. Only what the prose or canon fixes; the rest
+marked tentative with its source. Spine rows are writer-side, never on the page. Lamar is on
+the page from about four to about midnight; Sophie at the cafe only; Pete until `24:91`.
+Nothing on the page says anyone is missing, so the Pete rows are canon and spine only.
+
+#### Friday daytime — Lamar and the house (`21:18-35`; `22:25-53`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar | Not at the Brun house at the morning (`21:21-25`: "Nobody had come in"); not at Cafe Mondamin; not at school on the page; enters the house sometime in the twenty minutes after Clay "walked through" the dark house and before four, then comes "down the dock" (`22:25-31`) | Not stated. Spine: "Possibly already aware Arcadia has been watching her ... already inside the awareness that exposure is close" (`plot/part-1-week-spine.md:372-377`). Her answer for Thursday: "Here and there" (`22:286`) | not stated | FS-01; FS-19; Q74; Q89 | confirmed (absent from the page until about four; not at the cafe); tentative (everything else: spine option only) |
+| Lamar's own boat | Not on the page; she arrives from the house, not by water, and leaves by the senior girls' boat (`24:132`, `24:163-168`) | Not stated | — | Unit 5 row | tentative (where it is; Ep 4-5 had it taken from the Brun bank, `13:88`) |
+| Clay's hours between the cafe and four | The cafe ends "by half past three" (`21:328`); he walks the dark house about twenty minutes before the dock (`22:27-29`) | Dinghy back "up the slough"; fire lit "going on four" (`22:7`) | alone | — | confirmed (the half hour); tentative (what filled it) |
+
+#### Friday daytime — Sophie and the Board (`21:39-99`; `21:135-320`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Sophie, before the cafe | Not on the page; she comes to Mondamin "Mornings" (`21:165`); comes on foot "down the alley, out of the blue" at about half past two (`21:135-153`) | Not stated; she had chalk on her sleeve (`21:253-261`), so she had been at the wall or at a board (the chalk wall, `19:106-133`) | not stated | FS-26; FS-31; Q66 | confirmed (chalk); tentative (where she was; why she came "this late") |
+| Sophie, after the cafe | Down the alley "into the blue" (`21:315-316`); not at the dock, the game or the island (`21:303`) | Not stated; will be at the Ball Saturday (`21:297-301`) | not stated | FS-26; FS-32 | confirmed (her own statement); tentative (the rest of the evening) |
+| "Him" (whom she argued with on Thursday) | Not on the page | Asked Sophie not to come to Mondamin on Monday; was argued with Thursday and, per her, lost: "You came up the hill. That answered it" (`21:229-233`) | Sophie | FS-31; Q72 | confirmed (a person exists and is a "him"); tentative (canon: Hark, `characters/sophie-laswell.md:190`; not on the page) |
+| The Pinkers' command | Not on the page | Put two launches in the Limerock and four men at the senior dock by morning, eight at the stadium gates, a launch on the lake line and one at the island (`21:39-56`; `23:26-50`; `23:92-116`; `24:185-190`) | the Board's monitors | FS-07; FS-36; Q82 | confirmed (the Pinkers present); tentative (who commands, what the count is for) |
+| The Board | Not on the page | Had three sentences for the reps (`21:82-84`) | Mr. Wittle (asked Clay, K-1205-07) | Q88 | confirmed (the sentences exist, were said); tentative (their content) |
+| Matt Aurthur | Not reached by phone (`21:85`) | Not stated | — | Q88 | confirmed (not raised); tentative (where) |
+| The train into Tuxedo | Not mentioned on Dec 6 | Not stated; "Soon. Days." (K-1205-05) | — | FS-07 | tentative (position; arrival owed) |
+
+#### Evening, Friday — the dock and the game (`22:57-329`; `23:14-256`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Arcadia and Dev | The cat, Clay's dock (house end) from the arrivals to loading (`22:96-128`); then the lake and not on the page at the game; at the island about ten (`24:112-117`) | Watched the dock. Ep 8: "He told me Friday. After the game, before the island. He got me by the arm on the school dock with everybody going past" and said he had "something" and would tell Clay himself "Saturday, after the ball" (`part-2-death-of-the-first-crusade/02-dec-08-the-red-bricks.md:287-297`) | Dev; Rachel (Ep 8) | FS-02; Q92 | confirmed (at the house end; at the island at ten); tentative (the school dock with Rachel: Rachel's report on Dec 8 only; `23:228-252` has room for it) |
+| Rachel | The pontoon, the stadium, the island | Asked Lamar "Where were you yesterday?" (`22:282-288`); per Ep 8, heard Arcadia at the school dock before the island | Arcadia (Ep 8) | FS-24; Q92 | confirmed (on the page); tentative (the school-dock exchange) |
+| Mr. Smith's pontoon | Clay's dock, game dock, island, Clay's dock | The Smiths' pontoon, Matt driving (`22:130-140`; CANON?, Q83) | the gang | — | confirmed (on the page); tentative (whether Mr. Smith lent it) |
+| The Zanaty runabout and Fake's boat | Tied at Clay's dock from the arrivals (`22:57-92`) and not described leaving | Not stated; Clay is put on his dock at twenty past one and nothing is said about them (`24:229`) | — | Q94 | confirmed (they were tied there); tentative (when and by whom they were taken) |
+| The senior girls (three) | A boat "one of the girls had brought", from the game dock (`23:248-250`); the island at eleven; away at midnight (`24:132`, `24:163`) | The Poinsettia Ball preparations: a fitting "at eight" (`23:237-238`); Whitney at the wheel | Whitney; Lamar | FS-32; Q90 | confirmed (they carried Whitney and Lamar); tentative (what they did between the win and eleven; the fitting's hour) |
+| Mr. and Mrs. Taylor | Not on the page | "Your parents send their love", "because I had been told to" (`22:69-70`); Mr. Wittle's ask to speak to the reps (K-1205-07) | Clay | FS-30 | confirmed (a message sent); tentative (who told Clay) |
+
+#### The island, after about ten — Pete and Lamar (`24:62-91`; `24:130-235`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Pete | The center fire ring (`24:62-91`); after `24:91` not on the page. At about one, the center fire "still going ... taller than a man" (`24:216-218`). The coals banked at Clay's dock stay warm (`24:229`) | Taken at Honey and the Pot "that night" by Andrew Copeland, "a man in a white suit and bright green tie" who "shows up out of nowhere" (`characters/pete-mart.md:21-23`; `notes/inconsistencies.md § Pete Mart's kidnapping`, Closed). Clay's last sight: the cup, the hand on the neck, something said into Rachel's hair. Nobody waits for him (`24:199-205`) | Andrew (never on the page, ruling 10) | FS-35; knowledge.md standing "must not know" | confirmed (taken Fri Dec 6 at Honey and the Pot; missed Tue Dec 10; returns Mon Dec 16; absent from the page after `24:91`); tentative (the hour, the place on the island, how, whether the fire was fed after he left) |
+| Andrew Copeland / the man in the white suit | The island, some time after `24:91` | Takes Pete (canon). Not named, not described, not on the page | Pete | FS-35; ruling 10 | confirmed (canon); tentative (all else: spine and character file only) |
+| Whoever fed the center fire after Pete | The center ring | "Still going ... taller than a man" at about one (`24:216-218`) | — | FS-35 | confirmed (the fire was high at one); tentative (who; Pete's custom is to tend it until it is a bed, `24:199-203`, so either someone else fed it or he was taken after it was last fed) |
+| Lamar, island and after | The far rock at eleven; the girls' boat at midnight; not at the Brun house at twenty past one (`24:130-170`, `24:233`) | The minute; leaves "because the girls' boat was going" (`24:163-164`). From her side, per the spine, "saying goodbye in real time" (`plot/part-1-week-spine.md:378-382`); Clay's page does not say so | Whitney; three senior girls | FS-01; FS-19; Q89; Q90 | confirmed (on the rock; gone at midnight; not at the house at 1:20); tentative (the spine reading; where she slept; the fitting; Arcadia's confrontation "early Saturday morning", spine `:375-376`; the drafter's sheet puts it at her parents' house, not a canon file) |
+| Whitney | The girls' boat, away at midnight (`24:163`, `24:218`) | Drove the girls' boat in and out (`24:132`) | Lamar; the senior girls | Q90 | confirmed (gone with them); tentative (where they went) |
+| Hark / Mr. Panorama | Not on the page, not named | Canon: watching Clay; "someone I trust more than the Board" (`characters/hark.md:88-91`; `characters/sophie-laswell.md:190`). Possibly the "him" of `21:229-231` | Sophie (tentative) | FS-25; FS-31 | tentative (canon only) |
+| The Pinker launch at the island | Twice round the island after midnight (`24:185-190`) | Lighted the beach, boats and faces, bow to stern | the Board's men | FS-36; FS-35 | confirmed (on the page); tentative (what it counted; whether Pete was among those it did not count: the link is the reader's) |
+| Kennedy | The island stone, asleep on the pontoon at one (`24:104-111`, `24:211-213`) | The thing she had been not-saying all week (Clay's guess) | Matt | FS-09 orphan | confirmed (she did not say it); tentative (what it is; sheet: Dec 10 or 12) |
+| The man whose cup Pete took | The island | Gave a cup to Pete, "and the other man let him" (`24:75-77`) | — | — | confirmed (he exists); tentative (who) |
+| Clay's house | Dark when he walks through it twice (`22:27-29`, `24:231`) | Not stated | — | Q89 | confirmed (dark, bed made at 1:20) |
+
 ---
 
 ## Off-page arcs

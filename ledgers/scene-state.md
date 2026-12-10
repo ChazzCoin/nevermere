@@ -1388,6 +1388,406 @@ into Dec 6. Forward hints are Nov-2003 Clay's and are marked.
 
 ---
 
+## Ep 6 — Fri Dec 6 (end of day; last scene 24-dec-06-honey-and-the-pot)
+
+Paths are `manuscript/part-1-whos-the-girl/` (`21`-`24`). Each character as of
+their last scene that day. On the page: Clay all day; Sophie at the cafe only
+(scene 1); Lamar from about four to about midnight; the gang on the dock, the
+pontoon, the stadium and the island; Dev Lavoie for the first time; Graham
+Canova across the field. Pete is on the page until `24:91`. Recorded as shown;
+nothing is projected into Dec 7. Forward hints are Nov-2003 Clay's and are
+marked. Thirteen named characters are present on the page (Clay, Sophie, Lamar,
+Pete, Rachel, Arcadia, Dev, Matt Smith, Kennedy, Fake, Ron, Whitney, Graham);
+three more (Evan Stone, Shin Fisher, Ben Lee) are on it by telephone report only.
+
+### Clay Brun — as of Ep 6 / Scene 4 (his bed, past twenty past one, Sat Dec 7)
+
+- **Location:** The Brun house, his bed, alone, clothes off "this time", blinds
+  up, the canal grey; the dock below with Pete's banked coals still warm under
+  two splits (`24:229-235`). The bag, with the folder, is "on a chair at home"
+  (`24:119-121`). The dinghy is back at his dock (`21:328`); the Fon Brun is on her
+  lift (`21:32`); the pontoon went on with Matt (`24:229`).
+- **Emotional state:** "Happy ... and a fucking fool", both true (`24:118-126`);
+  "a Friday in which I did not think about anything" (`24:224-227`); keeping a count
+  of Sophie's sentences (`21:66-70`); noticed that he carried the Board's words
+  unchanged and did not stop (`21:89-99`); stepped between Rachel and Lamar for
+  himself, "not to my credit" (`22:297-302`).
+- **Physical state:** Drank the honey and fire cup (`24:85-87`); "the smoke of two
+  fires in my hair" (`24:234`); slept "the way I had not slept since the fall"
+  (`24:235`); was on his feet the whole third quarter, per Pete (`24:77-79`). Woke Friday in his clothes
+  (`21:18`).
+- **Knowledge update:** see ledgers/knowledge.md, K-1206-00 to K-1206-39. New: the
+  Pinkers on the water, at the doors, counting (K-1206-02, -24, -26, -35); the
+  Board's three sentences carried (K-1206-05); Sophie known to the old people
+  (K-1206-07); Q35 answered, the "him" she argues with (K-1206-10); the chalk
+  (K-1206-11); the golf rule (K-1206-19); Rachel's question (K-1206-22); the minute
+  (K-1206-33). Not known: that Pete is gone (K-1206-36).
+- **Pending decision:** Pass on Rachel's "Tell him I went with Arc" (he agreed,
+  `24:196-197`; whom she meant he took to be Pete, `24:199`; nothing on the page
+  says he does). The Ball Saturday (`24:246`). The folder unopened (K-1206-01).
+  Matt Aurthur not raised; the three sentences' content (Q88); the eyes on Valley
+  Hill due Friday (K-1204-15) not mentioned. Rachel's question unanswered, "I did
+  not know the answer" (`22:297-300`). Arcadia "not gone back to" (`22:112-114`;
+  `24:121-122`).
+- **Plans:** None stated beyond the Ball tomorrow ("Saturday is the Ball. You will
+  have Saturday next", `24:246-247`; Nov 2003).
+- **Open with:** Lamar: the minute and "Go to bed, Mr. President" (`24:143-170`);
+  she did not come home (`24:233`); he had "decided not to ask her things"
+  (`22:41-46`). Sophie: "You came up the hill. That answered it"; "Go win it
+  anyway" (`21:233`, `21:313`). Pete: "You alright, Clay" / "Yeah"; the cup; the
+  hand on his neck (`22:271-274`; `24:75-87`); he takes Pete to be on the island with the fire, as after every win (`24:199-205`; K-1206-36). Rachel: "I'm asking her, Clay"
+  (`22:293`). Arcadia: the hand raised "to a car", the cup unseen (`22:115-116`;
+  `24:115-116`). Graham: two fingers (`23:157-160`). The Board: carried unchanged
+  (`21:89-95`).
+- **Notes:** Nose to the cafe, once (`21:255-256`), the island, once, "standing on
+  the Five Points launch" (`24:57-58`): two sniffs. Counts: the nine on the pontoon
+  (`22:308-312`), eight Pinkers at the gates (`23:94`), the launch's three
+  (`23:30-31`), and not the boarding after the win (`23:256`). Opens scenes 1 and 4
+  with "Joel." (`21:7`; `24:7`); one cuss, as self-judgment (`24:124`). Takes the
+  dinghy to school and the cafe; the Fon Brun stays on her lift (`21:32-35`).
+  Flags: the hood (`22:50-53`); the bowl, "I have made a new one" (`23:202-203`).
+  "I am leaving it as I took it" or "where it fell" three times (`22:122-126`,
+  `23:114-116`, `24:246`).
+
+### Sophie Laswell — as of Ep 6 / Scene 1 (Cafe Mondamin, leaving down the alley)
+
+- **Location:** Last on the page walking "down the alley into the blue" from the
+  upper deck at Cafe Mondamin (`21:315-316`), after about an hour (`21:324`). Off
+  the page thereafter. Not at the dock, the game or the island (she said she would
+  not be at the island, `21:303`).
+- **Emotional state:** Flat, patient, kind: "the look she has that is mostly
+  patience" (`21:308-309`); lets him keep score (`21:202-204`); a reason she does
+  not give for the Thursday argument beyond "a person she can argue with"
+  (`21:241-244`).
+- **Physical state:** Long dark coat buttoned to the throat, grey sweater, the chain
+  at her throat going down into it (`21:137-139`, `21:307`); eyes grey with some
+  green in daylight, "a head under me" seated (`21:178-180`); chalk on her sweater sleeve,
+  which she pushes down (`21:253-261`). Drank the pale sweet
+  drink the waitress brought (`21:158-161`).
+- **Knowledge update:** She says and does K-1206-07 to K-1206-13; learns who will be
+  on Clay's dock, in his order (K-1206-12). Not shown learning anything else.
+- **Pending decision:** The Ball tomorrow: "Tomorrow I am [every senior girl in the
+  Park]" (`21:297-301`). Not at the island after (`21:303`).
+- **Plans:** Per her: the Ball; "Don't look for me" at the island (`21:303`).
+- **Open with:** Clay: "You came up the hill. That answered it"; she lets him keep
+  score and said "It's not a hard show to watch" (`21:199-200`, `21:233`). The old
+  people and the waitress: known by name (K-1206-07). "Him": argued with on
+  Thursday, asked not to (K-1206-10). Lamar: "Hm", "the whole of her opinion"
+  (`21:280-281`).
+- **Notes:** Eyes on something past you, a coot (`21:218-221`); turns the cup a
+  quarter, handle toward her (`21:198`), then sets it with the handle toward Clay,
+  "which I noticed, which she saw me notice" (`21:301-303`); the sleeve covered "the
+  way you would cover a bruise" (`21:258-261`); pays with two old coins the waitress
+  holds "a half second longer than coins need" (`21:307-320`; Q96). Says "Mornings"
+  (`21:165`). Foreknowledge beats on this day: Q67 note, ruling 46.
+
+### Lamar Artare — as of Ep 6 / Scene 4 (the island, leaving on the girls' boat about midnight)
+
+- **Location:** Last on the page going "up the stone into the light" from the far
+  rock, barefoot, shoes in hand, to the girls' boat (Whitney at the wheel, three
+  senior girls) "because the girls' boat was going" (`24:163-168`). Not at the Brun
+  house at twenty past one (`24:233`). Where the boat goes is not on the page.
+- **Emotional state:** As Clay sees it: closed and warm in turn; hood up on the
+  dock, down on the lantern path "exactly the girl I had tied up at the dam for",
+  up at the island (`22:48`; `23:80-88`; `24:132-133`); "Here and there" with no
+  weight (`22:286`); on the rock, quiet, "A little [drunk]" (`24:150-154`).
+- **Physical state:** In Clay's old fleece, hood up (`22:30-31`); hair down on the
+  path (`23:83`); barefoot on the cold rock (`24:136-137`); "A little" drunk
+  (`24:153`).
+- **Knowledge update:** She says and does K-1206-15, -20, -22, -23, -25, -28, -29,
+  -33, -34. She hears Rachel's question and answers it with "Here and there"
+  (K-1206-22). She is not shown learning anything.
+- **Pending decision:** "I'll come to the island after. An hour" (kept, at eleven,
+  `23:238`; `24:130`); "Save me the rock" (kept, `24:143`). The fitting "at eight"
+  (`23:238`; `24:164`; Q90).
+- **Plans:** Per her: the fitting at eight with Whitney and the girls (`23:237-238`).
+  Nothing else stated.
+- **Open with:** Clay: the minute; her hand flat on his chest twice (`23:234`;
+  `24:165-166`); "Go to bed, Mr. President"; "You're good, Clay. You were always
+  good" (K-1206-33). Rachel: "Your here or your there?" (`22:288`). Arcadia: her
+  back to him "the whole time he was on that dock" (`22:118-120`). Whitney: heads
+  together on dresses (`23:84-85`, `23:149`). Pete: "Water" before him (`22:242-243`).
+  Sophie: "Hm", unshown from her side.
+- **Notes:** Sets her feet "the way my father set his" (`22:239-240`). Hand in his
+  coat pocket on the pontoon, still at the Pinker light (`22:314`; `23:41-42`).
+  Screamed into his coat at the win (`23:208-209`). Says "Where else" (`22:37`). No
+  tell shown (the pause before "eighteen" is not on the page on Dec 6). Not named by
+  anyone but Clay and Rachel.
+
+### Pete Mart — as of Ep 6 / Scene 4 (the island's center fire ring, last on the page)
+
+- **Location:** Last on the page at the center ring of the island with the big fire,
+  after the pontoon's arrival, hand on the back of Clay's neck, a cup handed over,
+  Rachel at his other arm (`24:62-91`). Nothing on the page places him after
+  `24:91`: he is "where everyone assumes he is" (`24:199-205`), and is evidenced
+  only by the coals he banked on Clay's dock before loading (`24:229`) and, at about
+  one, the center fire "still going", "taller than a man" (`24:216-218`, seen by Ron
+  and Clay from the pontoon).
+- **Emotional state:** Jovial, as at every win; "satisfied with the fire" at the dock
+  (`22:274-278`); on the rail, arms up, "not shouting" (`23:211-214`).
+- **Physical state:** Six-three, "warm from the fire" (`24:73`, `24:82-83`); took the
+  cup from another man's hand (`24:75-77`). No injury or fatigue shown.
+- **Knowledge update:** He says and does K-1206-18, -19, -21, -25, -28, -29, -31. He is
+  not shown learning anything.
+- **Pending decision:** None stated by Pete. (Clay's reading is that Pete "stays"
+  with the center fire until it is a bed, `24:199-205`; that is Clay's account of
+  custom, not a statement of Pete's.)
+- **Plans:** None stated by Pete.
+- **Open with:** Clay: "You alright, Clay" / "Yeah" (`22:271-274`); the cup and the
+  hand on his neck (`24:82-87`). Rachel: said something into her hair "that made her
+  stop walking" (`24:88-91`; Q91). Lamar: said "Water" before him (`22:242-243`).
+- **Notes:** "Of course you did" (`22:160`); "Mr. President" (`22:156`; `24:75`);
+  "Captain of Laurel Park ... a thing the path does" (`23:76-78`); tends fires to the
+  end (`22:267-268`); his father's wooden-shafted seven-iron and the Fairway bucket
+  (`22:175-184`); his father is dead, "in the ground longer than my parents"
+  (`22:179-180`). Silent after `24:91`; no scene state is recorded for him after it.
+  The man in the white suit is not on the page.
+
+### Rachel Snyder — as of Ep 6 / Scene 4 (the island, boarding the cat with Arcadia)
+
+- **Location:** Last on the page crossing "the raft to the cat" with "Arcadia's coat
+  round her", not looking back at the fire (`24:195-198`). Home is not stated.
+- **Emotional state:** Walks, cannot sit, "already not sitting down" (`22:153-154`);
+  turned on Lamar with a plain question and let it go when Whitney sang (`22:280-295`);
+  stopped walking at what Pete said (`24:88-90`); "did not look back" (`24:198`).
+- **Physical state:** The flask at the game (`23:148`); three balls hit fast
+  (`22:227-228`).
+- **Knowledge update:** She says and does K-1206-18, -19, -22, -31, -36. She is not
+  shown learning anything; the answer to her question is "Here and there".
+- **Pending decision:** "Tell him I went with Arc" (`24:196-197`): the "him" is not
+  named by her. The question to Lamar, unanswered.
+- **Plans:** Per her: home with her brother (`24:195-198`).
+- **Open with:** Lamar: "Your here or your there?" (`22:288`). Clay: "I'm asking her,
+  Clay" (`22:293`); he stepped between them. Pete: what he said into her hair (Q91).
+  Arcadia: goes with him.
+- **Notes:** Look "since the seventh grade for anyone who gets between her and a thing
+  she is walking toward" (`22:290-293`). Stopped twice, once at the dock (`22:282`)
+  and once at the island (`24:89-90`).
+
+### Arcadia Snyder — as of Ep 6 / Scene 4 (the cat, tied outside the island's raft)
+
+- **Location:** In the cat tied outside the raft, where Rachel boards with him after
+  midnight (`24:112-117`, `24:195-198`). Destination not stated.
+- **Emotional state:** Watching, silent; "the hand you raise to a car" (`22:115-116`);
+  his face "turned toward the beach" (`24:114-115`).
+- **Physical state:** Hands in his pockets at the house end (`22:107-108`); the
+  sister's coat over himself and Dev in the boat (`24:114`).
+- **Knowledge update:** He is the on-page watcher of K-1206-17 and K-1206-32. Not shown
+  learning anything.
+- **Pending decision:** He "would follow in the cat" (said, `22:309-312`; done).
+- **Plans:** None stated on the page. (Ep 8 gives Rachel words of his from Friday
+  that are not on this page, Q92.)
+- **Open with:** Lamar: her back to him (`22:118-120`). Clay: hand raised, hand
+  returned (`22:115-116`); the cup raised and not seen (`24:115-116`). Rachel: takes her
+  home. Dev: with him.
+- **Notes:** Tuned Mercury, "the same small well-fed sound a quarter mile out"
+  (`22:98`); tied at the house end, "forty feet from the fire", and did not come to the
+  fire (`22:106-109`); spoke one sentence on the dock (`22:309-312`). Not at the stadium
+  on the page. Alive.
+
+### Dev Lavoie — as of Ep 6 / Scene 4 (the cat, tied outside the island's raft)
+
+- **Location:** In the cat with Arcadia at the island, tied outside the raft
+  (`24:112-114`). Whether she leaves with the cat after midnight is not stated
+  (`24:195-198` names only Rachel and Arcadia).
+- **Emotional state:** Silent; "stood where Arcadia stood and said less than he did"
+  (`22:102-104`).
+- **Physical state:** Under the sister's coat with Arcadia (`22:99-100`; `24:114`).
+- **Knowledge update:** Not shown learning anything. First on the page.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Arcadia: "Arcadia's" (`22:100-101`). Clay: "You have not met Dev."
+- **Notes:** The superintendent's daughter (`22:101-102`; `characters/supporting.md:74-76`).
+  She is a girl: "she stood where Arcadia stood". Never speaks.
+
+### Matt Smith — as of Ep 6 / Scene 4 (the Smiths' pontoon, Clay's dock, twenty past one)
+
+- **Location:** At the wheel of the Smiths' pontoon, putting Clay on his dock at twenty
+  past one (`24:229`); after that, not stated. The pontoon carries Kennedy, Fake and Ron
+  (`24:209-216`).
+- **Emotional state:** Bored, easy; hit his ball "clean and bored and did not watch it
+  go" (`22:224-226`).
+- **Physical state:** In shorts, bald head bare, in December (`22:136-137`; `24:211`);
+  stood in the lake to his knees on a dare and was not cold (`24:104-106`).
+- **Knowledge update:** Not shown learning anything.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Kennedy: under his arm at the game (`23:147`); she watched him in the
+  lake (`24:106-110`). Pete: "*Pete*" "the way you say a dog's name" (`22:152-153`).
+  Clay: put him on his dock.
+- **Notes:** Drives the pontoon both ways (`22:136`; `24:211`); his hand "on the throttle
+  the way you would rest it on a dog" (`22:137-138`); played golf for a summer and quit
+  because it made him cold (`22:224-225`). His father, Mr. Smith, sat at the Board's
+  table (K-1205-04); not on the page here.
+
+### Kennedy Votolato — as of Ep 6 / Scene 4 (the pontoon, asleep against the roof post)
+
+- **Location:** On the Smiths' pontoon, asleep against the roof post before it
+  cleared the raft (`24:211-213`); after Clay's dock not stated.
+- **Emotional state:** "About to say a thing she had been not-saying all week" and did
+  not (`24:106-111`; Clay's guess, `24:107-109`).
+- **Physical state:** Coat to the ankles (`22:142`); hair in her mouth all night, then
+  "out ... for the first time all night" asleep (`24:212-213`).
+- **Knowledge update:** Not shown learning anything.
+- **Pending decision:** The thing not said (Clay's guess; Dec 10/12 per the sheet).
+- **Plans:** None stated.
+- **Open with:** Matt: under his arm (`23:147`); watched him in the lake.
+- **Notes:** "Absolutely not" to the golf club (`22:221-222`); hair in her mouth
+  (`22:142-143`; `23:147`; `24:108`). Her father is on the Board (K-1205-04).
+
+### Fake Wittle — as of Ep 6 / Scene 4 (the pontoon, going through his coat)
+
+- **Location:** On the Smiths' pontoon beside Clay at about one (`24:213-214`); after
+  Clay's dock not stated. His own boat was left at Clay's dock (`22:79-80`; Q94).
+- **Emotional state:** Loud and warm: "*Captain!*" (`22:146`); hugs Clay, Lamar,
+  Whitney (`22:80-91`); the arms round Clay and Lamar at the win (`23:210`).
+- **Physical state:** Lost the lighter (Monday, `22:85-89`) and the ticket
+  (`22:324`); "found" a lighter that is not Clay's (`24:98-100`); no injury.
+- **Knowledge update:** Not shown learning anything.
+- **Pending decision:** The lighter, the ticket: neither found, one replaced by a
+  stranger's (`24:98-100`). Q35 note.
+- **Plans:** None stated.
+- **Open with:** Clay: "Mr. President"; stands "a little closer" (`22:328`; `23:144`;
+  `24:98`; `24:213`). Ron: stood close enough to make him take an earphone out
+  (`22:90-92`). Whitney: known "since she was six" (`22:90-91`).
+- **Notes:** Loses things; stands too close; hugs "the way he does" (`22:81-83`); missed
+  the ball, then hit the iron basket and rang it (`22:216-219`); walked into the stadium
+  without a ticket (`23:101-102`). His father Mr. Wittle is not on the page today except
+  as the man who asked (`21:79-81`).
+
+### Ron Zanaty — as of Ep 6 / Scene 4 (the pontoon's stern, facing the island)
+
+- **Location:** The stern of the Smiths' pontoon at about one, "facing back toward the
+  island" (`24:215-218`); after Clay's dock not stated. The Zanaty runabout was tied at
+  Clay's dock at four (`22:65-66`; Q94).
+- **Emotional state:** Withdrawn, watching: "the way you watch a television you cannot
+  hear" (`24:101-102`).
+- **Physical state:** Earphones in (dead, `22:73-77`; `24:100-101`); one out at the dock,
+  at the game (cold, Clay assumes) and once at the island (`22:91-92`; `23:145-146`;
+  `24:103`).
+- **Knowledge update:** Not shown learning anything.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Whitney: she stands in front of him on the runabout (`22:66-68`); she is
+  gone with the girls' boat (`24:218`). Clay: "Good night for it" (`24:103`). Fake: close.
+- **Notes:** Earphones carry nothing; Clay "had known for a year ... and had never said so"
+  (`22:73-77`); "long and loose and perfect" at golf, "in the end zone" (`22:210-213`).
+
+### Whitney Taylor — as of Ep 6 / Scene 4 (the island, leaving on the girls' boat about midnight)
+
+- **Location:** Gone from the island with the girls' boat, Lamar aboard, about midnight
+  (`24:163-164`, `24:218-219`). She was at the wheel on the way in (`24:132`).
+- **Emotional state:** Singing "not for anyone, just because the water is there"
+  (`22:62-65`); stopped when the Pinker light hit the pontoon (`23:40-41`); sang over
+  Rachel's question (`22:293-295`).
+- **Physical state:** Standing in front of Ron at the windscreen on the way (`22:66-68`).
+- **Knowledge update:** Not shown learning anything. "They would" is her reply to her
+  parents' love (`22:70-71`; K-1205-10).
+- **Pending decision:** The fitting at eight (`23:237`).
+- **Plans:** Per Lamar: the fitting at eight with "the girls" (`23:237-238`).
+- **Open with:** Lamar: "heads together", "about dresses" (`23:84-85`, `23:149`). Ron: his
+  runabout. Clay: kissed his cheek; "Your parents send their love" (`22:68-70`).
+- **Notes:** Sings coming up a canal, over an argument, on the pontoon "properly this time,
+  with the words in", song unnamed "because it was hers" (`22:318-322`; Q61); first at the
+  golf ball "to get it over with" (`22:203-206`).
+
+### Graham Canova — as of Ep 6 / Scene 3 (the Bridgewater rail, across the field)
+
+- **Location:** At the rail of the Bridgewater section, across the field, before the
+  game (`23:154-156`); after the win not on the page.
+- **Emotional state:** Quiet; "He did not wave" (`23:157`).
+- **Physical state:** "A coat too light for the night" (`23:155`).
+- **Knowledge update:** Not shown learning anything; "the Board's three sentences
+  delivered to Bridgewater" is Clay's gloss on the two fingers (`23:158-160`).
+- **Pending decision:** None stated. Not called by Clay (`21:85-87`).
+- **Plans:** None stated.
+- **Open with:** Clay: two fingers to the temple, returned; "the only exchange I have ever
+  had with Graham that I did not walk away from feeling he had told me something I would
+  understand later" (`23:160-163`; `08:127-139`).
+- **Notes:** Stands "where I would stand, if I were him" (`23:154`).
+
+### The Pinkers — as of Ep 6 / Scene 4 (a launch twice round the island)
+
+- **Location:** Two grey launches on the Limerock in the morning; four on foot at the
+  senior dock; a launch down the line of boats at six; eight at the four stadium gates;
+  a launch twice round the island after midnight (`21:39-56`; `23:26-50`; `23:92-116`;
+  `24:185-190`). Nothing on the page after.
+- **Emotional state:** Silent; "They did not look at me. They looked at the docks"
+  (`21:47`).
+- **Physical state:** Long hull-grey coats; a light on the bow of each launch (`21:44-46`;
+  `23:28-29`). CANON?-flagged (`21:56`; Q82).
+- **Knowledge update:** Not shown learning anything on the page; they read faces
+  (`23:104-107`).
+- **Pending decision:** None stated.
+- **Plans:** None stated. "They are counting" (`23:44`) is Clay's reading.
+- **Open with:** The Board's monitors, beside them in the shorter grey (`21:50-52`;
+  `23:95-97`). The gang: lit bow to stern, no word (`23:30-33`).
+- **Notes:** "Checked nothing." (K-1206-02). None is named. Page Pinker is not on the page.
+
+### Evan Stone, Shin Fisher, Ben Lee — as of Ep 6 / Scene 1 (by the office telephone)
+
+- **Location:** Not stated; reached by telephone before second period (`21:79-87`).
+- **Emotional state:** "All three said yes the way you say yes to the weather."
+- **Physical state:** Not stated.
+- **Knowledge update:** Each has the Board's three sentences from Clay (K-1206-05).
+  Content not on the page.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: carried unchanged; "yes".
+- **Notes:** Not on the page in person. Ben Lee's family's boat is one of the boats the
+  gang walks across at the game dock ("the Lees' boat", `23:62`, `24:100`); the page does
+  not say Ben is aboard. Shin is never addressed as Mr. Fisher (ruling 25).
+
+### The old people and the waitress at Cafe Mondamin — as of Ep 6 / Scene 1
+
+- **Location:** The upper deck at the brazier, six old people "in the chairs they have
+  held since before I was born", and the girl who waits the upper deck (`21:119-121`,
+  `21:158`). Last on the page: the woman who said "Sophie" says it again under her breath;
+  the waitress takes the two old coins and looks at them (`21:315-320`).
+- **Emotional state:** Unsurprised at Sophie; the man with the cane lifts his cup an inch;
+  the woman's name is said "with no question in it" (`21:145-149`).
+- **Physical state:** Not stated beyond the cane.
+- **Knowledge update:** They know Sophie "by her first name" (K-1206-07).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Sophie: known "the way the old people of the Park look at one of their
+  own" (`21:143-146`). Clay: "not surprised to see her. I was" (`21:153-156`).
+- **Notes:** The woman is "a woman I have known by sight my whole life and never spoken to"
+  (`21:146-148`); not tied to the Ep 2 old woman (`07:110-169`).
+
+### Walk-ons — as of Ep 6
+
+- **Location / notes:** The Board's monitors beside the Pinkers at the senior dock and
+  the gates (`21:49-52`; `23:95-98`); Whitney's three senior girls and the boat "one of the
+  girls had brought" (`23:248-250`; `24:132`); the unnamed boy at halfback who ran eighty yards
+  (`23:184-193`); the Flat Rock boy in the water (`24:183-185`); the man whose cup Pete took
+  (`24:75-77`); the Flat Rock boat and the Five Points launch the pontoon rafts across (`23:62-63`;
+  `24:46-47`); "four hundred" on the island (`24:51-52`). None carries state forward.
+
+### Mentioned only: Matt Aurthur, Mr. Wittle, the Board, "him", Mr. and Mrs. Taylor, Mr. Brun, Mr. Mart, Andrew
+
+- **Matt Aurthur:** "I could not raise" (`21:85`). Not on the page.
+- **Mr. Wittle:** "had asked me to speak to the reps before Friday's game" (`21:79-81`); "Mr.
+  Wittle's sentence" (`21:42-43`). Not on the page.
+- **The Board:** "the Board's business", "three sentences, the Board's" (`21:79-84`);
+  "the Machine thinks what the Board tells it to think" (`21:92-94`); "Honey and the Pot"
+  is "decided" (`23:227-228`). Not on the page.
+- **"Him":** "the same person I told you about", "I argued with him on a Thursday"
+  (`21:229-231`). Unnamed; not Clay's knowledge who. Canon: not on the page.
+- **Mr. and Mrs. Taylor:** "Your parents send their love", said by Clay "because I had
+  been told to" (`22:69-70`). Not on the page.
+- **Mr. Brun (Clay's father):** split the dock pine "last winter" (`22:18-19`); set his
+  feet that way at the club (`22:239`); "since my father walked in" (`23:100-101`). Dead since
+  May 2002.
+- **Mr. Mart (Pete's father):** dead, "in the ground longer than my parents" (`22:179-180`);
+  his seven-iron (`22:178-179`).
+- **Andrew / the man in the white suit and green tie:** Not on the page and not mentioned
+  (ruling 10).
+- **Eve Laswell, Vance, Huron, Van Buuren, Hark, Page Pinker, Mrs. Zanaty, Doyle,
+  Audrey Stone, Mr. Panorama:** Not on the page and not mentioned.
+
+---
+
 ## Drift warnings
 
 <!-- Optional running list: characters who haven't been

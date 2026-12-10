@@ -124,6 +124,20 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     spine's drafting note is met: he narrates his own attention, not the absence
     (`plot/part-1-week-spine.md:317-319`, `19:240-241`). No contact, nothing on
     his phone (`19:233-236`).
+  - Ep 6 / Dock, pontoon, game dock, island: Lamar is back on the page from about
+    four, "from the dark house", hood up; "You lit it early." / "You're here." /
+    "Where else." Clay decided on Wednesday not to ask her things and does not
+    (`22:25-53`). Rachel asks where she was Thursday: "Here and there" (`22:284-288`);
+    Clay steps between them "not to my credit" (`22:297-302`). Her hand goes into his
+    coat pocket on the pontoon and goes still under the Pinker light (`22:314`;
+    `23:41-42`). Hood down on the lantern path, "exactly the girl I had tied up at the
+    dam for" (`23:80-88`); screams into his coat at the win (`23:208-209`). At the top
+    of the game dock, her hand flat on his chest: the fitting at eight, "I'll come to the
+    island after. An hour", "Save me the rock" (`23:234-246`). At eleven, the far rock:
+    "Here." / "You're good, Clay. You were always good." / "You're drunk." / "A little."
+    Her hand over his on the stone (`24:130-159`). About midnight, hand flat on his
+    chest again: "Go to bed, Mr. President"; she is not at the house at twenty past one
+    (`24:163-170`, `24:233`).
 - **Knowledge tension:** She knows she is ETA; he does not
   (knowledge.md § Lamar is ETA). He has told her the ring's meaning;
   she now knows it (K-1201-05).
@@ -151,6 +165,13 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   day's last word on it is Clay's "I did not think about the thing I was not
   thinking about" (`20:344-345`). The warm door and the warm glass are "counted"
   (`18:204-206`); not tied to her.
+- Ep 6 note: the spine's "unspoken peak" is met in four spoken lines and a hand
+  (`plot/part-1-week-spine.md:390-393`, drafting note); Clay writes "That is all of it"
+  and "I have it. I keep it where I keep the channel" (`24:157-159`). Knowledge tension
+  on the page: Clay sees the hood and "Water" and the minute and reads none of them
+  (K-1206-15, -20, -33). Her side, the goodbye, is writer-side only (negative-space Unit
+  6). Slip: "which she had not done since the channel on Sunday" (`22:314-315`) is the
+  pocket of Tue Dec 3 (`11:23-25`), not Sunday (`03:109`, arms under his coat): Q94.
 
 ### Clay ↔ Pete
 
@@ -174,10 +195,21 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     list of the five families "at fires" (`20:133-134`); Pete calls *Enemies* "the
     one where nothing happens" (`19:153-154`). Clay tells him nothing; Pete does
     not know of the hill.
+  - Ep 6 / Dock, rail, island: "You're early, Mr. President." / "I lit it early." /
+    "Of course you did." (`22:156-160`). The golf rule, Clay last and unwatched
+    (`22:172-261`); Pete banks the fire and asks "You alright, Clay" / "Yeah"
+    (`22:265-278`). On the rail, arms up, not shouting (`23:209-214`). On the island
+    the cup, "Drink that. Don't ask what's in it", his hand on the back of Clay's neck
+    (`24:75-87`): the last time Clay sees him. Clay later takes it that Pete "stays"
+    with the fire and "nobody waited for Pete" (`24:199-205`).
 - **Knowledge tension:** none on the page.
   - Ep 3 / Red Hills: mentioned only: "Pete thinks I'm being romantic" about
     the dam night (`11:188`).
 - **Notes:** Canon: Pete is taken Fri Dec 6 (`notes/inconsistencies.md`).
+- Ep 6 note: Clay does not know Pete is gone. The page has him last at `24:91`, then
+  only as an assumption and as banked coals (K-1206-36, -38). Canon: taken Fri Dec 6;
+  missed Tue Dec 10 (`notes/inconsistencies.md § Pete Mart's kidnapping`). The Ep 1
+  Notes line "Canon: Pete is taken Fri Dec 6" stands.
 
 ### Pete ↔ Rachel
 
@@ -196,6 +228,12 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     At South Cove she goes up her dock ahead of him, arms crossed, as on
     Sunday, and this time stops and looks back at the cabin door
     (`16:215-219`).
+  - Ep 6 / Dock and island: they arrive from South Cove on the Smiths' pontoon
+    (`22:130-154`, flagged `22:140`); Rachel walks while Pete tends the fire
+    (`22:150-154`, `22:280-283`). On the island she takes his other arm and he says
+    "something into her hair that made her stop walking" (`24:88-91`); she leaves with
+    Arcadia at midnight and does not look back at the fire (`24:195-198`). What he said
+    is not on the page (Q91).
 - **Knowledge tension:** —
 - **Notes:** —
 
@@ -215,6 +253,11 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   - Ep 4 / Boat: together again (Panorama Cove); Matt in shorts, Kennedy
     watching the clock for one o'clock; "did not look back and she did not
     look back and that is them" (`16:59-65`, `16:208-211`).
+  - Ep 6 / Dock, game, island: Matt drives, Kennedy beside him with her hair in her
+    mouth (`22:136-143`); she is under his arm at the game (`23:147`); on the island he
+    stands in the lake on a dare and she watches "a girl about to say a thing she had
+    been not-saying all week, and she did not say it" (`24:104-111`); she is asleep against
+    the roof post on the way home (`24:211-213`).
 - **Knowledge tension:** Canon: her father is ETA, revealed Dec 17
   (`characters/supporting.md:38`). On the page, nothing.
 - **Notes:** —
@@ -232,6 +275,10 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   - Ep 4 / Back room: Rachel says in front of six that her brother "has been
     out every night this week ... in at four. He won't say where. He won't
     say to *me*" (`14:160-164`). The room "did a thing" and moved on.
+  - Ep 6 / Dock and island: Arcadia stays at the house end and watches; Rachel does not go
+    to him (`22:106-128`). Arcadia and Dev wait in the cat outside the raft and Rachel
+    leaves with him: "Tell him I went with Arc" (`24:112-117`, `24:195-198`). Ep 8 has
+    Rachel say he took her by the arm after the game and before the island (Q92).
 - **Knowledge tension:** —
 - **Notes:** *Corrected 2026-12-10 per review #13:* the earlier note
   said "older sister" fixes Rachel as older. It does not: `02:258`
@@ -258,6 +305,11 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   - Ep 4 / Back room: Rachel's report; Clay files it under Arcadia's name
     beside Vance's claim ("I am building his column too and I did not want
     to be", `14:171-176`). Arcadia is not on the page.
+  - Ep 6 / Dock and island: Arcadia ties at the house end, forty feet from the fire, and
+    looks "down the length of my dock at the people on it"; Clay "took it as me" and
+    raises a hand, "the hand you raise to a car" (`22:96-126`). At the island he raises
+    his cup; Arcadia "did not see it, or did not raise his" (`24:112-117`). Clay "had not
+    gone back to him the way I said I would" (`22:112-114`).
 - **Knowledge tension:** Canon: Arcadia suspects Lamar
   (`characters/supporting.md:8-12`). Not on the page Dec 1.
 - **Notes:** Canon: dead Sat Dec 7.
@@ -320,6 +372,15 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     names tomorrow, "Mondamin ... Daytime" (`20:292-297`). "Because you're the one
     who'd find the pine ... Before" (`20:308-309`). Clay asks "*Who is this*"
     inwardly and gets "the form of one", the Step's shape (`20:272-284`).
+  - Ep 6 / Cafe Mondamin, by day: the first public meeting. The old people and the
+    waitress know her by name; "Mornings. Not this late. This is for you." (`21:135-171`).
+    She tells him "They won't" and "You can stop keeping score, Clay. It's not a hard
+    show to watch" (`21:187-204`). Q35 answered: she asked to see whether he would come,
+    was asked not to by "the same person", argued "on a Thursday"; "You came up the hill.
+    That answered it" (`21:208-244`). The chalk on her sleeve, seen and covered
+    (`21:248-261`). "Hm" at Lamar (`21:280-281`). "Tomorrow I am"; "I won't be at the
+    island after. Don't look for me"; "Go win it anyway" (`21:291-313`). The two old
+    coins (`21:307-320`).
 - **Knowledge tension:** Canon: she is the girl ETA hunts and Hark is
   her guardian (`plot/part-1-whos-the-girl.md:32`;
   `characters/sophie-laswell.md:212`). Clay knows none of it.
@@ -333,6 +394,11 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   The Ep 2 History line is now satisfied: she "arrives on these pages in her own
   hour" (`07:81-82`; `19:23-37`). Q35 (who asked for Mondamin) stands: Ep 5 does
   not say.
+- Ep 6 note: Q35 is answered on the page and decided "on the page" (open-questions Q35).
+  Clay is "keeping score" and does not read her (K-1206-03, -09); the vantage lines are
+  "the shape of every hour I ever spent with her" (`21:184-185`) and "then and for a long
+  time after" (`21:281`). Her "him" is a man she argues with (K-1206-10; Q72). She knows
+  who will be on his dock (K-1206-12).
 
 ### Clay ↔ Graham Canova
 
@@ -349,6 +415,10 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     up "since November" and does not repeat "always been here"; Clay counts
     him with Ben Lee and Shin as "three of six" who do not share his outside
     theory and "let me have the room" (`15:106-156`).
+  - Ep 6 / Game: Clay does not call him with the Board's three sentences (`21:85-87`);
+    across the field Graham touches two fingers to his temple and Clay returns it, "the
+    Board's three sentences delivered to Bridgewater"; Clay files it with "Or it's always
+    been here" (`23:151-166`).
 - **Knowledge tension:** —
 - **Notes:** Seeds the plot's Dec 4 disagreement (sheet s1e02 open
   question 4).
@@ -423,6 +493,11 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     in her own boat behind me inside a minute" (`18:84-92`); the dock "dark now"
     on the way home (`20:331`). He does not explain the hill "to Rachel", nor "to
     myself" (`18:91-92`).
+  - Ep 6 / Dock and island: Rachel stops in front of Lamar and asks "Where were you
+    yesterday?"; Clay says "Rach"; she says "I'm asking her, Clay"; he steps between them
+    and Whitney sings (`22:280-304`). Clay: "I did not do it for Lamar. I did it because I
+    did not want to hear her answer in front of Rachel Snyder." On the island: "Clay. Tell
+    him I went with Arc" and he says he will (`24:195-198`).
 - **Knowledge tension:** Clay holds a folder with the name she is asking
   about on the tab, and she does not know it (`16:186-190`).
 - **Notes:** The spine's Dec 8 red-bricking is foreshadowed here per the
@@ -445,6 +520,11 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   - Ep 4 / Back room: her mother, his mother: "Mine too" (`14:195-198`).
   - Ep 4 / Boat: she sings; he does not look at her; Clay thinks only
     "*Ron*" (`16:141-157`).
+  - Ep 6 / Dock, game, island: they arrive together in the Zanaty runabout, Ron at the
+    wheel and Whitney standing in front of him (`22:62-68`); at the game he takes one
+    earphone out, "which I had never seen him do at a game" (`23:144-146`); on the island
+    he sits on the stern of the Lees' boat watching the fire (`24:100-104`); Whitney leaves
+    with the girls' boat, Ron faces the island's fire on the pontoon (`24:215-219`).
 - **Knowledge tension:** Canon: Whitney dies Dec 11 and that flips Ron
   (`ledgers/decisions.md` ruling 13; `characters/ron-zanaty.md:40`). Not on
   the page.
@@ -468,6 +548,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     because Clay knows of the dock light and "she did not know I knew"
     (`17:325-327`). Whitney is also the one who "tried" *Enemies* "and stopped"
     (`19:153`). Whitney is not on the page.
+  - Ep 6 / Dock: she kisses his cheek; he says "Your parents send their love" "because
+    I had been told to" and she says "They would" (`22:68-71`). She sings over Rachel's
+    question (`22:293-295`).
 - **Knowledge tension:** Canon: Whitney dies Dec 11 (`FS-04`).
 - **Notes:** "Where it cannot look like an alibi" (`14:127-128`).
 
@@ -518,6 +601,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     Fisher, Eve Laswell, Smith, Mr. and Mrs. Taylor and Votolato (`17:102-170`).
     Votolato's nod; Mrs. Taylor's "Give Whitney our love"; Smith avoids him
     (`17:323-330`).
+  - Ep 6 / School office: Clay carries the Board's three sentences to Evan, Shin and Ben
+    Lee from the office telephone, a monitor outside the glass, "without changing a word",
+    and notices (`21:79-99`). The Pinkers at the doors check nothing (`21:49-56`).
 - **Knowledge tension:** Clay holds "four dead in a month" and 1913 against each
   other and tells no one (`17:243-271`). The Board's list (Votolato, Lamar,
   Mrs. Zanaty) is not mentioned across the table.
@@ -571,6 +657,54 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   (Q72).
 - **Notes:** The aunt is never seen with Sophie on the page.
 
+### Lamar ↔ Arcadia
+
+- **Current status:** On the Ep 6 page, a silence: Lamar keeps her back to him "the whole
+  time he was on that dock" (`22:118-120`); Arcadia watches from the house end, "forty feet
+  from the fire" (`22:106-109`). They do not speak. Clay "did not count that, because I had
+  decided not to count her" (`22:119-120`).
+- **Public face:** None; nobody on the dock remarks on it.
+- **Real dynamic:** Canon: Arcadia suspects her (`characters/supporting.md:8-12`); the spine
+  puts his confrontation early Saturday (`plot/part-1-week-spine.md:372-378`). Not on the
+  page. Clay reads Arcadia's look as aimed at himself (K-1206-17).
+- **History:** Arcadia was alone at Clay's fire on Sunday with the news (`02:389-397`).
+- **Trajectory:**
+  - Ep 6 / Dock: the back; the look. Island: Arcadia stays in the cat; Lamar goes to the
+    far rock (`24:112-117`, `24:130-137`).
+- **Knowledge tension:** Whether Arcadia has told anyone what he has (Ep 8, Q92).
+- **Notes:** Canon: Arcadia dead Sat Dec 7.
+
+### Rachel ↔ Lamar
+
+- **Current status:** Rachel asks Lamar to her face, the first on the page: "Where were you
+  yesterday?" / "Here and there." / "Your here or your there?" (`22:282-288`). Clay cuts it
+  off.
+- **Public face:** Friends in the same circle.
+- **Real dynamic:** Rachel had asked "Where's Lamar, Clay?" on Dec 4 (`16:170-175`); she is
+  now asking Lamar. Lamar answers from inside the hood and gives nothing.
+- **History:** Dec 4, `16:170-194`; the Ep 8 red-bricking (`part-2/02-dec-08-the-red-bricks.md`)
+  continues it.
+- **Trajectory:**
+  - Ep 6 / Dock: the question; "Here and there" (`22:284-288`).
+- **Knowledge tension:** Canon: Rachel's knowing comes later (`characters/rachel-snyder.md`
+  Drives). On the page: nothing she knows.
+- **Notes:** Whitney's singing ends it (`22:293-295`).
+
+### Sophie ↔ the old people of Cafe Mondamin
+
+- **Current status:** Known, welcomed, unsurprised (`21:143-149`). The old people of the
+  Park look at her "the way the old people of the Park look at one of their own".
+- **Public face:** She comes "mornings" (`21:165`); the waitress brings her order unasked
+  (`21:158-161`).
+- **Real dynamic:** The school does not see her; the old people always did (`21:151-156`,
+  `21:324-326`). She pays with two old coins the waitress holds "a half second longer than
+  coins need" (`21:307-320`; Q96).
+- **History:** Since about 1998 (ruling 44); not told on the page.
+- **Trajectory:**
+  - Ep 6 / Cafe: first on the page.
+- **Knowledge tension:** Why they know her; what the coins are. Clay does not ask.
+- **Notes:** Not tied to the Ep 2 old woman's word (K-1202-10).
+
 ---
 
 ## Group / ensemble dynamics
@@ -599,6 +733,12 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - Ep 5: the gang is not on the page. Rachel's lit window, Pete's South Cove
   nights, Whitney, Kennedy and Matt are mentioned only (`18:33-35`, `18:87-88`,
   `19:153`, `17:131`, `17:135`, `17:151`). Clay tells none of them of the hill.
+- Ep 6: the whole gang on the page for the first time with Lamar back: dock fire, the
+  Smiths' pontoon, the golf rule, the game, the island (`22:57-329`; `23:142-149`;
+  `24:62-126`). Nine counted out (`22:308-316`); five home, uncounted (`24:209-220`).
+  Rachel breaks the silence on Lamar (`22:282-288`) and Clay steps in. Arcadia and Dev
+  follow in the cat and stay apart (`22:106-128`; `24:112-117`). Pete is last seen at
+  `24:91`; nobody counts him home.
 
 ### The Machine (Clay, the Basement Table, the school circle, Sunday's seven)
 
@@ -626,6 +766,10 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   Wednesday" (`17:290-292`; Q58).
 
 ---
+- Ep 6 / School office and game: Clay carries the Board's three sentences to Evan, Shin and
+  Ben Lee by telephone and cannot raise Matt Aurthur (`21:79-87`); Graham's two fingers
+  across the field close the loop for Bridgewater (`23:151-166`). The eyes on Valley Hill
+  due Friday (K-1204-15) are not mentioned.
 
 ## See also
 
