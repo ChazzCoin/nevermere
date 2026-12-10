@@ -75,9 +75,9 @@ the gap down now. I am not filling it.)
 ---
 
 I want to tell you about her in the morning, and I want to do it
-once, carefully, and then stop, because I have promised myself I
-would not make this notebook into the thing a boy writes about a
-girl.
+once, carefully. I have promised myself I would not make this
+notebook into the thing a boy writes about a girl. I am going to
+break that this morning, on purpose, and I am telling you when.
 
 She did not stretch. Everybody stretches. She came out of sleep the
 way she went into it, all at once and entirely, so that the woman
@@ -94,11 +94,32 @@ coming through them from behind so that each one was lit at the
 edges, and she stood at the window in nothing with her arms folded
 and looked at it as though she were reading it.
 
-I am sorry. That is the thing it does. Let me put it down plainer.
+I am not going to put that plainer. I am leaving the method on the
+floor with my clothes and giving you the window.
 
-She stood at my window and I looked at her back for longer than I
-have looked at most things, and I thought — I remember thinking
-this, in words — *I am going to remember this one.*
+The light came off the water in that room the way it comes off
+nothing else — not down, *up*, off the glass, so that it lit her
+from underneath the way the footlights light a singer, the long
+line of her back and the shoulders squared and the arms folded, and
+the rotten snow out on the canal burning at its edges behind her,
+and the whole of it moving a little, because glass water is never
+quite still and the light it throws climbs a wall a hair at a time.
+She stood in it. She did not know I was awake. There was a girl in
+my window reading my father's canal in the first light with nothing
+on, and she was not posed and she was not performing and she had no
+idea she was the most extraordinary thing that had ever stood in
+that house, and I lay there with my eyes half shut like a thief and
+took it.
+
+I have had three years of her. I have had her in the fleece and in
+my shirt and in nothing, in the channel and the kitchen and on red
+clay, and I am telling you, with every page of this notebook
+stacked behind me, that if I could keep one picture of her it would
+be her back at my window on the third of December reading the
+water, and that I would give the rest of the stack for it.
+
+I thought — I remember thinking this, in words — *I am going to
+remember this one.*
 
 I was right. I am not often right about which ones.
 
