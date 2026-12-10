@@ -216,15 +216,15 @@ letters on it that I could read from my kitchen, and no hat.
 No hat.
 
 I had seen him on a slope on Sunday with his hat in his hands at Mr.
-Fisher's shoulder. I had seen him through a cafe window on Sunday at a table by
-the glass. I had watched him go through a door
-with a bell on it and not come out. And on the seventeenth of
-December he stood in the bow of a boat at the mouth of my water with
-his head bare and three letters on his chest and his hand up, flat,
-palm out, the way you hold a boat off a dock, holding the boats
-behind him *off*, waiting, and I knew the stance before I knew the
-face, because I had watched his daughter put her hands flat on a shop
-window in Flat Rock on Sunday and hold something off the same way.
+Fisher's shoulder. I had seen him through a cafe window on Sunday at a
+table by the glass. I had watched him go through a door with a bell on
+it and not come out. And on the seventeenth of December he stood in
+the bow of a boat at the mouth of my water with his head bare and
+three letters on his chest and his hand up, flat, palm out, the way
+you hold a boat off a dock, holding the boats behind him *off*,
+waiting, and I knew the stance before I knew the face, because I had
+watched his daughter put her hands flat on a shop window in Flat Rock
+on Sunday and hold something off the same way.
 
 Mr. Votolato.
 
@@ -238,9 +238,9 @@ Kennedy took the hair out of her mouth.
 That is what she did. I want it exact. She took the front piece of her
 hair out of her mouth with two fingers, slowly, the way you take a
 thing out that you have finished with, and she did not put it back,
-and she has not put it back since, not once, not in the whole of the
-rest of this notebook, and I did not know until I wrote that sentence
-that it was true.
+and she did not put it back for two days, not once, and when it went
+back on my dock on the twentieth I was glad of it, and I did not know
+until I wrote that sentence that it was true.
 
 She did not make a sound. Matt was beside her and he did not touch
 her, because he had learned what I had learned about the one thing,
