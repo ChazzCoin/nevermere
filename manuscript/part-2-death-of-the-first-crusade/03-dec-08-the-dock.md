@@ -140,8 +140,7 @@ other Sunday of her life on my dock she had said it at ten, or
 eleven, or when Matt was ready to go, and on the eighth of December
 she said it at a quarter past six with the fire barely up, and she
 said it to the fire, and Matt did not look at her, and she did not
-look at Matt, and I put it in the column where I had put it on the
-first.
+look at Matt, and I put it in the column.
 
 Nobody moved to go yet. She had said it. That was all.
 
@@ -190,7 +189,7 @@ the way it does in a thaw, went quiet, or I stopped hearing it, and
 the granite she came up was wet and black and she came up it the way
 she comes up everything, as if it had been put there for her, with
 her hood up and the fire finding what it could of her face, and the
-whole cold cove with its eleven boats and its dead boy seemed for the
+whole cold day, the cove with its eleven boats and its dead boy, seemed for the
 length of a breath to have been waiting all day for exactly this, for
 her to come up the granite with a thermos, so that it could be a
 Sunday night again and not the morning after, and I was going to
