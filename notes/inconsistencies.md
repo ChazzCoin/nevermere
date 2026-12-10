@@ -1419,7 +1419,9 @@ purpose). Riders as the review lists them. **N1** Kennedy's hair: Ep 17
 returns stand. **N2** the chalk wall: Ep 21 `27:26-51` stays as Clay's
 corrected page; Ep 20 `26:284-287` stands; `30:304-306` pays it. **N3**
 the VOTOLATO box and ARTARE folder (R1 §85 Q14): one clause in the
-not-asked list (`27:339-352`), **never opened**. Notes taken:
+not-asked list (`27:339-352`), **never opened**. *(Corrected by R1
+§97 (a): the ARTARE folder was opened Dec 15, Ep 15 `04:316-358`; "never
+opened" holds for the VOTOLATO box only.)* Notes taken:
 `27:206-208` aims "it" at Melancholia (the kidnap is the Oust with Hark
 present, `bible/mythology.md`); `27:333-335` the doors per
 `bible/objects.md` (Andrew, Howl, Hark), not "he built" both;
@@ -1478,6 +1480,79 @@ the fifteenth, so Dec 14 stays silent.
 **Amends R1 §91 (6):** the first-grade and second-grade lines are
 years of knowing Ron and stand; the earphones are since the eighth
 grade (R1 §73).
+
+### The #100 outcome and the Ep 12 drift (R1 §96)
+
+**#100 (crew rule):** the read-through landed whole before the split
+(6365ae3; report at `files/R1-read-through-100.md`). R1 §95's S1 and S2
+slices are dropped as done; the S3 slice becomes a post-fix strip
+(#100b) over files touched after 6365ae3, then the cross-season grep.
+story-editor-4 reviews the #100 diff itself.
+
+**Ep 12 drift (keeper-2 fold dd9164f), reopened for week2-fixer, the
+manager's triage adopted** (`ledgers/episodes/s2e05-dec-12.md`): (2)
+Rachel's sleepwalk on Dec 12 is **the second time**: Ep 8
+`p2/01:154-165` showed it Dec 8; `p2/17:32-56` recast to what differs.
+(3) Q145 the wardrobe: fixed by c44a29b, verify only. (5) Q171: Fake
+was told **the night of Dec 11** (R1 §43; `p2/16:224-226`); Mr.
+Fisher at 8 a.m. (`p2/18:57-69`) confirms, or Clay learns Fake was
+told; not a first telling. (6) Kennedy's hair at noon (`p2/18:119`)
+against "not since Sunday night" (`p2/20:36-38`): one goes; the quirk
+stays alive. (7) `p2/19:328` "with a date on it" is the leftover of the
+#101 cut: undated (R1 §83). (8) The Votolato boats (`p2/20:9-14`,
+`:134`, `:174`): one count, and the boat Kennedy took accounted for.
+(9) The Ep 11 to Ep 12 waking: one clause marks the second waking. (1)
+**The Pinkertons: deliberate.** Mr. Wittle's "those men are ours...
+they answer to this table" (Ep 5 `17:202-205`) and Mr. Fisher's "answer
+to no one here" (`p2/18:196-198`) are a week apart, and **the Board has
+lost them in between**; one clause in Clay's voice at `18:196-198` marks
+the change he heard. Menace, and Week 3 bears it out. (10) Sophie's
+prediction (`20:231-232`) against the closed school and the roll-call:
+**she was wrong**, and Clay says so in one clause; R1 §46 keeps her
+fallible. Cross-lane (4) Q169: Ep 17 `p3/11:136` "president since the
+twelfth", one word, rider on #55. (11) small items to #100b. CANON?
+Q167-Q178 accepted as drafted (Q174 by R1 §83). R1 §59 and §64 hold
+(no minor-character plants, no unowned plants). All prose, the
+fixer's.
+
+### The finale pass (R1 §97)
+
+**Decided** (week3-fixer, #88 reopened to cover Ep 19-21;
+`ledgers/episodes/s3e05-dec-19.md`, `s3e06-dec-20.md`, `s3e07-dec-21.md`): (a)
+Ep 21 27, the not-asked line: **the ARTARE folder was opened on Dec
+15** (Ep 15 `04:316-358`, eleven pages, "THERE IS NO BEFORE"); R1 §93
+N3 was wrong on that half. The question goes in with something true
+(the folder he has read and still does not understand, or the
+VOTOLATO box); the parents half stands. (b) Ep 21 30: Clay **never
+handled the VOTOLATO box** (Ep 12 `19:154-157`, `20:207-210`), so
+"where I set it down" goes; "ten tomorrows" is counted from the
+Nov-2003 desk, not Dec 22. (c) Re-review #116: `29:111-113` drop "and
+it was not long" (Ep 14 `28:150-152`); `29:18-29` one word keeps the
+slip steps and the front door apart; sheet s3e07:226 the towel lost
+once. (d) Ep 19 hard: `18:122-124` the Dec 17 night stays under stone
+and unnamed (Ep 18 `14:17-19`, `14:36-45`); `19:242-244` "the people who
+raised you" becomes **"your people"** (R1 §2, §81); `19:327-329` drop
+"and not that night". (e) Ep 20 hard: `24:132-136` Sophie had sat on
+the dock bench four times on Dec 15, so "never once" goes or finds a
+true first; the room Ron lies in (`25:49-51`, `25:176`, `25:193`) agrees
+with `24:244` and Ep 14 `25:156-160` (far end, a Pinkerton outside,
+Fake's first; R1 §90); the chalk wall stands (R1 §93 N2). (f) Two
+CANON? flags stripped while open are **restored** as one-line comments:
+the Brook unplaced (`p3/03-dec-15-the-brook.md:25`; *Week 3 spine Q15.2
+(a)*) and the iron door under the quarry lip (`p3/18:127`, R1 §90). (g)
+Ep 19 CANON? accepted as drafted: `19:101` the girls on the bottom
+stair two days (19-D, R1 §27); `19:165` Bishop's appearance; `20:30` the
+second route; `20:100` Kennedy's gun is Pete's; `21:149` the two bodies
+recovered Dec 19; `22:31` Valley Hill the night of Dec 19 (locked). Ep
+19-20 small items to #119. Under 11,000 after.
+
+**Also accepted as drafted:** Q8.1a (Arcadia's words, `p2/02:304`),
+Q13.1b (the safe question unwritten, `p2/21:157`), Q13.2b (Mr.
+Panorama's house at the cove, `p2/21:71`); their #100 strips stand.
+Two Week 2 one-liners for week2-fixer: Ep 9 `p2/07:195` "on the Bricks"
+alone (she said the rest on the stair, Ep 8 `02:287-327`); Ep 5
+`20:223-224` "nearly every word of it was true" (Ep 12 `18:39-44` names
+two exceptions, R1 §96 (10)). All prose, the fixers'.
 
 ---
 
