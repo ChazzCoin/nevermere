@@ -698,7 +698,7 @@ the plot title is not on the page (open-questions Q85).
   8, he takes her by the arm "on the school dock" and says he has "something"
   and will tell Clay himself "Saturday, after the ball"
   (`part-2-death-of-the-first-crusade/02-dec-08-the-red-bricks.md:287-297`,
-  CANON?-flagged there). Not on the Ep 6 page; Q92.
+  CANON?-flagged there). Not on the Ep 6 page; Q92. [Superseded 2026-12-10 by the Ep 8 reopen (#27): Rachel now places it before the game at the house end of Clay's dock, `p2/02:287-294`; see Day 8.]
 - [off-page] Sophie, after the cafe: leaves "down the alley into the blue"
   (`21:315-316`); says she will be at the Ball and not at the island; nothing
   else on the page.
@@ -717,6 +717,144 @@ the plot title is not on the page (open-questions Q85).
   rhetoric, not a clock. (7) The week spine's "the gang doesn't realize Pete is missing until Tue Dec
   10" holds: nobody on the page notices, and no count home (`23:256`;
   `24:209-220`).
+
+### Day 7 — Sat Dec 7, 2002 (Ep 7)
+
+<!-- Fold when Ep 7 is drafted. -->
+
+### Day 8 — Sun Dec 8, 2002 (Ep 8, Season 2 opens; *The Dock, Rachel "Red Bricks" Clay*)
+
+Ep 7 (Sat Dec 7) not yet drafted; its fold goes before this block. Paths are
+`manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Week 1 files are cited bare
+`NN:lines`. Hours are given only where the prose gives them; the rest say "hour not given". Added
+2026-12-10, Ep 8 fold (four scene files, `p2/01`-`p2/04`; reopen #27 applied). Anything about Sat Dec 7
+below is marked "recounted": it is what Ep 8 says happened, not a scene on the page, and Ep 7 will
+govern the particulars.
+
+- Nov 2003 frame, scene 1 opening: "Sunday, December 8, 2002." "The second week." The entry put
+  off "the way you put off opening a letter you already know the inside of" (`p2/01:7-14`). Each
+  scene closes with a goodnight, so the day is told as one night's work ("started this entry three
+  times tonight", `p2/02:11-13`); "eleven months" recurs (`p2/02:93`, `p2/02:371`, `p2/03:238`,
+  `p2/04:85`, `p2/04:108`).
+- [recounted; Ep 7 undrafted] Sat Dec 7, night: Clay refuses to re-tell it ("It is the entry before
+  this one", `p2/01:18-24`): "the music still going and the lights down and Rachel's weight coming
+  onto me all at once like a boat taking water". He had Lamar "at that party for the first half of
+  the night", then "Rachel in my arms on a floor" (`p2/01:39-41`); he cannot find the minute Lamar
+  left the frame (`p2/01:42-46`). A drunk, "in the back of a room", told a story about "a girl in
+  middle school who never came to parties" and Clay "caught" a name (`p2/04:142-148`). ECHO
+  `p2/01:26`, `p2/04:153`.
+- "A little after three" (`p2/01:31`), Sun Dec 8, the Fon Brun to South Cove: Clay and Dev run
+  Rachel home (Dev "in the stern, not speaking"); Clay ties up "badly", sees the two up the dock and
+  into the house, and does not go in. Present: Clay, Rachel, Dev. [`p2/01:31-35`]
+- Same night, hour not given, before dawn: Clay runs home alone in the Fon Brun ("against the rule");
+  the house dark; her side of the bed "cold"; "Her boat was not at the foot of the bank"; he does
+  not go back to the water and does not try the door with her name on it down the right-hand hall;
+  lies down in his clothes; sleeps "maybe two hours". Present: Clay. [`p2/01:52-65`]
+- [off-page] Rachel, Sun Dec 8, "four" (`p2/01:157`): sleepwalks to the end of the Snyder dock, coat
+  on, shoes in her hand, "looking for his boat"; Dev finds her. Told by Page Pinker.
+  [`p2/01:145-159`]
+- Morning, hour not given, the Brun house to South Cove: wakes to "water running off the roof"; a
+  thaw ("false springs"); dinghy to South Cove, wall "on your left hand"; fog at chest height.
+  Present: Clay. [`p2/01:69-103`]
+- Before nine, the Snyder dock: eleven boats on a dock built for four; a grey Board launch "backing
+  off the end of the dock", two men in grey coats with a leather folder, one looks at the dinghy and
+  at Clay. CANON?-flagged (`p2/01:126`). Present: Clay (on the water), the two Board men.
+  [`p2/01:105-124`]
+- "Nine in the morning" (`p2/01:136`), the Snyder dock: Page Pinker, back to the last piling,
+  two fingers. "She's up. She hasn't been down." / "Dev was. Dev's in the kitchen now." / "She
+  walked last night." Present: Clay, Page. [`p2/01:130-161`]
+- Nine to twenty past, the Snyder kitchen: nine people, none Snyders; Mrs. Zanaty at the stove,
+  three loaves out and a fourth in; Dev at the dark end of the table in "his coat", not drinking;
+  Whitney with the good cups, not singing, tells Clay Ron has been on the far end of the dock "since
+  seven"; Ron on his heels, earphones in, no music, facing where the launch went; Fake hugs Clay from
+  behind, stands four inches off, has lost his boat keys, rode over with Whitney; nobody says
+  *Arcadia* in "the twenty minutes I stood in it"; Clay assumes Pete has come and gone to a boat
+  "and would be back by noon with grease to the elbow". CANON?-flagged (`p2/01:187`). Present: Clay,
+  Mrs. Zanaty, Dev, Whitney, Fake, Ron (on the dock), the women. [`p2/01:165-289`]
+- "Twenty past nine" (`p2/01:293`), the kitchen: Rachel comes down dressed (boots, her father's old
+  canvas coat, hair wet, "crying for six hours and has finished"); "Walk with me." / "Where." / "The
+  Bricks." The kitchen goes still; Clay has "never been taken to the Bricks"; "Okay." Page Pinker and
+  Ron are outside, not in the room. [`p2/01:293-364`]
+- Morning to about eleven, the Red Bricks (`p2/02`): the Fon Brun from South Cove to a granite landing
+  at the foot of the wall on the Flat Rock side (the boat conflicts with `p2/01:78-79`, `p2/01:139`:
+  Clay came in the dinghy; Q107) [`p2/02:100-114`]; through the passage in the wall, "dark in there even
+  at ten in the morning", nose to the stone, "Nothing" [`p2/02:142-169`]; Rachel speaks first on "the
+  first brick that had sky over it": "I asked him to look at her" [`p2/02:171-198`]; the engine at three
+  in the morning [`p2/02:226-238`]; "Project meetings ... Monday mornings" and the Thursday committee
+  [`p2/02:244-250`]; "Pete's giving me room" [`p2/02:270-277`]; "He told me Friday" [`p2/02:287-320`];
+  the Bricks end "in a line" at Flat Rock granite where "the first dock lamp was still burning ...
+  at eleven in the morning"; "You can talk now." Clay says nothing; Rachel: "Okay." [`p2/02:324-365`].
+  Present: Clay, Rachel only. (Page and the kitchen are not on the Bricks.)
+- Past noon (`p2/04:70`, "from nine until past noon"), the walk back: through the hole without
+  speaking; fog lifting "in long pieces"; Clay runs Rachel home; "Eleven boats had become fourteen";
+  Page lifts two fingers; Clay goes home. Present: Clay, Rachel, Page (on the dock). [`p2/02:394-408`]
+- Afternoon, hour not given, the Brun house: "daylight-empty"; "Her boat was not at the foot of the
+  bank"; Clay changes out of the coat he slept in; the Dec 4 bag on the chair "since Wednesday",
+  papers unopened. Present: Clay. [`p2/03:15-22`]
+- "About four" (`p2/03:28`): the thaw "went out of the day"; the wind turns off the mountains; "by
+  dusk the stars were out over the wall for the first time in a week"; Clay lays the fire "badly",
+  "the way Pete taught me when we were thirteen", and sits on the low bench. Present: Clay.
+  [`p2/03:28-44`]
+- "A little after five" (`p2/03:48`), the dock: Matt's boat out of the Limerock, no running light;
+  Matt (fleece and shorts, bald head pink), Kennedy (a tin, hair in her mouth), Rachel (last out,
+  does not look at Clay, walks the bench perimeter). Kennedy: "My mother ... made them this morning.
+  She didn't know him." / "She didn't ask where I was going." Matt does not look at her. Present:
+  Clay, Matt, Kennedy, Rachel. [`p2/03:48-94`]
+- Same, "an hour" in: no legend told; "the four of us"; Matt: "They took him where they take
+  everybody." / "Where is that." / "I don't know. I thought you'd know." Rachel listens to the water;
+  Clay will not look at the mouth of the canal. [`p2/03:98-147`]
+- "A quarter past six" (`p2/03:152`): Kennedy: "I have to be home before my parents notice I'm gone."
+  Nobody moves. [`p2/03:149-160`]
+- After a quarter past six and before seven, hour not given: Lamar's small engine "down the Limerock at
+  idle", clearing the willows; Clay does not count the strokes; she ties "at the inside of the dinghy",
+  comes up with a thermos in both hands, hood up; goes first to Rachel, thermos down, both hands above
+  Rachel's elbows, "three or four words. Low."; Rachel: "Thank you." Then to Clay: chicory "from behind
+  my mother's flour, in my mother's thermos"; "You're cold." Present: Clay, Matt, Kennedy, Rachel,
+  Lamar. [`p2/03:164-231`]
+- Same, her state as Clay writes it: "She was calm" (the word "left alone"); a beat too long at each
+  face; "Flag: nothing. I have no flag for this." [`p2/03:235-258`]
+- "At seven" (`p2/03:262`): Rachel asks Matt, not Clay, to take her home; Matt, Kennedy, Rachel to the
+  boat; Rachel looks back at the fire; "Night, Clay ... You good?" / "I'm good." / "Thank your mother";
+  Matt's boat leaves unlit. [`p2/03:262-280`]
+- Evening, after seven, hour not given: Lamar does not say "not tonight"; "Come in. It's cold."
+  Clay banks the fire "the way Pete would have wanted" and follows her up the bank. [`p2/03:284-298`]
+- "The last hour of the eighth" (`p2/04:9`), the Brun house, stairs and Clay's room: her one at a time,
+  him two; left fork, nobody looks right; Clay moves the bag by its strap to the floor under the window
+  so her coat can have the chair; the ring on the mirror, no moon, untouched, "seven months"; she does the
+  sheets "corner by corner", blinds up, the set at the foot of the bed off; "How is she." / "She walked.
+  She needed to walk." / "Good."; Clay does not say "the Bricks"; she sleeps first, "face turned into my
+  neck"; Clay does not sleep, does not do the arithmetic, holds the name, looks at the ceiling. Present:
+  Clay, Lamar. [`p2/04:14-175`]
+- [off-page] Pete Mart: gone since Fri Dec 6 (FS-35). Clay's two mis-explanations ("gone to a boat",
+  `p2/01:284-289`; his own thought on Rachel's "room", `p2/02:273-277`); Clay expects him "at the dock
+  tonight with grease to the elbow" (`p2/02:276`) and he does not come; the dock scene does not count
+  him (`p2/03:98-110`). Nobody on the page notices. See `ledgers/negative-space.md` Unit 8.
+- [off-page] Arcadia Snyder: dead; body taken by the Board, "where they take everybody" (`p2/03:112-124`);
+  Nov-2003 Clay "has since found out" and withholds it. Sat Dec 7 is the death (recounted only).
+- [off-page] Arcadia, Fri Dec 6 (per Rachel): "before the game, before we were on the pontoon", at "the
+  house end of your dock, with everybody going down to the boat and you counting us", in her ear: "I've got
+  something. I'm not telling you. I'm telling him. Saturday, after the ball, I'll find him ..." (`p2/02:287-294`;
+  CANON?-flagged `p2/02:296`). Supersedes the Ep 6 fold's "after the game on the school dock" (Q92); fits
+  `22:306-312`.
+- [off-page] Lamar, Sat night to dawn Sun: not in Clay's bed at about half past three or four, boat gone
+  (`p2/01:57-61`). Where she was is not on the page (Q103). Sun daytime: in the Brun house "at some hour"
+  Clay was not (the thermos, `p2/03:228-231`), her boat not at the bank when he returns (`p2/03:16-17`); she
+  arrives by water after a quarter past six.
+- [off-page] The Board, Sun Dec 8 before nine: two men in a grey launch, a leather folder "for the house
+  to sign" (inferred by Clay, `p2/01:113-124`); "they had come to my house too, in May ... a folder then too".
+- [off-page] Sophie Laswell: not named on the page. "The top of the hill" is above South Cove and Clay
+  "did not look for the top of the hill" (`p2/01:100-103`). Her name, as Clay holds it, is "a name" from
+  Saturday (`p2/04:142-151`); ruling 37 supplies it.
+- Clock notes inside Ep 8: (1) Clay at the Snyder dock about nine (`p2/01:136`); Rachel down at 9:20 (`p2/01:293`);
+  "ten in the morning" in the hole (`p2/02:147`); the lamp "at eleven in the morning" (`p2/02:330`); Clay "gone from the
+  house from nine until past noon" (`p2/04:70`): holds, with "two miles" of silence and a walk back. (2)
+  Matt arrives "a little after five" (`p2/03:48`); Kennedy's line "an hour" in at "a quarter past six" (`p2/03:149-152`):
+  holds; Rachel leaves "at seven" (`p2/03:262`) and Lamar arrives between: holds. (3) The bag: "since Wednesday"
+  (`p2/03:19-20`) against Ep 5-6, where it travels to the Board, the hill and school and back to the chair
+  (`20:338`; `21:27-30`; `24:119-121`): loose, Q110. (4) Lamar's boat: gone at dawn (`p2/01:58`), gone after noon (`p2/03:16`),
+  at the dock after six (`p2/03:190`): Q103. (5) The moon: "No moon" at the last hour (`p2/04:46-48`); Dec 4 was the new moon
+  (real calendar), so a young crescent sets in the early evening: holds. (6) "Seven months" for the ring on the mirror
+  (`p2/04:52`) from May 9, 2002: holds (ruling 40). (7) "Eleven months" is the Nov-2003 vantage (ruling 21).
 
 ---
 
@@ -888,6 +1026,30 @@ As established on the page in Ep 1 (the bible holds the deep past):
     date.
   - Nov 8, 2002 (outside the story): *8 Mile* released; the island plays "the
     Eminem one from the movie that had come out that fall" (`24:53-56`).
+
+- Ep 8 additions (Sun Dec 8 prose; paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`):
+  - Since Rachel was small: she sleepwalks, worse when something is wrong, eyes open and answering when very wrong,
+    no memory after (`p2/01:148-153`). Everybody who has known her "since the seventh grade" knows it.
+  - Since Rachel was fifteen: the father's old canvas coat "to every cold thing" (`p2/01:300-302`). CANON?-flagged,
+    Q15.
+  - When Clay was eleven (about 1996): his father gives him the four rules of the Red Bricks, "one time in a plain
+    voice" (`p2/02:65-70`). CANON?-flagged, Q98.
+  - Before Dec 2002, "after seventeen years of watching other people go in at the hole and come back out changed"
+    (`p2/02:381-382`): the Bricks as custom, older than anyone's record ("That is how you know how old they are",
+    `p2/02:89-90`). No date.
+  - Date not given: the Bricks laid, "a hundred thousand" hand-sized bricks, two miles, "nobody has ever measured it"
+    (`p2/02:36-53`); the passage through the wall, unnamed (`p2/02:118-135`; CANON?-flagged, Q100).
+  - "The fall" (autumn 2002): Rachel asks Arcadia to look at Lamar; he looks and tells everyone "it was nothing, he
+    and Dev" (`p2/02:194-198`). Lamar's small outboard heard going out the Limerock at three "more times since the fall
+    than I have fingers" (`p2/02:226-238`).
+  - May 2002: the Board comes to the Brun house with a folder (`p2/01:121-124`); a dock full of boats "in May ... for
+    me" (`p2/01:108-111`). Agrees with canon May 9; CANON?-flagged, Q97.
+  - Seven months to Dec 8: the ring on the dresser mirror (`p2/04:51-52`; ruling 40).
+  - "On the first of the month" (Dec 1): Arcadia comes onto the dock in "his older sister's coat" (`p2/01:194-196`;
+    `02:258`); Lamar's face when he said "McWaters" (`p2/04:99-101`; `02:312-332`); the toast gone cold on the porch
+    (`p2/04:121-123`; `01:228-230`).
+  - Summer 1999: Clay and Lamar at the dam "when we were fourteen" (`p2/02:27`; `10:167-225`).
+  - Fri Dec 6 (before the game): Arcadia's aside to Rachel at the house end of Clay's dock (`p2/02:287-294`); see Day 8.
 
 ---
 

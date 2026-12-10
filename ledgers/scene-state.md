@@ -1788,6 +1788,221 @@ three more (Evan Stone, Shin Fisher, Ben Lee) are on it by telephone report only
 
 ---
 
+## Ep 8 — Sun Dec 8 (end of day; last scene 04-dec-08-the-room)
+
+Ep 7 (Sat Dec 7) not yet drafted; its fold goes before this block. Paths are
+`manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Week 1 files are cited bare
+`NN:lines`. Each character as of their last scene that day. On the page: Clay all day; Rachel in the kitchen, on
+the Bricks and at the fire; Lamar from about half past six (scenes 3-4); Dev, Whitney, Ron, Fake, Mrs. Zanaty,
+Page Pinker and two Board men in the morning (scene 1); Matt and Kennedy at the fire (scene 3). Twelve named or
+grouped characters are on the page. Pete, Arcadia (dead), Sophie (unnamed), Hark and the Snyder parents are not on
+it. Recorded as shown; nothing is projected into Dec 9. Forward hints are Nov-2003 Clay's and are marked. What Ep 8 says
+about Sat Dec 7 is "recounted; Ep 7 undrafted".
+
+### Clay Brun — as of Ep 8 / Scene 4 (his bed, the last hour of the eighth)
+
+- **Location:** His bedroom, the Brun house, in bed with Lamar, her back to his chest then her face in his neck;
+  blinds up, the canal black, the stars over the wall (`p2/04:60-65`, `p2/04:118-124`). The bag is on the floor against the
+  wall under the window; her coat is on the chair (`p2/04:33-37`). The ring on the corner of the mirror (`p2/04:44-52`).
+  The fire is banked below (`p2/03:296`). The Fon Brun is at his dock (he ran her home alone before dawn, `p2/01:52`); the
+  dinghy is at his dock with Lamar's boat tied inside it (`p2/03:190`). (Conflict: `p2/02:102` puts the Fon Brun at South Cove
+  by day, Q107.)
+- **Emotional state:** Awake, not sleeping. "Protecting the shelf" (`p2/04:86-87`); has Rachel's whole case and has given
+  her nothing and given Lamar "She walked"; neither "fool or in love", undecided "for him" (`p2/04:155-159`). Proud and
+  ashamed of the Park's quiet (`p2/01:271-273`). Nov 2003: "I am not going to tell you what I think of that now" (`p2/02:369`).
+- **Physical state:** Slept "maybe two hours" in his clothes and then the coat (`p2/01:65`, `p2/01:78`); walked the Bricks and
+  back, about four miles; cold hands at the fire (`p2/03:296-297`); drank the chicory (`p2/03:252`). Nothing injured.
+- **Knowledge update:** see ledgers/knowledge.md, K-1208-00 to K-1208-34. New: Rachel's case, heard and refused (K-1208-13 to
+  -19); the Bricks and the hole (K-1208-11, -12); Arcadia's "something" (K-1208-17); the Board's folder and the quiet
+  (K-1208-04, -08); "where they take everybody" still unknown (K-1208-23); Lamar's thermos (K-1208-27). Not known: that Pete is
+  gone; where Lamar was Sat night or Sun; who killed Arcadia; what the girl in the name is.
+- **Pending decision:** The two things on the shelf, Vance's list and Rachel's case, unopened (`p2/02:252-261`; `p2/04:92`). The
+  Dec 4 folder unopened (`p2/03:19-21`). The name from Saturday held and unwritten (`p2/04:149-151`). He has not told Lamar the Bricks
+  (`p2/04:81-93`). The ring untouched (`p2/04:51`). Rachel's Friday words he did not hear (`p2/02:287-294`; `22:309-312`).
+- **Plans:** None stated (Nov 2003: "I am not going to tell you which one yet", `p2/04:175`).
+- **Open with:** Rachel: red-bricked; he gave her nothing at the last brick and she said "Okay" twice (`p2/02:339-362`;
+  `p2/01:346`). Lamar: she is in his bed, calm; he has not asked where she was (`p2/04:69-73`, `p2/04:136-140`). Pete: expects
+  him at the dock "tonight" (`p2/02:276`); unfulfilled, unremarked. Matt, Kennedy: Sunday at the fire, "Night, Clay. You good?"
+  Fake, Whitney, Ron, Dev, Mrs. Zanaty: left in the kitchen, "Clay —" (`p2/01:357`).
+- **Notes:** Nose to the thing twice, never the bare verb: Mrs. Zanaty's bread, "let it through my nose once" (`p2/01:178`); the wall
+  inside the hole, "I put my nose to it once" (`p2/02:154`). Counts: boats, eleven and fourteen (`p2/01:105`; `p2/02:403`); bricks "by
+  tens" (`p2/02:203-205`); "I am a boy who counts" (`p2/04:135-136`). Opens every scene "Joel." (`p2/01:9`; `p2/02:7`; `p2/03:7`;
+  `p2/04:7`); one restart ("Strike that", `p2/01:96`; "Let me go", `p2/02:15`); cusses twice, as self-judgment (`p2/01:272`, `p2/02:388`).
+  Lays the fire "badly" the way Pete taught him (`p2/03:41`). Cannot find "the minute she went out of the frame" (`p2/01:43-46`).
+
+### Lamar Artare — as of Ep 8 / Scene 4 (Clay's bed, asleep)
+
+- **Location:** Clay's bed, the first to sleep, "the real one. Heavy on the exhale", her face turned into his neck (`p2/04:118-124`).
+  Her boat is at the Brun dock, tied inside the dinghy (`p2/03:190`).
+- **Emotional state:** As Clay sees it: "calm", "kind", present, "a beat too long" at each face (`p2/03:235-245`; `p2/04:97-110`).
+  Her voice asking after Rachel: "the kindest voice I have ever heard her use ... steady" (`p2/04:101-105`).
+- **Physical state:** Hood up at the dock, a thermos in both hands; "got out of her clothes in the dark" (`p2/03:190-192`; `p2/04:63-64`). Drank
+  from the thermos lid (`p2/03:243`). Not hurt. Her side of the bed was "Cold" at dawn (`p2/01:57-59`).
+- **Knowledge update:** Not shown learning anything. She says and does K-1208-25 to -31. She learns from Clay only "She walked. She needed to
+  walk." (K-1208-30).
+- **Pending decision:** None stated. "She did not say *not tonight*" (`p2/03:284`). She did not ask where Clay had been all day (`p2/04:69-73`).
+- **Plans:** None stated.
+- **Open with:** Clay: the sheets, "How is she", "Good", "Come in. It's cold." (`p2/03:292`; `p2/04:67-79`). Rachel: both hands above her elbows, "three or
+  four words", "Thank you" (`p2/03:209-224`). Arcadia: she asks after "Arcadia's sister" and does not say his name on the page (`p2/04:101-102`). Matt,
+  Kennedy: the dock "rearranged itself" (`p2/03:200-205`).
+- **Notes:** Takes the stairs "one at a time" (`p2/04:14-15`); the sheets "corner by corner, the order she carries" (`p2/04:58-59`; K-1203-17, Dec 3). Ties "at the inside of the dinghy" (`p2/03:190`). Engine small, heard down the Limerock at idle (`p2/03:164-175`). She was in the Brun
+  kitchen at some hour that day: chicory behind the flour in his mother's thermos (`p2/03:226-231`). Looks at each face "a beat too long" (`p2/03:242`).
+  No tell shown; "eighteen" not on the page.
+
+### Rachel Snyder — as of Ep 8 / Scene 3 (leaving Clay's dock in Matt's boat at seven, bound for South Cove)
+
+- **Location:** In Matt's boat with Kennedy, going out the mouth of the Brun water with no light on it (`p2/03:262-280`). Arrival at South Cove is not shown.
+  Earlier: the Snyder kitchen, the Bricks, the dock walk. The Snyder house: no parent on the page (Q15).
+- **Emotional state:** Has said it and not been answered; "Okay" twice, in the kitchen (as Clay's word) and on the last brick (`p2/02:358-362`); at the fire
+  "holding to it" (`p2/03:65-67`). Stood Lamar's hands and said "Thank you" "in a voice I have never heard Rachel Snyder use before or since" (`p2/03:218-224`).
+  Looks back at the fire "the way you look at a room you are leaving and expect to see different the next time you walk into it" (`p2/03:266-269`).
+- **Physical state:** No sleep; "crying for six hours and has finished"; boots, her father's old canvas coat, hair wet, no gloves (`p2/01:300-304`, `p2/01:353`).
+  Sleepwalked to the end of her dock at four, shoes in her hand, "looking for his boat" (`p2/01:157-159`). Walked about four miles (`p2/02:341`).
+- **Knowledge update:** see ledgers/knowledge.md, K-1208-13 to -18, -26, -28. She learns nothing on the page; she gives Clay her case (hers: the fall, "I asked
+  him", the engine, the Monday meetings, Arcadia's Friday words). She does not say *killed* (`p2/02:314-317`).
+- **Pending decision:** None stated. She did not ask Clay for the ride (`p2/03:262-264`).
+- **Plans:** Home with Matt (`p2/03:262`).
+- **Open with:** Clay: she red-bricked him; "You count things ... you have never in three years looked at her" (`p2/02:207-211`); "you are going to go home tonight
+  and she is going to be in your bed and you are not going to look either" (`p2/02:319-320`). Lamar: "Thank you" (K-1208-26). Pete: "Pete's giving me room. He
+  does that. He knows I can't — he knows me." (`p2/02:270-271`). Arcadia: dead; "I know he said *Saturday*. I know he's dead." Dev: found her at four.
+- **Notes:** Sleepwalks, "worse when something is wrong", eyes open and answering when very wrong (`p2/01:148-153`). Comes "*through*" a stair, two at a time
+  and then three (`p2/01:295-297`). "Don't. I know what you're doing with your mouth" (`p2/02:207`). Cannot sit still: walks the bench perimeter (`p2/03:67-70`,
+  `p2/03:131-139`). Stopped walking for Lamar's engine, "which Rachel does not do" (`p2/03:182-186`).
+
+### Matt Smith — as of Ep 8 / Scene 3 (his boat, leaving Clay's dock at seven)
+
+- **Location:** At the wheel of his boat with Rachel and Kennedy aboard, going out the mouth of the Brun water, "no light on it"; bound for home with Rachel and Kennedy
+  (`p2/03:262-280`).
+- **Emotional state:** Quiet; says little; "stick in the fire". Does not look at Kennedy at either of her lines (`p2/03:93`, `p2/03:156-157`). Asks Clay "You good?"
+- **Physical state:** Fleece and shorts, bald head pink, bare-legged in the cold; "his skin had an agreement with the weather" (`p2/03:52-57`).
+- **Knowledge update:** Not shown learning anything. He does not know where the Board takes the dead: "I thought you'd know" (`p2/03:112-117`).
+- **Pending decision:** None stated.
+- **Plans:** Takes Rachel and Kennedy home (`p2/03:262-264`).
+- **Open with:** Kennedy: does not look at her; she does not look at him (`p2/03:149-158`). Clay: "Night, Clay. You good?" "I'm good." Rachel: Rachel asked him, not Clay.
+- **Notes:** Boat "out of the dark of the Limerock with no running light because Matt does not believe in them" (`p2/03:48-50`). Shorts in December (`p2/03:52-57`;
+  `22:136-137`). Arrives "a little after five"; his father is on the Board (K-1205-04), not on the page.
+
+### Kennedy Votolato — as of Ep 8 / Scene 3 (stepping down into Matt's boat)
+
+- **Location:** Matt's boat, leaving Clay's dock at seven; "stepped down" with her hair in her mouth (`p2/03:275-276`). The tin is on the bench (`p2/03:76`); it is not mentioned going with her.
+- **Emotional state:** Quiet; "looking at the fire and not at anything" (`p2/03:60-61`). "She didn't ask where I was going." Said at a quarter past six, to the fire, "I have to be
+  home before my parents notice I'm gone" (`p2/03:149-158`).
+- **Physical state:** Hair "in her mouth, chewing it slow" on arrival, "took the hair out of her mouth" to speak, back in at "Thank your mother" (`p2/03:59-61`, `p2/03:90`, `p2/03:275`).
+  She came home "at four in the morning with a face on her" (`p2/03:85-86`; Clay's picture of what Kennedy's mother saw).
+- **Knowledge update:** Not shown learning anything. She brings the shortbread her mother "made this morning" for a boy "she had never met" (`p2/03:76-86`).
+- **Pending decision:** None stated. "Thank your mother" is Clay's (`p2/03:275`).
+- **Plans:** Home.
+- **Open with:** Matt: "did not look at Matt, and Matt did not look at her" (`p2/03:156-157`). Clay: "Tell her thank you."
+- **Notes:** Puts the lid back on the tin when Lamar arrives (`p2/03:203-204`). Her father is on the Board (K-1205-04), not on the page. She says the line she said on Dec 1 at 10 or 11 at "a quarter past
+  six" (`p2/03:149-155`; K-1201-04).
+
+### Dev Lavoie — as of Ep 8 / Scene 1 (the Snyder kitchen, the dark end of the table)
+
+- **Location:** Last on the page at the end of the long table "where the light did not reach", in Arcadia's coat, a cup in front of her she is not drinking; hands out of the sleeves and flat on the table
+  when Rachel says "the Bricks" (`p2/01:191-200`, `p2/01:328-329`). After 9:25 not stated.
+- **Emotional state:** Silent; "did not look up" (`p2/01:328-329`). Looked at Clay "and did not say anything and did not have to" (`p2/01:197-200`).
+- **Physical state:** Sleeves down over her hands, the coat "too big across the shoulders" (`p2/01:196-198`). Was in the stern of the Fon Brun at three; found Rachel at four (`p2/01:31-32`; `p2/01:157`). No
+  sleep stated.
+- **Knowledge update:** Not shown learning anything. Says nothing on the page.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Arcadia: "his girl", wears his coat (`p2/01:196`). Rachel: found her sleepwalking. Clay: "We had been in a boat together at three in the morning." Canon: tells Clay on Wed Dec 11
+  (`characters/supporting.md:13`).
+- **Notes:** The coat is the one Arcadia wore "in his older sister's coat" on the first (`p2/01:194-196`; `02:258`; `22:99`; Q94 item 7). "On the first of the month Arcadia had come onto my dock ... and I had flagged the
+  coat" (Ep 1 mentions it and does not flag it; Q110). The superintendent's daughter (`22:101`).
+
+### Whitney Taylor — as of Ep 8 / Scene 1 (the Snyder kitchen, a cup in each hand)
+
+- **Location:** In the kitchen at the stove side, "with a cup in each hand" when the room goes still (`p2/01:325-326`); "from the stove, not turning around" when she answers Fake (`p2/01:253-254`).
+  After 9:25 not stated. Not at the dock fire.
+- **Emotional state:** "Making coffee for people who had not asked for it"; "she did not sing" (`p2/01:206-213`).
+- **Physical state:** Not stated beyond movement.
+- **Knowledge update:** Not shown learning anything. Tells Clay Ron has been on the dock "since seven" (`p2/01:217-218`).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: puts a cup in his hand (`p2/01:215`). Fake: "You rode over with Whitney" (`p2/01:253`). Ron: his dock, her silence. Rachel/Arcadia: her kitchen for the day.
+- **Notes:** Lends a hand; "Snyders' good cups" (`p2/01:209-211`). Humming expected, absent (`p2/01:212-213`; `22:62-65`, K-1206-14).
+
+### Ron Zanaty — as of Ep 8 / Scene 1 (the far end of the Snyder dock)
+
+- **Location:** The far end of the Snyder dock, away from Page and the boats, "on his heels with his hands in his pockets", turned toward the fog where the Board launch went (`p2/01:220-225`).
+  Not at the fire.
+- **Emotional state:** Listening; his head "very slightly moving, the way a man's head moves when he is following a sound none of the rest of us can hear" (`p2/01:223-226`). "Ron does not want to be gone
+  out to. He wants to be let listen" (`p2/01:228-229`).
+- **Physical state:** Earphones in, "No music in them. There has never been music in them" (`p2/01:222-223`). Out on the dock "since seven" (Whitney).
+- **Knowledge update:** Not shown learning anything. Not spoken to.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: Clay does not go out to him. Whitney: she reports him. Mrs. Zanaty: his mother is at the Snyders' stove.
+- **Notes:** Silent on the page. His mother Mrs. Zanaty is on the Board's Dec 2 list (K-1202-03, K-1204-23); not remarked. The earphones carry nothing (`p2/01:222`; `06:79-84`).
+
+### Fake Wittle — as of Ep 8 / Scene 1 (the kitchen, "Clay —")
+
+- **Location:** In the Snyder kitchen; last on the page saying "Clay —" as Clay goes out to the dock after Rachel (`p2/01:357`). After that not stated. Not at the fire.
+- **Emotional state:** Warm, rattled; "You okay. You're not okay. I'm not okay" (`p2/01:241-242`); "looked relieved, and then looked at the ceiling, where Rachel was, and stopped" (`p2/01:256-257`).
+- **Physical state:** Lost "the boat keys ... I came in on the boat"; searches both coat pockets, back pockets, coat again; "did I ride over with Whitney?" (`p2/01:247-256`).
+- **Knowledge update:** Not shown learning anything. "You got her home. Dev said" (`p2/01:241-242`).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: hugs him from behind, "longer than you hold on to a man", stands "about four inches from my face" (`p2/01:235-245`). Whitney: rode over with her. Rachel: "Fake, who does not close his mouth on things, closed his mouth."
+- **Notes:** "Arrives the way weather arrives" (`p2/01:235-236`); loses things, stands too close, both on the page. His father, Mr. Wittle, is not on the page.
+
+### Mrs. Zanaty — as of Ep 8 / Scene 1 (the Snyder stove)
+
+- **Location:** At the Snyders' stove, three loaves out on the board and a fourth in (`p2/01:174-176`). Her spoon stops when Rachel comes down and "did not start the spoon again" until Clay leaves (`p2/01:297-298`, `p2/01:325`,
+  `p2/01:359`).
+- **Emotional state:** Not stated; she "has fed half of South Cove out of kitchens that were not hers" (`p2/01:175-177`).
+- **Physical state:** Sleeves up (`p2/01:174`). Oven runs hot on the left (`p2/01:179-180`).
+- **Knowledge update:** Not shown learning anything. Says nothing on the page.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: the bread and the spoon. Ron: her son on the dock.
+- **Notes:** The Board's list names her (K-1202-03). Bakes for other people's houses (Ep 2 continuity).
+
+### Page Pinker — as of Ep 8 / Scene 2 (the last piling of the Snyder dock, noon)
+
+- **Location:** On the Snyder dock "back to the last piling" with her eyes on the mouth of the cove, at nine and again at the walk's end, when "Page Pinker on the last piling lifted two fingers" (`p2/01:130-134`, `p2/02:405-406`).
+- **Emotional state:** Watchful; "she saw me before I saw her" (`p2/01:133-134`).
+- **Physical state:** Coat buttoned to the throat (`p2/01:132-133`).
+- **Knowledge update:** Not shown learning anything. She tells Clay "She's up. She hasn't been down", "She walked last night" (`p2/01:141-159`).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: two fingers, two back, "I did not ask her whose habit had put her on a dead boy's dock" (`p2/01:135-137`). Rachel: she guards the dock.
+- **Notes:** "The Pinkers' only girl" (`p2/01:134`; `characters/supporting.md:58`). First time on the page. Stands where she can see the way in. Alone, not with the Board's launches.
+
+### The two Board men — as of Ep 8 / Scene 1 (the grey launch)
+
+- **Location:** In the stern of a grey Board launch backing off the end of the Snyder dock, then up the cove into the fog (`p2/01:113-119`).
+- **Emotional state:** Silent; "not looking at the house they had come out of" (`p2/01:116-117`).
+- **Physical state:** Grey coats, a leather folder between them (`p2/01:115-116`). Board canopy, "the engine note that costs money to make quiet" (`p2/01:114-115`).
+- **Knowledge update:** Not shown learning anything.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: one "looked at the dinghy, and at me in it, and looked away" (`p2/01:117-118`).
+- **Notes:** Unnamed; not Pinkers on the page. CANON?-flagged (`p2/01:126`; Q97).
+
+### Walk-ons — as of Ep 8
+
+- **Location / notes:** The women of the Park in the Snyder kitchen, "finding where everything was kept and putting it somewhere better" (`p2/01:172-173`); the owners of eleven then fourteen boats on the Snyder
+  dock, among them "a runabout I did not know" Clay ties to (`p2/01:105-107`, `p2/01:139-140`, `p2/02:403`). None carries state forward.
+
+### Mentioned only: Pete Mart, Arcadia Snyder, Sophie Laswell (unnamed), Mr. Snyder, Mr. and Mrs. Brun, Kennedy's mother, Vance, the Board, the Junior Board
+
+- **Pete Mart:** Not on the page. Clay "thought he had probably been here at dawn and gone again" (`p2/01:284-289`); "Pete's giving me room" (`p2/02:270`); Clay lays the fire as Pete taught him (`p2/03:41`) and banks it "the
+  way Pete would have wanted" (`p2/03:296`); the first Sunday's legend is Pete's (`p2/03:100-103`). Gone since Fri Dec 6 (writer-side; FS-35). Unnoticed.
+- **Arcadia Snyder:** Dead; body with the Board; "his sister" upstairs; Dev in his coat; named in narration only (`p2/01:81-82`, `p2/01:194-196`; `p2/03:112`). Nobody in the kitchen says his name (`p2/01:261-267`).
+- **Sophie Laswell:** Not named, not mentioned except as "a name" from a drunk's story about "a girl in middle school who never came to parties" (`p2/04:142-148`); "the top of the hill" above South Cove not looked for
+  (`p2/01:100-103`).
+- **Mr. Snyder:** "her father's old canvas coat" (`p2/01:301`); no father on the page (Q15).
+- **Mr. Brun (Clay's father):** the Bricks' rules, "when I was eleven" (`p2/02:65-70`); "false springs" (`p2/01:76`). Dead since May 2002. **Mrs. Brun:** her flour and thermos
+  (`p2/03:228-229`). Dead since May 2002.
+- **Kennedy's mother:** baked shortbread "this morning" for "a dead boy she had never met" (`p2/03:78-86`). Not on the page.
+- **Vance:** "A boy from the Board had said *hours* to me on my own boat on the second" (`p2/02:252-253`; K-1202-03). Unnamed.
+- **The Board / the Junior Board:** the folder (`p2/01:113-124`); "the Junior Board" has no Monday-morning meeting (`p2/02:244-250`). Not on the page.
+- **Not on the page and not mentioned:** Hark, Eve Laswell, Van Buuren, Huron, Andrew, Graham, Evan, Shin, Ben, Mr. Wittle, Mr. Taylor, the Pinkers' launches on the water.
+
+---
+
 ## Drift warnings
 
 <!-- Optional running list: characters who haven't been
