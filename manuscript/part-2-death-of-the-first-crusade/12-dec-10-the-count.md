@@ -31,7 +31,7 @@ was coming. I kept thinking he was coming and I'd look up."
 Ron took his earphones out.
 
 I want you to understand what that means. I have known Ron Zanaty
-since the second grade and I have told you he has worn dead
+since the first grade and I have told you he has worn dead
 earphones since the eighth so that people will say things near him
 they would not say near a boy who could hear. I have seen him take
 one out in company a handful of times in all those years, and never

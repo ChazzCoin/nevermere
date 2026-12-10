@@ -105,7 +105,7 @@ And it opened.
 ---
 
 The sound first. Not a hum. What I heard, a yard off with my hands
-in my pockets and eleven boys and a girl behind me, was a sound that
+in my pockets and nine boys and a girl behind me, was a sound that
 *came back*. On the second a freshman had knocked and the knock had
 gone in and not come out. On the eleventh a sound came out that
 nobody had put in. Low. Not loud. The sound of a very large thing
@@ -165,7 +165,7 @@ and nothing else.
 I did not go in.
 
 I stood on the threshold with my hands in my pockets and nobody
-behind me went in either, twelve people and eleven lanterns at the
+behind me went in either, eleven people and their lanterns at the
 open door of a room under Flat Rock that had been shut since before
 the Park had a wall, and the President of the Machine did not take
 one step, and I have one answer for why and it is not a good one.
@@ -201,9 +201,10 @@ Evan said, behind me, very quietly, "Clay."
 the second I had my hand flat on it and my shoulder in it with five
 of you. Tonight I never touched it."
 
-Nobody said *the ring*. I did not say it. I had said it myself to a
-hundred people on a cliff in the fog on the first of December, *this
-little guy is the key to it all*, and I stood with it warm on my
+Nobody said *the ring*. I did not say it. I had said it myself to
+seven freshmen on the Step in the snow on the first of December, in
+the voice the rock pulls out of me, that it was *the key to it all*,
+and I stood with it warm on my
 chest and my hand not on it, on purpose, and I am not saying it now.
 I had a ring my parents handed me the night before they died, that I
 had worn two days, and a door that had not opened for six boys with
@@ -211,7 +212,7 @@ their shoulders in it and opened for one boy with his hands in his
 pockets, and I am putting those two things side by side the way I
 put the eighth beside the eleventh, and looking at where they are.
 
-<!-- ECHO: Ep 1 — the Jump speech, bible/jump-speech.md:31-33, "I start believing this little guy is the key to it all"; the Week 1 lane's prose governs how much of it Clay gave the cliff. -->
+<!-- ECHO: Ep 1 — 04-dec-01-bedroom.md:75-81 ("I had held that same ring up to seven freshmen... on the Step, in the snow... that it was the key to it all") and 01-dec-01-cold-open.md:119 ("The Step. The snow. The seven boys."); the Jump speech, bible/jump-speech.md:31-33. -->
 
 Dev said, from the back, the only thing she said under the mountain:
 
@@ -241,7 +242,7 @@ The freshmen looked at me. Evan looked at me. I was the chair.
 
 "Say it."
 
-He did not say *not here*. He said it in front of eleven boys and a
+He did not say *not here*. He said it in front of nine boys and a
 girl at the open door, on purpose, I think now, so the Machine would
 hear it and not only me.
 

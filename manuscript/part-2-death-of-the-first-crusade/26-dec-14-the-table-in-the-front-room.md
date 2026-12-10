@@ -200,7 +200,7 @@ ones.
 I did not flag it. I have told you I stopped flagging her on
 Thursday. I am recording that the habit held.
 
-<!-- ECHO: Ep 5 — 20-dec-05-the-maroon-window.md:232-235, Sophie on her porch, Thu Dec 5: "They'll hold the Ball Saturday... they put on the dresses"; Ep 12 18:204-206 "I had stopped flagging her by Thursday noon." The girl on the porch is Sophie, not Lamar. -->
+<!-- ECHO: Ep 5 — 20-dec-05-the-rock-porch.md:232-235, Sophie on her porch, Thu Dec 5: "They'll hold the Ball Saturday... they put on the dresses"; Ep 12 18:204-206 "I had stopped flagging her by Thursday noon." The girl on the porch is Sophie, not Lamar. -->
 
 "I'm going," I said.
 
