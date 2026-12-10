@@ -4,22 +4,14 @@
 
 ---
 
-Joel.
-
-I gave you the walk down once, on the second, in three sentences,
-and said you would be in the tunnels a great deal later. Here is
-later. The walk in three sentences again, because it was the same
-walk, and then the door in as many as it takes, because it was not
-the same door.
-
-Cut block, then rougher block, then the mountain itself with the
-tool marks that are not any tool I know. Cold, and then, at the
-place I had marked on the second and gone back to since, warm, the
-same place. Eleven of us with lanterns: Evan, Shin, Graham, the four
-freshmen who found it, two more who had come down since, me, and at
-the back, because I had turned at the top of the stairs and said
-*you can come or you can sit in the kitchen*, Dev Lavoie in her dead
-boy's sister's coat.
+The walk down was the same walk as the second. Cut block, then
+rougher block, then the mountain itself with the tool marks that are
+not any tool I know. Cold, and then, at the place I had marked on
+the second and gone back to since, warm, the same place. Eleven of
+us with lanterns: Evan, Shin, Graham, the four freshmen who found
+it, two more who had come down since, me, and at the back, because I
+had turned at the top of the stairs and said *you can come or you
+can sit in the kitchen*, Dev Lavoie in her dead boy's sister's coat.
 
 She is the only person not Machine who has ever walked it, that I
 know of, and I took her down without asking the table, against my
@@ -61,7 +53,7 @@ I would have chalked it too.
 
 ---
 
-What I heard before I touched it, so you have what I had.
+What I heard before I touched it.
 
 Nothing. Shin had said *it hums*, and I stood three feet from it
 and heard nothing. The freshman with the stethoscope put it to the
@@ -76,10 +68,8 @@ smell a boat engine leaves in a closed boathouse an hour after it
 has been run.
 
 I smelled a machine before I saw one. I did not know it then. I knew
-it was a smell that did not belong in a mountain.
-
-(Flag: *oil, under the iron.* On the second, iron only. Something had
-been run.)
+it was a smell that did not belong in a mountain. On the second,
+iron only. Something had been run.
 
 ---
 
@@ -89,13 +79,9 @@ I did not put my hand out. Every boy in the corridor has told it
 since with my hand out, flat, and it is wrong. I walked up to it the
 way you walk up to a door you are going to open, hands in my coat
 pockets, the left one closed on Ron's earphones, the ring under my
-shirt, warm, and I was thinking —
-and this is the only thing I did right that night — *not without
-her*, again, the Cherokee Bend thought, because in nine days of sleeping beside her I had not said one word
-to her about the door, and she had not asked, and in three years of
-knowing that the Machine walks downhill she had never once asked me
-what toward, and I had not noticed either silence until now, a yard
-from the metal, and it stopped me.
+shirt, warm, and I was thinking — and this is the only thing I did
+right that night — *not without her*, again, the Cherokee Bend
+thought, and it stopped me.
 
 I stopped a yard from it with my hands in my pockets.
 
@@ -137,9 +123,8 @@ Nobody behind me made a sound. None of them remembers breathing.
 
 ---
 
-The room. Once, plainly, and I am not going to name anything in it,
-because nobody has named it to me and I have not gone back, and this
-is the room where my promise to you costs the most.
+The room, once. I am not going to name anything in it, because
+nobody has named it to me and I have not gone back.
 
 A room the size of a church cut out of the mountain, the tool marks
 going up the walls out of lantern reach. And full. Not full of
@@ -149,8 +134,8 @@ around it. Metal, dark, the color of the door. Curved where you
 expected flat. Pipes, if they were pipes, as thick as my body, going
 from it into the floor and the walls and up into the dark. Nothing
 moving. Nothing lit. Not a sound now that the door's sound had
-stopped. And hand-warm, Joel, the whole of it; I could feel it on my
-face from the threshold the way you feel a stove across a kitchen.
+stopped. And hand-warm, the whole of it; I could feel it on my face
+from the threshold the way you feel a stove across a kitchen.
 
 And on the far side, high, where the wall met what I could not see
 of the ceiling, a hole in the rock the size of a door, round, going
@@ -167,18 +152,16 @@ one step, and I have one answer for why and it is not a good one.
 
 I did not want to go in without her.
 
-(Flag — and this is the one, Joel — *she never asked.* Lamar Artare,
-who has a sentence for everything that matters and stops short of the
-ones that matter most, had known for three years that the Machine
-walks downhill and had never once asked me what toward, and I had
-not told her about the door in nine days, and I noticed both a yard
+And this is the one, Joel: she never asked. Lamar Artare, who has a
+sentence for everything that matters and stops short of the ones
+that matter most, had known for three years that the Machine walks
+downhill and had never once asked me what toward, and I had not
+told her about the door in nine days, and I noticed both a yard
 from the metal, and then the metal opened.
 
-I am not drawing the line.
-
-For the first time in this book I have had to say that I am not
-drawing it, instead of just not drawing it. That is the eleventh.
-That is what the eleventh is.)
+I am not drawing the line. For the first time in this book I have
+had to say that I am not drawing it, instead of just not drawing it.
+That is the eleventh. That is what the eleventh is.
 
 ---
 
@@ -244,9 +227,6 @@ girlfriend murdered Arcadia."
 
 ---
 
-The rest as he said it, and then what I did, and I am going to ask
-you to read the second part slowly, because I have.
-
 "How do you know this."
 
 "Arcadia knew she was up to something. He had us follow not only
@@ -277,33 +257,21 @@ and her going away."
 
 ---
 
-Now the second part. Slowly.
-
 What I did with a man telling me, in front of the Machine, that the
 girl whose boat was not at my dock that morning had killed Rachel
-Snyder's brother.
-
-I heard it.
-
-I heard it the way I heard Vance on the second of December say
-*Lamar* at the bottom of a list on my boat with the sun not up. The
-way I had carried a folder with her name on the tab in the back
-pocket of my father's bag for a week and not opened it. The way I
-had heard, five hours before, with my hand inside him, Ron Zanaty
-tell me he had been with *them* since the summer.
-
-That is the thing I promised you on English Lane. Both at once. A
-boy I had known since the first grade and a girl I had known since
-the dam, and in one night two men had told me what they were, and I
-did the same thing with both.
-
-I set them down.
-
-Not beside each other. Not in a column. I did not do the flags. I
-set them down the way you set down a thing too hot to hold, fast,
-on the nearest flat place, and did not look at where they landed,
-and I turned to the man and said, in the voice that arrives early,
-the one I do not trust and the Machine does:
+Snyder's brother: I heard it. I heard it the way I heard Vance on
+the second of December say *Lamar* at the bottom of a list on my
+boat with the sun not up, the way I had carried a folder with her
+name on the tab in the back pocket of my father's bag for a week and
+not opened it, the way I had heard, five hours before, with my hand
+inside him, Ron Zanaty tell me he had been with *them* since the
+summer. A boy I had known since the first grade and a girl I had
+known since the dam, and in one night two men had told me what they
+were, and I did the same thing with both. I set them down. Not
+beside each other, not in a column; the way you set down a thing too
+hot to hold, fast, on the nearest flat place, without looking at
+where they landed. And I turned to the man and said, in the voice
+that arrives early, the one I do not trust and the Machine does:
 
 "Where is she."
 
@@ -320,8 +288,8 @@ last time one of us followed her a boy died."
 
 A quarter to five. I had woken at six and waited for an engine until
 nine, and until two. I had been counting her since my socks on the
-dock, Joel, and a man I did not know had the number, and gave it to
-me in a mountain, and it was not a number I wanted.
+dock, and a man I did not know had the number, and gave it to me in
+a mountain, and it was not a number I wanted.
 
 "Then I'm going home. You're coming, all of you the Board can spare.
 She'll come back to the house. She always comes back to the house."

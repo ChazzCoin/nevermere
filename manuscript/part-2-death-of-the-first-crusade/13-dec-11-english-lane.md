@@ -16,8 +16,7 @@ slowly. You have turned it. Here is what is on this side.
 She was gone when I woke, because I had slept after all, somewhere
 past four, without deciding to.
 
-The room exactly, because I have gone over it more than any room in
-this book.
+The room.
 
 The east room. Grey in the window, the lake flat, no sun yet. The
 quilt on her side turned back, not thrown back; turned, the way you
@@ -39,22 +38,18 @@ I went down and out onto the dock in my socks. The Fon Brun where
 she had put it at midnight. The dinghy in the slip. Her boat, the
 small one, tied inside the dinghy since Sunday night, not there.
 
-Here is the first thing I did on the eleventh of December, and I am
-telling you because it is the beginning of something and I want the
-beginning marked. I looked at the water where her boat was not and
-I thought: *the eighth, gone before I woke. The ninth, there all
-day. The tenth, there all day. The eleventh, gone before I woke.*
-I counted her. Not Monday's arithmetic, what a man has. The other
+The first thing I did on the eleventh of December was the beginning
+of something. I looked at the water where her boat was not and I
+thought: *the eighth, gone before I woke. The ninth, there all day.
+The tenth, there all day. The eleventh, gone before I woke.* I
+counted her. Not Monday's arithmetic, what a man has. The other
 way. The way I count rooms.
 
-I did it in my socks, Joel. I had not decided to.
+I did it in my socks. I had not decided to.
 
-I did not like it. I am telling you from here that I did not like
-it then and do not like it now, and that I have not stopped.
-
-(Flag: *the eleventh. Gone before I woke.* Beside the eighth. I am
-not writing anything under them. I am putting them side by side and
-looking at where they are.)
+I did not like it then and I do not like it now, and I have not
+stopped. The eleventh, gone before I woke, beside the eighth. I put
+them side by side and looked at where they were.
 
 ---
 
@@ -156,13 +151,12 @@ Smith bank, and got up off the wall.
 
 I did not want to go.
 
-The plain version, which is the one I least want to write. The last
-time I had gone up the English Rock passage was a Tuesday eight days
-before, with her ahead of me in the dark cut, and she had stopped
-halfway and reached back for my hand without looking and said *don't
-say anything*, and we had watched the sun go down from the red clay,
-and it was the hour of the whole three weeks I most needed to have
-clean.
+The last time I had gone up the English Rock passage was a Tuesday
+eight days before, with her ahead of me in the dark cut, and she had
+stopped halfway and reached back for my hand without looking and
+said *don't say anything*, and we had watched the sun go down from
+the red clay, and it was the hour of the whole three weeks I most
+needed to have clean.
 
 I did not want to walk up that cut without her.
 
@@ -177,7 +171,7 @@ I got up off the wall. "All right. The Hills."
 
 English Lane, at dusk, in the cold.
 
-I gave you the Lane once, on the Tuesday. It was a different street.
+It was a different street from the Tuesday's.
 
 The stone worn to a shine in the middle. House-fronts on one side
 and the mountain on the other, with its doors and the lights behind
@@ -205,8 +199,6 @@ it back. Matt's bald head was bent toward her to hear it.
 
 ---
 
-Short lines. It is the only shape that does not lie.
-
 There is a place where English Lane narrows, two hundred yards
 short of the passage, where the house-fronts give up and it is
 mountain on both sides for the length of a boat.
@@ -222,10 +214,10 @@ before you see it. They stood wrong.
 Whitney stopped singing. Not because she saw them. Because Matt had
 stopped walking, and her arm was through his.
 
-Nobody said anything. I want you to have that. The three men did
-not say *stop*. Whitney did not say *who are you*. There was a sound,
-flat, that went into the stone the way the freshman's knock went
-into the door, and did not come out.
+Nobody said anything. The three men did not say *stop*. Whitney did
+not say *who are you*. There was a sound, flat, that went into the
+stone the way the freshman's knock went into the door, and did not
+come out.
 
 Whitney went down.
 
@@ -267,15 +259,12 @@ the mountain; lights coming into the street from the kitchens; a
 woman's voice from one of them. The three men looked at the lights
 and at us and went, not running, up the Lane toward the passage,
 into the dark cut I had gone up holding a girl's hand eight days
-before, and the dark took them.
-
-(Flag: *they went up the passage.* Toward the Hills. The Park had
-*Night of the Red Hills* by Thursday morning; I did not choose it. We
-never got there. It is the right name anyway.)
+before, and the dark took them. They went up the passage, toward the
+Hills. The Park had *Night of the Red Hills* for it by Thursday
+morning; I did not choose the name. We never got there. It is the
+right name anyway.
 
 ---
-
-Here is the part I can give you, because I did it.
 
 I went to Whitney first. That is wrong. Ron was alive and Whitney
 was not, and I knew it before I had moved, the way you know, and I
@@ -293,9 +282,9 @@ nobody told me on Wednesday, and I did not look.
 
 Kennedy was at Ron. Kennedy, with one arm, had got him onto his back
 in the gutter and had her good hand flat on him below the ribs and
-her whole weight on it, and I do not know where she learned that
-either, and I am not flagging it, because I do. She had watched a
-woman do it on a dock twenty-four hours before.
+her whole weight on it, and I did not have to ask where she had
+learned that. She had watched a woman do it on a dock twenty-four
+hours before.
 
 "Clay. Here. Your hand here."
 
@@ -306,10 +295,9 @@ mine. The stone under him was going dark. He was looking at me.
 ---
 
 What Ron said, as near as I can. I did not understand it on English
-Lane, and I understood it by the time I got to the door under Flat
-Rock that night, and I am not going to help you with it past that.
-He said it in pieces, with the catch between the pieces, and his
-eyes going past me to where Matt was and coming back.
+Lane; I understood it by the time I got to the door under Flat Rock
+that night. He said it in pieces, with the catch between the pieces,
+and his eyes going past me to where Matt was and coming back.
 
 "Clay."
 
@@ -342,13 +330,12 @@ light:
 moved on the stone toward the earphones. "I heard everything anybody
 said. All of you. For years. I was going to tell you what I heard."
 
-I am not reading it for you. I heard a boy I had known since the
-first grade tell me, with my hand inside him, that he had been a
-thing I did not have a word for, and had stopped being it on a street
-in the dark because of a girl he had loved since before he could say
-so, and I did not think one thought about it, Joel, not one, until I
-was a quarter mile under a mountain with another man telling me
-another thing, and I will give you that when I get there.
+I heard a boy I had known since the first grade tell me, with my
+hand inside him, that he had been a thing I did not have a word for,
+and had stopped being it on a street in the dark because of a girl
+he had loved since before he could say so, and I did not think one
+thought about it, not one, until I was a quarter mile under a
+mountain with another man telling me another thing.
 
 ---
 
@@ -390,8 +377,8 @@ been moving along a wall with a hand on the back of people's necks.
 That is the last day of her, and that is the whole of her, and the
 Park buried the rest.
 
-I am going to stop here and go to the table, because it was
-Wednesday, and I am the chair at the end of it, and I went.
+It was Wednesday, and I am the chair at the end of the table, and I
+went.
 
 ---
 

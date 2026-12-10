@@ -4,15 +4,6 @@
 
 ---
 
-Joel.
-
-The last hour of the eleventh. I am going to give it to you
-straight and I am going to give it to you short, because I have
-been writing for two nights and because the hour does not deserve
-more than it was.
-
----
-
 We came up the Limerock at eleven with no light, the dinghy and the
 Pinkers' launch behind it, and the Park had men on every dock I
 passed and not one of them stopped us, and I knew now why they did
@@ -64,8 +55,7 @@ coat on.
 
 ---
 
-Here is what she said she had come for, and I am giving it to you in
-her words because I promised you on the Bricks that I would.
+What she had come for, in her words, as I promised on the Bricks.
 
 "You're not going out on that water tonight."
 
@@ -83,18 +73,18 @@ looked at me. "You've got your coat on. You never took it off."
 
 I did not answer.
 
-Here is why, because it is the second thing on the eleventh I did
-standing still, and it is the one that matters. I sat at my mother's table and went through the places I knew to
-look for Lamar Artare, and I had them in a row the way I have
-everything: the dam; the hill; the Step; Rabbit Island; the back
-booth at the Rock Cafe; the ninth place with no drive. And I
-understood, with my coat on, that every one of them was a place she
-had taken *me*. I did not know one place of hers that she had
-not shown me first. Three years. I did not know where she slept
-when she was not in my house. I did not know what water she came
-down at three in the morning when Rachel heard her engine. I had
-never asked, because she had never needed me to, and I had called
-that love, and I had been proud of it.
+It was the second thing on the eleventh I did standing still, and it
+is the one that matters. I sat at my mother's table and went through
+the places I knew to look for Lamar Artare, and I had them in a row
+the way I have everything: the dam; the hill; the Step; Rabbit
+Island; the back booth at the Rock Cafe; the ninth place with no
+drive. And I understood, with my coat on, that every one of them was
+a place she had taken *me*. I did not know one place of hers that
+she had not shown me first. Three years. I did not know where she
+slept when she was not in my house. I did not know what water she
+came down at three in the morning when Rachel heard her engine. I
+had never asked, because she had never needed me to, and I had
+called that love, and I had been proud of it.
 
 I did not have a where.
 
@@ -115,12 +105,11 @@ the first time, the only time — "I am not losing one more person on
 that water tonight. I'm not. I can't. I don't care what she did or
 didn't do. I don't care what you believe. You're not going."
 
-She got up. She came round the table. She took my coat off me, Joel,
-the way Lamar had put it on me on the dock on Tuesday morning,
-except she took it off, one sleeve and then the other, with the
-blood on it, and she put it over the back of my father's chair, and
-she took my wrist, the one Ron had held on English Lane, and she
-said:
+She got up. She came round the table. She took my coat off me, the
+way Mar had put it on me on the dock on Tuesday morning, except she
+took it off, one sleeve and then the other, with the blood on it,
+and she put it over the back of my father's chair, and she took my
+wrist, the one Ron had held on English Lane, and she said:
 
 "Upstairs."
 
@@ -128,13 +117,11 @@ said:
 
 My room. Not the Suite.
 
-I want that down plainly, the way I wrote it on the Tuesday a week
-before when it was the other way round. I did not go right at the
-fork. I did not look right. The door at the end of the short hall
-with her name on it was shut, and the room behind it had a quilt in
-it turned back on one side, and a lamp on the wrong side of a
-table, and I went left, with Rachel's hand on my wrist, to the room
-over the canal where I grew up.
+I did not go right at the fork. I did not look right. The door at
+the end of the short hall with her name on it was shut, and the room
+behind it had a quilt in it turned back on one side, and a lamp on
+the wrong side of a table, and I went left, with Rachel's hand on my
+wrist, to the room over the canal where I grew up.
 
 She put me in my own bed. She sat me down on it and took my boots
 off, which nobody had done for me since I was small, and took her own
@@ -152,15 +139,10 @@ and her brothers are in the boathouse, and the Board's got men on
 every dock between here and the wall, and you are not going
 anywhere, Clay Brun, so you may as well lie there."
 
-I lay there.
-
-(Flag: *Rachel's hand on my wrist.* Beside Ron's. Beside Kennedy's
-on top of mine. Three people held my wrist on the eleventh and not one of them was
-her.)
+I lay there. Three people held my wrist on the eleventh, and not one
+of them was her.
 
 ---
-
-Now the thing, and then I will stop.
 
 I lay in my bed with Rachel Snyder's hand on my wrist and the canal
 grey in the window and the ring on my chest and I did, for the first
@@ -172,9 +154,7 @@ Not the happy arithmetic. Not the column of her small sentences,
 which I had kept the way you keep a girl's letters. The other
 thing. The thing I do to rooms and tables and dead men. I lay there
 and I laid her out on the page in my head the way I had laid out
-the Step and the Cup and the door, and I am going to give you the
-first lines of it, because I made them, and then I am going to tell
-you where I stopped.
+the Step and the Cup and the door. Here are the first lines of it.
 
 *The eighth. Gone before I woke. Back by dusk. Did not say where.*
 
@@ -191,14 +171,14 @@ light. Out the mouth of the Limerock, where Rachel hears her go.*
 *Vance's list. Rachel's case. Arcadia's* something. *A man under a
 mountain saying* murdered.
 
-I had it in a column, Joel. For the first time. Her, in a column,
-with the other things, in the hand I use for everything else. And
-I lay there and looked at it with my eyes shut and I hated it. I felt like a boy who had just done
-to the one person on the water he had never counted the thing he
-does to everyone, and had found that he was good at it, and had
-found that he could not stop once he had started, and had found
-that the column did not say anything he did not already have, it
-only put it in a row.
+I had it in a column. For the first time. Her, in a column, with the
+other things, in the hand I use for everything else. And I lay there
+and looked at it with my eyes shut and I hated it. I felt like a boy
+who had just done to the one person on the water he had never
+counted the thing he does to everyone, and had found that he was
+good at it, and had found that he could not stop once he had
+started, and had found that the column did not say anything he did
+not already have, it only put it in a row.
 
 I put the Pinker's sentence at the bottom of the row.
 
@@ -211,9 +191,7 @@ I did not finish the column.
 
 ---
 
-Here is what I did instead, and it is the last thing on the eleventh,
-and I have been writing toward it for two nights the way I wrote
-toward the clasp, and it is the opposite of the clasp.
+The last thing on the eleventh is the opposite of the clasp.
 
 I fell asleep.
 
@@ -230,19 +208,14 @@ canal and the next thing I knew it was grey, and Rachel was asleep
 with her hand still closed on me, and I had slept six hours on the
 night a man told me she was a murderer.
 
-That is the fucking truth of the eleventh, brother. Not the door.
-Not the room under the mountain. Not Whitney on the stone, or Ron's
-*them*, or the empty chair. A boy was told the worst thing about
-the person he loved, and set it down, and slept.
-
-I have asked myself for eleven months what kind of boy does that.
-
-I have two answers. One is the kind who did not believe it. The
-other is the kind who did, somewhere under the column, and could
-not stand to be awake with it.
-
-I am not going to tell you which. I am going to tell you that I
-have stopped being sure they are two different boys.
+That is the fucking truth of the eleventh. Not the door. Not the
+room under the mountain. Not Whitney on the stone, or Ron's *them*,
+or the empty chair. A boy was told the worst thing about the person
+he loved, and set it down, and slept. I have asked myself for eleven
+months what kind of boy does that. One kind did not believe it. The
+other did, somewhere under the column, and could not stand to be
+awake with it. I have stopped being sure they are two different
+boys.
 
 ---
 

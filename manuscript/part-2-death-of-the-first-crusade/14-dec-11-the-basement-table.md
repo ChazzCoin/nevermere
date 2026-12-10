@@ -4,8 +4,6 @@
 
 ---
 
-Joel.
-
 I ran the dinghy to Flat Rock with Whitney's blood on my coat and
 Ron's earphones in the pocket of it, alone, after dark, on the
 second night in a row I had been told by a Board president's mouth
@@ -76,31 +74,24 @@ at this table knows."
 
 I sat with it.
 
-I want to give you what I did with it, because I have thought about
-it. Stephen Wittle had stood in a corridor the color of milk at
-seven o'clock the night before and told me that his son had told
-him I kept my hand on him, and had said *unprecedented* in a girl's
-word, and had told me to go home because the water after dark was
-not the Machine's this week, and I had gone out on the water after
-dark anyway, twice, and he was dead, and I was not.
-
+Stephen Wittle had stood in a corridor the color of milk at seven
+o'clock the night before and told me to go home because the water
+after dark was not the Machine's this week, and I had gone out on
+the water after dark anyway, twice, and he was dead, and I was not.
 He had the President's chair before any of us. I had sat across a
 mahogany table from him six days before and counted him among the
-safe, because he had a chair and was from here.
+safe, because he had a chair and was from here. The theory. The list
+that keeps being right. It was wrong, at four o'clock on Wednesday
+afternoon, with a man found I did not know where, and I was glad it
+was wrong, and there was nothing in the gladness that was any use to
+anyone. I sat at the head of a table of frightened boys and felt a
+thing I had built for five weeks come down and felt *relief*,
+because a thing that is wrong can be put down, and I had been
+carrying it since the Step.
 
-The theory. The list that keeps being right.
-
-It was wrong. It was wrong at four o'clock on Wednesday afternoon
-with a man found I did not know where. I am telling you that I was
-glad it was wrong, and that there was nothing in the gladness that
-was any use to anyone, and that I sat at the head of a table of
-frightened boys and felt a thing I had built for five weeks come
-down and felt *relief*, because a thing that is wrong can be put
-down, and I had been carrying it since the Step.
-
-(Flag: *adults with chairs.* Struck through. Not moved. Struck.
-First flag in this book I have struck, and it was a man's life that
-did it, and his son is in a bed and does not know.)
+Adults with chairs. I struck it. Not moved; struck, the first line
+in this book I have struck through, and it was a man's life that did
+it, and his son is in a bed and does not know.
 
 "Does Fake know," I said.
 
@@ -108,12 +99,11 @@ did it, and his son is in a bed and does not know.)
 gone. The Board said they'd send someone. I didn't think —" and he
 stopped. "I thought it should be you. And you were on English Lane."
 
-I did not go to the hospital that night, Joel. I am going to tell you
-where I went instead, and you will think it the more important place,
-and you will be right, and it is still true that Fake Wittle lay in
-a bed with a hole through him and nobody who loved him came to tell
-him his father was dead, because I was somewhere else being the
-chair.
+I did not go to the hospital that night. Where I went instead you
+will think the more important place, and you will be right, and it
+is still true that Fake Wittle lay in a bed with a hole through him
+and nobody who loved him came to tell him his father was dead,
+because I was somewhere else being the chair.
 
 ---
 
@@ -152,9 +142,9 @@ not the other one, and I was glad of that too. "That's all I've got.
 I'm not going to tell you what I think. I've told you what I think
 twice at this table and I was wrong both times."
 
-(Flag: *I was wrong both times.* The first sentence I had said at
-that table in five weeks that every boy believed, and I knew it while
-I said it, and I am not sure I did not say it a little for that.)
+It was the first sentence I had said at that table in five weeks
+that every boy believed, and I knew it while I said it, and I am not
+sure I did not say it a little for that.
 
 ---
 
@@ -167,18 +157,11 @@ girl standing at the bottom of the basement stairs in a coat too
 big for her with the collar up, and the wall went quiet at that end,
 and I looked up, and it was Arcadia's.
 
-I had seen her three times that month. On my dock on the sixth, by
-his boat, saying less than he did. In the cat, under the sister's
-coat, tied to the outside of the raft at Honey and the Pot, with
-his face turned toward the beach. And on Saturday night, at the end
-of the Ball, in a way I am not going to give you here because I gave you Saturday once, or did not, and I am not going
-to give it twice.
-
-The superintendent's daughter, which in our Park means something
-and did not mean anything to her at the bottom of the stairs; she looked like a girl who had come across the
-lake alone in the dark on the fourth day after and had been told at
-the boathouse door that this was a meeting, and had come down
-anyway.
+The superintendent's daughter, which in our Park means something,
+and it did not mean anything to her at the bottom of the stairs; she
+looked like a girl who had come across the lake alone in the dark on
+the fourth day after and had been told at the boathouse door that
+this was a meeting, and had come down anyway.
 
 No girl had ever come down those stairs during the table. Not
 forbidden; nobody had ever had to forbid it. Nobody moved to stop her
@@ -189,8 +172,8 @@ and nobody moved to make room, and she stood there.
 I got up. Evan started to say something about the table and I put
 my hand on the oak and he stopped. I walked the length of the room
 to the stairs with forty boys watching the President of the Machine
-leave the agenda for a girl, and I did not care, and I want that
-down too, because a week before I would have.
+leave the agenda for a girl, and I did not care, and a week before I
+would have.
 
 ---
 
@@ -227,9 +210,8 @@ me to go to." Her hands came out of the pockets, empty. "That's
 all. That's the whole thing. He didn't give me anything to give
 you. He said *trust only Clay*. I'm here. I don't know if I do."
 
-I am going to give you what I said, and I am going to tell you that
-it was the first true thing I had said to anyone all day that was
-not *say it*.
+What I said was the first true thing I had said to anyone all day
+that was not *say it*.
 
 "I don't know what I think about it. About any of it. He was right
 about that much."
@@ -245,11 +227,10 @@ coat, and I understood that she was not going to take it off for
 the Board or for anybody, and I did not say anything about that
 either.
 
-(Flag: *not the Board, not his sister, not her father.* Three
-places Arcadia would not send her. I am laying them in a row beside
-the three men on the Lane who were not Park, and I am not drawing
-anything between them, and I am telling you that the not-drawing is
-getting harder, and that this is new.)
+Not the Board, not his sister, not her father. Three places Arcadia
+would not send her. I laid them in a row beside the three men on the
+Lane who were not Park, and I did not draw anything between them,
+and the not-drawing was getting harder, and that was new.
 
 ---
 
