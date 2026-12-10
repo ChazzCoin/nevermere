@@ -3999,6 +3999,201 @@ Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Ep 15 block. Paths a
 - **Hark ("the old man"):** Pete: "I believe the old man does" (`p3/18:69-70`); Bishop: "Your old man has been spitting for five thousand years" (`p3/19:258-259`); Oasii: "the one who sits nearest ... the old man" (Clay's gloss, `p3/21:192-194`). Not named. **Lamar Artare:** the quarter-mile address; "You knew the Snyder bank ... I believe they came up the bank because you told them you could. I have no paper." (`p3/18:200-205`); "where Lamar had turned her head a quarter turn" (`p3/20:27-28`); the boy's "thought he was recording a girl who was good at stairs" (`p3/18:197-198`). Alive canon-side; never on the page. **Simone Westgrey:** "hold that *yes* beside Simone's" (`p3/18:157-158`). **Arcadia Snyder:** carried "out of a boathouse on the seventh" (`p3/21:136-138`). **Fake, Ron:** "two across the water in beds, Fake with a hole in him from the tenth and Ron with a hole in him from the eleventh" (`p3/22:48-51`). **Clay's father:** "a drain, Clay" (`p3/18:116-118`); "keeping a hinge" (`p3/18:219-220`); "Godrick ... That is what my father was." (`p3/21:217-219`); his boots. **Clay's mother:** the chairs, the preserves, the dish towel, "*peach, August*". **Joel:** the audience, addressed in every scene.
 - **Not on the page and not mentioned:** Huron, Ben Lee, Neko, Shin Fisher, Matt Aurthur, Mr. Bruce, Mrs. Votolato, Andrew Copeland, Dev Lavoie, Mr. Panorama, the Board's other members, the Hill's keeper.
 
+## Ep 20 — Fri Dec 20 (end of day; last scene 26-dec-20-the-fairway)
+
+Ep 14 (Sat Dec 14) is folded above; its fold sits before the Ep 15 block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/23` to `p3/26`: `23-dec-20-the-slope.md`, `24-dec-20-the-dock.md`, `25-dec-20-ron.md`, `26-dec-20-the-fairway.md`; `p3/23` here is Ep 20's cold open); Week 2 files are cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Line numbers are the current text after the #87 / #91 reopen (rulings 88 and 90), the #88 finale pass (ruling 97 (e)), the #119 read-through (ruling 96; review #126), #129 (ruling 100 (6)-(7)), ruling 101 (1) and the freeze (ruling 102); no CANON? comment and no ECHO marker remains. Each character as of their last scene that day, on-page only; nothing is projected into Dec 21 (the page's own forward lines, "Tomorrow." `p3/26:229`, "Take me tomorrow" `p3/25:178`, "I am going to walk under it tomorrow" `p3/24:59-60`, "we will get to it on Sunday" `p3/24:108-109`, are what the characters say, not state). **Opens on the Ep 19 end state: match** (K-1220-00): Clay on the Valley Hill hall floor, Sophie's hand in his, the lamps going down (`p3/22:113-165`); Ep 20 wakes him there after four hours (`p3/23:11-20`). On the page: Clay all day; Sophie (the boat, the slope, the bench, the Fairway, her room); Pete, Rachel, Kennedy and Matt Smith at the slope, on the dock and on the Fairway (Matt also at the hospital); Page Pinker, Billy Pond, Juztin and Tinanthony; Hark at the burying ground's wall; Mr. Bruce, Eve Laswell and Mr. Taylor at the slope; Shin Fisher and Evan Stone at the Bunker; Fake Wittle in his hospital bed; Ron Zanaty, Simone Westgrey, Mr. Fisher and Willason Pinker dead (Ron's body in a bed; the three in boxes, buried). Twenty-one character blocks carry state (Clay, Sophie, Pete, Rachel, Kennedy, Matt Smith, Page Pinker, Billy Pond, Juztin, Tinanthony, Hark, Mr. Bruce, Eve Laswell, Mr. Taylor, Shin Fisher, Evan Stone, Ron Zanaty, Fake Wittle, Simone Westgrey, Mr. Fisher, Willason Pinker); the dead are as last seen, the silent are blocked (Billy Pond, Tinanthony, Eve, Evan Stone); walk-ons (the nurse, the woman in white, the eleven, the Board's and the Trust's men, the thousand) are grouped in one block; one "Mentioned only" block follows (twenty-three blocks in all). Recorded as shown, not as the spine plans. Roytoy, Huron, Ben Lee, Neko, Matt Aurthur, Oasii, Dash (as a person), Bishop and Mr. Votolato (as bodies), Mrs. Votolato, Ron's mother, Lamar and Andrew are not on the page in person.
+
+### Clay Brun — as of Ep 20 / Scene 4 (in Sophie's low bed against the rock above South Cove, asleep after waking once, her back against his chest, music on, the lamp)
+
+- **Location:** Sophie's room in her fortress above South Cove, night of Dec 20 (`p3/26:265-292`): the lamp, the low bed against the rock, the chalk wall, the warm stone floor, "my father's boots" on it, his coat on "the one chair" with Ron's earphones in the pocket; earlier the same day: the Valley Hill hall floor; the Fon Brun at the wheel across the lake; the slope (Simone's first box, a corner carried; Hark at the wall); the Limerock; his own dock (did not go up the bank); Matt's boat; the hospital's side door, the far-end room and Fake's room; the Fon Brun into Flat Rock at seven; the Captive Mind's Bunker; the Fairway's first rise.
+- **Emotional state:** "I slept" (`p3/23:11`); "I counted it ... and I did not like that I had" (`p3/23:24-26`); anger at Lamar back and said ("harder on the twentieth than it was on the nineteenth", `p3/24:70-76`); "I am recording the preposition" (`p3/23:162`); "being carried" (`p3/24:250`); Ron's death as his own failing ("I went once ... Six.", `p3/25:28-40`) and as the ETA's answer to the turn (`p3/25:70-74`); "There is nothing in a face ... the corner was empty" (`p3/25:101-103`); the Fairway: "I knew what it was and did not have the word" (`p3/26:106-109`); felt "the largest thing on this water ... *waiting*" and refused the word: "it frightened him more than Bishop had, and that he did not step back" (`p3/26:210-222`); "I had stopped reaching for the shelf" (`p3/26:164`). "Okay." "Okay." (`p3/26:183-185`). Calm in the room: "I did not do anything with it because there was nothing to do" (`p3/26:287-289`).
+- **Physical state:** Slept four hours Dec 19-20 on a floor, a full night here (the "second night in a row", `p3/26:281-282`); the ring on its chain, "warm" (`p3/23:19`, `p3/26:284`), held flat by Sophie's hand through his coat (`p3/26:172-174`); coat off (hung by her, `p3/26:275-278`); father's boots on her floor; no weapon offered or refused today; he carried Simone's corner (`p3/23:182-201`), tied the Fon Brun, stood in a door with his hands at his sides; frost on the Fairway; the nose: the corridor "sharp over something and iron under both" (`p3/25:22-24`), "chalk, and the burnt-sweet thing" (`p3/26:143-146`). No injury is stated. Pete's knife: "in my hand" Thursday (`p3/24:82`), not placed today.
+- **Knowledge update:** see ledgers/knowledge.md, K-1220-00 to K-1220-75. New: the Board's Friday exception; Hark's four lines and the commission ("You will know when you are asked"); Ron dead (Matt's sentence; the room after; the tray); Fake wants the Walk; the Bunker's eleven released; Sophie felt, not told ("Tomorrow"). Not known: who he is; Melancholia's meaning; the ark; the library; that Lamar lives; who came for Ron; what "Tomorrow" holds; the Walk's theme; who will ask him to write.
+- **Pending decision:** Sophie's "Tomorrow." (not asked, `p3/26:231-234`); Fake's "Take me tomorrow ... Then carry me." — "I said yes" (`p3/25:178-189`); the Walk ("I am going to walk under it tomorrow with a girl beside me", `p3/24:59-60`); "We will get to it on Sunday" (the seven-iron, `p3/24:108-109`); Ron's burial "the twenty-second" (Clay's inference, `p3/25:195-198`).
+- **Plans:** None beyond the above, all said on the page.
+- **Open with:** Sophie: "Clay." / "Okay." / "Okay." / "Tomorrow." / "Okay."; "Go."; "What did he say." Hark: "You will know when you are asked." / "She is standing beside you now." / "Yes." / "Good." Matt: "Ron's dead. Somebody went into his room. I was in Fake's." Kennedy: "He hasn't been since the eleventh. You've been once." Fake: "He said you'd come when you had something to say." / "Then carry me." Rachel: "I'll think less of you."; "did not say one word"; Pete: "Hear her."; "Boats." Eve: not met today.
+- **Notes:** Nose beats: the corridor once, "I did not turn my face from it this time" (`p3/25:22-26`); the Fairway frost, grass, iron; her: "She smelled like coming back to a place" (`p3/26:142-150`). Counts: the column of the Board's habits (`p3/23:46-48`); the roster of who stood for Simone (`p3/23:177`); "Six on the dock" (`p3/24:130`); "Six." (days); the Sophie column "a page and a half" then "a heading now". The day's one cuss: `p3/24:62-65` ("planned a fucking party", at Lamar; ruling 69). Scenes open "Joel."; close "Goodnight, brother. The dock is next, and a sentence I am going to make you wait for, because I had to." (`p3/23:344-345`), "... I would rather you did not read it before morning." (`p3/24:252-254`), "... one more ... the one I have been trying not to want for a week" (`p3/25:212-213`), "Goodnight." (`p3/26:310`). Flags drawn: *a Friday.*; *the Park does not see Mr. Panorama.*; "(Flag: nothing. There is no flag.)"; *tomorrow.* Vantage: "eleven months" (`p3/23:195`, `p3/26:137-138`); "in the drawer of this desk" (`p3/25:143`). Refuses the speech at the Bunker (`p3/26:43-47`).
+
+### Sophie Laswell — as of Ep 20 / Scene 4 (her room, in her low bed against the rock with her back against Clay's chest, music on; "her back against my chest")
+
+- **Location:** Her fortress above South Cove (`p3/26:248-292`): up the cut stair "with its iron rail", the maroon window ("Up close, a lamp"), the room as Ep 5 gave it, the one chair with Clay's coat; earlier the Fon Brun's cabin door; the slope at Simone's grave beside Clay; below the slope's top with Rachel; his mother's bench by the boathouse door; the Fon Brun again into Flat Rock; the Fairway's first rise.
+- **Emotional state:** The half-beat twice, the second "not turned this time" (`p3/23:63-66`, `p3/26:87-91`); "the short look, the third of the day" (`p3/26:182`); "What did he say." (`p3/23:330`); "She knew I knew. She watched me know it ... and let me do it myself, and did not help" (`p3/26:224-227`); "Tomorrow." (`p3/26:229`). Said to Clay today: "What did he say."; "Go."; "Clay."; "Okay."; "Tomorrow." Nothing of the doctrine, Bishop, or herself.
+- **Physical state:** Wrists wrapped under the sleeves (`p3/23:62-63`, `p3/26:175-176`); coat buttoned to the chin again for the water and the Fairway (`p3/23:61-63`; `p3/24:125-126`); hair down on the Fairway (`p3/26:122`); hands in her pockets until the kiss; cold mouth; one hand flat on his chain through the coat (`p3/26:171-174`); eyes open (`p3/26:177-178`); the music: "Something old, with a woman's voice in it and a piano" (`p3/26:272-275`); took his coat off him "one sleeve and then the other" (`p3/26:275-278`). No injury beyond the wrists.
+- **Knowledge update:** On the page: Hark's four lines, two of them and "good", as Clay gives them; the Ron news by Matt's sentence (`p3/24:242`: "Go"). Writer-side: she is the one he is told "Tomorrow" for (Dec 21's telling, ruling 2).
+- **Pending decision:** "Tomorrow." (`p3/26:229`). **Plans:** None stated beyond the word.
+- **Open with:** Clay: the long look, the short look, "Okay." Rachel: stayed with her at the slope's foot (`p3/23:230-235`). Hark: stood beside Clay; did not climb to him (`p3/23:230-235`). Eve: not on the page after the slope.
+- **Notes:** Quirks: the checking is not shown today; the half-beat (twice); the long look and the new short look (the first at the wall, `p3/23:68-69`); coat buttoned; sleeps with music on ("I had not known that", ruling 90 note 7); hair down; sits for the first time on his mother's bench ("nobody sits on my mother's bench", `p3/24:126-128`; ruling 97 (e)). Spoke five utterances on the page, in three scenes (the cold open, the dock, the Fairway); she is not in the hospital scene. FS-26; FS-28; FS-88; FS-96; FS-114; FS-128.
+
+### Pete Mart — as of Ep 20 / Scene 4 (the Fairway's rise, then "Boats," then the boats; not placed after South Cove)
+
+- **Location:** The top of the Fairway's rise, walking "toward the pines" with Rachel and the stick (`p3/26:98-100`); earlier his own corner of Simone's box on the slope; Clay's dock bench with the stick in his hand; the Fon Brun's stern into Flat Rock (`p3/26:36-38`). Not on the page after "Boats."
+- **Emotional state:** "Hear her" "the first time since the sixth I had heard him say it about anything that was not a plan to go into a house ... I heard the old Pete in it for the length of two words and then did not" (`p3/24:156-160`); "Boats." (`p3/26:243-244`); the stick in his hand "and did not seem to know he had picked it up" (`p3/24:115-117`).
+- **Physical state:** The stick back in his hand (it lay on the bench Dec 1-15); Rachel's two fingers on his shoulder each pass (`p3/24:117-119`); the corner of Simone's box (`p3/23:186-187`). No injury stated.
+- **Knowledge update:** On the page: the Walk decision; Ron's death (on the dock).
+- **Pending decision:** "We will get to it on Sunday" is Clay's line about his seven-iron (`p3/24:108-109`). **Plans:** None stated.
+- **Open with:** Rachel: her fingers on him; "Hear her." Clay: "on my other side" at the grave (`p3/23:171`); "Boats."
+- **Notes:** FS-34; FS-91; FS-102. Pete's father's seven-iron "across the bucket where it has been since the sixth" (`p3/24:107-109`).
+
+### Rachel Snyder — as of Ep 20 / Scene 4 (the Fairway's rise with Pete, then the boats)
+
+- **Location:** The top of the Fairway's rise, walking (`p3/26:98-100`); the Fon Brun's stern; earlier the foot of the slope with Sophie, "with her arms crossed" at the grave (`p3/23:171-172`); Clay's dock, walking it.
+- **Emotional state:** "They light them tonight. All of them. To find the dead ones." (`p3/24:37-38`); "I'm going. I'm going to walk the whole thing ... I'll think less of you." (`p3/24:147-152`); "did not say one word, which for Rachel Snyder is a speech" (`p3/26:241-243`); wanted "to see the lanterns from somewhere that was not a dock" (`p3/26:68-70`).
+- **Physical state:** Two fingers on Pete's shoulder each pass (`p3/24:117-119`); no injury stated; "walks" (cannot sit).
+- **Knowledge update:** On the page: the Walk decision is hers; Ron's death (on the dock).
+- **Pending decision:** The Walk (she says she will go and not cry). **Plans:** None else stated.
+- **Open with:** Pete: "two fingers on his shoulder" ("the way she had touched the stick when he was gone"). Sophie: stayed with her at the slope. Clay: the speech.
+- **Notes:** Quirks: cannot sit still (walks the dock, walks the rise); says the hard thing plainly. FS-64; FS-91.
+
+### Kennedy Votolato — as of Ep 20 / Scene 4 (sitting on the Fairway's frost, boots out in front of her, Matt a yard off)
+
+- **Location:** The Fairway's frost near the range (`p3/26:99-101`); earlier the end of Clay's dock, alone by arrangement; the slope with Matt a step behind; in the grey runabout behind the Fon Brun (`p3/26:37-38`).
+- **Emotional state:** "Her hand came up toward her hair ... it got there, and took a piece, and put it in her mouth ... chewing her hair the way she does when she is somewhere else, looking at Panorama Cove" (`p3/24:162-168`); knew Matt's news from the engine, "her hand went flat against her own coat over her stomach" (`p3/24:212-215`); "He hasn't been since the eleventh. You've been once." (`p3/24:182-183`). Her father's death and her mother are not mentioned.
+- **Physical state:** Hair out of her mouth at the grave (`p3/23:172`), then in it on the dock; her boots over the water; the hand flat on her stomach; she does not reach for Matt as he passes (`p3/24:218-219`). Whether she still carries the weapon: not on the page.
+- **Knowledge update:** On the page: Ron is dead (known from the engine, told nothing).
+- **Pending decision:** The Walk (said yes by sitting where she sat). **Plans:** None stated.
+- **Open with:** Matt: he sits "a yard off and did not shiver" (`p3/26:100-101`); she did not reach for him on the dock. Clay: the flat statement ("You've been once.").
+- **Notes:** Hair quirk: the reach "did not stop halfway this time" (ruling 93 N1; Ep 17 `p3/12:239-244`); the flat delivery; "knows the engine". FS-102.
+
+### Matt Smith — as of Ep 20 / Scene 4 (sitting a yard from Kennedy on the Fairway frost, bald head bare, no coat, "did not shiver")
+
+- **Location:** The Fairway, a yard off Kennedy (`p3/26:100-101`); earlier the hospital (from two; in Fake's room; Fake's door), the Limerock in his grey runabout, Clay's dock, Matt's boat with Clay aboard (`p3/24:247-250`); the slope a step behind Kennedy.
+- **Emotional state:** "nothing on his face" ("I had never once in ten years seen Matt Smith's face with nothing on it for the rest of us to carry", `p3/24:222-223`); "had done his part of the day" (`p3/25:44-46`); "the pace you come to breakfast" (`p3/24:207-209`).
+- **Physical state:** Bald head bare, no coat, "the cold coming off the water onto him and not shivering" (`p3/24:218-220`); "did not tie off well" (`p3/24:217`); unhurt.
+- **Knowledge update:** On the page: Ron dead (he was in Fake's room); saw nothing.
+- **Pending decision:** None stated. **Plans:** None stated.
+- **Open with:** Kennedy: a yard off, not touching; she did not reach for him. Clay: "Ron's dead. Somebody went into his room. I was in Fake's." Fake: the room beside Ron's.
+- **Notes:** The hospital visit since the eleventh is his first (`p3/24:182-183`); grey runabout "the most ordinary boat on this water" (`p3/24:205-206`).
+
+### Page Pinker — as of Ep 20 / Scene 4 (at the edge of the Fairway's range with Billy Pond, "a shape")
+
+- **Location:** The edge of the range on the Fairway (`p3/26:101-102`); earlier the front of the Pinker line at the third cut; the top of Clay's dock "where she lives" with Billy Pond on the bank below (`p3/24:121-123`).
+- **Emotional state:** "We'll walk the bank." — "which is a Pinker's yes" (`p3/24:170`); nothing said at the grave; the line moved toward Simone's grave "a yard" (`p3/23:173-175`).
+- **Physical state:** Right hand in "a proper" sling (`p3/23:134-136`; Ep 19 `p3/21:40-41`, the dish towel); coat; never runs.
+- **Knowledge update:** On the page: the Walk decision; Ron's death (on the dock).
+- **Pending decision:** The bank walk (the Walk). **Plans:** None else stated.
+- **Open with:** Billy Pond: a step behind her at the slope, on the bank below her on the dock, a shape beside her at the range. Juztin: the Pinker line. Willason: the third box (his brother's).
+- **Notes:** Quirks: the sling; hand in coat; never runs. Page's silence on Willason's name (FS-105): not on the page today.
+
+### Billy Pond — as of Ep 20 / Scene 4 (at the range with Page)
+
+- **Location:** The edge of the Fairway's range with Page (`p3/26:101-102`); earlier "one step behind her and not touching her" at the slope (`p3/23:136-138`); on the bank below the dock (`p3/24:123`).
+- **Emotional state:** Silent; "I have put those two beside each other. They go." (`p3/23:138`).
+- **Physical state:** Unhurt. **Knowledge update:** None on the page. **Pending decision / plans:** None.
+- **Open with:** Page: "a step behind"; not touching.
+- **Notes:** Placed in Willason's place in the Pinker line since Ep 18 (`p3/17`).
+
+### Juztin Pinker — as of Ep 20 / Scene 1 (carrying Simone's fourth corner at the slope, his brother in the next box)
+
+- **Location:** The slope: a corner of Simone's box, with Willason's box beside (`p3/23:188-190`); not placed after the slope on the page (the Pinkers are "the line", at the dock only by Page and Billy).
+- **Emotional state:** Carried "because it was a thing to do with his hands on a morning when his brother was in the next box" (`p3/23:188-190`). Said nothing today.
+- **Physical state:** Coat open (the Pinker line "with their coats open", `p3/23:115-116`); unhurt.
+- **Knowledge update:** None on the page. **Pending decision / plans:** None.
+- **Open with:** Clay: a corner opposite; Mr. Taylor; Pete. Willason: his brother in the next box.
+- **Notes:** The one-word yes (carries without speaking); the sheet notes Juztin at Simone's corner is cuttable to a Bridgewater boy (ruling 88 Q9: stands).
+
+### Tinanthony Pinker — as of Ep 20 / Scene 4 (at the top of the Captive Mind's stair as the eleven go up)
+
+- **Location:** The top of the Bunker's stair at Flat Rock (`p3/26:49-50`), the eleven passing him "into a Flat Rock lit for a party".
+- **Emotional state:** None said; "coat open" in the Pinker line (`p3/23:115-116`).
+- **Physical state:** Unhurt. **Knowledge update:** None. **Pending decision / plans:** None.
+- **Open with:** The eleven boys; Clay ("I came up last and stood on the slip").
+- **Notes:** Not placed after the Bunker. FS-102 (the Pinkers' side).
+
+### Hark — as of Ep 20 / Scene 1 (gone from the burying ground's wall toward the gate: "at the gate he was not there")
+
+- **Location:** The top of the burying ground by its old wall during Simone's burial, "in plain sight at the top of it with the wall at his back" (`p3/23:205-220`); went "along the wall with his hands behind his back like a man walking a garden" toward the gate (`p3/23:316-318`); not there at the gate. Not on the page after.
+- **Emotional state:** "Not a man who did not mind. A man who had learned how to stand, the way you learn to stand in a boat" (`p3/23:271-275`); "I have buried a great many people, Mr. Brun. I have not got good at it. I would like that known by someone." (`p3/23:277-278`); "Something moved in the face" at "Because you count" (`p3/23:296`).
+- **Physical state:** An old man in grey, hands folded, standing "the way the Pinkers stand on his slab" (`p3/23:209-210`); turned his head to Clay "the only time on Friday" (`p3/23:287-288`).
+- **Knowledge update:** On the page he names "the boy on the Lane" and "what the man in your mother's chair said to you" (`p3/23:291-292`): he knows Ron and Bishop's words; how, not on the page.
+- **Pending decision:** The commission as said: "You will have to put all of this down one day ... In your own hand ... You will know when you are asked." (`p3/23:290-302`). **Plans:** None else stated.
+- **Open with:** Clay: four lines; "She said so." / "She would."; "Why." / "Because you count."; "Asked by who." / "You will know when you are asked."; "Yes." / "Good." Sophie: not addressed; "She is standing beside you now."
+- **Notes:** Quirks: hands folded; stands as the Pinkers stand; has everyone's voice (Simone's "new at this", Pete's legend on the thirteenth); careful, patient, tired; gone at the gate. Not looked at by the thousand "by arrangement" (K-1220-16). FS-05; FS-25; ruling 27 (20-C); ruling 88 Q4.
+
+### Mr. Bruce — as of Ep 20 / Scene 1 (at the burying ground, hat on after reading)
+
+- **Location:** The slope, reading the three names (`p3/23:121-124`). Not placed after.
+- **Emotional state:** None said. **Physical state:** In his hat, "which he took off to read and put back on after."
+- **Knowledge update:** On the page: he "had carried the news of the second box to the Board on Wednesday night from a haunted house on the Hill and had not been seen by me since" (`p3/23:124-126`; Ep 18 `p3/15:46-83`).
+- **Pending decision / plans:** None. **Open with:** Clay: not seen since Wednesday.
+- **Notes:** Quirk: hat off to read, on after. Ruling 88 (Mr. Bruce reads, accepted).
+
+### Eve Laswell — as of Ep 20 / Scene 1 (apart on the slope, hands in her coat)
+
+- **Location:** On the slope "apart, where she had stood on Sunday" (`p3/23:126-127`). Not on the page after; not at Sophie's fortress on the page.
+- **Emotional state:** None said. **Physical state:** Hands in her coat. **Knowledge update:** None.
+- **Pending decision / plans:** None. **Open with:** Sophie: not on the page together today.
+- **Notes:** Ep 19 `p3/22:26-27` (at the table); FS-100.
+
+### Mr. Taylor — as of Ep 20 / Scene 1 (at the second box without his shotgun; carried Simone's third corner)
+
+- **Location:** "beside the second box" (Mr. Fisher's) and at Simone's box carrying a corner (`p3/23:127-129`, `p3/23:186-188`). Not placed after.
+- **Emotional state:** "his hands not knowing where to go without it" (`p3/23:128-129`). **Physical state:** No shotgun "for the first time in four days".
+- **Knowledge update:** None. **Pending decision / plans:** None. **Open with:** Clay and Pete: corners.
+- **Notes:** "who had taken her shoulders on a shore in the dark" (Ep 16 `p3/08:221-226`; ruling 90 note 7).
+
+### Shin Fisher — as of Ep 20 / Scene 4 (at the Bunker door, having opened it on Clay's word)
+
+- **Location:** The Captive Mind's Bunker at Flat Rock: "Shin opened it" (`p3/26:39-41`). Not at his father's burial on the page (kinship untouched, ruling 71).
+- **Emotional state:** None said ("as a host reports a house", `p3/26:33-34`). **Physical state:** Unhurt.
+- **Knowledge update:** On the page: the Bunker's eleven released. **Pending decision / plans:** None.
+- **Open with:** Clay: "I nodded." (Wednesday's report); Evan Stone.
+- **Notes:** Mr. Fisher is his father only in the Board's order, not stated; ruling 71.
+
+### Evan Stone — as of Ep 20 / Scene 4 (behind Clay with Shin at the Bunker's door)
+
+- **Location:** "Evan and Shin behind me" going down into the stone at Flat Rock (`p3/26:39-41`); earlier in the flotilla ("Evan's"); not at the slope on the page by name. Not placed after.
+- **Emotional state:** None said. **Physical state:** Unhurt. **Knowledge update:** None.
+- **Pending decision / plans:** None. **Open with:** Clay: "Evan" at the grave only as the one Clay said no to on Dec 15 (`p3/23:154`).
+
+### Ron Zanaty — as of Ep 20 / Scene 3 (dead, in his hospital bed, sheet to the chin, face to the window, hair combed wrong)
+
+- **Location:** The hospital, the far-end room of the corridor (`p3/25:44-54`); the bed with a cup on the table beside it (`p3/25:138-140`). Killed about four by a woman in white with a tray (`p3/25:63-64`).
+- **Emotional state:** None (dead); in Clay's reading "the one who heard you" (`p3/25:200-210`). **Physical state:** "A sheet to his chin, which somebody had done ... His eyes shut. His hair wrong, combed by someone who had not known how he wore it." (`p3/25:80-84`) No wound, no method on the page.
+- **Knowledge update:** None (dead).
+- **Pending decision:** Burial on "the twenty-second" (Clay's inference, ruling 87). **Plans:** None.
+- **Open with:** Clay: the earphones put down and taken up; "I had something." Fake: "He asked for you. Every day."
+- **Notes:** Earphones are with Clay (K-1220-46 to -48). FS-56; FS-118; FS-123.
+
+### Fake Wittle — as of Ep 20 / Scene 3 (propped in his hospital bed, hand on Clay's wrist, "Then carry me.")
+
+- **Location:** The hospital, the room first on the corridor, Matt in its door (`p3/25:150-156`).
+- **Emotional state:** "Where's my —" and the face that "get out of the way of what was behind it" (`p3/25:163-165`); "I'm not missing the Walk for a hole." (`p3/25:178-179`); "Then carry me." (`p3/25:183`).
+- **Physical state:** "Propped, grey, thinner, with a shape under the sheet on the right side that was not the shape of him" (`p3/25:156-157`); "ten days from a bullet, with his father in the ground" (`p3/25:184-186`); reaches "across six feet of hospital air" (`p3/25:158-159`).
+- **Knowledge update:** On the page: Ron dead (by his speech, past tense); heard Ron "down the corridor, the doors open" (`p3/25:167-169`).
+- **Pending decision:** The Walk, carried. **Plans:** "Tomorrow. Take me tomorrow." (`p3/25:178`).
+- **Open with:** Clay: holds his wrist; Clay says yes. Matt: in the door.
+- **Notes:** Quirks: stands too close (reaches six feet from a bed); "Where's my —". FS-55.
+
+### Simone Westgrey — as of Ep 20 / Scene 1 (dead, buried in the first box, the Board's ground)
+
+- **Location:** The first box at the front of the crescent; the earth went in (`p3/23:142-201`).
+- **Emotional state / physical state:** None; "She did not weigh anything." (`p3/23:192`). **Knowledge update:** None.
+- **Pending decision / plans:** None. **Open with:** Clay, Sophie, Pete, Rachel, Kennedy, Matt: the roster at the grave; Hark: "She was new at this."
+- **Notes:** FS-89; "her voice in his mouth" (`p3/23:246-251`).
+
+### Mr. Fisher — as of Ep 20 / Scene 1 (dead, buried in the second box)
+
+- **Location:** The second box; Mr. Taylor beside it (`p3/23:127-129`). **Emotional state / physical state:** None. **Knowledge update:** None.
+- **Pending decision / plans:** None. **Open with:** Mr. Bruce reads his name second.
+- **Notes:** "who had read on Sunday with Mr. Votolato at his shoulder" (`p3/23:121-122`); "Tuesday, under my window" (`p3/23:109`).
+
+### Willason Pinker — as of Ep 20 / Scene 1 (dead, buried in the third box)
+
+- **Location:** The third box, "at the third cut" the Pinker line (`p3/23:114-116`); his brother Juztin carried Simone's corner "in the next box" (`p3/23:188-190`). The boathouse slip where he lay is "washed down, by somebody" (`p3/24:106-107`).
+- **Emotional state / physical state:** None. **Knowledge update:** None. **Pending decision / plans:** None.
+- **Open with:** Page, Juztin, Tinanthony, Billy Pond: the line.
+- **Notes:** Named third by the Board and second dead by Clay's count (`p3/23:111-112`; Ep 17 `p3/12:119-164`). FS-105; FS-97.
+
+### Walk-ons — as of Ep 20
+
+- **Location / notes:** **The thousand** on the slope in dark coats (`p3/23:82-84`, `p3/23:147`), who do not look at Hark, leave a yard of grass on both sides of the Pinker line, and "went down to the boats in the long slow way a crowd goes" (`p3/23:230-232`). **The Board's men** on a scaffold at the Park's water gate (`p3/24:21-24`); **the men on the docks** hanging lanterns and line; **the people wiping brass** on the boats (`p3/24:16-26`); **the Board's or the Trust's men** boarding Clay's cove windows, on his balcony ladder, carrying the chair under a sheet (`p3/24:86-91`). **The nurse** (the woman in white at the end of the corridor), "a face that had already decided not to tell anyone anything" (`p3/25:49-52`); her word that "a woman in white went in with a tray at four" (`p3/25:63-64`). **The woman in white with the tray**, unseen by the page's people but the nurse; "nobody knows her now" (`p3/25:63-64`). **The eleven under-sixteens** in the Bunker, "Eleven faces in lamp light turned up a stair at once" (`p3/26:43-50`). **The Flat Rock lit for a party**, the stair, Tinanthony (`p3/26:49-50`). **The flotilla**: farm boats, Pinker hulls, "Dash's six and Evan's" (`p3/23:54-56`).
+- **Not placed:** the woman in white after four; the Board's men after the water gate; the eleven after "Go home"; where the Fon Brun is the night of Dec 20 (not placed after Flat Rock); the grey runabout after the Fairway; Matt's boat after the hospital.
+
+### Mentioned only: Lamar Artare, Whitney Taylor, Mrs. Smith, Mr. Votolato, Bishop, Clay's mother, father and great-grandfather, Dash, Joel
+
+- **Lamar Artare:** addressed ("You went to that meeting, Lamar", `p3/24:62-65`); "a girl I had loved for three years" (`p3/23:153-154`); "a week to the day after a girl fell on my mother's floor" (`p3/26:162-163`); "the thing going up on the docks was hers" (`p3/24:73-74`). Alive canon-side; never on the page. **Whitney Taylor:** "Whitney made coffee for forty people the day after Mrs. Smith" (`p3/24:147-148`); "the way she had put her hand flat on Whitney's stone" (`p3/26:173-175`); "He loved a girl from a corner for four years" (`p3/25:205`). **Mrs. Smith:** the thermoses (`p3/24:148`). **Mr. Votolato:** "Mr. Fisher ... had read on Sunday with Mr. Votolato at his shoulder" (`p3/23:121-122`); no word of his death or body. **Bishop:** "it frightened him more than Bishop had" (`p3/26:221-222`); "the man in your mother's chair" (Hark, `p3/23:291`). **Clay's mother:** "my mother's front room", "my mother's chair", "my mother's bench" (`p3/24:97`, `p3/24:126-128`). **Clay's father:** "my father's boots" (`p3/26:270`). **Clay's great-grandfather:** the 1908 rail (`p3/24:89`). **Dash:** "Dash's six" (`p3/23:55`). **Joel:** addressed in every scene.
+- **Not on the page and not mentioned:** Oasii, Huron, Ben Lee, Neko, Matt Aurthur, Graham Canova, Roytoy, Kango and Kongo (as persons; "the twins' lamps", `p3/26:30`), Dev, Mrs. Votolato, Ron's mother, Illene, Laila, Andrew Copeland, Vance, the Board's other members.
+
 ---
 
 ## Drift warnings
