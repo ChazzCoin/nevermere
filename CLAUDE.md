@@ -136,8 +136,9 @@ beat to keep alive in prose.
   herself Mar or Marmar because Clay did; from the staged death on she
   is Hark's right hand. **Book 3 Sophie** (*The Book of Silence*): the
   deeper backstory of Nevermere, a girl's search for the boy who would
-  protect her; voice seed `voice/sophie-voice.md`. Hark's volume later,
-  possibly. Book 2 structure: `plot/book-2-entropy/`.
+  protect her; voice `voice/sophie-voice.md`; structure `plot/book-3-silence/`;
+  chapters in `manuscript/book-3-silence/`; the five reveal-cadence rules of
+  `bible/melancholia.md` bind it. Hark's volume later, possibly. Book 2 structure: `plot/book-2-entropy/`.
   Lamar's voice: `voice/lamar-voice.md`. Book 2 chapters go in
   `manuscript/book-2-entropy/`. Book 2 may not contradict a Book 1 page.
 - **Audiobook narrator (Clay):** OpenAI `gpt-audio-1.5`, voice `ash`, read
