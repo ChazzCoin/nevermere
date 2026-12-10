@@ -8,698 +8,96 @@
 
 Joel.
 
-I want to begin with the chain.
+The first link I can verify is not the night my parents were killed, and it is not the morning I found them. It is a Sunday a year ago this week, on a granite shelf above the Cup, with seven boys waiting to step off the lip of it and fog so thick it had gotten into my thinking.
 
-Bear with me. I am going to do this badly the first few times.
-
-If we are going to find it — if there is a chain and we are not
-two of us looking at unrelated weather — I have to admit that the
-first link I can verify is not the night my parents were killed.
-
-It is not the morning I found them.
-
-It is a Sunday last December, on a granite shelf
-above the Cup, with seven boys waiting to step off the lip of it,
-and the fog so thick it had begun to occupy the architecture of my
-own thinking.
-
-That is wrong already. Watch this with me.
-
-*The fog had begun to occupy the architecture of my own thinking* —
-that is a sentence I would write to impress a teacher. A teacher
-would mark it with a small approving line. The line would get me no
-closer to the truth.
-
-Let me try it the other way.
-
-I was on the Step. I was supposed to give a speech. I gave it. The
-speech was, in places, more accurate than I intended it to be. I
-have not stopped turning it over since.
-
-That is closer. Not it. We will keep going.
+I was on the Step. I was supposed to give a speech. I gave it. The speech turned out, in places, to be more accurate than I meant it to be, and I have not stopped turning it over since. That is where this starts.
 
 ---
 
-Here is how I want to work, brother. Premise. Inference. Then the
-place where the inference fails and we both have to sit with it.
+You should know what the Step is, since so much of this happens on rock.
 
-I do not have anyone else to sit with anymore.
+Nevermere is a canal city high in the mountains, built on lakes, with no roads and no cars, so a boy here grows up in a boat. Above a kettle of thermal water the locals call the Cup there is a granite shelf that has been called the Step since before the Civil War. Nevermere has a habit of giving hard things soft names. *The Step* is a fourteen-year-old's word for *the cliff*.
 
-I want to be plain about that. Pete would laugh. Matt would
-translate me into a joke he could carry. Ron would listen and then
-go home and worry. Fake would stand too close. I love them. They
-are not the right audience for this.
+Every December the Machine takes its new freshmen up there in the dark and they jump. The Machine is the boys' secret society, run by boys, lake-wide, the one every boy in town wants into and only some get. It has a president, a table, and a set of rules it has kept since 1895, and nobody will tell you why 1895. I was the president. I had been since I was a sophomore, which any grown man in this town will tell you over bourbon should not have been allowed to happen.
 
-The right audience is a brother who does not exist in any room I
-can walk into.
-
-That is what I am calling *you*.
-
-I am hoping it is also something larger.
+From above, in summer, the Cup looks like an eye: warm blue at the iris, dark and slow at the pupil, ringed in pine the color of an old uniform. In December the springs under the lake wake up and the Cup throws a fog so dense it will hold the shape of a bird passing through it for most of a second. I have stood on the Step and watched it do that. The bird was a heron. I still do not know what a heron was doing there in December.
 
 ---
 
-Premise.
+I had walked up alone, the long way, through the cut my mother called the Reader's Path because the trees grow close enough on either side that you can pretend you are inside a sentence. Every president since 1895 walks it alone his first time on the Jump. Nobody wrote that down. You simply do, the way a priest does not write down where he stands during a homily.
 
-Something is wrong in Nevermere. It has been wrong for longer than
-the deaths.
+I wanted the walk. There are two reasons, and I will give you both, because the second one is the one I got wrong.
 
-The deaths have only made it visible.
+The first was arithmetic. A month before, a man had been killed on the water. The week after that, two. The week after that, three. The week after that, four. I had been keeping the count the way you keep a count you are praying will break its own pattern, and I did not have the number for that week yet. I would have it before the night was out, at my own fire pit, from a boy in his sister's coat. But I will get there in order.
 
-I do not know whether the wrongness was waiting for the deaths to
-make it visible, or whether the deaths arrived because the
-wrongness needed visibility. Either of those is, in its own way,
-horrible.
+What I should have read was not the count. It was the silence around it. The Board runs this town. It is the old families' men, drawn from all seven suburbs, sitting in a mansion next to the high school, and it has run Nevermere for as long as there has been a Nevermere, and it has never in my lifetime gone quiet about a death. One drowning and there is a statement, a name read out at the Club, a boat sent. Four dead in a month and nothing. No statement. No names. I noticed it. I did not draw the line through it. That is the first thing I am ashamed of in this notebook and it will not be the last.
 
-I have a third possibility. I am not yet ready to write it down.
+The second reason was Lamar.
 
-We will get there.
+She had pressed her forehead against the side of my neck for fifteen minutes that morning, on the porch, with the toast going cold beside us, and said nothing. She is the only person I have ever known who can be silent the way water is silent, present in every direction at once, going somewhere even when she looks still. I know that is not investigation. That is what comes out of me when I write her name in the dark. Let it stand once.
+
+She had been doing it more that week. Three or four times in seven days, each time longer than the last. I noticed the third. I noticed the fourth. I did not think there was a line to draw. I took it for a kind of charm, when it was a kind of inventory. I am writing that word without softening it, because if I do not write it down I will not be able to look at it again.
 
 ---
 
-Inference.
+The Step was empty when I came over the lip of the cut. Then it was not.
 
-If something has been wrong here longer than I have been alive,
-then anything I was raised to believe about Nevermere is data.
+Billy Pond had gotten them there ahead of me, lined up six inches between their heels, eyes forward at nothing, because there was nothing yet to look at but fog. Snow had started. The light was the silver on pewter this place only gives you in the first hour after dusk in December, the light under which the lake looks like an old photograph of itself.
 
-Not law. *Data.*
+I stood behind them a moment with snow on the fur of my collar, and I did what I always do on the Step. I let the air in through my nose, once, slowly, the way my mother taught me to check a thing before I named it. Steam off the Cup. Thermal water carries iron, and iron under cold air smells almost the way blood smells. They chose this rock, whoever they were, and I do not think they chose it for the view or for the fall. I think they chose it for the smell, and there is a reason, and the reason is older than the Step. I did not know that then. I only smelled it.
 
-I have to start treating my own upbringing as testimony I am
-cross-examining.
-
-I do not enjoy this. I want to note for the record that I do not
-enjoy it.
-
-There is a part of me that wants to write *do not enjoy* in italics
-on the page so you can see how unpleasant it is to do this with my
-mother a year and a half in the ground.
-
----
-
-The place where the inference fails.
-
-I do not yet know what *wrong* means.
-
-I am using the word as a placeholder. I have been trying for two
-weeks to find a better one. *Off* is too small. *Sinister* is too
-cheap. *Concealed* presupposes a concealer, and I cannot yet name
-him.
-
-So the word is *wrong*.
-
-Joel — let *x* = the wrongness.
-
-We are going to walk through the algebra together until *x* solves
-out to a noun.
-
-That is the project. That is what this notebook is.
-
----
-
-So. The Step. The snow. The seven boys.
-
-This stretch of granite has been called *the Step* since
-sometime before the Civil War. I want to flag the name.
-
-Nevermere has a habit of giving hard things soft names and then
-pretending the language was an accident.
-
-*The Step.* That is a fourteen-year-old's word for *the cliff*.
-
-I am noting it. I am not yet drawing from it.
-
-(Joel, I am going to do this often. Flags. Notes. Some of them will
-turn out to be nothing. We will keep them anyway. There are no false
-flags in a study, only entries that have not yet been recalled.)
-
----
-
-The Step overhangs a kettle of water the locals call the Cup.
-
-From above, in summer, it looks like an eye. Warm blue at the
-iris. Dark and slow at the pupil. Ringed in pine the color of an
-old uniform. On still afternoons, when the wind drops and the lake
-goes glass, you can see the eye looking back at you, and you can
-pretend, for as long as you can stand it, that it is friendly.
-
-In December, when the springs that feed it wake up beneath the
-lake, the Cup throws a fog so dense it will hold the imprint of a
-bird passing through it for the better part of a second.
-
-You may read that as superstition.
-
-I have stood on the Step. I have watched it.
-
-The bird was a heron. I do not know what it was doing here in
-December.
-
-(Flag: *the heron in December.* I am going to look this up.)
-
----
-
-I had walked up alone.
-
-The long way, through the cut my mother used to call the Reader's
-Path because the trees grow close enough on either side that you
-can pretend you are inside a sentence.
-
-Every president of the Machine since 1895 has hiked it his first
-time on the Jump.
-
-Nobody wrote that down. You simply do.
-
-The way a priest does not write down where he stands during a
-homily; the posture is the doctrine.
-
-I want you to notice with me, Joel, that *1895* is a year I am
-going to keep meeting in this notebook.
-
-I do not yet know why the Machine started in 1895.
-
-I have begun, in the past month, to suspect that I have spent my
-whole life inheriting an answer to a question I was not told had
-been asked.
-
-(Flag: *1895.* Underlined.)
-
----
-
-I had wanted the walk. I had needed it.
-
-And here I have to be careful, brother. There is a version of
-this entry where I tell you I already knew, that morning, what the
-day was going to cost. I did not. I want to be accurate with you
-even where accuracy makes me look slow.
-
-What I had was arithmetic. One killing on the water a month
-before. Two the week after. Three the week after that. Four the
-week after that. I had been keeping the count the way you keep a
-count you are praying will break its own pattern.
-
-I did not yet have the number for that week.
-
-I would have it before the night was out — at my own fire pit,
-from a boy in his sister's coat, with a train coming somewhere
-behind him. But I am ahead of us again. I promised you I would do
-this in order, and I will get there.
-
-What I want to flag now is not the fifth name. It is the silence
-around the first four.
-
-Four dead on the water in a month, brother, and the Board saying
-nothing. No statement. No name read out. That silence is the thing
-I should have read and did not.
-
-The Board does not go quiet for one death.
-
-The Board has not gone quiet in my lifetime.
-
-I will say to you what I have not said to anyone.
-
-That means either *more is coming*. Or *more has already happened,
-and someone has decided which of it I am allowed to know.*
-
-Either one is the link. I am asking you to hold both with me.
-
----
-
-I had wanted the walk because there was also Lamar.
-
-She had pressed her forehead against the side of my neck for
-fifteen unbroken minutes that morning, on the porch, while the
-toast went cold beside us.
-
-She had not said anything.
-
-She is the only person I have ever known who can be silent the way
-water is silent — present in every direction at once, going
-somewhere even when she looks still.
-
-I am sorry, Joel. That sentence is not investigation. That
-sentence is what comes out of me when I write her name down in the
-dark.
-
-Let me try again.
-
-She had been doing it more often that week.
-
-Three or four times in seven days. Each time silent. Each time
-longer than the last.
-
-I logged the third. I noted the fourth. I did not extrapolate.
-
-What kind of man notices a pattern in the body of the woman he
-loves and refuses to draw the line between the data points?
-
-The honest answer is that I did not refuse. I simply did not think
-there was a line to draw.
-
-I considered her behavior a kind of charm rather than a kind of
-*inventory*.
-
-I am writing that word here with no softening. If I do not write
-it I will not be able to look at it again.
-
-That is the problem with this notebook.
-
-It is going to keep doing that.
-
----
-
-The Step was empty when I came over the lip of the cut.
-
-Then it was not.
-
-Billy had gotten there ahead of me. Six inches between the boys'
-heels. Eyes forward. Looking at nothing, because there was nothing
-yet to look at, only fog.
-
-The kind of fog you could put a hand into and not be sure you would
-get the hand back.
-
-Snow had begun. The light was the silver-on-pewter Nevermere only
-gives you in the first hour after dusk in December — the light
-under which the lake looks like an old daguerreotype of itself.
-
-I stood behind them for a moment.
-
-Snow on the fur at the collar of my coat.
-
-I could smell, as I always could on the Step, the steam coming off
-the Cup. Thermal water carries iron. Iron under cold air smells
-almost the way blood smells.
-
-(Flag: *the iron, the blood.*)
-
-Brother — there is something here I do not have words for, and I
-want you to forgive the fact that I am writing it half-formed.
-
-They chose the rock.
-
-I do not think they chose it for the view.
-
-I do not think they chose it for the fall.
-
-I think they chose it because the rock smells the way it does, and
-there is a reason, and the reason is older than the Step is, and I
-do not know it yet.
-
-We will keep looking.
-
-I let the smell through my nose once, slowly — the way my mother
-had taught me to verify a thing before I named it — and I cleared
-my throat.
-
-They turned together. All seven, no light between the motions.
+I cleared my throat. They turned together, all seven, no light between the motions.
 
 "Fellas," I said.
 
 ---
 
-I want to interrupt myself.
-
-The voice I have on the Step — the voice I have when I am
-addressing the Machine, addressing freshmen, addressing a room — is
-a voice that arrived in me earlier than it should have.
-
-I am not particularly good. I am not particularly old.
-
-I had been elected President of the Machine by the time I was a
-sophomore.
-
-Any reasonable thirty-year-old in this town will tell you over
-bourbon that should not have been allowed to happen.
-
-Yet on the Step that night I sounded, even to myself, like the
-older brother of a man none of those seven boys had met yet.
-
-A question for both of us, Joel.
-
-Does the rock pull the voice out of me, because the rock has been
-hearing this speech for a hundred and seven years —
-
-— or did the rock choose me because my voice arrives early?
-
-I cannot test it.
-
-Leaving it on the table beside the lamp.
-
----
-
-I will not give you the speech in full.
-
-You did not come to this notebook to be lectured by a teenage
-cleric.
-
-The speech is not the chain.
-
-But the lines that have come back to me since *might be the chain*.
-
-I am giving them to you in the order they have begun to recur.
-
----
-
-The first.
+I will not give you the whole speech. You did not open this notebook to be lectured by a teenage cleric. But five lines of it have kept coming back to me since, and I am giving them to you in the order they recur, because I think they are closer to the chain than anything else I said that month.
 
 *Rule Number One, fellas. Never lie to yourself.*
 
-I had said the sentence so many times by then that the curve of it
-sat in my mouth before I sent it.
+I had said it so many times the shape of it sat in my mouth before I sent it. I knew which boy would nod first: the small one, third from the left, with a chipped front tooth bent in a little hook. He nodded before I finished. Brave kid. He became someone else's problem by March, and he is not the chain, but he sits next to a part of it.
 
-I knew which boy would nod first. The small one. Third from the
-left. Chipped front tooth bent in a small hook. He nodded almost
-before I finished.
+Here is the one place I will stop on that line. Suppose Rule Number One is not the rule. Suppose it is the door to the rule, and the rule itself is a thing my father learned from his father and passed down the way a coat is passed down. I have a candidate for what the rule behind the rule is. I am not going to write it yet. Yes, I am a coward about it, and I know it.
 
-Brave kid. He went on to become someone else's problem by March.
+*We live in bubbles.* Family, friends, school, neighborhood, each of us inside several at once. *Nevermere is one great elaborate ornament of a bubble, gentlemen.* I have always loved that line, and I had never asked the obvious question about it. A bubble formed by the people inside it is a community. A bubble formed against the people outside it is a fortification. They look the same from the outside. They do not look the same from the inside, if you have learned how to look. I have a guess which one we are. I will not make you read it until I have better evidence.
 
-We will come back to him. He is not the chain. He sits next to a
-part of it.
+*Look beyond. See beyond the fog. If you change the way you look at the fog, the fog itself will change.* I told them it was the Buddha. The Buddha never said anything like it; I have looked. I thought I was talking about courage, narrowly about jumping. I think now I was negotiating. Speak to the fog nicely enough and it might agree to stay a metaphor a little longer. It had been generous with me up to that night.
 
-Joel — let me try something.
+*Don't wait until you're ready. You may never be ready, and you'll be waiting for the rest of your life.* The chipped-tooth boy turned around on that one, and I could not tell you whether he was the bravest of the seven or only the most tired of being afraid. I am not sure those are different things.
 
-Suppose Rule Number One is not the rule.
+*Show me action, and I will show you the life you have always dreamt.* One of them mouthed *dreamt* back at me with my own Southern flick on it, the way a man tastes a coin. The chipped-tooth boy was already turning.
 
-Suppose Rule Number One is the *door* to the rule.
-
-Suppose the rule itself is something my father learned from his
-father and passed down the way a coat is passed down. And the rule
-itself was not *never lie to yourself.*
-
-What might the rule itself have been?
-
-I have a candidate.
-
-I am not going to write it yet. (And before you ask me, brother —
-yes, I am a fucking coward about it, and I know it.)
-
-(Flag: *the rule behind the rule.*)
+I want it on the page once. In four years on the Jump I have never pushed a body, and I have never walked a freshman back down the path who refused. The brave ones go first because they are afraid the longest. I am beginning to suspect that about more than freshmen.
 
 ---
 
-The second.
+He stepped backward off the shelf. The fog took him before the snow did.
 
-*We live in bubbles.*
+He screamed on the way down. They all do. The Cup is far enough below the rim that a falling boy has time to commit to several different versions of his death before the water catches him. It is a beautiful sound, if you have heard it as often as I have: a long, frightened, absolutely surprised sound, and then, three or four seconds later, its opposite, when his body has hit warm spring water in the dark and his nerves have found out before his mind has that he is not going to die today.
 
-Each of us inside several at once. Family. Friend. School.
-Neighborhood.
+The other six went without my saying anything else. I stood and listened to all seven of them come up out of the Cup hollering the names our grandfathers hollered on this same rock, in this same cold, with the same lake throwing the same steam.
 
-Nevermere is itself a bubble. *One great elaborate ornament of a
-bubble, gentlemen.*
+Then the Step was mine again. Snow falling. Lantern at my feet.
 
-I have always loved that line.
-
-I had not, until this Sunday, asked the necessary question about
-it.
-
-The question is the membrane.
-
-A bubble formed by the people inside it is a community.
-
-A bubble formed by the people *against* whom it was built is a
-fortification.
-
-Those two things look the same from the outside. They do not look
-the same from the inside, if you have learned how to look.
-
-I have not figured out which side of the line Nevermere is on.
-
-I have a guess. I will not make you read it until I have better
-evidence. Hold me to that.
+I would like to tell you I felt clean. I cannot and have this notebook be honest with you in its first entry. What I felt on the empty rock, and it took me an hour of walking back down to give it a shape, was the form of a question. Not the question. The form of one, like the outline of a building you cannot see yet in fog.
 
 ---
 
-The third.
+I have to tell you about the wall, because the question had its shape.
 
-*Look beyond. See beyond the fog. If you change the way you look
-at the fog, the fog itself will change.*
+Laurel Park is the oldest and richest of the seven suburbs, the one the founding families built, where I live and where the school and the Board's mansion stand. Around the whole of it there is a wall of cut stone, and the wall is about a hundred feet thick.
 
-I had read this somewhere and stolen it. I told myself that night
-it was the Buddha.
+A hundred feet, Joel. That is not a wall. That is a thesis. It is what a people builds when it has already seen the alternative. What does a city in the Carolina mountains have to fear that demands a hundred feet of stacked rock? What weather, what army, what disease, what hour of the world, bad enough that men with plows and Bibles and sensible nineteenth-century minds decided the answer was not providence but masonry?
 
-The Buddha never said anything quite like it. I have looked.
-
-I suspect a translator with a small cruelty for accuracy and a
-talent for pleasing teenagers.
-
-I delivered the line on the Step at the edge of a drop the boys
-could not see the bottom of.
-
-I thought I was talking about courage.
-
-I thought I was talking, narrowly, about jumping.
-
-Brother — I want to write down here, in advance of understanding
-it, what I now think I was actually saying.
-
-The fog was the thing I did not want to see.
-
-And I knew it.
-
-The line was a kind of negotiation.
-
-*Speak to the fog nicely enough and the fog might agree to remain
-a metaphor a little longer.*
-
-Buy time. Defer the question.
-
-The fog had been generous with me up to that night. I had no
-reason to expect it to remain so.
-
-I am writing this and my hand is unsteady.
-
-I do not know whether my hand is unsteady because I have arrived
-at something true, or because I have arrived, at last, at the kind
-of sentence that lets a man cry without being seen.
-
-Both, perhaps.
-
-We will allow both.
+I had been raised inside it. Played behind it, swum beside it, traced its mortar with my fingers as a boy, kissed Lamar against it the summer before our junior year. I had assumed about it what you assume about walls in old cities: that it was decorative, historical, there because the men who built the place liked walls. I stopped assuming that on the first of December, and I am ashamed I assumed it as long as I did. I do not know who built it or what they had seen. I have a feeling, and the feeling is that it was not built against an enemy. It was built against a memory.
 
 ---
 
-The fourth.
+I picked up the lantern Billy had left at the lip of the cut. Wrought iron, kerosene, my father's. The handle had the worn place his thumb had made over twenty winters of carrying it through these woods, and I held the worn place against my own thumb the way you hold a hand you cannot reach, and I started back down the Reader's Path.
 
-*Don't wait until you're ready. You may never be ready, and you'll
-be waiting for the rest of your life.*
+The fog stayed where it was. I would like to tell you it watched me go. I am not going to, not yet. There are things this notebook will not let me say until I have done more of the work.
 
-I delivered this one and watched the chipped-tooth boy turn
-around.
+Lamar was waiting at the house with her back to me, pretending to sleep.
 
-I do not know whether he was the bravest of the seven or only the
-most fatigued by his own fear.
-
-I am not sure those two things are different.
-
-(Flag: *bravery vs. fatigue.* I want to come back to this in the
-entry on Lamar.)
-
----
-
-The fifth.
-
-*Show me action — and I will show you the life you have always
-dreamt.*
-
-One of the boys mouthed *dreamt* back to me with my own Southern
-flick on it. The way a man tastes a coin to check its weight.
-
-The chipped-tooth boy was already turning.
-
-I want it on the page once and clearly.
-
-In my four years on the Jump I have never pushed a body. I have
-never walked back down the path with a freshman who refused.
-
-The brave ones go first because they are afraid the longest.
-
-I will return to that sentence too.
-
-I am beginning to suspect it about more than freshmen.
-
----
-
-He stepped backward off the shelf.
-
-The fog took him before the snow did.
-
-He screamed on the way down.
-
-They all do.
-
-The Cup is far enough below the rim that a falling boy has time to
-commit, in his head, to several different versions of his death
-before the science catches him.
-
-It is a beautiful sound, if you have heard it as many times as I
-have.
-
-A long, frightened, absolutely surprised sound.
-
-And then, three or four seconds later, its absolute opposite.
-
-His body has hit warm spring water in the dark. His nervous system
-has discovered, before his mind has, that he was not in fact going
-to die today.
-
-The other six went without me having to say anything else.
-
-I listened to all seven of them coming up out of the Cup,
-hollering each of the names our grandfathers had hollered on this
-same rock, in this same cold, with the same lake throwing the same
-kind of steam.
-
----
-
-Then the Step was mine again.
-
-Snow falling. Lantern at my feet.
-
-I want to tell you that I felt clean.
-
-I cannot tell you that.
-
-I cannot tell you that and have this notebook be honest with you
-in the second entry.
-
-So I am going to tell you the other thing.
-
-I am going to do it clumsily. You will help me.
-
-What I felt on the empty rock — and it took me an hour of walking
-back down the Reader's Path to give the feeling a shape I could
-put in front of you — was the *form* of a question.
-
-Not the question. The *form* of one.
-
-Like the silhouette of a building you cannot yet see in fog.
-
----
-
-The wall.
-
-Brother, I have been trying to write this sentence for three days.
-
-I am going to write it now and we are going to read it together.
-
-The wall around Laurel Park is approximately a hundred feet thick.
-
-A hundred feet, Joel.
-
-Read it again. *A hundred feet.*
-
-That is not a wall.
-
-That is a *thesis*.
-
-That is what a people builds when they have already seen the
-alternative.
-
-What alternative does a city in the Carolinas have to fear that
-demands a hundred feet of cut stone laid in a perimeter?
-
-What weather. What army. What disease. What *hour* of the world.
-
-Severe enough that our great-great-grandfathers, with their plows
-and their Bibles and their reasonable nineteenth-century minds,
-decided the answer was not faith in providence but a hundred feet
-of stacked rock.
-
-I do not have the answer.
-
-I have a feeling.
-
-The feeling is that the wall was not built against an enemy.
-
-The wall was built against a *memory*.
-
----
-
-I had been raised inside it.
-
-I had played behind it. Swum beside it. Traced its mortar with my
-fingers as a boy. Kissed Lamar against it the summer before our
-junior year.
-
-I had assumed about it the things one assumes about walls in old
-cities.
-
-That it was decorative. That it was historical. That it was there
-because the people who built the place liked walls.
-
-I am no longer making that assumption.
-
-I am, in fact, fucking ashamed I made it for as long as I did.
-
----
-
-I do not yet know who built it.
-
-I do not yet know what they had seen.
-
-I do not yet know whether the things I have begun to suspect are
-the right things, or whether I am making the mistake the chipped-
-tooth boy refused to make on the rock above the Cup, which is to
-mistake my own fear for a map.
-
----
-
-But.
-
-I will say to you what I had not yet said to myself, Joel, because
-you have asked me to be honest, and because Rule Number One —
-whatever the rule behind the rule turns out to be — does not
-adjourn for cowards.
-
-The fog is a lie about the water.
-
-The water — write this with me, brother, I cannot put it down on
-my own —
-
-the water is a lie about the city.
-
-And the city, I think — I think — is a lie about the world.
-
-I do not yet know which of those three sentences is the link.
-
-I think it might be all three.
-
-I think the chain might be the *relation* between them.
-
----
-
-I picked up the lantern Billy had left at the lip of the cut.
-
-Wrought iron. Kerosene. My father's.
-
-The handle had the small worn place his thumb had made over twenty
-winters of carrying it through these woods, and I held the worn
-place against my own thumb the way you hold a hand you cannot
-reach.
-
-I started back down the Reader's Path.
-
-The fog stayed where it was.
-
-I want to tell you the fog watched me go.
-
-I want to tell you that.
-
-I am not going to. Not yet.
-
-There are things this notebook will not let me say until I have
-done more work.
-
----
-
-Lamar was waiting for me at the house, with her back to me,
-pretending to sleep.
-
-That is the entry, Joel.
-
-We will pick up at the dock.
-
-Goodnight, brother.
-
----
-
-*End cold open.*
+That is the first of December. We pick up at the dock.
