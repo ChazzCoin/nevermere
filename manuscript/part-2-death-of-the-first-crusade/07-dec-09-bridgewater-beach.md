@@ -192,9 +192,8 @@ Here is the other thing I want to put down from the sand, and it is
 not about her. It is about me, and it is the only place in this day
 I am going to do it.
 
-Rachel had said, on the Bricks, past the last stair, *you are going to
-go home tonight and she is going to be in your bed and you are not
-going to look either.*
+Rachel had said, on the Bricks, *you are going to go home tonight and
+she is going to be in your bed and you are not going to look either.*
 
 I looked.
 
