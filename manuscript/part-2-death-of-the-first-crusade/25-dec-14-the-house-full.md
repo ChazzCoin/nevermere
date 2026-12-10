@@ -49,7 +49,7 @@ would be allowed another one.
 
 *She had the coffee on.* Not with the other three, *wanted* and
 *right* and *the chair*. Beside *there*, because it is a thing done,
-and because I did not know whose column it went in, and because I was
+and because I do not know whose column it goes in, and because I am
 tired of columns.
 
 ---

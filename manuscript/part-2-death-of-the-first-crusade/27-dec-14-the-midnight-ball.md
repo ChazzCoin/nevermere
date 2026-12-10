@@ -104,9 +104,11 @@ Here is what the count did to me.
 
 Nothing.
 
-I had stood in that door a week before with a girl in white who had
-stopped her glass halfway to her mouth when a drunk said a name. I
-had counted everything for two weeks. I had counted *her*. The
+I stood in the door of the room where I had danced a week before with
+a girl in white who had stopped her glass halfway to her mouth when a
+drunk said a name, and I counted the chairs, and the count went into
+me and came out the other side and did not touch anything. I had
+counted everything for two weeks. I had counted *her*. The
 counting had got me a column and a line and the column was finished
 and the line was drawn and the girl was dead on my floor, and I stood
 in a ballroom and counted the old families of Nevermere out of habit,
