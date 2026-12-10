@@ -90,10 +90,37 @@ chart of itself, the wall running around it grey, and past the
 wall the lake going out silver into the other six suburbs, and
 past the lake the mountains, and past the mountains, at sundown,
 nothing — just the sky going the colors the sky goes here, which I
-am not going to try to name for you, because I have tried, and it
-is the one thing in this notebook I have given up on.
+have refused to name on every other page of this notebook, and am
+going to name on this one, because she was standing in them.
 
 The sun was on the lip of the far ridge when we got to the top.
+
+Rust first, off the clay itself, as though the hill were giving its
+own color back up to a sky that had been pressing on it all day.
+Then a band of something between copper and the inside of a shell,
+laid flat along the ridge, and above it a green you do not believe
+in until you have seen it over this lake — thin, cold, the color of
+the water at the bottom of the quarry — and above the green the
+dark coming down with one star in it already. The wall went grey,
+then blue, then was not a color at all but a line. The lake took
+every one of them in order and held them a half minute after the
+sky had let go, the way it does, the way Mondamin's slough does, as
+though the water had been told to keep them for someone.
+
+And she stood up on the clay in front of all of it with her hood
+back and her hands in my coat pockets from the front, which put her
+face a foot from mine, and the colors went over her face in the
+same order they went over the lake — rust, copper, the thin green,
+the blue — so that I watched the sunset twice, once over her
+shoulder and once on her, and the second was the one I kept. I have
+never seen anything more beautiful than Lamar Artare with the Red
+Hills going out behind her on the third of December, and I want to
+be clear that I am not reaching for that sentence. It arrived. It
+has sat in me for eleven months with its coat on, waiting for the
+page it was allowed on, and this is the page.
+
+I know what the method would say about a boy who writes that. I am
+letting it say it. I am not taking the sentence back.
 
 We sat on the clay. It was cold through my coat. She pulled my arm
 around her and leaned back into me and we watched it go.
@@ -274,12 +301,10 @@ The sun went.
 She kissed me on the red clay in the dark with both her hands on my
 face. Then she put her forehead against the side of my neck, the
 way she had on the porch on Sunday with the toast going cold, and
-she stayed there, and I counted, because I had learned to count,
-and it was longer than any of them.
+she stayed there, and I did not count it. I had learned to count
+that week, and on the hill I did not, and it was long.
 
-I did not extrapolate.
-
-I am sorry. I did not. I held her on a hill and the cold came up
+I did not extrapolate. I held her on a hill and the cold came up
 through the clay and I thought *I am the luckiest man who has ever
 lived in this town*, and I was not wrong about that, Joel. Whatever
 else this notebook finds out. I was not wrong about that.

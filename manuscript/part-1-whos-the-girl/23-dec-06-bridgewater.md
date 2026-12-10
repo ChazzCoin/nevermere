@@ -79,13 +79,36 @@ does.
 
 Lamar had the hood down.
 
-I noticed it on the path. The lanterns were on her and she let
-them be on her, the hair down and the face up, and she had her arm
-through mine and was saying something to Whitney over her shoulder
-about dresses, and she was, for that quarter mile under the pines,
-exactly the girl I had tied up at the dam for. I am putting it
-here in plain words because I promised Rule Number One I would put
-the good in with the rest.
+I am going to stop the game here for a minute, Joel. Not the
+football game; mine. The one where I count grey coats and keep a
+girl's sentences in a drawer. I am setting it on a lantern post and
+I will pick it up at the gates.
+
+The lanterns were on her and she let them be on her. Hair down, the
+whole dark weight of it out of the hood and over the fleece collar,
+and her face up into the light with the cold on it, so that her
+breath went up white into each lantern as we passed under it and
+hung there a second after we had gone, a small cloud of her left on
+every post up the hill as if she were signing the path. She had her
+arm through mine. She was talking to Whitney over her shoulder
+about dresses, about Saturday, about a hem, and laughing, the low
+one, and the band was getting louder up the hill and the crowd was
+getting louder and she was getting louder with it, which she never
+does — she is the quiet in every room — and on the lantern path on
+the sixth of December she was *loud*, and happy, and lit every ten
+feet, and I walked up that hill beside her like a man carrying
+something full to the brim who has decided not to look down.
+
+She was exactly the girl I had tied up at the dam for. I have said
+that before in this notebook and I am going to say it once more and
+let it stand without a flag under it. The girl in the aluminum boat
+who tore the bread without asking. The girl on the clay with the
+colors on her face. The girl on the path with her breath on the
+lanterns. Same girl. I had her arm. I was the luckiest man on that
+hill and there were fifteen thousand people on it.
+
+I know what the rest of this notebook is. I am leaving the sentence
+anyway.
 
 ---
 
@@ -195,9 +218,7 @@ people.
 I want to flag that and I am not sure what the flag is. Fifteen
 thousand people knew a thing a half second before it was true. I
 have been in that bowl a hundred nights and I had never noticed it
-before, and I noticed it Friday, and I noticed it because a girl in
-a cafe had told me I could stop keeping score and I had not
-stopped.
+before, and I noticed it Friday, and I do not know why Friday.
 
 (Flag: *the bowl stood up early.* I do not know what drawer this
 goes in. I have made a new one.)
@@ -212,9 +233,6 @@ us, and that Pete, on the rail, had both arms up to the towers
 with the lit cloud going up round him, and was not shouting. He was
 just standing there with his arms up in the light, and the section
 was shouting for him.
-
-I do not know why I have that picture so clean. I did not know
-Friday that I was taking it.
 
 ---
 
@@ -235,7 +253,8 @@ Lamar stopped me at the top of the game dock with her hand flat on
 my chest.
 
 "I'm going with Whit and the girls," she said. "We've got the
-fitting at eight. I'll come to the island after. An hour."
+fitting at eight in the morning. I'll come to the island after. An
+hour."
 
 "You're coming."
 

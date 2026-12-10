@@ -141,6 +141,14 @@ breathing going heavy on the exhale against my chest, and I did the
 arithmetic a happy man does, which is to count what he has, and I
 counted, and I did not run out before I slept.
 
+I will tell you what I counted, because a list is the one thing
+this notebook knows how to hold. Her hand back for mine on the
+quarry steps. Bread torn without asking. *Not today. Today we
+walk.* A chart hung square on its nail without being told where it
+went. The clay off her boots on my mother's floor and my not
+caring. Her weight on the exhale against my chest, going. I ran the
+list twice. I am running it now.
+
 ---
 
 That is Tuesday.

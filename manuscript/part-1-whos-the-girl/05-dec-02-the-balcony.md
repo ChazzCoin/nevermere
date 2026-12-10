@@ -67,10 +67,9 @@ had gone back to glass, and every boat that passed dragged a long
 V through the glass that healed behind it before the next boat
 came.
 
-I am going to say one thing about that and then stop. It looked,
-from the balcony, like the water was being written on and erasing
-itself. Over and over. The same line, the same healing. I do not
-know what I mean by that. I am leaving it.
+It looked, from the balcony, like the water was being written on
+and erasing itself, over and over, the same line, the same healing.
+I do not know what I mean by that. I am leaving it.
 
 (Flag: *the water healing.* I do not know what I am flagging.)
 
@@ -85,8 +84,6 @@ found the tin my mother kept behind the flour.
 "It was behind the flour," she said. "Everything in your mother's
 kitchen is behind the flour."
 
-She was right. It still is.
-
 ---
 
 We stood there and watched them come in.
@@ -94,8 +91,11 @@ We stood there and watched them come in.
 We did not talk. That is not a complaint. We stood on a stone
 shelf in the cold with coffee, and a dead man's name was somewhere
 in the house behind us like a coat on a chair, and she did not
-pick it up and she did not make me pick it up. She leaned her
-shoulder into mine. She named the boats. *That's Fisher's little brother, he's going to hit the
+pick it up and she did not make me pick it up. She was barefoot on
+the stone, in my fleece, the iron of the rail under her forearms
+colder than the air and her not minding it, seventeen and ancient
+and mine. She
+leaned her shoulder into mine. She named the boats. *That's Fisher's little brother, he's going to hit the
 Pond dock, watch — no, he saved it.* She laughed once, low, at a
 sophomore who had stood up at the tiller to wave at a girl and sat
 down very fast.
@@ -103,10 +103,10 @@ down very fast.
 I thought then that she was watching the way you watch rain. I am
 less sure now, and I am going to leave it at that.
 
-I am not going to write anything else about that this entry. What
-I knew on the balcony was that my girlfriend was warm against my
-arm and that she knew the name of every boat on the Limerock. Both
-of those things were true. I am going to leave them true.
+What I knew on the balcony was that my girlfriend was warm against
+my arm and knew the name of every boat on the Limerock, and that I
+would have stood there until the canal froze. All of that was true.
+I am leaving it true.
 
 ---
 
@@ -121,9 +121,8 @@ it fall two stories into the canal. "I told you Friday."
 
 <!-- CANON? Mrs. Taylor (Whitney's mother, Board-adjacent) as the adult advising the Junior Board's Park Walk committee. -->
 
-She had. She had told me Friday at the Rock Cafe, between other
-things, and I had nodded, and it had gone wherever the things go
-that I nod at.
+She had, Friday at the Rock Cafe, and I had nodded, and it had
+gone wherever the things go that I nod at.
 
 "Take the dinghy if you want," I said.
 
@@ -162,14 +161,12 @@ I went to the window.
 A grey launch with a grey canopy had put its nose against my dock
 and a boy was stepping off it with a satchel, and the launch was
 already backing away before his second foot was down, the way a
-boat backs away when the man at the wheel does not consider the
-boy his problem anymore.
+boat backs away when the boy is no longer the wheel's problem.
 
 I looked at my watch. Seven fifty-two.
 
-(Flag: *the Board sends its boy at seven fifty-two the morning after
-a curfew.* The Board does not send anyone anywhere before nine.
-They are not early people.)
+(Flag: *the Board's boy at seven fifty-two, the morning after a
+curfew.* The Board is not early people.)
 
 ---
 
@@ -180,8 +177,7 @@ about him twice since, and I do not want to put either of those
 later minds onto the boy who stood on my dock that morning.
 
 Fourteen. Small for it. A good wool coat bought for him to grow
-into, so that he had the look all freshmen in good coats have, of
-a boy dressed by a committee. Hair wet and combed. Satchel across
+into: a boy dressed by a committee. Hair wet and combed. Satchel across
 his chest with both hands on the strap. He had not been one of my
 seven the day before. I knew every boy who had gone off the Step
 on Sunday and I had never seen this one in my life.

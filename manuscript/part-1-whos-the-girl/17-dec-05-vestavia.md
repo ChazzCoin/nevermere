@@ -167,7 +167,7 @@ that those are both true, and that I have been raised by people who
 taught me that when two true things do not fit, the shelf you put
 them on is the wrong shelf.)
 
-<!-- CANON? Votolato seated at the Dec 5 Board table and Mr. Wittle as Board president follow files/R1-rulings.md ruling 6; flagged here as the card asked, for the fold. The Board's grey envelope and wax seal, the inlaid table, the Panorama chair (below) are texture. -->
+<!-- CANON? Votolato seated at the Dec 5 Board table and Mr. Wittle as Board president follow files/R1-rulings.md ruling 6; flagged here as the card asked, for the fold. The Board's grey envelope and wax seal, the inlaid table, the Panorama chair (below) are texture. Also the draft's, not canon's: Sophie's Dec 5 account that the card has been there "since before the Board was the Board" and was argued over in the sixties (20-dec-05-the-rock-porch.md:117-120). -->
 
 ---
 
@@ -250,8 +250,9 @@ have built half this notebook on it.
 In 1913, Mr. Wittle told me, the Board brought outside law into
 Laurel Park for *one death*.
 
-In 2002, the Board let four men die on the water in a month and
-read no names, and brought outside law in on the fifth.
+In 2002, the Board let four people die on the water in a month,
+every name a grown man or a grown woman, and brought outside law in
+on the fifth.
 
 Both of those cannot be the same Board, Joel.
 
@@ -358,7 +359,10 @@ I did not know what it meant. I knew the name the way everybody in
 the Park knows it — the cove, the old island nobody lands on, a
 family that was ancient when the founding families were young and
 that nobody has seen in my lifetime. A name you say about land.
-*The Panorama place.* Not a person.
+*The Panorama place.* Not a person — though the Park, when it says
+the name at all, says it the old way, the way you would say it of a
+man, *Mr. Panorama*, and I had never once asked why a cove needed a
+title.
 
 But somebody had set a card for one.
 

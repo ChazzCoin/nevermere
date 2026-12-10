@@ -225,6 +225,20 @@ That is how it started. That is all of it. A girl in a bad boat
 who did not ask my name and did not think I was strange for
 listening to a dam.
 
+I will give you what she looked like, because I have never given it
+to anyone. Fourteen. Too thin for the coat, which was a man's and
+had been somebody else's. Hair pulled back wet off her face, and
+under it a face that had already decided something and was waiting
+to see whether the world would agree. The spray off the spillway in
+her hair in a hundred small lights. She ate the bread like a person
+who had learned not to hurry food. And her eyes on the water, Joel,
+on the water the whole time she talked, as if the dam were the one
+she was talking to and I was the one who happened to be sitting
+there — and I did not mind being the one who happened to be sitting
+there. I have not minded it since. That is the whole secret of the
+three years, if you want it in a sentence: I never once minded
+being the one who happened to be there.
+
 I have been with her since that night. Three years and some months.
 I have never once, until this entry, told anyone what she said.
 
@@ -246,10 +260,8 @@ water went over the stone and down.
 "Has it told you yet?"
 
 She did not answer that right away. She looked at the spillway. She
-had her hand flat on the granite between us, the way she had put it
-over the ring in the dark two nights before — I did not think of
-that on Tuesday; I am thinking of it now — and the water had put a
-fine cold spray on her knuckles and she did not wipe it off.
+had her hand flat on the granite between us, and the water had put
+a fine cold spray on her knuckles and she did not wipe it off.
 
 "Some of it," she said.
 
@@ -301,8 +313,7 @@ can stand at the bottom and shout and the quarry hands it back to
 you small.
 
 We went down the steps. She went first. She always went first on
-the quarry steps, and I have never asked her why, and it is one of
-the thousand things I will never now ask.
+the quarry steps, and I have never asked her why.
 
 At the bottom she did not swim — it was December, the water had
 skin on it — but she took her shoes off and stood on the lowest

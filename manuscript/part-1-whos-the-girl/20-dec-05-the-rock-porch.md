@@ -253,9 +253,9 @@ She had said that about a coffee cup two hours before. She said it
 about the Board in exactly the same voice.
 
 (Flag: *the cup and the Board, the same voice.* I did not know what
-to do with it Thursday. I am not sure I do now. I am recording that
-a girl on a mountain predicted a week and was right, and that when I
-asked her how she said she had watched a television show.)
+to do with it Thursday. I am recording that she said the two things
+in one voice, and that when I asked her how she knew she said she
+had watched a television show.)
 
 ---
 
@@ -344,8 +344,9 @@ card with no chair, and I thought about a window that went out and
 came back, and I did not think about the thing I was not thinking
 about, and I slept.
 
-That is Thursday, brother. A table and a hill. Two rooms with maps
-of the wall in them, one in mahogany and one in chalk. Two women
+That is Thursday, brother. A table and a hill. Two rooms with the
+wall in them, one inlaid in mahogany and one in chalk words and
+marks I could not read. Two women
 who knew my answer before I gave it. And nobody in my bed.
 
 Friday has a football game in it. I am going to try to let it.
