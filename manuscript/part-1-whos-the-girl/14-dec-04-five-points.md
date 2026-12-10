@@ -99,8 +99,8 @@ I owe you Whitney.
 
 Whitney Taylor. Taylor, Joel — one of the names from Pete's legend
 at the fire, and I want you to notice that I have handed you three
-of those names now without meaning to. Snyder at the fire. Fisher's boathouse. Taylor
-in the back room. The founding families are not a legend in this
+of those names now without meaning to. Snyder at the fire.
+Zanaty on a boy's list. Taylor in the back room. The founding families are not a legend in this
 town. They are the people you drink with.
 
 She is the one everybody likes. That is a cheap sentence and I am

@@ -49,7 +49,7 @@ the first full sentence I heard on the third of December was:
 
 I want you to understand what she was asking. I was the President
 of the Machine, the morning after six boys had stood in front of a
-door under a mountain and I had told them *nobody raises anything*.
+door under a mountain and I had told them nobody speaks of it past the boathouse door.
 There was a curfew on the water. There was a train somewhere in the
 hills with men on it. A principal had been dead for a day and a
 half and the Board had not changed the furniture. I had a hundred
@@ -114,8 +114,9 @@ She had my father's lake chart out on the table before I was done.
 The old one, linen-backed, with his pencil on it in a hundred
 places. I had not seen it off the wall since June.
 
-"Here," she said, and put her finger down. "And here. And here, if
-there's light. And this one last."
+"Here," she said, and put her finger down, and down again, and
+again — seven times, quick, the way you count docks going by.
+"That one if there's light. And this one last."
 
 I looked at where her finger had been.
 
@@ -179,9 +180,9 @@ and they have *first*, for the house, and *first* is not a year. It
 is a position in a line. And a line has to start somewhere, and
 whoever started this one did not sign it.
 
-My parents bought the house before I was born. They did not buy it
-to live in. They bought it to *restore* — that was the word they
-used, both of them, the whole of my childhood. Ten years of my
+My family has held the house for longer than anyone can show me a
+paper for. My parents did not buy it. They *restored* it — that was
+the word they used, both of them, the whole of my childhood. Ten years of my
 father on his knees in the cellar with a trowel, my mother in the
 Park archive with cotton gloves on, the two of them arguing in
 the kitchen about whether a lintel was original. They made it a
