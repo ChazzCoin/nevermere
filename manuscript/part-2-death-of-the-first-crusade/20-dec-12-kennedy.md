@@ -254,8 +254,7 @@ I was going to ask.
 Not the sheet. You cannot ask a sheet. The other one, with a card at
 the table and a cove with his name on it. And there was a family with
 the Board's hand on them whose oldest had come down a quarter mile of
-corridor without asking the way and said *when the boy with the ring
-asks, you answer*.
+corridor to tell me what they saw, and had said *Yes sir* to a boy.
 
 I was going to ask him where Mr. Panorama was.
 

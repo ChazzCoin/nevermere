@@ -235,8 +235,8 @@ I put her off at the Snyder dock. The man in the coat looked at the
 Fon Brun and at her and at me and did not check anything.
 
 "Go through your parents' things," she said from the dock, with her
-arms crossed. "She said you'd find things. She wasn't a girl on a
-beach about that either."
+arms crossed. "She said you'd find things. She wasn't a girl saying a
+thing about that either."
 
 ---
 
