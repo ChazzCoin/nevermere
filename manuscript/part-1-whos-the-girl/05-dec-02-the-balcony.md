@@ -15,6 +15,8 @@ quicker than I was with the first. Bear with me where I am quick.
 
 I slept maybe two hours.
 
+<!-- CANON? Clay's sleep going into Mon Dec 2 is open (ledgers/open-questions.md Q17); "maybe two hours" follows 04-dec-01-bedroom.md's sunrise ending and is the smallest reversible choice. -->
+
 When I opened my eyes the room was the color a room gets when the
 light has come off snow and then off water and then through
 blinds: white, then gold, then striped. Her side of the bed was
