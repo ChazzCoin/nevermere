@@ -8,8 +8,9 @@ in `plot/book-2-entropy/open-questions.md`.
 
 ## Who is writing
 
-Sylvie Shaman, born 1756, who has been Lamar Artare on this water since the summer of 1999 (fixed by Book 1,
-p1/10:170-187), and Mar, and Marmar, to the one boy who named her so. Two hundred and forty-six years old in a seventeen-year-old's body: M83 slowed her clock for two centuries, and on
+Sylvie Shaman, born about 1767 (Book 2 ruling 62; was 1756), who has been Lamar Artare on this water since the summer of 1999 (fixed by Book 1,
+p1/10:170-187), and Mar, and Marmar, to the one boy who named her so. Older than any calendar she can give (the program took the count of her lived years; ruling 63), in a
+seventeen-year-old's body: M83 slowed her clock for two centuries, and on
 this water she was let come off it so her body would age with her class (Book 2 ruling 38; `plot/book-2-entropy/
 movement-1-spine.md` § E-4).
 Trained for centuries by Andrew and Hark as a traveler; broken and re-made by Dale Plackers after the Oust;

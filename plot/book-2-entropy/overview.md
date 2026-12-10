@@ -21,7 +21,7 @@ the ground under the skipping:
   on the sharpest guilt, not on Dec 1.
 - **Movement II — the unravelling (8–14).** Dec 7 to Dec 13 from inside: the boy who saw her, the letter,
   Hark at the door, the needle, the fall.
-- **Movement III — the before and the after (15–21).** Who she was before Nevermere (1756, Andrew, the
+- **Movement III — the before and the after (15–21).** Who she was before Nevermere (about 1767, Andrew, the
   training, the Oust, Dale Plackers), and the days after the floor, and the one night she circled the
   whole book: May 9, 2002.
 
@@ -55,7 +55,7 @@ her register: the lie each one corrects.
 | 12 | Two Days | Dec 11–12 with Hark: what the other side is, what she is for now, the needle explained. The letter found without her (as Hark told her). | Dec 11 4:45 a.m. to Dec 13 afternoon | Ep 11–12 (absence) |
 | 13 | The Front Room | Dec 13: what she told him and what she left out; the needle; the floor. Sophie, Rachel, Kennedy, Page and Huron are in the room; her look at Sophie first is hers to account for, what Sophie is stays fenced (ruling 25). Her last words are "Don't —" (ruling 17). What she perceived after she fell is CANON?; she cannot narrate the room after the men close round her. | Dec 13 afternoon | Ep 13 sc3 |
 | 14 | Carried Out | The staged death from inside: where she woke, the first thing she asked, and the first thing Hark asked of his right hand. Who carried her and by what route only as she was told it (§ D). She does not know a funeral was held (ruling 28). | Dec 13 night–Dec 15 | Ep 13 (the men in no coats) |
-| 15 | Sylvie | 1756. An orphan in a war and a man named Andrew who found her. | 1756–1780s | — |
+| 15 | Sylvie | About 1767 (ruling 62). An orphan in a war and a man named Andrew who found her. | 1767–1780s | — |
 | 16 | The Dose | M83; the training; what a traveler is for; Hark as teacher. No chapter places her in or near 1888–1895 or gives her knowledge of the Fall (ruling 23). | 1780s onward | — |
 | 17 | Dale | The Oust as her own capture only; a man who did the work himself, under his own name. What he took and what he put in its place. Nothing of the village, the children or Hark's stripping (ruling 23). | the Oust; the years after | — |
 | 18 | Stop Digging | The school records, the post-it, the tampered page; the first time she disobeyed the ETA without knowing why. | Junior year (2001–02: she and Clay share a class, p1/01:93; arrival summer 1999, ruling 12) | — |
