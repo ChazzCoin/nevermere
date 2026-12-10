@@ -21,19 +21,23 @@ pretending for your comfort that I can get back into his coat.
 
 ---
 
-Sunday. The Board buries on Sundays.
+Sunday. The Board buries on Sundays. Or when it likes: three of that
+week's dead had gone in on a day it did not announce. The rule is
+Sunday.
 
 I did not know that. Seventeen years inside the wall and I did not
-know what day of the week the Park put its dead in the ground,
-because I had never had anyone in the row. I had my parents in May
-and I remember a boat, and a man's hand on my shoulder that I did
-not shake off, and the rest is a white room in my head with the
-furniture taken out.
+know what day of the week the Park put its dead in the ground, or
+what ground. I had my parents in May and I remember a boat, and a
+man's hand on my shoulder that I did not shake off, and the rest is
+a white room in my head with the furniture taken out. That is the
+whole of May. I could not have told you in November where the boat
+went. The field came on Sunday morning, seven months late, from Page
+Pinker at my kitchen table, who thought I knew.
 
 So the fifteenth was the first funeral I have ever attended with my
 eyes open, and there were three of them.
 
-<!-- CANON? The Board buries on Sundays, in one burying ground inside Laurel Park reached up the Limerock past the school water; R1 §42 fixes which three are buried Dec 15 (Lamar, Whitney, Mrs. Smith), and no file gives the rest of Nevermere's funeral mechanics or where "they take everybody" (Ep 2, Ep 8). -->
+<!-- CANON? The Board buries on Sundays, in one burying ground inside Laurel Park reached up the Limerock past the school water; R1 §42 fixes which three are buried Dec 15 (Lamar, Whitney, Mrs. Smith), and no file gives the rest of Nevermere's funeral mechanics or where "they take everybody" (Ep 2, Ep 8). The exception clause ("or when it likes") is Ep 20's and ruling 88's; the earlier-week burials of Wittle, Lovato and Arcadia are the Board's exception, day unstated. -->
 
 I asked you on the second where they take everybody, and on the
 seventh, and again on the eighth. Here it is. You go up the Limerock past the school water
@@ -73,13 +77,14 @@ look at me once, or at Kennedy, and stood in a dark suit with his
 bald head bare to the cold and was the only man on the slope not
 shivering.
 
-Ron was in a bed in a hospital with a hole in him, and Whitney
-Taylor went into the ground without him, and nobody stood where Ron
-would have stood, because nobody knew where that was. He had loved
-her from a corner for four years. There is no place at a graveside
-for a corner. He had told me a thing from that bed on Wednesday that
-I am not going to write twice, and I stood on the slope with it in
-me and watched them lower the reason he had told it.
+Ron was in a bed in a hospital with a hole in him, and Whitney Taylor
+went into the ground without him, and nobody stood where Ron would
+have stood, because nobody knew where that was. He had loved her from
+a corner for four years. There is no place at a graveside for a
+corner. He had told me a thing on Wednesday, flat on the stone in
+English Lane with his hand on my wrist, that I am not going to write
+twice, and I stood on the slope with it in me and watched them lower
+the reason he had told it.
 
 Rachel stood on the slope without Pete. Her brother was already in
 the ground a row over, and she stood for Whitney and for Mrs. Smith
@@ -233,22 +238,24 @@ Whitney's stone was next to hers, which is the order they died in
 and nobody's cruelty, and I stood in front of it and could not think
 of a single thing I had ever done for Whitney Taylor that she had
 not done for me first. She had asked me where Lamar was on a
-Wednesday at a door. I had told her the lie I had been told.
+Wednesday at a door, the back-room door at Five Points, on the
+fourth, with her hand on the frame beside my head. *Junior Board,*
+I told her. I had told her the lie I had been told.
 
 Sophie put her hand on the top of Whitney's stone. Flat. The way you
 put your hand on a thing to feel whether it is warm. She did not say
 anything and I did not ask her why that stone and not the others.
 
-Mrs. Smith, with the green cloth already off the earth beside her
-and the earth going back in, two men with shovels working slow
-because the Park was still on the slope and shovels are a sound.
-Then the ones from earlier in the week, with the clay already
-settling on them. Mr. Wittle, who had told me across a mahogany
-table that the Board had done this before, and whose son was in a
-bed with a hole in him and had not seen the stone. Sam Lovato, whom
-I had never met. Arcadia, at the end of the new row, nearest the
-gate, with the hands that had warmed themselves at my fire a week and
-a day before under the clay.
+Mrs. Smith, with the green cloth already off the earth beside her and
+the earth going back in, two men with shovels working slow because the
+Park was still on the slope and shovels are a sound. Then the ones
+from earlier in the week, put in on a day the Board chose and nobody
+announced, with the clay already settling on them. Mr. Wittle, who had
+told me across a mahogany table that the Board had done this before,
+and whose son was in a bed with a hole in him and had not seen the
+stone. Sam Lovato, whom I had never met. Arcadia, at the end of the
+new row, nearest the gate, with the hands that had warmed themselves
+at my fire a week and a day before under the clay.
 
 And behind the new row the old one, with a name on it I knew from
 the second day of this notebook, and behind that one four more I did
@@ -285,8 +292,9 @@ old stones stop and there is room.
 Two stones. Our granite. BRUN on both, and their names, and the one
 date under each that is the same date. Seven months old on Sunday. I
 had not been to them since the day they went in. I had been through
-every drawer in their house and I had not once taken the boat up the
-Limerock to a field and stood where they were.
+every drawer in their house and I had not known, until a Pinker said
+*up the Limerock* to me over coffee that morning, which field they
+were in.
 
 I stood there.
 

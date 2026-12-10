@@ -13,12 +13,14 @@ mattered on it was who was not.
 ---
 
 Sunday is the dock. Nobody decided it. On the fifteenth I came down
-the Limerock from a field with three new stones in it and the fire
-was already going on my dock, and I had not laid it. The Pinkers
-had. They had been in my house a week and had learned that Sunday is
-the fire, and one of the brothers had gone down at noon and done it,
-badly, the way everyone but Pete does it, and that is Nevermere,
-brother. The ritual goes on without the priest.
+the Limerock from a field with three new stones in it, in the Pinkers'
+launch with Page at the wheel, because Page had said one boat and I
+had not argued, and my own two hulls were at the dock where they had
+sat since Saturday, and the fire was already going on my dock, and I
+had not laid it. The Pinkers had. They had been in my house a week and
+had learned that Sunday is the fire, and one of the brothers had gone
+down at noon and done it, badly, the way everyone but Pete does it,
+and that is Nevermere, brother. The ritual goes on without the priest.
 
 (Flag: *the fire laid by a Pinker.* I think I am flagging that the
 thing is older than any of us and does not care who tends it.)
@@ -85,7 +87,7 @@ Matt did not look at her.
 She took the hair out of her mouth. "Huron's boy says he hasn't gone
 yet. He always goes at four."
 
-A quarter to two by my watch.
+A quarter past one by my watch.
 
 "We'll be there," I said.
 
@@ -229,11 +231,11 @@ seen on her before and am not going to guess at here.
 "I have them. Go."
 
 I said "Four o'clock" to Kennedy, and she nodded without looking at
-me, and I went over the rail into Evan's boat, which is the first
-time in this notebook I have gone anywhere on the water in a hull
-that was not mine, and I am noting it because the rule is the rule
-and I broke it, and Evan took us out the mouth of our water as fast
-as he had come in.
+me, and I went over the rail into Evan's boat. The second hull that
+day not my own, and the first in this notebook I have gone anywhere in
+by my own choice; the morning was Page's call. I am noting it because
+the rule is the rule and I broke it, and Evan took us out the mouth of
+our water as fast as he had come in.
 
 That is the dock, Joel. Short, as I said.
 

@@ -51,7 +51,7 @@ both my boats by sound. Matt's is a grey runabout that could belong
 to anyone and runs without a light, and I sat in the bow of it with
 the Pinkers' only girl behind me and Kennedy in the stern beside the
 boy who loved her, and went out the mouth of my water in a hull that
-was not mine for the second time in one day.
+was not mine for the third time in one day.
 
 Huron's boy had him. A kid from the Walk whose name you are not
 getting, in a jon boat with a rod he was not using, on the Votolato
@@ -262,7 +262,7 @@ not heard her use before:
 "I'm not going home before they *notice*, Clay. I don't care if they
 notice."
 
-"I know. You're coming to mine."
+"I know. You're staying at mine."
 
 And we went down the dark street to the landing, four kids with
 their collars up, and nobody looked at us, and that had stopped
