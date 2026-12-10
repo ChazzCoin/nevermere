@@ -4,27 +4,17 @@
 
 ---
 
-Joel.
-
-The last hour of the eighth. It is a short one. I am going to give
-it to you short.
-
----
+The last hour of the eighth.
 
 We came up the stairs in the dark the way we always came up them,
 her one at a time and me two, so that I caught her at the landing,
-and the house held its breath around us, and I have told you about
-the fork at the top of the stairs and I am not going to tell you
-about it again except to say this.
-
-We went left.
+and the house held its breath around us, and at the fork at the top
+of the stairs we went left.
 
 I did not look right. She did not look right. We went down the
 left-hand hall to my door with her hand in mine, and if her head
 turned toward the other hall by a quarter inch in the dark I did
-not see it, because I was not looking, and I have told you I was not
-looking at anything that day, and I would rather be consistent with
-you than interesting.
+not see it, because I was not looking.
 
 ---
 
@@ -35,9 +25,6 @@ by the strap with the papers in it that I had not opened and set it
 on the floor against the wall under the window, and she laid her
 coat on the chair. My hands did it without my asking them to.
 
-I am recording that. It is a bag on a floor. I have promised to
-record where things were, and it was there.
-
 ---
 
 The ring was on the corner of the mirror.
@@ -47,8 +34,8 @@ was behind the wall, and there was no stripe of light coming off
 the canal through the blinds to find the ring and leave it out for
 me. It hung on its chain in the dark, a small darker shape against
 the glass, and it had nothing to say to me that night, and I had
-nothing to say to it. I did not pick it up. It was where it had
-been for seven months, and I let it be, and I got into bed.
+nothing to say to it. I did not pick it up. I let it be, and I got
+into bed.
 
 ---
 
@@ -80,11 +67,9 @@ a kitchen that morning and watched nine people go still at the word
 and I lay in my own bed that night with the one person on the water
 the word had been about and I did not say it, and I have asked
 myself for eleven months whether I was protecting Rachel or
-protecting her, and the honest answer, brother, the Rule Number One
-answer, is that I was protecting the shelf.
-
-If I had said *the Bricks* she would have asked what Rachel said.
-And I would have had to open it.
+protecting her, and the honest answer, the Rule Number One answer,
+is that I was protecting the shelf. If I had said *the Bricks* she
+would have asked what Rachel said. And I would have had to open it.
 
 So I said *she walked*, and Lamar said *good*, and the shelf stayed
 shut.
@@ -93,22 +78,12 @@ shut.
 
 *How is she.*
 
-On the first of the month I gave you her face when Arcadia said
-*McWaters*, and I told you it was not the face of a girl hearing
-news. I have not taken that back. I am now giving you her voice, on
-the eighth, asking after Arcadia's sister, and I am telling you it
-was the kindest voice I have ever heard her use, and that it was
-steady, and that there was nothing in it that the boy in the bed
-could have held up to the light and called by a name.
-
-She was calm. I have said that. I am saying it again because it is
-the only thing I have, and because in eleven months I have not
-found a single word to put after *calm* that the boy in the bed
-would have agreed to.
-
-(Flag: *how is she.* Beside *not tonight*. Beside *there he is*. The
-column of her small sentences is getting long and I have not drawn
-a line through any of them.)
+It was the kindest voice I have ever heard her use, and it was
+steady, and there was nothing in it that the boy in the bed could
+have held up to the light and called by a name. It went into the
+column with *not tonight* and *there he is*. The column of her
+small sentences was getting long, and I had not drawn a line
+through any of them.
 
 ---
 
@@ -119,8 +94,6 @@ back until she needed the breath, with her face turned into my neck
 the way it had been on the porch on the first with the toast going
 cold, and I lay in the dark with the blinds up and the canal black
 beyond them and I did not sleep.
-
-I want to tell you what I did not do.
 
 I did not do the arithmetic.
 
@@ -134,7 +107,10 @@ morning and bricks for two miles and I am a boy who counts. I lay
 there with the numbers in reach and I did not add them. I did not
 ask where she had been Saturday night, or Sunday morning, or any of
 the three-in-the-mornings since the fall. I let her breathe against
-my neck and I looked at the ceiling.
+my neck and I looked at the ceiling. A man who has just been handed
+two lists about the woman in his bed and does not do the arithmetic
+is either a fool or in love, and I have had eleven months and have
+not decided which.
 
 There was a third thing in me too, and I am going to name the shape
 of it and not the thing. A name. A drunk had said it Saturday, in
@@ -147,15 +123,9 @@ name tonight. I did not write it on the eighth either. It is not
 hers, and it does not go on the shelf; it goes somewhere I have not
 built yet.
 
-A man who has just been handed two lists about the woman in his bed
-and does not do the arithmetic is either a fool or in love. I have
-had eleven months and I have not decided which, and I am not going
-to decide it tonight for him, because he did not, and he is the one
-I promised you.
-
 ---
 
-That is the eighth day, brother.
+That is the eighth day.
 
 A kitchen that went still at a word. Two miles of red brick through
 the only hole in the wall, and a girl laying it down, and me saying

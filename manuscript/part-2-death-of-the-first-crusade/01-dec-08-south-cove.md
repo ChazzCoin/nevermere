@@ -10,9 +10,6 @@ Joel.
 
 The second week.
 
-I have been putting this entry off the way you put off opening a
-letter you already know the inside of. I am going to open it.
-
 ---
 
 I am not going to write Saturday night again.
@@ -20,9 +17,8 @@ I am not going to write Saturday night again.
 I wrote it. It is the entry before this one, and it cost me what it
 cost me, and I am not going back into that room with the music
 still going and the lights up white and flat and Rachel's weight
-coming onto me
-all at once like a boat taking water. You have it. I cannot carry
-it twice.
+coming onto me all at once like a boat taking water. You have it. I
+cannot carry it twice.
 
 What I will put down is the arithmetic of the hours after it,
 because the arithmetic is the chain and the grief is not.
@@ -43,8 +39,6 @@ know when she left. I have tried since to find the minute she went
 out of the frame of that night and I cannot find it. There is her
 beside me and then there is Rachel, and nothing in between that I
 can show you.
-
-I am recording that. I am not reading it. Not this entry.
 
 ---
 
@@ -90,8 +84,8 @@ You come out of the Limerock and turn south along the inside of the
 wall, and the wall goes with you on your left hand the whole way,
 grey and wet and a hundred feet of it, with the thaw running down
 its face in a thousand small lines so that for once the thing
-looked like it was doing something. It looked like it was weeping,
-Joel. The whole length of it, into the canal, the morning after, a
+looked like it was doing something. It looked like it was weeping.
+The whole length of it, into the canal, the morning after, a
 hundred feet of grey stone with the thaw coming off it in a thousand
 lines, the way I would have told you her face looked that week if I
 had still had the sentence I used to have for her face, and I reached
@@ -120,14 +114,13 @@ Board grey, Board canopy, the engine note that costs money to make
 quiet. Two men in grey coats in the stern with a leather folder
 between them, not looking at the house they had come out of. One
 of them looked at the Fon Brun, and at me alone in it, and looked
-away. The
-launch turned and went up the cove into the fog and was a sound and
-then was not.
+away. The launch turned and went up the cove into the fog and was a
+sound and then was not.
 
-(Flag: *the Board at the Snyder house before nine.* They had come to
-my house too, in May. They had brought a folder then too. I do not
+The Board at the Snyder house before nine. They had come to my
+house too, in May. They had brought a folder then too. I do not
 know what is in the folder. I have never known anyone who signed
-one to tell me.)
+one to tell me.
 
 <!-- CANON? How the Board handles a death with no police: a grey launch, two men in grey, a leather folder for the house to sign. Nothing in bible/ gives the procedure; this is the smallest choice and it is Clay's observation only. -->
 
@@ -137,10 +130,9 @@ Page Pinker was on the dock.
 
 Standing, not sitting; back to the last piling with her coat
 buttoned to the throat and her eyes on the mouth of the cove, so
-that she saw me before I saw her. The Pinkers' only girl. She
-lifted two fingers. I lifted two back. I did not ask her whose
-habit had put her on a dead boy's dock at nine in the morning with
-her back to his house.
+that she saw me before I saw her. She lifted two fingers. I lifted
+two back. I did not ask her whose habit had put her on a dead boy's
+dock at nine in the morning with her back to his house.
 
 I tied the Fon Brun to the outside of a runabout I did not know and
 climbed across three boats to the dock, and when I came past her
@@ -151,12 +143,11 @@ she said, not turning her head, "She's up. She hasn't been down."
 "Dev was. Dev's in the kitchen now." A beat. "She walked last
 night."
 
-I knew what she meant. Everybody who has known Rachel since the
-seventh grade knows what that means. Rachel walks in her sleep. She
-has done it since she was small, and she does it worse when
-something is wrong, and when something is very wrong she does it
-with her eyes open and will answer you if you speak to her and will
-not remember in the morning that you did.
+I knew what she meant. Rachel walks in her sleep. She has done it
+since she was small, and she does it worse when something is wrong,
+and when something is very wrong she does it with her eyes open and
+will answer you if you speak to her and will not remember in the
+morning that you did.
 
 "Where."
 
@@ -170,8 +161,8 @@ There was nothing to put against that. I went up.
 
 The house.
 
-I am going to give you the kitchen, because in a house with a death
-in it the kitchen is the only room anybody is honest in.
+In a house with a death in it the kitchen is the only room anybody
+is honest in, so that is where I went.
 
 The Snyder kitchen is big and old and faces the cove, and that
 morning it had nine people in it and none of them were Snyders.
@@ -197,9 +188,8 @@ with a cup in front of her she was not drinking, in his coat.
 
 On the first of the month Arcadia had come onto my dock in his
 older sister's coat, and I had written the coat down and not known
-why.
-Now his girl sat in the dark end of a kitchen in the coat *he* had
-worn, too big across the shoulders, the sleeves down over her
+why. Now his girl sat in the dark end of a kitchen in the coat *he*
+had worn, too big across the shoulders, the sleeves down over her
 hands. She looked up at me when I came in and did not say anything
 and did not have to. We had been in a boat together at three in the
 morning.
@@ -211,9 +201,9 @@ Whitney was making coffee for people who had not asked for it.
 That is Whitney. The one who lends a hand so that there is always a
 hand lent and nobody has to notice there was ever a gap. She had
 found the Snyders' good cups and was setting them in front of
-people and taking the empty ones away, and she did not sing, Joel.
-I noticed that she did not sing. I have never been in a kitchen
-with Whitney Taylor when she was not at least humming.
+people and taking the empty ones away, and she did not sing. I
+noticed that she did not sing. I have never been in a kitchen with
+Whitney Taylor when she was not at least humming.
 
 She put a cup in my hand.
 
@@ -222,11 +212,10 @@ since seven. He's listening to the water."
 
 He was. I went to the cove window and he was there, away from Page
 and away from the boats, on his heels with his hands in his pockets
-and his earphones in. No music in them. There has never been music
-in them. He was turned toward the fog where the Board launch had
-gone, and his head was very slightly moving, the way a man's head
-moves when he is following a sound none of the rest of us can hear.
-The kind one, out on a dock in a thaw, listening.
+and his earphones in. He was turned toward the fog where the Board
+launch had gone, and his head was very slightly moving, the way a
+man's head moves when he is following a sound none of the rest of
+us can hear. The kind one, out on a dock in a thaw, listening.
 
 I did not go out to him. Ron does not want to be gone out to. He
 wants to be let listen.
@@ -235,8 +224,7 @@ wants to be let listen.
 
 Fake got me from behind.
 
-Nobody ever hears Fake; he arrives the way weather arrives, and the
-first I knew of him was both his arms around me and the whole
+The first I knew of him was both his arms around me and the whole
 length of him against my back with his chin on my shoulder, and he
 held on longer than you hold on to a man, and I let him, because it
 was Fake and because I needed somebody to.
@@ -275,12 +263,11 @@ three boys in a projection booth to do, and do it beautifully, and
 I was so fucking proud of us and so ashamed of it that I could not
 tell the two apart in my chest.
 
-I have told you the Board does not go quiet for one death. Put it
-beside this. *Neither do we.* We go quiet for all of them. Somebody
-taught us, and it was not me; I only passed it on.
-
-(Flag: *who taught the Park to go quiet.* Under the Board flag. The
-two of them are starting to touch.)
+The Board does not go quiet for one death. Put it beside this.
+*Neither do we.* We go quiet for all of them. Somebody taught us,
+and it was not me; I only passed it on. Who taught the Park to go
+quiet is a question I did not have yet. It sits beside the Board
+now, and the two of them are starting to touch.
 
 ---
 
@@ -288,8 +275,7 @@ I thought about Pete, standing there. I thought he had probably
 been here at dawn and gone again, the way Pete goes when a thing is
 too big for his hands: to a boat, to an engine, to something he can
 take apart and put back right. He would be back by noon with grease
-to the elbow and a reason. That is what I thought. I am putting
-down what I thought.
+to the elbow and a reason. That is what I thought.
 
 ---
 
@@ -321,7 +307,7 @@ She looked at the floor between us. Then at me again.
 
 ---
 
-Joel, I want you to understand what happened to that kitchen.
+Here is what happened to that kitchen.
 
 Nothing moved. Mrs. Zanaty did not start the spoon again. Whitney
 stood with a cup in each hand. Fake, who had been about to say
@@ -329,10 +315,15 @@ something, closed his mouth on it, and Fake does not close his
 mouth on things. Dev did not look up, but her hands came out of the
 sleeves of his coat and went flat on the table.
 
-Every person in Nevermere knows what the word means. You learn it
-the way you learn which way the river runs: somebody says *the
-Bricks* in a certain voice and the whole room goes still and nobody
-has to explain to you why.
+The Red Bricks are a path. Red brick, in a Park where every other
+made thing is grey stone, running from the wall of Laurel Park over
+the ridge and down to Flat Rock. It is where this water has always
+gone to lay a thing down: two people walk it, one of them says what
+has to be said, and the other has to hear it to the end. *You'll be
+red bricked*, people say here, and nobody has to ask what it means.
+You learn it the way you learn which way the river runs: somebody
+says *the Bricks* in a certain voice and the whole room goes still
+and nobody has to explain to you why.
 
 I had never been taken to the Bricks.
 
@@ -358,11 +349,6 @@ down beside Dev's hands and went after her.
 Fake said, "Clay —" and I did not turn around.
 
 Behind me I heard Mrs. Zanaty start the spoon.
-
-That is the house, brother. The Bricks are next, and I am going to
-need the rest of tonight to get ready to walk them with you.
-
-Goodnight.
 
 ---
 

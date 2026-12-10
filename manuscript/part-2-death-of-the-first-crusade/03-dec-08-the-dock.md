@@ -4,14 +4,6 @@
 
 ---
 
-Joel.
-
-The dock. Sunday. I have given you one Sunday at that fire already.
-I am going to give you this one at the same speed and let you lay
-the two over each other yourself.
-
----
-
 The house was empty when I got back from South Cove.
 
 Daylight-empty. Her boat was not at the foot of the bank. I went up
@@ -48,12 +40,10 @@ Matt's boat came first, a little after five, out of the dark of the
 Limerock with no running light because Matt does not believe in
 them.
 
-Matt at the wheel in a fleece and shorts. I have told you about the
-shorts twice and I am going to keep telling you, because on the
-eighth of December with the thaw gone out of the air Matt Smith
-stepped onto my dock bare-legged with his bald head pink and the
-cold not touching him, as though his skin had an agreement with the
-weather the rest of us were not party to.
+Matt Smith at the wheel in a fleece and shorts, on the eighth of
+December with the thaw gone out of the air, bare-legged, his bald
+head pink and the cold not touching him, as though his skin had an
+agreement with the weather the rest of us were not party to.
 
 Kennedy behind him with a tin under her arm and the front piece of
 her hair already in her mouth, chewing it slow, looking at the fire
@@ -64,9 +54,9 @@ And Rachel.
 She came up out of the boat last and she did not look at me and did
 not need to. She had said *okay* on the last brick and she was
 holding to it. She went past the fire and started walking the
-perimeter of the bench, the way she does, the way she had on the
-first, and I understood that she had come because it was Sunday and
-this was the dock and I was not to make it more than that.
+perimeter of the bench, the way she had on the first, and I
+understood that she had come because it was Sunday and this was the
+dock and I was not to make it more than that.
 
 I did not.
 
@@ -89,21 +79,20 @@ morning with a face on her.
 "She won't know who from." Kennedy took the hair out of her mouth
 and looked at the tin. "She didn't ask where I was going."
 
-Matt did not look at her when she said that. I am putting it down.
-I am not doing anything with it.
+Matt did not look at her when she said that.
 
 ---
 
 We did not tell the legend.
 
-The first Sunday I gave you was the legend, and Pete planting
-himself to lay it down like tile, and all of us around the fire
-being, for the length of a story, the thing this dock was built to
-hold. There was none of that. Nobody sat down to tell anything. The
-fire went up and the four of us were around it and the talk, when
-there was talk, was the kind you make in a room where something
-very large has just left and nobody wants to be the one to look at
-where it was standing.
+The first Sunday had been the legend, and Pete planting himself to
+lay it down like tile, and all of us around the fire being, for the
+length of a story, the thing this dock was built to hold. There was
+none of that. Nobody sat down to tell anything. The fire went up
+and the four of us were around it and the talk, when there was
+talk, was the kind you make in a room where something very large
+has just left and nobody wants to be the one to look at where it
+was standing.
 
 The Board launch. The ham. Whether the thaw would hold, which it
 had not.
@@ -115,15 +104,13 @@ I said: "Where is that."
 
 "I don't know." He pushed the stick in. "I thought you'd know."
 
-I did not know. I have told you I did not know on the second, when
-a boy on a deck told me *where they take everybody*. Seventeen years
-on this water and I did not know where it put its dead, and I found
-out at my own fire on the eighth that Matt Smith did not know
-either, and that he had assumed the President of the Machine would.
-I have since found out. I am not giving it to you tonight.
-
-(Flag: *where they take everybody.* Second time. Nobody at the fire
-knew.)
+I did not know. A boy on a deck had said *where they take
+everybody* to me on the second, and I had not known then either.
+Seventeen years on this water and I did not know where it put its
+dead, and I found out at my own fire on the eighth that Matt Smith
+did not know either, and that he had assumed the President of the
+Machine would. I have since found out. I am not giving it to you
+tonight.
 
 ---
 
@@ -139,11 +126,11 @@ morning: listening to the water for a boat.
 
 I did not look at the mouth of the water.
 
-I want that down. I had the mouth of our canal off my left shoulder
-and I did not turn my head toward it once, and I did not do any of
-the things a boy does who has been handed a thing that morning and
-means to check it. I sat with my hands out to the fire and looked
-at the coals.
+I had the mouth of our canal off my left shoulder and I did not
+turn my head toward it once, and I did not do any of the things a
+boy does who has been handed a thing that morning and means to
+check it. I sat with my hands out to the fire and looked at the
+coals.
 
 Kennedy said, "I have to be home before my parents notice I'm
 gone."
@@ -163,8 +150,7 @@ Nobody moved to go yet. She had said it. That was all.
 Then an engine.
 
 Out on the Limerock, coming down, small, and I knew it the way you
-know a voice in another room, and I am going to tell you exactly
-what I did and did not do.
+know a voice in another room.
 
 I did not listen to it.
 
@@ -180,9 +166,9 @@ December.
 
 Rachel stopped walking.
 
-She stopped on the canal side of the bench and stood still, Joel,
-which Rachel does not do, and she listened to the whole of that
-engine come in, and I watched her listen to it, and I did not.
+She stopped on the canal side of the bench and stood still, which
+Rachel does not do, and she listened to the whole of that engine
+come in, and I watched her listen to it, and I did not.
 
 ---
 
@@ -238,38 +224,32 @@ Rachel Snyder use before or since:
 "Thank you."
 
 Lamar let go of her arms. She picked up the thermos. She came round
-the fire to me, and sat down against my side, and opened it, and
-the smell came up — chicory, from behind my mother's flour, in my
-mother's thermos, so she had been in my house that day after all,
-at some hour I had not been — and she poured me a cup and put it in
-my hands and said, "You're cold," and that was all.
+the fire to me, my Mar, and sat down against my side, and opened
+it, and the smell came up — chicory, from behind my mother's flour,
+in my mother's thermos, so she had been in my house that day after
+all, at some hour I had not been — and she poured me a cup and put
+it in my hands and said, "You're cold," and that was all.
 
 ---
 
 She was calm.
 
-I am going to write that word and leave it alone. I have tried
-other words for it in eleven months and they are all worse, because
-they all have something in them that the boy at the fire did not
-have, and I promised you him. She sat against my side with her hood
-up and looked at the fire and at the people around it, each of them
-for a moment, the way she looks at things, a beat too long, and she
-drank from the thermos lid and was warm and present and said almost
+I have tried other words for it in eleven months and they are all
+worse, because they all have something in them that the boy at the
+fire did not have. She sat against my side with her hood up and
+looked at the fire and at the people around it, each of them for a
+moment, the way she looks at things, a beat too long, and she drank
+from the thermos lid and was warm and present and said almost
 nothing, and the dock was better for her being on it, and everybody
 on it knew that, and nobody said so.
 
-I did not read her.
-
-I had been handed, that morning, by a girl I have known since the
-seventh grade, two miles of reasons to look at the woman beside me,
-and I sat with her against my side at my own fire and I did not
-look. I drank the chicory. I let her be warm against my arm and I
-did not do one thing with any of it. If you want to know what a man
-looks like who is choosing, brother, and does not know he is
-choosing, you are looking at him. He is drinking coffee.
-
-(Flag: nothing. I have no flag for this. I am leaving the space
-where it would go.)
+I did not read her. I had been handed, that morning, by a girl I
+have known since the seventh grade, two miles of reasons to look at
+the woman beside me, and I sat with her against my side at my own
+fire and I did not look. I drank the chicory. I let her be warm
+against my arm and I did not do one thing with any of it. If you
+want to know what a man looks like who is choosing, and does not
+know he is choosing, you are looking at him. He is drinking coffee.
 
 ---
 
@@ -277,10 +257,10 @@ Rachel asked Matt to take her home at seven.
 
 She did not ask me. Kennedy stood up, and the three of them went
 down to Matt's boat, and Rachel went last, and at the edge of the
-dock she turned and looked back at the fire — not at me, Joel, at
-the fire, the bench and the light and the two of us on it — the way
-you look at a room you are leaving and expect to see different the
-next time you walk into it.
+dock she turned and looked back at the fire — not at me, at the
+fire, the bench and the light and the two of us on it — the way you
+look at a room you are leaving and expect to see different the next
+time you walk into it.
 
 "Night, Clay," Matt said. "You good?"
 
@@ -297,11 +277,11 @@ the stars were out hard over the wall, and it was the two of us.
 
 She did not say *not tonight*.
 
-Notice that with me. The first Sunday she had said it, in the
-channel, and I had set the whole of the day down for the length of
-the willows. She did not say it on the eighth. She sat against me
-with the thermos empty between her knees a while longer, and then
-she stood and put her hand out for mine, and she said:
+The first Sunday she had said it, in the channel, and I had set the
+whole of the day down for the length of the willows. She did not
+say it on the eighth. She sat against me with the thermos empty
+between her knees a while longer, and then she stood and put her
+hand out for mine, and she said:
 
 "Come in. It's cold."
 
@@ -310,10 +290,6 @@ Not permission. Just the weather.
 I banked the fire the way Pete does it, which took longer
 than it should have because my hands were cold, and I followed her
 up the bank toward the one light I had left on.
-
-That is the dock, brother. The room is next.
-
-Goodnight.
 
 ---
 

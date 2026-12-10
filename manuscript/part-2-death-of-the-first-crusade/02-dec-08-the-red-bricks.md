@@ -4,47 +4,36 @@
 
 ---
 
-Joel.
-
 The Bricks.
 
 I have started this entry three times tonight and turned back
-twice. You are not supposed to turn back on the Bricks. Hold it
-against me.
-
-Let me go.
+twice. You are not supposed to turn back on the Bricks.
 
 ---
 
-First the thing itself, because you are going to walk it with me
-and I would rather you knew what was under your boots.
-
 Everything in Laurel Park is granite.
 
-Read that again, brother, and check it against what I have given
-you so far. The dock: granite. The balcony: granite. The school,
-the stadium, the Trust's first house, the steps down into the
-quarry, the dam my girl tied up at when we were fourteen. Grey with
-the black fleck in it, cut and laid and left, so that if you were
-dropped into the Park blind and put your hand on the first made
-thing you touched, you would know where you were by the stone.
+The dock: granite. The balcony: granite. The school, the stadium,
+the Trust's first house, the steps down into the quarry, the dam my
+girl tied up at when we were fourteen. Grey with the black fleck in
+it, cut and laid and left, so that if you were dropped into the
+Park blind and put your hand on the first made thing you touched,
+you would know where you were by the stone.
 
-Everything but the wall. I have told you about the wall. It is not
-our granite, it is something else, and nobody in this town will say
-what, and I am not going to pretend this morning that I know. Set
-it aside. It is the edge of the thing. I am talking about what is
-inside it.
+Everything but the wall, which is not our granite but something
+else, and nobody in this town will say what. Set it aside. It is
+the edge of the thing. I am talking about what is inside it.
 
 And then there is one path.
 
 And it is brick.
 
-Red brick, Joel. Fired clay, the size of a man's hand, a hundred
-thousand of them if there are not more, laid edge-up in a
-herringbone a yard and a half wide and running from the wall of
-Laurel Park down over the ridge to the first dock lamp in Flat
-Rock, two miles if it is a foot, and nobody has ever measured it,
-or if they have they have kept the number.
+Red brick. Fired clay, the size of a man's hand, a hundred thousand
+of them if there are not more, laid edge-up in a herringbone a yard
+and a half wide and running from the wall of Laurel Park down over
+the ridge to the first dock lamp in Flat Rock, two miles if it is a
+foot, and nobody has ever measured it, or if they have they have
+kept the number.
 
 Granite is *found*. You go to where the mountain is and you cut it
 and you drag it and you lay it, and the mountain does not care, and
@@ -58,13 +47,8 @@ and burned it, and carried it up here, and laid it with his own
 hands, in the one color no stone in this Park has. Red. In a grey
 town. On purpose.
 
-I am going to say this once and then I am going to walk.
-
 The Bricks are the only thing inside the wall that admits it was
 built by people.
-
-(Flag: *the Park's one confession, and it is a path.* Underlined.
-Underlined again.)
 
 ---
 
@@ -121,17 +105,15 @@ way through.
 
 <!-- CANON? The Red Bricks pass through the Laurel Park wall by a single passage at a granite landing on the Flat Rock side of the Park; the passage is unnamed and undated. No file says how a footpath crosses a hundred-foot wall; this is the smallest choice and it is left unexplained in the prose. -->
 
-I have given you the wall as a thesis. A hundred feet of it, built
-against a memory. I have not taken any of that back. I am now
-telling you there is one hole in it.
+There is one hole in the wall.
 
 One. In the whole perimeter, on land; the mouth of the Limerock,
 where the boats go out, is water and was never stone, and I am not
-counting it. I have walked the inside of that wall
-end to end, twice, the second time with a lantern and a notebook,
-and there is one place in it that is not stone, and that place is
-the width of two people who are not speaking to each other, and it
-is a hundred feet long, and the Bricks run through it.
+counting it. I have walked the inside of that wall end to end,
+twice, the second time with a lantern and a notebook, and there is
+one place in it that is not stone, and that place is the width of
+two people who are not speaking to each other, and it is a hundred
+feet long, and the Bricks run through it.
 
 It does not have a name.
 
@@ -140,10 +122,9 @@ water *the Cup*, nobody has ever given the one way through the wall
 a soft name, or a hard one, or any name at all. You say *where it
 goes through* and people know. The one thing the Park could not
 afford to pretend was an accident of language, it declined to name
-at all.
-
-(Flag: *the hole has no name.* Beside *the Step*. The two flags are
-the same flag read from either side.)
+at all. Put that beside *the Step*. A soft name for a hard thing
+and no name for the hardest one are the same habit, read from
+either side.
 
 ---
 
@@ -151,13 +132,12 @@ We went in.
 
 Rachel on the left. Me on the right. Nobody stops.
 
-A hundred feet of wall is a long way in the dark, Joel, and it is
-dark in there even at ten in the morning, because the passage is
-not straight; it goes in and jogs and goes on, so that the light
-from either end gives out before the middle and there are maybe
-thirty paces where you are walking on brick you cannot see, with
-your hand out to the side, and your hand finds the wall, and the
-wall is wet.
+A hundred feet of wall is a long way in the dark, and it is dark in
+there even at ten in the morning, because the passage is not
+straight; it goes in and jogs and goes on, so that the light from
+either end gives out before the middle and there are maybe thirty
+paces where you are walking on brick you cannot see, with your hand
+out to the side, and your hand finds the wall, and the wall is wet.
 
 I put my nose to it once. I stood in the middle of the only hole in
 the wall with my palm flat on the stone and my face an inch from it
@@ -191,13 +171,12 @@ over it.
 
 ---
 
-I am going to give you what she said as near to her words as I can
-get it, and I am going to give you the Bricks between, because I
-cannot give you one without the other. She talked the way the path
-goes, which is downhill, in sections, with level places where she
-got her breath, and I walked on the right and said nothing, and you
-are going to have to be the one who answers her, Joel, because I
-could not and did not.
+What she said I have as near to her words as I can get it, with
+the Bricks between, because I cannot give you one without the
+other. She talked the way the path goes, which is downhill, in
+sections, with level places where she got her breath, and I walked
+on the right and said nothing. You are going to have to be the one
+who answers her, Joel. I could not and did not.
 
 "He'd been looking at her since the fall because I asked him to. He
 told everybody it was nothing, he and Dev, nothing. I had gone to
@@ -255,13 +234,18 @@ the morning on a Monday and there never has been and you *know*
 that, you've known the Junior Board since you were fourteen, and
 you let her tell you *project meeting* and you nodded."
 
+Park Walk is the Park's festival, the biggest day on the water's
+calendar, and it was two weeks off. The Junior Board plans the
+theme for it. I knew the committee. I had known it since I was
+fourteen, as she said.
+
 A boy from the Board had said *hours* to me on my own boat on the
 second of the month. A girl from South Cove was saying *hours* to
 me on the Bricks on the eighth. They did not know each other had
-said it. I heard it rhyme. I want that on the page: I was not deaf,
-Joel, I heard the two of them rhyme in my chest with the water
-running down the bricks, and I took the second one and put it on
-the shelf where I had put the first one, and I shut the shelf.
+said it. I heard it rhyme. I was not deaf; I heard the two of them
+rhyme in my chest with the water running down the bricks, and I
+took the second one and put it on the shelf where I had put the
+first one, and I shut the shelf.
 
 The shelf had two things on it. I did not look at whether they were
 the same thing.
@@ -277,10 +261,8 @@ Then:
 me."
 
 I nodded. That is not allowed, and I did it, and she did not stop
-me. Pete does know her. Pete gives people room the way he tends a
-fire, because he cannot stand to see a thing done badly. I thought,
-*he'll be at the dock tonight with grease to the elbow*, and I kept
-walking.
+me. Pete does know her. I thought, *he'll be at the dock tonight
+with grease to the elbow*, and I kept walking.
 
 ---
 
@@ -326,13 +308,13 @@ is going to be in your bed and you are not going to look either."
 
 The Bricks end.
 
-They do not fade. They end in a line, Joel, a straight edge of red
-across the path, and on the far side of the line is granite again,
-Flat Rock granite, grey and wet and ordinary, laid in a landing
-that goes down to the water where the first dock lamp was still
-burning in the fog at eleven in the morning. The brick stops at
-that line as though somebody had said *this far* and been obeyed
-since before anybody wrote it down.
+They do not fade. They end in a line, a straight edge of red across
+the path, and on the far side of the line is granite again, Flat
+Rock granite, grey and wet and ordinary, laid in a landing that
+goes down to the water where the first dock lamp was still burning
+in the fog at eleven in the morning. The brick stops at that line
+as though somebody had said *this far* and been obeyed since before
+anybody wrote it down.
 
 She stopped on the last brick.
 
@@ -344,9 +326,8 @@ is the only place you are.
 I had been silent for two miles. I had the whole of what she had
 said in my chest in her voice, and the thaw running off the pines
 onto both of us, and Flat Rock below with its lamps on, and Rule
-Number One in me somewhere, not adjourned, and I will tell you
-exactly what I did with the first word I had been allowed in two
-miles.
+Number One in me somewhere, not adjourned, and here is what I did
+with the first word I had been allowed in two miles.
 
 I did not use it.
 
@@ -369,28 +350,14 @@ to the water.
 
 ---
 
-I am not going to tell you what I think of that now.
-
-I have thought about it. I am not going to put eleven months of
-thinking into the mouth of a boy on a brick who did not think
-anything, who stood there with two things on a shelf and his hand
-on the shelf door, holding it shut, and who did not know he was
-holding it. He is the one I promised you. He gets to be as slow as
-he was.
-
-I will tell you one thing, and it is about the Bricks and not about
-either of them.
-
 I had walked them, finally, after seventeen years of watching other
 people go in at the hole and come back out changed. I had walked
 the Park's one confession from end to end with a girl laying hers
-down beside me. And when the custom turned to me at the end and
+down beside me, and when the custom turned to me at the end and
 said *now you*, I had nothing to confess. Not because I was clean.
-Because I had not opened the shelf.
-
-That is the fucking truth of the Bricks, Joel, and I did not learn
-it until I was standing on the last one: the path does not make you
-honest. It only makes you walk.
+Because I had not opened the shelf. That is the fucking truth of
+the Bricks, and I did not learn it until I was standing on the last
+one: the path does not make you honest. It only makes you walk.
 
 ---
 
@@ -410,10 +377,8 @@ Pinker on the last piling lifted two fingers, and I lifted two.
 
 Then I went home.
 
-That is the Bricks, brother. I have given them to you against the
-fourth rule, and I would do it again.
-
-Goodnight.
+That is the Bricks. I have given them to you against the fourth
+rule, and I would do it again.
 
 ---
 
