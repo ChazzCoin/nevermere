@@ -1,4 +1,4 @@
-# Episode 13 — *Tuxedo / Lamar Dies / Clay Goes to Hark / Flat Rock*
+# Episode 13 — *Tuxedo / The Front Room / Clay Goes to Hark / Flat Rock*
 
 ## Scene 4 — The Telling
 
@@ -95,10 +95,11 @@ to tell you tonight what they wanted. You would build a house on it."
 
 "I have lived about five thousand years."
 
-He said it the way the woman at the hospital had said *through*. A
-fact about a body. I am going to tell you that nobody in my front
-room laughed, and that Kennedy, who is a sophomore and a force, took her hair out of her mouth and said, "Okay," the Snyder word, and that the
-old man looked at her for the first time and something in his face
+He said it the way Rachel had said *through* in a corridor on Tuesday.
+A fact about a body. I am going to tell you that nobody in my front
+room laughed, and that Kennedy, who is a sophomore and a force, took
+her hair out of her mouth and said, "Okay," the Snyder word, and that
+the old man looked at her for the first time and something in his face
 did the thing it had done when I said *Hark*.
 
 "I am telling you so that you stop counting," he said to me. "You
@@ -224,10 +225,10 @@ and that I do not know how.)
 
 The last thing.
 
-My coat was on the back of my father's chair where Rachel had put it
-on Wednesday night, and I had worn it on Friday over everything, and
-at one in the morning with Sophie asleep I took it off and the
-shoulder of it came past my face.
+My coat had gone down the Limerock on Thursday night on a girl with
+one arm and come back up it at first light, and I had worn it on
+Friday over everything, and at one in the morning with Sophie asleep I
+took it off and the shoulder of it came past my face.
 
 I let it through my nose once.
 

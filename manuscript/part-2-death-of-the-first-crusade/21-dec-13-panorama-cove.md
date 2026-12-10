@@ -1,4 +1,4 @@
-# Episode 13 — *Tuxedo / Lamar Dies / Clay Goes to Hark / Flat Rock*
+# Episode 13 — *Tuxedo / The Front Room / Clay Goes to Hark / Flat Rock*
 
 ## Cold Open
 
@@ -32,9 +32,11 @@ lives Rachel Snyder would have laughed at a boy who said that
 sentence in a kitchen, and on Friday she poured the water and said,
 "Page's on the dock," and that was all.
 
-Page was on the dock. I went down in my coat with the letter under
-it against the ring and I said to the one Pinker girl, who had slept
-on my boards three nights and had not once been asked to:
+Page was on the dock. I went down in my coat, which had come back up
+the Limerock at first light in Neko's boat, folded, with nothing said,
+with the letter under it against the ring and I said to the one Pinker
+girl, who had slept on my boards three nights and had not once been
+asked to:
 
 "I want to see Mr. Panorama. Tell Juztin."
 
@@ -181,17 +183,18 @@ crossed and the Pinkers did not come in.
 "You came to ask me about a sheet of paper," he said.
 
 I had not told anyone about the sheet. Not Rachel. Not Kennedy. I had
-written on the back of it at a drafting table at midnight and put it
-on a shelf behind a wall and shut the wall.
+written on the back of it at about four in the afternoon in a room
+behind a wall, and shut the wall, and the box it lived in was on my
+father's drafting table where I had left it.
 
 "How do you know about the sheet."
 
-"Because I let your father see me four times, and he wrote it down
-each time, and he was a man who wrote things down." He said it the
-way you say a thing about weather. "He looked for me for eleven
-years, Clay. He had every boat on this lake in a book and he could
-not find one man, and it troubled him, and I let it, because a man
-who is troubled by a thing looks after it. He looked after you."
+"Because I let your father see me three times, and your mother once,
+and he wrote it down each time, and he was a man who wrote things
+down." He said it the way you say a thing about weather. "He looked
+for me for years, Clay. He had every boat on this lake in a book and
+he could not find one man, and it troubled him, and I let it, because
+a man who is troubled by a thing looks after it. He looked after you."
 
 "You're Mr. Panorama."
 
