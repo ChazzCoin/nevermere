@@ -13,7 +13,8 @@ slowly. You have turned it. Here is what is on this side.
 
 ---
 
-She was gone when I woke.
+She was gone when I woke, because I had slept after all, somewhere
+past four, without deciding to.
 
 The room exactly, because I have gone over it more than any room in
 this book.
