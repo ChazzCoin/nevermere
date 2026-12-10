@@ -4,8 +4,6 @@
 
 ---
 
-Joel.
-
 Page Pinker was on my dock when we came down, where she had been all
 night, with her back to the house and the Limerock in front of her,
 and she said the first thing anybody said to me on Thursday that was
@@ -31,17 +29,14 @@ the men. They'll stand men at the doors and the men won't check
 anything.*
 
 I had the count of her sentences finished on Saturday night on a
-boathouse floor, and I had put the flag down and sat beside it, and
-on Thursday morning on my own dock with a letter in my shirt the
-thing I had thought was finished went on without me and put the
-train in, and I stood there and watched it do it.
-
-(Flag: *the train. Thursday.* I wrote in the Thursday entry a week
-ago that every word of it was true by the following Thursday, and I
-did not know what I was writing, and I am taking two words back,
-because she was wrong twice, Joel, and I want that down: the Board
-read names at noon, and it shut the school for a day to do it. The
-rest is complete. I am not adding to the flag.)
+boathouse floor, and I had set it down and sat beside it, and on
+Thursday morning on my own dock with a letter in my shirt the thing I
+had thought was finished went on without me and put the train in,
+and I stood there and watched it do it. I wrote in the Thursday entry
+a week ago that every word of it was true by the following Thursday,
+and I did not know what I was writing, and I am taking two words
+back, because she was wrong twice: the Board read names at noon, and
+it shut the school for a day to do it. The rest is complete.
 
 ---
 
@@ -58,16 +53,16 @@ and sat with Fake. Fake knew. The Board sent somebody up in the
 night after all, late; Fisher went to say it again as president. I
 thought you'd want to know somebody had."
 
-I had been going to go. I want that on the page. I had the letter in
-my shirt and I had been going to go to the hospital first, before
-anything, before the names, and sit with Fake and say the thing I
-had not said the night before, and somebody whose name Page did not
-have had done it for me in the night, and a Board vice president had
-done it again at eight o'clock while I was reading a letter in a
-wardrobe, and in my head he was still in the dinner jacket he had
-worn on Saturday, because that is the last way I had seen him and I
-had not been to a place since where a man wears a coat, and he had done it right, Page said, he had
-sat an hour, and Fake had asked him where his keys were.
+I had been going to go. I had the letter in my shirt and I had been
+going to go to the hospital first, before anything, before the
+names, and sit with Fake and say the thing I had not said the night
+before, and somebody whose name Page did not have had done it for me
+in the night, and a Board vice president had done it again at eight
+o'clock while I was reading a letter in a wardrobe, and in my head
+he was still in the dinner jacket he had worn on Saturday, because
+that is the last way I had seen him and I had not been to a place
+since where a man wears a coat, and he had done it right, Page said,
+he had sat an hour, and Fake had asked him where his keys were.
 
 I did not go to the hospital on Thursday either. I am putting it in
 the column with Wednesday. Two days. Fake Wittle lay in a bed and I
@@ -78,10 +73,8 @@ believing in good reasons.
 
 Noon. The school dock.
 
-I am going to give you this the way I gave you the Snyder dock on
-Sunday: as a count, because the count is what I have, and because
-the Park counted itself that noon in a way it had never done in my
-life.
+A count, because the count is what I have, and because the Park
+counted itself that noon in a way it had never done in my life.
 
 Boats. Three hundred, Rachel said; I made it fewer and did not argue.
 Every boat in Laurel Park and most of Flat Rock and a line of Five
@@ -98,11 +91,9 @@ frightened town what to do with its hands.
 
 Men in long coats on the school dock. Eleven. I counted. Not
 Pinkers; the Pinkers stood apart, in their own line, with Page at
-the end of it, and the two lines did not look at each other, and I
-flagged that and am not doing anything with it.
-
-(Flag: *two lines of coats that do not look at each other.* The
-Board's old hand and the Board's new one. I am going to leave it.)
+the end of it, and the two lines did not look at each other, the
+Board's old hand and the Board's new one, and I noticed it and did
+nothing with it.
 
 The Board on the dock. Fisher in front, in the dinner jacket's
 daytime brother. Mr. Votolato at the right-hand end, where he had
@@ -129,8 +120,7 @@ Nobody asked. I have stopped noticing that nobody asks.
 
 Eve Laswell read the names.
 
-I am going to give them to you as she gave them, because the Board
-gave them in an order, and the order is a thing.
+The Board gave them in an order, and the order is a thing.
 
 "Thomas McWaters."
 
@@ -157,24 +147,21 @@ in either of them, and I am not going to tell you I did.
 
 "Samuel Lovato."
 
-I want to stop on that name, because it is where the spine of the
-day is.
+That name is where the spine of the day is.
 
-I had heard the name once, the night before, across an oak table
-from Evan Stone, *and Sam Lovato*, like we'd know, and nobody at the
-table had known, and I had carried it to the door and the room and
-home and had not thought about it once. Standing in the Fon Brun at
-noon on the twelfth I heard it read out over three hundred boats by
-the Board's treasurer, between Stephen Wittle's name and nothing,
+I had heard it once, the night before, across an oak table from Evan
+Stone, *and Sam Lovato*, like we'd know, and nobody at the table had
+known, and I had carried it to the door and the room and home and
+had not thought about it once. Standing in the Fon Brun at noon on
+the twelfth I heard it read out over three hundred boats by the
+Board's treasurer, between Stephen Wittle's name and nothing,
 *Samuel*, with its whole weight on it, and I understood that a man
 had lived on this water my whole life and died on it the day before
 and I did not know what he looked like. Not a face. Not a dock. Not
 a suburb. A name read aloud over my head that I had not known
-belonged to anyone until it belonged to a dead man.
-
-(Flag: *Samuel Lovato.* Not under anything. He gets his own. I do
-not know who he was and I am leaving a space here the size of a man
-for whoever does.)
+belonged to anyone until it belonged to a dead man. He goes under
+nothing. He gets his own. I do not know who he was and I am leaving
+a space here the size of a man for whoever does.
 
 She did not read Arcadia. I noticed that, and Rachel noticed it, and
 Rachel's arms stayed crossed and her face did not change, and I
@@ -203,18 +190,15 @@ sentences, and I am leaving it where I heard it.
 
 *The old way is the only one anybody remembers how to do.*
 
-I did not flag it. I had stopped flagging her by Thursday noon. I want
-you to know that. Every sentence but two of a girl on a porch had come
-true in a week and I sat in a boat and let the last of them go past me
-without putting a mark on the page, because there was nothing left to
-verify, and because for the length of a breath on the school
-water I wanted her in the stern of the Fon Brun with the blanket
-around her so badly that I turned round to look, and the stern was
-empty, and I turned back, and I am not going to tell you what I
-think that was. I have told you I would not, and I will not. I am
-recording that I turned round.
-
-(Flag: *I turned round.* Nothing under it.)
+I had stopped counting her sentences by Thursday noon. Every one but
+two of a girl on a porch had come true in a week and I sat in a boat
+and let the last of them go past me without putting a mark on the
+page, because there was nothing left to verify, and because for the
+length of a breath on the school water I wanted her in the stern of
+the Fon Brun with the blanket around her so badly that I turned
+round to look, and the stern was empty, and I turned back. I am not
+going to tell you what I think that was. I turned round. That is all
+I am putting down.
 
 ---
 

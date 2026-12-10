@@ -11,18 +11,18 @@ Joel.
 I woke at six with a hand not on my wrist.
 
 I had woken once before that, at grey, with the hand still closed on
-me, and gone back under; I have told you that, and I am not proud of
-the second sleep either. That is how the twelfth begins, and I want it
-in that order, because for a breath, before I had my eyes open the
-second time, I thought the hand that was not there was hers, and I had
-the Monday feeling, the Suite feeling, and then I remembered whose
-hand it had been, and that it was gone too.
+me, and gone back under, and I am not proud of the second sleep
+either. That is how the twelfth begins, in that order, because for a
+breath, before I had my eyes open the second time, I thought the hand
+that was not there was hers, and I had the Monday feeling, the Suite
+feeling, and then I remembered whose hand it had been, and that it
+was gone too.
 
 Rachel was not in the bed.
 
 Her father's coat was on the floor where she had dropped it. Her
 boots were by mine. The blankets on her side were not turned back,
-the way Lamar turns them; they were simply left, the way a person
+the way Mar turns them; they were simply left, the way a person
 leaves a bed who did not decide to.
 
 The door to my room was open.
@@ -31,14 +31,14 @@ The door to my room was open.
 
 She was standing at the fork.
 
-I want to give you this exactly, because it was the second time that
-month she had walked and the first time I saw it, and having a thing
-from Page on a dock is not the same as seeing it. The landing at the
-top of my stairs, grey, six in the morning, and Rachel Snyder standing
-in the middle of it in her clothes and her socks, perfectly still,
-with her arms at her sides and not crossed, which is the first thing I
-had ever seen her do with her arms, and her face turned right. Down
-the short hall. Toward the one door with the painted sign on it.
+It was the second time that month she had walked and the first time
+I saw it, and having a thing from Page on a dock is not the same as
+seeing it. The landing at the top of my stairs, grey, six in the
+morning, and Rachel Snyder standing in the middle of it in her
+clothes and her socks, perfectly still, with her arms at her sides
+and not crossed, which is the first thing I had ever seen her do with
+her arms, and her face turned right. Down the short hall. Toward the
+one door with the painted sign on it.
 
 Her eyes were open.
 
@@ -55,9 +55,9 @@ went in.
 
 I have asked her since whether she remembers any of it. She does
 not. On the Sunday, on her own dock at four in the morning with her
-shoes in her hand, she had been looking for Pete's boat; Dev found
-her, and Page told me, and I have given you that. This time there
-was nobody to tell me. I was the one awake.
+shoes in her hand, she had been looking for Pete's boat, and Dev had
+found her. This time there was nobody to tell me. I was the one
+awake.
 
 She was going to the wardrobe.
 
@@ -70,13 +70,12 @@ not. The lamp on the wrong side of the table.
 
 Rachel went to the wardrobe and opened it.
 
-The wardrobe with nothing of hers in it. I have told you that about
-this room. Three years with her name on the door and not one thing
-of Lamar's in the wardrobe, and I had not thought it strange on
-Monday night, I have told you that, and I thought it strange now. The
-doors were tall and dark and the inside of them was bare wood, and
-Rachel opened the left-hand door all the way back with her eyes
-open and not seeing, and stood there.
+The wardrobe with nothing of hers in it. Three years with her name on
+the door and not one thing of Lamar's in it, and I had not thought
+it strange on Monday night, and I thought it strange now. The doors
+were tall and dark and the inside of them was bare wood, and Rachel
+opened the left-hand door all the way back with her eyes open and
+not seeing, and stood there.
 
 There was an envelope pinned to the inside of the door.
 
@@ -101,15 +100,8 @@ she is Rachel:
 
 ---
 
-I am going to give you the letter.
-
-All of it. I have given you every sentence of hers I had, in a
-column, for two weeks, and I am not going to start keeping them from
-you now that I have a page of them. I am copying it as it is. Read it
-as I read it, at the writing table with the lamp on the wrong side
-and Rachel over my shoulder, and then I will tell you what I did.
-
-Here it is.
+The letter, all of it, as it is. Read it as I read it, at the writing
+table with the lamp on the wrong side and Rachel over my shoulder.
 
 ---
 
@@ -192,8 +184,8 @@ Avenge them.*
 
 That is the letter.
 
-Here is what I did, and I am going to give it to you in order,
-because the order is the only thing about it I am sure of.
+What I did, in order, because the order is the only thing about it I
+am sure of.
 
 I read it once. I read it again with my thumb over the last five
 lines. Then I turned it over, the way you do, and there was nothing
@@ -220,8 +212,6 @@ I did not say anything.
 "Clay."
 
 "I heard you."
-
-You have watched me set two things down this week.
 
 I did not set this down. I could not. A man in a mountain had said a
 sentence and I had put it where I keep the papers, and a boy on a
@@ -252,12 +242,10 @@ light climbing her. She had known on Saturday night that she was
 leaving, and she had given me Monday anyway, all of it, nine places,
 and I sat there and was grateful to her for it, with Rachel Snyder
 standing behind me whose brother had died the night this was
-written, and I knew what I was feeling was wrong, and I felt it.
-
-(Flag: *Saturday.* At the top of the column now. I have not drawn
-the line and I am telling you, for the second day running, that I am
-not drawing it, and that it is harder today than yesterday, and that
-I know what it means that I have to keep saying so.)
+written, and I knew what I was feeling was wrong, and I felt it. I
+was not drawing the line, for the second day running, and it was
+harder than the day before, and I knew what it meant that I had to
+keep saying so.
 
 ---
 
@@ -274,10 +262,8 @@ get to the end.
 
 "Who's *them*, Clay."
 
-I did not answer her, and she watched me not answer, and I am going
-to tell you why I did not, so that you know I knew.
-
-Because a boy in a gutter had said the same word sixteen hours
+I did not answer her, and she watched me not answer, and I knew why
+I did not. A boy in a gutter had said the same word sixteen hours
 before with my hand inside him, and now a girl who had gone before
 light had written it as if it were a name, and I had been handed the
 word twice in a day and did not have the first idea what it was the

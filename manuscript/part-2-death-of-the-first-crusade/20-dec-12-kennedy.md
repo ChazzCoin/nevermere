@@ -4,8 +4,6 @@
 
 ---
 
-Joel.
-
 Kennedy came at dusk, alone, in the Votolatos' small boat, the
 outboard that lives behind their launch, with one arm, and tied up
 at my dock with her teeth.
@@ -85,8 +83,8 @@ in the summer."
 
 ---
 
-Here is what I did, and I am giving it to you plainly because one of
-the two things is not to my credit and I did it anyway.
+One of the two things I did next is not to my credit, and I did it
+anyway.
 
 "Kennedy. I'm going to have someone on you. From tonight."
 
@@ -118,9 +116,8 @@ me that week who meant it. "And the second thing."
 
 ---
 
-The scout mission, in the shape it had, which is the shape of nothing
-happening. The whole week has been nothing happening in the places I
-was looking, and I want you to have one more of those before Friday.
+The scout mission had the shape of nothing happening, which is the
+shape the whole week had in the places I was looking.
 
 The Fon Brun, low, with the running light on because the Board had
 said *with lights* and because every Pinkerton on every dock would
@@ -152,16 +149,16 @@ We followed. Low, a long way back, with Page further back than us.
 
 He went to Vestavia.
 
-That is the whole of the mission, Joel. Mr. Votolato ran up the
-Limerock to the Board's landing beside the school where I had sat
-across a mahogany table from him a week before, and he tied up, and
-he went in by the side door, and the lamps were lit in the room with
-the wall inlaid in the table, and he was in there two hours with
-Fisher and the others while we sat across the school water in the
-dark with the Fon Brun's light burning and Kennedy not chewing her
-hair, and at a quarter to nine he came out, and got into his boat,
-and went home, and his dock light went off, and his kitchen light
-came on, and that was all.
+That is the whole of the mission. Mr. Votolato ran up the Limerock
+to the Board's landing beside the school where I had sat across a
+mahogany table from him a week before, and he tied up, and he went in
+by the side door, and the lamps were lit in the room with the wall
+inlaid in the table, and he was in there two hours with Fisher and
+the others while we sat across the school water in the dark with the
+Fon Brun's light burning and Kennedy not chewing her hair, and at a
+quarter to nine he came out, and got into his boat, and went home,
+and his dock light went off, and his kitchen light came on, and that
+was all.
 
 He had gone to the Board. On the one night I followed him, Mr.
 Votolato went exactly where he had told his daughter he was going on
@@ -195,11 +192,9 @@ it, and her father stood in the light of it, and looked past her at
 the Fon Brun on the water, and at me, and did not check anything, and
 shut the door.
 
-(Flag: *he looked at the boat, not at her.* I am putting that in the
-Votolato box in my head beside *he did not ask who*, and I am telling
-you that the box is getting heavy and that I did not take the real
-one down off the shelf this afternoon, and that if I had I might not
-have had to write this flag.)
+He looked at the boat, not at her. It went in the Votolato box in my
+head beside *he did not ask who*, and the box was getting heavy, and
+I had not taken the real one down off the shelf that afternoon.
 
 ---
 
@@ -227,17 +222,13 @@ went to the office and sat on my father's stool with the ROYAL box
 on the drafting table under the lamp, and I did not open it again. I
 had read it. I sat with it.
 
-What I kept turning over, knowing it was the voice doing the
-turning, the early one, and letting it, because I was tired.
+What I kept turning over, in the early voice, because I was tired:
+two men on this water nobody sees.
 
-Two men on this water nobody sees.
-
-A card at the Board's table with a place and no chair, since before
-the Board was the Board. *Mr. Panorama.* Ask anyone on this water who
-he is and they will tell you nobody sees him, and they will be
-telling the truth. A girl on a
-porch had said that to me a week ago and had looked at the lake when
-I asked her if *she* did.
+*Mr. Panorama.* A card at the Board's table with a place and no
+chair, since before the Board was the Board. Nobody sees him. A girl
+on a porch had said that to me a week ago and had looked at the lake
+when I asked her if *she* did.
 
 And a sheet in my father's hand about a man who did not exist on
 paper and had been seen, and had let himself be seen, and had been
@@ -245,33 +236,22 @@ looked for for years by a man who had every boat on the lake in a
 ledger and could not find one man.
 
 I am not saying they are the same. I did not think so on Thursday
-night and I am not telling you tonight. I am saying I sat with two
-things that had the same shape, a man nobody sees, and that I had
-spent a week putting things with the same shape side by side and not
-drawing the line, and that at eleven o'clock on the twelfth I was
-done with that.
-
-I was going to ask.
-
-Not the sheet. You cannot ask a sheet. The other one, with a card at
-the table and a cove with his name on it. And there was a family with
-the Board's hand on them whose oldest had come down a quarter mile of
-corridor to tell me what they saw, and had said *Yes sir* to a boy.
-
-I was going to ask him where Mr. Panorama was.
-
-I did not know what I would ask Mr. Panorama when I found him. I
-want that on the page. I was going to ask the one man on this water
-nobody sees about the other one, and I did not have the question
-yet, and I have thought since that this was the only honest state to
-go up there in.
-
-(Flag: *Mr. Panorama.* I have had the card on the page since the
-fifth. I am turning it face up.)
+night and I am not telling you tonight. I had spent a week putting
+things with the same shape side by side and not drawing the line,
+and at eleven o'clock on the twelfth I was done with that. I was
+going to ask. Not the sheet; you cannot ask a sheet. The other one,
+with a card at the table and a cove with his name on it, and there
+was a family with the Board's hand on them whose oldest had come
+down a quarter mile of corridor to tell me what they saw, and had
+said *Yes sir* to a boy. I was going to ask him where Mr. Panorama
+was. I did not have the question I would ask Mr. Panorama when I
+found him, and I have thought since that this was the only honest
+state to go up there in. I had had his card on the page since the
+fifth. I turned it face up.
 
 ---
 
-That is Thursday, brother.
+That is Thursday.
 
 A girl asleep on her feet at a fork. A letter pinned where nothing
 of hers had ever been, with a day at the bottom. A train in the
