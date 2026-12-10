@@ -28,3 +28,7 @@ read "the check named in your member card". These lines replace base lines 4, 6 
     another.
 13. **The register arc is canon.** `voice/register-arc.md` says how Clay feels about Lamar and about Sophie week by
     week; every entry follows it. Feeling follows the story date; facts still follow the knowledge curve.
+14. **Claim files by name, never a folder.** Two members can touch one part folder at once (a drafter on the new
+    episode, a fixer on a reopen). Claim the exact scene files and the one episode sheet you will write; when a
+    new episode's filenames do not exist yet, claim them by the names the shape rule gives them (rule 7), not the
+    folder. A folder claim blocks every reopen in that part.
