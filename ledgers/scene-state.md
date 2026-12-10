@@ -3603,6 +3603,198 @@ Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Ep 15 block. Paths a
 - **Willason Pinker, Mr. Fisher:** "Willason Pinker, in the slip. Mr. Fisher, under the window." (`p3/15:26-27`); the names said; left where they fell. **Mr. Votolato:** Kennedy's father, "his office" (`p3/16:88-92`), "to find her father" (`p3/16:166-167`); Oasii's "he" is not named. **Mrs. Votolato:** "My mom" (Kennedy; no name, no appearance, `p3/16:57`, `p3/16:71`). **Bishop:** not named by Oasii; Clay's own "Bishop's face" (`p3/17:249-253`). **Lamar Artare:** "You knew the bank, Lamar" (`p3/15:205-227`); "in the ground". **Simone Westgrey:** put back on the list (`p3/15:29-32`). **Whitney Taylor, Arcadia, Mrs. Smith, Mr. McWaters, Mr. Wittle, Sam Lovato:** the count (`p3/15:28-29`). **Fake Wittle, Ron Zanaty:** "in a bed across the lake" (`p3/15:36-37`). **Clay's mother:** the beeswax and the dining-room table (`p3/14:172-174`), her chair (`p3/15:288`), the front room ("my mother's front room", `p3/16:180`; `p3/17:184-185`), the door she painted (`p3/15:210-211`). **Clay's parents:** not named otherwise.
 - **Not on the page and not mentioned:** Hark ("the old man"), Andrew Copeland, Dev Lavoie, Audrey Stone, Mr. Panorama, Sam Lovato's family, the Board's other members.
 
+## Ep 19 — Thu Dec 19 (end of day; last scene 22-dec-19-valley-hill)
+
+Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Ep 15 block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/18` to `p3/22`: `18-dec-19-the-passage.md`, `19-dec-19-the-front-room.md`, `20-dec-19-kennedy.md`, `21-dec-19-out.md`, `22-dec-19-valley-hill.md`; `p3/18` here is Ep 19's cold open); Week 2 files are cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Line numbers are the current text after the #86 reopen (ruling 81), the #88 finale pass (ruling 97 (d), (f), (g)), the #119 read-through (ruling 96), #129 (ruling 100 (5)) and the freeze (ruling 102); one CANON? comment remains (`p3/18:126`); no ECHO marker remains. Each character as of their last scene that day, on-page only; nothing is projected into Dec 20 (the sheet's "to the slope tomorrow" is the page's own forward line, `p3/22:41`, `p3/22:163`, and is not state). On the page: Clay all day; Pete, Juztin, Tinanthony and Oasii through the cellar; Sophie, Rachel and Page Pinker from the front room; Bishop and Mr. Votolato in the front room until they die; Kennedy and Matt Smith (named at the boat, the stair and the dock); Roytoy, Billy Pond, Mr. Taylor, Graham Canova, Evan Stone; Willason Pinker and Mr. Fisher dead and carried; Illene, Laila and Eve Laswell at Valley Hill in the last scene. Twenty-two character blocks carry state (Clay, Pete, Sophie, Rachel, Page Pinker, Kennedy, Matt Smith, Bishop, Mr. Votolato, Oasii, Juztin, Tinanthony, Roytoy, Billy Pond, Mr. Taylor, Eve, Illene, Laila, Willason Pinker, Mr. Fisher, Graham Canova, Evan Stone); walk-ons are grouped; one "Mentioned only" block follows (twenty-four blocks in all). Recorded as shown, not as the spine plans. Huron, Ben Lee, Neko, Shin Fisher, Matt Aurthur, Kango and Kongo (as persons), Fake, Ron, Hark, Lamar are not on the page in person (Huron, Ben Lee, Neko, Shin and Matt Aurthur are not named at all; the twins are "the twins").
+
+### Clay Brun — as of Ep 19 / Scene 5 (on the floor of a hall in the Valley Hill house, back to a wall, Sophie's left hand in his right, "a foot of floor between us")
+
+- **Location:** "the floor of a stranger's hall" at the Valley Hill house (`p3/22:121-124`); earlier the same day: the Hill house at half past three; the wood and the creek; the lake; the Park's south canals and the quarry; the passage; the cellar, kitchen, hall and front room of his own house; the dock; the Fon Brun at the wheel (`p3/21:257-258`, "I turned the boat"); the Hill; a pantry door.
+- **Emotional state:** "shaken" by Bishop and says so (`p3/19:305-306`); "I wanted her off that step more than I wanted to be out of that room" (`p3/19:101-103`); "I was *listening*" (`p3/19:273-274`); "I wanted her hand" (`p3/19:330`); stops being afraid at the iron seam and "I am not proud of what replaced it" (`p3/18:246-247`); the Lamar belief and "I am done being sorry on this page" (`p3/18:200-208`); no anger tonight, "*tired* ... anger is a thing you can stand on and this was not" (`p3/22:101-103`); "I had her back" (`p3/21:265`); "I don't know what this is. I am writing it down anyway." (`p3/22:146`).
+- **Physical state:** No sleep: "I did not sleep ... I had stopped counting" (`p3/18:21-22`); five by Wed midnight (`p3/17:305`), so the page's sixth night is not counted. The ring on its chain under his shirt, warm in the passage ("always warm now", `p3/18:226-227`); Sophie's hand in his "cold still" (`p3/22:131`); father's boots ("the needles under my father's boots", `p3/18:94`); **no weapon**: refused again at the landing (`p3/18:145-153`); took Pete's knife handle first (`p3/21:15-21`) and still held it on the dock ("Pete's knife still in my hand", `p3/21:147-148`); on the floor under Pete's arm, plaster down on him (`p3/20:30-33`, `p3/20:174-175`); no injury is stated; he knelt, cut, held hands, "saw to Page's" hand (`p3/21:99`).
+- **Knowledge update:** see ledgers/knowledge.md, K-1219-00 to K-1219-81. New: Bishop's face and seven lines; "the two of you"; the parents line, unread; the passage's quarry end; Oasii's side and "Godrick" said by Juztin; Kennedy killed her father and Bishop (the aftermath and the dead); the girls back; "Not today". Not known: why the two of them; what the verdict or crime is; Melancholia; the ark; who he is; who killed his parents; that Lamar lives; who untied Oasii; who keeps the Hill house.
+- **Pending decision:** None stated on the page; "the dead are tomorrow. I will be on the slope." (`p3/22:163`; the page's own line, not a plan stated that night).
+- **Plans:** None beyond the slope line.
+- **Open with:** Sophie: "Is Page's hand broken." / "Then see to Page's hand."; "Clay. I heard him." / "I know."; her hand placed. Pete: "Down."; the knife. Kennedy: "Don't." / "I wasn't going to." / "I know. Don't anyway." Oasii: "You wanted to be caught." / "I wanted to be *brought*."; "Mister, if you were raised that way." Juztin: "He's a Godrick, Mr. Brun. Like your father was." Bishop: "Mr. Brun. Sit down." / "Bishop." Eve: not followed to the table. Page: "Rachel first."
+- **Notes:** Nose beat rendered: the passage's one smell (`p3/18:174-181`); his house through the iron seam (`p3/18:233-247`); Sophie's smell under his house's (`p3/21:55-61`); wax, polish, the right smoke (`p3/22:29-32`). Counts refused: "I did not count them" (`p3/18:41-44`, `p3/19:72`, `p3/21:115`, `p3/22:38`), yet "twenty men" is stated (Q234). The day's one cuss: `p3/18:200` ("You fucking knew every step on this water, Lamar", ruling 69). Scenes open "Joel."; close "Goodnight, brother. Hold the girls on the step." (`p3/18:278-279`), "... The next one is Kennedy's" (`p3/19:353`), "Goodnight. The house is next" (`p3/20:220`), "Goodnight, brother. One more" (`p3/21:269`), "Goodnight." (`p3/22:165`). Flags drawn: *his hands were not tied.* (boxed); *one smell.*; *prolonged the crime.*; *he cleared the stairs.* (boxed); *not today.*; *I'm the one who sits nearest.*. Vantage: "eleven months" (`p3/19:198`, `p3/20:73`); "I read the third day again tonight" (`p3/22:93`; November, K-1219-74).
+
+### Pete Mart — as of Ep 19 / Scene 4 (on the dock and in the second hull with Rachel; "nothing between them that was not his coat")
+
+- **Location:** In the second hull with Rachel, leaving Clay's water (`p3/21:233-234`); earlier the front-room floor and the dock; not seen at Valley Hill on the page (no line places him there).
+- **Emotional state:** "Pete goes first now" (`p3/18:131-132`); "I watched him not like it" (`p3/19:36-37`); "Clay, don't." from his knee (`p3/19:271`); nothing said of Rachel on the page except what Clay gives ("through me ... to where Pete was, and I am not giving you that", `p3/21:34-38`).
+- **Physical state:** On one knee in the hall door (`p3/19:118`); his whole arm across Clay's back from "Down" until the fight (`p3/20:30-33`); then "up and gone into it" (`p3/20:178-179`); no injury stated; the knife handed away; the gun in Kennedy's hands since Dec 17 (`p3/20:89-90`); his own weapon is not described ("Juztin had his out. Tinanthony. Pete ...", `p3/19:118`).
+- **Knowledge update:** On the page: the passage's other end is Clay's cellar (he went through first); "Too easy" is Tinanthony's.
+- **Pending decision:** None stated. **Plans:** None stated.
+- **Open with:** Clay: "Then you stay behind me, and when I say down you are down before I finish the word."; "Down."; the knife handle first. Oasii: "I believe the old man does. That's not the same and I know it isn't." Rachel: the boat. Kennedy: his gun (Dec 17).
+- **Notes:** "Down" as a word with an arm (`p3/18:156-158`, `p3/19:107`, `p3/20:30-33`). He told Clay "the old man" and Oasii apart (`p3/18:69-70`). He lifted the lantern "shuttered to nothing" (`p3/19:26`). FS-91; FS-102.
+
+### Sophie Laswell — as of Ep 19 / Scene 5 (on the floor of the Valley Hill hall beside Clay, her left hand in his right, coat unbuttoned)
+
+- **Location:** The Valley Hill house, "the floor of a stranger's hall" beside Clay, "a foot of floor between us", back to the same wall (`p3/22:115-124`); earlier the front-room bottom step; the dock; the Fon Brun's cabin doorway; Eve's end of the long table (`p3/22:26-27`).
+- **Emotional state:** "There you are" (`p3/19:97-99`); gave Bishop "nothing" and a long look (`p3/19:168-170`); "Is Page's hand broken." (`p3/21:76`); "Clay. I heard him ... Not today." (`p3/21:88-92`); the half-beat to the house (`p3/21:254-256`); put her hand in his and looked at the door, not at him (`p3/22:128-135`).
+- **Physical state:** Two days bound with dock line on the bottom step and around the post (`p3/21:55-57`, `p3/21:66-67`): wrists "raw, in a pattern I could read like courses on a dock", hands "cold the way the ring is cold" (`p3/21:66-68`); at night "her wrists wrapped in something clean that Laila had found, and her hair down" and "her coat *unbuttoned* ... for the first time since a mountain at six in the morning" (`p3/22:117-119`); the ring on its chain "under her coat" (`p3/22:132`; Q234); coat buttoned to the chin until then (`p3/19:89`, `p3/21:250`). Otherwise unhurt on the page.
+- **Knowledge update:** She "heard every word that man said about the two of us" (`p3/19:317-319`); she says nothing of it (19-D, ruling 81) beyond "Not today".
+- **Pending decision:** The silence: "when she did say it, it was not to answer him" (`p3/19:319-321`, Nov 2003 audience). **Plans:** None stated.
+- **Open with:** Clay: "I know." / "I know that too."; the long look; the air "did the thing" (`p3/19:323-330`; `p3/20:187-189`); her hand placed "where it goes". Eve: "Sophie went to her" (`p3/22:27`). Bishop: looked at her first. Page: "see to Page's hand".
+- **Notes:** Quirks: the checking ("checking again, and this time I had passed", `p3/21:97-98`); the half-beat; the long look; coat buttoned. She spoke three lines on the page all day. FS-26; FS-28; FS-88; K-1219-57, -58, -75.
+
+### Rachel Snyder — as of Ep 19 / Scene 4 (in the second hull with Pete, leaving the Brun dock)
+
+- **Location:** The second Pinker hull beside Pete (`p3/21:233-234`); earlier the bottom step, left end.
+- **Emotional state:** "Rachel Snyder cannot sit still with her hands tied in a house with twenty men in it" (`p3/19:83-85`); her head down during the fight (`p3/20:185`); "looked at her hands as though they were somebody else's and then she was up, off the step, *through* me the way she comes through a door" (`p3/21:33-36`).
+- **Physical state:** Bound two days; boots "two inches and back" (`p3/19:83`); no injury stated; her wrists are among "three pairs of raw wrists" (`p3/22:158`).
+- **Knowledge update:** None shown. **Pending decision:** None. **Plans:** None.
+- **Open with:** Pete: "nothing between them that was not his coat." Clay: freed first by Page's order. Page: "Rachel first."
+- **Notes:** Not seen at Valley Hill on the page. She says no line today. FS-64.
+
+### Page Pinker — as of Ep 19 / Scene 4 (in the first Pinker hull beside her brother, her good hand on his coat)
+
+- **Location:** The first hull, "in the bottom, beside her brother, with her good hand on his coat" (`p3/21:234-235`); earlier the middle of the bottom step; the boathouse slip's fourth corner.
+- **Emotional state:** "very straight ... her face doing what a Pinker's face does, which is weather" (`p3/19:86-88`); "Rachel first." (`p3/21:28`); "Where's Juztin." / "Willason." / "I know." (`p3/21:44-46`); "She did not run. She has never run in my sight." (`p3/21:46`).
+- **Physical state:** **Right hand** "wrapped in a dish towel of my mother's" (`p3/19:86-87`), "gone a color I am not describing under the towel" (`p3/21:40-41`); "I think so" broken (`p3/21:76-77`); Clay "went and saw to Page's" (`p3/21:99`); left held out behind her for the knife; did not rub her wrists; two days bound; she carried Willason's fourth corner "with her good hand" (`p3/21:138`).
+- **Knowledge update:** Willason is dead ("I know", Juztin's; she says his name once, `p3/21:45`; FS-105). **Pending decision:** None. **Plans:** None.
+- **Open with:** Juztin: "Where's Juztin." Billy Pond: in the door behind Juztin; "I am not giving you that one either." Clay: "see to Page's hand."
+- **Notes:** Not seen at Valley Hill on the page. FS-105; Q222 item 3.
+
+### Kennedy Votolato — as of Ep 19 / Scene 5 (on the third step of a back stair off the Valley Hill pantry, knees up, hands between them, back to the wall; Matt's head against her boot)
+
+- **Location:** "a back stair, narrow, that went up from a pantry to nowhere I had been, and she was sitting on the third step of it" (`p3/22:59-62`); earlier the dock (Evan's boat, the bow); the third step of the stairs in Clay's front hall; the Snyder bank, the 1908 rail, Clay's bedroom and landing (`p3/20:21-28`).
+- **Emotional state:** "her face doing nothing ... the furniture face" (`p3/20:138-140`); nothing said to her father; nothing said at all after "Kennedy." until "Don't." (`p3/20:119-126`, `p3/22:80`); "the only thing she said to me that night, flat, in the voice from the kitchen window" (`p3/22:76-78`).
+- **Physical state:** Fifteen, "in Rachel's sweater still", hair "out of her mouth" in the hall (`p3/20:91`); her hand to her hair "stopped halfway, and came down" three times (boat, `p3/18:142-143`; after, `p3/20:208-210`; stair, `p3/22:73`). **The weapon**: Pete's, in both hands on the stairs (`p3/20:89-90`); "gone out of her hands at last, I did not see where" on the dock (`p3/21:236-237`); not shown at Valley Hill. No injury stated.
+- **Knowledge update:** She killed her father and Bishop (acts shown; K-1219-51, -52). **Pending decision:** None. **Plans:** None.
+- **Open with:** Clay: "Don't." / "I wasn't going to." / "I know. Don't anyway." Matt: his hand flat on her back; his head against her boot. Mr. Votolato: "Kennedy." (`p3/20:108`). Bishop: not surprised.
+- **Notes:** "Okay" is the word she did not say today ("She had said it on Tuesday", `p3/20:121-123`). FS-06; FS-102; FS-110; Q19.3 (a); ruling 97 (g).
+
+### Matt Smith — as of Ep 19 / Scene 5 (on the pantry floor at the foot of Kennedy's back stair, his bald head against her boot)
+
+- **Location:** "sitting on the floor of the pantry below her with his back against the bottom post and his bald head against her boot, not looking at her, looking at the door" (`p3/22:62-65`); earlier Evan's boat; one step behind Kennedy on the hall stairs.
+- **Emotional state:** "his hand *not* on her" while she came down (`p3/20:93-94`); "did not touch her now, because there is a kind of standing a person does that you do not walk into" (`p3/20:202-204`); did not look up when Clay left (`p3/22:86-87`).
+- **Physical state:** "his bald head bare and no coat and the cold off the balcony coming down over him and him not shivering" (`p3/20:91-93`; `p3/21:238-239`); no injury stated.
+- **Knowledge update:** None shown. **Pending decision:** None. **Plans:** None.
+- **Open with:** Kennedy: "Matt put his hand on her back. Flat." (`p3/20:211-213`); "she let him". Clay: did not look up.
+- **Notes:** Quirks: the flat hand, the bare head, not shivering; learning "how near to be" (Ep 18 `p3/16:29-32`). FS-102.
+
+### Bishop — as of Ep 19 / Scene 3 (dead, by implication, in Clay's mother's chair in the front room; left where he fell)
+
+- **Location:** Clay's mother's chair in the front room of the Brun house, "the other one in the chair" (`p3/20:196`); "Two dead in my mother's front room whom I did not ask about and will not" (`p3/22:41-42`); the body is not seen after the fight (Clay does not look at "the chair", `p3/21:23-24`).
+- **Emotional state:** Calm; "not surprised" (`p3/20:154`); smiled "a little, at nothing" (`p3/19:347`); "No matter."
+- **Physical state:** "A man of sixty, or a good fifty, in a dark suit without a coat over it ... Grey. Not tall" (`p3/19:150-153`); hands on his knees (`p3/19:157`, `p3/19:283`); his death is never written (ruling 81: implied); Kennedy's "Once." and "Two." carry it.
+- **Knowledge update:** On the page: he expected Clay by the cellar (Oasii told him) and "so few"; he looked at Sophie first. **Pending decision:** None (dead). **Plans:** None.
+- **Open with:** Clay: "Mr. Brun. Sit down." / "Bishop."; the seven lines. Oasii: "you told me they would come by the cellar." Sophie: looked first. Kennedy: looked at her, did not lift a hand.
+- **Notes:** CANON? on his appearance accepted (ruling 97 (g)) and stripped; the face is the page's. Not named as the killer of Clay's parents (ruling 76). FS-76; FS-79; FS-109.
+
+### Mr. Votolato — as of Ep 19 / Scene 3 (dead at the foot of Clay's stairs, hat on the floor, hand open)
+
+- **Location:** "on my mother's floor at the foot of my stairs with his face toward the cove" (`p3/20:136-137`); "a dead man at the foot of them" (`p3/21:69`); "Two dead in my mother's front room" (`p3/22:41-42`).
+- **Emotional state:** "hat off ... his hand up, flat, palm out, *holding them off*" (`p3/20:53-56`); "He said her name ... in the voice you use at a kitchen door when the child has come in late" (`p3/20:112-114`).
+- **Physical state:** Hat off, "the letters on his chest" (`p3/20:53-54`); hat "on the floor already, and it moved, when he did" (`p3/20:135-136`); the hand "came down off the air ... and it was *open*" (`p3/20:114-117`); killed by one shot (shown as "Once.").
+- **Knowledge update:** None shown. **Pending decision:** None (dead). **Plans:** None.
+- **Open with:** Kennedy: "Kennedy." (his only word on the page). The girls: kept the men off them two days (Clay's inference, `p3/20:57-59`). Clay: stepped "over a hat" (`p3/21:24`).
+- **Notes:** The flat hand "the way he had held the boats off on Tuesday" (`p3/20:55-56`; Ep 17 `p3/12:221-225`). FS-06; FS-87.
+
+### Oasii — as of Ep 19 / Scene 4 (in the Pinker hull with Juztin, leaving Clay's dock; his boot space made by Juztin)
+
+- **Location:** The Pinker hull with Juztin (`p3/21:243-244`); earlier the dock beside Clay; the front room (the dining-room door, then the stairs); not on the page at Valley Hill (no line places him there).
+- **Emotional state:** "Not unkind" at the iron (`p3/18:263-265`); "the chair face" (`p3/21:172-173`); "I wanted to be *brought* ... this morning I got up" (`p3/21:187-190`); looked at the water when Juztin said "Godrick" (`p3/21:223`).
+- **Physical state:** A man "of fifty moving like a man of thirty" (`p3/20:64`); hands untied "by the morning" (`p3/18:56-59`); good dark coat, collar turned down; "the cut side of his mouth healed to a line" (`p3/21:173-174`); the weapon taken off the stair man "held loose in one hand and pointed at the ground" (`p3/21:157-158`).
+- **Knowledge update:** On the page: told Bishop "the cellar", not "the balcony" and not "the girl with the gun" (`p3/21:172-175`). **Pending decision:** None stated. **Plans:** Not stated.
+- **Open with:** Clay: "You walked across my mother's room to stand beside him." / "I did." Bishop: "you told me they would come by the cellar." / "I did." Juztin: "He's a Godrick, Mr. Brun. Like your father was." Pete: "I believe the old man does."
+- **Notes:** "Mr. Brun"; "son"; "*Mister*, if you were raised that way." (`p3/21:225`). Hands: did not touch the iron door (`p3/18:134-136`). FS-83; FS-84; FS-109; K-1219-64 to -66.
+
+### Juztin Pinker — as of Ep 19 / Scene 4 (on the boards of the first Pinker hull beside Willason on a coat, coat open, face to the mouth of the water)
+
+- **Location:** "sat on the boards beside him with his coat open and his face to the mouth of the water" (`p3/21:139-140`); "from the bottom of a boat with his dead brother beside him on a coat, looking up at me on the dock" (`p3/21:201-203`); not on the page at Valley Hill.
+- **Emotional state:** Looked at Oasii "for a long time and then looked at the open lake" (`p3/18:58-60`); "Here" (`p3/21:44`); "I know" (`p3/21:45`); chin "a quarter inch" (`p3/21:48-49`); did not look at Oasii on the boat but "moved his boot an inch so the man could sit" (`p3/21:243-244`).
+- **Physical state:** Coat open, "the shapes out of them" (`p3/18:132-134`); weapon out in the hall (`p3/19:118`); "went through [the cellar] without looking down" (`p3/19:22-23`); carried Willason; no injury stated.
+- **Knowledge update:** On the page: named Oasii a Godrick (source not given). **Pending decision:** None. **Plans:** None.
+- **Open with:** Page: "Where's Juztin." Oasii: the boot; "He's a Godrick". Clay: "Mr. Brun."
+- **Notes:** "had hit the water with his brother's name two days before" (`p3/18:58-59`). FS-97; FS-105.
+
+### Tinanthony Pinker — as of Ep 19 / Scene 2 (in the hall door of the front room, weapon out; later at the fight)
+
+- **Location:** In the hall door with Juztin and Pete (`p3/19:114-118`); in the cellar party (`p3/18:132-133`); not placed after the fight on the page.
+- **Emotional state:** "Too easy." (`p3/19:39`).
+- **Physical state:** "coat open and the shapes out of them" (`p3/18:133-134`); weapon "out" (`p3/19:118`); no injury stated.
+- **Knowledge update / Pending decision / Plans:** None on the page.
+- **Open with:** Pete: "Too easy" was said "with his head turned" in the kitchen door.
+- **Notes:** "The first thing I had ever heard Tinanthony Pinker say. He was right." (`p3/19:39-40`). Three Pinkers on the page (ruling 26: Willason is the dead brother).
+
+### Roytoy Pinker — as of Ep 19 / Scene 1 (in the second boat with Kennedy, Matt and Mr. Taylor's shotgun; not seen after)
+
+- **Location:** "in the second boat with Matt and Roytoy and Mr. Taylor's shotgun" (`p3/18:139-141`); named in Kennedy's party (`p3/20:22`); not placed after.
+- **Emotional state / Physical state / Knowledge update / Pending decision / Plans:** None on the page. Not placed at the dock or the Hill.
+- **Open with:** Kennedy and Matt: the boat.
+- **Notes:** The brother who guarded Oasii's pantry door in Ep 18 (`p3/17:296-297`) is in Kennedy's boat by morning; who untied Oasii: not on the page (Q234). The page says "His brothers carried him out" (`p3/21:133-134`); which brothers is not itemized.
+
+### Billy Pond — as of Ep 19 / Scene 4 (in the cove door behind Juztin)
+
+- **Location:** "Billy Pond was in the door behind him and had been since the room went" (`p3/21:47-48`); in Kennedy's party (`p3/20:22`).
+- **Emotional state:** Not given ("I am not giving you that one either. It is theirs.", `p3/21:48-49`). **Physical state:** No injury stated.
+- **Knowledge update / Pending decision / Plans:** None. **Open with:** Page ("the three of them", Juztin's chin).
+- **Notes:** Not placed at the boats or the Hill on the page. FS-105.
+
+### Mr. Taylor — as of Ep 19 / Scene 4 (at the wheel of the Board's launch with Mr. Fisher's body, his hand on the coat as he passes)
+
+- **Location:** "off the balcony last of the grown men, to the wheel of the Board's launch" (`p3/21:239-241`); earlier the Snyder bank and the landing ("Mr. Taylor's gun from the landing", `p3/20:174`); the balcony "in my father's chair, with the shotgun across his knees" (`p3/21:120-122`).
+- **Emotional state:** "put his hand on the coat once, going by, the way you put your hand on a child's head" (`p3/21:241-242`); "which was right, and which nobody had to decide" (`p3/21:144-145`).
+- **Physical state:** The shotgun across his knees; the plaster coming down from the landing; no injury stated; not placed at Valley Hill on the page.
+- **Knowledge update / Pending decision / Plans:** None. **Open with:** Mr. Fisher's body (Dec 18 names, Ep 18 `p3/15:252-257`).
+- **Notes:** Did not speak on the page today.
+
+### Eve Laswell — as of Ep 19 / Scene 5 (at the end of the long table in the Valley Hill house, glasses on)
+
+- **Location:** "at the end of the long table, where she had been, with her glasses on" (`p3/22:26-27`); not on the porch at four (`p3/18:26-28`).
+- **Emotional state:** Not given. **Physical state:** Glasses on; no injury stated.
+- **Knowledge update:** On the page: none. **Pending decision / Plans:** None.
+- **Open with:** Sophie: "Sophie went to her, and I did not follow." (`p3/22:27`). Clay: not asked about the porch.
+- **Notes:** Eve says no line. FS-30; FS-100; FS-106.
+
+### Illene — as of Ep 19 / Scene 5 (ahead of the party on the way up to the house)
+
+- **Location:** "Illene and Laila ahead of us" up through the bare wood "in the last of the light" (`p3/22:19-21`); the lantern before dawn (`p3/18:28`, "the Hill girls' lantern").
+- **Emotional state / Physical state:** "did not ask one question" (`p3/22:23`). **Knowledge update / Pending decision / Plans:** None.
+- **Notes:** One block with Laila for the page; "two Valley girls who had walked thirteen strangers into the trees on Wednesday and walked a small army back" (`p3/22:20-22`). CANON? `p3/14:72` accepted (Q224).
+
+### Laila — as of Ep 19 / Scene 5 (host; found the clean wrappings for Sophie's wrists)
+
+- **Location:** The Valley Hill house; "something clean that Laila had found" (`p3/22:118-119`). **Emotional state:** Not given.
+- **Physical state:** No injury stated. **Knowledge update / Pending decision / Plans:** None.
+- **Notes:** FS-106.
+
+### Willason Pinker — as of Ep 19 / Scene 4 (dead, in the bottom of a Pinker hull on a coat; Juztin beside him)
+
+- **Location:** Carried "out of the slip where they had laid him on Tuesday" by his brothers, Page at the fourth corner, down the dock "the way the long coats carried Arcadia out of a boathouse on the seventh", "put him in the bottom of a Pinker hull on a coat" (`p3/21:132-139`); "Two dead on a coat and a door, going somewhere I was not told" (`p3/22:39-40`).
+- **Emotional state / Plans:** Dead. **Physical state:** Laid in the slip Tuesday, "two days on a boathouse floor in December while the men who had killed him slept over his head" (`p3/21:133-136`).
+- **Notes:** "the Board will stand on a slope for tomorrow" (`p3/22:40-41`; forward, not state). FS-97; FS-105.
+
+### Mr. Fisher — as of Ep 19 / Scene 4 (dead, on a door with a coat over it in the Board's launch)
+
+- **Location:** Brought "out of my dining room on a door ... with a coat over it, and the Board's launch take it, with Mr. Taylor at the wheel" (`p3/21:142-145`).
+- **Physical state:** Dead since Dec 17 in the dining room "under the window" (Ep 18 `p3/15:26-27`).
+- **Notes:** Canova and two Bridgewater boys carried the door. The Board's president (Ep 12); FS-69.
+
+### Graham Canova — as of Ep 19 / Scene 4 (on the Brun dock, having carried Mr. Fisher's door with two Bridgewater boys)
+
+- **Location:** "Graham Canova and two Bridgewater boys brought Mr. Fisher out of my dining room on a door" (`p3/21:142-143`); Bridgewater's two boats at the creek mouth (`p3/18:45`); "Bridgewater in one door" (`p3/20:177`).
+- **Emotional state / Physical state:** None given; no injury stated. **Knowledge update / Pending decision / Plans:** None.
+- **Notes:** No line.
+
+### Evan Stone — as of Ep 19 / Scene 4 (in his walk boat with Kennedy and Matt aboard, leaving the Brun water)
+
+- **Location:** "Evan's boat, the one that could be anybody's" (`p3/21:235-236`); the walk boat behind the Pinkers at the creek mouth (`p3/18:44-45`).
+- **Emotional state / Physical state:** None given; no injury stated. **Knowledge update / Pending decision / Plans:** None.
+- **Notes:** No line.
+
+### Walk-ons — as of Ep 19
+
+- **Location / notes:** **The ETA's men**, "about twenty" ("twenty men", `p3/19:115`, `p3/19:325`, `p3/20:148-149`; "I did not count them", `p3/19:72`), in dark coats with the letters (`p3/19:72`), against the back wall, the dining-room door and the hall door; they move when Bishop lifts his hand; "dark coats on my gravel and on my granite and one in my canal, face down" (`p3/21:111-115`); "A room of twenty men whose two reasons for standing in it were on the floor, and it did not last" (`p3/20:178-180`). **The man at the foot of the stairs** whom Oasii put down and disarmed (`p3/20:63-68`). **The Pinkers' hulls** at the creek mouth and the bank ("the Pinkers had the bank", `p3/21:111`). **Forty boys** down the wood (`p3/18:28-29`); **Dash's six Park boats with nineteen boys** (`p3/18:45-46`); **Bridgewater's two boats**, **the Walk**, **the Park** (`p3/20:23-24`); **the twins** ("the twins' lantern shuttered to a slit", `p3/18:94-95`; "the twins' wrench", `p3/20:178`); **the Hill** in the kitchen door (`p3/20:177`). **The Board's launch**, **the Fon Brun** and the boats at the dock (`p3/21:119-121`, `p3/21:248-250`). **A heron** in the Snyder shallows (`p3/21:123-126`).
+- **Not placed:** the ETA's dead (not counted); where the Pinker hulls go; Dash's six after the creek mouth; the weapon Oasii took (put down or kept: not said after the dock); Kennedy's gun.
+
+### Mentioned only: Hark, Lamar Artare, Simone Westgrey, Arcadia Snyder, Fake Wittle, Ron Zanaty, Clay's father, Clay's mother, Joel
+
+- **Hark ("the old man"):** Pete: "I believe the old man does" (`p3/18:69-70`); Bishop: "Your old man has been spitting for five thousand years" (`p3/19:258-259`); Oasii: "the one who sits nearest ... the old man" (Clay's gloss, `p3/21:192-194`). Not named. **Lamar Artare:** the quarter-mile address; "You knew the Snyder bank ... I believe they came up the bank because you told them you could. I have no paper." (`p3/18:200-205`); "where Lamar had turned her head a quarter turn" (`p3/20:27-28`); the boy's "thought he was recording a girl who was good at stairs" (`p3/18:197-198`). Alive canon-side; never on the page. **Simone Westgrey:** "hold that *yes* beside Simone's" (`p3/18:157-158`). **Arcadia Snyder:** carried "out of a boathouse on the seventh" (`p3/21:136-138`). **Fake, Ron:** "two across the water in beds, Fake with a hole in him from the tenth and Ron with a hole in him from the eleventh" (`p3/22:48-51`). **Clay's father:** "a drain, Clay" (`p3/18:116-118`); "keeping a hinge" (`p3/18:219-220`); "Godrick ... That is what my father was." (`p3/21:217-219`); his boots. **Clay's mother:** the chairs, the preserves, the dish towel, "*peach, August*". **Joel:** the audience, addressed in every scene.
+- **Not on the page and not mentioned:** Huron, Ben Lee, Neko, Shin Fisher, Matt Aurthur, Mr. Bruce, Mrs. Votolato, Andrew Copeland, Dev Lavoie, Mr. Panorama, the Board's other members, the Hill's keeper.
+
 ---
 
 ## Drift warnings
