@@ -1,7 +1,7 @@
 # Book 2, chapter 6 — *The Ring* — continuity sheet
 
 Drafted 2026-12-10 by entropy-drafter (crew voice-pass-and-entropy, item #56). File `manuscript/book-2-entropy/06-the-ring.md`.
-Prose words: 4098 (headers and HTML comments stripped, the lead's ch 1 method; 4370 with them). CANON? flags: 1.
+Prose words: 4066 (headers and HTML comments stripped, the lead's ch 1 method; 4338 with them). CANON? flags: 1.
 Joel references: 0. Benchmark: ch 1 as revised. Rulings applied: 11 ("three years"), 26 (times as felt: "three minutes and some",
 "the longest short thing I have timed on this water"), 29 (nothing of lineage or the alternate self), 30, 34, 35 ("the people I wrote
 for", "handing up a canal on Monday morning"; no handler named), 42 (the wardrobe empty: "one thing in it, for seven weeks, in the
@@ -104,7 +104,7 @@ the plan, "I did not know what it was for" → autumn 2002: the room, what she w
   "the first of December").
 
 ## Checks
-- `grep -v '^#' FILE | grep -v '^<!--' | wc -w` → 4098 (floor 4000).
+- `grep -v '^#' FILE | grep -v '^<!--' | wc -w` → 4066 (floor 4000).
 - `grep -c "CANON?" FILE` → 1.
 - Every Book 1 line in the table re-read at current HEAD (the voice pass has moved lines; the cites are to the current files).
 - p2/08 facts kept in order: landing → door lines → room inventory → lamp → sheets/blinds → he goes → he returns → clasp → "There." →
@@ -137,3 +137,14 @@ the plan, "I did not know what it was for" → autumn 2002: the room, what she w
    "squared the sheets", ch 6 now says "put the bed straight"); Ch:115 ("the lake coming grey through the blinds she had left up, and her
    face in my neck, and under her face the ring", p2/08:163-166). Ruling 61 six-gram check rerun: 4098 words, hits unchanged in kind (the
    quoted door lines, her Dec 1 line, the letter sentence; the lead confirmed the letter sentence verbatim stays).
+
+## Ruling 72 courtesy pass (the lead's five-gram normalised check, 2026-12-10, under the ch 6 claim)
+Before: 80 hits (41 p2/08 + 6 p1/04 + 5 p1/12 + 28 p2/17). After: 34, every one a quoted line of her own or Clay's spoken line to her: "It has
+my name on it" (p2/08, p1/12), "I want to sleep in the room they made me. One night. Before" (p2/08), "No sir" (p1/12), the letter sentence
+given verbatim (p2/17, with "in the room they made" and "wrong to tell you to wait"), and "your mother took it off" (the letter). Reworded in
+this pass: "came up the last stair", "did not turn my head", "hands behind your neck in the dark", "hands in my lap" (both), "You moved it
+back", "put my hand out, and you came to me" (now "I reached for you, and you came"), "stood in front of me", "watched you do it" (both), the
+east-room window and writing-table sentences, "nothing of mine in it", "with every breath you took", "with it in your hand", "your hand in
+mine", "stopped at the dresser", "I have thought about that more than", "going to tell you why", "never once in three years", "not for ... not
+for", "could not do the clasp" (narration only), "in front of a woman", "in front of a card", "the room they made me" in narration (dialogue
+kept), "in the room with my name on it". Prose words after: 4066.
