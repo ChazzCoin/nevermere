@@ -96,3 +96,7 @@ Survivors: "the girl who walks in her sleep" and "right about more than you knew
 - "Thirty-five hours and some minutes" (4:45 a.m. Dec 11 to about 4 p.m. Dec 13 is fifty-nine hours; the room is from the door closing on the Wednesday morning, after the boat, to the door opening "the Friday morning", before three): if the lead reads the count as the whole absence, change to "fifty-some hours". As written it is the room only.
 - "the water's far side from your house" for Whitney's place: English Rock is across the lake from the Park (world.md); if the lead prefers no place at all, cut to "In the afternoon."
 - Her boat "never seen again": Book 1 never finds it; if the lead wants it found or returned (Andrew's people), the sentence is one clause.
+
+## Amended with ch 13 (2026-12-10)
+
+- 12:137 'did not open it again until your floor' → 'until the path' (13-A a: the dose goes in on the pine path, before the door; ch 12's one timed minute on the path is that minute).
