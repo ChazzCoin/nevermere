@@ -81,7 +81,7 @@ behind her in the dark there were two mugs filled on the counter
 and the Fon Brun's key was not on its nail.
 
 My father's chart was. She had not taken it down. On Tuesday she
-had put her finger on it four times; on Monday she had the whole
+had put her finger on it seven times; on Monday she had the whole
 lake in her head and did not need the paper, and I noticed that,
 going past it in the dark, and thought it was a thing to be proud
 of her for.
@@ -129,7 +129,7 @@ still be in Nevermere, was ours, and black, and silent, with the
 stars going out one at a time ahead of us where the sky was
 starting.
 
-<!-- ECHO: Ep 5-7 — whether the Pinkerton train has arrived by Dec 9 and whether Clay has seen Pinkertons on the water; Ep 4 leaves the train as a rumour (13-dec-04-the-ordinary-day.md), and this line keeps it there. -->
+<!-- ECHO: Ep 5-7 — whether the Pinkerton train has arrived by Dec 9; Ep 4 leaves it a rumour (13-dec-04-the-ordinary-day.md) and Ep 5-7 do not land it. Sophie's prediction (Ep 5) requires it by Dec 12; the arrival is placed on the page in Ep 12 (lead, #37 reopen). This line keeps it a rumour on Dec 9. -->
 
 That was mood. Back down to the fact. Nobody was on the water. We ran the whole lake in the dark and saw
 no one.
@@ -148,8 +148,8 @@ pines give out and the cypress start, standing in the water with
 their knees up, and the houses are fewer and lower and sit back
 from the shore on stilts as if they do not entirely trust it.
 Nobody from the Park goes to Tuxedo unless they are going to the
-drive-in or going to the train, and there has not been a train in
-anybody's lifetime.
+drive-in or going to the train, and there had not been a train in
+anybody's lifetime until, if the Zirconia boy was right, that week.
 
 (Flag: *the only suburb the track reaches is the one nobody goes
 to.* I am not doing anything with that this morning. I have a day
@@ -205,11 +205,17 @@ shore toward us, so that the light came across the water as a
 line, and everything behind the line was already day and everything
 in front of it was still night, and the line came on, and came on,
 and reached the dock, and reached her feet, and I watched it climb
-her like it was reading her.
+her like it was reading her, and I had the next sentence, Joel. I had
+it on Tuesday at the dam and on the first night of the month with her
+back against me, and I would have given it to you then without
+stopping for breath, the one about what the light found when it got
+to her face, and I started it here, on this page, twice, and it did
+not come. It stopped where the line of light stopped. I am leaving
+the stop in.
 
-That is enough. That is not the morning; that is what the morning
-did to me. Let me put it down plainer. The sun came up and she had
-her feet over the water and she was looking at it.
+Let me put it down plainer, since plainer is what I have. The sun
+came up and she had her feet over the water and she was looking at
+it.
 
 She was looking at *all* of it. That is the plain version. Not the
 sunrise. The lake. Her eyes went from the far shore to the Park's
