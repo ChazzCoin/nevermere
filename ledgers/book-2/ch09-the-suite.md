@@ -148,3 +148,33 @@ manuscript/part-2-death-of-the-first-crusade/03-dec-08-the-dock.md 0
 - Ch 11 inherits: the second move of the lamp; the leaving before a quarter to five on Dec 11 (p2/15:296-299, the Board's man).
 - Ch 12 inherits: what the thing does and for how long; the two days; the names Hark gives.
 - Ch 15 inherits: the older face Hark's brought back; the man who would carry her out.
+
+## Reopen #74 (story-editor-2's four, lead ruling 93; 2026-12-10)
+
+- (1) 09:15 the hem: "I had seen your mother take that hem up" → "I knew whose hand had taken that hem up, and in what year" (p1/25:178-179 dates the sleeves to 1989; she came summer 1999).
+- (2) 09:53 order reversal: now "given an order that morning and killed a boy before noon and had danced under the one and over the other all night" (ch 8:55, ruling 48).
+- (3) Section D: 09:21 "You have your own sentence for that" cut; she keeps only her own sentence. 09:29 "You have said you cannot find it... nothing you can show" → her observation of his face on the stair going looking for the between and not finding it. 09:7 "wondered what the other side of it held" → "what you had of me that evening was the back of my neck". 09:37 "have wondered since how I was ahead of you" → "I was in your house before you, and I owe you the how". 09:45 "you moved it back two nights later and wondered" → "a moved lamp is a thing you notice in that house, and I had rather you had the reason from me".
+- (4) 09:45 vs ch 2:67, ruling 93: "In three years I had written at that table every week, reports, in a hand that was mine and words that were not, and not a word of my own." The lamp reason stands.
+- Notes ruled: 09:119 "level with my own eye" → "at the height of the sign on the door" (p2/17:82, p1/12:18-19). 09:9 "the far side of the lake" → "Flat Rock" (world.md:158-160, the Red Bricks join Flat Rock to the Park). 09:37 shoes on through the snow of Dec 7 night, the cold remembered (p2/01:62-66: the thaw comes the morning of Dec 8); the 9-A CANON? comment updated to "shoes on, through the snow"; 09:129 puts the shoes on at the back door. 09:69 "the rain he had come through" → "the wet of the thaw coming in"; the 09:73 comment reworded to match.
+- Not changed: 09:15 "I went down barefoot with my shoes hooked on two fingers" (inside the house to the dock, a quarter to five; not flagged).
+- Prose words after: 4,678 (was 4,599). CANON? 8 strings (7 flags + header), unchanged.
+- Ruling 72 rerun (72a), ch 9 against every file the sheet cites, p1/28 and p2/01 included:
+
+```
+manuscript/part-1-whos-the-girl/25-dec-07-the-morning.md 0
+manuscript/part-1-whos-the-girl/26-dec-07-the-entrance.md 0
+manuscript/part-1-whos-the-girl/28-dec-07-dancing-in-the-dark.md 0
+manuscript/part-2-death-of-the-first-crusade/01-dec-08-south-cove.md 0
+manuscript/part-2-death-of-the-first-crusade/03-dec-08-the-dock.md 0
+manuscript/part-2-death-of-the-first-crusade/04-dec-08-the-room.md 0
+manuscript/part-2-death-of-the-first-crusade/08-dec-09-the-artare-suite.md 0
+manuscript/part-2-death-of-the-first-crusade/13-dec-11-english-lane.md 4
+   X did not say X
+   be all right about it
+   bed to be all right
+   to be all right about
+manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 3
+   right about more than X
+   safest place on this water
+   wrong about one thing X
+```
