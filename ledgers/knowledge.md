@@ -331,6 +331,186 @@ sees now and did not see on the day.
   I have not written the name on it", "I am not drawing the line"
   (`12:146-171`; `12:109-113`).
 
+**Wed Dec 4 (Ep 4)**
+
+Paths for this block are `manuscript/part-1-whos-the-girl/` (`13`-`16`).
+Clay is on the page all day; Lamar is on it only in the morning kitchen
+(`13`). "Nov 2003" marks what Clay says he sees now and did not see on the
+day. Nothing on the page names ETA, Hark, the ring as a key, or
+Melancholia.
+
+- **K-1204-00** (prior state shown on the page). Clay: Tuesday is "the floor
+  I was standing on" (`13:94-98`; K-1203-13, -14). The Machine meets at
+  seven tonight (`12:170`; `13:37`). Park Walk is due Thursday and Mrs.
+  Taylor wants it first (K-1202-01; `13:76-77`). The Board's list has
+  Lamar last; he shelved it (K-1202-03). He knows the name Van Buuren as
+  "a thing I built" and has "mentioned it twice" without telling the
+  notebook how (`15:170-179`; K-1202-00). Graham's "Or it's always been
+  here" is on the table (K-1202-12). Arcadia is first on his Monday list
+  (`14:171-172`; K-1202-03). Mrs. Zanaty is on the Board's list for
+  asking questions (`14:200`; K-1202-03). Lamar told him on Sunday to wait
+  until he is ready (`15:327`; `04:121-137`; K-1201-05). The vault door
+  exists and is not connected to anything (K-1202-13). The train has not
+  arrived (K-1201-02). He has not yet given the audience Whitney Taylor
+  (`13:137-139`). He has been coming to the Captive Mind since he was
+  fourteen and sat as President "since I had taken the President's chair"
+  (`15:25-33`).
+- **K-1204-01** Brun kitchen, from Lamar. Present: Clay, Lamar. She is up
+  first, doing eggs in his shirt; "You have the Machine at seven. Eat
+  something before Five Points"; she knows his Wednesday better than he
+  does ("the boat with the blue stripe": he "bought half a boat" on Matt
+  Aurthur's talking). The chart is back on its nail, hung the night before
+  unasked (`13:20-61`). Dec-2002 Clay: "I thought that was luck." Nov 2003:
+  "we were *already*", "on the far side of it, at seventeen" (`13:51-63`).
+- **K-1204-02** The door, from Lamar. Present: Clay, Lamar. "I'll be late
+  tonight"; Park Walk "is due tomorrow" and Mrs. Taylor will want it before
+  the Board; "Go sneak your children out in the boat"; she knows he has
+  taken the boat out after every Wednesday meeting since he was fifteen
+  (`13:71-86`). She goes down the bank one step at a time, "the way she
+  comes up and not the way she goes down": Dec-2002 Clay "thought was the
+  cold"; Nov 2003 "have thought about since" and flags it (`13:88-92`).
+- **K-1204-03** LPHS, observed. The same fourteen men at the same seven
+  doors (K-1202-04); the hall's word is now *train*; a Zirconia boy swears
+  he heard it "up in the cut above Tuxedo" in the night and that his
+  father went out on the porch to listen; Clay does not believe him and
+  writes it down; unverified (`13:107-116`). Nobody mentions Monday in
+  chemistry (`13:118-119`).
+- **K-1204-04** LPHS halls, observed. Lamar twice at a distance, on the
+  stairs with two Junior Board girls and a roll of paper under her arm, and
+  alone at the end of the long hall by the trophy cases, "looking at
+  something in a case I could not see". She does not see him; he does not
+  go to her. Dec-2002 Clay: "A girl looks in a trophy case." Nov 2003:
+  "I am going to go and look" (`13:121-131`).
+- **K-1204-05** The wall at three, observed. Present: Clay, Pete, Matt,
+  Fake, Ron, Whitney. Nobody says *curfew*, *five* or *Board*; Page Pinker
+  is not on the gate; Clay does not know what to do with it (`13:133-150`).
+  Whitney sings under her breath; Ron listens (`13:137-142`).
+- **K-1204-06** Five Points, observed. A quarter to six, no queue on the main
+  cut; the decks have their chairs stacked, half the windows dark, stick
+  boats racked. "Three days of curfew, and the only city on the lake had put
+  its chairs up." "Fear is a thing you can see" (`14:40-65`). First time he
+  has seen the fear rather than heard it (`14:9-12`).
+- **K-1204-07** The back room, from Rachel. Present: Clay, Pete, Rachel,
+  Matt, Fake, Ron, Whitney, Doyle. Pete counts three days without a death
+  ("Nobody's dead since Sunday"); Rachel: "My brother's been out every
+  night this week. ... He comes in at four. He won't say where. He won't say
+  to *me*." Everyone hears and says nothing. Clay files it under Arcadia
+  beside Vance's claim (K-1202-03) (`14:148-176`).
+- **K-1204-08** The back room, from Whitney and Ron. Whitney's mother, who
+  "never wanted" her home by dark, met her at the dock "last night" with a
+  light, in her coat over her nightgown, standing there since the sun went
+  down; "She didn't say what she was scared of." Ron, from the corner:
+  "Mine too" (`14:180-201`). Mrs. Zanaty is the one named on the Board's list
+  (K-1202-03).
+- **K-1204-09** The back room, from Clay and Rachel. Present: as above.
+  Clay's first statement of the position: "Nobody our age has been touched
+  ... every name is a grown man or a grown woman ... somebody with a
+  *chair*"; the mothers' lights "are not for you" (`14:205-214`). Rachel:
+  "Your parents had chairs, Clay." Clay: "Yes. They did." Rachel, hand on
+  his chest: "I'm sorry. I'm not sorry. Be careful." Nov 2003: she was
+  right; the line he had drawn was "between the safe and the dead" and she
+  "drew it where it belonged. Between the dead and the *next*"
+  (`14:216-244`).
+- **K-1204-10** The back-room door, from Whitney. "Where's Lamar tonight?"
+  "Junior Board. Park Walk's due tomorrow." "On a Wednesday night." "That's
+  what she said." Whitney looks "a second longer than the sentence needed";
+  "Okay", "Don't fall in" (`14:252-267`). Clay's count: "two people have
+  asked me where she is this week. A boy on a boat and a girl at a door."
+  "That is not a pattern" (`14:269-274`).
+- **K-1204-11** The back room, Nov-2003 audience and the room's view.
+  Whitney Taylor is kind, sings under her breath, stops a party when she
+  sings out; Pete, Rachel and Lamar have all said she is in love with Clay;
+  he "did not do anything with it. I had Lamar." Ron has loved Whitney "for
+  years" in silence; "everybody knew it but Whitney" (`14:106-140`). Not new
+  to Clay on Dec 4 except as seen.
+- **K-1204-12** The Captive Mind, observed. All six chairs filled, the Seat
+  Member's empty; twenty to twenty-five Avatars along the walls, uninvited
+  (`15:30-40`).
+- **K-1204-13** The Captive Mind, from Shin. The Radio Room has caught
+  something on the band for three nights at the same hour: "a carrier,
+  then a pattern in the static, then nothing", no words; the boy on shift
+  wrote a description; Shin read it out; it was filed "the way the Machine
+  has filed shaped static since there was a Radio Room". Clay will not
+  describe the shape (`15:51-69`). CANON?-flagged (`15:69`). Dec-2002 Clay:
+  "I am asking. Not tonight" (`15:64-67`).
+- **K-1204-14** The Captive Mind, from the reps. Ben Lee: Valley Hill wants
+  to arm; three families in one house, boats pulled, sleeping in shifts.
+  Matt Aurthur: half the Points' decks dark; the fish market closes at four
+  from tomorrow. Shin: grey, unlit Board launches on Flat Rock water every
+  night since Sunday. Graham: "Outside the wall we've had the chairs up
+  since November" (`15:75-110`).
+- **K-1204-15** The Captive Mind, from Clay. The Machine does not arm; it
+  knows; eyes on every Valley Hill dock by Friday; "Nobody our age has been
+  touched"; "Whoever is doing this came onto the water in the fall ... the
+  only thing on this water that does not belong" (`15:114-137`). He says
+  it better in the chair "and I am not proud of that" (`15:116-118`).
+- **K-1204-16** The Captive Mind, observed. Graham says nothing, Ben Lee
+  looks at the table, Shin at his hands: "Three of six" (Monday, one). Clay:
+  they "let me have the room" (`15:139-156`). Evan: "You did well" (heard
+  "from the other side", `15:162-164`). See open-questions Q59 for the
+  count.
+- **K-1204-17** Nov-2003 audience, the Abyss. After his parents died Clay
+  built "the Abyss": five people, "the only thing in my life I have ever
+  kept from Lamar", paid by a route the Machine does not see; he has seen
+  four and never Van Buuren, who asked through Huron not to be met and
+  plans in block capitals "in a hand I would know anywhere now and have
+  never seen attached to a wrist"; the fifth is in Flat Rock. Clay "reached
+  for a name" and does not know where he got "Abyss" (`15:181-207`). Monday's
+  Board boy saying *Van Buuren* he told no one (`15:209-213`). CANON?-flagged
+  (`15:215`). Not new to Clay on the day; new to the audience.
+- **K-1204-18** The Tech Room, from the runner. Present: Clay, an unnamed
+  fifteen-year-old Plantation Walk runner. The bench under the window is
+  where Abyss material is left; Kango and Kongo are absent. "From Van
+  Buuren ... He said in your hand" (`15:219-236`). The manila folder, soft
+  at the edges, perhaps half an inch of paper, a doubled grey rubber band,
+  *ARTARE* in block capitals on the tab in the hand he knows (`15:242-254`).
+  Clay takes it.
+- **K-1204-19** The Tech Room, Clay's act. His thumb goes under the band,
+  feels it give, and stops; he puts his nose to the edge, once: "Manila and
+  cold and the boy's coat. No cedar. No her ... Paper *about*"; he takes his
+  thumb out, puts the folder in the back pocket of his father's leather
+  school bag behind the chemistry book, band on, and buckles it
+  (`15:261-293`). He did not open it and did not ask the boy anything
+  (`15:299`).
+- **K-1204-20** Nov-2003 audience, what he did not do. He did not ask Huron
+  "the next day or any day that week" what Van Buuren had been doing on
+  Lamar Artare, "and who had told him to, and what *and her family* meant"
+  (`15:299-303`). He did not open it on the dock, at home or on Thursday
+  (`15:303-306`). "I was *fucking afraid* ... Of the morning after I knew"
+  (`15:322-325`). "She had told me on Sunday to wait until I was ready. I
+  was not ready" (`15:327-329`). The phrase *and her family* has no source
+  on the Dec 4 page (the tab reads one word, `15:251-254`): Q60.
+- **K-1204-21** The Brun house, observed. A quarter past nine, dark, no
+  lamp left on; her mug on the drainboard, the chart on its nail. "*she said
+  late*": "the whole of the arithmetic" (`16:19-46`). He takes the Fon
+  Brun's key and blankets and leaves the house dark "so she would have a
+  light to turn on" (`16:44-46`).
+- **K-1204-22** The pickups, observed. Seven people come over the rail, look
+  at the dark cabin door, look at him and do not say her name; "seven people
+  who, on the fourth of December, each separately decided not to ask".
+  Dec-2002 Clay noticed it; Nov 2003: "They had all been asked where she was
+  by then, I think. By each other ... I think they had agreed on something.
+  I did not know it then" (`16:88-99`).
+- **K-1204-23** The Zanaty dock, from Ron. "She's asleep. I waited till she
+  was asleep": Mrs. Zanaty stood on the dock with a light the night before
+  and Ron put her to bed before he broke her curfew (`16:67-73`).
+- **K-1204-24** The open lake, observed. The Fon Brun can take water into
+  her lower hull and sit a foot off the surface; Clay "uses it for
+  curfews"; nobody else on the lake all night, no Zirconia boat, no
+  fisherman, no Board launch (`16:105-128`). Whitney sings under her breath;
+  Ron "did not look at her" (`16:141-162`).
+- **K-1204-25** The engine box, from Rachel. Around eleven: "Where's Lamar,
+  Clay?" "Junior Board. Park Walk's due tomorrow." "On a Wednesday. Till
+  eleven." "Okay." (`16:166-194`). Clay holds the folder between his boots
+  and says nothing; "the only person on that boat who knew what was in my
+  bag was me, and I did not know either" (`16:186-190`). Count: "Three,
+  Joel. A boy on a boat, a girl at a door, a girl on a bow ... I am not
+  going to say what three is" (`16:198-204`). Flag: *three*, "Boxed".
+- **K-1204-26** The Brun house, half past one, observed. Dark, unchanged
+  since a quarter past nine; mug, chart, made bed, nobody in it; the bag on
+  the chair by the door, folder inside, unopened; he sleeps alone, dreams of
+  the dam (`16:231-251`). Not told: where Lamar is.
+
 ### Secret: Lamar is ETA
 
 **What it is:** Lamar Artare is an ETA infiltrator. She was among the
@@ -350,6 +530,11 @@ ETA agents who killed the Bruns.
 | Clay (Ep 3) | no | — | A girl who loves him; the day is "the whole case for the defense" (`09:28-30`) | Dec 3: he is given four stopped sentences, three long looks at houses, "pointed one way ... pointed another" (K-1203-01, -04, -07, -11, -13, -16) and reads none as a line: "I did not extrapolate" (`11:280`); "I am not drawing the line" (`12:163`). The Board's list is not mentioned on the page today. No half-knowing on the page. |
 | Lamar (Ep 3) | yes | before the story | — | On the page, only residue: she tells him she is "a different thing than I was when I tied up at your dam" (`11:258-263`). She is not shown acting on anything. The spine's off-page reading ("saying goodbye without saying it") is writer-side. |
 | Audience (Ep 3) | suspects (flagged) | Ep 3, all four scenes | — | Nov-2003 Clay tells the audience he thinks he knows what she was doing (`10:34`) and refuses to write it, and lays the stops and the head turn side by side (`12:157-163`). Third plant of this weight in Week 1: see foreshadow FS-01. |
+| Clay (Ep 4) | no | — | A girl who is "late" for Junior Board; he holds a folder about her, unopened | Dec 4: a Van Buuren folder tabbed *ARTARE* is put "in his hand" and he does not open it (K-1204-18, -19); he sees her twice at a distance, once at a trophy case, and thinks nothing of it (K-1204-04); three people have asked where she is (K-1204-10, -25) and he names the count and draws nothing from it ("I am not going to say what three is", `16:200-202`). The Board's list is recalled, still on the shelf (`15:315-316`). Nothing is read; no line drawn on the Dec 4 page. |
+| Lamar (Ep 4) | yes | before the story | — | On the page only the kitchen and the door (K-1204-01, -02): she knows his Wednesday, says she will be "late", goes down the bank one step at a time. Not shown after about 7:30 a.m. except at a distance at school (K-1204-04). |
+| Whitney, Rachel (and Vance, Dec 2) | not shown | — | — | Each asks where she is (K-1204-10, -25; K-1202-03). Nothing on the page says what any of them suspects. The seven at the pickups "had agreed on something" (K-1204-22): Nov-2003 guess, not shown. |
+| Van Buuren (the folder's author) | not shown | — | — | Someone in the Abyss has put together a folder under her family name and sent it up (K-1204-18); who ordered it is not on the page (`15:299-303`). Canon: Van Buuren is Hark (`bible/factions.md:140-143`); Clay does not link them. |
+| Audience (Ep 4) | suspects (flagged) | Ep 4, scenes 1, 3, 4 | — | The folder (`15:242-334`), the trophy case (`13:121-131`), the dark house and "she said late" (`16:37-42`, `16:246`). The spine asks the reader to "notice" (`plot/part-1-week-spine.md:268-270`). The folder is the plot-mandated heavy plant; weight accounting in foreshadow FS-01. |
 
 ### Secret: Hark is real and still on the water
 
@@ -370,6 +555,8 @@ in Nevermere.
 | Clay (Ep 3) | no | — | The old woman and "a word" he keeps from Lamar (`10:56-59`) | The word is not spoken on Dec 3; he does not look at the Mondamin deck (`10:54-55`). |
 | Lamar (Ep 3) | not shown | — | — | Not told about the old woman. Shown nothing about Hark. |
 | Audience (Ep 3) | name only | — | — | Not repeated; "an old woman and a word". |
+| Clay (Ep 4) | no | — | — | The word does not appear on Dec 4. Van Buuren, who sent the folder, is not linked to Hark or to anyone (K-1204-17, -18). |
+| Audience (Ep 4) | name only | — | — | Nothing new on Hark. |
 
 ### Secret: the ring is the key
 
@@ -387,6 +574,7 @@ the time machine).
 | Audience (Ep 2) | no | — | — | Iron at the Step, the Cup and the door, laid side by side, no line drawn (`08:234-237`). |
 | Clay (Ep 3) | no | — | — | The ring is not in the Dec 3 scenes. Nov 2003 only: her hand flat on the dam stone is set beside "the way she had put it over the ring in the dark two nights before ... I did not think of that on Tuesday; I am thinking of it now" (`10:242-246`), and "the hand over the ring" is listed again in the coda (`12:109-111`). No inference drawn. |
 | Audience (Ep 3) | no | — | — | Two backward cross-references to the Ep 1 hand beat (FS-03). |
+| Clay (Ep 4) | no | — | — | The ring does not appear on Dec 4. The word occurs only as iron rings beside Five Points doors (`14:25`) and as Lamar's "boat key" (`13:72`). |
 
 ### Public fact: McWaters dead, curfew, Pinkerton Law
 
@@ -404,6 +592,7 @@ signed a water-wide curfew. Pinkerton Law arrives by train in Tuxedo.
 | Huron, the chemistry class, the school | yes | Dec 2 morning; Huron's source unstated | — | The hallway already had *Pinkerton* from the night before (`06:67-71`). |
 | Donnie McWaters | not shown | — | — | Clay sends Huron to sit with him (`06:182-188`). |
 | Clay (Ep 3) | yes | Dec 3 morning, recalled | — | "A principal had been dead for a day and a half and the Board had not changed the furniture" (`09:53-56`); "on Monday a man I knew was dead and I told three boys to pretend they were furniture" (`11:120-122`). Nothing new on the cause. "Day and a half" from the Sunday-night killing fits (Q19 unchanged). |
+| Clay (Ep 4) | yes | recalled | — | "A dead man is news for one day and furniture by the third"; the hall's word is now *train* (`13:108-111`; K-1204-03). The Board's launches patrol Flat Rock "every night since Sunday" (K-1204-14). Pete: "Nobody's dead since Sunday" (`14:148`); Rachel: "the last one was a Sunday" (`14:160`), consistent with Q19. The Pinkertons have not yet "gotten off that train" (`15:134-136`). |
 
 ### Secret: Van Buuren
 
@@ -417,6 +606,10 @@ Van Buuren is Hark.
 | Clay | partly | before the story; "a thing I built" (K-1202-00) | — | Knows the name as his own; does not know Van Buuren is Hark (canon reveal Dec 13). The Abyss is not named on the page. Tells Vance "Never heard of him" (`05:331`). |
 | Vance / the Board | name only | before Dec 2, "from three directions" | A suspect, "no face", Flat Rock (`05:333-335`) | How the Board has it is unexplained (sheet s1e02 open question 3). |
 | Audience | name only | Ep 2, Fon Brun | — | Told Clay knows the name and that he is withholding how (`05:316-321`). |
+| Clay (Ep 4) | partly (more) | before the story; now told to the audience (K-1204-17) | — | Van Buuren is the fifth member of Clay's Abyss, in Flat Rock, never met, asked through Huron "not to be met", plans on paper in block capitals "in a hand I would know anywhere now" (`15:200-207`). Today Van Buuren sends a folder tabbed *ARTARE* by a runner and asks that it go "in your hand" (K-1204-18). Clay does not link Van Buuren to anyone; Monday's Board boy saying the name is remembered, told to no one (`15:209-213`). CANON?-flagged (`15:215`). |
+| Vance / the Board (Ep 4) | name only | — | — | Not on the page Dec 4. How the Board has the name remains unexplained (Q32). |
+| Huron (Ep 4) | yes (the go-between) | before the story | — | Named only as the one through whom Van Buuren asked "not to be met" (`15:205`) and as the person Clay "did not ask" (`15:300`). Not on the page. |
+| Audience (Ep 4) | yes (the Abyss's shape) | Ep 4, scene 3 | — | Told the Abyss exists, has five, and Clay has never seen the fifth (`15:181-213`). No link to Hark. |
 
 ### Secret: the Captive Mind door
 
@@ -432,6 +625,7 @@ the Captive Mind; the ring opens it.
 | Clay, Evan, Shin, Ben, Matt Aurthur, Graham | the door exists | Dec 2 (K-1202-13) | "There's a mechanism" (Clay) / "no mechanism" (Evan) (`08:253-260`) | Same silence order. No one connects it to the ring. |
 | Audience | the door exists | Ep 2 | — | "You are going to be in them a great deal later" (`08:167-169`). |
 | Clay (Ep 3) | the door exists; the corridor's tool marks | Dec 3, at the dam (K-1203-06) | — | He links the corridor's tool marks to the dam's, and the door to the iron count ("the Step and the Cup and the door and now the dam", `10:153`), and tells no one. The ring is not in the link. |
+| Clay (Ep 4) | the door exists | Dec 2 (K-1202-13) | — | Not mentioned on Dec 4. The Machine's Radio Room static (K-1204-13) is not connected on the page to the vault. |
 
 ### Secret: the dam predates the wall / why this house (Clay's own inferences)
 
@@ -550,14 +744,48 @@ key. Any Nov-2003 line implying Lamar lives.
   spine's "she is fully present" does not say outright (Q41). The Dec 4
   entry, "Holds: an Abyss member's papers", is unchanged.
 
-### End of Wed Dec 4 (Ep 4): spine
+### End of Wed Dec 4 (Ep 4): drafted
 
-- Holds: an Abyss member's papers on Lamar and her family, **unread**,
-  in his bag (`part-1-week-spine.md:269-270, 295-297`). At the
-  Captive Mind the murders dominate. Clay's line is that no teenager
-  has been killed yet, and he believes the killer is from outside the
-  waters (`plot/part-1-whos-the-girl.md:205-208`).
-- Must not know: anything in the papers.
+- Knows: K-1204-00 to K-1204-26. A Van Buuren folder tabbed *ARTARE*, handed
+  to him "in your hand" by an unnamed Plantation Walk runner, unopened, in
+  the back pocket of his father's school bag (K-1204-18, -19). Three people
+  have asked where Lamar is: Vance (Mon), Whitney (Wed, door), Rachel (Wed,
+  boat); he names the count and will not say what it is (K-1204-10, -25).
+  Arcadia is "out every night, in at four" (K-1204-07). The fear is visible:
+  Five Points' chairs, mothers on docks with lights, Valley Hill families in
+  one house, Board launches off Flat Rock, Bridgewater's chairs "since
+  November" (K-1204-06, -08, -14). Three of six reps silently do not share
+  his "outside" theory (K-1204-16). The Radio Room has filed shaped static
+  three nights running (K-1204-13). The hall says *train*, unverified
+  (K-1204-03). Lamar is not home at half past one and "she said late" is all
+  he has (K-1204-21, -26).
+- Held, on the page: the folder is not opened, no one is asked, and the
+  contents are not known; "and her family" is a phrase with no source on the
+  page (K-1204-20; Q60). Lamar's name is on the Board's list (shelved
+  Monday) and now on a folder (shelved Wednesday); no line is drawn
+  (`15:312-318`). The Abyss and Van Buuren are told to the audience; Van
+  Buuren is linked to no one (K-1204-17).
+- From Nov-2003 Clay only (not known on the day): the seven at the pickups
+  "had agreed on something" (K-1204-22); "one at a time, going down" as a
+  flag (K-1204-02); "I am going to go and look" at the trophy case
+  (K-1204-04); "Where did I get the word" (K-1204-17); the Thursday forward
+  hint, "I did not take it out Thursday, when she was gone all day"
+  (`15:304-306`), which states Dec 5 ahead of Ep 5.
+- Must not know (unchanged): anything in the papers; Lamar is ETA or killed
+  his parents; the ring opens the door; Van Buuren is Hark; Mr. Panorama is
+  Hark; Sophie is the girl. (Hillside Manor is not named on Dec 4; ruling 16
+  allows it from Ep 4 on.)
+- Replaces the spine entry for Dec 4. Differences from the spine: (1) the
+  spine's "papers on Lamar and her family" (`part-1-week-spine.md:269-270`,
+  `295-297`) is drafted as one folder with one word on the tab, delivered by
+  an unnamed runner "from Van Buuren" rather than by a named Abyss member
+  (sheet s1e04 open question 1; Q60). (2) The spine's "some suburbs
+  disagree" with the outside theory (`plot/part-1-whos-the-girl.md:206-208`)
+  is drafted as three reps going silent, not arguing (Q33 builds as asked;
+  Q59 on the count). (3) The plot's "stadium gathering" is the wall at three.
+  (4) The plot's "smoking, drinking" is a bag that clinked and a six-pack;
+  nobody smokes on the page (a lost lighter only). (5) Lamar is not on the
+  run, as the spine's default has it.
 
 ### End of Thu Dec 5 (Ep 5): spine
 

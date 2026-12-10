@@ -147,6 +147,46 @@ as "(Flag: …)" in the prose; most chains below start at one.
       "I am not drawing the line. I am looking at where the line would go,
       and I am putting the pen down."
     - **POV note:** structural, Nov 2003 only. Adds no new fact.
+  - Ep 4, Kitchen, `13:88-92` — subtle
+    - **Content:** she goes down the bank "one step at a time the way she
+      comes up and not the way she goes down, which I noticed, and thought
+      was the cold, and have thought about since." (Flag: *one at a time,
+      going down.*)
+    - **POV note:** Dec 2002 Clay: the cold. Nov 2003 flags it. Ep 2
+      (`05:138-140`) has the stairs two at a time going down. No payoff
+      scheduled: Q56.
+  - Ep 4, Kitchen, `13:51-63` — subtle
+    - **Content:** "we were *already*. We had skipped the part where you find
+      out." "I thought that was luck." Then he declines to finish the
+      thought ("I am not going to do it this morning").
+    - **POV note:** Nov 2003 reading; Dec 2002 Clay: luck.
+  - Ep 4, School, `13:121-131` — medium
+    - **Content:** Lamar alone at the trophy cases, "standing still, looking
+      at something in a case I could not see ... A girl looks in a trophy
+      case." (Flag, lightly: *the trophy case.* "I am going to go and
+      look.")
+    - **POV note:** Dec 2002 Clay "thought nothing of it". No payoff
+      planned for what is in the case (orphan, FS-09).
+  - Ep 4, Back room, pickups and boat, `14:252-274`; `16:88-99`;
+    `16:166-204` — medium
+    - **Content:** three people ask where she is (Vance Mon, Whitney Wed,
+      Rachel Wed); seven people at the pickups do not ask; "I think they had
+      agreed on something"; "Three, Joel ... I am not going to say what
+      three is."
+    - **POV note:** Dec 2002 Clay: "two is not a pattern". The ownerless
+      "agreed" is Q55.
+  - Ep 4, Tech Room, `15:242-334` — heavy
+    - **Content:** the folder tabbed *ARTARE*, in Van Buuren's hand, handed
+      "in your hand", not opened: thumb under the band, nose to the edge,
+      "Paper *about*", into the bag. "I was *fucking afraid* ... of the
+      morning after I knew."
+    - **POV note:** Dec 2002 Clay knows the tab and not the contents. The
+      plot-mandated plant (`plot/part-1-week-spine.md:268-270, 295-297`).
+      Chain FS-23 carries when it opens.
+  - Ep 4, The Brun house, `16:37-46`; `16:231-250` — subtle
+    - **Content:** the dark house, her mug, the chart on its nail, "*she said
+      late*", a made bed, nobody in it.
+    - **POV note:** "the whole of the arithmetic" (`16:41-42`).
 - **Notes:** Week 1 continues on Dec 2 (Vance), Dec 4 (papers) and
   Dec 7 (absent at the body). See FS-03 for the ring beat.
   Canon, payoff **not scheduled**: Lamar was among the Bruns' killers
@@ -161,6 +201,12 @@ as "(Flag: …)" in the prose; most chains below start at one.
   still half-knows nothing on the page, because each is read as love; but
   the audience is now carrying four heavy plants by Dec 3. A Dec 4-6
   drafter should add none.
+  Ep 4 count check: the Dec 4 folder (`15:242-334`) is the one plant added at
+  heavy weight, and the spine requires it; the trophy case, the askers and
+  the dark house are medium or subtle. Heavy plants by the end of Dec 4: five
+  (`02:312-332`, `05:377-438`, `11:255-270`, `12:146-171`, `15:242-334`).
+  Dec-2002 Clay still half-knows nothing: the folder is unread. A Dec 5-6
+  drafter should add none at heavy weight.
 
 ### FS-02 Arcadia's death (Sat Dec 7)
 
@@ -179,6 +225,12 @@ as "(Flag: …)" in the prose; most chains below start at one.
       it was signed; "came back onto the water in the fall"; "*So do I*,
       I did not say"
     - **POV note:** Clay shares the question; no inference
+  - Ep 4, Back room, `14:160-176` — medium
+    - **Content:** Rachel: "My brother's been out every night this week ...
+      He comes in at four. He won't say where. He won't say to *me*." Clay
+      files it "under his name. Under Vance's name for him. I am building
+      his column too and I did not want to be."
+    - **POV note:** Clay shares the question; no inference.
 - **Notes:** —
 
 ### FS-03 The ring as key / when Clay wears it
@@ -230,6 +282,16 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** "Five names… Three of the five will lose someone"
     - **POV note:** a forward hint in the permitted register
       (`notes/inconsistencies.md § Forward-hint register`)
+  - Ep 4, Back room, `14:98-140`; `14:180-200`; `16:67-73` — medium
+    - **Content:** Whitney Taylor given properly, "the one everybody likes",
+      "kind in the old sense"; "relevant to things that come later";
+      Mrs. Taylor and Mrs. Zanaty standing on docks with lights. Clay: "The
+      founding families are not a legend in this town. They are the people
+      you drink with" (`14:102-104`). Fake (Wittle), Ron (Zanaty), Rachel
+      (Snyder) and Evan (Stone) are on the page. The list at `14:100-104`
+      names Fisher, who is not a canon founding family: Q54.
+    - **POV note:** Nov 2003 forward-hint register; Clay does not say what
+      will happen to Whitney.
 - **Notes:** The count depends on the Q11 ruling.
 
 ### FS-05 Hark
@@ -280,6 +342,11 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 2, School and Basement Table, `06:49-50`; `08:122-125` — subtle
     - **Content:** "the Pinkertons on a train somewhere"; "when the
       Pinkertons get here they are going to find it"
+  - Ep 4, School and Basement Table, `13:107-116`; `15:131-137` — subtle
+    - **Content:** the hall's word is now *train*; a Zirconia boy swears he
+      heard it in the night in the cut above Tuxedo; Clay: "(Flag: *the
+      train, heard.* Unverified.)" At the table: "when the Pinkertons get off
+      that train they are going to find it."
 - **Notes:** Three to five days from Dec 1 puts the arrival at Dec 4-6.
   Ep 4-6 should account for it.
 
@@ -363,6 +430,29 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `11:218-220` — *built. engineering. ask the dam.* (feeds FS-17)
     - `12:111-113` — "The column has a name now. I have not written the
       name on it."
+  - Ep 4 additions:
+    - `13:130-131` — *the trophy case*: "I do not know what is in that case.
+      I am going to go and look." No payoff planned (also FS-01)
+    - `13:147-150` — *Page off the gate Wednesday*: no payoff planned
+      in `plot/` for the absence itself (Page is in the Dec 17-19 material,
+      ruling 26)
+    - `13:116` — *the train, heard* (feeds FS-07)
+    - `14:62-65` — *the chairs stacked*: "Fear is a thing you can see";
+      thematic
+    - `14:240-244` — *your parents had chairs*: "Between the dead and the
+      *next*"
+    - `15:64-67` — *the Radio Room, three nights, the same hour, filed*
+      (feeds FS-21)
+    - `15:153-154` — "I have thought about what it cost them to let me have
+      it. I am still thinking" (feeds FS-14)
+    - `16:96-99` — *seven people did not ask*; "I think they had agreed on
+      something." Ownerless: the "they" has no canon event behind it (Q55)
+    - `16:198-204` — *three*, "Boxed": "I am not going to say what three is"
+    - `16:269-270` — *"Thursday I am alone, and I go to a house I have never
+      been in"*: the Dec 5 target is the Ep 5 drafter's to choose (Q63)
+    - Orphan flags: the trophy case (`13:130-131`), Page off the gate
+      (`13:147-150`), "agreed on something" (`16:96-99`), *one at a time,
+      going down* (`13:92`, Q56).
 - **Notes:** Clay's own frame says "there are no false flags in a
   study" (`01:131-133`; `04:160-161`), so some may stay open. Each
   needs a payoff, a deliberate never-confirm ruling, or a cut.
@@ -381,6 +471,18 @@ as "(Flag: …)" in the prose; most chains below start at one.
       directions and no face. Flat Rock"
     - **POV note:** Clay withholds the how ("the how is a thing I
       built"); the Abyss is not named
+  - Ep 4, Captive Mind, `15:181-213` — heavy
+    - **Content:** Van Buuren is the fifth of the five in Clay's Abyss,
+      never met, "asked, at the start, through Huron, not to be met", plans
+      on paper in block capitals "in a hand I would know anywhere now and
+      have never seen attached to a wrist"; "a man I had not met offered to
+      find out who did it, and I said yes."
+    - **POV note:** Dec 2002 Clay knows the name and the hand. CANON?-flagged
+      (`15:215`); Q53. Still in Flat Rock, as the Board has it.
+  - Ep 4, Tech Room, `15:235-254` — heavy
+    - **Content:** "From Van Buuren ... He said in your hand"; *ARTARE* on the
+      tab "in the hand I know".
+    - **POV note:** Van Buuren is not linked to Hark or to anyone.
 - **Notes:** How the Board has the name is unexplained (sheet s1e02
   open question 3; spine `part-1-week-spine.md:173-175`, Hark may have
   seeded it).
@@ -413,6 +515,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
       going to stop counting"; the iron pin on the lip "that has been there
       longer than either of us" (`10:199-200`).
     - **POV note:** the count is now four; still no line drawn.
+  - Ep 4, Five Points, `14:25-26` — subtle (not a count)
+    - **Content:** "the front doors have iron rings beside them instead of
+      steps". Clay does not smell or count it; not part of his iron list.
 - **Notes:** Needs a payoff, a never-confirm ruling, or a cut.
 
 ### FS-13 Vance
@@ -426,6 +531,10 @@ as "(Flag: …)" in the prose; most chains below start at one.
       Or he had known where to go… I have asked myself since"
   - Ep 2, School, `06:388-389` — subtle
     - **Content:** the Board launch "that had not been there at three"
+  - Ep 4, Basement Table and recall, `15:162-164`; `15:209-211` — subtle
+    - **Content:** Evan's "You did well" "the way I had said it to Vance on
+      Monday"; "a boy from the Board stood on my boat and said *Van Buuren*".
+    - **POV note:** Vance is not on the page Dec 4.
 - **Notes:** `characters/supporting.md:18-20` gives Vance only the Dec 2
   list. Two changes of mind promised; nothing in `plot/` pays them.
 
@@ -438,10 +547,20 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** Clay: "Whoever is doing this is *not from here*";
       Graham: "Or it's always been here"
     - **POV note:** "I want them both on the table for a long time"
+  - Ep 4, Basement Table, `15:128-156` — heavy (the payoff site, stated)
+    - **Content:** Clay: "Whoever is doing this came onto the water in the
+      fall ... the only thing on this water that does not belong." Graham
+      does not repeat himself; Ben Lee and Shin look away. "Three of six ...
+      On Monday, one. Count it with me as it goes."
+    - **POV note:** Q33's "Ep 4 builds" is met as silence, not argument. The
+      count is Q59.
 - **Notes:** The plot's verdict: "*In the end, both are right*"
   (`plot/part-1-whos-the-girl.md:208`). Stated on Dec 2, ahead of the plot's Dec 4 beat (sheet
   s1e02 open question 4). Lamar is "not from here" by Vance's account
   (`05:396-398`).
+  Ep 4: the split is drafted as three silent reps, not three arguing suburbs
+  (`15:139-156`); the plot's "some suburbs disagree" is met by silence. The
+  payoff ("both are right") is still ahead; no date is fixed in the files read.
 
 ### FS-15 The lantern freshman's name
 
@@ -474,6 +593,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
       wonder whether in my parents' house those were ever two different
       things." "The column is getting long."
     - **POV note:** Nov 2003 wondering only.
+  - Ep 4: none. The house is not named (ruling 16 allows it from Ep 4 on).
+    `13:55` "my dead mother's kitchen" and `15:289` "my father's" school bag
+    are the only house-and-parents touches.
 - **Notes:** Ties to Q36 (do the Bruns live there; the great-grandfather's
   1908 dock and balcony make the house older than "my parents bought the
   house"). Needs a payoff, a never-confirm ruling, or a cut.
@@ -556,6 +678,95 @@ as "(Flag: …)" in the prose; most chains below start at one.
       now (Q44).
 - **Notes:** `12:157-158` lists *Before* and *Eighteen* as two of the four
   stopped sentences.
+
+### FS-21 The Radio Room's shaped static (Week 1 distress-fragment plant)
+
+- **Payoff:** Season 3 archive and the Week 3 spine's golf-ball and
+  radio-static plants (ruling 23; ruling 27; `bible/melancholia.md:46-64`) —
+  planned
+- **Payoff content:** the Machine's long-filed shaped static is a final
+  transmission from Melancholia (fragments in `bible/melancholia.md:46-64`,
+  incl. "The girl is through").
+- **Plants:**
+  - Ep 4, Captive Mind, `15:51-69` — medium
+    - **Content:** the Radio Room has caught, three nights running at the same
+      hour, "a carrier, then a pattern in the static, then nothing"; no
+      words; the boy on shift wrote a description; Shin read it; filed "the
+      way the Machine has filed shaped static since there was a Radio Room".
+      Clay: "I am not going to describe the shape for you ... I do not want
+      you hearing a word in a thing that had none."
+    - **POV note:** Static only, no fragment, per the lead's note. Flagged
+      CANON? (`15:69`); Q52. Clay: "nobody has ever asked who we are
+      listening for. I am asking. Not tonight." (`15:64-67`).
+- **Notes:** The golf-ball dock ritual (`bible/macro.md:195-198`) is a
+  separate plant, owed in Ep 6 or Ep 7 (ruling 27). The static is placed on
+  Dec 4 only; the nights are Dec 2, 3 and 4.
+
+### FS-22 The Abyss: "Where did I get the word"
+
+- **Payoff:** Fri Dec 13 (Clay sees Van Buuren once; the Abyss's original
+  namesake in BC, `bible/factions.md:120-145`) — planned; the origin of the
+  *word* is unscheduled
+- **Payoff content:** Clay's present-day Abyss shares its name with BC's
+  original Abyss (Andrew Copeland's team); he "reached for a name" and does
+  not know why.
+- **Plants:**
+  - Ep 4, Captive Mind, `15:181-187` — medium
+    - **Content:** "I do not know why I called it that. The word was in my
+      head ... as though it had been left out for me, and I have wondered
+      since where I got it." (Flag: *the Abyss. Where did I get the word.*)
+    - **POV note:** Nov 2003 wondering; Dec 2002 Clay has no reading.
+  - Ep 4, Captive Mind, `15:189-207` — medium
+    - **Content:** the Abyss is five people, paid by a hidden route, "the
+      only thing in my life I have ever kept from Lamar".
+    - **POV note:** CANON?-flagged (`15:215`); Q53.
+- **Notes:** The word's source is unplanned in `plot/`; it needs a payoff, a
+  never-confirm ruling, or a cut.
+
+### FS-23 The ARTARE folder: when it opens
+
+- **Payoff:** Week 3, after she is gone (`plot/part-2-week-spine.md:1299-1306`,
+  Q-W2 option (a), spine lean) — planned
+- **Payoff content:** what Van Buuren's folder on "Artare" holds.
+- **Plants:**
+  - Ep 4, Tech Room, `15:242-293` — heavy
+    - **Content:** manila, soft-edged, half an inch of paper, a doubled grey
+      rubber band, *ARTARE*; the thumb stops under the band; the nose to the
+      edge: "Paper *about*"; the back pocket of his father's school bag,
+      behind the chemistry book.
+    - **POV note:** Also FS-01 and FS-10. Clay does not know the contents.
+  - Ep 4, Tech Room, `15:297-334` — heavy
+    - **Content:** the list of what he did not do; "I did not take it out
+      Thursday, when she was gone all day"; "She had told me on Sunday to
+      wait until I was ready. I was not ready ... So I waited." Nov 2003:
+      eleven months to find a word for himself.
+    - **POV note:** states Dec 5 ahead of Ep 5 (`15:304-306`): permitted
+      forward hint, `notes/inconsistencies.md § Forward-hint register`.
+  - Ep 4, Boat and house, `16:186-190`; `16:242-250` — medium
+    - **Content:** the folder between his boots with "the name she was asking
+      about on the tab"; "the only person on that boat who knew what was in
+      my bag was me, and I did not know either"; the bag on the chair "six
+      feet away and her name in it".
+- **Notes:** `15:301-302` quotes "*and her family*" with no source on the
+  page: Q60. The bag recurs as a physical object each day through Dec 13 (the
+  spine, `plot/part-2-week-spine.md:194-198`).
+
+### FS-24 Rachel looks back at the dark cabin door
+
+- **Payoff:** Sun Dec 8, "Rachel Red Bricks Clay" (`plot/part-2-death-of-the-first-crusade.md:49-58`;
+  `characters/rachel-snyder.md:27-28`) — planned
+- **Payoff content:** Rachel tells Clay; the third asker becomes the first
+  teller.
+- **Plants:**
+  - Ep 4, Back room, `14:218-238` — medium
+    - **Content:** "Your parents had chairs, Clay" and "I'm sorry. I'm not
+      sorry. Be careful."
+    - **POV note:** Clay: she was "right".
+  - Ep 4, Boat, `16:166-194`; `16:216-219` — medium
+    - **Content:** "Where's Lamar, Clay?" "Okay."; at her dock she stops, turns,
+      looks "not at me, at the dark cabin door".
+    - **POV note:** Dec 2002 Clay does not read the look.
+- **Notes:** The sheet calls this "her Dec 8 red-bricking in miniature".
 
 ---
 

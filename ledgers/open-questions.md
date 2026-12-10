@@ -516,7 +516,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   clue.
 - **Options:** Keep 1908 as family lore and add it to `bible/`; or drop
   the year from `05:30-31`.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 30, `files/R1-rulings.md` (lead under the standing delegation, 2026-12-10): Kept: the great-grandfather built the dock in 1908 and hung the balcony; the family has held Hillside Manor for generations.
 - **Notes:** Review #14 fix 3.
 
 ### Q27. Mrs. Taylor as adult adviser to the Junior Board (Ep 2 CANON?)
@@ -531,6 +532,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   the adult unnamed.
 - **Status:** open
 - **Notes:** —
+  Ep 4 fold (2026-12-10): Lamar says again that "Mrs. Taylor is going to want to see it before the Board does" (`13:76-77`); Mrs. Taylor is Whitney's mother, who met her at the dock with a light on Tue Dec 3 (`14:186-191`). Role unchanged, still unratified.
 
 ### Q28. Vance's standing: Board-seated freshman liaison (Ep 2 CANON?)
 
@@ -597,6 +599,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   (a later beat must name it).
 - **Status:** open
 - **Notes:** Foreshadow FS-10.
+  Ep 4 fold (2026-12-10): Ep 4 explains the Abyss side (Van Buuren asked through Huron not to be met, plans on paper, `15:200-207`) and Clay remembers Monday's Board boy saying the name (`15:209-213`); still nothing on how the Board has it. The leak option is not helped or hurt.
 
 ### Q33. Clay's "not from here" stated Dec 2, ahead of the plot's Dec 4
 
@@ -610,6 +613,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   a hint.
 - **Status:** open
 - **Notes:** Foreshadow FS-14.
+  Ep 4 fold (2026-12-10): Ep 4 builds as asked: Clay restates the outside theory twice (`14:209-214`; `15:131-137`) and three reps silently decline it (`15:139-156`); the plot's "some suburbs disagree" is drafted as silence, not argument. Count issue: Q59.
 
 ### Q34. Lamar's three November departures: honor or contradict?
 
@@ -623,6 +627,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   wrong, which bears on Q32).
 - **Status:** open
 - **Notes:** —
+  Ep 4 fold (2026-12-10): the folder is delivered and not opened (`15:242-334`); neither honoring nor contradicting happens on Dec 4. Q-W2 option (a) keeps it closed through Dec 13. See Q60.
 
 ### Q35. Who asked for the Mondamin meeting, Sophie or Clay?
 
@@ -671,6 +676,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   (house is the Brun house; the 1908 works stand); or make Hillside
   Manor a different house and recast `09:150-215`, `12:80-90`. Also
   `12:75-76`, "the first house in Laurel Park", depends on it.
+  Ep 4 fold (2026-12-10): Ep 4 does not name Hillside Manor; it speaks only of "the Brun house" and "my dead mother's kitchen" (`13:55`). Ruling 16 stands; Ep 5 on may name it.
+  Amended by ruling 30 (2026-12-10): the family has held Hillside Manor for generations; `09:182-183` "my parents bought the house" becomes "my family".
 
 ### Q37. Two "Mr. Fisher"s
 
@@ -691,6 +698,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   north, a Laurel Park house; Shin Fisher is Flat Rock's rep (Ep 2) and
   Mr. Fisher is the Board VP (canon). Same options apply: one family,
   said once, or rename the boathouse.
+  Ep 4 fold (2026-12-10): Ep 4 addresses the Flat Rock rep as "Shin" or "Shin Fisher" (`15:51`, `15:101`), per ruling 25; no "Mr. Fisher" for him. A fourth Fisher mention, "Fisher's boathouse" in the founding-family list at `14:101`, is Q54.
 
 ### Q38. The dam as the Park's retaining wall; older than the wall; its tool marks and the corridor's (Ep 3 CANON?)
 
@@ -991,6 +999,287 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Status:** decided
 - **Decided:** ruling 5, `files/R1-rulings.md` (2026-12-10): place names are exempt and may be used; the word's meaning stays out of Week 2 (lands Dec 21).
 - **Notes:** —
+
+### Q51. Aurthur's: a Five Points restaurant with a back room and a barman, Doyle (Ep 4 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 4 fold (`14-dec-04-five-points.md:81`)
+- **Why it matters:** Matt Aurthur's family owns a restaurant on the corner of
+  the main cut and the third canal, with a low-ceilinged back room, a
+  grilled window, a long table, a short bar, and Doyle, who has "poured for
+  underage Laurel Park boys for thirty years" (`14:71-79`). Not in `bible/`;
+  built on Matt Aurthur as Five Points Rep (`bible/factions.md:55-58`).
+  The Five Points scene is the Dec 4 weekly drinking site, and later days
+  (the spine's Friday and Saturday Five Points beats) can reuse it.
+- **Options:** Ratify into `bible/world.md` § Five Points as texture
+  (recommended: it is small, local and consistent with `15:96-99`, where
+  Matt Aurthur reports Doyle's news); or rename the barman; or leave
+  unnamed.
+- **Status:** open (the lead rules on the flag at this fold under the
+  standing delegation; the keeper's recommendation is ratify)
+- **Notes:** Doyle appears nowhere else. Matt Aurthur is not in the back
+  room on the page (the Matt there is Matt Smith, `14:88`) but is at the
+  table at the Captive Mind later (`15:96`).
+
+### Q52. The Radio Room's shaped static, three nights, the same hour (Ep 4 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 4 fold (`15-dec-04-the-captive-mind.md:69`)
+- **Why it matters:** A Radio Room fragment caught Dec 2, 3 and 4: "a
+  carrier, then a pattern in the static, then nothing", no words, filed
+  (`15:51-69`). It is the lead's requested Week 1 distress-static plant
+  (`bible/melancholia.md:46-64`), static only. It also states Machine lore:
+  the band "the older members tell us to listen to" and the filing "since
+  there was a Radio Room" (`15:52-60`), and Clay's "nobody has ever asked who
+  we are listening for" (`15:65-66`). None is in `bible/captive-mind.md`.
+- **Options:** Ratify as the plant (recommended; foreshadow FS-21); or hold
+  the filing lore (the "older members" and the "since there was a Radio
+  Room") for a Book 3 ruling and trim to the static alone.
+- **Status:** open (the lead rules at this fold)
+- **Notes:** The golf-ball dock ritual (`bible/macro.md:195-198`) is a
+  separate plant, owed in Ep 6 or Ep 7 (ruling 27, `files/R1-rulings.md`);
+  the sheet confirms it is not placed in Ep 4. Static after Dec 4 is not
+  scheduled in any file read.
+
+### Q53. The Abyss as Clay tells it (Ep 4 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 4 fold (`15-dec-04-the-captive-mind.md:215`)
+- **Why it matters:** Ep 4 puts on the page that Clay built the Abyss after
+  his parents died, five people, paid out of Machine money "by a route I
+  made that the Machine does not see", reporting only to him; he has seen
+  four of the five and never Van Buuren, who asked "through Huron" not to be
+  met and plans on paper in block capitals; the fifth is in Flat Rock; he
+  "does not know where he got the word" (`15:181-207`). `bible/factions.md:
+  120-145` has the Abyss, the four named members (Huron, Calvin, Kango,
+  Kongo), Van Buuren in Flat Rock and "no one ever sees" him, and the BC
+  namesake; the money route, the paper and Huron as go-between are new.
+- **Options:** Ratify into `bible/factions.md` § Clay's Abyss (recommended); or
+  trim the route and the paper.
+- **Status:** open (the lead rules at this fold)
+- **Notes:** `15:198`, "I have never met one of them", reads against
+  `15:201`, "I have seen four of the five", unless it means one of the
+  five; the next line ("I have never met Van Buuren") supports that
+  reading. Wording only. Foreshadow FS-10, FS-22. Not a spoiler: Van Buuren is
+  linked to no one.
+
+### Q54. Fisher among the founding families at 14:100-104 (story editor review #16)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, story-editor review #16, logged at the continuity-keeper-2 Ep 4 fold
+- **Why it matters:** Clay says the founding families "are the people you
+  drink with" and counts "three of those names": "Snyder at the fire.
+  Fisher's boathouse. Taylor in the back room" (`14:100-104`). The canon five
+  are Snyder, Stone, Zanaty, Wittle and Taylor (`plot/part-1-whos-the-girl.md:
+  83`; `bible/mythology.md:561`; Ep 1 `02:152-153`, `02:218-219`). Fisher is
+  not one. Fisher is the Flat Rock rep's name and the Board vice president's
+  (ruling 25, Q37), and "the Fisher boathouse" is a Laurel Park house
+  (`10:23`). On the Dec 4 page Ron (Zanaty), Fake (Wittle), Evan (Stone,
+  at the table) and Rachel (Snyder) are all in the room too.
+- **Options:** Fix `14:101-103` by replacing "Fisher's boathouse" with a
+  canon family and adjusting "three": for example "Snyder at the fire. Zanaty
+  in the corner. Taylor in the back room", which keeps "three" (smallest
+  edit that keeps the sentence); or cut the sentence. A prose fix pending a reopen of the Ep 4
+  item.
+- **Status:** decided
+- **Decided:** ruling 34, `files/R1-rulings.md` (lead under the standing delegation, 2026-12-10): The five are Snyder, Stone, Zanaty, Wittle, Taylor; `14-dec-04-five-points.md:100-104` swaps Fisher for Wittle or Zanaty.
+- **Notes:** Ruling 11 (four of five lose someone) is unaffected. Chain FS-04.
+
+### Q55. "I think they had agreed on something": an ownerless plant (story editor review #16)
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, story-editor review #16, logged at the continuity-keeper-2 Ep 4 fold
+- **Why it matters:** `16:96-99`: the seven who did not ask for Lamar "had all
+  been asked where she was by then, I think. By each other. On the docks,
+  before I came. I think they had agreed on something. I did not know it
+  then." No scene, off-page or on, supplies the asking or the agreement, and
+  no later day in `plot/` has the group agree on anything. Rachel then asks
+  anyway (`16:166-194`).
+- **Options:** Cut the three sentences and keep "each separately decided not
+  to ask" (smallest edit, `16:93-94`); or give it an owner (the Dec 8 Red
+  Bricks, `plot/part-2-death-of-the-first-crusade.md:49-58`, where Rachel can
+  say the group talked); or leave as Clay's Nov-2003 guess, marked as a
+  guess.
+- **Status:** open
+- **Notes:** Foreshadow FS-01 and FS-09. Negative-space Unit 4 holds it as
+  tentative (Clay's guess only).
+
+### Q56. "One at a time, going down": a flag with no payoff (story editor review #16)
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, story-editor review #16, logged at the continuity-keeper-2 Ep 4 fold (sheet s1e04 open question 5)
+- **Why it matters:** `13:88-92`: Lamar goes down the bank "one step at a
+  time the way she comes up and not the way she goes down, which I noticed,
+  and thought was the cold, and have thought about since." Ep 2 has her
+  stairs "two at a time going down and one at a time coming up"
+  (`05:138-140`); Ep 3 has her one at a time up (`12:14-15`). No chain, spine
+  line or canon file gives the change a cause (fatigue, injury, a decision, a
+  signal). It is a flag the page promises to return to.
+- **Options:** Keep as residue and give it a Week 2 or 3 echo (the spine
+  decides); or cut `13:88-92` and the "(Flag: ...)" line; or tie it to a
+  physical state at the Dec 13 on-page death.
+- **Status:** open
+- **Notes:** The sheet calls it a "deliberate discontinuity". The bank (a
+  path to her boat) and the house stairs are different places; the line
+  reads the stair habit across to the bank. FS-01, FS-09.
+
+### Q57. Small Ep 4 slips and back-references (continuity-keeper-2 Ep 4 drift check)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 4 drift check
+- **Why it matters:** Three lines disagree with their own scene or hour; none
+  breaks the story.
+  1. `16:118-119` keeps "the little running light"; `16:126` says "our
+     running light off". Same scene.
+  2. `16:23-24`: "I had left in the morning with her in the kitchen and she
+     had left after me"; `13:71-92` has her at the door in her coat and going
+     down the bank to her boat, and Clay then going "to school" (`13:107`).
+     She left first, or together.
+  3. `16:198-199`: the "two is not a pattern" line was said "two hours
+     earlier in this entry"; the line is about 6:35 p.m. (`14:271-274`) and
+     Rachel asks "around eleven" (`16:170`), four and a half hours.
+  Checked and holding: Ep 3's end state against `13:14-40` (she up first, the
+  chart back on its nail, blinds up and the corner-by-corner bed at
+  `12:121-137`; `16:239-244`: the bed had to be made again after Tuesday night, off
+  page);
+  Ep 2's four minutes (`07:14` against `16:16`); the Sunday drop-off order run
+  backward (`03:32-46` against `16:50-86`); the mortar photographs
+  (`09:199-200` against `15:174-176`); Vance and Van Buuren (`05:306-342`
+  against `15:209-213`); "wait until you're ready" (`04:121-137` against
+  `15:327`); Mrs. Zanaty on the Board's list (`05:285-300` against
+  `14:200`); the Basement Table's seven seats and the empty Seat chair
+  (`08:42-44` against `15:30-32`); the Abyss four seen (`bible/factions.md:127-139`
+  against `15:201`); Clay at the Captive Mind since fourteen
+  (`10:172-175` against `15:25`); Shin addressed as Shin (ruling 25,
+  `15:51`, `15:101`). The Avatars "came ... the way they came to the projection
+  booth on Monday" (`15:35-37`) holds within rounding (`06:213-215` has
+  three boys and Vance).
+- **Options:** Fix the three lines (`16:126` to "our running light dim" or cut
+  the phrase; `16:23-24` to "she had left before me"; `16:199` to "five hours
+  earlier" or "earlier in this entry"); or leave as Clay's Nov-2003
+  looseness.
+- **Status:** open
+- **Notes:** Related: Q50, Q25.
+
+### Q58. The Basement Table's standing night: Monday (Ep 2) or Wednesday (Ep 4)?
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 4 drift check
+- **Why it matters:** Ep 2 has the Seat Member's chair empty "as it is most
+  Mondays" and Graham coming "two hours of open water each way for a Monday
+  meeting" (`08:42-44`, `08:57-58`); Ep 4 has "the Machine at seven" on
+  Wednesday, "every Wednesday meeting since you were fifteen" (`13:37`,
+  `13:84-86`), "the Seat Member's empty ... as it is most Wednesdays"
+  (`15:30-32`), and the plot calls Wed "the regular weekly meeting"
+  (`plot/part-1-whos-the-girl.md:196-199`). Ep 2's table was "called for
+  five, because I had said five" (`08:48-50`), which fits a called meeting.
+- **Options:** Ep 2's Monday was a called meeting: change `08:43` to "as it
+  is most nights" or "most weeks" and `08:58` to "a called meeting"; or the
+  Table meets Monday and Wednesday and Ep 4 adds "again" at `13:37`.
+- **Status:** open
+- **Notes:** Low severity. Foreshadow none.
+
+### Q59. "Three of six": the table has five reps (Ep 4 drift check)
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 4 drift check (sheet s1e04 open question 3, count)
+- **Why it matters:** `15:114-115` ("six people who answered to me"),
+  `15:144`, `15:148` ("three reps out of six") and `15:156` ("three of six")
+  count six reps. The table on the page has five: Evan Stone (VP, Plantation
+  Walk), Shin Fisher, Ben Lee, Matt Aurthur and Graham Canova (`15:83-110`;
+  `08:48-62`; `bible/factions.md:52-58`); the Seat Member's chair is empty
+  (`15:30-32`). Six chairs are filled only if Clay is counted (`15:30`). "Three
+  of six" is also the beat the page asks the reader to "count with me".
+- **Options:** Change "six" to "five" at the four lines (`15:114-115`,
+  `15:144`, `15:148`, `15:156`; recommended, the beat survives as "three of
+  five"); or count the Seat Member's chair as a sixth who is silent; or
+  leave the count Clay's own looseness.
+- **Status:** open
+- **Notes:** FS-14. Ben Lee, Graham and Shin are the three; Evan and Matt
+  Aurthur are not counted among the silent.
+  continuity-keeper-2 check: the table seats seven (`08:41`): five reps, the President, the Seat Member. "Six" holds if Clay counts as Laurel Park's seat at the table. Low; likely no fix.
+
+### Q60. Who handed the papers; and the source of "*and her family*" (sheet s1e04 open questions 1 and 2)
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 4 fold
+- **Why it matters:** (1) The spine asks for a named Abyss member to receive
+  credit (`plot/part-1-week-spine.md:460-462`: "Huron, Dev, or someone new").
+  Ep 4 has an unnamed fifteen-year-old Plantation Walk runner bring the
+  folder "from Van Buuren" (`15:228-236`), which makes Van Buuren (Hark) the
+  source, never linked. Changing the courier is a one-passage edit
+  (`15:224-240`). (2) `15:301-302` quotes what "*and her family* meant" as if
+  it were on the folder; the page shows only *ARTARE* on the tab
+  (`15:251-254`), and Clay opened nothing and asked no one (`15:267-299`).
+  The only family of hers he knows is "a name on a boat" (`15:302-303`).
+  Lamar's cover family is not in canon.
+- **Options:** (1) Keep the runner (recommended: it keeps Huron and Calvin
+  clear for Week 2 and 3); or hand it through Huron or Calvin. (2) Cut "and
+  her family" to "what *Artare* meant"; or source it: the runner says it, or
+  a line on the folder's cover ("Artare, and her family"); or let Nov-2003
+  Clay say he has since learned the phrase from the contents (which sets
+  when he opens it, Q-W2).
+- **Status:** open
+- **Notes:** FS-23. The spine's Q-W2 lean is that the folder stays unopened
+  through Dec 13 (`plot/part-2-week-spine.md:1299-1306`). Q34 (the November
+  departures) is not answered by Ep 4.
+
+### Q61. Whitney's song stays unnamed (sheet s1e04 open question 6)
+
+- **Category:** voice
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 4 fold
+- **Why it matters:** `16:145-147`: "something old ... I am not going to tell
+  you what it was. It would date us and it would not help you." A period
+  title would anchor the scene; the unnamed song is a style choice that
+  matches Clay's habit of withholding.
+- **Options:** Leave unnamed; or name a 2002-era-appropriate song the
+  writer picks (nothing is in canon).
+- **Status:** open (low)
+- **Notes:** None.
+
+### Q62. What is in the trophy case? (Ep 4 flag, no payoff)
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 4 fold
+- **Why it matters:** `13:121-131`: Lamar stands alone at a trophy case at the
+  end of the long hall, "looking at something in a case I could not see"; the
+  page flags it and says "I am going to go and look." Nothing in `plot/`,
+  `bible/` or `characters/` mentions the case or its contents. A flag that
+  promises a look needs a payoff or a never-confirm.
+- **Options:** Pay off in Week 2 or Week 3 with Clay looking (the writer
+  decides what is there; do not invent without a ruling); or leave as an
+  unconfirmed beat and cut the "I am going to go and look" sentence.
+- **Status:** open
+- **Notes:** FS-01, FS-09. "I thought that was luck" (`13:63`), "one at a time"
+  (Q56) and the case are the day's three small Lamar residues.
+
+### Q63. Forward constraints Ep 4 sets on Ep 5 and Ep 6
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 4 fold
+- **Why it matters:** Lines in Ep 4 bind what the next drafters may write:
+  1. `15:304-306` ("I did not take it out Thursday, when she was gone all
+     day and I had the house and the hours and the reason") and `16:269-270`
+     ("Thursday I am alone, and I go to a house I have never been in"). The
+     Dec 5 spine has the Board at Vestavia and a first visit to Sophie's
+     fortress (`plot/part-1-whos-the-girl.md:224-245`; `part-1-week-spine.md:308-309`: "No
+     word from Lamar all day"). Ep 5 needs hours alone in the Brun house with
+     the bag, and the folder stays shut.
+  2. Park Walk is due Thursday and Mrs. Taylor sees it before the Board
+     (`13:76-77`; `14:258`).
+  3. Eyes on every Valley Hill dock by Friday Dec 6 (`15:122-125`).
+  4. The Five Points fish market closes at four from Thu Dec 5
+     (`15:97-98`).
+  5. Lamar at the trophy case (Q62); Page Pinker off the gate (`13:147-150`).
+  6. The golf-ball dock plant is still owed, Ep 6 or Ep 7 (ruling 27).
+  7. The train: rumoured heard in the cut above Tuxedo on Tue night
+     (`13:111-114`); not arrived (`15:134-136`).
+- **Options:** None needed; the Ep 5 drafter reads this list.
+- **Status:** open
+- **Notes:** The "Thursday ... when she was gone all day" line states Dec 5
+  ahead of its day (permitted forward hint). Where the Dec 5 "house I have
+  never been in" is (Vestavia, Sophie's fortress, or another) is the Ep 5
+  drafter's to choose; the page does not say.
 
 ---
 

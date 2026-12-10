@@ -103,6 +103,17 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     neck, the longest (`11:274-278`).
   - Ep 3 / The Suite: they go to his room, not hers; the head turns right
     at the fork; "Thank you for the day"; she sleeps first (`12:90-142`).
+  - Ep 4 / Kitchen, door: "the weight of normal". She is up first, doing
+    eggs in his shirt, hung the chart back on its nail unasked, knows his
+    Wednesday, kisses him "plain, quick, a Wednesday kiss", is "late" for
+    Junior Board; goes down the bank one step at a time (`13:20-92`).
+    Clay: "we were *already*" (`13:51-63`).
+  - Ep 4 / School: two sightings at a distance, the second at a trophy case,
+    alone, looking; he does not go to her (`13:121-131`).
+  - Ep 4 / Night: she is not home at a quarter past nine or half past one
+    (`16:19-46`, `16:231-246`); he holds a folder about her, unopened
+    (`15:242-334`). The surface is unchanged; the distance is the page's
+    subject (`16:255-267`).
 - **Knowledge tension:** She knows she is ETA; he does not
   (knowledge.md § Lamar is ETA). He has told her the ring's meaning;
   she now knows it (K-1201-05).
@@ -118,6 +129,14 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   K-1203-05) and says nothing of the dam stone (K-1203-06); the Board's
   list is not mentioned between them. Nov 2003 Clay says "she is not here
   to say which" (`09:38-39`), consistent with the Dec 13 canon.
+  Ep 4: the spine's "first test" is met: the folder is delivered and not
+  opened (`plot/part-1-week-spine.md:259-300`). Knowledge tension on the
+  page: Clay holds a Van Buuren folder tabbed *ARTARE* and does not read it
+  (K-1204-18, -19); three people have asked where she is (K-1204-10, -25);
+  she is not shown knowing about the folder. Nov 2003 Clay says he was
+  "*fucking afraid*" of "the morning after I knew" (`15:322-325`). "She had
+  told me on Sunday to wait until I was ready" is now echoed (`15:327`;
+  `04:121-137`).
 
 ### Clay ↔ Pete
 
@@ -131,6 +150,10 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **Trajectory:**
   - Ep 1 / Dock: Clay does not laugh at the legend for the first time
     in ten tellings (`02:208-214`).
+  - Ep 4 / Wall, back room, boat: "Hear him" after Clay's "nobody our age"
+    (`14:216`); "Hear her" after Whitney sings (`16:162`). Pete keeps the day
+    count like innings (`14:148-161`) and ties the boat off himself
+    (`16:54-55`, `16:215-216`).
 - **Knowledge tension:** none on the page.
   - Ep 3 / Red Hills: mentioned only: "Pete thinks I'm being romantic" about
     the dam night (`11:188`).
@@ -146,6 +169,13 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **History:** —
 - **Trajectory:**
   - Ep 1: nothing moves on the page.
+  - Ep 4 / Back room: she corrects his day count ("It means it's
+    *Wednesday*"); his hand on her arm, shaken off gently (`14:148-161`,
+    `14:235-236`).
+  - Ep 4 / Boat: "Rach," soft, to her back; she does not turn (`16:196`).
+    At South Cove she goes up her dock ahead of him, arms crossed, as on
+    Sunday, and this time stops and looks back at the cabin door
+    (`16:215-219`).
 - **Knowledge tension:** —
 - **Notes:** —
 
@@ -162,6 +192,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   - Ep 2 (neither on the page together): Kennedy and her father are on
     the Board's list; "before my parents notice" comes back to Clay from
     Vance "as though it were a line in a ledger" (`05:269-282`).
+  - Ep 4 / Boat: together again (Panorama Cove); Matt in shorts, Kennedy
+    watching the clock for one o'clock; "did not look back and she did not
+    look back and that is them" (`16:59-65`, `16:208-211`).
 - **Knowledge tension:** Canon: her father is ETA, revealed Dec 17
   (`characters/supporting.md:38`). On the page, nothing.
 - **Notes:** —
@@ -176,6 +209,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **History:** —
 - **Trajectory:**
   - Ep 1 / Dock: the news.
+  - Ep 4 / Back room: Rachel says in front of six that her brother "has been
+    out every night this week ... in at four. He won't say where. He won't
+    say to *me*" (`14:160-164`). The room "did a thing" and moved on.
 - **Knowledge tension:** —
 - **Notes:** *Corrected 2026-12-10 per review #13:* the earlier note
   said "older sister" fixes Rachel as older. It does not: `02:258`
@@ -199,6 +235,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     had the curfew before it was signed; he "came back onto the water in
     the fall" (Vance's claim, `05:257-265`). "*So do I*, I did not say"
     (`05:267`).
+  - Ep 4 / Back room: Rachel's report; Clay files it under Arcadia's name
+    beside Vance's claim ("I am building his column too and I did not want
+    to be", `14:171-176`). Arcadia is not on the page.
 - **Knowledge tension:** Canon: Arcadia suspects Lamar
   (`characters/supporting.md:8-12`). Not on the page Dec 1.
 - **Notes:** Canon: dead Sat Dec 7.
@@ -220,6 +259,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     talk" (`05:250-460`).
   - Ep 2 / School: at Clay's side through the day; left by a Board
     launch that "had not been there at three" (`06:388-389`).
+  - Ep 4: not on the page. Recalled twice: "You did well" said to him on
+    Monday (`15:162-164`) and "a boy from the Board" who named Van Buuren
+    and Lamar (`15:209-211`, `15:315`).
 - **Knowledge tension:** Clay lied to him about Van Buuren
   (`05:331`). Vance knows what the Board told him; how the Board has
   Van Buuren is unexplained.
@@ -238,6 +280,7 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **History:** Known for some time; not detailed.
 - **Trajectory:**
   - Ep 2 / Mondamin: the missed meeting (`07:79-199`).
+  - Ep 4: not on the page; not thought of.
 - **Knowledge tension:** Canon: she is the girl ETA hunts and Hark is
   her guardian (`plot/part-1-whos-the-girl.md:32`;
   `characters/sophie-laswell.md:212`). Clay knows none of it.
@@ -256,6 +299,10 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   it" (`08:127`).
 - **Trajectory:**
   - Ep 2 / Basement Table: the two positions both left on the table.
+  - Ep 4 / Basement Table: Graham says only Bridgewater's chairs have been
+    up "since November" and does not repeat "always been here"; Clay counts
+    him with Ben Lee and Shin as "three of six" who do not share his outside
+    theory and "let me have the room" (`15:106-156`).
 - **Knowledge tension:** —
 - **Notes:** Seeds the plot's Dec 4 disagreement (sheet s1e02 open
   question 4).
@@ -309,6 +356,87 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **Notes:** Ep 1 has them handing him the ring the night before they died
   (`04:94-98`); Ep 3 does not mention the ring in connection with them.
 
+### Clay ↔ Rachel
+
+- **Current status:** Close friends; she is Pete's girlfriend
+  (`characters/_index.md:17`). The one in the group who asks.
+- **Public face:** "Rachel does not say things to be cruel" (`14:227-228`).
+- **Real dynamic:** She says the accurate thing and then a hand on his chest:
+  "I'm sorry. I'm not sorry. Be careful" (`14:237-238`). She asks, aloud and
+  for the whole boat, where Lamar is (`16:170-175`).
+- **History:** Dropped at South Cove with Pete on Sunday, arms crossed
+  (`03:41-46`). Clay: "I will get to Rachel. Not tonight" (`03:46-47`).
+- **Trajectory:**
+  - Ep 4 / Back room: "Your parents had chairs, Clay." The first time in
+    seven months anyone said it in front of him (`14:223-231`).
+  - Ep 4 / Boat: "Where's Lamar, Clay?" "Okay." The third asker; she looks
+    "a second too long ... *taking*" (`16:170-194`). At her dock she looks
+    back at the dark cabin door (`16:216-219`).
+- **Knowledge tension:** Clay holds a folder with the name she is asking
+  about on the tab, and she does not know it (`16:186-190`).
+- **Notes:** The spine's Dec 8 red-bricking is foreshadowed here per the
+  sheet (`ledgers/episodes/s1e04-dec-04.md`, forward hints).
+
+### Ron ↔ Whitney
+
+- **Current status:** Ron loves Whitney in silence; Whitney does not know
+  (`14:132-136`).
+- **Public face:** Friends; "everybody knew it but Whitney" (`14:132`).
+- **Real dynamic:** He watches her "the way a plant watches a window"
+  (`14:133-134`); his head turned "a quarter toward her" (`13:140-142`;
+  `16:149-150`); on the boat she sits beside him with the guitar
+  (`16:136-137`). He walks her up the Taylor dock though she says
+  she does not need walking up (`16:211-214`).
+- **History:** "For years" (`14:134-135`).
+- **Trajectory:**
+  - Ep 4 / Wall: she sings under her breath; he is the only one listening
+    (`13:137-142`).
+  - Ep 4 / Back room: her mother, his mother: "Mine too" (`14:195-198`).
+  - Ep 4 / Boat: she sings; he does not look at her; Clay thinks only
+    "*Ron*" (`16:141-157`).
+- **Knowledge tension:** Canon: Whitney dies Dec 11 and that flips Ron
+  (`ledgers/decisions.md` ruling 13; `characters/ron-zanaty.md:40`). Not on
+  the page.
+- **Notes:** Dec-2002 Clay saw "two friends"; the triangle is the room's
+  view (`14:138-140`).
+
+### Clay ↔ Whitney
+
+- **Current status:** Friends. Said by Pete, Rachel and Lamar to be loved by
+  Whitney (`14:123-126`).
+- **Public face:** She is "the one everybody likes" (`14:106`).
+- **Real dynamic:** She asks where Lamar is and looks a second longer than
+  the sentence needs (`14:252-265`). Clay: "I did not do anything with it.
+  I had Lamar" (`14:128-130`).
+- **History:** Not detailed before Dec 4; "I have not given you yet"
+  (`13:137-138`).
+- **Trajectory:**
+  - Ep 4 / Back room: the first asking (K-1204-10). The Nov-2003 line "it is
+    relevant to things that come later" (`14:126`).
+- **Knowledge tension:** Canon: Whitney dies Dec 11 (`FS-04`).
+- **Notes:** "Where it cannot look like an alibi" (`14:127-128`).
+
+### Clay ↔ the Abyss (Huron, Van Buuren)
+
+- **Current status:** Clay's own creation, "five people", paid out of
+  Machine money; he has seen four and never Van Buuren (`15:189-207`).
+  CANON?-flagged (`15:215`).
+- **Public face:** Not public. "The only thing in my life I have ever kept
+  from Lamar" (`15:189-190`).
+- **Real dynamic:** They "find things out" and report to him alone
+  (`15:193-198`). On Dec 4 they send up a folder on Lamar and he does not
+  read it (`15:242-334`).
+- **History:** Built after his parents' death, at sixteen; Van Buuren asked
+  "through Huron" not to be met (`15:181-207`).
+- **Trajectory:**
+  - Ep 4 / Tech Room: "From Van Buuren ... in your hand." Clay receives and
+    does not open (`15:235-293`). Nov 2003: "my own people ... put her in a
+    folder and handed it to me *in my hand*, and I put it in a bag"
+    (`15:316-318`).
+- **Knowledge tension:** Canon: Van Buuren is Hark, whom Clay sees once on
+  Fri Dec 13 (`bible/factions.md:140-145`). On the page, no link.
+- **Notes:** Huron is not on the page Dec 4 (`15:205`, `15:300`).
+
 ---
 
 ## Group / ensemble dynamics
@@ -328,6 +456,12 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   wall; Lamar is off page; Kennedy and Arcadia are on the Board's list.
 - Ep 3: the gang is not on the page. Only Pete is named, once, from the
   dam night's retelling (`11:188`).
+- Ep 4: the gang is on the page, with Ron, Whitney and Fake and without
+  Lamar and Arcadia. Wall at three (`13:133-150`); the back room at
+  Aurthur's (`14:83-92`); the Fon Brun run (`16:50-99`). Seven come
+  aboard, look at the dark cabin door and do not ask for Lamar
+  (`16:88-99`); Nov 2003: "I think they had agreed on something". Rachel
+  breaks it (`16:166-194`). Kennedy home by 12:52 (`16:208-210`).
 
 ### The Machine (Clay, the Basement Table, the school circle, Sunday's seven)
 
@@ -341,6 +475,12 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   The Seat Member's chair empty "as it is most Mondays" (`08:42-44`).
   Clay's word goes unquestioned at the door, which he fears
   (`08:276-278`).
+- Ep 4 / Basement Table: the room is full of Avatars, twenty to
+  twenty-five, uninvited (`15:33-38`). The reps report their suburbs'
+  fear (`15:75-110`); Clay's order is not to arm and to put eyes on Valley
+  Hill (`15:121-125`). Three reps (Graham, Ben Lee, Shin) silently decline
+  his "outside" theory; "they let me have the room" (`15:139-156`). Evan:
+  "You did well" (`15:162-164`). Q59 on the "three of six" count.
 
 ---
 

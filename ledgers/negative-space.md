@@ -183,6 +183,70 @@ source. Spine rows are writer-side, never on the page.
 | Any watcher of the Brun house or the water | Not on the page | "Nobody on the water" under the curfew on the run home (`11:291-292`); Clay does not look at Hillside Manor (`11:293-296`) | — | knowledge.md § McWaters | confirmed (empty water, as Clay saw it); tentative (anyone unseen) |
 | Lamar's own outboard | Last seen Mon morning at the foot of the Brun bank (`05:142-143`) | Not mentioned Dec 3 | — | — | tentative (still there) |
 
+### Unit 4 — Ep 4, Wed Dec 4 (*Machine Meeting*)
+
+Paths are `manuscript/part-1-whos-the-girl/`. Only what the prose or canon
+fixes; the rest marked tentative with its source. Spine rows are writer-side,
+never on the page. Lamar is unseen from the Brun door in the morning to half
+past one at night except twice at a distance at school.
+
+#### All day — Lamar, about 7:30 a.m. to half past one (`13:71-92`; `16:231-246`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar | School halls: the stairs and the end of the long hall (`13:121-128`); after school not stated; not at the Brun house at a quarter past nine (`16:19-29`) or at half past one (`16:231-240`); not on the lake or at any dock Clay passes (`16:54-99`) | Per her: late for Junior Board, Park Walk due Thursday, Mrs. Taylor to see it first (`13:71-79`). On the page: carrying "a roll of paper" with two Junior Board girls (`13:121-122`); alone at a trophy case, "standing still, looking" (`13:123-125`). Per the spine: "Junior Board real meeting + ETA contact? Continuing whatever Hark is asking of her?" (`plot/part-1-week-spine.md:281-283`) | the two Junior Board girls (the stairs); otherwise not stated | FS-01; knowledge.md § Lamar is ETA | confirmed (absence, the two sightings); tentative (activity: spine only) |
+| Lamar | The case at the end of the long hall (`13:123-125`) | Looking at something Clay "could not see from where I was". What is in the case is not on the page; Clay: "I am going to go and look" (`13:130-131`) | — | FS-01; FS-09; Q62 | confirmed (she looked); contents unknown |
+| Lamar's own boat | Down the Brun bank, taken Wed morning (`13:88`); Ep 3 left it "not mentioned" (Unit 3) | Not stated after | — | Unit 3 row, now answered | confirmed (in use); tentative (where it is tonight) |
+| Mrs. Taylor | Not on the page. Reviews Park Walk before the Board (`13:76-77`); on her dock Tue Dec 3 with a light "since the sun went down" (`14:186-191`) | Wed night not stated | — | FS-04; Q27 | confirmed (Tue dock, Lamar's claim of the review); tentative (Wed night) |
+| Sophie | Not on the page; no thought of her on Dec 4 | Not stated | — | Q24; Q35 | confirmed (absence only) |
+| Hark | Not on the page, not named | Spine: "Likely Hark moving Clay toward the seam" (`plot/part-1-week-spine.md:284-286`); canon cover and 2002 activity as Unit 3 | — | FS-05, FS-10, FS-23 | tentative (spine/canon only) |
+
+#### Daylight — school, the wall (`13:107-150`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Page Pinker | Not on the stadium gate (`13:147-150`) | Not stated | — | FS-09 | confirmed (absent from the gate); tentative (where) |
+| The Zirconia boy and his father | The second-floor landing (the boy); the porch and "the cut above Tuxedo" (the father), Tue night (`13:111-114`) | The boy swears the train was heard; the father "went out on the porch to listen and come back in without saying anything" | a circle of freshmen | FS-07 | confirmed (the claim); unverified (the train) |
+| The train | "up in the cut above Tuxedo, a long way off" (`13:112-113`) | Not arrived (`15:134-136`) | — | FS-07 | tentative (position) |
+| Board launches (grey, unlit) | Flat Rock shore, "every night since Sunday" (`15:101-104`) | "They go up the shore and they go down it and they don't stop anywhere" | — | knowledge.md § McWaters; FS-13 | confirmed (Shin's report); tentative (purpose) |
+| The Board monitors | Seven doors, fourteen men (`13:107-109`) | As Ep 2 | — | Q29 | confirmed |
+| Vance, Huron, Billy, Neko, Dash | Not on the page | Not stated | — | FS-13 | confirmed (absence only) |
+
+#### Evening — Five Points (`14:40-276`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Arcadia Snyder | Not on the page. "Out every night this week ... in at four" (`14:161-164`) | Not stated. Where he goes is withheld from Rachel | — | FS-02; Q20 | confirmed (Rachel's claim); tentative (everything else: canon has him suspecting Lamar, `characters/supporting.md:8-12`) |
+| Mrs. Zanaty | Her dock Tue Dec 3 with a light (`14:198-200`; `16:71-73`); asleep Wed ~9:30 p.m. (`16:70-71`) | Stood on the dock; Ron put her to bed | Ron | FS-04 | confirmed (Ron's lines) |
+| Matt Aurthur | The Captive Mind table that evening, in his suit (`15:96`); not in the back room | His family's restaurant holds the back room; Doyle told him of the fish-market closing (`15:97-98`) | Doyle (by report) | Q51 | confirmed (at the table); tentative (where he had been all day) |
+| The fish market | Five Points | "Closing at four from tomorrow" (Thu Dec 5) (`15:97-98`) | — | — | confirmed (Matt's report) |
+| Five Points' diners and stick-boat men | Not on the page; decks empty, boats racked (`14:46-57`) | Not stated | — | — | confirmed (the emptiness); tentative (where they are) |
+
+#### Evening — the Captive Mind and the Tech Room (`15:20-349`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The Seat Member (canon: Stephen Wittle) | Not stated | Absent "as it is most Wednesdays" (`15:30-32`) | — | — | confirmed (absence) |
+| Van Buuren | Flat Rock, per Clay and the Board (`15:200-203`; `05:333-335`); not seen | Composed and sent a folder tabbed *ARTARE* by the runner, to be given "in your hand" (`15:235-254`). Spine: "Hark moving Clay toward the seam" | the runner (by hand) | FS-10, FS-23; Q60 | confirmed (the folder came from him per the runner); tentative (why, and contents) |
+| Huron | Not on the page. Clay "did not ask Huron, the next day or any day that week" (`15:299-301`) | The go-between for Van Buuren's "not to be met" (`15:205`) | Van Buuren | FS-10 | confirmed (his role as Clay tells it); tentative (what he knows of the folder) |
+| The other three Abyss members (Calvin; Kango and Kongo by canon) | Kango and Kongo absent from the Tech Room (`15:221-223`) | Not stated | — | FS-22 | confirmed (absence); tentative (identities: `bible/factions.md:127-139`) |
+| The runner | The Tech Room, then gone (`15:293`) | Brought the folder down a canal in the dark under curfew; waited to see what Clay did with it (`15:228-265`) | — | FS-23 | confirmed |
+| The Radio Room's boy on shift | The Captive Mind's Radio Room | Wrote down a description, "a carrier, then a pattern in the static, then nothing", three nights at the same hour (`15:53-58`) | — | FS-21; Q52 | confirmed (Shin's report); who or what sends it unstated |
+| The Avatars | The Captive Mind lounge and kitchen after 8:30 (`15:160-162`) | Told to put eyes on every Valley Hill dock by Friday (`15:122-125`) | — | — | confirmed (the order); tentative (execution) |
+| Valley Hill's families | Valley Hill: "three families on my water have moved into one house" (`15:91-94`) | Sleeping in shifts; boats pulled | — | — | confirmed (Ben Lee's report) |
+| Evan, Shin, Ben Lee, Matt Aurthur, Graham | After the table closes at 8:30: not stated (`15:160-164`) | Not shown; Graham has "two hours of open water" home (Ep 2 `08:57-58`) | — | FS-14 | tentative |
+
+#### Night — the Fon Brun run and the house (`16:16-251`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar | Not at the house at 9:15 or 1:30; not on the lake | Unstated: "she said late" is all Clay has (`16:37-42`). Rachel: "On a Wednesday. Till eleven." (`16:179`) | not stated | FS-01 | confirmed (absence); tentative (all else) |
+| The seven at the pickups | Their docks, then the Fon Brun (`16:54-99`) | Each "separately decided not to ask"; Clay's guess, Nov 2003: "I think they had agreed on something" | each other, by guess | FS-09; Q55 | confirmed (they did not ask); tentative (any agreement: Clay's guess only) |
+| Arcadia | Not on the page; "in at four" (`14:162`) | Rachel is aboard from the first pickup to the South Cove drop, after Kennedy's 12:52 (`16:54-57`, `16:208-217`) | — | FS-02 | tentative |
+| Mrs. Taylor (Wed night) | Not stated; Whitney leaves for the boat with no coat and a guitar (`16:75-77`) | Not stated | — | — | tentative |
+| Board launches (open lake) | None seen Wed night: "Nobody on the water ... a Board launch grey and silent going somewhere" was usual, "Wednesday there was nothing" (`16:121-128`) | Not stated; Shin's launches are on the Flat Rock shore nightly (`15:101-104`) | — | knowledge.md § McWaters | confirmed (Clay saw none); tentative (where they were) |
+| Pete, Rachel, Matt, Kennedy, Ron, Whitney, Fake after drop-off | Their docks (`16:208-219`) | Not shown | — | — | confirmed (dropped); tentative (after) |
+
 ---
 
 ## Off-page arcs

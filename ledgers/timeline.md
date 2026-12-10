@@ -268,6 +268,134 @@ Ep 3 fold.
   hilltop (`11:96`): both can hold (the passage is a dark cut; the hill is
   above it). No contradiction found.
 
+### Day 4 — Wed Dec 4, 2002 (Ep 4, *Machine Meeting*)
+
+Paths are `manuscript/part-1-whos-the-girl/`. Hours are given only where
+the prose gives them; the rest say "hour not given". Added 2026-12-10,
+Ep 4 fold.
+
+- Nov 2003 frame, scene 1 opening: "Wednesday. After Tuesday, a
+  Wednesday"; "nothing in it to defend"; he will "fail at that in one
+  place" (`13:11-16`; the place is named at `16:263-267`). Scene 3
+  opens with the page holding "the date and nothing else for an hour"
+  (`15:11-14`).
+- Seven in the morning, Brun kitchen: Lamar up first, at the stove in his
+  shirt, hair up in a pencil, eggs; two mugs; the radio on the sill
+  turned to nothing; the chicory gone, plain coffee; the father's chart
+  back on its nail "where she had hung it the night before without being
+  asked". "You have the Machine at seven" (the evening meeting); "Eat
+  something before Five Points". Present: Clay, Lamar. [`13:20-67`]
+- Same, at the door, hour not given: she is in her coat with her boat key
+  in her teeth; "I'll be late tonight"; Park Walk "is due tomorrow"
+  (Thu Dec 5) and Mrs. Taylor will want to see it before the Board;
+  "Go sneak your children out in the boat. Don't fall in." A plain quick
+  kiss. She goes down the bank to her boat one step at a time (flagged).
+  Present: Clay, Lamar. [`13:71-92`]
+- Daylight, hours not given except the wall: Clay's dinghy to his slot at
+  LPHS; the same fourteen monitors at seven doors; the hall's word is now
+  *train* (a Zirconia boy on the second-floor landing swears he heard it
+  in the night in the cut above Tuxedo; unverified); chemistry, nobody
+  mentions Monday. [`13:107-119`]
+- Same, hour not given, the halls: Lamar seen twice at a distance: on the
+  stairs with two Junior Board girls and a roll of paper; at the end of
+  the long hall at the trophy cases, alone, looking at something in a
+  case Clay cannot see. She does not see him; he does not go to her.
+  [`13:121-131`]
+- Three o'clock, the stadium wall: Pete, Matt, Fake, Ron, Whitney Taylor
+  (singing under her breath), Bridgewater talk of the Dawson kid's knee.
+  Page Pinker not on the gate. [`13:133-150`]
+- After school, hour not given, the senior dock: the group splits for
+  "Five Points, six o'clock, the back room"; Clay alone in the dinghy,
+  "put my weight on the day before and it held". [`13:156-165`]
+- A quarter to six, Five Points (light gone): the main cut empty; decks
+  with chairs stacked, half the windows dark, stick boats racked by the
+  fish market. [`14:40-65`]
+- Between a quarter to six and half past six, Aurthur's back room
+  (CANON?-flagged, `14:81`): Pete, Rachel, Matt Smith, Fake, Ron,
+  Whitney, Doyle at the bar. Pete's day count; Rachel on Arcadia ("every
+  night this week... in at four"); Whitney's mother on the dock with a
+  light "last night" (Tue Dec 3); Ron: "Mine too"; Clay's "nobody our
+  age has been touched" speech; Rachel: "Your parents had chairs,
+  Clay." [`14:69-244`]
+- Half past six, the back-room door: Whitney asks "Where's Lamar
+  tonight?"; "Junior Board. Park Walk's due tomorrow." Clay leaves by
+  dinghy for Flat Rock (forty minutes). [`14:248-276`]
+- Hour not given (by his own forty minutes, past seven), the Captive Mind,
+  Flat Rock: the Basement Table, the room full of Avatars (twenty to
+  twenty-five); the Seat Member's chair empty. Present: Clay, Evan Stone,
+  Shin Fisher, Ben Lee, Matt Aurthur, Graham Canova. [`15:20-40`]
+- Same, agenda: Bridgewater and the knee, Honey and the Pot, the dock
+  fund, Shin on the Radio Room's three nights of shaped static at the
+  same hour (CANON?-flagged, `15:69`). [`15:44-69`]
+- Same, the suburbs: Ben Lee (Valley Hill wants to arm; three families in
+  one house), Matt Aurthur (decks dark; the fish market closes at four
+  from Thu Dec 5), Shin (grey Board launches on Flat Rock water nightly
+  since Sunday), Graham (Bridgewater's chairs up since November).
+  [`15:75-110`]
+- Same, Clay's piece: the Machine does not arm; eyes on every Valley Hill
+  dock by Friday Dec 6; "nobody our age"; the killer "came onto the water
+  in the fall". Graham, Ben and Shin do not answer: "Three of six."
+  [`15:114-156`]
+- Half past eight, the table closes; the Avatars go up; Evan: "You did
+  well". [`15:160-164`]
+- After 8:30, hour not given, the Captive Mind Tech Room (Kango and Kongo
+  absent): the Abyss disclosed to the audience (CANON?-flagged,
+  `15:215`); the Plantation Walk runner: "From Van Buuren... in your
+  hand." The manila folder, *ARTARE*; the thumb stops under the band; the
+  nose to the edge; the folder into the back pocket of his father's
+  school bag. Present: Clay, the runner. [`15:170-293`]
+- Same, after, hour not given: Clay in the dinghy in the slip with the
+  bag buckled on the thwart; he does not open it; runs home for the Fon
+  Brun. [`15:338-349`]
+- A quarter past nine, the Brun house: dark; her mug on the drainboard,
+  the chart on its nail; "she said late"; he takes the Fon Brun's key and
+  blankets, leaves the house dark. Present: Clay. [`16:16-46`]
+- After 9:15, hours not given (Fake's dock was set for "nine-thirty",
+  `16:79`), pickups: South Cove (Pete, Rachel), Panorama Cove (Matt,
+  Kennedy; "back by one"), the Zanaty cut (Ron), the Taylor dock (Whitney,
+  guitar), the Wittle dock (Fake, found on the wrong dock). Seven aboard,
+  nobody asks about Lamar. [`16:50-99`]
+- Night, hours not given, the open lake past the mouth of the Limerock:
+  the Fon Brun sits down in her hull; nobody else on the water; Whitney
+  sings under her breath; Ron watches. [`16:103-162`]
+- "Around eleven", the engine box: Rachel: "Where's Lamar, Clay?"
+  "Junior Board. Park Walk's due tomorrow." "On a Wednesday. Till
+  eleven." "Okay." [`16:166-204`]
+- 12:52 a.m. Thu Dec 5 (Kennedy's watch): Kennedy home. Then Matt, Ron
+  and Whitney, Fake, Pete and Rachel; Rachel looks back at the dark cabin
+  door from the top of her dock. Clay raises the hull and runs home
+  through the Limerock, not the long way. [`16:208-227`]
+- Half past one, Thu Dec 5, the Brun house: dark, unchanged; bed made;
+  Clay puts the bag on the chair by the door, sleeps alone, dreams of the
+  dam. Present: Clay. [`16:231-251`]
+- [off-page] Lamar from the doorstep (morning) to half past one at night:
+  "Park Walk... late"; seen twice at school at a distance (`13:121-131`).
+  Not home by 1:30 a.m. See `ledgers/negative-space.md` Unit 4.
+- [off-page] The Radio Room, nights of Dec 2, 3 and 4: "a carrier, then a
+  pattern in the static, then nothing", same hour each night
+  (`15:51-58`).
+- [off-page] Tue Dec 3, night: Mrs. Taylor on her dock "in her coat over
+  her nightgown", with a light, since sundown; Mrs. Zanaty likewise
+  (`14:186-191`, `14:198-200`; `16:71-73`).
+- [off-page] "Every night this week", in at four: Arcadia, per Rachel
+  (`14:161-164`).
+- [off-page] "Since Sunday" every night: grey unlit Board launches along
+  the Flat Rock shore (`15:101-104`).
+- [off-page] Valley Hill: three families moved into one house, boats
+  pulled, sleeping in shifts (`15:91-94`).
+- [off-page] Tue night Dec 3 (the night before): the train "heard" in the
+  cut above Tuxedo, per a Zirconia boy (`13:111-114`); his father "went
+  out on the porch to listen". Unverified.
+- Clock notes inside Ep 4: (1) Clay is "at the Machine at seven"
+  (`13:37`) and leaves Five Points at 6:30 for a forty-minute run
+  (`14:248-250`), so arrival is about 7:10; the table closes at 8:30
+  (`15:160`) and he is home at 9:15 (`16:19`), which leaves under forty-five
+  minutes for the Tech Room, the folder and a run of the same forty minutes.
+  Tight but possible; no contradiction. (2) `16:198-199` says the "two is
+  not a pattern" line was said "two hours earlier in this entry"; on the
+  page it is about 6:35 p.m. (`14:271-274`) and Rachel asks "around eleven"
+  (`16:170`), about four and a half hours. See open-questions Q57.
+
 ---
 
 ## Off-page events of significance
@@ -356,6 +484,31 @@ As established on the page in Ep 1 (the bible holds the deep past):
     wall" (`10:133-135`); Clay's inference only, "I have no document"
     (`10:112`).
 
+
+- Ep 4 additions (Wed Dec 4 prose; paths `manuscript/part-1-whos-the-girl/`):
+  - Spring 2002, after the funerals (before Dec 2002; Clay "sixteen and I
+    had just buried my parents", `15:204-207`): Clay builds the Abyss, five
+    people paid out of Machine money by a route the Machine does not see;
+    the fifth, Van Buuren (Flat Rock), asks through Huron not to be met
+    and Clay agrees (`15:181-207`; CANON?-flagged, `15:215`). Four of the
+    five Clay has seen; Van Buuren sends plans up on paper in block
+    capitals (`15:200-204`). Clay does not know where he got the name
+    "Abyss" (`15:183-187`).
+  - May 2002 to Dec 4: "seven months" since anyone said "your parents had
+    chairs" in front of him (`14:228-231`). Agrees with canon May 9.
+  - Since Clay was fifteen (about 2000-2001): the Wednesday Machine
+    meeting followed by a boat run (`13:84-86`). Since he was fourteen
+    (summer 1999): Clay at the Captive Mind (`15:25`; agrees with
+    `10:172-175`).
+  - Before Matt Aurthur's grandfather: Aurthur's restaurant on the corner
+    of the main cut and the third canal (`14:71-74`; CANON?-flagged,
+    `14:81`). Doyle has poured for Laurel Park boys "thirty years"
+    (`14:75-77`). The Five Points fish market has been open till dark
+    "since my great-grandfather" (`15:98-99`).
+  - "Since November" (2002): Bridgewater's chairs up (`15:107`).
+  - "For years": Ron in love with Whitney, in silence (`14:132-136`).
+  - Not dated on the page: the Machine's static filing "since there was a
+    Radio Room" (`15:59-60`).
 ---
 
 ## See also
