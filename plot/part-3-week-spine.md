@@ -439,7 +439,13 @@ appears on the page in Book 1; Pete tells it, today.**
   *Implies:* Clay hears "protect Clay and Sophie" the same night the
   woman asked him about a boy. Heard, set aside, the Week 2 pattern
   (the Week 2 spine, Principle 1): he does not put them together until
-  Sophie does on Dec 21. Ep 16's budget takes a fifth scene.
+  Sophie does on Dec 21. *Why he doesn't:* the woman herself named the
+  boy as "possibly Pete" (`part-3…md:48-49`), and that night Pete walks
+  back in, taken by a time traveler, so the boy in Clay's head is
+  Pete; and "protect Clay and Sophie" sounds to him like the job Hark
+  gave him on Dec 13 (protect her) with his own name on the guard
+  list. The drafter gives Clay that reading on the page, once, and
+  lets the reader doubt it. Ep 16's budget takes a fifth scene.
 
 **OPTION BLOCK 16-B — what Simone says**
 
@@ -1536,7 +1542,8 @@ Parked, not blocking, unless marked.
    coherence ritual in the show (`bible/coherence.md:100-102`).
 9. **The quirks stay alive under the weight.** Clay puts things to his
    nose, once (audit, Voice risk 6). Kennedy chews her hair. Rachel
-   can't sit still and sleepwalks, even in captivity if taken. Ron's
+   can't sit still and sleepwalks; what she did while taken reaches
+   Clay only as she or Page tells it after Dec 19. Ron's
    earphones carry no music, to the end. Fake loses things and stands
    too close, on the dock. Matt doesn't feel the cold. Pete's jovial
    baseline is how his change shows.
