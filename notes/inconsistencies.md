@@ -521,10 +521,72 @@ Clay's frame.
 
 ---
 
+## Closed (resolved 2026-08-24)
+
+### Episode 1 pilot — canon sweep of the Sun Dec 1 drafts
+
+A six-dimension canon sweep of the two drafted Sun Dec 1 scenes
+(`manuscript/part-1-whos-the-girl/01-dec-01-cold-open.md`,
+`02-dec-01-the-dock.md`) caught drift from the pre-lock April
+drafts. Resolved this session:
+
+- **Writing vantage.** Cold open's "a few weeks ago" → "last
+  December" and "seven months in the ground" → "a year and a half
+  in the ground." Both had slipped into a Dec-2002 vantage; canon
+  is **November 2003** (see Journal frame entries above).
+- **The Machine vs. the Civil War.** Cold open credited "the
+  Machine" with naming the Step "before the Civil War," but the
+  Machine was founded **1895**. Reattributed to the place itself
+  ("This stretch of granite has been called the Step since…").
+- **Kennedy's quirk.** Dock scene had her *braiding* her hair;
+  canon quirk is **chewing** when daydreaming. Corrected (both
+  instances).
+- **McWaters timing.** Cold open had McWaters "found dead before
+  sunrise" Sunday morning; canon is **killed Sun Dec 1 night**,
+  and the dock scene already plays the news as breaking **fresh
+  that night** (Arcadia). The scenes contradicted each other.
+  Resolved by **pulling the death/curfew/Pinkerton reveal out of
+  the cold open** — reworked as Nov-2003 forward-hints (Clay did
+  not know it that morning) so it lands fresh at the dock.
+- **Founding-families count.** Dock flag said "two of them are at
+  this fire pit"; only **one** of the five names (Snyder) is
+  present, via Rachel + Arcadia. Reworded to "only one… Snyder,
+  and Snyder again," and the death-hint corrected to "three of
+  the five will lose someone before Christmas Eve" (Snyder/
+  Arcadia Dec 7, Taylor/Whitney Dec 11, Zanaty/Ron Dec 20).
+
+### Forward-hint register — ruling (Week 1)
+
+Kept **loose.** Nov-2003 forward-hints stated as settled fact are
+permitted (CLAUDE.md blesses "the last time I'd ever see her smile
+that way"); only disclosure of what Clay *learned* later — a
+mystery's solution — is barred. So "dead by Christmas Eve," the
+Pinkertons arriving "three days later," and the freshman "someone
+else's problem by March" **stay** as written.
+
+### Clay's boat rule
+
+**Clay travels alone in the dinghy; takes the Fon Brun when
+carrying anyone else.** (Writer ruling this session; recorded in
+`bible/objects.md`.) Reconciles the Sun Dec 1 dock scene — solo
+arrival on the dinghy, group departure on the Fon Brun.
+
+---
+
 ## Open
 
 ### Identity & cosmology
 
+- **"Six months after the funerals" vs. November 2003.** The
+  journal-frame canon and `voice/style-guide.md` gloss the writing
+  vantage as "November 2003 (six months after the funerals; fall)."
+  But the show's dead are buried around Dec 2002 / the finale, so
+  "six months after" points at ~mid-2003, not fall/Nov 2003. Nov
+  2003 is authoritative everywhere else; the "six months after the
+  funerals" gloss is the outlier — reconcile it (drop the
+  parenthetical, or re-date the funerals). Does not affect drafted
+  prose (the ~18-month "a year and a half in the ground" figure is
+  correct regardless).
 - **The 1913 outside-police interlude.** Established in Sun Dec 1
   patrol-boat dialogue (in the existing Part I file) — implied to be a
   prior ETA attempt that fizzled. Keep as a thread, develop later.

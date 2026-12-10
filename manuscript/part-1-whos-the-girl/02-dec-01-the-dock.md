@@ -68,8 +68,8 @@ throwing back in. Rachel on her feet, walking the perimeter of the
 bench, because Rachel cannot sit still and has not been able to
 sit still since the seventh grade. Matt in *shorts*, Joel — in a
 fleece *and* shorts, his bald head bare to the snow, looking
-warmer than any of the rest of us. Kennedy braiding the front
-piece of her own hair into a small rope and unbraiding it. Six,
+warmer than any of the rest of us. Kennedy with the front piece of her own hair in her mouth,
+chewing it slow, gone somewhere behind her eyes. Six,
 eyes-on-me, no Arcadia yet.
 
 Lamar saw me first. She always saw me first.
@@ -216,8 +216,9 @@ I did not even smile.
 I do not yet know what I want to do with that.
 
 (Flag: *the founding families.* Snyder. Stone. Zanaty. Wittle.
-Taylor. Underline these with me, Joel. Five names. Two of them
-are at this fire pit tonight. Two more are dead by Christmas Eve.)
+Taylor. Underline these with me, Joel. Five names. Only one of
+them is at this fire pit tonight — Snyder, and Snyder again. Three
+of the five will lose someone before Christmas Eve.)
 
 ---
 
@@ -304,7 +305,7 @@ sitting back is a small act of weather. Rachel did not move. Matt
 went still in the particular way Matt goes still — bald-headed
 mannequin, one hand on Kennedy's shoulder, his eyes on the canal
 and not on his brother-in-law-by-our-conventions. Kennedy stopped
-braiding her hair, and her hands went into her lap, and her hands
+chewing her hair, and her hands went into her lap, and her hands
 did not look like her hands. She looked, for the only time I have
 ever seen, *young*.
 
@@ -383,7 +384,9 @@ investigation take from me.
 
 I will not let it.
 
-We loaded the Fon Brun. The fire went down. Arcadia stayed at the
+We left the dinghy tied at my dock and loaded the Fon Brun. I run
+the little boat alone; a night with all of us in it has always
+been a Fon Brun night. The fire went down. Arcadia stayed at the
 dock alone, hands over what was left of the heat.
 
 I want to come back to that, brother. I want to come back to
