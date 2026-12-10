@@ -41,10 +41,10 @@ The room had been holding it for me.
 
 The sheet on the drafting table was the house.
 
-I want to be exact. The ground floor, in plan, in his hand, the drawing from the
-restoring, which I had seen a hundred times as a boy and never once
-read. I read it on Thursday, standing at his table with my coat on,
-and it took me four minutes to see it.
+I want to be exact. The ground floor, in plan, in his hand, the
+drawing from the restoring, which I had seen a hundred times as a boy
+and never once read. I read it on Thursday, standing at his table with
+my coat on, and it took me four minutes to see it.
 
 The inside wall. The one my mother's desk stood against. The one
 between the office and the hall.
@@ -274,22 +274,22 @@ and could not find on paper, on a lake where my father had every boat
 on paper.
 
 What I thought, in the voice, which I did not trust, and wrote down
-anyway that night on the back of his sheet, which I should not have
-done.
+anyway that afternoon on the back of his sheet, which I should not
+have done.
 
 I thought: *Hark.*
 
-Pete's legend at my fire on the first, a man who built this water
-and could not leave it; a stranger on a deck saying the name to the
-water four times; and my father's sheet about a man who did not exist
-on paper and let himself be seen. I put the legend and the sheet side
-by side. That was the first thing. The second thing I thought, and wrote, and believed on the twelfth
-and for some days after, was that a man who does not exist on paper and has been on
-this water longer than the records is the man that *them* answers
-to. That he was the one. That the thing Ron was with and the thing
-Lamar wrote of had a man at the top of it, and that my
-father had been looking for the man, and had not found him, and was
-dead.
+Pete's legend at my fire on the first, a man who built this water and
+could not leave it; a stranger on a deck saying the name to the water
+four times; and my father's sheet about a man who did not exist on
+paper and let himself be seen. I put the legend and the sheet side by
+side. That was the first thing. The second thing I thought, and wrote,
+and believed on the twelfth and for some days after, was that a man
+who does not exist on paper and has been on this water longer than the
+records is the man that *them* answers to. That he was the one. That
+the thing Ron was with and the thing Lamar wrote of had a man at the
+top of it, and that my father had been looking for the man, and had
+not found him, and was dead.
 
 I am leaving it as I wrote it. I am not going to tell you tonight
 what I think of it now. You will see.
@@ -308,11 +308,12 @@ drawing had told me about for seventeen years.
 
 I sat on his stool.
 
-What I had at four o'clock on the twelfth, in one place. A letter in my shirt with a day on
-it. A column with the day at the top. A lake in twenty ledgers. A
-family of boxes with one box missing and a folder upstairs I had not
-opened in its place. A sheet for a dead girl with nothing on it but
-her name in a dead man's hand. A man on a page who did not exist. And a word.
+What I had at four o'clock on the twelfth, in one place. A letter in
+my shirt with a day on it. A column with the day at the top. A lake in
+twenty ledgers. A family of boxes with one box missing and a folder
+upstairs I had not opened in its place. A sheet for a dead girl with
+nothing on it but her name in a dead man's hand. A man on a page who
+did not exist. And a word.
 
 *Royal.*
 

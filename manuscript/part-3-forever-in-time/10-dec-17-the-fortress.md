@@ -240,7 +240,7 @@ of December under the willows with somebody else in that doorway,
 and I knew exactly which night I was thinking of while I was glad,
 and I did not make myself stop that time.
 
-I had her for eleven hours.
+I had her for twelve hours.
 
 ---
 

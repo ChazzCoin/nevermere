@@ -37,15 +37,14 @@ Pinker at my kitchen table, who thought I knew.
 So the fifteenth was the first funeral I have ever attended with my
 eyes open, and there were three of them.
 
-<!-- CANON? The Board buries on Sundays, in one burying ground inside Laurel Park reached up the Limerock past the school water; R1 §42 fixes which three are buried Dec 15 (Lamar, Whitney, Mrs. Smith), and no file gives the rest of Nevermere's funeral mechanics or where "they take everybody" (Ep 2, Ep 8). The exception clause ("or when it likes") is Ep 20's and ruling 88's; the earlier-week burials of Wittle, Lovato and Arcadia are the Board's exception, day unstated. -->
-
 I asked you on the second where they take everybody, and on the
-seventh, and again on the eighth. Here it is. You go up the Limerock past the school water
-and you keep going, past the last dock you have ever had a reason to
-tie at, and the willows give out, and the Park's ground comes up on
-the right in a long grass slope with a stone wall around it that is
-not *the* wall and is older than it has any right to be. I had
-passed it a thousand times in a boat and called it a field.
+seventh, and again on the thirteenth. Here it is. You go up the
+Limerock past the school water and you keep going, past the last dock
+you have ever had a reason to tie at, and the willows give out, and
+the Park's ground comes up on the right in a long grass slope with a
+stone wall around it that is not *the* wall and is older than it has
+any right to be. I had passed it a thousand times in a boat and called
+it a field.
 
 That is the whole of Nevermere, Joel. You pass the answer a thousand
 times and call it a field.
@@ -68,9 +67,10 @@ And last.
 
 The whole Park came. Whatever I think of the Board, and I think a
 great deal, the Board stood a thousand people on a cold slope in
-December and said three names and nobody left before the third. Mr. Fisher read. Mr. Votolato stood at his shoulder with his
-hat in his hands. Eve Laswell stood apart from both of them with her
-hands in her coat and did not read anything and did not need to.
+December and said three names and nobody left before the third. Mr.
+Fisher read. Mr. Votolato stood at his shoulder with his hat in his
+hands. Eve Laswell stood apart from both of them with her hands in her
+coat and did not read anything and did not need to.
 
 Mr. Smith buried his wife with Matt beside him, and Matt did not
 look at me once, or at Kennedy, and stood in a dark suit with his
@@ -173,8 +173,6 @@ with the black fleck, the same stone as my dock and the dam, so that
 the last thing on this water with her name on it is made of the same
 rock as the first thing I ever sat on with her.
 
-<!-- CANON? Lamar's headstone standing on the day of the burial, cut in Park granite by the Board's men; no file gives how fast Nevermere stones its dead. -->
-
 LAMAR ARTARE.
 
 Two dates under it.
@@ -255,7 +253,7 @@ told me across a mahogany table that the Board had done this before,
 and whose son was in a bed with a hole in him and had not seen the
 stone. Sam Lovato, whom I had never met. Arcadia, at the end of the
 new row, nearest the gate, with the hands that had warmed themselves
-at my fire a week and a day before under the clay.
+at my fire two weeks before under the clay.
 
 And behind the new row the old one, with a name on it I knew from
 the second day of this notebook, and behind that one four more I did
@@ -310,13 +308,13 @@ what it was.
 
 I did not say anything to them.
 
-I stood at my parents' graves with the ring they handed me on a
-chain against my chest, the first time I had ever stood there
-wearing it, and I did not say one word to them, out loud or in my
-head. Not *I found the room*. Not the thing I have most wanted to say to them since Friday,
-which is *what did you know, and when were you going to tell me*. I
-was empty of all of it. There was nothing on the shelf. The shelf
-was gone.
+I stood at my parents' graves with the ring they handed me on a chain
+against my chest, the first time I had ever stood there wearing it,
+and I did not say one word to them, out loud or in my head. Not *I
+found the room*. Not the thing I have most wanted to say to them since
+Friday, which is *what did you know, and when were you going to tell
+me*. I was empty of all of it. There was nothing on the shelf. The
+shelf was gone.
 
 Here is what I had instead, and I am going to write it and not
 explain it, because I cannot.

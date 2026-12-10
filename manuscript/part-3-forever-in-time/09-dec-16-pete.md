@@ -163,7 +163,7 @@ has said so to my face.
 I had never heard it. I want that plain. I had sat across from the old
 man on Friday in my own front room and he had talked of a company and
 a founder and had not once said the founder's name, and I had not
-asked,, and on the sixteenth my best friend said it across a table and
+asked, and on the sixteenth my best friend said it across a table and
 it was only a name. Two words. A man in a white suit.
 
 "He taught me things," Pete said. "I'm not going to tell you what,

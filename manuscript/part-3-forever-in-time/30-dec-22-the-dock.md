@@ -19,9 +19,10 @@ Matt and I carried, and Kennedy, who was the fourth corner, said
 nothing then or after. The earphones were not in the box. They were
 in my coat on a chair on a mountain, and they are in the drawer of
 this desk, and I have said all I am going to say about them. I was
-wrong by one on the twentieth, and on the twenty-second I was not
-wrong by anything, and that is Ron, and the Park went down to the
-boats, and so did we.
+wrong by one on the twentieth, and here is the one I owe you: I looked
+at that cloth on Friday and put her under it, and it was him. On the
+twenty-second I was not wrong by anything, and that is Ron, and the
+Park went down to the boats, and so did we.
 
 ---
 

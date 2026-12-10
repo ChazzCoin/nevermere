@@ -68,9 +68,10 @@ the column.
 
 Out of South Cove. The grey boat ahead, the Pinkers' launch beside me
 and then behind me, because the launch could not do what the Fon Brun
-did. Down the Limerock with the willows going over. The mouth. The gap in the wall where the Limerock goes out, and the
-grey boat through it without slowing and me through it without slowing and Rachel in
-the stern with both hands on the rail and not a sound out of her.
+did. Down the Limerock with the willows going over. The mouth. The gap
+in the wall where the Limerock goes out, and the grey boat through it
+without slowing and me through it without slowing and Rachel in the
+stern with both hands on the rail and not a sound out of her.
 
 And then we were out of Laurel Park and the water changed.
 
@@ -178,9 +179,10 @@ Sophie.
 
 Her hands tied in front of her with cord, her mouth taped, her grey
 sweater, her hair over her face, her weight. I took her weight across
-the water and she came into the Fon Brun against my chest and I got
-her down onto the deck in the stern beside Rachel, and when I looked
-up the grey man was not in the grey boat.
+the water, and his hand, letting go of her, closed once on the right
+shoulder of my coat and was gone, and she came into the Fon Brun
+against my chest and I got her down onto the deck in the stern beside
+Rachel, and when I looked up the grey man was not in the grey boat.
 
 He was not in the water that I could see. He was not on the barge.
 Juztin was in the grey boat with the man with his hands up and the

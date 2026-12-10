@@ -27,8 +27,6 @@ bedroom door, that I had slept under for seventeen years. Onto the
 landing, at the fork, where Lamar had turned her head a quarter turn
 on the third of December and looked down a hall at a time.
 
-<!-- CANON? The second route (beat 4) is the Dec 17 breach run backward: the Snyder bank, the 1908 balcony rail, Clay's bedroom, the landing. No file gives Kennedy's route; this is the one the house already has. -->
-
 I did not see them come up. I heard one boot on iron and then I was
 on the floor of my mother's hall with Pete's whole arm across my
 back, because he had said *down* and I had not been down before he
@@ -94,8 +92,6 @@ into a room of twenty men with her hair out of her mouth, and Matt
 one step behind her with his bald head bare and no coat and the cold
 off the balcony coming down over him and him not shivering, and his
 hand *not* on her.
-
-<!-- CANON? Q19.3 (a) says a gun taken in the fight; Ep 17 (12:) already put one in Kennedy's hand from Pete. Drafted as Pete's, the one she has carried since Tuesday. The lead confirms at the fold; the alternative is one line, taking the stair man's. -->
 
 Her father turned round.
 

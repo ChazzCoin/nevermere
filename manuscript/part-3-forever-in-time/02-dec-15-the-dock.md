@@ -33,7 +33,7 @@ fifteenth.
 The first Sunday, seven. Lamar, Pete, Rachel, Matt, Kennedy, me, and
 Arcadia with his hands over the coals.
 
-The fifteenth: Rachel, Matt, Kennedy, me. Four of the seven. Three I
+The fifteenth: Rachel, Matt, Kennedy, me. Four of the seven. Two I
 will never count again. One I was counting until he came back, in
 the present tense, and I am going to go on doing it on this page.
 

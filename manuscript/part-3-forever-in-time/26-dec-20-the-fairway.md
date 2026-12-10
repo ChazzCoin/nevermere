@@ -11,7 +11,7 @@ you that I was not, and you have let me, and I am going to stop
 pretending now, in the first line, so that the rest of the entry
 does not have to carry it.
 
-I kissed her. On a golf course. In the dark, in December, below
+I kissed her. On a golf course. In the dark, in December, above
 the place where I caught a grey boat a week before to the day
 with her in the bottom of it. I am giving you the fact first, the
 way I gave you the wall, so that we can read it together and I do
