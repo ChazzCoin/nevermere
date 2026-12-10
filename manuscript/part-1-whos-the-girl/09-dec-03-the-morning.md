@@ -183,7 +183,7 @@ My parents bought the house before I was born. They did not buy it
 to live in. They bought it to *restore* — that was the word they
 used, both of them, the whole of my childhood. Ten years of my
 father on his knees in the cellar with a trowel, my mother in the
-county archive with cotton gloves on, the two of them arguing in
+Park archive with cotton gloves on, the two of them arguing in
 the kitchen about whether a lintel was original. They made it a
 monument. That is a legal word. It means the Trust owns the
 outside and we owned the inside, and that a stranger can stand at
