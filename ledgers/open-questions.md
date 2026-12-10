@@ -2622,7 +2622,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 10 fold (sheet CANON? flag 1)
 - **Why it matters:** `p2/09:185-193`: "The Smith house is on the Limerock, north, past the school water, on the bend before the Fisher boathouse. A big square stone house with a dock that holds six." No bible or character file places it. The dusk shooting, the Pinker posting and "the second dead house in three days" depend on it; the shooter comes "from the north" down the Limerock (`p2/10:52-54`). Ep 3's three long looks from the Limerock include a Fisher boathouse (`10:21-42`); the Smith house is "before" it going north.
 - **Options:** Keep (smallest and reversible); or give the house one more clause; or move it to another cove.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 86, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): CANON? Q146 (the Smith house) accepted as drafted.
 - **Notes:** FS-04; K-1210-07; Q145 item 1; the drafter's flag, not a ruling.
 
 ### Q147. The hospital: on the water, four slips, a milk-colored corridor (CANON? `p2/11:21`; sheet open question 6)
@@ -2631,7 +2632,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 10 fold (sheet CANON? flag 2)
 - **Why it matters:** `p2/11:14-34`: "A long low building with its feet in the lake and its own slips, four of them ... Doors that open themselves ... a corridor the length of our dock three times over, lit the color of skimmed milk"; Clay "had never once been inside it" in seventeen years and "my parents did not go there. There was nowhere for them to go." No file gives the Park a hospital (grep of `bible/` and `characters/`: only Fake's and Kennedy's cards mention one, `characters/fake-wittle.md:20, 38`; `characters/kennedy-votolato.md:39`). It is left unplaced: the launch trip from the Smith dock has no length on the page, and the arrival hour is not given (about five by the minutes; Ron's eleven is the launch's wait on the dock, not the trip). "Doors that open themselves" and "the color of skimmed milk" are period-possible but not a Dec 2002 mountain-town default. The hospital is the place the living go; "where they take everybody" (FS-46) is not the hospital (Ep 15 burying ground).
 - **Options:** Keep, unplaced (the sheet's lean); or one phrase placing it (in the Park; across the lake; a suburb); or a bible line.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 86, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): CANON? Q147 (the hospital) accepted as drafted.
 - **Notes:** FS-46; ruling 12 (Kennedy "seen to" there and home the same night: it is where she is seen to, not a hospitalization); K-1210-16; Q152 item 6.
 
 ### Q148. Pete lives alone in the Mart house at seventeen (CANON? `p2/12:108`)
@@ -2640,7 +2642,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 10 fold (sheet CANON? flag 3)
 - **Why it matters:** `p2/12:96-113`: "His parents are dead. They have been dead since before any of this. He lives in the Mart house alone, at seventeen ... We were the ones who were supposed to notice, because we were the only ones there were." Canon has both parents deceased pre-show (`characters/pete-mart.md:29-30`; `characters/supporting.md:104`); that nobody else lives with him (no guardian, sibling, housekeeper) is the drafter's inference, and the kicker of the day rests on it. Also `p2/12:171-173`: "nobody had been in it since Friday morning" says no one else comes and goes.
 - **Options:** Accept as canon and add one line to `characters/pete-mart.md` (canon-editor); or soften to "nobody at a kitchen table that night".
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 86, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): CANON? Q148 (Pete alone) accepted as drafted.
 - **Notes:** FS-35; K-1210-27; ruling 58 (the Snyder parents, a parallel on the page: nothing settles fate).
 
 ### Q149. Ron's earphones: "never once seen him take them out in company" against Ep 6 and Ep 7
@@ -2649,7 +2652,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 10 fold (drift check, `p2/12` against Ep 6-7)
 - **Why it matters:** `p2/12:31-40`: "I have never once seen him take them out in company. He took them out, both, and held them in his fist". Ep 7 has Ron take them out at the Ball, both: "he had taken them out. Both. I know because I heard the cord" and "the cord of the earphones hanging down out of his fist, looking at the floor" (`28:84-103`), in front of Clay in a boathouse of four hundred. Ep 6 has one out at a game "which I had never seen him do at a game" (`23:172`) and at the dock "the only sign Ron gives that another person exists" (`22:91-92`); Ep 7's walk has one out (`27:142`); Ep 8 has them in on the dock, no music (`p2/01:228`). The sheet's own claim is "took his earphones out, both, for the first time in company" (`s2e03-dec-10.md`). Ruling 73 fixed the *since the eighth grade* line; this is the *never in company* line, which Ep 7's boathouse beat contradicts. `p2/09:261-263` ("with his earphones in and nothing in them ... I have stopped telling you it is strange") holds.
 - **Options:** Recast `p2/12:36-38` to "I have seen him take one out. I have never seen him take both out and hold them in his fist to say a name" (or "to say a thing he could be answered on"); or "I had seen him take them out once, on a boathouse floor, to say my name; he took them out now to say Pete's"; or cut the sentence.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 86, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): earlier pages win. `p2/12:36-38` is recast to what is true (rarely, and never both for long), and the s2e03 sheet's "first time in company" with it. Reopened for the fixer (Ep 10 keeper fold f867590).
 - **Notes:** FS-35; FS-04; K-1210-25; ruling 73; ECHO `p2/12:36` is not marked (add one at the reopen). Prose fix is Ep 10's lane (a reopen of #42 or its successor).
 
 ### Q150. Arcadia "seventeen" against ruling 14 and Ep 7's sophomore
@@ -2658,7 +2662,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 10 fold (drift check)
 - **Why it matters:** `p2/09:165-167`: "A boy in a white shirt on a boathouse floor three nights before, seventeen, with no chair anywhere." Ruling 14: Arcadia is younger than Rachel, a sophomore in his older sister's coat; Ep 7 `28:213-215`: "he was a sophomore and sophomores do not come when they say". A sophomore is fifteen or sixteen. The sentence's point is "no chair": his age is not needed.
 - **Options:** Cut "seventeen,"; or "sixteen" or "fifteen" (ruling 14 does not fix a number).
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 86, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): Arcadia is a sophomore (ruling 14; Ep 7 `28:213-215`), not seventeen: `p2/09:167` is recast. Reopened for the fixer.
 - **Notes:** FS-02; K-1210-06; ruling 53 (the omission itself is decided).
 
 ### Q151. Ep 10's back-references and small slips
@@ -2677,7 +2682,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   9. Rachel's "Tell him I went with Arc" (`24:195-198`), which Clay "said I would" deliver to Pete, is not recalled in the Friday count (`p2/12:52-59`): the count lists Pete at the island and "nobody had him" after. One clause would carry the promise.
   10. `p2/12:182` ECHO: Ep 4 already tells the Abyss's shape and its five (`15:181-213`); "the Abyss is mine to tell you about and not tonight" (`p2/12:179-180`) means what Huron found, not the Abyss's existence.
 - **Options:** Each: a word or a clause. 1: "the Snyder kitchen"; 2: "three days"; 3: "before I had my feet on the floor"; 4: "twice in three days" or cut the count; 5: "the grey light"; 6: one line on school (Wednesday's Captive Mind is ruling 35); 7: "five nights before Tuesday"; 8: the clause; 9: the clause; 10: "what Huron did with them is not mine to tell you tonight".
-- **Status:** open
+- **Status:** decided (items 1, 4, 8 reopened; items 3, 5 and the small counts parked for the read-through)
+- **Decided:** ruling 86, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): items 1, 4 and 8 are reopened for the fixer (the kitchen that went still was the Snyders', `p2/01:326-340`, `p2/12:42-43`; Rachel's "third Okay in three days" made true or dropped, `p2/12:157-158`; the dusk boats fetched by one clause and Fake's boat placed, `p2/10:111-114`, `p2/12:167`, `p2/12:205`). Items 3 (eyes open, `p2/12:218` against `p2/09:26-44`) and 5 (sun at seven against grey all day) and the small counts (the brother ~3 days dead, "five nights", Tuesday school unremarked, "The Abyss ... not tonight") are parked for the read-through (#100).
 - **Notes:** FS-35; FS-38; Q143 (the Suite's sun); Q145; ECHO markers below.
 
 ### Q152. Ep 10 option choices and the sheet's open questions (sheet open questions 1-12)
@@ -2719,6 +2725,184 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Status:** open
 - **Notes:** Q145 (Ep 9's list): items 1, 3, 7 met (Dec 10 opens in the east room; Pete is first missed Dec 10; the entry has something in it: FS-51 drafted); item 2 (the ring on the mirror) is not touched; item 9 (the Board's ask) is acknowledged and broken on purpose (K-1210-33). Q131, Q111.
 
+### Q154. Cherokee Bend: a stone landing, a sitting wall and bare oaks on the Limerock side south of the school (CANON? `p2/13:78`)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (sheet CANON? flag 1)
+- **Why it matters:** `p2/13:69-78`: "A bend of the Park water on the Limerock side, south of the school, where the bank comes down easy to a stone landing somebody built before the Board was the Board ... A landing, a wall to sit on, a stand of bare oaks, and the water." `bible/world.md:148` gives only "within Laurel Park; a gathering spot". The Bend is where forty gather for Mrs. Smith (Q11.3 a) and where the five set out for the Hills; the place is later available to Ep 15 and Week 3.
+- **Options:** Keep (smallest and reversible); or one more clause tying it to the school water; or a bible line.
+- **Status:** open
+- **Notes:** FS-04; K-1211-05; Q146 (the Smith house, on the Limerock "past the school water") sits on the same shore. The drafter's flag, not a ruling.
+
+### Q155. Ron's words on English Lane: "with them" since the summer, "Where we were. Who was where", "Not this. Not her", "I'm done" (CANON? `p2/13:350`)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (sheet CANON? flag 2; sheet open question 3)
+- **Why it matters:** Rulings 13 and 38 give the beat (Ron, wounded, tells Clay himself after Whitney dies; her death turns him); no file gives the words. `p2/13:327-348` has Ron say "*them*", "the ones. Doing this", "Since the summer", that he told them "where we were. Who was where", "Not this. Not her. They said it was never going to be —", "I'm done. Tell them I'm done. Whoever you tell", and the earphones: "I heard everything anybody said. All of you. For years." The prose names no ETA and makes no claim that Ron brought the three men to the Lane. `characters/ron-zanaty.md:40` ("lands when she dies"); the Dec 14 end state includes Ron (ruling 38); Week 3's "Ron breaking" (`bible/macro.md:319`) depends on what he has already said.
+- **Options:**
+  - Keep as drafted: *them*, no name, no route; the earphones as the means (FS-56).
+  - Add a clause that he told them where the five would be on the Lane (makes Ron complicit in her death; changes Week 3's "Ron breaking").
+  - Drop "Where we were. Who was where" to "I told them things" (less specific; nothing for Dec 14 to cash).
+- **Status:** open (the beat is decided by rulings 13 and 38; the words are not)
+- **Notes:** FS-56; K-1211-13, -14; Q149 (the earphones "never once ... in company"); ruling 73 (the eighth grade).
+
+### Q156. Sam Lovato: found with Mr. Wittle, placed by nobody at the table (CANON? `p2/14:77`)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (sheet CANON? flag 3; sheet open question 1)
+- **Why it matters:** `characters/supporting.md:112-114` gives Sam Lovato a name and a date (killed Wed Dec 11). `p2/14:73-77` makes him "a man with him" whom "nobody at this table knows"; Q11.1 (a), under 300 words. Dec 12's Day of Mourning can carry the roll-call (Mrs. Smith, Whitney, Mr. Wittle, Sam Lovato) without repeating the news; Week 3 has him "whom I had never met".
+- **Options:** Keep (a name only); or one line from the lead on who he is to the Machine or the Board.
+- **Status:** decided
+- **Decided:** ruling 59, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): Sam Lovato accepted as drafted, with the CANON? flag.
+- **Notes:** FS-04; K-1211-18; negative-space Unit 11.
+
+### Q157. Dev's October instruction: "not the Board, not my sister, not your father", and her waiting until Dec 11 (CANON? `p2/14:236`)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (sheet CANON? flag 4); story-editor review #44 note 10
+- **Why it matters:** `characters/supporting.md:13-14` gives "trust only Clay if anything happened"; `p2/14:211-217` adds the month (October), the three exclusions (the Board, his sister, "your father"), and that she waited Sunday and Monday because "Everybody says you're hers" (`p2/14:221-231`). Dev's father is Mr. Bruce, the school superintendent, a traveler (`characters/supporting.md:74-76`; `bible/22-travelers.md:80-81`); ruling 60 (Dec 16) has Mr. Bruce "had the key". "Your father" therefore plants him on Dec 11; the review asks the lead to own the plant or cut it. Ruling 59 accepts Dev taken down the corridor; it does not name her words.
+- **Options:**
+  - Keep: "your father" is the Mr. Bruce plant, paid by ruling 60 (FS-59).
+  - Cut the father clause to "the Board or my sister" (and Dec 16 stands without a Dec 11 plant).
+  - Keep and add a one-line Dec 16 echo.
+- **Status:** open
+- **Notes:** FS-59; FS-38; K-1211-23; Q101 (Arcadia's *something*, to be paid by Dev's account and the confession).
+
+### Q158. The vault door's opening: a sound that comes back, grey seams, the face going in and parting (CANON? `p2/15:139`)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (sheet CANON? flag 5)
+- **Why it matters:** `bible/objects.md:124-131` gives "engages, unlocking itself". `p2/15:103-139` renders it: "a sound that *came back*", the ring moving once, seams "where the chalk grid was not ... a grey light like the lake at six in the morning" where Ep 2 found none (`08:206-219`), the face going in a hand's width and parting along the lines into man-sized pieces that withdraw into the mountain. Dec 14's "the Abyss getting into the vault by other means" (ruling 3) and the deeper threshold in Week 3 depend on how the first door opens.
+- **Options:** Keep; or trim the seams and the light to "it opened"; or add a bible line.
+- **Status:** open (ruling 59 accepts the door left open with Evan at it, not the mechanics)
+- **Notes:** FS-58; FS-03; K-1211-28; Q166 (the door's state Dec 12-14).
+
+### Q159. Juztin's lines past the canon dialogue, and the 4:45 sighting (CANON? `p2/15:284`)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (sheet CANON? flag 6; sheet open questions 4 and 6); story-editor review #44 reopen 1
+- **Why it matters:** The canon dialogue (`plot/part-2-death-of-the-first-crusade.md:132-143`) is used as written. The drafter added that Arcadia asked and chose to be let die, the last-boy-died line, and the 4:45 sighting by a Board man on the docks (`p2/15:277-282`; `p2/15:322-327`). The first draft also had Juztin say the ring and the way down; both are cut (`p2/15:229-230`, `p2/15:280-282`, `p2/15:340-342`), leaving the CANON? comment recording the cut.
+- **Options:** Keep what remains; or cut the sighting to "we don't know when she left" so her exit is wholly unseen.
+- **Status:** decided
+- **Decided:** ruling 59, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): the ring and way-down lines are cut; the rest, including the 4:45 sighting, accepted as drafted. The cuts landed in the #38 reopen and are verified (Q165).
+- **Notes:** FS-60; FS-57; K-1211-33, -35; Q11.6 (a).
+
+### Q160. Rachel's reason for coming and for holding him: fear after Whitney (CANON? `p2/16:118`)
+
+- **Category:** character
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (sheet CANON? flag 7)
+- **Why it matters:** Q11.4 (a): "She is afraid: after Whitney, she will not lose anyone else tonight" (`p2/16:107-116`), which makes her his keeper; (b) would make her a partner in the hunt, which pays Dec 12 when they find the letter together. Rachel's stale "news that Arcadia has been murdered" is cut under ruling 1. `characters/rachel-snyder.md:33-35` and `characters/clay-brun.md:79-80` give the night only as "puts him in his bed; won't let him leave". Ruling 59 does not list her reason; it holds her sleepwalk to Dec 12.
+- **Options:** Keep (a); or add one line making her also a partner in the Dec 12 hunt (b).
+- **Status:** open
+- **Notes:** FS-24; FS-38; K-1211-40; the spine's own choice, not a ruling.
+
+### Q161. Ep 11 option choices and the sheet's open questions (sheet open questions 1-12)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold
+- **Why it matters:** The drafter took 11-A (A), 11-B (A), Q11.1 (a), Q11.2 (a), Q11.3 (a), Q11.4 (a), Q11.6 (a), Q-W4 (a); Q11.5 is ruled (38). The sheet's open questions, and where each stands:
+  1. **Q11.1 (a)** Mr. Wittle and Sam Lovato as news at the table (`p2/14:64-107`), under 300 words. Taken (the spine's lean). Q156.
+  2. **Who tells Fake.** Open on the page (nobody by nine; the Board "said they'd send someone"; Clay did not go); the telling is off the page, the night of Dec 11 (ruling 43). Decided by ruling 59; `p2/16:224-226` carries it as Clay's belief.
+  3. **Ron's words** (ruling 38): Q155.
+  4. **Juztin's extra lines** (the ring, the way down): cut (ruling 59; reopen #38).
+  5. **Lamar and the door, corrected before commit:** the Dec 2 corridor had Lamar in his bed, not at the Captive Mind (`08:291-299`); the flag is now *she never asked*. Holds.
+  6. **The 4:45 sighting:** accepted (ruling 59).
+  7. **Dev in the corridor:** accepted (ruling 59). The Dec 2 order "Not to a brother. Not to a girl" (`08:268-276`) is not recalled on the page (Q162 item 9).
+  8. **The room not entered; the door left open with Evan at it:** accepted (ruling 59). Dec 14's "the Abyss getting into the vault by other means" (ruling 3) and Week 3's tunnel need the door's state Dec 12-14: open, with the Machine at it (Q166).
+  9. **Rachel's sleepwalk:** held to Dec 12 (ruling 59).
+  10. **The Week 1 register pass on Ep 8-9** stands (the lead's); Ep 10-11 were drafted under the arc.
+  11. **Previous-day end-state check (Ep 10 to Ep 11): match** (K-1211-00), with the sleep seam (Q165). Ep 10: Wittle alive at seven p.m. Dec 10, found dead at four p.m. Dec 11; Kennedy home; Fake asleep.
+  12. **Dec 12 hand-off:** see Q166.
+  Also from the ledger check: the empty chair is the "Seat Member's" and is never named as Mr. Wittle's on the page (canon: he was the Machine's Seat Member, `characters/supporting.md:124-125`); the spine's "former Machine president" is on the page as "had the President's chair before any of us" (`p2/14:89`).
+- **Options:** None needed.
+- **Status:** decided (items 2, 4, 6-9 by ruling 59; item 3 is Q155; items 1, 5, 10-12 recorded)
+- **Decided:** ruling 59, `files/R1-rulings.md` (2026-12-10), for items 2, 4, 6, 7, 8, 9.
+- **Notes:** FS-52; FS-58; Q162; Q166.
+
+### Q162. Ep 11's back-references and small slips (continuity-keeper-2 Ep 11 drift check)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (drift check, both sides read)
+- **Why it matters:** Checked and holding (read both sides): the Tuesday's English Lane smell and the passage hand (`11:21-37`, `11:40-70`; no ECHO marker, item 14); the Dec 2 door (no seam, hand flat, nose an inch off, six shoulders, the knock, "the temperature of a hand", `08:206-265`); the freshmen's "tell the table" (`08:268-276`); the hundred and seven years (`08:178-181`; 1895); the old woman's hands on the table (`08:226`); the chairs theory and "five weeks" (`14:206-212`; `08:98`); the Dec 10 hospital and Mr. Wittle's words (`p2/11:154-216`); Lamar's coat on Clay at the Brun dock (`p2/09:87-95`; the Ep 10 ledgers say she put it on Matt, which the prose does not); Kennedy's weight on the wound learned from Lamar (`p2/10:149-177`); Dev, the cat and the sister's coat (`22:96-102`, `24:112-116`, `28:205-218`); the lamp moved back (`p2/08:93-96`); the Fon Brun at midnight (`p2/12:205-208`); "On the eighth Rachel had asked" and Whitney's coffee on Sunday (`p2/01:215-263`). Items that do not fit exactly:
+  1. **The party's count.** `p2/15:17-18` "Eleven of us with lanterns" (Evan, Shin, Graham, four freshmen, two more, Clay, Dev = 11); `p2/15:108`, `p2/15:244` "eleven boys and a girl" (12); `p2/15:168` "twelve people and eleven lanterns". One of them is wrong. A word each: "ten boys and a girl", "twelve of us".
+  2. **"Two hours before"** (`p2/15:299-301`): Ron's words were at about 4:20 p.m.; Juztin speaks after nine. About five hours.
+  3. **Ron "since the first grade"** (`p2/13:352-353`, `p2/15:304`) against Ep 10 "since the second grade" (`p2/12:34`). Whitney "since the first grade" (`p2/14:16-17`) is unchecked elsewhere.
+  4. **The Step.** `p2/15:204-206` "to a hundred people on a cliff in the fog on the first of December": Ep 1 has the ring held up to "seven freshmen ... on the Step, in the snow" (`04:75-81`; `01:119` "The seven boys"). ECHO `p2/15:214` (status below).
+  5. **Page at two places at six.** Page brought the news of Mr. Wittle to the Flat Rock boathouse "at six" (`p2/14:71`) and told Rachel "at six" (`p2/16:43`); Rachel was "here since seven".
+  6. **Kennedy's parents.** She "had told her parents she was going to school" (`p2/13:93-95`) the morning after they took her home from the hospital in a sling (`p2/11:123-146`); they know she was shot (K-1210-20). Reconcilable (the school is the cover for leaving the house), unmarked.
+  7. **"In nine days of sleeping beside her"** (`p2/15:94-95`) and "I had not told her about the door in nine days" (`p2/15:178-180`): Dec 2 is nine days back, but the bed was empty Dec 4-6 and the page shares it Dec 2, 8-10 only (relationships, Clay ↔ Lamar). "Nine days" for the door is right; "nine days of sleeping beside her" is loose.
+  8. **"Five weeks"** (`p2/14:99`, `p2/14:160`) and "since the Step" (`p2/14:101`): Ep 2's "Five weeks" is Dec 2 (`08:98`); by Dec 11 it is about seven, and the chairs theory is Ep 4's (Dec 4), not the Step's.
+  9. **The Dec 2 order.** "Nobody says a word about this past the boathouse door. Not to a brother. Not to a girl." (`08:270-276`) against Clay taking Dev down (`p2/15:24-28`); the page names that he did not ask the table, not the order. Ruling 59 accepts Dev in the corridor.
+  10. **"All seen her drive the Fon Brun"** (`p2/13:110-112`): forty people did not all see; hyperbole.
+  11. **"The whole three weeks"** (`p2/13:169-170`): no three-week span is anchored.
+  12. **"Dev ... the third day after"** is Q164 (ruling 84).
+  13. **Ron "who allows everything ... puts his mother to bed"** is Q163 (ruling 83).
+  14. **The unmarked Week 1 leans** (`p2/13:165-170`, `p2/15:9-13`, `p2/15:47`, `p2/15:109`): all hold; markers are the read-through's (ruling 83).
+  15. **"Saturday" on the Pinkers' lips** (`p2/15:258-259`; "Leading them to the same place on Saturday", `p2/15:322`): editor's note c, parked for the read-through (ruling 86, #100). Dec 7 is a Saturday; Juztin says it without the date.
+- **Options:** Items 1-3 (a word each); item 4 ("seven boys on a cliff in the snow"); item 7 ("in nine days" for the door only); the rest left. The lead's.
+- **Status:** open
+- **Notes:** Related Q110, Q144, Q151. FS-03; FS-56.
+
+### Q163. Review #44 note 5: Ron's tags with no source, and the missing ECHO markers (rulings 83)
+
+- **Category:** voice
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (story-editor review #44 notes 5 and 6)
+- **Why it matters:** `p2/13:244-245` "Ron Zanaty, who allows everything, who says *mine too* and puts his mother to bed before he sneaks out" and `p2/13:387` "Ron's *mine too*": no earlier page makes Ron say *mine too* as a habit (Ep 4 `14:198` is his only line in that room, once) or has "allows everything" or the mother and the sneaking out; `characters/ron-zanaty.md` does not. Checked here: the earphones' purpose is on the page (Ep 2 `06:80-83`; FS-56), which the payoff uses. The markers: `p2/13:165-170` (to Ep 3 `11:40-70`), `p2/15:9-13`, `p2/15:47`, `p2/15:109` (to Ep 2 `08:166-265`) are unmarked; all hold on both sides.
+- **Options:** (a) Ron texture stays; the `p2/13:387` callback is lightened at the read-through so it does not lean on a page the reader never had; no plant added earlier. (b) Add a Week 1 plant. (c) Cut both lines.
+- **Status:** decided
+- **Decided:** ruling 83, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): Ep 11 note 5: the Ron texture stays; the `13:387` callback ("Ron mine too") is lightened at the read-through; no plant earlier. Ep 11 note 6: the missing ECHO markers are the read-through's, on #100's list. Parked for the read-through.
+- **Notes:** Parked for the read-through (the keeper's Read-through heading below is its source). FS-56; K-1211-16.
+
+### Q164. "The third day after": Dec 11 is the fourth day after Arcadia (`p2/14:185`)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (story-editor review #44 note 8)
+- **Why it matters:** `p2/14:184-186`: Dev "had come across the lake alone in the dark on the third day after". Arcadia died Sat Dec 7; Dec 11 is the fourth day after (Dec 8, 9, 10, 11).
+- **Options:** "fourth".
+- **Status:** decided
+- **Decided:** ruling 84, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): `14:185` "the third day after" is the fourth; the one-liner is the Week 2 fixer's (item #101). The prose in this worktree still reads "third" until that lands.
+- **Notes:** The same ruling covers Ep 8 `p2/03:217` ("further than I would have got on Wednesday" reads as Dec 4 where Dec 11 is meant: "by the eleventh"; the Nov-2003 writer may point forward but the reader must know where). Both are one-liners for the Week 2 fixer (#101); neither is applied in this worktree's prose at the time of the fold. The lead's other items in rulings 83-84 (Ep 12 `18:65`, `19:137-150`) belong to the Ep 12 fold.
+
+### Q165. Review #44's remaining notes and the #38 reopen, verified
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (story-editor review #44 notes 7, 9, 10, 11 and the reopen items)
+- **Why it matters:** The reopen (#38, ruling 59) is verified landed in `manuscript/part-2-death-of-the-first-crusade/` (read this fold):
+  1. **Reopen 1, fixed:** Juztin ends at "her going away" (`p2/15:280-282`); "who did not have to ask the way" and the flag *he knew the way down* are gone (`p2/15:229-230`); "and that it was the ring" is "and I did not ask why" (`p2/15:340-342`). Nobody confirms the ring.
+  2. **Reopen 2, fixed:** Evan: "You walked up to it on the second." / "All the way ... Tonight I never touched it." (`p2/15:198-202`), matching Ep 2 `08:225-247`. A yard is three feet (`p2/15:67`, `p2/15:101`): the same distance, no longer a contrast.
+  3. **Must-fix 3, fixed:** `p2/14:251-254` "I understood that she was not going to take it off for the Board or for anybody" (the coat is the sister's, named at `p2/14:175`).
+  4. **Must-fix 4, fixed:** `p2/16:223-225` "not knowing, I thought then, that his father was dead"; "a dead girl's blood on my coat on a chair downstairs" (`p2/16:223-224`).
+  5. **Note 9, open:** the Ep 10 sleep seam. `p2/12:236-239` ends "I lay ... with my eyes open ... and I did not sleep"; `p2/13:16` opens "She was gone when I woke." It is the hour Clay counts (4:45). One clause in `p2/13` ("I had slept after all, and did not know when") would close it.
+  6. **Note 10, open:** the Mr. Bruce plant is Q157.
+  7. **Note 11, open:** the cross-lane breach. `p2/15:226-230`: "The Captive Mind has never once been walked into by anyone the Machine did not bring, and it was that night, by a man with a gun under his coat"; `p3/05:38-40` (Ep 16): "I have told you the house has never been breached by a coat not ours; a Pinker walked it on the eleventh and that is a different thing." The two agree that Juztin walked it on the eleventh; they differ on whether it is a breach (Ep 11 treats it as the first entry of an outsider; Ep 16 as "a different thing"). The review flagged it for the Ep 16 fix (#62). Ep 16 also omits Dev.
+  8. **Note 7, fixed** (see item 4).
+- **Options:** Item 5, one clause in `p2/13`; item 7, recast `p3/05:38-40` to say a Pinker came in unbrought on the eleventh and that Clay counted that a breach, or recast `p2/15:226-230`.
+- **Status:** open
+- **Notes:** Q157; Q162; FS-60; K-1211-00.
+
+### Q166. Forward constraints Ep 11 sets on Ep 12 and later
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (sheet open question 12)
+- **Why it matters:** Lines in Ep 11 bind what Ep 12 onward may write:
+  1. **Dec 12 opens** with Clay asleep and then waking to grey with Rachel's hand still closed on his wrist (`p2/16:231-232`); Lamar still gone (second morning); the column unfinished: "I am going to go and look at what the column says in daylight" (`p2/16:263`). Rachel's sleepwalk is Dec 12's (ruling 59).
+  2. **The Day of Mourning** is promised: "Thursday has the dead in it. All of them, in a row, the way the Park does it" (`p2/16:260-261`): Mrs. Smith, Whitney, Mr. Wittle, Sam Lovato (Q12.3).
+  3. **Lamar:** gone; a small unlit boat at 4:45; the Pinkers did not follow; "She always comes back to the house" is Clay's belief (`p2/15:334-337`); her boat is gone from inside the dinghy. The letter (written Dec 7, ruling 31) is still unfound in the house.
+  4. **Whitney dead; Ron** in the hospital, "through the side", turned; his earphones are in Clay's coat, then in the desk (Nov 2003); his words are unread and unshared (Q155).
+  5. **Fake** is untold at nine and told that night, off the page (ruling 43; ruling 59); Dec 12 finds him knowing.
+  6. **Mr. Wittle and Sam Lovato** are dead, "found at four", where and how unsaid; the Board's president's chair is empty.
+  7. **The vault door** is open with Evan, Shin and two freshmen at it (`p2/15:346-347`); the room is seen once and unnamed; the Machine must say what it does (Q158). Ruling 85 (Q4): the door is open to the Abyss at the end of Dec 14 while the current holds; the Ep 14 fold reconciles against the door lines in Ep 15-17 and flags drift, Week 3 wins.
+  8. **The Pinkers** are at Clay's dock and boathouse; Page on the dock; "Yes sir" (`p2/15:339-341`). Juztin's sentence is on the Machine's ears: eleven (or twelve, Q162) heard it. Dec 13 is the confession.
+  9. **Dev** is in the Pinkers' launch; her trust is open; she has told him Arcadia's words.
+  10. **Kennedy** has her right arm in a sling and is at the hospital with Matt and Ron; her parents think she is at school.
+  11. **The folder** is unopened; the Pinker's sentence is kept with it.
+  12. The standing order: nobody their age walks; boats with lights, two to a boat (`p2/14:148-153`).
+  13. **Huron** is out with three of the Abyss; Pete is missing; the train is owed early in Ep 12 (FS-07).
+  14. Clay has not hunted Lamar and says why he slept; the Dec 12 drafter must not have him hunt her.
+- **Options:** None needed; the Ep 12 drafter reads this list.
+- **Status:** open
+- **Notes:** Q153 (Ep 10's list), met or carried: item 1 (Dec 11 opens past the line: Lamar gone, the ring on, the folder unopened, the Fon Brun at the dock; her small boat is now placed as gone); item 2 (Fake untold at nine, the telling off the page); item 3 (Kennedy's sling and her hair out of her mouth); item 4 (Matt at the Bend, Rachel at South Cove then at Clay's table); item 5 (Whitney killed; Ron's turn, read against Q149 at `p2/13:327-348`); item 6 (Pete on the agenda only); item 7 (Wittle's word broken again, `p2/14:9-13`; the train is not placed: FS-07); item 8 (no target conclusion); item 9 (*where did she learn it* is not asked again; the nose beat is used twice in the Ep 1 form).
+
 ---
 
 ## Read-through: ECHO markers
@@ -2750,8 +2934,8 @@ and its status: **holds** (checked against the Week 1 prose that exists), **pend
 - **Ep 7** (`ledgers/episodes/s1e07-dec-07.md`): no ECHO markers in `25`-`28` (grep, 2026-12-10). Five CANON? flags, logged as Q113, Q114, Q115, Q117 and Q120 (`26:17`, `26:250`, `27:9`, `27:134`, `28:31`).
 - **Other lanes' markers that cite Ep 7** (checked 2026-12-10 against the drafted Ep 7; paths as above):
   - `p2/12:71` — "the Poinsettia Ball and whether Pete's absence was marked or explained there". Status: **holds**. Ep 7 marks Pete's absence only as "He'll be at the dark" / "He's always at the dark" (`27:167-171`) and nobody looks for him; Rachel's Dec 10 "He wasn't there. He didn't come" (`p2/12:62-64`) is her later account of what she noticed, not a line on the Ep 7 page.
-  - `p2/13:107` — "whether the Snyder house received people Dec 7-8". Status: **holds**. Ep 7 ends on the boathouse floor; the Snyder house is Ep 8's alone (`p2/01:165-229`).
-  - `p2/14:181` — "Dev at the Poinsettia Ball and at the finding of Arcadia's body ... what Clay saw of her Dec 7". Status: **holds**. Ep 7 has Dev alone at the Ball in the coat and over Clay and Rachel after the lights, one hand on Rachel's hair (`28:207-218`); she is not at the finding itself. "In a way I am not going to give you" (`p2/14:179-180`) is consistent.
+  - `p2/13:107` — "whether the Snyder house received people Dec 7-8". Status: **holds**. Ep 7 ends on the boathouse floor; the Snyder house is Ep 8's alone (`p2/01:165-229`). Re-checked at the Ep 11 fold against Ep 8 (`p2/01:165-263`: Whitney "making coffee for people who had not asked for it", `p2/01:215`): **holds**; **closed**.
+  - `p2/14:181` — "Dev at the Poinsettia Ball and at the finding of Arcadia's body ... what Clay saw of her Dec 7". Status: **holds**. Ep 7 has Dev alone at the Ball in the coat and over Clay and Rachel after the lights, one hand on Rachel's hair (`28:207-218`); she is not at the finding itself. "In a way I am not going to give you" (`p2/14:179-180`) is consistent. Re-checked at the Ep 11 fold against Ep 6 (`22:96-102`, `24:112-116`) and Ep 7: **holds**; **closed**.
   - `p3/02:112` (Ep 15) — "the golf-ball dock ritual's first night, planted by the Week 1 lane on Dec 6 or 7 ... why Clay's father's irons were out". Status: **mismatch**, against Ep 6, not Ep 7 (Ep 7 has no golf ball). The plant is Ep 6 `22:160-262`: Pete's late father's wooden-shafted seven-iron, a custom "every game night since we were fourteen", "a mile and a quarter" to the school; Ep 15 `p3/02:100-108` has "My father's irons had come out of the boathouse two Fridays before ... it had become a thing ... in one night, forever", "two miles off", "one of a dead man's clubs", balls "a hundred yards out". Origin (a custom of four years against one night), club (Pete's father's against Clay's father's), distance and where the balls land disagree (Q125-adjacent; FS-34).
 
 - **Ep 9** (`ledgers/episodes/s2e02-dec-09.md`, eight markers; checked 2026-12-10 against Week 1 and Ep 8 as folded):
@@ -2775,6 +2959,17 @@ and its status: **holds** (checked against the Week 1 prose that exists), **pend
 - **Earlier markers this episode touches:**
   - `p2/05:132` (the train): **still pending a later episode**. Ep 10 does not bring it: Clay recalls Sophie's list including "bring the train in in the dark" (`p2/11:192-195`) and says no more; the arrival is owed early in Ep 12 (lead, #37 reopen; FS-07).
   - `p2/12:71` under "Other lanes' markers that cite Ep 7" above: re-checked at the Ep 10 fold, **holds**.
+
+- **Ep 11** (`ledgers/episodes/s2e04-dec-11.md`, three markers; checked 2026-12-10 against Week 1, Ep 7 and Ep 8 as folded; `p2/13`-`p2/16`):
+  - `p2/13:107` — whether the Snyder house received people Dec 7-8. Depends on Ep 8 `p2/01:165-263`. Status: **holds**. Ep 8 has the Snyder house full on Sunday, Mrs. Zanaty at the stove, Whitney "making coffee for people who had not asked for it" (`p2/01:215`); "Whitney made me a cup of coffee on Sunday. In my kitchen" (`p2/16:56-60`) matches. Closes the earlier bullet under "Other lanes' markers that cite Ep 7".
+  - `p2/14:181` — Dev at the Poinsettia Ball and at the finding of Arcadia's body. Depends on Ep 6 `22:96-102`, `24:112-116` and Ep 7 `28:205-218`. Status: **holds**. "I had seen her three times that month": his dock on the sixth, "by his boat", with "the sister's coat" (`22:96-102`); the cat at the raft at Honey and the Pot (`24:112-116`); the Ball's end, Dev "standing over us ... in the sister's coat" (`28:205-218`). "The superintendent's daughter, which in our Park means something" repeats Ep 6 `22:100-102`. Closes the earlier bullet.
+  - `p2/15:214` — the Jump speech, `bible/jump-speech.md:31-33`, "I start believing this little guy is the key to it all". Depends on Ep 1 `04:75-81`, `01:119`. Status: **mismatch (small)**. Ep 1 has the ring held up to "seven freshmen ... on the Step, in the snow" and "the key to it all" said "out loud, in the voice the rock pulls out of me" (`04:75-81`; `01:119` "The seven boys"); the Jump speech's ring line is not in Ep 1's prose of the speech. `p2/15:204-206` has "a hundred people on a cliff in the fog on the first of December". Q162 item 4.
+  - Unmarked, checked (review #44 note 6; ruling 83: the read-through's): `p2/13:165-170` against Ep 3 `11:40-70` (the cut, "Don't say anything", "reached back and found my hand without looking", the red clay and the sunset): **holds**. `p2/15:9-13` against Ep 2 `08:169-171` ("in three sentences ... you are going to be in them a great deal later"): **holds**. `p2/15:47` and `p2/15:109` against Ep 2 `08:250-253` (the freshman's three knocks that "went *in*, and did not come out"): **holds**. Also unmarked and holding: `p2/14:278` ("you said *tell the table*", `08:268-276`); `p2/14:44` (the old woman's hands, `08:226`); `p2/13:189-195` (the Lane's suppers, `11:21-37`); `p2/16:207-210` (the folder behind the chemistry book, `15:203-204`, `15:252-253`).
+- **Earlier markers this episode touches:**
+  - `p2/05:132` (the train): **still pending a later episode**. Ep 11 does not bring it; owed early in Ep 12 (lead, #37 reopen; FS-07).
+  - `p2/08:133` (the ARTARE folder in the back pocket behind the chemistry book): re-checked at the Ep 11 fold, **holds** (`p2/15:298-300`, `p2/16:207-210`).
+  - `p2/08:160` (the ring and ruling 3's R-a): Ep 11 gives the third day worn (`p2/15:208-209`: "that I had worn two days"): **holds**.
+  - `p2/09:209`/`p2/11:209` (Sophie's prediction and *unprecedented*): Ep 11 recalls the Dec 10 corridor word (`p2/14:81-87`): **holds**.
 
 
 ---

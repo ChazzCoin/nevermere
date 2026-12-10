@@ -292,6 +292,18 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 10, the night, `p2/12:216-221`; `p2/12:243-252` — subtle
     - **Content:** "a column of her small sentences with one more line in it from that morning — *it's Matt* ... I am not reading any of them. I am telling you I had them." She sleeps almost at once "as if the day had cost her something too".
     - **POV note:** Dec-2002 Clay draws no line. No new heavy plant.
+  - Ep 11, the east room, the dock and the Bend, `p2/13:16-56`; `p2/13:109-116`; `p2/13:172-177` — medium
+    - **Content:** the quilt "turned back", the lamp moved a third time, her boat gone; "I counted her ... I did it in my socks, Joel"; "I noticed that nobody asked, and I noticed that I was glad"; *where is she, then, that I would have to*.
+    - **POV note:** Dec-2002 Clay records and does not read; Nov 2003 "I have not stopped". FS-57.
+  - Ep 11, the vault door, `p2/15:94-101`; `p2/15:175-186` — medium
+    - **Content:** "in three years of knowing that the Machine walks downhill she had never once asked me what toward, and I had not noticed either silence until now, a yard from the metal"; flag *she never asked*; "I am not drawing the line ... instead of just not drawing it. That is the eleventh."
+    - **POV note:** the first time he says on the page that he is not drawing the line; no line drawn. FS-53; FS-57.
+  - Ep 11, the vault corridor, `p2/15:248-316` — heavy (the spine-mandated canon plant, heard)
+    - **Content:** "I really don't know how to tell you that your girlfriend murdered Arcadia." The Pinkers followed both on Saturday on Arcadia's order; "Lamar came after him because of it." Clay "set them down" with Ron's *them*; "Where is she."
+    - **POV note:** heard, set aside, "kept" (11-A (A), ruling 1). He does not hunt her; Dec 13's confession is the first time he knows. FS-60.
+  - Ep 11, the room over the canal, `p2/16:165-247` — medium
+    - **Content:** the column on her for the first time, hated, unfinished; the Pinker's sentence "where I keep the papers"; "I slept six hours on the night a man told me she was a murderer ... I have stopped being sure they are two different boys."
+    - **POV note:** Nov 2003 only for the last sentence. FS-53.
 - **Notes:** Week 1 continues on Dec 2 (Vance), Dec 4 (papers) and
   Dec 7 (absent at the body). See FS-03 for the ring beat.
   Canon, payoff **not scheduled**: Lamar was among the Bruns' killers
@@ -327,6 +339,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
   Ep 9 count check: no heavy plant added. The day's Lamar plants are medium or subtle: the wake and the school boats, "all of it", the Rock Cafe lines, the sand, "Before —", and "There." The spine asks for a Lamar track of looking "a beat too long" and not stated (`plot/part-2-week-spine.md:338-340`), which the page keeps. "There." (`p2/08:177`) is the nearest to heavy:
   if the lead rates it heavy the count is eight (`02:312-332`, `05:377-438`, `11:255-270`, `12:146-171`, `15:242-334`, `24:130-170`, `p2/02:226-320`, `p2/08:164-192`), above the Ep 8 note's seven; this ledger rates it medium because Clay reads it as love and draws no line. A Dec 10-12 drafter should add none at heavy weight before the Dec 13 confession.
   Ep 10 count check: no heavy plant added. The day's Lamar plants are medium or subtle: "It's Matt", the Week 1 sentence that "did not hold", the eleven things, the nod, Wittle's short look (FS-52) and "It is the last day I can say that about" (`p2/11:241`), which is the nearest to heavy and is rated medium because it names no content and is a Nov-2003 forward hint to her absence (ruling 1: absent Dec 11-12). If the lead rates it heavy the count is eight or nine (see the Ep 9 count check). Dec-2002 Clay half-knows nothing on the page: "I am not reading any of them." A Dec 11-12 drafter should add none at heavy weight before the Dec 13 confession.
+  Ep 11 count check: the Pinker's accusation (`p2/15:248-249`; canon lines, `plot/part-2-death-of-the-first-crusade.md:132-143`) is the spine-mandated heavy plant and is counted as the eighth heavy plant by the end of Dec 11 (`02:312-332`, `05:377-438`, `11:255-270`, `12:146-171`, `15:242-334`, `24:130-170`, `p2/02:226-320`, `p2/15:248-249`); "There." (`p2/08:177`) stays medium. *She never asked*, the count in his socks, the empty room and the column are medium. Dec-2002 Clay half-knows nothing on the page: he hears the sentence and does not accept it. A Dec 12 drafter should add none at heavy weight before the Dec 13 confession.
 
 
 ### FS-02 Arcadia's death (Sat Dec 7)
@@ -381,6 +394,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 10, the Brun kitchen and the Smith house, `p2/09:148-171`; `p2/12:262-265` — medium
     - **Content:** "McWaters. Four before him in November. Now a woman ... *adults with chairs. Still holding.*"; "A boy in a white shirt on a boathouse floor three nights before ... I left him out so the theory would hold. I am telling you that I left him out. I am not telling you why, because on the tenth I did not ask." The line at the end of the day: "a dead boy kept out of the count so the chairs would hold."
     - **POV note:** ruling 53: Arcadia is shown as denial, not counted; the omission is marked once in the counting register and named again without re-argument. The prose gives him "seventeen" (`p2/09:167`) against ruling 14 and Ep 7 ("a sophomore", `28:214`): Q150.
+  - Ep 11, the kitchen and the vault corridor, `p2/14:203-247`; `p2/15:256-282` — medium
+    - **Content:** Dev's October instruction ("*if anything happens to me ... you go to Clay Brun*"); Juztin's account of Saturday ("her following him, and him going down, and her going away").
+    - **POV note:** Clay does not ask what Arcadia found; "He was right about that much." FS-59; FS-60. The struck *adults with chairs* flag (`p2/14:103-105`) closes the Ep 4 and Ep 10 theory and names no one in Arcadia's place.
 - **Notes:** —
   Ep 6: Arcadia is silent on the page except one sentence ("he would follow", `22:309-312`).
   Ep 8 (`part-2-death-of-the-first-crusade/02-dec-08-the-red-bricks.md:287-297`) has Rachel
@@ -395,7 +411,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 - **Payoff:** Ep 2 (the Captive Mind door does not open without it,
   `plot/part-1-whos-the-girl.md:160-163`); the day he wears it is
-  unpinned (open-questions Q3) — planned — drafted (`p2/08:135-158`)
+  unpinned (open-questions Q3) — planned — drafted (`p2/08:135-158`); the door: Ep 11 drafted (`p2/15:103-139`), the door opens as Clay stops a yard off with his hands in his pockets, the ring "moved. Once. Against me"; nobody says *the ring* and nothing is confirmed to him (11-B (A))
 - **Payoff content:** the ring opens the vault door and the time
   machine.
 - **Plants:**
@@ -439,13 +455,16 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 10, the east room and the dock, `p2/09:26-38`; `p2/09:127-128`; `p2/12:210`; `p2/12:234` — subtle
     - **Content:** the ring on his chest, "forgotten for the length of a breath", then "my hand flat on it through my shirt"; "the ring cold on my chest" on the dock; "the ring under my shirt" in the Fon Brun; her face "over the ring" at night.
     - **POV note:** second day worn. He does not sniff it or look at it; he does not link it to the door (ruling 3 puts the vault door on Dec 11). K-1210-02, -34.
+  - Ep 11, the Basement stairs and the vault corridor, `p2/14:298-299`; `p2/15:92`; `p2/15:107-115`; `p2/15:190-212` — heavy (payoff)
+    - **Content:** "my hand flat on my own chest, over my shirt, where the ring was ... It was warm. It had been warm all day"; "the ring under my shirt, warm"; the sound goes "into the ring on my chest, and the ring — what I felt, not what I think — moved. Once. Against me. The way a compass needle moves when you bring the knife near"; "Nobody said *the ring* ... I had a ring my parents handed me the night before they died, that I had worn two days, and a door that had not opened for six boys with their shoulders in it and opened for one boy with his hands in his pockets, and I am putting those two things side by side."
+    - **POV note:** third day worn. He suspects, says he is not saying it, and nobody confirms (11-B (A)). ECHO `p2/15:214` against Ep 1 `04:75-81` is a small mismatch (a hundred people on a cliff against seven boys on the Step; Q162). **Not planted (ruling 59):** Juztin's "because you're the one who's wearing the ring ... when the boy with the ring asks, you answer" and "and that it was the ring".
 - **Notes:** The "morning it's ready" line is a payoff promise. Whoever
   drafts the ring-on day should echo it. *Ep 9 (2026-12-10): echoed and answered in the text, "close enough" (`p2/08:154-158`); the beat is the night of Dec 9, not the morning. Ep 1's "that's the morning" (`04:127-132`) is answered.*
 
 ### FS-04 The founding families lose someone
 
 - **Payoff:** Ep 7 (Snyder/Arcadia), Ep 11 (Taylor/Whitney; Wittle/Mr.
-  Wittle), Ep 20 (Zanaty/Ron) — planned; Ep 7 drafted (`28:115-155`)
+  Wittle), Ep 20 (Zanaty/Ron) — planned; Ep 7 drafted (`28:115-155`); Ep 11 drafted: Whitney killed on English Lane (`p2/13:213-297`), Mr. Wittle found dead at four (`p2/14:64-77`); Ron lives (Ep 20 stays planned)
 - **Payoff content:** "Three of the five will lose someone before
   Christmas Eve." Canon makes it four (open-questions Q11).
 - **Plants:**
@@ -473,6 +492,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 10, the Smith house and the hospital, `p2/09:199-237`; `p2/11:154-216` — medium
     - **Content:** Mrs. Smith dies (Smith is not one of the five, ruling 34: Snyder, Stone, Zanaty, Wittle, Taylor, so her death is not one of the four); Mr. Wittle is seen alive at his son's bedside, the night before he dies (ruling 43, ruling 51); Mr. Smith in a chair not looking; Ron takes both earphones out to say Pete's name; Whitney (Taylor) takes over the Smith kitchen's coffee.
     - **POV note:** the prose does not count the families. The Wittle loss is Dec 11 (not on the page).
+  - Ep 11, Cherokee Bend, English Lane and the table, `p2/13:90-102`; `p2/13:213-297`; `p2/14:46-87` — heavy (payoff)
+    - **Content:** Whitney's last day (a coat on Matt, coffee for forty, a hand on people's necks, the singing); killed on English Lane; Mr. Wittle found dead "at four", the Seat Member's chair empty, Evan looking at it; Sam Lovato "and nobody at this table knows".
+    - **POV note:** two of the five founding families have now lost one (Snyder Dec 7; Taylor and Wittle Dec 11): the prose does not count the families. Ron (Zanaty) is wounded and lives. Mrs. Smith is not one of the five (ruling 34). FS-52 closed.
 - **Notes:** The count depends on the Q11 ruling.
 
 ### FS-05 Hark
@@ -574,6 +596,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 10, the Smith dock and the corridor, `p2/09:185-207`; `p2/12:205-208` — subtle
     - **Content:** the Board's grey launch, two Pinker boats and Page on the piling at a dead house; "armed Pinkers who had not been able to keep a woman alive in her own kitchen"; at midnight "men on the Park's docks. None of them stopped us." No train is mentioned; Clay recalls Sophie's list including "bring the train in in the dark" (`p2/11:192-195`).
     - **POV note:** the train is still owed, to Ep 12 (lead, #37 reopen; ECHO `p2/05:132`). Sophie's "by the following Thursday" (Dec 12) holds only if it lands then.
+  - Ep 11, the vault corridor, `p2/15:226-230` — subtle
+    - **Content:** "a man with a gun under his coat" walks the Machine's corridor unheard; the Board "has us on the Park".
+    - **POV note:** no train on the page (owed early in Ep 12).
 - **Notes:** Three to five days from Dec 1 puts the arrival at Dec 4-6.
   Ep 4-6 should account for it.
   Ep 5: the Board announces martial law and the train (`17:188-203`); the
@@ -811,6 +836,19 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p2/12:209-219` — the column of her small sentences adds *it's Matt* (FS-01; FS-53).
     - `p2/12:262-270` — the line, "Everything below the line, I could not" (FS-51).
     - Orphan flags: Mr. Smith not looking (`p2/09:236-237`), Matt "like his father" (`p2/10:199-204`), the Board column (`p2/11:148-150`), Page's round (`p2/10:103-105`; FS-54), "I think I dropped —" (`p2/10:127-131`; FS-55).
+  - Ep 11 additions (paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`):
+    - `p2/13:54-56` — *"the eleventh. Gone before I woke. Beside the eighth. I am not writing anything under them."* (FS-57; FS-01).
+    - `p2/13:277-279` — *"they went up the passage ... the Park had Night of the Red Hills by Thursday morning; I did not choose it. We never got there."* Orphan; the title's name (Q11.2 a), no payoff planned.
+    - `p2/14:103-105` — *"adults with chairs. Struck through. Not moved. Struck. First flag in this book I have struck."* Closes the Ep 4/Ep 10 chairs flag; no payoff planned.
+    - `p2/14:159-161` — *"I was wrong both times."* Orphan; the sentence "every boy believed" and Clay "not sure I did not say it a little for that".
+    - `p2/14:256-260` — *"not the Board, not his sister, not her father ... I am not drawing anything between them ... the not-drawing is getting harder, and that this is new."* (FS-59; FS-38).
+    - `p2/15:82-83` — *"oil, under the iron. On the second, iron only. Something had been run."* (FS-58; FS-12).
+    - `p2/15:175-186` — *"she never asked"; "I am not drawing the line. For the first time in this book I have had to say that I am not drawing it."* (FS-01; FS-57).
+    - `p2/16:159-161` — *"Rachel's hand on my wrist. Beside Ron's. Beside Kennedy's on top of mine."* Orphan.
+    - `p2/16:212`; `p2/16:263` — *"I did not finish the column"*; *"I am going to go and look at what the column says in daylight."* (FS-53).
+    - `p2/13:159-160` — Matt looks at Whitney "the way he had looked at the water from the Smith bank" (echoes the Ep 10 orphan, `p2/10:199-204`). Orphan.
+    - Orphan flags: the Seat Member's chair "empty most Wednesdays" (`p2/14:46-48`; Mr. Wittle's by canon, not on the page); Ben Lee's hands flat on the oak (`p2/14:43-44`; echoes Ep 2 `08:226`).
+    - **Not planted (ruling 59; reopen #38):** Juztin's "somebody told me a long time ago", "because you're the one who's wearing the ring", and "he knew the way down" are cut; no minor-character plant for Dec 13 or Dec 21.
 - **Notes:** Clay's own frame says "there are no false flags in a
   study" (`01:131-133`; `04:160-161`), so some may stay open. Each
   needs a payoff, a deliberate never-confirm ruling, or a cut.
@@ -899,6 +937,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 9, the Rock Cafe, `p2/06:149-153`; `p2/06:126-129` — medium
     - **Content:** the coffee's "taste I have never been able to name ... Iron, maybe. The mountain."; "the Step ... with the Cup breathing iron up at me, and it was all the same thing, Joel, it is all the same water".
     - **POV note:** a taste, not a nose beat; he does not put his nose to the warm water ("because she was watching me and she was happy", `p2/06:131-138`). The iron count stays at four irons; the nose is refused and named. FS-27.
+  - Ep 11, the vault corridor, `p2/15:72-83` — medium
+    - **Content:** "Iron. The Cup in December, the Step, the door on the second. And under the iron, this time ... Old oil, and something warm." Flag: *oil, under the iron.*
+    - **POV note:** the iron list gains a smell that is not iron; Nov 2003 "I smelled a machine before I saw one." FS-58.
 - **Notes:** Needs a payoff, a never-confirm ruling, or a cut.
 
 ### FS-13 Vance
@@ -922,6 +963,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
       he looks at the card "and not at me"; silent on the run in.
     - **POV note:** Clay watches him and says nothing of the mind he has
       changed about him; no payoff planned.
+  - Ep 11, the vault corridor and the column, `p2/15:296-298`; `p2/16:193` — subtle
+    - **Content:** "I heard it the way I heard Vance on the second of December say *Lamar* at the bottom of a list on my boat with the sun not up"; the column: "Vance's list."
+    - **POV note:** Vance is recalled as the first telling; he is not on the page.
 - **Notes:** `characters/supporting.md:18-20` gives Vance only the Dec 2
   list. Two changes of mind promised; nothing in `plot/` pays them.
 
@@ -1163,6 +1207,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** the Abyss is five people, paid by a hidden route, "the
       only thing in my life I have ever kept from Lamar".
     - **POV note:** CANON?-flagged (`15:215`); Q53.
+  - Ep 11, the agenda, `p2/14:128-129` — subtle
+    - **Content:** "Huron out since eleven the night before with three of the Abyss and nothing."
+    - **POV note:** the Abyss is searching for Pete; nothing found.
 - **Notes:** The word's source is unplanned in `plot/`; it needs a payoff, a
   never-confirm ruling, or a cut.
 
@@ -1215,6 +1262,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 9, the dark room, `p2/08:105-131` — medium
     - **Content:** "The bag on the floor under the window ... with the folder in the back pocket behind the chemistry book, with her name on the tab, unopened since Wednesday"; "One from a hand I know and have never seen attached to a wrist ... One I had never been able to open"; he chooses the ring.
     - **POV note:** the folder stays shut on the fifth day; ECHO `p2/08:133` holds against `15:242-293`. "A hand I know" echoes `15:200-207` (Van Buuren's block capitals).
+  - Ep 11, the vault corridor and the room over the canal, `p2/15:298-300`; `p2/16:205-210` — subtle
+    - **Content:** "a folder with her name on the tab in the back pocket of my father's bag for a week and not opened it"; the Pinker's sentence kept "in the back pocket of a bag, behind a chemistry book, with a grey rubber band around it, for a morning when I could hold a pencil steady."
+    - **POV note:** still unopened; the sentence and the folder are now filed together.
 - **Notes:** `15:301-302` quotes "*and her family*" with no source on the
   page: Q60. The bag recurs as a physical object each day through Dec 13 (the
   spine, `plot/part-2-week-spine.md:194-198`).
@@ -1366,6 +1416,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 9, the Rock Cafe, `p2/06:113-145` — heavy
     - **Content:** the pipe in the back wall; the water "warm. Not hot ... The temperature of a hand"; "I had put my palm flat on a door under Flat Rock eight days before and it had been the same temperature, and I had stood on the Step a week before that with the Cup breathing iron up at me ... it is all the same water, warm, coming out of the rock in a place where water has no business being warm in December." Flag: *warm water out of the rock. The Cup. The door. The Rock. The column has four in it ... where it would go is under the whole Park.*
     - **POV note:** the first warm thing since Sophie's room (the glass, the floor) and the first named water: but the flag names three and says four, the dam was not warm (`10:110-131`), and Sophie's glass and floor (the Ep 5 count of two) are omitted: Q139. The day arithmetic is loose ("eight days" is Dec 1, the door is Dec 2). CANON?-flagged (`p2/06:145`; Q133). FS-47.
+  - Ep 11, the Basement stairs and the vault corridor, `p2/14:288-291`; `p2/15:32-63`; `p2/15:155-156` — heavy
+    - **Content:** "it isn't hot, it's the same as it always is, hand-warm. It hums"; a hundred chalked squares, all *H*; "hand-warm, Joel, the whole of it; I could feel it on my face from the threshold the way you feel a stove across a kitchen."
+    - **POV note:** the door's warmth is the machine's: Dec 11 gives the thing the warm place is. Sophie's glass and floor and the Rock Cafe's pipe (Ep 5, Ep 9) are not recalled. FS-58.
 - **Notes:** The warms are a second counted list beside the iron list. Needs a
   payoff, a never-confirm ruling, or a cut.
   Ep 9: the Rock Cafe's pipe adds a third warm place (the door, Sophie's glass and floor, the Rock) and the Cup's thermal water as a fourth, in a column of *water*; the Ep 5 count of "two warm things" (`18:204-206`) is not recalled. Q139.
@@ -1507,6 +1560,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 10, the midnight run, `p2/12:205-208` — subtle
     - **Content:** "on the water after dark against a Board president's word to my face ... There were men on the Park's docks. None of them stopped us."
     - **POV note:** the Board sees and does not stop the President of the Machine; no inference drawn. Q140.
+  - Ep 11, the docks, `p2/15:322-325`; `p2/16:16-19` — medium
+    - **Content:** "The Board's had men on the Park's docks since last night"; a Board man saw the small boat at 4:45; "the Park had men on every dock I passed and not one of them stopped us, and I knew now why they did not."
+    - **POV note:** Clay is escorted by Pinkers; the Board's eyes are on the water and are not on Clay's boat.
 - **Notes:** Ties to the Board's "eyes" ask (`17:216-219`) and the grey launches
   on the Flat Rock shore (K-1204-14).
 
@@ -1583,6 +1639,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 10, the corridor and the count, `p2/11:248-264`; `p2/12:14-92`; `p2/12:96-120` — payoff, drafted (the gang realizes)
     - **Content:** "Where's Pete?" / "Where is Pete."; Matt's "isn't he with —"; Ron's "I haven't seen Pete since Friday" (earphones out); Clay's count Fri-Tue, "Four days"; "Pete has nobody at his house"; "That is the fucking arithmetic"; Rachel's walked lines; Whitney and Ron at the Mart house (dark, boat gone, Friday's coffee in the pot); Clay to Huron, "Pete Mart. Since Friday"; Matt: "the first one up the bank".
     - **POV note:** Q10.2 both. The page says *missing*, never *taken*, never Andrew; Rachel's "Tell him I went with Arc" (`24:195-198`) is not recalled. CANON? for *lives alone* (`p2/12:108`; Q148). Ron's earphones claim: Q149.
+  - Ep 11, the Bend and the agenda, `p2/13:104-105`; `p2/14:128-129`; `p2/16:112-113` — subtle
+    - **Content:** "Pete was not anywhere"; "Pete Mart, since Friday"; Rachel: "Pete's gone".
+    - **POV note:** no new plant; held.
 - **Notes:** The man in the white suit and green tie is not on the page. Clay must not know until
   Dec 10; Nov-2003 Clay writes what he saw (Rule Number One, `22:122-126`). Q86 is the volume
   question; Q91 owns what Pete said into Rachel's hair.
@@ -1614,6 +1673,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 10, the Smith dock and the dusk dock, `p2/09:185-207`; `p2/10:56-114` — medium
     - **Content:** Page Pinker on the end piling with her back to the house "the way she had stood on the Snyder dock two days before"; she comes off it before Clay understands the engine; four shots, her brothers after, one hit "something that was not water".
     - **POV note:** "nobody had followed it; there was nothing to follow it in": the Pinkers cannot pursue, Clay does not draw the inference. FS-54.
+  - Ep 11, the vault corridor and the dock, `p2/15:224-249`; `p2/15:339-348`; `p2/16:16-39` — medium
+    - **Content:** Juztin walks the corridor unheard "with a gun under his coat"; Page on Clay's dock where she can see the way in; the brothers in the boathouse; the Pinkers' launch with no light.
+    - **POV note:** the Pinkers now take Clay's order ("Yes sir"). FS-60.
 - **Notes:** FS-07 (the Pinkers), FS-26 (the prediction), FS-33 (the Board's eyes). Needs a
   payoff, a never-confirm ruling, or a cut.
 
@@ -1652,6 +1714,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 10, the Smith bank and the corridor, `p2/09:265-270`; `p2/12:150-158` — subtle
     - **Content:** Rachel "did not look at me and she did not look at Lamar" on arriving; "I *told* Clay he was giving me room"; "Okay" "for the third time in three days".
     - **POV note:** her "other thing" is not spoken on the page; the third *okay* is not borne out on the page (Q151 item 4).
+  - Ep 11, the kitchen and Clay's table, `p2/14:211-217`; `p2/16:107-116` — medium
+    - **Content:** Arcadia "started looking at things" in October; Rachel: "I don't care what she did or didn't do."
+    - **POV note:** Rachel does not repeat her case; Dev's words do not say what Arcadia found. FS-59.
 - **Notes:** FS-02, FS-24, FS-01. Q8.1 (a) taken (Q102). "He was there" (`p2/02:302-303`) against the spine's earlier-in-the-day killing: Q104.
 
 ### FS-39 The name Clay will not write, and "who else in that room caught it" (Ep 8)
@@ -1716,6 +1781,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **POV note:** unflagged texture beyond the flag; `bible/alignment-framework/motifs-visual.md:238` (528 Hz) and `manifestations-in-nevermere.md:386` are not on the page.
   - Ep 7, the chord again, `26:273-275`; `27:281-283` — subtle
     - **Content:** the chord stops the dance, and at midnight a third time ends the Ball.
+  - Ep 11, English Lane, `p2/13:207-209`; `p2/13:386-398` — medium
+    - **Content:** Whitney sings "the low thing with no words, the thing she does coming up a canal, not for anyone"; "the only thing I have is the singing ... it does not go on a page. It was hers."
+    - **POV note:** Whitney's death is on the page; the chord and the resting note (Ep 7) are not named; the singing is the nearest thing to a payoff. Status stays orphan (no ruling).
 - **Notes:** The bowl "standing up early" (Ep 6 `23:195-203`; FS-09) is the other entry in the drawer. Needs a payoff, a never-confirm ruling, or a cut.
 
 ### FS-44 The walk: what the old women look at, and the red thing (Ep 7)
@@ -1765,6 +1833,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 10, the Smith house and the corridor, `p2/09:272-273`; `p2/10:28`; `p2/11:14-34` — subtle
     - **Content:** Rachel's brother "still wherever they take everybody"; the medical launch and "the sheet gone with it" (Mrs. Smith); the hospital as "a grey thing on the shore that handles what you would rather not".
     - **POV note:** Mrs. Smith's destination is not stated; the hospital is where the living go (CANON?, Q147), not the burying ground (Ep 15).
+  - Ep 11, English Lane and the table, `p2/13:366-371`; `p2/14:64-65` — medium
+    - **Content:** Whitney taken after Ron, "A different way. I am not going to give you the different way."; Mr. Wittle and Sam Lovato "found ... by the Board's men".
+    - **POV note:** where they are taken is not stated.
 - **Notes:** Ep 15 `p3/01:38` has "I asked you on the second where they take everybody, and again on the eighth" and omits the seventh (Q126). Ruling 58.
 
 ### FS-47 English Rock: "what it was built against" and what was here first (Ep 9)
@@ -1820,6 +1891,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 9, the east room, `p2/08:83-96` — medium
     - **Content:** "A wardrobe with nothing of hers in it; I want that on the page, because it is strange and I did not think it was strange on Monday ... She kept nothing there. She had never kept anything there."; "The lamp was on the other side of the table from where it had always been. I noticed it the way you notice furniture. I moved it back."
     - **POV note:** the lamp is residue of the Dec 7 letter-writing (ruling 31), unremarked; the wardrobe is "strange" in Nov-2003 retrospect. Ep 12's "I had thought that strange on Monday night for the first time" (`p2/17:69-72`) disagrees with "I did not think it was strange on Monday": Q145.
+  - Ep 11, the east room, `p2/13:25-27` — subtle
+    - **Content:** the lamp "on the far side again, the side it had not been on for three years until Monday, and I had moved it back Monday night, and it had moved again."
+    - **POV note:** the third move (Dec 9 found moved and put back; Dec 11 moved again); FS-57.
 - **Notes:** FS-18; FS-01. Sheet open question 6.
 
 ### FS-51 "The last good day" and "the next entry has in it" (Ep 9)
@@ -1838,16 +1912,22 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 10, the line, `p2/12:243-272` — medium
     - **Content:** "That is the tenth, Joel." The day as a list; "Everything above the line, I could still have told myself a story about ... Everything below the line, I could not." "Turn the page slowly. I did not get to."
     - **POV note:** the act-break (the halfway point), formal; the Dec 11 drafter opens past it.
+  - Ep 11, the frame, `p2/13:11-12`; `p2/16:260-265` — subtle
+    - **Content:** "I drew a line at the bottom of the last page and told you to turn it slowly. You have turned it."; "Thursday has the dead in it. All of them, in a row, the way the Park does it."
+    - **POV note:** the Ep 10 act-break line is answered; Dec 12 is promised the roll-call.
 - **Notes:** FS-01; FS-35 (Pete). The Dec 10 drafter owns the opening in the Suite or Clay's room (Q145).
 
 ### FS-52 Mr. Wittle's short look at Lamar (Ep 10)
 
-- **Payoff:** none owed in Book 1. Ruling 51 (`files/R1-rulings.md`): kept as a plant, "a Sacred Society man seeing her for what she is, the night before he dies (ruling 43). No further owner needed in Book 1." Status: accepted plant.
+- **Payoff:** none owed in Book 1. Ruling 51 (`files/R1-rulings.md`): kept as a plant, "a Sacred Society man seeing her for what she is, the night before he dies (ruling 43). No further owner needed in Book 1." Status: accepted plant. — closed: Mr. Wittle found dead at four on Dec 11 (`p2/14:64-77`); Fake's learning is off the page the night of Dec 11 (ruling 43; ruling 59)
 - **Payoff content:** Mr. Wittle (Sacred Society, ruling 43) recognises Lamar; Fake learns on Dec 11, when his father dies, what his father was.
 - **Plants:**
   - Ep 10, the hospital corridor, `p2/11:174-180` — medium
     - **Content:** "My son tells me you kept your hand on him." / "Lamar told me where to put it." / "He looked at Lamar. It was a short look. I am not going to tell you what was in it, because I did not know then and I have only guesses now, and you have had enough of my guesses for one day."
     - **POV note:** Dec-2002 Clay does not read it; Nov-2003 Clay has "only guesses" and says so once. It joins the column of what people do around her (FS-53).
+  - Ep 11, the table, `p2/14:81-87` — subtle
+    - **Content:** "Stephen Wittle had stood in a corridor the color of milk at seven o'clock the night before and told me that his son had told him I kept my hand on him, and had said *unprecedented* in a girl's word ... and he was dead, and I was not."
+    - **POV note:** Clay recalls the corridor and the word; he does not recall the look at Lamar.
 - **Notes:** FS-01 (the column), FS-04 (the Wittle loss, Dec 11), FS-45. No open question (ruling 51); the sheet's open question 7 (cut or keep) is decided: keep.
 
 ### FS-53 "Where did she learn it": the eleven things and the last accounted day (Ep 10)
@@ -1867,6 +1947,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **POV note:** Nov-2003 forward hint to Dec 11-12 (ruling 1: she is absent). "You know what I do with sentences like that. I am not going to do it tonight."
   - Ep 10, the night, `p2/12:216-221` — subtle
     - **Content:** "*it's Matt*, from the window, before I had my eyes open, as though she had already known what engine it was."
+  - Ep 11, the vault door and the room over the canal, `p2/15:94-101`; `p2/16:86-99`; `p2/16:165-212` — medium
+    - **Content:** "she never asked"; "every one of them was a place she had taken *me* ... I had called that love, and I had been proud of it"; the column with *Eleven things* and *Knew where to put my hand* in it; "I did not finish the column."
+    - **POV note:** the Dec 10 counting becomes a column; "where did she learn it" is not asked again but "Knew where the sink was. Knew where to put my hand" is in the row. FS-01; FS-57.
 - **Notes:** FS-01; FS-52. The flag is the same as Ep 3's "she knows where the dock is" register but with no content. No heavy weight.
 
 ### FS-54 The shooter's boat and Page's round that "hit something that was not water" (Ep 10)
@@ -1889,7 +1972,108 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **POV note:** Fake loses things (keys, lighter, hat, dock); on the page the joke is carried to the end of his sentence. Nothing is found.
   - Ep 10, the dock, `p2/10:239-251` — subtle
     - **Content:** "I said, 'Fake, you —' I did not finish it ... There are sentences you do not get to finish, and that is one."
+  - Ep 11, the Bend and the Lane, `p2/13:126-127`; `p2/13:386-388` — subtle
+    - **Content:** Kennedy: "He said *where's Clay* and then *where's my*, and he never says what"; Clay: "Fake's *where's my*".
+    - **POV note:** unfinished sentence recalled; Fake is asleep and untold.
 - **Notes:** FS-09 (orphan). The loss is a plant for a returned object (the keys?) only if the lead chooses; not canon.
+
+### FS-56 Ron's earphones with nothing in them (Ep 2 to Ep 11)
+
+- **Payoff:** Ep 11, English Lane, `p2/13:327-348` — drafted (rulings 13, 38: Ron tells Clay himself, wounded, after Whitney dies)
+- **Payoff content:** The earphones "worn dead since the eighth grade so that people will say things near him they would not say near a boy who could hear" are how Ron listened: "I had them in the whole time. I heard everything anybody said. All of you. For years. I was going to tell you what I heard." He was "with them" since the summer; "Not this. Not her."
+- **Plants:**
+  - Ep 2, the school stairs, `06:80-83` — medium
+    - **Content:** "There was no music in them. There never is. He has worn dead earphones since the eighth grade so that people will say things near him they would not say near a boy who could hear. I have never told him I know."
+    - **POV note:** Clay has known for years that the earphones carry nothing and that Ron listens; he reads it as Ron's way of being among people, not as an agent's habit.
+  - Ep 4, Five Points and the night run, `14:91`; `14:133`; `13:147`; `16:68`; `16:136`; `16:150` — subtle
+    - **Content:** Ron in his corner, earphones in, "watching all of us"; "Ron listening with his earphones in" at the dock; Ron's only sentence in the back room, "Mine too." (`14:198`).
+    - **POV note:** unflagged texture; "Mine too" is a one-off line that Ep 11 later calls a habit (Q163).
+  - Ep 6, the dock and the game, `22:73-74`; `22:91`; `22:210`; `23:172`; `24:101`; `24:216` — subtle
+    - **Content:** "I had known for a year what was on Ron's earphones, which is nothing, and had never said so to him and never will"; Ron takes one earphone out when someone stands close; with one earphone out at the game.
+    - **POV note:** "for a year" (`22:73`) against "since the eighth" (ruling 73) is Q94's family; the habit is old.
+  - Ep 7, the walk and the boathouse, `27:142`; `27:166`; `28:77-103` — medium
+    - **Content:** Ron "at the edge, one earphone out", then both out at the boathouse with "the cord of the earphones hanging down out of his fist".
+    - **POV note:** Ep 10 says Clay "never once seen him take them out in company" (`p2/12:36-38`): Q149.
+  - Ep 8, South Cove, `p2/01:229-233` — subtle
+    - **Content:** Ron "on his heels with his hands in his pockets and his earphones in. No music in them." turned toward the fog; "following a sound none of the rest of us can hear" (FS-09).
+    - **POV note:** tentative link to the Radio Room static (FS-21); the page does not draw it.
+  - Ep 10, the Smith dock and the corridor, `p2/09:259-263`; `p2/10:211`; `p2/12:31-40` — medium
+    - **Content:** "with his earphones in and nothing in them"; he takes both out to say "I haven't seen Pete since Friday"; held "in his fist".
+    - **POV note:** Dec-2002 Clay reads it as the kindest voice in the Park (K-1210-25).
+  - Ep 11, English Lane, `p2/13:96-97`; `p2/13:246-256`; `p2/13:376-380` — payoff
+    - **Content:** Ron, earphones in, "standing where he could see the water"; goes at three men "with nothing in his hands and his earphones still in"; they come out and lie "on the stone with the cord between them"; Clay pockets them; "They are in the drawer of this desk. There has never been anything in them." Clay carries them in his fist at the door (`p2/15:92`, `p2/15:359-360`).
+    - **POV note:** the payoff is Ron's own words; Clay does not read it and does not say he already knew what the earphones were for (`p2/13:352`). Nov 2003 holds the earphones.
+- **Notes:** FS-04 (Zanaty loss Ep 20 stays planned; Ron lives through Dec 11). FS-21's static is an unlinked cousin. Ron's "who allows everything ... puts his mother to bed before he sneaks out" (`p2/13:244-245`) has no earlier plant (Q163). The ETA is never named on the page (ruling 38).
+
+### FS-57 The empty east room: the quilt, the lamp, the boat, and the count (Ep 11)
+
+- **Payoff:** Dec 12 (the letter, "farewell, not confession", ruling 1) and Dec 13 (the confession) — planned; the absence itself is drafted on Dec 11 (`p2/13:16-56`)
+- **Payoff content:** Where Lamar went before first light on Dec 11 and why (writer-side: Hark arranging her exit; ruling 1; never shown); that the lamp "moved again" and the quilt "turned back" are her leaving, not her hiding.
+- **Plants:**
+  - Ep 9, the Suite, `p2/08:95-96` — subtle
+    - **Content:** "The lamp was on the other side of the table from where it had always been. I noticed it the way you notice furniture. I moved it back."
+    - **POV note:** FS-50; the third move is Ep 11's.
+  - Ep 11, the east room, `p2/13:16-35` — medium
+    - **Content:** the quilt on her side "turned back, not thrown back ... the way you turn a quilt when you are leaving a bed and mean the bed to be all right about it"; boots and coat gone; the lamp on the far side "again ... and it had moved again"; "The house was holding its breath ... for nobody."
+    - **POV note:** Clay records it and does not read it.
+  - Ep 11, the dock, `p2/13:37-56` — medium
+    - **Content:** her boat gone from inside the dinghy; "*the eighth, gone before I woke. The ninth, there all day. The tenth, there all day. The eleventh, gone before I woke.* I counted her ... I did it in my socks, Joel. I had not decided to."
+    - **POV note:** a count of days, a new habit; Nov 2003 "I have not stopped".
+  - Ep 11, the Bend and the passage, `p2/13:109-116`; `p2/13:172-177` — medium
+    - **Content:** "I noticed that nobody asked, and I noticed that I was glad"; *where is she, then, that I would have to*.
+    - **POV note:** "glad" is the first time he has been glad not to be asked about her.
+  - Ep 11, the door, `p2/15:329-332`; Rachel, `p2/16:107-116` — medium
+    - **Content:** "A quarter to five" from Juztin ("a man I did not know had the number"); Rachel: "She left here. At a quarter to five ... in the dark, with no light."
+    - **POV note:** a time with no place.
+  - Ep 11, the room over the canal, `p2/16:86-99`; `p2/16:180-195` — medium
+    - **Content:** "I did not have a where" and the column's line *The eleventh. Gone at a quarter to five, by a man who saw. No light. Out the mouth of the Limerock, where Rachel hears her go.*
+    - **POV note:** the first time he has done the flags on her.
+- **Notes:** FS-01; FS-50; FS-53. Dec 12's letter is found by Clay and Rachel (spine); the lamp and the quilt are not given a reason on Dec 11.
+
+### FS-58 The open vault door and what was run (Ep 11)
+
+- **Payoff:** Dec 14 ("the Abyss getting into the vault by other means", ruling 3) and Week 3 (the deeper threshold, the library, Oasii at the tunnel's end) — planned; the first door and the room are drafted on Dec 11 (`p2/15:103-173`)
+- **Payoff content:** What the machine in the room is (the time machine, writer-side, `bible/objects.md:124-134`); what "run" means; why "oil, and something warm" appears under the iron on the eleventh and not on the second; what the vent leads to.
+- **Plants:**
+  - Ep 2, the vault door, `08:166-265` — heavy
+    - **Content:** metal, floor to ceiling, "no handle ... no hinge ... no seam"; "the temperature of a hand"; iron "almost the way blood smells"; the knock "went *in*, and did not come out".
+    - **POV note:** FS-12; FS-27.
+  - Ep 11, the corridor, `p2/15:32-83` — medium
+    - **Content:** the chalk grid of *H*s; "old oil, and something warm. The smell a boat engine leaves in a closed boathouse an hour after it has been run"; flag: *oil, under the iron. On the second, iron only. Something had been run.* "It's quieter" (the stethoscope).
+    - **POV note:** Clay: "I smelled a machine before I saw one. I did not know it then."
+  - Ep 11, the opening, `p2/15:103-139` — heavy
+    - **Content:** "a sound that *came back*", the ring moved, grey seams, the face going in and parting into man-sized pieces that go back into the mountain.
+    - **POV note:** CANON?-flagged (Q158); nobody says why.
+  - Ep 11, the room, `p2/15:143-173` — heavy
+    - **Content:** a church-sized room, "one dark warm thing", pipes thick as a body, a round hole high on the far side "going away into the mountain. Air was moving in it."
+    - **POV note:** nothing named, nothing entered; ruling 3 held; Evan stays at the open door (ruling 59).
+- **Notes:** FS-03; FS-27; FS-12. The door is left open with Evan, Shin and two freshmen at it; Dec 12-14 must say what the Machine does with an open vault (Q166).
+
+### FS-59 Dev's October instruction: "not the Board, not my sister, not your father" (Ep 11)
+
+- **Payoff:** Dev's father is Mr. Bruce (a traveler, `characters/supporting.md:74-76`; ruling 60, Dec 16: Mr. Bruce "had the key") — planned; Arcadia's *something* (FS-38) — planned (Dec 13 confession and after)
+- **Payoff content:** Why Arcadia excluded the Board, his sister and Dev's father; what Arcadia "started looking at" in October.
+- **Plants:**
+  - Ep 11, the kitchen, `p2/14:203-260` — medium
+    - **Content:** "*if anything happens to me, Dev, you don't go to the Board and you don't go to my sister and you don't go to your father.* He said that about my *father*, Clay." / "*you go to Clay Brun. Only Clay.*" Flag: *not the Board, not his sister, not her father*, laid beside "the three men on the Lane who were not Park".
+    - **POV note:** CANON?-flagged (Q157): canon gives "trust only Clay" only (`characters/supporting.md:13-14`); the exclusions are the drafter's. The review's note 10 reads the father as the Dec 16 Mr. Bruce plant.
+  - Ep 11, the door, `p2/15:216-220`; `p2/15:353-370` — subtle
+    - **Content:** "He'd have wanted to see this."; "You didn't ask him if it was true."; "I think he thought it was [a good thing]."
+    - **POV note:** Dev's trust is open.
+- **Notes:** FS-38; FS-02. Dev's father is not named on the page.
+
+### FS-60 The Pinkers watched Arcadia die and stood down on his order (Ep 11)
+
+- **Payoff:** Dec 13 (Hark and the Pinkers at Mr. Panorama's; the Pinkers' reason) — planned; Juztin's account is drafted on Dec 11 (`p2/15:256-282`)
+- **Payoff content:** "Arcadia believed something bigger than his life or her life was worth it"; why a Snyder boy "asked right" and the Pinkers obeyed; whose bigger thing.
+- **Plants:**
+  - Ep 11, the corridor, `p2/15:256-282`; `p2/15:316-332` — heavy
+    - **Content:** "He had us follow not only him, but her as well. Leading them to the same place on Saturday. ... We were told not to intervene." / "By the boy who asked. He was a Snyder, and he asked right ... He'd rather be dead and have it known than alive and have it kept. I don't know what *it* is." / "the last time one of us followed her a boy died."
+    - **POV note:** Clay hears it and sets it down (11-A (A)); Dev is six feet away. CANON?-flagged (Q159; decided by ruling 59).
+  - Ep 11, the open door, `p2/15:339-348` — subtle
+    - **Content:** "Yes sir," "the way Huron says it"; the Pinkers take an order from a boy; "I did not ask why."
+    - **POV note:** unexplained on purpose (ruling 59).
+- **Notes:** **Not planted (ruling 59; reopen #38):** Juztin's "because you're the one who's wearing the ring ... when the boy with the ring asks, you answer", "somebody told me a long time ago", and "he knew the way down" ("I am not going to say who else knew it") are cut; Dec 13 and Dec 21 stay clean of minor-character foreshadowing. FS-02; FS-05; FS-36.
 
 ---
 

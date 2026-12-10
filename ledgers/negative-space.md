@@ -577,6 +577,73 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 | The Machine, the school, the reps | Not on the page | Tuesday is a school day; eight young people are at the Smith house and the hospital all day (Clay, Lamar, Kennedy, Fake, Whitney, Ron, Matt, Rachel). No word is sent, nobody is asked. Huron, Evan, Shin, Ben and Graham are not mentioned; Wednesday is the Captive Mind's standing night (ruling 35) | — | FS-13; FS-33; Q151 | confirmed (absent); tentative (who noticed) |
 | The train | Not on the page | Not mentioned Dec 10; the arrival is owed to Ep 12 (lead, #37 reopen) so Sophie's "by the following Thursday" holds | — | FS-07; FS-26 | confirmed (not arrived on the page); tentative (when) |
 
+### Unit 11 — Ep 11, Wed Dec 11 (*Mr. Wittle, Sam Lovato, Whitney Dies / Machine Meeting / Night of the Red Hills*)
+
+Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (`p2/13` to `p2/16`); Week 1 files are cited bare `NN:lines`. Only what the prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page. Clay is on the page all day; the five (Clay, Matt, Kennedy, Ron, Whitney) are on it together from three to the ambush; the three men, whoever sent them, the killer or killers of Mr. Wittle and Sam Lovato, Lamar and Hark are not.
+
+#### Lamar's exit (first light, Dec 11; `p2/13:16-56`; `p2/15:322-332`; `p2/16:107-116`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar, midnight Dec 10 to before first light | The east room with Clay (Ep 10 close: "she put her face in my neck over the ring", `p2/12:232-236`) | Clay "did not sleep" per Ep 10 and wakes later to find her gone; the page does not say when she left the bed, only that the quilt is "turned back, not thrown back" and her boots and coat are gone (`p2/13:16-35`). Whether she left at 4:45 or earlier is not stated: the sighting is at the mouth of the Limerock, not at the Brun dock | — | FS-57; FS-01 | confirmed (in the bed at the Ep 10 close; gone by first light); tentative (the hour she left the house) |
+| Lamar, 4:45 a.m. | The mouth of the Limerock | "A small boat with no light" seen by a Board man on the docks, "He didn't know whose. I do." (Juztin, `p2/15:322-327`); Rachel has it from "Page's brother" via Page (`p2/16:108-111`). The page never says the boat was hers; her small boat is gone from inside the dinghy (`p2/13:37-39`) | a Board man (unnamed) | FS-57; FS-33 | confirmed (the report, as told); tentative (that it was her boat; her course after the mouth) |
+| Lamar, Dec 11 after 4:45 | Not on the page, not seen by anyone on it | Canon (ruling 1; spine END-STATE): with Hark arranging the exit, absent Dec 11-12, never shown. "Lamar was not there, and nobody asked." (`p2/13:109-111`) | Hark (canon only) | FS-01; FS-05 | tentative (canon only; nothing on the page puts her with anyone) |
+| Hark | Not on the page | Canon: arranging her exit. Not named, not mentioned Dec 11. The ARTARE folder is Van Buuren's work (`p2/08:125-126`), unopened | Lamar (canon) | FS-05; FS-10; FS-23 | tentative (canon only) |
+| The Pinkers on Saturday Dec 7 | "The same place on Saturday"; "To the water. Then we lost her" (`p2/15:258-263`, `p2/15:322`) | Juztin's account: the Pinkers followed Arcadia and Lamar on Arcadia's order and "were told not to intervene". Where "the same place" is, how Arcadia died, and what the Pinkers saw at the water are not given. Canon: Lamar killed Arcadia Dec 7 (`characters/lamar-artare.md:87-91`); the Pinkers at the finding are the Board's (Ep 7) | Arcadia (dead), Lamar | FS-60; FS-02 | confirmed (as Juztin's claim); tentative (everything under it) |
+| Lamar's small boat | Gone from inside the dinghy | Last placed tied inside the dinghy at the Brun dock Dec 8 night (`p2/03:190`), still there Sunday night (`p2/13:38-39`); not mentioned Dec 9 or 10; gone Dec 11 | — | FS-57 | confirmed (gone); tentative (where it is) |
+
+#### English Lane: the three men and what stands behind them (`p2/13:213-275`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The three men | The narrow place of English Lane, two hundred yards short of the English Rock passage; then up the passage toward the Red Hills | In coats, "not Park", "stood wrong"; no words; two flat sounds; Whitney killed, Ron wounded; they "looked at the lights and at us and went, not running" (`p2/13:221-275`). Who they are, whom they came for, and why they did not finish it ("I do not know why") are not on the page. Canon: Whitney "top of the ETA's list" as Hark's Godrick (`characters/whitney-taylor.md:13-21`), her death "murdered"; the spine does not name the killers | — | FS-04; FS-58 (no link); Q11.2 | confirmed (three men, two sounds, one dead, one wounded); tentative (everything else; do not let a later page infer from this one that they were ETA) |
+| Who knew the five would be on English Lane at a quarter past four | Not stated | The idea was Whitney's ("Let's go up"), coming up on four at the Bend (`p2/13:141-160`); the walk is from the Bend on the Limerock to English Rock. Ron's words say he told "them" "where we were. Who was where" since the summer (`p2/13:333-334`), and "Not this. Not her."; the page does not say he told them about the Lane, and the CANON? flag (Q155) keeps it so | Ron ("them") | FS-56; Q155 | tentative |
+| Ron, after the launch | The hospital by inference | "Through the side, alive at six" (`p2/14:126`); with Kennedy and Matt. Nothing of his night, who sits with him, or whether the ETA's people know he has turned is on the page | Kennedy, Matt | FS-56 | confirmed (alive at six, per the table); tentative (the rest) |
+| Whitney's body | Taken from the Lane "a different way" after Ron (`p2/13:370-371`) | Where and by whom not given; "where they take everybody" (FS-46) is the pattern. The Taylors are not on the page | — | FS-46; FS-04 | tentative |
+| The five before the Lane | Cherokee Bend, three to four | Forty gathered, Matt on the wall, Whitney's coffee; the walk by water from the Bend to English Rock is not on the page | the forty | FS-04 | confirmed (the Bend); tentative (the trip) |
+
+#### Mr. Wittle, Sam Lovato and Fake (`p2/14:64-118`; `p2/16:224-226`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Mr. Wittle, Dec 10 half past seven to four p.m. Dec 11 | Left the hospital by the Board's launch (`p2/11:218`); found dead at four "by the Board's men", "where" unsaid (`p2/14:64-71`) | "The Board will be saying so tonight" (`p2/11:183-184`): what the Board said Dec 10 night is not on the page. Canon: killed Dec 11 (`characters/supporting.md:82-83`); Sacred Society (ruling 43); the Seat Member's chair is empty at the Wednesday table. How, where, by whom: not on the page | the Board | FS-52; FS-04 | confirmed (found dead at four, as Evan has it); tentative (all else) |
+| Sam Lovato | Found with Mr. Wittle | "They said *and Sam Lovato* like we'd know, and nobody at this table knows" (`p2/14:73-75`). Canon gives a name and a date only (`characters/supporting.md:112-114`) | Mr. Wittle | Q156 (ruling 59) | confirmed (dead, found with him); tentative (who he is to the Machine, the Board, or the Abyss) |
+| Page Pinker | The Flat Rock boathouse "at six" (Evan); South Cove or Clay's dock "at six" (Rachel) | Brought the news of Mr. Wittle to Evan and told Rachel of Whitney and of what her brother would say; "she didn't say [where] and I didn't ask" (`p2/14:71-72`; `p2/16:43`). The two sixes are Q162 | Evan; Rachel | FS-36; FS-60 | confirmed (told both, as the page has it); tentative (the order and place) |
+| Fake, Dec 11 | The hospital, asleep when Clay stood twenty minutes at his door in the morning (`p2/13:61-63`); not told by nine (`p2/14:109-111`) | Ruling 43: learns on Dec 11, when his father dies, that Mr. Wittle was Sacred Society; the telling is "by someone Clay did not see", off the page, the night of Dec 11 (ruling 59). The Board "said they'd send someone." Kennedy "went in this morning and sat an hour" (`p2/13:126-129`) | Kennedy | FS-52; FS-55 | confirmed (asleep in the morning, untold by nine); tentative (who tells him, when, and what) |
+| The Board, Dec 11 | The docks; Page's chain | Men on the Park's docks "since last night"; a man saw the small boat at 4:45; found Mr. Wittle at four; "said they'd send someone" to Fake (`p2/15:322-325`; `p2/14:64`, `p2/14:109-111`). What the Board does with its president dead is not on the page | the Pinkers | FS-33; FS-45 | confirmed (men on the docks); tentative (the Board's night) |
+
+#### The Machine and the open door (`p2/14:264-301`; `p2/15:9-348`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Evan, Shin, two freshmen, after Clay goes up | The open vault door | "Somebody had to" stay at it (`p2/15:346-347`). Who relieves them, whether the Machine closes the corridor, whether the Board is told, and whether anyone goes in are not on the page | each other | FS-58; Q166 | confirmed (they stay at the open door at about ten); tentative (the night) |
+| The machine in the room | Under Flat Rock | Dark, hand-warm, nothing lit or moving; the vent has air moving in it (`p2/15:143-165`). Canon: the time machine (`bible/objects.md:124-134`); ruling 3: today's door is the first door; the deeper threshold is not shown | — | FS-58; FS-27 | confirmed (a dark warm thing; a moving vent); tentative (what it is, whether it runs) |
+| The freshmen's nights, Dec 2 to Dec 11 | The vault corridor | Nine nights of chalk, temperatures and a stethoscope, with the table's leave; "It hums. Not every night. Tonight." (`p2/14:272-291`; `p2/15:36-38`). Whether the door has "opened" on any earlier night is not stated (it did not for the freshmen) | Evan | FS-27; FS-58 | confirmed (the work); tentative (the humming nights) |
+| Graham, Ben Lee, Matt Aurthur | The oak, then home | Graham's hand on the door an hour before; Ben Lee and Matt Aurthur never go down; the table's close and the order for the night (boats with lights) are not on the page past the agenda | — | FS-58 | tentative |
+| Huron and the Abyss | The water | Out since eleven the night before "with three of the Abyss and nothing" (`p2/14:128-129`); what they search, and what Huron makes of Ron's name, are not on the page | the Abyss | FS-22; FS-35 | confirmed (the report); tentative (the search) |
+
+#### Rachel, Dev and the Pinkers (`p2/14:165-260`; `p2/15:350-370`; `p2/16:16-161`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Rachel, to seven p.m. | South Cove ("with her own house to be in", `p2/13:104`) | Told of Whitney by Page "at six" and brought to Clay's house by Page; "I told Page to bring me" (`p2/16:43-48`). Her afternoon and what she did before six are not on the page. Mr. Snyder is not on the page (Q15) | Page | FS-38; FS-24 | confirmed (at Clay's table from seven to eleven); tentative (before) |
+| Dev, before the table | Across the lake "alone in the dark" (`p2/14:184-187`) | Crossed to Flat Rock and was "told at the boathouse door that this was a meeting"; came down anyway. Where she came from, how she knew of the table, and whether she told her father (Mr. Bruce, canon: a traveler) anything are not on the page | — | FS-59 | confirmed (came alone); tentative (the rest) |
+| Dev, after the launch | The Pinkers' launch from the Flat Rock boathouse (`p2/15:368-370`) | Where she goes is not on the page. Arcadia told her "not your father" (`p2/14:213-214`) | the Pinkers | FS-59 | tentative |
+| Juztin Pinker and the brothers | Clay's dock and boathouse | Juztin "behind" the dinghy at eleven; the brothers "in the boathouse" through the night (`p2/16:16-17`, `p2/16:152-153`). Whether Juztin stays, and the Board's order for the night, are not stated | Page | FS-36; FS-60 | confirmed (at the boathouse); tentative (Juztin's whereabouts after) |
+| Kennedy's parents | Home | "Told her parents she was going to school" (`p2/13:93-95`) after Dec 10's hospital and the Votolato "We're going home" (`p2/11:141`). Whether they have been told of Ron, or that she was on English Lane, is not on the page | — | FS-06 | tentative |
+| Matt's father | The Smith house | "In the chair by the window" (`p2/13:83`); Whitney's death reaches him by a path not on the page | — | FS-04 | tentative |
+
+#### The rest of the Park, Wed Dec 11
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Sophie, Eve | Not on the page | Canon: fortress, off-page (spine END-STATE); whether she hears of Whitney or of the door is not stated. Sophie is not named | — | FS-26; FS-32 | tentative |
+| Pete | Not on the page | Canon: held since Fri Dec 6 by Andrew Copeland (FS-35; ruling 10, never on the page); returns Dec 16 (ruling 42). "Pete was not anywhere" (`p2/13:105`) | Andrew (never on the page) | FS-35 | tentative (canon only) |
+| Andrew Copeland | Not on the page, not named | Holds Pete (canon). The name arrives with Pete on Dec 16 (ruling 39) | Pete | FS-35 | tentative (canon only) |
+| The train | Not on the page | Not mentioned; owed early in Ep 12 (lead, #37 reopen) | — | FS-07 | confirmed (not arrived on the page); tentative (when) |
+| The school | Not on the page | A school day; Clay does not go, Kennedy "was going to school", the forty at the Bend are out by three; no word is sent (`p2/13:93-95`; `p2/13:84-88`). Wednesday is the Machine's standing night, so the table meets (ruling 35) | — | Q151 | tentative |
+| Mr. Smith, Mrs. Zanaty, the Votolatos, the Taylors | Not on the page | Mr. Smith is "in the chair by the window" (`p2/13:83`) only in Clay's telling. No one else is mentioned | — | FS-04; FS-06 | tentative |
+
 ---
 
 ## Off-page arcs
