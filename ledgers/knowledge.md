@@ -1190,9 +1190,173 @@ suit is not on the page.
   won" (`24:239-249`). Vantage lines only (`22:122-128`, `23:114-116`, `23:215-217`,
   `24:159`, `24:246`): none states a solution.
 
+**Sat Dec 7 (Ep 7)**
+
+Paths for this block are `manuscript/part-1-whos-the-girl/` (`25`-`28`). Clay is on the page all day; Lamar at five
+on his bed and then at the Ball until a few minutes past midnight; Sophie at the top table and on the walk only;
+Rachel, Whitney, Ron, Fake, Matt, Kennedy and Dev at the Ball and the boathouse; Arcadia found dead at the end. "Nov
+2003" marks what Clay says he sees now and did not see on the day. Nothing on the page names ETA, Hark, the ring as a key,
+Melancholia as a lost place, Andrew, the needle or the letter; the Poinsettias are not named in the prose. Sophie
+is placed (top table, the walk) and named by a drunk boy; Clay knows who she is as a person and not what she is
+(ruling 37). Who killed Arcadia, when and where is not on the page and Clay does not know (ruling 1). Pete is
+not on the page and not missed (K-1207-22).
+
+- **K-1207-00** (prior state shown on the page). Clay: Pete is on the island with the fire, "He'll be at the dark"
+  (`27:168-171`; K-1206-36); Lamar left the island on the girls' boat about midnight "for" the fitting at eight
+  (`25:30-34`; K-1206-34); Arcadia "looked at me on Sunday as though he knew a thing about me I did not, and had
+  looked down my dock on Friday the same way" (`25:83-87`; K-1201-03; K-1206-17); he told himself on Friday he would go to
+  Arcadia "Saturday, then" (`25:71-76`); Sophie said "Tomorrow I am [every senior girl]" and "Don't look for me" at the island
+  (`26:174-175`; `27:109-111`; K-1206-13); he has kept a count of her sentences since Friday (`28:243-245`; K-1206-03); the
+  folder is in the bag, unopened, "the fourth day" (`25:44-46`; K-1204-18; K-1206-01); Mondamin's old people know Sophie
+  (`26:180-184`; K-1206-07); the Pinkers count and check nothing (K-1206-24). Mrs. Taylor's "Give Whitney our love" and Eve's
+  question at the mahogany table are in his head (`27:34-35`; `26:148-150`; K-1205-09; K-1205-10).
+- **K-1207-01** The Brun house, morning, observed. Present: Clay. "I woke well ... with two fires in my hair and honey still in my
+  mouth"; the blinds up; "Nobody beside me. I had known there would not be." The fitting is at eight in the Club ballroom,
+  "the girls had gone off the island for it at midnight ... no boy has ever seen one" (`25:21-36`). Closes Q90 on the page: the
+  fitting is Saturday morning. Not told: where Lamar slept.
+- **K-1207-02** The daylight, observed. Present: Clay. Chicory coffee in his mother's tin; "the bag on the kitchen chair with the
+  folder still in it, which I looked at and did not touch, for the fourth day"; the Fon Brun put down off her lift at nine and run to
+  the boathouse fuel, "you do not take a girl to the Ball in a boat with a quarter tank" (`25:44-49`). The folder stays shut.
+- **K-1207-03** Billy and the list, observed. Present: Clay, Billy. At ten on Clay's dock: "the Machine's Saturday list, dues and
+  dock slots and two freshmen who had not come to the Monday table and would be spoken to"; the reps "had all called back and said the
+  same thing, which was that they had told their boys what the Board wanted told"; Billy "who had stood in a projection booth with me
+  five days before and been told to be furniture". Flag: "That was the Machine's last ordinary day. I did not know it" (`25:51-63`;
+  `06:215-256`). Forward hint, Nov 2003 only. Not told: what the reps told their boys.
+- **K-1207-04** The confession, from Clay. "I had told you, in the first entry, that I would come back to Arcadia at my fire pit alone";
+  "I had Saturday free until five. I had a boat with a full tank. South Cove is twelve minutes from my dock at idle. I did not go."
+  Reasons listed ("the real one"): Arcadia had looked at him "as though he knew a thing about me I did not" on Sunday and on Friday and he did
+  not want "to be looked at like that again before a dance". "I would go Sunday ... he would tell me whatever it was that was making his face
+  do that, and I would be the President about it." "I put a boy off until Sunday." "I am not going to say the rest of that sentence"
+  (`25:67-98`; `02:385-396`). Not told: what Arcadia had to say.
+- **K-1207-05** Flat Rock, observed. Present: Clay. At one: "the Board's three sentences had a fourth under them that Mr. Wittle had not said and
+  Shin had heard anyway, which was that the Captive Mind's slips were to be counted and the house dark on the night of the Ball";
+  he counts the slips, locks the boathouse door, does not go down the stair; "a boy with a bag he will not open and a door under a mountain he will
+  not go back to ... calling it the President's business" (`25:102-109`; K-1206-05). New: the fourth sentence; how Shin heard it is not on the page (Q119).
+- **K-1207-06** Lamar on his bed, observed. Present: Clay, Lamar. At five, one light upstairs; she sits on the end of his bed in "the dress",
+  plain white, "no lace at the throat, no sleeve", hair up, hands in her lap, shoes off beside her, looking at the window with the amber going out of
+  the canal; she does not turn at the stairs or at the door. "I had never in three years seen her sit still ... Nothing going. The stillest I ever saw
+  her." Clay: "*she is nervous about the walk.* That is what I had. That is what I did with it." Flag: "I am putting the flag down and I am not writing
+  under it ... the last flag I get to leave alone" (`25:119-156`). Not told: how long she had been there, where she had been, that anything had
+  happened. FS-01; negative-space Unit 7.
+- **K-1207-07** Lamar and Clay in the room, observed. "You're here" ("the sentence we had") / "Where else. ... You smell like the boathouse." / "I was at
+  the boathouse." / "I know you were at the boathouse. Come here."; "her face did the thing it does, which is arrive all at once, already
+  arranged"; her hands flat on the front of his coat "the way she had on the game dock and the rock"; "Zip me." "She was zipped. She knew she was
+  zipped." He leaves his hands on the back of the dress, "over the bones of her back", as the canal goes "from amber to grey" and "neither of us moved"
+  (`25:159-186`; `22:25-53`; `23:234`; `24:165-166`). Not told: what the zip was. Not read.
+- **K-1207-08** The jacket and the boat, observed. Present: Clay, Lamar. His father's dinner jacket, sleeves "taken up for him in 1989" by his mother
+  and let down by Clay "in the kitchen with her scissors on Saturday afternoon", the old hem "a shade darker, a half inch above the cuff"; Lamar
+  "said nothing about it and put her thumb on it once, on the left sleeve, and then took her thumb away"; she carries her shoes; the Fon Brun down the Limerock
+  "in the last of the light", her hand in his coat pocket; "I was happy ... and the world was in order. ... It is the last canal" (`25:190-208`). Nov 2003.
+- **K-1207-09** The Club and the Pinkers, observed. Present: Clay, Lamar, the Park. "The Laurel Park Country Club House sits on its own point on the lake side of the
+  Park, a long white building with columns down the water face and a dock as wide as the building ... a lantern on every third piling" (`26:9-15`; CANON?-flagged,
+  `26:17`; Q113). Every boat on the water "for the second night running ... this time the current was dresses ... nobody singing. Nobody sings going to the Ball."
+  The Pinkers at the dock, "two to a door, the long grey coats, beside the Board's men in the shorter grey, taking nothing, reading faces"; a launch off the point with
+  its light "bow to stern". "I did not count the men ... I am recording that I chose not to." Flag: "The only night I made that choice." Clay ties the Fon Brun
+  "not badly; I want that on the page against what comes later" (`26:19-43`; K-1206-24).
+- **K-1207-10** The Club dock, observed (Week 1 register). Present: Clay, Lamar. Lamar "walked the way the water comes up a stone stair"; the lanterns take her
+  "one at a time ... handed the same girl eleven times and finding her new eleven times"; "She was not from here. I have told you that"; "she went up that dock in
+  white like she had built it, and ... the Park made room for her the way the lantern path makes room for Pete". At the top she stops, turns, looks back down the
+  dock "and she breathed in once, through her nose, slow, the way you take in a thing you mean to keep, and she said, 'Alright,' to herself, not to me". "I was the
+  luckiest man on the water ... I was not wrong about that" (`26:59-112`; `10:167-225`). Not told: what she was taking in. Nov 2003 only for "knowing what I know".
+- **K-1207-11** The ballroom and the top table, observed. Present: Clay, Lamar, the Ball. The water face "all glass"; "pale wood, old, laid in a pattern you do not see when it is
+  full of people and do see when it is not"; the coffered ceiling "and inside each square a figure in gilt that I had been looking up at since I was six and never once
+  asked about"; "three hundred candles"; gardenias "in December" ("a thing I put to my nose, once, going through the door"). The top table on the low dais under the
+  biggest gilt square: "the *old* women ... eleven of them in black and dark green with their hands in their laps, and among them, at the center, in reading glasses, Eve Laswell"
+  (`26:116-152`). Clay names Eve as "the only amused person in the room" on Thursday (K-1205-09). Not told: what the old women are.
+- **K-1207-12** Sophie placed, observed. Present: Clay, Lamar, Sophie, Eve, the eleven. "Placed. Not seated"; "At her aunt's right hand, at the center of the top table ...
+  among eleven old women none of whom was looking at her and all of whom, I would swear to you, knew to the inch where she was"; white, "the chain at her throat going down into the
+  dress", "her hair down, as it had been on the hill"; "looking at the room the way she had looked at her own chalk wall". She finds Clay: "She lifted her chin, a
+  quarter inch. *You came.* I lifted mine. *You said every senior girl.* She looked away first ... the whole of what passed between us all night." Flag: "Six old
+  people at a brazier knew her name. Eleven old women at the top of the Ball knew her place. I have two rooms now in which the old of this Park know Sophie Laswell and I
+  do not know why ... the same drawer" (`26:152-184`; K-1206-07; K-1206-13). Not told: why; what the table is. FS-26; FS-32; FS-39.
+- **K-1207-13** The chord, observed. Present: Clay, the Ball, Whitney. "The Club has a piano older than the building and a band that comes every year ... the opening
+  is one chord, held, on the piano alone ... and the room stops"; Whitney, across the room with her mother, "her mouth went to the shape of it, the way your hand goes to a
+  rail ... *she always lands there*"; "the note she comes to rest on" when she sings on the canal, "I had known that for ten years without knowing I knew it" (`26:188-214`). Flag:
+  "It goes with the bowl standing up early: the drawer for things a room knows before it is told" (K-1206-28). Not told: what the note is.
+- **K-1207-14** The first dance, observed. Present: Clay, Lamar. "It is for everyone; the walk is for the girls." Her hand on his shoulder "where my mother's hem showed"; "I am a boy
+  who holds on, and I held on, and she moved us"; the room "in a slow gold wheel"; "the eyes on me — on me, not past me". He looks up once: the gilt square over the floor's
+  center holds "a star — five points, worked into the coffer in a line that goes in and over and under itself without a break" and thinks "*that is one line*"; "Look at me, not
+  the ceiling." "There was nothing in her face ... nothing arranged in it ... It is the one I keep" (`26:217-269`; CANON?-flagged, `26:250`; Q114). He reads a figure, not a name; he does not name
+  a pentagram. Nov 2003: "I have had that face in front of me every night since."
+- **K-1207-15** The stopped floor, observed. Present: Clay, the Ball. The chord again, the band stops; "You look down when the music stops ... the floor, with the dancers standing still ... had
+  a pattern in it I had been dancing on my whole life and never seen, pale wood on paler, going out from the center under the star in a shape I am not going to try to draw for you tonight. I
+  will draw it. Not tonight." Flag: "Boxed, and the box underlined" (`26:273-286`). Not told: what the shape is. Pairs with `20:46-49`.
+- **K-1207-16** The walk's form, from Clay. "Nobody in Laurel Park has ever explained the walk to anybody"; a woman at the top table stands, "never the same woman two years running and she
+  is never young"; no speech; each girl in white with "a woman of her family one step behind", up the floor to the top table, stops, "the old women look at her, and she turns, and walks back.
+  ... Fifty times." "I have never, until I sat down to write this page, asked myself what the old women are looking *at*" (`27:7-26`; CANON?-flagged, `27:9`; Q115). Not told: what they look at.
+- **K-1207-17** Whitney and Kennedy on the walk, observed. Whitney fourth, "Mrs. Taylor a step behind her in the black she had worn to Vestavia", walks "the way she sings, without looking"; "the old women
+  looked at her for what I would swear was longer than they had looked at the three before"; Mrs. Taylor's face "did nothing"; Clay thinks of "*give Whitney our love* like a hand". Kennedy, a sophomore, at the
+  side "with Matt's arm round her and her hair in her mouth" (`27:30-40`; K-1205-10).
+- **K-1207-18** Rachel alone, observed. "Rachel walked alone ... with nobody behind her ... the room, which does not speak, did something under the not-speaking ... a thing a room does with four hundred breaths when a
+  girl walks fifty yards of pale wood with nobody's hand near her back, and the room knows why, and does not say." "Rachel, who cannot sit, who walked the dock bench every Sunday of my life, stood dead still in front of
+  eleven old women with her chin up ... and let them look at a Snyder with no Snyders behind her, and then she turned, and walked back, and did not run. I have never been prouder of anyone" (`27:42-60`). The page does not
+  say why nobody walks behind her; the Snyder parents are unsettled (Q15; ruling 58). Not told: why the room knows.
+- **K-1207-19** Lamar alone, observed. "I had never in three years once thought about who would walk behind Lamar Artare at the Ball ... Nobody behind her." "Whatever that room knew about the Snyders, it had known for years, and it did not
+  need telling. Lamar's — I did not know what stood behind Lamar, or did not. I had never asked. I had a girl in my bed for three years whose family was a name on a boat and a suite in my house"; Eve, "the one in the center, with the
+  reading glasses", looks "a half second longer than the sentence needed, the way she had looked at me on Thursday"; Lamar "did not look at me on the way". Flag: "*two girls walked alone. I had only ever thought about one of them.* The flag is on me"
+  (`27:64-93`; K-1205-09; `15:305`). Not told: why Lamar has no one; what Eve saw. FS-30; Q116 (ruling 64: Eve's look is to be cut at the final read-through; the page carries it until then). Not read.
+- **K-1207-20** Sophie walks last, observed. Present: Clay, Sophie, Eve, the old women. "From the top table, not the doors ... walked the floor the *wrong way*, toward the doors, with Eve Laswell a step behind her in her reading glasses and
+  her lavender, and turned at the doors, and walked back up to the old women, and they looked at her." "I noticed that she walked last and from the wrong end and that nobody in the room seemed to find that strange, and I noticed that I found it strange, and
+  I noticed that the two facts did not fit, and I put them in the drawer with the brazier and the top table." She passes "within six feet of me going back. She did not look. She had told me on Friday not to look for her and I had taken it to mean
+  the island" (`27:97-111`; K-1206-13). Not told: what her walk is. FS-26; FS-32.
+- **K-1207-21** The names, observed. "The woman at the top table — not Eve; the oldest, a woman I have known by sight at Mondamin my whole life and could not name for you — ... read four names off nothing, off the air, in a voice that did not
+  carry and that every person in the room heard. Four. Of fifty." The four come up alone, "no mothers", given "small, red, held low"; nobody claps; "that was the Park's secret society inducting its daughters in front of four hundred people ... and I had
+  watched it every year of my life and thought it was a dance." "Whitney was the second name" (CANON?-flagged, `27:134`; Q117). Whitney comes back "with the red thing held low in her two hands ... the face of a girl who has been handed a note in class and told not to open
+  it until she is home. She did not look at her mother. She looked at Ron ... and Ron took one out." Clay: "I do not know what drawer." "The other three names I knew and am not going to give you; they have their own volumes. Not Rachel. Not Lamar" (`27:115-148`).
+  Not told: what Whitney was given; what the Poinsettias do (not named). FS-32; K-1205-27 ("two or five of the fifty").
+- **K-1207-22** The back of the room, observed. Present: Clay, Fake, Matt, Kennedy, Ron, Rachel, Lamar. "Fake was there, closer to me than the bar required, with a glass he had already lost once. Matt had brought Kennedy back and she stood in the dark with her
+  hair out of her mouth for once, listening. Ron at the edge, one earphone out, since the names." Rachel "said, to nobody, 'He'll be at the dark,' and I said, 'He's always at the dark,' because Pete has never once in his life done the Ball and has never once missed what
+  comes after it, and that was the whole of what anyone said about Pete that night." Lamar "came and stood against me with a glass. The walk was in her still ... a kind of hum, the thing a bell does after ... She put her shoulder under my arm" (`27:152-176`). Pete is
+  expected "at the dark" and nowhere else; nobody counts him in the boathouse (K-1207-29, -33). Clay does not miss Pete. Not told: that Pete is gone. FS-35.
+- **K-1207-23** The drunk's story, observed. Present: Clay, Lamar, Fake, Matt, Kennedy, Ron, Rachel, the drunk boy and two others. "A boy I have known since kindergarten, whose name I am going to leave off", telling two others: "You remember in middle school, the one who came in. Eighth
+  grade. Just — showed up, in the fall, nobody knew from where. Always in the back. Never at anything ... I don't think I heard her say ten words the whole of eighth. Rarely showed up. You'd go a week. And then one day, I swear to God, one day in ninth she just — fit. Like she'd always been there ...
+  I had the *biggest* ... thing for her you have ever seen. Two years. I used to think about why she never came to anything. Parties. Nothing. Never once. I used to make up reasons." One boy guesses a name, wrong; "'No. No. *Laswell*. Sophie Laswell. The one up the hill.'" (`27:178-207`).
+  Matches `characters/sophie-laswell.md:43, 62` (arrived about 1998, ruling 44).
+- **K-1207-24** The catch, from Clay. "I caught it the way you catch a glass that has gone off a table"; "I did not catch a fact. I had had coffee with Sophie Laswell on Friday. I knew the hill. I knew the back of the room; I had put her there myself, in this notebook, in the second entry — *the quiet one in the back
+  of every room she has ever been in*. What I caught was a *shape* ... the exact thing I had been telling five reps and a mahogany table for a week as a theory. *Not from here. Showed up in the fall. Nobody knew from where. The one thing that did not belong.* I had said it about men on a train. He said it about a girl
+  ... the girl who had sat across a brazier from me twenty-four hours before." "The shape of my own sentence in somebody else's mouth, pointed at somebody else." "I did not do anything with it ... It went somewhere I had not built yet, and I have been building it since." Flag: "A drunk boy's love story ... the question it left in me
+  was not *who is she* — I knew who she was; I had her number in my coat — but *who else in that room caught it.*" (`27:211-247`; `07:81`; `20:270`; ruling 37). Clay has the name (Sophie Laswell, already his) and the shape; not what she is, not why the old of the Park place her. Not told: who else caught it; what the shape means.
+  Mismatch on "the name": see open-questions Q118. FS-14; FS-39.
+- **K-1207-25** The empty chairs, observed. Present: Clay. "The top table was empty at the center. Eve Laswell's chair and the one at her right hand, both pushed in, both neat, while the ten old women round them had not moved. I had not seen them go. The walk had been twenty minutes before. They had
+  been there for the names and they were not there for the story" (`27:251-258`). Not told: where they went, why, whether either heard. FS-26; negative-space Unit 7.
+- **K-1207-26** Lamar's glass, observed. Present: Clay, Lamar. "Lamar had heard it ... her glass stopped. She had been drinking and she was not, and the glass was at the height of her collarbone and stayed there, and she did not look at the boy and she did not look at me." "I do not know what she heard ... I did not put the two together,
+  because I was seventeen and happy and the band was playing and she said, into my shoulder, a second later, 'Dance with me,' and I did" (`27:263-273`). Not read. Not told: that she caught it "differently" (spine `:410-411`). FS-01; FS-39.
+- **K-1207-27** The second dance and the end of the Ball, observed. "We danced again. I am not going to give you that one. It was good and it was ordinary and I have the first one"; the band "until midnight"; the chord a third time; "the oldest woman stood at the top table and sat down again, which is how the Ball ends, and the old women got up and went out through
+  the doors at the far end in their black and their dark green and did not look back"; "somebody at the back said the thing somebody always says ... '*Dark.*'"; "four hundred people in white and black went down the stairs to the boathouse" (`27:277-292`).
+- **K-1207-28** Dancing in the Dark, the room, from Clay. "Dancing in the Dark is older than anyone at it." Under the Club's water face, "down a stone stair from the dock": "a long room with the lake at one end through doors the height of the ceiling, and slips down both sides for the Club's launches, and between the slips a floor of old wide planks, oiled black"; on Ball night "the
+  launches are moved out, and the lights are left off, and the big doors are opened on the lake, and somebody puts a stereo on the stern of a boat tied outside"; "you can see the shape of a person a foot off and nothing of their face"; the music a half beat late; "the only hour of the year in Laurel Park when nobody is reading anyone's face. I had never once asked myself why the Park needed an hour like that"
+  (`28:17-44`; CANON?-flagged, `28:31`; Q120). Clay "had been going since I was fifteen" (`28:39-40`).
+- **K-1207-29** The stair, the dance and the lost minute, from Clay. Present: Clay, Lamar (last on the page). "We went down the stair together. I had her hand ... at a few minutes past midnight on the eighth of December by the clock and the seventh by the Park, which does not change the day until you have slept." "her face against my neck the way
+  she does when she is going somewhere on the exhale, and we danced like that, not moving much, for what I would have told you was a long time. Then I did not have her." "I do not know when ... Not a hand leaving a sleeve. Not a word. I have gone back into that dark every night for a year with a lamp and I cannot find the minute. There is no minute. There is her, and then
+  there is Ron saying my name" (`28:48-70`; `p2/01:38-47`). Not told: where she went or why; whether she was taken or left (Clay does not say). FS-01; negative-space Unit 7; Q121.
+- **K-1207-30** Ron, observed. Present: Clay, Ron. "Ron does not say my name"; "in ten years I can count on one hand the times he has said my name without being spoken to first"; Ron "had gone, the way he goes, to the back — the last slip on the left, where the planks meet the stone and the lake door does not reach — ... and then he had taken them out. Both. I know because I
+  heard the cord." "Clay." twice, at the volume you say a name across a table. Clay goes "through the dark with my hands out ... to the back left slip where the lake light did not reach", Ron "with his back to the stone and the cord of the earphones hanging down out of his fist, looking at the floor": "'Don't,' he said. 'Don't step.'" (`28:74-104`). Q122 (Ron's "ten years").
+- **K-1207-31** Arcadia found, observed. Present: Clay, Ron, Fake. Fake "had the lighter — the one that was not mine, that was nobody's — and he struck it, because Fake strikes a lighter when a room goes quiet". "On his side. On the planks, at the edge of the last slip, with his face to the stone and his back to us and one arm under him and the other out along the boards with the hand open. In his
+  shirt. No coat." "I was on my knees on the planks with my hand on his shoulder turning him toward the flame, and he turned the way a thing turns that is not going to help you turn it" (`28:106-126`; K-1206-32). No wound is described. Not told: cause of death; who; where he died.
+- **K-1207-32** The two things at once, from Clay. "He was cold. Not cool. Cold, the way the ring on my mirror is cold — colder than the air round it, a cold that has been in a thing for hours and is not going anywhere. I had my hand on his neck under the jaw ... and there was nothing under my fingers, and the nothing was cold." "He had been dead for hours. / I had put him off until Sunday for a
+  tank of fuel." "I had spent the day on my father's sleeves ... and he had been lying on these planks going cold through the walk and the names and the first dance and the second, under the floor I was dancing on, under the star, the whole fucking time I was the luckiest man on the water ... I danced on him." Flag: "*cold. Hours.* He did not die at the dark. He died in the day. Boxed. I am going to need this and I do not want it" (`28:128-155`).
+  Clay's inference: Arcadia died in the day, not at the party (ruling 1 gates who and when: Dec 13). The body lay "under the floor I was dancing on" is Clay's reading of "going cold through the walk"; the page does not say it lay there all day (Q123). The simile "is cold" is present tense: the ring on the mirror in Nov 2003 (ruling 3: he wears it from Dec 9; Q124).
+- **K-1207-33** The room knows, observed. "The music went on, on the boat outside, and the dancing stopped, from the back slip outward like a stone dropped in a pool"; "somebody said *the lights*, and somebody found them. The boathouse has lights, on a board by the stair that nobody had touched on Ball night in a hundred years"; "the long room came up white and flat all at once, and four hundred people ... stood on oiled planks with their faces back, and
+  looked." "A boy in a white shirt on the floor at the back slip. Two boys on their knees beside him. A third standing against the stone with a cord in his fist" (`28:159-177`; `p2/01:21-22`; ruling 61). Pete is not seen among the four hundred; nobody mentions him.
+- **K-1207-34** Rachel, observed. Present: Clay, Rachel. "She was at the doors, at the lake end ... I saw her face change across sixty feet of planks ... I saw her understand it from the far end of the room, before she could have seen him, from nothing but two boys on their knees and where they were kneeling"; four hundred people "moved for her the way the lantern path moves";
+  "she hit me. Not a blow. Her whole weight, all at once, the way a dock takes a boat that has come in too fast"; "her face in my father's jacket and her two hands in fists on my back and the sound she was making was not a sound I am going to write down, and we went down." Clay holds her on the planks, "Arcadia a yard off" (`28:181-205`; `p2/01:20-23`).
+- **K-1207-35** Dev, observed. Present: Clay, Rachel, Dev. "Dev was standing over us. In his coat — the sister's coat, the one he had come onto my dock in on the first of the month, too big across her shoulders with the sleeves down over her hands. He had put it over the two of them in the cat on Friday night and she had gone home in it, and she had come to the Ball in it over her dress, alone, because he had not come to her dock at six to bring her, and nobody
+  had thought anything of that, because he was a sophomore and sophomores do not come when they say." "She put one hand on Rachel's hair. That is all she did" (`28:207-218`; `02:258`; `22:99-100`; `24:112-117`, `24:196-199`; K-1206-17, -32, -36). Not told: whether Dev knows more. FS-35 (the second unnoticed absence).
+- **K-1207-36** The Pinkers, the Board and Fisher, observed. Present: the room. "Six of them, in the long coats, and behind them two of the Board's men in the short grey, and behind *them*, in a dinner jacket, breathing through his mouth, Mr. Fisher." "They did not ask anyone anything. Six men came down a stone stair into a room with four hundred witnesses and a dead boy and did not ask one question." Two kneel; one speaks to Fisher; Fisher
+  looks at the boy "for the length of a breath" and the room and says "in the voice a man uses when he has been handed a sentence and told to say it": "This is unprecedented" (`28:222-237`; K-1205-04, -28; ruling 61). Not told: what the Pinker said to Fisher.
+- **K-1207-37** Sophie's last sentence, from Clay. "*They'll say unprecedented. And it won't be that either.* A girl on a mountain with a blanket round her, on Thursday ... I had kept a count of her sentences for two days as though it were a game, and the last one had just been said over a dead boy by the Vice President of the Board, in a dinner jacket, breathing through his mouth, and it was word for word, and I was on a floor, and the count was finished." Flag:
+  "Her word. The last of them. I have nothing to put under this flag" (`28:239-252`; `20:222-239`; K-1205-28; K-1206-03). Clay: "Sophie's" prediction has now come true in every particular (the train, the doors, the schools, the Ball Saturday, a death "our age", "unprecedented"); he does not say what that means. Not told: how she knew. FS-26.
+- **K-1207-38** Arcadia carried out, observed. "Four of the long coats, one at each corner of him, the way you carry a boat ... onto the dock and down to a grey launch with no name on it that was already there, that had been there, I think now, since before anyone turned on the lights." Clay: "'Where are you taking him,' and the coat did not stop and did not look down and did not answer, and nobody in that room knew, and nobody in that room asked again, and
+  I have asked since and I have not been told." Flag: "*where they take everybody.* Second time. The first was a Monday, on a deck" (`28:256-269`; `07:179-183`; K-1202-10). The launch goes "without a light on it"; the stereo stops; "Fisher said something to the Board's men, and the Board's men began, very quietly, to send people home" (`28:271-276`). Not told: where.
+- **K-1207-39** The close, from Clay. "That is where I am going to leave it, Joel. On the floor. The next hours are arithmetic ... it is the second week's arithmetic"; "the first week ends on the oiled planks of a boathouse with the lights just come on, with Rachel Snyder's whole weight against me and her brother a yard off, still ours for one more minute before the stair filled with grey, and Dev's hand on her hair, and Ron against the stone with the cord in his fist
+  ... and Fake with a lighter that was nobody's still burning in his hand". "There is a name in me from the back of a room that I have written once tonight as a drunk boy said it and am not going to write again as my own. There is a girl who was against my neck and then was not. There is a boy on a floor who had a thing to tell me and told the planks instead." "I was the luckiest man on the water. I am leaving that where it fell too. Goodnight"
+  (`28:280-312`; K-1208-01, -33). Mismatch: Clay has written "Sophie Laswell" in his own voice at `26:182` and `27:218` (Q118).
+- **K-1207-40** Nov 2003 audience, the day's count. "I woke well." "A tank of fuel and my father's sleeves." A girl on the end of his bed. The last canal. A girl up a lit dock who breathed in once. A star in one line over a floor that goes round. Two girls who walked alone. A drunk's love story. A glass at a collarbone. "Dance with me." A minute that does not exist. A boy cold on the planks. "Unprecedented." "Where are you taking him." Vantage lines only
+  (`25:9-17`, `25:63`, `25:95-98`, `25:152-156`, `25:208`; `26:49-53`, `26:109-112`; `27:92-93`, `27:240-241`; `28:62-70`, `28:285-287`, `28:307-312`): none states a solution; the page does not say who killed Arcadia.
+
 **Sun Dec 8 (Ep 8)**
 
-Ep 7 (Sat Dec 7) not yet drafted; its fold goes before this block. Paths are
+Ep 7 (Sat Dec 7) not yet drafted; its fold goes before this block. (Ep 7 folded 2026-12-10, above.) Paths are
 `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Week 1 files are cited bare
 `NN:lines`. Clay is on the page all day; Lamar from about half past six; Rachel from the kitchen to the
 dock; Sophie, Pete and Hark not at all. "Nov 2003" marks what Clay says he sees now and did not see on
@@ -1214,12 +1378,14 @@ not on the page and not missed (see K-1208-09, -16). What Ep 8 says happened on 
   `07:179-183`); Arcadia in his older sister's coat (`p2/01:194-196`; `02:258`); Lamar's face at "McWaters"
   (K-1201-03; `p2/04:99-101`); the Dec 1 "not tonight" (`p2/03:284-288`; `03:112`). He believes Pete is where
   Pete goes (K-1206-36).
+  [Ep 7 check, 2026-12-10: holds, with one mismatch. Arcadia found dead "a few minutes past midnight" (`28:115-155`); Rachel "hit me" with "her whole weight" (`28:181-205`, K-1207-34); Lamar with him until the stair (`27:173-176`, `28:48-70`); the drunk's story (`27:178-207`); Dev's coat (`28:207-218`, "the sister's coat, the one he had come onto my dock in on the first of the month", `02:258`). Mismatch: this entry says the story "gave him a name"; Ep 7 has him catch "a *shape*", having known the name Sophie Laswell since Ep 2 (`27:218-232`; Q118).]
 - **K-1208-01** The hours after Saturday, from Clay's own account (recounted; Ep 7 undrafted). He refuses to
   re-tell the night ("You have it. I cannot carry it twice", `p2/01:18-24`) and gives "the arithmetic of the
   hours after": Rachel to South Cove "a little after three", Dev in the stern; he ties the Fon Brun "badly",
   sees them into the house, does not go in; "I did not look for Lamar ... I do not know when she left ... I am
   recording that. I am not reading it. Not this entry" (`p2/01:28-48`). Forward hint, Nov 2003 only. ECHO
   `p2/01:26`.
+  [Ep 7 check, 2026-12-10: holds. "I did not look for Lamar" and "I do not know when she left" agree with `28:62-70` ("There is no minute"). "A little after three" and the boat to South Cove are not on the Ep 7 page (it stops on the floor, `28:280-289`: "The next hours are arithmetic"). The hours between the lights and three are the arithmetic Ep 7 hands to this entry.]
 - **K-1208-02** The Brun house at dawn, observed. Present: Clay. He runs home alone in the Fon Brun ("against the
   rule"); the house dark; her side of the bed "Cold, the way a thing is cold that has not had anybody in it for
   hours"; "Her boat was not at the foot of the bank"; he does not go down to the water or "down the right-hand
@@ -1378,6 +1544,7 @@ not on the page and not missed (see K-1208-09, -16). What Ep 8 says happened on 
   caught it ... and I had the question that comes with it, which is not *who is she* but *who else in that room caught it*. I am not writing the name
   tonight. I did not write it on the eighth either. It is not hers, and it does not go on the shelf; it goes somewhere I have not built yet"
   (`p2/04:142-153`; recounted; Ep 7 undrafted; ECHO `p2/04:153`; ruling 37). "Not hers" is Lamar's. Not told: what the girl is, who hunts her. FS-39.
+  [Ep 7 check, 2026-12-10: mismatch (small), Q118. `27:178-247` has Clay catch "a *shape*", the shape of his own "not from here" sentence, and says "I knew who she was"; the name Sophie Laswell is one he has written throughout Ep 2-7 (`07:81`; `26:182`; `27:218`). Ep 7 closes "a name in me ... that I have written once tonight as a drunk boy said it and am not going to write again as my own" (`28:301-303`), and this entry says "I am not writing the name tonight" (`p2/04:149-150`). The two agree with each other and disagree with Ep 7's own text at `26:182` and `27:218`. Everything else holds: the middle-school story (`27:192-207`), "who else in that room caught it" (`27:246-247`), "somewhere I had not built yet" (`27:240-241`), "does not go on the shelf" (`27:238-240`).]
 - **K-1208-34** Nov 2003 audience, the day's count. "A kitchen that went still at a word. Two miles of red brick through the only hole in the wall, and a
   girl laying it down, and me saying nothing at the end. A fire with four of us around it and then five. A shortbread tin. A thermos of my mother's
   chicory. The ring on the mirror in the dark with no moon to find it. And her, asleep ... calm." "A man who has just been handed two lists about the woman
@@ -1421,6 +1588,11 @@ ETA agents who killed the Bruns.
 | Sophie (Ep 6) | not shown | — | — | "Hm" at Lamar's name, "the whole of her opinion on Lamar Artare, then and for a long time after" (`21:280-281`). Canon: Sophie is the girl ETA hunts; neither on the page. |
 | Pete, Matt, Kennedy, Whitney, Fake, Ron (Ep 6) | not shown | — | — | With her on the dock, the pontoon and the island; no on-page sign. |
 | Audience (Ep 6) | suspects (flagged) | Ep 6, scenes 2-4 | — | The hood (`22:48-53`), her back to Arcadia (`22:118-120`), "Where else" and "Here and there" (`22:35-37`, `22:286`), "Water" first (`22:238-243`), the fitting (`23:237-238`), the minute (`24:143-159`), "Go to bed" (`24:167`). The minute is the spine's peak; FS-01 count check. |
+| Clay (Ep 7) | no | — | A girlfriend who sat still on his bed before the walk and whose glass stopped at a name | Dec 7: Lamar on his bed at five, "the stillest I ever saw her", read as nerves (K-1207-06); "Zip me" and the thumb on the hem (K-1207-07, -08); "Alright" at the top of the dock (K-1207-10); "nothing arranged" in her face (K-1207-14); alone on the walk, "I did not know what stood behind Lamar, or did not" (K-1207-19; `27:81-82`); her glass stops at "Laswell" and "I did not put the two together" (K-1207-26; `27:268-271`); gone in the dark (K-1207-29). He finds Arcadia cold for hours and draws no line to her (K-1207-32). No half-knowing drawn; the closest line is Nov-2003's "or did not". |
+| Lamar (Ep 7) | yes | before the story | — | On the page: the bed, "Zip me", the thumb, "Alright", the glass, "Dance with me", then gone. Her side is not shown. Writer-side only: she killed Arcadia in the day (canon `characters/lamar-artare.md:87-91`; spine `plot/part-1-week-spine.md:424-427`); ruling 1: Clay learns Dec 13. |
+| Eve Laswell (Ep 7) | not shown | — | — | Looks at Lamar on the walk "a half second longer than the sentence needed" (`27:84-90`); canon has no Eve-Lamar contact (sheet Q6; Q116). |
+| Rachel, Whitney, Ron, Fake, Matt, Kennedy, Pete, Sophie (Ep 7) | not shown | — | — | With her at the back of the room or on the walk (`27:152-176`); no on-page sign. Whether Lamar knows Sophie is the girl ETA hunts is not on the page; her glass stops at Sophie's name (K-1207-26). |
+| Audience (Ep 7) | suspects (flagged) | Ep 7, scenes 1, 3, 4 | — | The bed (`25:119-156`), "Zip me" (`25:177-183`), "Alright" (`26:100-107`), the glass (`27:263-273`), "I did not have her" (`28:62-70`), and Arcadia dead for hours (`28:128-141`). The page does not say they connect. FS-01 plant weight: see foreshadow. |
 | Clay (Ep 8) | no | — | A girlfriend who is "calm", kind, "a beat too long" at each face; Rachel's case heard and refused | Dec 8: Rachel gives him a case on the Bricks (K-1208-13 to -18): the engine out at three, the Monday "project meetings" the Junior Board does not hold, Arcadia's "something"; she stops before the word. He says nothing at the last brick (K-1208-19), tells Lamar only "She walked" (K-1208-30) and does not do the arithmetic (K-1208-32). Her boat gone at dawn, a thermos filled in his house, her arrival by water (K-1208-02, -25, -27). No half-knowing drawn: "I did not read her" (`p2/03:247`); "it does not go on the shelf" (`p2/04:150`). No ETA, no needle. |
 | Lamar (Ep 8) | yes | before the story | — | On the page: the engine, the thermos, three or four unheard words to Rachel and "Thank you" back, "You're cold", "Come in. It's cold", "How is she", "Good" (K-1208-25 to -31). Her side is not shown. Writer-side only: the needle and the deal (`plot/part-2-week-spine.md:256`); she killed Arcadia (FS-01). |
 | Rachel (Ep 8) | suspects (not ETA; does not say *killed*) | the fall, by Arcadia's looking and by her own ear (K-1208-13, -14, -17) | A girl who is "hiding something" | Says it to Clay and stops before the word (K-1208-18); stands Lamar's hands and says "Thank you" in a voice Clay has never heard (K-1208-26). Canon: Rachel "knows" (`characters/rachel-snyder.md:19-20`); the page has her suspect, not know. |
@@ -1457,6 +1629,7 @@ in Nevermere.
 | Sophie (Ep 6) | not shown (what she knows is withheld on the page) | — | — | "I was asked not to [come Monday]. By the same person I told you about ... I argued with him on a Thursday" (`21:229-231`). Canon: Hark's request (`characters/sophie-laswell.md:190`); not on the page. |
 | The old people at Mondamin (Ep 6) | not shown | — | — | Six, who know Sophie by first name (K-1206-07); the Ep 2 old woman's word (K-1202-10) is not recalled. |
 | Audience (Ep 6) | name only | Ep 6 | — | Hark is not named; "him" and "the same person" are the only trace. FS-31. |
+| Clay, Audience (Ep 7) | no; name not on the page | — | — | Hark, "him", Mr. Panorama and Van Buuren are not mentioned on Dec 7. The old women who "knew to the inch where she was" (K-1207-12) are the only trace of Sophie's circle; the page draws no link to "the person she trusts more than the Board". |
 | Clay, Audience (Ep 8) | no; name not on the page | — | — | Hark is not named, not on the page. Nothing about "him" or the Thursday argument; Sophie is held only as "a name" Clay will not write (K-1208-33). |
 
 ### Secret: the ring is the key
@@ -1480,6 +1653,8 @@ the time machine).
 | Audience (Ep 5) | no | — | — | A chain with a hidden pendant is set beside Clay's own chain only in this ledger; the prose does not set them side by side. |
 | Clay (Ep 6) | no | — | — | The word occurs only as the Mondamin mooring ring "worn to a bright on its underside" (`21:113-117`), "the iron ring that fits my hand" (`21:171`; the Ep 5 pine ring is "worn smooth", `18:102-106`; Q94), and the golf club's iron. Sophie's chain is seen again, "going down into the sweater" (`21:137-139`), her coat "buttoned to the throat" (`21:307`); he does not connect it to anything. FS-28. |
 | Audience (Ep 6) | no | — | — | Nothing new; the hand-over-hand on the rock (`24:154-155`) is not a ring beat. |
+| Clay (Ep 7) | no | — | A keepsake on the mirror | Dec 7: the ring appears once, as a comparison: "the way the ring on my mirror is cold" (`28:130`); it is on the mirror on the day and, by the present tense, in Nov 2003 (Q124; ruling 3 has him wear it from Dec 9). Lamar's thumb on his father's sleeve hem (`25:194-196`) is not a ring beat. Not worn at the Ball on the page. FS-03. |
+| Lamar (Ep 7) | not shown | — | — | Does not see the ring on the page; she is in his room at five and the ring's place on the mirror is not mentioned in that scene (`25:119-186`). |
 | Clay (Ep 8) | no | — | A keepsake on the mirror, "seven months" | Dec 8: the ring hangs on the mirror in the dark with no moon, "nothing to say to me", untouched (`p2/04:44-52`; K-1208-29). He wears it from Dec 9 (ruling 3); the page does not say so. Ep 1 `04:50-51` reads "seven months" (the earlier "a year and a half" is fixed; Q22 note). FS-03. |
 | Lamar (Ep 8) | not shown | — | — | In the room with it; she does not look at it on the page. |
 | Audience (Ep 8) | no | — | — | Nothing new. |
@@ -1566,6 +1741,39 @@ inference is canon (both CANON?-flagged, open-questions Q38, Q36).
 | Clay (Ep 5) | suspects (adds the wall) | Dec 5, the climb and the porch (K-1205-16, -24) | — | The wall "was not the mountain. It was cut", met from inside; it smells of nothing at South Cove against iron at the Step and the Cup: "the iron is something the stone is *near*" (`18:135-156`). From the porch the wall's whole perimeter is seen, "It is not a circle" (`20:36-49`). The drawing is promised and not made (Q70). Not tied to the dam. |
 | Clay (Ep 6) | suspects (unchanged) | — | — | The dam appears once, in passing: Lamar under the lanterns is "exactly the girl I had tied up at the dam for" (`23:85-86`; `10:167-225`). Nothing about the stone or the wall. |
 | Clay (Ep 8) | suspects (adds the hole) | Dec 8, the Bricks (K-1208-12) | — | "I am now telling you there is one hole in it": the one passage, a hundred feet, no name; the wall inside it "told me nothing. It is the one stone in Nevermere that has decided not to" (`p2/02:118-164`; consistent with `18:135-156`). He lists the wall with the dock's granite, "Grey with the black fleck in it" (`p2/02:22-30`), which Ep 3 says it is not (`10:118-121`): Q106. The dam appears once, "the dam my girl tied up at when we were fourteen" (`p2/02:27`). CANON?, Q100. |
+
+### Secret: Arcadia's death (who, when, where, how)
+
+**What it is:** Arcadia Snyder is killed on Sat Dec 7, in the day; by canon Lamar kills him when he confronts her about her comings and goings and threatens to tell Clay. Clay finds the body cold at the Ball's after-party.
+**Source / canonical location:** `characters/lamar-artare.md:87-91`; `plot/part-1-week-spine.md:398-449`; ruling 1 (`files/R1-rulings.md`: Clay first knows on Dec 13)
+
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|-----------|--------|---------------------|------------------------------|-------|
+| Lamar | yes (canon) | Dec 7, in the day | — | Not on the page. The page shows her still on his bed at five and gone from his side a few minutes past midnight. |
+| Clay (Ep 7) | he is dead; "dead for hours"; "died in the day" | Dec 7 a few minutes past midnight, boathouse floor (K-1207-31, -32) | — | Not who, not when, not where, not how: "nothing under my fingers", no wound described (ruling 62: never stated in Book 1). He blames himself ("I had put him off until Sunday for a tank of fuel"; "I danced on him"). The body lay "under the floor I was dancing on" is his reading (K-1207-32; Q123). |
+| Rachel (Ep 7) | he is dead | Dec 7, the lights up (K-1207-34) | — | "Understood at sixty feet" from the way two boys knelt. What she knows or suspects of how is not on the page (Dec 8 gives it). |
+| Ron, Fake (Ep 7) | he is dead | Dec 7, Ron first (K-1207-30, -31) | — | Ron saw the body first "because he looks down when the rest of us look at each other"; nothing else of what he saw is on the page. |
+| Dev (Ep 7) | he is dead | Dec 7, the lights up (K-1207-35) | — | He "had not come to her dock at six"; she says nothing on the page. Canon: Dev tells Clay on Dec 11. |
+| The Pinkers, the Board's men, Mr. Fisher (Ep 7) | he is dead; a grey launch was "already there" | before the lights, on Clay's later reading (K-1207-38) | — | "That had been there, I think now, since before anyone turned on the lights" (`28:260-261`): Nov-2003 inference, not a fact on the page. Fisher says "unprecedented" "in the voice a man uses when he has been handed a sentence and told to say it" (`28:234-237`). Whether the Board knew before the lights is not shown. |
+| The room (about four hundred) | he is dead | Dec 7, the lights up (K-1207-33) | — | "Nobody in that room knew [where he was taken], and nobody in that room asked again." |
+| Audience (Ep 7) | he is dead; killer not named | Ep 7, scene 4 | — | The page withholds who and where; the Ep 6 plants (the hood, "Here and there", her back to Arcadia) and the Ep 7 plants (the bed, the minute) sit beside it unjoined. FS-01; FS-02 payoff drafted. |
+| Clay (Ep 8) | dead; the Board has the body, nobody knows where | Dec 8 (K-1208-00, -08, -23) | — | Rachel gives Arcadia's Friday words; "he was there and you were there" (Q104). Still not who. |
+
+### Secret: Sophie Laswell is the girl (the name Clay catches, and who else caught it)
+
+**What it is:** Sophie is the girl ETA hunts and the Howl of the Poinsettias; the old of the Park place her. On Dec 7 Clay hears her name in a drunk's story and catches the shape of his own theory.
+**Source / canonical location:** `characters/sophie-laswell.md`; `bible/factions.md:76-100`; ruling 37; `plot/part-1-week-spine.md:410-411`
+
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|-----------|--------|---------------------|------------------------------|-------|
+| Sophie | yes | before the story | — | At the top table at Eve's right hand, walks last from the top table, leaves with Eve before the story (K-1207-12, -20, -25). Whether she heard it: not shown. |
+| Clay (Ep 7) | has her name and the shape; not what she is | Dec 7, the back of the Ball (K-1207-24) | A girl Clay likes who sits at the back of rooms; "who else in that room caught it" | He knew her name already (Ep 2 `07:81`); what he catches is that a drunk boy told as a love story "the exact thing I had been telling five reps and a mahogany table for a week as a theory" (`27:222-226`). Ruling 37: on Dec 8 he has the name and does not yet know what she is. |
+| The old women at the top table, Eve | place her (not shown why) | before the story | — | "knew to the inch where she was" (`26:164-166`); Eve and Sophie leave before the story (`27:253-258`). |
+| Lamar (Ep 7) | not shown | — | — | Her glass stops at "Laswell" (K-1207-26); the spine has her "catch it differently". Whether she knows Sophie is the girl is not on the page. |
+| Ron, Whitney, Fake, Matt, Kennedy, Rachel (Ep 7) | not shown | — | — | At the back of the room; "Nobody at the back of the room had heard anything but a drunk boy in love" (`27:260-261`): no on-page sign anyone else caught it. |
+| The drunk boy and two others | know her as a middle-school classmate | their own memory | — | He does not know what he said (`27:179-181`). |
+| Audience (Ep 7) | suspects (flagged) | Ep 7, scenes 2-3 | — | Sophie placed (`26:152-184`), walks last the wrong way (`27:97-107`), the empty chairs (`27:251-258`), the drunk (`27:178-247`); Clay flags "who else in that room caught it". FS-14; FS-26; FS-32; FS-39. |
+| Clay (Ep 8) | holds the name unwritten | Dec 8 (K-1208-33) | — | See the Ep 7 check on K-1208-33. |
 
 ---
 
@@ -1828,15 +2036,32 @@ key. Any Nov-2003 line implying Lamar lives.
   and is at the dock from about four. (7) The spine puts the Pinkers' arrival on the
   train for Dec 4-6 (FS-07): the Pinkers are seen, the train is not (`17:199`; Q93).
 
-### End of Sat Dec 7 (Ep 7): spine
+### End of Sat Dec 7 (Ep 7): drafted
 
-- Learns: a drunk's middle-school story at the Poinsettia Ball puts
-  the name **Sophie Laswell** to "the girl", and Clay catches it
-  (`part-1-week-spine.md:410-411`). At Dancing in the Dark the gang
-  finds Arcadia's body, and Clay holds Rachel
-  (`part-1-week-spine.md:413-416`).
-- Must not know: who killed Arcadia (earliest Dec 11 or Dec 13,
-  open-questions Q1). Pete is still unmissed.
+- Knows: K-1207-00 to K-1207-40. Arcadia is dead, found a few minutes past midnight on his side at the back-left slip of the Club
+  boathouse, "cold for hours", "He died in the day", and the Pinkers and the Board took him to a grey launch and somewhere nobody was told
+  (K-1207-31, -32, -36, -38). He put Arcadia off until Sunday "for a tank of fuel" and carries it (K-1207-04, -32). A drunk's middle-school story names "Sophie Laswell, the one
+  up the hill" and he catches "a *shape*", the shape of his own "not from here" theory, and asks "who else in that room caught it" (K-1207-23, -24).
+  Sophie is placed at Eve's right hand at the top table, walks last from the top table, and leaves with Eve before the story (K-1207-12, -20, -25).
+  Whitney is inducted, the second of four names, and looks at Ron (K-1207-21). Rachel and Lamar walked alone (K-1207-18, -19). Fisher, the Board's Vice President,
+  says "This is unprecedented" and Sophie's Thursday sentences are all said (K-1207-36, -37). Lamar's glass stopped at the name (K-1207-26); she was gone
+  from his side in the dark and he cannot find the minute (K-1207-29). Dev has worn Arcadia's coat since Friday and Arcadia did not come to her dock at six (K-1207-35).
+  The Board's "fourth sentence": slips counted, the Captive Mind house dark on Ball night (K-1207-05).
+- Held, on the page: **Clay does not miss Pete.** Pete is "at the dark" and nowhere else (K-1207-22); nobody names him in the boathouse
+  crowd or after the lights (`28:159-218`). Clay does not connect the cold body to Lamar, the bed at five, the glass, or the minute (K-1207-06, -26, -29, -32): "I did
+  not put the two together" (`27:268-271`). He reads the five o'clock bed as nerves (K-1207-06) and the zip as nothing (K-1207-07). He does not know what Sophie is or why the old women place her; he "put them in the same drawer" (K-1207-12, -20). He does not name
+  the star as a pentagram or draw the floor (K-1207-14, -15). He does not know what the red thing is or what the Poinsettias do (K-1207-21). He does not know where Arcadia was taken (K-1207-38). He does not open the folder (K-1207-02).
+  No ETA, no Hark, no Melancholia as a lost place, no ring-as-key, no Howl, no needle, no letter, no Andrew.
+- From Nov-2003 Clay only (not known on the day): "the last entry I am going to be able to write the way I have written the six before it" (`25:9-11`); "the last list" (`25:63`);
+  "I am not going to say the rest of that sentence" (`25:95-98`); "the last flag I get to leave alone" (`25:152-156`); "the last canal" (`25:208`); "I was not wrong about that"
+  (`26:109-112`); "that had been there, I think now, since before anyone turned on the lights" (`28:260-261`); "I have asked since and I have not been told" (`28:265-266`); "It went somewhere I had not built yet,
+  and I have been building it since" (`27:240-241`); "a different kind of entry, written by a different kind of boy" (`28:285-287`). None states a solution.
+- Must not know (unchanged): who killed Arcadia or when (ruling 1: Dec 13); that Lamar is ETA or killed the Bruns; that Pete is gone (earliest Tue Dec 10); Lamar's letter, the Suite, Hark or the needle; what Sophie is, who the Howl is, that the Poinsettias are hers; the ring opens the door; Van Buuren, Mr. Panorama or the old woman's
+  word is Hark; Votolato is ETA; Melancholia as the ark; who Clay is; who the white suit is; that Lamar lives.
+- Replaces the spine entry for Dec 7. Differences from the spine: (1) The spine's "Lamar catches [the name] differently" is a stopped glass and "Dance with me", nothing more (K-1207-26). (2) The spine has "Lamar is away from Clay during the discovery"; the prose has her against his neck until "I did not have her",
+  no minute, then Ron's voice (K-1207-29). (3) The spine's "gang discovers him": Ron first, Fake's lighter, Clay on his knees; Matt, Kennedy and Whitney are not shown at the body (K-1207-30, -31). (4) The spine's "morning: brief, distracted. They barely cross paths": Lamar is on his bed at five and the
+  morning is Clay alone (K-1207-01, -06). (5) The spine's "Lamar rebuilding her face" is the opposite register on the page: "nothing arranged" in her face (K-1207-14). (6) New on the page, not in the spine: Clay's confession that he did not go to Arcadia (K-1207-04); the Board's fourth sentence (K-1207-05); Eve's half-second look at Lamar (K-1207-19);
+  Sophie walking last from the top table (K-1207-20); Fisher as the one who says "unprecedented" (K-1207-36; ruling 61); the grey launch already waiting (K-1207-38); Dev's coat and the missing six o'clock (K-1207-35). (7) The spine puts Clay's catch as a name; the page has it as a shape plus a name he already had (Q118).
 
 ### Weeks 2 and 3 (spine-planned, on the writer's rulings of 2026-12-10, `files/R1-rulings.md`)
 
@@ -1860,7 +2085,7 @@ Cafe) is exempt and carries no charge; the word's meaning waits for Dec
 ### End of Sun Dec 8 (Ep 8): drafted
 
 Ep 7 (Sat Dec 7) not yet drafted; the Sat Dec 7 spine entry above stands until it is folded, and the
-start of this entry is checked against it and against the end of Fri Dec 6.
+start of this entry is checked against it and against the end of Fri Dec 6. (Ep 7 folded 2026-12-10, above; the check against Ep 7's end is in the Ep 7 check notes on K-1208-00, -01 and -33.)
 
 - Knows: K-1208-00 to K-1208-34. Arcadia is dead, the Board has the body, and nobody at the fire knows
   where it is (K-1208-00, -08, -23). Rachel believes Lamar is hiding something, that Arcadia was looking

@@ -585,7 +585,7 @@ decided, this is where to look.
 - **Decision:** Nothing on the page settles their fate, and nobody knows where Nevermere's dead go (Ep 7 `28:256-268`, Ep 8 `p2/03:112-124`, Ep 15 `p3/01:26-44`). Ep 7 `27:51` and `27:79-80` (South Cove graves) are cut or recast to the unknown.
 - **Why:** Three files against one.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
-- **Promoted to:** prose fix pending (Ep 7)
+- **Promoted to:** prose fix pending (Ep 7) — done in the Ep 7 reopen (#10, 2026-12-10): `27:42-60` and `27:79-82` recast, no South Cove graves remain (Ep 7 fold check)
 - **Notes:** Closes Q15.
 
 ### 2026-12-10 — Ruling 59: Ep 11 (Dec 11) choices
@@ -614,6 +614,78 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none
 - **Notes:** —
+
+### 2026-12-10 — Ruling 62: Arcadia's body (Ep 7, Q3)
+
+- **Category:** plot
+- **Decision:** Where Lamar killed him, whether the body was moved, and the cause of death are never stated in Book 1. Clay knows he was cold and nothing else; the Dec 13 confession is ETA and Arcadia only. No wound is ever described. Negative space, by design.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** Settles open-questions Q123 and the Ep 7 sheet's open question 3. Ep 7 holds: cold "for hours", no wound (`28:128-155`). FS-02; FS-45; negative-space Unit 7.
+
+### 2026-12-10 — Ruling 63: Ep 7 choices
+
+- **Category:** process
+- **Decision:** The journal header keeps the shortened title (Clay would not head his own entry "Arcadia Dies"; the plot's full title is the production title). Length stands at 10,169 prose, no cut. Whitney's induction stays (it plants Dec 11). Sophie walks from the top table (a ceremony detail; Clay does not know what it means). Dev's coat chain accepted; Ep 8's ECHO resolves against it.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** Settles Q127 (title and length), Q117, Q128, Q129. FS-44; FS-32.
+
+### 2026-12-10 — Ruling 64: Eve's look at Lamar (`27:84-88`)
+
+- **Category:** character
+- **Decision:** Cut: canon has no Eve-Lamar contact and Dec 2002 stays clean of unowned plants. Goes to the final read-through pass, with any other Week 1 line that surfaces after the lane closed.
+- **Why:** No Eve-Lamar contact in canon; unowned plant.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose cut pending (the final read-through pass); `27-dec-07-the-walk.md:84-90` still carries it
+- **Notes:** Settles Q116 (cut). Until the cut lands the ledgers record the look as on the page (K-1207-19; FS-30; FS-09 Ep 7 additions).
+
+### 2026-12-10 — Ruling 65: Process: a must-fix is a reopen
+
+- **Category:** process
+- **Decision:** The editor never writes "must-fix, no reopen." A line that must change reopens the item (narrowly, naming the line); a line that may change is a note. Then the commit-verify-done path carries the fix and nothing waits on a hand integrate.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** Process only.
+
+### 2026-12-10 — Ruling 66: The wall's stone (Ep 8, Q106)
+
+- **Category:** canon
+- **Decision:** The wall is not granite. Ep 3 `10:117-121` binds ("The dam is granite. Our granite. The wall is not. The wall is something else"), as does the season's title. `p2/02:22-30` is recast.
+- **Why:** Ep 3 `10:117-121` and the season title.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 8 `p2/02:22-30`)
+- **Notes:** Settles Q106 (Ep 8's). Not an Ep 7 matter; recorded for the Ep 8 ledgers.
+
+### 2026-12-10 — Ruling 67: Ep 8 details
+
+- **Category:** plot
+- **Decision:** Q104: Arcadia was killed earlier on Dec 7, off-page; Rachel's "he was there" (`p2/02:302-303`) is recast so it does not place him alive at the party. Q105: the "one hole in the wall" is the land passage; the water mouth at the Limerock is a separate thing, one clause. Q103 closed: Lamar writes the Dec 7 letter in the Suite before she leaves; her boat gone at dawn conflicts with nothing.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 8 `p2/02:302-303`, one clause at the Limerock mouth)
+- **Notes:** Settles Q103, Q104, Q105, and Q121 (Ep 7's Lamar gone at the stair, before the body, needs no change). Ep 7 `28:139`, `28:211-214` (dead for hours, not at Dev's dock at six) agree with the recast.
+
+### 2026-12-10 — Ruling 68: Ep 17 details
+
+- **Category:** plot
+- **Decision:** The girls are held in Clay's house (spine end state `:676-677`); `13:300-302` "out of the house into boats" is recast, and Clay saw no boats. `11:228-229` "They killed my parents in May for her, I think" is cut (FS-01: no Book 1 payoff of Lamar among the Bruns' killers). Pete's "He said you'd have the ring" stays: it is Andrew's foreknowledge, which Dec 21 pays; ruling 59 cut only minor-character plants.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 17)
+- **Notes:** For the Ep 17 fold; FS-01; FS-03.
+
+### 2026-12-10 — Ruling 69: Week 3 register, the cuss
+
+- **Category:** voice
+- **Decision:** In Week 3 the one cuss a scene is for Lamar, not for himself (register arc, Week 3 row). Ep 17's is on himself: degree, noted; from Ep 18 on, it is hers. Ep 16's Pete "last night" (Q5) stays as drafted.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** Week 3 only; Ep 7's cuss is Clay's, on himself ("the whole fucking time", `28:150`), in the Week 1 register.
 
 ---
 

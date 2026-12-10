@@ -720,11 +720,132 @@ the plot title is not on the page (open-questions Q85).
 
 ### Day 7 — Sat Dec 7, 2002 (Ep 7)
 
-<!-- Fold when Ep 7 is drafted. -->
+Paths are `manuscript/part-1-whos-the-girl/` (`25`-`28`). Hours are given only where the prose gives
+them; the rest say "hour not given". Added 2026-12-10, Ep 7 fold (folded after Ep 8; the Ep 8 block below
+now has its Dec 7 rows checked against this one). Season 1 finale; end of Part I. The journal's header is
+"The Poinsettia Ball / Dancing in the Dark"; "Arcadia Dies" is not on the page (sheet Q1). The Park counts the
+day "until you have slept" (`28:51-53`): the body is found a few minutes past midnight, "the eighth of December
+by the clock and the seventh by the Park". Scene 4 stops on the boathouse floor.
+
+- Nov 2003 frame, scene 1 opening: "Saturday. December the seventh. The last day of the first week, and the
+  last entry I am going to be able to write the way I have written the six before it" (`25:9-11`); "the morning
+  is the last one" (`25:16-17`). Vantage "eleven months" (`26:61`), "a cold morning a year on" (`26:110`), "a
+  year of trying" (`26:71`): the vantage is eleven months (ruling 21); "a year" is Nov-2003 rounding. Scene 4
+  closes "That is the first week, brother ... Goodnight" (`28:307-312`).
+- Morning, hour not given, the Brun house: Clay "woke well"; sun up and off the canal, blinds up; "Nobody beside
+  me. I had known there would not be." The fitting is at eight in the Club ballroom, chairs stacked, "the girls had
+  gone off the island for it at midnight", "no boy has ever seen one". Present: Clay. [`25:21-36`]
+- "At nine" (`25:47`), the Brun dock: the Fon Brun put down off her lift, run to "the boathouse fuel" and back;
+  a full tank. The folder in the bag on the kitchen chair "for the fourth day", looked at, not touched.
+  Present: Clay. [`25:44-49`]
+- "At ten" (`25:51`), Clay's dock, "my own granite": Billy brings the Machine's Saturday list (dues, dock slots, two
+  freshmen who had not come to the Monday table); "the reps had all called back"; Billy goes. Clay's flag: "The last
+  list." Present: Clay, Billy. [`25:51-63`]
+- Day, hour not given: the confession. A free Saturday "until five", a full tank, South Cove "twelve minutes from my dock
+  at idle"; Clay does not go to Arcadia; "I would go Sunday ... I put a boy off until Sunday." [`25:67-98`]
+- Saturday afternoon, hour not given (the pluperfect at `25:191`): Clay lets his father's dinner-jacket sleeves down in
+  the kitchen with his mother's scissors (taken up by her in 1989); the old hem shows a half inch above the cuff.
+  Present: Clay. [`25:190-194`]
+- "At one" (`25:102`), Flat Rock: Clay counts the Captive Mind's slips, locks the boathouse door, does not go down
+  the stair ("a boy with a bag he will not open"), "calling it the President's business". The Board's "fourth"
+  sentence, per Shin: slips counted, house dark on Ball night (`25:102-105`). Present: Clay. [`25:102-109`]
+- "At five" (`25:111`), the Brun house: light "going amber on the canal"; Clay up the Limerock in the Fon Brun with a full
+  tank; "One light. Upstairs. Mine." Lamar on the end of his bed in the plain white walking dress, hair up, shoes off, hands in
+  her lap, "nothing going", looking at the window; "the stillest I ever saw her". Clay reads it: "she is nervous about
+  the walk." Flag put down and not written under. Present: Clay, Lamar. [`25:111-156`]
+- Same, the bedroom as the canal goes "from amber to grey": "You're here" / "Where else. ... You smell like the
+  boathouse." / "I was at the boathouse." / "I know ... Come here."; her hands flat on his coat; "Zip me" (already zipped);
+  his hands left on her back. Present: Clay, Lamar. [`25:159-186`]
+- Dusk, hour not given, the kitchen then the dock: Clay in his father's jacket; Lamar sees the old hem, says nothing,
+  puts her thumb on it once, left sleeve; she carries her shoes; the Fon Brun down the Limerock "in the last of the
+  light", her hand in his coat pocket. "It is the last canal." Present: Clay, Lamar. [`25:190-208`]
+- Evening, hour not given, the lake and the Club dock: every boat on the water "for the second night running", white
+  dresses in the bows; "Nobody sings going to the Ball"; two Pinkers to a door beside the Board's men, a launch off
+  the point lighting the boats; Clay chooses not to count. He ties the Fon Brun "not badly"; Lamar puts her shoes on in
+  the boat. CANON?-flagged (`26:17`). Present: Clay, Lamar, the Park. [`26:7-47`]
+- Same, the lantern dock: Lamar "the way the water comes up a stone stair"; at the top she stops, turns, breathes in once,
+  "Alright", to herself. "I was the luckiest man on the water ... I was not wrong." Present: Clay, Lamar. [`26:59-112`]
+- Same, the ballroom: glass lake face, pale wood floor, coffered ceiling with a gilt figure in each square, three hundred candles,
+  gardenias; the top table of eleven old women on the dais, Eve Laswell at the center in reading glasses, Sophie at her
+  right hand in white, hair down, chain at her throat. A quarter-inch chin lift exchanged, nothing else all night. Present:
+  Clay, Lamar, Eve, Sophie, the eleven old women, Whitney and Mrs. Taylor (across the room). [`26:116-184`]
+- Same, the opening chord (piano alone, held; the band under it); Whitney's mouth goes "to the shape of it", the note she
+  rests on singing. [`26:188-214`]
+- Same, the first dance (before the walk): the room "round you in a slow gold wheel"; Clay looks up at the five-point gilt
+  star "in a line that goes in and over and under itself without a break"; "Look at me, not the ceiling"; "nothing arranged" in
+  Lamar's face. CANON?-flagged (`26:250`). Present: Clay, Lamar. [`26:217-269`]
+- Same, the chord again, band stops; the stopped room looks down at the floor's pattern; "I will draw it. Not tonight." A
+  woman at the top table stands. [`26:273-286`]
+- Evening, hour not given, the walk: no speech; fifty girls in white, one woman of the family a step behind each, up the
+  floor to the top table and back. Whitney fourth with Mrs. Taylor; Kennedy (a sophomore) at the side with Matt's arm round her,
+  hair in her mouth; Rachel alone, dead still; Lamar alone, Eve's half-second look; Sophie last, from the top table, "the wrong
+  way", Eve a step behind, within six feet of Clay without looking. CANON?-flagged (`27:9`). Present: the Ball; Clay, Kennedy,
+  Matt, Whitney, Mrs. Taylor, Rachel, Lamar, Eve, Sophie. [`27:7-111`]
+- Same, the names: the oldest woman at the top table reads four names "off the air"; the four come up alone and are given
+  "small, red, held low"; no clapping. Whitney is the second name (CANON?-flagged, `27:134`); she looks at Ron, who takes one
+  earphone out. Not Rachel, not Lamar. [`27:115-148`]
+- Same, the back of the room (after the walk): Fake ("a glass he had already lost once"), Matt and Kennedy, Ron ("one earphone
+  out"), Rachel ("He'll be at the dark" / "He's always at the dark"), Lamar against Clay with a glass. Present: Clay, Fake,
+  Matt, Kennedy, Ron, Rachel, Lamar. [`27:152-176`]
+- Same, about "twenty minutes" after the walk (`27:256`): a drunk senior boy tells two others the eighth-grade-import story;
+  "*Laswell*. Sophie Laswell. The one up the hill." Clay catches "the shape of my own sentence in somebody else's mouth";
+  Lamar's glass stops at her collarbone; "Dance with me." Eve's chair and the one at her right hand are empty and pushed in.
+  Present: Clay, Lamar, the drunk boy and two boys, the back of the room. [`27:178-273`]
+- "Until midnight" (`27:281`): a second dance, not given; at midnight the chord a third time; the oldest woman stands and sits;
+  the old women leave in black and dark green; "*Dark.*"; the stair to the boathouse. [`27:277-292`]
+- "A few minutes past midnight on the eighth of December by the clock" (`28:51-52`), the Club boathouse, foot of the stone stair:
+  Clay has Lamar's hand on the stair; her face against his neck in the dark; then "I did not have her ... There is no minute."
+  Present: Clay, Lamar (last on the page), four hundred people. [`28:48-70`]
+- Same, the back-left slip: Ron takes both earphones out ("I heard the cord"), "Clay." twice, "Don't step."; Fake strikes the
+  lighter that is nobody's; Arcadia on his side at the edge of the last slip, in his shirt, no coat, one arm under him; cold, no
+  pulse under the jaw; "He had been dead for hours." Present: Clay, Ron, Fake, Arcadia (dead). [`28:74-155`]
+- Same, the lights: the room goes still outward from the back slip; the lights on the board by the stair; four hundred faces.
+  [`28:159-177`]
+- Same: Rachel from the lake doors, understands "across sixty feet"; hits Clay with her whole weight; both down on the planks. Dev
+  over them in Arcadia's coat, one hand on Rachel's hair. Present: Clay, Rachel, Dev, Ron, Fake, the room. [`28:181-218`]
+- Same: six Pinkers, two Board men and Mr. Fisher down the stair; no questions; Fisher: "This is unprecedented." Four Pinkers carry
+  Arcadia out the lake doors to an unlit grey launch; "Where are you taking him" unanswered; the Board's men send people
+  home. Present: Clay, Rachel, Dev, Ron, Fake, Fisher, the Pinkers, the Board's men, the room. [`28:222-276`]
+- Close: "the first week ends on the oiled planks of a boathouse"; Clay leaves the hours after to "the second week's arithmetic"
+  (`28:280-289`); Ron against the stone with the cord, Fake with the lighter still lit (`28:295-298`).
+- [recounted; Ep 8] Sun Dec 8, "a little after three" (`p2/01:31`): Clay, Dev and Rachel in the Fon Brun to South Cove; see Day 8.
+  The hours between the lights and three are Clay's "arithmetic" and are not on any page (`p2/01:29-30`).
+- [off-page] Arcadia Snyder is killed; hour not given, place not given. The page fixes only: cold "for hours" at a few minutes past
+  midnight (`28:130-141`), not at Dev's dock at six (`28:211-214`), alive and looking at Clay on Fri Dec 6 (`22:96-125`) and at the
+  island about ten (`24:112-117`). Clay's inference: "He did not die at the dark. He died in the day" (`28:154`). Killer by canon
+  Lamar (`characters/lamar-artare.md:87-90`; `plot/part-1-week-spine.md:424-427`): Arcadia confronts her "earlier in the day"; she
+  kills him. Not on the page; cause of death not on the page (no wound described). Where the body lay all day is not on the page:
+  Clay finds it at the back-left slip of the Club boathouse (`28:117-120`). Ruling 1 (Dec 13); ruling 62: place, whether moved and cause are never stated in Book 1. Tentative (canon only). See
+  `ledgers/negative-space.md` Unit 7.
+- [off-page] Lamar, Sat Dec 7, from the fitting to five: the fitting at eight is Clay's report, not seen (`25:30-33`); from then to
+  her sitting on Clay's bed at five (`25:119-156`) nothing is on the page. Canon: she kills Arcadia in the day, "sits in Clay's room
+  afterward" (`characters/lamar-artare.md:91`); the five o'clock bed is consistent with that reading and the page does not say it.
+  Tentative.
+- [off-page] Lamar, Sat night after the boathouse stair: gone from the page a few minutes past midnight (`28:62-70`); the letter is
+  written Dec 7 at the Artare Suite (ruling 31; `notes/inconsistencies.md § Lamar's letter timing`), Hark arrives with the needle
+  (canon; spine `:424-433`). Not on the page; found Thu Dec 12. Tentative (ruling and canon only; Q103 is the boat).
+- [off-page] Pete Mart: taken Fri Dec 6 (Ep 6); absent all of Dec 7 and unnoticed. Named only as "He'll be at the dark" / "He's always
+  at the dark" (`27:168-171`); nobody looks for him in the boathouse crowd. Realized Tue Dec 10 (FS-35).
+- [off-page] Sophie and Eve leave the Ball before the drunk's story (`27:253-258`), after the walk; "Not at Dancing in the Dark" is
+  inferred from "I won't be at the island after" (`21:303`, Ep 6) only for the island; the page does not place Sophie in the
+  boathouse or anywhere after the walk.
+- [off-page] The Pinkers take Arcadia: "a grey launch with no name on it that was already there" (`28:259-261`); where to: not told,
+  "I have asked since and I have not been told" (`28:264-266`).
+- Clock notes inside Ep 7: (1) The fitting "at eight" (`25:30-34`) is Saturday morning at the Club: closes the Ep 6 clock question (Q90) in
+  favor of the morning; "the girls had gone off the island for it at midnight" (`25:31`) agrees with `24:163-168`. (2) "Free Saturday
+  until five" (`25:74`) and "home at five" (`25:111`): holds. (3) Sleeves "on Saturday afternoon" (`25:192`) against Flat Rock at one
+  (`25:102`) and home at five: the sleeves fit only before one or the afternoon is loose; not a contradiction on the page. (4) The Ball is
+  the "second night running" for the boats (`26:19`; the stadium and island were Fri): holds. (5) Brazier "twenty-four hours before"
+  (`27:229-230`) against Fri about half past two to the story late Sat evening: about thirty hours; Nov-2003 rhetoric, not a clock. (6)
+  The walk "twenty minutes before" the empty chairs (`27:256`), the Ball to midnight (`27:281`), the stair "a few minutes past midnight"
+  (`28:51`): holds. (7) "Three hundred" at the Ball (`26:197`, `26:274`) against "four hundred" at the walk (`27:50`, `27:129`) and in the
+  boathouse (`28:56`, `28:173`, `28:203`): the candles are three hundred (`26:130`); the head count is loose. (8) Lamar learned "at fourteen"
+  (`26:88`) agrees with Ep 3 (`10:167-225`). (9) Ron's earphones "for ten years" (`28:76-78`) against "since the eighth grade" (`06:82-84`, about four
+  years): loose; see open-questions.
 
 ### Day 8 — Sun Dec 8, 2002 (Ep 8, Season 2 opens; *The Dock, Rachel "Red Bricks" Clay*)
 
-Ep 7 (Sat Dec 7) not yet drafted; its fold goes before this block. Paths are
+Ep 7 (Sat Dec 7) not yet drafted; its fold goes before this block. (Ep 7 folded 2026-12-10, above.) Paths are
 `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Week 1 files are cited bare
 `NN:lines`. Hours are given only where the prose gives them; the rest say "hour not given". Added
 2026-12-10, Ep 8 fold (four scene files, `p2/01`-`p2/04`; reopen #27 applied). Anything about Sat Dec 7
@@ -743,6 +864,10 @@ govern the particulars.
   left the frame (`p2/01:42-46`). A drunk, "in the back of a room", told a story about "a girl in
   middle school who never came to parties" and Clay "caught" a name (`p2/04:142-148`). ECHO
   `p2/01:26`, `p2/04:153`.
+  [Ep 7 check, 2026-12-10: holds against Ep 7. The drunk's story, the name Clay caught and "Rachel in my arms on a floor" are `27:178-247`,
+  `28:181-205`. The quoted "lights down" is stale: the prose now reads "the lights up white and flat" (`p2/01:21-22`), matching `28:169-173` (ruling 61).
+  "Lamar at that party for the first half of the night" holds (`27:173-176`, `28:48-60`); "I cannot find the minute" is `28:62-70`. The drunk's story is at "the back of
+  the room" of the ballroom (`27:158-207`), after the walk, not at the Dancing in the Dark.]
 - "A little after three" (`p2/01:31`), Sun Dec 8, the Fon Brun to South Cove: Clay and Dev run
   Rachel home (Dev "in the stern, not speaking"); Clay ties up "badly", sees the two up the dock and
   into the house, and does not go in. Present: Clay, Rachel, Dev. [`p2/01:31-35`]

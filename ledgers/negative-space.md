@@ -363,9 +363,65 @@ Nothing on the page says anyone is missing, so the Pete rows are canon and spine
 | The man whose cup Pete took | The island | Gave a cup to Pete, "and the other man let him" (`24:75-77`) | — | — | confirmed (he exists); tentative (who) |
 | Clay's house | Dark when he walks through it twice (`22:27-29`, `24:231`) | Not stated | — | Q89 | confirmed (dark, bed made at 1:20) |
 
+### Unit 7 — Ep 7, Sat Dec 7 (*The Poinsettia Ball / Dancing in the Dark*; Season 1 finale)
+
+Paths are `manuscript/part-1-whos-the-girl/` (`25`-`28`). Only what the prose or canon fixes; the rest marked tentative with its source. Spine rows are writer-side, never on the page. Clay is on the page all day; Lamar at five and from the
+Club dock to the foot of the boathouse stair; Sophie and Eve at the top table and on the walk; Arcadia only as a body at the end; Pete not at all. Ep 8 binds the hours after (`p2/01:28-65`).
+
+#### All day — Arcadia's killing and where the body lay (`25:67-98`; `28:106-155`; `28:207-218`; `28:256-269`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Arcadia | Alive and at the island about ten Fri night (`24:112-117`); dead, on his side at the edge of the last slip of the Club boathouse, face to the stone, one arm under him, in his shirt and no coat, at a few minutes past midnight (`28:115-139`). Between: not on the page | Killed on Sat Dec 7, "in the day" by Clay's inference from the cold (`28:139`, `28:154`); no wound described; hour, place and cause not stated. Canon: he confronts Lamar on seeing her "enter and leave the house", threatens to tell Clay "and everyone else", and she kills him (`characters/lamar-artare.md:87-90`; `plot/part-1-week-spine.md:424-427`) | Lamar (canon) | FS-01; FS-02; Q123; Q104 | confirmed (dead; "cold for hours"; at the back-left slip at about midnight); tentative (who, when, where, how: canon and spine only; ruling 1: Dec 13; ruling 62: where, whether moved and cause are never stated in Book 1) |
+| The body, all day | The Club boathouse "under the ballroom floor" (`28:19-24`) or elsewhere and moved there: not on the page. The boathouse is "a boathouse" until "the launches are moved out" for the Ball (`28:24-29`) | Clay: "going cold through the walk and the names and the first dance and the second, under the floor I was dancing on" (`28:147-149`): an inference, not stated | Lamar (canon); the Board's men (tentative: a launch "already there", `28:259-261`) | FS-02; FS-45; Q123 | tentative (all). The slip is "where the planks meet the stone and the lake door does not reach" (`28:82-83`), dark when the lights are off; nobody saw him before |
+| Lamar, from the fitting to five | The Club ballroom at eight for the fitting (`25:30-34`, by Clay's report); then not on the page until she is on the end of Clay's bed at five (`25:119-156`) | Not stated. Canon: kills Arcadia in the day and "sits in Clay's room afterward" (`characters/lamar-artare.md:87-91`); the five-o'clock stillness is consistent with that reading and the page does not say it | not stated | FS-01; FS-19 | confirmed (at the fitting by report; on the bed at five); tentative (what filled the day) |
+| Clay's own hours | The Brun dock to Flat Rock and home by five (`25:44-111`) | Fuel, Billy, the sleeves, the Flat Rock boathouse; "I had Saturday free until five" (`25:74`) and did not go to South Cove (`25:67-98`) | Billy; alone | FS-02; FS-38 | confirmed (on the page); tentative (the hours between one and five at Flat Rock and the kitchen) |
+| Dev | Not at "her dock at six" for Arcadia; at the Ball alone in Arcadia's coat (`28:211-214`) | "He had not come to her dock at six to bring her ... and nobody had thought anything of that" (`28:211-214`) | alone | FS-02; FS-35 | confirmed (the six o'clock; at the Ball alone); tentative (whom she asked about him, or when she knew) |
+| Rachel, Sat daytime | Not on the page; at the Ball for the walk (`27:42-60`) | Not stated; she does not ask for Arcadia on the page; at the back of the room she speaks of Pete ("He'll be at the dark", `27:167-168`), not of her brother | not stated | FS-02; FS-24; Q15 | confirmed (at the Ball); tentative (where she was by day; whether she looked for him) |
+| The Snyder parents | Not on the page | Rachel walks alone "with nobody behind her"; "the room knows why, and does not say" (`27:42-52`) | — | Q15; ruling 58 | tentative (alive, dead, away: unsettled by design, ruling 58) |
+
+#### Evening — Lamar, Hark and the letter (`28:48-70`; spine `:424-433`; ruling 31)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar, the foot of the boathouse stair to Ron's voice | In the dark a few minutes past midnight, against Clay (`28:53-60`), then "I did not have her" (`28:62`): "There is no minute" (`28:70`). Where she goes and how: not on the page. Ep 8: her side of the bed cold at about half past three, boat not at the bank (`p2/01:57-59`) | Not stated. Canon and spine: "somewhere else, rebuilding her face"; goes home to the Artare Suite (`plot/part-1-week-spine.md:424-433`) | not stated | FS-01; FS-19; Q103; Q121 | confirmed (gone before Ron says "Clay"; no hand leaving a sleeve); tentative (everything after) |
+| Lamar's letter | The Artare Suite, the Brun house (canon) | Written Sat Dec 7; found Thu Dec 12 (ruling 31; `notes/inconsistencies.md § Lamar's letter timing`). Not on the page, no mention | Lamar | FS-18; FS-01 | tentative (ruling and canon only) |
+| Hark | Arriving at the Artare Suite that night (spine `:424-433`; `characters/lamar-artare.md:93-99`) | Canon: confronts her, tells her "the only way out is to change sides", hands her a needle, tells her she may not see Clay "for many years". Not on the page, not named, not hinted | Lamar | FS-05; FS-19; Q103 | tentative (canon and spine only) |
+| Lamar's boat | Not on the Ep 7 page after she and Clay come to the Club in the Fon Brun (`25:198-208`; `26:41-47`); the Fon Brun stays at the Club dock until Clay takes it to South Cove (`p2/01:31-35`) | Not stated how she goes; Ep 8: not at the Brun bank at about 3:30 a.m. (`p2/01:58-59`) | — | Q103; Q121 | tentative (how she left the Club) |
+
+#### Evening — the Ball and the top table (`26:116-184`; `27:97-111`; `27:251-292`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Sophie and Eve, after the walk | Gone from the top table before the drunk's story, "twenty minutes" after the walk (`27:251-258`); not on the page in the boathouse | Not stated where they go. "I won't be at the island after" (`21:303`) concerned the island, not the Ball's after-party | each other (chairs side by side) | FS-26; FS-30; FS-32; FS-39 | confirmed (gone before the story; not placed after); tentative (where; whether Sophie heard of the story) |
+| The old women of the top table | The dais; out "through the doors at the far end" at midnight (`27:281-286`) | The oldest, "known by sight at Mondamin", reads the four names; the others "had not moved" when two chairs emptied | each other | FS-32; FS-44 | confirmed (on the page); tentative (what they look at; where they go) |
+| Mr. Wittle (the Board's president) | Not on the page | Mr. Fisher alone represents the Board at the body (`28:222-237`); Wittle's sentences are at Flat Rock via Shin (`25:102-105`) | — | Q119; Q130 | tentative (whether he attended the Ball) |
+| The three other inducted girls | The Ball's sides after the names (`27:123-126`) | Given "small, red, held low"; unnamed | Whitney | FS-44; Q117 | confirmed (they exist and are unnamed); tentative (who; what the thing is) |
+| Whitney after the Ball | Not placed after the lights | Holds a red thing she is "not to open ... until she is home" (`27:139-140`) | not stated | FS-44; FS-04 | confirmed (the thing); tentative (where she goes; whether she opens it) |
+| Matt and Kennedy after the lights | Not placed | Not stated; Sunday Kennedy is home "at four in the morning" (`p2/03:85-86`) | each other | FS-09 | tentative (where they were) |
+| The Board's fourth sentence | Not on the page; at Flat Rock via Shin (`25:102-105`) | The Captive Mind's slips counted, the house dark on Ball night: how Shin "heard anyway" is not stated | Shin | Q119 | confirmed (Clay counts the slips); tentative (the sentence's source) |
+
+#### Night — Pete, unnoticed (`27:167-171`; `28:159-218`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Pete | Not on the page; not at the Ball and not seen among four hundred people in the boathouse (`28:159-177`) | Canon: taken Fri Dec 6 at Honey and the Pot by Andrew Copeland (FS-35; ruling 10). On the page: "He'll be at the dark" / "He's always at the dark" (`27:167-171`); "the lantern path makes room for Pete" (`26:94-95`). Nobody looks for him at the body | Andrew (never on the page) | FS-35; FS-02 | confirmed (absent; unnoticed); tentative (all else: canon and character file) |
+| Andrew Copeland / the man in the white suit | Not on the page | Holds Pete (canon) | Pete | FS-35; ruling 10 | tentative (canon only) |
+
+#### After the lights — the body and the Board (`28:159-276`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Arcadia's body | Carried out the lake doors by four Pinkers to "a grey launch with no name on it that was already there" (`28:256-261`); the launch goes off "without a light on it" (`28:271`). Where to: not on the page ("I have asked since and I have not been told", `28:265-266`) | Canon: Dec 15 funeral per Q8.2 (Ep 8 `p2/03:112-124`: "where they take everybody") | the Pinkers; the Board | FS-02; FS-45; FS-46 | confirmed (taken; the launch); tentative (where) |
+| The grey launch, before the lights | Waiting at the lake doors "since before anyone turned on the lights" (`28:259-261`, Nov-2003 "I think now") | Not stated | the Pinkers | FS-45 | tentative (the inference is Clay's, not a fact on the page; the Board's foreknowledge) |
+| Mr. Fisher | The boathouse, behind the Pinkers (`28:224-225`) | Told something by a Pinker "that I could not hear"; says "This is unprecedented" "in the voice a man uses when he has been handed a sentence and told to say it" (`28:230-237`); sets the Board's men to send people home (`28:274-276`) | the Pinkers; the Board's men | FS-26; FS-45; ruling 61 | confirmed (on the page); tentative (who handed him the sentence) |
+| The Pinkers' command | Not on the page | Six down the stair, four carry; no questions (`28:222-229`) | the Board's men | FS-36; FS-45 | confirmed (present); tentative (who commanded) |
+| The hours from the lights to three | Not on the page: "The next hours are arithmetic: who went in what boat, and when, and who did not" (`28:282-286`) | Ep 8 hand-off: Clay takes Rachel and Dev to South Cove in the Fon Brun "a little after three" (`p2/01:31-35`) | Clay; Rachel; Dev | FS-02 | confirmed (Ep 8's account); tentative (the intervening hours) |
+| The gang, after the lights | Ron against the stone; Fake with the lit lighter (`28:295-298`). Whitney, Matt, Kennedy: not placed | Ron: "nothing in his ears"; Fake: lighter "still burning in his hand because nobody had told him he could put it out" | Clay | — | confirmed (Ron, Fake); tentative (Whitney, Matt, Kennedy) |
+
 ### Unit 8 — Ep 8, Sun Dec 8 (*The Dock, Rachel "Red Bricks" Clay*; Season 2 opens)
 
-Ep 7 (Sat Dec 7) not yet drafted; its fold goes before this block. Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Only what the
+Ep 7 (Sat Dec 7) not yet drafted; its fold goes before this block. (Ep 7 folded 2026-12-10, above.) Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Only what the
 prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page. Clay is on the page all day; Lamar from about half past six; Rachel in the kitchen, on the
 Bricks and at the fire; Pete, Sophie and Hark not at all. What Ep 8 says about Sat Dec 7 is "recounted; Ep 7 undrafted".
 
@@ -388,6 +444,8 @@ Bricks and at the fire; Pete, Sophie and Hark not at all. What Ep 8 says about S
 | Lamar's "three or four words" to Rachel | The Brun dock (`p2/03:209-217`) | Said low, hands above Rachel's elbows; unheard by Clay | Rachel | FS-38 | confirmed (they were said); tentative (what they were: the page withholds them) |
 | Lamar's Monday mornings | Not on the page. Rachel: the "project meetings" are not the Junior Board's: the Park Walk committee meets Thursdays at lunch (`p2/02:244-250`) | Not stated | not stated | FS-01; Q27; Q112 | confirmed (Rachel's claim); tentative (where Lamar goes) |
 
+[Ep 7 check, 2026-12-10: the first row's "Sat night after the discovery" is Ep 8's wording. Ep 7 has her gone from Clay's side *before* Ron says "Clay" and before the body is found (`28:62-70`), not after the discovery; Q103's option that she "leaves the ball by her own boat after the body" does not hold as worded: Q121. Hark and the needle: unchanged (canon only).]
+
 #### Arcadia and the Board (`p2/01:105-124`; `p2/03:98-127`; `p2/02:287-320`)
 
 | Character | Location | Activity | With | Hint / payoff link | Status |
@@ -399,12 +457,16 @@ Bricks and at the fire; Pete, Sophie and Hark not at all. What Ep 8 says about S
 | Rachel's Sunday: the sleepwalk | The end of the Snyder dock at four, coat on, shoes in hand, "looking for his boat" (`p2/01:157-159`) | Sleepwalked; Dev found her | Dev | FS-24 | confirmed (Page's report) |
 | Dev | Rachel's house, the Fon Brun at three, the kitchen at nine (`p2/01:31-32`, `p2/01:191-200`); wears Arcadia's coat | Silent; found Rachel at four | Rachel | FS-02 | confirmed (on the page); tentative (where she slept) |
 
+[Ep 7 check, 2026-12-10: the "Arcadia, Sat Dec 7" row is now cross-checked: Ep 7 shows him dead and cold "for hours" at midnight (`28:115-155`), consistent with a killing in the day and with Rachel's "he was there" only if "there" is not read as the Ball (Q104; Q123). The body is taken "where they take everybody" (`28:256-269`; FS-46).]
+
 #### Sophie and the name (`p2/01:100-103`; `p2/04:142-153`)
 
 | Character | Location | Activity | With | Hint / payoff link | Status |
 |-----------|----------|----------|------|---------------------|--------|
 | Sophie Laswell | Not named, not seen. "The top of the hill" above South Cove, which Clay "did not look for" (`p2/01:100-103`) | Canon: withdrawn from school at Hark's request since December (`characters/sophie-laswell.md:190`; ruling 47). The Ball was Sat Dec 7 (Ep 7 undrafted) and she said Friday she would be at it (`21:297-301`). Nothing of her Sunday is on the page | not stated | FS-39; FS-26; FS-32 | tentative (canon only) |
 | The drunk and the room that caught the name | The ball or the after-party, Sat Dec 7 (recounted; Ep 7 undrafted) | Told a middle-school story; "who else in that room caught it" (`p2/04:142-148`) | Lamar (spine: "catches it differently", `plot/part-1-week-spine.md:410-411`) | FS-39 | tentative (who; what they did with it) |
+
+[Ep 7 check, 2026-12-10: Sophie is at the Ball, placed at the top table and on the walk, and gone with Eve before the drunk's story (`26:152-184`; `27:97-111`; `27:251-258`). The drunk and the room: the story is told at the bar at the back of the ballroom after the walk, not at the after-party; Clay catches "a *shape*" and asks "who else in that room caught it" (`27:178-247`). Lamar's glass stops (`27:263-273`).]
 
 #### The Snyder kitchen and the dock (`p2/01:165-364`; `p2/03:48-160`)
 
