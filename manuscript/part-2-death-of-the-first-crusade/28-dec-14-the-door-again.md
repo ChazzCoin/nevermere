@@ -86,8 +86,6 @@ cold and it answers. It took us all night to find how much."
 "Finally," the other one said. Or the same one. "We've been at these
 tunnels since we were twelve. *Finally.*"
 
-<!-- CANON? The Abyss's "other means" (14-B (A), ruling 3): a boat battery and a coil across two seams at the one cold square in the freshmen's chalk grid, found by Kango and Kongo; the door parted slowly without its sound or its grey light. No file gives the means; this is the smallest rendering that keeps the door's answer to the ring distinct (sound, light, willingness) and opens the first door only. "Finally" is their word for their own years (spine 14-B). -->
-
 I stood a yard from it with my hands in my pockets, where I had stood
 on Wednesday, and nothing moved on my chest.
 
@@ -168,8 +166,6 @@ stopped being ashamed of.
 
 I did not go in.
 
-<!-- CANON? Q14.2 (a) held: Sophie did not come down; the deeper threshold (bible/objects.md:168-180) is neither seen nor named; "the dark" past the machine does not react and is not called a door. The "not yet" is Clay's reading in Nov 2003 and claims nothing about what is there. -->
-
 ---
 
 We came up. The twins stayed with their battery. Evan stayed with the
@@ -180,8 +176,6 @@ Rachel put her shoes on in the boathouse, sitting on the step, one
 hand on my shoulder, the way a girl had put hers on in a boat at the
 Club dock a week before, and stood up in them, and said, "Home," and
 I took her home. Not to South Cove. To mine. She did not argue.
-
-<!-- ECHO: Ep 7 — 26-dec-07-the-entrance.md:43, Lamar putting her shoes on in the boat at the Club dock, one hand on Clay. -->
 
 Three in the morning. The Limerock. The Pinkertons at the Board docks
 who checked nothing. My dock, with three launches off it and Page on

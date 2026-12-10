@@ -53,8 +53,6 @@ I have asked her since whether she remembers any of it. She does
 not. She has done it since she was small, she says, and has never
 once remembered where she was going.
 
-<!-- ECHO: Ep 7 / Ep 8 — whether Week 1 prose shows Rachel sleepwalking (characters/rachel-snyder.md:14); this is the first time it is on the page. -->
-
 She was going to the wardrobe.
 
 ---
@@ -68,8 +66,8 @@ Rachel went to the wardrobe and opened it.
 
 The wardrobe with nothing of hers in it. I have told you that about
 this room. Three years with her name on the door and not one thing
-of Lamar's in the wardrobe, and I had thought that strange on Monday
-night for the first time and had thought nothing more about it. The
+of Lamar's in the wardrobe, and I had not thought it strange on
+Monday night, I have told you that, and I thought it strange now. The
 doors were tall and dark and the inside of them was bare wood, and
 Rachel opened the left-hand door all the way back with her eyes
 open and not seeing, and stood there.
@@ -83,8 +81,6 @@ of it, in a hand I would know on the far side of a lake in the dark,
 one word.
 
 *Clay.*
-
-<!-- CANON? Where the letter is found (Q12.4 a): the Artare Suite, pinned inside the door of the empty wardrobe, at the height of Lamar's eye; found because Rachel, sleepwalking, opens the wardrobe. No file places it; this is the drafter's smallest choice in the room canon names. The planting is never shown (ruling 1). -->
 
 I said her name a third time, Rachel's, and she woke.
 
@@ -187,8 +183,6 @@ Avenge them.*
 *Saturday.*
 
 <!-- CANON? The letter's text: bible/objects.md:230-237 and the Dec 12 beat-out give its three parts (small details about what is going on; an account of the night Clay's parents died, readable two ways; "fight back with everything. Kill them all. Avenge them"); written Sat Dec 7 (ruling 31); read as farewell not confession (ruling 1, 12-A (A)). The May 9 details (the hall light, the pushed-back chair, the father's coat, Lamar at the dock at six) are invented here as the two-reading mechanism and are flagged: the Week 1 lane's Ep 1 refuses to describe that morning (01-dec-01-cold-open.md:19), so nothing contradicts them yet. Dec-2002 Clay does not catch the second reading (Q12.5 a). -->
-
-<!-- ECHO: Ep 1 04 — 04-dec-01-bedroom.md:93-104, the ring handed the night before, a Wednesday (ruling 15), the clasp he could not do; Ep 9 08-dec-09-the-artare-suite.md:135-179, the clasp done in the Suite and her "There." -->
 
 ---
 

@@ -68,8 +68,6 @@ nobody lifts the card off the Board's table. It has always been like
 that. You do not go to the head of Panorama Cove. Nobody tells you
 not to.
 
-<!-- CANON? Mr. Panorama's house placed at the head of Panorama Cove, Laurel Park (characters/hark.md:89 "in Laurel Park"; Ep 1 02:362 puts Kennedy's house on Panorama Cove; Ep 5 20:133-135 Sophie: "the cove, the island nobody lands on"). Q13.2 (b): Tuxedo is not placed; the title keeps the beat-out's words. -->
-
 We passed the Votolato dock. Kennedy was on it, with her arm, with a
 Pinkerton at the foot of it and her father's boat in the slip, and
 she saw the Fon Brun go by behind a Pinker launch toward the head of
@@ -154,8 +152,6 @@ half back in my father's, and I am not putting either half on this
 page. It is the one thing of theirs I have that nobody else has
 read. You will forgive me one.
 
-<!-- CANON? The safe question (Q13.1 b): Clay refuses to write it; the beat-out gives only that Hark says it and Clay confirms. -->
-
 I answered him.
 
 And the Pinkers laughed.
@@ -224,8 +220,6 @@ and I think now that it was a man hearing a boy say a word the boy's
 father had never once said to his face.
 
 "They do," he said. "We can have a beer sometime about why."
-
-<!-- ECHO: Ep 1 — 02-dec-01-the-dock.md:166-167, Pete's legend: "They call him Hark. We can have a beer sometime about why." Hark's repeating Pete's line is the drafter's. -->
 
 Pete's line. Word for word. In an old man's mouth, in a house nobody
 lands at, on the thirteenth of December. I am not going to tell you

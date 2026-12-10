@@ -61,8 +61,6 @@ nobody had him. Nobody, on a drunk island, in the dark, had thought
 *where did Pete go*, because Pete goes where he goes and comes back
 with a reason.
 
-<!-- ECHO: Ep 6 — Honey and the Pot on the unnamed island, the pontoon, who saw Pete last and when; the Week 1 lane's prose governs. The "one quiet minute" is plot/part-1-week-spine.md:357-363. -->
-
 *Saturday.* The seventh. The Ball. Rachel had walked it. Rachel said,
 on the bench, with her hands flat on her knees, "He wasn't there. He
 didn't come. I thought — after Friday, I thought he was —" and did
@@ -70,8 +68,6 @@ not finish, and did not need to, because every one of us had the
 same end to the sentence, and the end was *with somebody else*. And
 then the after-party, and her brother on a floor, and nobody in that
 room was counting anybody but Arcadia.
-
-<!-- ECHO: Ep 7 — the Poinsettia Ball and whether Pete's absence was marked or explained there; the Week 1 lane's prose governs. -->
 
 *Sunday.* The eighth. I had stood in her kitchen with the bread
 going and thought *he's been and gone, he's fixing a boat, he'll be
@@ -108,8 +104,6 @@ him at the dock with a light. There was no father to notice the
 boat not in the slip. There was us. We were the ones who were
 supposed to notice, because we were the only ones there were.
 
-<!-- CANON? Pete living alone in the Mart house at seventeen: canon has both parents deceased pre-show (characters/pete-mart.md, supporting.md); that nobody else lives with him is the smallest inference and reversible. -->
-
 And we each decided he was with somebody else, and the somebody
 else decided he was with us, and a boy with no one at home went
 four days without a single person on this water saying his name
@@ -131,7 +125,7 @@ she did not do anything a sentence can hold.
 
 She did not cry. She had cried for six hours on Saturday night and
 she was not going to do it in a corridor. She stood in front of us
-with her brother two days dead in a place none of us could name and
+with her brother three days dead in a place none of us could name and
 the other hole opening under her feet, and she did the only thing
 Rachel knows how to do with her body, which is move. She walked. To
 the end of the corridor and back. To the end and back. Arms crossed.
@@ -180,10 +174,8 @@ I went to the telephone at the end of the corridor and I called
 Huron, at his house, at eleven at night, and I said four words to
 him, which were *Pete Mart. Since Friday*, and he said *yes sir* and
 hung up, and I am not going to tell you what Huron did with those
-four words, because I did not see it, and because the Abyss is mine
-to tell you about and not tonight.
-
-<!-- ECHO: Ep 4 — the Abyss as Clay tells it (15-dec-04-the-captive-mind.md); Huron is one of the four he has met. -->
+four words, because I did not see it, and because what the Abyss does
+with four words is mine to tell you about and not tonight.
 
 I told Page. Page told the Board, I suppose. There is no one else to
 tell. There are no police in Nevermere. I have told you that as a

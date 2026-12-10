@@ -29,8 +29,6 @@ in the same coat in two sizes, standing in the door to the hall
 because nobody had told them where the Abyss stands at a table, since
 the Abyss has never once stood at one.
 
-<!-- CANON? Kango and Kongo on the page: bible/factions.md:136-139 gives twins, Valley Hill, engineer/tradesman and engineer/designer, "animated, energetic." Their look and that Clay had met them once are the drafter's. -->
-
 And on the couch, under the folded blanket, Sophie Laswell, who had
 not been asked to leave the room and had not offered to.
 
@@ -86,8 +84,6 @@ on English Lane. Graham did not say anything.
 I did not give them the line I had drawn at one in the morning with a
 coat in my hands. I have not given it to anyone. You have it.
 
-<!-- CANON? What Clay tells the Machine Dec 14 (spine beat 2, "sets the team to find out more about the ETA"): the name, the Oust, Mr. Panorama met, the room; not Sophie, not Ron's name, not Hark = the grey man. The spine leaves the content open; this is the smallest telling that lets the assignments follow. -->
-
 ---
 
 "Here's what we're for now," I said.
@@ -129,8 +125,6 @@ down every night. Shin put his hand on it. I put mine. It's hand-warm
 and it's shut and it does not care." He looked at me. "It opened for
 you. It shut when you'd gone. I'm not saying anything about that. I'm
 telling you what it did."
-
-<!-- CANON? The door relocks after Dec 11 (14-B (A), ruling 3: "After Clay left it closed to anyone without the ring"): rendered as closing itself twenty minutes after Clay left, witnessed by Evan, Shin and two freshmen; shut since. Ep 11 left it open with Evan at it; this reconciles the two. -->
 
 Nobody said *the ring*. For the third time in a week nobody in a room
 said it, and I had it warm on my chest under the letter, and I did
@@ -183,8 +177,6 @@ closing ranks." He said *closing ranks* the way you hold a thing at
 arm's length to read the label. "Every family with a chair is to be in
 the room. Yours has a chair."
 
-<!-- CANON? The Midnight Ball (14-A (A), ruling 7): a real society ball, Board-hosted, at the LP Country Club, all seven suburbs' old families, midnight, announced by Fisher at the Dec 12 Mourning; "closing ranks" is the Board's phrase. No file defines it; each choice is the smallest the scene needs, logged here. -->
-
 *They'll hold the Ball Saturday. They'll make a point of holding the
 Ball, because the Ball is what the old families do when they're
 frightened. They put on the dresses.*
@@ -199,8 +191,6 @@ ones.
 
 I did not flag it. I have told you I stopped flagging her on
 Thursday. I am recording that the habit held.
-
-<!-- ECHO: Ep 5 — 20-dec-05-the-rock-porch.md:232-235, Sophie on her porch, Thu Dec 5: "They'll hold the Ball Saturday... they put on the dresses"; Ep 12 18:204-206 "I had stopped flagging her by Thursday noon." The girl on the porch is Sophie, not Lamar. -->
 
 "I'm going," I said.
 

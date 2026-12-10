@@ -72,8 +72,6 @@ who says the thing, and he said it. "She killed Arcadia. They say
 they saw it. I'm sorry. She killed him, and they're saying so where
 the whole school can hear, and they're —"
 
-<!-- CANON? Huron's news (supporting.md:15-17; the beat-out: "Lamar is in danger and killed Arcadia"): rendered per ruling 74, the Pinkers' public word that morning at the school dock, run by Huron as he ran McWaters on Dec 2; no eyewitness, no new character, no place for Lamar on Dec 11-12 (ruling 1). Tuxedo is the production title only. -->
-
 I had heard the sentence before.
 
 Thirty-six hours before, under a mountain, from a man in boots, and I
@@ -159,10 +157,6 @@ needle. The other kind.
 
 And she went down.
 
-<!-- CANON? The confession rendered per rulings 1, 4 and 62 and option 13-A (A): the first time Clay knows; Arcadia only (FS-01: not the parents); no where, no when, no cause (the "boathouse, under the floor, Saturday night" clause was cut under ruling 76). Her words are the drafter's. Q13.4 (a): her last word is not the letter's line but the shortest unfinished sentence she ever stopped on. The needle is seen and named as what it is, not what it does. -->
-
-<!-- ECHO: Ep 3 — 11-dec-03-the-red-hills.md:213, "Like I knew you. Before the dam": "theirs since before the dam" answers that line; it means the three years since she came, not centuries. -->
-
 ---
 
 I was on the floor with her.
@@ -210,8 +204,6 @@ I am going to write that sentence once and not again in this book,
 and I am going to write it in the plain form, and here it is.
 
 That is the last time I saw Lamar Artare.
-
-<!-- CANON? Option 13-C (A), ruling 4: he sees her fall, is pulled from the room by Juztin, and never sees the body again. The men who take the room are unnamed and unplaced (writer-side: Hark's arrangement); Page lets them. Clay does not know who took her and says so on Dec 14. -->
 
 ---
 

@@ -125,8 +125,6 @@ there, and I am putting the file back, and I am not telling you what
 my parents' file says about Rachel's, because Rachel has not read it
 and it is not mine to give you before it is hers.
 
-<!-- CANON? What the Snyder file holds about the Snyder parents is kept off the page (Q15 open; Ep 7 review #19 and Ep 8 03:112-124). The file exists; Clay refuses to read it to Joel. Nothing is decided here. -->
-
 I took down TAYLOR.
 
 Whitney's was different. I want that on the page exactly as it was.
@@ -150,8 +148,6 @@ breathe for a while.
 (Flag: *Whitney's sheet.* Her name and nothing. I have put this flag
 by itself on a page with nothing else on it, and I am turning the
 page.)
-
-<!-- CANON? Whitney's file (Q12.7, as ruled under #101 / ruling 64 extended): one undated sheet in the father's hand with her name and nothing under it. The dated sheet in an unknown hand (somebody keeping the room since May 9) was cut: no unowned plant. The post-mortem trail (whitney-taylor.md:23-25) is the canon and is not touched here. -->
 
 ---
 
@@ -178,8 +174,6 @@ it in the bag myself, behind the chemistry book, and buckled it. I
 stood in his room and understood that the one name this house should
 have had on a shelf in alphabetical order, it did not have, and that
 the only copy I knew of had come to me from somebody else's hand.
-
-<!-- ECHO: Ep 4 — 15-dec-04-the-captive-mind.md:243-293, 317-320: a fifteen-year-old Machine boy hands Clay the ARTARE folder on Dec 4, the tab in "the hand I know and have never seen attached to a wrist"; Clay puts it in his father's school bag behind the chemistry book himself (15:291-293). Ep 15 04:356 repeats it. The father-carried-it inference was cut under reopen #39; Q60 on whose hand wrote the tab stays open. -->
 
 I did not go upstairs and get it. I am telling you that too.
 

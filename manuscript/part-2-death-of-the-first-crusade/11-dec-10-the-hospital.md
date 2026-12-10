@@ -18,8 +18,6 @@ times in a boat and it had been, to me, what the Board is to most
 people: a grey thing on the shore that handles what you would rather
 not.
 
-<!-- CANON? The hospital: its existence on the water, its slips for the medical launches, its long low shape and corridors are the drafter's; no file places or describes it. Left unplaced in the prose. Smallest reversible choice. -->
-
 A long low building with its feet in the lake and its own slips,
 four of them, two with medical launches in and their lights off. A
 stone landing. Doors that open themselves. Inside, a corridor the
@@ -135,8 +133,6 @@ looked at me, and gave me the nod he had given me across the
 Board's table on Thursday. A father's nod. I had thought about that
 nod more than I would like. I thought about it again.
 
-<!-- ECHO: Ep 5 — 17-dec-05-vestavia.md, Votolato at the far right of the Board's table and "a father's nod"; read. -->
-
 He did not ask what had happened. He did not ask who. He put his
 hand on his daughter's good shoulder and said, "We're going home,"
 and she went, with her mother on one side of her and him on the
@@ -205,8 +201,6 @@ beside me so that she could hear him say it, and I do not know why
 I have written *wanted*, and I am looking at it, and it is a strange
 word to have come out of me in a hospital corridor, and I am
 leaving it.
-
-<!-- ECHO: Ep 5 — 20-dec-05-the-rock-porch.md:220-240, Sophie's prediction including "unprecedented"; read. -->
 
 "Yes sir," I said to Mr. Wittle.
 

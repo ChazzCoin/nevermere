@@ -115,8 +115,6 @@ the first time, the only time — "I am not losing one more person on
 that water tonight. I'm not. I can't. I don't care what she did or
 didn't do. I don't care what you believe. You're not going."
 
-<!-- CANON? Rachel's reason for coming and for holding him: Q11.4 (a), fear after Whitney; she will not lose anyone else tonight. Her stale "news that Arcadia has been murdered" is cut (ruling 1). Page Pinker's closeness to Rachel (bible/factions.md:289) carries her to the house. -->
-
 She got up. She came round the table. She took my coat off me, Joel,
 the way Lamar had put it on me on the dock on Tuesday morning,
 except she took it off, one sleeve and then the other, with the

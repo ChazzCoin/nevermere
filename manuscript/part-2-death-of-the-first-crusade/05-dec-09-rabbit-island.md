@@ -114,7 +114,10 @@ to take water into the lower hull and ride a foot off the surface
 with the running light only, for nights you do not want to be a
 shape on the water, and I had used it the Wednesday before with
 seven people aboard and a folder between my boots. I used it
-Monday with one. We went out the mouth of our water low and dark
+Monday with one. The Board had asked the whole lake to stay off the
+water after dark, and I knew it, and she knew I knew it, and I took
+her out anyway; it was the second week, and the Board's word already
+weighed less on me than she did. We went out the mouth of our water low and dark
 and turned down the Limerock under the bare willows, and she stood
 in the cabin doorway with a mug, where she stands, and we did not
 pass a single boat.
@@ -128,8 +131,6 @@ lake, from the Park to Tuxedo, which is as far as you can go and
 still be in Nevermere, was ours, and black, and silent, with the
 stars going out one at a time ahead of us where the sky was
 starting.
-
-<!-- ECHO: Ep 5-7 — whether the Pinkerton train has arrived by Dec 9; Ep 4 leaves it a rumour (13-dec-04-the-ordinary-day.md) and Ep 5-7 do not land it. Sophie's prediction (Ep 5) requires it by Dec 12; the arrival is placed on the page in Ep 12 (lead, #37 reopen). This line keeps it a rumour on Dec 9. -->
 
 That was mood. Back down to the fact. Nobody was on the water. We ran the whole lake in the dark and saw
 no one.
@@ -261,7 +262,8 @@ She finished every sentence.
 On Tuesday I counted four places where she stopped short of the end
 of one. *Before. Eighteen. Some experience. I am.* I flagged them. I
 did not draw the line. On Monday, from half past four in the
-morning until she slept, she did not stop short once. Every sentence
+morning until she slept, she did not stop short once, not until the
+last door of the day. Every sentence
 she started she finished, and finished plainly, and I did not hear
 the difference on the day, and I hear it now, on the page, like a
 clock that has stopped ticking in a room you have sat in for years.

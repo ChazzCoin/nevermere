@@ -37,8 +37,6 @@ That is the list. Six hundred words, if I have counted right, for
 five places, which is a crime, and I have committed it on purpose,
 because the next place is the one I have to do whole.
 
-<!-- ECHO: Ep 4 — the stick boats racked and the stacked chairs are Wednesday's image (14-dec-04-five-points.md); Monday shows them half-recovered. -->
-
 ---
 
 *Eight. Bridgewater Beach.*
@@ -55,8 +53,6 @@ hundred years.* Bridgewater is the eighth town on the lake and not
 one of the seven, and it has never once wanted to be, and it has a
 beach, which none of the seven has, because the seven are stone to
 the waterline and Bridgewater, alone on this lake, is sand.
-
-<!-- ECHO: Ep 2 — 08-dec-02-the-captive-mind.md, Graham Canova's "Or it's always been here" and "watching you for a hundred years." -->
 
 A long low curve of it on the lake's west shore, facing back toward
 us. Pale sand, and dune grass gone the color of rope, and a wooden
@@ -91,7 +87,6 @@ of Graham Canova once until I was writing this page.
 (Flag: *the edge nobody built.* Under the wall. Under the dam. It
 is a strange column and it is getting long.)
 
-<!-- CANON? Bridgewater Beach as the lake's only natural (sand) shore, against the seven suburbs' built stone edges: Clay's observation and inference; bible/world.md:128-131 gives Bridgewater a beach and says nothing of the other shores. Reversible texture that leans on the man-made-lake legend already on the page. --> A beach on a
 mountain lake, facing east across the whole of the water toward the
 Park and the wall, so that you sit on Bridgewater's sand and the
 thing you are looking at, across four miles of lake, is *home*,
@@ -197,7 +192,7 @@ Here is the other thing I want to put down from the sand, and it is
 not about her. It is about me, and it is the only place in this day
 I am going to do it.
 
-Rachel had said, on the last stair of the Bricks, *you are going to
+Rachel had said, on the Bricks, past the last stair, *you are going to
 go home tonight and she is going to be in your bed and you are not
 going to look either.*
 
@@ -205,7 +200,7 @@ I looked.
 
 I want that on the record, because I know how the rest of this
 notebook is going to make me look and I want this one true thing
-set against it. I looked at Lamar Artare for fourteen hours on
+set against it. I looked at Lamar Artare for twelve hours on
 Monday the ninth of December. I looked at her on a dock before
 light and in a boat and at a counter and in a glasshouse door and
 in the bow of a stick boat and on a beach. I looked at her as hard

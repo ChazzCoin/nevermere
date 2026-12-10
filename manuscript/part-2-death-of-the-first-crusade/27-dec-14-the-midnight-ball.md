@@ -14,8 +14,6 @@ a lantern on every third piling, and I am not going to give it to you
 again, because it was the same building and I am not the same boy and
 only one of those is worth your time.
 
-<!-- ECHO: Ep 7 — 26-dec-07-the-entrance.md:7-15, the LP Country Club House as the Week 1 lane drew it; the Midnight Ball is held in the same building (14-A (A), ruling 7). -->
-
 I will give you the differences.
 
 No dresses in the bows. The boats came in to the Club dock at
@@ -101,8 +99,6 @@ and have since. The Fishers, the Canovas, the Lees, the Aurthurs; the
 whole of the oak table's fathers in one room with the whole of the
 mahogany one.
 
-<!-- ECHO: Ep 5 — the Board roster per ruling 6 (Fisher, Eve Laswell, Votolato, Mr. Bruce); Ep 7 — Audrey Stone and the "parent" she is said to be dating (characters/supporting.md:76-80) if the Week 1 lane put them at the Dec 7 Ball; here he is "a man I did not know and who was not young," unnamed. Mrs. Zanaty's bread: Ep 12, 18:122. -->
-
 No Smith. No Wittle. No Snyder but the one on my arm. No Taylor but
 the two who had come. No Brun but me.
 
@@ -116,8 +112,6 @@ in the room, and Zanaty was in the room, Ron's mother, alone, and I
 looked at the two of them for longer than I should have, and I am not
 going to tell you what I was doing, because what I was doing was
 arithmetic, and I have told you I am done with it.
-
-<!-- ECHO: Ep 1 — 02-dec-01-the-dock.md:218-221, Clay's flag (Snyder, Stone, Zanaty, Wittle, Taylor; "four of the five will lose someone," ruling 11). By Dec 14 three have: Snyder (Arcadia), Taylor (Whitney), Wittle (Mr. Wittle). The fourth is Week 3's (plot/part-2:125); Clay in Nov 2003 knows it and does not say whose. -->
 
 Here is what the count did to me, and then I will give you the ball.
 
@@ -225,8 +219,6 @@ length of a breath, and took it off again.
 "Don't let go," she said.
 
 "I'm not."
-
-<!-- CANON? Rachel's reaction to Lamar's confession, owed from Ep 13 (sheet Q8): her words are the drafter's; "red bricked" is the verb from Ep 8 (02-dec-08-the-red-bricks.md); the look Lamar gave her is Clay's record of Rachel's reading, not a canon fact about Lamar. -->
 
 ---
 
