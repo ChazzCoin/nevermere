@@ -1,7 +1,7 @@
 # Book 2, chapter 5 — *The Girl* — continuity sheet
 
 Drafted 2026-12-10 by entropy-drafter (crew voice-pass-and-entropy, item #54). File `manuscript/book-2-entropy/05-the-girl.md`.
-Prose words: 4081 (headers and HTML comments stripped, the lead's ch 1 method; 4322 with them). CANON? flags: 1.
+Prose words: 4044 (headers and HTML comments stripped, the lead's ch 1 method; see Reopen #54 below for the drop from 4081). CANON? flags: 1.
 Joel references: 0. Benchmark: ch 1 as revised. Rulings applied: 11 ("three years on the water", never "four years of hunting":
 "I did not hunt. I looked"; the week of silence precedes the report; the Ball doubled is p1/27's name and glass), 26, 30, 34,
 37 (the ETA's list unnamed), 39 (February 2002, "that winter" on the page, February only in the header and the CANON?). Spine
@@ -70,3 +70,32 @@ April) → stop at the door of May → Dec 7 again: the name once, the glass dow
 - The unnamed girl crossed off in the Brun kitchen "the first winter" is Book 2 texture with no Book 1 anchor; if a reviewer wants her named, Whitney fits the facts given (mother, father, old name) but her Dec 11 death makes the tenderness read differently; left unnamed on purpose.
 - Ch 18 inherits: the record "filed with the nineties, in a hand that was not the school's"; the yellow square with two words; "the paper told me to stop and I did not". Ch 20 inherits the spring's Mondays with the Bruns in them. Ch 8 inherits the Dec 7 "thing in me that day".
 - Ch 3's review fixes (story-editor, #51) were applied under this item's claim and committed separately; see `ledgers/book-2/ch03-the-day-we-skipped.md` § Review fixes.
+
+## Reopen #54 (lead, 2026-12-10, from story-editor review #55)
+Applied in the chapter, by the lead's numbering (line numbers unchanged by the edits):
+1. **Fence (Ch:51):** "because she was made not to be seen and I was made to see, and the two had cancelled, and now they did not" →
+   "because I was made to see, and I had not seen her, and now I did." Her side only; nothing of what Sophie is (p3/07:117 stays Book 3's).
+2. **Ruling 34 lifts of p1/26-27 narration** → her own words: Ch:5 "The bar end of the ballroom" (was "The back of the Club ballroom",
+   p1/27:140); Ch:7 "stood against you with the glass and let my eyes go round the room" (was "drank and looked at the room",
+   p1/27:157-158); Ch:9 "His words are yours already" and "spent two years wondering why she was never at anything" (the drunk's "why
+   she never came to anything" reported, p1/27:180-181, now paraphrased); Ch:51 "a girl at the back of every class" (was "in the back of
+   every room", p1/27:199); Ch:113 "at the bar end of that room" and "everyone within hearing took it for a boy in love, which it was"
+   (was "the back of that room heard a boy in love and nothing else", p1/27:233-234); Ch:115 "wondered too why she was never at
+   anything"; Ch:117 "a boy who had spent his looking on the same girl I had"; Ch:121 "four hundred people round us" (p1/26) and "I kept
+   my eyes off you and off him both" (was the repeat of "did not look at the boy ... did not look at you", p1/27:240); Ch:55 "kept my eyes
+   to the front" (was "did not look at the back of the room"); Ch:123 and 125 re-read and left (no six-word overlap). The two kept
+   echoes, named: Ch:13 the collarbone sentence ("It stopped at the height of my collarbone and stayed there, and I did not look at the
+   boy and I did not look at you", bent from p1/27:238-240) and Ch:121 "I said into your shoulder, a second later, dance with me"
+   (p1/27:244-245).
+3. **§ D:** Ch:13 "and you have the rest of it right" → "and it is the one thing nobody could have seen from outside"; Ch:43 "You know,
+   because you have had the week since to put it together, that I went into the school's records that year" → "I went into the school's
+   records that year. You may have worked that out by now. I cannot know what the week gave you."
+4. **Ch:51** "a year nobody can give you" → "a year the record would not give you" (p1/17:111-112: everybody knows the aunt came four years
+   ago; p1/27:171-172: the drunk gives eighth grade).
+5. **Ch:57 CANON? comment:** "senior roll" → "junior-year class roll" (ruling 41).
+Also: the generic "I am not going to" runs (Ch:43, 69, 77, 79, 81, 101, 105, 107, 119) → "I will not", since the six-gram check counts
+them against Clay's pages; Ch:23 "as near as I am going to give it to you" → "as close as I can give it here" (p1/27:122 has "as near as I
+can put it"); Ch:107 "a door at the end of it" → "a door at the end of April" (p1/17, p3/07 overlap).
+**Ruling 61 (the lead's six-gram check) against p1/26, p1/27, p1/17, p1/25, p1/28, p3/06, p3/07:** before 37 hits (1 + 25 + 2 + 0 + 2 + 4
++ 3); after 7, all in p1/27 and all either the two named echoes above or the drunk's own line "Sophie Laswell. The one up the hill"
+(p1/27:186, quoted dialogue, 5-B (a)). Prose words after: 4044.
