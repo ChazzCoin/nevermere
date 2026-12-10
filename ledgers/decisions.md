@@ -327,6 +327,51 @@ decided, this is where to look.
 - **Promoted to:** none
 - **Notes:** With ruling 17, closes Q17.
 
+### 2026-12-10 — Ruling 30: Brun tenure (amends 16)
+
+- **Category:** canon
+- **Decision:** The family has held Hillside Manor for generations: the great-grandfather built the dock in 1908 and hung the balcony; Clay's parents restored it. `09-dec-03-the-morning.md:182-183` "my parents bought the house" becomes "my family".
+- **Why:** Reconciles Ep 1-2 (1908 dock, balcony) with Ep 3.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
+- **Promoted to:** bible/world.md (pending)
+- **Notes:** Closes Q26; amends Q36.
+
+### 2026-12-10 — Ruling 31: Lamar's letter
+
+- **Category:** plot
+- **Decision:** Written Dec 7, found Dec 12; `notes/inconsistencies.md § Lamar's letter timing` binds.
+- **Why:** The Week 1 spine's Dec 7 is the writing, not the finding.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
+- **Promoted to:** notes/inconsistencies.md (already)
+- **Notes:** FS-18.
+
+### 2026-12-10 — Ruling 32: Bishop's parents line, Dec 19
+
+- **Category:** plot
+- **Decision:** The canon line (`characters/bishop.md:59-60`) stays on Dec 19; Clay hears it as threat or riddle, not history; Melancholia and the ark stay unknown to him until Dec 21.
+- **Why:** Keeps the Dec 21 reveal.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
+- **Promoted to:** none
+- **Notes:** Knowledge-by-date Dec 19.
+
+### 2026-12-10 — Ruling 33: Week 3 spine CHOSEN marks
+
+- **Category:** structure
+- **Decision:** All confirmed: 15-A, 15-B (B), 16-B (A), 20-B (A), 21-D (B), and Q15.1b through Q20.2 as the spine marks them.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
+- **Promoted to:** plot/part-3-week-spine.md
+- **Notes:** —
+
+### 2026-12-10 — Ruling 34: founding families on the page
+
+- **Category:** canon
+- **Decision:** The five are Snyder, Stone, Zanaty, Wittle, Taylor (`bible/mythology.md:561`). Fisher is not one; `14-dec-04-five-points.md:100-104` swaps Fisher for Wittle or Zanaty.
+- **Why:** Review #16.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
+- **Promoted to:** prose fix pending (Ep 4)
+- **Notes:** Closes Q54.
+
 ---
 
 ## Promoted to canon

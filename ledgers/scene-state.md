@@ -726,6 +726,371 @@ is projected into Dec 4.
 
 ---
 
+## Ep 4 — Wed Dec 4 (end of day; last scene 16-dec-04-the-night-run)
+
+Paths are `manuscript/part-1-whos-the-girl/` (`13`-`16`). Each character as
+of their last scene that day. On the page: Clay all day; Lamar in the
+morning kitchen and at a distance at school; Pete, Rachel, Matt Smith, Fake,
+Ron and Whitney at the wall, in the back room and on the boat (Kennedy on
+the boat only); Evan, Shin, Ben, Matt Aurthur and Graham at the table;
+Doyle; an unnamed runner; the Avatars. Recorded as shown; nothing is
+projected into Dec 5 (forward hints are Nov-2003 Clay's and are marked).
+
+### Clay Brun — as of Ep 4 / Scene 4 (his bed, half past one, Thu Dec 5)
+
+- **Location:** His bedroom, Brun house, in the made bed, alone
+  (`16:239-246`). The bag is on the chair by the door with the folder in it
+  (`16:242-250`). The Fon Brun is back at the Brun dock (`16:223-227`); the
+  dinghy was tied at a quarter past nine (`16:28`).
+- **Emotional state:** Steady on Tuesday ("It held", `13:163-165`), then
+  afraid of "the morning after I knew" (`15:322-325`). Counting askers:
+  "Three, Joel" (`16:198-204`). The whole of his arithmetic is "*she said
+  late*" (`16:37-42`, `16:246`). Sorry at himself for the Ron thought
+  (`16:156-157`), not proud of how well he speaks in the chair
+  (`15:116-118`).
+- **Physical state:** One bourbon at Aurthur's (`14:144-146`); no drink of his
+  own is shown on the boat. "Not well, and not soon, but I slept"
+  (`16:248-250`). Dreamed of the dam, not of "any of it" (`16:250-251`).
+- **Knowledge update:** see ledgers/knowledge.md, K-1204-00 to K-1204-26. New:
+  the folder tabbed *ARTARE*, unopened (K-1204-18, -19); three askers
+  (K-1204-10, -25); Arcadia out every night (K-1204-07); three of six
+  (K-1204-16); the static (K-1204-13).
+- **Pending decision:** The folder, unopened, in the back pocket of his
+  father's leather school bag behind the chemistry book, band on
+  (`15:289-291`). Eyes on every Valley Hill dock by Friday, ordered
+  (`15:122-125`). The trophy case to go and look at (`13:130-131`). Not
+  asking Huron anything (`15:299-301`, Nov-2003 retrospect).
+- **Plans:** None stated on the day beyond sleep. Nov-2003 forward hint:
+  "Thursday I am alone, and I go to a house I have never been in, and I will
+  need to have slept" (`16:269-270`). Not Dec-4 Clay's plan.
+- **Open with:** Lamar: unchanged on the surface; she is not home and he
+  has "she said late" (`16:231-246`). Rachel: she said the accurate thing;
+  he took it (`14:223-244`). Whitney and Ron: he saw "two friends" and
+  nothing else (`14:138-140`).
+- **Notes:** Nose to the folder's edge, once, "the way I do"
+  (`15:281-283`); no other sniff on the page. Opens every scene with
+  "Joel." (`13:9`; `14:7`; `15:7`; `16:7`). The cuss, once (`15:322`). The "I
+  am sorry" catch, once (`16:156`). Sets his weight on Tuesday "the way the
+  dam holds" (`13:163-165`). Takes the long way home "the first time that
+  week" he had not (`16:225-227`).
+
+### Lamar Artare — as of Ep 4 / Scene 1 (the door, then at school at a distance)
+
+- **Location:** Last on the page with him at the Brun door, then down the
+  bank to her boat (`13:88`). Twice at school at a distance: on the stairs
+  with two Junior Board girls, and at the trophy cases at the end of the
+  long hall (`13:121-128`). Not at the Brun house at a quarter past nine or
+  at half past one (`16:19-29`, `16:231-240`). Whereabouts unseen all
+  evening.
+- **Emotional state:** As Clay sees it: calm, domestic, certain ("badly and
+  with total confidence", `13:31-32`); a "plain, quick" Wednesday kiss
+  (`13:83`). At the trophy case "standing still, looking at something in a
+  case I could not see" (`13:123-125`).
+- **Physical state:** Hair up in a pencil, in his shirt at the stove
+  (`13:30-31`); coat on, boat key in her teeth while she did her hair
+  (`13:71-72`). Went down the bank one step at a time (`13:88-90`).
+- **Knowledge update:** K-1204-01, -02, -04 are things she said or did. She
+  is not shown learning anything on Dec 4.
+- **Pending decision:** Park Walk due Thursday; Mrs. Taylor wants to see it
+  before the Board does (`13:76-77`). "Late" (`13:71`).
+- **Plans:** Per her: Junior Board work tonight; no hour given. Rachel's
+  "Till eleven" is Rachel's line, not hers (`16:179`).
+- **Open with:** Clay: tender and routine; she knows his Wednesday and tells
+  him not to fall in (`13:37-49`, `13:83-86`). Not shown with anyone else.
+- **Notes:** Hung the father's chart back on its nail the night before,
+  unasked (`13:33-35`). Went down one step at a time, against the Ep 2 habit
+  of two at a time going down (`05:138-140`); flagged (`13:88-92`). Not at
+  the house at 9:15 or 1:30 a.m. and not on the boat (`16:231-246`).
+
+### Pete Mart — as of Ep 4 / Scene 4 (South Cove, after the drop)
+
+- **Location:** South Cove, at Rachel's dock with the Fon Brun tied off at
+  the end of the night (`16:215-217`). Earlier: the wall at three, the back
+  room, the pickup at Rachel's dock (`13:133-135`; `14:83`; `16:54-56`).
+- **Emotional state:** Jovial captain; counts days without a death like
+  innings (`14:148-161`); soft with Rachel ("Rach", `16:196`).
+- **Physical state:** Brought the bag that clinked (`16:130`); has a
+  flashlight (`16:80-82`, `16:214-215`). Boots on the rail in the back room
+  (`14:83`).
+- **Knowledge update:** Heard K-1204-07 to -10 in the back room; heard
+  K-1204-25 on the boat.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "Hear him" (`14:216`); "Hear her" (`16:162`). Rachel:
+  hand on her arm, shaken off gently (`14:235-236`); "Rach" to her back,
+  she does not turn (`16:196`).
+- **Notes:** "Captain's report" (`14:148`). Ties the boat off himself at
+  both ends of the night (`16:54-55`, `16:215-216`). Found Fake on the wrong
+  dock "with a flashlight" (`16:80-82`).
+
+### Rachel Snyder — as of Ep 4 / Scene 4 (top of her South Cove dock)
+
+- **Location:** The top of her dock, South Cove, turned to look back at the
+  dark cabin door, then went in (`16:216-219`).
+- **Emotional state:** Thinking since Sunday (`14:85-86`); the one who asks
+  (`16:166-168`). Says the accurate thing and softens it: "I'm sorry. I'm
+  not sorry. Be careful" (`14:237-238`).
+- **Physical state:** Walked the room with a glass in hand (`14:84-86`); at
+  the bow with her arms crossed most of the night (`16:55-57`). Her spare
+  coat went to Whitney (`16:76-77`).
+- **Knowledge update:** She tells K-1204-07 and asks K-1204-25. Hers is the
+  one third asking.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "Your parents had chairs, Clay" (`14:223`); her hand
+  flat on his chest (`14:235-238`). Pete: shook off his hand (`14:235`).
+  Arcadia: "He won't say to *me*" (`14:163-164`).
+- **Notes:** Cannot sit (`14:85-86`); no sleepwalking on the page. Looks "a
+  second too long ... *taking*" (`16:183-186`). Arms crossed up the dock as
+  on Sunday (`16:216-217`; `03:46-47`).
+
+### Matt Smith — as of Ep 4 / Scene 4 (Panorama Cove)
+
+- **Location:** Panorama Cove, over the rail after Kennedy (`16:210-211`).
+- **Emotional state:** At ease; looked at the stars "as though the cold were
+  a rumor" (`16:133-135`).
+- **Physical state:** Shorts on the cabin roof in December (`16:64-65`,
+  `16:133-135`); long pants for Five Points (`14:88-90`); shorts at the
+  wall at three (`13:134`).
+- **Knowledge update:** Heard K-1204-07 to -10 in the back room (present at
+  `14:88`).
+- **Pending decision:** —
+- **Plans:** —
+- **Open with:** Kennedy: "did not look back and she did not look back and
+  that is them" (`16:210-211`).
+- **Notes:** Not the Matt Aurthur of the table (`15:96`).
+
+### Kennedy Votolato — as of Ep 4 / Scene 4 (home, Panorama Cove, 12:52)
+
+- **Location:** Home, Panorama Cove, 12:52 a.m. by her watch (`16:208-210`).
+- **Emotional state:** Tense about the clock: "One, Clay. Not one-fifteen"
+  (`16:61-63`).
+- **Physical state:** Coat over her head, came out "a window she was not
+  supposed to go out of" (`16:59-61`); front of her hair in her mouth
+  (`16:63`, `16:133`).
+- **Knowledge update:** Present for K-1204-22 to -25; not at the wall, the
+  back room or the table on the page.
+- **Pending decision:** Home before her parents notice (`16:208-210`; Ep 1
+  `02:348-350`).
+- **Plans:** —
+- **Open with:** Matt: see above. Fake: hugged "as though she had come back
+  from the war" (`16:82-84`).
+- **Notes:** Looks at her watch every ten minutes (`16:132-133`). Shown her
+  watch to Clay "as though I were the one who would be in trouble"
+  (`16:208-209`).
+
+### Ron Zanaty — as of Ep 4 / Scene 4 (the Taylor dock)
+
+- **Location:** The Taylor dock, walked Whitney up it (`16:211-214`);
+  unstated after.
+- **Emotional state:** Silent, watching; "a look on his face I could not
+  read" at his mother's dock (`16:68-69`); face "doing a thing" as Whitney
+  sings (`16:149-152`).
+- **Physical state:** Earphones in, nothing in them (`13:140-141`;
+  `14:90-92`; `14:133`; `16:68`, `16:149-150`); a six-pack (`16:68`).
+- **Knowledge update:** K-1204-08 (his line), K-1204-23.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Whitney: loves her in silence, "everybody knew it but
+  Whitney" (`14:132-136`); walked her up though she said she did not need
+  walking (`16:211-214`). Fake: allows the hug "because Ron allows
+  everything" (`13:135-137`).
+- **Notes:** The one sentence Clay remembers: "Mine too" (`14:195-198`). Put
+  his mother to bed before sneaking out: "I waited till she was asleep"
+  (`16:70-73`). "The way a plant watches a window" (`14:133-134`).
+
+### Whitney Taylor — as of Ep 4 / Scene 4 (the Taylor dock)
+
+- **Location:** The Taylor dock at the end of "the long cut", walked up by
+  Ron (`16:75-76`, `16:211-214`).
+- **Emotional state:** Quiet, honest ("My mother wants me home by dark
+  now", `14:182`); sings under her breath, not out, on a curfew night
+  (`16:141-147`).
+- **Physical state:** Came aboard with a guitar case and no coat, took
+  Rachel's spare (`16:75-77`).
+- **Knowledge update:** She tells K-1204-08 and asks K-1204-10. Said by
+  Pete, Rachel and Lamar to be in love with Clay (K-1204-11).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: asked where Lamar is, looked "a second longer than the
+  sentence needed" (`14:264-265`). He "did not do anything with it"
+  (`14:127-130`). Ron: unaware of his love (`14:132-136`).
+- **Notes:** Sings "as a condition of being in a room" (`14:117-119`); the
+  song is not named: "It would date us" (`16:145-147`). Mother met her at the
+  dock with a light Tue Dec 3 (`14:186-191`). Sat on the wall at three
+  singing under her breath with her boots crossed (`13:137-140`).
+
+### Fake Wittle — as of Ep 4 / Scene 4 (the Wittle dock)
+
+- **Location:** The Wittle dock, "the right one this time, by Pete's
+  flashlight" (`16:214-215`).
+- **Emotional state:** Warm, clingy: hugged Kennedy "as though she had come
+  back from the war" (`16:82-84`).
+- **Physical state:** Lost, "in order, his lighter, his hat, and the dock"
+  (`16:81-82`); finds and loses an opener (`16:130-131`).
+- **Knowledge update:** Heard K-1204-07 to -10 in the back room.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: crossed the room to hug him, then four inches off
+  while he took his coat off (`14:88-90`). Ron: arms around him at the wall
+  (`13:135-137`).
+- **Notes:** Found something to say about the Dawson kid when Rachel's
+  "every night" landed (`14:171-172`). Said "the Wittle dock, nine-thirty"
+  and was on the wrong dock two houses down (`16:79-82`).
+
+### Evan Stone — as of Ep 4 / Scene 3 (the Captive Mind, after 8:30)
+
+- **Location:** The Captive Mind, Flat Rock; stayed a moment after the
+  table closed at half past eight (`15:160-163`). Unstated after.
+- **Emotional state:** Supportive; "You did well" (`15:162-163`).
+- **Physical state:** —
+- **Knowledge update:** Present for K-1204-12 to -16.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: the "You did well" is the one Clay gave Vance on
+  Monday, and Clay "did not like" hearing it (`15:162-164`).
+- **Notes:** Asked "With what" of Ben Lee (`15:83`). Not counted among
+  the three silent reps.
+
+### Shin Fisher — as of Ep 4 / Scene 3 (the Captive Mind)
+
+- **Location:** The Captive Mind, Flat Rock, his own house as host (`15:51`;
+  Ep 2 `08:54`, `08:94`). Unstated after the table.
+- **Emotional state:** Looks at his hands when Clay gives the outside theory
+  (`15:141-142`).
+- **Physical state:** —
+- **Knowledge update:** Brings K-1204-13 and gives K-1204-14 (the launches).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: one of the three silent reps (K-1204-16).
+- **Notes:** Addressed and named as Shin (`15:51`, `15:101`), per ruling 25;
+  not "Mr. Fisher". Read the Radio Room description out (`15:57-58`).
+
+### Ben Lee — as of Ep 4 / Scene 3 (the Captive Mind)
+
+- **Location:** The Captive Mind. Unstated after the table.
+- **Emotional state:** Flat, direct: "My people want to arm" (`15:78-81`).
+- **Physical state:** "I helped carry the mattresses" (`15:93-94`).
+- **Knowledge update:** Gives K-1204-14 (Valley Hill).
+- **Pending decision:** Valley Hill's wish to arm is unanswered by the
+  Machine: "Then they'll do it without the Machine saying anything"
+  (`15:90-91`). Clay: the Machine does not arm (`15:121-123`).
+- **Plans:** Eyes on every Hill dock by Friday are Clay's order to the
+  Avatars (`15:123-125`).
+- **Open with:** Clay: "Sir" (`15:91`); one of the three silent reps.
+- **Notes:** Valley Hill: "farms and long dark docks and the most water
+  between neighbors" (`15:75-77`).
+
+### Matt Aurthur — as of Ep 4 / Scene 3 (the Captive Mind)
+
+- **Location:** The Captive Mind. Unstated after the table.
+- **Emotional state:** Shaken: the fish market, open "since my
+  great-grandfather" (`15:96-99`).
+- **Physical state:** In his suit (`15:96`).
+- **Knowledge update:** Gives K-1204-14 (Five Points). Learned of the
+  fish-market closing from Doyle (`15:97-98`).
+- **Pending decision:** None stated.
+- **Plans:** The fish market will close at four from Thu Dec 5.
+- **Open with:** Clay: "You saw it, Clay, you came through" (`15:97`); not
+  counted among the three silent.
+- **Notes:** Not in the back room on the page; the family's restaurant is
+  where the back room is (`14:71-74`).
+
+### Graham Canova — as of Ep 4 / Scene 3 (the Captive Mind)
+
+- **Location:** The Captive Mind. Unstated after the table.
+- **Emotional state:** Quiet, as always (`15:106`); "did not need to say it
+  twice" (`15:139-141`).
+- **Physical state:** —
+- **Knowledge update:** Gives K-1204-14 (Bridgewater); in K-1204-16.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "On Monday it was Graham alone" (`15:146-148`); one of
+  the three silent reps. His Bridgewater line, "since November", "landed"
+  (`15:106-110`).
+- **Notes:** The Dawson kid has been seen icing the knee behind the field
+  house (`15:48-50`).
+
+### Doyle — as of Ep 4 / Scene 2 (behind the bar, Aurthur's back room)
+
+- **Location:** The short bar at Aurthur's back room, Five Points
+  (`14:76-77`, `14:144`). CANON?-flagged (`14:81`).
+- **Emotional state:** Not shown.
+- **Physical state:** —
+- **Knowledge update:** Told Matt Aurthur the fish market would close
+  (`15:97-98`).
+- **Pending decision:** —
+- **Plans:** —
+- **Open with:** Clay: puts a bourbon in front of him without being asked
+  (`14:144-146`).
+- **Notes:** "Has poured for underage Laurel Park boys for thirty years"
+  (`14:76-77`). Silent.
+
+### The Plantation Walk runner (unnamed, fifteen) — as of Ep 4 / Scene 3 (Tech Room)
+
+- **Location:** The Tech Room bench; left after Clay's second "Thank you"
+  (`15:293`).
+- **Emotional state:** Waiting "to see what I did with it" (`15:263-265`).
+- **Physical state:** Came down the canal in the dark under a curfew with
+  the folder in his coat (`15:230-232`).
+- **Knowledge update:** Does not know the contents (nothing on the page).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "Sir" (`15:263`); "He runs for me still" (`15:228-229`).
+- **Notes:** Unnamed by design "and the Board has already got one name it
+  should not have" (`15:228-230`). "In your hand" (`15:236`).
+
+### The Avatars (twenty to twenty-five) — as of Ep 4 / Scene 3 (the Captive Mind)
+
+- **Location:** Along the Basement Table walls, then up to the lounge and
+  kitchen after half past eight (`15:33-38`, `15:160-162`).
+- **Emotional state:** Afraid; "Fear fills a room" (`15:40`).
+- **Physical state:** Hands in their coats (`15:37-38`).
+- **Knowledge update:** Present for K-1204-12 to -16.
+- **Pending decision:** Ordered to put eyes on every Valley Hill dock by
+  Friday (`15:122-125`).
+- **Plans:** As ordered.
+- **Open with:** Clay: they came "without being called" as to the projection
+  booth Monday (`15:35-37`; Ep 2 `06:213`).
+- **Notes:** Scouts "who are not Machine and want to be" (`15:34-35`).
+
+### Mentioned only: Arcadia, Mrs. Taylor, Mrs. Zanaty, Page Pinker, Van Buuren, Huron, Kango and Kongo, Vance, the Seat Member, Mr. and Mrs. Brun
+
+- **Arcadia Snyder:** Out every night this week, in at four, tells Rachel
+  nothing (`14:161-164`). Not on the page; no state change beyond K-1204-07.
+- **Mrs. Taylor:** On her dock Tue Dec 3 with a light, "in her coat over her
+  nightgown" (`14:186-191`); Park Walk reviewer (`13:76-77`). Off page.
+- **Mrs. Zanaty:** On a dock with a light Tue Dec 3 (`14:198-200`;
+  `16:71-73`); asleep, Wed night, when Ron leaves (`16:70-71`). On the
+  Board's list (K-1202-03).
+- **Page Pinker:** "not on the gate" Wed (`13:147-150`). Not seen.
+- **Van Buuren:** Never met by Clay; sent the folder (`15:200-207`, `15:235`).
+  Not on the page.
+- **Huron:** The go-between through whom Van Buuren asked not to be met
+  (`15:205`); not asked anything (`15:300`). Not on the page Dec 4.
+- **Kango and Kongo:** Absent from the Tech Room (`15:221-223`).
+- **Vance:** "a boy from the Board" Monday, remembered (`15:209-211`,
+  `15:315`); "You did well" (`15:162-163`).
+- **The Seat Member:** Chair empty "as it is most Wednesdays" (`15:30-32`).
+- **Mr. Brun:** The chart "square, the way he hung it" (`13:35`); the bag,
+  "my father's" (`15:289`); a cellar and a lintel (`16:151-152`); with
+  Mrs. Brun he built the sit-down hull into the Fon Brun (`16:105-114`). Dead since May 2002.
+- **Mrs. Brun:** The radio "the way my mother kept it" (`13:29`); "my dead
+  mother's kitchen" (`13:55`). Dead since May 2002.
+
+### Walk-ons — as of Ep 4
+
+- **Location / notes:** The Zirconia boy on the second-floor landing and the
+  freshmen he told (`13:111-114`); the two Junior Board girls with Lamar
+  (`13:121-122`); the chemistry teacher "did not look at me" (`13:118-119`);
+  the field crew re-chalking the hashes (`13:134-135`); the Radio Room's boy
+  on shift (`15:54-57`); the fourteen monitors (`13:107-109`); no one on the
+  Five Points decks (`14:46-57`); the Dawson kid, icing his knee behind the
+  field house (`15:48-50`). No one on the lake Wed night (`16:121-128`). None
+  carries state forward.
+
+---
+
 ## Drift warnings
 
 <!-- Optional running list: characters who haven't been
