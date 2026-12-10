@@ -5,7 +5,7 @@ Drafted 2026-12-10 by silence-drafter-2 (item #89). File `manuscript/book-3-sile
 "Before your house there is a thing I do not remember", as 2-A (a) asks). Rulings in force: 74 (P-4: nothing of the
 carrying on the page), 75, 83 (Laurel's death in the woman's one sentence), 85, 72/72a. Spine options taken as
 recommended under the standing delegation: 2-B (a), 2-C (a), 2-D (a).
-Prose words (headers and HTML comments stripped): **2,493** (target about 2,500). Whole file by `wc -w`: about 2,800.
+Prose words (headers and HTML comments stripped): **2,495** (target about 2,500). Whole file by `wc -w`: about 2,800.
 
 ## What it holds
 The one chapter made entirely of what she was told, said so in its first lines. Two tellers, named as tellers: the man
@@ -110,7 +110,7 @@ cleared only when every occurrence is reworded). Run against the Book 1 files th
 against Book 3 ch 1 or ch 2 (same narrator).
 
 ```
-before (first draft, 2,242 prose words):          after (rewordings + three added passages, 2,493 words):
+before (first draft, 2,242 prose words):          after (rewordings + three added passages, 2,495 words):
   p3/27  27-dec-21-the-porch.md       6 hits         0
   p2/24  24-dec-13-the-telling.md    11 hits         0
   TOTAL                              17              0
