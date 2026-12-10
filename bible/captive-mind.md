@@ -98,7 +98,9 @@ as the starting inventory, not the ceiling.
   Reinforced walls, sealed door, water and food, radio link to the
   surface. Used when the situation outside has gone bad and Machine
   members need to disappear for a few hours. Open Tue Dec 17 onward
-  in the back half of the show.
+  in the back half of the show: the younger members and those who
+  cannot fight go below here, while Clay's people bunker in at his
+  house, which has its own (R1 §27).
 
 ### Knowledge
 
@@ -148,9 +150,13 @@ inherited it without knowing.
   scene strictly needs. The house is always one room larger than
   the writer thought.
 - Most Machine members move through three or four rooms ever. A
-  small inner circle (Clay, Stephen Wittle, Evan Stone, Huron when
-  he's there) knows the rest. The rest of the membership has the
+  small inner circle (Clay, Stephen Wittle until his death Wed Dec 11,
+  Evan Stone, Huron when he's there) knows the rest. The rest of the membership has the
   *sense* of the rest, never the layout.
 - The Captive Mind has **never been breached** by ETA. Hark's hand
   is part of why. Some Machine members suspect this; none can prove
   it. The house feels protected in a way no one has a name for.
+  *(Week 3: Oasii reaching the tunnel's end (Dec 15) and the Abyss
+  getting into the vault by other means (Dec 14, R1 §3) shake this in
+  Clay's eyes; neither proves it wrong. Week 3 spine Q16.1 (a), R1
+  §33.)*

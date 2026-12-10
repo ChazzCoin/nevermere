@@ -278,8 +278,9 @@ when it comes to fucking shit up. Operate under The Board's hand.
 Long-standing alliance with Hark.
 
 Clay calls on them on **Dec 19** for the Day of Days. The Pinkers are
-the ones who end up killing everyone around the ETA Estate in
-Plantation Walk, helping Clay and Oasii get out of the house alive.
+the ones who end up killing everyone around **Clay's house in Laurel
+Park**, which the ETA has held since Dec 17 (R1 §27), helping Clay and
+Oasii get out of the house alive.
 They personally escort Clay home at the end.
 
 Named members:

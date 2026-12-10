@@ -961,7 +961,8 @@ Fake's Week 2-3 beats follow from that and nothing else.
   story are open.
 - **"Red Bricks" as a verb.** Rachel "Red Bricks" Clay on Sun Dec 8.
   Define.
-- **The Brook.** Where Oasii is held. Inside which suburb?
+- **The Brook.** Where Oasii is held. Inside which suburb? Unplaced
+  for now (Week 3 spine Q15.2 (a), R1 §33); drafters flag it.
 - ~~**Howl** = Laurel Lay's original name (resolved). But the
   Poinsettias' charter cites "ideas from Howl" — was she a thinker /
   did she leave writings, or is "Howl's ideas" the colloquial name for

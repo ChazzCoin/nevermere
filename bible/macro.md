@@ -192,7 +192,8 @@ The thesis:
 > They were not hidden to survive the world.
 > They were hidden so the world could survive through them.
 
-The story then **returns to the dock**. The Week 1 ritual reprises —
+The story then **returns to the dock**. The Week 1 ritual (planted
+Fri Dec 6, R1 §27) reprises —
 Clay, Sophie, and the remaining friends hitting golf balls across the
 water toward the school — but now it carries grief, memory, and
 responsibility.
