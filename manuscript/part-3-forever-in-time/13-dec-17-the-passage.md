@@ -110,12 +110,12 @@ The stairs.
 Here is the piece. I have been walking around it for a page.
 
 The girls were upstairs. Rachel had taken Sophie up at noon and Page
-had gone up at four when the first engine came, because Page plays
-guard and that is where the thing she was guarding was, in the east
-room with the name on the door, and the plan — Pete's plan, which was
-a good plan, which I would have made myself if I knew how to make
-plans like that — was that the girls came down the stairs on Pete's
-word and went through the cellar first.
+had gone up after Willason, when there was nothing left for her on the
+bank, because Page plays guard and that is where the thing she was
+guarding was, in the east room with the name on the door, and the plan
+— Pete's plan, which was a good plan, which I would have made myself
+if I knew how to make plans like that — was that the girls came down
+the stairs on Pete's word and went through the cellar first.
 
 Pete said the word. He said it up the stairs, *down, now*, in the
 voice, and I was at the foot of the stairs with my hand on the post
