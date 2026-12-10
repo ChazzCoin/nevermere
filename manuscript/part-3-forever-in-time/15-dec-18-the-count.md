@@ -104,11 +104,6 @@ carried it to the window that looked down the slope we had come up,
 and set it facing the door, and sat in it, and ate standing up, and
 sat down again.
 
-He did not take the chair beside it. There was a chair beside it,
-pulled out, the fourteenth, and he did not touch it, and he did not
-look at it, and nobody sat in it all day, and that is how I knew the
-whole house had seen the same thing I had.
-
 He did not say her name. Not once on the eighteenth. He had said *she'll
 be sleepwalking* to the dark at some hour I do not know, and after
 that he said *corner*, and *door*, and *who's that*, and *Clay*, and
@@ -216,15 +211,16 @@ You looked at the rail. You slept under that roof more nights than I
 am going to count, with your name on a door my mother painted, and
 you knew where every board in it gave.
 
-I am not saying you told them. I do not know what you told them. I
-have a notebook full of not knowing what you told them. I am saying
-that the men who came into my house on Tuesday knew it the way only
-one person outside my family has ever known it, and I am saying that
-they went straight to the door with your name on it, and that the
-girl they came for was *behind* that door, and that you were the one
-who had told them she was here, and that you were in the ground, and that I stood in a
-hall on Wednesday morning and wanted to drag you out of it and make
-you tell me which of those nights you were counting the boards.
+I am not saying you told them the boards. I do not know what else you
+told them. I have a notebook full of not knowing what you told them. I
+am saying that the men who came into my house on Tuesday knew it the
+way only one person outside my family has ever known it, and I am
+saying that they went straight to the door with your name on it, and
+that the girl they came for was *behind* that door, and that you were
+the one who had told them she was here, and that you were in the
+ground, and that I stood in a hall on Wednesday morning and wanted to
+drag you out of it and make you tell me which of those nights you were
+counting the boards.
 
 You slept in my house. You fucking *slept* in it.
 
