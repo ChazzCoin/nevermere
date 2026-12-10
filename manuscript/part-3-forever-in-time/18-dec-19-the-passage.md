@@ -14,7 +14,7 @@ the order of that, and I have stopped needing to.
 
 ---
 
-I did not sleep. Pete's boot against mine at half past three in a dark
+I did not sleep. I had stopped counting the nights. Pete's boot against mine at half past three in a dark
 room on the Hill was not a waking. It was a change of position.
 
 Four. The hour Pete gave. The house behind us with one lamp in it and
