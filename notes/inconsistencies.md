@@ -1672,6 +1672,13 @@ under Open (R1 §102); no scene file opened. **The decided comment left
 at `p3/10:151` stays** in the file and is counted among the remaining
 flags the PR body lists.
 
+### Ep 18 fold finds under the freeze (R1 §104, ledger Q224, Q225, Q229)
+
+**Decided:** Q229's three seams go to *Known rough edges after the
+freeze* under Open (R1 §102); no scene file opened. **Q224 and Q225
+accepted** (R1 §94 C); their comments stay in the frozen prose and
+count among the remaining flags the PR body lists.
+
 ---
 
 ## Open
@@ -1709,6 +1716,14 @@ fold finds are added here.
   - Sheet `ledgers/episodes/s3e03-dec-17.md` end-of-day Sophie row
     "out of the house" against its own Reopen "held in the house" (R1
     §68).
+- **Ep 18, from ledger Q229 (keeper-2's fold; R1 §104):**
+  - The morning count has the girls "alive, and in my house"
+    (`p3/15:24`, `p3/15:39-40`) before Oasii tells it at the evening
+    meeting (`p3/17:214-221`): a knowledge-order slip.
+  - "left off that list the first time" (`p3/15:29-31`) points at the
+    Dec 17 house list (`p3/11:74-104`), which names only the living.
+  - Sheet `ledgers/episodes/s3e04-dec-18.md` stale in three rows: Pete
+    said Rachel's name; the Snyder-bank row; the `14:212` flag row.
 
 ### Identity & cosmology
 
