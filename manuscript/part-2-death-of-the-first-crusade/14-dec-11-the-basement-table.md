@@ -126,8 +126,8 @@ Graham Canova said, when I had finished: "That's two days."
 
 He did not say *I told you*. He had not needed to on the second or
 the fourth and he did not need to then, and he did not, and I have
-never thanked him for it. Graham, if you ever hold this book: you
-were right, and you let me find it out myself, and it cost two days.
+never thanked him for it. He was right, and he let me find it out
+myself, and it cost two days.
 
 Nobody said *appear normal*.
 
