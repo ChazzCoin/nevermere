@@ -15,14 +15,14 @@ December, which is badly, and once, and with my hand flat on it.
 ---
 
 Flat Rock, lit, and empty. Every lantern in the town on and every
-person in the town in the Park, so that the Fon Brun came up a
-street of light with nobody on it and tied at the Captive Mind's
-slip, and I went up the steps with my key in my hand. The president
-has one. I have never used it, because the house is never shut, and
-on the twenty-first it was shut, and I opened a hundred and seven
-years of a thing an old man built to keep me, and she came in behind
-me, and the air in the Machine's own front hall did the thing, which
-it had never done there, because she had never been in it.
+person in the town in the Park, so that the Fon Brun came up a street
+of light with nobody on it and tied at the Captive Mind's slip, and I
+went round to the front steps with my key in my hand. The president
+has one. I have never used it, because the house is never shut, and on
+the twenty-first it was shut, and I opened a hundred and seven years
+of a thing an old man built to keep me, and she came in behind me, and
+the air in the Machine's own front hall did the thing, which it had
+never done there, because she had never been in it.
 
 Two girls had come into that house in one month, by the boathouse
 steps, and I gave you both. This one came in by the front door, in a
@@ -109,8 +109,8 @@ The back of it.
 Past the machine, where the pipes go into the rock, I had stood on the
 fourteenth at the edge of six lanterns' light and seen dark, and the
 dark had said *not yet*, and I had written that down and nothing under
-it. On the twenty-first we walked into the dark with two lanterns, and
-it was not long. Between two of the pipes, where they go into the
+it. On the twenty-first we walked into the dark with two lanterns.
+Between two of the pipes, where they go into the
 mountain a body's width apart, there is a face of the same dark metal
 the door is made of, the size of a house door, with no seam in it, and
 I would have walked past it with a lantern a hundred times and called

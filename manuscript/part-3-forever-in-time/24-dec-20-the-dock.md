@@ -123,11 +123,10 @@ her hands between her knees, and nobody within a yard of her, by
 arrangement. Page at the top of the dock with her sling and her
 coat, where she lives, with Billy Pond on the bank below her.
 
-And Sophie, on my mother's bench by the boathouse door, with her
-coat buttoned and her knees together. She had sat on my bottom step
-for the vow and I had not thought until Friday that she had never
-once sat anywhere else on my property. She sat on Friday. I am
-recording the bench.
+And Sophie, on my mother's bench by the boathouse door, with her coat
+buttoned and her knees together. She had sat on my bottom step for the
+vow and on the fire bench on Sunday with the rest of us; nobody sits
+on my mother's bench. I am recording the bench.
 
 Seven on the dock. None in the house. Nobody at the fire pit,
 because nobody had laid a fire, because the Pinker who laid it on
