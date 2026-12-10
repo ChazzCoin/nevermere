@@ -1679,6 +1679,13 @@ freeze* under Open (R1 §102); no scene file opened. **Q224 and Q225
 accepted** (R1 §94 C); their comments stay in the frozen prose and
 count among the remaining flags the PR body lists.
 
+### Ep 19 fold finds under the freeze (R1 §105, ledger Q234)
+
+**Decided:** five Q234 items go to *Known rough edges after the
+freeze* under Open (R1 §102); no scene file opened. The first (Sophie's
+ring, `p3/22:130-133`) is the one worth the writer's eye. The s3e05
+prose count is **10,655**. `p3/18:126` stays as a remaining flag.
+
 ---
 
 ## Open
@@ -1724,6 +1731,23 @@ fold finds are added here.
     Dec 17 house list (`p3/11:74-104`), which names only the living.
   - Sheet `ledgers/episodes/s3e04-dec-18.md` stale in three rows: Pete
     said Rachel's name; the Snyder-bank row; the `14:212` flag row.
+- **Ep 19, from ledger Q234 (keeper-2's fold; R1 §105):**
+  - **Worth the writer's eye:** `p3/22:130-133` ("the ring on its
+    chain under my shirt and hers under her coat") is the first page to
+    put a **ring** on Sophie's chain; earlier plants show only a chain
+    at her throat (Ep 5 `19:44-45`, `20:290-291`), and Ep 21 29 has both
+    rings move at the second face (R1 §3, Dec 21). Check how Dec 21
+    introduces hers against this Dec 19 line.
+  - The ring "always warm" (`p3/18:226-227`) against "cold the way the
+    ring is cold" (`p3/21:68`; Dec 20 `p3/26:171`).
+  - "I did not count them" (`p3/19:72`, `p3/21:115`, `p3/22:38`)
+    against "twenty men" said six times (`p3/19:84`, `:115`, `:325`;
+    `p3/20:91`, `:148`, `:179`).
+  - Which boat Clay is in after the creek mouth: a farm boat
+    (`p3/18:42`), then "my boat" with Oasii in a Pinker hull beside him
+    (`p3/18:50-57`).
+  - The twins' lantern lights the cellar party (`p3/18:94-95`) while
+    the twins go with Kennedy (`p3/18:138`, `p3/20:22`).
 
 ### Identity & cosmology
 
