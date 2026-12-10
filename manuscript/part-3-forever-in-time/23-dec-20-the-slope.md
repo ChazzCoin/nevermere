@@ -103,14 +103,17 @@ when I get to it.
 
 ---
 
-Three boxes. The order the Board said them, which was the order
+Three boxes. The order the Board said them, which was not the order
 they died.
 
 Simone Westgrey. Monday night, on a shore, in my arms.
 
 Mr. Fisher. Tuesday, under my window.
 
-Willason Pinker. Tuesday, in my boathouse, at about the same hour.
+Willason Pinker. Tuesday, on my dock, in the same wave as Mr. Fisher
+and before him, and carried into my boathouse by his brother.
+
+<!-- ECHO: Ep 17 12:119-164, Willason on the dock first, Fisher at the cove window after. -->
 
 I want you to hear the Board put its own man before the Pinker, and
 the Pinkers not remark on it, standing in a line at the third cut
@@ -187,8 +190,8 @@ I carried.
 I want that on the page beside Sunday, where I let six boys I
 command carry a girl I had loved to a hole and did not help. On
 Friday I took a corner. Pete took the one across from me, and Mr.
-Taylor the one behind him, who had held her head in the bottom of a
-boat, and Juztin the fourth, who had not known her, and did it
+Taylor the one behind him, who had taken her shoulders on a shore
+in the dark, and Juztin the fourth, who had not known her, and did it
 because it was a thing to do with his hands on a morning when his
 brother was in the next box.
 
@@ -253,6 +256,8 @@ her voice in his mouth the way he had had Pete's on the thirteenth,
 word for word, and I understood, coming up the last of the grass,
 that he does that. That he has everyone's.
 
+<!-- ECHO: Ep 16 07:66-67, Simone in the cell: "I'm new at this." -->
+
 "She said so," I said.
 
 "She would."
@@ -306,13 +311,7 @@ not count will be gone, and the ones who do will be asked."
 
 "You will know when you are asked."
 
-I am going to stop there, because that is where he stopped, and
-because you know that I was asked, and by whom, and that I said yes
-before he had finished the question, and that what you are holding
-is the answer. I am not going to say more than that on this page. It
-is not mine to say more.
-
-(Flag: nothing. You are the flag.)
+<!-- ECHO: Ep 13 24:110-112, Hark in his door: "You count. Your father counted. It is a good habit and it will not help you with me." -->
 
 ---
 

@@ -27,42 +27,32 @@ I had one thing left to do as president that week, and it was to
 open a door.
 
 Shin Fisher had shut it on Tuesday on my word: the Bunker under the
-Captive Mind, with eleven boys in it under sixteen, the twins' lamps,
-a week of food, and the door closed on them while their president's
-house came down a mile across the water, and their president did not
-once, in three days, think about eleven boys under a floor in Flat
-Rock. Shin had. Shin had told me at a table on Wednesday, as a host
-reports a house, and I had nodded.
+Captive Mind, eleven boys under sixteen with the twins' lamps and a
+week of food, and the door closed on them while their president's
+house came down across the water, and their president did not once in
+three days think about them. Shin had. He told me at a table on
+Wednesday, as a host reports a house, and I nodded.
 
 <!-- ECHO: Ep 18 — the Bunker opened Dec 17 on Clay's word, eleven under-sixteens below with lamps and a week of food (17:50-53); the Week 3 lane's prose governs it. -->
 
 <!-- CANON? The Captive Mind's Bunker (R1 §27, 17-B) is opened by the Machine on the evening of Dec 20; no file gives when the eleven come up. The smallest choice that brings Clay and the gang to Flat Rock for the Fairway. -->
 
-So at seven on Friday night the Fon Brun went into Flat Rock with
-Sophie in the cabin door and Pete and Rachel in the stern and
-Kennedy and Matt behind us in the grey runabout, through a town that
-had hung its lanterns too, and tied at the Captive Mind's slip, and
-I went down into the stone with the reps behind me, Evan and Shin
-and the twins with their wrench, past the door at the end that opens
-for me and that I did not look at, to a smaller door that does not,
-and Shin opened it.
+So at seven on Friday night the Fon Brun went into Flat Rock, Sophie
+in the cabin door, Pete and Rachel in the stern, Kennedy and Matt
+behind us in the grey runabout, and I went down into the stone with
+Evan and Shin behind me, past the door at the end that opens for me
+and that I did not look at, to a smaller door that does not, and Shin
+opened it.
 
-I am not going to give you eleven boys coming up out of a floor. You
-have seen a jump. Eleven faces in lamp light turned up a stair at
-once, the way seven turn on a rock, and the smell coming up past them
-of three days of boys and lamp oil and stone.
+Eleven faces in lamp light turned up a stair at once, the way seven
+turn on a rock. I did not make a speech. The voice that arrives early
+did not arrive. I stood at the top of the stair with my hands at my
+sides and said, "It's done. Go home. Your people are on the dock," and
+that was the whole of it.
 
-I did not make a speech. I want that known. The voice that arrives
-early did not arrive, and I stood at the top of a stair in the stone
-with my hands at my sides and eleven boys looking up at me, and I
-said, "It's done. Go home. Your people are on the dock," and that
-was the whole of it, and Evan looked at me, and I knew what he was
-not saying, and he was right not to say it.
-
-They went up, past Tinanthony Pinker at the top of the stair with
-his coat open, into a Flat Rock lit for a party, and I came up last
-and stood on the slip in the cold and did not want to get back in
-the boat.
+They went up past Tinanthony Pinker at the top of the stair into a
+Flat Rock lit for a party, and I came up last and stood on the slip in
+the cold and did not want to get back in the boat.
 
 ---
 
@@ -286,7 +276,7 @@ sat on the edge of her bed in my coat with my father's boots on her
 warm stone floor and looked at a wall of chalk I could have read in
 ten minutes and had kept the not-knowing of for two weeks, and I did
 not read it, and it was the last night I did not. She put music on.
-She sleeps with music on; I had that from the fifth and had not
+She sleeps with music on; I had not known that, and I have not
 understood it. Low. Something old, with a woman's voice in it and a
 piano, that I did not know and have not looked for. She took my coat
 off me the way Rachel had on the eleventh, one sleeve and then the

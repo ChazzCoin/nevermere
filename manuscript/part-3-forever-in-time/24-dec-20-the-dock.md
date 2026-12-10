@@ -56,15 +56,18 @@ Board. We're doing the Park Walk theme*, and that on the fourth she
 said *Park Walk is due tomorrow and we have nothing* with her boat
 key in her teeth, and kissed me, and went, and that I nodded both
 times the way I nodded at everything she said that was not about me.
+
+<!-- ECHO: Ep 2 05:117 (the mug over the rail, "Project meeting. Junior Board. We're doing the Park Walk theme"); Ep 4 13:83 ("Park Walk is due tomorrow and we have nothing"). -->
+
 I did not know what the theme was. I do not know now. It is going up
 on every dock in the Park and I am going to walk under it tomorrow
 with a girl beside me and I am not going to look up.
 
-You went to that meeting, Lamar. The morning after the first of the
-dead went into the canal off the school dock, with a man dead on the
-water that you knew about and I did not, you went to a table at seven
-in the morning and planned a fucking party, and came home and told me
-about it over coffee, and I nodded.
+You went to that meeting, Lamar. The morning after McWaters, with a
+man dead across the water that both of us knew about and neither of us
+said, you went to a table at seven in the morning and planned a
+fucking party, and came home and told me about it over coffee, and I
+nodded.
 
 I have the page. I have read it. *I told you Friday*, you said. You
 had.
@@ -164,14 +167,13 @@ heard him say it about anything that was not a plan to go into a
 house, and I am recording that I heard the old Pete in it for the
 length of two words and then did not.
 
-Kennedy did not say anything. Her hand came up toward her hair and
-I watched it and it did not stop halfway this time; it got there,
-and took a piece, and put it in her mouth, and she sat on the end of
-my dock with her boots over the water chewing her hair the way she
-does when she is somewhere else, looking at Panorama Cove, and I have put
-that beside the hand stopping halfway and I am telling you that I
-do not know which of the two is worse and that I was glad of it
-anyway.
+Kennedy did not say anything. Her hand came up toward her hair and I
+watched it and it did not stop halfway this time; it got there, and
+took a piece, and put it in her mouth, and she sat on the end of my
+dock with her boots over the water chewing her hair the way she does
+when she is somewhere else, looking at Panorama Cove, and I have put
+that beside the hand stopping halfway and I am telling you that I do
+not know which of the two is worse and that I was glad of it anyway.
 
 Page said, "We'll walk the bank." Which is a Pinker's yes.
 
@@ -186,7 +188,7 @@ Then Matt.
 He had gone across the water at two in his grey runabout, alone,
 and said where to nobody but Kennedy, and Kennedy had told me with
 her hair in her mouth: "The hospital. He hasn't been since the
-eleventh. Neither have you." She did not say it to hurt. Kennedy
+eleventh. You've been once." She did not say it to hurt. Kennedy
 does not say things to hurt. She says them because they are the
 case, and it was the case, and I sat with it on my own dock for two
 and a half hours while the lanterns went up on the far bank, and I
