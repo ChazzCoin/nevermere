@@ -22,7 +22,7 @@ I had decided, that morning, before the toast, to leave you.
 
 Not for a day. Not the way I left on the Mondays. I had decided to take my boat down the Limerock before you came downstairs, with the bag I had kept packed in the Suite since October, and go, and let you find the porch empty and the plate cold. I had the hour chosen. I had the route. I had what I would say to the people who would ask, and in what order they would ask it, and how many days it would take each of them to stop. I had a plan for the plan going wrong. I always have one. It is the only thing about me that was ever entirely mine.
 
-<!-- CANON? A packed bag kept in the Artare Suite from October 2002 (Lamar's contingency, Book 2 only). Book 1 shows the Suite's wardrobe empty on Dec 9, "She had never kept anything there" (p2/08:80-86): the bag is gone by then, taken when she left in the small hours of Dec 8. -->
+<!-- CANON? A packed bag kept in the Artare Suite from October 2002 (Lamar's contingency, Book 2 only). Book 1 shows the Suite's wardrobe empty on Dec 9, "She had never kept anything there" (p2/08:80-86): the bag is gone by then: Ch 4's rehearsal of leaving takes it out on the night of Dec 4 and it never comes back to the wardrobe (ruling 42). -->
 
 And then I heard you on the stairs, and you came out with the plate, and you sat down the way you sit down, like a man who has decided the step is his and is being generous with the rest of the porch, and I put my head against your neck and could not do it.
 

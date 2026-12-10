@@ -8,10 +8,9 @@
 
 Joel.
 
-I said I would keep the passage and I am keeping it. The night I will
-give you in one paragraph, because it was one paragraph, and because
-the eighteenth is the day in this notebook with the least in it and
-the most under it, and I want the shape of that on the page.
+I am keeping the passage. The night was one paragraph, and the
+eighteenth is the day in this notebook with the least in it and the
+most under it.
 
 ---
 
@@ -25,7 +24,7 @@ said one word to me, which was "Hill," and I understood that the
 Valley Hill rep had been reached and had answered, and that there
 would be boats.
 
-I did not sleep. Four nights. I have stopped telling you.
+I did not sleep. Four nights.
 
 I sat with my back on stone and the ring in my fist on its chain and
 Pete beside me not sleeping either, and at some point in the middle
@@ -47,7 +46,7 @@ between it and the sky.
 
 Two boats. Farm boats, the kind the Hill runs, wide and slow and
 ugly, with a square bow for loading, idling off the stones with their
-lights off. And at the tillers, Joel, two girls.
+lights off. And at the tillers, two girls.
 
 I had been expecting Ben Lee. I had been expecting men. I had been
 expecting, I think, whatever the Hill's version of a Pinker was, and
@@ -73,9 +72,7 @@ up the way Rachel adds up a room, and not say the sum.
 
 ---
 
-I want to give you the Hill, because you have had the Park and Flat
-Rock and the Walk and the Points from me, and the Hill is the one I
-had not looked at.
+The Hill is the one of the seven I had not looked at.
 
 It is the biggest of the seven and the emptiest. It rolls. That is
 the word for it; the land goes up and down in long slow swells like
@@ -126,14 +123,11 @@ come, and there was never anything there, and he turned again, and
 I thought: *that is a man who has been walked somewhere before, and
 is checking whether this is the same.*
 
-And I will tell you the thing about the air, because I promised I
-would give you what I felt and I have been giving you less of it this
-week than I owe. It was air. I walked an hour through a strange wood
-with twelve people I would have died for and the air was air, cold
-and still and smelling of leaves, and it did not do the thing, and I
-had not known until it did not that I had been counting on it to.
-That is all. I have no theory. She was in my house and I was in a
-wood and the wood was a wood.
+And the air. I walked an hour through a strange wood with twelve
+people I would have died for and the air was air, cold and still and
+smelling of leaves, and it did not do the thing, and I had not known
+until it did not that I had been counting on it to. I have no theory.
+She was in my house and I was in a wood and the wood was a wood.
 
 ---
 
@@ -173,7 +167,7 @@ Wax. Beeswax, the kind my mother used on the dining-room table twice
 a year on her knees with a cloth. Polish, the lemon kind. Woodsmoke,
 *fresh*, this morning's. Bread. And under all of it the thing a house
 smells of when it has been lived in and cared for without a gap,
-which is not a smell exactly, Joel, it is the absence of the smell of
+which is not a smell exactly, it is the absence of the smell of
 dust, and I stood on the porch of a house that had been dead from the
 outside for fifty years and smelled a house my mother would have let
 me into without wiping my feet.
@@ -205,10 +199,8 @@ glasses out of her coat and put them on and looked down the hall at
 the lamps the way you look down your own hall at your own lamps, and
 went past me, and went into the second room, and sat down at the end
 of the long table in the chair that was pulled out furthest, and
-folded her hands on the wood.
-
-(Flag: *she knew the house.* The column. I am not going to count what
-is in it any more. I am just going to keep putting things in.)
+folded her hands on the wood. She knew the house. Into the column; I
+am not going to count what is in it any more.
 
 ---
 
@@ -235,7 +227,7 @@ the door behind the last of us, and the lock went over by itself, the
 way locks do in houses that are kept, and I stood in a dead house that
 was ready for us and listened to it be quiet.
 
-Goodnight, Joel. I am going to count them in the morning.
+I counted them in the morning.
 
 ---
 

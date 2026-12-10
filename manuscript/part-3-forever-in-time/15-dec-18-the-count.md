@@ -4,12 +4,9 @@
 
 ---
 
-Joel.
-
 The count. I made it in my head on the seventeenth standing in my own
-front hall and I made it again on the eighteenth standing in a
-stranger's, and I am going to give you both, because the difference
-between them is the day.
+front hall and again on the eighteenth standing in a stranger's, and
+the difference between them is the day.
 
 ---
 
@@ -45,9 +42,6 @@ itemised bill.
 
 Mr. Bruce left at nine.
 
-I want that on the page without comment, and then I am going to
-comment, because I have never managed the first without the second.
-
 He came to me in the hall with his assembly face back on and said the
 Board had to be told. That Mr. Fisher was dead in a house in the Park
 and the Board did not know it, and that it would not hear it from
@@ -78,20 +72,13 @@ said in two days in my company.
 "Your father'd have done the same."
 
 I did not ask him what he meant. You ask once, and I had not asked
-him anything.
-
-(Flag: *Your father'd have done the same.* Same as what. Opening the
-wall. Leaving the house. Saying *the Hill*. Standing there. I do not
-know. I am boxing nothing. I have stopped boxing.)
+him anything. *Your father'd have done the same.* Same as what.
+Opening the wall. Leaving the house. Saying *the Hill*. Standing
+there. I do not know. I have stopped boxing.
 
 ---
 
 Pete.
-
-I am going to tell you what Pete did on the eighteenth of December in
-a house on the Hill, and I am going to do it the way I did the woman
-in the white room, in order, without reading it, because I have read
-it enough.
 
 He walked the house. All three floors, every room, the cellar, the
 attic, and the porch, before he ate. He opened every shutter from
@@ -108,15 +95,14 @@ He did not say her name. Not once on the eighteenth. He had said *she'll
 be sleepwalking* to the dark at some hour I do not know, and after
 that he said *corner*, and *door*, and *who's that*, and *Clay*, and
 *eat something*, and he did not say Rachel, and I did not say it to
-him, and I am going to tell you why, because it is not kindness.
+him, and the why is not kindness.
 
-I have told you Pete is always jovial. I wrote it on the first of
-December about a boy on a dock with a stick in the fire, and it was
-the truest thing I knew about him. Pete Mart, Captain of Laurel Park,
-the guy other guys want to be near. On the eighteenth of December I
-watched that boy sit in a chair facing a door with a thing across his
-knees for nine hours and I did not see him smile once and I did not
-see him *not* smile either, Joel. The face was not sad. It was *gone*.
+On the first of December I wrote about a boy on a dock with a stick
+in the fire, and it was the truest thing I knew about him. On the
+eighteenth of December I watched that boy sit in a chair facing a
+door with a thing across his knees for nine hours and I did not see
+him smile once and I did not see him *not* smile either. The face was
+not sad. It was *gone*.
 It was the face of a man who had put a thing down somewhere ten days
 ago and come back for it and found the place empty, and who was not
 going to pick it up again until he had the thing.
@@ -146,8 +132,7 @@ about Billy is that he does not hide what he has come for.
 I told him. The landing. Four of them. The hoods. The way she had
 gone down and the way she had gone down *fighting*, which I gave him
 because I knew he would want it and because it was true. I did not
-give him the boot on her hand. I have given it to you. He does not
-need it.
+give him the boot on her hand. He does not need it.
 
 He stood in the hall and took it. He did not sit down. Billy is not
 Kennedy; he does not have a thing he does with his hands, and so his
@@ -191,47 +176,44 @@ not told me they could read.
 
 ---
 
-Here is the thing I came to this scene for, and I have been walking
-toward it, and I am tired of walking toward things.
-
 My house. The bank. The balcony.
 
 They came up the Snyder bank through the pines where nobody comes,
 and they went up the balcony rail into my room, and I wrote on
-Tuesday that somebody had told them you could and that I was not
-going to say the name I was not thinking, and I have had a night in
-the dark and a morning in a stranger's hall and I am going to say it.
+Tuesday that I was not going to say the name I was not thinking. I
+have had a night in the dark and a morning in a stranger's hall, and
+here it is.
 
-You knew the bank, Lamar.
+Lamar knew the bank.
 
-You knew every way into my house. You came up it from the water a
-hundred times. You stood on the balcony with me.
-You looked at the rail. You slept under that roof more nights than I
-am going to count, with your name on a door my mother painted, and
-you knew where every board in it gave.
+She knew every way into my house. She came up it from the water a
+hundred times. She stood on the balcony with me. She looked at the
+rail. She slept under that roof more nights than I am going to count,
+with her name on a door my mother painted, and she knew where every
+board in it gave.
 
-I am not saying you told them the boards. I do not know what else you
-told them. I have a notebook full of not knowing what you told them. I
-am saying that the men who came into my house on Tuesday knew it the
-way only one person outside my family has ever known it, and I am
-saying that they went straight to the door with your name on it, and
-that the girl they came for was *behind* that door, and that you were
-the one who had told them she was here, and that you were in the
-ground, and that I stood in a hall on Wednesday morning and wanted to
-drag you out of it and make you tell me which of those nights you were
-counting the boards.
+I am not saying she told them the boards. I do not know what else she
+told them. I have a notebook full of not knowing what she told them.
+I am saying that the men who came into my house on Tuesday knew it
+the way only one person outside my family has ever known it, and I am
+saying that they went straight to the door with her name on it, and
+that the girl they came for was *behind* that door, and that Lamar
+was the one who had told them the girl was here, and that she was in
+the ground, and that I stood in a hall on Wednesday morning and wanted
+to drag her out of it and make her tell me which of those nights she
+was counting the boards.
 
-You slept in my house. You fucking *slept* in it.
+She slept in my house. She fucking *slept* in it.
 
-That is the cuss, and it is for you, and I am not sorry for it, and I
+That is the cuss, and it is for her, and I am not sorry for it, and I
 am done.
 
 ---
 
 I made them say the names.
 
-Not a speech. I had given one and I was done with those; I have told
-you. Noon in the long room with the bread gone and the fires up and
+Not a speech. I had given one and I was done with those. Noon in the
+long room with the bread gone and the fires up and
 Dash's boat not yet in. Everyone who was in the house was in the
 room, which was ten, and Billy, and Neko, and the two Hill girls
 in the door, because it was their house in the sense that mattered
@@ -256,8 +238,7 @@ the same coat for a week, and I had not once seen them speak, and the
 one said the other's name in a stranger's house like a man paying a
 debt.
 
-Then the three. I had thought about the order and I am going to tell
-you what I decided and not why.
+Then the three. I had thought about the order.
 
 "Page Pinker."
 
@@ -291,8 +272,7 @@ going to name it. I have had a year and I still have not.
 "That's all of them," I said. "Eat. Sleep if you can. The reps come
 at dark."
 
-Goodnight, Joel. I have said them. I am not saying them again until
-it is done.
+I have said them. I am not saying them again until it is done.
 
 ---
 

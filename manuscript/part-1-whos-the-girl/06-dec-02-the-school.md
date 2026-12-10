@@ -20,7 +20,7 @@ The Board does not change the furniture for one death. Either they thought the s
 
 ---
 
-Inside, the noise. Eight hundred kids who had all heard it the night before, each from somebody else's dock. The word *Pinkerton* went down the hall like a dropped tray. The Pinkers are the Board's own enforcers, a family of them; Pinkerton Law is the outside force the Board sends for when the town cannot manage a thing. I heard it nine times before the stairs.
+Inside, the noise. Eight hundred kids who had all heard it the night before, each from somebody else's dock. The word *Pinkerton* went down the hall like a dropped tray. The Pinkers are the Board's own enforcers, a family of them. I heard it nine times before the stairs.
 
 Nobody said *who*. They said *did you hear*. They said *my dad says*. The question nobody in Nevermere asks out loud is the only one, and we have been trained out of it so well we do not notice.
 

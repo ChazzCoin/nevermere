@@ -4,8 +4,6 @@
 
 ---
 
-Joel.
-
 The Machine met on the eighteenth of December in a house on the Hill
 that nobody keeps, and I am going to give you the meeting without the
 plan, because the plan is tomorrow's and you will have it when it did
@@ -19,9 +17,8 @@ They came by the creek, in the dark, by the farm boats, and Illene
 went down to the railroad ties with a lantern and brought them up the
 hour through the wood in parties, and I stood on the porch and
 watched the lanterns come up out of the trees one after another the
-way you watch boats come into a cove, and counted them, and I am
-going to give you the count the way I gave you the house on Tuesday,
-by the door they came in at.
+way you watch boats come into a cove, and counted them by the door
+they came in at.
 
 Dash first, at three, before dark, with everyone who would come, which
 was nineteen boys from the Park in six boats, and I knew every one of
@@ -72,15 +69,15 @@ frightened and did not talk, because he was not alone.
 
 Oasii.
 
-I had sent for him at noon. I have not told you that; I am telling
-you now. Evan had gone across the lake to the Brook in the one
-boat I would trust him with and had brought the man back the length
-of the water in the dark with his hands tied and two Machine boys on
-him, and up the creek, and up the wood, and I stood on the porch and
-watched a man I had sat across a chair from on Sunday come up out of
-the trees of the Hill behind a lantern with his hands in front of him
-and his good coat buttoned and his face turned up to the house the
-way you turn your face up to a thing you have heard about.
+I had sent for him at noon. Evan had gone across the lake to the Brook
+in the one boat I would trust him with and had brought the man back
+the length of the water in the dark with his hands tied and two
+Machine boys on him, and up the creek, and up the wood, and I stood on
+the porch and watched a man I had sat across a chair from on Sunday
+come up out of the trees of the Hill behind a lantern with his hands
+in front of him and his good coat buttoned and his face turned up to
+the house the way you turn your face up to a thing you have heard
+about.
 
 "Mr. Brun," he said, at the foot of the steps.
 
@@ -91,21 +88,18 @@ way you turn your face up to a thing you have heard about.
 I did not answer that. He had not asked it to be answered. He looked
 at the house a moment longer, at the lit shutters, and I watched his
 face do nothing, carefully, the way a man's face does nothing when he
-is making sure it does nothing, and then Evan took him in.
-
-(Flag: *he knew what the house was.* Or he knew what a house like it
-is. Or he was a man looking at a lit house in the dark and I am
-reading him because I read everyone. I am boxing nothing. I am putting
-it beside Eve at the end of the table, and I am noticing that the two
-of them did not look at each other once all night, and I am noticing
-that I noticed.)
+is making sure it does nothing, and then Evan took him in. He knew
+what the house was. Or he knew what a house like it is. Or he was a
+man looking at a lit house in the dark and I was reading him because
+I read everyone. I put it beside Eve at the end of the table, and I
+noticed that the two of them did not look at each other once all
+night, and I noticed that I noticed.
 
 ---
 
 The long room.
 
-I want you to have it the way I had it, which was from the door,
-before I went in, for the length of a breath.
+From the door, before I went in, for the length of a breath.
 
 Twenty chairs and more people than that. The reps at the table, five,
 in the chairs that would have been theirs at the Captive Mind if the
@@ -139,10 +133,10 @@ I went in. I sat down at the head. The room did the thing a room does.
 
 I did not make a speech.
 
-I want that plain, because I had made one on Tuesday and you know how
-it went, and because I had sat on a porch two hours before with a
-sophomore who had taught me what I think I am going to spend the rest
-of my life learning, which is when the saying of a thing is the harm.
+I had made one on Tuesday, and I had sat on a porch two hours before
+with a sophomore who had taught me what I think I am going to spend
+the rest of my life learning, which is when the saying of a thing is
+the harm.
 
 I said: "You know what happened at my house."
 
@@ -156,8 +150,7 @@ And I asked.
 
 "The Walk."
 
-Evan said, "The Walk," and his voice did not shake, and I am recording
-that.
+Evan said, "The Walk," and his voice did not shake.
 
 "Bridgewater."
 
@@ -192,11 +185,10 @@ And the room did not move, which from that room was the oath.
 
 ---
 
-I am going to give you Oasii, because the thing we needed we got from
-him, and because I want you to have how he gave it.
+The thing we needed we got from Oasii, and how he gave it matters.
 
-The twins had the paper out and Kongo had drawn my house on it. I
-want to stop on that, because on Tuesday I had stood on my dock and
+The twins had the paper out and Kongo had drawn my house on it. On
+Tuesday I had stood on my dock and
 understood that somebody had drawn my house on a piece of paper and
 that the boats were the drawing, and on Wednesday I sat at a table
 and watched a farm boy from the Hill draw it again, the dock and the
@@ -244,13 +236,11 @@ he did not ask where he was, or where the Brook was, or where the
 girl was being kept beyond what he had told us, or what we would do
 with him, and I have put that beside the hands up at the door at the
 bottom of the mountain, and I have put the two of them beside *I am
-the one who sits nearest*, and I have not opened any of it.
-
-(Flag: *He has wanted to see her for a very long time.* Not Bishop's
-face. I do not have Bishop's face. Nobody in that room had Bishop's
-face, and the one man who might have was tied to a chair telling us
-where our girls were, and I have stopped being surprised at the
-shape of this water.)
+the one who sits nearest*, and I have not opened any of it. *He has
+wanted to see her for a very long time.* Not Bishop's face. I do not
+have Bishop's face. Nobody in that room had Bishop's face, and the
+one man who might have was tied to a chair telling us where our girls
+were, and I have stopped being surprised at the shape of this water.
 
 ---
 
@@ -265,11 +255,11 @@ Kennedy did not come to the table. She stayed on the stairs with Matt
 below her, and when Kongo's pencil went to the second way she watched
 it go, and that is all I am going to say about where the pencil went.
 
-I will tell you one more thing about the room, and then the hour.
+One more thing about the room, and then the hour.
 
 I had held the chair at the end of the table at the Captive Mind for
-a year and a half. I have told you what it is for; it is for nobody
-saying anything when you are late. On the eighteenth of December I
+a year and a half. It is for nobody saying anything when you are
+late. On the eighteenth of December I
 sat at the head of a stranger's table in a house nobody keeps with
 nineteen boys who had come on a school night and five reps who had
 crossed a lake and three Pinkers and a man tied to a chair and a
@@ -304,7 +294,7 @@ I lay down on a made bed in a dead house on the Hill with the ring in
 my fist and I did not sleep, which is five, and I am not counting any
 more, and tomorrow I went home.
 
-Goodnight, brother. Four.
+Goodnight. Four.
 
 ---
 

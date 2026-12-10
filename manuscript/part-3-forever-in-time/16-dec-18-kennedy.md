@@ -4,11 +4,7 @@
 
 ---
 
-Joel.
-
-Dusk on the Hill. I have one scene to give you between the count and
-the meeting and it is the one I would least like to get wrong, so I
-am going to go slowly and say less.
+Dusk on the Hill.
 
 ---
 
@@ -19,8 +15,8 @@ again a long way off, and at four in the afternoon in December on the
 Hill the sun goes down into that far swell like a coin into a slot
 and the whole field goes the colour of the inside of a peach and then
 grey, and it is the first sunset I had watched since the beach on the
-ninth, and I am recording that I watched it and that I did not think
-about the beach, and that I am thinking about it now.
+ninth, and I watched it and did not think about the beach, and I am
+thinking about it now.
 
 Kennedy was on the steps.
 
@@ -44,9 +40,7 @@ whatever she has eaten most recently and of Matt's jacket.
 
 ---
 
-I am going to give you what she said in order, and not much of what
-I said, because I did not say much, and because the thing I did on
-that porch was not talk.
+I did not say much. The thing I did on that porch was not talk.
 
 "He taught me to fish."
 
@@ -73,8 +67,7 @@ wanted to know."
 She said that the way she had said *okay* at my kitchen window.
 Flat, to the glass.
 
-I want you to have what that is, because you have had it for seventeen
-days without being told. Kennedy worries about getting home. Since the
+Kennedy worries about getting home. Since the
 first of December, on every dock and in every boat and in the back of
 every room this notebook has been in, Kennedy Votolato has looked at
 her watch and said some form of *I have to get back before they
@@ -103,8 +96,8 @@ She almost did something with her face, and did not.
 
 The hair.
 
-I am putting this in on its own because I said on Tuesday that she
-never put it back, and I want you to see how close it came.
+I said on Tuesday that she never put it back. This is how close it
+came.
 
 The sun went. The field went grey and the far swell went black
 against a sky that was still a little light, and Kennedy was looking
@@ -123,8 +116,8 @@ way you look at a thing a stranger is doing, and put the piece of
 hair back down against her cheek, and put the hand back on the metal.
 
 She did not look at me. I do not think she knew I had seen it. I am
-not sure she knew she had done it. I am recording it because it was
-the whole of her, Joel, in one inch: the girl who daydreams, and the
+not sure she knew she had done it. It was the whole of her, Joel, in
+one inch: the girl who daydreams, and the
 girl who is not going to be allowed to any more, and the second one
 taking the first one's hand away from her face, gently, the way you
 would with a child.
@@ -145,7 +138,7 @@ going to be a way they're not watching, and that's mine."
 
 "I'm not asking." She turned round on the step then and looked at me,
 and I had not had her eyes on me since the window, and they were her
-eyes, Joel, they were the same eyes, and that was the worst of it.
+eyes, they were the same eyes, and that was the worst of it.
 "I'm telling you where I'll be so you don't go looking for me where
 I'm not. And I'm asking you one thing, and it's the only thing I'm
 going to ask you, this whole time, ever, so you'll know it's the one."
@@ -159,14 +152,11 @@ was not going to start with that.
 
 ---
 
-I am going to tell you what I did, because this is the page it belongs
-on and I have put off worse.
-
 I did not talk her out of it. I did not try. I am seventeen and I had
 a sophomore in front of me on a porch telling me she was going to go
 into my house tomorrow by a way nobody was watching to find her
-father, and I had every word for why she should not, I have all the
-words, you know I do, and I sat on the step above her with my hands
+father, and I had every word for why she should not, and I sat on
+the step above her with my hands
 between my knees and did not say one of them.
 
 I said: "All right."
@@ -174,8 +164,6 @@ I said: "All right."
 And she said, "Not like that," and I said, "No. Not like that. All
 right," and she heard the difference, and nodded, once, and turned
 back to the field.
-
-Here is why, and then I will stop.
 
 Because I had given a speech in my mother's front room on Tuesday with
 every word in the right place, and the girl I gave it for was in a hood
@@ -190,12 +178,10 @@ me.
 
 So I let her have it. I am not proud of it and I am not ashamed of it.
 It is the only entirely honest thing I did on the eighteenth of
-December, and I did it by shutting up.
-
-(Flag: *don't put yourself between us.* I have not put it in the
-column. It is not that kind of sentence. It is a sentence I have kept
-in a different place, with *Hear him*, and *Then she did her job*, and
-I take it out sometimes.)
+December, and I did it by shutting up. *Don't put yourself between
+us.* It is not in the column. It is not that kind of sentence. I keep
+it in a different place, with *Hear him*, and *Then she did her job*,
+and I take it out sometimes.
 
 ---
 
@@ -207,8 +193,8 @@ Matt Smith shut his eyes.
 
 I went in. The reps were due at dark, and it was dark.
 
-Goodnight, Joel. She did not put it back. I watched for it the rest
-of the night and she did not.
+She did not put it back. I watched for it the rest of the night and
+she did not.
 
 ---
 
