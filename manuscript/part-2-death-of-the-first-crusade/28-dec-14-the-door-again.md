@@ -4,27 +4,23 @@
 
 ---
 
-Joel.
-
-The last hour of the second week. I am going to give it to you the
-way I gave you the first time down, in the fewest lines, and then I am
-going to close something, and you are going to see me do it.
+The last hour of the second week, in the fewest lines, and then I am
+going to close something.
 
 ---
 
-Rachel would not stay in the boat. I want that on the page. I tied the
-Fon Brun at the Captive Mind's slip under the house at two in the
-morning with a Pinker launch behind us and said, "Wait here," and
-Rachel Snyder got out of my boat in her mother's black dress and her
-father's canvas coat and said, "No," and went up the boathouse steps
-ahead of me, and the house did not take a hallway from her, and I am
-recording that, because it takes one from me every time.
+Rachel would not stay in the boat. I tied the Fon Brun at the Captive
+Mind's slip under the house at two in the morning with a Pinker launch
+behind us and said, "Wait here," and Rachel Snyder got out of my boat
+in her mother's black dress and her father's canvas coat and said,
+"No," and went up the boathouse steps ahead of me, and the house did
+not take a hallway from her, though it takes one from me every time.
 
-No girl had ever come down the basement stairs during the table. I
-told you that on Wednesday. On Saturday night two had, in one week,
-and the second one went down them in a ball gown, and the boys along
-the wall, who were not along the wall, who were in the bunk rooms
-because I had said so, did not see it, and I am sorry they did not.
+No girl had ever come down the basement stairs during the table. On
+Saturday night two had, in one week, and the second one went down
+them in a ball gown, and the boys along the wall, who were not along
+the wall, who were in the bunk rooms because I had said so, did not
+see it, and I am sorry they did not.
 
 Evan at the far end of the Basement Table with a lantern lit. Shin.
 Two of the freshmen, the one who had knocked on it on the second and
@@ -35,19 +31,18 @@ down since nine."
 
 ---
 
-The walk. Three sentences, the third time.
+The walk, the third time.
 
 Cut block, rougher block, the mountain. Cold, then warm at the same
 place, and I did not mark it, because I had stopped marking it, and
 because Rachel's heels on the stone behind me were the only sound and
 I was listening to them. Six of us, with lanterns, one in a dress.
 
-And the smell, which I am giving you a fourth time because it had
-changed a third. Iron, as always. Oil under it, as on Wednesday. And
-over both of them, new, sharp, the smell a wire gives off when it has
-been made to carry more than it should, which I knew from the Tech
-Room and from a boat battery I had once shorted on my own dock and
-had not told my father about.
+And the smell, which had changed a third time. Iron, as always. Oil
+under it, as on Wednesday. And over both of them, new, sharp, the
+smell a wire gives off when it has been made to carry more than it
+should, which I knew from the Tech Room and from a boat battery I had
+once shorted on my own dock and had not told my father about.
 
 I let it through my nose once, walking, and I knew before the corridor
 turned what the twins had done, and I did not want to know it.
@@ -55,8 +50,6 @@ turned what the twins had done, and I did not want to know it.
 ---
 
 It was open.
-
-I am going to give you the differences, the way I gave you the Club.
 
 Not the sound. There had been no sound that came back, Evan said; the
 twins had been at it an hour with the thing they had brought down and
@@ -89,23 +82,18 @@ tunnels since we were twelve. *Finally.*"
 I stood a yard from it with my hands in my pockets, where I had stood
 on Wednesday, and nothing moved on my chest.
 
-That is the thing I am going to give you from the threshold, and then
-I am going in, because this time I went in.
-
 The ring did not move. On Wednesday a sound had come up through the
 floor into it and it had turned against me once like a compass needle
 with a knife near. On Saturday night the door stood open on a boat
 battery and the ring lay on my chest under a dead girl's letter and
 did nothing, warm, the way it had been warm all week, and I
-understood something standing there that I am going to put down
-plainly: that a door can be opened two ways, and that only one of
-them is the door opening, and that the other is the door being made
-to, and that the door knew the difference, and so did I, and so, I
-think, did the thing on my chest.
+understood something standing there: that a door can be opened two
+ways, and that only one of them is the door opening, and that the
+other is the door being made to, and that the door knew the
+difference, and so did I, and so, I think, did the thing on my chest.
 
-(Flag: *it did not move.* Under *Alignment*, which I said I would not
-put anything under. I have put one thing under it. I am stopping
-there.)
+*It did not move.* One thing under *Alignment*, which I had said would
+stay by itself. One, and I stopped there.
 
 ---
 
@@ -117,11 +105,10 @@ let the Machine go into the thing they had opened, which I have
 thought about since, and which I think is the whole of what the Abyss
 is.
 
-The room. I gave it to you on Wednesday once and plainly and I am not
-going to give it to you again. The size of a church. The one thing
-filling it the way water fills a cup, dark, hand-warm, the pipes as
-thick as my body going into the floor and the walls and up into the
-dark. The vent high in the far wall with the air moving in it.
+The room, as on Wednesday. The size of a church, the one thing filling
+it the way water fills a cup, dark, hand-warm, the pipes as thick as
+my body going into the floor and the walls and up into the dark, the
+vent high in the far wall with the air moving in it.
 
 Here is what was different. We were inside.
 
@@ -134,15 +121,14 @@ and took her shoes off, and carried them, and went on in her
 stockings on the warm metal floor of a room under a mountain in her
 mother's dress.
 
-I am recording that. I do not know what kind of thing it is. I am
-putting it where I put *Rachel's hand on my wrist*.
+I do not know what kind of thing that is. It goes where *Rachel's
+hand on my wrist* went.
 
-We walked round it. I am not going to tell you how long. The thing
-had sides and we walked along them with our hands not touching it,
-the way you walk along a sleeping animal, and it did not do anything,
-and we came round to where the pipes went into the far wall under the
-vent, and past the pipes, past where the lanterns reached, there was
-dark.
+We walked round it. The thing had sides and we walked along them with
+our hands not touching it, the way you walk along a sleeping animal,
+and it did not do anything, and we came round to where the pipes went
+into the far wall under the vent, and past the pipes, past where the
+lanterns reached, there was dark.
 
 Not a wall. Not a door. I want to be exact, Joel, because I know what
 you want me to have seen and I did not see it. Dark. The room went on
@@ -151,18 +137,14 @@ follow, and the air moving in the vent came from somewhere in it, and
 I stood at the edge of the light with Rachel barefoot beside me and
 Evan behind us and I did not go to see what the dark was.
 
-I am going to tell you why, and it is the last thing I am going to tell
-you about the fourteenth.
-
-Because I was not meant to. Not that night. I have told you about the
-voice that arrives early and I have told you I do not trust it, and
-on Saturday night in the dark past the machine the voice did not
-arrive, and something else did, which was the opposite of a voice: a
-*not yet*, plain, in no words, the way the door had said *not you* to a
-battery and *yes* to a boy with his hands in his pockets. I stood at
-the edge of the light and the dark said *not yet*, and I did what I had
-done at the door on Wednesday and had been ashamed of, and have
-stopped being ashamed of.
+Because I was not meant to. Not that night. The voice that arrives
+early, the one I do not trust, did not arrive on Saturday night in the
+dark past the machine, and something else did, which was the opposite
+of a voice: a *not yet*, plain, in no words, the way the door had said
+*not you* to a battery and *yes* to a boy with his hands in his
+pockets. I stood at the edge of the light and the dark said *not yet*,
+and I did what I had done at the door on Wednesday and had been
+ashamed of, and have stopped being ashamed of.
 
 I did not go in.
 
@@ -173,7 +155,7 @@ twins. The freshmen went to the bunk rooms, where Shin had their beds
 made. The air got cold at the same place and I did not mark it.
 
 Rachel put her shoes on in the boathouse, sitting on the step, one
-hand on my shoulder, the way a girl had put hers on in a boat at the
+hand on my shoulder, the way Mar had put hers on in a boat at the
 Club dock a week before, and stood up in them, and said, "Home," and
 I took her home. Not to South Cove. To mine. She did not argue.
 
@@ -203,9 +185,8 @@ not have to tell her where I had been.
 "There's a dark past it. I didn't go."
 
 She looked at me for the length of a breath, the long look, and then
-she said the thing I am going to end the week on, because it is the
-only thing anyone said to me in two weeks that I have not had to
-turn over.
+she said the only thing anyone said to me in two weeks that I have
+not had to turn over.
 
 "Good."
 
@@ -224,8 +205,8 @@ giving it a fourth. It was there. I am leaving it there.
 That is Saturday, Joel. That is the second week.
 
 I am going to close it the way I closed the first, with the count,
-and then I am going to draw the line that is not a flag and not a
-column but the other kind, the kind at the bottom of a part.
+and then I am going to draw the line that is not a column but the
+other kind, the kind at the bottom of a part.
 
 A kitchen with her in it. A boy in a bed saying *where's my*. A boy in
 another bed I did not go in to. Thirteen people in my mother's front
@@ -251,7 +232,7 @@ on my mother's couch who said *good* to a thing I did not do.
 I am not going to tell you what is on the other side. I did not know.
 You are not going to either, for one more night.
 
-Goodnight, brother.
+Goodnight.
 
 This is the end of the second part.
 

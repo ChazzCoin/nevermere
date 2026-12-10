@@ -10,27 +10,22 @@ Joel.
 
 The first morning after.
 
-I am going to give you the fourteenth quietly, because that is how it
-came, and because I have found, writing it, that I do not have the
-other voice for it anymore. The voice that arrives early did not come
-on Saturday. I waited for it the way I had waited for an engine on
-Wednesday and it did not come, and I am not sorry, and I am going to
-let the day be as quiet on the page as it was in the house.
+It came quietly. The voice that arrives early did not come on
+Saturday; I waited for it the way I had waited for an engine on
+Wednesday and it did not come, and I am not sorry.
 
 ---
 
-I had not slept. I have told you that. I sat in my father's chair
-until the window went grey and then I got up and went into the
-kitchen and put the kettle on, because somebody has to, and because
-Rachel had done it for me twice that week and I owed the house a
-kettle.
+I had not slept. I sat in my father's chair until the window went grey
+and then I got up and went into the kitchen and put the kettle on,
+because somebody has to, and because Rachel had done it for me twice
+that week and I owed the house a kettle.
 
 Sophie was already in the kitchen.
 
-I want to be exact about this, because it is the first time, and I
-have gone over it. She was at my mother's table in Rachel's coat with
-her hair back and the cord-marks on her wrists gone the color of a
-bruise, and she had the coffee on already, in my mother's pot, and
+It was the first time. She was at my mother's table in Rachel's coat
+with her hair back and the cord-marks on her wrists gone the color of
+a bruise, and she had the coffee on already, in my mother's pot, and
 two mugs out, and she did not look up when I came in. She poured. She
 pushed a mug across the table to the place where I sit, without
 looking, the way she had passed me a thing on a porch without
@@ -42,48 +37,41 @@ looking, and I sat down in front of it.
 
 "I did." She said it as a fact, not a comfort. "I always do, after."
 
-*After.* I did not ask after what. I have told you about the second
-question and her, and I was learning.
+*After.* I did not ask after what. I was learning.
 
 I put my face over the mug and let it through my nose once, the
 coffee, the chicory from the tin behind the flour, in my mother's pot,
 made by a girl I had carried across water the day before in a kitchen
-where my girl had made it for three years, and it smelled like coffee,
-Joel, that is the whole of it, it smelled like the last ordinary
-thing in the house, and I breathed it like a boy who did not know
-whether he would be allowed another one.
+where Mar had made it for three years, and it smelled like coffee,
+that is the whole of it, it smelled like the last ordinary thing in
+the house, and I breathed it like a boy who did not know whether he
+would be allowed another one.
 
-(Flag: *she had the coffee on.* I am not putting this with the other
-three flags, *wanted* and *right* and *the chair*. I am putting it
-beside *there*, because it is a thing done, and because I do not know
-whose column it goes in, and because I am tired of columns.)
+*She had the coffee on.* Not with the other three, *wanted* and
+*right* and *the chair*. Beside *there*, because it is a thing done,
+and because I did not know whose column it went in, and because I was
+tired of columns.
 
 ---
 
-I am going to give you the kitchen for a quarter of an hour, because
-it was the quietest quarter of an hour in this book and I think you
-have earned it as much as I had.
+The quietest quarter of an hour in this book.
 
 She drank her coffee. I drank mine. The lake came up grey in the
 window and three Pinker launches sat off my dock with no lights and
 Page's shape on the end piling where it lives. Neko asleep in the
 chair by the stove with his coat over him. Nobody said anything.
 
-I have told you that rooms with her in them are quieter than empty
-rooms. I had said it about a porch. I am saying it about my mother's
-kitchen now, and I am going to try once to say what I mean by it, and
-then stop. It is not that she does not make noise. It is that she
-makes the room *attentive*. You find yourself listening to the house
-with her in it. You hear the kettle tick as it cools. You hear your own breath going
-into a mug. It is as if the room has been told that
-something is going to happen in it and is waiting, and she is the one
-who told it, and she is drinking her coffee.
+Rooms with her in them are quieter than empty rooms. I said it about
+a porch, and it was true of my mother's kitchen. It is not that she
+does not make noise. It is that she makes the room *attentive*. You
+find yourself listening to the house with her in it. You hear the
+kettle tick as it cools. You hear your own breath going into a mug.
+It is as if the room has been told that something is going to happen
+in it and is waiting, and she is the one who told it, and she is
+drinking her coffee.
 
-I wrote that and read it back and it is warmer than I meant it, and
-I am going to leave it, and I am going to tell you that I noticed,
-and that noticing is all I have to offer you about it on the
-fourteenth of December. I do not understand it. I am not going to
-try to. I have a day to give you.
+That is warmer than I meant it, and I am leaving it. I do not
+understand it, and I had a day in front of me.
 
 ---
 
@@ -121,9 +109,8 @@ The second *fine* of the week that meant it.
 
 The hospital.
 
-I went. I want that on the page first, before anything else about
-the morning, because I have put *I did not go* on the page three days
-running and I am going to put the other thing there once.
+I went. That goes on the page first, before anything else about the
+morning, because *I did not go* has been on it three days running.
 
 Eight o'clock, in the dinghy, alone, with a Pinker launch behind me
 that I did not ask for and did not refuse, down the Limerock past the
@@ -143,27 +130,25 @@ does when he has lost something, and then it did not, and he said:
 
 "No." He almost laughed. It cost him. "Nobody does."
 
-I sat with him an hour. I am not going to give you the hour. I am
-going to give you that he did not ask me about his father, and I did
-not say his father's name, and that we talked about a boat he was
-going to buy in the spring with money he did not have, and that he
-stood too close to me even lying down, Joel, I do not know how, his
-hand kept finding my sleeve, and that when I got up to go he said,
-"Kennedy came," and I said, "I know," and he said, "She didn't put
-her hair in her mouth once," and I said, "I know," and he said,
-"Good," and shut his eyes.
+I sat with him an hour. He did not ask me about his father, and I did
+not say his father's name, and we talked about a boat he was going to
+buy in the spring with money he did not have, and he stood too close
+to me even lying down, I do not know how, his hand kept finding my
+sleeve, and when I got up to go he said, "Kennedy came," and I said,
+"I know," and he said, "She didn't put her hair in her mouth once,"
+and I said, "I know," and he said, "Good," and shut his eyes.
 
 Ron second.
 
 Ron was not awake. Ron was in a bed at the far end of the corridor
 with a Pinkerton outside the door, which I noted and did not
-understand, and he was grey, and breathing with the
-catch still in it, and his earphones were not on the table beside
-him, because they were in my coat, where I had put them on English
-Lane on Wednesday and where they still were, so that the table was
-empty because of me, and I stood in the door
-and did not go in, because there was nothing to go in for, and
-because I had his sentence already and did not need another.
+understand, and he was grey, and breathing with the catch still in
+it, and his earphones were not on the table beside him, because they
+were in my coat, where I had put them on English Lane on Wednesday
+and where they still were, so that the table was empty because of me,
+and I stood in the door and did not go in, because there was nothing
+to go in for, and because I had his sentence already and did not need
+another.
 
 I stood there a while.
 
@@ -176,22 +161,20 @@ Then I went home.
 
 I called the Machine from my kitchen at ten.
 
-I want to tell you why I called them to me instead of going to them,
-because it is the one decision on the fourteenth that I made like the
-President and not like a boy, and I want you to see which one it was.
+Why I called them to me instead of going to them is the one decision
+on the fourteenth that I made like the President and not like a boy.
 
-The Captive Mind is the safest building in Nevermere. I have told you
-that. It has never been walked into by anyone the Machine did not
-bring, and I had watched a Pinker walk into it on Wednesday night, and
-I had stopped believing *never*. My house had been walked into on
-Friday by a girl through a door nobody uses and then by four men in
-no coats whom I knew by face and could not have stopped, and I had
-stopped believing *safest*. There was no
-safe building. There were two girls under a blanket and a coat in my
-front room, one of whom I had been told to protect at all costs by a
-man who was five thousand years old and had been handed to me across
-a canal by the same man in a different coat, and I was not going to
-put them in a boat.
+The Captive Mind is the safest building in Nevermere. It has never
+been walked into by anyone the Machine did not bring, and I had
+watched a Pinker walk into it on Wednesday night, and I had stopped
+believing *never*. My house had been walked into on Friday by a girl
+through a door nobody uses and then by four men in no coats whom I
+knew by face and could not have stopped, and I had stopped believing
+*safest*. There was no safe building. There were two girls under a
+blanket and a coat in my front room, one of whom I had been told to
+protect at all costs by a man who was five thousand years old and had
+been handed to me across a canal by the same man in a different coat,
+and I was not going to put them in a boat.
 
 So the Machine came to me.
 
@@ -206,10 +189,9 @@ Evan said, "The twins don't come to the table."
 He did not argue. I have thought about that. Evan Stone, who had
 stayed at an open door under a mountain because somebody had to,
 heard the President of the Machine order the Abyss's engineers to a
-living room in Laurel Park and said *all right* and hung up, and I am
-recording that the Machine stopped being one kind of thing and
-started being another on that telephone call, and that I did not
-notice at the time, and that I notice now.
+living room in Laurel Park and said *all right* and hung up. The
+Machine stopped being one kind of thing and started being another on
+that telephone call, and I did not notice at the time.
 
 ---
 

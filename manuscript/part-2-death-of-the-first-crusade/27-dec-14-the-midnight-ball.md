@@ -4,17 +4,11 @@
 
 ---
 
-Joel.
-
 The Club, a week later.
 
-I gave it to you once, on the night of the Poinsettia Ball, the long
-white building on its point with the columns down the water face and
-a lantern on every third piling, and I am not going to give it to you
-again, because it was the same building and I am not the same boy and
-only one of those is worth your time.
-
-I will give you the differences.
+The same long white building on its point with the columns down the
+water face and a lantern on every third piling, and not the same boy.
+The differences.
 
 No dresses in the bows. The boats came in to the Club dock at
 half past eleven with their lights on because the Board had said
@@ -28,10 +22,8 @@ Pinkertons at the doors. Two to a door, in the long coats, where a
 week before the Pinkers had stood in theirs. The Pinkers were on the
 water. I counted five launches off the point with no lights and I
 knew which family they belonged to and I did not see one Pinker in
-the building all night.
-
-(Flag: *the Pinkers outside, the Pinkertons at the doors.* Two lines
-again. I am adding the second night to the flag and leaving it.)
+the building all night. The Pinkers outside, the Pinkertons at the
+doors: two lines again, the second night of it.
 
 And midnight. The Poinsettia Ball begins in the evening, when the
 girls can still be girls in it. The old families had called theirs
@@ -47,13 +39,13 @@ known when you are.
 
 Rachel in black.
 
-I am going to give her to you once, because she would not thank me
-for more. Her mother's dress, she said, and did not say more about
-her mother, and I did not ask. Her father's coat over it, which she did not take off at the door when the Pinkerton
-looked at it, and he did not make her. Her hair down. Her arms, for
-once, not crossed, because one of them was through mine, and I am
-recording that it was the first time Rachel Snyder had ever taken my
-arm and that she took it the way you take a line on a boat that is
+Once, because she would not thank me for more. Her mother's dress,
+she said, and did not say more about her mother, and I did not ask.
+Her father's coat over it, which she did not take off at the door
+when the Pinkerton looked at it, and he did not make her. Her hair
+down. Her arms, for once, not crossed, because one of them was
+through mine. It was the first time Rachel Snyder had ever taken my
+arm, and she took it the way you take a line on a boat that is
 moving.
 
 "Don't let go," she said on the dock.
@@ -70,10 +62,6 @@ with the long coats either side. "Then let them look."
 ---
 
 Inside.
-
-I am going to give you the room as a count, Joel, and I am going to
-tell you first what the count did to me, so that you have it in the
-right order.
 
 The ballroom. The long room on the lake side with the floor my
 grandfather's generation laid and the windows full of black water.
@@ -109,27 +97,21 @@ Pete's legend, and wrote *four of the five* beside them, and I stood
 in the Club at midnight on the fourteenth and counted the founding
 families' chairs and it was three. Snyder. Taylor. Wittle. Stone was
 in the room, and Zanaty was in the room, Ron's mother, alone, and I
-looked at the two of them for longer than I should have, and I am not
-going to tell you what I was doing, because what I was doing was
-arithmetic, and I have told you I am done with it.
+looked at the two of them for longer than I should have, and what I
+was doing was arithmetic, and I am done with it.
 
-Here is what the count did to me, and then I will give you the ball.
+Here is what the count did to me.
 
 Nothing.
 
-I want to be honest. I stood in the door of the room where I had
-danced a week before with a girl in white who had stopped her glass
-halfway to her mouth when a drunk said a name, and I counted the
-chairs, and the count went into me and came out the other side and
-did not touch anything, because there was nothing in me on the
-fourteenth for it to touch. I had counted everything for two weeks. I
-had counted *her*. The counting had got me a column and a line and
-the column was finished and the line was drawn and the girl was dead
-on my floor, and I stood in a ballroom and counted the old families
-of Nevermere out of habit, Joel, the way you route your eyes around a
-grave, and I am going to tell you plainly what I did at the Midnight
-Ball on the night after, since I have told you plainly what I did on
-every other night.
+I had stood in that door a week before with a girl in white who had
+stopped her glass halfway to her mouth when a drunk said a name. I
+had counted everything for two weeks. I had counted *her*. The
+counting had got me a column and a line and the column was finished
+and the line was drawn and the girl was dead on my floor, and I stood
+in a ballroom and counted the old families of Nevermere out of habit,
+Joel, the way you route your eyes around a grave, and here is what I
+did at the Midnight Ball on the night after.
 
 I counted the fucking dresses.
 
@@ -145,14 +127,14 @@ black in twos, slowly, the way you dance when the point of the dance
 is to be seen dancing, and not one of them came to the window, and
 not one of them looked away either.
 
-That was the thing. I want you to have it. They *looked*. Not the way
-the boathouse had looked at the floor a week before, four hundred
-faces turned back toward a thing on the planks. The way you look at
-a chair that has been pulled out from a table and left. Two hundred
-old people in black dancing slowly in a room and every one of them,
-coming round the floor, looking once at the boy at the window in his
-father's jacket with the Snyder girl on his arm, and then looking at
-their partner again, and saying something, and going on.
+That was the thing. They *looked*. Not the way the boathouse had
+looked at the floor a week before, four hundred faces turned back
+toward a thing on the planks. The way you look at a chair that has
+been pulled out from a table and left. Two hundred old people in
+black dancing slowly in a room and every one of them, coming round
+the floor, looking once at the boy at the window in his father's
+jacket with the Snyder girl on his arm, and then looking at their
+partner again, and saying something, and going on.
 
 Fisher came, once. He stood in front of me in the dinner jacket and
 said, "Mr. Brun," and I said, "Sir," and he said, "The Board is glad
@@ -164,22 +146,20 @@ Machine on the fourteenth of December.
 
 Eve Laswell did not come. She looked at me across the room once,
 with her hand at her collar, and I thought of a girl on a couch in my
-front room with the same long look, and I thought *she
-knows where her niece is*, and then I thought *of course she does,
-the old man said so*, and I did not go to her, and she did not come
-to me, and I am recording that two people in a ballroom who both
-knew where Sophie Laswell was sleeping did not cross a floor to say
-so, and that I understood this was also how it was going to be.
+front room with the same long look, and I thought *she knows where
+her niece is*, and then I thought *of course she does, the old man
+said so*, and I did not go to her, and she did not come to me. Two
+people in a ballroom who both knew where Sophie Laswell was sleeping
+did not cross a floor to say so, and that too was how it was going to
+be.
 
 ---
 
 Rachel, at the window, at one in the morning, with her arm still
 through mine because I had not let go.
 
-I am going to give you what she said, because I owe you Rachel on the
-subject and I have not given it, and because she said it to the
-black water and not to me and I think that is the only way she could
-have.
+She said it to the black water and not to me, and I think that is the
+only way she could have.
 
 "She looked at me."
 
@@ -235,7 +215,7 @@ a thing to say to the chair and he was Machine.
 He came across the floor between the dancers. They moved for him. The
 way the lantern path moves.
 
-He said it in my ear. I am going to give it to you as he said it.
+He said it in my ear.
 
 "Evan says come now. The twins have got it open."
 
@@ -258,9 +238,8 @@ We went out through the lit doors past the long coats who did not
 check us and down the dock between the lanterns to the Fon Brun, and
 the old families of Nevermere went on dancing behind us in their
 black at one in the morning on the fourteenth of December, slowly,
-to be seen, with the lights on against the dark, and I am going to
-tell you that I have not been back to the Club since, and that I do
-not think I am going to be asked.
+to be seen, with the lights on against the dark. I have not been back
+to the Club since, and I do not think I am going to be asked.
 
 ---
 

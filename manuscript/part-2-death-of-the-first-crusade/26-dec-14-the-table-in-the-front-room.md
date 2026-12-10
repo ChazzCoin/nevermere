@@ -4,16 +4,14 @@
 
 ---
 
-Joel.
-
 The Machine in my front room at noon on a Saturday, in the room where
 a girl had died at four o'clock the day before, with the blanket
 folded on the arm of the couch where Kennedy had put it and the fire
 going and the Pinkers on the dock and the lake grey in the window.
 
-I am going to give you the room as a count, because that is what I
-did, standing in the door of it while they came up the bank, and
-because the count is the thing that changed.
+The room as a count, because that is what I did, standing in the door
+of it while they came up the bank, and because the count is the thing
+that changed.
 
 Evan Stone. Graham Canova. Ben Lee. Shin Fisher with a ring of keys
 on his belt I had never seen him wear. Matt Aurthur. Five chairs,
@@ -42,12 +40,11 @@ I was small, and I had been sent upstairs.
 
 I did not do the agenda.
 
-I want that on the page, because I have told you twice that the
-Machine lives or dies by doing the agenda when the room is frightened,
-and I did not do it, and the Machine did not die. I stood in front of
-the fire where the old man had sat and I said the thing I had decided
-to say on the bottom stair the night before with my hands open on my
-knees, and I said it in the ordinary voice, and here it is.
+The Machine lives or dies by doing the agenda when the room is
+frightened, and I did not do it, and the Machine did not die. I stood
+in front of the fire where the old man had sat and I said the thing I
+had decided to say on the bottom stair the night before with my hands
+open on my knees, and I said it in the ordinary voice, and here it is.
 
 "Lamar Artare is dead. She died in this room yesterday afternoon. She
 told me first that she was one of the people who have been killing us
@@ -61,13 +58,13 @@ something with it."
 
 Then I gave them what I had.
 
-Not all of it. I want to be exact. I gave them the name: *the ETA*.
-I gave them that it had been something else once, a long way from
-here, and had been taken over by a man called Bishop, and that the
-taking was called the Oust, and that what came out of the Oust was
-what had come onto our water in the fall. I gave them that Mr.
-Panorama was a man, and that I had met him, and that the Pinkers knew
-him and always had. I gave them that my parents had kept a room.
+Not all of it. I gave them the name: *the ETA*. I gave them that it
+had been something else once, a long way from here, and had been
+taken over by a man called Bishop, and that the taking was called the
+Oust, and that what came out of the Oust was what had come onto our
+water in the fall. I gave them that Mr. Panorama was a man, and that
+I had met him, and that the Pinkers knew him and always had. I gave
+them that my parents had kept a room.
 
 I did not give them Sophie. I did not say *the girl*. I did not say
 *sworn to*. She sat on the couch under the blanket six feet from me
@@ -88,10 +85,8 @@ coat in my hands. I have not given it to anyone. You have it.
 
 "Here's what we're for now," I said.
 
-I am going to give you the assignments as a list, because I gave them
-as one, and because the list is the shape the Machine took on the
-fourteenth of December and has had since, and you should see it
-plainly.
+The assignments, as I gave them, because the list is the shape the
+Machine took on the fourteenth of December and has had since.
 
 *Shin.* The bunk rooms open tonight and stay open. Any boy who should
 not go home does not go home. The kitchen runs. The Captive Mind is a
@@ -132,11 +127,10 @@ not put my hand there.
 
 "The twins," I said.
 
-Kango and Kongo came in from the door. I am going to give you one
-line of them, because I have only one: they moved like two halves of
-the same thought, and when Kongo spoke Kango's mouth moved with the
-words, and I have never since been able to tell you which of them
-said anything.
+Kango and Kongo came in from the door. One line of them, because I
+have only one: they moved like two halves of the same thought, and
+when Kongo spoke Kango's mouth moved with the words, and I have never
+since been able to tell you which of them said anything.
 
 "We've been looking at it since Thursday," one of them said. "The
 freshmen's chalk. The grid. A hundred squares, all *H*. Hand-warm.
@@ -149,10 +143,9 @@ one, or the same one. "We think we can open it. Not the way you did.
 The other way. We've got a way in that doesn't need —" and he stopped,
 and looked at my chest, where my hand was not, and did not finish.
 
-The twins knew. I am recording that. Two boys from Valley Hill who had
-never stood at a table had looked at a door and a boy and had put the
-two side by side and had not said the word either, out of a courtesy
-I had not earned.
+The twins knew. Two boys from Valley Hill who had never stood at a
+table had looked at a door and a boy and had put the two side by side
+and had not said the word either, out of a courtesy I had not earned.
 
 "Tonight," I said. "After. I'll come down."
 
@@ -164,10 +157,9 @@ Graham Canova said it.
 
 "The ball's still on."
 
-I had not known. I want that on the page. I had been in a two-foot
-room and a canal in Flat Rock and a front room with a dead girl in it
-and a father's chair until dawn and I had not known that the Board
-had called a ball.
+I had not known. I had been in a two-foot room and a canal in Flat
+Rock and a front room with a dead girl in it and a father's chair
+until dawn and I had not known that the Board had called a ball.
 
 "The Midnight Ball," Graham said. "Tonight. The Club. The Board's
 hosting, the old families, all seven suburbs. Fisher announced it at
@@ -189,8 +181,7 @@ had not predicted a week. She had described a *habit*. The Board does
 this. It has always done this. You can always tell from the small
 ones.
 
-I did not flag it. I have told you I stopped flagging her on
-Thursday. I am recording that the habit held.
+I had stopped counting her sentences on Thursday. The habit held.
 
 "I'm going," I said.
 
@@ -254,9 +245,8 @@ between the two of them in my front room in the last twenty-four
 hours that I had not seen and was not going to be told, and that
 this was going to be how it was with both of them.
 
-(Flag: *Go.* Sophie's. In the column with *ask me something else* and
-*she will, not today*. I have begun a column for her. I am recording
-that I have begun it and that I did not decide to.)
+*Go.* Sophie's, with *ask me something else* and *she will, not
+today*. I had begun a column for her, and I had not decided to.
 
 ---
 
