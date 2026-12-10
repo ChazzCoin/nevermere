@@ -97,8 +97,9 @@ arm through mine. She was talking to Whitney over her shoulder
 about dresses, about Saturday, about a hem, and laughing, the low
 one, and the band was getting louder up the hill and the crowd was
 getting louder and she was getting louder with it, which she never
-does — she is the quiet in every room — and on the lantern path on
-the sixth of December she was *loud*, and happy, and lit every ten
+does — Lamar's voice is a thing you lean in for; in three years I
+had never once heard her raise it to a room — and on the lantern
+path on the sixth of December she was *loud*, and happy, and lit every ten
 feet, and I walked up that hill beside her like a man carrying
 something full to the brim who has decided not to look down.
 
