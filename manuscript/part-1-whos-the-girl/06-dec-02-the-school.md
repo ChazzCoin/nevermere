@@ -114,7 +114,11 @@ Up on the gate behind us, not with us but near us, with her back to the wall and
 
 Friday was the talk.
 
-Pete said Bridgewater had the Dawson kid at tackle and the Dawson kid had a knee he was not telling anybody about. "I have eyes. He favors it coming out of his stance."
+Pete said Bridgewater had the Dawson kid at tackle and the Dawson kid had a knee he was not telling anybody about.
+
+Matt said, "Who told you that."
+
+"Nobody told me that. I have eyes. He favors it coming out of his stance."
 
 Billy said if he had a knee *they* knew he had a knee and would protect it.
 
