@@ -181,6 +181,93 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   (`06:384-386`; `07:87`) and the Basement Table had been called for
   five, "because I had said five" (`08:48-50`). See open-questions Q25.
 
+### Day 3 — Tue Dec 3, 2002 (Ep 3, *Clay and Lamar (Deep and Intimate)*)
+
+Paths are `manuscript/part-1-whos-the-girl/`. Hours are given only where
+the prose gives them; the rest say "hour not given". Added 2026-12-10,
+Ep 3 fold.
+
+- Nov 2003 frame, scene 1 opening: Clay has "had this page open for most
+  of a week" with only the date on it; "Nothing went wrong on Tuesday"
+  (`09:11-30`).
+- Morning, hour not given (the hour is withheld; sheet s1e03), Clay's
+  bedroom, Brun house: Lamar wakes him, mouth at his ear: "We're not
+  going." Skipping school; "I want it before —" (first stopped sentence);
+  "Before it gets cold." Present: Clay, Lamar. [`09:36-73`]
+- Same, after: she puts the blinds up, stands at the window in nothing
+  looking at the canal (snow gone off the willows in the night, water
+  glass, "long rotten islands" of it in the canal). [`09:77-103`]
+- [off-page] "One hour in the morning that is hers": Clay withholds how
+  she woke him and says he has "left out one hour in the morning that is
+  hers" (`09:38-40`; `12:148-149`).
+- Morning, hour not given, Brun kitchen: breakfast, eggs and the last of
+  the chicory; she eats standing; the father's linen-backed lake chart
+  out on the table (first time off the wall since June); her finger
+  marks four places. Present: Clay, Lamar. [`09:107-129`]
+- Morning, hour not given, the Brun dock: Clay warms the Fon Brun (two
+  of them: the boat rule); the dinghy stays tied. Lamar wanted "the big
+  one. I want the cabin." [`09:133-147`]
+- Going out through the mouth of their water: Hillside Manor seen from the
+  wheel (brass plate, no date; the Park's records have no building year;
+  parents' ten-year restoration); "Let it be a house for one day."
+  [`09:151-231`]
+- The Limerock north, past the school water and the coves (hour not
+  given, "the morning first", `10:9-11`): Lamar has him idle at three
+  houses: the Fisher boathouse, the old Carrow place, a small white house
+  up a cut with a rope swing. Present: Clay, Lamar. [`10:15-44`]
+- Noon, Melancholia Village (CANON?-flagged name): Fon Brun tied at the
+  slough stair; they eat at the window of the bakery on the corner of
+  the second alley. Clay keeps the old woman and the word from her on
+  purpose. [`10:48-79`]
+- After the noon meal, hour not given, the dam, Park's south end: Clay's reading of
+  the stone (older than the wall; tool marks like the corridor under Flat
+  Rock); he says nothing. [`10:83-163`]
+- Flashback, summer 1999 (year derived from "three years and some months",
+  `10:224`), the dam lip at night: the first meeting. See Pre-story.
+  [`10:167-225`]
+- Same, the dam: Lamar steps onto the lip, puts her hand on the
+  iron pin, sits where she sat; "It still sounds like it knows
+  something"; "Some of it"; "eighteen", with the pause. [`10:229-275`]
+- After the dam, hour not given, the Brun quarry, a mile up the back cut from
+  the dam: she goes first down the steps, stands ankle-deep in December
+  water; "If I could keep one day of all of them, I'd keep this one, and
+  I'd keep it here." [`10:279-330`]
+- "A little after four", English Rock: Fon Brun tied; past the Rock Cafe
+  without stopping ("Not today. Today we walk."); the alleys; the English
+  Rock passage, dark, "Don't say anything". [`11:16-78`]
+- Sundown, hour not given (the sun "on the lip of the far ridge" at the
+  top), the Red Hills: the conversation. "Why even go to school anymore";
+  her ladder answer; "Ask the dam"; "What kind of person could you be
+  loved into being" / "Yes"; forehead to his neck, "longer than any of
+  them". [`11:82-285`]
+- After full dark, hour not given: down the passage, English Lane, the
+  Fon Brun home "under the curfew with nobody on the water". Clay does
+  not look at Hillside Manor coming up the bank. [`11:289-296`]
+- "The last hour of Tuesday" (hour not given), the Brun house stairs and
+  landing: the fork, left his room, right the Artare Suite; the Suite's
+  naming story (see Pre-story); her head turns right a quarter turn; "Your
+  room." [`12:9-113`]
+- Night, Clay's bedroom (not the Suite): she does the sheets corner by
+  corner, leaves the blinds up, the television at the foot of the bed
+  stays off; "Thank you for the day"; she sleeps first, "the real one";
+  Clay lies awake counting what he has, then sleeps. Present: Clay,
+  Lamar. [`12:117-142`]
+- Coda (Nov 2003): four stopped sentences (*Before. Eighteen. Some
+  experience. I am.*) and one turned head, laid on the page, "I am not
+  drawing the line"; "Wednesday has the Machine in it". [`12:146-171`]
+- [off-page] School, Tue Dec 3: Clay and Lamar do not attend (`09:48-70`).
+  Nothing on the page about the Machine, the Board, Vance, or Sophie
+  today. See `ledgers/negative-space.md` Unit 3.
+- Clock notes inside Ep 3: only three hours are on the page: noon (the
+  bakery, `10:48`), "a little after four" (English Rock, `11:16`) and
+  sundown (`11:96`). The dam and quarry fall between noon and four with no
+  hours given, and "Then the dam" (`10:83`) to "the light was going"
+  (`11:10`) has to hold the dam, the flashback conversation and the
+  quarry. At English Rock "at four in December it is night" in the passage
+  (`11:56-57`) while the sun is still "on the lip of the far ridge" at the
+  hilltop (`11:96`): both can hold (the passage is a dark cut; the hill is
+  above it). No contradiction found.
+
 ---
 
 ## Off-page events of significance
@@ -236,6 +323,38 @@ As established on the page in Ep 1 (the bible holds the deep past):
   the next week, three the week after, four the week after that.
   "Four dead on the water in a month"; the Board silent.
   [`01-dec-01-cold-open.md:194-215`]
+
+- Ep 3 additions (Tue Dec 3 prose; paths `manuscript/part-1-whos-the-girl/`):
+  - Summer 1999 (year derived: "three years and some months" before Dec
+    2002, `10:224`; "the summer before my freshman year", `10:172`): Clay,
+    fourteen, a Machine member for three weeks ("which had never happened
+    to a boy that age", `10:172-175`). At night on the dam lip, Lamar, also
+    fourteen (`12:74`), on the water about a month in a small aluminum
+    boat with a hand light clipped to the bow, ties to the iron pin; "What
+    are you doing?" "Listening."; bread torn and shared; "It sounds like
+    it knows something." "It does." "Then we'd better stay until it tells
+    us." Neither asks the other's name. [`10:167-225`]
+  - Before Clay's birth: his parents buy Hillside Manor "to *restore*",
+    ten years of work, "the whole of my childhood"; the Trust owns the
+    outside (`09:182-191`). Conflicts with the great-grandfather's 1908
+    dock and balcony on the same property: open-questions Q36.
+  - Dec 1999 ("three years ago this month, near enough", `12:34`): Lamar
+    stays late; Clay's father drives her home through the Limerock "four
+    nights out of seven" (`12:36-41`). The fifth week: Clay's mother makes
+    up the east guest room ("Your friend can stop making your father drive
+    the canal at one in the morning", `12:43-50`); the same weekend his
+    father thumb-tacks an index card, THE ARTARE SUITE (`12:55-63`).
+  - About Dec 2000 ("The card stayed up a year", `12:65-67`): his mother
+    paints the sign on the door in trim green.
+  - Date not given: the great-grandfather's men cut the quarry's granite
+    cart steps; the quarry unworked "since before my father" (`10:287-291`).
+  - June 2002: the lake chart comes off the wall for the first time since
+    ("I had not seen it off the wall since June", `09:113-115`).
+  - May 2002: Clay's frame "ended in May" (`11:142-143`), his father "was
+    dead" (`11:126`). Agrees with canon May 9.
+  - Not dated on the page: "somebody cut a dam before somebody built a
+    wall" (`10:133-135`); Clay's inference only, "I have no document"
+    (`10:112`).
 
 ---
 
