@@ -115,8 +115,9 @@ around my neck, and I did the clasp.
 
 I did it without thinking.
 
-I had got it halfway once, in June, and could not do the clasp. On
-Monday night in the east room I did it with my hands behind my neck
+I had got it halfway once, in June, and could not do the clasp,
+because my mother had done that clasp for him every morning for
+twenty years and now nobody did. On Monday night in the east room I did it with my hands behind my neck
 in the dark the way you do a thing you have watched done ten
 thousand times, and it caught, and the ring came down against my
 chest under my shirt, and it was cold, and then it was not.
