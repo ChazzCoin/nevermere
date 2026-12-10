@@ -8,20 +8,14 @@
 
 Joel.
 
-I promised you the passage. Here it is, walked the other way.
-
-I am going to write the nineteenth in five pieces, because that is
-how many rooms it had, and I am going to tell you before the first
-piece that I have been dreading this one more than the white room
-and less than the seventeenth, and that I do not understand the
-order of that, and that I have stopped needing to.
+The passage, walked the other way. I have dreaded this day more than
+the white room and less than the seventeenth, and I do not understand
+the order of that, and I have stopped needing to.
 
 ---
 
-I did not sleep. You know the number; I said on the eighteenth that
-I had stopped counting and I am holding to it. Pete's boot against
-mine at half past three in a dark room on the Hill was not a waking.
-It was a change of position.
+I did not sleep. Pete's boot against mine at half past three in a dark
+room on the Hill was not a waking. It was a change of position.
 
 Four. The hour Pete gave. The house behind us with one lamp in it and
 Eve Laswell not on the porch, which I noticed and did not ask about.
@@ -49,8 +43,8 @@ boys in them.
 
 Oasii was in my boat.
 
-I want to give you that plainly, because I did not understand it
-then and I am not sure I understand it now. He had been brought
+I did not understand it then and I am not sure I understand it now.
+He had been brought
 from the Brook on the eighteenth, with his hands tied, as the man
 who knew where the girls were, and he had said where they were, and
 on the morning of the nineteenth he got into a Pinker hull beside
@@ -69,8 +63,8 @@ knows how they stand in a room."
 "No." Pete put the tiller over. "I believe the old man does. That's
 not the same and I know it isn't."
 
-(Flag: *his hands were not tied.* Somebody untied them and I did
-not ask who. Boxed.)
+His hands were not tied. Somebody had untied them and I did not ask
+who.
 
 ---
 
@@ -90,16 +84,14 @@ dark, the one sound in the Park that has never stopped, and the wall
 over us all at once, black on black, a hundred feet of it, and I put
 my hand on the gunwale and did not put it on the stone.
 
-A landing I am not giving you. A mile up the back cut from the dam
+A landing I am not naming. A mile up the back cut from the dam
 through black pines with the needles under my father's boots and the
 twins' lantern shuttered to a slit. Then the ground opened.
 
 ---
 
-My family has a quarry.
-
-You have had it. The third of December, the bowl two hundred feet
-across, the steps my great-grandfather's men cut for the carts, a
+My family has a quarry. The third of December: the bowl two hundred
+feet across, the steps my great-grandfather's men cut for the carts, a
 hundred years of rain in the bottom gone the color of a bottle, where
 we swim in summer and where I taught her to dive. The stone for the
 dock came out of it. The stone for the balcony. The grey with the black
@@ -107,9 +99,8 @@ fleck, that the Board cuts names into on Saturdays. I had gone down
 those steps a hundred times and never once looked at the wall under
 the lip.
 
-I am going to say it again, because it is the only sentence in this
-notebook I have been sure of twice: you pass the answer a thousand
-times and call it a field.
+You pass the answer a thousand times and call it a field. It is the
+only sentence in this notebook I have been sure of twice.
 
 Under the lip of the cut, on the side away from the steps, there is
 a door. Iron. The size of a man stooping. I had seen it from the top
@@ -118,8 +109,8 @@ Clay*, and gone on walking, and I had believed him, because he was
 my father and what did I know about drains.
 
 That is the door. On the seventeenth, in the dark, with twelve people
-and nothing to say, I did not see it, and I have told you where we
-spent that night as far as I am going to. On the nineteenth I stood
+and nothing to say, I did not see it, and I have said where we spent
+that night as far as I am going to. On the nineteenth I stood
 over it, with the water black in the bottom of the cut and the steps
 going up grey above us.
 
@@ -135,12 +126,12 @@ hands loose and his collar down, who stopped at the iron door and
 looked at it the way he had looked at the other door with his palms
 flat on the metal, and did not touch this one. Then me.
 
-Five. The others went the other way, and you will have them when
-they come, because I did not see them go. Kennedy was in the second
-boat with Matt and Roytoy and Mr. Taylor's shotgun, and when I looked
-for her face across the dark water she was looking at the Park, and
-her hand went up to her hair and stopped halfway and came down, and
-that is all I have of Kennedy Votolato before the house.
+Five. The others went the other way, and I did not see them go.
+Kennedy was in the second boat with Matt and Roytoy and Mr. Taylor's
+shotgun, and when I looked for her face across the dark water she was
+looking at the Park, and her hand went up to her hair and stopped
+halfway and came down, and that is all I have of Kennedy Votolato
+before the house.
 
 Pete had tried once more. At the landing, in the pines, with a thing
 held out to me butt first the way you hand a man a tool.
@@ -154,15 +145,15 @@ father's quarry on Thursday. No."
 
 He looked at me a while in the slit of the lantern. Then he put it
 away, and said, "Then you stay behind me, and when I say down you
-are down before I finish the word," and I said yes, and I want you
-to hold that *yes* beside Simone's, because I have.
+are down before I finish the word," and I said yes, and I have held
+that *yes* beside Simone's since.
 
 ---
 
 The passage.
 
-I owe you this. I walked it blind on Tuesday and I am giving it to
-you from Thursday, with a lantern, going the wrong way.
+I had walked it blind on Tuesday. On Thursday I had a lantern, going
+the wrong way.
 
 Cut stone. Not laid, *cut*, out of the hill itself, the tool marks
 still in it the way they are in the dam, a slot through the living
@@ -178,14 +169,10 @@ second with six boys pushing on a door, and off the Cup in the steam,
 and I understood, walking it, that I had been smelling one thing my
 whole life in a dozen places and calling it a dozen things.
 
-(Flag: *one smell.* Not boxed. I am holding it in my hand.)
-
 ---
 
-I am going to tell you what I thought about for the quarter mile,
-and it was not Bishop and it was not the girls.
-
-It was her hand on the passage steps.
+What I thought about for the quarter mile was not Bishop and not the
+girls. It was her hand on the passage steps.
 
 Not this passage. The one up English Rock, going up, in the first
 week, when I was still a boy who wrote *I am going to remember this
@@ -194,18 +181,17 @@ part, cold, sure, and the thought I had in my father's passage with
 the lantern going ahead of me was: *she knew the steps*. She had
 never been shown them and she knew them, and I wrote that down in
 the first week as a thing to love about her, and I have that page
-open beside this one, Joel, and the boy who wrote it thought he was
+open beside this one, and the boy who wrote it thought he was
 recording a girl who was good at stairs.
 
-You fucking knew every step on this water, Lamar. You knew the
-Snyder bank. I said on Tuesday I would not say the name I was not
-thinking, and I have had two more days, and I am thinking it, and
-here it is in my own hand: I believe they came up the bank because
-you told them you could. I have no paper. I have stopped needing
-paper for you.
+She fucking knew every step on this water. She knew the Snyder bank.
+I said on Tuesday I would not say the name I was not thinking, and I
+have had two more days, and here it is in my own hand: I believe
+they came up the bank because she told them they could. I have no
+paper. I have stopped needing paper for her.
 
-That is the quarter mile. I am not sorry for it. I am done being
-sorry on this page for things I felt in the right order.
+That is the quarter mile. I am done being sorry on this page for
+things I felt in the right order.
 
 ---
 
@@ -224,11 +210,10 @@ hands on things, and listened. Then he stepped back and looked at me
 and did not say *ring*, because he did not have to.
 
 I got it out from under my shirt on its chain. It was warm. It is
-always warm now; I have stopped flagging that.
+always warm now.
 
-And before I put it to the iron, I did the thing I do, and I want
-you to have it, because it is the only piece of investigation in
-this entry and it saved nobody.
+Before I put it to the iron, I did the thing I do. It is the only
+piece of investigation in this entry and it saved nobody.
 
 I put my face to the seam of the door and I breathed in.
 
@@ -242,11 +227,9 @@ cellar floor on the other side, sweet, gone off: peaches.
 
 They had broken her preserves. I knew it through an iron door, with
 my parents' ring in my fist: *peach, August* in her hand on the floor
-of my cellar with their boots in it, and I am going to tell you
-honestly that that was the moment on the nineteenth when I stopped
-being afraid, and that I am not proud of what replaced it.
-
-(Flag: nothing. I am leaving the space. You know what goes in it.)
+of my cellar with their boots in it, and that was the moment on the
+nineteenth when I stopped being afraid. I am not proud of what
+replaced it.
 
 ---
 
@@ -264,7 +247,7 @@ boat:
 He was quiet. Then: "No. You don't." Not unkind. The way my father
 said a thing was going to hurt before it did.
 
-I put the ring to the iron. I am not going to tell you where. It
+I put the ring to the iron. I am not going to say where. It
 went in with no sound, the way it had on Tuesday, and the cold came
 through, and the dark of my own cellar was in front of me with a
 grey smear at the top of the stair where the kitchen was starting to
@@ -272,11 +255,8 @@ be morning.
 
 Pete went through. I went through behind him into my father's
 cellar with nothing in my hands and the smell of broken peaches
-coming up off the stone, and I am going to stop here, because the
-next room is the room, and I want to be sitting down for it.
-
-Goodnight, brother. Hold the girls on the step. You do not know yet
-that they are on the step. I did not either.
+coming up off the stone. The front room is next. I did not know yet
+that the girls were on the step.
 
 ---
 

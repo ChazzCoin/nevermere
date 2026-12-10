@@ -4,13 +4,9 @@
 
 ---
 
-Joel.
-
-The room. I have given you my mother's front room twice, once with
-the chairs where she put them and once with the chairs turned, and
-I am going to give it to you a third time with a man sitting in one
-of them, and then I am never going to give it to you again, because
-after the nineteenth it is not a room I have.
+The room. My mother's front room a third time, with a man sitting in
+one of the chairs, and then never again, because after the
+nineteenth it is not a room I have.
 
 ---
 
@@ -20,8 +16,8 @@ The racks were down. I had known it through the door and I knew it
 again with my boots in it: glass and syrup and the labels in her
 hand face up and face down, *peach, August*, *fig*, *the good
 tomatoes*, gone sweet and wrong in the cold. Juztin went through it
-without looking down. I looked down. I am recording that nothing in
-the room after it made me look down again.
+without looking down. I looked down. Nothing in the room after it
+made me look down again.
 
 Up the stair. Pete with the lantern shuttered to nothing and his
 free hand back, flat, which meant *wait*. The kitchen door at the
@@ -94,19 +90,17 @@ Sophie.
 
 She was looking at the door I had come in by. Not at the men. Not
 at the step. At the hall door, where I was going to be, before I
-was in it. And when I was in it her face did the thing, and I am
-going to describe it once and not read it: *there you are*. Not
-relief. A girl checking a clock.
+was in it. And when I was in it her face did the thing, and the
+thing was *there you are*. Not relief. A girl checking a clock.
 
-I am going to say the next thing plainly, because I have stopped
-having a way not to. I wanted her off that step more than I wanted
-to be out of that room.
+I wanted her off that step more than I wanted to be out of that
+room.
 
 ---
 
 Pete said, "Down," and nobody went down, because there was nowhere.
 
-That was the trap, Joel. I had thought a trap was a thing that
+That was the trap. I had thought a trap was a thing that
 closed. This one had been *open* the whole quarter mile, a house with
 the kitchen empty and the chairs put back, and we had walked up out
 of my father's cellar into the middle of it, and the only thing that
@@ -122,7 +116,7 @@ put the chairs back for that.
 
 Oasii walked past me.
 
-I want that exact. Mr. Oasii, in his good coat with his collar down
+Mr. Oasii, in his good coat with his collar down
 and his hands loose, walked past Pete on his knee and past me, across
 my mother's front room, between the men, to the dining room door, and
 stood beside it, where a man stands who belongs to the room, and
@@ -141,9 +135,8 @@ down in her chair.
 
 ---
 
-I am going to give him to you plainly, the way I gave you Oasii,
-because the one thing I can do for you about Bishop is give you his
-face, which almost nobody alive has had.
+The one thing I can do about Bishop is his face, which almost nobody
+alive has had.
 
 Nothing.
 
@@ -153,14 +146,14 @@ with the windows out, as though cold were a thing that happened to
 other people. Grey. Not tall. The kind of face that sits at the end of
 a mahogany table on a Thursday and passes you the water. He could have
 been on my Board. I had expected, God help me, something. A mark. The
-thing in the eyes you read about. There was nothing, Joel. There was a
+thing in the eyes you read about. There was nothing. There was a
 calm man in my mother's chair with his hands on his knees, and that is
 what the war had looked like all along, and I had been looking past it
 for a month because I had read the wrong books.
 
 He looked at her first.
 
-I want that in its place. Before me, before the Pinkers, before Pete
+Before me, before the Pinkers, before Pete
 on his knee, the man in my mother's chair looked past all of us at
 the right-hand end of my stairs, at a small girl in a buttoned coat,
 for a long time, the way you look at a thing you have crossed water
@@ -188,12 +181,11 @@ it."
 
 ---
 
-Not the transcript; you know the rule. I had him for perhaps a
-quarter of an hour, and the quarter hour was his; he talked the way
-a man talks who has never once been interrupted and does not expect
-to begin. You need the lines, in the order they have come back to me
-since. Seven. I had more and have let them go, because they were the
-same seven said again.
+I had him for perhaps a quarter of an hour, and the quarter hour was
+his; he talked the way a man talks who has never once been
+interrupted and does not expect to begin. Seven lines have come back
+to me since, in order. I had more and have let them go, because they
+were the same seven said again.
 
 I am not going to argue with him for you. I have had eleven months
 and I know where he was wrong, or I believe I do, and I am not
@@ -273,8 +265,8 @@ what he thought I was going to do, and I have thought since that he
 knew better than I did, because I was listening. God forgive me, I
 was *listening*. I know what a voice is when I pick one up, and this
 was the best one I had ever heard, calm, certain, and I could not find
-the lie in it. I have told you about the places on this water
-where I cannot find the lie. There were two. There were three.
+the lie in it. There were two places on this water where I could not
+find the lie. Now there were three.
 
 ---
 
@@ -292,28 +284,24 @@ that destroyed it."
 
 I did not know what world.
 
-I want you to have that with nothing of mine laid over it. I did not
-know what world and I did not know what crime. I heard *your parents*
-and *destroyed* in one sentence out of the mouth of the man whose men
-had slept two nights in my mother's chairs, and the rest was a riddle,
-the kind a man sets you before he kills you so that you die working
-it. A threat with a shape in it I could not read. I have read it
-since. I am not going to tell you what it says. The boy in the door
+I did not know what world and I did not know what crime. I heard *your
+parents* and *destroyed* in one sentence out of the mouth of the man
+whose men had slept two nights in my mother's chairs, and the rest was
+a riddle, the kind a man sets you before he kills you so that you die
+working it. A threat with a shape in it I could not read. I have read
+it since. I am not going to tell you what it says. The boy in the door
 heard a man tell him his mother and father had done a thing so large
 he did not have the word for it, and did not believe him, and did not
 *not* believe him, and stood in his mother's hall with nothing in his
 hands and nothing on the shelf and was *shaken*, and I am using that
-word because it is the right one and because he was right to be.
-
-(Flag: *prolonged the crime.* I am not boxing it. I do not have a
-box that size.)
+word because it is the right one and because he was right to be. I am
+not boxing it. I do not have a box that size.
 
 ---
 
 She did not say anything.
 
-I want that on the page before the next room, because the next room
-is loud and this is the quiet I have. Sophie Laswell sat
+Sophie Laswell sat
 on the bottom step of my stairs with her hands tied behind her and
 her coat buttoned to the chin and heard every word that man said
 about the two of us, and she did not say one word back, not then
@@ -321,7 +309,7 @@ and not the next day, and when she did say it, it was not to answer
 him.
 
 She looked at me. The long look. Through the whole of the seventh and
-after it. And the air did the thing, Joel. In my mother's front room
+after it. And the air did the thing. In my mother's front room
 with twenty men against the walls and a man in her chair telling me
 what I was, the air between the hall door and the right-hand end of
 the step went quiet the way it had at my parents' feet, the way it
@@ -350,9 +338,7 @@ against the walls moved for the first time, and I heard, over my
 head, on the second floor of my own house, a boot on the iron of my
 great-grandfather's balcony.
 
-Goodnight, brother. The next one is Kennedy's, and it is short, and
-I am going to write it in the morning when my hand is steady enough
-to hold it.
+The next one is Kennedy's, and it is short.
 
 ---
 

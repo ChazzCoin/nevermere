@@ -4,18 +4,13 @@
 
 ---
 
-Joel.
-
 The last of the nineteenth. A house in the woods that is not mine,
-and a stair, and a hand. Short, because the day was long and because
-the quiet is the only part of it I want to hold for more than a
-page.
+and a stair, and a hand.
 
 ---
 
 We went back to the house that was ready for us.
 
-I am not going to give you the house again; the eighteenth has it.
 We came up through the bare wood in the last of the light with Illene
 and Laila ahead of us, two Valley girls who had walked thirteen
 strangers into the trees on Wednesday and walked a small army back
@@ -33,10 +28,8 @@ and I did not ask whose, and I am not asking now.
 
 ---
 
-The count. I owe you one and this is the last.
-
-I am not counting them through the door. There were too many and I
-have told you I have stopped. Three girls back. Two dead on a coat and a
+The count, the last one. Not through the door; there were too many.
+Three girls back. Two dead on a coat and a
 door, going somewhere I was not told, that the Board will stand on a
 slope for tomorrow, and I will be on the slope. Two dead in my
 mother's front room whom I did not ask about and will not. None of
@@ -90,23 +83,21 @@ anything of it, because it does not need anything made.
 
 ---
 
-I read the third day again tonight, before this page. I have been
-doing that all week and telling you so, and I am telling you so now
-because of what the boy on the floor did without a page to read.
+I read the third day again tonight, because of what the boy on the
+floor did without a page to read.
 
 He went over the dam. In his head, on a floor in Valley Hill with his
 back to a wall, the lip and the pin and *it sounds like it knows
 something* and a girl with her hand flat on the granite, the way you
-go over a letter from someone you have buried, and he was not angry,
-Joel. For the first time since Sunday. He sat there with the day she
+go over a letter from someone you have buried, and he was not angry.
+For the first time since Sunday. He sat there with the day she
 let him write and he was *tired*, and the tiredness was worse, because
 anger is a thing you can stand on and this was not.
 
 I am going to be angry again tomorrow; I can feel the shape of it
 waiting, in November as on the nineteenth. That night he did not have
-it. I am recording that he did not, because it was the first night
-since the fifteenth, and because I know what it means and I am not
-writing it yet.
+it, the first night since the fifteenth, and I know what that means
+and I am not writing it yet.
 
 ---
 
@@ -114,7 +105,7 @@ Then Sophie.
 
 She came and sat down on the floor beside me. Not across from me.
 Beside, with her back against the same wall, a foot of floor between
-us, with her coat *unbuttoned*, Joel, for the first time since a
+us, with her coat *unbuttoned*, for the first time since a
 mountain at six in the morning, and her wrists wrapped in something
 clean that Laila had found, and her hair down.
 
@@ -135,20 +126,19 @@ Matt had, and I looked at the door, and we sat there with our hands
 on a floor in Valley Hill like two people who had agreed about
 something without being told what.
 
-I wanted this at my parents' feet on Sunday. I wrote that down and
-did not explain it, because I could not, and I am not going to now.
-On the nineteenth of December, with a man's voice in my head saying
-*the two of you* in a church register, I sat on a floor and held a
-girl's hand and did not know what it was and did not need to, and I
-am seventeen, and I have stopped saying *I don't know what this is*
-as though the not knowing were the point.
+I had wanted this at my parents' feet on Sunday. On the nineteenth of
+December, with a man's voice in my head saying *the two of you* in a
+church register, I sat on a floor and held a girl's hand and did not
+know what it was and did not need to, and I am seventeen, and I have
+stopped saying *I don't know what this is* as though the not knowing
+were the point.
 
 I don't know what this is. I am writing it down anyway. That is the
 whole of the discipline I have left.
 
 ---
 
-That is the nineteenth, brother.
+That is the nineteenth.
 
 A quarter mile of my father's stone walked the wrong way. My mother's
 chairs put back. A man in one of them telling me, kindly, what I was

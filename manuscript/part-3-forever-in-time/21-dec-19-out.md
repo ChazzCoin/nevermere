@@ -4,11 +4,8 @@
 
 ---
 
-Joel.
-
-The way out of my own house. I am going to give you the step first,
-because I went to the step first, and then the dock, and then the
-word, and then I am going to let the boats take us.
+The way out of my own house. The step first, because I went to the
+step first, and then the dock, and then the word.
 
 ---
 
@@ -17,8 +14,7 @@ Pete's knife.
 He put it in my hand without my asking, going past. Handle first.
 The only thing anyone put in my hands on the nineteenth of December
 that I did not refuse was a knife to cut three girls off a stair
-with, and I have noticed it, and I am not going to say anything else
-about it.
+with, and I have noticed it.
 
 I crossed my mother's floor. I did not look at the chair or at the
 foot of the stairs. I stepped over a hat.
@@ -27,26 +23,25 @@ foot of the stairs. I stepped over a hat.
 
 "Rachel first," Page said.
 
-That is a Pinker. Two days on a step with her hand in my mother's
-dish towel and the first thing out of her mouth when a boy comes at
-her with a knife is who goes before her. I did Rachel first. Dock
-line, the same as Oasii's had been, and I cut it, and Rachel Snyder
-looked at her hands as though they were somebody else's and then she
-was up, off the step, *through* me the way she comes through a door,
-to where Pete was, and I am not giving you that. It is theirs. It was
-the second time in four days and it is the thing in this notebook I
-am gladdest of.
+That is a Pinker. Two days on a step with her hand in my mother's dish
+towel and the first thing out of her mouth when a boy comes at her
+with a knife is who goes before her. I did Rachel first. Dock line,
+the same as Oasii's had been, and I cut it, and Rachel Snyder looked
+at her hands as though they were somebody else's and then she was up,
+off the step, *through* me the way she comes through a door, to where
+Pete was, and that is theirs. It was the second time in four days and
+it is the thing in this notebook I am gladdest of.
 
 Page. Her right hand had gone a color I am not describing under the
-towel. She held the left out behind her for the knife without
-looking, the way you hold a line out for a man to tie, and when the
-rope went she stood up very straight, and did not rub her wrists,
-and said, to the room, "Where's Juztin," and Juztin said "Here" from
-the cove door, and she said, "Willason," and he said, "I know," and
-she went to him. She did not run. She has never run in my sight.
-Billy Pond was in the door behind him and had been since the room
-went, and I am not giving you that one either. It is theirs. Juztin's
-chin went up a quarter inch, and that was the three of them.
+towel. She held the left out behind her for the knife without looking,
+the way you hold a line out for a man to tie, and when the rope went
+she stood up very straight, and did not rub her wrists, and said, to
+the room, "Where's Juztin," and Juztin said "Here" from the cove door,
+and she said, "Willason," and he said, "I know," and she went to him.
+She did not run. She has never run in my sight. Billy Pond was in the
+door behind him and had been since the room went, and that one is
+theirs too. Juztin's chin went up a quarter inch, and that was the
+three of them.
 
 ---
 
@@ -55,7 +50,7 @@ Then Sophie.
 I knelt on the bottom step of my own stairs in front of her. Her hands
 were behind her, around the post, and I had to reach past her to get
 at the line, so that for the length of it my face was beside hers and
-she smelled of my house, Joel, of two days of my house gone wrong,
+she smelled of my house, of two days of my house gone wrong,
 smoke and men and cold, and under it the thing I have no word for that
 is only hers, that I had on the fifth in a room with a maroon lamp and
 have not been able to name since.
@@ -97,19 +92,18 @@ She nodded, once, the way she had nodded on this step at noon on
 Tuesday when I said *at all costs*, and I understood that she was
 checking again, and that this time I had passed, and I do not know
 what the test was. I let go of her hands. I went and saw to Page's.
-
-(Flag: *not today.* The column. It is a page long now and I have
-stopped pretending I am going to name it before she does.)
+*Not today* went into the column. It is a page long now and I have
+stopped pretending I am going to name it before she does.
 
 ---
 
 The dock.
 
-I am going to give you the outside of my house in one breath,
-because that is how I had it: all at once, grey, and over.
+The outside of my house, in one breath, because that is how I had
+it: all at once, grey, and over.
 
-The Pinkers had the bank. That is the sentence and I am leaving it
-plain, because they did it in about the length of a sentence. There
+The Pinkers had the bank. They did it in about the length of a
+sentence. There
 were dark coats on my gravel and on my granite and one in my canal,
 face down, going out slow on the water the way the one had gone on
 Tuesday, and I did not count them, and I did not feel anything about
@@ -120,17 +114,16 @@ Boats at my dock with their engines going. The Board's launch, two
 days there with its canopy down, grey, as though it had been waiting
 for the Board. Mr. Taylor on my balcony again, in my father's chair,
 with the shotgun across his knees. The willows dripping. The cove
-flat. A heron, Joel, on the Snyder side, in the shallows, in
-December, on one leg, looking at the house, and I am putting it down
-because I said in the first week I would look it up, and I have not,
-and there it was.
+flat. A heron, on the Snyder side, in the shallows, in December, on
+one leg, looking at the house. I said in the first week I would look
+it up, and I have not, and there it was.
 
 ---
 
 Willason came out of the boathouse.
 
-I had asked you to hold him on the bank with the weather face, and
-you did, and I am releasing you. His brothers carried him out of the
+I had held him on the bank for you with the weather face. This is
+where I put him down. His brothers carried him out of the
 slip where they had laid him on Tuesday, two days on a boathouse
 floor in December while the men who had killed him slept over his
 head, and they carried him down my dock the way the long coats
@@ -189,16 +182,16 @@ man who never sends just one of anything. You've met some of the
 others. I'm the one who sits nearest, and I have sat there a long
 time, and this morning I got up."
 
-(Flag: *I'm the one who sits nearest.* In the chair, about Bishop.
-On my dock, about the old man. Same sentence. I have put the two on
-one line.)
+*I'm the one who sits nearest.* In the chair, about Bishop. On my
+dock, about the old man. Same sentence. I have put the two on one
+line.
 
 ---
 
 The word.
 
-Juztin said it. I want that plain: not Oasii, who would have had a
-reason, and not me, who did not have the right. Juztin Pinker, from
+Juztin said it. Not Oasii, who would have had a reason, and not me,
+who did not have the right. Juztin Pinker, from
 the bottom of a boat with his dead brother beside him on a coat,
 looking up at me on the dock, said it the way you name a boat.
 
@@ -228,7 +221,7 @@ I looked at Oasii. He was looking at the water.
 
 They put us in the boats.
 
-The order, because you know I do.
+The order.
 
 Rachel with Pete, in the second hull, and nothing between them that
 was not his coat. Page in the first, in the bottom, beside her
@@ -266,8 +259,7 @@ I had her back. I am writing that sentence and I am not going to add
 anything to it, because everything I have added to a sentence like it
 in this notebook has turned out to cost something.
 
-Goodnight, brother. One more, short and quiet, and I have earned it
-and so have you.
+One more, short and quiet.
 
 ---
 

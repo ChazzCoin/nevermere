@@ -4,11 +4,9 @@
 
 ---
 
-Joel.
-
-Short. I said it would be. The acts and not the rest, because the
-rest is hers, and because I have found that if I slow this one down
-I start to see things in it that nobody should have to.
+Short. The acts and not the rest, because the rest is hers, and
+because if I slow this one down I start to see things in it that
+nobody should have to.
 
 ---
 
@@ -41,8 +39,8 @@ it on purpose.
 
 From the floor.
 
-Here is what I had, and it is a slice of a room an inch off the
-boards between the post of my own stairs and Pete's elbow.
+What I had was a slice of a room an inch off the boards between the
+post of my own stairs and Pete's elbow.
 
 The men against the walls turning. All of them. Toward the stairs,
 toward the sound over their heads, the way the whole dock turns when
@@ -63,17 +61,15 @@ Oasii moved.
 Not toward the door. Toward the *stairs*. Across the front of the
 room, fast, a man of fifty moving like a man of thirty, and the one
 nearest the foot of the stairs with a thing coming up in his hands
-toward the landing went *down*, Joel, under Oasii, the way Page had
+toward the landing went *down*, under Oasii, the way Page had
 gone under two, and did not get up, and Oasii had the thing out of
 his hands before I had understood whose hands it had been in.
 
 So the stairs were clear. He had crossed my mother's room to stand
 at the right hand of the man in her chair, and when the boot came
 down on the iron he cleared the stairs. I have put those two things
-side by side for eleven months and they do not sit.
-
-(Flag: *he cleared the stairs.* Boxed with his hands untied. The box
-has a name now and I am going to let somebody else say it.)
+side by side for eleven months and they do not sit. The box has a
+name now and I am going to let somebody else say it.
 
 ---
 
@@ -81,8 +77,8 @@ Then Kennedy came down my stairs.
 
 ---
 
-Not running. I want that exact, because I have the sound of it
-before the sight, and the sound was a girl coming down a staircase at
+Not running. I have the sound of it before the sight, and the sound
+was a girl coming down a staircase at
 the pace you come down to breakfast. The fifth step. The fourth. The
 one that gives. Then I had her, from the floor, from the knees down
 and then the whole of her: Kennedy Votolato, fifteen, in Rachel's
@@ -97,8 +93,7 @@ Her father turned round.
 
 ---
 
-Face to face. That is the phrase and it is the right one and I have
-nothing to improve on it. A man at the foot of a staircase with his
+Face to face. A man at the foot of a staircase with his
 hat off and his hand up, and his daughter on the third step above
 him with a gun in both hands, close enough that if either of them
 had reached out they would have had the other by the coat.
@@ -107,12 +102,12 @@ He said her name.
 
 "Kennedy."
 
-That was all he said and I am giving it to you because it is the only
-word of his I ever heard and because it is hers now. Not *stop*. Not
+That was all he said. It is the only word of his I ever heard and it
+is hers now. Not *stop*. Not
 *don't*. Not the word a man says to men behind him. He said her
 name, once, in the voice you use at a kitchen door when the child
 has come in late, and his hand came down off the air it had been
-holding, and it was *open*, Joel. I want you to have that. The hand
+holding, and it was *open*. The hand
 that had held boats off my dock and men off a step came down open at
 his side, and I do not know what for and I will not guess.
 
@@ -131,12 +126,12 @@ Once.
 
 ---
 
-I am going to give you what I saw and nothing I did not, and what I
-saw was his hat on the floor, because it was on the floor already, and
+I am giving what I saw and nothing I did not, and what I saw was his
+hat on the floor, because it was on the floor already, and
 it moved, when he did, and then he was on my mother's floor at the
 foot of my stairs with his face toward the cove, and his daughter was
 standing on the third step above him with the thing still up and her
-face doing nothing, Joel, the furniture face, the one I taught three
+face doing nothing, the furniture face, the one I taught three
 boys to wear in a projection booth, and she had not needed teaching.
 
 Then she turned.
@@ -151,14 +146,14 @@ to be believed, at the man in the chair.
 
 He was looking at her.
 
-He was not surprised. I am putting that on the page beside Sophie on
-the landing: two people in two days in my house who were not
-surprised by the thing that was happening to them. He sat in my
-mother's chair with his hands on his knees and looked at a sophomore
-with a gun across thirty feet of my mother's floor and his face was
-the face from the whole quarter hour, calm, the man at the end of the
-table, and he did not lift his hand, and he did not say a word, and
-I have thought since that he had read that too.
+He was not surprised. That goes beside Sophie on the landing: two
+people in two days in my house who were not surprised by the thing
+that was happening to them. He sat in my mother's chair with his hands
+on his knees and looked at a sophomore with a gun across thirty feet
+of my mother's floor and his face was the face from the whole quarter
+hour, calm, the man at the end of the table, and he did not lift his
+hand, and he did not say a word, and I have thought since that he had
+read that too.
 
 Once.
 
@@ -168,9 +163,8 @@ Two. I have the number. I am not writing anything under it.
 
 ---
 
-Then the room went, and I am not going to give you the room going,
-because you have had it twice in this notebook and it is the same
-each time: the noise I will not give you, from the hall door and the
+Then the room went, and the room going is the same each time: the
+noise I will not describe, from the hall door and the
 cove windows and the balcony stair at once, Mr. Taylor's gun from the
 landing so that the plaster came down on me on the floor, the Pinkers
 *answering*, men in dark coats going for the dining room and the
@@ -197,7 +191,7 @@ her father at her feet and the other one in the chair, and the room
 full of her friends getting up off the floor and the Pinkers walking
 the walls the way they walk a bank, and nobody went to her.
 
-I want that exact and I want it for her. For the length of a breath,
+For the length of a breath,
 in a room full of people who loved her, nobody went to Kennedy
 Votolato. Not Pete. Not me. Not Matt, one step behind her the whole
 way down, who had not touched her and did not touch her now, because
@@ -212,12 +206,12 @@ And Matt put his hand on her back. Flat. The way he had on a lit
 street in Flat Rock with her hands on a dark window. And she did not
 turn round, and she did not make a sound, and she let him.
 
-That is Kennedy's, Joel. I have given you the acts. The rest is in a
+That is Kennedy's, Joel. The acts. The rest is in a
 room I have not been in and am not going in, and if you are who I
 think you are, you have been, and you can tell her for me what I
 could not say to her on the step.
 
-Goodnight. The house is next, and the way out of it, and the word.
+The way out of the house is next, and the word.
 
 ---
 
