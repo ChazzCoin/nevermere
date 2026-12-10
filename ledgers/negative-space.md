@@ -710,6 +710,58 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 | Juztin Pinker and the brothers | Not on the page | Clay plans to ask Juztin where Mr. Panorama is (`p2/20:254-259`); Juztin's whereabouts Dec 12 are not stated | the Pinkers | FS-60; FS-25 | tentative |
 | Mr. Panorama | Not on the page | A card at the Board's table; Clay will "find" him Friday (`p2/20:289`). Canon: Hark (Dec 13) | — | FS-25 | tentative (canon only) |
 
+### Unit 13 — Ep 13, Fri Dec 13 (*Tuxedo / Lamar Dies / Clay Goes to Hark / Flat Rock*)
+
+Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (`p2/21` to `p2/24`); Week 1 files are cited bare `NN:lines`. Only what the prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page. Clay is on the page all day; Rachel to midnight; Page and Juztin; Hark and the partner at the cove and the telling; the grey man at the Fairway; Lamar and Huron in the front room. Lamar after the fall, Hark's arrangements, the three men in the grey boat, Sophie's taking, Pete and Andrew, Mr. Votolato and the Board are not on the page.
+
+#### Lamar after the fall: staged death, canon-side only (`p2/23:168-245`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar, Wed Dec 11 4:45 a.m. to Fri Dec 13 about four p.m. | Not on the page; with Hark (canon, ruling 1) | Absent; leaves by water "before light" (Ep 11-12); arrives by the front door and the path through the pine, "which she had never once in three years come through" (`p2/23:100-106`). How she knew where Clay was, what she did Dec 11-13, whether she was sent to say it: not on the page | Hark (canon only) | FS-01; FS-57; FS-71 | tentative (canon only) |
+| Lamar, about four p.m. | The Brun front room | The confession, the hand, "Don't —", the needle, the fall, eyes open (`p2/23:123-168`). Canon (rulings 4, 13-C (A)): the death is staged; the needle is Hark's (spine `plot/part-2-week-spine.md:63, 206, 958`); she lives. **Never on the page; Clay must not know** | Clay, Sophie, Rachel, Kennedy, Page, Huron, Juztin | FS-71; FS-19; FS-01 | confirmed (what Clay saw: the fall, the needle, the open hand); tentative (everything the page does not show: whether she is dead, what the needle held) |
+| Lamar, after about 4:05 p.m. | Not on the page: "Where they take everybody" (Clay's flag, `p2/23:243-245`) | Taken out through the front door by "four of them" in no coats "by the path through the pine"; "I did not ask where they had taken her. I have asked since. I have not been told." (`p2/23:240-241`). Writer-side: Hark's arrangement; Andrew's pickup (the sheet; `plot/part-2-week-spine.md:1059`); she is kept alive; burial is Dec 15, closed casket (ruling 42; ruling 4) | the four men | FS-72; FS-46 | tentative (canon only; the page has the four men and the path) |
+| The four men in no coats | The Brun front room; the path through the pine; then not placed | Come in "as if they had been sent for and knew the house"; Page does not stop them; in and out in minutes; the room left with "not a mark on the boards" (`p2/23:186-238`). Who they are, whose, and how many more on the path or the water: not on the page ("Not Pinkers. Not Pinkertons.") | Page, Juztin | FS-72 | confirmed (four, the path, the minutes); tentative (all else) |
+| The needle | The Brun front room | "the needle that had rung on the floor was not anywhere" (`p2/23:237-238`): picked up by someone in the minutes of the hall; by whom is not on the page | the four men (tentative) | FS-71 | tentative |
+
+#### Hark and his arrangements (`p2/21:84-293`; `p2/24:17-182`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Hark, Fri Dec 13 morning | The house at the head of Panorama Cove | Waits "since Wednesday" (Page, `p2/21:41-43`) with five Pinkers on his slab; says the safe question; names himself; names Sophie; asks Clay to call her; "unfolded his hands" at the ring-out (`p2/21:84-293`). Whether he knew Sophie was already taken (the page: not said; "You are going to find out this afternoon", `p2/21:250-251`) | the Pinkers; Clay, Rachel | FS-05; FS-25; FS-78 | confirmed (the morning); tentative (what he knew of the taking) |
+| Hark, between the Fairway and the front room | Not on the page | Canon: the grey man at the Fairway is Hark (Van Buuren; `characters/supporting.md:46-49`); he also is in his house in the morning and in Clay's front room at dusk. The page has Clay's nose (`p2/24:244-270`). How the same man is in three places in a day is not on the page | — | FS-10 | tentative (canon only; Clay's line is on the page) |
+| Hark's partner | Not on the page until dusk | By the window "where the light was not"; "a partner", not named, not described (`p2/24:25-30`); leaves with Hark (`p2/24:176-178`). Canon: Andrew Copeland (rulings 10, 39); Pete (held since Fri Dec 6) is returned Dec 16 | Hark | FS-79; FS-35 | tentative (canon only) |
+| Hark, Dec 13 evening | Not on the page after the path through the pine | Leaves "by the front door ... the path through the pine, not the water" (`p2/24:173-178`); the men in no coats used the same path (`p2/23:186-190`). Whether he and they are the same operation, and where either goes: not on the page | the partner | FS-72 | tentative |
+
+#### The grey boat, the three men and Sophie's taking (`p2/22:33-195`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The three men in the grey boat | The step under the leaning pine; the Limerock; Flat Rock | "Long. Low. Grey, the grey the Board's launches are ... no name on it and no flag ... three men standing"; Sophie in the bottom, tied and taped (`p2/22:37-53`, `p2/22:179-181`). Who sent them (writer-side: the ETA), how they took her from the maroon-window hill, when: not on the page. One killed by the grey man; one in the water "not swimming"; one at the wheel with his hands up, taken by Juztin (`p2/22:135-147`, `p2/22:188-189`) | the grey man | FS-10; FS-78 | confirmed (three, the boat, the end at the Fairway); tentative (the taking and the sender) |
+| The man with his hands up and the man in the bottom | The grey boat, Flat Rock | In Juztin's keeping at the Fairway (`p2/22:188-189`); "in the bottom" is the third man, "a dead man in the next boat" (`p2/22:213`). Where the living man goes: not on the page | Juztin | FS-60 | tentative |
+| Sophie, Fri Dec 13, before Clay reaches South Cove | The hill with the maroon window; the step | Taken "from the step" by three men (`p2/22:33-53`); how and when are not on the page; her mouth taped and hands tied, "her hair over her face" (`p2/22:181-182`). Canon (spine END-STATE): off-page, at the fortress. Why she was at the step is not on the page | the three men | FS-26; FS-78 | tentative (the step is on the page; the how is not) |
+| The grey man (Van Buuren; Hark) | The Fairway bend; then gone | Killed the third man; handed Sophie across; "Take her. Go home. Don't stop."; gone when Clay looked up (`p2/22:139-195`). Canon: Hark's alias; "the only time he shows his face" (`bible/factions.md:140-144`). How he got onto the grey boat unseen, and off it, and where he went: not on the page | — | FS-10; FS-05 | confirmed (the act); tentative (the entry, the exit) |
+| Juztin Pinker, the Pinkers' launch, Page | Flat Rock | Juztin in the grey boat; the Pinkers' launch "could not do what the Fon Brun did" (`p2/22:71-73`); Page behind (`p2/22:17`); where the launches go after the Fairway: not on the page; Page is on Clay's dock before the Fon Brun (`p2/23:19-23`) | — | FS-60; FS-36 | confirmed (Juztin at the Fairway, Page at the dock); tentative (the route home) |
+
+#### The school dock, the Pinkers' word and Huron (`p2/23:54-90`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The Pinkers (some), Fri Dec 13 morning | The school dock | "saying it. Out loud. On the dock, to anybody with a boat": that she killed Arcadia, "they say they saw it" (`p2/23:67-72`; ruling 74). The five Pinkers on the page are at Hark's slab from nine; Page at Clay's dock at seven and at the slab after nine: the announcement is before nine or by others (Q183 item 6) | the school | FS-60; FS-01 | confirmed (Huron's report); tentative (who, when, why) |
+| Huron | The lake; the school dock; Clay's dock | Three days on Pete ("for three days"), finds nothing on the page; "came in past the school dock this morning"; runs up the bank (`p2/23:56-67`). After the fall: not placed | the Abyss (Neko, Billy, Dash on Kennedy and Pete; Ep 12 `p2/20:110`) | FS-35; FS-22 | confirmed (the report); tentative (the search) |
+| Pete Mart, Andrew Copeland | Not on the page, Andrew not named | Canon: Pete held by Andrew since Fri Dec 6; returned Dec 16 (ruling 42); Hark's partner may be Andrew (FS-79). The page: "looking for Pete for three days" | each other | FS-35; FS-79 | tentative (canon only) |
+
+#### The Park, Fri Dec 13
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Mr. Votolato | Not on the page | "her father's boat in the slip" at nine (`p2/21:74`); Kennedy "told her father she was going to Rachel's" (`p2/23:30`). Dec 15: vanishes (spine). Whether he notes her absence, whether Clay's Dec 12 scout has shown him anything: not on the page | the Board | FS-63; FS-06; FS-80 | tentative |
+| The Board, the Pinkertons | Not on the page | The Pinkertons stand at the Votolato dock (`p2/21:73-75`) and the Snyder dock (`p2/22:28-29`); no Board or Pinkerton response to the Flat Rock chase, the front room, or the men in no coats is on the page. The Pinkertons "answer to no one here" (Ep 12) | — | FS-07; FS-33 | tentative |
+| Matt, Fake, Ron, Dev, Evan, Mr. Fisher, Eve Laswell, Mrs. Zanaty | Not on the page | Matt's boat "a hundred nights" at Kennedy's dock (`p2/21:61-62`); "her aunt knows" (`p2/24:164-165`); Fake and Ron not mentioned (third day unvisited, ruling 77) | — | FS-04; FS-30 | tentative |
+| The Machine, the vault door | Not on the page | The door left open on Dec 11 and the Machine suspended Dec 12 are not mentioned; Ep 14 has the Abyss "finally open" it (ruling 3, 14-B). Clay's Dec 13 night is in the front room | — | FS-58 | tentative |
+| Rachel's house; the Snyder dock | The Snyder house at South Cove | Rachel was at Clay's at seven and is in Clay's bed at midnight; the man in the long coat at the foot of her dock (Ep 12) is "the Snyder dock with its Pinkerton" in the chase (`p2/22:28-29`) | — | FS-64 | confirmed (the Pinkerton); tentative (her house empty) |
+| Sophie's hill; the aunt | The hill with the maroon window | Canon: the fortress, off-page; Hark: "Her aunt knows. Her people know, and they will be angry with me" (`p2/24:164-166`); how they take Sophie being moved to Clay's house is not on the page | Eve Laswell | FS-30; FS-26 | tentative |
+
 ---
 
 ## Off-page arcs

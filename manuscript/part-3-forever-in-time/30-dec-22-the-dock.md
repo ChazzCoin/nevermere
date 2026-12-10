@@ -137,10 +137,9 @@ fifteenth. Badly." Nothing else about her brother, and Billy did not
 touch her, and that was a Pinker's story.
 
 Fake said, from the chair, "He asked the nurse was Clay in the
-building. Every day. I could hear it through the wall." He did not
+building. Every day. I could hear it down the corridor." He did not
 reach. It is the only time I have ever seen Fake Wittle not reach.
-"I'm not telling it to make you feel anything. It's the one I've
-got."
+"I'm not telling it to make you feel anything. It's the one I've got."
 
 "I know."
 
@@ -291,10 +290,10 @@ the lake.
 
 One more thing, because I promised you on the eighth to record where
 things were. The box with the Votolatos' name on it, the one I said
-on the twelfth I would open tomorrow: I never did. It is where I set
-it down. I have had ten tomorrows and I did not open it, and I am
-recording that I did not, and I am not going to tell you why,
-because I do not know.
+on the twelfth I would open tomorrow: I never did. It is where it was,
+and I never put a hand on it. I have had eleven months of tomorrows
+and I have not opened it, and I am recording that I have not, and I am
+not going to tell you why, because I do not know.
 
 ---
 

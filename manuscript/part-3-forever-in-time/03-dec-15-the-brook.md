@@ -22,6 +22,8 @@ Evan had never run a boat at in his life, and the cold off the open
 lake so hard my face stopped being mine, and a shore, and a door.
 That is all the chart you get.
 
+<!-- CANON? Q15.2 (a): the Brook is unplaced; Clay gives the boat time only and withholds the suburb on purpose (notes/open-questions.md:69-73). Restored under ruling 97 (f). -->
+
 What it is, I will tell you. The Machine has had it longer than the
 Captive Mind has had names for its rooms. It is where the Machine
 puts what cannot be put in Flat Rock. For a hundred and seven years
