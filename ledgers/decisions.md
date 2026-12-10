@@ -74,7 +74,7 @@ decided, this is where to look.
 - **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
 - **Promoted to:** plot/part-2-week-spine.md (options marked)
 - **Notes:** Closes Q1.
-- **Ep 12 fold (2026-12-10):** Applied in Ep 12: the letter reads as farewell, not confession (`p2/17:114-262`); Lamar absent Dec 11-12 and "not anywhere" at the Mourning (`p2/18:127`); Clay sends nobody after her (`p2/17:119-122`). The May 9 account carries a near-explicit second reading (Q167); Dec 13 stays the first knowing.
+- **Ep 12 fold (2026-12-10):** Applied in Ep 12: the letter reads as farewell, not confession (`p2/17:116-262`); Lamar absent Dec 11-12 and "not anywhere" at the Mourning (`p2/18:126`); Clay sends nobody after her (`p2/17:121-124`). The May 9 account carries a near-explicit second reading (Q167); Dec 13 stays the first knowing.
 
 ### 2026-12-10 — Ruling 2: who Clay is
 
@@ -110,7 +110,7 @@ decided, this is where to look.
 - **Why:** Audit gap 5.
 - **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
 - **Promoted to:** bible/melancholia.md (pending)
-- **Notes:** Closes Q5, Q-W7. Flags at `07:34`, `10:51`.
+- **Notes:** Closes Q5, Q-W7. Flags at `07:33`, `10:51`.
 
 ### 2026-12-10 — Ruling 6: Board roster, Dec 5
 
@@ -120,7 +120,7 @@ decided, this is where to look.
 - **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
 - **Promoted to:** none yet
 - **Notes:** Closes Q6.
-- **Ep 12 fold (2026-12-10):** Ep 12 (`p2/18:57-59`) makes Fisher president "as of six this morning" (Mr. Wittle dead); Ep 17 `p3/11:136` has "vice president". Q169; Q180 item 11.
+- **Ep 12 fold (2026-12-10):** Ep 12 (`p2/18:57-59`) makes Fisher president "as of six this morning" (Mr. Wittle dead); Ep 17 `p3/11:134` has "vice president". Q169; Q180 item 11.
 
 ### 2026-12-10 — Ruling 7: Midnight Ball, Dec 14
 
@@ -192,7 +192,7 @@ decided, this is where to look.
 - **Why:** —
 - **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
 - **Promoted to:** characters/supporting.md (pending)
-- **Notes:** Closes Q20. Vance's "came back onto the water in the fall" (`05:263-264`) is a claim; see Q20 notes.
+- **Notes:** Closes Q20. Vance's "came back onto the water in the fall" (`05:255-256`) is a claim; see Q20 notes.
 
 ### 2026-12-10 — Ruling 15: the ring night
 
@@ -278,7 +278,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 24: the dam and the Park's height (lead, standing delegation)
 
 - **Category:** canon
-- **Decision:** The dam holds an upper pool at the Park's south end; the Limerock, the coves and the Brun water stay at lake level; every drafted boat route survives. Lip, pin, spillway, "older than the wall" and tool marks survive. `10-dec-03-the-dam.md:91-99` recast.
+- **Decision:** The dam holds an upper pool at the Park's south end; the Limerock, the coves and the Brun water stay at lake level; every drafted boat route survives. Lip, pin, spillway, "older than the wall" and tool marks survive. `10-dec-03-the-dam.md:90-98` recast.
 - **Why:** Review #15 note 1.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
 - **Promoted to:** prose fix pending (Ep 3)
@@ -287,7 +287,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 25: two Mr. Fishers (lead)
 
 - **Category:** character
-- **Decision:** The Board VP is Mr. Fisher and dies Dec 17 (Week 3 spine 17-A). The freshman Shin Fisher is addressed as Shin, never Mr. Fisher: `08-dec-02-the-captive-mind.md:159`.
+- **Decision:** The Board VP is Mr. Fisher and dies Dec 17 (Week 3 spine 17-A). The freshman Shin Fisher is addressed as Shin, never Mr. Fisher: `08-dec-02-the-captive-mind.md:161`.
 - **Why:** Ep 2 drift finding.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
 - **Promoted to:** prose fix pending (Ep 2)
@@ -332,7 +332,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 30: Brun tenure (amends 16)
 
 - **Category:** canon
-- **Decision:** The family has held Hillside Manor for generations: the great-grandfather built the dock in 1908 and hung the balcony; Clay's parents restored it. `09-dec-03-the-morning.md:182-183` "my parents bought the house" becomes "my family".
+- **Decision:** The family has held Hillside Manor for generations: the great-grandfather built the dock in 1908 and hung the balcony; Clay's parents restored it. `09-dec-03-the-morning.md:202-203` "my parents bought the house" becomes "my family".
 - **Why:** Reconciles Ep 1-2 (1908 dock, balcony) with Ep 3.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
 - **Promoted to:** bible/world.md (pending)
@@ -346,7 +346,7 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
 - **Promoted to:** notes/inconsistencies.md (already)
 - **Notes:** FS-18.
-- **Ep 12 fold (2026-12-10):** Applied: the letter is dated *Saturday* (`p2/17:185-187`); Rachel: "the night Arcadia died" (`p2/17:213-218`); the reopen (#39) cut the Dec 9 and Dec 11 references (the sand, the lamp). Found Thu Dec 12 at about six (`p2/17:67-98`).
+- **Ep 12 fold (2026-12-10):** Applied: the letter is dated *Saturday* (`p2/17:187-189`); Rachel: "the night Arcadia died" (`p2/17:213-218`); the reopen (#39) cut the Dec 9 and Dec 11 references (the sand, the lamp). Found Thu Dec 12 at about six (`p2/17:71-100`).
 
 ### 2026-12-10 — Ruling 32: Bishop's parents line, Dec 19
 
@@ -369,7 +369,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 34: founding families on the page
 
 - **Category:** canon
-- **Decision:** The five are Snyder, Stone, Zanaty, Wittle, Taylor (`bible/mythology.md:561`). Fisher is not one; `14-dec-04-five-points.md:100-104` swaps Fisher for Wittle or Zanaty.
+- **Decision:** The five are Snyder, Stone, Zanaty, Wittle, Taylor (`bible/mythology.md:561`). Fisher is not one; `14-dec-04-five-points.md:98-102` swaps Fisher for Wittle or Zanaty.
 - **Why:** Review #16.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
 - **Promoted to:** prose fix pending (Ep 4)
@@ -391,7 +391,7 @@ decided, this is where to look.
 - **Why:** —
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none yet
-- **Notes:** Closes Q44. Clarified (`files/R1-rulings.md`, "36 (clarified)"): her real age is seventeen; she *says* eighteen, and the pause before it is her tell. Ep 3 (`10:264`, `10:268`) and Ep 5 (`19:215`) read "eighteen" as said, not as true; Ep 9 `05:256` matches.
+- **Notes:** Closes Q44. Clarified (`files/R1-rulings.md`, "36 (clarified)"): her real age is seventeen; she *says* eighteen, and the pause before it is her tell. Ep 3 (`10:274`, `10:278`) and Ep 5 (`19:213`) read "eighteen" as said, not as true; Ep 9 `05:248` matches.
 
 ### 2026-12-10 — Ruling 37: Sophie's name
 
@@ -455,7 +455,7 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none yet
 - **Notes:** With ruling 22.
-- **Ep 12 fold (2026-12-10):** Ep 12 puts the telling of the death at eight a.m. Dec 12, by Fisher (`p2/18:57-69`); the Sacred Society beat is still off the page. Q171.
+- **Ep 12 fold (2026-12-10):** Ep 12 puts the telling of the death at eight a.m. Dec 12, by Fisher (`p2/18:57-72`); the Sacred Society beat is still off the page. Q171.
 
 ### 2026-12-10 — Ruling 44: Sophie's history
 
@@ -496,7 +496,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 48: Ep 5 CANON? flags
 
 - **Category:** canon
-- **Decision:** Accepted: the Panorama card (Q64, `17:355`); the maroon window as a landmark (Q65, `18:77`). The chalk wall holds words, dates and marks only (Q66): `20:347-348` "map of the wall" is reworded.
+- **Decision:** Accepted: the Panorama card (Q64, `17:354`); the maroon window as a landmark (Q65, `18:76`). The chalk wall holds words, dates and marks only (Q66): `20:347-348` "map of the wall" is reworded.
 - **Why:** Standing delegation: the lead rules on the flags at each fold.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** canon-editor (pending); prose fix pending (`20:347-348`)
@@ -568,7 +568,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 56: Ep 6 CANON? flags accepted
 
 - **Category:** canon
-- **Decision:** The Pinkers' look (Q82, `21:56`); the Smiths' pontoon (Q83, `22:140`); the golf-ball ritual as drafted (Q84, `22:186`).
+- **Decision:** The Pinkers' look (Q82, `21:58`); the Smiths' pontoon (Q83, `22:139`); the golf-ball ritual as drafted (Q84, `22:183`).
 - **Why:** —
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** canon-editor (pending)
@@ -586,10 +586,10 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 58: the Snyder parents (Q15)
 
 - **Category:** canon
-- **Decision:** Nothing on the page settles their fate, and nobody knows where Nevermere's dead go (Ep 7 `28:256-268`, Ep 8 `p2/03:112-124`, Ep 15 `p3/01:26-44`). Ep 7 `27:51` and `27:79-80` (South Cove graves) are cut or recast to the unknown.
+- **Decision:** Nothing on the page settles their fate, and nobody knows where Nevermere's dead go (Ep 7 `28:256-268`, Ep 8 `p2/03:111-123`, Ep 15 `p3/01:28-48`). Ep 7 `27:51` and `27:79-80` (South Cove graves) are cut or recast to the unknown.
 - **Why:** Three files against one.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
-- **Promoted to:** prose fix pending (Ep 7) — done in the Ep 7 reopen (#10, 2026-12-10): `27:42-60` and `27:79-82` recast, no South Cove graves remain (Ep 7 fold check)
+- **Promoted to:** prose fix pending (Ep 7) — done in the Ep 7 reopen (#10, 2026-12-10): `27:40-58` and `27:77-80` recast, no South Cove graves remain (Ep 7 fold check)
 - **Notes:** Closes Q15.
 
 ### 2026-12-10 — Ruling 59: Ep 11 (Dec 11) choices
@@ -600,12 +600,12 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none
 - **Notes:** For the Ep 11 fold.
-- **Ep 12 fold (2026-12-10):** Applied in Ep 12: the Juztin line is "to tell me what they saw, and had said *Yes sir* to a boy" (`p2/20:255-257`). "Rachel's sleepwalk held to Dec 12" is paid (`p2/17:30-98`), but Ep 8 already tells it (`p2/01:154-165`; Q180 item 1). "Who tells Fake" (accepted as drafted): Ep 12 has Fisher at eight on Dec 12, not the night of Dec 11 (Q171).
+- **Ep 12 fold (2026-12-10):** Applied in Ep 12: the Juztin line is "to tell me what they saw, and had said *Yes sir* to a boy" (`p2/20:263-265`). "Rachel's sleepwalk held to Dec 12" is paid (`p2/17:32-100`), but Ep 8 already tells it (`p2/01:152-163`; Q180 item 1). "Who tells Fake" (accepted as drafted): Ep 12 has Fisher at eight on Dec 12, not the night of Dec 11 (Q171).
 
 ### 2026-12-10 — Ruling 60: Ep 16 (Dec 16) objects
 
 - **Category:** plot
-- **Decision:** Accepted and logged: the ARTARE folder under the dead dinghy's floorboards; the sabotage "under three Pinkers" left undrawn; Mr. Bruce "had the key". The early reveal that Clay is the boy (`06:300, 06:306-308, 09:278` in Ep 16) is removed (spine 16-A, ruling 2). The Bruns do not hold Alignment (`bible/factions.md:217-223`): Ep 16 `07:148-149` recast or flagged.
+- **Decision:** Accepted and logged: the ARTARE folder under the dead dinghy's floorboards; the sabotage "under three Pinkers" left undrawn; Mr. Bruce "had the key". The early reveal that Clay is the boy (`06:300, 06:306-308, 09:263` in Ep 16) is removed (spine 16-A, ruling 2). The Bruns do not hold Alignment (`bible/factions.md:217-223`): Ep 16 `07:148-149` recast or flagged.
 - **Why:** —
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none
@@ -614,7 +614,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 61: "Unprecedented"
 
 - **Category:** voice
-- **Decision:** Fisher says it first, Dec 7 (`28:237`). Wittle's in Ep 10 (`11:180-201`) is the second time and the prose knows it. Ep 8 `p2/01:21-22` lights match Ep 7's lights up.
+- **Decision:** Fisher says it first, Dec 7 (`28:237`). Wittle's in Ep 10 (`11:207-228`) is the second time and the prose knows it. Ep 8 `p2/01:21-22` lights match Ep 7's lights up.
 - **Why:** —
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none
@@ -627,7 +627,7 @@ decided, this is where to look.
 - **Why:** —
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none
-- **Notes:** Settles open-questions Q123 and the Ep 7 sheet's open question 3. Ep 7 holds: cold "for hours", no wound (`28:128-155`). FS-02; FS-45; negative-space Unit 7.
+- **Notes:** Settles open-questions Q123 and the Ep 7 sheet's open question 3. Ep 7 holds: cold "for hours", no wound (`28:126-153`). FS-02; FS-45; negative-space Unit 7.
 
 ### 2026-12-10 — Ruling 63: Ep 7 choices
 
@@ -638,13 +638,13 @@ decided, this is where to look.
 - **Promoted to:** none
 - **Notes:** Settles Q127 (title and length), Q117, Q128, Q129. FS-44; FS-32.
 
-### 2026-12-10 — Ruling 64: Eve's look at Lamar (`27:84-88`)
+### 2026-12-10 — Ruling 64: Eve's look at Lamar (`27:82-85`)
 
 - **Category:** character
 - **Decision:** Cut: canon has no Eve-Lamar contact and Dec 2002 stays clean of unowned plants. Goes to the final read-through pass, with any other Week 1 line that surfaces after the lane closed.
 - **Why:** No Eve-Lamar contact in canon; unowned plant.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
-- **Promoted to:** prose cut pending (the final read-through pass); `27-dec-07-the-walk.md:84-90` still carries it
+- **Promoted to:** prose cut pending (the final read-through pass); `27-dec-07-the-walk.md:82-85` still carries it
 - **Notes:** Settles Q116 (cut). Until the cut lands the ledgers record the look as on the page (K-1207-19; FS-30; FS-09 Ep 7 additions).
 
 ### 2026-12-10 — Ruling 65: Process: a must-fix is a reopen
@@ -668,16 +668,16 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 67: Ep 8 details
 
 - **Category:** plot
-- **Decision:** Q104: Arcadia was killed earlier on Dec 7, off-page; Rachel's "he was there" (`p2/02:302-303`) is recast so it does not place him alive at the party. Q105: the "one hole in the wall" is the land passage; the water mouth at the Limerock is a separate thing, one clause. Q103 closed: Lamar writes the Dec 7 letter in the Suite before she leaves; her boat gone at dawn conflicts with nothing.
+- **Decision:** Q104: Arcadia was killed earlier on Dec 7, off-page; Rachel's "he was there" (`p2/02:304-305`) is recast so it does not place him alive at the party. Q105: the "one hole in the wall" is the land passage; the water mouth at the Limerock is a separate thing, one clause. Q103 closed: Lamar writes the Dec 7 letter in the Suite before she leaves; her boat gone at dawn conflicts with nothing.
 - **Why:** —
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
-- **Promoted to:** prose fix pending (Ep 8 `p2/02:302-303`, one clause at the Limerock mouth)
-- **Notes:** Settles Q103, Q104, Q105, and Q121 (Ep 7's Lamar gone at the stair, before the body, needs no change). Ep 7 `28:139`, `28:211-214` (dead for hours, not at Dev's dock at six) agree with the recast.
+- **Promoted to:** prose fix pending (Ep 8 `p2/02:304-305`, one clause at the Limerock mouth)
+- **Notes:** Settles Q103, Q104, Q105, and Q121 (Ep 7's Lamar gone at the stair, before the body, needs no change). Ep 7 `28:137`, `28:209-212` (dead for hours, not at Dev's dock at six) agree with the recast.
 
 ### 2026-12-10 — Ruling 68: Ep 17 details
 
 - **Category:** plot
-- **Decision:** The girls are held in Clay's house (spine end state `:676-677`); `13:300-302` "out of the house into boats" is recast, and Clay saw no boats. `11:228-229` "They killed my parents in May for her, I think" is cut (FS-01: no Book 1 payoff of Lamar among the Bruns' killers). Pete's "He said you'd have the ring" stays: it is Andrew's foreknowledge, which Dec 21 pays; ruling 59 cut only minor-character plants.
+- **Decision:** The girls are held in Clay's house (spine end state `:676-677`); `13:181-181` "out of the house into boats" is recast, and Clay saw no boats. `11:228-229` "They killed my parents in May for her, I think" is cut (FS-01: no Book 1 payoff of Lamar among the Bruns' killers). Pete's "He said you'd have the ring" stays: it is Andrew's foreknowledge, which Dec 21 pays; ruling 59 cut only minor-character plants.
 - **Why:** —
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fix pending (Ep 17)
@@ -690,12 +690,12 @@ decided, this is where to look.
 - **Why:** —
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none
-- **Notes:** Week 3 only; Ep 7's cuss is Clay's, on himself ("the whole fucking time", `28:150`), in the Week 1 register.
+- **Notes:** Week 3 only; Ep 7's cuss is Clay's, on himself ("the whole fucking time", `28:148`), in the Week 1 register.
 
 ### 2026-12-10 — Ruling 70: Sophie's name in Ep 7 (Q118)
 
 - **Category:** voice
-- **Decision:** Clay writes "Sophie Laswell" once, as the drunk said it (`27:222` area), and says so (`28:301-303`). `26:182` and `27:218` recast to the shape, not the name. Ruling 37 holds.
+- **Decision:** Clay writes "Sophie Laswell" once, as the drunk said it (`27:200` area), and says so (`28:299-301`). `26:182` and `27:211` recast to the shape, not the name. Ruling 37 holds.
 - **Why:** Ep 7 drift finding.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fix pending (Ep 7)
@@ -704,7 +704,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 71: Ep 7 CANON? flags accepted
 
 - **Category:** canon
-- **Decision:** The Club look (Q113, `26:17`); the pentagram seen (Q114, `26:250`); the walk form (Q115, `27:9`); the boathouse venue (Q120, `28:31`). Shin heard the Board's fourth sentence at home from Mr. Fisher (Q119): one clause.
+- **Decision:** The Club look (Q113, `26:17`); the pentagram seen (Q114, `26:250`); the walk form (Q115, `27:8`); the boathouse venue (Q120, `28:30`). Shin heard the Board's fourth sentence at home from Mr. Fisher (Q119): one clause.
 - **Why:** —
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** canon-editor (pending)
@@ -713,7 +713,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 72: the golf-ball ritual
 
 - **Category:** canon
-- **Decision:** Ep 6 (`22:160-262`) is the plant and binds: Pete's late father's seven-iron, a custom since freshman year, a mile and a quarter. Ep 15 `p3/02:100-108` matches it.
+- **Decision:** Ep 6 (`22:158-258`) is the plant and binds: Pete's late father's seven-iron, a custom since freshman year, a mile and a quarter. Ep 15 `p3/02:100-108` matches it.
 - **Why:** Cross-lane drift.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fix pending (Ep 15)
@@ -722,7 +722,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 73: Ep 7 small fixes
 
 - **Category:** voice
-- **Decision:** Ron's earphones since the eighth grade (`06:82-84`), not ten years (`28:76-78`). `25:137` yields to her minute on the rock (`24:134-147`). `28:130` ring on the mirror past tense (ruling 3). Q125 counts reconciled; the Ball is the Board's own curfew exception, one clause (ruling 55).
+- **Decision:** Ron's earphones since the eighth grade (`06:82-84`), not ten years (`28:74-76`). `25:139` yields to her minute on the rock (`24:134-147`). `28:128` ring on the mirror past tense (ruling 3). Q125 counts reconciled; the Ball is the Board's own curfew exception, one clause (ruling 55).
 - **Why:** Ep 7 drift findings.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fix pending (Ep 7)
@@ -736,12 +736,12 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none
 - **Notes:** For the Ep 12-13 folds.
-- **Ep 12 fold (2026-12-10):** Ep 12 touches no line of it: Huron is on the page once, on the Pete work (`p2/20:110`); it lands in Ep 13 (#40). Settles the sheet's open question 2 (12-B) as to Huron's source (Q179 item 2).
+- **Ep 12 fold (2026-12-10):** Ep 12 touches no line of it: Huron is on the page once, on the Pete work (`p2/20:114`); it lands in Ep 13 (#40). Settles the sheet's open question 2 (12-B) as to Huron's source (Q179 item 2).
 
 ### 2026-12-10 — Ruling 75: Ep 18 and Oasii
 
 - **Category:** plot
-- **Decision:** Oasii gives the girls' location and Bishop's presence and nothing of the trap. Pete's "Hear him" is Dec 4 (`14:216`); Pete was gone Dec 6-16. The count of the dead includes Simone and Lovato.
+- **Decision:** Oasii gives the girls' location and Bishop's presence and nothing of the trap. Pete's "Hear him" is Dec 4 (`14:214`); Pete was gone Dec 6-16. The count of the dead includes Simone and Lovato.
 - **Why:** Ruling 27 19-D is the reader's Dec 19 discovery.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none
@@ -795,8 +795,8 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 81: Ep 19 reopen (review #89), cuts only
 
 - **Category:** plot
-- **Decision:** Prose at 10,797 words. (1) `22:155-173` Sophie's "He was wrong." is cut. (2) `18:99-123` the quarry: Clay was told it at length on Dec 3 (Ep 3 `10:297-346`), inside the wall, as `bible/world.md:154` has it; "I have told you nothing about it" becomes a back-reference to that page and the CANON? comment goes. (3) `18:187-195` the Week 1 page he quotes is English Rock going up (Ep 3 `11-dec-03:43-64`), not under Flat Rock going down; quote it right. (4) `19:223` and `19:312-313` do not name Bishop as the one who killed his parents or sent the May men; ruling 76 holds the killers unknown; Clay may suspect in a clause but nobody tells him. (5) `19:283-284` (the two children in a contract and the court) cut; `19:270-272` "raised you inside it" cut: who Clay is comes from Sophie on Dec 21 (ruling 2). The eleven notes: Godrick is on the page (Ep 13 `24:50`); `20:27-29` is Lamar; Bishop's death stays implied; count slips fixed; ECHO markers added where the review names them. Re-review after.
-- **Why:** 19-D RULED holds Sophie silent on Bishop until Dec 21, and `19:331-336` in the same episode says so; ruling 76 holds the killers unknown; ruling 2 puts "who Clay is" on Dec 21.
+- **Decision:** Prose at 10,797 words. (1) `22:153-171` Sophie's "He was wrong." is cut. (2) `18:97-121` the quarry: Clay was told it at length on Dec 3 (Ep 3 `10:295-344`), inside the wall, as `bible/world.md:154` has it; "I have told you nothing about it" becomes a back-reference to that page and the CANON? comment goes. (3) `18:185-193` the Week 1 page he quotes is English Rock going up (Ep 3 `11-dec-03:43-64`), not under Flat Rock going down; quote it right. (4) `19:221` and `19:269-269` do not name Bishop as the one who killed his parents or sent the May men; ruling 76 holds the killers unknown; Clay may suspect in a clause but nobody tells him. (5) `19:269-269` (the two children in a contract and the court) cut; `19:268-269` "raised you inside it" cut: who Clay is comes from Sophie on Dec 21 (ruling 2). The eleven notes: Godrick is on the page (Ep 13 `24:50`); `20:27-29` is Lamar; Bishop's death stays implied; count slips fixed; ECHO markers added where the review names them. Re-review after.
+- **Why:** 19-D RULED holds Sophie silent on Bishop until Dec 21, and `19:269-269` in the same episode says so; ruling 76 holds the killers unknown; ruling 2 puts "who Clay is" on Dec 21.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose cuts pending in the Ep 19 lane; re-review
 - **Notes:** Settles no question in this ledger's `open-questions.md` (Ep 19 is not folded here). For the Ep 19 fold.
@@ -813,22 +813,22 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 83: Ep 11 and Ep 12 review notes left for the lead
 
 - **Category:** voice
-- **Decision:** Ep 11 note 5: Ron "allows everything / says mine too / puts his mother to bed before he sneaks out" stays as Ep 11 texture; the `13:387` callback "Ron mine too" is lightened at the read-through so it does not lean on a page the reader never had; no plant added earlier. Ep 11 note 6: the missing ECHO markers (`13:165-170` to Ep 3 `11:66`; `15:9-13`, `15:47`, `15:109` to Ep 2 `08:196-253`) are the read-through's, added to #100's list. Ep 12 note 5: `18:65` the vice president's dinner jacket at eight in the morning gets the one clause that makes it a Saturday image. Ep 12 note 6: ruling 64 extends to all three weeks. No unowned plants. The Whitney sheet in an unknown hand (`19:137-150`) takes the undated cut the drafter offered.
+- **Decision:** Ep 11 note 5: Ron "allows everything / says mine too / puts his mother to bed before he sneaks out" stays as Ep 11 texture; the `13:181` callback "Ron mine too" is lightened at the read-through so it does not lean on a page the reader never had; no plant added earlier. Ep 11 note 6: the missing ECHO markers (`13:165-170` to Ep 3 `11:66`; `15:9-13`, `15:47`, `15:107` to Ep 2 `08:196-253`) are the read-through's, added to #100's list. Ep 12 note 5: `18:65` the vice president's dinner jacket at eight in the morning gets the one clause that makes it a Saturday image. Ep 12 note 6: ruling 64 extends to all three weeks. No unowned plants. The Whitney sheet in an unknown hand (`19:135-148`) takes the undated cut the drafter offered.
 - **Why:** A mystery no episode pays is debt, not texture.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
-- **Promoted to:** read-through (pending; item #100); one clause at Ep 12 `18:65`; the undated cut at Ep 12 `19:137-150`
+- **Promoted to:** read-through (pending; item #100); one clause at Ep 12 `18:65`; the undated cut at Ep 12 `19:135-148`
 - **Notes:** Settles Q163 (Ep 11 notes 5 and 6; decided, parked for the read-through). The Ep 12 items belong to the Ep 12 fold.
-- **Ep 12 fold (2026-12-10):** Verified landed: `p2/18:64-68` (the dinner jacket is Clay's image of Saturday) and `p2/19:136-152` (Whitney's sheet undated, no unknown hand); one leftover, `p2/19:328` "with a date on it" (Q181 item 8; Q180 item 6). Settles Q174 (decided).
+- **Ep 12 fold (2026-12-10):** Verified landed: `p2/18:66-71` (the dinner jacket is Clay's image of Saturday) and `p2/19:134-150` (Whitney's sheet undated, no unknown hand); one leftover, `p2/19:322` "with a date on it" (Q181 item 8; Q180 item 6). Settles Q174 (decided).
 
 ### 2026-12-10 — Ruling 84: Two Week 2 one-liners the fixer flagged, as their own item
 
 - **Category:** process
-- **Decision:** Ep 8 `03:217` "Wednesday" reads as Dec 4 where Dec 11 is meant: "by the eleventh" (the Nov-2003 writer may point forward; the reader must know where). Ep 11 `14:185` "the third day after" is the fourth (Arcadia died Dec 7). Plus the two Ep 12 lines of ruling 83.
+- **Decision:** Ep 8 `03:190` "Wednesday" reads as Dec 4 where Dec 11 is meant: "by the eleventh" (the Nov-2003 writer may point forward; the reader must know where). Ep 11 `14:183` "the third day after" is the fourth (Arcadia died Dec 7). Plus the two Ep 12 lines of ruling 83.
 - **Why:** Arcadia died Sat Dec 7; Dec 11 is the fourth day after.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** Week 2 fixer's item #101 (prose pending)
-- **Notes:** Settles Q164. The ledgers carry the prose as written until the one-liner lands (`p2/14:185` still reads "third").
-- **Ep 12 fold (2026-12-10):** The two Ep 12 lines of this ruling are the two verified at ruling 83. The Ep 8 `p2/03:217` and Ep 11 `p2/14:185` one-liners are not Ep 12's and remain as at the Ep 11 fold.
+- **Notes:** Settles Q164. The ledgers carry the prose as written until the one-liner lands (`p2/14:179` still reads "third").
+- **Ep 12 fold (2026-12-10):** The two Ep 12 lines of this ruling are the two verified at ruling 83. The Ep 8 `p2/03:215` and Ep 11 `p2/14:179` one-liners are not Ep 12's and remain as at the Ep 11 fold.
 
 ### 2026-12-10 — Ruling 85: Ep 14 sheet (s2e07-dec-14.md), all ten CANON? accepted as drafted
 
@@ -842,11 +842,11 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 86: Ep 10 drift (keeper fold f867590), reopened for the fixer
 
 - **Category:** process
-- **Decision:** Earlier pages win. Q149 `p2/12:36-38` (Ron's earphones): Ep 7 `28:84-103` has both out at the Ball and one out at `22:91`, `23:172`, `27:142`; recast the "never once in company" line to what is true (rarely, and never both for long), and the s2e03 sheet's "first time in company" with it. Q150 `p2/09:167` Arcadia is a sophomore (ruling 14; Ep 7 `28:213-215`), not seventeen. Q151.1 `p2/12:42-43` the kitchen that went still was the Snyders' (`p2/01:326-340`), not the Smiths' at the Bricks. Q151.4 `p2/12:157-158` Rachel's "third Okay in three days": she has said it once (`p2/02:362`); the kitchen Okay was Clay's; make the count true or drop it. Q151.8 the boats left at the Smith dock at dusk (`p2/10:111-114`) and used that night (`p2/12:167`, `p2/12:205`): one clause fetches them, and Fake's boat joins the dusk list or is said to be elsewhere. Riders from re-review #102: `s2e06-dec-13.md:202` marks "Not you ... stop being true" cut, like `:196` and `:198`; Ep 13 `24:70` "The ones who did this" gets the word that ties it to tonight's dead, not the parents. Parked for #100: Q151.3 (eyes open, `p2/12:218` against `09:26-44`), Q151.5 (sun at seven against grey all day), the small counts (brother ~3 days dead at `p2/12:131` and `09:272`; "five nights" `11:190`; Tuesday school unremarked; "The Abyss ... not tonight" `12:179-180` though Ep 4 told it), and Ep 11 `15:259` "Saturday" on the Pinkers' lips (editor's note c). CANON? Q146 (the Smith house), Q147 (the hospital), Q148 (Pete alone) accepted as drafted.
+- **Decision:** Earlier pages win. Q149 `p2/12:36-38` (Ron's earphones): Ep 7 `28:81-100` has both out at the Ball and one out at `22:91`, `23:172`, `27:135`; recast the "never once in company" line to what is true (rarely, and never both for long), and the s2e03 sheet's "first time in company" with it. Q150 `p2/09:167` Arcadia is a sophomore (ruling 14; Ep 7 `28:210-212`), not seventeen. Q151.1 `p2/12:45-46` the kitchen that went still was the Snyders' (`p2/01:318-332`), not the Smiths' at the Bricks. Q151.4 `p2/12:154-155` Rachel's "third Okay in three days": she has said it once (`p2/02:356`); the kitchen Okay was Clay's; make the count true or drop it. Q151.8 the boats left at the Smith dock at dusk (`p2/10:111-114`) and used that night (`p2/12:164`, `p2/12:201`): one clause fetches them, and Fake's boat joins the dusk list or is said to be elsewhere. Riders from re-review #102: `s2e06-dec-13.md:202` marks "Not you ... stop being true" cut, like `:196` and `:198`; Ep 13 `24:70` "The ones who did this" gets the word that ties it to tonight's dead, not the parents. Parked for #100: Q151.3 (eyes open, `p2/12:214` against `09:26-44`), Q151.5 (sun at seven against grey all day), the small counts (brother ~3 days dead at `p2/12:128` and `09:263`; "five nights" `11:190`; Tuesday school unremarked; "The Abyss ... not tonight" `12:179-180` though Ep 4 told it), and Ep 11 `15:255` "Saturday" on the Pinkers' lips (editor's note c). CANON? Q146 (the Smith house), Q147 (the hospital), Q148 (Pete alone) accepted as drafted.
 - **Why:** Earlier pages win.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** the fixer's reopen of the Ep 10 lane; read-through (#100) for the parked items
-- **Notes:** Settles Q146, Q147, Q148 (accepted), Q149 and Q150 (decided; recast), Q151 (decided in part: items 1, 4, 8 reopened; items 3, 5 and the small counts parked). The Ep 11 `15:259` "Saturday" item is carried at Q162 item 15, parked for the read-through.
+- **Notes:** Settles Q146, Q147, Q148 (accepted), Q149 and Q150 (decided; recast), Q151 (decided in part: items 1, 4, 8 reopened; items 3, 5 and the small counts parked). The Ep 11 `15:255` "Saturday" item is carried at Q162 item 15, parked for the read-through.
 
 ### 2026-12-10 — Ruling 87: Ron's burial: Sunday morning, Dec 22, the Board's day, off the page
 
@@ -855,12 +855,12 @@ decided, this is where to look.
 - **Why:** —
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** Ep 21's Dec 22 scene (pending)
-- **Notes:** Binds Ep 11's earphones: in Clay's coat pocket at the door and in the boathouse (`p2/15:92`, `p2/15:359-360`) and "in the drawer of this desk" in Nov 2003 (`p2/13:379-380`); K-1211-15; FS-56. Ep 11 holds. Settles no question in this ledger.
+- **Notes:** Binds Ep 11's earphones: in Clay's coat pocket at the door and in the boathouse (`p2/15:91`, `p2/15:351-352`) and "in the drawer of this desk" in Nov 2003 (`p2/13:372-373`); K-1211-15; FS-56. Ep 11 holds. Settles no question in this ledger.
 
 ### 2026-12-10 — Ruling 88: Ep 20 sheet (s3e06-dec-20.md): nine CANON? accepted as drafted
 
 - **Category:** plot
-- **Decision:** Accepted: the Friday burials as the Board's exception, Mr. Bruce reads, Hark's words at Simone's grave, Park Walk eve lanterns, the Trust's men on the repairs, Matt tells Clay, the woman in white with a tray, the Bunker opened Dec 20 with the eleven sent home, the first night at Sophie's. Writer questions: Q4 Hark's commission stays bare (cut Clay's paragraph after the third line, six lines; the frame waits for the coda, ruling 28). Q5 the theme never known holds into Ep 21. Q6 at most one cuss a day. Q7 the kiss after dark stands. Q8 Fake carried is a plant Ep 21 pays: Fake reaches the Walk and the dock, how is the drafter's. Q9 Juztin at Simone's corner stands. Q10 "Tomorrow" stays. Q11 the Q4 cut comes first; if the prose is still over 10,000, trim the Bunker passage (`26:30-62`), do not cut it: the Ep 18 echo needs the Bunker opened. One contradiction to fix with the review's lines: `25-dec-20-ron.md` "nine days unvisited" and the ECHO at `25:40`. Ep 14 (`25-dec-14-the-house-full.md:125-176`) has Clay at both beds on Dec 14; the count is six days, since the fourteenth, and the clause becomes "I went on the fourteenth and not since." These cuts go into the review #91 reopen so Ep 20 is opened once.
+- **Decision:** Accepted: the Friday burials as the Board's exception, Mr. Bruce reads, Hark's words at Simone's grave, Park Walk eve lanterns, the Trust's men on the repairs, Matt tells Clay, the woman in white with a tray, the Bunker opened Dec 20 with the eleven sent home, the first night at Sophie's. Writer questions: Q4 Hark's commission stays bare (cut Clay's paragraph after the third line, six lines; the frame waits for the coda, ruling 28). Q5 the theme never known holds into Ep 21. Q6 at most one cuss a day. Q7 the kiss after dark stands. Q8 Fake carried is a plant Ep 21 pays: Fake reaches the Walk and the dock, how is the drafter's. Q9 Juztin at Simone's corner stands. Q10 "Tomorrow" stays. Q11 the Q4 cut comes first; if the prose is still over 10,000, trim the Bunker passage (`26:28-60`), do not cut it: the Ep 18 echo needs the Bunker opened. One contradiction to fix with the review's lines: `25-dec-20-ron.md` "nine days unvisited" and the ECHO at `25:42`. Ep 14 (`25-dec-14-the-house-full.md:123-173`) has Clay at both beds on Dec 14; the count is six days, since the fourteenth, and the clause becomes "I went on the fourteenth and not since." These cuts go into the review #91 reopen so Ep 20 is opened once.
 - **Why:** The Ep 18 echo needs the Bunker opened; Ep 14 has Clay at both beds on Dec 14.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** the review #91 reopen (Ep 20 lane)
@@ -869,7 +869,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 89: Ep 14 reopen (review #97, #91 addendum)
 
 - **Category:** plot
-- **Decision:** Ep 14 `p2/26:221-223` Huron's "you found her instead" recast or cut (rulings 74, 76); `p2/26:190-192` "died" becomes "found" (ruling 62); Rachel registers the confession once at `p2/25:92-99` or `p2/26:57`; the recalled porch line is Sophie's (Ep 5 `20:232-235`), sheet rebuilt and ECHO added; earphones recast (Clay has them since Dec 11, ruling 87); one dry clause names the Midnight Ball as the Board's third curfew exception (`p2/27:38-43`); `p2/28:43, 151` "seven" made true to six walkers. Keeper at the Ep 14 fold: the Abyss knows the ring's role from Dec 14 (check Ep 15 Oasii); Q2 stands per ruling 85; Ep 15's opening must not pay "for one more night" as a promise about the dark.
+- **Decision:** Ep 14 `p2/26:215-218` Huron's "you found her instead" recast or cut (rulings 74, 76); `p2/26:184-186` "died" becomes "found" (ruling 62); Rachel registers the confession once at `p2/25:90-97` or `p2/26:55`; the recalled porch line is Sophie's (Ep 5 `20:232-235`), sheet rebuilt and ECHO added; earphones recast (Clay has them since Dec 11, ruling 87); one dry clause names the Midnight Ball as the Board's third curfew exception (`p2/27:36-44`); `p2/28:43, 149` "seven" made true to six walkers. Keeper at the Ep 14 fold: the Abyss knows the ring's role from Dec 14 (check Ep 15 Oasii); Q2 stands per ruling 85; Ep 15's opening must not pay "for one more night" as a promise about the dark.
 - **Why:** Review #97.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fix pending (Ep 14)
@@ -878,7 +878,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 90: Ep 20 reopen (review #91), with ruling 88's cuts
 
 - **Category:** plot
-- **Decision:** Ep 20 `p3/23:309-315` cut, Hark's words bare; the unvisited count corrected to Ep 14 (Clay sat an hour with Fake on the 14th, stood in Ron's door); the side door was the morning of Dec 11; "ten years" is since the eighth grade (ruling 73; Ep 7 `28:77` goes to #100); no death in a canal off the school dock (McWaters died at home); trim the Bunker passage only if over 10,000; ruling 46 governs foreknowledge not feeling; Dec 17 deaths order per Ep 17 `p3/12:119-164` (Willason first, Fisher second); Sophie's music date dropped or learned Dec 20; six missing ECHO markers added. Ep 19 deviation accepted: the quarry CANON? narrowed to the iron door under the lip.
+- **Decision:** Ep 20 `p3/23:309-315` cut, Hark's words bare; the unvisited count corrected to Ep 14 (Clay sat an hour with Fake on the 14th, stood in Ron's door); the side door was the morning of Dec 11; "ten years" is since the eighth grade (ruling 73; Ep 7 `28:75` goes to #100); no death in a canal off the school dock (McWaters died at home); trim the Bunker passage only if over 10,000; ruling 46 governs foreknowledge not feeling; Dec 17 deaths order per Ep 17 `p3/12:119-164` (Willason first, Fisher second); Sophie's music date dropped or learned Dec 20; six missing ECHO markers added. Ep 19 deviation accepted: the quarry CANON? narrowed to the iron door under the lip.
 - **Why:** Review #91.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fix pending (Ep 20)
@@ -887,7 +887,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 91: Ep 11 drift reopened for the fixer (manager's triage)
 
 - **Category:** structure
-- **Decision:** Earlier pages and rulings win. Ron's earphones are since the eighth grade (ruling 73) at `p2/13:353`, `p2/15:304`, `p2/12:34`; `p2/15:204-206` recast to Ep 1's seven freshmen and the ECHO at `:214` fixed; one party count through `p2/15:17-18, :108, :168, :244`; the sleep seam `p2/12:236-239` / `p2/13:16` closed by one clause; Ep 14 `26:203` ECHO path corrected to `20-dec-05-the-rock-porch.md:232-235`. Parked for #100: "two hours before" (`p2/15:299-301`), the Juztin first-outsider seam (`p3/05:38-40` stands), the small counts, and an earphones grep. CANON? Q154, Q155, Q157, Q158, Q160 accepted as drafted.
+- **Decision:** Earlier pages and rulings win. Ron's earphones are since the eighth grade (ruling 73) at `p2/13:346`, `p2/15:296`, `p2/12:34`; `p2/15:199-201` recast to Ep 1's seven freshmen and the ECHO at `:214` fixed; one party count through `p2/15:17-18, :108, :168, :244`; the sleep seam `p2/12:228-231` / `p2/13:16` closed by one clause; Ep 14 `26:201` ECHO path corrected to `20-dec-05-the-rock-porch.md:232-235`. Parked for #100: "two hours before" (`p2/15:291-293`), the Juztin first-outsider seam (`p3/05:38-40` stands), the small counts, and an earphones grep. CANON? Q154, Q155, Q157, Q158, Q160 accepted as drafted.
 - **Why:** Keeper fold d73fe11.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fix pending (Ep 11)
@@ -905,7 +905,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 93: Ep 21 reopen (review #93), story-editor-4's three recommendations adopted
 
 - **Category:** plot
-- **Decision:** (1) Ep 21 scene 29 against Ep 14 28 and Ep 11: Clay went into the chamber on Dec 14 (`p3/28:94-147`), was told how the twins opened it (28:71-84), saw dark past the machine, not a wall (28:145-169), and the girl at the sill is on the page (Ep 11 14:167-191, 15:108; Ep 14 28:15-27); 29:65-74 becomes the first step with her, 29:59-61 he was told, 29:102-111 the twins' "wall" becomes what he saw, 29:27-29 the sill, 29:78-84 and 29:166-168 ECHO markers or cut back, 29:123 the oath cut or sourced. (2) 30:322-327 is written from November 2003, not from the dock. (3) 28:103-114 the theme stays unknown (ruling 88 Q5); Rachel's four words unwritten. (4) 27:225-228 the 1908 dock built for the boy gets a CANON? flag. N1 Kennedy's hair: Ep 17 12:239-244's absolute amended by one clause so the Ep 20 and Ep 21 returns stand. N2 the chalk wall: Ep 21 27:26-51 stays as Clay's corrected page; Ep 20 26:284-287 stands; 30:304-306 pays it. N3 the VOTOLATO box and the ARTARE folder (ruling 85 Q14): one clause in the not-asked list 27:339-352, never opened (amended by ruling 97). Notes taken: 27:206-208 one clause aims "it" at Melancholia; 27:333-335 the doors per `objects.md:135`; 28:218-221 "I had that from a girl" put on 27's page or cut; Eve pointed at once; "I loved her" once; one not-asked line on whether his parents were the two Howl trusted; 27:283 one word. The bird's-foot mark as Howl's (29:226) stands. 27:225-226 "in the nineties" is canon's own wrinkle: an Open entry in `notes/inconsistencies.md` (canon-editor). Under 11,000 after.
+- **Decision:** (1) Ep 21 scene 29 against Ep 14 28 and Ep 11: Clay went into the chamber on Dec 14 (`p3/28:89-143`), was told how the twins opened it (28:71-84), saw dark past the machine, not a wall (28:145-169), and the girl at the sill is on the page (Ep 11 14:167-191, 15:108; Ep 14 28:15-27); 29:65-74 becomes the first step with her, 29:59-61 he was told, 29:102-111 the twins' "wall" becomes what he saw, 29:27-29 the sill, 29:78-84 and 29:166-168 ECHO markers or cut back, 29:123 the oath cut or sourced. (2) 30:322-327 is written from November 2003, not from the dock. (3) 28:103-114 the theme stays unknown (ruling 88 Q5); Rachel's four words unwritten. (4) 27:225-228 the 1908 dock built for the boy gets a CANON? flag. N1 Kennedy's hair: Ep 17 12:239-244's absolute amended by one clause so the Ep 20 and Ep 21 returns stand. N2 the chalk wall: Ep 21 27:26-51 stays as Clay's corrected page; Ep 20 26:284-287 stands; 30:304-306 pays it. N3 the VOTOLATO box and the ARTARE folder (ruling 85 Q14): one clause in the not-asked list 27:339-352, never opened (amended by ruling 97). Notes taken: 27:206-208 one clause aims "it" at Melancholia; 27:333-335 the doors per `objects.md:135`; 28:218-221 "I had that from a girl" put on 27's page or cut; Eve pointed at once; "I loved her" once; one not-asked line on whether his parents were the two Howl trusted; 27:283 one word. The bird's-foot mark as Howl's (29:226) stands. 27:225-226 "in the nineties" is canon's own wrinkle: an Open entry in `notes/inconsistencies.md` (canon-editor). Under 11,000 after.
 - **Why:** Review #93 (story-editor-4); earlier pages and rulings win.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fix pending (Ep 21); `notes/inconsistencies.md` Open entry (canon-editor)
@@ -914,11 +914,11 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 94: Ep 15-18 hard drift (keeper-3, raw at files/R1-keeper3-drift-ep15-18-raw.md)
 
 - **Category:** structure
-- **Decision:** Every "A. HARD" item is fixed, the earlier page or the ruling wins, by week3-fixer-2 as reopens of the four episode items in order. **Ep 15:** (1) "not to a stranger" (he gave the Machine the ETA and Bishop aloud, Ep 14 `p2/26:64-68`); (2) Ron's words were on the stone in English Lane (Ep 11 `p2/13:318-340`), not from a bed; (3) the twins told him at the door (Ep 14 `p2/28:52-87`); (4) the afternoon clock adds up; (5) the funeral boat named at 02:15 is not the Fon Brun (Ep 16 05:73-79); (6) 01:24 one exception clause (the Board buried the first dead when it chose; Ep 20 25:197); (7) Clay did not know where the Park buries until the fifteenth (Ep 8 `p2/03:121`, 01:38); (8) the Wednesday ask at a door has no page: cut or point at one that exists. **Ep 16:** (1) *Alignment* is written once (Ep 13 `p2/24:147-155`; Ep 14 `p2/28:108`): "the way I have written it once and am not going to again", sheet corrected; (2) "the fortress the old man built her ... a wall of its own" becomes her house on the rock above South Cove; the wall line is Dec 21's (ruling 27); (3) "the thing your parents kept" becomes what they stood in front of (ruling 60; `factions.md:217-223`: the Bruns protect, they do not hold); (4) 06:132 stands: ruling 69 extended, Week 3 allows one cuss an episode, at Lamar or at himself. **Ep 17:** (1) Willason seen once, on the slab on the thirteenth (Ep 13 `p2/21:98-106`), at 11:33-39, the CANON? at 11:41 and the sheet; (2) 13:114-115 Page was downstairs through the second wave; (3) the Royals joke and "boy-king" cut (rulings 2, 60). **Ep 18:** (1) 15:219 "what else you told them"; (2) palms down, the second time (Ep 15 03:283); (3) the look from the chair is the grey-haired woman's (Ep 16 06:163). B. SMALL items go to the Season 3 read-through slice. C. CANON? accepted as drafted: Ep 15 01:179, 03:87, 04:82; Ep 16 08:52, 09:268; Ep 17 11:71, 11:88; Ep 18 14:72, 16:67. Ep 18 14:212 with 15:107-110, the fourteen beds and the empty fourteenth chair: a plant; the fixer greps Ep 21 for it. Ep 17 10:151 the washed wall stands (ruling 93 N2).
+- **Decision:** Every "A. HARD" item is fixed, the earlier page or the ruling wins, by week3-fixer-2 as reopens of the four episode items in order. **Ep 15:** (1) "not to a stranger" (he gave the Machine the ETA and Bishop aloud, Ep 14 `p2/26:62-66`); (2) Ron's words were on the stone in English Lane (Ep 11 `p2/13:312-334`), not from a bed; (3) the twins told him at the door (Ep 14 `p2/28:52-87`); (4) the afternoon clock adds up; (5) the funeral boat named at 02:15 is not the Fon Brun (Ep 16 05:73-79); (6) 01:24 one exception clause (the Board buried the first dead when it chose; Ep 20 25:197); (7) Clay did not know where the Park buries until the fifteenth (Ep 8 `p2/03:119`, 01:38); (8) the Wednesday ask at a door has no page: cut or point at one that exists. **Ep 16:** (1) *Alignment* is written once (Ep 13 `p2/24:139-147`; Ep 14 `p2/28:106`): "the way I have written it once and am not going to again", sheet corrected; (2) "the fortress the old man built her ... a wall of its own" becomes her house on the rock above South Cove; the wall line is Dec 21's (ruling 27); (3) "the thing your parents kept" becomes what they stood in front of (ruling 60; `factions.md:217-223`: the Bruns protect, they do not hold); (4) 06:132 stands: ruling 69 extended, Week 3 allows one cuss an episode, at Lamar or at himself. **Ep 17:** (1) Willason seen once, on the slab on the thirteenth (Ep 13 `p2/21:96-104`), at 11:33-39, the CANON? at 11:41 and the sheet; (2) 13:114-115 Page was downstairs through the second wave; (3) the Royals joke and "boy-king" cut (rulings 2, 60). **Ep 18:** (1) 15:219 "what else you told them"; (2) palms down, the second time (Ep 15 03:283); (3) the look from the chair is the grey-haired woman's (Ep 16 06:163). B. SMALL items go to the Season 3 read-through slice. C. CANON? accepted as drafted: Ep 15 01:179, 03:87, 04:82; Ep 16 08:52, 09:268; Ep 17 11:71, 11:88; Ep 18 14:72, 16:67. Ep 18 14:212 with 15:107-110, the fourteen beds and the empty fourteenth chair: a plant; the fixer greps Ep 21 for it. Ep 17 10:151 the washed wall stands (ruling 93 N2).
 - **Why:** Keeper-3's drift check on Ep 15-18; contradictions reach the fixers while warm (ruling 92).
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fixes pending (Ep 15-18)
-- **Notes:** For the Ep 15-18 folds. Touches Ep 13 as back-references only: *Alignment* is written once, at `p2/24:147-155` (FS-73); Willason is seen once, on the slab, `p2/21:98-106` (K-1213-08); no Ep 13 question is settled.
+- **Notes:** For the Ep 15-18 folds. Touches Ep 13 as back-references only: *Alignment* is written once, at `p2/24:139-147` (FS-73); Willason is seen once, on the slab, `p2/21:96-104` (K-1213-08); no Ep 13 question is settled.
 
 ### 2026-12-10 — Ruling 95: the read-through is split by season
 
@@ -932,7 +932,7 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 96: #100 landed whole before the split; Ep 12 drift reopened for the fixer
 
 - **Category:** process
-- **Decision:** **#100 landed (6365ae3):** 69 ECHO settled, 88 of 136 CANON? stripped, parked lines fixed, report at `files/R1-read-through-100.md`. Ruling 95's S1 and S2 slices are dropped as done by 7511153 and c44a29b; the S3 slice becomes a post-fix strip (#100b): only files touched after 6365ae3 (`git diff --name-only 6365ae3..HEAD -- manuscript/`), new ECHO markers settled and removed, newly decided CANON? stripped, the B. SMALL items from keeper-3's Ep 15-21 notes; then the cross-season grep. story-editor-4 reviews the #100 diff itself: the eight ECHO lines, the parked-line fixes, and that no stripped flag's question is still open. **Ep 12 drift (keeper-2 fold dd9164f), reopened for week2-fixer, the manager's triage adopted:** (2) Rachel's sleepwalk is not a first on Dec 12 (Ep 8 `p2/01:154-165`); `p2/17:32-56` recast to the second time and what differs. (3) Q145 the wardrobe: fixed by c44a29b, verify only. (5) Q171: Fake was told the night of Dec 11 (ruling 43; `p2/16:224-226`): Fisher at 8 a.m. (`p2/18:57-69`) confirms what Fake already knows, or Clay learns Fake was told; not a first telling. (6) Kennedy's hair at noon (`p2/18:119`) against "not since Sunday night" (`p2/20:36-38`): one of them goes; the quirk stays alive. (7) `p2/19:328` "with a date on it" is the leftover of the #101 cut: undated. (8) The Votolato boat(s), `p2/20:9-14` vs 20:134, 20:174: one count, and the boat Kennedy took is accounted for. (9) The Ep 11 to Ep 12 waking: one clause marks the second waking. (1) The Pinkertons: deliberate. Wittle's "those men are ours" (Ep 5 `17:202-205`) and Fisher's "answer to no one here" (`p2/18:196-198`) are a week apart and the Board has lost them in between; one clause in Clay's voice at 18:196-198 marks the change he heard; that is menace, and Week 3 bears it out. (10) Sophie's prediction (Ep 5 `20:231-232`) against the closed school and the roll-call: she was wrong, and Clay says so in one clause; ruling 46 keeps her fallible. Cross-lane (4) Q169: Ep 17 `p3/11:136` says "president since the twelfth"; one word, rider on #55 (week3-fixer-2). (11) small (upstairs, alphabetical, capitals) to #100b. CANON? Q167-Q178 accepted as drafted (Q174 by 83).
+- **Decision:** **#100 landed (6365ae3):** 69 ECHO settled, 88 of 136 CANON? stripped, parked lines fixed, report at `files/R1-read-through-100.md`. Ruling 95's S1 and S2 slices are dropped as done by 7511153 and c44a29b; the S3 slice becomes a post-fix strip (#100b): only files touched after 6365ae3 (`git diff --name-only 6365ae3..HEAD -- manuscript/`), new ECHO markers settled and removed, newly decided CANON? stripped, the B. SMALL items from keeper-3's Ep 15-21 notes; then the cross-season grep. story-editor-4 reviews the #100 diff itself: the eight ECHO lines, the parked-line fixes, and that no stripped flag's question is still open. **Ep 12 drift (keeper-2 fold dd9164f), reopened for week2-fixer, the manager's triage adopted:** (2) Rachel's sleepwalk is not a first on Dec 12 (Ep 8 `p2/01:152-163`); `p2/17:34-60` recast to the second time and what differs. (3) Q145 the wardrobe: fixed by c44a29b, verify only. (5) Q171: Fake was told the night of Dec 11 (ruling 43; `p2/16:222-224`): Fisher at 8 a.m. (`p2/18:57-72`) confirms what Fake already knows, or Clay learns Fake was told; not a first telling. (6) Kennedy's hair at noon (`p2/18:118`) against "not since Sunday night" (`p2/20:39-41`): one of them goes; the quirk stays alive. (7) `p2/19:322` "with a date on it" is the leftover of the #101 cut: undated. (8) The Votolato boat(s), `p2/20:9-17` vs 20:134, 20:174: one count, and the boat Kennedy took is accounted for. (9) The Ep 11 to Ep 12 waking: one clause marks the second waking. (1) The Pinkertons: deliberate. Wittle's "those men are ours" (Ep 5 `17:200-203`) and Fisher's "answer to no one here" (`p2/18:195-197`) are a week apart and the Board has lost them in between; one clause in Clay's voice at 18:196-198 marks the change he heard; that is menace, and Week 3 bears it out. (10) Sophie's prediction (Ep 5 `20:231-232`) against the closed school and the roll-call: she was wrong, and Clay says so in one clause; ruling 46 keeps her fallible. Cross-lane (4) Q169: Ep 17 `p3/11:134` says "president since the twelfth"; one word, rider on #55 (week3-fixer-2). (11) small (upstairs, alphabetical, capitals) to #100b. CANON? Q167-Q178 accepted as drafted (Q174 by 83).
 - **Why:** The #100 read-through landed before the split; keeper-2's Ep 12 fold found drift that earlier pages or rulings settle.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fixes pending (Ep 12); the #100 strips are on branch `crew/finish-the-full-rough-a124` (6365ae3)
@@ -941,11 +941,11 @@ decided, this is where to look.
 ### 2026-12-10 — Ruling 97: finale lane, one pass; ruling 93 N3 amended; Q8.1a, Q13.1b, Q13.2b accepted
 
 - **Category:** plot
-- **Decision:** (a) Ep 21 27, the not-asked line: the ARTARE folder was opened on Dec 15 (Ep 15 `p3/04:316-358`, eleven pages, "THERE IS NO BEFORE"); ruling 93 N3 was wrong on that half. The question goes in with something true: the folder he has read and still does not understand, or the VOTOLATO box; the parents half of the line stands. (b) Ep 21 30, the VOTOLATO paragraph from #100: Clay never handled the box (Ep 12 `p2/19:154-157`, `p2/20:207-210`), so "where I set it down" goes; "ten tomorrows" is counted from the Nov-2003 desk, not from Dec 22. (c) Re-review #116 notes: 29:111-113 drop "and it was not long" (Ep 14 28:150-152); 29:18-29 one word keeps the slip steps and the front door apart; sheet s3e07:226 the towel lost once. (d) Ep 19 hard (keeper-3): 18:122-124 the Dec 17 night stays under stone and unnamed (Ep 18 14:17-19, 14:36-45): cut "came out on the seventeenth" and the stars; 19:242-244 "the people who raised you" becomes "your people" (rulings 2, 81); 19:327-329 drop "and not that night". (e) Ep 20 hard: 24:132-136 Sophie had sat on the dock bench four times on Dec 15 (Ep 15 02:38-225; Ep 17 13:177): cut "never once" or find a true first; 25:49-51 he stood in Ron's door on the 14th and Ep 14 `p2/25:156-160` places the room: make the room's place and "through the wall" (25:176, 25:193) agree with 24:244; the chalk wall stands (ruling 93 N2). (f) Two CANON? flags the read-through stripped while open are restored as one-line comments: the Brook unplaced (`p3/03-dec-15-the-brook.md:25`) and the iron door under the quarry lip (`p3/18:127`, ruling 90). (g) Ep 19 open CANON? accepted as drafted: 19:101 the girls on the bottom stair two days, 19:165 Bishop's appearance, 20:30 the second route, 20:100 Kennedy's gun is Pete's, 21:149 the two bodies recovered Dec 19, 22:31 Valley Hill the night of Dec 19. Ep 19-20 small items go to #119. Under 11,000 after. **Also:** Q8.1a (Arcadia's words, `p2/02:304`), Q13.1b (the safe question unwritten, `p2/21:157`) and Q13.2b (Mr. Panorama's house at the cove, `p2/21:71`) accepted as drafted; their #100 strips stand. Two Week 2 one-liners for week2-fixer: Ep 9 `p2/07:195` "on the Bricks" alone (she said the rest on the stair, Ep 8 `p2/02:287-327`); Ep 5 `20:223-224` "nearly every word of it was true" (Ep 12 `p2/18:39-44` now names two exceptions, ruling 96 (10)).
+- **Decision:** (a) Ep 21 27, the not-asked line: the ARTARE folder was opened on Dec 15 (Ep 15 `p3/04:310-352`, eleven pages, "THERE IS NO BEFORE"); ruling 93 N3 was wrong on that half. The question goes in with something true: the folder he has read and still does not understand, or the VOTOLATO box; the parents half of the line stands. (b) Ep 21 30, the VOTOLATO paragraph from #100: Clay never handled the box (Ep 12 `p2/19:151-153`, `p2/20:215-218`), so "where I set it down" goes; "ten tomorrows" is counted from the Nov-2003 desk, not from Dec 22. (c) Re-review #116 notes: 29:111-113 drop "and it was not long" (Ep 14 28:150-152); 29:18-29 one word keeps the slip steps and the front door apart; sheet s3e07:226 the towel lost once. (d) Ep 19 hard (keeper-3): 18:122-124 the Dec 17 night stays under stone and unnamed (Ep 18 14:17-19, 14:36-45): cut "came out on the seventeenth" and the stars; 19:242-244 "the people who raised you" becomes "your people" (rulings 2, 81); 19:327-329 drop "and not that night". (e) Ep 20 hard: 24:132-136 Sophie had sat on the dock bench four times on Dec 15 (Ep 15 02:38-225; Ep 17 13:177): cut "never once" or find a true first; 25:49-51 he stood in Ron's door on the 14th and Ep 14 `p2/25:154-156` places the room: make the room's place and "through the wall" (25:176, 25:193) agree with 24:244; the chalk wall stands (ruling 93 N2). (f) Two CANON? flags the read-through stripped while open are restored as one-line comments: the Brook unplaced (`p3/03-dec-15-the-brook.md:25`) and the iron door under the quarry lip (`p3/18:126`, ruling 90). (g) Ep 19 open CANON? accepted as drafted: 19:101 the girls on the bottom stair two days, 19:165 Bishop's appearance, 20:30 the second route, 20:100 Kennedy's gun is Pete's, 21:149 the two bodies recovered Dec 19, 22:31 Valley Hill the night of Dec 19. Ep 19-20 small items go to #119. Under 11,000 after. **Also:** Q8.1a (Arcadia's words, `p2/02:301`), Q13.1b (the safe question unwritten, `p2/21:155`) and Q13.2b (Mr. Panorama's house at the cove, `p2/21:70`) accepted as drafted; their #100 strips stand. Two Week 2 one-liners for week2-fixer: Ep 9 `p2/07:190` "on the Bricks" alone (she said the rest on the stair, Ep 8 `p2/02:285-321`); Ep 5 `20:223-224` "nearly every word of it was true" (Ep 12 `p2/18:39-44` now names two exceptions, ruling 96 (10)).
 - **Why:** Review of the finale lane; the folder's opening on Dec 15 makes ruling 93 N3 wrong on that half; the safe question and the cove house are the lead's accepted drafts.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fixes pending (Ep 19-21, Ep 9, Ep 5); strips stand at #100
-- **Notes:** Settles Q185 (Mr. Panorama's house at the cove) and Q187 (the safe question unwritten), both accepted as drafted. Settles the ruling 85 Q14 question for the VOTOLATO box: Clay never handled it (FS-63, FS-80; Q183 item 2). Ep 13 carries the box unmentioned; the "tomorrow" of `p2/20:217` is the broken promise Nov-2003 Clay counts in "ten tomorrows".
+- **Notes:** Settles Q185 (Mr. Panorama's house at the cove) and Q187 (the safe question unwritten), both accepted as drafted. Settles the ruling 85 Q14 question for the VOTOLATO box: Clay never handled it (FS-63, FS-80; Q183 item 2). Ep 13 carries the box unmentioned; the "tomorrow" of `p2/20:225` is the broken promise Nov-2003 Clay counts in "ten tomorrows".
 
 ---
 
