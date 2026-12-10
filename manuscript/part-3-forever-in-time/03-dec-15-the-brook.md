@@ -33,10 +33,10 @@ Evan talked on the way, because Evan talks when he is frightened,
 in short sentences, like a man reading a list.
 
 The twins had gone down at seven that morning. Kango and Kongo, from
-the Hill, the two loud boys who had got the door open the night
-before by a route I did not understand then and have not been told
-since, gone back down before church to look at what they had done,
-with the lanterns and a wrench the size of a leg.
+the Hill, the two loud boys who had got the door open the night before
+with a boat battery and a coil and the one cold square on the whole
+door, gone back down before church to look at what they had done, with
+the lanterns and a wrench the size of a leg.
 
 And at the end of the corridor, at the door, with the door open the
 way they had left it and the dark of the room beyond, a man. Not in
@@ -129,7 +129,7 @@ way. I hear you were."
 
 I am going to do with him what I did with the old man in the house
 on Friday, and with my own mouth on the Step. Not the transcript. I
-had him in that chair the better part of two hours, and most of it
+had him in that chair the better part of an hour, and most of it
 was a boy asking the same question four ways and a man declining it
 four ways with the same patience. You need the lines that have come
 back to me since, in the order they have begun to recur, and what I
@@ -148,8 +148,9 @@ got the shape of them in your mouth."
 
 I had. A man in a house had said three letters to me on Friday,
 among a great many other things I am not giving you in this entry,
-and I had not said them aloud since, and this man in a chair read
-them off my face like a date off a stone.
+and I had said them once since, on Saturday, at my own table, to
+people who were mine, and to nobody else, and this man in a chair
+read them off my face like a date off a stone.
 
 "Then we can skip the part where I spell it," he said.
 
@@ -209,9 +210,10 @@ The fourth.
 
 I asked him about Bishop.
 
-I had the name since Friday, with the three letters, and had not
-said it either, and I said it to him, and the room changed. Not the man. The *room*. The twins came off the wall
-half an inch. The Pinker by the door turned his head.
+I had the name since Friday, with the three letters. The front room
+had it, Saturday, and nobody outside that room did. I said it to him,
+and the room changed. Not the man. The *room*. The twins came off the
+wall half an inch. The Pinker by the door turned his head.
 
 "You've heard the name," Oasii said. "Then hear this with it. He's
 not a story. He's not an old man in a house that nobody sees. He is
