@@ -762,9 +762,69 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 | Rachel's house; the Snyder dock | The Snyder house at South Cove | Rachel was at Clay's at seven and is in Clay's bed at midnight; the man in the long coat at the foot of her dock (Ep 12) is "the Snyder dock with its Pinkerton" in the chase (`p2/22:28-29`) | — | FS-64 | confirmed (the Pinkerton); tentative (her house empty) |
 | Sophie's hill; the aunt | The hill with the maroon window | Canon: the fortress, off-page; Hark: "Her aunt knows. Her people know, and they will be angry with me" (`p2/24:156-158`); how they take Sophie being moved to Clay's house is not on the page | Eve Laswell | FS-30; FS-26 | tentative |
 
+### Unit 14 — Ep 14, Sat Dec 14 (*Midnight Ball / Emergency Machine Meeting*; the end of Part II)
+
+Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (`p2/25` to `p2/28`); Week 1 files are cited bare `NN:lines`; Week 3 `p3/NN:lines`. Only what the prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page. On the page: Clay all day; Sophie, Rachel, Kennedy and Page at the house; Fake and Ron at the hospital; the Machine, Huron and the twins at noon and at the door; Fisher, Eve Laswell, Mr. Votolato and the families at the Ball. Lamar's body, Hark and the partner, Pete and Andrew, the ETA's night, Mr. Votolato's before and after, the Board's planning, the Pinkerton at Ron's door, Sophie's knowledge, Oasii, and the room beyond the machine are not on the page.
+
+#### Lamar, alive canon-side (`p2/26:52-57`; `p2/27:176-214`; `p2/28:97-98`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar, Sat Dec 14 | Not on the page. Clay: "I don't know where they took her" (`p2/26:54-55`). Canon (rulings 4, 13-C (A), 42): staged; she lives; the burial is Dec 15, closed casket, an empty or staged box (ruling 4; Ep 15 `p3/01:122-134`) | Kept alive by Hark's arrangement; whether she is moved, held, awake, or with Andrew: not stated anywhere. Clay tells the Machine she is dead and Rachel says "she looked at me"; neither is wrong about the room, both are wrong about the end. **Never on the page; Clay must not know** | Hark (canon only); the four men (tentative) | FS-01; FS-19; FS-71; FS-72; FS-46 | tentative (canon only) |
+| Lamar's last look at Rachel | The Brun front room, Dec 13 about four | Rachel's reading, at the Club window: *sorry* "for me. That I had to be in the room for it." (`p2/27:176-214`). The look is on the page (Rachel's account; Clay saw her look at Sophie "the length of a breath", `p2/23:112-115`); why she looked at Rachel, and what "sorry" meant, are not on the page. Canon: no Rachel-Lamar line past this | Rachel | FS-01; FS-19 | confirmed (that Rachel says it); tentative (what the look meant) |
+
+#### Hark, the partner and Pete (`p2/24:163-172`; `p2/26:23-24`, `p2/26:208-220`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Hark, Sat Dec 14 | Not on the page | "After last night, off-page" (spine, `plot/part-2-week-spine.md:1163-1296`). Left the Brun house by the front door and the path through the pine on Dec 13 (`p2/24:163-168`); where he spends Dec 14: not stated. Clay hears him called "the old man's partner", "the old man", "the man on the sheet" (`p2/26:23-24`, `p2/26:48`, `p2/26:217-218`) | the partner (tentative) | FS-05; FS-79; FS-10 | tentative (canon only) |
+| Hark's partner | Not on the page | By the window on Friday night, silent; today Huron stands in the place (`p2/26:23-24`). Canon: Andrew Copeland (rulings 10, 39). Whether he and Pete are together: canon says Pete is held by Andrew (the page never says) | Hark | FS-79; FS-35 | tentative (canon only) |
+| Pete Mart, day eight | Not on the page | "gone eight days" (`p2/26:215`); the Abyss's sole task from today. Canon: held by Andrew since Fri Dec 6; returned Dec 16 (ruling 42; ruling 39: the name arrives with Pete) | Andrew (canon only) | FS-35; FS-79 | tentative (canon only) |
+| Huron and the Abyss | Not on the page after noon | Eight days looking; "I know." / "Yes sir."; where Huron spends the night: not stated (the runner at the Club is "Not Huron", `p2/27:227`) | the Abyss | FS-22; FS-35 | tentative |
+
+#### The ETA's day (`p2/25:156-173`; `p2/27:88-100`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The ETA (as the men in no coats, as the three at the grey boat) | Not on the page | Nothing on the page of what they do Dec 14. Writer-side: they take the Machine's new shape and Clay's "Mr. Panorama is a man I have met" into account by Dec 15-16; the white room is theirs (ruling 33). Tentative; nothing on the page | Votolato (canon only) | FS-01; FS-06; FS-78 | tentative |
+| Mr. Votolato, Sat Dec 14 | The Club ballroom, "at the right-hand end ... hands behind him" (`p2/27:91-93`); his house before; the Board's room | Writer-side: ETA, sitting in the Board's front row beside Fisher and Eve; his daughter has been at Clay's since Friday afternoon (K-1214-06); Dec 15 he goes to Flat Rock Village (Ep 15). Whether he has noticed her absence, whether he looked for her, what the ETA told him of Clay's Machine: not on the page | Mrs. Votolato; the Board | FS-06; FS-63; FS-80 | tentative (canon only) |
+| The Pinkerton at Ron's hospital door | The hospital corridor | Posted by the Board (ruling 85 Q11: Pinkerton Law is the Board's; the Board watches the wounded boy). Who ordered, who relieves, whether it is the ETA's through the Board: not on the page; "which I noted and did not understand" (`p2/25:159-160`) | the Board | FS-07; FS-123; FS-56 | tentative (ruling-owned; no payoff owed) |
+| The Board (Fisher, Eve, Mr. Bruce, the families) | The Club; before, wherever it met | Fisher announced the ball at the Mourning "after you'd gone, to the boats that stayed" (`p2/26:173-175`); the "closing ranks" call; the Pinkertons at the doors; what the families said to each other and to Fisher at the Club: not on the page | the Pinkertons | FS-07; FS-122; FS-33 | tentative |
+| The Pinkers off the Club point | The water | Five launches, no lights, "I knew which family they belonged to" (`p2/27:28-30`); the Pinkers do not enter. Why the Pinkers hold the water while the Pinkertons hold the doors: not on the page (the flag "two lines", Ep 12 `p2/18:104`) | Juztin (tentative); Page is at Clay's | FS-36; FS-07 | confirmed (five launches); tentative (who commanded) |
+
+#### Sophie, Rachel, Kennedy and the house at night (`p2/26:229-259`; `p2/28:181-220`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Sophie, Sat Dec 14 | The Brun front room | The page shows the kitchen at dawn, the couch at noon, the couch at three. Her knowledge of the door and the dark (her "Yes" and "Good") is not on the page. Hark's instruction: stay (Dec 13 line Eight). Dec 16 noon she goes to her house on the rock (ruling 33). She is not asked to leave the table at noon and does not offer: the page does not say why she sits through the telling | Kennedy (upstairs); Page (outside) | FS-26; FS-128; FS-125 | tentative (what she knows); confirmed (where she is) |
+| Rachel, Sun Dec 15 small hours | The Brun house, then (page) the burying slope | "I'm going to go home tomorrow and find out." (`p2/27:213-214`): not kept on the page; Dec 15 she stands on the slope without Pete (Ep 15 `p3/01:89-93`) | Clay | FS-01 | confirmed |
+| The Pinkers and Page at the dock, 3 a.m. | Clay's dock | Three launches, Page on the piling (`p2/28:181-183`); who relieves at what hour: not on the page | Page | FS-36 | confirmed (the three, Page); tentative (relief) |
+| Neko | The kitchen chair at dawn; then not placed | Asleep with his coat over him (`p2/25:69-70`); after the dawn chair not on the page | Kennedy (canon) | FS-22 | confirmed (dawn); tentative (the day) |
+
+#### The Abyss, the tunnel and the room (`p2/26:114-159`; `p2/28:29-220`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Kango and Kongo, Thursday to Saturday | The vault corridor and the Tech Room | Studied the freshmen's grid "since Thursday" (`p2/26:141-143`); found the one cold square; built the battery, coil and device; down since nine on Saturday; "an hour" with the device, "all night" for the amount (`p2/28:34`, `p2/28:62`, `p2/28:84`). Where they got a boat battery, the coil, what the third "thing I did not have a name for" is: not on the page. "since we were twelve" gives years of earlier work (ruling 85 Q13) | the freshmen (the one who knocked and mis-marked the square) | FS-124; FS-58 | confirmed (the method as described); tentative (the rest) |
+| Evan, Shin, the freshmen, Dec 11-13 nights | The corridor | "We've been down every night" (`p2/26:123-124`); Shin and Evan put their hands on the door: "hand-warm and it's shut" (`p2/26:124-125`); how the freshmen's stethoscope work resumed Dec 12-13, and whether the "It hums" nights (Ep 11) continued: not on the page | the twins | FS-58 | tentative |
+| The room and the dark past the machine | Under the mountain | Clay, Rachel and Evan stand at the dark beyond the pipes; "the air moving in the vent came from somewhere in it" (`p2/28:147-152`). Canon: the deeper threshold (`bible/objects.md:168-180`), answering only to Clay and Sophie in Alignment; the page does not name or show it (Q14.2 (a)); the library on Dec 21. Whether the door closes when the battery comes off (ruling 85 Q4): not on the page; Ep 15 has it "open the way they had left it" | — | FS-125; FS-58; FS-12; FS-27 | tentative (canon only) |
+| Oasii, the night of Dec 14 | Not on the page | Canon (spine): caught at the end of the tunnel on Dec 15 at seven, hands on the metal; how he knew the door was open, how he got inside the Machine's corridor, how long he had been watching: not on the page (Ep 15 `p3/03:37-51`) | the ETA (Bishop's near right hand) | FS-58; FS-84 | tentative (canon only) |
+| The runner | The wall at the Captive Mind; the Club dock | Fourteen, in a coat too big, "in the Board's black"; crosses the Club floor unstopped (`p2/27:225-240`). How he knew where Clay was: not on the page | Evan (sender) | FS-126 | tentative |
+
+#### The Park and the hospital, Sat Dec 14
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Fake Wittle | The hospital | Awake; "Where's my —"; his father unspoken (`p2/25:135-154`). Whether he has been told what his father was (told by Fisher on Dec 12 at eight, Ep 12 `p2/18:56`) is not on the page; what it did to him, nothing | Kennedy (visited, date not given) | FS-55; FS-69 | tentative |
+| Ron Zanaty | The hospital, far end | Asleep, grey, the Pinkerton at his door; his mother is at the Ball "alone, with no bread" (`p2/27:96-97`): whether she had been to see him, and when, is not on the page | Mrs. Zanaty | FS-56; FS-04 | tentative |
+| Matt Smith | Not on the page | "No Smith." (`p2/27:102`); the Smiths mourning Mrs. Smith (buried Dec 15, Ep 15). Matt is not at the Ball, not at the meeting | Mr. Smith | FS-04 | tentative |
+| Dev Lavoie, Juztin Pinker, Mr. Bruce's night | Not on the page | Mr. Bruce is at the Ball (`p2/27:94`); Dev and Juztin are not on the page; Juztin is not named on Dec 14 | — | FS-59; FS-90 | tentative |
+| The Snyder house at South Cove | South Cove | Rachel's father's coat and her mother's dress come from here or from where they were kept; "a Pinkerton at my own dock across the water" (`p2/26:237-238`); the empty house: not on the page. The Snyder parents' fate: unsettled (ruling 58) | the Pinkerton at the foot of the dock | FS-64; FS-65 | tentative |
+| The graves | The Park's burying ground | Three holes "cut Saturday by men I did not see" (Ep 15 `p3/01:59-62`); not on Ep 14's page | the Board's men | FS-46 | tentative |
+
 ### Unit 15 — Ep 15, Sun Dec 15 (*Funerals / The Dock / Interrogation / Votolato Investigation*; Season 3 opens)
 
-Ep 14 (Sat Dec 14) not yet folded; its fold goes before this block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to `p3/04`); Week 2 files `p2/NN:lines`; Week 1 files bare. Only what the prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page. On the page: Clay all day; Sophie, Rachel, Matt, Kennedy, Page, the Pinker brothers, Evan, Huron, the twins, Oasii (the Brook), Votolato and the figure (seen from a doorway), Fisher, Eve, Mr. Smith (the slope). Lamar (alive, canon-side), Pete (with Andrew), Hark, Bishop and the ETA, the Board's burial work, Sophie's inside of the day, and Mr. Votolato after 6:10 are not on the page.
+Ep 14 (Sat Dec 14) not yet folded; its fold goes before this block. (Ep 14 folded 2026-12-10, above.) Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to `p3/04`); Week 2 files `p2/NN:lines`; Week 1 files bare. Only what the prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page. On the page: Clay all day; Sophie, Rachel, Matt, Kennedy, Page, the Pinker brothers, Evan, Huron, the twins, Oasii (the Brook), Votolato and the figure (seen from a doorway), Fisher, Eve, Mr. Smith (the slope). Lamar (alive, canon-side), Pete (with Andrew), Hark, Bishop and the ETA, the Board's burial work, Sophie's inside of the day, and Mr. Votolato after 6:10 are not on the page.
 
 #### Lamar and the staged burial: canon-side only (`p3/01:99-193`)
 

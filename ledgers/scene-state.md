@@ -2903,9 +2903,213 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 - **The old woman at Mondamin:** "the way the old woman at Mondamin had looked at the water" (`p2/21:124-125`; Ep 2 `07:92-110`). **Bishop:** "A man named Bishop took it" (`p2/24:87`). **The Board:** "what your Board means *protected*" (`p2/24:115`); the Board's launches' grey (`p2/22:39-42`); "the Board's table" and the card (`p2/21:66-68`).
 - **Not on the page and not mentioned:** Dev, Evan, Shin, Graham, the Machine, Vance, Mr. Fisher, Mrs. Zanaty, the Smiths, Van Buuren (by name), Andrew, Oasii, Mr. Bruce, the Pinker mother (cut).
 
+## Ep 14 — Sat Dec 14 (end of day; last scene 28-dec-14-the-door-again)
+
+Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (`p2/25` to `p2/28`: `25-dec-14-the-house-full.md`, `26-dec-14-the-table-in-the-front-room.md`, `27-dec-14-the-midnight-ball.md`, `28-dec-14-the-door-again.md`); Week 1 files are cited bare `NN:lines`; Week 3 `p3/NN:lines`. Line numbers are the current text after the #97 reopen (ruling 89) and the freeze (ruling 102); no CANON? comment and no ECHO marker remains in the four files; the sheet is `ledgers/episodes/s2e07-dec-14.md` (its cites and scene-table wording are two to eight lines off the prose, and its scene-table rows for 25 and 26 carry pre-fix wording; the prose is the record). Each character as of their last scene that day. On the page: Clay all day; Sophie (the kitchen at dawn, the couch at noon, the front room at three); Rachel and Kennedy (the kitchen, the kitchen door; Rachel to the Ball and the tunnel; Kennedy asleep upstairs at the end); Page (the hall, the piling); Fake and Ron (the hospital); Evan, Graham, Ben Lee, Shin Fisher, Matt Aurthur and Huron (the noon meeting; Evan and Shin again at the door); Kango and Kongo (the meeting; the door); Fisher, Eve Laswell, Mr. Votolato (the Ball); Neko (asleep at dawn). Seventeen character blocks carry state (the twins in one, Ben Lee and Matt Aurthur in one); walk-ons are grouped; one "Mentioned only" block follows. Recorded as shown; nothing is projected into Dec 15 except where the page does it. Forward hints are Nov-2003 Clay's and are marked. Clay wears the ring (sixth night) with the letter against it (`p2/26:129-131`; `p2/28:97-98`). 14-A (A), 14-B (A), Q14.1 (b), Q14.2 (a). Dec 14 is a Saturday; the last stretch of the page runs past midnight into Sunday Dec 15 (Q239 item 10).
+
+### Clay Brun — as of Ep 14 / Scene 4 (the front room floor, back against his mother's couch, his father's jacket still on, Sophie's hand just come off his head, about three in the morning)
+
+- **Location:** The Brun front room, on the floor with his back against the couch; Sophie on it under the blanket; the fire "gone to coals"; Rachel gone up, Kennedy asleep in his bed (`p2/28:185-220`). The Fon Brun: tied at his dock since three (the page gives the run home, `p2/28:177-181`); the dinghy: at his dock since the hospital run (`p2/25:128`). The ring on its chain with the letter against it (`p2/26:129-131`; `p2/28:97-98`). The coat with Ron's earphones in it is not placed (it was "my coat" on Dec 13; the Ball garment is "my father's jacket", `p2/27:85`).
+- **Emotional state:** "Quietly, because that is how it came" (`p2/25:13-18`); "tired of columns" (`p2/25:58-59`); at the Ball "there was nothing in me on the fourteenth for it to touch" (`p2/27:123-125`); at the dark "a *not yet*, plain, in no words" and "have stopped being ashamed of" (`p2/28:158-165`); at Sophie's "Good", the one thing in two weeks "I have not had to turn over" (`p2/28:206-208`); the hand: "It was there. I am leaving it there." (`p2/28:220`).
+- **Physical state:** Unslept (a second night; "I had not slept", `p2/25:22`); up since before first light; in the dinghy at eight, at the Club by half past eleven, in the corridor at two; walked the length of the corridor and the room in his boots; no injury noted. *Alignment* still on the back of his hand ("a word on the back of a hand", `p2/28:248`). Fed on one coffee (`p2/25:48-54`). Burnt-wire smell in his nose (`p2/28:45-53`).
+- **Knowledge update:** see ledgers/knowledge.md, K-1214-00 to K-1214-50. New: the door shut itself and was opened by current across one cold square; he has been inside; a dark past the machine; the Machine now has the ETA, Bishop, the Oust and Mr. Panorama from him; the Board closed ranks; Fake awake, Ron guarded; Rachel's reading of Lamar's look; "Good". Not known: who he is, Melancholia, the ark, Andrew's name, that Lamar lives, that Votolato is ETA, who the partner is, the name Van Buuren, the Sunday rule.
+- **Pending decision:** The VOTOLATO box, promised "tomorrow" on Dec 12 (`p2/20:225`), not mentioned Dec 14; the ARTARE folder and the ROYAL box unopened. Pete (Huron's only task). The dark past the machine ("not yet"). "I'm going to tell them you're done" (`p2/25:170-172`). The drawn line told to nobody. The Machine's list in force (K-1214-16). Fisher's "I see that it did". Eve Laswell and he both knowing where Sophie sleeps. Rachel "going home tomorrow". The funerals (not on the page; Dec 15).
+- **Plans:** None stated; "I am not going to tell you what is on the other side. I did not know." (`p2/28:251-252`).
+- **Open with:** Sophie: "You didn't sleep." / "I did. I always do, after."; "Yes." "Yes." "Good."; the hand. Rachel: "Don't let go"; the window; "No" to the boat; shoes on the step. Kennedy: "Fine." Fake: "Where's my —"; the hand on the sleeve. Ron: the door, not entered. Evan: "After what"; "It shut." Graham: "The ball's still on." Huron: "Pete." / "Yes sir." Fisher: "The chair came." / "I see that it did." Eve: the look across the floor. Kango and Kongo: "Finally."
+- **Notes:** Nose beat: twice, in the fixed form (the chicory, `p2/25:48-54`; the corridor, `p2/28:52`). Counts: the thirteen, the six chairs, five launches, the dresses (named as empty habit), "three of the five", "six of us", "the count" at the end. Flags drawn: *she had the coffee on* (`p2/25:56-59`); *Go* (`p2/26:257-259`); *the Pinkers outside, the Pinkertons at the doors* (`p2/27:33-34`); *it did not move* (`p2/28:106-108`). One cuss, on himself: "I counted the fucking dresses." (`p2/27:134`). "I am recording" used and not remarked. Opens every scene "Joel."; closes "Goodnight, brother. This is the end of the second part." Forward hints: "I knew it by the next Saturday" (`p2/28:245-246`); "I have not been back to the Club since" (`p2/27:262-263`).
+
+### Sophie Laswell — as of Ep 14 / Scene 4 (the couch in the Brun front room, awake in the coal-light, three a.m., her hand just taken off Clay's head)
+
+- **Location:** The couch, under the blanket, "with her hair back and her eyes open in the coal-light" (`p2/28:187-193`); Clay on the floor against it. Earlier: the kitchen at dawn; the couch at noon "under the folded blanket" (`p2/26:32-33`); not at the Ball, not in the tunnel.
+- **Emotional state:** "I did. I always do, after." (`p2/25:43`); at the meeting "who had not been asked to leave the room and had not offered to" (`p2/26:32-33`), not looking up; "Go." to Rachel (`p2/26:248`); the long look; "Good." Not shown otherwise.
+- **Physical state:** Rachel's coat; hair back; cord-marks "the color of a bruise" (`p2/25:31-33`); slept ("I did"); awake at three; no injury beyond the wrists. Fed: she made coffee for two at dawn and poured for Rachel.
+- **Knowledge update:** Not on the page what she knows. She answers "Yes." to "It was open" and "Not for me. They opened it." and says "Good." to "There's a dark past it. I didn't go." (`p2/28:195-210`). She hears Clay tell the Machine Lamar is dead and what Lamar was (`p2/26:52-60`), and hears him not say "the girl" (`p2/26:72-77`).
+- **Pending decision:** Stays in the Brun house (Hark's order, Dec 13, line Eight). Her move to the fortress is Dec 16 noon (ruling 33).
+- **Plans:** None stated.
+- **Open with:** Clay: the kitchen, the pushed mug, "You didn't sleep"; the three answers; the hand. Rachel: the cup, "Go." Kennedy: not shown. Page: not shown.
+- **Notes:** Quirks: does not look up (the kitchen, the meeting); pours and pushes a cup across without looking (`p2/25:34-37`, `p2/25:96-100`); one-word answers; the long look (`p2/28:205`). Rooms with her in them are "*attentive*" (`p2/25:72-86`). Her Ep 5 porch line is recalled by Clay, not spoken (`p2/26:180-193`). Flags in Clay's column for her: *she had the coffee on*, *Go*, and the unnamed hand (K-1214-48).
+
+### Rachel Snyder — as of Ep 14 / Scene 4 (the stairs of the Brun house, going up to Clay's room at three in the morning in her mother's black dress and her father's coat)
+
+- **Location:** The Brun house, going up; Kennedy asleep in Clay's bed (`p2/28:212-213`). Earlier: the kitchen at seven; the kitchen door at noon; the Club; the corridor and the room; the boathouse step. Not South Cove: "Home" is Clay's (`p2/28:177-178`).
+- **Emotional state:** Arms crossed at the kitchen table and at "I'm coming" (`p2/25:94-95`; `p2/26:236`); a hand closed on the door frame at "she killed Arcadia Snyder" (`p2/26:55-57`); dry eyes at the window (`p2/27:205-208`); "I wanted her dead ... I don't have anything" (`p2/27:192-201`); "I'm going to hate her for that longer than I hate her for Arcadia" (`p2/27:211-213`); "No." to the boat (`p2/28:18-19`).
+- **Physical state:** Her mother's black dress, her father's coat (canvas) over it, hair down (`p2/27:50-54`); shoes carried on the metal floor and put on again on the boathouse step (`p2/28:131-134`, `p2/28:175-177`); stockings on the warm metal; up since seven; no sleep stated. Head on Clay's shoulder once (`p2/27:216-217`).
+- **Knowledge update:** Lamar is "dead" and told the Machine so (`p2/26:52-60`); her own reading of Lamar's last look; the vault room (she has been inside, `p2/28:112-138`). K-1214-35.
+- **Pending decision:** "I'm going to go home tomorrow and find out." (`p2/27:213-214`): not kept tonight (she goes to Clay's). The Snyder dock has a Pinkerton (`p2/25:104-105`).
+- **Plans:** Home to South Cove "tomorrow" (Sun Dec 15).
+- **Open with:** Clay: "Don't let go."; the arm; the window; up the steps ahead of him; "Home." Sophie: the cup; "Go."; something "passed between the two of them". Kennedy: the kitchen door, "Fine".
+- **Notes:** Arms crossed at the table and at "I'm coming", uncrossed at "Go" (`p2/26:251-252`), not crossed at the Ball (her arm is through his, `p2/27:53-54`). First time she has taken his arm (`p2/27:55-57`). Sleepwalking: not on the page Dec 14. "Take us home, Clay" is Ep 13; "Home" here is hers to say.
+
+### Kennedy Votolato — as of Ep 14 / Scene 4 (asleep in Clay's bed with her hair out of her mouth, three in the morning)
+
+- **Location:** Clay's bed in the room over the canal (`p2/28:212-213`). Earlier: the kitchen at seven; the kitchen door at noon; not at the Ball.
+- **Emotional state:** "Fine." (`p2/25:116`), "the second *fine* of the week that meant it" (`p2/25:118`); silent in the kitchen door at noon; asleep.
+- **Physical state:** Hair into her mouth at "Fine" (`p2/25:113-116`); out of it asleep (`p2/28:212-213`). Her arm (the Ep 10 wound; "one arm" in Ep 12) is not mentioned Dec 14.
+- **Knowledge update:** Lamar is "dead" and was ETA, from Clay (`p2/26:52-60`); she does not speak. Her father: at the Ball and does not know where she is (Clay's knowledge, `p2/27:92-95`).
+- **Pending decision:** "I have to go home" is overruled (`p2/25:99-111`); she stays at Clay's.
+- **Plans:** None stated.
+- **Open with:** Clay: "You're not going home today." Rachel: the kitchen. Fake: "Kennedy came ... She didn't put her hair in her mouth once." (`p2/25:152-155`).
+- **Notes:** Quirk: hair in her mouth around "Fine"; out in sleep (FS-102). Her father thinks she is at Rachel's (Ep 13). Neko is with her (asleep in the kitchen chair at dawn).
+
+### Page Pinker — as of Ep 14 / Scene 4 (the end piling of Clay's dock at three in the morning)
+
+- **Location:** On the end piling (`p2/25:68-69`; `p2/28:181-183`); in the hall at noon among the thirteen (`p2/26:35`).
+- **Emotional state:** "looked at Rachel's dress and at my face and did not say anything" (`p2/28:182-183`).
+- **Physical state:** Not described; on the piling at dawn and at three.
+- **Knowledge update:** Hears Clay tell the Machine Lamar is dead and what she was (`p2/26:52-60`); not shown reacting.
+- **Pending decision:** Stays with the house.
+- **Plans:** None stated.
+- **Open with:** Clay: said nothing at three. Rachel: the dress.
+- **Notes:** Silent all day on the page; "Page's shape on the end piling where it lives" (`p2/25:69`).
+
+### Fake Wittle — as of Ep 14 / Scene 1 (a hospital bed, shutting his eyes after "Good", about nine in the morning)
+
+- **Location:** A hospital bed, propped up, in the long low building on the water (`p2/25:135-154`); the room's place on the corridor is not stated (Ron's is "the far end").
+- **Emotional state:** His face "did the thing it does when he has lost something, and then it did not" (`p2/25:137-139`); "He almost laughed. It cost him." (`p2/25:144`); "Good" (`p2/25:154`).
+- **Physical state:** "a thing taped to his chest under the gown and his face the wrong color and his hair flat" (`p2/25:135-137`); "I think I dropped —" is Ep 10; here "Where's my —".
+- **Knowledge update:** Kennedy came to see him; "Nobody does" know where his thing is. Whether he knows his father is dead (told Dec 12 at eight, Ep 12 `p2/18:56`) is not spoken.
+- **Pending decision:** None shown.
+- **Plans:** "a boat he was going to buy in the spring with money he did not have" (`p2/25:147-149`).
+- **Open with:** Clay: "Clay. Where's my —" / "I don't know, Fake."; the hand on the sleeve. Kennedy: "She didn't put her hair in her mouth once."
+- **Notes:** Quirks: loses things even in bed; "stood too close to me even lying down ... his hand kept finding my sleeve" (`p2/25:150-152`). His father unspoken (ruling 43: the cost is Week 3's).
+
+### Ron Zanaty — as of Ep 14 / Scene 1 (a hospital bed at the far end of the corridor, grey, a Pinkerton outside the door, about nine in the morning)
+
+- **Location:** A bed "at the far end of the corridor with a Pinkerton outside the door" (`p2/25:158-160`). Clay stands in the door and does not go in.
+- **Emotional state:** Not shown (insensible or asleep: "a boy who could not hear me", `p2/25:170`).
+- **Physical state:** "grey, and breathing with the catch still in it" (`p2/25:160-161`); "his earphones were not on the table beside him" (`p2/25:161-165`): they are in Clay's coat since English Lane on Wednesday.
+- **Knowledge update:** None on the page. Clay has his sentence (K-1211-13).
+- **Pending decision:** "Tell them I'm done" (Ep 11) is Clay's to carry (`p2/25:170-172`).
+- **Plans:** None.
+- **Open with:** Clay: the door; "I'm going to tell them you're done."
+- **Notes:** A Pinkerton at his door is new and unexplained on the page (ruling 85 Q11: the Board watches the wounded boy). Earphones carry no music, since the eighth grade (ruling 73); not on his body. Ep 20 `p3/25:48-54` places the room; ruling 90.
+
+### Evan Stone — as of Ep 14 / Scene 4 (the corridor floor with the twins by the battery, the door open, about three in the morning)
+
+- **Location:** Stayed below with the twins when the others came up (`p2/28:171-172`); earlier the Basement Table with a lantern (`p2/28:29-34`); in the room with Clay and Rachel (`p2/28:114`); at noon in the front room.
+- **Emotional state:** "Evan said, 'Clay —'" (`p2/26:197`); reports what he saw and refuses to interpret it ("I'm not saying anything about that", `p2/26:125-127`).
+- **Physical state:** Not described.
+- **Knowledge update:** The door shut Dec 11; he goes in Dec 14 (K-1214-17, -43). Told the Machine's assignments; "After what" (`p2/26:159`).
+- **Pending decision:** Holds the door (his assignment, `p2/26:112`).
+- **Plans:** Stays with the twins and the battery.
+- **Open with:** Clay: "My house. Noon."; "The twins don't come to the table." / "They do today."; the sentence. The twins: stays with them.
+- **Notes:** "stayed at an open door under a mountain because somebody had to" (`p2/25:206-207`); "all right" (`p2/25:208-212`). Does not say *the ring*.
+
+### Graham Canova — as of Ep 14 / Scene 2 (the front room at noon; at the Ball in the evening, not shown)
+
+- **Location:** At the table (`p2/26:18`); "you're at the ball too, you've got a chair" (`p2/26:204-205`); not shown at the Club.
+- **Emotional state:** "his face did the thing a face does when it has been waiting a long time to be told a thing and has decided not to enjoy it" (`p2/26:108-110`).
+- **Physical state:** Not described.
+- **Knowledge update:** Lamar is dead and what she was; the ETA, Bishop, the Oust; "Graham knew who had been on English Lane" (`p2/26:81-82`). Brought the news of the Ball.
+- **Pending decision:** Bridgewater and the Board (`p2/26:105-110`).
+- **Plans:** At the Ball.
+- **Open with:** Clay: "He had been right about the Board since the second of December and I said so in front of the table."
+- **Notes:** "Graham Canova said it. 'The ball's still on.'" (`p2/26:163-165`).
+
+### Ben Lee and Matt Aurthur — as of Ep 14 / Scene 2 (the front room at noon, then to the docks)
+
+- **Location:** At the table (`p2/26:18-19`); sent to "every dock in Valley Hill and Five Points" (`p2/26:100-103`); "two to a boat, with lights" (`p2/26:224-225`). Matt Aurthur is named among the Ball's families (the Aurthurs, `p2/27:98`); Ben Lee's family too (the Lees).
+- **Emotional state:** Silent.
+- **Physical state:** Not described.
+- **Knowledge update:** The ETA, Bishop, the Oust, Mr. Panorama a man, Lamar dead, "one of ours was theirs and is done".
+- **Pending decision:** "Watching for *ours*. Who goes out at night. Who comes back." (`p2/26:100-103`).
+- **Plans:** The docks.
+- **Open with:** Clay: the assignment; "put the boys to the Abyss" (`p2/26:102-103`).
+- **Notes:** Neither speaks on the page.
+
+### Shin Fisher — as of Ep 14 / Scene 4 (the Basement Table, then the bunk rooms, three a.m.)
+
+- **Location:** At the Basement Table with Evan and two freshmen (`p2/28:29-31`); earlier the noon meeting with "a ring of keys on his belt I had never seen him wear" (`p2/26:18-19`). The freshmen go to "the bunk rooms, where Shin had their beds made" (`p2/28:172-173`).
+- **Emotional state:** Not shown; "slowly, Shin said, and unwillingly" (`p2/28:65-66`).
+- **Physical state:** A ring of keys.
+- **Knowledge update:** The door shut; the door open (`p2/26:119-123`; `p2/28:57-69`).
+- **Pending decision:** "The bunk rooms open tonight and stay open." (`p2/26:96-98`).
+- **Plans:** The bunk rooms, "a house people live in now".
+- **Open with:** Clay: the keys. Evan: stood at the door Dec 11.
+- **Notes:** Whether Mr. Fisher is his father is not stated on this page; neither is shown with the other.
+
+### Huron — as of Ep 14 / Scene 2 (the front-room window, "Yes sir", noon)
+
+- **Location:** Standing by the window where the partner had stood (`p2/26:23-24`, `p2/26:208-220`). Not at the tunnel: the runner "Not Huron" (`p2/27:227`).
+- **Emotional state:** "Huron said, 'Yes sir,' the way he says it." (`p2/26:220`).
+- **Physical state:** Not described.
+- **Knowledge update:** The Machine's new shape; Pete is the Abyss's only work; "Not her. Not the man on the sheet. Pete." Told by Clay that Lamar is dead.
+- **Pending decision:** Pete, eight days (`p2/26:214-218`).
+- **Plans:** Find Pete.
+- **Open with:** Clay: "Pete." / "I know." / "I know you know. I'm saying it at the table so that it's said at the table."
+- **Notes:** The Ep 13 line "you found her instead" is gone (ruling 89 (1)).
+
+### Kango and Kongo — as of Ep 14 / Scene 4 (sitting on the corridor floor either side of their battery, faces black to the eyebrows, the door open behind them, about three in the morning)
+
+- **Location:** On the stone floor of the corridor in front of the threshold, either side of the boat battery (`p2/28:71-77`); at noon in the hall door of the front room (`p2/26:26-30`). They stay by their battery and do not go in (`p2/28:114-118`).
+- **Emotional state:** "Finally" (`p2/28:86-87`); "a courtesy I had not earned" (their silence on the ring, `p2/26:152-155`).
+- **Physical state:** "faces black to the eyebrows" (`p2/28:76-77`); the same coat in two sizes; down since nine (`p2/28:34`).
+- **Knowledge update:** The method (the one cold square, a current across it); the ring's role by inference (K-1214-18). They do not say it.
+- **Pending decision:** Stay with the battery.
+- **Plans:** None stated.
+- **Open with:** Clay: "We'll show you. Tonight." Evan: stays with them.
+- **Notes:** "moved like two halves of the same thought ... Kongo spoke Kango's mouth moved with the words" (`p2/26:135-139`). First time at a table (`p2/26:29-30`; "since we were twelve", `p2/28:86-87`). The Ep 15 `p3/03:37-41` "had gone down at seven" is Q239 item 1.
+
+### Mr. Fisher — as of Ep 14 / Scene 3 (the far end of the Club ballroom, in the dinner jacket, receiving)
+
+- **Location:** The ballroom at the Club, the far end (`p2/27:88`); one crossing to Clay (`p2/27:157-163`).
+- **Emotional state:** "looked at me a long moment" (`p2/27:160-161`).
+- **Physical state:** Dinner jacket.
+- **Knowledge update:** "The Board is glad you came." / "Yes. I see that it did." Nothing else on the page.
+- **Pending decision:** Hosts the ball; "closing ranks".
+- **Plans:** None stated.
+- **Open with:** Clay: "Mr. Brun." / "Sir." / "The chair came."
+- **Notes:** Board president since six on Thursday (Ep 12 `p2/18:56-59`). "the Board's whole conversation with the Machine on the fourteenth of December" (`p2/27:162-163`).
+
+### Eve Laswell — as of Ep 14 / Scene 3 (beside Fisher in grey, the only one not in black, one hand at her collar)
+
+- **Location:** The ballroom, beside Fisher (`p2/27:88-90`); looks at Clay once across the room (`p2/27:165-167`).
+- **Emotional state:** Not shown; the look.
+- **Physical state:** Grey dress among black.
+- **Knowledge update:** Clay's inference: "she knows where her niece is" (`p2/27:167-169`).
+- **Pending decision:** None.
+- **Plans:** None.
+- **Open with:** Clay: the long look across the floor; neither crosses.
+- **Notes:** "with the same long look" as Sophie (`p2/27:166-167`). No Eve-Lamar contact (ruling 64).
+
+### Mr. Votolato — as of Ep 14 / Scene 3 (the right-hand end of the ballroom, hands behind him, his wife beside him)
+
+- **Location:** The right-hand end of the ballroom "where he stands" (`p2/27:91-93`).
+- **Emotional state:** Not shown; Clay "looked for Kennedy's face in his and did not find it" (`p2/27:92-93`).
+- **Physical state:** Hands behind him.
+- **Knowledge update:** Does not know where his daughter is (Clay's claim, `p2/27:93-95`).
+- **Pending decision:** None shown.
+- **Plans:** None stated (Dec 15: Flat Rock Village, Ep 15).
+- **Open with:** Clay: "I knew where Kennedy was and he did not, and I held that the way you hold a card."
+- **Notes:** Not seen speaking. Clay sees only a father (ruling 2; Votolato is ETA on Dec 17).
+
+### Neko — as of Ep 14 / Scene 1 (asleep in the chair by the stove with his coat over him, dawn)
+
+- **Location:** "Neko asleep in the chair by the stove with his coat over him" (`p2/25:69-70`).
+- **Emotional state:** Asleep.
+- **Physical state:** Coat over him.
+- **Knowledge update:** None on the page.
+- **Pending decision:** None.
+- **Plans:** None.
+- **Open with:** Clay: not addressed.
+- **Notes:** The Abyss's boy on Kennedy; not on the page after dawn.
+
+### Walk-ons — as of Ep 14
+
+- **Location / notes:** **The Pinkers:** three launches off Clay's dock with no lights (`p2/25:67-68`; `p2/28:181`); one launch behind the dinghy to the hospital (`p2/25:128-129`); watching the Machine go (`p2/26:226-227`); five launches off the Club point with no lights and "not one Pinker in the building" (`p2/27:28-31`); a launch behind the Fon Brun at the Captive Mind slip (`p2/28:16-17`). **The Pinkertons:** at the Board docks "who checked nothing" (`p2/25:130-131`; `p2/28:180-181`); one outside Ron's door (`p2/25:159-160`); "two to a door, in the long coats" at the Club (`p2/27:27-28`); one looked at Rachel's father's coat and "did not make her" take it off (`p2/27:52-53`). **The runner:** fourteen, in a coat too big, "in the Board's black", from the wall at the Captive Mind, unstopped (`p2/27:225-240`). **The two freshmen:** the one who knocked on Dec 2 and the one with the stethoscope; the first "looked at the floor" when the twins said the chalk was wrong (`p2/28:30-31`; `p2/28:82-83`). **The Ball:** about two hundred, "all old"; Mr. Bruce; the Stones with Audrey Stone and an older man "who was not young"; Mrs. Zanaty, "alone, with no bread"; Whitney's parents, "who had come"; the Fishers, Canovas, Lees, Aurthurs; Mrs. Votolato; a dozen of the girls who had walked, at the edges, with their mothers; the music "on the boat outside" (`p2/27:80-100`, `p2/27:140-155`). **The Machine's boys in the bunk rooms** "along the wall, who were not along the wall" (`p2/28:26-27`).
+
+### Mentioned only: Lamar Artare, Pete Mart, Hark, the partner, Arcadia Snyder, Whitney Taylor, Matt Smith, Mr. Panorama, Bishop, Clay's parents, Juztin
+
+- **Lamar Artare:** "Lamar Artare is dead. She died in this room yesterday afternoon." (`p2/26:52-54`); "the girl was dead on my floor" (`p2/27:127`); Rachel's window speech (`p2/27:176-214`); "a dead girl's letter" (`p2/28:98`). Not seen. Clay does not know where they took her.
+- **Pete Mart:** "gone eight days" (`p2/26:215`); "Not her. Not the man on the sheet. Pete." (`p2/26:217-218`). Not seen.
+- **Hark / Mr. Panorama / the man on the sheet:** "the old man's partner" (`p2/26:23-24`); "the fire where the old man had sat" (`p2/26:48`); "the old man said so" (`p2/27:168-169`); "a man who was five thousand years old and had been handed to me across a canal by the same man in a different coat" (`p2/25:191-194`); Clay tells the Machine "Mr. Panorama was a man" (`p2/26:68-70`). Not seen; not named.
+- **Arcadia Snyder:** "she killed Arcadia Snyder" (`p2/26:53-54`); "my brother was under the floor" (`p2/26:238-240`). **Whitney Taylor:** Whitney's parents at the Ball (`p2/27:97`). **Bishop:** "a man called Bishop" (`p2/26:66`).
+- **Matt Smith:** "No Smith." (`p2/27:102`). **Clay's parents:** "my parents had kept a room"; "My parents had had the Board in it once" (`p2/26:37-39`, `p2/26:70`). **Juztin:** not mentioned Dec 14 (only Page and "the Pinkers").
+- **Not on the page and not mentioned:** Dev, Vance, Andrew, Oasii, Fake's father (by name), Mr. Wittle (as "No Wittle"), the Snyder parents, Mrs. Smith, Mr. Smith.
+
 ## Ep 15 — Sun Dec 15 (end of day; last scene 04-dec-15-flat-rock-village)
 
-Ep 14 (Sat Dec 14) not yet folded; its fold goes before this block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to `p3/04`); Week 2 files are cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Each character as of their last scene that day, on-page only; nothing is projected into Dec 16. On the page: Clay all day; Sophie (burial, dock, front room); Rachel, Matt, Kennedy and Page (the dock; Matt, Kennedy and Page the tail; Rachel the house); Evan, Huron, Kango, Kongo, one Pinker and Oasii (the Brook); Mr. Votolato and the figure (seen from a doorway); Lamar (the closed box, the stone, addressed). Fourteen character blocks carry state (Clay, Sophie, Kennedy, Matt, Rachel, Page, the Pinker brothers, Lamar, Oasii, Evan Stone, Huron, Kango and Kongo, Mr. Votolato, the figure); walk-ons are grouped; one "Mentioned only" block follows. Recorded as shown; the sheet's `ledgers/episodes/s3e01-dec-15.md` end-of-day list is the cross-check.
+Ep 14 (Sat Dec 14) not yet folded; its fold goes before this block. (Ep 14 folded 2026-12-10, above.) Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to `p3/04`); Week 2 files are cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Each character as of their last scene that day, on-page only; nothing is projected into Dec 16. On the page: Clay all day; Sophie (burial, dock, front room); Rachel, Matt, Kennedy and Page (the dock; Matt, Kennedy and Page the tail; Rachel the house); Evan, Huron, Kango, Kongo, one Pinker and Oasii (the Brook); Mr. Votolato and the figure (seen from a doorway); Lamar (the closed box, the stone, addressed). Fourteen character blocks carry state (Clay, Sophie, Kennedy, Matt, Rachel, Page, the Pinker brothers, Lamar, Oasii, Evan Stone, Huron, Kango and Kongo, Mr. Votolato, the figure); walk-ons are grouped; one "Mentioned only" block follows. Recorded as shown; the sheet's `ledgers/episodes/s3e01-dec-15.md` end-of-day list is the cross-check.
 
 ### Clay Brun — as of Ep 15 / Scene 4 (his room over the canal, on the edge of the bed, the folder read and put back in the bag, awake)
 
