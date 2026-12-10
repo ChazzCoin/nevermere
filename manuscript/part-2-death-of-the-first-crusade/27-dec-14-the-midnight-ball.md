@@ -92,8 +92,8 @@ the two who had come. No Brun but me.
 
 Three of the five.
 
-I underlined five names with you on the first of December, under
-Pete's legend, and wrote *four of the five* beside them, and I stood
+I set five names down with you on the first of December, under
+Pete's legend, and wrote *four of the five* under them, and I stood
 in the Club at midnight on the fourteenth and counted the founding
 families' chairs and it was three. Snyder. Taylor. Wittle. Stone was
 in the room, and Zanaty was in the room, Ron's mother, alone, and I
