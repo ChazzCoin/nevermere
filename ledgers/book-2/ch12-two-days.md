@@ -94,9 +94,57 @@ Survivors: "the girl who walks in her sleep" and "right about more than you knew
 
 - 12-A (a), 12-B (a), 12-C (a), 12-D (a), 12-E (a) as recommended; each has its comment.
 - "Thirty-five hours and some minutes" (4:45 a.m. Dec 11 to about 4 p.m. Dec 13 is fifty-nine hours; the room is from the door closing on the Wednesday morning, after the boat, to the door opening "the Friday morning", before three): if the lead reads the count as the whole absence, change to "fifty-some hours". As written it is the room only.
-- "the water's far side from your house" for Whitney's place: English Rock is across the lake from the Park (world.md); if the lead prefers no place at all, cut to "In the afternoon."
+- Whitney's place: none given (English Rock is inside Laurel Park, world.md:146; the earlier 'far side' was wrong and is cut).
 - Her boat "never seen again": Book 1 never finds it; if the lead wants it found or returned (Andrew's people), the sentence is one clause.
 
 ## Amended with ch 13 (2026-12-10)
 
 - 12:137 'did not open it again until your floor' → 'until the path' (13-A a: the dose goes in on the pine path, before the door; ch 12's one timed minute on the path is that minute).
+
+## Reopen #80 (story-editor's list, lead rulings 105, 107; 2026-12-10)
+
+- (1) 12:51 "on the water's far side from your house" cut (English Rock is inside the Park, world.md:146; p2/06:65). Sheet's Open line corrected.
+- (2) Hours: 12:29 "Thirty-five hours" → "Fifty-seven hours and some minutes, from the door closing ... Wednesday morning to the door opening ... Friday afternoon" (about half past five Dec 11 to a little before three Dec 13); 12:89 "thirty-odd hours" → "twenty-five hours" (4:45 Dec 11 to about six Dec 12).
+- (3) Section D 12:29: "a thing you did from the other side and did better" cut → "I have decided you will have one number and not the count."
+- (4) 12:147 "since you have asked it of the page and I can hear you asking" cut; "The dock was held. Page was on it." → "The dock had a girl on it with her hand in her coat, and I knew whose she was."; "the way everybody comes" → "as the whole Park comes to a house".
+- (5) Ruling 105: pointers seven → three (12:39 "the fourteenth and sixteenth chapters'" kept, "longer than I will tell you yet" → "longer than this page has room for"; 12:81 "the chapter with the ring" → "already"; 12:101 the sixteenth chapter kept; 12:103 "for longer than I will tell you here" → "for a long time"; 12:137 the sixteenth-chapter room → "since before this water"; 12:155 the next chapter kept).
+- (6) 12:111 "I had sat across a table from the one of them who stands on pilings" cut (no source).
+- (7) Ruling 107 (amends 50): "I had watched the one come and go and sat the night beside the other. I had known neither."; Votolato "came in at a quarter to seven and taken his girl home inside a minute without one question" (p2/11:105-119); "sit a night within reach of two men".
+- Bent lifts re-seen (ruling 97): the coat open / sling / did not ask who (12:69) → his minute and no question; the bench and shoulder (12:69) → "in that corridor beside you"; the left-hand door and eyes open (12:89) → "walked asleep to the wardrobe ... and opened the door I had pinned it behind"; the dock and Page, everybody comes (12:147) re-seen. Remaining count: 2 (the closed right hand with bread in it, from her side; "the girl who walks in her sleep", her letter's phrase).
+- Fix in place: 12:89 "before six" → "about six" (p2/17:11, 36).
+- Five-gram rerun below.
+
+```
+manuscript/part-2-death-of-the-first-crusade/13-dec-11-english-lane.md 0
+manuscript/part-2-death-of-the-first-crusade/16-dec-11-the-room-over-the-canal.md 0
+manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 3
+   girl who walks in X
+   right about more than X
+   who walks in X sleep
+manuscript/part-2-death-of-the-first-crusade/21-dec-13-panorama-cove.md 0
+manuscript/part-2-death-of-the-first-crusade/23-dec-13-the-front-room.md 0
+manuscript/part-2-death-of-the-first-crusade/15-dec-11-the-door.md 0
+manuscript/part-2-death-of-the-first-crusade/14-dec-11-the-basement-table.md 0
+manuscript/part-2-death-of-the-first-crusade/11-dec-10-the-hospital.md 2
+   X was going to say
+   for once in X life
+```
+
+Second rerun, p2/11 added, after "for once" and "what I had come to say":
+
+```
+manuscript/part-2-death-of-the-first-crusade/13-dec-11-english-lane.md 0
+manuscript/part-2-death-of-the-first-crusade/16-dec-11-the-room-over-the-canal.md 0
+manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 3
+   girl who walks in X
+   right about more than X
+   who walks in X sleep
+manuscript/part-2-death-of-the-first-crusade/21-dec-13-panorama-cove.md 0
+manuscript/part-2-death-of-the-first-crusade/23-dec-13-the-front-room.md 0
+manuscript/part-2-death-of-the-first-crusade/15-dec-11-the-door.md 0
+manuscript/part-2-death-of-the-first-crusade/14-dec-11-the-basement-table.md 3
+   X had come to say
+   said what X had come
+   what X had come to
+manuscript/part-2-death-of-the-first-crusade/11-dec-10-the-hospital.md 0
+```
