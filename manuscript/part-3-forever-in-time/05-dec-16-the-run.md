@@ -210,8 +210,8 @@ permission, which you do not do, which is the first thing a child
 on this lake is taught not to do, and the dinghy rolled under him
 and he did not care, and his hand came down on my shoulder.
 
-Not my father's hand. Not the hand on my shoulder in May that I did
-not shake off. This was the other kind.
+Not my father's hand. Not the man's hand on my shoulder in May that
+I did not shake off. This was the other kind.
 
 I tried to shake it off. I got halfway up with
 my fist going and a second man had my other arm from the second
