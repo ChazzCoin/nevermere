@@ -168,8 +168,8 @@ one word she said, and I am going to leave them both alone.
 
 She did not move. She sat on the edge of my mother's quilt with her
 hands in her lap and watched a boy she had known for three years
-put on a thing he had not been able to put on for a year and a
-half, and her face did not do anything. No arranging me a soft
+put on a thing he had not been able to put on for seven months, and
+her face did not do anything. No arranging me a soft
 version. No surprise. She watched me the way she had watched the
 water from Rabbit Island that morning, all of it, slowly, and when
 the clasp caught and my hands came down she said:

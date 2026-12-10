@@ -229,6 +229,8 @@ my hand on all three inside of eight days, and that I did not tell
 her, because she was in the door with the light behind her waiting
 for me, and I went.
 
+<!-- CANON? The one-builder claim: that the dam, the back wall of the Rock Cafe and the vault corridor were cut by the same hand or with the same tools is Clay's inference from tool marks (Ep 2 08-dec-02, Ep 3 10-dec-03). No bible file says who cut any of them or that one builder did all three. Flagged per the #28 reopen. -->
+
 That is the fucking pattern, brother. I am not going to pretend I do
 not see it. I went.
 
