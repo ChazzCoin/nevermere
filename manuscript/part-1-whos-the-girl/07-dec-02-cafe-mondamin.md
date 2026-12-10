@@ -198,10 +198,9 @@ on a green screen, and the line said:
 That was all. No reason. Sophie did not give reasons. I had known
 her long enough to know that and not long enough to know why.
 
-I put my nose to the coffee once before I left it, out of habit —
-cold Mondamin, burnt at the edge, the brazier smoke gone into it —
-and I left it on the table next to the wet circle the old woman's
-cup had made on the wood, and I went down the nine steps to my boat.
+I left the cold coffee on the table next to the wet circle the old
+woman's cup had made on the wood, and I went down the nine steps to
+my boat.
 
 ---
 

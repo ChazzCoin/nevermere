@@ -206,10 +206,9 @@ Every Machine order has one. Ours is behind the auditorium, up a
 half flight of stairs nobody uses, through a door marked
 PROJECTION that has not had a projector behind it since my
 father's time. Film cans still on the shelves. A smell in it I
-could pick out of a hundred rooms — I have put my nose to that
-door more than once coming up those stairs, to be sure of it before
-I open it — old celluloid, and dust, and under both the
-particular cold of a room the heat has never been run to.
+could pick out of a hundred rooms: old celluloid, and dust, and
+under both the particular cold of a room the heat has never been
+run to.
 
 They were already there. Nobody called anybody. Huron hit a wall
 with a door in the corner lab and ninety seconds later three boys

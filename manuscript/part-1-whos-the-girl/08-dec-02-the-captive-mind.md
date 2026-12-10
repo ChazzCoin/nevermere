@@ -39,8 +39,9 @@ Then I went up.
 The Basement Table.
 
 Long. One seat for each of the seven, the President's at the end
-under the lamp, the Seat Member's at the other end, empty that
-night. Old oak. Initials cut into the underside going back to
+under the lamp, the Seat Member's at the other end, empty, as it
+is most Mondays; the Seat Member comes when he chooses and not when
+he is asked. Old oak. Initials cut into the underside going back to
 before anybody's grandfather, and if you run your hand under your
 own place you can feel your father's, and I do, every time.
 
@@ -225,8 +226,8 @@ table, and it was the temperature of a hand.
 
 I leaned in and put my nose an inch off it, once, with five boys
 and five lanterns watching the President of the Machine smell a
-door, and I do not care; my mother taught me to verify a thing
-before I named it. Iron. The way the Cup smells in December, the
+door, and I do not care; you verify a thing before you name it, or
+you are only guessing with confidence. Iron. The way the Cup smells in December, the
 way the Step smells. Iron under cold air, which is to say — I have
 told you this already — almost the way blood smells.
 
