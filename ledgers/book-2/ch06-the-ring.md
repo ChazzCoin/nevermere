@@ -1,7 +1,7 @@
 # Book 2, chapter 6 — *The Ring* — continuity sheet
 
 Drafted 2026-12-10 by entropy-drafter (crew voice-pass-and-entropy, item #56). File `manuscript/book-2-entropy/06-the-ring.md`.
-Prose words: 4077 (headers and HTML comments stripped, the lead's ch 1 method; 4330 with them; ruling 66 line added). CANON? flags: 1.
+Prose words: 4098 (headers and HTML comments stripped, the lead's ch 1 method; 4370 with them). CANON? flags: 1.
 Joel references: 0. Benchmark: ch 1 as revised. Rulings applied: 11 ("three years"), 26 (times as felt: "three minutes and some",
 "the longest short thing I have timed on this water"), 29 (nothing of lineage or the alternate self), 30, 34, 35 ("the people I wrote
 for", "handing up a canal on Monday morning"; no handler named), 42 (the wardrobe empty: "one thing in it, for seven weeks, in the
@@ -37,7 +37,7 @@ the plan, "I did not know what it was for" → autumn 2002: the room, what she w
 | "The lamp was on the other side of the table from where it had always been. ... I moved it back." | p2/08:71-73 | Ch:23 "The lamp was on the wrong side of the table. You moved it back." No explanation; deferred to its chapter |
 | "She did the sheets. Corner by corner. She turned the quilt down. She left the blinds up, because there was the whole lake out there and the stars on it, and she sat on the edge of the bed with her boots off and looked at me, and I was standing in the door." | p2/08:80-83 | Ch:25 all kept, her side |
 | "I went back across the landing to my room. ... I stood between them in the dark for I do not know how long" | p2/08:88-108 | Ch:31 she timed it: "three minutes and some"; she does not say what he did ("you have told nobody what you did with them and I am not going to ask"); Ch:35 she places him "between the window and the mirror" by the silence, as a guess |
-| "The bag on the floor ... with the folder in the back pocket ... with her name on the tab, unopened since Wednesday. And the ring on the corner of the mirror." | p2/08:97-101 | Ch:107 "a dark room with two things in it, and I knew what both of them were"; the folder is never named by her (she knows a folder exists from p1/15 and that Rachel is on it, ch 4; she does not know what is in it) |
+| "The bag on the floor ... with the folder in the back pocket ... with her name on the tab, unopened since Wednesday. And the ring on the corner of the mirror." | p2/08:97-101 | Ch:107 "a dark room with the ring in it, and I did not know what else was in it, and I did not need to"; the folder is not known to her (no chapter has given her it) and is not guessed at |
 | "I crossed the landing with it in my hand ... I stood in front of her, and I put the chain around my neck, and I did the clasp. I did it without thinking. ... with my hands behind my neck in the dark ... it caught, and the ring came down against my chest under my shirt, and it was cold, and then it was not. I did not cry." | p2/08:110-125 | Ch:39-43: "You came back with it in your hand ... You did the clasp, behind your neck, in the dark, with your hands, and it caught, and your hands came down, and the ring went down inside your shirt, and you did not cry." |
 | "She did not move. She sat on the edge of my mother's quilt with her hands in her lap ... and her face did not do anything. ... she said: 'There.'" | p2/08:136-146 | Ch:45-47: hands in lap; "I did nothing with my face. I want you to know that was on purpose"; "There." |
 | "On the first night of December, in my bed ... *you'll do the clasp without thinking, and you won't cry, and that's the morning.* It was not morning. It was eleven at night" | p2/08:127-131; p1/04:113-118 | Ch:53 "It was eleven at night. It was the room they made me. It was not the morning I had meant, and it was exactly the morning I had meant" |
@@ -104,7 +104,7 @@ the plan, "I did not know what it was for" → autumn 2002: the room, what she w
   "the first of December").
 
 ## Checks
-- `grep -v '^#' FILE | grep -v '^<!--' | wc -w` → 4077 (floor 4000).
+- `grep -v '^#' FILE | grep -v '^<!--' | wc -w` → 4098 (floor 4000).
 - `grep -c "CANON?" FILE` → 1.
 - Every Book 1 line in the table re-read at current HEAD (the voice pass has moved lines; the cites are to the current files).
 - p2/08 facts kept in order: landing → door lines → room inventory → lamp → sheets/blinds → he goes → he returns → clasp → "There." →
@@ -118,3 +118,22 @@ the plan, "I did not know what it was for" → autumn 2002: the room, what she w
   back of the ground floor"), one place with ch 20 (ruling 70 puts the May 9 room there too). Added 2026-12-10 in a post-done commit.
 - The spine's 12-E (Movement II) has the man ask "Is he wearing it?" on Dec 11-12 and her answer "yes, since Monday". Ch 6 leaves room
   for that: she never says she reported the clasp to anyone.
+
+## Review fixes (story-editor review #57, 2026-12-10; applied under the ch 6 claim before the lead's reopen)
+1. **Book 1 contradictions.** Ch:107 "I had lain across the landing from it every one of those nights" → "most of those nights I had slept an
+   arm's length from it, in your bed" (p1/04, p1/12:100 "My room. Not the suite", ch 3 and ch 5: she slept in his bed). Ch:81 "whose mother
+   had done that clasp for him" → "who had watched his mother do that clasp for his father every morning for twenty years" (p1/04:86-87).
+   Ch:9 "A girl five weeks on the water" → "one summer on the water and five weeks of being run home at one in the morning" (p1/12:28-37: on
+   the water since summer; the fifth week of staying late).
+2. **§ D.** Ch:107 "two things waited in it that had to do with me, and I knew what both were" → "a dark room with the ring in it, and I did
+   not know what else was in it, and I did not need to"; the sentence "If you had come back with the other thing ..." cut. No chapter has
+   given her the folder (grep folder in ch 2-5 → nothing), so she does not know it.
+3. **The ring as iron (Ch:41, 67).** Grounded in Book 1, not new: p1/04:51 "under the iron of it there was still ... the drawer in her dressing
+   table". Cited here instead of flagged.
+4. **One-word-bent echoes the six-gram gate misses** → her own sentences: Ch:9 (the draftsman's capitals and the laugh left out, p1/12:50-52;
+   the well-cut stone, p1/12:69); Ch:25 (the sheets, the quilt, the blinds, the edge of the bed, p2/08:80-83); Ch:41 and 93 ("routing my eyes
+   around it", p1/04:40-41); Ch:43 (the clasp sentence, p2/08:117-125); Ch:45 ("sat on the edge of my mother's quilt with her hands in her
+   lap", p2/08:136-137); Ch:75 (the blinds, "an inch off the metal, fingers open", "squared the sheets instead", p1/04:128-137; ch 1 keeps
+   "squared the sheets", ch 6 now says "put the bed straight"); Ch:115 ("the lake coming grey through the blinds she had left up, and her
+   face in my neck, and under her face the ring", p2/08:163-166). Ruling 61 six-gram check rerun: 4098 words, hits unchanged in kind (the
+   quoted door lines, her Dec 1 line, the letter sentence; the lead confirmed the letter sentence verbatim stays).
