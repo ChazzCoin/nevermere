@@ -267,7 +267,7 @@ time, to the room, the way I had said *at all costs* to her, and Eve
 Laswell at the end of the long table with her hands folded on the
 wood did not say it either, and did not look at me, and her face did
 the thing it had done on Tuesday in my mother's chair, and I am not
-going to name it. I have had a year and I still have not.
+going to name it. I have had eleven months and I still have not.
 
 "That's all of them," I said. "Eat. Sleep if you can. The reps come
 at dark."
