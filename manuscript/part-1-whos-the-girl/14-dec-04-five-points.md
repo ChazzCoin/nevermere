@@ -129,7 +129,9 @@ this week*, in a back room in Five Points, on the fourth day, and
 every one of us heard it and none of us said anything, and I had
 his name on a list in my head from Monday morning, first on the
 list, and I did not say that either. I drank my bourbon. Fake found
-something to say about the Dawson kid. The room moved on.
+something to say about the Dawson kid. The room moved on. It went in
+his column, under Vance's name for him. I had not wanted to be
+building him one.
 
 ---
 
