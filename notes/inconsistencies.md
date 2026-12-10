@@ -960,6 +960,60 @@ Open: `plot/part-2-week-spine.md` Dec 13 quoted
 directly". **Decided:** replaced per R1 §2 and §5: **Sophie tells him,
 on Dec 21, not Hark.** The spine now quotes the corrected line.
 
+### Game night and the curfew, Ep 6 (R1 §55, ledger Q93)
+
+**Decided:** **Fri Dec 6 is a Board-sanctioned exception** to the
+water curfew: escorted, lit, Pinkers on the water. One prose line in
+`23-dec-06-bridgewater.md` says so, and the menace comes with it
+(drafter's).
+
+### Ep 6 CANON? flags accepted (R1 §56)
+
+**Decided:** accepted as canon as drafted: **the Pinkers' look** (ledger
+Q82, `21:56`); **the Smiths' pontoon** (Q83, `22:140`); **the golf-ball
+ritual** (Q84, `22:186`; the R1 §27 plant).
+
+### Process: commit, verify, then done (R1 §57)
+
+**Decided:** a crew member commits, confirms the commit is on its
+branch (`git log -1`), and **only then** runs `done`; never in one
+chain. A `done` that merged nothing is repaired by the lead with
+`integrate`, and the member says so in a note. Binds the crew, not the
+story.
+
+### The Snyder parents (R1 §58, ledger Q15)
+
+**Decided:** **nothing on the page settles their fate**, and nobody
+knows where Nevermere's dead go (Ep 7 `28:256-268`, Ep 8 `03:112-124`,
+Ep 15 `01:26-44`). Ep 7 `27:51` and `27:79-80` (South Cove graves,
+everyone standing at them) are cut or recast to the unknown: three
+files against one (drafter's).
+
+### Ep 11 (Dec 11) choices (R1 §59)
+
+**Decided:** Juztin's two plant lines (**the ring**, **the way down**)
+are **cut**: Dec 13 and Dec 21 stay clean of minor-character
+foreshadowing. **Accepted as drafted**, `CANON?` flags kept where the
+drafter put them: who tells Fake; Sam Lovato as drafted; Dev taken down
+the corridor; the 4:45 sighting; the door left open with Evan at it;
+Rachel's sleepwalk held to Dec 12.
+
+### Ep 16 (Dec 16) objects (R1 §60)
+
+**Decided:** accepted as drafted and logged: **the ARTARE folder under
+the dead dinghy's floorboards**; the sabotage "under three Pinkers"
+left undrawn; Mr. Bruce "had the key." The **early reveal that Clay is
+the boy** (`06:300`, `06:306-308`, `09:278`) is **removed**: the reader
+is left to doubt (Week 3 spine 16-A, R1 §2). **The Bruns do not hold
+Alignment** (`bible/factions.md § Godricks`: they protect it):
+`07:148-149` is recast or flagged (drafter's).
+
+### "Unprecedented" (R1 §61)
+
+**Decided:** **Mr. Fisher says it first, Sat Dec 7** (`28:237`). Mr.
+Wittle's in Ep 10 (`11:180-201`) is the **second time**, and the prose
+knows it. Ep 8 `01:21-22`'s lights match Ep 7's lights up.
+
 ---
 
 ## Open
