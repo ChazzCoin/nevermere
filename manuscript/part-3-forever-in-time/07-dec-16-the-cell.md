@@ -146,7 +146,7 @@ wasn't always the other side. He was the old man's. His student. His
 partner, for a long time, longer than you'd credit, the two of them
 going everywhere together. And they broke." Cloth on stone. "Over
 the one word. You've heard that too; I can tell. The thing your
-parents had, that the girl has, that this whole place is built to
+parents kept, that the girl has, that this whole place is built to
 keep. The old man thought it was a *gift*. Something you protect and
 pass on and don't touch. Bishop thought it was a weapon. Something
 you take and use. That's the war. That's all the war is, under

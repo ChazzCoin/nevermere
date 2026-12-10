@@ -37,8 +37,9 @@ from the Brook's boat, through Huron, and I am going to tell you why,
 because the why is the first piece.
 
 A man had stood at the end of our tunnel with his hands on our door.
-I have told you the house has never been breached. Every boy who has
-ever sat at that table has been told it, the way you are told a
+I have told you the house has never been breached by a coat not
+ours; a Pinker walked it on the eleventh and that is a different
+thing. Every boy who has ever sat at that table has been told it, the way you are told a
 house is dry: nobody checks, because nobody has ever been wet. And
 on Sunday morning a man in a Board coat had walked down a quarter
 mile of our corridor and put his palms on the one thing under this
@@ -180,6 +181,7 @@ like one end of it.)
 
 Then I heard them.
 
+<!-- ECHO: Ep 2 — Vance on the Board having the name Van Buuren \"from three directions\" (05:342 in the Week 1 lane). -->
 Not one engine. Three. From three directions, the way Vance had said
 the Board had the name Van Buuren, and I had thought that was a
 figure of speech. Three boats coming across the grey from the Points
