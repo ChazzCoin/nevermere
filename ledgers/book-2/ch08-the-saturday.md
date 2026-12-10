@@ -26,7 +26,7 @@ why; not the word) (CANON?); he goes up the Limerock in daylight → the boy off
 (CANON?); she gives him nothing; he goes down the Limerock; she goes after him → the second corner, two of the Board's grey coats, "told to be
 seen following" → the Club dock, the stone stair, the boathouse by day with the launches in their slips, the back-left slip; her hands; "he
 dropped"; the body as it lay; up the stair not running (CANON?) → the grey coats on the dock, not moving; the lake; lost on purpose; the engine
-cut; a little under five hours; the hour on her hands → his house before five from the lake side; the dress fetched from the Suite and put on
+cut; a little under five hours; the hour on her hands → his house before five from the lake side; the dress brought up from her boat and put on
 in his room; the hair up by touch at the window, not the mirror, because the ring is on the mirror; the lamp lit; the hands; the shoes off; the
 foot of the bed → stop, before he comes up the stairs (ch 9's).
 
@@ -70,7 +70,7 @@ foot of the bed → stop, before he comes up the stairs (ch 9's).
 - A little under five hours in the boat, engine cut; the first hour on her hands, "the same hands"; "that I could be made to do that and look
   like this after" (Ch:123-127). What was done to her "in a room I will come to": Movement III (ruling 68), not opened.
 - She came back because of the Thursday's decision and because "I knew what they wanted from your house, and it was you" (Ch:129-131).
-- The dress had been hung in the Suite after the fitting and was fetched to his room; she would not dress in the room with her name on the door
+- The dress was in her boat all day after the fitting (folded in its bag in the bow) and was brought up to his room at five, not to the Suite (reopen #72, Ch:139)
   (Ch:139). Hers.
 - She lit the one light (Ch:145). Book 1: "One light. Upstairs. Mine." (p1/25:108).
 
@@ -168,3 +168,10 @@ Every surviving hit is inside the quoted Dec 13 sentence (p2/23:116-118), given 
 Ruling 72 rerun with p1/26 added to the files (the Whitney bend): the reword also cleared the generic grams the rerun surfaced ("I do not know
 why" twice, "I was not going to" twice, "not once in three years", "as it had been on", "for three years the way you", "I looked at my hands").
 Result: 4496 words; the surviving hits are the quoted Dec 13 sentence only (p2/23:116-118). Prose words after: 4496.
+
+
+## Keeper items with the ch 10 reopen (lead, 2026-12-10)
+
+- 08:31: 'slept there one night ... the Thursday' → 'sat there a day and a night ... the Wednesday night and the Thursday' (ch 4:113-119, 4:151).
+- Ruling 102: header and 08:87, 08:89 'the Board's grey coats' → 'the long grey coats' (the Pinkers, p1/26:28-29); 'the Board had never once followed me' → 'they had never once followed me'. The two greys are not conflated.
+- Sheet lines on the dress corrected to the prose (in her boat all day; brought up at five).
