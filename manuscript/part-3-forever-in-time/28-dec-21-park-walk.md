@@ -72,17 +72,14 @@ walks past itself and sees that it is still there.
 
 <!-- CANON? The form of Park Walk (bible/world.md:194-195 gives the date and that it is a celebration; coherence.md:94-95 a citywide coherence event): rendered as the whole Park walking both banks of the Limerock past every lanterned dock through the afternoon, with the lake's suburbs come in to walk it. The smallest form that lets the day move. -->
 
-They had come in from the whole lake to walk it. Flat Rock. The
-Hill. Tuxedo, with the men who check nothing at the water gate
-checking nothing. Farm boats tied three deep at the public docks.
-The Pinkers on the bank in a line that did not move while everything
-else did. Mr. Bruce on his own dock with his hat on. Mr. Taylor
-without his shotgun for the second day. Eve Laswell on the Board's
-dock below the mansion with her hands in her coat, who looked at the
-Fon Brun coming up the water with a boy in a chair and a girl and
-the president at the tiller, and I looked back at her knowing I was
-looking at a thing with a door in it I had not been given, and she
-gave the boat a nod, small, the way you nod at a hull you know.
+They had come in from the whole lake to walk it. Flat Rock. The Hill.
+Tuxedo, with the men who check nothing at the water gate checking
+nothing. Farm boats tied three deep at the public docks. The Pinkers
+on the bank in a line that did not move while everything else did. Mr.
+Bruce on his own dock with his hat on. Mr. Taylor without his shotgun
+for the second day. Eve Laswell on the Board's dock below the mansion
+with her hands in her coat, who gave the Fon Brun a nod coming up the
+water, small, the way you nod at a hull you know.
 
 I did not look for the old man at the gate. I knew where he was,
 which was everywhere a thousand people had agreed not to see, and I
@@ -103,13 +100,14 @@ Rachel told me. Walking, two fingers on Pete's shoulder, going past:
 
 "No."
 
-"I'm telling you anyway." Four words, and on past, and I am not
-writing them down. I have the page where I said I would not know and
-I am keeping the page. It was a good theme, Joel. A girl who had come
-up my water to hunt sat at a table at seven in the morning on the
-second of December and did her job well, and the Park walked through
-it on the twenty-first and it was beautiful, and it was hers, and
-that is the once and I have turned around.
+"I'm telling you anyway." And she did not. She went on past with her
+two fingers on his shoulder and kept whatever the four words were,
+which for Rachel Snyder is a gift, and I have the page where I said I
+would not know and I am keeping the page. It was hers, Joel. A girl
+who had come up my water to hunt sat at a table at seven in the
+morning on the second of December and did her job, and the Park walked
+through it on the twenty-first and it was beautiful, and I did not
+look up, and that is the once and I have turned around.
 
 ---
 
@@ -210,16 +208,14 @@ that dock lit theirs, post by post, so that the light came up the
 canal with the boats, a mile of it, both banks, and the Park stood
 on its docks in the cold and watched itself arrive.
 
-<!-- CANON? Sunset Arrival (bible/world.md:196 "a public ceremony tied to Park Walk"; motifs-visual.md:237 the Pinkers' bell; manifestations-in-nevermere.md:388 the bell paced 5/8/13): rendered as the lake's boats coming in through the water gate at sunset on the bell with a lantern at every bow, the docks lighting as they pass. The smallest ceremony that fits the name. -->
+<!-- CANON? Sunset Arrival (bible/world.md:196 "a public ceremony tied to Park Walk"; motifs-visual.md:237 the Pinkers' bell; manifestations-in-nevermere.md:383 the bell, :392 paced 5/8/13): rendered as the lake's boats coming in through the water gate at sunset on the bell with a lantern at every bow, the docks lighting as they pass. The smallest ceremony that fits the name. -->
 
-That is Sunset Arrival. The whole lake coming home to the Park on
-the shortest day with a light in every boat. I had watched it from
-my own dock since I could stand and thought it was a thing the Board
-put on, and it is not a thing anyone puts on. It is older than the
-Board. It is older than the wall. I had that from a girl on a
-loveseat at eight that morning and I had it again from the bell at a
-quarter past five with my hand on the stone, and the second time I
-did not need to be told.
+That is Sunset Arrival. The whole lake coming home to the Park on the
+shortest day with a light in every boat. I had watched it from my own
+dock since I could stand and thought it was a thing the Board put on,
+and it is not a thing anyone puts on. It is older than the Board. I
+think it is older than the wall. I had it from the bell at a quarter
+past five with my hand on the stone, and I did not need to be told.
 
 ---
 
@@ -234,9 +230,9 @@ his face and said, to the water, "Still here." Which is what he says
 when the splash does not come.
 
 Rachel did not cry at any of it. She had said she would not. When the
-last boat passed the gate she stopped walking, for the first time in
-my sight since the seventh grade, and stood with her hand on Pete's
-shoulder for the length of a breath, and then walked again.
+last boat passed the gate she stopped walking, which she does not do,
+and stood with her hand on Pete's shoulder for the length of a breath,
+and then walked again.
 
 Kennedy took her hair out of her mouth and looked at the column on
 the wall a long time, at one lantern in it or another; I do not know

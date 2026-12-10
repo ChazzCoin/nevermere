@@ -155,9 +155,9 @@ Limerock toward Panorama Cove once all afternoon, and I counted.
 Sophie did not tell one. She had told me hers on a mountain the day
 before and said she would not say them again, and nobody asked her,
 because nobody on my dock knew she had any. The only person on that
-water who had buried a city sat and let seven people tell her about
-theirs, and listened to every one as if it were the first, and that
-is what she is.
+water who had buried a city sat and let the rest of us tell her about
+ours, and listened to every one as if it were the first, and that is
+what she is.
 
 ---
 
@@ -181,7 +181,7 @@ fingers came off Pete's shoulder for one pass and touched mine, and
 went back, and that is a thing Rachel Snyder does not do without a
 reason, and I am not reading it.
 
-That is Lamar. That is the last of her on these pages. I loved her,
+That is Lamar. That is the last of her on these pages. I said it once,
 and she is in the ground on a slope inside the wall, and I was
 seventeen, and I am leaving all three sentences where they are.
 
@@ -324,12 +324,13 @@ Paradise held, brother. I was there. I am not going to tell you what
 it cost; you have read the pages. You know the number better than
 the Board does.
 
-I am going to stop now. Not because I am done. Because I am seventeen
-and it is a Sunday in December and she is beside me on the bench with
-her coat buttoned to the chin, and the fire is going, and Pete has
-the stick, and the thing I am sitting in is the thing this whole
-notebook has been trying to describe, and I would rather sit in it
-than describe it.
+I am going to stop now. Not because I am done. Because on that bench I
+was seventeen and it was a Sunday in December and she was beside me
+with her coat buttoned to the chin, and the fire was going, and Pete
+had the stick, and the thing I was sitting in is the thing this whole
+notebook has been trying to describe, and from this desk, eleven
+months off, I would rather leave myself sitting in it than describe
+it.
 
 Goodnight, Joel.
 

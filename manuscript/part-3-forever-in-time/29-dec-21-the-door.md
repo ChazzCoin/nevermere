@@ -24,9 +24,11 @@ years of a thing an old man built to keep me, and she came in behind
 me, and the air in the Machine's own front hall did the thing, which
 it had never done there, because she had never been in it.
 
-No girl has crossed that sill, as far as anyone has ever told me.
-One did on the twenty-first, in a buttoned coat, without looking
-round, and the house let her.
+Two girls had come into that house in one month, by the boathouse
+steps, and I gave you both. This one came in by the front door, in a
+buttoned coat, without looking round, and the house let her.
+
+<!-- ECHO: Ep 11 14:167-191 (Dev at the bottom of the basement stairs); Ep 14 28:15-27 (Rachel up the boathouse steps, "two had, in one week"). -->
 
 Down. The table, long, with nobody at it and the chairs pushed in,
 and the far end where the stone opens, and two lanterns off the
@@ -56,32 +58,37 @@ not think about why. On the twenty-first I did not have to.
 
 The first door was open.
 
-The twins had left it the way it had opened for them on the
-fourteenth, by a way I have never been told: the face of it gone
-back into the mountain in its pieces, and the room beyond, and the
-warmth coming out of the room onto my face like a stove across a
-kitchen.
+The twins had left it the way they had made it open on the fourteenth,
+a boat battery across the one cold square, which I gave you then: the
+face of it gone back into the mountain in its pieces, and the room
+beyond, and the warmth coming out of the room onto my face like a
+stove across a kitchen.
 
-I stopped at the threshold. I want you to have that I stopped, the
-way I had on the eleventh, with the same boots on the same stone a
-yard from the same warm dark, and that I had not moved an inch in
-ten days, and that I knew it.
+<!-- ECHO: Ep 14 28:57-84, the battery, the leads and the coil; the twins' one cold square. -->
+
+I stopped at the threshold. I want you to have that I stopped, the way
+I had on the eleventh, with the same boots on the same stone a yard
+from the same warm dark. I had gone in on the fourteenth, with Rachel
+barefoot and Evan behind me, and walked the thing round, and stood at
+the edge of the light where the dark said *not yet*, and come out.
 
 She put her hand in mine. Where it goes.
 
-We went in together. The first step I have ever taken into that
-room, Joel, with a girl's hand in mine, and I am recording that I
-did not want to on the eleventh and that I had been right.
+We went in together. The first step I have ever taken into that room
+with her, Joel, and I am recording that I had not wanted to on the
+eleventh, and had not been meant to on the fourteenth, and that both
+times I had been right.
+
+<!-- ECHO: Ep 14 28:94-169, the fourteenth: in with Rachel and Evan, round the machine, the dark past the pipes and its *not yet*. -->
 
 ---
 
-The room. The size of a church. The thing in it filling it the way
-water fills a cup, dark metal, curved where you expect flat, pipes
-thicker than my body going from it into the floor and the walls and
-up into the dark, nothing lit, nothing moving, and hand-warm. I
-walked along it with my lantern up and my hand six inches off it the
-whole way and never touched it, and it was like walking the side of
-a sleeping animal the size of a house.
+The room. You have had it twice and I said I would not give it again.
+The thing in it, hand-warm, nothing lit, nothing moving. I walked
+along it with my lantern up and my hand six inches off it the whole
+way and never touched it.
+
+<!-- ECHO: Ep 11 15:147-156 and Ep 14 28:122-144, the room: a church, water in a cup, the stove, the sleeping animal; not re-given. -->
 
 She touched it. Flat. The way she had touched Whitney's stone and
 the living rock her bed is against and my chain through my coat.
@@ -99,13 +106,15 @@ I put the sentence under those and let it be the size it was.
 
 The back of it.
 
-Past the machine, where the pipes go into the rock, the twins had
-told Evan there was a wall, and I had written *wall* down and nothing
-under it. It is not a wall. Between two of the pipes, where they go
-into the mountain a body's width apart, there is a face of the same
-dark metal the door is made of, the size of a house door, with no
-seam in it, and I would have walked past it with a lantern a hundred
-times and called it the back of the room. The Machine has been
+Past the machine, where the pipes go into the rock, I had stood on the
+fourteenth at the edge of six lanterns' light and seen dark, and the
+dark had said *not yet*, and I had written that down and nothing under
+it. On the twenty-first we walked into the dark with two lanterns, and
+it was not long. Between two of the pipes, where they go into the
+mountain a body's width apart, there is a face of the same dark metal
+the door is made of, the size of a house door, with no seam in it, and
+I would have walked past it with a lantern a hundred times and called
+it the back of the room. The Machine has been
 walking downhill for a hundred and seven years toward a door that
 was never going to look like one to anyone not already standing in
 front of it with the right person.
@@ -120,8 +129,8 @@ lantern.
 
 Nothing. No sound. No seam. The ring on my chest, warm from the
 room, lay there and did not move. I took a hand out of my coat and
-put it flat on the metal, which I had sworn on the eleventh I would
-not do, and it was the temperature of a hand, and it was a wall.
+put it flat on the metal, which I had not done on the eleventh or
+the fourteenth, and it was the temperature of a hand, and it was a wall.
 
 "Your turn."
 
@@ -163,10 +172,13 @@ I am going to use the word once and put it away. The door opened on
 Alignment. It is not a thing you have. It is a thing two people are,
 standing a yard off a wall, and the wall knows.
 
-The seams went grey. The lake at six in the morning. The face of it
-went in a hand's width with a breath let out and broke along the
-grey lines and folded back into the mountain in an order I could not
-follow, and there was a room on the other side, and it was lit.
+The seams went grey, the lake at six in the morning, and the face of
+it went in and broke along the lines and folded back into the mountain
+the way the first one had on the eleventh, and I am not giving you
+that twice either, and there was a room on the other side, and it was
+lit.
+
+<!-- ECHO: Ep 11 15:119-134, the first door's grey seams and the pieces going back into the mountain. -->
 
 <!-- CANON? The second threshold (bible/objects.md:168-180; alignment.md:66-74): rendered as a seamless face of the door's metal between the machine's pipes at the back of the chamber, answering neither of them alone and both together, with the ring's movement and the first door's sound and seams. No file gives its look. -->
 
@@ -223,7 +235,7 @@ way I learned the humming. I used to put it on the wall when I was
 frightened. It means a thing I don't have an English word for."
 She looked at me. "Something like *still here*."
 
-<!-- CANON? The bird's-foot mark from Sophie's chalk wall (Ep 5 20:; Ep 17 10:) appears among the cut marks on the second door's frame and is Howl's: the drafter's smallest reading of mythology.md:214-240 (the journal's glyph language) and ruling 48 (the wall holds words, dates and marks). The meaning given is Sophie's paraphrase, nothing more. -->
+<!-- CANON? The bird's-foot mark from Sophie's chalk wall (Ep 5 19:120-121; Ep 17 10:121-122) appears among the cut marks on the second door's frame and is Howl's: the drafter's smallest reading of mythology.md:214-240 (the journal's glyph language) and ruling 48 (the wall holds words, dates and marks). The meaning given is Sophie's paraphrase, nothing more. -->
 
 The second. A shelf, low, on the right as you come in, with a plate
 on it in a hand I could read, one word, and the word was the one she

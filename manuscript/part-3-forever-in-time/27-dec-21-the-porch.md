@@ -41,6 +41,8 @@ the same black wall in lamplight and called it chalk because I
 wanted there to be something left on it I had not read, so that I
 could be the one who chose not to.
 
+<!-- ECHO: Ep 17 10:118-127, the washed wall: the bucket by the door, the pale streaks, slate. -->
+
 I read it on the twenty-first, in the grey that comes in under a
 door in the rock, lying still so as not to wake her. A black wall
 with the marks of water going down it. Four years of her, in a hand
@@ -204,8 +206,8 @@ Joel. I have tried it with the stops and the flags and it does not
 want them.
 
 "Hark told you about the Oust. He stopped there. I'm going back
-further than he did, because I was there for the end of it and he
-wasn't."
+further than he did, because I was there for the end of Melancholia and
+he wasn't."
 
 "Before that."
 
@@ -226,6 +228,8 @@ it that hadn't been built yet, to be built. He gave the boy to two
 people he trusted, and they put him in the other city, in the
 nineties, in a house on a canal with a dock a great-grandfather had
 built in 1908 so that there would be a dock when the boy got there."
+
+<!-- CANON? Sophie's "a dock a great-grandfather had built in 1908 so that there would be a dock when the boy got there" makes the Brun line part of the boy's placing; ruling 30 gives only the 1908 dock and ruling 60 keeps the Bruns as protectors, not holders of Alignment. Her line, Clay's hearing, nothing more claimed; reversible to the dock without the purpose clause. -->
 
 "Sophie."
 
@@ -280,7 +284,7 @@ water, the seven of them, the door under Flat Rock and what is
 behind it and what is behind that. She drew it before a stone was
 laid, with the two of us in it by shape if not by name, and she died
 in 1807, and the old man has carried her since. "I knew her," Sophie
-said. "She used to come. She'd sit where you're sitting and hum, and
+said. "She used to come. She'd sit the way you're sitting and hum, and
 I didn't know until I was older that I'd learned it off her. That's
 why they call me by her name. Not because I'm anything. Because I'm
 the only one still breathing who heard her do it."
@@ -330,9 +334,9 @@ for the second time, and I'd have waited the rest of it."
 "I don't know. I was told the word for it and I've never seen it.
 Nobody has. The first one opens for you. The second one opens for
 *us*, and there's never been an us, so it's never opened." The
-choosing pause. "Tonight. After the Walk. He built the first one so
-you'd know you were real. He built the second one for both of us, so
-we'd know *why*."
+choosing pause. "Tonight. After the Walk. They built the first one so
+you'd know you were real. They built the second one for both of us,
+so we'd know *why*."
 
 ---
 
@@ -350,6 +354,11 @@ The train. The stone. She said *the ones who knew are in the ground*
 before I opened my mouth, and I understood, on the loveseat, that I
 was never going to know, and that the not knowing was not a door she
 was keeping shut. It was the wall itself.
+
+Whether the two people he trusted were the two in the ground up the
+Limerock. I did not ask. I have a folder behind a chemistry book with
+her name on the tab that I have never opened, and I put the question
+in with it.
 
 (Flag: nothing. I have put the last flag on the last space. There is
 no space.)
