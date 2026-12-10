@@ -221,7 +221,7 @@ thought.
 She told me.
 
 I am going to give it to you as she said it, and I am going to tell
-you now that every word of it was true by the following Thursday,
+you now that nearly every word of it was true by the following Thursday,
 and I am going to let you decide what that means, because I have
 decided twice and changed my mind both times.
 
