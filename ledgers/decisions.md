@@ -983,6 +983,24 @@ decided, this is where to look.
 - **Promoted to:** prose fix pending (Ep 15, Ep 20)
 - **Notes:** Closes Q209 and Q198; settles the Q208 bread and weeks items.
 
+### 2026-12-10 — Ruling 102: prose frozen at 6d34133 (freeze re-review #132 PASS)
+
+- **Category:** process
+- **Decision:** Keeper-2's Q215 (six small Ep 16 seams noticed while folding: "back before the next sunset" against home after ten; Oasii's "almost the exact sentence" about Hark with no Ep 15 line to match; "never heard it before" against Ep 10 `p2/10:87`; the woman's three days against Clay's four; "that afternoon" against "twelve hours later"; the "Can you walk" Dec 1 line with no source) does not reopen prose. It is logged as one Open entry in `notes/inconsistencies.md` (canon-editor) and listed in the PR body as known rough edges for the writer's next pass. The same treatment applies to anything a fold surfaces from here: an Open entry, a PR-list line, no scene file opened. #128 runs once after #94 as the verify of fd93637.
+- **Why:** The freeze re-review passed; opening a scene file after it reopens the whole freeze for words a reader will not catch; the writer's next pass is the right place for them.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** `notes/inconsistencies.md` Open, "Known rough edges after the freeze (R1 §102)" (canon-editor); the PR body's known-rough-edges list
+- **Notes:** Settles Q215 (decided). Applies to the folds' own noticed lists: Q222 (Ep 17, parked), Q229 (Ep 18, open for the PR list), and Q218 (Willason's look, CANON? `p3/11:42`: parked, the look stands as drafted and the comment stays for the lead's confirmation; no ruling above 101 settles it). The Ep 18 fold's cites are against the frozen text; the end-of-run re-point (ruling 99) maps the earlier folds' cites to it.
+
+### 2026-12-10 — Ruling 103: Ep 17 fold finds under the freeze
+
+- **Category:** canon
+- **Decision:** Q218 Willason's look (`p3/11:42`) accepted as drafted. Q222's five seams go to the "Known rough edges after the freeze" Open entry (ruling 102), no scene file opened. The decided comment at `p3/10:151` stays in the file and is counted among the remaining flags the PR body lists.
+- **Why:** Prose is frozen (ruling 102).
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** notes/inconsistencies.md Open (canon-editor)
+- **Notes:** Closes Q218; Q222 parked as known rough edges.
+
 ---
 
 ## Promoted to canon
