@@ -1,7 +1,7 @@
 # Book 2, chapter 6 — *The Ring* — continuity sheet
 
 Drafted 2026-12-10 by entropy-drafter (crew voice-pass-and-entropy, item #56). File `manuscript/book-2-entropy/06-the-ring.md`.
-Prose words: 4087 (headers and HTML comments stripped, the lead's ch 1 method; 4340 with them). CANON? flags: 1.
+Prose words: 4067 (headers and HTML comments stripped, the lead's ch 1 method; 4320 with them). CANON? flags: 1.
 Joel references: 0. Benchmark: ch 1 as revised. Rulings applied: 11 ("three years"), 26 (times as felt: "three minutes and some",
 "the longest short thing I have timed on this water"), 29 (nothing of lineage or the alternate self), 30, 34, 35 ("the people I wrote
 for", "handing up a canal on Monday morning"; no handler named), 42 (the wardrobe empty: "one thing in it, for seven weeks, in the
@@ -75,7 +75,16 @@ the plan, "I did not know what it was for" → autumn 2002: the room, what she w
 ## Ruling 34 accounting
 - **Kept echoes (two, slightly bent):** Ch:7 "as though we had always gone that way" (p2/08:38 "as if right were the way we had always
   gone"); Ch:117 "cold and then not cold" against p2/08:168 "cold and then warm and then only there" (she keeps her version short; the
-  warming is her own sentence after).
+  warming is her own sentence after). Neither survives as a six-word overlap; both are bent.
+- **Ruling 61 (the lead's six-gram check) run against p2/08, p1/04, p1/12, p2/17 before done, after a reword pass:** first run 71 hits
+  (24 + 2 + 14 + 31); after rewording 30 hits (5 + 1 + 1 + 23). Every remaining hit is a quoted line of her own: the Dec 9 door lines ("it
+  has my name on it", "sleep in the room they made me"), her Dec 1 line ("do the clasp without thinking and"), and the one letter sentence
+  given "exactly as my letter gave it to you" (p2/17:158-162, 23 overlapping six-grams from that sentence and the clause "wrong to tell you
+  to wait"). Reworded in the pass: the room inventory ("nothing to close against it", "good quilt, the blue one"), "a dark room with two
+  things in it", "sat on the edge of the bed with the lake behind", "went back across the landing", "did not stop at the fork", "the first
+  house in Laurel Park", "the way he looked at stone", "went in and shut the door", "could not do the clasp because", "the safest place on
+  this water" and "the wrong side of the table" (both in the letter), and the generic "I am not going to" / "I want you to know that" / "I
+  will tell you what I" / "That is the first thing" runs.
 - **Knowledge she cannot have:** none claimed. She does not say what Clay did in his room (Ch:31 "I am not going to ask"); she does not
   say he did not sleep (observation of breath only); she does not quote the letter beyond the one clause already in ch 1's territory.
   The Dec 11 door, the Captive Mind, the time machine, the lineage: absent. She knows the ring is "a key" and not what it opens.
@@ -95,7 +104,7 @@ the plan, "I did not know what it was for" → autumn 2002: the room, what she w
   "the first of December").
 
 ## Checks
-- `grep -v '^#' FILE | grep -v '^<!--' | wc -w` → 4087 (floor 4000).
+- `grep -v '^#' FILE | grep -v '^<!--' | wc -w` → 4067 (floor 4000).
 - `grep -c "CANON?" FILE` → 1.
 - Every Book 1 line in the table re-read at current HEAD (the voice pass has moved lines; the cites are to the current files).
 - p2/08 facts kept in order: landing → door lines → room inventory → lamp → sheets/blinds → he goes → he returns → clasp → "There." →
