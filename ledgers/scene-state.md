@@ -3411,6 +3411,198 @@ Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Ep 15 block. Paths a
 - **Oasii:** "a man in a chair across the lake who told me to my face they are not a boat" (`p3/11:224-225`). Not named. **Simone Westgrey:** "Simone had said so in the dark" (`p3/13:192`); her hand "open on the shore" (`p3/13:204`). **Whitney Taylor:** the stone Sophie touched (`p3/10:158-159`); "Whitney's job" (`p3/11:88`). **Mrs. Smith:** Matt "had buried his mother on Sunday" (`p3/12:69`). **Arcadia Snyder:** "Arcadia's cat-engine" (`p3/10:52`); Rachel's "Arcadia" across the fire on Dec 1 (`p3/12:124-126`). **Shin Fisher:** "Shin has the key" (`p3/11:182`). **Clay's parents:** the preserves label, the ring "they handed me" (`p3/13:308`), the cellar (`p3/13:52-63`), his mother's chair, chairs, table, radio. **Clay's great-grandfather:** the dock stone and the 1908 balcony (`p3/12:37`, `p3/13:96-98`). **"he":** Pete's "He said you'd have the ring" (`p3/13:218`); unnamed (ruling 68). **Bishop:** not mentioned.
 - **Not on the page and not mentioned:** Fake Wittle, Ron Zanaty, Evan Stone, Dev Lavoie, Kango and Kongo, Mrs. Votolato, Graham Canova, Billy Pond, Audrey Stone, Mr. Panorama as Hark's alias.
 
+## Ep 18 — Wed Dec 18 (end of day; last scene 17-dec-18-the-meeting)
+
+Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Ep 15 block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/14` to `p3/17`: `14-dec-18-into-the-woods.md`, `15-dec-18-the-count.md`, `16-dec-18-kennedy.md`, `17-dec-18-the-meeting.md`; `p3/14` here is Ep 18's cold open, not Ep 14); Week 2 files are cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Line numbers are the current text after the #56 reopens (ruling 75; ruling 94 Ep 18 (1)-(3), 94 C), the #119 read-through (ruling 96) and the freeze (ruling 102); two CANON? comments remain (`p3/14:72`, `p3/16:67`); no ECHO marker remains. Each character as of their last scene that day, on-page only; nothing is projected into Dec 19. On the page: Clay all day; Pete, Kennedy, Matt Smith, Juztin, Roytoy, Tinanthony, Eve Laswell, Mr. Taylor, Huron; Mr. Bruce, the woman from the slope and the Flat Rock man until nine; Laila and Illene (the hosts); Billy Pond and Neko (from eleven); Dash with nineteen Park boys (from three); the five reps (Evan Stone, Ben Lee, Matt Aurthur, Shin Fisher, Graham Canova, from dark); Kango and Kongo; Oasii. Twenty-four character blocks carry state (Clay, Pete, Kennedy, Matt Smith, Eve, Juztin, Roytoy, Tinanthony, Mr. Taylor, Huron, Mr. Bruce, Laila, Illene, Billy Pond, Neko, Dash, Evan Stone, Ben Lee, Matt Aurthur, Shin Fisher, Graham Canova, Kango, Kongo, Oasii); walk-ons are grouped; one "Mentioned only" block follows (twenty-six blocks in all). Recorded as shown, not as the spine plans.
+
+### Clay Brun — as of Ep 18 / Scene 4 (lying on a made bed upstairs in the Valley Hill house, at about midnight, the ring in his fist)
+
+- **Location:** "I lay down on a made bed in a dead house on the Hill" (`p3/17:303`), the Valley Hill house, upstairs ("when I went up past them at midnight", `p3/17:300-301`); Kennedy and Matt below him on the back step. Earlier the same day: the passage (a place not named); the shore; the creek; the hardwood; the hall, the long room, the back porch; the foot of the steps; the head of the long table. The route and place of the night are withheld (`p3/14:18-19`).
+- **Emotional state:** The count owned ("the itemised bill", `p3/15:41-42`); anger at Lamar said outright, first time ("You knew the bank, Lamar", `p3/15:205`); Simone put back on the list "with my own hand" (`p3/15:30-32`); "I nearly did [cry] and she saw me nearly do it and looked away to let me not" (`p3/16:85-86`); "the only entirely honest thing I did on the eighteenth of December ... by shutting up" (`p3/16:192-193`); "what the thing was that I had been President of ... the people who would go back into my house with me" (`p3/17:277-280`); "the air was air" (`p3/14:129-136`); "I have not opened any of it" (Oasii, `p3/17:247`).
+- **Physical state:** No sleep: "Four nights" at first light (`p3/14:28`), "which is five" at midnight (`p3/17:305`); the ring on its chain in his fist (`p3/14:30`, `p3/17:303-304`); **no weapon** on the page (the Dec 17 refusal stands, `p3/16:181-184`; the page does not show him armed); "leaves on everyone's boots" (`p3/17:282`); no injury or cut is mentioned today (the Dec 17 cut at the mouth is not mentioned). Did not eat for an hour at the arrival (`p3/14:190-191`); "the bread under the cloths" was eaten (`p3/15:101-102`).
+- **Knowledge update:** see ledgers/knowledge.md, K-1218-00 to K-1218-70. New: the Hill house, kept and unnamed; the girls are in his house and "he" will be there; there is a way in "they don't" know; the reps and the Park are in; the Bunker holds eleven; the school knows "the girl". Not known: the trap; Bishop's face; who keeps the house; Oasii's side; where the passage came out in his own telling; that Lamar lives; Melancholia; the ark; who he is.
+- **Pending decision:** None stated on the page; the plan is drawn and withheld ("you will have it ... when it did or did not work", `p3/17:10-12`).
+- **Plans:** "We're going back tomorrow" (`p3/15:240`); two ways in (the one they used, the one they do not know); depart at four (`p3/17:289-293`); "tomorrow I went home" (`p3/17:305`, a Nov 2003 line).
+- **Open with:** Pete: "Four."; "Hear him." Kennedy: "Don't put yourself between us."; "Not like that." Oasii: "Mr. Brun."; "Because you're sitting here." Laila: "We've got a wall too, Mr. Brun." Mr. Bruce: "The Board will want to know where you are." / "Tell them the Hill." Billy: "I'm in it." Juztin: "You'll ask in the morning. They'll answer." Ben Lee: "You're sitting in the answer, Mr. President." Eve: not looked at, not spoken to; "nobody had asked her who she was and nobody did". Matt Smith: "She wants you. Not me."
+- **Notes:** Nose beat rendered: beeswax, lemon polish, woodsmoke, bread, "the absence of the smell of dust" (`p3/14:172-179`); cut stalks, cold and oil on her hands (`p3/16:40-43`); "the Brook's stone and lamp oil" on Oasii (`p3/17:133`). Counts: four, five, thirteen, fourteen, nineteen, "forty steps", "eleven", "two hours". The day's one cuss: `p3/15:224` ("fucking *slept*", at Lamar; ruling 69 as extended). Scenes open "Joel."; close "Goodnight, Joel. I am going to count them in the morning." (`p3/14:238`), "Goodnight, Joel. I have said them." (`p3/15:294`), "Goodnight, Joel. She did not put it back." (`p3/16:210`), "Goodnight, brother. Four." (`p3/17:307`). Flags drawn: *she knew the house. The column.*; *Your father'd have done the same.*; *don't put yourself between us*; *he knew what the house was*; *Not Bishop's face.* Vantage: "I am sitting at a table in November" (`p3/16:82-83`); "a year" (`p3/15:288-289`).
+
+### Pete Mart — as of Ep 18 / Scene 4 (in his chair by the window of the long room, facing the door; "Four.")
+
+- **Location:** "Pete in his chair by the window with the door in his eye, not the table" (`p3/17:118-119`); he gave the hour "from the window, with his eyes on the door" (`p3/17:289-290`). Earlier: the passage, beside Clay on stone (`p3/14:30-31`); the back of the line through the wood (`p3/14:123-124`); every floor, the cellar, the attic, the porch; the pantry's third door; the window of the long room.
+- **Emotional state:** The face "was not sad. It was *gone*" (`p3/15:118-119`); "She'll be sleepwalking" to the dark (`p3/14:32`); did not say Rachel's name on the page (`p3/15:107-111`); eyes "came off the door, to Kennedy, and went back" at her "Rachel Snyder." (`p3/15:278`); "Hear him." (`p3/17:189`).
+- **Physical state:** A "thing across his knees" for nine hours (`p3/15:117-118`); sat in a chair facing the door, "ate standing up, and sat down again" (`p3/15:104-105`); no injury noted; no smile seen (`p3/15:118-119`).
+- **Knowledge update:** On the page: the house's three doors; "who's that" as a word, not a person; the hour. Nothing else of his knowledge is shown.
+- **Pending decision:** None stated.
+- **Plans:** "Four." (`p3/17:293`); the twins and Clay "work out tonight" the ways in (Kennedy, `p3/16:141-142`).
+- **Open with:** Clay: "Clay." (a word on his list); "eat something". Kennedy: arming (Dec 17); made her put oil on the weapon (`p3/16:42`). Rachel: his word, unsaid on the page by day, said once to the dark.
+- **Notes:** He turns every forty steps "and looked back the way we had come" (`p3/14:123-127`): Clay's reading, "a man who has been walked somewhere before". The words he said on Dec 18, listed (`p3/15:107-111`); the fourteenth chair is cut (ruling 94 C; the paragraph at old `p3/15:107-110` is gone). "Hear him" thrice in Clay's life (Ep 4 `14:214`; Ep 17 `p3/11:248`; `p3/17:189`).
+
+### Kennedy Votolato — as of Ep 18 / Scene 4 (on the second back step with Matt Smith on the step below, the weapon across her knees; midnight, hair on her cheek)
+
+- **Location:** "Kennedy stayed on the step she was on, and Matt below her" (`p3/17:299-300`); in the long room earlier "on the stairs in the hall door, three steps up, with Matt below her" (`p3/17:119-121`); the back porch's second step from four until dark (`p3/16:34`). Earlier: the line through the wood behind Matt (`p3/14:120-121`); the stairs at the noon names (`p3/15:273`).
+- **Emotional state:** Flat; "She almost did something with her face, and did not." (`p3/16:100`); "Don't say all right like that." (`p3/16:96`); the hair lifted an inch and put back "the second one taking the first one's hand away from her face" (`p3/16:109-130`); "I'm not asking." (`p3/16:146`); "that was the worst of it" (her eyes, `p3/16:148`); "the last version" of her getting-home worry about her mother (`p3/16:83-85`).
+- **Physical state:** The weapon "the thing Pete had given her" across her knees, "both hands on it", "the way you hold a cat that is not yours"; oil on her hands; boots on the first step; hair "down by her mouth ... not in her mouth"; hair "on her cheek and not in her mouth" at midnight (`p3/16:34-43`, `p3/17:300-301`); a hand on Matt's bald head at dusk. Sophomore. No injury noted.
+- **Knowledge update:** Heard Oasii on the stairs ("did not move", `p3/17:223-224`): the girls in Clay's house, "he" there. Told Clay where she will be (K-1218-44).
+- **Pending decision:** The route: "a way they're not watching, and that's mine" (`p3/16:141-142`).
+- **Plans:** "Tomorrow. When we go in." / "I'm going in by the other way." (`p3/16:136-142`); she did not come to the table and watched the pencil go to the second way (`p3/17:264-266`).
+- **Open with:** Clay: "Don't put yourself between us."; "All right." / "Not like that." Matt: "She wants you. Not me."; her hand on his head. Pete: the weapon, the oil. Mr. Votolato: "He taught me to fish." (her father); her mother, "will have noticed by now".
+- **Notes:** Quirks: hair reached for and put back (`p3/16:109-123`); "okay"-flat delivery; the getting-home worry, its last version. Said "Rachel Snyder." from the stairs, "Flat. With the hair out of her mouth." (`p3/15:273-276`). Cuss: none. CANON? `p3/16:67` (fishing; accepted).
+
+### Matt Smith — as of Ep 18 / Scene 4 (on the back step below Kennedy, bare arms in the cold, his back to her knees; midnight)
+
+- **Location:** "Matt came out when the light was gone ... sat down on the step below hers" (`p3/16:202-204`); "Matt below her" at midnight (`p3/17:299-300`). Earlier: in the hall telling Clay "She's out back. She wants you. Not me." (`p3/16:27-28`); where he "could see the back door and not the porch" (`p3/16:29-31`); the stairs, below Kennedy, at the meeting.
+- **Emotional state:** "in the voice he uses for weather" (`p3/16:27-28`); "learned that in a day" (`p3/14:121`); "Matt Smith shut his eyes" (`p3/16:206`).
+- **Physical state:** Bare arms in the cold, bald head (the crown under her hand); no coat on the page (`p3/16:203-204`). No injury noted.
+- **Knowledge update:** None on the page beyond Kennedy's sending him away.
+- **Pending decision / Plans:** None stated.
+- **Open with:** Kennedy: her hand on his head; "Not me." Clay: "how near to be and how far".
+- **Notes:** Does not look back at Kennedy in the wood (`p3/14:120-121`). His mother, Mrs. Smith, is on the count (`p3/15:28`). Cuss: none.
+
+### Eve Laswell — as of Ep 18 / Scene 4 (upstairs; went up the oiled stairs "without a word to anyone", the room not seen)
+
+- **Location:** "went up the oiled stairs without a word to anyone and I did not see which room" (`p3/17:297-298`). Earlier all day at "the end of the long table in the chair that was pulled out furthest" (`p3/14:206-208`; `p3/17:113-115`).
+- **Emotional state:** At home: "looked down the hall at the lamps the way you look down your own hall at your own lamps" (`p3/14:203-206`); at the names her face "did the thing it had done on Tuesday in my mother's chair" (`p3/15:287-289`), unnamed; "nobody had asked her who she was and nobody did" (`p3/17:114-115`); she and Oasii never looked at each other (`p3/17:99-101`).
+- **Physical state:** "an old woman in a good coat with her glasses folded in her hand" on the shore (`p3/14:66-67`); glasses on in the hall (`p3/14:203-204`), "with her glasses on now" at the meeting (`p3/17:114`); hands folded on the wood. No injury noted.
+- **Knowledge update:** Writer-side only (she knows the house). On the page she said nothing.
+- **Pending decision / Plans:** None stated.
+- **Open with:** Clay: not looked at at the names; "Sophie Laswell." said twice by him, not by her. Oasii: no look either way.
+- **Notes:** Quirk: glasses off on the shore, on in the house. Silent all day (no line on the page). Dec 21 (21-D (B)): an aunt on the page; Clay does not know she is Sophie's future self. FS-30; FS-100; FS-106.
+
+### Juztin Pinker — as of Ep 18 / Scene 4 (against the wall of the long room with Roytoy and Tinanthony, Billy Pond in Willason's place)
+
+- **Location:** "The Pinkers along the wall with their coats open, the three of them, with the space where the fourth would have stood, and Billy Pond in it" (`p3/17:115-118`). Earlier: by the hall door "with his back to the wall" (`p3/15:165-167`).
+- **Emotional state:** Said "Willason Pinker." after Clay (`p3/15:246-248`); "lifted his chin a quarter inch" to Billy (`p3/15:168-170`); "You'll ask in the morning. They'll answer." (`p3/17:260-261`).
+- **Physical state:** Coat open; no injury noted.
+- **Knowledge update:** The girls' location (the room, `p3/17:214-221`). He tells the table the Pinkers will be asked and will answer.
+- **Pending decision:** The morning's ask (Dec 19, `p3/18:36-45`).
+- **Plans:** "You'll ask in the morning." **Open with:** Billy Pond: the shared claim on Page. Clay: "Willason Pinker."
+- **Notes:** The one who says a Pinker's brother's name at the names. Cuss: none.
+
+### Roytoy Pinker — as of Ep 18 / Scene 4 (outside the pantry door, over Oasii)
+
+- **Location:** "Oasii was put in the pantry with the third door, with Roytoy outside it, who does not talk" (`p3/17:296-297`). Earlier: against the wall of the long room.
+- **Emotional state:** Silent; lifted his chin at "Willason Pinker." ("that is a Pinker saying a name", `p3/15:248-250`).
+- **Physical state:** Coat open; no injury noted. **Knowledge update / Pending decision / Plans:** None on the page.
+- **Open with:** Oasii: the door. **Notes:** "does not talk" (`p3/15:249`; `p3/17:297`); silent on the page.
+
+### Tinanthony Pinker — as of Ep 18 / Scene 4 (against the wall of the long room)
+
+- **Location:** In the count (`p3/15:18`) and "the three of them" along the wall (`p3/17:115-117`). Silent; no line.
+- **Physical state:** Coat open; no injury noted. **Emotional state / Knowledge update / Pending decision / Plans:** None on the page.
+- **Notes:** Unquoted all day; three Pinkers on the page (ruling 26: one brother, Willason, died).
+
+### Mr. Taylor — as of Ep 18 / Scene 4 (in a corner of the long room with the shotgun and his coat)
+
+- **Location:** "Mr. Taylor in a corner with the shotgun and his coat, who had come to every meeting of this week and had not said a word at any of the reps' tables" (`p3/17:121-123`). Earlier: in the passage ("Sit down, all of you, you'll want your legs tomorrow", `p3/14:20-22`); the shore with the shotgun (`p3/14:66`); the noon names (`p3/15:252-257`).
+- **Emotional state:** Not read; "who had not spoken since the balcony" (`p3/14:20-21`) until the passage; said "Mr. Fisher." "like a man paying a debt" (`p3/15:254-257`); silent at the meeting.
+- **Physical state:** The shotgun; "his coat" (the coat torn on Dec 17 is not mentioned; "in the same coat for a week", `p3/15:254-255`). No injury noted.
+- **Knowledge update:** None on the page. **Pending decision / Plans:** None. "Mr. Taylor stays" at the Hill (`p3/15:59`).
+- **Open with:** Mr. Fisher: the name said. Clay: "Mr. Taylor stays." Mr. Bruce: "Mr. Taylor does as he likes."
+- **Notes:** His daughter Whitney is on the count (buried Dec 15). Cuss: none.
+
+### Huron — as of Ep 18 / Scene 4 (at the Hill house; his word went out at six)
+
+- **Location:** In the count (`p3/15:18`); at the noon room (ten). Earlier: out of the passage at four, back at five: "Hill" (`p3/14:22-26`). Not named in the meeting scene.
+- **Emotional state / Physical state:** Not described on the page today.
+- **Knowledge update:** The Valley Hill rep reached; boats by five. "Huron's word had gone out at six by whatever way Huron's word goes" (`p3/15:131-132`).
+- **Pending decision / Plans:** None stated.
+- **Notes:** "by a way I did not watch" (`p3/14:22-23`); sixteen (Ep 17). Quirk: his word travels by a way Clay does not see.
+
+### Mr. Bruce — as of Ep 18 / Scene 2 (in a Hill boat with the two Royals, bound for the Board, left at nine)
+
+- **Location:** Left "at nine ... in one of the Hill's boats, now" (`p3/15:46-55`) for the Board; not at the meeting. Where the Board met him: not on the page.
+- **Emotional state:** "his assembly face back on"; "said it the way a man says a thing he has already decided" (`p3/15:51-56`); "He looked at me the way he looks at the whole school from the stage ... and he nodded, once, and went" (`p3/15:71-73`).
+- **Physical state:** Hat on ("He had kept his hat. Through all of it.", `p3/15:62`); no injury noted.
+- **Knowledge update:** Carries Mr. Fisher's death to the Board and "the Hill" as Clay's place (`p3/15:63-69`).
+- **Pending decision:** What the Board does. **Plans:** The Board must be told.
+- **Open with:** Clay: "Tell them the Hill." / "That's what they get." Mr. Taylor: "does as he likes". The woman and the Flat Rock man: with him.
+- **Notes:** Vestavia's President of the Board's assembly face (`p3/15:51`, `p3/15:71`); the key (Dec 16). Cuss: none.
+
+### Laila — as of Ep 18 / Scene 4 (host: in the kitchen door with Illene at the meeting)
+
+- **Location:** "The two Hill girls in the kitchen door with their arms folded, who had made this room and were not going to be sent out of it" (`p3/17:127-129`). Earlier: at the first boat's tiller; the walk; the fires; the noon room, in the door (`p3/15:236-238`).
+- **Emotional state:** "her face did something for the first time, which was get tired" (`p3/14:229-230`); "All right ... Sit low." (`p3/14:70`).
+- **Physical state:** Barn coat (on at the shore; hung on a hook, `p3/14:217`, `p3/14:223`); hair tied back; no injury noted.
+- **Knowledge update:** Ben's sentence for Clay (`p3/14:223-225`). **Pending decision / Plans:** None. **Open with:** Clay: "Who keeps it." / "It's kept."; "We've got a wall too, Mr. Brun."
+- **Notes:** "of about my age"; speaks; "walks it in the dark" is Illene's. CANON? `p3/14:72` (accepted, ruling 94 C).
+
+### Illene — as of Ep 18 / Scene 4 (host: in the kitchen door with Laila at the meeting)
+
+- **Location:** Kitchen door (`p3/17:127-129`); earlier at the second boat's tiller; first through the wood; opened the front door and shut it behind the last; went to the railroad ties with a lantern "and brought them up the hour through the wood in parties" (`p3/17:18-21`).
+- **Emotional state:** Face "doing nothing at all" (`p3/14:55-56`); silent. **Physical state:** Barn coat; hair tied back; no injury noted. **Knowledge update / Pending decision / Plans:** None on the page.
+- **Notes:** Does not speak on the page; "never once looked at the ground ... she had walked it in the dark" (`p3/14:116-118`). CANON? `p3/14:72`.
+
+### Billy Pond — as of Ep 18 / Scene 4 (standing in the Pinkers' line in the fourth's place)
+
+- **Location:** "Billy Pond in it, standing, because somebody had to" (`p3/17:116-118`). Earlier: the hall at eleven; "on the floor beside" Juztin (`p3/15:170-171`).
+- **Emotional state:** "Where's Page?"; "I'm in it." (`p3/15:141-161`); hands "hung at the ends of his arms" (`p3/15:154-155`). **Physical state:** Face blue from cold on arrival; no other injury noted.
+- **Knowledge update:** Page taken, fighting (Clay's telling, without the boot). **Plans:** "Tomorrow ... I'm in it."
+- **Open with:** Juztin; Clay. **Notes:** Billy and Page are a pair (`characters/supporting.md:59`). Quirk: "does not hide what he has come for" (`p3/15:143-145`).
+
+### Neko — as of Ep 18 / Scene 4 (in the house; on the Park side)
+
+- **Location:** In the noon room (`p3/15:236`); carried Dash's word. Earlier: at the tiller of Billy's father's skiff; in the hall door: "Dash is bringing more." Not named in the meeting scene (named in Dash's chain, `p3/17:29-30`).
+- **Emotional state:** "a plain boy and he said the next thing plainly" (`p3/15:177-178`). **Physical state:** No injury noted. **Knowledge update:** "They came to the President's house and took the girl" (`p3/15:183`). **Plans / Pending decision:** None.
+
+### Dash — as of Ep 18 / Scene 4 (at the Hill house with nineteen Park boys; among them round the walls)
+
+- **Location:** Arrived "first, at three, before dark" (`p3/17:26`) with nineteen boys in six boats; at the meeting the Park stands "round the walls and in the hall and up the stairs, in their school jackets" (`p3/17:125-126`). Not individually described.
+- **Notes:** "Dash is bringing more" (`p3/15:173`); no line; Clay "knew every one of them by name" (`p3/17:27-28`). **Other fields:** none on the page.
+
+### Evan Stone — as of Ep 18 / Scene 4 (at the table with the reps; "The Walk.")
+
+- **Location:** The reps' table. Earlier: crossed to the Brook for Oasii (off-page, `p3/17:75-80`); arrived last, "my vice president, who talks when he is frightened and did not talk, because he was not alone" (`p3/17:68-69`); took Oasii in (`p3/17:94`).
+- **Emotional state:** "his voice did not shake" (`p3/17:159-160`). **Physical state:** No injury noted. **Knowledge update:** The ask; the plan. **Plans:** The Walk is in.
+- **Open with:** Clay: "The Walk." **Notes:** Brought Oasii "in the one boat I would trust him with" (`p3/17:76-77`).
+
+### Ben Lee — as of Ep 18 / Scene 4 (at the kitchen end of the long table, hands folded)
+
+- **Location:** "Ben Lee at the kitchen end with his hands folded" (`p3/17:112-113`); in the house since noon, "the kitchen with his farm hands folded on the table" (`p3/17:36-39`).
+- **Emotional state:** "Mr. President" and "The Hill's yours" and nothing else; "the Hill waits" (`p3/17:40-42`). **Physical state:** Farm hands; palms flat, both, down on the table once, then folded again (`p3/17:177-179`). **Knowledge update:** The ask. **Plans:** "You're sitting in the answer, Mr. President."
+- **Notes:** Sent Illene and Laila (`p3/14:223-225`); Ben's sentence to Clay is delivered by Laila. Whether he is the keeper: not on the page.
+
+### Matt Aurthur — as of Ep 18 / Scene 4 (at the reps' table in a suit)
+
+- **Location:** The reps' table; came "up an hour of wood with leaves to the knee, in a suit and city shoes, with his tie on" (`p3/17:44-48`). **Emotional state:** Straightened his tie at "Five Points." (`p3/17:168`). **Physical state:** Suit, tie, city shoes; no injury noted. **Knowledge update:** The ask; the plan. **Notes:** Five Points; distinct from Matt Smith.
+
+### Shin Fisher — as of Ep 18 / Scene 4 (at the reps' table)
+
+- **Location:** The reps' table; came from Flat Rock. **Emotional state:** "the way a host reports a house" (`p3/17:53-54`); no word of "the other Fisher" (`p3/17:54-56`). **Physical state:** No injury noted. **Knowledge update:** The Bunker: eleven under sixteen below since Tuesday night, sealed, "the twins' lamps and a week of food" (`p3/17:50-53`).
+- **Notes:** "And the Brook. And the eleven under the floor, when they're old enough to be told you asked." (`p3/17:172-173`). Ruling 25: not kin to Mr. Fisher.
+
+### Graham Canova — as of Ep 18 / Scene 4 (at the reps' table)
+
+- **Location:** The reps' table; "two hours across the open lake in the dark in December", "spray frozen on his coat" (`p3/17:59-66`). **Emotional state:** "Clay. Sorry about the house." / "and that was Bridgewater" (`p3/17:65-66`). **Physical state:** Frozen spray on the coat; no injury noted. **Notes:** "Bridgewater's two hours out, and it's here." (`p3/17:164`).
+
+### Kango — as of Ep 18 / Scene 4 (at the table's middle with the butcher's paper and pencil)
+
+- **Location:** "The twins at the table's middle with a sheet of butcher's paper and a pencil, Kango's leg going under the table" (`p3/17:123-125`). **Notes:** Quirk: the leg. Silent; the pencil is Kongo's in the drawing scene. No line. Valley Hill's twin (`bible/factions.md:136-139`).
+
+### Kongo — as of Ep 18 / Scene 4 (at the table's middle; the pencil)
+
+- **Location:** "Kongo still as a post" (`p3/17:125`); drew the house "from what I told him, in pencil, for us" (`p3/17:200-204`); the pencil went to the second way (`p3/17:265`). **Notes:** "a farm boy from the Hill" (`p3/17:201`). Silent; the second-way pencil is withheld.
+
+### Oasii — as of Ep 18 / Scene 4 (in the pantry with the third door, hands tied, Roytoy outside the door; side unreadable)
+
+- **Location:** "Oasii was put in the pantry with the third door, with Roytoy outside it" (`p3/17:296-297`). Earlier: the foot of the long table, hands tied in front of him on the wood, palms up, in a chair with a cushion (`p3/17:131-134`); the foot of the steps (`p3/17:85-89`); the Brook (brought by Evan across the lake, creek and wood). 
+- **Emotional state:** "his face do nothing, carefully, the way a man's face does nothing when he is making sure it does nothing" (`p3/17:92-94`); "stopped" talking after "Because you're sitting here." (`p3/17:241-243`); asked nothing: not where he was, where the Brook was, where the girl was kept, what would be done with him (`p3/17:243-245`).
+- **Physical state:** Hands tied in front of him, palms up (`p3/17:132`); turned palms down once, "the second time" (`p3/17:230-233`); good coat buttoned; smelling "of the Brook's stone and lamp oil" (`p3/17:133`). No injury mentioned today.
+- **Knowledge update:** On the page, he gave the girls' location and Bishop's presence and a way in; nothing else (ruling 75).
+- **Pending decision:** With the group for Dec 19 (ruling 27). **Plans:** Not stated.
+- **Open with:** Clay: "Mr. Brun." / "Mr. Oasii."; "Where are they."; "Which door." (the look). Eve: they never looked at each other. Kennedy on the stairs: did not move.
+- **Notes:** The four lines pulled (the sheet): "In it." / "In your house ... He doesn't move what he takes." / "He'll be there himself ... He has wanted to see her for a very long time." / "You know a way into your own house they don't. Use it." / "Because you're sitting here." "Mr. Brun" (`p3/17:85`). FS-83; FS-84; FS-109.
+
+### Walk-ons — as of Ep 18
+
+- **Location / notes:** **The woman from the slope and the Flat Rock man**, the two unknown Royals, left at nine with Mr. Bruce (`p3/15:73-78`); the Flat Rock man said "Your father'd have done the same." (`p3/15:78`). **The nineteen Park boys** (six boats; "I knew every one of them by name", `p3/17:26-29`): round the walls, in the hall and up the stairs "in their school jackets, with the leaves on their boots" (`p3/17:125-127`); sent up to the fourteen beds and the floor (`p3/17:295-296`). **The two Machine boys** who brought Oasii (`p3/17:77-79`). **The Hill's farm boats** (two at the shore; the creek's boats for the reps; `p3/14:48-50`, `p3/17:18-19`).
+- **Not placed:** the Hill boat that took Mr. Bruce; the Park's six boats (on the creek or at the railroad ties); Billy's father's skiff; the farm boats after the shore.
+
+### Mentioned only: Sophie Laswell, Rachel Snyder, Page Pinker, Willason Pinker, Mr. Fisher, Mr. Votolato, Mrs. Votolato, Bishop, Lamar Artare, Simone Westgrey, Whitney Taylor, Fake Wittle, Ron Zanaty, Arcadia Snyder, Mrs. Smith, Clay's mother, Clay's parents
+
+- **Sophie, Rachel, Page:** "Not here, and alive, and in my house" (`p3/15:24`); per Oasii "in your house" (`p3/17:218-221`); "She'll be sleepwalking" (Pete, `p3/14:32`, Rachel); "She was in my house" (`p3/14:135`, Sophie); "the girl" (the school's word, `p3/15:183`); their names said at noon (`p3/15:262-289`). Nothing of their day on the page; nothing projected.
+- **Willason Pinker, Mr. Fisher:** "Willason Pinker, in the slip. Mr. Fisher, under the window." (`p3/15:26-27`); the names said; left where they fell. **Mr. Votolato:** Kennedy's father, "his office" (`p3/16:88-92`), "to find her father" (`p3/16:166-167`); Oasii's "he" is not named. **Mrs. Votolato:** "My mom" (Kennedy; no name, no appearance, `p3/16:57`, `p3/16:71`). **Bishop:** not named by Oasii; Clay's own "Bishop's face" (`p3/17:249-253`). **Lamar Artare:** "You knew the bank, Lamar" (`p3/15:205-227`); "in the ground". **Simone Westgrey:** put back on the list (`p3/15:29-32`). **Whitney Taylor, Arcadia, Mrs. Smith, Mr. McWaters, Mr. Wittle, Sam Lovato:** the count (`p3/15:28-29`). **Fake Wittle, Ron Zanaty:** "in a bed across the lake" (`p3/15:36-37`). **Clay's mother:** the beeswax and the dining-room table (`p3/14:172-174`), her chair (`p3/15:288`), the front room ("my mother's front room", `p3/16:180`; `p3/17:184-185`), the door she painted (`p3/15:210-211`). **Clay's parents:** not named otherwise.
+- **Not on the page and not mentioned:** Hark ("the old man"), Andrew Copeland, Dev Lavoie, Audrey Stone, Mr. Panorama, Sam Lovato's family, the Board's other members.
+
 ---
 
 ## Drift warnings

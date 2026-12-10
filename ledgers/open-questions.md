@@ -3602,7 +3602,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   8. **Page says "they were asking for the girl"** (`p3/09:76-77`): "they" is not named; the ETA is the only candidate on the page; Hark's side "never asked" by name. Holds.
   9. **"If you are who I think you are"** (`p3/08:132-133`): an address to Joel; no identity is stated. Holds (the "Joel = us = God" register).
 - **Options:** Items 1-3 and 6 are one phrase each; 4, 5, 8, 9 hold; 7 mechanical.
-- **Status:** open
+- **Status:** decided (ruling 102: the six seams do not reopen prose; logged as one Open entry in `notes/inconsistencies.md` (canon-editor) and listed in the PR body as known rough edges for the writer's next pass)
+- **Decided:** ruling 102 (2026-12-10).
 - **Notes:** Q210; Q213; Q214; Q216; FS-35; FS-79; K-1216-30, -38, -44.
 
 ### Q216. Forward constraints Ep 16 sets on Ep 17 and later
@@ -3642,8 +3643,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 17 fold (sheet CANON? flag 2; keeper-3 raw, Ep 17 C: "Ruling 26 names him; the look is unruled")
 - **Why it matters:** "Willason, the one between Juztin and the young ones, the one who looks the most like their father, with his coat open and the shape under it and a face like a man checking the weather" (`p3/11:36-39`). `characters/supporting.md:55-56` gives his name and his death today and nothing else. The comment now reads: "seen once before, unnamed, on the slab at Panorama Cove Dec 13 (Ep 13 21:98-106), named by Page afterward" (corrected in the #55 reopen under ruling 94 Ep 17 (1); the old "arriving Dec 17" is gone). The look is unruled: ruling 94 C accepted only `p3/11:71` and `p3/11:88`. The "weather face" returns at `p3/12:139` ("the weather gone out of it") and is the plant of "hold Willason on the bank" (FS-97).
 - **Options:** Accept as drafted: it only fixes the face of a brother who dies the same day, and the line is reversible. Or give the look to a different brother (touches `p3/11:36-39`, `p3/12:139-140`).
-- **Status:** open (the lead's call; recommend accept: the Pinkers' look is already accepted, Q205/Q82)
-- **Decided:** —
+- **Status:** decided
+- **Decided:** ruling 103, `files/R1-rulings.md` (2026-12-10): accepted as drafted.
 - **Notes:** K-1217-17, -18, -38; FS-97; scene-state Willason; ruling 26 (one named Pinker brother dies); ruling 90 (first of the two dead).
 
 ### Q219. The other Ep 17 flags and objects, accepted: where each stands
@@ -3727,7 +3728,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   9. **"Three nights"** (`p3/10:22`) and Eve's "three days" (`p3/11:156-157`): Ep 18 has "Four" (`p3/14:28`); five by the night's end. Consistent.
   10. **Nose beat and quirks:** Clay's nose is rendered at `p3/10:66`, `p3/10:129-130`, `p3/11:148`, `p3/13:237-238`; Kennedy's hair at `p3/11:205-206`, `p3/12:194`, out at `p3/12:236`; Rachel stands still and then walks (`p3/11:56-57`, `p3/11:206-207`); Fake and Ron are off the page (no earphone issue). Holds.
 - **Options:** Items 1, 2, 3, 4, 5: one word or one phrase each; 6-10 hold.
-- **Status:** open
+- **Status:** parked (ruling 102: items 1-5 are one word or one phrase each and do not reopen prose; they go to the PR body's known rough edges; items 6-10 hold)
 - **Notes:** Q217; Q221; Q223; FS-102; FS-105; K-1217-42, -57; timeline Day 17 clock notes.
 
 ### Q223. Forward constraints Ep 17 sets on Ep 18 and later
@@ -3750,6 +3751,133 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** None needed.
 - **Status:** open
 - **Notes:** Q216 (Ep 16's list, answered at K-1217-00); Q220; Q222; FS-96 to FS-105.
+
+### Q224. Illene and Laila rendered: names, ages, coats, boats, who speaks (CANON? `p3/14:72`; ruling 94 C)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 18 fold (sheet CANON? flag 1; keeper-3 raw, Ep 18 C)
+- **Why it matters:** `characters/supporting.md:30-31` gives "Illene & Laila — two Valley Hill girls. Lead the surviving group to the haunted-looking mansion on Wed Dec 18." and no more. The page renders them as two girls "of about my age in barn coats with their hair tied back and their faces doing nothing at all", one at the tiller of each farm boat (`p3/14:48-57`); Laila speaks (the shore, the walk, the keeping: "It's kept ... the Hill doesn't ask", "We've got a wall too, Mr. Brun. You just can't see ours", `p3/14:59-70`, `p3/14:98-100`, `p3/14:215-231`) and Illene does not; Illene goes first through the wood "and never once looked at the ground ... she had walked it in the dark" (`p3/14:115-118`), opens the door (`p3/14:165-166`), shuts it (`p3/14:233-234`), brings the reps up from the railroad ties with a lantern (`p3/17:18-21`), and the two stand in the kitchen door "who had made this room and were not going to be sent out of it" (`p3/17:127-129`). They are sent by Ben Lee on Huron's word (the comment; `p3/14:22-26`). Ruling 94 C accepted `p3/14:72` as drafted.
+- **Options:** Accept as drafted (ruling 94 C). Or strip the comment as decided (the choice stands as prose); prose is frozen (ruling 102), so it stays for the lead's confirmation, like Q202's and Q211's.
+- **Status:** decided (ruling 94 C: accepted as drafted); the comment stays in the prose
+- **Decided:** ruling 94 C (2026-12-10).
+- **Notes:** FS-106; K-1218-06, -07; scene-state Laila, Illene; relationships "Clay ↔ the Hill".
+
+### Q225. Mr. Votolato took Kennedy fishing off Tuxedo as a child; "Mom doesn't fish" (CANON? `p3/16:67`; ruling 94 C)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 18 fold (sheet CANON? flag 3; keeper-3 raw, Ep 18 C)
+- **Why it matters:** `characters/kennedy-votolato.md` gives her father as ETA (supporting.md:38; kennedy-votolato.md:43-44) and nothing of their life before. Kennedy: "He taught me to fish. ... Tuxedo. The swamp side, off a jon boat, before school, when I was little. Just him. Mom doesn't fish ... He used to say the fish knew what day it was" (`p3/16:51-65`). It is texture and reversible, and it makes the Dec 19 meeting with her father a meeting with a man she had one good thing from. Her mother is on the page for the first time, by "Mom" and "she" only (`p3/16:56`, `p3/16:71-92`). Ruling 94 C accepted `p3/16:67` as drafted.
+- **Options:** Accept as drafted (ruling 94 C). Or strip the comment as decided; prose frozen (ruling 102): it stays.
+- **Status:** decided (ruling 94 C: accepted as drafted); the comment stays in the prose
+- **Decided:** ruling 94 C (2026-12-10).
+- **Notes:** FS-06; FS-110; K-1218-41, -42; negative-space Unit 18 (Mrs. Votolato).
+
+### Q226. The other Ep 18 flags and objects, accepted: where each stands
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 18 fold (sheet "CANON? flags" and "Not flagged ... texture at the edge"; keeper-3 raw, Ep 18 C; `grep -n "CANON?" manuscript/part-3-forever-in-time/1[4-7]-*` finds only `p3/14:72` and `p3/16:67`; `grep -n "ECHO"` finds none)
+- **Why it matters:** The sheet logs three CANON? comments; one (`p3/14:212`, Q18.2 (a), the house's keeper) is gone from the prose and left an in-text flag at `p3/14:210-211` ("*she knew the house.* The column."). Each is decided or parked; none is open:
+  1. **"Your father'd have done the same"** (`p3/15:73-85`): not flagged; no ruling. Parked as an orphan by design (FS-108); the Flat Rock man's one line. Prose frozen: stays unexplained.
+  2. **"You knew the bank, Lamar"** (`p3/15:194-227`; the sheet's open question 4): Clay's suspicion only; ruling 94 Ep 18 (1) fixed the contradiction ("what else"); the sheet's option to soften "You knew the bank" one step was not taken. Decided (FS-111; FS-101 stays unsourced).
+  3. **Kennedy's second way** (`p3/16:134-158`; the sheet's open question 5): her claim and the pencil's turn, the route not described; ruling 97 (g) accepts the Dec 19 route as drafted (`p3/20:30`). Decided.
+  4. **Who keeps the house (Q18.2 (a))** and the fourteen beds and the fourteenth chair (old `p3/14:212` and `p3/15:107-110`): ruling 94 C: the chair is cut (Ep 21 does not pay it), the beds stay; Eve's ease and Oasii's lanterns line stay in the column. Decided (FS-106; FS-107).
+  5. **Oasii at the meeting (Q18.1 (a))** (the sheet's open question 2): ruling 75: location and presence only; ruling 27: with the group Dec 19. Decided.
+  6. **"Tell them the Hill"** (`p3/15:65`; the sheet's open question 6): ruling 77: stays. Decided.
+  7. **Shin Fisher and Mr. Fisher** (`p3/17:54-57`; the sheet's open question 7): ruling 25 (un-kin). Decided; the line reads as an unexplained silence.
+  8. **Nineteen Park boys** (`p3/17:26-32`; the sheet's open question 8): stays; Ep 19 `p3/18:44-45` uses it. Decided.
+  9. **Billy and Page "a pair"** (`p3/15:165-171`; keeper-3, not flagged): `characters/supporting.md:59` and `bible/factions.md:292` already say "dating Billy Pond". Holds.
+  10. **Texture and objects with no flag, accepted as drafted:** Mr. Bruce leaving for the Board with the two Royals (`p3/15:46-83`); Oasii brought from the Brook by Evan and held in the pantry (`p3/17:75-83`, `p3/17:296-297`); the Bunker's count and provisioning by Shin's report (`p3/17:50-57`); Kongo drawing the house (`p3/17:198-206`); Canova's frozen spray and Aurthur's city shoes (`p3/17:47`, `p3/17:65`); the cushion on Oasii's chair (`p3/17:132-133`); the butcher's paper and pencil; beeswax and lemon polish (`p3/14:172-174`); six oil lamps (`p3/14:184`); the table for twenty; the coin-into-a-slot sunset (`p3/16:18-20`).
+- **Options:** None needed.
+- **Status:** decided (rulings 25, 27, 75, 77, 94 Ep 18 (1), 94 C, 97 (g)); item 1 parked
+- **Decided:** rulings 25, 27, 75, 77, 94, 97 (2026-12-10).
+- **Notes:** FS-106 to FS-111; Q224; Q225; Q227.
+
+### Q227. The Ep 18 sheet's open questions: dispositions
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 18 fold (sheet `ledgers/episodes/s3e04-dec-18.md`, Open questions 1-10, its Reopen sections #56 (rulings 65 and 75) and #56 (ruling 94 Ep 18, week3-fixer-2) and the #119 read-through)
+- **Why it matters:** The sheet's ten items, as they stand:
+  1. **Previous-day end-state match (Ep 17 `p3/13`):** match (K-1218-00): the same thirteen in the passage, wall shut, ring in fist, no weapon; Ep 18 gives the night in one paragraph and keeps the route (ruling 97 (d)). Decided.
+  2. **Oasii at the meeting (Q18.1 (a)):** ruling 75: location and presence; the trap line cut. Decided. (Whether he could instead give the intel to Clay alone in the pantry: the "sitting in the answer" pair keeps its second half; not taken.)
+  3. **Eve Laswell stays at the house:** the page keeps her at the far end of the table, silent, up the stairs unseen; 21-D (B): an aunt on the page. Decided; Dec 21 may recast it. Parked (FS-106).
+  4. **The Lamar passage:** reopened under ruling 94 Ep 18 (1) ("what else you told them"; the sheet's text updated); decided (Q226 item 2).
+  5. **Kennedy's second way:** Q226 item 3. Decided. Her mother is on the page for the first time, by "Mom" (Q225).
+  6. **Mr. Bruce to the Board with "Tell them the Hill":** ruling 77 stays. Decided.
+  7. **Shin Fisher and Mr. Fisher** un-kin: ruling 25. Decided.
+  8. **Nineteen Park boys:** stays. Decided.
+  9. **Length:** 8,703 prose after the reopens (all 8,817), inside the 8,000-9,000 band; S4 over its suggested length, S2 over, S3 under. Decided.
+  10. **Previous-episode fixes:** Ep 17 `p3/11:248` ("Hear him" at the Five Points table on Dec 4) corrected in #56; Ep 4 `14:214` is the source (the rulings and the sheet cite `14:216`, two lines off the current text; Q229 item 6). Ep 17 `p3/13:317-319` is honoured by the cold open. Decided.
+  - **Fake's loyalty (Q18.3 (a)):** not touched today; paid on the Dec 22 dock (the spine). Decided.
+  - **Reopen items:** all four of ruling 94 Ep 18 are landed in the prose (Q228). The #56 first reopen (rulings 65 and 75) is landed: the trap and "Not the girl. You, through your own door" are cut (`p3/17`); Simone and Lovato are in the count (`p3/15:28-32`); "you were the one who had told them she was here" is sourced (Ep 16 `p3/06:200-203`).
+- **Options:** None needed; item 3 parked.
+- **Status:** decided (items 1, 2, 4-10; Q18.3); item 3 parked
+- **Decided:** rulings 25, 27, 75, 77, 94, 97 (d), 97 (g) (2026-12-10).
+- **Notes:** FS-106 to FS-112; K-1218-00 to -70; Q223 (Ep 17's forward constraints, answered at K-1218-00); Q226; Q228.
+
+### Q228. Ep 18 drift (keeper-3)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 18 fold (ruling 92: this fold runs no drift check of its own; it records keeper-3's `files/R1-keeper3-drift-ep15-18-raw.md` (the "===== Ep 18 =====" section, lines 144-188) and ruling 94's decisions, and verifies the A. HARD items against the current prose)
+- **Why it matters:** **A. HARD (ruling 94: every item fixed, the earlier page or the ruling wins; week3-fixer-2, reopen #56).** Verified landed in `p3/` as of this fold:
+  1. **"What else you told them"** (A.1, `p3/15:213-222`): **fixed**: "I am not saying you told them the boards. I do not know what else you told them. I have a notebook full of not knowing what you told them." (`p3/15:213-215`), so it agrees with "you were the one who had told them she was here" (`p3/15:219-220`), which Ep 16 `p3/06:200-203` sources. Ruling 94 Ep 18 (1).
+  2. **Palms down, the second time** (A.2, `p3/17:230-233`): **fixed**: "his tied hands turned over on the wood, palms down, which was the second time I had seen him do that" (`p3/17:231-233`); Ep 15 `p3/03:281-282` ("palms down, the first time he had moved them"). Ruling 94 Ep 18 (2).
+  3. **The look from the chair** (A.3, `p3/17:230-231`): **fixed**: "The look from the chair on Sunday, at my face and not my eyes, the way you read a chart" (`p3/17:230-231`); Ep 15 `p3/03:143-144` is Oasii's own look. The grey-haired woman's phrase ("takes the second instead of giving it", Ep 16 `p3/06:161`) is cut from Ep 18 (grep: no "second instead" in `p3/14`-`p3/17`). Ruling 94 Ep 18 (3).
+  4. **Ruling 94 C, the fourteenth chair:** **landed**: grep of `p3/14`-`p3/17` for "fourteenth" finds only `p3/14:196` (the fourteenth bed); the chair paragraph (old `p3/15:107-110`) is gone; the beds stay (`p3/14:193-196`, `p3/17:295-296`). Ep 21 does not pay the chair (grep of `p3/27`-`p3/31`: the only chairs line, `p3/29:33`, is the Captive Mind basement). Not planted (FS-107).
+  **B. SMALL (keeper-3; sent to the read-through, ruling 95; taken in the #119 read-through, ruling 96; verified in the current prose):**
+  - `p3/15:241` "twelve": **fixed**: "which was ten, and Billy, and Neko" (`p3/15:236`).
+  - `p3/17:76` Evan "back": **fixed**: "Evan had gone across the lake to the Brook" (`p3/17:75-76`).
+  - `p3/15:29-31` "two days": **fixed**: "the day after she died in my arms" (`p3/15:30-31`).
+  - `p3/14:193-195` Huron/Ben on the shore: **fixed**: "Laila had said on the shore that Ben said we would be more than thirteen, and I had said *we were* and she had said sit low" (`p3/14:193-196`).
+  - `p3/15:213-214` the Snyder bank from the balcony: **fixed**: cut (grep: no "walked the Snyder bank"); `p3/15:199-212` carries only the bank, the balcony rail and "You stood on the balcony with me".
+  - `p3/17:26` Dash at four: **fixed**: "Dash first, at three, before dark" (`p3/17:26`).
+  - `p3/17:121-123` Mr. Taylor's silence: **fixed**: "had not said a word at any of the reps' tables" (`p3/17:122-123`).
+  **C. CANON? (keeper-3; ruling 94 C):** `p3/14:72` and `p3/16:67` accepted as drafted (Q224, Q225); `p3/14:212` with `p3/15:107-110` (the fourteen beds and the empty fourteenth chair) resolved: chair cut, beds stay (Q226 item 4). Keeper-3's "Not flagged but new": Billy and Page a pair (Q226 item 9).
+  **Held (keeper-3, verified by reading, not re-run here):** the opening weekday and date (Wed Dec 18); the Ep 17 seam (the same thirteen through the passage, `p3/13:240-252`; "three nights" to "Four" at `p3/10:22` and `p3/14:28`; five by night's end); ruling 75 (Oasii gives only the location and the presence; Pete's "Hear him" is Dec 4, `14:214`; Pete's "ten days" matches `p3/09:141`; Simone, Lovato and Whitney are in the count); ruling 77 ("Tell them the Hill" stays); ruling 69 (one cuss, `p3/15:224`, at Lamar); the quirks (Clay's nose in the cold open; Kennedy's hair, not a break from `p3/12:241-242`; Rachel's sleepwalking via Pete's line; Fake "would have lost something"); no ECHO markers; nothing reveals Melancholia, Clay's identity or Bishop's doctrine; the killers of the parents and Arcadia's death place are not stated; the ring on its chain (`p3/14:30`, `p3/17:303`); the Dec 9 beach sunset, the Dec 2 tunnel door, Canova's two hours (`08:58`) check out.
+- **Options:** Items A.1-A.3, A.4 (the chair) and B closed. Noticed while folding: see Q229.
+- **Status:** A. HARD decided and verified fixed (ruling 94 Ep 18 (1)-(3), 94 C); B. SMALL fixed in #119 (ruling 96); C. accepted (Q224, Q225, Q226)
+- **Decided:** ruling 94 (Ep 18 (1)-(3), C), ruling 95, ruling 96 (2026-12-10).
+- **Notes:** FS-09 "Ep 18 additions" ("Not planted"); FS-107; Q224; Q225; Q226; Q227.
+
+### Q229. Seen while folding Ep 18 (not a drift pass: ruling 92 gives drift to keeper-3; ruling 102: rough edges go to the PR list, no scene file opens)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 18 fold
+- **Why it matters:** Items this fold noticed while reading the four files and the sheet, for keeper-3 to adopt or reject; prose is frozen (ruling 102), so any fix is the PR list's:
+  1. **The morning count says the girls are "alive, and in my house"** (`p3/15:24`, `p3/15:39-40`: "three in my house") and "She was in my house and I was in a wood" (`p3/14:135`), but the page gives Oasii's "In your house, Mr. Brun" at the evening meeting (`p3/17:214-221`) as how Clay learns it; the sheet's knowledge curve has it as new at the meeting. The count reads as the Nov 2003 telescoping of a list written after the fact. One clause ("as I would learn that night") would close it. Holds as vantage. (K-1218-21.)
+  2. **"I left off that list the first time I made it, in the hall"** (`p3/15:29-31`): the Dec 17 front-hall list is the house taken "as a list" (`p3/11:74-104`), the living in the house, with no dead on it (no Whitney, Lamar, Arcadia); Simone, who died the night before, could not have been "left off" a list of the living. The "first list" is therefore a list not on the page. One word ("that count") or "the list I did not write" would close it. Holds.
+  3. **"for people who had not been expected until five"** (`p3/14:184-186`): five a.m. or p.m. is not said; Huron "came back at five" with the word (`p3/14:23-24`) and the farm boats were at the shore at first light. Holds.
+  4. **Ben Lee "in the house since noon"** (`p3/17:36-37`) against the noon room: "ten, and Billy, and Neko, and the two Hill girls in the door" (`p3/15:236-238`) with no Ben Lee; he is in the kitchen. And Clay says "We're going back tomorrow" (`p3/15:240`) and "sent for [Oasii] at noon" (`p3/17:75`) before Oasii's intel (`p3/17:214-221`); the page does not give Clay's reason for sending. Holds; "I have not told you that; I am telling you now" (`p3/17:75-76`).
+  5. **"A year and a half"** (`p3/17:270-281`): Clay "held the chair at the end of the table ... for a year and a half" and ran the Machine "for a year and a half". Ep 1 `01:327` ("elected President of the Machine by the time I was a sophomore") is consistent with a junior of seventeen. Holds.
+  6. **Cites drifting by lines:** Pete's earlier "Hear him" is at Ep 4 `14:214` in the current text (the rulings, the sheet and the earlier ledger folds cite `14:216`); in Ep 15 the earlier ledger folds cite Oasii's look at `p3/03:140-141`, the palms at `p3/03:282-283` and "Hold him" at `p3/03:327-328`; the current text has them at `p3/03:143-144`, `p3/03:281-282` and `p3/03:326-327`. The Ep 18 fold cites the current lines; the end-of-run re-point (ruling 99) maps the earlier cites.
+  7. **The sheet is stale in three places** (sheets are not edited by this fold): the End-of-day "Pete" row says he "said Rachel's name once to the dark" (the page: "She'll be sleepwalking", no name, `p3/14:32`; `p3/15:107-111`); the On-page facts row "Lamar walked the Snyder bank with Rachel, seen from the balcony" (cut in #119: no such page); the CANON? table's `14-dec-18-into-the-woods.md:212` row (the comment is gone; the flag is in-text at `p3/14:210-211`). One line each on the sheet.
+  8. **"the boy"** for Dec-2002 Clay (`p3/14:189-191`: "listing it would be the boy, and the boy stood in that hall and did not eat for an hour"; also `p3/13:300`, "as far as the boy knew"): Nov-2003 Clay on his younger self, not the Dec 21 "boy" (ruling 2, ruling 60). After Dec 21 a reader may hear a second meaning; no change (it is an idiom the page already uses).
+  9. **"twice this month"** (`p3/14:94`): the feeling of being "taken *into* something", "twice this month and ... not since the second of the month at the bottom of a tunnel": the two earlier instances are not named; the second is not on any page checked. Holds as vantage.
+  10. **Oasii and the "way they don't know"** (`p3/17:235`): Dec 19 has Oasii tell Bishop "they would come by the cellar" (`p3/19:338-345`), so the "way ... they don't" know turns on the page; Ep 18 gives only the Dec 18 line (ruling 75). The reader's Dec 19 discovery; not a defect.
+- **Options:** Items 1, 2: one clause or word each; 3-5, 8-10 hold; 6, 7 mechanical.
+- **Status:** open (ruling 102: logged for the PR body's known rough edges; no scene file opens)
+- **Notes:** Q226; Q227; Q228; Q230; FS-106; FS-109; K-1218-21, -22; timeline Day 18 clock notes.
+
+### Q230. Forward constraints Ep 18 sets on Ep 19 and later
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 18 fold (the sheet's "Forward hints planted" and end-of-day state)
+- **Why it matters:** Lines in Ep 18 bind what Ep 19 onward may write:
+  1. **Dec 19 opens** (spine; `plot/part-3-week-spine.md:830`) at the hour Pete named, "Four" (`p3/17:289-293`), in the Hill house: Clay (unarmed), Pete, Kennedy (armed, hair on her cheek), Matt Smith, Juztin, Roytoy, Tinanthony, Mr. Taylor, Huron, Eve (upstairs), Oasii (tied, in the pantry, Roytoy at the door), Laila and Illene, Billy Pond, Neko, Dash's nineteen, the five reps; Mr. Bruce and the two Royals at the Board (Dec 18, nine). Ep 19 `p3/18:36-45` is "five in the morning" in a farm boat (drafted).
+  2. **The plan** is withheld to Dec 19 ("you will have it when it did or did not work", `p3/17:10-12`): two ways in (the one they used, the one they do not know), Kennedy by the second; Pinkers beyond the three "will answer" the morning's ask (`p3/17:260-262`).
+  3. **What Clay holds:** the girls are in his house; "he" will be there and "has wanted to see her for a very long time"; "a way into your own house they don't" know; he does not know the trap, Bishop's face, Oasii's side, who keeps the house, where "us" ends, or that Lamar lives. He has **not** been told the girls are bait or that he is the target (ruling 27; 19-D).
+  4. **Oasii** is with the group (ruling 27) and says nothing else; hands palms up; his "Which door." is unanswered.
+  5. **Kennedy:** "Don't put yourself between us"; "I'm going in by the other way"; the hair on her cheek until the dock (the Dec 20 return, `p3/24:162-165`); her father; her mother "will have noticed". Clay does not talk her out of it.
+  6. **Eve:** at the Hill house, upstairs, room unseen; no line of hers on Dec 18; "Not yet" and "proud" unpaid.
+  7. **The dead and the held:** Willason and Mr. Fisher left in the house; buried Fri Dec 20; Sophie, Rachel, Page held; Fake and Ron in a bed across the lake (Ron "not written today").
+  8. **Mr. Bruce and the Board:** the Board knows Mr. Fisher is dead from Mr. Bruce on Dec 18 and has "the Hill" as Clay's position; nothing further on the page.
+  9. **The Bunker:** eleven under sixteen below since Tuesday night; Shin Fisher reports it Dec 18; Dec 20 opens it (`p3/26:28-32`).
+  10. **Nights without sleep:** five at midnight (`p3/17:305`).
+  11. **Vantage lines to honor:** "I am sitting at a table in November" (`p3/16:82-83`); "I have had a year" (`p3/15:288-289`); "tomorrow I went home" (`p3/17:305`); "you will have it when it did or did not work" (`p3/17:11-12`).
+  12. **The cuss:** the day's one is `p3/15:224` (at Lamar; ruling 69 as extended). Week 3 allows one an episode.
+  13. **Pete's "Hear him"** is Dec 4 (Ep 4 `14:214`), Dec 17 (`p3/11:248`), Dec 18 (`p3/17:189`); no later page may put it on the Dec 9 boat (Pete was gone Dec 6-16).
+- **Options:** None needed.
+- **Status:** open
+- **Notes:** Q223 (Ep 17's list, answered at K-1218-00); Q227; Q229; FS-106 to FS-112.
 
 ---
 
@@ -3841,6 +3969,8 @@ and its status: **holds** (checked against the Week 1 prose that exists), **pend
 - **Earlier markers this episode touches:** none settled. The Ep 8-12 bullets that name Dec 13 as a payoff day (the Arcadia telling, Lamar's absence, the Panorama card) are statements of the spine, not ECHO markers; this fold closes none of them. `p2/17:192` (the ring handed the night before; "I was wrong to tell you to wait") and `p2/08:151` (the clasp): Ep 13's "I have been writing toward the clasp" (`p2/24:285`) leans on them and holds.
 
 - **Ep 17** (`ledgers/episodes/s3e03-dec-17.md`; paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`): **no ECHO marker remains** in `p3/10`-`p3/13` (`grep -n ECHO`, 2026-12-10, this fold). The sheet logged three: `p3/11:125` (the Royal word given "at half"; Ep 12 `p2/19:237`, `p2/19:331`; Ep 13 `p2/24:54-64`), `p3/12:218` (the Dec 15 slope, cafe and bell door; Ep 15 `p3/04:140-216`) and `p3/12:256` (Kennedy's "I'm not going home"; Ep 15 `p3/04:260`); all three were settled and removed in #100 (ruling 96), and the text each leaned on still holds against the lines named (keeper-3 verified; this fold read `p3/12:216-227`, `p3/12:252-262` against them). Nothing to append. Q219 item 6; Q221.
+
+- **Ep 18** (`ledgers/episodes/s3e04-dec-18.md`; paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`): **no ECHO marker remains** in `p3/14`-`p3/17` (`grep -n ECHO`, 2026-12-10, this fold). The sheet logged none ("None needed"): Pete's earlier "Hear him" is Ep 4 `14:214` (Dec 4, Five Points; the Dec 9 boat version was an error, review #66, and is gone from `p3/17:184-187` and Ep 17 `p3/11:248`), checked against the page; the Ep 2 leans (Ben Lee's farm hands folded on the oak, `08:54-56`; Matt Aurthur in a suit, `08:56`; Billy, Neko and Dash, `06:216-222`; the balcony, `05:28`) hold against Week 1 prose. Nothing to append. Q226; Q228.
 
 
 ---

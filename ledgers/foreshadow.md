@@ -607,6 +607,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 17 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`), the cove-side window, `p3/12:190-271` — heavy
     - **Content:** "A man standing in the bow of it ... in the dark coat with the three white letters on it that I could read from my kitchen, and no hat. No hat." (`p3/12:212-216`); "I knew the stance before I knew the face, because I had watched his daughter put her hands flat on a shop window in Flat Rock on Sunday and hold something off the same way. Mr. Votolato. (Flag: nothing.)" (`p3/12:225-232`); Kennedy takes the hair out of her mouth and does not put it back; "Okay."; "Give me one." (`p3/12:236-271`).
     - **POV note:** Q17.1 (a): by sight, no speech; no "Daddy"; ruling 93 N1 (the hair returns Dec 20, `p3/24:162-165`); knowledge row "Votolato is ETA" now true for Clay (K-1217-41). The VOTOLATO box is not paid (FS-80).
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), the back porch, `p3/16:51-98`; `p3/16:162-193` — heavy
+    - **Content:** "He taught me to fish. ... Tuxedo. The swamp side, off a jon boat ... Just him. Mom doesn't fish."; "the fish knew what day it was"; "My mom will have noticed by now. ... She'll have called *his* office. ... I don't know what she knows, Clay."; Clay: she is going into the house "to find her father".
+    - **POV note:** CANON? `p3/16:67` (fishing; ruling 94 C accepted; reversible texture). Her drive "Once it's confirmed: kill him" (`characters/kennedy-votolato.md:27-28`) is not on the page. FS-110.
 - **Notes:** A recurring Part I beat (`plot/part-1-whos-the-girl.md:94-95`).
 
 ### FS-07 Pinkerton Law / the train
@@ -990,6 +993,21 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p3/13:311-315` — "She did not call my name ... I have not decided what that means. I have put it with the others." (FS-96).
     - Orphan plants: "Matt Smith who had buried his mother on Sunday" (`p3/12:69`); "I let it through my nose once and I knew what it was. It was the smell of a thing being put away." (`p3/10:129-130`; paid in kind by Ep 21 `p3/27:35-37`); "I had been sleeping under that door for seventeen years" (`p3/13:104`); Mr. Taylor "had come down through them, and I have not asked him how" (`p3/13:249-250`); Page's "hand out of her coat at last" and what came out of it (`p3/13:150-152`); "They are all nobody, that is how they do it" (`p3/12:109-111`; Ep 16 `p3/06:51-57`).
     - **Not planted (removed under ruling 68, ruling 94 Ep 17):** the parents' deaths in the vow ("They killed my parents in May for her"); "the boy-king" and the Royals joke; "to the boats" (the taking ends on what Clay saw); "had not once seen the fourth" Pinker; "Page had gone up at four".
+  - Ep 18 additions (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded):
+    - `p3/14:11-14` — "the day in this notebook with the least in it and the most under it, and I want the shape of that on the page." Orphan (the register's turn toward Dec 21).
+    - `p3/14:94-96` — "being taken *into* something" (twice this month, "not since the second ... at the bottom of a tunnel"). Orphan (the Dec 2 echo).
+    - `p3/14:238` — "I am going to count them in the morning." Paid at `p3/15:9-42` (the count) — drafted.
+    - `p3/14:210-211` — *she knew the house. The column.* (FS-106; FS-30).
+    - `p3/15:83-85` — *Your father'd have done the same.* (FS-108).
+    - `p3/15:185-190` — "the whole water had been reading the same page I had and had simply not told me they could read." Orphan.
+    - `p3/16:195-198` — *don't put yourself between us* "kept in a different place" (FS-110).
+    - `p3/17:54-57` — Shin "did not say a word about the other Fisher ... whether that was because there was nothing to say or because there was too much." Orphan by design (ruling 25).
+    - `p3/17:96-101` — *he knew what the house was*; Eve and Oasii "did not look at each other once all night" (FS-106).
+    - `p3/17:249-253` — *He has wanted to see her for a very long time.* "Not Bishop's face." (FS-109; paid Dec 19).
+    - `p3/17:277-283` — what Clay was President of: "the people who would go back into my house with me", unsaid. Orphan (the brotherhood arc; the Dec 22 dock may echo).
+    - `p3/17:305` — "tomorrow I went home" (paid Dec 19).
+    - Orphan plants: "I am not going to list it, because listing it would be the boy" (`p3/14:189-191`; the boy not named, ruling 60); the Hill girls' "sit low" (`p3/14:70`); Mr. Taylor "who had not spoken since the balcony" (`p3/14:20-21`); the hats and coats ("He had kept his hat. Through all of it.", `p3/15:62`); the sunset "like a coin into a slot" and the beach (`p3/16:18-23`); Matt "had learned that in a day" (`p3/14:121`).
+    - **Not planted (cut or never drafted):** the fourteenth chair at the long table (ruling 94 C; the paragraph at old `p3/15:107-110`); Oasii's "Not the girl. You, through your own door" and the trap (ruling 75; cut in #56; Dec 19's); "on the boat when Whitney sang" for Pete's "Hear him" (the Dec 9 boat; Pete was gone Dec 6-16; now Dec 4, Ep 4 `14:214`); "you had put her in my life" (now "you were the one who had told them she was here", `p3/15:219-220`); "I do not know what you told them" (now "what else", ruling 94 Ep 18 (1)); "the one that takes the second instead of giving it" for Oasii's look (the grey-haired woman's, Ep 16 `p3/06:161`; ruling 94 Ep 18 (3)); the first-time palms down (now "the second time", ruling 94 Ep 18 (2)); the Snyder-bank-from-the-balcony sentence (ruling 96; no such page).
 - **Notes:** Clay's own frame says "there are no false flags in a
   study" (`01:131-133`; `04:160-161`), so some may stay open. Each
   needs a payoff, a deliberate never-confirm ruling, or a cut.
@@ -1707,6 +1725,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 17 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`), `p3/11:140-166`; `p3/12:173-177`; `p3/13:78-84`, `p3/13:241-243`
     - **Content:** Eve in his mother's chair: "You've brought my niece into a war. I assume you had a reason."; lavender "before I had her face"; "Sit down. You look like a boy who hasn't slept in three days"; proud at the vow, "Not of me"; "He read the names on Sunday."; "Not yet."; into the wall "the way you look at a door in your own house".
     - **POV note:** Q17.2 (a); 21-D (B): Clay does not know she is Sophie's future self. FS-100.
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/14:66-67`; `p3/14:203-211`; `p3/15:285-289`; `p3/17:96-101`, `p3/17:113-115`, `p3/17:297-298`
+    - **Content:** "an old woman in a good coat with her glasses folded in her hand" on the shore; glasses on, "the way you look down your own hall at your own lamps", the chair "pulled out furthest"; her face at "Sophie Laswell." "the thing it had done on Tuesday in my mother's chair, and I am not going to name it. I have had a year and I still have not."; "nobody had asked her who she was and nobody did"; up the stairs "without a word to anyone". No line of hers on the page all day.
+    - **POV note:** Q18.2 (a); 21-D (B): Clay does not know she is Sophie's future self. FS-106.
 - **Notes:** `characters/eve-laswell.md:40`: "Clay does not register her
   significance." The page keeps him there.
   Ep 6: Eve is not on the page. "Friday's understanding" of her (`17:116-118`; Q80 item 3) is
@@ -1871,6 +1892,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 16, the cell door, the shore and the kitchen, `p3/08:15-37`; `p3/08:231-246`; `p3/09:99-188` — payoff (heavy)
     - **Content:** "You're late, Mr. President." without the smile; "bigger than I remembered him ... thinner in the face ... ten days of beard", eyes that "*check the corners*"; "Socks is walking"; at the tiller "I did not know him"; "Then she did her job"; at the table the island, "White suit ... Bright green tie", "Pete, I need you to come with me ... I'm sorry about the party", "Like the brave ones off the Step", "Where." / "No.", "His name is Andrew Copeland", "the ways of a traveler", ten days, the shore "last night", "*Protect Clay and Sophie.*"
     - **POV note:** 16-A (ruling 10): Andrew never on the page; the name arrives with Pete (ruling 39). Clay reads "Protect Clay and Sophie" as a guard roster and the boy as Pete (FS-91; FS-92). Pete's "last night" (Dec 15) against a Dec 16 breakout (the sheet's Q5): stands (ruling 69). The Ep 15 forward line "before the next sunset" (`p3/02:172`) against a shore "in the dark" and a dock "a little after ten": Q215.
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/14:123-127`; `p3/15:113-125` — medium
+    - **Content:** Pete turns every forty steps: "a man who has been walked somewhere before, and is checking whether this is the same"; the jovial face "gone": "a man who had put a thing down somewhere ten days ago and come back for it and found the place empty" (Dec 6-16, Ep 16 `p3/09:141`).
+    - **POV note:** "Andrew" is not named (ruling 10); "walked somewhere before" is Clay's reading. FS-91.
 - **Notes:** The man in the white suit and green tie is not on the page. Clay must not know until
   Dec 10; Nov-2003 Clay writes what he saw (Rule Number One, `22:122-126`). Q86 is the volume
   question; Q91 owns what Pete said into Rachel's hair.
@@ -2393,7 +2417,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 ### FS-64 Rachel's sleepwalk, first seen: the fork, the Suite, the wardrobe (Ep 8 to Ep 12)
 
-- **Payoff:** recurring scene material (`characters/rachel-snyder.md:14`); Ep 8 tells it, Ep 12 shows it — drafted (`p2/01:152-163`; `p2/17:32-100`); Week 3 echoes it (`p3/14:32`, `p3/15:108`: not folded here).
+- **Payoff:** recurring scene material (`characters/rachel-snyder.md:14`); Ep 8 tells it, Ep 12 shows it — drafted (`p2/01:152-163`; `p2/17:32-100`); Week 3 echoes it (`p3/14:32`, `p3/15:107-111`) — drafted (Ep 18: Pete's one line to the dark; folded here).
 - **Payoff content:** Rachel walks in her sleep, worse when something is wrong, eyes open; she goes "to the wardrobe" and finds the letter.
 - **Plants:**
   - Ep 8, South Cove, `p2/01:152-163` — medium
@@ -2402,6 +2426,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 12, the fork, `p2/17:32-62` — medium
     - **Content:** arms at her sides, eyes open, face turned right "toward the one door with the painted sign on it"; "She did not hear me. I know that now and I did not know it then"; "She was going to the wardrobe."
     - **POV note:** "the first time I saw it and I did not know what I was seeing" against Ep 8 (Q180 item 1). The SNYDER file notes it in the mother's hand with *kitchen* (FS-65).
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/14:30-35`; `p3/15:107-111` — payoff (medium)
+    - **Content:** "She'll be sleepwalking," said "very low, not to me" to the dark, "the first thing he had said about Rachel since the landing"; "he did not say Rachel".
+    - **POV note:** Pete's line is the sleepwalk's one Week 3 echo; Rachel is held and not on the page (K-1218-04, -28).
 - **Notes:** ECHO `p2/17:60`; ruling 59 held the sleepwalk "to Dec 12" as the Ep 11 drafter understood; Ep 8's told version is earlier. FS-24; FS-38.
 
 ### FS-65 The SNYDER file: Rachel's sleepwalking, *kitchen*, and "the year the parents —" (Ep 12)
@@ -2642,6 +2669,9 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
   - Ep 15, the chair, `p3/03:106-112`, `p3/03:129-130` — medium
     - **Content:** "'Mr. Brun,' he said ... My father was Mr. Brun ... he had known there was a Mr. Brun before me, and that he was not going to tell me how." "*Mister*, if you were raised that way. I hear you were."
     - **POV note:** the sheet's flag 6; consistent with `bible/factions.md:217-230`; a plant, not a reveal.
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/17:73-101`; `p3/17:241-247` — medium
+    - **Content:** "Mr. Brun." / "Mr. Oasii." / "You've a lot of lanterns for a house nobody keeps."; hands tied, "palms up", turned palms down "the second time"; "I have put that beside the hands up at the door at the bottom of the mountain, and I have put the two of them beside *I am the one who sits nearest*, and I have not opened any of it."
+    - **POV note:** The Godrick side stays unread. FS-109; ruling 75.
 - **Notes:** FS-05; FS-58 (the open door); FS-84; Q207 item 6.
 
 ### FS-84 "Where is she?" / "Good." (Ep 15)
@@ -2655,6 +2685,9 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
   - Ep 16, the white room, `p3/06:104-108`; `p3/06:252-257` — payoff, first reading (medium)
     - **Content:** "I understood for the first time what he had meant by *good*, and I would have given a great deal to be able to tell him so"; the woman's "No. You don't." "did not sound pleased ... with Oasii the *good* had sounded pleased and I have boxed it and not known the box".
     - **POV note:** the *good* box gets a first reading (he is glad Clay does not know a name) and stays boxed (`p3/06:283-286`). Oasii's Godrick side is still the second read.
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/17:195-247` — payoff, second reading (heavy)
+    - **Content:** On Dec 15 Oasii asked "Where is she?" and said "Good" when Clay had nothing; on Dec 18 he says where the girls are held and that "He'll want to see her. He has wanted to see her for a very long time"; "he did not ask ... where the girl was being kept beyond what he had told us".
+    - **POV note:** The *good* box stays boxed; Clay's flag: "Not Bishop's face." FS-109.
 - **Notes:** FS-83; FS-26; FS-05.
 
 ### FS-85 The dock legend is the list: reading, not shopping (Ep 15)
@@ -2694,6 +2727,9 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
   - Ep 17 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`), the bow, `p3/12:221-227`
     - **Content:** Votolato's own "hand up, flat, palm out, the way you hold a boat off a dock"; "his daughter put her hands flat on a shop window in Flat Rock on Sunday and hold something off the same way"; Clay: "the stance before ... the face". The flat hand (Mondamin, the door, Sophie on Whitney's stone, the man in a hat, Oasii's hands on the door) recurs as the ETA man's gesture at the head of the boats.
     - **POV note:** The figure in the long coat and hat on Dec 15 is not identified on Dec 17 (the page does not say whether it was the same man who stood beside him; Votolato's hat is "in his hands" on the slope, `p3/12:218-219`). Notes: FS-06.
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/17:177-179`; `p3/17:230-241` — medium
+    - **Content:** Ben Lee's hands "flat on the table, both, palms down" at "the Hill"; Oasii's tied hands palms up on the wood, turned down once ("the second time I had seen him do that") and back "Nothing in them."
+    - **POV note:** Two flat-hand beats that are not Votolato's; FS-83.
 - **Notes:** FS-06; FS-26 (Sophie's hand); FS-83 (Oasii's hands on the door); Q207 item 4.
 
 ### FS-88 Sophie's "Yes" and the quiet air (Ep 15)
@@ -2704,6 +2740,9 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
   - Ep 15, the graves, `p3/01:301-310`; the front room, `p3/04:279-282` — medium
     - **Content:** "the air did the thing it does when it is the two of us ... *quieter*, the way a room is quieter when somebody has turned off a thing you did not know was running"; "He's gone." / "Yes," "as if I had told her the time."
     - **POV note:** `bible/alignment.md:89-99`: the air "slightly *off*". Sophie's hum (`p3/02:134-137`) is a tune "I did not know"; her hand on Whitney's stone and her half-beat at the wall are the same family (FS-26; FS-82).
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/14:129-136` — medium
+    - **Content:** "It was air. ... it did not do the thing, and I had not known until it did not that I had been counting on it to ... She was in my house and I was in a wood and the wood was a wood."
+    - **POV note:** `bible/alignment.md:89-99`, inverted: the air that behaved differently near her behaves like air; no theory (ruling 46). FS-96.
 - **Notes:** FS-26; FS-27; FS-28; Q207 item 5.
 
 
@@ -2745,6 +2784,9 @@ Ep 16 entries (Mon Dec 16) cite `manuscript/part-3-forever-in-time/` as `p3/05` 
   - Ep 17 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`), `p3/11:134`; `p3/12:160-162`
     - **Content:** "Mr. Bruce, with the assembly face, who had had the key" (`p3/11:134`); proposes the Captive Mind's Bunker (`p3/11:170-175`); tells Clay of Fisher's death "with the assembly face gone off him at last" (`p3/12:160-162`); through the wall (`p3/13:241`).
     - **POV note:** "the key" in Clay's list is still unexplained; Ep 17 does not pay it.
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/15:46-83` — subtle
+    - **Content:** Mr. Bruce "with his assembly face back on" takes Mr. Fisher's death to the Board with the two unknown Royals "in one of the Hill's boats, now"; "Mr. Brun. The Board will want to know where you are." / "Tell them the Hill." (ruling 77: stays); hat kept "through all of it".
+    - **POV note:** The key (`p3/08:56-57`) is not mentioned. Writer-side: a traveler (`characters/supporting.md:74-77`).
 - **Notes:** FS-35; FS-91; Q213 item 3.
 
 ### FS-91 "Protect Clay and Sophie," "the ways of a traveler," and Pete changed (Ep 16)
@@ -2763,6 +2805,9 @@ Ep 16 entries (Mon Dec 16) cite `manuscript/part-3-forever-in-time/` as `p3/05` 
   - Ep 17 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`), `p3/11:256-259`; `p3/13:214-278`
     - **Content:** "Pete had given everyone a place ... I did not ask him where he had learned it, because he had said no." (`p3/11:256-259`); "He said you'd have the ring." (`p3/13:218`); "You get her from the other side. That's what this is for." (`p3/13:274-275`); Clay had "never told him I wore it. Nobody had." (`p3/13:225-226`).
     - **POV note:** "he" is Andrew, writer-side (ruling 10, never named on the page); Clay shelves both lines unopened. FS-98.
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/15:96-125`; `p3/17:184-191`, `p3/17:287-293` — heavy
+    - **Content:** Pete walks the house (three floors, cellar, attic, porch), finds "a third door I would not have found, in the pantry", sets one chair facing the door and sits nine hours; says *corner*, *door*, *who's that*, *Clay*, *eat something* and never Rachel; "Hear him." and "Four."
+    - **POV note:** **Not planted:** the fourteenth chair (ruling 94 C). Pete's three doors and the pantry's third door return in the night's order (`p3/17:296`).
 - **Notes:** FS-35; FS-79; FS-92; FS-89; Q213 items 5 and 11; ruling 69 (Pete's "last night" stands).
 
 ### FS-92 "A boy" and "*so that's the boy*": the early reveal removed (Ep 16)
@@ -2838,6 +2883,8 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
   - Ep 17, the vow and the landing, `p3/11:237-243`; `p3/13:161-185` — heavy
     - **Content:** "she was *checking*"; on the landing "not surprise ... the face of a girl watching a boy see a thing she had already seen"; "She did not call my name ... I have not decided what that means."
     - **POV note:** The #64 reopen keeps one Sophie reading ("a girl watching a boy see a thing she had already seen"); "as though she had known" is cut.
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/14:129-136` — subtle
+    - **Content:** "She was in my house and I was in a wood and the wood was a wood." (the air; FS-88). No new column entry; Clay writes of the column once, for Eve (`p3/14:210-211`).
 - **Notes:** FS-26; FS-88; FS-94; FS-100; FS-09 "Ep 17 additions"; Q217; K-1217-09 to -13, -28, -52, -63.
 
 ### FS-97 "Hold Willason on the bank" (Ep 17)
@@ -2850,11 +2897,13 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
     - **POV note:** Ruling 94 Ep 17 (1): seen once before, on the Dec 13 slab (Ep 13 `p2/21:98-106`); the look ("most like their father") is the CANON? at `p3/11:42` (unruled; Q218).
   - Ep 17, the first wave, `p3/12:34-38` — medium
     - **Content:** "He stood on the end of my dock with his coat open ... and Juztin was beside him ... like the men in the dock-fire legend who built the thing."
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/15:246-250` — medium
+    - **Content:** "Willason Pinker." said by Juztin after Clay; Roytoy "lifted his chin, and that is a Pinker saying a name"; "Willason Pinker, in the slip" on the count (`p3/15:26`). FS-112.
 - **Notes:** FS-04 (does not move); Q218; K-1217-17, -18, -38, -39; scene-state Willason, Juztin.
 
 ### FS-98 The cellar wall, the ring, "He said you'd have the ring" and "That's what this is for" (Ep 17)
 
-- **Payoff:** Tue Dec 17 (the wall opens to the ring, `p3/13:230-238`) — drafted; Thu Dec 19 (Clay goes back in by the passage, `p3/18`) — drafted by another lane; Pete's "He said" and "the other side" (`p3/13:218`, `p3/13:274-275`) — planned for Dec 21 (shelved unopened); "he" is Andrew, never named on the page (ruling 10; ruling 68).
+- **Payoff:** Tue Dec 17 (the wall opens to the ring, `p3/13:230-238`) — drafted; Wed Dec 18 (the night under stone in one paragraph, route withheld, `p3/14:18-35`) — drafted; Thu Dec 19 (Clay goes back in by the passage, `p3/18`) — drafted by another lane; Pete's "He said" and "the other side" (`p3/13:218`, `p3/13:274-275`) — planned for Dec 21 (shelved unopened); "he" is Andrew, never named on the page (ruling 10; ruling 68).
 - **Payoff content:** what the ring opens; why Pete knew it would; who "he" is; what "the other side" is.
 - **Plants:**
   - Ep 3, `09:206-207` and the Dec 3 cellar line — subtle
@@ -2865,6 +2914,9 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
   - Ep 17, the ring, `p3/13:208-283` — heavy
     - **Content:** "'Ring,' Pete said ... 'Your father's wall. He said you'd have the ring.'"; "I had never told him I wore it. Nobody had."; "I put it to the wall ... it went in"; "You can't get her from the stairs, Clay. You get her from the other side. That's what this is for."; "I have put it beside *he said you'd have the ring*, and I have not opened either."
     - **POV note:** Ruling 68: stands, "he" unnamed. Q219. The wall as the way in and out (ruling 27, 17-B).
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/14:9-26`; `p3/17:9-14` — medium
+    - **Content:** The passage kept: "I said I would keep the passage and I am keeping it. The night I will give you in one paragraph"; thirteen in the dark under stone, water heard, "a place I am not naming"; Huron out at four, back at five: "Hill"; Mr. Taylor: "you'll want your legs tomorrow".
+    - **POV note:** Ruling 97 (d): the Dec 17 night stays under stone and unnamed (`p3/14:17-19`, `p3/14:36-45`). The plan is withheld to Dec 19 (`p3/17:10-12`). "tomorrow I went home" (`p3/17:305`) is Dec 19.
 - **Notes:** FS-03; FS-16; FS-35; FS-78; FS-91; FS-99; Q219; K-1217-55, -56, -58.
 
 ### FS-99 The 1908 balcony: "the only vain thing the old man ever built was the way in" (Ep 17)
@@ -2889,6 +2941,9 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
     - **POV note:** Spine THIN: "who the Royals are beyond Eve". Cuttable if Dec 21 cannot pay it (the sheet's open question 8). Q220 item 8.
   - Ep 17, the wall, `p3/13:241-243` — medium
     - **Content:** "looked at the opened wall as she went into it the way you look at a door in your own house, and did not look at me."
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/15:285-289`; `p3/17:297-298` — subtle
+    - **Content:** Eve's face at Sophie's name left unnamed ("I have had a year and I still have not"); she goes up the stairs "without a word to anyone". "Not yet." and "proud, of whom I do not know" are not re-touched; still unpaid by Dec 20.
+    - **POV note:** FS-106.
 - **Notes:** FS-30; FS-96; Q17.2 (a); K-1217-24, -25, -29, -46, -57.
 
 ### FS-101 "Somebody drew the house" and "they knew the bank" (Ep 17)
@@ -2901,6 +2956,9 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
   - Ep 17, the bank, `p3/13:26-41` — heavy
     - **Content:** "nobody comes at Hillside Manor from the Snyder side; you come at it from the water ... (Flag: *they knew the bank.* ... Somebody told them you could. I am not going to say the name I am not thinking.)"
     - **POV note:** Clay thinks of a name; the page withholds it; nobody on the page names anyone. FS-93 (the sabotage "under three Pinkers") is not tied to it.
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/15:194-227`; `p3/17:198-206` — heavy
+    - **Content:** The name Clay was "not thinking" on Dec 17 is said: "You knew the bank, Lamar."; "I do not know what else you told them"; "you were the one who had told them she was here"; at the table "so that is what it is to be on the other side of the drawing. It is not better. It is the same house."
+    - **POV note:** Suspicion only; Ep 16 `p3/06:200-203` sources the second half; FS-101 stays unsourced for who drew the house and who gave the bank. FS-111.
 - **Notes:** FS-93; FS-33; Q220 item 13; negative-space Unit 17.
 
 ### FS-102 Kennedy's hair out of her mouth, "Okay" and the arming (Ep 17)
@@ -2913,6 +2971,9 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
   - Ep 17, the window, `p3/12:236-271` — heavy
     - **Content:** "She took the front piece of her hair out of her mouth with two fingers, slowly ... and she did not put it back for two days, not once, and when it went back on my dock on the twentieth I was glad of it" (ruling 93 N1); "Okay."; "Give me one."; Pete "did not say no. He gave her one."
     - **POV note:** The "two days" against "the twentieth" is Dec 17 to Dec 20 (three days, counted either way): Q222 item 1. Ep 18 has the hair "down by her mouth" (`p3/16:37`, `p3/17:120`; keeper-3: not a break, the Ep 18 beat is hair against her cheek, `p3/16:104-123`).
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/16:34-43`; `p3/16:104-130`; `p3/17:119-121`, `p3/17:299-301` — heavy
+    - **Content:** The hair "down by her mouth where it always is. It was not in her mouth."; her left hand lifts the piece "toward her mouth. And stopped. An inch off. Held there." and puts it back "against her cheek ... the second one taking the first one's hand away from her face, gently, the way you would with a child"; "She did not put it back. I watched for it the rest of the night and she did not."; hair "on her cheek and not in her mouth" at midnight.
+    - **POV note:** Keeper-3: not a break from Ep 17 (the beat is hair against her cheek); the Dec 20 dock return ("on the twentieth", `p3/24:162-165`) holds. FS-110.
 - **Notes:** FS-06; `characters/kennedy-votolato.md:27-28, 48-53`; Q220 item 6; K-1217-42, -43.
 
 ### FS-103 "Where's your boat ... The other one." and "I understand it now, and I am not telling you" (Ep 17)
@@ -2943,7 +3004,87 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
   - Ep 17, the slip, `p3/12:148-151` — heavy
     - **Content:** "Page stood up, and went back out to the bank, and her hand went into her coat, and she did not say one word, and she has not said his name to me since, and I have not asked her to."
     - **POV note:** "to me": Page says it to Juztin on Dec 19 and to the table on Dec 22; Clay's "since" is the Nov-2003 vantage. Q222 item 3.
+  - Ep 18 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded), `p3/15:141-165`; `p3/15:262-264` — medium
+    - **Content:** Billy: "Where's Page?"; Clay tells him she went down "*fighting*" and withholds the boot on her hand; "Page Pinker." said by Billy and Juztin together.
+    - **POV note:** Page is held in Clay's house (Oasii). Billy and Page are a pair (`characters/supporting.md:59`).
 - **Notes:** FS-97; scene-state Page; K-1217-39.
+
+Ep 18 entries (Wed Dec 18) cite `manuscript/part-3-forever-in-time/` as `p3/14` to `p3/17`; Week 2 files `p2/NN:lines`; Week 1 files bare. (`p3/14` is Ep 18's cold open; Ep 14 of Dec 14 is `p2/25` to `p2/28`.) FS-106 to FS-112 are new at the Ep 18 fold; Ep 18 plants and payoffs on earlier chains are appended to those chains (FS-06, FS-30, FS-35, FS-64, FS-83, FS-84, FS-87, FS-88, FS-90, FS-91, FS-96, FS-97, FS-98, FS-100, FS-101, FS-102, FS-105, FS-09 "Ep 18 additions"). Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Ep 15 block. Line numbers are the current text after the #56 reopens (ruling 75; ruling 94 Ep 18 (1)-(3), 94 C), the #119 read-through (ruling 96) and the freeze (ruling 102). **Not planted (ruling 94 C):** the fourteenth chair at the long table ("He did not take the chair beside it ... the fourteenth ... nobody sat in it all day") is cut; Ep 21 does not pay it (grep of `p3/27`-`p3/31`: the only chairs line, `p3/29:33` "the chairs pushed in", is the Captive Mind basement); the fourteen beds (`p3/14:193-196`) stay (FS-107).
+
+### FS-106 The Valley Hill house nobody keeps: Eve at the table, "a house nobody keeps", "a wall too" (Ep 18)
+
+- **Payoff:** none scheduled — orphan by design (Q18.2 (a): unstated; "Hark's hand is felt, never named", spine); nothing in `p3/18`-`p3/31` says who keeps it (grep: "kept" at `p3/22`-`p3/31` finds only the Dec 21 dock "thing being kept", unrelated). Dec 21 (Sophie's telling, 21-D (B)) may recast Eve's ease; not paid on the page.
+- **Payoff content:** who made the house ready, why Eve sits as in her own house, what Oasii's "a lot of lanterns for a house nobody keeps" means, what "a wall too ... you just can't see ours" is.
+- **Plants:**
+  - Ep 18, the arrival, `p3/14:140-238` — heavy
+    - **Content:** "dead from the outside for fifty years" inside "a house my mother would have let me into without wiping my feet"; the six lit lamps, fires, bread, the table for twenty; Laila: "It's kept ... and it's yours while you need it, and the Hill doesn't ask." / "We've got a wall too, Mr. Brun. You just can't see ours."; "the lock went over by itself, the way locks do in houses that are kept".
+    - **POV note:** CANON? `p3/14:72` (Illene and Laila; ruling 94 C accepted). Q18.2 (a): Clay asks "Who keeps it" and is told "Mr. Brun", which is an address.
+  - Ep 18, Eve, `p3/14:203-211`; `p3/15:285-289`; `p3/17:113-115`, `p3/17:297-298` — heavy
+    - **Content:** "looked down the hall at the lamps the way you look down your own hall at your own lamps ... sat down at the end of the long table in the chair that was pulled out furthest"; "(Flag: *she knew the house.* The column.)"; at the names her face does "the thing it had done on Tuesday" and Clay "still" will not name it; "nobody had asked her who she was and nobody did"; she goes upstairs "and I did not see which room".
+  - Ep 18, Oasii, `p3/17:73-101` — heavy
+    - **Content:** "You've a lot of lanterns for a house nobody keeps."; "(Flag: *he knew what the house was.* ... I am putting it beside Eve at the end of the table, and I am noticing that the two of them did not look at each other once all night.)"
+    - **POV note:** two Eve readings in the episode, not three (the sheet; the third, Eve's name at the count, is left unnamed under the #56 reopen).
+- **Notes:** FS-30; FS-100; FS-05; Q18.2 (a); Q224; Q227; K-1218-17, -18, -53; negative-space Unit 18.
+
+### FS-107 Fourteen beds for thirteen (Ep 18; the fourteenth chair not planted)
+
+- **Payoff:** none — orphan by design (ruling 94 C: Ep 21 does not pay the plant, so the chair goes unremarked; "the beds stay").
+- **Payoff content:** why the house was made up for fourteen when Ben's word was "more than thirteen" and the count at the shore was thirteen; at most the Hill's own margin of one.
+- **Plants:**
+  - Ep 18, the shore and the house, `p3/14:59-70`; `p3/14:193-196`; `p3/17:295-296` — subtle
+    - **Content:** "Ben said you'd be more than this." / "We were."; "Beds made up, Laila said, upstairs, fourteen. Fourteen. ... someone in this house had already made the fourteenth bed."; at night "The boys went up to the fourteen beds and the floor around them."
+    - **POV note:** the fourteenth is Clay's own count, not an unnamed missing person; Ep 18 draws no line. **Not planted:** the fourteenth chair (old `p3/15:107-110`) and its emptiness "all day" are cut.
+- **Notes:** FS-106; ruling 94 C; Q18.2 (a); K-1218-16, -66.
+
+### FS-108 "Your father'd have done the same" (Ep 18)
+
+- **Payoff:** none scheduled — orphan; the sheet routed it to Dec 21 and `p3/27`-`p3/31` carry no line answering it (grep: "father'd" finds only this page).
+- **Payoff content:** what the Flat Rock man means by "the same": opening the wall, leaving the house, "the Hill", standing there; a Royal's knowledge of Clay's father.
+- **Plants:**
+  - Ep 18, the hall, `p3/15:73-85` — medium
+    - **Content:** "'Your father'd have done the same.' ... I did not ask him what he meant. You ask once, and I had not asked him anything."; "(Flag: ... Same as what. Opening the wall. Leaving the house. Saying *the Hill*. Standing there. I do not know. I am boxing nothing. I have stopped boxing.)"
+    - **POV note:** the only line the Flat Rock man says in two days (`p3/15:75-76`); Ep 17's two unknown Royals remain unnamed.
+- **Notes:** FS-90; FS-98; FS-100; Q226 item 1; K-1218-26.
+
+### FS-109 "He has wanted to see her for a very long time" and "You know a way into your own house they don't. Use it." (Ep 18)
+
+- **Payoff:** Thu Dec 19, the front room (Bishop, in Clay's mother's chair, looks at Sophie first: "*He has wanted to see her for a very long time*, Oasii had said at a table on the Hill", `p3/19:161-171`) — drafted by another lane; the trap and Oasii's turn (Bishop: "you told me they would come by the cellar" / "I did." / "You did not tell me they would come with so few." / "No," said Oasii. "I didn't.", `p3/19:338-345`) — drafted by another lane: the reader's Dec 19 discovery, not Clay's knowledge on Dec 18 (ruling 27, 19-D).
+- **Payoff content:** where the girls are, who "he" is and what he wants; why the "way they don't know" is a way they do (the cellar passage); whose side Oasii is.
+- **Plants:**
+  - Ep 18, the long room, `p3/17:195-253` — heavy
+    - **Content:** "Where are they." / "In it." / "In your house, Mr. Brun. He doesn't move what he takes. It's a principle with him ... He took them in your house and he'll keep them in your house." / "He'll be there himself. He'll want to see her. He has wanted to see her for a very long time." / "Which door." (the look; palms down, the second time) / "You know a way into your own house they don't. Use it." / "How do you know there is one." / "Because you're sitting here."; "(Flag: ... Not Bishop's face. I do not have Bishop's face.)"
+    - **POV note:** ruling 75: Oasii gives the location and the presence and nothing of the trap (no "Not the girl. You, through your own door"; **not planted**, cut in #56). "he" is never named on the page by Oasii; Clay reads Bishop. Oasii asks nothing and says nothing else all night (`p3/17:241-247`).
+- **Notes:** FS-83; FS-84; FS-26; FS-94; FS-110; K-1218-58 to -61; Q18.1 (a); negative-space Unit 18.
+
+### FS-110 Kennedy's second way: "I'm going in by the other way" and "Don't put yourself between us" (Ep 18)
+
+- **Payoff:** Thu Dec 19: "She had asked me one thing on a porch on the Hill. *Don't put yourself between us.* I was on my face on my mother's floor under my best friend's arm, and I kept it" (`p3/20:35-39`) — drafted by another lane; the second route (`p3/20:30`, ruling 97 (g): accepted as drafted); "She did not call my name" and Kennedy's father: Dec 19 (`characters/kennedy-votolato.md:46-48`).
+- **Payoff content:** where Kennedy's way runs; what "us" means (Kennedy and her father, or the girls); what Clay's keeping the sentence costs.
+- **Plants:**
+  - Ep 18, the back porch, `p3/16:134-158`; `p3/17:264-266` — heavy
+    - **Content:** "I'm going in by the other way. Not where they'll be looking ... there's going to be a way they're not watching, and that's mine."; "I'm not asking."; "Don't put yourself between us."; Clay: "I did not ask who *us* was."; at the table "when Kongo's pencil went to the second way she watched it go".
+    - **POV note:** `characters/kennedy-votolato.md:46-48` canon: the second route; the page keeps the route withheld. Clay: the sentence is "kept in a different place, with *Hear him*, and *Then she did her job*" (`p3/16:195-198`).
+- **Notes:** FS-06; FS-102; FS-109; Q226 item 3; K-1218-44 to -47, -63.
+
+### FS-111 "You knew the bank, Lamar" (Ep 18)
+
+- **Payoff:** Sat Dec 21 (Lamar lives; the death was staged; Clay's page about what she told them and when) — planned (ruling 4; FS-01; FS-19; FS-61); the Dec 17-18 pair ("they knew the bank" and the address) is Clay's own suspicion only, never confirmed or corrected on the page by Dec 20 (grep of `p3/18`-`p3/26`).
+- **Payoff content:** what Lamar told the ETA and when; who drew the house (FS-101 stays unsourced by the page).
+- **Plants:**
+  - Ep 18, the count, `p3/15:194-227` — heavy
+    - **Content:** "You knew the bank, Lamar. You knew every way into my house ... you slept under that roof more nights than I am going to count, with your name on a door my mother painted, and you knew where every board in it gave."; "I am not saying you told them the boards. I do not know what else you told them. I have a notebook full of not knowing what you told them."; "you were the one who had told them she was here, and that you were in the ground" (Ep 16 `p3/06:200-203`); "You slept in my house. You fucking *slept* in it." (the day's cuss, for her).
+    - **POV note:** ruling 94 Ep 18 (1) (the "what else" fix); the "Snyder bank from the balcony" sentence is cut (ruling 96). Clay writes "in the ground"; the staged death is not his knowledge.
+- **Notes:** FS-01; FS-101; FS-19; FS-61; Q226 item 2; K-1218-33 to -35.
+
+### FS-112 The names said once, and "I am not saying them again until it is done" (Ep 18)
+
+- **Payoff:** none closing — the promise "Then we don't say them again until it's done" (`p3/15:241-242`) has no matching "it is done" line by name; the nearest are Dec 20's three boxes "in the order the Board said them" (`p3/23:100-111`, drafted by another lane) and the dock at Dec 22 (`p3/30`; names not re-said as a list).
+- **Payoff content:** the dead and held as a roll; who has the standing to say Sophie's name (Clay alone, twice).
+- **Plants:**
+  - Ep 18, the long room at noon, `p3/15:231-295` — heavy
+    - **Content:** Willason (Juztin; Roytoy's chin), Mr. Fisher (Mr. Taylor), Page (Billy and Juztin), Rachel (nobody; then Kennedy from the stairs; Pete's eyes off the door once), Sophie (Clay twice; Eve silent); "I have said them. I am not saying them again until it is done."
+    - **POV note:** the list in the morning count (`p3/15:16-37`) carries Simone Westgrey "with my own hand" (ruling 75).
+- **Notes:** FS-97; FS-105; FS-89; Q227; K-1218-36 to -38.
 
 ---
 

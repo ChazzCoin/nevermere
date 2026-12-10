@@ -907,6 +907,58 @@ Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Unit 15 block. Paths
 | Eve Laswell, before Dec 17 | Not on the page | Where she was at seven that morning, how she came to be at Clay's table "because a girl was coming" (`p3/11:123-128`), who told her; whether she told Sophie she would be there: not on the page. The sheet: Q17.2 (a), unexplained | the Royals | FS-30; FS-100 | tentative |
 | The Royals (Mr. Fisher, Mr. Bruce, the woman, the Flat Rock man, Eve) | Not on the page before the table | Who they are beyond the five and who called them; whether they have a standing and a name ("the Royals" as a word given in Clay's parents' hand, `p3/11:115-121`); spine THIN. Writer-side: the Sacred Society's adult network (`bible/factions.md:240-247`) | — | FS-66; FS-73 | tentative |
 
+### Unit 18 — Ep 18, Wed Dec 18 (*Valley Hill*)
+
+Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Unit 15 block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/14` to `p3/17`); Week 2 files `p2/NN:lines`; Week 1 files bare. Only what the prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page; "canon-side" means the spine or a character file, not a page. On the page: Clay all day; Pete, Kennedy, Matt Smith, Juztin, Roytoy, Tinanthony, Eve Laswell, Mr. Taylor, Huron; Mr. Bruce, the woman from the slope and the Flat Rock man until nine; Laila and Illene; Billy Pond and Neko (from eleven); Dash with nineteen Park boys; the five reps; Kango and Kongo; Oasii (from dark). Sophie, Rachel, Page, Hark, Bishop, Lamar (alive, canon-side), Mr. Votolato, Fake, Ron and the ETA are not on the page in person.
+
+#### The girls held: canon-side only
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Sophie, Rachel, Page, all day | Clay's house, per Oasii ("In your house, Mr. Brun. He doesn't move what he takes", `p3/17:214-221`); canon-side: held by the ETA in the Brun house (`plot/part-3-week-spine.md:676-677`) | Nothing of their day is on the page. Where in the house, who guards them, whether they are together, fed, hooded or spoken to, whether Sophie is questioned: not on the page. Canon: the girls are the bait for Dec 19 (ruling 27, 19-D), the reader's Dec 19 discovery, not Clay's knowledge on Dec 18 | the ETA | FS-109; FS-94; FS-26 | tentative (canon-side only; the page names the house) |
+| Rachel | Clay's house (Oasii) | "She'll be sleepwalking" (Pete, `p3/14:32`): whether she sleepwalks while held is not on the page | the ETA | FS-64 | tentative |
+| Page Pinker | Clay's house (Oasii) | Told to Billy as "gone down *fighting*" (`p3/15:146-150`); her state since the boot on her hand is not on the page | the ETA | FS-105 | tentative |
+
+#### Bishop, Hark, Lamar and Mr. Votolato
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Bishop | Not on the page; per Oasii "He'll be there himself" (the house); Clay reads "Bishop" (`p3/17:249-253`) | Canon: at Clay's house Dec 19, in his mother's chair, and looks at Sophie first (ruling 27; `p3/19:161-171`, drafted by another lane). Whether he is in the house on Dec 18, since when, what he does while "wanted to see her for a very long time": not on the page | the ETA, the girls | FS-109 | tentative (canon-side) |
+| Hark ("the old man") | Not on the page; not mentioned | Canon: on the page Dec 20 (ruling 27, 20-C). Whether the Hill's keeping is his hand ("felt, never named", spine Q18.2 (a)), whether he knew Ben Lee would answer: not on the page | — | FS-05; FS-106 | tentative (canon-side) |
+| Lamar, Wed Dec 18 | Not on the page. Canon: with Hark's people and Andrew Copeland (`characters/lamar-artare.md:93-103`) | Alive. Clay writes "never going to be" (`p3/15:28`) and "in the ground" (`p3/15:221`) and calls her by name at the count (`p3/15:205-227`): she is accused of knowing the bank and the boards. **Never on the page; Clay must not know** | Hark, Andrew (canon only) | FS-01; FS-111 | tentative (canon only) |
+| Mr. Votolato, Wed Dec 18 | Not on the page. Canon-side: with the ETA at Clay's house (`plot/part-3-week-spine.md:676-677`) | Kennedy's "his office", "find her father" (`p3/16:89-90`, `p3/16:166-167`); Oasii's "he" is not her father. Where he slept, whether he knows Kennedy is on the Hill: not on the page | the ETA | FS-06; FS-110 | tentative |
+| Mrs. Votolato | Not on the page. Presumably the Votolato house | Kennedy: "My mom will have noticed by now ... She'll have called the house. She'll have got nobody. She'll have called *his* office." (`p3/16:71-92`). Whether she has called the Board, the school, the Pinkertons: not on the page | — | FS-06 | tentative |
+| Oasii, before the Brook's departure | The Brook | Held "to be fed" since Dec 15 (`p3/03:326-327`); sent for at noon; carried across the lake "in the dark" with his hands tied and two Machine boys (`p3/17:75-83`); what he said on the way, whether he saw the Hill's creek: not on the page | Evan Stone, two Machine boys | FS-83; FS-84 | confirmed (brought); tentative (the rest) |
+
+#### The ETA, Wed Dec 18
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The ETA's men | Clay's house (canon-side) | Hold the house after the thirteen go through the wall; what they find, whether they search the cellar, whether they find the passage, whether they take the Fon Brun and the other boats at the dock, whether they bury or remove Mr. Fisher and Willason (left "in the slip" and "under the window", `p3/15:26-27`): not on the page | the girls (Oasii), Bishop | FS-98; FS-109 | tentative |
+| The ETA's side of "a way into your own house they don't" know | Clay's house | "You know a way into your own house they don't" (`p3/17:235`): whether the ETA knows of the cellar passage (the reader's Dec 19 discovery: Oasii told Bishop "they would come by the cellar", `p3/19:338-345`) | Oasii (canon) | FS-109 | tentative (canon-side; not Clay's knowledge) |
+| The Board's launch and the boats at Clay's dock | Clay's dock (Ep 17 `p3/11:15-22`) | Not mentioned on Dec 18; whose they are now: not on the page | — | — | tentative |
+
+#### The Hill, the Board and the Machine's reps
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Ben Lee, before dark | The Hill; the Hill house's kitchen "since noon" (`p3/17:36-42`) | Sent Illene and Laila to the shore; had the house lit, warmed, provisioned and bedded for fourteen "for people who had not been expected until five" (`p3/14:184-196`); what he was told, by whom ("Huron ... the Valley Hill rep had been reached", `p3/14:24-26`), how long the house has stood kept, who lit the lamps: not on the page | Illene, Laila, Huron (the word) | FS-106; FS-107 | tentative |
+| Illene, Laila, before first light | The shore, the creek and the wood; the house | Walked "it in the dark" (`p3/14:116-118`); where they spent the night: not on the page | Ben Lee | FS-106 | tentative |
+| Mr. Bruce, the woman from the slope, the Flat Rock man | A Hill boat, then the Board (Vestavia); canon-side | Left at nine to tell the Board Mr. Fisher is dead and that Clay is "the Hill" (`p3/15:46-83`). Who they met, whether the Board already knew, who is acting president, whether the Board will hold Clay's position ("They'll want more than that"), what the Flat Rock man means by "the same": not on the page | the Board | FS-90; FS-108; FS-69 | tentative |
+| The Board, the Pinkertons | Not on the page | Mr. Fisher, the Board's president since the twelfth, is dead in a private house (Dec 17); the Board "did not know it" until Mr. Bruce arrives; the water curfew, the Board's sentences: not on the page | — | FS-07; FS-69 | tentative |
+| The Captive Mind's Bunker, Shin Fisher's report | Under the Captive Mind house (Flat Rock) | Eleven under sixteen below since Tuesday night, "the twins' lamps and a week of food, and the door shut on them" (`p3/17:50-57`); who they are, whether any went home, whether the ETA knows: not on the page. Dec 20 opens it (`p3/26:28-32`, drafted by another lane) | Shin Fisher | FS-98 (its own passage is the house's) | confirmed (the number and provisioning, by Shin's report); tentative (the rest) |
+| Evan Stone, Dash, Billy Pond, Neko, the reps | The lake, open water; the creek; the wood | Crossed in boats, in the open, in December (Evan to the Brook and back; the Park's six boats and Billy's father's skiff; Canova "two hours across the open lake in the dark"; `p3/15:129-139`, `p3/17:26-32`, `p3/17:59-66`); what they told their own people, who knows the Hill's location, whether the Board has seen the boats: not on the page | — | FS-112 | tentative |
+| Kango and Kongo (the twins) | The long room's table | Draw Clay's house and "two ways into my house" (`p3/17:198-206`, `p3/17:257-266`); Valley Hill's (`bible/factions.md:136-139`); whether they scouted the house before (the spine's Q18.1 (b), not taken) is not on the page | the table | FS-109; FS-110 | confirmed (the drawing); tentative (the rest) |
+
+#### The cast not on the page
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Fake, Ron | Hospital (canon-side; "in a bed across the lake", `p3/15:36-37`) | Fake "would have lost something by now" (Clay's guess); Ron "I am not going to write about today". Fake's loyalty (Q18.3 (a), "becoming costly") is not touched today; its cost is paid Dec 22 | — | FS-55; FS-56; Q18.3 | tentative |
+| Mr. Fisher, Willason | The Brun house (a slip and a dining-room floor); canon-side: buried Fri Dec 20 (spine; Ep 20) | Left where they fell (Dec 17): "in the slip", "under the window" (`p3/15:26-27`); who is with them, whether anyone has laid them out: not on the page | — | FS-97 | tentative |
+| Andrew Copeland | Not on the page, not named (ruling 10) | Pete turns every forty steps "a man who has been walked somewhere before" (`p3/14:123-127`) is Clay's reading; Andrew's whereabouts and what he knows of the Hill: not on the page | Pete (canon) | FS-35; FS-91 | tentative |
+| The Machine's other members | Not on the page | Not mentioned beyond the reps and the nineteen; whether the Pinkers beyond the three are asked tonight ("You'll ask in the morning", `p3/17:260`), by whom: not on the page; the answer is Dec 19's (`p3/18:36-45`) | — | FS-109 | tentative |
+
 ---
 
 ## Off-page arcs
