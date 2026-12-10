@@ -33,13 +33,16 @@ Ron took his earphones out.
 I want you to understand what that means. I have known Ron Zanaty
 since the second grade and I have told you he has worn dead
 earphones since the eighth so that people will say things near him
-they would not say near a boy who could hear. I have never once
-seen him take them out in company. He took them out, both, and held
-them in his fist, and said, in the kindest voice in the Park:
+they would not say near a boy who could hear. I have seen him take
+one out in company a handful of times in all those years, and never
+for long, and I had seen him take out both exactly once, three nights
+before, on a boathouse floor, with the cord hanging out of his fist.
+He took them out, both, and held them in his fist, and said, in the
+kindest voice in the Park:
 
 "I haven't seen Pete since Friday."
 
-And the corridor did what the Smith kitchen had done at *the
+And the corridor did what the Snyders' kitchen had done at *the
 Bricks*. It stopped.
 
 ---
@@ -154,8 +157,8 @@ She stopped in front of me on that one.
 I did not say anything. I had nothing to say that was not worse
 than nothing. She looked at me the way she had looked at me on the
 last brick, waiting for the word I was allowed, and I did not have
-it then either, and she said, very quietly, "Okay," for the third
-time in three days, and walked.
+it then either, and she said, very quietly, "Okay," the way she had
+said it on the last brick, and walked.
 
 ---
 
@@ -164,8 +167,9 @@ What we did.
 I am going to give you this fast, because it was fast, and because
 it is the one part of the night where I was any use.
 
-I sent Whitney and Ron in the Zanaty boat to the Mart house, with
-one of Page's brothers, because the Pinkers hold the Park and I was
+I sent Whitney and Ron to the Mart house in the Zanaty boat, which
+Page's brothers had brought round from the Smith dock with the rest
+of ours while we sat, with one of Page's brothers, because the Pinkers hold the Park and I was
 not going to have two of my friends go up a dark dock alone that
 night for anything. They were back inside the hour. The house was
 dark. The boat was not in the slip. Nothing was wrong in it except

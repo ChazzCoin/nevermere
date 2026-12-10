@@ -109,8 +109,8 @@ not.
 
 Nobody followed it. There was nothing to follow it in. The medical
 launch had gone. The Board launch had gone. We had Matt's boat and
-the Zanaty boat and Kennedy's and the Fon Brun and two Pinker
-boats, and seven of us on a dock, and two of us were on the
+the Zanaty boat and Kennedy's and Fake's borrowed one and the Fon
+Brun and two Pinker boats, and seven of us on a dock, and two of us were on the
 boards.
 
 ---
