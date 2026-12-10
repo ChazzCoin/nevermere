@@ -1129,6 +1129,40 @@ and nothing of the trap**: no "waits for Clay through his own door," no
 Pete's "Hear him" is **Dec 4** (Ep 4 `14:216`); Pete was gone Dec
 6-16. **The count of the dead includes Simone and Lovato.**
 
+### Ep 13 (Dec 13) lines (R1 §76)
+
+**Decided:** the confession **never says where or when Arcadia was
+killed** (R1 §62): `23:131-132` cut. Huron's source is the Pinkers'
+public word at the school dock, no eyewitness, no Tuxedo house (R1
+§74): `23:67-72` recast. Clay does not read Sophie's foreknowledge as
+fact (R1 §46): `22:213-219` recast to oddness. Hark's "she came to me
+on Saturday night, after" (`24:38-42`) is **cut**: the knowing wink is
+Book 2. "The wall one gap" (`22:44`) yields to R1 §67. The Pinker
+mother (`21:106-109`) and "the old women on the hill" (`24:168-169`)
+are flagged `CANON?` or cut, the drafter's choice. "The ETA killed
+your parents" (`24:95-96`) is **cut**: Clay's knowledge of his
+parents' killers stays where the Week 2 spine's Dec 13 row has it.
+`24:171-174` cut as the editor recommends. ECHO at `23:136` (Ep 3
+`11:213`). Rachel registers the confession in Ep 14's opening. All
+prose, the drafter's.
+
+### Ep 13 sheet choices (R1 §77, ledger Q125-Q126)
+
+**Decided:** Hark's **eight pulled lines stand** (in band). **The
+needle is an object on the page, never the word for her death.** Fake
+and Ron unvisited a third day is **Clay's own failing, named once in
+Ep 14**. **The VOTOLATO box stays** as a plant for Dec 17. Ep 18 "Tell
+them the Hill" stays: the Board's reach is the point. Q126 and the
+Q125 leftovers (roundings, Dev's coat, "not badly", "all called back")
+close as they stand.
+
+### Week 2 lane order, enforced (R1 §78)
+
+**Decided:** Ep 14's review **waits on the Ep 8, 11, 12 and 13
+reopens** on the board, not by note. The Week 2 lane has no new
+episode after Ep 14; its remaining items are its reopens. Binds the
+crew, not the story.
+
 ---
 
 ## Open
