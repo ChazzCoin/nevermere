@@ -119,10 +119,10 @@ do it again. Matt in shorts. Fake with his arms around whoever was
 nearest, which was Ron, who allowed it, because Ron allows
 everything. Whitney Taylor, a Taylor of the Taylors in Pete's
 legend, the one of us everybody likes: the friendly one, the one
-who lends a hand, kind in the old sense, who sings under her breath
-as a condition of being in a room and whom people listen to when
-she sings out. Sitting on the wall with her boots crossed, singing something under her breath that nobody but
-Ron was listening to, and Ron listening with his earphones in and
+who lends a hand, kind in the old sense, who sings as a condition
+of being in a room and whom people listen to when she sings out.
+Sitting on the wall with her boots crossed, singing something under
+her breath that nobody but Ron was listening to, and Ron listening with his earphones in and
 nothing in them, his eyes on the field and his whole head turned a
 quarter toward her the way a plant turns.
 
