@@ -58,6 +58,17 @@ with its source.
 | Lamar | Not stated. She was on the porch that morning (`01:228-230`) and is at the dock before Clay arrives | Unseen | — | FS-01 | confirmed (absence only) |
 | McWaters | His home (`plot/part-1-whos-the-girl.md:142`) | Killed "Sun Dec 1 night" (`notes/inconsistencies.md § McWaters`); exact hour unstated, but before Arcadia reaches the dock | killer unstated | knowledge.md § McWaters | confirmed (date); tentative (hour) |
 
+#### All of Sun Dec 1 — the prism pair (added 2026-12-10 per review #13)
+
+Neither is on the page or named as present on Dec 1. Rows record that
+canon fixes no Dec 1 activity for them; nothing below is to be drafted
+as fact.
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Sophie | Not fixed for Dec 1. Canon home: the hilltop fortress Hark built (`characters/sophie-laswell.md:186`) | Not at the dock fire (`characters/sophie-laswell.md:152-153`); otherwise unstated. Canon: she is the girl ETA hunts (`plot/part-1-whos-the-girl.md:32`); Clay must not know | — | knowledge.md standing "must not know"; open-questions Q24 | confirmed (absence from the dock); tentative (location) |
+| Hark | Not fixed for Dec 1. Canon present-day cover: Mr. Panorama in Laurel Park (`characters/hark.md:88-91`; `plot/part-1-whos-the-girl.md:32`) | Named only, as legend, at the dock (`02:166`); canon 2002 activity "building Sophie's fortress, watching Clay grow up, waiting" (`characters/hark.md:90-91`) | — | knowledge.md § the Hark legend | confirmed (name on page only); tentative (location, activity) |
+
 #### Scene 2 — Sun Dec 1, evening (the dock)
 
 | Character | Location | Activity | With | Hint / payoff link | Status |

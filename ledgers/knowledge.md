@@ -69,7 +69,9 @@ ledgers cite these IDs. Paths are `manuscript/part-1-whos-the-girl/`.
 
 - **K-1201-00** (prior state shown on the page). Clay: his parents are
   dead and buried a year and a half before the writing (`01:95`;
-  `04:50-52`). The ring on its chain is the last thing they handed
+  `04:50-52`). He found them, the morning after the night they were
+  killed (`01:19`, "the morning I found them"; added 2026-12-10 per
+  review #13). The ring on its chain is the last thing they handed
   him, the night before ("just a Tuesday", `04:94-98`). Four killings
   on the water in the month before Dec 1, none named by the Board
   (`01:194-215`). Lamar pressed her forehead to his neck three or
@@ -175,8 +177,10 @@ as the target, and the fold replaces it with event IDs. "Must not know"
 lists the traps from `files/R1-audit.md` § Knowledge-curve spoilers.
 Weeks 2 and 3 are added when their spines land.
 
-**Standing "must not know" for all of Week 1:** Lamar is ETA or killed
-his parents. Sophie is the girl ETA hunts. Mr. Panorama is Hark. Van
+**Standing "must not know" for Week 1:** Lamar is ETA or killed
+his parents. Sophie is the girl ETA hunts (until Sat Dec 7, when the
+ball puts her name to "the girl"; see that day; bounded 2026-12-10 per
+review #13). Mr. Panorama is Hark. Van
 Buuren is Hark. He is Andrew Copeland's alternate self. Votolato is
 ETA. Pete was taken by Andrew. Melancholia is the ark. The ring is the
 key. Any Nov-2003 line implying Lamar lives.
@@ -194,6 +198,12 @@ key. Any Nov-2003 line implying Lamar lives.
   Note: canon has him knowing that people in uniforms lettered **ETA**
   killed them (`plot/part-1-whos-the-girl.md:24-25`). Ep 1 does not put
   that on the page.
+  Ep 1 does put on the page that he found them (`01:19`), so he saw
+  the scene; what he saw there is not stated.
+- Not recorded on any day: when Clay first holds the question "who is
+  the girl?" (`plot/overview.md:47`). Ep 1 does not raise it; the plot
+  gives the answer on Dec 7 but not the day the question opens
+  (open-questions Q24).
 
 ### End of Mon Dec 2 (Ep 2): spine
 

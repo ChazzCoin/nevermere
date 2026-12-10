@@ -345,15 +345,18 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Surfaced:** 2026-12-10, continuity-keeper Ep 1 fold
 - **Why it matters:** Ep 1 has Arcadia "in his older sister's coat"
   (`02-dec-01-the-dock.md:258`) and building his engine "sophomore
-  year" (`:255`), which makes Rachel older and Arcadia a
-  high-schooler. `characters/supporting.md:8-10` has him "come home
+  year" (`:255`), which makes Arcadia a high-schooler with an
+  older sister (unnamed; not necessarily Rachel). `characters/supporting.md:8-10` has him "come home
   with his girlfriend Dev to visit Rachel", which reads as older and
   living away.
 - **Options:** Arcadia is younger (a junior or below, living at home):
   fix supporting.md. Or Arcadia is older (home from away): fix
-  "older sister's" in the prose.
+  "older sister's" in the prose. Or the coat is another, older Snyder
+  sister's (not Rachel's): no prose fix, but it adds a sibling
+  `characters/` does not have.
 - **Status:** open
-- **Notes:** —
+- **Notes:** Corrected 2026-12-10 per review #13: `02:258` never names
+  the sister, so the prose does not by itself make Rachel older.
 
 ### Q21. Matt's "brother-in-law-by-our-conventions"
 
@@ -368,6 +371,74 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   cut the phrase.
 - **Status:** open
 - **Notes:** Low stakes, but a reader will trip on it.
+
+### Q22. The ring on the Step: in his hand, or on the mirror?
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, review #13 (story-editor note 5), logged by
+  continuity-keeper-2
+- **Why it matters:** `04-dec-01-bedroom.md:77-81` says Clay held the
+  ring up to the seven freshmen on the Step "not eight hours before"
+  and called it "the key to it all" (canon line,
+  `bible/jump-speech.md:31-33`). But the cold open
+  (`01-dec-01-cold-open.md:269-551`) never shows the ring on the Step,
+  and `04:50-53` has it hanging on the dresser mirror "since they went
+  in the ground". Two smaller drifts in the same scene: `04:128` "a
+  year is long enough" against about seven months since the burial,
+  and `04:51` "a year and a half of me routing my eyes around it",
+  which, read from Nov 2003, implies the ring is still on the mirror
+  then (bears on Q3, the vault).
+- **Options:**
+  - He took the ring off the mirror for the Jump and put it back:
+    one line in Ep 1 Scene 4, and show the ring in the cold open's
+    speech.
+  - He held up something else, or only spoke of the ring: fix
+    `04:77-81`, and the jump-speech line stays words only.
+  - Separately: fix "a year" and "a year and a half" to the burial
+    date the writer fixes.
+- **Status:** open
+- **Notes:** FS-03's first plant (`04:77-81`) cites this recounted beat.
+
+### Q23. Ep 1: Lamar "waiting at the house" after the Step, or at the dock?
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, review #13 (story-editor note 6), logged by
+  continuity-keeper-2
+- **Why it matters:** the cold open ends, right after the walk down the
+  Reader's Path, with "Lamar was waiting for me at the house, with her
+  back to me, pretending to sleep" (`01-dec-01-cold-open.md:694-695`).
+  The next entry has her at the dock before Clay arrives
+  (`02-dec-01-the-dock.md:62-64`), and the bedroom entry retrofits the
+  line to the end of the night (`04-dec-01-bedroom.md:30-31`). Read in
+  order, a first-time reader places her at the house at dusk.
+- **Options:**
+  - Mark the jump in `01:694` (for example "Later that night, Lamar
+    was…"), keeping `04:30-31`.
+  - Leave it as a deliberate end-of-entry leap; the retrofit at
+    `04:30-31` carries it.
+- **Status:** open
+- **Notes:** The timeline records the dock first (on-page order).
+
+### Q24. On which day does Clay first ask "who is the girl?"
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, review #13 (story-editor note 7), logged by
+  continuity-keeper-2
+- **Why it matters:** the Part I subgoal in Clay's POV is "find out who
+  the girl is" (`plot/overview.md:47`), and Sat Dec 7 answers it
+  (`plot/part-1-whos-the-girl.md:278-282, 287`). No plot file and no
+  spine day says when, or from whom, Clay first hears that there is a
+  girl to find. Ep 1 does not raise it. Without a day, the Dec 7 answer
+  lands on a question the reader was never given.
+- **Options:**
+  - A day in Week 1 before Dec 7 (Dec 2 Vance, Dec 4 papers, or Dec 5
+    Board) where Clay first hears of "a girl": the writer picks the
+    day and the source.
+  - Leave the question implicit in the Part title and let Dec 7 open
+    and answer it at once.
+- **Status:** open
+- **Notes:** Ep 2 (Dec 2, drafted) does not raise it either (grep
+  "girl" over `05-` to `08-`: no hit refers to a sought girl).
 
 ---
 
