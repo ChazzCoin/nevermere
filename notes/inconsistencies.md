@@ -1302,7 +1302,68 @@ review #91 reopen: `25-dec-20-ron.md` "nine days unvisited" and its
 ECHO at `25:40` become **six days**: Ep 14
 (`25-dec-14-the-house-full.md:125-176`) has Clay at both beds on Dec
 14, so "I went on the fourteenth and not since" (R1 §77's
-unvisited-days count). All prose, the drafter's.
+unvisited-days count). All prose, the drafter's. *(Refined by R1 §90
+(2): Clay sat with Fake on the 14th and stood in Ron's door without
+going in.)*
+
+### Ep 14 reopen (R1 §89, review #97 and the #91 addendum)
+
+**Decided** (week2-fixer; `ledgers/episodes/s2e07-dec-14.md`): (1)
+Huron's "you found her instead / Not her" (`26:221-223`) is recast or
+cut: Huron found nobody; he heard the Pinkers at the school dock (R1
+§74, §76). (2) "a boy had died under its floor" (`26:190-192`) becomes
+**found**, not died (R1 §62); Rachel's "my brother was under the floor"
+(`26:244-245`) stands. (3) Rachel registers the confession (R1 §76) in
+**one beat** at `25:92-99` or `26:57`: a look, a sound, her hand, not a
+speech; `27:187-217` stays as the payoff. (4) The recalled porch line
+("They put on the dresses") is **Sophie's** (Ep 5 `20:232-235`; Ep 12
+`18:204-206`), not Lamar's: the sheet's register paragraph (s2e07:20,
+:33) is rebuilt on the right speaker; the prose at `26:186-199` gets an
+ECHO Ep 5 marker. (5) The earphones (`25:165-167`): Clay put them in
+his coat on Dec 11 (Ep 11 `13:375-377`) and they are there Dec 20 (R1
+§87); recast to Clay knowing where they are. (6) The Midnight Ball
+under the Board's "home before dark" is a **third curfew exception,
+the Board's** (R1 §55, §73, §79): one dry clause at `27:38-43`. (7)
+"seven" (`28:43`, `28:151`) against six named walkers: the count made
+true. Notes 8, 9, 11 go to the keeper's Ep 14 fold (the Abyss knows the
+ring's role from Dec 14; Q2 per R1 §85; Ep 15's opening must not pay
+"for one more night" as a promise about the dark). Note 10 holds.
+Re-review after, diff only. All prose, the fixer's.
+
+### Ep 20 reopen (R1 §90, review #91)
+
+**Decided** (week3-fixer, with R1 §88's cuts;
+`ledgers/episodes/s3e06-dec-20.md`): (1) the paragraph after Hark's
+third line (`23:309-315`) **cut**; his words stay bare (R1 §88 Q4). (2)
+The unvisited count follows Ep 14 as written: Clay **sat an hour with
+Fake on the 14th, stood in Ron's door and did not go in**, and has not
+been since: `25:28-40` and its ECHO at `25:40`, `25:137`, `24:188-189`
+(Kennedy's "Neither have you" is false for Clay since the 14th). The
+earphones' nine days (`24:198`, `25:119`) are true and stand. The side
+door (`25:19-21`) was the morning of Dec 11 (Ep 11 `13:60-63`). (3)
+`25:132` "ten years" is **since the eighth grade** (R1 §73); Ep 7
+`28:77` carries the same slip and goes to #100. (4) No death in a canal
+off the school dock exists on the page: McWaters died **at home** (Ep 1
+`02:270`; Ep 2 `06:161`) and Clay knew by nine (`06:165`). `24:63-65`
+is recast to a man dead across the water both knew of and neither
+said; no invented death, no asymmetry of knowledge (R1 §62, §68). (5)
+If still over 10,000 after the cuts, trim the Bunker passage
+(`26:30-62`), do not cut it. Note 6: R1 §46 governs **foreknowledge,
+not feeling**: of the Nov-2003 Sophie touches in 26 (`:152`, `:233`,
+`:322`), at most one that tells the reader she knew something stands;
+the writer's admitted feeling for her stands under the Week 3
+register. Note 7, the earlier page wins: the Dec 17 deaths in Ep 17's
+order (`12:119-164`: **Willason first, Mr. Fisher second**) and "about
+the same hour" at `23:111-113`; Sophie's music "from the fifth" (not on
+the Ep 5 page) loses the date or becomes a thing learned Dec 20;
+`25:185` ten days from the bullet (Dec 10); `23:190` Mr. Taylor against
+Ep 16 `08:227-229`. The six missing ECHO markers added. `24:76-77` and
+`25:161-162` stay unless the fix is one word. Re-review after, diff
+only. All prose, the fixer's.
+
+**Ep 19 quarry flag (extends R1 §81 (2)):** week3-fixer's deviation is
+accepted: the quarry `CANON?` is narrowed to **the iron door under the
+lip**, a fact no file places (standards rule 1).
 
 ---
 
