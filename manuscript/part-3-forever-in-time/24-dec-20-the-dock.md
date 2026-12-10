@@ -71,7 +71,7 @@ That is the once. I said I would turn around and I am turning around,
 and I am telling you that it is harder on the twentieth than it was on
 the nineteenth, because on the nineteenth I was tired and on the
 twentieth I was not, and because the thing going up on the docks was
-hers and the thing in the first box was Sophie's and I had stood for
+hers and the thing in the first box was Simone's and I had stood for
 one and not the other and the arithmetic of that is not going to
 come out for me no matter how many times I run it.
 
