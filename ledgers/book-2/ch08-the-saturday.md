@@ -1,7 +1,7 @@
 # Book 2, chapter 8 — *The Saturday* — continuity sheet
 
 Drafted 2026-12-10 by entropy-drafter (crew voice-pass-and-entropy, item #72). File `manuscript/book-2-entropy/08-the-saturday.md`.
-Prose words: 4497 (headers and HTML comments stripped, the lead's ch 1 method; 5238 with them). CANON? flags: 4.
+Prose words: 4496 (headers and HTML comments stripped, the lead's ch 1 method; 5237 with them). CANON? flags: 4.
 Joel references: 0. Benchmark: ch 1 as revised; the voice doc's model line opens the chapter ("I killed him on the Saturday" as a whole
 paragraph). Rulings applied: 18 (the leased house, CANON? on the page), 19 (followed from the second corner; lost to the water on purpose),
 26 (the forty minutes, the little under five hours, the hour on her hands; the canal not timed: "I was watching his back"), 34, 35 (the handler
@@ -99,7 +99,7 @@ foot of the bed → stop, before he comes up the stairs (ch 9's).
   line, given verbatim on purpose). Every other file: 0.
 
 ## Checks
-- `grep -v '^#' FILE | grep -v '^<!--' | wc -w` → 4497 (floor 4000).
+- `grep -v '^#' FILE | grep -v '^<!--' | wc -w` → 4496 (floor 4000).
 - `grep -c "CANON?" FILE` → 4.
 - Every Book 1 line in the table re-read at current HEAD (the spine's p1/25:32-35, 113-117, p1/28:17-29, 113-153, 205-212, p2/15:252-256,
   275-276, 312-319 now sit at the lines given above).
@@ -118,11 +118,12 @@ foot of the bed → stop, before he comes up the stairs (ch 9's).
 ## Ruling 72a: the five-gram run, pasted (ruling 72's normalised check; the reviewer cannot run it)
 Run against p1/22, p1/24, p1/25, p1/28, p2/15, p2/23, p2/02, p3/04, p1/12.
 Before (hits per Book 1 file, first run): p1/22 10, p1/24 9, p1/25 16, p1/28 9, p2/15 5, p2/23 34, p2/02 6, p3/04 8, p1/12 0 (97).
-After (the run as it stands at this commit, every surviving hit listed):
+After (the run as it stands at this commit, every surviving hit listed; p1/26 added to the run at the reopen):
 ```
 manuscript/part-1-whos-the-girl/22-dec-06-the-dock.md 0
 manuscript/part-1-whos-the-girl/24-dec-06-honey-and-the-pot.md 0
 manuscript/part-1-whos-the-girl/25-dec-07-the-morning.md 0
+manuscript/part-1-whos-the-girl/26-dec-07-the-entrance.md 0
 manuscript/part-1-whos-the-girl/28-dec-07-dancing-in-the-dark.md 0
 manuscript/part-2-death-of-the-first-crusade/15-dec-11-the-door.md 0
 manuscript/part-2-death-of-the-first-crusade/23-dec-13-the-front-room.md 20
@@ -148,7 +149,22 @@ manuscript/part-2-death-of-the-first-crusade/23-dec-13-the-front-room.md 20
    was going to tell X
 manuscript/part-2-death-of-the-first-crusade/02-dec-08-the-red-bricks.md 0
 manuscript/part-3-forever-in-time/04-dec-15-flat-rock-village.md 0
-manuscript/part-1-whos-the-girl/12-dec-03-the-suite.md 1
-   not once in three years
+manuscript/part-1-whos-the-girl/12-dec-03-the-suite.md 0
 ```
 Every surviving hit is inside the quoted Dec 13 sentence (p2/23:116-118), given verbatim as her own line.
+
+## Reopen #72 (lead, 2026-12-10, from story-editor-2's review #73 and three lead rulings)
+1. Ch:31 "since you have had it from paper by now" cut (she may know her record exists, never that Clay read it; spine M2:186-187). Now "and I
+   would sooner you had it from me than from anyone".
+2. Ch:69 "the coat has its own place in your book" → "the coat was not mine to know about" (she cannot know his journal).
+3. Ch:81 "I knew you were not at your house, because I knew your Saturdays" → belief, and wrong: "I believed you were not at your house, because
+   I thought I knew your Saturdays, and I was wrong about that, you were home all morning, and I had no idea" (p1/25:42-56, 96: Clay home until
+   one). "I knew he was going to you" → "I believed he was going to you" (Rachel's p2/02:279 "after the ball" is reader-side; her belief only).
+4. Ch:139 the dress: not hung in the Suite (no slot in her route or Clay's morning). Now "in my boat all day, folded in its bag in the bow with
+   the pins out of it, through the house and the stair and the five hours", brought up from the boat at five and not to the Suite.
+5. Ruling 89: Ch:25 "She did not sing." (bends p1/26:25 "Whitney did not sing") → "Whitney, with no song in her".
+6. Ruling 90: Ch:143 "longer than there have been mirrors in that house" stands (a hint, not a number; M2:415).
+7. Ruling 91: Ch:125 "off to the south" dropped; "the Park's wall lost somewhere in the grey".
+Ruling 72 rerun with p1/26 added to the files (the Whitney bend): the reword also cleared the generic grams the rerun surfaced ("I do not know
+why" twice, "I was not going to" twice, "not once in three years", "as it had been on", "for three years the way you", "I looked at my hands").
+Result: 4496 words; the surviving hits are the quoted Dec 13 sentence only (p2/23:116-118). Prose words after: 4496.
