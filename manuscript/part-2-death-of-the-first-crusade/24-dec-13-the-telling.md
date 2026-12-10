@@ -85,11 +85,13 @@ I did not say anything. Rachel made a sound. Kennedy's hair went into
 her mouth.
 
 "A man named Bishop took it from the people who made it. The taking
-has a name too. They call it the Oust. What he made of what he took
-is what came onto your water in the fall, and what killed Whitney
-Taylor, and the Snyder boy, and what sent a girl onto this water three years ago to look for
-something that was not you." He did not look at me when he said that. He looked at the fire. "That is the Oust. I am not going
-to tell you tonight what they wanted. You would build a house on it."
+has a name too. They call it the Oust. What he made of what he took is
+what came onto your water in the fall, and what killed Whitney Taylor,
+and the Snyder boy, and what sent a girl onto this water three years
+ago to look for something that was not you." He did not look at me
+when he said that. He looked at the fire. "That is the Oust. I am not
+going to tell you tonight what they wanted. You would build a house on
+it."
 
 *Five.*
 
@@ -236,9 +238,9 @@ Woodsmoke. Old paper. And under them the thing I did not have on
 Friday morning in a room full of books at the head of Panorama Cove
 and had told you I would give you tonight, which is the cold mineral
 smell the stone gives off in December, that I have never smelled
-anywhere but English Rock and the Step and the Cup and the door, and
-that was on the right shoulder of my coat where a grey man's hand had
-gripped it as he passed a girl across water.
+anywhere but English Rock and the Step and the Cup and the door and
+the dam, and that was on the right shoulder of my coat where a grey
+man's hand had gripped it as he passed a girl across water.
 
 Woodsmoke and old paper and the stone. The old man's room. The grey
 man's hand. The same.

@@ -86,13 +86,13 @@ The house.
 Once, Joel, and badly, the way I do the things I cannot do.
 
 Stone. Not our stone; older, darker, the grey-black of the Step and
-the Cup, set without mortar that I could see, two storeys with a
-roof of slate gone green, standing back from the water at the head
-of the cove in the pine with a dock in front of it that was not a
-dock the way mine is a dock. One stone slab. A ring in it. The same ring as the one under the
-leaning pine below her window, iron, worn smooth. I had seen two of
-them now and I knew whose hand had set them before I had tied to it,
-and I tied to it.
+the Cup, set without mortar that I could see, two storeys with a roof
+of slate gone green, standing back from the water at the head of the
+cove in the pine with a dock in front of it that was not a dock the
+way mine is a dock. One stone slab. A ring in it. The same ring as the
+one under the leaning pine below her window, iron, worn smooth. I had
+seen two of them now and I knew whose hand had set them before I had
+tied to it, and I tied to it.
 
 <!-- CANON? Mr. Panorama's house: dark unmortared stone, a slate roof, a slab dock with an iron ring like the dam's and the pine landing's. No file describes it. Smallest rendering in the world's medium. -->
 
@@ -184,8 +184,9 @@ crossed and the Pinkers did not come in.
 
 I had not told anyone about the sheet. Not Rachel. Not Kennedy. I had
 written on the back of it at about four in the afternoon in a room
-behind a wall, and shut the wall, and the box it lived in was on my
-father's drafting table where I had left it.
+behind a wall, and put it back on its shelf, and shut the wall, and
+the one box I had carried out was on my father's drafting table where
+I had left it.
 
 "How do you know about the sheet."
 

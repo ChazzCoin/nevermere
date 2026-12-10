@@ -26,8 +26,6 @@ and was not, and somebody had lit every lamp in it.
 Eve Laswell was at the end of the long table, where she had been,
 with her glasses on, and Sophie went to her, and I did not follow.
 
-<!-- CANON? Where they sleep the night of Dec 19: the Valley Hill house (spine Dec 19 END-STATE option), not Sophie's fortress. Clay's house is unlivable; nobody says who decided. Reversible. -->
-
 Wax. Polish. The right smoke. I let it through my nose once at the
 door, the way I had let my own house through an iron seam at dawn,
 and it was a house somebody had been keeping for a day like this one,
