@@ -873,7 +873,7 @@ decided, this is where to look.
 - **Why:** Review #97.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fix pending (Ep 14)
-- **Notes:** Keeper items for the Ep 14 and Ep 15 folds.
+- **Notes:** Keeper items for the Ep 14 and Ep 15 folds. Ep 14 fold (2026-12-10): all seven fixes verified landed (open-questions Q238).
 
 ### 2026-12-10 — Ruling 90: Ep 20 reopen (review #91), with ruling 88's cuts
 
