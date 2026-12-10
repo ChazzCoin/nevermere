@@ -35,6 +35,8 @@ Iron rail, always colder than the air. You can see the whole mouth
 of our water from it, and past the mouth, the Limerock, and past
 the Limerock, the first grey shoulder of the wall.
 
+<!-- CANON? The balcony's build year, 1908, the same year as the dock (Ep 1 02-dec-01-the-dock.md): an invented date, Clay's family lore, not in bible/. -->
+
 She was out there in my fleece with her bare feet on the stone and
 a mug in each hand.
 
@@ -98,8 +100,8 @@ Pond dock, watch — no, he saved it.* She laughed once, low, at a
 sophomore who had stood up at the tiller to wave at a girl and sat
 down very fast.
 
-She was keeping count of them. I know that now. I thought then
-that she was watching the way you watch rain.
+I thought then that she was watching the way you watch rain. I am
+less sure now, and I am going to leave it at that.
 
 I am not going to write anything else about that this entry. What
 I knew on the balcony was that my girlfriend was warm against my
@@ -287,8 +289,7 @@ in plain daylight as though it were a line in a ledger.
 
 "Yes sir."
 
-"Ron's mother bakes for the Fisher funeral every year. Ron's mother
-has fed half of South Cove out of her own kitchen."
+"Ron's mother has fed half of South Cove out of her own kitchen."
 
 "Yes sir. She's also been to the Board twice since October asking
 what they know. Nobody else has come asking. People who ask
@@ -324,8 +325,8 @@ been in the mouth of a fourteen-year-old boy from the Board on my
 boat on a Monday morning. It lives, as far as I knew, in exactly
 one place, and the place is mine.
 
-I kept my face. I am good at that. It is the whole trouble with
-me.
+I kept my face. I am good at that. I have been good at it too
+long.
 
 "Never heard of him," I said.
 
