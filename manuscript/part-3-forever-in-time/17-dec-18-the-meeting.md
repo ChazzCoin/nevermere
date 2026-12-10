@@ -181,10 +181,10 @@ and folded them again.
 I did not ask the Park. The Park was standing round the walls in its
 school jackets and I was not going to make it say so.
 
-<!-- ECHO: Ep 9 — Whitney sings on Clay's boat (Week 2 lane, Dec 9); Pete's "Hear him" there and at the Dec 17 vow (Ep 17 11:255). -->
 And then Pete, from the window, with his eyes on the door, said the
-thing he had said in my mother's front room on Tuesday, and on a
-boat before that with Whitney singing.
+thing he had said in my mother's front room on Tuesday, and at a
+table in Five Points on the fourth of the month, the first time,
+when I had told a room what the lights on the docks were for.
 
 "Hear him."
 
@@ -218,10 +218,7 @@ chart of water you have sailed.
 "In your house, Mr. Brun. He doesn't move what he takes. It's a
 principle with him." He said *principle* the way you would say the
 name of a dog you had not liked. "He took them in your house and
-he'll keep them in your house and he'll sit in it with his boots on
-your father's table and wait for you to come through your own door
-and get them, because that is the whole of what he wants. Not the
-girl. You, through your own door. The girl is how he gets you to it."
+he'll keep them in your house."
 
 Nobody said anything. Kennedy, on the stairs, did not move.
 
