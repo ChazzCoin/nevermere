@@ -404,8 +404,11 @@ Book 1 is **Clay's story**. Two more books are planned:
 | --- | --- | --- | --- |
 | Book 1 | **Clay** | Coming-of-age mystery thriller | "My world is not what I thought it was." |
 | Book 2 | **Lamar** | Romantic tragedy / spy collapse | "I loved him before I was allowed to." |
-| Book 3 | **Hark** | Strategic / mythic / immortal-fixer | "How much suffering do I allow today to prevent catastrophe tomorrow?" |
-| (Later, possibly) | **Sophie** | Hidden-soul / mythic intimacy | "How do you live like a normal girl when your entire personality is engineered around not being found?" |
+| Book 3 | **Sophie** | Hidden-soul / mythic intimacy | "How do you live like a normal girl when your entire personality is engineered around not being found?" |
+| (Later, possibly) | **Hark** | Strategic / mythic / immortal-fixer | "How much suffering do I allow today to prevent catastrophe tomorrow?" |
+
+*Order set by Chazz 2026-12-10: Lamar's version next, then Sophie's. Hark's moved to "later, possibly." Book 2 planning lives in
+`plot/book-2-entropy/` and `voice/lamar-voice.md`. Book 1 (Clay) is frozen at tag `rough-draft-v1`.*
 
 ### Why this order
 
@@ -413,11 +416,14 @@ Book 1 is **Clay's story**. Two more books are planned:
   be inverted.
 - **Lamar second** — re-breaks the reader emotionally after Clay's
   version. Same romance, now seen from inside the surveillance.
-- **Hark third** — expands the entire mechanism. The chessboard. Clooney
-  / Pitt / Gandalf old-fixer register: someone who can change a room's
-  physics without raising his voice.
-- **Sophie later, if at all** — her silence is more powerful when
-  preserved. Don't open the box too soon.
+- **Sophie third** (Chazz, 2026-12-10) — the hidden soul after the
+  spy. Her volume stays rare and short even as a book: *The Book of
+  Silence* is still silence, told once. Book 2 must leave her material
+  untouched (Melancholia, the Fall, Dec 21).
+- **Hark later, if at all** — expands the entire mechanism. The
+  chessboard. Clooney / Pitt / Gandalf old-fixer register: someone who
+  can change a room's physics without raising his voice. (Earlier plan
+  had Hark third and Sophie "later, if at all"; reversed by Chazz.)
 
 ### How each retelling reframes the same scene
 

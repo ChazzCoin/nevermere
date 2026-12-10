@@ -1,5 +1,9 @@
 # Narration rules (Chazz, 2026-12-10, after reading the full rough draft)
 
+**LOCKED 2026-12-10** (Chazz: "lets lock this voice in. I like these updates."). Benchmarks: Ep 1 scene 1 and Ep 2 as
+revised under these rules (`manuscript/part-1-whos-the-girl/01-*.md`, `05-*.md` to `08-*.md`). Changing these rules is
+a canon change: ask Chazz.
+
 Canon for every revision pass. Chazz's words, verbatim:
 
 > 1. Less referencing to brother Joel. I like it. But just less of it and only when it's more impactful to do.

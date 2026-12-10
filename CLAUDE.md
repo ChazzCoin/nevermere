@@ -121,6 +121,23 @@ beat to keep alive in prose.
 - Open questions and unresolved inconsistencies live in `notes/`. If you
   spot a new contradiction, add it there rather than silently picking one.
 
+## Locked voice and book plan (2026-12-10)
+
+- **Clay's narration rules are locked:** `voice/narration-rules.md`. Every
+  Book 1 revision pass applies them. Benchmarks: Ep 1 scene 1 and Ep 2 as
+  revised. Changing the rules is a canon change: ask.
+- **Book 1 rough draft is frozen** at git tag `rough-draft-v1` (all 21
+  episodes). Revisions from here are voice passes, not restructures.
+- **Book order:** Book 1 Clay (*Stone of Melancholia*, *The Book of
+  Coherence*); **Book 2 Lamar** (*The Book of Entropy*): same Dec 1–22
+  timeline from Lamar's side, a confessional that skips around, not a
+  day-by-day journal; **Book 3 Sophie** (*The Book of Silence*). Hark's
+  volume later, possibly. Book 2 structure: `plot/book-2-entropy/`.
+  Lamar's voice: `voice/lamar-voice.md`. Book 2 chapters go in
+  `manuscript/book-2-entropy/`. Book 2 may not contradict a Book 1 page.
+- **Audiobook narrator (Clay):** OpenAI `gpt-audio-1.5`, voice `ash`, read
+  verbatim. Pipeline in the crew folder's `files/render-audio.py`.
+
 ## What NOT to do
 
 - Don't restructure the project layout without being asked.
