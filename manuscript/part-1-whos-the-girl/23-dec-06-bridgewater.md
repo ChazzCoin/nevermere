@@ -90,7 +90,7 @@ something full to the brim who has decided not to look down.
 
 She was exactly the girl I had tied up at the dam for. I have said
 that before in this notebook and I am going to say it once more and
-let it stand without a flag under it. The girl in the aluminum boat
+let it stand. The girl in the aluminum boat
 who tore the bread without asking. The girl on the clay with the
 colors on her face. The girl on the path with her breath on the
 lanterns. Same girl. I had her arm. I was the luckiest man on that
@@ -133,8 +133,9 @@ You know it, or you know ones like it, if you are who I think you
 are. The old men who built our schools built the stadiums first,
 the way the Romans did, and ours is cut down into the hill behind
 the school in a bowl of granite that holds ten thousand on a
-cold night with the whole Park in it and a third of Bridgewater
-across the field in their own color. Steps, not seats. You bring a
+cold night with the whole Park in it and a third of Bridgewater, the
+eighth town on the lake and not one of the seven, across the field in
+their own color. Steps, not seats. You bring a
 blanket or you sit on the stone and the stone takes the heat out
 of you by the second quarter and you do not care.
 
