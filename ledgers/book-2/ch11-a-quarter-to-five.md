@@ -149,5 +149,57 @@ manuscript/part-2-death-of-the-first-crusade/16-dec-11-the-room-over-the-canal.m
 
 - 11-A (b) is given as recommended; if the lead prefers (a), cut the order to "I said to them what one says to armed men who have stopped being useful, and I am keeping the words," and the CANON? comment with it.
 - "A little after four" for the hour she left the bed (B20 unruled) is the lightest reading of p2/13:16-17 and the 4:45 sighting; it is a CANON? in the file.
-- The grey coats: Book 1 puts the Board's men in grey and the Pinkers in open coats (p2/01:125; p2/09:148-153). Ch 8's header and 08:89 call the Dec 7 followers "the Board's grey coats" where ruling 19 has the Pinkers following. Not mine to edit under this card; flagged for the lead.
+- The grey coats: ruling 102. The Pinkers wear long grey coats, the Board's men the shorter grey (p1/26:28-29); 11:195 tells the Board man by his stance and 'the shorter grey'. Ch 8 was corrected in commit 9cde988.
 - Her claim that the Smith household was in her reports is general (every house on the Limerock) and carries no tie to Mrs. Smith's death (B18); if the lead wants even that removed, it is one sentence at 11:43.
+
+## Reopen #78 (story-editor-2's five, lead rulings 102, 105; 2026-12-10)
+
+- (1) 11:145 "I had told a man three nights before that you would live" (contradicted ch 8:57, where she said only that she understood) → "I had been told on the Saturday to bring you alone and alive" (ruling 48).
+- (2) 11:121 "since you had eleven and so did I" → "since I had eleven" (his count was silent, p2/11:51-58).
+- (3) Section D: 11:123 the chair reason cut → "because somebody had to and you were the one who stood"; 11:131 "since you have only guesses and I have one fewer" cut; 11:143 "with a lamp, hour by hour" cut ("I knew you would go back over the Tuesday afterward" stays).
+- (4) Ruling 105 (four pointers, hard): 11:97's second fifteenth-chapter pointer cut; 11:105's "What I learned about him afterward is the next chapter's" cut (merged into 11:125's one pointer for the two men); 11:131's "a later chapter" cut. Remaining pointers: 11:31 (the fifteenth chapter, the war), 11:125 (the next chapter, the two men), 11:143 (the next chapter, the two days), 11:199 (where I went). Four.
+- (5) Section E: 11:131 "and to a book that is not mine" cut with its sentence.
+- Ruled note: 11:195 "in grey" → "in the shorter grey"; the family "in their long coats" (ruling 102). The sheet's coats line above corrected.
+- § D bent-lift count after the reopen: 4, unchanged (the cabin doorway, the breakfast under a cloth, the pole and the bow, the first lamp).
+- Five-gram rerun below.
+
+```
+manuscript/part-2-death-of-the-first-crusade/09-dec-10-the-smith-house.md 0
+manuscript/part-2-death-of-the-first-crusade/10-dec-10-the-dock-at-dusk.md 29
+   X arm out you're going
+   X it went through outside
+   X kennedy you're going to
+   X said let them X
+   arm out you're going to
+   at X it went through
+   at X kennedy you're going
+   be fine look at X
+   don't let X move X
+   fine look at X kennedy
+   going to be fine look
+   harder than that don't let
+   it there harder than that
+   it went through outside of
+   keep it there harder than
+   kennedy you're going to be
+   let X move X hand
+   look at X it went
+   look at X kennedy you're
+   of X arm out you're
+   out you're going to be
+   outside of X arm out
+   than that don't let X
+   that don't let X move
+   there harder than that don't
+   through outside of X arm
+   to be fine look at
+   went through outside of X
+   you're going to be fine
+manuscript/part-2-death-of-the-first-crusade/11-dec-10-the-hospital.md 1
+   X said where's pete nobody
+manuscript/part-2-death-of-the-first-crusade/12-dec-10-the-count.md 0
+manuscript/part-2-death-of-the-first-crusade/13-dec-11-english-lane.md 0
+manuscript/part-2-death-of-the-first-crusade/15-dec-11-the-door.md 0
+manuscript/part-2-death-of-the-first-crusade/16-dec-11-the-room-over-the-canal.md 1
+   X X looked at X
+```
