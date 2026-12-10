@@ -300,7 +300,10 @@ page. The boy in the doorway did not think of it.
 
 I got in beside her. She turned toward me in her sleep and put her
 face against my neck the way she had on the porch with the toast,
-and stayed.
+and stayed, and none of Monday — a dead man, a word said four
+times, a door that would not open — got past her. That is what she
+was for me, Joel: the one thing in the house the day could not get
+past.
 
 That is the second day, Joel.
 
