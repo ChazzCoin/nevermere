@@ -256,8 +256,8 @@ I did not answer. He did not need me to.
 
 I am going to stop there, because that is where he stopped, and
 because I promised you what I had on the fifteenth and not what I
-have since. What I had was five names from a legend on my dock, and
-four of them with a stone in the ground, and a man in a chair
+have since. What I had was five names from a legend on my dock, and three of
+them with a stone in the ground, and a man in a chair
 telling me the legend was a list, and I understood that I had been
 counting the dead by the week for six weeks and they had been
 counting them by *name*.

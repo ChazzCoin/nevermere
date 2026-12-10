@@ -313,8 +313,7 @@ I did not say anything to them.
 I stood at my parents' graves with the ring they handed me on a
 chain against my chest, the first time I had ever stood there
 wearing it, and I did not say one word to them, out loud or in my
-head. Not *I found the room*. Not *she was in the house, she told
-me*. Not the thing I have most wanted to say to them since Friday,
+head. Not *I found the room*. Not the thing I have most wanted to say to them since Friday,
 which is *what did you know, and when were you going to tell me*. I
 was empty of all of it. There was nothing on the shelf. The shelf
 was gone.
