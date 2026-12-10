@@ -51,7 +51,7 @@ shortest in the book.
 | # | Working title | What it holds | When | Book 1 pages it must agree with |
 |---|---|---|---|---|
 | 1 | Two Walls | The frame: the porch, the wall that is her dead home's wall, why she is writing, the first thing she remembers (a hum). | 2003; the first memory | p3/27:93-110 (the same walls); p3/10:150-228 (the fortress, the hand on the rock) |
-| 2 | Laurel | Howl's house. The journal on the table. Stone lasts. The humming. The only chapter that speaks to Howl at length. | before 1807 | p3/27:277-281 ("the only one still breathing who heard her do it"); mythology.md § Howl |
+| 2 | The House Below Yours (*Laurel*) | Howl's house. The journal on the table. Stone lasts. The humming. The only chapter that speaks to Howl at length. | before 1807 | p3/27:277-281 ("the only one still breathing who heard her do it"); mythology.md § Howl |
 | 3 | The Rubble | What she was told of the village and the boy, by Hark and Aretha. She remembers none of it and says so. | 3,000 BC, as told | mythology.md § the aligned village |
 | 4 | Aretha | The woman who carried her across time; the rules of hiding; how to embed (Hark's teaching); what a traveler's child is. | the years between | sophie-laswell.md § Relationships; mythology.md § the Oust |
 | 5 | The Other Wall | Melancholia from inside: a sealed city built to a design, water in it, a door under it, the same hundred feet of stone. Alicia. Never where. | to 1889 | p3/27:118-128 (her words to Clay); melancholia.md |
