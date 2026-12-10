@@ -1554,6 +1554,63 @@ alone (she said the rest on the stair, Ep 8 `02:287-327`); Ep 5
 `20:223-224` "nearly every word of it was true" (Ep 12 `18:39-44` names
 two exceptions, R1 §96 (10)). All prose, the fixers'.
 
+### Riders on #119 and the Ep 21 CANON? (R1 §98)
+
+**Decided** (week3-fixer, from re-review #123, keeper-3's Ep 21 drift
+and the manager; `ledgers/episodes/s3e07-dec-21.md`): (1) Ep 21
+`27:358-361`: the ARTARE folder went under the dinghy's stern
+floorboards (Ep 16 `05:203-205`; R1 §60) and the dinghy was lost (Ep 16
+`09:265-267`; Ep 17 `10:27-29`, `12:147`), **never recovered**: "a
+folder under the floorboards of a boat I never got back, with her name
+on the tab, that I read on the fifteenth and still do not understand"
+(completes R1 §97 (a), §93 N3). (2) Ep 21 `29:300-301` "a mountain that
+is gone" gives Melancholia a fate the Dec 21 knowledge row withholds:
+**cut**. (3) Ep 20 `23:122`: Mr. Fisher is the president on Dec 15 (Ep
+12 `18:57-59`), so "with Votolato at his shoulder" (Ep 15 `01:68-69`).
+(4) Ep 16 `07:159` "written it once" is literally false (Ep 13
+`24:139-147`, Ep 14 `28:106`): "the way I gave it to you on the
+thirteenth and am not going to again", or equivalent (amends R1 §94 Ep
+16 (1)). (5) Sheets: s3e04:13 the fourteenth chair (cut under R1 §94
+C); s3e07 stale rows. (6) Keeper-3's Ep 21 SMALL: `28:43-44` the first
+laugh since the eleventh is wrong (Ep 16 `07:101`); `30:22` "the
+fifteenth" is the twentieth; `28:134-136` "trick" is "deliberate" (Ep 5
+`19:30-37`); `28:192-193` the 5/8/13 sequence gets its source or loses
+"I knew where I had them from". (7) Ep 21 CANON? **accepted as
+drafted**: `27:149`, `27:232`, `27:276`, `27:316`, `28:73`, `28:166`,
+`28:211`, `29:103`, `29:183`; `29:238` (the bird's-foot mark, R1 §93)
+stripped as decided. Ep 17 `11:134` "president since the twelfth"
+landed in 1ad99aa (R1 §96 (4)). All prose, the fixer's.
+
+### Ep 13 drift and the re-point (R1 §99)
+
+**Decided** (keeper-2 fold eeb5b53, reopened for week2-fixer; the
+manager's triage adopted; earlier pages win;
+`ledgers/episodes/s2e06-dec-13.md`): (1) Clay's coat: Ep 12 ends with
+it on Kennedy (`p2/20:188-190`); one clause returns it, and the chair
+line (`24:237-240`) follows the true history. (2) **"My father's
+chair" is in the kitchen** (Ep 10 `09:141`; Ep 11 `16:62`, `16:123`);
+Ep 13 `23:38`, `24:23`, `24:237` agree or say it was carried through.
+(3) `22:115-116` "the Pinkers and the way down" is residue of the R1
+§59 cut: recast. (4) `23:79` about **forty-four hours**, not
+thirty-six. (5) Hark's "four times... eleven years" (`21:193-196`)
+matches Ep 12's count (`19:273-286`: three by the father, one by the
+mother) and its years. (6) `21:187-189` the sheet was at about four in
+the room behind the wall (Ep 12 `19:288-309`), not midnight at a
+drafting table. (7) `22:247` the grey man said "don't stop", not
+Sophie. (8) `24:104` Rachel said "through" (Ep 10 `11:114`), not the
+woman at the hospital. (10) `22:16` three Pinkers, not four. (11) **The
+Ep 13 header "Lamar Dies" states as fact what R1 §4 makes Clay's
+belief**: a Clay-voice header, as Ep 20's *The Fairway* (R1 §63),
+*The Front Room* or *Flat Rock*, the fixer's choice, on all four files
+and the sheet. (9) the coat-shoulder grip and the smell list to #119.
+Van Buuren is not named on Dec 13 (ledger Q198): the ledger records
+the page. Re-review after, diff only. All prose, the fixer's.
+
+**Keeper-2's re-point (crew rule):** yes, once, at the end: the
+mechanical re-point of ledger cites (per-file line map, one commit,
+all eight ledgers) runs as its own item after #119 and #121 land, right
+before the PR.
+
 ---
 
 ## Open
