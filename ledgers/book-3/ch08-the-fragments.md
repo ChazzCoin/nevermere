@@ -7,7 +7,7 @@ room on this water, never heard sent; P-18 the sender never said; P-28 the third
 failed" held for ch 11), 101 (the table's word said after the first wall, heard as the city's admission), 100 (nameless), 94
 (Melancholia named), 86 (*protected* the table's word), 79 (the lamp lit every night by the woman with the lamp), 74 (ages),
 72/72a, 97 (§ D below).
-Prose words (headers and HTML comments stripped): **3,076** (target 3,000-4,000). Whole file by `wc -w`: 3,498.
+Prose words (headers and HTML comments stripped): **3,085** (target 3,000-4,000). Whole file by `wc -w`: 3,507 (after the reopen below).
 
 ## What it holds
 "I have said the year. It is this one." The method said once: words not hers at the head of each piece, sent from the city
@@ -24,7 +24,7 @@ in the order she has it, not of days: the table's houses dark; families out onto
 ("I will not put a place on it"); the men going in at doors and leaving them open; people died, no count ("I did not count
 them then and I will not make a number now"). The glass down ("It is not the wall. It is the doors left open"); the return
 indoors, "at the table with my back to the rock". **The table's word** (ruling 101): on a paper on the doors, under "the city
-was protected": one word, unheard before, heard since "on this water, in the first week of December", not written here
+was protected": one word, unheard before, heard since "in the first week of December", not written here
 "because the city that says it is already gone, and the word is how you know"; not a lie: "the first true thing the table said
 and the last thing it said ... the city saying, in the only voice it had, that there was no city"; "That was the last paper."
 **Fragment two** (verbatim): not seen; "What an archive is in a city like that ... I do not know"; the day: the woman who
@@ -77,8 +77,7 @@ this one"); body twelve going on thirteen; the third asker's sentence looks back
 - The lamp every night of the Fall (ruling 79); the men must have seen it; the same answer at twelve as at seven, held for
   ch 9 (P-19's meaning). Texture.
 - The bag moved to the foot of the stairs, opened and fuller (one bag, ruling 77). Texture.
-- The last evening: "Tomorrow." / "Then I will light it tomorrow too."; the hand on the back of the chair (ch 3's gesture,
-  "once before in my life"). Texture; sets ch 9 (P-19) without telling it.
+- The last evening: "Tomorrow." / "Then I will light it tomorrow too."; the hand on the back of the child's empty chair (ch 3:63's gesture, "which she did not often do"). Texture; sets ch 9 (P-19) without telling it.
 - She writes "at the table with my back to the rock, which is where I write when I do not want to see the wall while I do it".
   Frame texture.
 
@@ -127,7 +126,7 @@ cleared only when every occurrence is reworded). Run against the Book 1 files th
 p1/15, p3/10. Not run against Book 3 ch 1-7 (same narrator).
 
 ```
-before (first draft, 2,994 prose words):           after (17 rewordings + two added beats, 3,076 words):
+before (first draft, 2,994 prose words):           after (17 rewordings + two added beats, 3,076 words; 3,085 after the reopen, rerun 0):
   p3/27  27-dec-21-the-porch.md        8 hits         0
   p1/20  20-dec-05-the-rock-porch.md   2 hits         0
   p1/15  15-dec-04-the-captive-mind    2 hits         0
@@ -147,4 +146,19 @@ Every "I am not going to ..." in the chapter became "I will not ..." or a plain 
   spoke, by ch 6's implication). If the lead reads it as naming the archive, soften to the faces alone.
 - **The men must have seen the lamp**: her inference, flagged as such ("They must have"); reversible.
 - **"the morning the second of the three walls stopped standing"** closes ch 1's count; ch 14 gives the third.
-- Length at the low third of the range (3,076 of 3,000-4,000): the Fall chapters get shorter and slower (spine § mechanism).
+- Length at the low third of the range (3,085 of 3,000-4,000): the Fall chapters get shorter and slower (spine § mechanism).
+
+## Reopen 2026-12-10 (lead note on #102 from story-editor-2's #103; ruling 106)
+1. 08:71: the reason for withholding *unprecedented* now points at ch 7:45's promise ("I have given you the one word of that city
+   I said I would give, and this is not it"), keeping "the city that says it is already gone, and the word is how you know";
+   "the other word ... in the last part" cut. (b) the "heard it since, on this water" shape (ch 7:45) reworded here to "I heard
+   it again in the first week of December".
+2. 08:111: the seven-year-old answer is "so the house could be found from the water" (ch 5:29), with "why red" / "because the
+   glass was red" as the second question; "The same answer" now true.
+3. 08:137: the hand on the back of *my* chair, "which she did not often do" (ch 3:63); "once before in my life" cut; the chair
+   empty (the child on the stairs).
+4. 08:41: the man with the boat said her name "on our step" (ch 6:57), not a landing.
+5. Ruling 106: no rising water. 08:107 "the water coming up the street further each night" → "the water loud in the street";
+   08:139 "coming up a street that had never had water in it" → "loud in a street that had never heard it". The landing under
+   water (08:29, 08:41) is the first morning's state, not a rise, and stands.
+Five-gram rerun vs p3/27, p1/20, p1/15, p3/10: 0. Prose words 3,085. Em dashes 0, numerals 0.

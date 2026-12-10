@@ -8,12 +8,11 @@ door as the one thing not to lose; M2-2 no year; M2-6 (a) no death on the page),
 4:9 promised, "once more after that"; the rest of the chapter nameless as ch 6-8), 79 (the lamp lit by the woman with the
 lamp, no reason for the colour), 77 (hand on stone Laurel's: not used here; no counting as tic), 74 (ages), 72/72a, 97 (§ D
 below). Item target 3,500-4,500 words (the spine's 2,000-2,500 superseded by the card).
-Prose words (headers and HTML comments stripped): **4,471**. Whole file by `wc -w`: 5,008.
+Prose words (headers and HTML comments stripped): **4,425**. Whole file by `wc -w`: 4,962 (after the ruling 106 pass below).
 
 ## What it holds
 Frame: the porch before light, "I will have to sit through a whole day to reach" the dusk; "This is the part their names were
-kept for"; the method (a morning, a day, a dusk, a street, a door). **Morning:** the water at the step, its light moving on
-the ceiling; her door-look at her own room; the bag at the foot of the stairs; the woman who carried me in the door of the
+kept for"; the method (a morning, a day, a dusk, a street, a door). **Morning:** the water at the steps moving now the wall is gone, its light on the ceiling; her door-look at her own room; the bag at the foot of the stairs; the woman who carried me in the door of the
 room below, watched from behind for the first time; the woman with the lamp cooking and talking about nothing ("that was the
 kindness"). **The table:** both hands still (the third time); the names: the woman who carried me says *Alicia* across the
 table, "the way you would set a thing down ... that you had been carrying a long way"; the woman with the lamp says *Aretha*;
@@ -21,7 +20,7 @@ table, "the way you would set a thing down ... that you had been carrying a long
 thing"; "I have put them where they were said. That is the third time, and the last." **Hum it:** the woman with the lamp, to
 the pot; the tune hummed once more; "There." **The day:** the woman who carried me out looking at the way, back quicker; the
 child sent up to look at her room: the chair, the window with the wooden sill, the bed, a stone the shape of a boat, blue
-glass, a feather, all left (the fourth rule, uncounted); the afternoon on the step with the water on the next step down; the
+glass, a feather, all left (the fourth rule, uncounted); the afternoon on the step; the
 woman with the lamp says her name from the door "as she had said it the first night"; "the last time I heard it said by anyone
 who had known me as a child". **Dusk:** the lamp's meaning paid (ch 8's deferral): "A man in a boat in the dark ... goes to the
 light. While he is going to the light he is not going anywhere else"; the lamp lit, red on the water for the first time; the
@@ -82,7 +81,7 @@ Melancholia (the year ch 7's, unwritten here), body twelve going on thirteen ("I
 - The woman with the lamp asks for the tune ("Hum it") and says "There." Texture (she did not know it, ch 5; no name given).
 - The child's room: the chair, the window with the wooden sill, the bed, a stone the shape of a boat, blue glass, a feather,
   all left. Texture.
-- The water in the street at the step and its light on the ceiling. Texture (the first wall's gap, ch 8).
+- The water at the steps moving, the wall gone, and its light on the ceiling; no rising (ruling 106). Texture.
 - The woman with the lamp says the child's name from the door, as on the first night (ch 5:17). Texture.
 - The woman who carried me goes out in the morning "to look at the way". Texture, her inference ("I think").
 - The child turns once on the steps, against the rule; the woman does not turn. Texture (the spine's suggested close).
@@ -101,7 +100,7 @@ into her sentences, beyond the five-gram gate (which reports 0):
 
 ## Cadence check (five lines)
 1. The catastrophe: absent; the day is men in a boat, open doors, a woman staying to be found, a woman in a door; no flood,
-   fire, sickness, sign; the water in the street is the first wall's gap (ch 8), not a cause.
+   fire, sickness, sign; the water is where it always was, moving now the wall is gone; no rising (ruling 106).
 2. Where Melancholia was: no direction, no route ("I will not draw you the way"), no sky, no distance; the men from the water.
 3. The stone's origin: unsaid; the stair "stone and cold", nothing more (the smell retired after ch 5).
 4. The train: absent.
@@ -131,7 +130,7 @@ cleared only when every occurrence is reworded). Run against the Book 1 files th
 p1/19, p1/20. Not run against Book 3 ch 1-8 (same narrator).
 
 ```
-before (first draft, 4,934 prose words):            after (37 rewordings and trims, 4,471 words):
+before (first draft, 4,934 prose words):            after (37 rewordings and trims, 4,471 words; 4,425 after ruling 106, rerun 0):
   p3/27  27-dec-21-the-porch.md         8 hits        0
   p3/10  10-dec-17-the-fortress.md      5 hits        0
   p1/19  19-dec-05-the-maroon-window    1 hit         0
@@ -154,5 +153,15 @@ nothing"; the clause cut). Third run 0. Survivors: none.
   to begin at the water itself per the spine. The stair wall is "stone and cold" only.
 - **The chain put on "one evening at the table"** fixes the ring's arrival to the first winter in Melancholia (P-20 "since she
   came to the city"); the reason unsaid.
-- **Length** at the top of the range (4,471 of 3,500-4,500) after trims from 4,934; the grief chapter runs long
+- **Length** at the top of the range (4,425 of 3,500-4,500) after trims from 4,934; the grief chapter runs long
   because the women are given the day, not the deaths.
+
+## Ruling 106 pass 2026-12-10 (applied by the drafter before review, with the ch 8 reopen)
+The lead's ruling 106 (water rising "further each night" reads as flood, so as rule 1) arrived after d2d76b0. Every rising
+image removed: the water "come up the street in the night as far as our door" → the water at the steps moving now the wall is
+gone (the light on the ceiling kept, as moving water's); the step "over the lowest of them and on the next" cut; "the water
+coming up to me" → "the water below me" (twice); "the water was in it" (the street) cut; the lamp's red "never ... close
+enough" cut; "the water in the street behind us" → "the water loud behind us"; "the lower end of the street was water now and
+the boat came up it" → "the street ended in the water, as ours did, and the boat came along below it"; "the way the water
+went, down" → "along the water". The water is where it always was: at the steps, at the foot of every street, loud since the
+wall. Five-gram rerun vs p3/27, p3/10, p1/19, p1/20: 0. Prose words 4,425. Em dashes 0, numerals 0.

@@ -38,7 +38,7 @@ I stood there until the woman with the lamp came down the street for me, which s
 
 I should say here, because this is the place for it and there will not be another, who the third was.
 
-I told you I asked three people what the tune was and none of them knew, and I have given you two. The third was the man with the boat, the one who had looked at me in the street and then at the water, who had said my name once the whole of it on a landing: I asked him, in the winter before all this, at that landing, with my hand on the wall beside me, and I hummed it for him, and he listened, and he said he had never heard it, and that was the third, and after him I stopped asking, and the landing he stood on to not know it was under the water now with the wall in pieces round it, and he was not anywhere I could see.
+I told you I asked three people what the tune was and none of them knew, and I have given you two. The third was the man with the boat, the one who had looked at me in the street and then at the water, who had said my name once, the whole of it, on our step: I asked him, in the winter before all this, at that landing, with my hand on the wall beside me, and I hummed it for him, and he listened, and he said he had never heard it, and that was the third, and after him I stopped asking, and the landing he stood on to not know it was under the water now with the wall in pieces round it, and he was not anywhere I could see.
 
 ---
 
@@ -68,7 +68,7 @@ It said it now. After the wall. On a paper, on the doors of the big houses that 
 
 One word, under the old words. The city was protected, it still said, and under that it said the other.
 
-I had not heard the word before. I have heard it since, on this water, in the first week of December, from the same kind of people about the same kind of thing, and I knew it before they had finished saying it, and I will not put it down here either, for the same reason I would not put the other word down in the last part: because the city that says it is already gone, and the word is how you know.
+I had not heard the word before. I heard it again in the first week of December, from the same kind of people about the same kind of thing, and I knew it before they had finished saying it. I will not put it down here. I have given you the one word of that city I said I would give, and this is not it, and there is a better reason: the city that says it is already gone, and the word is how you know.
 
 I did not read it as a lie. That is the thing I want to say about it, and then I will leave the word where it was. The table had told the city it was protected, twice, and that had been a lie both times, and I had known it was a lie from the leaves on the landing. This was not a lie. It was the first true thing the table said and the last thing it said, and it was the city saying, in the only voice it had, that there was no city. I stood on the step and read it and understood that the people who had decided things for the whole of my life in that place had nothing left to decide, and had said so, in one word, too late for it to be anything but what it was.
 
@@ -104,11 +104,11 @@ The lamp.
 
 Every night. I want that down, because it is the thing in those weeks that did not change, and because it was hers, and because the next part is the last time.
 
-Every dusk of the coming down, with the table's houses dark along the water and the men at the open doors and the wall in pieces at the bottom of the street and the water coming up the street further each night, the woman with the lamp took the match from the box on the sill and lit the lamp in the window, red, and the house could be found from the water.
+Every dusk of the coming down, with the table's houses dark along the water and the men at the open doors and the wall in pieces at the bottom of the street and the water loud in the street, the woman with the lamp took the match from the box on the sill and lit the lamp in the window, red, and the house could be found from the water.
 
 The men saw it. They must have. A red light in a window at the water, in a street of dark houses, is the one thing you see from a boat at night, and she knew that, and she lit it. I did not understand that then. I understand it now.
 
-I asked her, once, in those weeks, why. I had asked her once when I was seven and been told because the glass was red. I asked her again at twelve, with the city going, and she gave me the look she had given me the first night, about as long as it takes to say a name, and she said: So the house can be found from the water.
+I asked her, once, in those weeks, why. I had asked her once when I was seven and been told so the house could be found from the water, and had asked why red, and been told because the glass was red. I asked her again at twelve, with the city going, and she gave me the look she had given me the first night, about as long as it takes to say a name, and she said: So the house can be found from the water.
 
 The same answer. I did not understand then that it was a different answer. I understand now. I will not say what it meant until I come to the night it meant it.
 
@@ -134,8 +134,8 @@ She did not sit. She said to the woman with the lamp: Tomorrow.
 
 The woman with the lamp was at the window with the match box in her hand. She did not turn round. She struck the match and lit the lamp, and the red came up on the glass and on the table and on the two of them and on me on the stairs, and she said, to the window: Then I will light it tomorrow too.
 
-The woman who carried me said nothing to that. She put her hand on the back of the chair at her end of the table as she went past it, which she had done once before in my life, and went up.
+The woman who carried me said nothing to that. She put her hand on the back of my chair, which was empty, as she went past it, which she did not often do, and went up.
 
-I sat on the stairs with the lamp red below me. The water was loud outside. It had been loud for weeks, since the wall, and I had got used to it, and that night I heard it again as if for the first time: water with nothing to turn it, coming up a street that had never had water in it, to a house with a lamp in the window so that it could be found.
+I sat on the stairs with the lamp red below me. The water was loud outside. It had been loud for weeks, since the wall, and I had got used to it, and that night I heard it again as if for the first time: water with nothing to turn it, loud in a street that had never heard it, to a house with a lamp in the window so that it could be found.
 
 The woman with the lamp stood at the window and looked out at the dark where the water was, with the lamp beside her, red on her face, and did not move, and I did not move, and that is where I am leaving the two of us tonight, because the next part has her name in it, and the other's, and after that I do not use them again, and I would like one more night before I do.

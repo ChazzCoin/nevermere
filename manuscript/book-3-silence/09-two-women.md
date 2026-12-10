@@ -12,7 +12,7 @@ It is a morning and a day and a dusk and a street and a door. I have carried it 
 
 I woke to the water.
 
-Not the sound of it. I had got used to the sound. It was the light, which was wrong, because it was on the ceiling of my room and moving, and the light in that room had never moved in seven years, and I lay and watched it and worked out that it was the water. The water was at the step. It had come up the street in the night as far as our door, and the first light was on it, and it was throwing that light up through the window onto the ceiling over my bed, slowly, the way light does off water, and I lay there and let it, because it was a thing I had never seen in that room and I knew I would not see it again.
+Not the sound of it. I had got used to the sound. It was the light, which was wrong, because it was on the ceiling of my room and moving, and the light in that room had never moved in seven years, and I lay and watched it and worked out that it was the water. The water at the steps had been still every morning of my life there, because the wall at the bottom of the street turned it, and the wall was gone, and the water moved now, and the first light was on it, and it was throwing that light up through the window onto the ceiling over my bed, slowly, the way light does off moving water, and I lay there and let it, because it was a thing I had never seen in that room and I knew I would not see it again.
 
 Then I got up and stood in the door of the room and looked at it. The chair. The window. The bed with the light moving over it. Nothing was wrong in it, and I went down.
 
@@ -60,9 +60,9 @@ I went down with nothing. I have told you I own nothing I could not walk out of 
 
 The afternoon I sat on the step.
 
-There was not much step left. The water was over the lowest of them and on the next, and I sat on the one above that with my feet on the wet stone and not in the water, because it was cold, and I looked down the street at where the wall had been, at the gap with the light through it and the water coming in the gap and up the street to me, slowly, the way the light had come up my ceiling in the morning, and I thought of nothing. Not the door, not the night, not the two of them. I sat on a step in the sun with the water coming up to me and I was twelve and I was waiting to be told.
+I sat on it with my feet on the stone and not in the water, because it was cold, and I looked down the street at where the wall had been, at the gap with the light through it and the water going out through the gap the way it had on the first morning, and I thought of nothing. Not the door, not the night, not the two of them. I sat on a step in the sun with the water below me and I was twelve and I was waiting to be told.
 
-The woman with the lamp came out once and stood above me in the door with her arms folded and looked at the water, and I looked up at her, and she gave me the look she had given me on the first night in that room, as long as it takes to say a name, and then she said it. My name. As she had said it the first night, as if she had been told it once and wanted to hear how it sounded in the room, except that the room was the street now, and the water was in it, and she said it the same.
+The woman with the lamp came out once and stood above me in the door with her arms folded and looked at the water, and I looked up at her, and she gave me the look she had given me on the first night in that room, as long as it takes to say a name, and then she said it. My name. As she had said it the first night, as if she had been told it once and wanted to hear how it sounded in the room, except that the room was the street now, and she said it the same.
 
 I said nothing. She went in.
 
@@ -72,9 +72,9 @@ It was the last time I heard it said by anyone who had known me as a child. I ha
 
 Dusk.
 
-I knew what the lamp was for before she lit it. I want to say when I knew, because I had been given the answer at seven and again at twelve and had not had it, and I had it on the step that afternoon with the water coming up, all at once, the way you find the wrong thing in a room. So the house can be found from the water. A man in a boat in the dark, in a street of dark houses, goes to the light. While he is going to the light he is not going anywhere else. She had known that since before I came to that city, and she had twice told me the truth of it, and I had taken it for an answer about glass.
+I knew what the lamp was for before she lit it. I want to say when I knew, because I had been given the answer at seven and again at twelve and had not had it, and I had it on the step that afternoon with the water below me, all at once, the way you find the wrong thing in a room. So the house can be found from the water. A man in a boat in the dark, in a street of dark houses, goes to the light. While he is going to the light he is not going anywhere else. She had known that since before I came to that city, and she had twice told me the truth of it, and I had taken it for an answer about glass.
 
-She lit it. She took the match from the box on the sill as she had every dusk of my life and struck it and put it to the wick and the red came up on the glass, and on the table, and on the woman who carried me, who was standing by the bag with her coat on, and on me, in my coat, and on the water outside the window, which had never had the lamp's red on it before, because it had never been close enough.
+She lit it. She took the match from the box on the sill as she had every dusk of my life and struck it and put it to the wick and the red came up on the glass, and on the table, and on the woman who carried me, who was standing by the bag with her coat on, and on me, in my coat, and on the water outside the window.
 
 Then the woman with the lamp turned round from the window and looked at the two of us. Not the look as long as a name. A longer one. She looked at the woman who carried me, and then at me, and then at the room, slowly, each thing in it, the way the other did, which was not her way and which she had done once before in her life, on my first morning, at the door of the school, so that I would see it done. Then she turned back to the window, and put one hand on the sill beside the lamp, and stood there with her back to us and the red on her, looking out at the water where the men would come from, and she said nothing, and did not turn round again.
 
@@ -102,7 +102,7 @@ It is dusk here. I have lit the lamp. I know what I am doing when I light it now
 
 The street was wet, which it always was, and it was dark, which it never was.
 
-There had been lamps in that city at dusk in every window going up from the water, and now there was one, below us, behind us, and I kept my eyes off it. We went up with the water in the street behind us and the houses dark on both sides and the doors standing open the way the men had left them, and I could see into them as we passed, which I had never been able to do, because in that city a door was shut and you did not see in, and the rooms were dark and had things in them, a table, a chair on its side, and the woman who carried me walked in front of me with the bag and did not look at any of them.
+There had been lamps in that city at dusk in every window going up from the water, and now there was one, below us, behind us, and I kept my eyes off it. We went up with the water loud behind us and the houses dark on both sides and the doors standing open the way the men had left them, and I could see into them as we passed, which I had never been able to do, because in that city a door was shut and you did not see in, and the rooms were dark and had things in them, a table, a chair on its side, and the woman who carried me walked in front of me with the bag and did not look at any of them.
 
 I had walked up that street every morning of my life there. I knew the stones of it, and I did not know the street, because the street had been a thing with people in it and lamps in it and a woman with bread at the bottom of it in the morning, and this was the stones.
 
@@ -116,7 +116,7 @@ She stopped, and her hand came back and found my shoulder and held it, the way i
 
 I put my hands nowhere. I put my eyes on nothing. I breathed so that nothing on me moved that the light could find, and there was no light, and I did it anyway, and in front of me the woman who carried me did it too, in a doorway, in her coat, with the bag at her feet, and the two of us were a door with nothing in it.
 
-There was a boat in the street below. I heard it before I saw it, oars, going slowly, the way you row when you know where you are going. The lower end of the street was water now and the boat came up it, a long boat, with men in it, more than two, and no lamp, and I saw the shapes of them against what light there was on the water and I did not count them. It went past the bottom of the street we were in, where we stood above it, not twenty steps up, two shapes in a door with nothing in them. It did not stop. It went on, the way the water went, down, toward the only red light in that city, low on the water among the dark houses, which I had seen every evening of my life from a boat coming home.
+There was a boat in the street below. I heard it before I saw it, oars, going slowly, the way you row when you know where you are going. The street ended in the water, as ours did, and the boat came along below it, a long boat, with men in it, more than two, and no lamp, and I saw the shapes of them against what light there was on the water and I did not count them. It went past the bottom of the street we were in, where we stood above it, not twenty steps up, two shapes in a door with nothing in them. It did not stop. It went on, along the water, toward the only red light in that city, low on the water among the dark houses, which I had seen every evening of my life from a boat coming home.
 
 I did not see it reach the house. Her hand was on my shoulder, and then it moved me, and we went on up, and I did not look back, because that was the first thing I ever learned, and I learned it from you, and I kept it.
 
