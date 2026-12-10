@@ -1,4 +1,4 @@
-# Episode 13 — *Tuxedo / Lamar Dies / Clay Goes to Hark / Flat Rock*
+# Episode 13 — *Tuxedo / The Front Room / Clay Goes to Hark / Flat Rock*
 
 ## Scene 3 — The Front Room
 
@@ -35,11 +35,12 @@ So: the front room. The fire I had not lit in a week, lit. Sophie on
 my mother's couch with Rachel's coat still on her and a blanket over
 that, with her hands in her lap and the cord-marks going from red to
 dark, saying nothing, looking at the fire. Rachel on the arm of the
-couch with her arms crossed. Kennedy in my father's chair with her
+couch with her arms crossed. Kennedy in my father's chair, which Page
+had carried through from the kitchen without asking anyone, with her
 hair in her mouth. Page in the door to the hall where she could see
 the kitchen and the stairs and the front door at once. Me standing.
-The Pinkers on the dock. Juztin gone back to the cove for the old
-man; he had said *he'll come*, and I had not asked when.
+The Pinkers on the dock. Juztin gone back to the cove for the old man;
+he had said *he'll come*, and I had not asked when.
 
 Four of us and a girl I had carried, in my front room, with the lake
 in the window going grey toward dark, and nobody saying anything,
@@ -74,15 +75,16 @@ the whole school can hear, and they're —"
 
 I had heard the sentence before.
 
-Thirty-six hours before, under a mountain, from a man in boots, and I
-had put it where I keep the papers. I had heard a boy in a gutter say
-*them* and I had put it beside the sentence. I had read a letter with
-a Saturday at the bottom of it and had put the Saturday at the top of
-a column and not drawn the line under it. I had set a thing down
-three times in three days, Joel, and here it was a fourth time in my
-own front room from the mouth of a boy I had sent after someone else,
-and I am going to tell you what I had learned about setting a thing
-down, because I learned it then, standing, with my hands at my sides.
+Forty-four hours before, near enough, under a mountain, from a man in
+boots, and I had put it where I keep the papers. I had heard a boy in
+a gutter say *them* and I had put it beside the sentence. I had read a
+letter with a Saturday at the bottom of it and had put the Saturday at
+the top of a column and not drawn the line under it. I had set a thing
+down three times in three days, Joel, and here it was a fourth time in
+my own front room from the mouth of a boy I had sent after someone
+else, and I am going to tell you what I had learned about setting a
+thing down, because I learned it then, standing, with my hands at my
+sides.
 
 You can set a thing down. You cannot keep it there. That is the
 fucking cost of it. It gets up, and it walks in.

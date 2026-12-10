@@ -1,4 +1,4 @@
-# Episode 13 — *Tuxedo / Lamar Dies / Clay Goes to Hark / Flat Rock*
+# Episode 13 — *Tuxedo / The Front Room / Clay Goes to Hark / Flat Rock*
 
 ## Scene 2 — Flat Rock
 
@@ -14,7 +14,7 @@ a thought in my head that was longer than a line.
 ---
 
 The Fon Brun, Juztin aboard, Rachel in the stern. The Pinkers' launch
-ahead with four in it. Page behind in hers.
+ahead with three in it. Page behind in hers.
 
 Out of Panorama Cove. South along the inside of the wall. Fast. The
 Fon Brun does not go fast inside the Park; it is a thing my father
@@ -110,8 +110,8 @@ turns a half-second before the boat ahead made them.
 
 *Left. Right. Left here.*
 
-He knew the way. Of course he knew the way. I have told you about
-the Pinkers and the way down.
+He knew the way. Of course he knew the way; it is his water before it
+is anyone's.
 
 ---
 
@@ -242,7 +242,7 @@ the thirteenth I did right, and that I did not know it then.
 Rachel, beside her, uncrossed her arms and put her coat over Sophie's
 shoulders.
 
-"Take us home, Clay," Rachel said. "She said don't stop."
+"Take us home, Clay," Rachel said. "He said don't stop."
 
 I took us home.
 
