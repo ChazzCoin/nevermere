@@ -6,9 +6,9 @@ The Wednesday first, because it was the most ordinary morning of the three years
 
 ---
 
-Seven. Grey off the canal. Your mother's radio on the sill turned down to where the weather is a man's voice with no words in it, which is how she kept it and how I kept it after her, and I have never asked myself why until now. I was at the stove in your shirt with my hair up in a pencil, doing eggs. I do eggs badly. You never once said so in three years, and I knew you knew, and I went on doing them, because a girl who does one thing badly in a house is a girl who lives there.
+Seven. Grey off the canal. Your mother's radio on the sill, so low that the forecast was only a man's voice, the way she had it and the way I kept it after her, and I have never asked myself why until now. I was at the stove in your shirt, my hair up with a pencil through it, doing the eggs. I do eggs badly. You never once said so in three years, and I knew you knew, and I went on doing them, because a girl who does one thing badly in a house is a girl who lives there.
 
-Two mugs out. The chicory was gone, so coffee, plain. Your father's chart was back on its nail, square, the way he hung it. I had hung it the night before without being asked, and you noticed that, I think, because you notice when a thing is put back right, and I knew where it went because I knew where everything in that house went.
+I had two mugs out and plain coffee in them, the chicory being finished. Your father's chart was on its nail again, square, the way he liked it. I had hung it the night before without being asked, and you noticed that, I think, because you notice when a thing is put back right, and I knew where it went because I knew where everything in that house went.
 
 I told you that you had the Machine at seven and to eat something before Five Points, and I told you about Matt Aurthur and the boat with the blue stripe, and you said it was Pete, and it was not Pete, and I put the eggs in front of you and said eat, and you ate.
 
@@ -18,15 +18,15 @@ That was the thing we had. Not the hill. Not the dam. A kitchen at seven in the 
 
 ---
 
-At the door, with my coat on and the boat key in my teeth while I got my hair up, I said I would be late.
+At the door, coat on, the key of my boat between my teeth while I pinned my hair, I said I would be late.
 
-You asked how late. I said Park Walk was due tomorrow and we had nothing and Mrs. Taylor would want to see it before the Board did. Late. All of that was true, and all of it was the Thursday committee's trouble and not a Wednesday's, and you did not hear the gap in it any more than you had heard the one on the Tuesday morning. Then I told you to go and sneak your children out in the boat and not to fall in, and you said who said anything about the boat, and I said your name and kissed you, plain, a Wednesday kiss, and told you that you had taken the boat out after every Wednesday meeting since you were fifteen and that I was not asking. I was telling you not to fall in.
+You asked how late. I said Park Walk was due tomorrow and we had nothing and Mrs. Taylor would want to see it before the Board did. Late. All of that was true, and all of it was the Thursday committee's trouble and not a Wednesday's, and if there was a gap in it you did not say so, any more than on the Tuesday morning. Then I told you to go and sneak your children out in the boat and not to fall in, and you said who said anything about the boat, and I said your name and kissed you, quick, the way you kiss someone on a Wednesday, and told you that you had taken the boat out after every Wednesday meeting since you were fifteen and that I was not asking. I was telling you not to fall in.
 
 I meant it. Of all the things I said to you in three years that you took as fond, that one was the plainest. I knew where I was going that night, and I knew what the water was like, and I wanted you on it carefully.
 
 Then I went down your bank to my boat one step at a time.
 
-You noticed. You thought it was the cold. I come up that bank one step at a time and I go down it the way anyone goes down a bank, and on the Wednesday I went down it the way I come up, and the reason is that I was looking at it. The granite steps, the frost in the cuts of them, the bare willow at the turn. I had gone down that bank most mornings for three years without seeing it, and on the Wednesday I saw it, because I did not know when I would see it again, and a woman who does not know that goes slowly. That is all it was. It was also the most I had ever told you with my back.
+You noticed, I think. If you put it down to the cold I would not blame you. Coming up that bank I take the steps one at a time. Going down I never had, until that morning, and the reason is that I was looking at it. The granite steps, the frost in the cuts of them, the bare willow at the turn. I had gone down that bank most mornings for three years without seeing it, and on the Wednesday I saw it, because I did not know when I would see it again, and a woman who does not know that goes slowly. That is all it was. It was also the most I had ever told you with my back.
 
 ---
 
@@ -80,7 +80,7 @@ I went right.
 
 The door with my name on it in your mother's green. The wardrobe. The bag.
 
-I have told you about the bag. I had put it there in October and it had sat behind my hanging things for seven weeks, packed, and I had not touched it, and I took it out in the dark and stood with it in my hand in a room that had been made up for a fourteen-year-old so that a man would not have to drive a canal at one in the morning, and I want to tell you I felt something, and what I felt was that the bag was lighter than I remembered, which is a thing I noticed, and noticed myself noticing, and that was all. I was not a woman having a feeling in a room. I was a woman with a list, getting the next item.
+I have told you about the bag. I had put it there in October and it had sat seven weeks in the bottom of a wardrobe that had nothing else in it, which is how I kept that room, packed, and I had not touched it, and I took it out in the dark and stood with it in my hand in a room that had been made up for a fourteen-year-old so that a man would not have to drive a canal at one in the morning, and I want to tell you I felt something, and what I felt was that the bag was lighter than I remembered, which is a thing I noticed, and noticed myself noticing, and that was all. I was not a woman having a feeling in a room. I was a woman with a list, getting the next item.
 
 I came back to the fork and looked left, this time, toward your room, which was empty, and I did not go in. I went down.
 
@@ -96,7 +96,7 @@ The water was black and the curfew was on it and nobody was on it but me.
 
 And one other.
 
-I heard it before the mouth. You know I know every engine on this water, and I will not pretend I did not know this one. Small. Tuned. Fed. The sound a sophomore's boat makes when he has spent a year and his allowance making it quiet and has made it only quieter than it was. No light on it. A quarter mile back, holding its distance, going where I went.
+I heard it before the mouth. I knew the engines on this water, most of them, and I will not pretend I did not know this one. Small. Tuned. Fed. The sound a sophomore's boat makes when he has spent a year and his allowance making it quiet and has made it only quieter than it was. No light on it. A quarter mile back, holding its distance, going where I went.
 
 <!-- CANON? A boat behind hers on the night of Dec 4, which she took by its engine to be Arcadia Snyder's catamaran (p1/02:213-217, the "tuned little Mercury", "a small, well-fed cat"; Rachel on Dec 4: Arcadia "out every night this week ... comes in at four", p1/14:124-127). Whether she was right, and what came of it, is ch 8's (ruling 19 has her know she is followed on Dec 7). Spine ch 4; smallest reversible: she turned back and lost it. -->
 
@@ -122,7 +122,7 @@ I am not going to tell you it was a breakdown, because it was not. I do not brea
 
 Here is what I did with the day. I decided.
 
-Not whether to go. I had found out on the water what my hands would do, and what they would do was turn into the coves, and a woman who knows that about her hands can stop pretending she is deciding whether. I decided what I was staying for, and I decided it in the plainest terms I had, which were these: the Board had my name, and a boy had it for you, and you had not said it to me, and that meant that in the whole of this water there was one person who had been handed what I was and had put it down and come home and eaten eggs, and I was not going to leave that person alone in a house with it. Whatever came. I would be in the house when it came. That was the whole of Thursday, and it took me a day and a night to arrive at a sentence a child could have said in a breath, and I arrived at it, and I slept on the floor by the bag, and in the morning the sentence was still there, which is how you know a sentence.
+Not whether to go. I had found out on the water what my hands would do, and what they would do was turn into the coves, and a woman who knows that about her hands can stop pretending she is deciding whether. I decided what I was staying for, and I decided it in the plainest terms I had, which were these, as I believed them that Thursday: the Board had my name, and a boy had carried it to you, and you had not said it to me, and that meant that in the whole of this water there was one person who had been handed what I was and had put it down and come home and eaten eggs, and I was not going to leave that person alone in a house with it. Whatever came. I would be in the house when it came. That was the whole of Thursday, and it took me a day and a night to arrive at a sentence a child could have said in a breath, and I arrived at it, and I slept on the floor by the bag, and in the morning the sentence was still there, which is how you know a sentence.
 
 The exit on the Thursday was not to come back. It was right there, by the door, packed. I stepped over it on the Friday afternoon and went down to my boat.
 
@@ -132,11 +132,11 @@ Friday, going on four.
 
 I did not tie at your bank. I put the boat where it would not be seen from your dock, which I had never done before and which I did because I had a sophomore in my head, and I came up to the house from the far side, and the house was dark, and I went in.
 
-You had been through it. I could tell. I can tell when a room has had you in it, by nothing I could name, the way you know your own boat has been moved. You had walked through the dark house and found nobody and gone down to the dock, and I stood in your mother's kitchen for the second time in three days with no light on, and I saw my mug was gone from the drainboard, washed and put away, and I knew who had washed it, and that was the nearest I came all week to the thing I do not do.
+You had been through it. I could tell. I can tell when a room has had you in it, by nothing I could name, the way you know your own boat has been moved. You had been in and gone down to the dock before me, and I stood in your mother's kitchen for the second time in three days with no light on, and I saw my mug was gone from the drainboard, washed and put away, and I knew who had washed it, and that was the nearest I came all week to the thing I do not do.
 
-I went up and got your old fleece. I put the hood up. You will know by now who the hood was for. Then I came down through the house and out the back of it and down your dock, in your fleece, with my hands in the sleeves, and I heard the fire before I saw it, and I knew you had lit it early, and I thought I knew why, and I knew that about you the way I knew the chart went square on its nail.
+I went up and got your old fleece. I put the hood up. You will know by now who the hood was for. Then I came down through the house and out the back of it and down your dock, in your fleece with the hood up and my hands pulled into the sleeves, and I heard the fire before I saw it, and I knew you had lit it early, and I thought I knew why, and I knew that about you the way I knew the chart went square on its nail.
 
-You did not turn around until I was at the fire. You knew my boots on the granite, I think. You have always known them.
+You did not turn round. You let me come the whole length of the dock to the fire before you did, and I took that for your knowing my step, and I may have been right.
 
 I said you lit it early.
 
@@ -144,7 +144,7 @@ You said, you're here.
 
 I said, where else.
 
-That was all of it. You did not ask me where I had been on the Thursday, or the Thursday night, or where I had come in from while you were in the slough. You had decided, somewhere, to be a person who did not ask me things, and you were being him, and I stood at your fire in your fleece with my hands in the sleeves and let you be him, and I was grateful, and I was ashamed of being grateful, and the fire took the silence.
+That was all of it. You did not ask me where I had been. Not the Thursday, not the night, not how I had come to be behind you on your own dock. Whatever you had decided about asking me things, you were keeping to it, and I stood at your fire in your fleece with my hands in the sleeves and let you keep to it, and I was grateful, and I was ashamed of being grateful, and the fire took the silence.
 
 I want to tell you what *where else* was, because you took it as a girl being fond and it was the truest two words I said that week.
 
@@ -152,4 +152,4 @@ I had been out the mouth of the Limerock with a bag in the bow and the whole lak
 
 That is what the Board knew, Clay. They had my hours and my nights and my nowhere, and they had them right, and they did not have the one thing that would have told them what I was going to do, which was that a girl with three years of exits had gone out to use one and come back down the dock in a borrowed fleece because she had nowhere else to stand.
 
-The others began to come in, each its own engine in the cold, and I stood with my back to the house end of your dock and my hands in your sleeves, and I was home, and the word is the right one, and I am not taking it back.
+The others began to come in, each its own engine in the cold, and I stood with my back to the house end of your dock and my hands in your sleeves, and I was home, and I am using the word on purpose.

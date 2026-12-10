@@ -1,7 +1,7 @@
 # Book 2, chapter 4 — *What the Board Knew* — continuity sheet
 
 Drafted 2026-12-10 by entropy-drafter (crew voice-pass-and-entropy, item #52). File `manuscript/book-2-entropy/04-what-the-board-knew.md`.
-Prose words: 4120 (headers and HTML comments stripped, the lead's ch 1 method; 4389 with them). CANON? flags: 2.
+Prose words: 4139 (headers and HTML comments stripped, the lead's ch 1 method; 4408 with them). CANON? flags: 2.
 Joel references: 0. Benchmark: ch 1 as revised. Rulings applied: 21, 24 (the Dec 4 kitchen and door are this chapter's; Dec 6 beyond
 "Where else" is ch 7's), 26, 34, 37 (only the Board's list named), 40 (the page line verbatim; the Board's listener unnamed), 42 (the bag
 leaves the Suite on Dec 4 night and never returns). Spine options taken: 4-A (b) (Dec 5 alone, at the leased house, deciding); 4-B (a)
@@ -56,7 +56,7 @@ Line numbers are the working tree's on 2026-12-10 (the voice pass has moved Ep 4
 - Before-Nevermere, one clause each: "looked at before, in rooms you cannot imagine, by people who were better at it than the Board"; "I have been taken apart, which is different" (Dale unnamed, Movement III).
 
 ## Ruling 34 accounting
-- **Journal echoes**: none kept deliberately. Removed on reread: "a girl who knew your Wednesday" (p1/13:48), "the way you can tell your own dock in fog" (p1/03:76-77), "one engine at a time out of the cold" (p1/22:46-47), "the fire did what fires do" (p1/02:230), "the fourteen men at the doors" (p1/13:94), "so that I would have a light to turn on" as his stated reason (p1/16:39-40), "decided on Wednesday" (p1/22:36-39).
+- **Journal echoes**: one kept deliberately, Ch:17, the kitchen mirror ("That was the thing we had. Not the hill. Not the dam. A kitchen at seven in the morning" against p1/13:57-60 "I would take that kitchen over the hill, over the channel"), named per the reopen. Otherwise none. Removed on reread: "a girl who knew your Wednesday" (p1/13:48), "the way you can tell your own dock in fog" (p1/03:76-77), "one engine at a time out of the cold" (p1/22:46-47), "the fire did what fires do" (p1/02:230), "the fourteen men at the doors" (p1/13:94), "so that I would have a light to turn on" as his stated reason (p1/16:39-40), "decided on Wednesday" (p1/22:36-39).
 - **Knowledge she cannot have, removed on reread**: that Clay looked in the wardrobe on Dec 9 ("and I think you have"); that he put a log on; why he lit the fire early (now "I thought I knew why"); when he decided not to ask her things.
 - **Named deferrals** (about four): Dec 11 ("you will have that in its place"); what she thinks it cost Clay to carry the list ("not here ... this is my confession and not yours"); the cove ("a cove I am not going to name"); the Thursday's hours (withheld with a reason). The boat behind her is left to ch 8 by the CANON? comment, not on the page.
 - **No forensic register.** The Monday's "arithmetic" is one sentence of inference stated plainly, not a case; the Thursday's decision is "a sentence a child could have said in a breath".
@@ -78,3 +78,10 @@ Line numbers are the working tree's on 2026-12-10 (the voice pass has moved Ep 4
 - The Thursday committee missed: Mrs. Taylor at the Board on Dec 5 "does not mention" Park Walk (p1/17:135-145); her account agrees and gives no reason beyond "other things to carry".
 - Ch 7 inherits Dec 6 from the hood on: her back to Arcadia, the golf ball, Rachel's "Where were you yesterday?" / "Here and there." (ruling 24). Ch 8 inherits the leased house with the bag inside the door, and whether the boat behind her was Arcadia's.
 - Ch 2's three review fixes (story-editor-2, 2df744d) were applied under this item's claim and committed separately; see `ledgers/book-2/ch02-junior-board.md` § Review fixes.
+
+## Reopen #52 (lead, 2026-12-10, from story-editor's #53): fixes
+1. Ch:83 the bag "behind my hanging things" → "in the bottom of a wardrobe that had nothing else in it, which is how I kept that room" (p2/08:68-71 "She had never kept anything there"; ruling 42).
+2. Lifts of Clay's narration reworded at the cited lines: 9 (the radio "turned down to nothing ... a man's voice without words"; "in my shirt with her hair up in a pencil"), 11 ("Two mugs out. The chicory gone, so coffee, plain ... square, the way he hung it"), 21 ("coat on and her boat key in her teeth while she did her hair"), 23 ("Plain, quick, a Wednesday kiss"), 27-29 ("the way she comes up and not the way she goes down"), 99 (see 3), 135 ("the dark house I had walked through ... and found nobody in"), 137 ("in my old fleece, with the hood up and her hands in the sleeves", kept as fact in her own order), 139 ("I heard her boots on the granite and knew them, and did not turn around until she was at the fire"), 147 ("I did not ask where she had been Thursday, or Thursday night, or where she had come in from while I was in the slough ... a person who did not ask her things ... still being him"), 155 ("I am not taking it back"). Private-mind claims made observations or hedges: 23 ("you did not hear the gap" → "if there was a gap in it you did not say so"), 29 ("You thought it was the cold" → "If you put it down to the cold I would not blame you"), 147 (his decision → "Whatever you had decided about asking me things, you were keeping to it"); "while you were in the slough" cut (she cannot know where he had been). Kept echo named above (Ch:17).
+3. Note: "You know I know every engine on this water" (Rachel's trait, p2/02:211-214) → "I knew the engines on this water, most of them".
+4. Note: Ch:125 marked as what she believed that Thursday ("as I believed them that Thursday: ... a boy had carried it to you"), so it no longer disagrees with Ch:47's "I do not know that he gave it to you".
+Prose words after the fixes: 4139.
