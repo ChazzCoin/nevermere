@@ -926,6 +926,40 @@ chalk wall holds words, dates and marks only** (Q66): `20:347-348`
 branch; **R2 is closed as a label**. Its canon, `voice/register-arc.md`,
 is already on the branch.
 
+### The length count (R1 §50)
+
+**Decided:** standards rule 11's numbers are the **prose count**: the
+words left after headers and HTML comments (`CANON?`, `ECHO`) are
+stripped. Drafters report both counts; the ceiling and the band are
+judged on prose.
+
+### Mr. Wittle's look at Lamar, Ep 10 (R1 §51)
+
+**Decided:** **kept as a plant**: a Sacred Society man seeing her for
+what she is, the night before he dies (R1 §43). No further owner is
+needed in Book 1.
+
+### Ep 15 plants accepted (R1 §52)
+
+**Decided:** accepted: **Ron as Oasii's source for the boat song**; the
+dock legend's five said aloud as **"the list"**; Page's **"I know the
+walk"**; **Sophie's hand on Whitney's stone**. The legend-as-list edge
+stands.
+
+### Arcadia and the adults-with-chairs theory, Ep 10 (R1 §53)
+
+**Decided:** **shown as denial, not counted.** Clay leaves Arcadia out,
+and the prose marks the omission **once**, in the Week 2 counting
+register (as Ep 8 `04:121-131` already refuses the arithmetic). The Ep
+10 line is the drafter's.
+
+### The old Sophie quote in the Week 2 spine (R1 §54)
+
+Open: `plot/part-2-week-spine.md` Dec 13 quoted
+`characters/sophie-laswell.md`'s stale "until Hark tells him
+directly". **Decided:** replaced per R1 §2 and §5: **Sophie tells him,
+on Dec 21, not Hark.** The spine now quotes the corrected line.
+
 ---
 
 ## Open

@@ -1051,9 +1051,9 @@ house, hours apart. The confession and the fall must be **brief and
 under-narrated**, the heir of the Dec 6 one-minute rule
 (`plot/part-1-week-spine.md:390-394`): the weight is in what Clay can't
 write. Sophie is present in the house and still holding back; "She has
-to keep all of it from him until Hark tells him directly"
-(`characters/sophie-laswell.md:197-201`), and Hark has not told him
-everything.
+to keep all of it from him until she tells him herself, Sat Dec 21 on
+her back patio" (`characters/sophie-laswell.md:200-204`; R1 §2, §54),
+and Hark has not told him everything.
 
 **Negative-space track:**
 - *The staging.* The needle, the wink, Andrew on the other side
