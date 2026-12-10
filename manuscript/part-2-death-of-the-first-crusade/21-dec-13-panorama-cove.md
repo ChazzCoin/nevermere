@@ -104,10 +104,8 @@ weather standing on a stone in a row: Juztin, and three men I knew
 by shape and had never had a name for, who I am going to call by the
 names Page gave me afterward, Willason and Roytoy and Tinanthony,
 and Page herself, who had come up behind us in a boat I had not
-heard, and a woman their mother's age who did not give a name and whom I am
-not going to give one (the Pinkers have a mother; nobody has ever
-said so). Six Pinkers on a stone, with their
-coats open, not looking at us. Looking at the house.
+heard. Five Pinkers on a stone, with their coats open, not looking
+at us. Looking at the house.
 
 And in the door of the house, an old man.
 
@@ -162,10 +160,10 @@ I answered him.
 
 And the Pinkers laughed.
 
-Six of them, on a stone, in a row, with their coats open, laughing.
+Five of them, on a stone, in a row, with their coats open, laughing.
 Not at me. I knew that even then. The way men laugh at a thing they
-have bet on and won. Juztin put his head back. The woman who did not
-give her name put her hand over her mouth. And the old man in the
+have bet on and won. Juztin put his head back. Page put her hand
+over her mouth. And the old man in the
 door did not laugh, and did not smile, and said, over it:
 
 "They knew. They have known since before you were born. They wanted
@@ -284,7 +282,7 @@ not call Sophie; Sophie cancelled you by text and you climbed.
 
 I called her.
 
-I stood in a room full of books at the head of Panorama Cove with six
+I stood in a room full of books at the head of Panorama Cove with five
 Pinkers on the stone outside and Rachel in the door and an old man
 watching me with his hands folded, and I listened to it ring.
 

@@ -35,11 +35,9 @@ second question, and I have not asked twice.
 
 *One.*
 
-"I am sorry about the girl." He said it first. Before anything. "I am
-not going to tell you tonight what I know about her and what I do
-not. I am going to tell you that she came to me on Saturday night,
-after, and that I will not say more than that, and that you are going
-to hate me for not saying it, and that you are allowed."
+"I am sorry about the girl." He said it first. Before anything. "That
+is all I am going to say about her tonight, and you are going to hate
+me for it, and you are allowed."
 
 I hated him for it. I am recording that. I hated an old man in my
 father's chair for the length of the fire, and then I stopped, and I
@@ -92,8 +90,8 @@ her mouth.
 
 "A man named Bishop took it from the people who made it. The taking
 has a name too. They call it the Oust. What he made of what he took
-is what came onto your water in the fall, and what killed your
-parents, and Whitney Taylor, and the Snyder boy, and what sent a girl onto this water three years ago to look for
+is what came onto your water in the fall, and what killed Whitney
+Taylor, and the Snyder boy, and what sent a girl onto this water three years ago to look for
 something that was not you." He did not look at me when he said that. He looked at the fire. "That is the Oust. I am not going
 to tell you tonight what they wanted. You would build a house on it."
 
@@ -164,16 +162,11 @@ said it to Sophie, not to me, and she looked at him, and did not look
 away, and did not say anything, the whole of it.
 
 "You are going to keep her in this house. The Pinkers will be on the
-water around it until it is over. Her aunt knows. Her people know. The
-old women on the hill know, and they will be angry with me, and I have
-been managing angry old women since before their grandmothers were
-born. She stays here." Then, to me, the only time all night he looked
-straight at me the way he had looked at me in his door: "She is the
-thing they are here for. Not you. Hold on to that. It will be true for
-longer than you think and then it will stop being true, and I will
-not be the one who tells you."
+water around it until it is over. Her aunt knows. Her people know,
+and they will be angry with me, and I have been managing angry people
+since before their grandmothers were born. She stays here."
 
-<!-- CANON? Hark's closing instruction: Sophie stays at Clay's house under the Pinkers (END-STATE: Sophie at Clay's house, recovered; the Pinkers around it). "Not you... then it will stop being true" is the undertow of ruling 2 (who Clay is lands Dec 21, from Sophie): Hark stops short and says that he is stopping short. Cut the last sentence if the lead wants no hint. -->
+<!-- CANON? Hark's closing instruction: Sophie stays at Clay's house under the Pinkers (END-STATE: Sophie at Clay's house, recovered; the Pinkers around it). "The old women on the hill" (no file) and the "Not you... then it will stop being true" sentence were cut under ruling 76; who Clay is lands Dec 21, from Sophie (ruling 2), unhinted here. -->
 
 ---
 
@@ -289,7 +282,7 @@ going to be how it was with her.
 
 That is Friday, brother. The middle of the book.
 
-A question I will not write down, answered in a door. Six Pinkers
+A question I will not write down, answered in a door. Five Pinkers
 laughing on a stone. *They call him Hark.* A phone ringing out. A grey
 boat through the wall and a town of granite at thirty knots and a
 fourth man nobody counted. Her hands, and the cord on the deck. A boy
