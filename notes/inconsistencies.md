@@ -1772,6 +1772,23 @@ disagreed with the pages and with Closed entries in four places. Corrected:
 
 **Binds:** Book 2 chapters and any ledger that quotes the character file.
 
+### New home for the ETA on the water: bible/eta.md (2026-12-10)
+
+**Resolved 2026-12-10 (crew voice-pass-and-entropy, R1 rulings 35-40 and 44; canon-editor):** Movement I's proposed ETA
+canon (E-1 to E-6) was ruled and has no home in `bible/factions.md`. Written into the new `bible/eta.md`, each paragraph
+cited to its proposal and the Book 1 page it fits; linked from `bible/factions.md` § The ETA. Dale's program, May 9 as
+an operation and the Dec 7 orders are left under "Not yet ruled".
+
+**Binds:** Book 2 Movement I chapters; Movements II and III may extend the file but not contradict it.
+
+### macro.md "senior year (2002)" (2026-12-10)
+
+**Resolved 2026-12-10 (R1 ruling 41, S-1 (a)):** Book 1 puts Lamar in Clay's class, on the water from summer 1999, so
+early 2002 is her junior spring. `bible/macro.md:341` "By her senior year (2002)" is now "By the spring of her junior
+year (2002)". LA's "senior year" realization (autumn 2002) stays.
+
+**Binds:** Ruling 11's "senior year (early 2002)" reads as junior; Book 2 pages say junior.
+
 ---
 
 ## Open

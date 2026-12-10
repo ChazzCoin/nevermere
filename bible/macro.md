@@ -338,7 +338,7 @@ understands.
 Why does the ETA close in *now* and not last December or next
 December? **Lamar reported.**
 
-By her senior year (2002), Lamar's school-records dig and field work
+By the spring of her junior year (2002), Lamar's school-records dig and field work
 in Nevermere finally produced what ETA had been waiting for: solid
 evidence that **Sophie was in this era and on this lake.** She told
 them. **She was after Sophie only at first** — she did not yet know

@@ -188,6 +188,7 @@ girl (Clay and Sophie) and kill them both before the prophecy fulfills.
 - **Mr. Oasii** — doubles as an ETA agent and Bishop's right-hand man.
   **Reveal:** he is actually a **Godrick** all along, doubling as ETA.
 - **Bishop** (Dale Plackers) leads ETA. President and CEO.
+- How the ETA works on the water in 2002 (reports, the call, the lists): `bible/eta.md`.
 
 ## The Royal Godricks — a Sacred Society
 
