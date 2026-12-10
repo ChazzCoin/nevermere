@@ -10,11 +10,13 @@ Joel.
 
 I woke at six with a hand not on my wrist.
 
-That is how the twelfth begins, and I want it in that order, because
-for a breath, before I had my eyes open, I thought the hand that was
-not there was hers, and I had the Monday feeling, the Suite feeling,
-and then I remembered whose hand it had been, and that it was gone
-too.
+I had woken once before that, at grey, with the hand still closed on
+me, and gone back under; I have told you that, and I am not proud of
+the second sleep either. That is how the twelfth begins, and I want it
+in that order, because for a breath, before I had my eyes open the
+second time, I thought the hand that was not there was hers, and I had
+the Monday feeling, the Suite feeling, and then I remembered whose
+hand it had been, and that it was gone too.
 
 Rachel was not in the bed.
 
@@ -29,11 +31,12 @@ The door to my room was open.
 
 She was standing at the fork.
 
-I want to give you this exactly, because it is the first time I saw
-it and I did not know what I was seeing. The landing at the top of
-my stairs, grey, six in the morning, and Rachel Snyder standing in
-the middle of it in her clothes and her socks, perfectly still, with
-her arms at her sides and not crossed, which is the first thing I
+I want to give you this exactly, because it was the second time that
+month she had walked and the first time I saw it, and having a thing
+from Page on a dock is not the same as seeing it. The landing at the
+top of my stairs, grey, six in the morning, and Rachel Snyder standing
+in the middle of it in her clothes and her socks, perfectly still,
+with her arms at her sides and not crossed, which is the first thing I
 had ever seen her do with her arms, and her face turned right. Down
 the short hall. Toward the one door with the painted sign on it.
 
@@ -41,8 +44,9 @@ Her eyes were open.
 
 "Rachel."
 
-She did not turn. She did not hear me. I know that now and I did not
-know it then, and I said her name again, and she walked.
+She did not turn. Page had said on Sunday that when it is very wrong
+she will answer you if you speak to her. She did not answer me. I
+said her name again, and she walked.
 
 Not toward me. Right. Down the short hall, in her socks, without a
 sound, the way nobody walks who is awake, and she put her hand flat
@@ -50,8 +54,10 @@ on the door of the Artare Suite and pushed it, and it went, and she
 went in.
 
 I have asked her since whether she remembers any of it. She does
-not. She has done it since she was small, she says, and has never
-once remembered where she was going.
+not. On the Sunday, on her own dock at four in the morning with her
+shoes in her hand, she had been looking for Pete's boat; Dev found
+her, and Page told me, and I have given you that. This time there
+was nobody to tell me. I was the one awake.
 
 She was going to the wardrobe.
 

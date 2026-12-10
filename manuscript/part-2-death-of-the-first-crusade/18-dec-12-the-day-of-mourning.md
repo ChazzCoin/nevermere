@@ -36,10 +36,12 @@ on Thursday morning on my own dock with a letter in my shirt the
 thing I had thought was finished went on without me and put the
 train in, and I stood there and watched it do it.
 
-(Flag: *the train. Thursday.* Every word of it was true by the
-following Thursday. I wrote that sentence in the Thursday entry a
-week ago and I did not know what I was writing. I am not adding to
-the flag. There is nothing left to add to it. It is complete.)
+(Flag: *the train. Thursday.* I wrote in the Thursday entry a week
+ago that every word of it was true by the following Thursday, and I
+did not know what I was writing, and I am taking two words back,
+because she was wrong twice, Joel, and I want that down: the Board
+read names at noon, and it shut the school for a day to do it. The
+rest is complete. I am not adding to the flag.)
 
 <!-- CANON? The Pinkertons' arrival rendered as forty to sixty men off a dark platform at three a.m. onto Board launches, posted one to a dock at Board families' docks on the Limerock, checking nothing. bible/world.md:189-192 gives the train and Tuxedo only. -->
 
@@ -54,13 +56,16 @@ lights, in daylight." She turned round then. "He wants you there."
 
 "Fisher." She looked at me the way she looks at a way in. "He's
 president as of six this morning. He went to the hospital at eight
-and told Fake himself. I thought you'd want to know somebody had."
+and sat with Fake. Fake knew. The Board sent somebody up in the
+night after all, late; Fisher went to say it again as president. I
+thought you'd want to know somebody had."
 
 I had been going to go. I want that on the page. I had the letter in
 my shirt and I had been going to go to the hospital first, before
 anything, before the names, and sit with Fake and say the thing I
-had not said the night before, and a Board vice president had done
-it for me at eight o'clock while I was reading a letter in a
+had not said the night before, and somebody whose name Page did not
+have had done it for me in the night, and a Board vice president had
+done it again at eight o'clock while I was reading a letter in a
 wardrobe, and in my head he was still in the dinner jacket he had
 worn on Saturday, because that is the last way I had seen him and I
 had not been to a place since where a man wears a coat, and he had done it right, Page said, he had
@@ -110,7 +115,7 @@ And us. The Fon Brun, in the second row, low, with Rachel in the bow
 in her father's coat and me at the wheel and nobody in the stern.
 Matt alone in the Smith boat two boats over, bareheaded, with the
 coat Whitney had put on him still on. Kennedy with her parents in the
-Votolato boat, sling under her coat, hair in her mouth, looking at
+Votolato launch, sling under her coat, hair in her mouth, looking at
 the dock and not at her father on it. Dev somewhere behind us in the
 cat; I heard the Mercury and did not turn round. Whitney's parents in
 a boat I did not know, with the Zanaty boat tied to it and Mrs.
@@ -193,13 +198,20 @@ and it will be finished." He looked at the water, all of us. "Go
 home before dark. Stay there. That is the whole of what the Board
 asks of you, and the Board has never asked it before."
 
+*Not ours.* A week ago to the day, across that mahogany table, Wittle
+had told me those men were *ours*, that they answered to the table
+he sat at; a week, and the man in his chair was telling three hundred
+boats they answered to no one here. I heard the change. I did not
+know then what had gone out of the Board's hands between the two
+sentences, and I am leaving it where I heard it.
+
 *The old way is the only one anybody remembers how to do.*
 
-I did not flag it. I had stopped flagging her by Thursday noon. I
-want you to know that. Every sentence of a girl on a porch had come
-true in a week and I sat in a boat and let the last of them go past
-me without putting a mark on the page, because there was nothing
-left to verify, and because for the length of a breath on the school
+I did not flag it. I had stopped flagging her by Thursday noon. I want
+you to know that. Every sentence but two of a girl on a porch had come
+true in a week and I sat in a boat and let the last of them go past me
+without putting a mark on the page, because there was nothing left to
+verify, and because for the length of a breath on the school
 water I wanted her in the stern of the Fon Brun with the blanket
 around her so badly that I turned round to look, and the stern was
 empty, and I turned back, and I am not going to tell you what I
