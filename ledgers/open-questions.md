@@ -285,6 +285,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   no parent on the page and nobody named as head of the house (`p2/01:170-173`); "her father's old canvas coat that she has worn to every cold thing since she was fifteen" (`p2/01:300-302`) implies nothing about whether Mr. Snyder lives. Either ruling holds on
   the page; a house with a dead son, a sister and nine non-Snyders in the kitchen reads as parentless. If they live, one sentence placing them (upstairs with Rachel; away and coming) belongs at `p2/01:165-185`. Dec 15 (Arcadia's funeral, Q8.2 (a)) will need an answer.
   Also Q102.
+- **Ep 7 check (2026-12-10):** ruling 58's recast is in the prose. `27:42-60` (the file's former `27:47-53`) now reads "a girl walks fifty yards of pale wood with nobody's hand near her back, and the room knows why, and does not say", and `27:79-82` (former `27:76-82`) reads "Whatever that room knew about the Snyders, it had known for years, and it did not need telling. Lamar's — I did not know what stood behind Lamar, or did not." No South Cove graves, no "in the ground" and no parent remain in Ep 7 (grep of `25`-`28` for grave, ground, parents, funeral: only `25:204` "the boat my parents made me", Clay's own). The rest of Q15 is unchanged: Rachel walks alone with "no Snyders behind her" (`27:53-57`) and the room's knowing is unexplained by design.
 
 ### Q16. "Six months after the funerals" vs November 2003
 
@@ -1798,6 +1799,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Status:** open
 - **Notes:** The drafter's sheet says "Poinsettia fitting at eight" in its scene table; the prose
   never says Poinsettia. Timeline Day 6 clock note 5. Q89.
+- **Ep 7 check (2026-12-10):** answered on the page: the fitting is Saturday morning at eight in the Club ballroom, "the girls had gone off the island for it at midnight" (`25:30-34`). `23:238` "I'll come to the island after" and `24:163-164` still read the other clock; Ep 7 fixes the clock forward (Q131 item 11).
 
 ### Q91. What Pete said into Rachel's hair (sheet s1e06 open question 9)
 
@@ -1898,6 +1900,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   opens at the dock.
 - **Status:** open
 - **Notes:** Related Q50, Q57, Q79.
+- **Ep 7 check (2026-12-10):** item 7 (Rachel carries the sister's coat to the cat at midnight, `24:196-198`) continues at `28:207-218`, where Dev wears it; the hand-off is Q125 item 6.
 
 ### Q95. Forward constraints Ep 6 sets on Ep 7 and later
 
@@ -1928,6 +1931,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   of the prediction's items paid, Ball set, train and "die" owed); item 5 met (folder shut; Fon Brun
   on her lift); item 6 met (Lamar returns unexplained); item 7 met (FS-34); item 8 met (Pete's
   absence unnoticed).
+- **Ep 7 check (2026-12-10):** items 1, 3, 7, 8 and 9 met (the Ball; Pete not at it and unnoticed; the folder shut, "the fourth day", `25:44-46`; Fake's lighter, `28:106-107`; Dev on the page, `28:207-218`); item 2 met (Arcadia's death; Clay did not go to him, `25:67-98`); item 5 partly (Ball held, "somebody our age" dead and "unprecedented" paid; train and "protected" owed, FS-26); item 10 not met (Q131 item 10). See Q131.
 
 ### Q96. Unflagged canon-adjacent additions in Ep 6
 
@@ -2059,8 +2063,10 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   - Ep 7 owns it: Lamar leaves the ball by her own boat after the body and writes the letter at the Suite later (Sunday morning), arriving by another boat; the thermos visit is the Suite visit. No Ep 8 change.
   - Ep 8 one-line fix: drop "Her boat was not at the foot of the bank" at `p2/01:58-59` and `p2/03:16`, so her absence is the bed alone; the Suite door question stays. (Cheapest, and it removes the thermos puzzle.)
   - Move the letter's writing off the Suite (ruling 31 stays "written Dec 7").
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 67, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): Q103 closed: Lamar writes the Dec 7 letter in the Suite before she leaves; her boat gone at dawn conflicts with nothing. (Ep 7 `28:48-70` gives no boat; see Q121.)
 - **Notes:** FS-01; FS-19; FS-41; negative-space Unit 8; K-1208-02, -27, -32.
+- **Ep 7 check (2026-12-10):** Ep 7 puts Lamar's last on-page sight at the foot of the boathouse stair, before the body is found (`28:48-70`); the first option as worded ("leaves the ball by her own boat after the body") does not hold. See Q121. No Ep 7 line mentions her boat or the Suite.
 
 ### Q104. Rachel: "you were there and he was there" against the Week 1 spine's earlier-in-the-day killing
 
@@ -2073,8 +2079,10 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   - Ep 7 has Arcadia at the ball alive (or glimpsed), and the killing is after it: the spine's "earlier in the day" is writer-side only and moves. (The cheaper reading if the writer likes "the night he got close".)
   - Ep 8 one-clause fix: "and he was going to find you and he didn't" with "he was there" cut (`p2/02:302-303`).
   - Keep the spine and read "he was there" as "he was on the water that night".
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 67, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): Arcadia was killed earlier on Dec 7, off-page; Rachel's "he was there" (`p2/02:302-303`) is recast so it does not place him alive at the party. Prose fix pending in Ep 8; Ep 7 (`28:139`, `28:211-214`) already agrees.
 - **Notes:** FS-02; FS-38; Q101; K-1208-18. Ep 7 must say where Arcadia is found, and when.
+- **Ep 7 check (2026-12-10):** Ep 7 has Arcadia dead and cold "for hours" at a few minutes past midnight (`28:128-141`) and not at Dev's dock at six (`28:211-214`): he was not alive at the Ball. Rachel's "You were there and he was there" (`p2/02:302-303`) is therefore her belief, not a fact the page supports; the reading "he was on the water that night" or the Ep 8 one-clause cut remain the options (Q123; Q131 item 2). The first option (Ep 7 shows him alive at the Ball) is not taken.
 
 ### Q105. "One hole in the wall" against every boat that crosses it (Ep 8; story editor review #29)
 
@@ -2087,7 +2095,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   - Narrow the wording at `p2/02:120-126` to "one way through *on foot*" (a footpath), leaving the water gates unmentioned. (Cheapest; Recommended.)
   - Say the canals pass through the wall by arches or locks Clay does not count as "holes" ("the water goes through; people don't").
   - Make the Limerock's mouth the hole and move the Bricks' passage to it (loses the Bricks' own dark passage).
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 67, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): the "one hole in the wall" is the land passage; the water mouth at the Limerock is a separate thing, one clause. Prose fix pending in Ep 8.
 - **Notes:** Q100; FS-08; FS-37; ruling 24 (the dam and the Park's upper pool).
 
 ### Q106. Ep 8 lists the wall with the dock's granite "grey with the black fleck"; Ep 3 says the wall is not that stone
@@ -2100,7 +2109,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:**
   - Drop "The wall." from the list at `p2/02:28-30`, or write "Everything in Laurel Park is granite except the wall" (one clause; Recommended, and it sharpens the Brick thesis).
   - Let Ep 8 override Ep 3's `10:118-121` (needs a canon line on the Stone of Melancholia's rock type).
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 66, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): the wall is not granite (Ep 3 `10:117-121` binds). `p2/02:22-30` is recast. Prose fix pending in Ep 8.
 - **Notes:** FS-08; knowledge.md (dam and wall inference table, Ep 8 row); Q100.
 
 ### Q107. The Fon Brun at South Cove by day, after Clay came by dinghy (Ep 8 scenes 1-2)
@@ -2178,6 +2188,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** None needed; the Ep 7 drafter reads this list.
 - **Status:** open
 - **Notes:** Q95 (Ep 6's list): item 2 met (Arcadia's Friday exchange is now placed, `p2/02:287-294`; Q92 answered); item 3 met (Pete unremarked); item 7 met (folder shut; Clay does not "go back to" Arcadia).
+- **Ep 7 check (2026-12-10):** items 1-5 met, checked against Ep 7: the Ball and the boathouse; Lamar "for the first half of the night" (`27:173-176`, `28:48-60`); Rachel in his arms on a floor (`28:195-205`); Dev at the party in the coat (`28:207-218`) and in the Fon Brun at three (Ep 8 only); Lamar out of his frame, no minute (`28:62-70`); the drunk's story in "the back of a room" (`27:178-207`; the name is a shape, Q118); Pete not at the Ball and unremarked (`27:167-171`); Arcadia's body taken by the Board (`28:256-269`); the ring on the mirror (`28:130`); the folder unopened (`25:44-46`). Correction to item 1: the lights are "up white and flat" (`28:169-173`), not "down" (ruling 61).
 
 ### Q112. Unflagged canon-adjacent additions in Ep 8
 
@@ -2199,28 +2210,269 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Status:** open (low)
 - **Notes:** FS-09 Ep 8 additions; Q96 (the Ep 6 equivalent).
 
+### Q113. The LP Country Club House: its look, its dock and the boathouse under the ballroom (Ep 7 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold (`26-dec-07-the-entrance.md:17`; Ep 7 sheet CANON? flags)
+- **Why it matters:** Canon has only the name and that the Ball is held there (`bible/factions.md:86-88`). The prose adds a long white columned building on its own point on the lake side of the Park with a dock "as wide as the building" and a lantern on every third piling (`26:9-15`), a ballroom the length of the water face with a pale wood floor, a coffered ceiling and a dais (`26:121-152`), a piano "older than the building" and a yearly band (`26:194-196`), and a boathouse "under the ballroom floor, down a stone stair from the dock" (`28:19-24`; Q120). Later days (Dec 14's Midnight Ball mirrors this room, ruling 7) will reuse it.
+- **Options:**
+  - Accept as canon (record in `bible/`): the Club as drafted.
+  - Cut to the name and the Ball.
+- **Status:** open
+- **Notes:** FS-32; FS-42; Q120. Related Q7 (Midnight Ball).
+
+### Q114. The pentagram in the ballroom ceiling, seen on the first dance (Ep 7 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold (`26-dec-07-the-entrance.md:250`)
+- **Why it matters:** Clay's eye lands on "a star — five points, worked into the coffer in a line that goes in and over and under itself without a break" over the dance floor's center (`26:242-258`), after being told "Look at me, not the ceiling". `bible/alignment-framework/motifs-visual.md:221` has the pentagram motif; the prose deploys it where his eye lands, unnamed, as a figure. The floor's pattern (`26:273-286`) and "I will draw it. Not tonight." are a promise with no owner (FS-42; Q70).
+- **Options:**
+  - Accept as drafted (a figure, not a name; the shape pairs with the wall in Q70).
+  - Cut the star and keep the floor's pattern.
+- **Status:** open
+- **Notes:** FS-42; FS-08; Q70; Q113.
+
+### Q115. The form of the walk and the induction (Ep 7 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold (`27-dec-07-the-walk.md:9`)
+- **Why it matters:** Canon gives only "~50 girls walking", old Southern bella dresses and two to five inducted (`plot/part-1-whos-the-girl.md:273-276`; `bible/factions.md:86-88`). The prose invents: no speech; a woman at the top table stands, "never the same woman two years running and she is never young"; each girl has "a woman of her family one step behind"; she walks to the top table, stops, is looked at, turns, walks back (`27:11-22`); the oldest woman reads four names "off the air"; the four come up alone and are given "a thing ... small, red, held low"; no clapping (`27:115-130`). Clay says the Park's "secret society" inducts its daughters (`27:127-130`); the Poinsettias are not named on the page.
+- **Options:**
+  - Accept the form and the red thing as canon (record in `bible/factions.md`).
+  - Keep the form, leave the red thing undescribed ("something small").
+- **Status:** open
+- **Notes:** FS-44; FS-32; Q117; Q128.
+
+### Q116. Eve's half-second look at Lamar on the walk (sheet open question 6; story editor review #19 (f))
+
+- **Category:** character
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold (`27-dec-07-the-walk.md:84-90`)
+- **Why it matters:** `27:87-90`: Eve "looked a half second longer than the sentence needed, the way she had looked at me on Thursday". Canon has no Eve-Lamar contact (`characters/eve-laswell.md`; `characters/lamar-artare.md`). It is deniable (Eve looks at everyone that way, `17:302-305`) and it is new undertow between two women Clay does not know are connected. Review #19 (f) left the choice to the lead: keep, or cut.
+- **Options:**
+  - Keep as a plant for Ep 10-13 (Eve's knowledge of Lamar); canon-editor adds a line to `characters/eve-laswell.md`.
+  - Cut `27:84-90` to "and the old women looked at her" and let Rachel's walk carry the beat.
+- **Status:** decided
+- **Decided:** ruling 64, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): cut: canon has no Eve-Lamar contact and Dec 2002 stays clean of unowned plants. Goes to the final read-through pass; `27:84-90` still carries it until then.
+- **Notes:** FS-30; FS-09 Ep 7 additions (orphan). Ruling 51 (Wittle's look at Lamar kept as a plant) is the Ep 10 equivalent.
+
+### Q117. Whitney Taylor is one of the four inducted (Ep 7 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold (`27-dec-07-the-walk.md:134`; sheet open question 4)
+- **Why it matters:** Canon gives the number and no names (`bible/factions.md:86-88`). The prose has Whitney the second name (`27:132`), "the face of a girl who has been handed a note in class and told not to open it until she is home" (`27:136-140`), and her look to Ron, who takes one earphone out (`27:140-142`). Whitney dies Dec 11 (FS-04) and her death flips Ron (ruling 13); Ep 8-12 have not used the induction.
+- **Options:**
+  - Keep: Whitney inducted (plants the Taylor loss and the Ron beat); log in `characters/whitney-taylor.md`.
+  - Cut "Whitney was the second name" and the Ron look together; the four stay anonymous.
+- **Status:** decided
+- **Decided:** ruling 63, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): Whitney's induction stays (it plants Dec 11).
+- **Notes:** FS-44; FS-04. Q115.
+
+### Q118. "A name": Clay has written Sophie Laswell all week; what the drunk gave him is a shape (Ep 7 against Ep 8)
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold (drift check; ruling 37)
+- **Why it matters:** Ep 7 has Clay say "I did not catch a fact ... What I caught was a *shape*" (`27:218-232`) and "I knew who she was; I had her number in my coat" (`27:246-247`); he has written "Sophie Laswell" in his own voice at `26:182` and `27:218`, and "Sophie" since Ep 2 (`07:81`). Ep 7's close says "There is a name in me from the back of a room that I have written once tonight as a drunk boy said it and am not going to write again as my own" (`28:301-303`). Ep 8 says "A name. A drunk had said it Saturday ... I am not writing the name tonight. I did not write it on the eighth either. It is not hers" (`p2/04:142-151`). Read together, the thing he will not write cannot be the name Sophie Laswell, which is on the page twice in his voice; what he holds is the shape ("who else in that room caught it"). The ruling-37 text ("on Dec 8 he has the name and does not yet know what she is") sits with this only if "the name" means the shape.
+- **Options:**
+  - Smallest Ep 7 edit: `28:301-303` "a name in me" to "a shape in me", and "written once tonight as a drunk boy said it" cut; Ep 8 `p2/04:143-151` "A name" to "A shape" (or "The shape of a name"), "I am not writing the name tonight" to "I am not drawing it tonight".
+  - Smallest Ep 8 edit only: keep "name" and read it as the drunk's whole sentence (the "Laswell" and what it carries) rather than the two words.
+  - Leave; the reader carries it.
+- **Status:** open
+- **Notes:** K-1207-24; K-1207-39; K-1208-33; FS-39; FS-14. Sheet open question 9: the eighth-grade import matches Sophie's arrival about 1998 (ruling 44 holds); nothing on the page says "since they were small".
+
+### Q119. The Board's "fourth sentence" and how Shin heard it (Ep 7 `25:102-105`)
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold
+- **Why it matters:** Ep 6 has Clay give the Board's three sentences to Evan, Shin and Ben Lee by telephone (`21:79-99`). Ep 7 says the three "had a fourth under them that Mr. Wittle had not said and Shin had heard anyway, which was that the Captive Mind's slips were to be counted and the house dark on the night of the Ball" (`25:102-105`). Nothing in Ep 4-6 shows Shin hearing it, Wittle having a fourth, or Clay learning of it; the Captive Mind's slips (`15:26`) are a Machine custom. It is new Board policy introduced in one clause and not used again.
+- **Options:**
+  - Cut to the three sentences and let Flat Rock be Clay's own errand.
+  - Keep and give it a line in Ep 9-10 (the Board's reach into the Machine).
+- **Status:** open
+- **Notes:** FS-09 Ep 7 additions (orphan); K-1207-05; Q88.
+
+### Q120. Dancing in the Dark is held in the Club boathouse with the lights off (Ep 7 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold (`28-dec-07-dancing-in-the-dark.md:31`)
+- **Why it matters:** Canon gives only the name and that it is the after-party (`plot/part-1-whos-the-girl.md:283`). The prose has the Club boathouse under the ballroom: launches moved out, lights off, lake doors open, a stereo on a boat tied outside, the music half a beat late, "the only hour of the year in Laurel Park when nobody is reading anyone's face" (`28:17-44`); the boathouse lights "on a board by the stair that nobody had touched on Ball night in a hundred years" (`28:169-170`). The Board's "the house dark" on Ball night (`25:102-105`) echoes it. The body lies in a dark slip all evening (Q123).
+- **Options:**
+  - Accept as canon (record in `bible/world.md` beside Q113).
+  - Move the party elsewhere; the body-found beat needs a dark room.
+- **Status:** open
+- **Notes:** Q113; Q123; FS-45.
+
+### Q121. Where Lamar goes at the foot of the stair, and Q103's "after the body"
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold
+- **Why it matters:** `28:48-70`: Lamar is "against my neck" in the dark at the foot of the stair a few minutes past midnight, then "Then I did not have her ... There is no minute. There is her, and then there is Ron saying my name." She is gone before the body is found. Q103's first option (Ep 7 owns it: she "leaves the ball by her own boat after the body") does not hold as worded: she leaves before, and the page shows nobody leaving the boathouse until the lights. Ep 8 binds the rest: her side of the bed cold and her boat not at the bank at about half past three (`p2/01:57-59`); she is in the house by daylight (thermos). Hark and the letter are off-page (ruling 31).
+- **Options:**
+  - Leave: Q103's options stand; the Ep 8 one-line fix (drop "Her boat was not at the foot of the bank") is still the cheapest.
+  - One Ep 7 line at `28:62-70` placing her (a door, a launch's light): no, the minute is meant to be unfindable.
+- **Status:** decided
+- **Decided:** ruling 67, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): Q103 closed; Ep 7's Lamar gone at the stair before the body needs no change.
+- **Notes:** FS-01; FS-19; Q103; negative-space Unit 7.
+
+### Q122. Ron's earphones "for ten years" against "since the eighth grade"
+
+- **Category:** character
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold
+- **Why it matters:** `28:76-78`: "Ron Zanaty has stood at the edge of every room I have been in for ten years with the earphones in and nothing in them". Ep 2 `06:82-84`: "He has worn dead earphones since the eighth grade". Clay is seventeen; eighth grade was about four years ago.
+- **Options:** One-word fix at `28:76-78`: "for ten years" to "for four years", or "stood at the edge of every room I have been in for ten years" (drop "with the earphones in and nothing in them" from that clause).
+- **Status:** open
+- **Notes:** Ron quirk; `characters/ron-zanaty.md:14`; timeline Day 7 clock note 9.
+
+### Q123. Where Arcadia's body lay all day, and the cause of death (sheet open question 3)
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold
+- **Why it matters:** The page has him cold "for hours" at the back-left slip of a boathouse that is a working boathouse until the launches are moved out for the Ball (`28:24-29`, `28:117-139`). Canon is silent on where Lamar killed him and whether the body was moved (`characters/lamar-artare.md:87-90`). Clay's "going cold through the walk ... under the floor I was dancing on" (`28:147-149`) is an inference. If he was killed in the Club boathouse in the day, the Board's men and the Club's staff setting up the Ball (moving the launches, the stereo) either missed him or knew (FS-45); if he was placed there, someone carried a body into the Ball's own dark room that evening. No wound is described. Rachel's "he was there" (`p2/02:302-303`) reads as the Ball (Q104); Ep 7 has him dead before six (`28:211-214`).
+- **Options:**
+  - Killed there (the Club boathouse as the confrontation place) and left in the slip; the Board's knowledge is Q125-adjacent (FS-45).
+  - Killed elsewhere and placed there (by Lamar, or by the Board for the Ball's after-hours dark).
+  - Leave both open until Dec 13's confession; add a line there.
+- **Status:** decided
+- **Decided:** ruling 62, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): where Lamar killed him, whether the body was moved and the cause of death are never stated in Book 1; Clay knows he was cold and nothing else; no wound is ever described. Negative space, by design.
+- **Notes:** FS-02; FS-45; Q104; K-1207-32; negative-space Unit 7. Ruling 1 gates the telling to Dec 13.
+
+### Q124. "The way the ring on my mirror is cold": present tense in Nov 2003 against ruling 3
+
+- **Category:** voice
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold (`28:130`)
+- **Why it matters:** `28:130-131`: "Cold, the way the ring on my mirror is cold — colder than the air round it". The ring is on the mirror on Dec 7 (agrees with `p2/04:44-52` and ruling 3's "wears it from Dec 9"). The present tense puts it on the mirror in Nov 2003, after Clay has worn it for a year (ruling 3). A one-word change to "was" or "the ring I hung on my mirror" keeps both.
+- **Options:** "is" to "was" at `28:130`; or leave (he took it off again).
+- **Status:** open (low)
+- **Notes:** FS-03; Q22 note.
+
+### Q125. Small Ep 7 slips and back-references (continuity-keeper-2 Ep 7 drift check)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold
+- **Why it matters:** Checked and holding (read both sides): Clay wakes alone, "two fires in my hair and honey still in my mouth" (`24:234`; `25:21-28`); the fitting at eight on Saturday (closes Q90); the folder "for the fourth day" (`15:291`; `25:44-46`); Billy and "three boys in a projection booth" five days before (`06:215-256`; `25:54-56`); Arcadia at the fire pit "alone" (`02:385-397`; `25:70-72`); Arcadia's looks on Sunday and Friday (`25:83-87`; `22:106-125`); the Flat Rock boathouse and the Captive Mind (`15:26`); Lamar "tied up at my dam at fourteen in an aluminum boat" (`10:167-225`; `26:88-89`); his father's seven-iron stance (`22:238-240`; `26:90-91`); the lantern path "makes room for Pete" (`23:77-78`; `26:94-95`); Eve "asked me a question across a mahogany table on Thursday" (`17:302-305`; `26:148-150`); Sophie's hair "as it had been on the hill" (`19:40`; `26:166`, fixed in the #19 reopen); "the quiet one in the back of every room" (`07:81`; `27:220-221`); Sophie's "Tomorrow I am"/"Don't look for me" (`21:297-303`; `27:109-111`); the prediction of Thursday (`20:222-239`; `28:242-248`); "where they take everybody" on the Monday (`07:179-183`; `28:268-269`); Fake's lighter that is nobody's (`22:85`; `24:95-99`; `28:106-107`); the ring on the mirror (`04:50-53`; `28:130`); Fisher "breathes through his mouth" (`17:112-113`; `28:225`). Items that do not fit exactly:
+  1. Head counts: three hundred candles and "three hundred people" in the ballroom (`26:130`, `26:135`, `26:197`, `26:274`), "four hundred breaths" and "four hundred people" at the walk (`27:50`, `27:129`), "four hundred" in the boathouse (`28:56`, `28:173`, `28:203`).
+  2. `27:229-230`: Sophie "twenty-four hours before" at the brazier: the cafe was Fri about half past two to half past three (`21:153-328`); the story is late Saturday, about thirty hours.
+  3. `25:190-193`: the sleeves "let down ... on Saturday afternoon" against Flat Rock at one and home at five (`25:102-111`). Fits only before one, "afternoon" being loose.
+  4. `28:175-177` "Two boys on their knees beside him. A third standing against the stone": the prose has Clay on his knees (`28:123-124`) and Fake behind with the lighter (`28:106-111`, `28:295-298`); Ron stands against the stone; nobody else kneels on the page. Fake kneeling is unstated.
+  5. `26:61`, `26:71`, `26:110`, `28:68-69`: "eleven months" against "a year", "a year of trying", "a cold morning a year on", "every night for a year": Nov 2003 rounding; ruling 21 says eleven months.
+  6. Dev's coat: `22:99-100` has Dev under the sister's coat on Friday at about four; `24:112-114` the coat over both in the cat; `24:196-198` Rachel carries it to the cat at midnight; `28:210-212` "He had put it over the two of them in the cat on Friday night and she had gone home in it". Holds if the coat passed from Rachel back to Dev on the cat; the page does not say how.
+  7. `28:130`: "the way the ring on my mirror is cold": Q124.
+  8. The fitting "at midnight" (`25:31`: "the girls had gone off the island for it at midnight") reads as leaving for a morning fitting; holds with `24:163-168`.
+  9. `26:41-45`: Clay ties the Fon Brun "not badly"; `p2/01:33-34` ties it "badly" at the Snyder dock: a deliberate contrast.
+  10. `25:137`: "I had never in three years seen her sit still" against the night before: Lamar sits on the far rock "about a minute" in silence with her feet on the stone (`24:134-147`). Sitting still with him is the Ep 6 beat; "nothing going" at five is the Ep 7 one. Loose; "never" could be "not like that".
+  11. `25:56-58`: "the reps had all called back": Ep 6 reached three (Evan, Shin, Ben Lee) and could not raise Matt Aurthur or call Graham (`21:83-86`). "All" is Clay's report of Billy's; loose.
+  12. The water curfew: Ruling 55 exempts Fri Dec 6 only; Ep 7 puts "every boat in the Park" on the water Saturday night "for the second night running" (`26:19-25`) with the Pinkers and the Board's men at the Club dock, and does not say the Ball is also an exception (Q93; ruling 55). Ep 8's Clay runs home alone "against the rule" (`p2/01:53`), which holds.
+- **Options:** None needed beyond items 1, 2 and 4 (a number or a phrase each) and Q122 and Q124; the rest left.
+- **Status:** open
+- **Notes:** Related Q94, Q110.
+
+### Q126. "Second time": where the Board takes the dead is counted three ways
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold (drift check across Ep 7, 8, 15)
+- **Why it matters:** `28:268-269` (Ep 7, Sat Dec 7): "*where they take everybody.* Second time. The first was a Monday, on a deck" (Ep 2 `07:179-183`). `p2/03:126` (Ep 8, Sun Dec 8): "*where they take everybody.* Second time. Nobody at the fire knew", with "I have told you I did not know on the second, when a boy on a deck told me" (`p2/03:101-103`). `p3/01:38` (Ep 15): "I asked you on the second where they take everybody, and again on the eighth." On the page it is asked or said three times (Dec 2, Dec 7 "Where are you taking him", Dec 8 Matt); Ep 7 and Ep 8 each call theirs the second; Ep 15 omits the seventh. If Dec 7 is not counted because nobody said the phrase aloud there (Clay asks "Where are you taking him" and is not answered), Ep 7's flag "Second time" is the odd one.
+- **Options:**
+  - Ep 8 flag becomes "Third time" and Ep 15 "on the second, on the seventh, and again on the eighth".
+  - Ep 7's flag becomes "(Flag: *where they take everybody.* The first was a Monday, on a deck.)" and Ep 8 and 15 stand.
+- **Status:** open
+- **Notes:** FS-46; K-1202-10; ruling 58.
+
+### Q127. Episode title and length of Ep 7 (sheet open questions 1 and 2)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold
+- **Why it matters:** Plot title *Poinsettia Ball / Dancing in the Dark / Arcadia Dies*; the header carries *The Poinsettia Ball / Dancing in the Dark* and leaves "Arcadia Dies" off, as "Pete is Taken" was for Ep 6 (Q85). Length: 10,490 by `wc`, 10,169 prose (ruling 50 counts prose): over the 10k band by the width of the finale, under the item's 10.5k. Cuts in order, if wanted: the Flat Rock paragraph (`25:102-114`, about 110 words), the Pinkers at the Club dock (`26:27-37`, about 90), the second half of the ballroom description (`26:128-138`, about 80), the Sophie-walks-last paragraph (`27:97-112`, about 150; carries a plant).
+- **Options:** Restore the third title part or leave; cut or leave the length.
+- **Status:** decided
+- **Decided:** ruling 63, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): the journal header keeps the shortened title; length stands at 10,169 prose, no cut. (The sheet's open question 11, the register pass and the Scene 1 bedroom beat, is the lead's, unchanged.)
+- **Notes:** Q85; Q109. The sheet's open question 11 (the register pass #75 and the Scene 1 bedroom beat kept short on purpose) is the lead's.
+
+### Q128. Sophie walks last, from the top table (sheet open question 5; story editor review #19 (e))
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold (`27:97-111`)
+- **Why it matters:** She walks the floor "the *wrong way*, toward the doors, with Eve Laswell a step behind her", turns, walks back up to the old women (`27:99-105`): a ceremony detail that signals her placement without saying what it is (`bible/factions.md:76-100`: Clay does not know in Part I that she leads the Poinsettias). Too loud for Week 1 per review #19 (e): she could simply not walk ("Tomorrow I am [every senior girl]" then reads as her being present). It is the second "room of old people who know her" (`26:179-184`).
+- **Options:**
+  - Keep (pays "Tomorrow I am"; plants FS-32).
+  - Cut her walk to "Sophie did not walk" and keep the top table.
+- **Status:** decided
+- **Decided:** ruling 63, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): Sophie walks from the top table (a ceremony detail; Clay does not know what it means).
+- **Notes:** FS-32; FS-26; Q115.
+
+### Q129. Dev's coat since Friday: the chain, and the ECHO at `p2/01:202`
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold (sheet open question 7)
+- **Why it matters:** Ep 7 makes the chain explicit: Dev kept the coat Friday night, wore it to the Ball over her dress, alone, because Arcadia "had not come to her dock at six" and "sophomores do not come when they say" (`28:207-218`). Ep 8 has Dev in it on Sunday (`p2/01:197-206`). The Ep 8 ECHO at `p2/01:208` resolves. The coat's hand-offs (Rachel to the cat at midnight, `24:196-198`) are not shown (Q125 item 6).
+- **Options:** None needed; Ep 8's ECHO is satisfied. Optional: "and she had gone home in it" at `28:211` is where Rachel's carrying it to the cat could be mentioned.
+- **Status:** decided
+- **Decided:** ruling 63, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): Dev's coat chain accepted; Ep 8's ECHO resolves against it.
+- **Notes:** FS-02; FS-35; ECHO list below.
+
+### Q130. Who is on the Board's side at the Ball: Fisher alone (sheet open question 8)
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold
+- **Why it matters:** Ruling 61: Fisher says "unprecedented" first (`28:237`), Wittle's in Ep 10 (`11:180-201`) the second. Fisher is the only Board officer on the page at the Ball; Mr. Wittle (president) is not on the page, and neither are Mr. Smith, Mr. and Mrs. Taylor (Mrs. Taylor is, on the walk, as a mother), Votolato or Mr. Bruce. Eve, a Board Treasurer, is at the top table. Canon is silent on who attends. Sophie's Thursday "they" (`20:236-239`) is the Board; one Board man says it.
+- **Options:** None needed; ruling 61 settles who says it. Optional: one line putting Wittle in the room (e.g. at the back, not looking).
+- **Status:** decided (ruling 61)
+- **Decided:** ruling 61, `files/R1-rulings.md` (lead, 2026-12-10).
+- **Notes:** FS-26; FS-45.
+
+### Q131. Forward constraints Ep 7 sets on Ep 8 and later; Ep 6's one-liners (sheet open question 10)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 7 fold
+- **Why it matters:** Lines in Ep 7 bind what Ep 8 (already drafted) and Ep 9 onward may write:
+  1. Ep 8 is checked against it and holds on every hand-off line (`p2/01:18-65`), with mismatches in Q118, Q126 and Q104 (Rachel's "he was there", `p2/02:302-303`, against "dead for hours", `28:139`).
+  2. Arcadia died in the day, not at the Ball (`28:154`); where and by whom is Dec 13's (ruling 1; Q123). Rachel's belief "he was there" is hers.
+  3. The Board and the Pinkers have the body and a launch "already there" (`28:256-266`); Fisher says "unprecedented" first (ruling 61).
+  4. Whitney is inducted (`27:132`), Ron took an earphone out (`27:142`); Dec 11 pays (ruling 13).
+  5. Dev stands over them in Arcadia's coat; Dev tells Clay on Dec 11 (`characters/supporting.md:13`).
+  6. Sophie is placed, walks last and leaves before the story; she is not at the boathouse on the page.
+  7. Lamar is gone from the stair and "there is no minute" (`28:62-70`); the letter is written Dec 7 (ruling 31).
+  8. The folder stays unopened (fourth day, `25:44-46`); the ring is on the mirror (`28:130`).
+  9. Pete is "at the dark" and unnoticed; Dec 9 must not make a point of his not coming (Q111 item 6).
+  10. "Friday's understanding" of Eve (`17:116-118`; Q80 item 3) is still unpaid on Dec 7.
+  11. Ep 6's one-liners from review #18 (`23:238` "in the morning"; s1e06 row 4 six to five; `21:123` "handed a telephone"; one Pete underline) remain pending the register pass (#75) or a reopen of #9; `25:30-34` states the fitting was Saturday at eight in the Club ballroom, which fixes the clock forward even if `23:238` stands (Q90).
+- **Options:** None needed; the Ep 9 drafter reads this list.
+- **Status:** open
+- **Notes:** Q95 (Ep 6's list): items 1, 3, 7, 8, 9 met (Ball, Pete not at it, folder shut, Fake's lighter, Dev on the page); item 10 not met. Q111 (Ep 8's list for Ep 7): items 1-5 met (Ep 7's lights are "up white and flat", `28:169-173`, not "down": ruling 61). Q80 items 4 (Ball held, a death "our age", "unprecedented" paid; train and "protected" still owed), 7 (golf-ball plant: met by Ep 6, not Ep 7).
+  Rulings 62-69 (recorded in `decisions.md`, 2026-12-10) settle: Q123 (62), Q117, Q127, Q128, Q129 (63), Q116 (64: Eve's look cut at the final read-through), Q103, Q104, Q105, Q121 (67), Q106 (66). Open Ep 7 items after them: Q113, Q114, Q115, Q118, Q119, Q120, Q122, Q124, Q125, Q126, Q131; prose fixes still pending in Ep 8 (`p2/02:302-303`, `p2/02:22-30`, the Limerock-mouth clause) and the Eve cut in Ep 7 (`27:84-90`).
+
 ---
 
 ## Read-through: ECHO markers
 
 Leans on Week 1 prose (or Ep 7) that a later drafter marked `<!-- ECHO: ... -->` for the read-through after all lanes land. One bullet per marker: where it is, what it echoes, which Week 1 episode and line it depends on,
-and its status: **holds** (checked against the Week 1 prose that exists), **pending Ep 7** (Ep 7 is not drafted), or **mismatch**. Created at the Ep 8 fold; later folds append. Paths are
+and its status: **holds** (checked against the Week 1 prose that exists), **pending Ep 7** (Ep 7 is not drafted; Ep 7 folded 2026-12-10, each "pending Ep 7" below now carries an Ep 7 check line), or **mismatch**. Created at the Ep 8 fold; later folds append. Paths are
 `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`.
 
 - **Ep 8** (`ledgers/episodes/s2e01-dec-08.md`, seven markers):
   - `p2/01:26` — the ball, "Dancing in the Dark", the gang finding Arcadia; Clay refuses to re-tell it. Depends on Ep 7 (the "entry before this one"); the spine for it is `plot/part-1-week-spine.md:398-446`. Status: **pending Ep 7**.
     Ep 8 recounts: Lamar at his side the first half of the night, Rachel in his arms on a floor, Rachel and Dev to South Cove in the Fon Brun at "a little after three", Clay home alone (Q111 item 1).
+    Ep 7 check (2026-12-10): **holds**. Lamar at his side to the foot of the boathouse stair (`27:173-176`, `28:48-60`); Rachel's whole weight and the floor (`28:181-205`); "the lights up white and flat" matches `28:169-173` (ruling 61); the stair and the lost minute (`28:62-70`); Dev with them (`28:207-218`). Ep 7 stops on the floor and gives the hours after to "the second week's arithmetic" (`28:280-289`), which is what `p2/01:29-30` supplies. Not on the Ep 7 page and not contradicted: the Fon Brun to South Cove at three, the thaw morning, Clay's two hours' sleep.
   - `p2/01:202` — Dev's presence at the ball and after-party; "Arcadia had come onto my dock in his older sister's coat" cross-references Ep 1 `02:258`. Depends on Ep 1 `02:258` and Ep 6 `22:99-100`, `24:114`, `24:196`, and on Ep 7 for Dev.
     Status: Ep 1 and Ep 6 **hold** for the coat (the same coat, ruling 14; Q94 item 7); **mismatch** (small): "I had flagged the coat" (`p2/01:194-195`) where Ep 1 has no (Flag) for it (Q110 item 1); Dev at the party **pending Ep 7**.
+    Ep 7 check (2026-12-10): Dev at the party **holds**. `28:207-218`: Dev stands over Clay and Rachel "in his coat — the sister's coat, the one he had come onto my dock in on the first of the month" (`02:258`), worn since Friday night, to the Ball alone, "because he had not come to her dock at six"; she is not at the finding itself, she arrives after the lights (`28:207`). Ep 7 has no (Flag) for the coat either: the **mismatch** at `p2/01:194-195` stands (Q110 item 1). Q129.
   - `p2/02:200` — Arcadia's fall, and ruling 14 (the younger brother, living at home, no return from away). Depends on Ep 2 `05:263-264` (Vance: "came back onto the water in the fall and nobody's sure why") and Ep 4 `14:160-176` (Rachel: "out every night this week ... won't say to *me*"),
     and on any Arcadia line Ep 5-7 add. Status: **holds** against Ep 2 (Vance's claim is his own, Q20 note) and Ep 4 (Rachel withholds her own part on Dec 4, Q110 item 5); Ep 5-6 have no Arcadia-fall line; Ep 7 **pending**.
+    Ep 7 check (2026-12-10): **holds**. Ep 7 adds no Arcadia-fall line; he is "a boy I had known since he was born" (`28:123`), a sophomore "in his sister's coat" (`28:207-210`), and Clay's own note of his looks on Sunday and Friday (`25:83-87`; `28:144-146`) agrees with "looking at her" only by Rachel's later account. Not contradicted.
   - `p2/02:298` — Arcadia at the house end of Clay's dock before the pontoon loads, Rachel's aside in her ear. Depends on Ep 6 `22:106-128` and `22:308-312` ("Arcadia would follow in the cat ... the only thing he said on my dock that night"; Clay counting nine) and `24:112-117` (Arcadia and Dev never ashore).
     Status: **holds** (the marker's `22:306-311` is two lines off: the loading paragraph is `22:308-312`). Q92 is answered by it.
   - `p2/03:24` — the Abyss member's papers on Lamar's family, handed Wed Dec 4 and left unread; Week 1 spine `:268-270, 295-297`. Depends on Ep 4 `15:242-334` (the *ARTARE* folder, "in your hand"), Ep 5 `20:338`, Ep 6 `21:27-30`, `24:119-121`.
     Status: **holds**: unopened throughout; the chair, then the floor (K-1208-21, -29). "Since Wednesday" is loose (Q110 item 2); the "papers" are Van Buuren's folder (Q60 on its source).
   - `p2/04:54` — the ring stays on the mirror through Dec 8 (Q-W1). Depends on Ep 1 `04:50-53` (the ring on the dresser mirror, "seven months", fixed by #77) and on Ep 4-7 not moving it. Status: **holds** for Ep 1-6 (the ring appears only in Ep 1 and in Ep 3's back-references, `10:242-246`, `12:109-111`);
     Dec 7 **pending Ep 7**; ruling 3 has him wear it from Dec 9.
+    Ep 7 check (2026-12-10): **holds**, with a tense note. The ring is not moved in Ep 7; its one appearance is the simile "the way the ring on my mirror is cold" (`28:130`), present tense in Nov 2003 against ruling 3 (Q124).
   - `p2/04:153` — the drunk's middle-school story at the ball, and the name Clay caught; `plot/part-1-whos-the-girl.md:278-282`. Depends on Ep 7 only. Status: **pending Ep 7**. Ruling 37 supplies the name (Sophie Laswell); the spine's line for Dec 8 is "suspicion, not knowledge; wonders who else knows".
+    Ep 7 check (2026-12-10): **mismatch (small)**. Ep 7 `27:178-247`: the drunk's story is told at the bar at the back of the ballroom after the walk, about a girl who "came in" in eighth grade, "never came to parties"; "*Laswell*. Sophie Laswell. The one up the hill" (`27:207`). Ep 8 `p2/04:142-148` matches the story and "who else in that room caught it" (`27:246-247`). It does not match "A name ... I am not writing the name tonight" (`p2/04:149-150`): Clay has written Sophie Laswell in his own voice at `26:182`, `27:218` and throughout, and Ep 7 says what he caught was "a *shape*" (`27:222`), closing "a name in me ... written once tonight" (`28:301-303`). Q118.
+
+- **Ep 7** (`ledgers/episodes/s1e07-dec-07.md`): no ECHO markers in `25`-`28` (grep, 2026-12-10). Five CANON? flags, logged as Q113, Q114, Q115, Q117 and Q120 (`26:17`, `26:250`, `27:9`, `27:134`, `28:31`).
+- **Other lanes' markers that cite Ep 7** (checked 2026-12-10 against the drafted Ep 7; paths as above):
+  - `p2/12:71` — "the Poinsettia Ball and whether Pete's absence was marked or explained there". Status: **holds**. Ep 7 marks Pete's absence only as "He'll be at the dark" / "He's always at the dark" (`27:167-171`) and nobody looks for him; Rachel's Dec 10 "He wasn't there. He didn't come" (`p2/12:62-64`) is her later account of what she noticed, not a line on the Ep 7 page.
+  - `p2/13:107` — "whether the Snyder house received people Dec 7-8". Status: **holds**. Ep 7 ends on the boathouse floor; the Snyder house is Ep 8's alone (`p2/01:165-229`).
+  - `p2/14:181` — "Dev at the Poinsettia Ball and at the finding of Arcadia's body ... what Clay saw of her Dec 7". Status: **holds**. Ep 7 has Dev alone at the Ball in the coat and over Clay and Rachel after the lights, one hand on Rachel's hair (`28:207-218`); she is not at the finding itself. "In a way I am not going to give you" (`p2/14:179-180`) is consistent.
+  - `p3/02:112` (Ep 15) — "the golf-ball dock ritual's first night, planted by the Week 1 lane on Dec 6 or 7 ... why Clay's father's irons were out". Status: **mismatch**, against Ep 6, not Ep 7 (Ep 7 has no golf ball). The plant is Ep 6 `22:160-262`: Pete's late father's wooden-shafted seven-iron, a custom "every game night since we were fourteen", "a mile and a quarter" to the school; Ep 15 `p3/02:100-108` has "My father's irons had come out of the boathouse two Fridays before ... it had become a thing ... in one night, forever", "two miles off", "one of a dead man's clubs", balls "a hundred yards out". Origin (a custom of four years against one night), club (Pete's father's against Clay's father's), distance and where the balls land disagree (Q125-adjacent; FS-34).
 
 ---
 

@@ -1788,9 +1788,268 @@ three more (Evan Stone, Shin Fisher, Ben Lee) are on it by telephone report only
 
 ---
 
+## Ep 7 — Sat Dec 7 (end of day; last scene 28-dec-07-dancing-in-the-dark)
+
+Paths are `manuscript/part-1-whos-the-girl/` (`25`-`28`). Each character as of their last scene that day. On the page: Clay all day; Billy at ten (scene 1); Lamar at five on Clay's bed
+and then at the Ball to a few minutes past midnight, last "against my neck" at the foot of the boathouse stair (`28:57-62`); Sophie and Eve at the top table and on the walk, gone before the drunk's story;
+Whitney, Mrs. Taylor, Rachel, Kennedy, Matt, Fake, Ron at the Ball; Ron, Fake, Rachel, Dev, Mr. Fisher, the Pinkers and the Board's men at the boathouse; Arcadia found dead at the end. Recorded as shown; nothing is projected
+into Dec 8 beyond Ep 8's hand-off (`p2/01:28-65`), which is noted where it binds. Forward hints are Nov-2003 Clay's and are marked. Clock: the Park counts the day until sleep, so the last scene is "the seventh by the Park" and
+"the eighth by the clock" (`28:51-53`). Twenty-two blocks follow (named characters, grouped crowds and one mentioned-only block). Pete is not on the page.
+
+### Clay Brun — as of Ep 7 / Scene 4 (the Club boathouse floor, a few minutes past midnight)
+
+- **Location:** On his knees, then on the oiled planks at the back-left slip of the Club boathouse, holding Rachel, lights up white and flat, "Arcadia a yard off", the stair filled with the Pinkers; Dev over them, Ron against the stone,
+  Fake with the lit lighter (`28:195-205`, `28:288-298`). The Fon Brun is tied at the Club dock "not badly" (`26:41-43`). The dinghy, the bag with the folder, the ring on the mirror are at the house (`25:44-49`; `28:130`). The Flat Rock boathouse door is locked (`25:106`).
+- **Emotional state:** Happy and in love through the dance, "I was the luckiest man on the water" (`26:109-112`, `26:264-269`); then, on the planks, "He had been dead for hours. / I had put him off until Sunday for a tank of fuel" (`28:139-141`); "I danced on him" (`28:151`); the count of
+  Sophie's sentences "finished" at *unprecedented* (`28:248`); "I did not have her" (`28:62`). Nov 2003: "I am sitting beside" the flag (`28:251-252`).
+- **Physical state:** Slept well Friday (`25:21-28`); danced twice; in his father's dinner jacket with the sleeves let down, the old hem showing (`25:190-197`); on wet planks; a girl's whole weight, "her two hands in fists on my back" (`28:198-205`); knees gone (`28:201`). Hands cold from the neck's
+  cold (`28:130-135`). Nothing injured.
+- **Knowledge update:** see ledgers/knowledge.md, K-1207-00 to K-1207-40. New: Arcadia dead for hours (K-1207-31, -32); the name Sophie Laswell in a drunk's story and the shape (K-1207-23, -24); Sophie placed at the top table and walking last (K-1207-12, -20); Whitney inducted (K-1207-21);
+  "unprecedented" (K-1207-36, -37); the grey launch (K-1207-38). Not known: who killed Arcadia; Lamar's whereabouts or why she went; where Pete is; what Sophie is; where Arcadia was taken.
+- **Pending decision:** Sunday: the dock; he "would go Sunday" to South Cove (`25:87-91`) and now will not be sitting "on the Snyder granite" with Arcadia (`25:88-91`). The folder unopened for a fourth day (`25:44-46`). The Machine's list (`25:51-60`). The floor's pattern "I will draw it. Not tonight" (`26:281-282`).
+  Who else caught the name (`27:246-247`). The arithmetic of the hours after "belongs to the entry after this one" (`28:282-289`). Ep 8 hand-off (binding): takes Rachel and Dev to South Cove "a little after three" in the Fon Brun, does not go in; does not look for Lamar; runs home alone; her side of the bed cold (`p2/01:28-65`).
+- **Plans:** None stated beyond the hours after.
+- **Open with:** Lamar: gone from his arms, "no minute" (`28:62-70`); her glass at her collarbone (`27:263-273`); "Dance with me"; the last dance not given (`27:277-279`). Rachel: held on the planks (`28:195-205`). Arcadia: put off until Sunday; the dead boy's open hand (`28:117-124`). Ron: "Clay." / "Don't step." (`28:87-104`). Fake: the lighter (`28:106-111`). Dev:
+  the hand on Rachel's hair (`28:216-218`). Sophie: the chin lifts, nothing else (`26:171-177`); he did not look for her after the walk; he has her number in his coat (`27:246-247`). Whitney: "the resting note" (`26:203-209`). Eve: the half-second on Lamar (`27:86-90`). Fisher: "This is unprecedented" (`28:237`).
+- **Notes:** Nose to the thing once: the gardenias, "a thing I put to my nose, once, going through the door" (`26:135-137`) (the one nose beat in the four scenes; "You smell like the boathouse" is Lamar's line about him, `25:166`). Counts: the Pinkers, chooses not to (`26:33-37`); the lanterns "eleven times" (`26:70`); the names "four of fifty" (`27:123`);
+  the sentences, finished (`28:244-248`); and not the hours after, promised (`28:283-285`). Opens scenes 1 and 4 with "Joel." (`25:7`; `28:7`); "Joel"/"brother" in scenes 2-4 ("Joel", `26:71`; `27:215`; `28:280`). One cuss, as self-judgment: "the whole fucking time" (`28:150`). The (Flag:) device, eleven across the four scenes.
+  Held bursts: the dock and the dance run long by design (`26:59-112`, `26:220-270`).
+
+### Lamar Artare — as of Ep 7 / Scene 4 (the foot of the boathouse stair, last on the page)
+
+- **Location:** Last on the page "at the foot of" the stone stair to the Club boathouse in the dark, "against me, with the lake grey in the doors behind her and the planks under us", her face against Clay's neck (`28:53-60`). "Then I did not have her" (`28:62`). No departure is on the page. Ep 8 hand-off (binding): not seen after; her
+  side of Clay's bed "cold" and "Her boat was not at the foot of the bank" at about half past three or four (`p2/01:57-59`).
+- **Emotional state:** As Clay sees it: still on his bed ("nothing going", `25:142-146`); "already arranged" when she turns (`25:161-163`); in white, "straight up the dock", breathes in once and says "Alright" "to herself, not to me" (`26:100-107`); "nothing arranged in" her face during the first dance
+  (`26:256-259`); on the walk, "chin exactly where Rachel's had been" (`27:84-87`); "a kind of hum, the thing a bell does after" (`27:174`); glass stopped at the collarbone at the name (`27:265-267`); "Dance with me" (`27:272-273`); face against his neck "the way she does when she is going somewhere on the exhale" (`28:58-59`).
+- **Physical state:** Plain white walking dress, no lace, no sleeve, hair up off the long neck; barefoot on his bedroom floor, shoes beside her; shoes on at the Club dock, one hand on his shoulder, "nearly my height" (`25:126-134`, `25:172`; `26:41-45`); a glass at the Ball; "one bare shoulder where the coat had slipped" (`26:68-69`). The Club fitting at eight (`25:30-34`) is Clay's report.
+  Not hurt on the page.
+- **Knowledge update:** Not shown learning anything on the page. Her glass stops at "Laswell" (K-1207-26); Clay cannot say what she heard (`27:268`). Writer-side only: she killed Arcadia in the day (canon `characters/lamar-artare.md:87-91`; ruling 1), writes the letter this night (ruling 31; off-page).
+- **Pending decision:** None stated on the page. "Dance with me" kept (`27:273`). Off-page: the letter at the Artare Suite, Hark (canon; not on the page).
+- **Plans:** None stated.
+- **Open with:** Clay: "You're here" / "Where else"; "Zip me"; her thumb on his sleeve's old hem; her hand in his coat pocket down the Limerock; "Look at me, not the ceiling"; "Dance with me"; "no minute" (`25:159-186`, `25:194-205`; `26:247-248`; `27:272-273`; `28:62-70`). Eve: looked at her on the walk "a half second longer than the sentence needed" (`27:86-90`). Sophie: not shown together.
+  Rachel: both walked alone; not on the page together. Whitney: not on the page together after the fitting.
+- **Notes:** "Where else" (`25:165`); hands flat on his chest or coat (`25:173-175`); stillness on the bed is the exception that stops Clay ("I had never in three years seen her sit still", `25:137`); carries her shoes (`25:198`); hand in his coat pocket (`25:201-202`); "She was not from here. I have told you that" (`26:83-84`); tied up at his dam at fourteen in an aluminum boat (`26:88-89`;
+  `10:167-225`); learned his father's stance with a seven-iron (`26:90-91`; `22:238-240`). No tell shown: the pause before "eighteen" is not on the page on Dec 7. "Hers was plain, which was her" (`25:128`).
+### Arcadia Snyder — as of Ep 7 / Scene 4 (dead, the back-left slip of the Club boathouse, then carried out)
+
+- **Location:** Found "on his side. On the planks, at the edge of the last slip, with his face to the stone and his back to us and one arm under him and the other out along the boards with the hand open" (`28:117-120`); carried out through the lake doors by four Pinkers, "one at each corner of him, the way you carry a boat",
+  to a grey launch with no name "that was already there" (`28:258-261`); the launch goes "without a light on it" (`28:271`). Where to: not on the page (`28:264-266`).
+- **Emotional state:** Dead. Last alive on the page Fri Dec 6 about ten, in the cat tied outside the island raft, face turned to the beach (`24:112-117`). Alive and looking at Clay on Friday's dock "twice like he had a thing to tell me" (`28:144-146`; `22:106-125`).
+- **Physical state:** In his shirt, no coat (the coat is Dev's, `28:207-216`); "cold, the way the ring on my mirror is cold ... a cold that has been in a thing for hours" (`28:130-133`); no pulse "under the jaw"; "he turned the way a thing turns that is not going to help you turn it" (`28:125-126`). No wound described. Dead "for hours" (`28:139`).
+- **Knowledge update:** none; dead. Writer-side only: killed in the day by Lamar (canon; ruling 1).
+- **Pending decision:** None. Unfinished on the page: "a boy on a floor who had a thing to tell me and told the planks instead" (`28:304-305`); did not come to Dev's dock at six to bring her (`28:211-214`).
+- **Plans:** None.
+- **Open with:** Clay: put off until Sunday (`25:93-98`). Rachel: she understands at sixty feet (`28:183-193`). Dev: he did not come at six (`28:211-214`); his coat on her (`28:207-210`). Lamar: not shown together.
+- **Notes:** Sister's coat since Dec 1 (`02:258`; `22:99-100`; `24:196-199`); now Dev's. Clay has "known since he was born" (`28:123`).
+
+### Rachel Snyder — as of Ep 7 / Scene 4 (the planks of the boathouse, held by Clay)
+
+- **Location:** On the oiled planks of the Club boathouse, down with Clay, her face in his father's jacket, her fists on his back (`28:198-205`). Ep 8 hand-off (binding): taken to South Cove "a little after three" in the Fon Brun with Dev; sleepwalks to the end of her dock at four (`p2/01:31-35`, `p2/01:145-159`).
+- **Emotional state:** On the walk, "dead still ... with her chin up and her hands at her sides", "did not run"; "I have never been prouder of anyone" (`27:53-60`). At the back of the room, "He'll be at the dark" (`27:167-168`). At the lake doors, "I saw her understand it from the far end of the room" (`28:183-193`). "The sound she was making was not a sound I am going to write down" (`28:199-201`).
+- **Physical state:** In white (walking dress); her whole weight against Clay (`28:195-198`). Not hurt on the page. Does not sit: "Rachel came and stood with us and did not sit" (`27:167-168`).
+- **Knowledge update:** She learns Arcadia is dead (K-1207-34). Not shown learning anything else.
+- **Pending decision:** None stated. Ep 8 binds her next hours.
+- **Plans:** None stated.
+- **Open with:** Clay: held (`28:198-205`). Arcadia: dead a yard off. Dev: her hand on Rachel's hair (`28:216-218`). Lamar: walked alone like her (`27:76-90`); not on the page together. Pete: "He'll be at the dark" (`27:168`).
+- **Notes:** Walked the Ball alone, nobody behind her, "let them look at a Snyder with no Snyders behind her" (`27:53-57`); the room "knows why, and does not say" (`27:51-52`; Q15, ruling 58). "Rachel, who cannot sit, who walked the dock bench every Sunday of my life" (`27:53-54`). Not read among the four (`27:147`).
+
+### Dev Lavoie — as of Ep 7 / Scene 4 (standing over Clay and Rachel, in Arcadia's coat)
+
+- **Location:** On the boathouse floor, standing over Clay and Rachel, "looking down at him and at us, not making a sound" (`28:207-216`). Ep 8 hand-off (binding): in the stern of the Fon Brun to South Cove, not speaking (`p2/01:32-33`).
+- **Emotional state:** Silent. "It is the only thing I have from her that night, and it is enough" (`28:217-218`).
+- **Physical state:** In Arcadia's coat ("the sister's coat"), too big across the shoulders, "the sleeves down over her hands", over her dress (`28:207-215`). Came to the Ball alone (`28:211-213`).
+- **Knowledge update:** She learns Arcadia is dead (K-1207-35). Not shown learning anything else.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Arcadia: dead; he had not come at six (`28:211-214`). Rachel: "She put one hand on Rachel's hair" (`28:216-217`). Clay: stands over him.
+- **Notes:** Has worn the coat since Friday night "in the cat" (`28:210-212`; `24:112-117`; `24:196-199`: Rachel carried it to the cat at midnight; how it passed to Dev is not on the page). "A sophomore ... sophomores do not come when they say" (`28:213-214`). Says less than Arcadia (`22:100-102`); no word on the page tonight.
+
+### Whitney Taylor — as of Ep 7 / Scene 3 (the side of the ballroom, after the names)
+
+- **Location:** Last on the page at the side of the ballroom after the names, "back to the side ... the red thing held low in her two hands", looking at Ron (`27:136-142`). The boathouse crowd after the stair: not placed.
+- **Emotional state:** Opening chord: "her mouth went to the shape of it" (`26:203-209`). On the walk: "walked the way she sings, without looking" (`27:30-32`). After the name: "not joy and ... not fear ... the face of a girl who has been handed a note in class and told not to open it until she is home" (`27:136-140`).
+- **Physical state:** In white; the small red thing held low (`27:123-126`, `27:137-138`). Not hurt.
+- **Knowledge update:** She is inducted, the second of four names (K-1207-21). Not shown learning anything else.
+- **Pending decision:** The red thing "not to open it until she is home" (`27:139-140`). Nothing stated beyond.
+- **Plans:** None stated.
+- **Open with:** Ron: she looks at him, he takes one earphone out (`27:140-142`). Mrs. Taylor: "She did not look at her mother" (`27:140-141`). Clay: the resting note, "she always lands there" (`26:205-209`). Lamar: heads together at the fitting (off the page, K-1206-29).
+- **Notes:** Sings coming up the canal "with no words in it" (`26:206-208`); the note she rests on is the opening chord's (`26:207-209`). Not in the boathouse on the page.
+
+### Mrs. Taylor — as of Ep 7 / Scene 3 (a step behind Whitney, then the side)
+
+- **Location:** At the side of the ballroom with Whitney after the walk (`27:136-141`).
+- **Emotional state:** "Mrs. Taylor's face did nothing" at the walk and at the name (`27:34`, `27:136`).
+- **Physical state:** In "the black she had worn to Vestavia" (`27:30-31`).
+- **Knowledge update:** None shown.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Whitney: a step behind on the walk; Whitney "did not look at her mother" (`27:140-141`). Clay: "give Whitney our love" recalled (`27:34-35`; `17:326`).
+- **Notes:** Her Thursday sentence at the mahogany table is recalled "like a hand" (`27:34-35`). Not seen after.
+
+### Ron Zanaty — as of Ep 7 / Scene 4 (against the stone at the back slip, the cord in his fist)
+
+- **Location:** "Against the stone with the cord in his fist and nothing in his ears" at the back-left slip, the last slip, of the Club boathouse (`28:295-296`; `28:100-102`). Ep 8 hand-off: at the Snyder dock and kitchen on Sunday (`p2/01`, scene 1).
+- **Emotional state:** Watching: "He had come down to watch four hundred people be in [the dark]" (`28:80-82`). Says "Clay." twice and "Don't. Don't step." (`28:87-104`).
+- **Physical state:** Both earphones out, "the cord of the earphones hanging down out of his fist" (`28:101-102`). Not hurt.
+- **Knowledge update:** He sees the body first (K-1207-30, -31). Not shown learning anything else.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "in ten years I can count on one hand the times he has said my name without being spoken to first" (`28:77-79`). Whitney: she looks at him after the names, he takes one earphone out (`27:140-142`). Fake: behind Clay. Arcadia: looking down at him.
+- **Notes:** "Ron Zanaty has stood at the edge of every room I have been in for ten years with the earphones in and nothing in them" (`28:76-78`; "since the eighth grade", `06:82-84`: Q122). "Ron at the edge, one earphone out, since the names" (`27:166-167`). "Ron finds things on floors, because he looks down when the rest of us look at each other" (`28:97-98`). Earphones in all night (`27:141-142`).
+
+### Fake Wittle — as of Ep 7 / Scene 4 (the back slip, the lighter still lit)
+
+- **Location:** At the back-left slip of the Club boathouse behind Clay; "Fake with a lighter that was nobody's still burning in his hand because nobody had told him he could put it out" (`28:295-298`).
+- **Emotional state:** Silent; no line of his on the page tonight.
+- **Physical state:** A glass "he had already lost once" at the back of the ballroom (`27:163-164`); the lighter lit. Not hurt.
+- **Knowledge update:** He sees the body (K-1207-31). Not shown learning anything else.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "closer to me than the bar required" (`27:163-164`); "Fake is always behind me" (`28:106`). Ron: at the slip. Arcadia: lit.
+- **Notes:** Stands too close (`27:163-164`); loses a glass (`27:164`); "Fake strikes a lighter when a room goes quiet, it is a thing his hands do" (`28:107-109`); the lighter "that was not mine, that was nobody's" (`28:106-107`; `24:95-97`). Mr. Wittle is not mentioned and not on the page tonight.
+
+### Matt Smith — as of Ep 7 / Scene 3 (the back of the ballroom)
+
+- **Location:** At the back of the ballroom with Kennedy after the walk (`27:164-166`). The boathouse: not placed.
+- **Emotional state:** Not given; "Matt had brought Kennedy back" (`27:164-165`).
+- **Physical state:** Arm round Kennedy at the walk (`27:37-39`). Not hurt.
+- **Knowledge update:** None shown.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Kennedy: his arm round her (`27:38`). Clay: in the back-of-the-room knot (`27:163-171`).
+- **Notes:** Brought Kennedy to the Ball (`27:164-165`). Nothing else on the page.
+
+### Kennedy Votolato — as of Ep 7 / Scene 3 (the dark of the back of the ballroom)
+
+- **Location:** At the back of the ballroom with Matt, "in the dark with her hair out of her mouth for once, listening" (`27:164-166`). The boathouse: not placed.
+- **Emotional state:** At the walk, "watched the floor the way you watch a thing you have been told is coming for you in two years" (`27:39-40`).
+- **Physical state:** A sophomore, did not walk; in white or her dress is not stated. Hair in her mouth at the walk, out at the back of the room (`27:38-39`, `27:165`).
+- **Knowledge update:** None shown.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Matt: his arm round her (`27:38`). Whitney: inducted; not shown between them.
+- **Notes:** Chews her hair when daydreaming (`27:38-39`); "listening" at the back (`27:165-166`). "Kennedy did not walk; she is a sophomore" (`27:37`).
+
+### Sophie Laswell — as of Ep 7 / Scene 3 (gone from the top table before the drunk's story)
+
+- **Location:** Last seen leaving the top table before the story: "Eve Laswell's chair and the one at her right hand, both pushed in, both neat" (`27:251-255`); "I had not seen them go" (`27:255`). Off the page thereafter; not placed in the boathouse.
+- **Emotional state:** Held: "she did not smile; she has the smile for three people" (`26:171-172`); "looking at the room the way she had looked at her own chalk wall — like a thing she had stopped seeing and could not stop watching" (`26:167-169`).
+- **Physical state:** In white, hair down "as it had been on the hill", the chain at her throat going down into the dress (`26:164-167`). Not hurt.
+- **Knowledge update:** Not shown learning anything. Whether she heard the drunk: not shown.
+- **Pending decision:** None stated on the page.
+- **Plans:** Per her (Ep 6): "Tomorrow I am [every senior girl]" and not at the island after (`21:297-303`); "Don't look for me" (`21:303`; `27:109-111`).
+- **Open with:** Clay: "She lifted her chin, a quarter inch ... I lifted mine ... She looked away first" (`26:171-177`); "She passed within six feet of me going back. She did not look" (`27:109-110`). Eve: "a step behind her in her reading glasses and her lavender" (`27:101-102`). The old women: "knew to the inch where she was" (`26:163-166`). Lamar: not on the page together.
+- **Notes:** "Placed. Not seated" (`26:160`). Walks last, from the top table, "the wrong way", toward the doors and back (`27:97-107`). Eyes on the room "like a thing she had stopped seeing" (`26:167-169`). No speech tonight. The name Sophie Laswell is said by the drunk boy (`27:207`).
+
+### Eve Laswell — as of Ep 7 / Scene 3 (the top table, then gone)
+
+- **Location:** Center of the top table on the low dais in reading glasses (`26:147-150`); a step behind Sophie on Sophie's walk (`27:99-102`); gone from her chair before the drunk's story (`27:251-255`). Off the page thereafter.
+- **Emotional state:** The top table's "only amused person" on Thursday (`26:149-150`); tonight not given. A half-second look at Lamar on the walk (`27:87-90`).
+- **Physical state:** Reading glasses, lavender (`27:101-102`).
+- **Knowledge update:** None shown.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Sophie: at her right hand, a step behind her on the walk. Lamar: "looked a half second longer than the sentence needed, the way she had looked at me on Thursday" (`27:87-90`). Clay: Thursday's question (`26:148-150`).
+- **Notes:** Sat "at the center" of eleven old women (`26:146-148`). No speech. Left with Sophie. Ruling 64: the half-second look at Lamar (`27:87-90`) is cut at the final read-through; the page carries it until then.
+
+### The old women at the top table (the oldest, and the ten) — as of Ep 7 / Scene 3 (the ten left, then all out the far doors at midnight)
+
+- **Location:** Eleven old women in black and dark green at the top table (`26:144-147`); at midnight they "went out through the doors at the far end ... and did not look back" (`27:283-286`). The oldest, "a woman I have known by sight at Mondamin my whole life and could not name for you" (`27:117-119`), stood for the names and at midnight "stood at the top table and sat down again" (`27:282-283`).
+- **Emotional state:** Unreadable; "none of whom was looking at her and all of whom ... knew to the inch where she was" (`26:163-165`).
+- **Physical state:** Hands in their laps (`26:146-147`). The oldest read "four names off nothing, off the air, in a voice that did not carry and that every person in the room heard" (`27:120-121`).
+- **Knowledge update:** None shown.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** The girls: looked at each (`27:19-21`); Whitney "longer than they had looked at the three before" (`27:32-34`). Clay: the second room in which the old of the Park know Sophie (`26:179-184`).
+- **Notes:** Ten "had not moved" while Eve and Sophie's chairs were empty (`27:254-255`). Eve is one of the eleven.
+
+### Mr. Fisher — as of Ep 7 / Scene 4 (the boathouse floor, sending people home)
+
+- **Location:** In the boathouse at the back slip with the Pinkers, then speaking to the Board's men (`28:222-236`, `28:273-276`).
+- **Emotional state:** Said "This is unprecedented" "in the voice a man uses when he has been handed a sentence and told to say it" (`28:234-237`).
+- **Physical state:** "In a dinner jacket, breathing through his mouth" (`28:224-225`, `28:247`).
+- **Knowledge update:** Told something by a Pinker "that I could not hear" (`28:231`); not on the page.
+- **Pending decision:** The Board's men "began, very quietly, to send people home" on his word (`28:274-276`).
+- **Plans:** None stated.
+- **Open with:** The Pinkers: one speaks to him (`28:230-231`). The Board's men: sets them to sending people home. Clay: says "This is unprecedented" within hearing, Clay on the floor (`28:239`).
+- **Notes:** Board vice president (ruling 6); the first time "unprecedented" is said (ruling 61). Not on the page earlier in Ep 7; at Vestavia on Thursday (see the Ep 5 block). Breathes through his mouth (`28:225`).
+
+### The Pinkers — as of Ep 7 / Scene 4 (the launch, the lake doors)
+
+- **Location:** Two to a door at the Club dock beside the Board's men and a launch off the point (`26:27-33`); six down the boathouse stair (`28:222-224`); four carry Arcadia out the lake doors to a grey launch "with no name on it that was already there" (`28:258-261`); the launch off "without a light" (`28:271`).
+- **Emotional state:** None shown; "did not stop and did not look down and did not answer" (`28:263-264`).
+- **Physical state:** Long grey coats (`26:30-31`; `28:223`).
+- **Knowledge update:** None shown.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "Where are you taking him" unanswered (`28:262-266`). Fisher: one speaks to him. The Board's men: the Pinkers' "shorter grey" beside them.
+- **Notes:** "exactly what they had been at the stadium: two to a door ... taking nothing, reading faces" (`26:29-32`). "Six men came down a stone stair into a room with four hundred witnesses and a dead boy and did not ask one question" (`28:227-229`). Two knelt where Clay had (`28:230`). Clay does not count them at the Ball (`26:33-37`).
+
+### The Board's men — as of Ep 7 / Scene 4 (the boathouse floor)
+
+- **Location:** Two in the "short grey" behind the Pinkers, down the boathouse stair (`28:223-224`); "began, very quietly, to send people home" (`28:274-276`). Two to a door at the Club dock beside the Pinkers (`26:30-31`).
+- **Emotional state:** None shown.
+- **Physical state:** "the shorter grey" (`26:31`).
+- **Knowledge update:** None shown.
+- **Pending decision:** Sending people home (`28:275-276`).
+- **Plans:** None stated.
+- **Open with:** Fisher: takes his word. The room: sent home.
+- **Notes:** Two Board men at the Snyder dock on Sunday (`p2/01:113-124`); not shown to be the same two.
+
+### Billy — as of Ep 7 / Scene 1 (Clay's dock, ten, gone by eleven)
+
+- **Location:** On Clay's dock at ten with the list; gone by the time Clay turns to Flat Rock at one (`25:51-58`).
+- **Emotional state:** None shown; "He said the reps had all called back" (`25:56-58`).
+- **Physical state:** Not described.
+- **Knowledge update:** None shown.
+- **Pending decision:** The two freshmen "would be spoken to" (`25:53-54`).
+- **Plans:** None stated.
+- **Open with:** Clay: "a boy who had stood in a projection booth with me five days before and been told to be furniture" (`25:54-56`; `06:215-256`).
+- **Notes:** The Machine's Saturday list, "the last list" (`25:51-63`).
+
+### The drunk boy and the two boys — as of Ep 7 / Scene 3 (the bar at the back of the ballroom)
+
+- **Location:** At the bar at the back of the ballroom, "leaning on the bar with the glass going" (`27:188-190`). Not seen after.
+- **Emotional state:** "His whole face soft" (`27:229`); laughing after (`27:260`).
+- **Physical state:** Drunk; a senior boy Clay has known since kindergarten, unnamed by choice (`27:178-181`).
+- **Knowledge update:** None shown. "What he said he did not know he was saying" (`27:180-181`).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** The two other boys: one guesses a name, wrong (`27:204-205`). Clay: overheard.
+- **Notes:** Said: "*Laswell*. Sophie Laswell. The one up the hill" (`27:207`). Two years' crush; "never came to parties" (`27:200-202`).
+
+### The inducted four and the walking girls — as of Ep 7 / Scene 3 (the sides of the ballroom after the names)
+
+- **Location:** About fifty girls in white walked; four "came up the floor again, alone this time, no mothers" and were given a red thing, then "went back to the sides" (`27:123-126`). Whitney is the second (K-1207-21); the other three are unnamed, "they have their own volumes" (`27:146-147`).
+- **Emotional state:** Not given.
+- **Physical state:** Small red things held low; in white (`27:123-126`).
+- **Knowledge update:** Not given.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** The old women: looked at each (`27:19-21`).
+- **Notes:** "Four. Of fifty." (`27:123`). No one claps (`27:126`). The three others are not named.
+
+### Walk-ons — as of Ep 7
+
+- **Location / notes:** The Park in the boats, "red and green in one current, and this time the current was dresses ... the boys at the wheels in black, and nobody singing" (`26:19-25`); the families behind the girls on the walk, "a woman of her family one step behind" (`27:17-19`); three hundred people at the Ball, "four hundred" at the walk and in the boathouse (`26:135`, `27:129`, `28:56`, `28:173`; Q125); the senior boys at the back of the ballroom (`27:158-162`); the band "that comes every year from somewhere" (`26:194-196`); "somebody" who found the lights on the board by the stair (`28:166-168`); the woman who stands for the walk, "never the same woman two years running" (`27:14-16`). None carries state forward.
+
+### Mentioned only: Pete Mart, Mr. Wittle, Shin Fisher, the reps, Mr. and Mrs. Brun, the old people at Mondamin, Eve's question, the Board
+
+- **Pete Mart:** Named once, "He'll be at the dark" / "He's always at the dark" (`27:168-171`); lantern path "makes room for Pete" (`26:94-95`). Not on the page.
+- **Mr. Wittle:** "a fourth under them that Mr. Wittle had not said" (`25:102-104`). Not on the page.
+- **Shin Fisher:** "Shin had heard anyway" (`25:104`). Not on the page.
+- **The reps (Evan Stone, Shin, Ben Lee):** "had all called back" (`25:56-58`). Not on the page.
+- **Mr. Brun (Clay's father):** the dinner jacket, his seven-iron stance (`25:190`; `26:90-91`). Dead since May 2002.
+- **Mrs. Brun (Clay's mother):** took the sleeves up in 1989; her scissors (`25:190-193`). Dead since May 2002.
+- **The old people at Mondamin:** "Six old people at a brazier knew her name" (`26:180`). Not on the page.
+- **The Board:** "what the Board wanted told" (`25:56-58`); the "fourth" sentence (`25:102-105`). Not on the page.
+- **Andrew, Hark, Van Buuren, Vance, Huron, Page Pinker, Mrs. Zanaty, Doyle, Graham:** Not on the page and not mentioned.
+
+---
+
 ## Ep 8 — Sun Dec 8 (end of day; last scene 04-dec-08-the-room)
 
-Ep 7 (Sat Dec 7) not yet drafted; its fold goes before this block. Paths are
+Ep 7 (Sat Dec 7) not yet drafted; its fold goes before this block. (Ep 7 folded 2026-12-10, above.) Paths are
 `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Week 1 files are cited bare
 `NN:lines`. Each character as of their last scene that day. On the page: Clay all day; Rachel in the kitchen, on
 the Bricks and at the fire; Lamar from about half past six (scenes 3-4); Dev, Whitney, Ron, Fake, Mrs. Zanaty,

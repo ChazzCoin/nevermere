@@ -59,7 +59,7 @@ The `continuity-discipline.md` rule reads this file. The
 -->
 
 Paths are `manuscript/part-1-whos-the-girl/`.
-Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-first-crusade/` as `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Ep 7 (Sat Dec 7) is not yet drafted; its fold goes before the Ep 8 entries, and anything Ep 8 says happened on Dec 7 is "recounted".
+Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-first-crusade/` as `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Ep 7 (Sat Dec 7) is not yet drafted; its fold goes before the Ep 8 entries, and anything Ep 8 says happened on Dec 7 is "recounted". (Ep 7 folded 2026-12-10, above.)
 
 ### Clay ↔ Lamar
 
@@ -139,7 +139,8 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
     Her hand over his on the stone (`24:130-159`). About midnight, hand flat on his
     chest again: "Go to bed, Mr. President"; she is not at the house at twenty past one
     (`24:163-170`, `24:233`).
-  - Ep 8 (paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Ep 7 undrafted, so the start is "recounted"):
+  - Ep 7 / Bedroom, Club, ballroom, boathouse: Clay wakes alone; she is at the fitting from eight (`25:30-34`). At five she is on the end of his bed in the plain white dress, shoes off, hair up, hands in her lap, "nothing going", "the stillest I ever saw her"; he reads nerves (`25:119-156`). "You're here" / "Where else." / "You smell like the boathouse." / "Come here." / "Zip me" (she is zipped); his hands left on her back as the canal goes grey (`25:159-186`). Her thumb on the old hem of his father's jacket, once, left sleeve (`25:194-196`); her hand in his coat pocket down the Limerock (`25:201-202`). At the top of the Club dock she turns, breathes in once, "Alright", to herself (`26:100-107`). First dance: "Look at me, not the ceiling"; "nothing arranged" in her face (`26:247-259`). On the walk alone, nobody behind her; Eve's half second; she does not look at him (`27:64-90`). At the back of the room her shoulder under his arm; her glass stops at her collarbone at "Laswell"; "Dance with me" (`27:173-176`, `27:263-273`). A second dance, not given (`27:277-279`). Last: her face against his neck at the foot of the boathouse stair; "Then I did not have her"; "There is no minute" (`28:48-70`).
+  - Ep 8 (paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Ep 7 undrafted, so the start is "recounted"; Ep 7 folded 2026-12-10, above: `28:62-70` is the missing minute):
     Saturday night she leaves the frame and he cannot find the minute (`p2/01:39-46`); at about half past three her side of the bed is cold
     and her boat is gone (`p2/01:57-61`); she is in the Brun house at some hour that day (the thermos, `p2/03:226-231`) but not when he is
     (`p2/03:15-17`). Her small engine comes down the Limerock at about half past six and he will not count the strokes (`p2/03:164-186`).
@@ -180,6 +181,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   (K-1206-15, -20, -33). Her side, the goodbye, is writer-side only (negative-space Unit
   6). Slip: "which she had not done since the channel on Sunday" (`22:314-315`) is the
   pocket of Tue Dec 3 (`11:23-25`), not Sunday (`03:109`, arms under his coat): Q94.
+- Ep 7 note: the spine's "Lamar is somewhere else, rebuilding her face for him to see" is met at the end only and not as a scene: she is "already arranged" on arrival at five (`25:161-163`), "nothing arranged" once on the dance floor (`26:256-259`), and gone from his side with no minute (`28:62-70`). The spine's "Lamar catches [the name] differently" is a stopped glass (`27:265-267`). Knowledge tension on the page: Clay writes "I did not put the two together" (`27:270-271`) and draws no line from the cold body to her (`28:128-141`). The five o'clock bed, the zip, the thumb on the hem and "Alright" at the dock are the goodbye-without-saying-it, writer-side only (spine; `lamar-artare.md:91`). Nov 2003: "Lamar's — I did not know what stood behind Lamar, or did not" (`27:81-82`). FS-01; negative-space Unit 7.
 - Ep 8 note: the spine's "he chooses her over the truth without knowing it is a choice" is met in his own words ("a man who is choosing, brother,
   and does not know he is choosing ... He is drinking coffee", `p2/03:253-255`; "I was protecting the shelf", `p2/04:86-93`). The bedroom close mirrors
   Ep 1's (the ring on the mirror, `p2/04:44-52`; `04:50-53`). Knowledge tension on the page: Clay holds two lists about her (Vance's, `05:391-398`; Rachel's,
@@ -224,6 +226,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   only as an assumption and as banked coals (K-1206-36, -38). Canon: taken Fri Dec 6;
   missed Tue Dec 10 (`notes/inconsistencies.md § Pete Mart's kidnapping`). The Ep 1
   Notes line "Canon: Pete is taken Fri Dec 6" stands.
+- Ep 7 note: Pete is named twice and not on the page. Rachel, at the back of the room: "He'll be at the dark." Clay: "He's always at the dark," "because Pete has never once in his life done the Ball and has never once missed what comes after it, and that was the whole of what anyone said about Pete that night" (`27:167-171`); the lantern path "makes room for Pete" (`26:94-95`). Nobody looks for him in the boathouse crowd (`28:159-218`). Clay does not miss him. Canon: gone since Fri Dec 6 (FS-35).
 - Ep 8 note: Pete is not on the page. Clay assumes he has been and gone "to a boat" and will be back by noon "with grease to the elbow" (`p2/01:284-289`) and
   thinks he will be at the dock "tonight" (`p2/02:276`); he lays the fire as Pete taught him at thirteen and banks it "the way Pete would have wanted"
   (`p2/03:41`, `p2/03:296`); the first Sunday's legend, Pete "planting himself to lay it down like tile", is the thing that is not repeated (`p2/03:98-103`).
@@ -252,6 +255,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
     "something into her hair that made her stop walking" (`24:88-91`); she leaves with
     Arcadia at midnight and does not look back at the fire (`24:195-198`). What he said
     is not on the page (Q91).
+  - Ep 7 / Ball: Rachel to nobody at the back of the room: "He'll be at the dark" (`27:167-168`); Clay answers about Pete. Pete is not seen in the boathouse, and the page does not show Rachel looking for him when the lights come up: her eyes go to the back slip and her brother (`28:183-193`).
   - Ep 8 / Red Bricks: "Pete's giving me room. He does that. He knows I can't — he knows me." (`p2/02:270-271`). Clay nods. Rachel does not ask where he is and
     does not mention him again; she walks, in her father's coat, with no gloves and no Pete (`p2/01:300-304`, `p2/01:353`). Pete is not at the Snyder house or the dock
     on the page. Writer-side: gone since Fri Dec 6 (FS-35); who notices first on Tue Dec 10 is the spine's Q10.2 (unruled).
@@ -279,6 +283,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
     stands in the lake on a dare and she watches "a girl about to say a thing she had
     been not-saying all week, and she did not say it" (`24:104-111`); she is asleep against
     the roof post on the way home (`24:211-213`).
+  - Ep 7 / Ball: Matt "had brought Kennedy"; at the walk his arm is round her and her hair is in her mouth, watching "a thing you have been told is coming for you in two years" (`27:37-40`); at the back of the room she stands "in the dark with her hair out of her mouth for once, listening" (`27:164-166`). Not placed in the boathouse after the lights.
   - Ep 8 / Dock: Matt's boat brings Kennedy and Rachel; Kennedy: "She didn't ask where I was going." Matt "did not look at her when she said that"; at a quarter past six,
     "home before my parents notice I'm gone", "Matt did not look at her, and she did not look at Matt" (`p2/03:76-94`, `p2/03:149-158`). The not-looking is the Dec 1 pattern
     (K-1201-04). They leave together with Rachel at seven (`p2/03:262-276`).
@@ -303,7 +308,8 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
     to him (`22:106-128`). Arcadia and Dev wait in the cat outside the raft and Rachel
     leaves with him: "Tell him I went with Arc" (`24:112-117`, `24:195-198`). Ep 8 has
     Rachel say he took her by the arm after the game and before the island (Q92).
-  - Ep 8 / Snyder house and Red Bricks: he is dead (recounted; Ep 7 undrafted). Dev wears his coat in the kitchen, nobody says his name, Rachel sleepwalks to the end of the dock
+  - Ep 7 / Walk, boathouse: Rachel walks alone, "a Snyder with no Snyders behind her" (`27:42-60`). At the back of the room she says "He'll be at the dark" of Pete, not Arcadia (`27:167-171`). At the lake doors she "understood" at sixty feet "from nothing but two boys on their knees and where they were kneeling", comes down the room and hits Clay with her whole weight (`28:181-205`). Arcadia is "a yard off" on the planks (`28:202-203`); Dev puts a hand on her hair (`28:216-218`).
+  - Ep 8 / Snyder house and Red Bricks: he is dead (recounted; Ep 7 undrafted; Ep 7 folded 2026-12-10, `28:115-205`). Dev wears his coat in the kitchen, nobody says his name, Rachel sleepwalks to the end of the dock
     "looking for his boat" at four (`p2/01:157-159`, `p2/01:191-200`, `p2/01:261-267`). Rachel: she asked him in the fall to look at Lamar and he did, telling everybody "it was nothing,
     he and Dev" (`p2/02:194-198`); on Friday he took her by the arm at the house end of Clay's dock before the pontoon and said "I've got something. I'm not telling you. I'm telling him.
     Saturday, after the ball" (`p2/02:287-294`; CANON?, Q101; Q92 answered). The Ep 6 fold's "school dock after the game" is superseded by the Ep 8 reopen (#27).
@@ -340,6 +346,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
     raises a hand, "the hand you raise to a car" (`22:96-126`). At the island he raises
     his cup; Arcadia "did not see it, or did not raise his" (`24:112-117`). Clay "had not
     gone back to him the way I said I would" (`22:112-114`).
+  - Ep 7 / Morning and boathouse: Clay does not go to him: "I put a boy off until Sunday" (`25:67-98`), recalling his looks on Sunday and Friday (`25:83-87`). At the back slip he finds him "On his side ... In his shirt. No coat", turns him toward the lighter's flame, puts a hand under the jaw: "nothing" and "cold ... a cold that has been in a thing for hours" (`28:115-137`). "He had been dead for hours. / I had put him off until Sunday for a tank of fuel"; "I danced on him" (`28:139-152`). Flag: "He died in the day" (`28:154-155`). "Where are you taking him" is unanswered (`28:262-266`). "A boy on a floor who had a thing to tell me and told the planks instead" (`28:304-305`).
   - Ep 8 / Snyder house: Arcadia is dead; Clay holds "a dead boy's house across the water with his sister in it" (`p2/01:81-82`) and "had flagged the coat" Arcadia wore on the first
     (`p2/01:194-196`; Ep 1 mentions the coat and does not flag it, Q110). Rachel gives Clay Arcadia's Friday words, which Clay did not hear from the other end of his own dock
     (`p2/02:287-294`; `22:309-312`). Clay to Rachel on the last brick: nothing. The promise to "come back to" Arcadia (`02:392-397`; `22:112-114`) is not kept on the page.
@@ -414,6 +421,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
     (`21:248-261`). "Hm" at Lamar (`21:280-281`). "Tomorrow I am"; "I won't be at the
     island after. Don't look for me"; "Go win it anyway" (`21:291-313`). The two old
     coins (`21:307-320`).
+  - Ep 7 / Club ballroom and the back of the room: the first time Clay sees her "placed": the top table, her aunt's right hand, white, hair down "as it had been on the hill", the chain at her throat; the chin lifts, "*You came.* ... *You said every senior girl.*" (`26:152-184`). She walks last, from the top table, the wrong way, Eve behind her; passes within six feet and does not look (`27:97-111`). Gone with Eve before the drunk's story (`27:251-258`), which names "*Laswell*. Sophie Laswell. The one up the hill" (`27:207`); Clay catches "a *shape*", not a fact (`27:211-247`). The count of her sentences finishes at "unprecedented" (`28:239-252`).
 - **Knowledge tension:** Canon: she is the girl ETA hunts and Hark is
   her guardian (`plot/part-1-whos-the-girl.md:32`;
   `characters/sophie-laswell.md:212`). Clay knows none of it.
@@ -432,6 +440,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   "the shape of every hour I ever spent with her" (`21:184-185`) and "then and for a long
   time after" (`21:281`). Her "him" is a man she argues with (K-1206-10; Q72). She knows
   who will be on his dock (K-1206-12).
+- Ep 7 note: Clay now has her as a name in another boy's mouth and as a place in the old women's room; he does not have what she is (ruling 37). Knowledge tension on the page: he asks "*who else in that room caught it*" and answers nothing (`27:246-247`); he puts "the top table" and "the brazier" "in the drawer" (`26:179-184`; `27:104-107`). The prose says he has "written once tonight" a name he has written throughout (`28:301-303`): Q118. FS-14; FS-26; FS-39.
 
 ### Clay ↔ Graham Canova
 
@@ -474,6 +483,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **Trajectory:**
   - Ep 3 / The Suite: the naming story. Flagged under *why this house*
     (`12:85-86`).
+  - Ep 7 / Bedroom: her thumb on the old hem of Mr. Brun's dinner jacket, left sleeve, once, and then away; she says nothing about it (`25:190-196`).
 - **Knowledge tension:** Canon: she was among the killers of both
   (`characters/supporting.md:90-91`). Not on the page, and the Nov-2003
   Clay's wondering is about his parents, not her.
@@ -499,6 +509,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **Trajectory:**
   - Ep 3 / Morning, Red Hills, Suite: the first extended picture of them
     on the page.
+  - Ep 7 / Kitchen and Ball: his father's dinner jacket, the sleeves his mother "took up for him in 1989" and Clay let down with her scissors, the old hem a half inch above the cuff (`25:190-194`); at the first dance Lamar's hand is "on my shoulder where my mother's hem showed" (`26:223-224`).
 - **Knowledge tension:** Canon: Godricks, Hark's placed guardians
   (`characters/supporting.md:85-89`). Clay holds only the column of dates
   and the missing "why".
@@ -531,6 +542,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
     and Whitney sings (`22:280-304`). Clay: "I did not do it for Lamar. I did it because I
     did not want to hear her answer in front of Rachel Snyder." On the island: "Clay. Tell
     him I went with Arc" and he says he will (`24:195-198`).
+  - Ep 7 / Ball and boathouse: Rachel stands with the boys at the back, does not sit (`27:167-168`); on her walk, alone, "I have never been prouder of anyone" (`27:59-60`). At the lake doors she understands, crosses the room and hits him with her whole weight; he holds her on the planks, her face in his father's jacket, her fists on his back (`28:181-205`).
   - Ep 8 / Snyder kitchen, the Bricks, the dock, the ride: Clay arrives; Rachel comes down at twenty past nine and says "Walk with me ... The Bricks" before nine people
     (`p2/01:293-349`); the kitchen goes still; "Okay." The Bricks: she speaks, he is silent for "two miles"; she gives him her case (`p2/02:171-320`); "You count things ... you have never in
     three years looked at her" (`p2/02:207-211`); at the last brick "You can talk now", he says nothing, she says "Okay" (`p2/02:339-362`). Walk back in silence; he runs her home
@@ -566,6 +578,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
     earphone out, "which I had never seen him do at a game" (`23:144-146`); on the island
     he sits on the stern of the Lees' boat watching the fire (`24:100-104`); Whitney leaves
     with the girls' boat, Ron faces the island's fire on the pontoon (`24:215-219`).
+  - Ep 7 / Ball: Whitney, inducted, comes back to the side with the red thing held low, does not look at her mother, "looked at Ron, who was standing where he always stands, at the edge of things, with the earphones in, and Ron took one out" (`27:136-142`). Clay: "I do not know what drawer" (`27:144`). Ron at the back of the room "one earphone out, since the names" (`27:166-167`).
   - Ep 8 / Snyder kitchen and dock: Whitney tells Clay "Ron's on the dock ... He's been out there since seven. He's listening to the water" (`p2/01:217-218`); Whitney does not sing (`p2/01:211-213`); Ron on his heels, earphones
     in, no music, head "very slightly moving" (`p2/01:220-226`). They do not speak on the page; they are not at the fire.
 - **Knowledge tension:** Canon: Whitney dies Dec 11 and that flips Ron
@@ -594,6 +607,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   - Ep 6 / Dock: she kisses his cheek; he says "Your parents send their love" "because
     I had been told to" and she says "They would" (`22:68-71`). She sings over Rachel's
     question (`22:293-295`).
+  - Ep 7 / Ball: her mouth goes to the shape of the opening chord, "she always lands there" (`26:203-209`); she walks fourth with Mrs. Taylor (`27:30-35`); inducted, the second name, with "the face of a girl who has been handed a note in class and told not to open it until she is home" (`27:132-140`). She does not speak to Clay on the page.
 - **Knowledge tension:** Canon: Whitney dies Dec 11 (`FS-04`).
 - **Notes:** "Where it cannot look like an alibi" (`14:127-128`).
 
@@ -647,6 +661,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   - Ep 6 / School office: Clay carries the Board's three sentences to Evan, Shin and Ben
     Lee from the office telephone, a monitor outside the glass, "without changing a word",
     and notices (`21:79-99`). The Pinkers at the doors check nothing (`21:49-56`).
+  - Ep 7 / Flat Rock, Club, boathouse: the Board's "fourth sentence" (slips counted, the Captive Mind house dark on Ball night) that "Shin had heard anyway" (`25:102-105`); the reps "had all called back" (`25:56-58`). The Board's men beside the Pinkers at the Club dock (`26:30-32`). In the boathouse Mr. Fisher, the Vice President, says "This is unprecedented" and the Board's men "send people home" (`28:222-237`, `28:274-276`). Mr. Wittle is not on the page.
 - **Knowledge tension:** Clay holds "four dead in a month" and 1913 against each
   other and tells no one (`17:243-271`). The Board's list (Votolato, Lamar,
   Mrs. Zanaty) is not mentioned across the table.
@@ -673,6 +688,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
     (`17:94-98`, `17:128-129`); smelled again in Sophie's room (`19:96-102`).
   - Ep 5 / Porch: her opinion arrives by Sophie: "the first sensible thing a
     Machine president had said at that table in thirty years" (`20:194-196`).
+  - Ep 7 / Club: Eve at the center of the top table in reading glasses, "the only amused person in the room" on Thursday (`26:147-150`); looks at Lamar on the walk "a half second longer than the sentence needed, the way she had looked at me on Thursday" (`27:87-90`); a step behind Sophie in her lavender (`27:101-102`); her chair empty and pushed in before the drunk's story (`27:251-255`). No word to Clay. (Ruling 64: the look at Lamar is cut at the final read-through.)
 - **Knowledge tension:** Canon: Eve is Sophie's adult self (`characters/eve-laswell.md:1-20`);
   Clay does not know and the page gives no sign. He registers her as the aunt
   and as the only amused person at the table, nothing more. Nov-2003 aside:
@@ -695,10 +711,11 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **History:** Came onto the water together about four years ago.
 - **Trajectory:**
   - Ep 5 / Porch: first on the page.
+  - Ep 7 / Club ballroom: Sophie at Eve's "right hand, at the center of the top table" (`26:152-166`); Eve a step behind her on her walk (`27:99-102`); both chairs "pushed in, both neat" before the drunk's story (`27:251-255`). The first time the two are seen together on the page.
 - **Knowledge tension:** Canon: Eve is Sophie's adult self; neither the page nor
   Clay has it. Whether the "someone I trust more than the Board" is Eve is open
   (Q72).
-- **Notes:** The aunt is never seen with Sophie on the page.
+- **Notes:** The aunt is never seen with Sophie on the page. (Superseded Ep 7: they are seen together at the Ball, `26:152-166`, `27:97-107`.)
 
 ### Lamar ↔ Arcadia
 
@@ -714,7 +731,8 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **Trajectory:**
   - Ep 6 / Dock: the back; the look. Island: Arcadia stays in the cat; Lamar goes to the
     far rock (`24:112-117`, `24:130-137`).
-  - Ep 8: Arcadia is dead (recounted; Ep 7 undrafted). Lamar does not say his name on the page; she asks after "Arcadia's sister" (`p2/04:99-103`). Rachel: Arcadia "got close to something"
+  - Ep 7: no contact on the page. Arcadia is found dead, cold for hours (`28:115-141`); Lamar is not at the body, gone from Clay's side before Ron speaks (`28:62-70`). The page does not say they met; writer-side: she kills him in the day (canon; ruling 1). Her stillness at five, the zip, the glass at the collarbone are not tied to him on the page.
+  - Ep 8: Arcadia is dead (recounted; Ep 7 undrafted; Ep 7 folded 2026-12-10, `28:115-155`). Lamar does not say his name on the page; she asks after "Arcadia's sister" (`p2/04:99-103`). Rachel: Arcadia "got close to something"
     and said "Saturday" (`p2/02:314-317`).
 - **Knowledge tension:** Whether Arcadia has told anyone what he has (Ep 8, Q92).
 - **Notes:** Canon: Arcadia dead Sat Dec 7.
@@ -731,6 +749,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   continues it.
 - **Trajectory:**
   - Ep 6 / Dock: the question; "Here and there" (`22:284-288`).
+  - Ep 7 / Walk: both walk alone, nobody behind them: "Two girls in one night" (`27:76-90`); Lamar "with her chin exactly where Rachel's had been" (`27:84-87`). Not shown speaking.
   - Ep 8 / Red Bricks and Dock: Rachel tells Clay her case: the engine at three, the Monday "project meetings", Arcadia's something (`p2/02:226-320`), and does not say *killed*. At the dock she
     listens for Lamar's engine and stops walking when it comes in (`p2/03:182-186`); Lamar goes to Rachel first, both hands above her elbows, three or four unheard words; Rachel does not step back or
     hit her and says "Thank you" "in a voice I have never heard Rachel Snyder use before or since" (`p2/03:209-224`). Lamar, in the room, asks "How is she" (`p2/04:67`). The two do not speak again on the page.
@@ -750,6 +769,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **History:** Since about 1998 (ruling 44); not told on the page.
 - **Trajectory:**
   - Ep 6 / Cafe: first on the page.
+  - Ep 7 / Club: "Six old people at a brazier knew her name. Eleven old women at the top of the Ball knew her place" (`26:179-184`); the oldest woman at the top table, who reads the four names, is "a woman I have known by sight at Mondamin my whole life and could not name for you" (`27:117-119`): a person who links the two rooms. Clay puts them "in the same drawer" (`26:182-184`).
 - **Knowledge tension:** Why they know her; what the coins are. Clay does not ask.
 - **Notes:** Not tied to the Ep 2 old woman's word (K-1202-10).
 
@@ -787,6 +807,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   Rachel breaks the silence on Lamar (`22:282-288`) and Clay steps in. Arcadia and Dev
   follow in the cat and stay apart (`22:106-128`; `24:112-117`). Pete is last seen at
   `24:91`; nobody counts him home.
+- Ep 7: the gang at the Ball, not on the dock: Clay and Lamar; Rachel (alone on the walk); Whitney (inducted); Matt and Kennedy, Ron and Fake at the back of the room (`27:152-176`); Pete named and absent (`27:168-171`); Arcadia found dead at the back slip, with Dev in his coat (`28:115-218`). Ron, Fake and Clay at the body; Rachel across the room; Matt, Kennedy and Whitney are not placed after the lights. Nobody counts the empty place before the dark.
 - Ep 8: the dock without Pete or Arcadia, and without Whitney, Ron or Fake. In the morning the gang is at the Snyder house: Dev, Whitney, Ron (on the dock), Fake, Mrs. Zanaty, Page Pinker, and Clay (`p2/01:165-289`). At the Brun
   fire: Clay, Matt, Kennedy, Rachel, then Lamar ("the four of us ... and then five", `p2/03:98-110`, `p2/04:165-167`); no legend; the fire is laid by Clay "badly" (`p2/03:41`); Matt's boat unlit; Kennedy's line at a quarter past six; Lamar's
   arrival "rearranged" the dock (`p2/03:198-205`). Nobody counts the empty places; the Ep 1 template is held by the order of arrival (`p2/03:9-10`). Pete's "tonight" (`p2/02:276`) does not happen and is not remarked.
@@ -821,6 +842,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   Ben Lee by telephone and cannot raise Matt Aurthur (`21:79-87`); Graham's two fingers
   across the field close the loop for Bridgewater (`23:151-166`). The eyes on Valley Hill
   due Friday (K-1204-15) are not mentioned.
+- Ep 7 / Dock and Flat Rock: Billy brings "the Machine's Saturday list ... the last list" at ten (`25:51-63`); the reps "had all called back" (`25:56-58`); at one Clay counts the Captive Mind's slips for the Board's "fourth sentence" and locks the door (`25:102-109`).
 
 ## See also
 
