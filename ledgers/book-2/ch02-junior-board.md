@@ -1,7 +1,7 @@
 # Book 2, chapter 2 — *Junior Board* — continuity sheet
 
 Drafted 2026-12-10 by entropy-drafter (crew voice-pass-and-entropy, item #48). File `manuscript/book-2-entropy/02-junior-board.md`.
-Prose words: 4542 (headers and HTML comments stripped, the lead's method for ch 1; 4833 with them). CANON? flags: 2.
+Prose words: 4538 (headers and HTML comments stripped, the lead's method for ch 1). CANON? flags: 3.
 Joel references: 0. Benchmark: ch 1 as revised (f97c1bc and later). Rulings applied: 13, 21, 26, 34, 35-40 (bible/eta.md),
 45 (her pages never said what Clay was; the ETA does not know the boy).
 
@@ -57,7 +57,7 @@ house?", three things given back) → the three November nights (the calls; the 
 - Texture counts (ruling 26, felt durations only): "a hundred and seventy-some" Mondays (June 1999 to Dec 2002 is about 180 weeks); twelve minutes alongside; the willows on the near bank "never a different number" (not numbered; ch 1 counted sixty-one on the Limerock's willow stretch, a different bank); about seven minutes for the last page; a quarter of an hour on the balcony; the hours at the leased house timed and withheld.
 
 ## Ruling 34 accounting
-- **Journal echoes** (at most two, slightly wrong): one, "in my name, which is to say in nobody's", applied to the boat where Clay's folder reading (p3/04:314-315) applies it to the lease. Removed on reread: "wherever the things go that you nod at" (p1/05:47), "eight hundred people" (p1/07:17), "came up without the lights" (p1/08:123), "since you were fourteen" (Rachel, p2/02:234).
+- **Journal echoes** (at most two, slightly wrong): two. (1) "in my name, which is to say in nobody's", applied to the boat where Clay's folder reading (p3/04:314-315) applies it to the lease. (2) "There is no Junior Board anything at a quarter to eight on a Monday", Rachel's idiom at p2/02:232 moved to the true hour (story-editor-2's note, review of 2df744d). Removed on reread: "wherever the things go that you nod at" (p1/05:47), "eight hundred people" (p1/07:17), "came up without the lights" (p1/08:123), "since you were fourteen" (Rachel, p2/02:234).
 - **Named deferrals** (about four): where a call goes ("not in this chapter"); the third thing given back (ch 4, "I have to tell you about Wednesday"); what the pages did and the room (ch 9 / ch 20: "when I can stand in it"); the first page's beginning is resolved inside the chapter, not deferred.
 - **No forensic register.** Counts are durations she felt; the Board's "three in November" is confirmed, not assembled.
 - **Exit not taken, named once per scene:** the balcony (the pages instead of the mug); the handover (the pages between the hulls); the nights (a boat does not have to answer a hull); 1999 (writing the house as quiet from the first, "the one I never even saw").
@@ -79,3 +79,9 @@ house?", three things given back) → the three November nights (the calls; the 
 - The Thanksgiving table at the Brun house (Lamar and Clay alone, seven months after May 9) is implied, not stated, and is Book 2 only. If Chazz wants Thanksgiving elsewhere, the third call moves off the holiday with one clause.
 - Ch 4 must now carry: the third thing given back on Dec 2 (her name on the Board's list, ruling 40, with the page line "I was told that morning, on the water, by the people I was told things by"), and must not contradict that the handover was alongside, about twelve minutes, up the Limerock above the Park.
 - Ch 7 (Rachel) may use "Rachel does not sleep. I knew that about her."; ch 19 owns the dam and the first summer's Mondays ("canal and names").
+
+## Review fixes (story-editor-2's review of 2df744d, 2026-12-10, applied by entropy-drafter under #52's claim)
+1. 02:105 no longer has her know that Vance told Clay on the Fon Brun (she was absent, p1/05:120-170): "That the Board had them is the third thing, and how I knew it waits for its chapter." 02:39 no longer has her know her boat was described to Clay (Rachel p2/02 is reader-side; the V.B. folder is Dec 15): "I will describe it kindly, since I doubt that anyone else who ever noticed it did."
+2. 02:113 the November calls are a running count ("the week the count came to two ... came to three"), agreeing with p1/08:41 "a week apiece".
+3. Thanksgiving at the Brun table now carries a CANON? comment on the page (CANON? count 2 → 3).
+Notes weighed: "no Junior Board anything" logged as echo two (above); "Rachel does not sleep" → "Rachel is awake at hours nobody is" (characters/rachel-snyder.md:14, sleepwalking); the Board-has-her-nights line now points at ch 4's third thing by name instead of asserting Vance's talk.

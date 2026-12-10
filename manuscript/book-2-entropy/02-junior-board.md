@@ -36,7 +36,7 @@ Then I went down the stairs.
 
 I put the mug upside down on the drainboard on my way through the kitchen, and the tin was already back behind the flour, because I put things back. You know that about me. You thought it was manners. It was that a room I have been in should look like a room I have not been in.
 
-My boat was at the foot of your bank where I always tied it. You have had it described to you by people who meant it unkindly, so I will describe it kindly: a small aluminum boat with a hand light clipped to the bow, registered the June I came, in my name, which is to say in nobody's, with an outboard I kept lean and that caught on the third stroke every time, which I knew, and which I liked, because a thing that always does the same thing is a thing you can plan around. I turned up the Limerock against the last of the boats going down to school, and I did not look back at the balcony.
+My boat was at the foot of your bank where I always tied it. I will describe it kindly, since I doubt that anyone else who ever noticed it did: a small aluminum boat with a hand light clipped to the bow, registered the June I came, in my name, which is to say in nobody's, with an outboard I kept lean and that caught on the third stroke every time, which I knew, and which I liked, because a thing that always does the same thing is a thing you can plan around. I turned up the Limerock against the last of the boats going down to school, and I did not look back at the balcony.
 
 The pages were in the inside pocket of your fleece, against my ribs, folded twice.
 
@@ -102,7 +102,7 @@ That is the cost. I paid it in a coin that was not mine.
 
 ---
 
-Now the nights, since the Board had them and you were told about them on your own boat an hour after I left you, by a boy I had not met.
+Now the nights, since the Board had them. That the Board had them is the third thing, and how I knew it waits for its chapter.
 
 The Mondays were paper. The nights were the voice.
 
@@ -110,7 +110,9 @@ They could call me. The signal was a hull. A boat that did not belong, moored or
 
 That is why I was counting hulls on your balcony. I had been told the week before to expect one. It was not there that morning. I had the morning. I named Fisher's little brother to you and the morning went on being mine for another hour.
 
-There were three in November. The Board had the number right. The first was the week there were two dead, the second the week there were three, and the third was the Thursday, the one everyone in the Park spent at a table saying grace, when I was at your table with my hand in yours under the cloth and had seen the hull that afternoon from your dock and knew I would be on the water before the night was out. I went. I came back the way I always came back, which I will give you because it is the one piece of craft in this I am still a little proud of: I cut the engine a long way out and brought the boat in on the oars for the last of it, so that the water heard me go and never once heard me come home. A girl who is heard leaving in the dark must not be heard coming home in it. Rachel does not sleep. I knew that about her.
+There were three in November. Three is the right number. The first was the week the count came to two, the second the week it came to three, and the third was the Thursday, the one everyone in the Park spent at a table saying grace, when I was at your table with my hand in yours under the cloth and had seen the hull that afternoon from your dock and knew I would be on the water before the night was out. I went. I came back the way I always came back, which I will give you because it is the one piece of craft in this I am still a little proud of: I cut the engine a long way out and brought the boat in on the oars for the last of it, so that the water heard me go and never once heard me come home. A girl who is heard leaving in the dark must not be heard coming home in it. Rachel is awake at hours nobody is. I knew that about her.
+
+<!-- CANON? Thanksgiving 2002 (Thu Nov 28) at the Brun table, Lamar and Clay, the first since May 9; the third November call that night. Book 1 has only "bracing for five since Thanksgiving" (p1/08:41) and the Board's three November departures (p1/05:163). Smallest reversible: if Chazz puts Thanksgiving elsewhere, the third call moves off the holiday with one clause. -->
 
 The exit on the nights was always the same exit, and I named it to myself each time and did not take it: a boat does not have to answer a hull. You can see the thing out of its place and go to bed. Nobody would have known for a day. I never did it. I am not sure now whether that was loyalty or whether it was that I did not yet have anything to go to bed for that was stronger than the call. By that Thursday I did. I went anyway. I came back before light and lay down next to you cold to the bone and you turned toward me without waking and I lay there and let your heat come into me and thought, this is the last time I do that, and it was not the last time.
 
