@@ -41,7 +41,7 @@ He stopped and looked round. The hospital's grey blanket that had
 been over his knees when we came in was on the floor behind the
 chair; he had lost it sitting still. Matt picked it up and put it
 back without a word, and I nearly laughed, and it was the first time
-since the eleventh that anything had got that near.
+since the sixteenth that anything had got that near.
 
 We got the chair into the Fon Brun with the nurse watching from the
 door with her face, and went up the Limerock with Fake in the cabin
@@ -132,7 +132,7 @@ Page moved and stopping when she stopped. I do not think she knew.
 And Sophie, beside me. The preposition stands.
 
 I watched the Park not see her. Four years I had watched it do that
-and called it quiet, and on the fifth I called it a trick, and on
+and called it quiet, and on the fifth I called it deliberate, and on
 the twenty-first I walked a mile under lanterns with a thousand
 people looking at the president of the Machine and every eye going
 past the small girl in the buttoned coat at his shoulder as if she
@@ -189,9 +189,8 @@ I did not know there was a bell. It is up in the stone over the
 water gate, and I heard it with my hand on the wall and felt it come
 through the stone into my palm before it got to my ears. Not a peal.
 Counted. Five. A silence. Eight. A silence. Thirteen. And again. I
-counted it because I count, and I had the numbers, and I knew where
-I had them from, and I am leaving them on the page the way the bell
-left them on the water.
+counted it because I count, and I had the numbers, and I am leaving
+them on the page the way the bell left them on the water.
 
 On the thirteenth stroke the boats came in.
 

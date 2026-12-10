@@ -62,19 +62,19 @@ with a girl beside me and I am not going to look up.
 You went to that meeting, Lamar. The morning after McWaters, with a
 man dead across the water that both of us knew about and neither of us
 said, you went to a table at seven in the morning and planned a
-fucking party, and came home and told me about it over coffee, and I
+fucking party, and had told me so at my rail on your way, and I
 nodded.
 
 I have the page. I have read it. *I told you Friday*, you said. You
 had.
 
-That is the once. I said I would turn around and I am turning
-around, and I am telling you that it is harder on the twentieth than
-it was on the nineteenth, because on the nineteenth I was tired and
-on the twentieth I was not, and because the thing going up on the
-docks was hers and the thing in the first box was his and I had
-stood for one and not the other and the arithmetic of that is not
-going to come out for me no matter how many times I run it.
+That is the once. I said I would turn around and I am turning around,
+and I am telling you that it is harder on the twentieth than it was on
+the nineteenth, because on the nineteenth I was tired and on the
+twentieth I was not, and because the thing going up on the docks was
+hers and the thing in the first box was the old man's and I had stood
+for one and not the other and the arithmetic of that is not going to
+come out for me no matter how many times I run it.
 
 ---
 
@@ -128,7 +128,7 @@ buttoned and her knees together. She had sat on my bottom step for the
 vow and on the fire bench on Sunday with the rest of us; nobody sits
 on my mother's bench. I am recording the bench.
 
-Seven on the dock. None in the house. Nobody at the fire pit,
+Six on the dock. None in the house. Nobody at the fire pit,
 because nobody had laid a fire, because the Pinker who laid it on
 Sunday was in a line on a slope with his brother in the ground.
 

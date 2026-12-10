@@ -144,8 +144,6 @@ dining room on a door. I saw the door go down the dock with a coat
 over it, and the Board's launch take it, with Mr. Taylor at the wheel
 of it, which was right, and which nobody had to decide.
 
-<!-- CANON? Willason Pinker's and Mr. Fisher's bodies are recovered from the house on Dec 19 by the Pinkers and Mr. Bruce for the Dec 20 burials (spine Dec 17 end-state: "left, or carried"; both were left). Reversible texture. -->
-
 Two days. I stood on my own dock with Pete's knife still in my hand
 and watched them go down to the boats, and I thought, in words, *I am
 going to have to burn every chair in that room*, and I have not, and
@@ -219,7 +217,7 @@ that was *said*.
 Godrick.
 
 That is what my father was. I had the word for it from the mouth of
-the man who buried his brother two days late, and I have no better
+the man who buried his brother three days late, and I have no better
 authority on this water, and I am not going to look for one.
 
 I looked at Oasii. He was looking at the water.

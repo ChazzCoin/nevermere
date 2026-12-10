@@ -158,8 +158,6 @@ calm man in my mother's chair with his hands on his knees, and that is
 what the war had looked like all along, and I had been looking past it
 for a month because I had read the wrong books.
 
-<!-- CANON? Bishop's appearance is in no file: rendered here as a grey, unremarkable man of fifty or sixty in a dark suit, Board-like, calm. The smallest choice that lets him pass for one of them (bible/coherence.md:206-208). Reversible. -->
-
 He looked at her first.
 
 I want that in its place. Before me, before the Pinkers, before Pete

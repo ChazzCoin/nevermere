@@ -74,7 +74,7 @@ anyone pretends*.
 Here is what I knew, and here is what it cost.
 
 I knew a house. I had sat in it on Friday with the Pinkers in a ring
-and watched an old man pour. I am not going to give it to you and I
+and an old man in his door. I am not going to give it to you and I
 did not give it to him, and I want to be exact about the not-giving,
 because I have told you I say things well, and in that room I said
 nothing well. I said nothing at all. I had decided it on the water
@@ -156,9 +156,10 @@ she *wanted* to be seen, and he did not, and that tells you which of
 the two of them was in charge.
 
 Fifty, or past it. Grey hair worn long and pinned up hard, like a
-woman who has decided about her hair. A dark coat, buttoned. A face that had
-been handsome and had let it go without regret. And eyes that did the
-thing Rachel's do, that *take* the second instead of giving it.
+woman who has decided about her hair. A dark coat, buttoned. A face
+that had been handsome and had let it go without regret. And eyes that
+did the thing Rachel's do, that *take* the second instead of giving
+it.
 
 She did not sit. There was nothing to sit on. She stood in front of
 me with her hands in her coat and looked at my face for a long time
@@ -219,11 +220,12 @@ Joel, I did not know what she meant. I want you to have that
 absolutely plain, with no later me laid over it, because the later me
 is sitting here with the pen and is not allowed to put what he has in
 the mouth of the boy against the pole. The boy against the pole heard
-*a boy* and had nothing. Not a shelf. Not a column. Nothing. An old man, yes: I had met him. A girl, yes: she
-was in my house, or I thought she was. A *boy* — Lamar had been
-looking for a boy, for years, under the dam and the hill and the
-eggs, and had not told the people who sent her, and this woman wanted
-to know if she had told me —
+*a boy* and had nothing. Not a shelf. Not a column. Nothing. An old
+man, yes: I had met him. A girl, yes: she was in my house, or I
+thought she was. A *boy* — Lamar had been looking for a boy, for
+years, under the dam and the hill and the eggs, and had not told the
+people who sent her, and this woman wanted to know if she had told me
+—
 
 She had not. She had told me nothing. She had told me *it changes
 what you are* and *ask the dam* and *wait until you're ready* and not
@@ -255,7 +257,7 @@ it checked off. As if my not knowing was a problem for her and not a
 relief.
 
 "Your friend," she said. "The big one. The captain. The one who went
-missing at your party and nobody noticed for three days."
+missing at the island and nobody noticed for three days."
 
 Pete.
 
@@ -294,8 +296,8 @@ and called it a thesis. I have been so sure, brother, for so many
 pages, of what I did not know, and so pleased with the shape of my
 not knowing it.
 
-And on the sixteenth a woman with grey hair asked me about
-a boy, and about Pete, and I had *nothing*. Not the form of an answer. Not a
+And on the sixteenth a woman with grey hair asked me about a boy, and
+about Pete, and I had *nothing*. Not the form of an answer. Not a
 silhouette in the fog. She knew more about what the girl I had slept
 beside for three years had been looking at than I did, and the thing
 was somewhere on this water and I could not see it, and I want you to

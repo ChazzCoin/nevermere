@@ -27,11 +27,11 @@ Not here: Willason Pinker, in the slip. Mr. Fisher, under the window.
 
 Not here and never going to be: Whitney, Lamar, Mrs. Smith, Arcadia,
 Mr. McWaters, Mr. Wittle, Sam Lovato. And Simone Westgrey, who I left
-off that list the first time I made it, in the hall, two days after
-she died in my arms, and I am putting her back on it with my own hand
-and telling you that I left her off. I am putting them all in the count because
-they were in the house in the sense that matters, which is that every
-person standing in that hall was carrying one of them.
+off that list the first time I made it, in the hall, the day after she
+died in my arms, and I am putting her back on it with my own hand and
+telling you that I left her off. I am putting them all in the count
+because they were in the house in the sense that matters, which is
+that every person standing in that hall was carrying one of them.
 
 Not here, and in a bed across the lake: Fake, who would have lost
 something by now. Ron, who I am not going to write about today.
@@ -68,10 +68,10 @@ to know where you are."
 
 "That's what they get."
 
-He looked at me the way he looks at the whole school from the
-stage at assemblies, at a boy in a
-row of boys, and I was not that boy, and we both knew it, and he nodded, once, and went. The woman from the slope went
-with him. The Flat Rock man went last, and at the door he turned
+He looked at me the way he looks at the whole school from the stage at
+assemblies, at a boy in a row of boys, and I was not that boy, and we
+both knew it, and he nodded, once, and went. The woman from the slope
+went with him. The Flat Rock man went last, and at the door he turned
 round and looked back down the hall at me and said the only thing he
 said in two days in my company.
 
@@ -205,8 +205,7 @@ the dark and a morning in a stranger's hall and I am going to say it.
 You knew the bank, Lamar.
 
 You knew every way into my house. You came up it from the water a
-hundred times. You walked the Snyder bank with Rachel and I watched
-you go along it from the balcony. You stood on the balcony with me.
+hundred times. You stood on the balcony with me.
 You looked at the rail. You slept under that roof more nights than I
 am going to count, with your name on a door my mother painted, and
 you knew where every board in it gave.
@@ -234,7 +233,7 @@ I made them say the names.
 Not a speech. I had given one and I was done with those; I have told
 you. Noon in the long room with the bread gone and the fires up and
 Dash's boat not yet in. Everyone who was in the house was in the
-room, which was twelve, and Billy, and Neko, and the two Hill girls
+room, which was ten, and Billy, and Neko, and the two Hill girls
 in the door, because it was their house in the sense that mattered
 and I was not going to shut them out of it.
 

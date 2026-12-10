@@ -77,12 +77,11 @@ without being on one side of the chair or the other. I have told you
 I say things well. In a room like that, saying things well is the
 whole weapon, and I know what I am when I pick it up.
 
-Huron was there. Of course he was. Evan. The twins against the wall, Kango with the wrench still, Kongo with his
-arms folded and a look on him I had not seen on a farm boy before,
-which was *shame*. And one of the Pinker brothers by the door, the
-one who does not talk, with his coat open.
-
-<!-- CANON? Roytoy Pinker rendered as the brother who does not talk; characters/supporting.md gives the name and nothing else. -->
+Huron was there. Of course he was. Evan. The twins against the wall,
+Kango with the wrench still, Kongo with his arms folded and a look on
+him I had not seen on a farm boy before, which was *shame*. And one of
+the Pinker brothers by the door, the one who does not talk, with his
+coat open.
 
 And the man in the chair.
 
@@ -235,15 +234,15 @@ The fifth.
 
 This is the one I came to this page for.
 
-I asked him why. Why these. Why a principal and a woman who baked
-bread for other people's kitchens and a girl who sang. I had said it
+I asked him why. Why these. Why a principal and a woman in her own
+kitchen and a girl who sang. I had said it
 at my own table on the fourth, in the chair at the end of the oak,
 with twenty-five frightened boys along the wall: *they are not
 shopping for us*. I had said it well. I asked him why these, and he
 told me.
 
 "Nobody on this water died by accident," he said. "Not one. Not the
-man at your school. Not the woman with the bread. Not the girl who
+man at your school. Not the woman in her kitchen. Not the girl who
 sang on your boat with the sound down." He let that sit. "You've got
 the list, son. You say it at your fires. You've been saying it for a
 hundred years and calling it a legend. Who do you think wrote it
@@ -255,12 +254,12 @@ I did not answer. He did not need me to.
 "That was true. They were never shopping. They were *reading*."
 
 I am going to stop there, because that is where he stopped, and
-because I promised you what I had on the fifteenth and not what I
-have since. What I had was five names from a legend on my dock, and three of
-them with a stone in the ground, and a man in a chair
-telling me the legend was a list, and I understood that I had been
-counting the dead by the week for six weeks and they had been
-counting them by *name*.
+because I promised you what I had on the fifteenth and not what I have
+since. What I had was five names from a legend on my dock, and three
+of them with a stone in the ground, and a man in a chair telling me
+the legend was a list, and I understood that I had been counting the
+dead by the week for seven weeks and they had been counting them by
+*name*.
 
 I did not understand what the list was *for*. I am not going to
 pretend I did. He did not say, and I asked, and he looked at me with

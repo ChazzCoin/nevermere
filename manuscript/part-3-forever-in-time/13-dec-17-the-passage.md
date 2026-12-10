@@ -260,7 +260,7 @@ I stopped in the wall.
 
 I want to tell you why, and it is not courage. I had brought a girl
 into my house that morning to keep her and I had said *at all costs*
-to her face in my mother's front room, and it was eleven hours later
+to her face in my mother's front room, and it was twelve hours later
 and she was going out my bedroom door in a hood with two others and I
 was going out my cellar wall with twelve, and the costs were two dead
 men and a house, and she was the cost I had said *all* about, and I
@@ -302,9 +302,9 @@ Two men dead in the house I brought her to. One of them read the
 names on Sunday. One of them stood on my dock with his brother like
 the men in the legend.
 
-I had her for eleven hours. I brought her down a mountain and across
+I had her for twelve hours. I brought her down a mountain and across
 a cove and up my own dock and gave a speech, and I was so fucking
-*proud* of the speech, Joel, and eleven hours later I was standing in
+*proud* of the speech, Joel, and twelve hours later I was standing in
 a hole in my cellar with the ring my parents handed me warm in my
 fist and nothing else of theirs left standing.
 

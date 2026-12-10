@@ -95,7 +95,7 @@ Nobody spoke. I counted the steps because I count things. I lost the
 count at ninety when the air changed.
 
 Cold. Wet. *Outside.* Lake water in December, which is the smell of
-my whole life, coming down a stone throat toward six people climbing
+my whole life, coming down a stone throat toward seven people climbing
 up it, and I nearly wept, Joel, at the smell of the lake, and I am
 putting that down because you did not come here for the brave
 version.
@@ -112,7 +112,7 @@ Mr. Bruce went out first. Then Pete, with the light off, who turned
 and put his hand back for me the way Lamar used to on the passage
 steps, and I took it and came out into the air, and Simone behind me
 with her hand still on my back, and Mr. Taylor, and the Pinkers, and
-we were six people on a shore in the dark forty feet from a boat.
+we were seven people on a shore in the dark forty feet from a boat.
 
 Forty feet.
 

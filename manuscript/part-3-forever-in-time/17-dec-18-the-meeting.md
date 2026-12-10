@@ -23,7 +23,7 @@ way you watch boats come into a cove, and counted them, and I am
 going to give you the count the way I gave you the house on Tuesday,
 by the door they came in at.
 
-Dash first, at four, before dark, with everyone who would come, which
+Dash first, at three, before dark, with everyone who would come, which
 was nineteen boys from the Park in six boats, and I knew every one of
 them by name and I am not going to list them. Nineteen. On a school
 night. Having been told, by Neko, through Dash, that the President
@@ -73,7 +73,7 @@ frightened and did not talk, because he was not alone.
 Oasii.
 
 I had sent for him at noon. I have not told you that; I am telling
-you now. Evan had gone back across the lake to the Brook in the one
+you now. Evan had gone across the lake to the Brook in the one
 boat I would trust him with and had brought the man back the length
 of the water in the dark with his hands tied and two Machine boys on
 him, and up the creek, and up the wood, and I stood on the porch and
@@ -112,21 +112,21 @@ in the chairs that would have been theirs at the Captive Mind if the
 Captive Mind had a table this long. Ben Lee at the kitchen end with
 his hands folded. Eve Laswell at the far end where she had sat all
 day, in the chair pulled out furthest, with her glasses on now, and
-nobody had asked her who she was and nobody did. The Pinkers along
-the wall with their coats open, the three of them, with the space
-where the fourth would have stood, and Billy Pond in it, standing,
-because somebody had to. Pete in his chair by the window with the
-door in his eye, not the table. Kennedy on the stairs in the hall
-door, three steps up, with Matt below her, and the hair down by her
-mouth and not in it. Mr. Taylor in a corner with the shotgun and his
-coat, who had come to every meeting of this week and had not said a
-word at any of them. The twins at the table's middle with a sheet of
-butcher's paper and a pencil, Kango's leg going under the table,
-Kongo still as a post. Nineteen boys from the Park standing round the
-walls and in the hall and up the stairs, in their school jackets,
-with the leaves on their boots. The two Hill girls in the kitchen
-door with their arms folded, who had made this room and were not
-going to be sent out of it.
+nobody had asked her who she was and nobody did. The Pinkers along the
+wall with their coats open, the three of them, with the space where
+the fourth would have stood, and Billy Pond in it, standing, because
+somebody had to. Pete in his chair by the window with the door in his
+eye, not the table. Kennedy on the stairs in the hall door, three
+steps up, with Matt below her, and the hair down by her mouth and not
+in it. Mr. Taylor in a corner with the shotgun and his coat, who had
+come to every meeting of this week and had not said a word at any of
+the reps' tables. The twins at the table's middle with a sheet of
+butcher's paper and a pencil, Kango's leg going under the table, Kongo
+still as a post. Nineteen boys from the Park standing round the walls
+and in the hall and up the stairs, in their school jackets, with the
+leaves on their boots. The two Hill girls in the kitchen door with
+their arms folded, who had made this room and were not going to be
+sent out of it.
 
 And at the foot of the table, with his hands tied in front of him on
 the wood, palms up, in a chair somebody had put a cushion on, Oasii,

@@ -102,7 +102,7 @@ You have had it. The third of December, the bowl two hundred feet
 across, the steps my great-grandfather's men cut for the carts, a
 hundred years of rain in the bottom gone the color of a bottle, where
 we swim in summer and where I taught her to dive. The stone for the
-dock came out of it. The stone for the dam. The grey with the black
+dock came out of it. The stone for the balcony. The grey with the black
 fleck, that the Board cuts names into on Saturdays. I had gone down
 those steps a hundred times and never once looked at the wall under
 the lip.

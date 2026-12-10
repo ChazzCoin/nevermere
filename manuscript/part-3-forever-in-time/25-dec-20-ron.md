@@ -8,8 +8,8 @@ Joel.
 
 Short. I have earned the right to say that about a scene and I am
 using it here, because Ron would have wanted it short, because Ron
-never once, in all the years I had him, took up more of a room than the corner he
-was standing in.
+never once, in all the years I had him, took up more of a room than
+the corner he was standing in.
 
 ---
 

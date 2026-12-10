@@ -124,7 +124,7 @@ thing on the page.)
 
 "Honey and the Pot," he said. "The island. You were down at the
 water with — you were down at the water. I went up the back of the
-house to piss. There was a man on the path."
+beach to piss. There was a man on the path."
 
 "What man."
 
@@ -160,11 +160,11 @@ has said so to my face.
 
 "His name is Andrew Copeland."
 
-I had never heard it. I want that plain. I had sat in the old man's
-house on Friday and he had talked of a company and a founder and a
-turning and had not once said the founder's name, and I had not
-asked, and on the sixteenth my best friend said it across a table
-and it was only a name. Two words. A man in a white suit.
+I had never heard it. I want that plain. I had sat across from the old
+man on Friday in my own front room and he had talked of a company and
+a founder and had not once said the founder's name, and I had not
+asked,, and on the sixteenth my best friend said it across a table and
+it was only a name. Two words. A man in a white suit.
 
 "He taught me things," Pete said. "I'm not going to tell you what,
 because you'd think I'd gone off my head, and because he said the
@@ -221,7 +221,7 @@ had come back with a tiller in his hand, and the question was
 closed.
 
 I closed it. I put it on the shelf, and I want you to notice that I
-had told you two days ago the shelf was gone, and here I am putting a
+had told you yesterday the shelf was gone, and here I am putting a
 thing on it, and I did not notice that on the sixteenth, and I notice
 it now, and I am leaving it.
 
@@ -259,8 +259,6 @@ Rachel took him up. The door at the end of the right-hand hall closed
 behind the two of them, and I stood at the fork at the top of the
 stairs where Lamar had turned her head a quarter turn on the third of
 December and looked down a hall at a time, and I turned left.
-
-<!-- CANON? Where the guests sleep in the Brun house the night of Dec 16 (Pete and Rachel in the Artare Suite) is a drafter's choice; no file assigns the rooms. -->
 
 The ring on its chain. The blinds up. The canal grey. The folder under
 the floorboards of a boat I will never see again, in the middle of

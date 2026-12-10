@@ -66,18 +66,17 @@ on Sundays. He never needs it."
 
 Flat Rock Village.
 
-I have given you Melancholia Village, stone and blue at noon, and
-Five Points, a city with its chairs up. Flat Rock Village is neither.
-It is the one place on this water that looks like somewhere else: a
-street, Joel, an actual paved street, a quarter mile of it running up
-from the Village landing between shops with glass fronts, as though a
-town from the other side of the mountains had been set down on the
-Flat Rock shore and told to behave. On the third Sunday of December with Christmas ten days off every
-window on it was lit and the street had people on it with their collars up,
-the only crowd I had seen on this water since the chairs went up in
-Five Points that was not standing on a slope.
-
-<!-- CANON? Flat Rock Village rendered as a short paved shopping street rising from a landing, lit for Christmas and open Sunday evening; bible/world.md names it and gives nothing else. -->
+I have given you Melancholia Village, stone and blue at noon, and Five
+Points, a city with its chairs up. Flat Rock Village is neither. It is
+the one place on this water that looks like somewhere else: a street,
+Joel, an actual paved street, a quarter mile of it running up from the
+Village landing between shops with glass fronts, as though a town from
+the other side of the mountains had been set down on the Flat Rock
+shore and told to behave. On the third Sunday of December with
+Christmas ten days off every window on it was lit and the street had
+people on it with their collars up, the only crowd I had seen on this
+water since the chairs went up in Five Points that was not standing on
+a slope.
 
 We tied at the bottom of it among forty other boats and walked up it
 the way everyone else was walking up it, four kids with their
@@ -325,12 +324,13 @@ about is a thing I have learned this month to hold with two fingers.
 
 A school record: Laurel Park, the fall of her first year, a transfer
 with a stamp on it from a place I will not write because I do not
-believe it. A boat: a little aluminum thing with a hand light
-clipped to the bow, registered in her name the June before, which I
-knew, Joel, which I had sat beside at the foot of a dam. A house, the
-one on the water I had run her home to a thousand times, leased that
-same June to a name that was not hers and was not anybody's. Money, in a Park account, opened that summer, enough and no more.
-The Junior Board's roll.
+believe it. A boat: a little aluminum thing with a hand light clipped
+to the bow, registered in her name the June before, which I knew,
+Joel, which I had sat beside at the foot of a dam. A house, the one on
+the water I had run her home to a thousand times, leased that same
+June to a name that was not hers and was not anybody's. Money, in a
+Park account, opened that summer, enough and no more. The Junior
+Board's roll.
 
 And so on, back to the summer she tied up under my spillway, and
 then the last page.
