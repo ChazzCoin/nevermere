@@ -6,7 +6,7 @@ Drafted 2026-12-10 by silence-drafter-2 (item #91). File `manuscript/book-3-sile
 a room where Alicia waited), 85, 72/72a. Spine options taken as recommended: 4-A (a) asleep, the year told and not
 understood; 4-B (a) Hark taught Aretha, Aretha taught the child and said whose it was. Q7: Aretha named (three times in
 prose), Alicia not named (ch 5).
-Prose words (headers and HTML comments stripped): **3,513** (target 3,500-4,500). Whole file by `wc -w`: about 3,960.
+Prose words (headers and HTML comments stripped): **3,512** (target 3,500-4,500). Whole file by `wc -w`: about 3,960.
 
 ## What it holds
 The woman in the door from ch 1 comes in: her name, Aretha, and how the name sits (this part, the next, once more). What
@@ -33,8 +33,7 @@ mist ... and I woke up in a boat in the dark ... and between the two there is no
 the year told in the boat like the name of a town, never said aloud, not written. The arrival: night, cold water near stone,
 oars, a stone step, more steps, a door with light under it; Aretha stops in it and looks; a woman with a lamp who lets
 herself be looked at; nothing wrong; Aretha goes in; the child stops in the same door, hand on the frame at her own height,
-looks at each thing, finds nothing, goes in. Frame: night, the music on, the window red on the rock, the Park going dark
-dock by dock.
+looks at each thing, finds nothing, goes in. Frame: night, the music on, the lamp lit, the Park going dark dock by dock.
 
 ## When
 Written spring 2003, the fortress, at night. Told: the house years (ages two to five; "the second winter", "the last of
@@ -117,7 +116,7 @@ cleared only when every occurrence is reworded). Run against the Book 1 files th
 Not run against Book 3 ch 1-3 (same narrator).
 
 ```
-before (first draft, 2,982 prose words):        after (6 rewordings + nine added passages, 3,513 words):
+before (first draft, 2,982 prose words):        after (6 rewordings + nine added passages, 3,512 words):
   p3/27  27-dec-21-the-porch.md       6 hits       0
   p3/10  10-dec-17-the-fortress.md    1 hit        0
   TOTAL                               7            0
