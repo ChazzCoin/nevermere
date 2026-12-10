@@ -390,7 +390,7 @@ until Tue Dec 10.
 **Drafting note:** the one-minute scene must be **brief and
 under-narrated.** Don't let Clay write a paragraph about it. Two
 lines. Three at most. The *brevity is the weight*. November-2003 Clay
-will know what that minute was; November-2003 Clay would not have. The
+will know what that minute was; December-2002 Clay would not have. The
 prose should carry the unknowing.
 
 ---
