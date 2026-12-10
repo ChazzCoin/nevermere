@@ -260,8 +260,9 @@ tell you what it is, because you are going to turn the page and
 find the other side of it.
 
 Everything above the line, I could still have told myself a story
-about. A principal. Adults with chairs. Something from outside the
-water that the Pinkers would find. A girl who knew what to do. A
+about. A principal. Adults with chairs, and a dead boy kept out of the count
+so the chairs would hold. Something from outside the water that the
+Pinkers would find. A girl who knew what to do. A
 boy who was giving his girl room. I had the story and it held, and I
 am not going to pretend to you it did not, because it did, right up
 until a corridor at ten o'clock on the tenth of December.
