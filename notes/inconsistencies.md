@@ -1664,6 +1664,14 @@ writer's next pass. The same treatment applies to anything a fold
 surfaces from here: Open entry, PR list, no scene file opened. #128
 runs once after #94 as the verify of fd93637.
 
+### Ep 17 fold finds under the freeze (R1 §103, ledger Q218, Q222)
+
+**Decided:** Q218, **Willason's look** (`p3/11:42`), accepted as
+drafted. Q222's five seams go to *Known rough edges after the freeze*
+under Open (R1 §102); no scene file opened. **The decided comment left
+at `p3/10:151` stays** in the file and is counted among the remaining
+flags the PR body lists.
+
 ---
 
 ## Open
@@ -1687,6 +1695,20 @@ fold finds are added here.
   - "Can you walk" (`p3/08:29-37`) reads as a Dec 1 line; it has no
     source in Week 1 or 2 (Ep 1 `02:96` is "You're late, Mr.
     President").
+- **Ep 17, from ledger Q222 (keeper-2's fold; R1 §103):**
+  - The hair clause "two days" (`p3/12:239-243`) against its return
+    "on the twentieth" (Ep 20 `p3/24:162-165`): Dec 17 to Dec 20 is
+    three.
+  - The vow's "six weeks" (`p3/11:222`) against Ep 15's "seven weeks"
+    (`p3/03:262`, R1 §101) and Ep 2's fifth week on Dec 2 (`08:96-101`).
+  - "She has not said his name to me since" (`p3/12:148-151`, Page of
+    Willason) against Page saying "Willason" at `p3/21:45` and
+    `p3/30:136`.
+  - Ep 21 `p3/27:35-36` "the night Page told her" against Ep 16's noon
+    telling (`p3/09:67-69`).
+  - Sheet `ledgers/episodes/s3e03-dec-17.md` end-of-day Sophie row
+    "out of the house" against its own Reopen "held in the house" (R1
+    §68).
 
 ### Identity & cosmology
 
