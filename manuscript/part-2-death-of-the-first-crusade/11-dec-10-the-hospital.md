@@ -4,6 +4,8 @@
 
 ---
 
+I slept on the launch, and it did not help.
+
 In seventeen years on this water I had never once been inside the
 hospital. My parents did not go there. There was nowhere for them to
 go. I had passed it a hundred times in a boat and it had been, to

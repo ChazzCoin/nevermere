@@ -26,7 +26,9 @@ was coming. I kept thinking he was coming and I'd look up."
 
 Ron took his earphones out.
 
-I have known Ron Zanaty since the first grade. I have seen him take
+I have known Ron Zanaty since the first grade, and he has worn dead
+earphones since the eighth so that people will say things near him
+they would not say near a boy who could hear. I have seen him take
 one out in company a handful of times in all those years, and never
 for long, and I had seen him take out both exactly once, three
 nights before, on a boathouse floor, with the cord hanging out of
