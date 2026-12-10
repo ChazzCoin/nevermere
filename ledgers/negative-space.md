@@ -762,6 +762,56 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 | Rachel's house; the Snyder dock | The Snyder house at South Cove | Rachel was at Clay's at seven and is in Clay's bed at midnight; the man in the long coat at the foot of her dock (Ep 12) is "the Snyder dock with its Pinkerton" in the chase (`p2/22:28-29`) | — | FS-64 | confirmed (the Pinkerton); tentative (her house empty) |
 | Sophie's hill; the aunt | The hill with the maroon window | Canon: the fortress, off-page; Hark: "Her aunt knows. Her people know, and they will be angry with me" (`p2/24:156-158`); how they take Sophie being moved to Clay's house is not on the page | Eve Laswell | FS-30; FS-26 | tentative |
 
+### Unit 15 — Ep 15, Sun Dec 15 (*Funerals / The Dock / Interrogation / Votolato Investigation*; Season 3 opens)
+
+Ep 14 (Sat Dec 14) not yet folded; its fold goes before this block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to `p3/04`); Week 2 files `p2/NN:lines`; Week 1 files bare. Only what the prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page. On the page: Clay all day; Sophie, Rachel, Matt, Kennedy, Page, the Pinker brothers, Evan, Huron, the twins, Oasii (the Brook), Votolato and the figure (seen from a doorway), Fisher, Eve, Mr. Smith (the slope). Lamar (alive, canon-side), Pete (with Andrew), Hark, Bishop and the ETA, the Board's burial work, Sophie's inside of the day, and Mr. Votolato after 6:10 are not on the page.
+
+#### Lamar and the staged burial: canon-side only (`p3/01:99-193`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar, Fri Dec 13 about 4:05 p.m. to Sun Dec 15 morning | Not on the page. Canon: with Hark's people and Andrew Copeland (`characters/lamar-artare.md:93-103`) | Alive. The staging: the needle (K-1213), the four men in no coats, the box. Canon (rulings 4, 13-C (A)): "Andrew Copeland brings her in personally after the staged death"; she "isn't allowed to see Clay for many years". **Never on the page; Clay must not know; no wink** | Hark, Andrew (canon only) | FS-81; FS-71; FS-72; FS-01 | tentative (canon only) |
+| The closed casket | The Brun front room Dec 13 to the Park's ground Dec 15 morning | Carried by six boys of the Machine (`p3/01:114-120`); "the lid was down, and nobody said why" (`p3/01:130-132`). Who filled it, whether it holds anyone, where it was kept Dec 13-15: not on the page. Writer-side: an empty or other-filled box, the staging; the Board's men (Fisher reads; Votolato at his shoulder) are, on the page, mourners at it | the Board, the Machine | FS-81; FS-46 | tentative (canon only; the page has the lid and the carriers) |
+| The stone | The Park's ground, end of the new row | "Somebody had cut it Saturday, grey granite" (`p3/01:170-174`): cut by whom, from what order, on what Friday-night word: not on the page. CANON? `p3/01:176` accepted (ruling 94 C); the stone is "part of the staging" | the Board's men (tentative) | FS-81 | tentative |
+| The burial work | The Park's ground, Sat Dec 14 to Sun Dec 15 | "Three holes ... cut Saturday by men I did not see" (`p3/01:60-62`); "a fourth cut, for nobody yet" (`p3/01:271-272`); the green cloths. Whose hands, what rule, whether Ron's cut is the fourth: not on the page (ruling 87: Ron's burial Sun Dec 22) | the Board | FS-82; FS-46 | tentative |
+
+#### Pete Mart and Andrew Copeland (`p3/02:163-174`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Pete Mart | Not on the page; "somewhere" (`p3/01:91-95`) | Canon (ruling 42, rulings 10, 39): held by Andrew Copeland since Fri Dec 6; returns Mon Dec 16, "before the next sunset" (`p3/02:172`; ruling 42: Pete has no funeral). No funeral; his stick untouched on the bench since Dec 1; his father's seven-iron in Clay's boathouse | Andrew (canon only) | FS-35; FS-34 | tentative (canon only; the return is stated as fact in Nov-2003 voice) |
+| Andrew Copeland | Not on the page, not named | Canon: holds Pete; "brings [Lamar] in personally" after the staging. Where he is on Dec 15: not on the page | Pete, Lamar (canon only) | FS-79; FS-35; FS-81 | tentative (canon only) |
+
+#### Hark, Bishop, Oasii and the Brook (`p3/03:14-351`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Hark (Van Buuren) | Not on the page | His hand is the ARTARE tab (`p3/04:306-316`); canon: the capture "going easily" is his hand in the second read (spine `plot/part-3-week-spine.md:293-295`). Where he is Dec 15, whether he arranged Oasii's surrender, whether he knows Clay opened the folder: not on the page | — | FS-10; FS-83 | tentative (canon only) |
+| Oasii, Sat Dec 14 night to Sun Dec 15 seven a.m. | The vault corridor; the room behind the open door | Gets to the threshold of the open door by seven; "he looked round at them like they were late"; walks a quarter mile in front of the twins (`p3/03:43-66`). Canon: Godrick doubling as Bishop's right hand; "captured" is Bishop's read (`characters/supporting.md:41-45`). How he got into the tunnel past the Machine's watch, why that morning, whether Bishop sent him: not on the page | the twins (found him) | FS-83; FS-58 | confirmed (the threshold, the surrender); tentative (all else) |
+| Oasii, seven a.m. to about 2:10 p.m. | Between the corridor and the Brook | Taken "up" to the Brook; "Somebody had hit him. Before I got there" (`p3/03:101-103`); the Pinker implied. Evan fetches Clay: "The Brook. The twins had him this morning" (`p3/02:212-217`) | Kango, Kongo, Evan, one Pinker | FS-83 | confirmed (the capture, the blows by implication); tentative (the who and the how long) |
+| Bishop, the ETA | Not on the page | Oasii: "He is closer to you than you'd like ... I am the one who sits nearest" (`p3/03:221-225`). Whether Bishop knows his man is held, what the ETA does Dec 15: not on the page | Oasii | FS-05; FS-85 | tentative (canon only; Oasii's words are the page) |
+| The Brook | A shore and a door forty minutes from Clay's dock by Evan's boat (`p3/03:20-23`) | The Machine's holding place for "what cannot be put in Flat Rock", "for a hundred and seven years ... paper" (`p3/03:27-30`); "still used". Where it is: withheld (CANON? `p3/03:25`, Q204); who staffs it between Dec 15 and Dec 16: not on the page | the Machine | FS-58 | tentative |
+| Huron, Evan, the twins, the Pinker, after Clay leaves ~3:10 | The Brook | Hold Oasii ("Hold him. Nobody touches him. Somebody feed him", `p3/03:327-328`); what Oasii says after Clay leaves, whether anyone reports to the Machine's table: not on the page | Oasii | FS-83 | tentative |
+
+#### Mr. Votolato, the figure and the clothier's (`p3/04:45-269`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Mr. Votolato, Sun Dec 15 to 6:10 p.m. | The burial; the Flat Rock fuel dock; the tobacconist; the bookseller's bench; the cafe; the clothier's | The page shows him at Fisher's shoulder at the burial, "out Sundays at four", gas "he never needs", four minutes at the tobacconist, eleven on the bench, a table by the cafe window, the figure beside it for four minutes, the clothier's at 5:06 (`p3/04:88-183`). Canon (spine): "walks into a clothing store in Flat Rock Village and doesn't come back out"; ETA, revealed Dec 17 (`characters/supporting.md:38-40`). Where he goes from the shop, whether the back door has a way, who is in the shop: not on the page. The alley door is "cold" (`p3/04:229-232`) | the figure | FS-06; FS-87 | confirmed (what the page shows); tentative (the shop's other side) |
+| The figure | Not on the page after the cafe | "Long coat. Hat" (`p3/04:133-134`); one hand flat on the table; up the street into the dark. Page "knows the walk" (`p3/04:156-161`). Canon: unnamed (`plot/part-3-forever-in-time.md:32-33`) | Votolato | FS-87 | tentative (canon only) |
+| The clothier's | Flat Rock Village, four doors down from Clay's doorway | A men's clothier's with a headless form, a brass rail, a wreath with a small light, a bell, a back door with no outside handle (`p3/04:177-183`, `p3/04:225-232`); open Sunday evening until 6:00; a woman and a boy go in and out (`p3/04:198-200`). Whether the shop is the Dec 10 ticket's shop (K-1212-46; Q177): not said; who owns it: not on the page | Votolato | FS-06; FS-63 | tentative (the page's shop; ownership unknown) |
+| Mrs. Votolato, the Votolato house | Panorama Cove | Not on the page; Kennedy tells nobody on the page; Kennedy sleeps at Clay's (`p3/04:265`). Whether Mr. Votolato's absence is noticed Dec 15 night: not on the page. Huron's boy has been on the Votolato dock since noon "by my order" (`p3/04:56-58`) and met them at the fuel dock; whether he stays | Huron's boy | FS-06; FS-63; FS-80 | tentative |
+
+#### The Park, the Board, and the rest, Sun Dec 15
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Mr. Fisher, Eve Laswell | The burial; not placed after | Fisher reads the three names; Eve stands apart "with her hands in her coat" (`p3/01:71-73`). Where they are after the burial, whether the Board meets on a Sunday ("Nobody knows what the Board does", `p3/02:86`): not on the page | the Park | FS-30; FS-33 | confirmed (the burial); tentative (the rest) |
+| Ron Zanaty, Fake Wittle | The hospital | In beds; Ron "with a hole in him", Fake "had not seen the stone" (`p3/01:80-87`, `p3/01:253-256`). Ron: Pinkerton at his door (ruling 85 Q11; Ep 14 `p2/25:154-160`); Dec 15 is not on the page | — | FS-04; FS-85 | tentative |
+| Sophie, Sun Dec 15 | The Brun house; the slope; the dock | On the page: behind Clay; hand on Whitney's stone; the hum; "Go."; the chair; "Yes". Off-page: what she knows of the staging, the list and the figure; where she was Sat Dec 14 night; whether she and Hark spoke (canon: she goes to her fortress "tomorrow", 15-B (B), not on the page) | — | FS-26; FS-88 | tentative |
+| The Pinkers, the Pinkertons, the Board's boats | The Brun bank; the Brook; the Park's ground | Three Pinker brothers on the bank; one at the Brook; "My brothers have the house" (`p3/04:25-26`); Page with Clay. The Pinkertons and the school water are not mentioned Dec 15 | — | FS-07; FS-33 | tentative |
+| Matt Aurthur, Graham, Shin, Ben, Dev, the Machine's table | Not on the page | The Machine carried Lamar and has Oasii at the Brook (`p3/01:114-120`, `p3/03:27-30`); whether the table meets Dec 15, what it knows of Oasii: not on the page | Evan | FS-22; FS-58 | tentative |
+
 ---
 
 ## Off-page arcs

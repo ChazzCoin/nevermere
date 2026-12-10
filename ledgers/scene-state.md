@@ -2903,6 +2903,176 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 - **The old woman at Mondamin:** "the way the old woman at Mondamin had looked at the water" (`p2/21:124-125`; Ep 2 `07:92-110`). **Bishop:** "A man named Bishop took it" (`p2/24:87`). **The Board:** "what your Board means *protected*" (`p2/24:115`); the Board's launches' grey (`p2/22:39-42`); "the Board's table" and the card (`p2/21:66-68`).
 - **Not on the page and not mentioned:** Dev, Evan, Shin, Graham, the Machine, Vance, Mr. Fisher, Mrs. Zanaty, the Smiths, Van Buuren (by name), Andrew, Oasii, Mr. Bruce, the Pinker mother (cut).
 
+## Ep 15 — Sun Dec 15 (end of day; last scene 04-dec-15-flat-rock-village)
+
+Ep 14 (Sat Dec 14) not yet folded; its fold goes before this block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to `p3/04`); Week 2 files are cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Each character as of their last scene that day, on-page only; nothing is projected into Dec 16. On the page: Clay all day; Sophie (burial, dock, front room); Rachel, Matt, Kennedy and Page (the dock; Matt, Kennedy and Page the tail; Rachel the house); Evan, Huron, Kango, Kongo, one Pinker and Oasii (the Brook); Mr. Votolato and the figure (seen from a doorway); Lamar (the closed box, the stone, addressed). Fourteen character blocks carry state (Clay, Sophie, Kennedy, Matt, Rachel, Page, the Pinker brothers, Lamar, Oasii, Evan Stone, Huron, Kango and Kongo, Mr. Votolato, the figure); walk-ons are grouped; one "Mentioned only" block follows. Recorded as shown; the sheet's `ledgers/episodes/s3e01-dec-15.md` end-of-day list is the cross-check.
+
+### Clay Brun — as of Ep 15 / Scene 4 (his room over the canal, on the edge of the bed, the folder read and put back in the bag, awake)
+
+- **Location:** His bedroom in the Brun house, the room he turns left to (`p3/04:285-286`), the edge of the bed with the school bag on his knees (`p3/04:297-301`); Kennedy and Rachel upstairs (Rachel took Kennedy up); Sophie in the front room below; three Pinker brothers on the bank; Page not placed after the landing (`p3/04:273-286`). The ring on its chain against his chest "through the shirt" (`p3/04:195-196`); the bag with the folder back in its back pocket behind the chemistry book (`p3/04:355-358`). His own hulls (the Fon Brun, the dinghy) have sat at the dock since Saturday (`p3/02:17-18`); he travelled in the Pinkers' launch, Evan's boat, the Brook's boat and Matt's runabout.
+- **Emotional state:** Angry at Lamar and says so on the page ("You fucking let me", `p3/01:211`); "I am seventeen and I am angry" (`p3/04:372`); wants Sophie's hand and says so (`p3/01:324-337`); "I did not go to her then either" (`p3/04:284-286`); hearing *I'm sorry about the girl* "every night since" (`p3/03:351`); "I do not know what to do with that" about the folder (`p3/04:372`). The two places he cannot find the lie (`p3/01:219-224`, `p3/03:313-323`).
+- **Physical state:** Two hours on a cold slope; forty minutes each way across open water; about an hour in the Brook; a doorway in Flat Rock for about an hour and a half; the cold off the lake "so hard my face stopped being mine" (`p3/03:21-22`); stood with his back against the Brook's outside wall with his eyes shut "until my face was mine again" (`p3/03:328-329`). No food noted (the cafe's coffee he did not drink, `p3/04:99-104`). No injury.
+- **Knowledge update:** see ledgers/knowledge.md, K-1215-00 to K-1215-58. New: the Sunday rule and the burying ground (Page); three funerals, closed casket, the stone; the Brook's Oasii and his seven lines (the ETA near, Bishop real and close, the list and "reading", the door, "She was ours"); that Lamar probably carried Pete's legend to the ETA (arithmetic); Votolato's four-o'clock Sunday, the figure, the clothier's; the ARTARE folder's eleven pages and THERE IS NO BEFORE. — V.B.; his statement that the hand is Hark's. Not known: that Lamar lives; who he is; Melancholia; the ark; Andrew; where Pete is; who the figure is; what the list or the door is for; that Votolato is ETA.
+- **Pending decision:** The folder kept, not burned ("Not this week"). Oasii held at the Brook ("Hold him. Nobody touches him. Somebody feed him"). Votolato vanished: nobody sent after the figure; the clothier's alley door cold. Kennedy under his roof ("You're staying at mine"). "Tomorrow there is a meeting across the water ... I should not have gone alone" (`p3/04:377-380`). The VOTOLATO box and the ROYAL box not mentioned. Fake and Ron unvisited (not mentioned).
+- **Plans:** "Tomorrow there is a meeting across the water, and I am going to it" (`p3/04:377-379`); nothing else stated.
+- **Open with:** Sophie: wants her hand; has not touched her; "He's gone." / "Yes." Lamar: addressed once, directly, in the notebook (K-1215-10). Kennedy: "You're staying at mine"; "Wait." Matt: Matt's boat; "He's being fitted". Rachel: she took Kennedy up and asked nothing. Page: "Four of you is a boat"; "I know the walk." Evan, Huron: the Brook. Oasii: "Mr. Brun"; "That stops."
+- **Notes:** Nose beat three times, rendered not named: the open clay cut (`p3/01:273-276`), Votolato passing (`p3/04:173-175`), the alley door (`p3/04:229-232`). Counts: boxes, the row ("three, and three, and one, and four"), the dock ("Six on the dock. Nine on the property"), the seven lines, the minutes (four, eleven, 5:06, forty, a quarter to six, six, ten), the eleven pages, eleven days. Opens every scene "Joel." (`p3/01:9`; `p3/02:7`; `p3/03:7`; `p3/04:7`); closes "Goodnight." (`p3/01:351`), "That is the dock, Joel. ... Goodnight." (`p3/02:240-244`), "Goodnight, Joel." (`p3/03:353`), "Goodnight, brother." (`p3/04:377`). One cuss, at Lamar. Flags drawn: *my eye went past her* ; *the row* ; *nothing* (the space left); *the fire laid by a Pinker* ; *she watched the ring all the way out* ; *he read it off my face* ; *good.* ; *he doesn't drink coffee* ; *the hand flat on the table*.
+
+### Sophie Laswell — as of Ep 15 / Scene 4 (the chair by the window in the Brun front room, the lamp off, a book she is not reading)
+
+- **Location:** The front room of the Brun house, "the chair by the window" (`p3/04:279-282`). She is under Clay's roof (15-B (B): to the fortress "tomorrow", not on the page); Pinker brothers on the bank; Rachel in the kitchen.
+- **Emotional state:** On the slope "behind", "did not move" (`p3/01:138-146`); stillness at the wall; at the graves "Okay" after "a long time. Not a question" (`p3/01:339`); on the dock, humming without knowing it (`p3/02:134-137`), the "long look" at Clay with "something I had not seen on her before and am not going to guess at" (`p3/02:221-225`); at night "looked up, the long look" (`p3/04:281`). No words beyond "Walk with me", "Okay", "Go" and "Yes".
+- **Physical state:** Small, "smaller than the bench", coat buttoned to the chin, the top button come undone and rebuttoned after the hit (`p3/02:40-42`, `p3/02:141-143`); chain at her throat not mentioned today. No injury noted. Not on the tail; not at the Brook.
+- **Knowledge update:** see ledgers/knowledge.md. On the page: Clay's "He's gone" (Votolato) and her "Yes" "as if I had told her the time" (K-1215-52); what she knows of the staging, the figure or the list is not on the page. Not on the page: Hark, the fortress.
+- **Pending decision:** None stated; the spine has her moved to her fortress "tomorrow, when Clay is taken" (15-B (B)).
+- **Plans:** None stated.
+- **Open with:** Clay: stands "a step back and a half step to my left", "Walk with me", "Okay"; the coats touch at the shoulder on the bench; "Go."; "He's gone." / "Yes." Lamar: the stone she walks past; her half-beat at the wall past Arcadia's stone; her hand flat on Whitney's stone (ruling 52). Rachel, Page: Page: "I have them. Go." Eve Laswell: Eve stands apart on the slope (Sophie's aunt; they do not speak on the page).
+- **Notes:** Quirks: the long look; the half-beat; embeds (his eye goes past her twice, `p3/01:148-154`); holds the club "the way she holds a cup" (`p3/02:132-133`); the hum (a tune "I did not know", `p3/02:136`); "Yes" as if told the time. Ruling 46: oddness, not foreknowledge. Cuss: none. The dock bench: Sophie sits on it today (ruling 97 (e): "four times on Dec 15", Ep 20 `24:132-136`).
+
+### Kennedy Votolato — as of Ep 15 / Scene 4 (upstairs in the Brun house, taken up by Rachel, her hands' prints fading from a shop window in Flat Rock Village)
+
+- **Location:** The Brun house, upstairs with Rachel (`p3/04:277-278`); "You're staying at mine" (`p3/04:265`). Her father last seen entering a clothier's at 5:06 and not out by 6:10 (`p3/04:183`, `p3/04:216-218`). Her own house: not placed.
+- **Emotional state:** Hair in her mouth, held and not chewed, most of the day (`p3/02:72-75`; chewing not stated); "He goes out Sundays ... Four o'clock. He says it's the Board" (`p3/02:79-80`); "He doesn't drink coffee ... What's he doing, Clay" (`p3/04:108-114`); at the glass "she did not cry" (`p3/04:243-244`); "I'm not going home ... I don't care if they notice" (`p3/04:258-263`; the Ep 1 line inverted); "a voice I had not heard her use before" (`p3/04:255-256`).
+- **Physical state:** Fifteen (`p3/04:244`); the arm (Dec 10 shot; eleven stitches) not mentioned today; coat buttoned wrong (`p3/04:21-22`). Both hands flat on the clothier's dark window, "going from white to nothing" (`p3/04:239-253`).
+- **Knowledge update:** see ledgers/knowledge.md, K-1215-21, -46, -48 to -51. New: her father walks into a shop and does not come out; the figure; his habits (gas, coffee). Not on the page: what he is.
+- **Pending decision:** She will not go home. The clothier's ticket and brass key (Ep 12) not mentioned.
+- **Plans:** Stays under Clay's roof.
+- **Open with:** Clay: "Four o'clock" / "We'll be there"; "Wait"; "You're staying at mine." Matt: his hand on her back at the glass. Mr. Votolato: her father at the glass; Rachel: takes her up, asks nothing.
+- **Notes:** Hair quirk alive (in, held, out, not in). Told Clay "on Thursday" (Dec 12) of the evidence (`p3/02:77`). At the slope Matt "did not look at me once, or at Kennedy" (`p3/01:75-77`). Would not hit a ball ("Rachel did not ask twice", `p3/02:126`).
+
+### Matt Smith — as of Ep 15 / Scene 4 (the landing and the dark street, with his hand on Kennedy's back; then the house or his own boat, not stated)
+
+- **Location:** Last on the page "with Matt's hand still on her back" crossing from the clothier's to the landing (`p3/04:251-254`, `p3/04:267-269`); the Brun house's inside is not shown with him (the sheet places him at Clay's dock; the page does not). Matt's grey runabout tied "at the bottom of [the Village street] among forty other boats" (`p3/04:82-83`).
+- **Emotional state:** Does not look at Kennedy when she speaks of her father (`p3/02:82`); looks at nothing else when she is at the glass (the sheet); "He's being fitted," once, around forty minutes (`p3/04:202-203`). Buried his mother in the morning.
+- **Physical state:** Dark suit and bald head bare on the slope, "the only man on the slope not shivering" (`p3/01:75-78`); shorts on the dock "the only one of us it was not touching" (`p3/02:66-70`); long pants for the tail, "which told me more about how he had read the afternoon" (`p3/04:23-24`); hit the first ball badly, forty yards (`p3/02:118-121`); keeps the time by his watch all evening (`p3/04:96`, `p3/04:143`, `p3/04:183`).
+- **Knowledge update:** see ledgers/knowledge.md. On the page: the figure, the clothier's, the glass; his father's grief is on the slope. Not on the page: what he thinks of Votolato.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Kennedy: "the boy who loved her" (`p3/04:53`); his hand on her back. Clay: "Matt's boat. Not mine." Mr. Smith: beside his father at the grave.
+- **Notes:** Cold tolerance quirk (bald and unbothered, `characters/matt-smith.md:13-15`) kept alive. His mother is buried today (ruling 42). "Whitney's coat" not mentioned.
+
+### Rachel Snyder — as of Ep 15 / Scene 4 (the Brun kitchen, then upstairs with Kennedy)
+
+- **Location:** The kitchen, the radio on the sill "turned down to nothing, the way my mother kept it"; she takes Kennedy upstairs (`p3/04:276-278`). In the morning: the slope, for Whitney and Mrs. Smith, "arms crossed and nobody's arm around her" (`p3/01:89-92`); the dock, walking the bench (`p3/02:55-64`).
+- **Emotional state:** "has never once said *I told you*" (`p3/02:61-64`); "looked at Kennedy's face when we came in and did not ask one question" (`p3/04:278-279`); on the dock "She was not listening for a boat this time. She was looking at the water the way you look at a road somebody has gone down" (`p3/02:57-59`).
+- **Physical state:** Hit a ball "like she meant to kill something. Far enough that the ring was small" (`p3/02:123-125`); touches Pete's stick with two fingers on every circuit (`p3/02:168-170`). No injury.
+- **Knowledge update:** see ledgers/knowledge.md. On the page: Pete is "somewhere" to her too; her brother Arcadia "already in the ground a row over". Not on the page: what Clay told the Machine.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Pete: the stick. Clay: "Walk with me" is her phrase from the Bricks (`p3/01:158-164`). Kennedy: takes her up. Sophie: in the house.
+- **Notes:** Cannot sit still (walks the bench). Takes the club from Matt "without a word" (`p3/02:120-121`); "Pete was not there to say *who's up*" is Clay's line (`p3/02:113-114`). The radio turned down "the way my mother kept it" is Clay's likeness, not Rachel's habit.
+
+### Page Pinker — as of Ep 15 / Scene 4 (the landing or the Brun dock, back from the Flat Rock tail)
+
+- **Location:** On the tail she is with Clay, Kennedy and Matt; the last on-page placement is "four kids" going down the dark street to the landing (`p3/04:267-269`); "My brothers have the house" (`p3/04:25-26`). Earlier: the Pinkers' launch at the wheel (`p3/02:15-19`); the top of the dock "with her back to the house" (`p3/02:41-44`).
+- **Emotional state:** "Four of you is a boat. Three of you is three kids. I'm coming." (`p3/04:30-31`); "I know the walk." (`p3/04:156`); "She did not say more and I did not ask. A Pinker's eye is a Pinker's eye." (`p3/04:160-161`).
+- **Physical state:** Hand inside her coat all day (`p3/02:186-187`); tried the clothier's door, the window and the alley (`p3/04:220-232`); no injury.
+- **Knowledge update:** see ledgers/knowledge.md, K-1215-47. New (hers): she knows the figure's walk and not whose. She told Clay the field that morning (`p3/01:34-35`).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "I have them. Go." (the dock, as Clay leaves with Evan); "Four of you is a boat." Evan: names his boat by its engine. The Pinker brothers: "My brothers have the house."
+- **Notes:** Quirk: stands where she can see the way in (the dock head; the doorway "back to the street, watching the other way, because somebody has to", `p3/04:193-194`); knows boats by engine ("Walk boat. One man. Stone."). She sits nowhere.
+
+### The Pinker brothers (three on the bank; one at the Brook) — as of Ep 15 / Scene 4 (the bank of the Brun house, "three shapes with their coats open")
+
+- **Location:** The bank above the dock, "three shapes with their coats open" (`p3/04:275-276`); one at the Brook by the door (`p3/03:81-83`).
+- **Emotional state:** The three on the bank "stood up together" at Evan's wake, "their coats came open" (`p3/02:181-184`); the Brook's Pinker, "the one who does not talk", looked at Clay "a long time and then lifted his chin a quarter inch, which from a Pinker is a treaty" (`p3/03:121-123`).
+- **Physical state:** "the shapes under the coats that are the reason the Board keeps Pinkers" (`p3/02:45-46`); one laid the Sunday fire at noon "badly" (`p3/02:21-23`); one let (or did) hit Oasii before Clay arrived (`p3/03:101-103`; implied).
+- **Knowledge update:** see ledgers/knowledge.md. New: Oasii's seven lines (the one at the Brook).
+- **Pending decision:** The Brook's Pinker is under Clay's "That stops".
+- **Plans:** Hold the house.
+- **Open with:** Page: "My brothers have the house." Clay: the chin lift.
+- **Notes:** None named on the page (the sheet calls the Brook's "Roytoy", CANON? `p3/03:85`, accepted by ruling 94 C). Juztin, Willason and Tinanthony are not named or placed today.
+
+### Lamar Artare — as of Ep 15 / Scene 1 (in the closed box and the ground at the end of the new row; the stone LAMAR ARTARE standing; the last on-page "presence" is Clay's address to her)
+
+- **Location:** What the page shows: the closed casket carried by six boys of the Machine to a hole at the end of a row, the stone already up beside Whitney's (`p3/01:99-134`, `p3/01:168-193`); then "in the ground up the Limerock under a stone I would not read" (`p3/04:373-374`). Canon, never on the page: alive, with Andrew (rulings 4, 13-C).
+- **Emotional state:** Not shown; Clay addresses her once: "You knew ... You fucking let me" (`p3/01:197-231`).
+- **Physical state:** Unseen: the lid down, nobody says why, Clay: "I have not seen her face since" the fall (`p3/01:124-128`). Not recorded here as dead as fact (canon: she lives).
+- **Knowledge update:** none on the page.
+- **Pending decision:** None shown.
+- **Plans:** None shown.
+- **Open with:** Clay: "I do not know why you held my face." Sophie: stands behind Clay and walks past her stone. Oasii: "She was ours ... I'm sorry about the girl."
+- **Notes:** The stone: LAMAR ARTARE and two dates, neither written (`p3/01:178-193`); Park granite "with the black fleck" (`p3/01:172-174`); CANON? `p3/01:176`, accepted. After Dec 13 the page's entries on her go quiet (`voice/register-arc.md`); no wink (spine). The Dec 1 fire's "hood" and the dam's "it sounds like it knows something" are what the page turns over (`p3/03:183-185`, `p3/04:365-366`).
+
+### Oasii — as of Ep 15 / Scene 3 (the Brook, tied to a chair with dock line, hands open on the arms, "to be fed")
+
+- **Location:** A room built around a chair at the Brook, a shore and a door forty minutes from Clay's dock by Evan's boat (`p3/03:20-23`, `p3/03:70-78`); at seven that morning, the vault corridor's door (`p3/03:43-47`). The last on-page glimpse: seated, hands open on the arms of the chair, eyes on the floor, mouth not moving (`p3/03:343-349`).
+- **Emotional state:** Calm; "He didn't run ... looked round at them like they were late" (`p3/03:49-51`); "the way you look at a boat you have been waiting on" (`p3/03:103-104`); smiled "with the cut side of his mouth" (`p3/03:229`); said his piece "to the floor, not to me" (`p3/03:295-298`).
+- **Physical state:** About fifty, dark Board-style coat with the collar turned down neat, grey at the sides, bald on top, an outdoor face; hands tied with dock line, palms up then palms down once; mouth cut at the corner, dried blood on the collar, "he had not asked anyone to wipe it" (`p3/03:94-104`, `p3/03:282-283`). Hit by someone before Clay arrived; "Nobody touched him again" (`p3/03:121-125`).
+- **Knowledge update:** Nothing of the page's own; his lines are K-1215-34 to -40. What he does not give: why the list, what the door is for, Votolato, his own side, Melancholia, the ark, the boy, Andrew, the ring.
+- **Pending decision:** "Hold him. Nobody touches him. Somebody feed him." (`p3/03:327-328`).
+- **Plans:** Unknown. "You're going to need to not do anything stupid for a while yet" (`p3/03:285-287`).
+- **Open with:** Clay: "Mr. Brun"; "You tell me, Mr. Brun. You're the president."; "I'm sorry about the girl, Mr. Brun." Evan, Huron, the twins: in the room. Bishop: "I am the one who sits nearest."
+- **Notes:** Quirks: palms up; "Mister, if you were raised that way"; says "son" (`p3/03:170`, `p3/03:248`). Writer-side: a Godrick doubling as Bishop's right hand; "captured" is Bishop's read (`characters/supporting.md:41-45`); "I did not understand it then. I am leaving it there" (`p3/03:66`). Never mentions the ring (ruling 89).
+
+### Evan Stone — as of Ep 15 / Scene 3 (the Brook, in the room; stayed when Clay left)
+
+- **Location:** The Brook, in the chair room with Huron and the twins (`p3/03:80-83`); "Evan looked at his watch and did not look at it" (`p3/03:325-326`). Earlier: Clay's dock; Evan's boat, "a walk boat" (`p3/02:187-195`).
+- **Emotional state:** "Evan talks when he is frightened, in short sentences, like a man reading a list" (`p3/03:34-36`); came in "too fast", "had his hands on my gunwale, breathing like he had run the whole of Plantation Walk on foot" (`p3/02:191-206`); "lowered his voice, which is the most Evan thing he did all day" (`p3/02:214-216`).
+- **Physical state:** Breathing hard on the dock; no injury.
+- **Knowledge update:** see ledgers/knowledge.md, K-1215-26, -27, -29, -39. New (his): Oasii found, taken to the Brook, the seven lines. He asked Clay that morning, "carefully", whether the Machine could carry Lamar (`p3/01:114-117`).
+- **Pending decision:** Hold Oasii.
+- **Plans:** None stated.
+- **Open with:** Clay: "Who's dead." / "Nobody. We've got one."; the ask; the boat. Huron, the twins: the Brook.
+- **Notes:** Quirk: the watch ("Evan looks at his watch and then does not look at it", `p3/02:197-199`; `p3/03:325-326`); never runs fast until today. Plantation Walk Rep, VP.
+
+### Huron — as of Ep 15 / Scene 4 (put Clay on the Brun dock at a quarter to four from the Brook's boat; not placed after)
+
+- **Location:** The Brook, then "Huron ran me back in the Brook's own boat" (`p3/04:16-17`); his boy on the Votolato dock "since noon by my order" (`p3/04:56-58`). Not placed after 3:45.
+- **Emotional state:** Silent: "Huron came out after a minute and stood beside me and did not say anything. That is Huron." (`p3/03:332-334`); "Sir?" (`p3/03:337`).
+- **Physical state:** Not described.
+- **Knowledge update:** see ledgers/knowledge.md. Heard Oasii's seven lines in the room (`p3/03:80`).
+- **Pending decision:** Nothing stated; his boy has the Votolato dock.
+- **Plans:** None stated.
+- **Open with:** Clay: "Who was at the fire on the first" / "Sir?" / "Nothing. Get me home."
+- **Notes:** Quirks: comes and goes unnoticed; says "Sir". Huron's boy ("a kid from the Walk whose name you are not getting", jon boat, unused rod) is a walk-on.
+
+### Kango and Kongo — as of Ep 15 / Scene 3 (the Brook, against the wall of the chair room)
+
+- **Location:** The chair room "against the wall, Kango with the wrench still, Kongo with his arms folded" (`p3/03:80-83`). At seven: the vault corridor with lanterns and "a wrench the size of a leg" (`p3/03:37-41`).
+- **Emotional state:** Kango "wanted to hit him with the wrench. Kongo wouldn't let him" (`p3/03:55-56`); Kongo's look "which was *shame*" (`p3/03:82`); "Kango looked at the floor" at "Who hit him" (`p3/03:116-117`); at "Bishop" they "came off the wall half an inch" (`p3/03:216-217`).
+- **Physical state:** Farm boys "from the Hill", "loud" (`p3/03:37-38`); no injury.
+- **Knowledge update:** see ledgers/knowledge.md. New: Oasii at the door; the seven lines.
+- **Pending decision:** Nothing; under Clay's "Nobody touches him".
+- **Plans:** None stated.
+- **Open with:** Oasii: they walked him up the quarter mile. Clay: "It was before you —" (Kongo).
+- **Notes:** The names are canon (`bible/factions.md:136-139`). They opened the door Saturday night "with a boat battery and a coil and the one cold square on the whole door" (`p3/03:38-40`).
+
+### Mr. Votolato — as of Ep 15 / Scene 4 (inside a Flat Rock Village men's clothier's, the lights off at six, not out by 6:10; the front door locked, the back door cold)
+
+- **Location:** Last seen entering "four doors down" from Clay's doorway at 5:06 p.m.; the shop dark at six; door locked; the alley door with no outside handle "cold" (`p3/04:177-232`). Not seen leaving. Earlier: at the burial at Fisher's shoulder, hat in hands (`p3/01:71-73`); the Flat Rock fuel dock (gas); the tobacconist; the bookseller's bench; the cafe at the top of the street.
+- **Emotional state:** Not shown: "did not look up" at the figure; "did not look at us" at the doorway (`p3/04:141`, `p3/04:173`).
+- **Physical state:** Hat and collar up; left money by the untouched cup; "cold wool and the pipe tobacco he had not bought, and under it nothing. No coffee." (`p3/04:173-175`).
+- **Knowledge update:** none on the page.
+- **Pending decision:** None shown.
+- **Plans:** None shown. (Kennedy: "He goes out Sundays ... Four o'clock. He says it's the Board.")
+- **Open with:** Kennedy: father and daughter; she looks for him in the dark glass. Clay: Clay sat "at a table with me on the fifth and nodded to me like a father" (`p3/04:47-49`). The figure: four minutes, a hand flat on the table.
+- **Notes:** Canon: ETA (Cherub; reveal Dec 17); "never comes out" (spine). The Board's burial role: stands at Fisher's shoulder. No coffee, a pipe, gas never needed, a city paper not turned: the page's four "small ones".
+
+### The figure — as of Ep 15 / Scene 4 (going up the Village street "past the top of it where the shops stop and the dark starts")
+
+- **Location:** Last seen leaving the cafe after the four minutes and walking up the street into the dark (`p3/04:149-153`); not followed.
+- **Emotional state:** None shown.
+- **Physical state:** Long coat, hat; height, face and age not given ("because the street slopes ... the hat and the collar and the lamp behind him took it"); "walked like a man who had decided how to walk"; one hand flat on the table, lifted (`p3/04:133-153`).
+- **Knowledge update:** none on the page.
+- **Pending decision:** None shown.
+- **Plans:** None shown.
+- **Open with:** Mr. Votolato: stood beside his table, did not sit; neither looked at the other.
+- **Notes:** Page: "I know the walk ... I don't know whose" (ruling 52). Unnamed in every file (`plot/part-3-forever-in-time.md:32-33`). Clay's flag counts the flat hand as the fourth.
+
+### Walk-ons — as of Ep 15
+
+- **Location / notes:** **Mr. Fisher** reads the three names (`p3/01:71`); **Eve Laswell** stands apart with her hands in her coat (`p3/01:72-73`); **Mr. Smith** buries his wife with Matt beside him (`p3/01:75`); the **Park**, "a thousand people" in a crescent; the **six boys** of the Machine who carry Lamar (`p3/01:114-115`); **two men with shovels** working slow (`p3/01:249-251`); **the Taylors** (not described); **Huron's boy**, a kid from the Walk, jon boat, unused rod, on the Votolato dock since noon (`p3/04:56-60`); the **Village's crowd** with collars up, **forty boats** at the landing (`p3/04:75-83`); a **woman with a box** and a **boy with a bag** who go into the clothier's and out again (`p3/04:198-200`); the **cafe's radio** (the girl at the piano, `p3/04:102-105`).
+
+### Mentioned only: Pete Mart, Ron Zanaty, Fake Wittle, Whitney Taylor, Mrs. Smith, Arcadia Snyder, Mr. Wittle, Sam Lovato, McWaters, Hark / Van Buuren, Bishop, the old woman at Mondamin, Vance, Mrs. Zanaty, Clay's parents
+
+- **Pete Mart:** "somewhere" (`p3/01:91-95`); his stick on the bench (`p3/02:165-170`); his legend (`p3/03:172-179`); his father's seven-iron (`p3/02:100-101`). "I had him back before the next sunset" (`p3/02:172`). Not seen.
+- **Ron Zanaty:** in a hospital bed with a hole in him (`p3/01:80-87`); his telling on the stone in English Lane carried. **Fake Wittle:** in a bed, "had not seen the stone" (`p3/01:253-256`). Not seen.
+- **Whitney Taylor:** buried today (box and stone, Sophie's hand on it, `p3/01:237-247`); her Dec 4 question at the Five Points door (`p3/01:240-243`). **Mrs. Smith:** buried today (`p3/01:249-251`). **Arcadia, Mr. Wittle, Sam Lovato, McWaters and four more:** stones (`p3/01:249-263`).
+- **Hark / Van Buuren:** "the face of a man a legend on my dock says cannot leave this water" (`p3/04:310-312`); the hand on the tab (K-1215-53). **Bishop:** "closer to you than you'd like" (`p3/03:221-225`). **The old woman at Mondamin:** her flat hand on the deck, her name said to the water (`p3/03:297-298`; `p3/04:150-151`). **Vance:** "Mr. Brun" corrected on the second; "the before" (`p3/03:108-109`; `p3/04:348-349`). **Mrs. Zanaty:** "the woman with the bread" is the keeper-3 B. SMALL's reading, not named (`p3/03:246`). **Clay's parents:** the stones (`p3/01:289-319`); "my father was Mr. Brun"; "my father said [good] when I tied a knot right" (`p3/03:205`).
+- **Not on the page and not mentioned:** Andrew Copeland, Dev, Graham, Shin, Mr. Bruce, Juztin, Willason, Tinanthony, Neko, Billy, Dash, Mrs. Votolato, Mr. Votolato's side, Simone Westgrey.
+
 ---
 
 ## Drift warnings
