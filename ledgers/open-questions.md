@@ -3313,7 +3313,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:**
   - Keep unnamed through Dec 14; the Abyss opens the door and Clay names him from the roster (sheet suggestion).
   - Name him on Dec 13 (one line after `p2/24:260`).
-- **Status:** open (ruling 99: Van Buuren is not named on Dec 13, "the ledger records the page"; when Clay links the two names is Ep 14's or Ep 15's: Ep 15 `p3/04:303-316` states he knows, Q209 item 1)
+- **Status:** decided
+- **Decided:** ruling 101 (2026-12-10): Van Buuren's name is Clay's own since Ep 2/Ep 4; the face is Dec 13 by the nose; Dec 15 joins them; the Ep 13 flag is stripped.
 - **Notes:** FS-10; Q189; K-1213-54.
 
 ### Q199. The sheet's remaining open questions, and Hark's "this afternoon"
@@ -3473,6 +3474,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Status:** A. HARD decided and verified fixed; B. SMALL: the first three decided by ruling 100 (4), prose pending; the bread and "six weeks" open (sent to the read-through; rulings 95, 96)
 - **Decided:** ruling 94 (A.1-A.9), ruling 95, ruling 96, ruling 100 (4) (B. SMALL items 1-3) (2026-12-10).
 - **Notes:** FS-09 "Ep 15 additions" ("Not planted (fixed under ruling 94)"); FS-46; Q126; Q209; Q210.
+  Ruling 101 (2026-12-10): the bread woman is Mrs. Zanaty, alive (`p3/03:238, 246`); `p3/03:262` becomes "seven weeks".
 
 ### Q209. Seen while folding Ep 15 (not a drift pass: ruling 92 gives drift to keeper-3)
 
@@ -3487,7 +3489,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   6. **Stale ledger text:** Q102 (Q8.2 (a)) and Q111 item 6 say "Arcadia is buried with the Week 2 dead on Dec 15 (ruling 42)". Ruling 42's text is three funerals (Lamar, Whitney, Mrs. Smith); the Ep 15 page has Arcadia already in the ground "a row over" (`p3/01:89-91`, `p3/01:256-258`) by the Board's exception (ruling 94 (6)). The older text is superseded; not edited (append-only).
   7. **The Nov-2003 vantage on Sophie's "tomorrow":** the spine's 15-B (B) has Sophie moved to her fortress "tomorrow, when Clay is taken"; the page ends "Tomorrow there is a meeting across the water ... I should not have gone alone" (`p3/04:377-380`) and does not say "taken" (K-1215-57). Ep 16 `p3/05` (not yet folded) opens it.
 - **Options:** Items 1-4 are the lead's or keeper-3's; item 5 holds; item 6 closed by ruling 94 (6); item 7 is Ep 16's.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 101 (2026-12-10): closed; the Ep 15 handwriting-to-wrist link recast to the true chain in one clause.
 - **Notes:** Q198; Q208; FS-10; FS-81; K-1215-07, -09, -53.
 
 ### Q210. Forward constraints Ep 15 sets on Ep 16 and later
