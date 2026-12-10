@@ -23,6 +23,7 @@ read "the check named in your member card". These lines replace base lines 4, 6 
 10. **Rough is allowed; wrong is not.** Review reopens on a hard-rule break and notes on taste.
 11. **Length is a rule.** An episode is eight to ten thousand words in three to five scenes, hard ceiling eleven
     thousand: over it, the day is cut before it is done. Under six thousand only when the spine makes the day quiet.
+    The count is **prose**: words after headers and HTML comments (CANON?, ECHO) are stripped; report both.
 12. **One branch, one PR.** All work lands on the crew branch; the lead opens one PR at the finish. Nobody opens
     another.
 13. **The register arc is canon.** `voice/register-arc.md` says how Clay feels about Lamar and about Sophie week by
