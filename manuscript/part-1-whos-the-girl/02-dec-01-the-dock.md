@@ -4,24 +4,10 @@
 
 ---
 
-Joel.
-
-I am back.
-
-I left you on the Reader's Path with a lantern that belonged to my
-father and a set of three sentences I am not yet sure I believe. I
-slept the four hours my body would let me sleep. I had to write.
-
-Picking up at the dock. Sunday night. December 1.
-
----
-
 The dock is a stone shelf at the south end of my parents' property
-that my great-grandfather built into the bank in 1908.
-
-Yes, Joel. *1908*. Inside the wall. Thirteen years after the
-Machine. (Flag: *1908.* Flag everything, brother. Flag dates I find
-near my own house. We will see what makes a constellation.)
+that my great-grandfather built into the bank in 1908. Inside the
+wall. Thirteen years after the Machine. I have started keeping the
+dates I find near my own house, and that is the first of them.
 
 It runs about forty feet out into the canal — granite, set in
 courses you can read like rings on a tree. There is a fire pit at
@@ -30,15 +16,11 @@ under for the wind. There is a low bench around it. There is no
 roof. There has never been a roof. My grandfather told my father
 that a man who needs a roof on his own dock has lost the argument.
 
-It is the most beautiful place I have ever stood.
-
-I am giving you that line and not taking it back. I am not going
-to be embarrassed about it. The dock at night in December, with
-snow on the canal and the fire going and the boats coming in one
-after another out of the cold — that is the Nevermere I would die
-for. I want you to know I knew that even then. Whatever else I am
-about to write down, brother, I want it on the page that I knew
-what I had.
+It is the most beautiful place I have ever stood. The dock at night
+in December, with snow on the canal and the fire going and the
+boats coming in one after another out of the cold — that is the
+Nevermere I would die for. Whatever else this notebook has to put
+down, I knew what I had.
 
 ---
 
@@ -49,28 +31,37 @@ the way Pete taught me when we were thirteen. The water at our
 canal that night was glass — the kind of black-glass surface a
 canal gets in December under a windless sky, where the fire on
 the dock leaves a yellow streak on the water all the way out to
-my hull.
-
-You hit a stretch of glass like that on the way in to your own
-house and the boat stops feeling like a boat. It feels like a
+my hull. You hit a stretch of glass like that on the way in to your
+own house and the boat stops feeling like a boat. It feels like a
 sentence somebody else is finishing.
-
-I am sorry. There it is again. I will try to keep it in.
 
 ---
 
 They were already there.
 
 Lamar in my old fleece, three sizes too big on her, hood up, a
-thermos in both hands. Pete standing closest to the fire with a
-stick he had been throwing back into it and pulling out and
-throwing back in. Rachel on her feet, walking the perimeter of the
+thermos in both hands. Lamar Artare is my girlfriend, and had been
+for three years that December, which at seventeen is most of the
+life you can remember choosing. Pete standing closest to the fire
+with a stick he had been throwing back into it and pulling out and
+throwing back in. Pete Mart is my best friend. He is the Captain of
+Laurel Park, which is a football title and also, the way this town
+uses it, the boy the other boys stand near without being asked to.
+He is Rachel's. Rachel on her feet, walking the perimeter of the
 bench, because Rachel cannot sit still and has not been able to
-sit still since the seventh grade. Matt in *shorts*, Joel — in a
-fleece *and* shorts, his bald head bare to the snow, looking
-warmer than any of the rest of us. Kennedy with the front piece of her own hair in her mouth,
-chewing it slow, gone somewhere behind her eyes. Six,
-eyes-on-me, no Arcadia yet.
+sit still since the seventh grade. Rachel Snyder is Pete's girl and
+a Snyder, which in Laurel Park is a name with money behind it and a
+longer history than the money, and she is the one of us who will
+not be talked over. Matt in *shorts* — in a fleece *and* shorts,
+his bald head bare to the snow, looking warmer than any of the rest
+of us. Matt Smith is Kennedy's. The cold has never once, in my
+knowledge, reached him; put that beside the head and you have the
+one strange thing about a boy who is otherwise the most finished-
+looking of us. Kennedy with the front piece of her own hair in her
+mouth, chewing it slow, gone somewhere behind her eyes. Kennedy
+Votolato is a sophomore, two years under the rest of us, and
+Matt's, and she keeps up with the lot of us without appearing to
+try. Six of us, no Arcadia yet.
 
 Lamar saw me first. She always saw me first.
 
@@ -78,17 +69,6 @@ Lamar saw me first. She always saw me first.
 
 That is all. *There he is.* Two words I have heard her say a
 hundred times.
-
-The retrospective version of me — the one writing this — hears the
-two words tonight differently than the seventeen-year-old who
-caught them on the dinghy did. I cannot decide whether the
-difference is real or whether I am inventing the difference now to
-make this notebook earn its hours. Joel, I want to flag that for
-both of us. I am going to keep recording her this carefully. We
-will see, in three weeks, whether what I record adds up to what I
-think it might.
-
-(Flag: *Lamar saw me first. She always saw me first.*)
 
 I came up off the boat and onto the dock, and Pete handed me the
 stick.
@@ -109,8 +89,7 @@ clapped me on the shoulder. The dock is the dock again.
 
 ---
 
-Kennedy was the one who started it, and I am writing it down
-exactly because I want you to have the words.
+Kennedy was the one who started it.
 
 "Wait," she said. "Are you guys actually doing the whole 'five-
 thousand-year-old man' thing right now? On a Sunday?"
@@ -130,12 +109,6 @@ Pete: "I know I am the someone."
 
 He sat down. Pete sits down to tell a story the way other men sit
 down to lay tile. He gets level. He plants. He goes.
-
-I am going to give you what he said as accurately as I can recall
-it, brother, because Pete telling this legend on the dock that
-night is — I think now — one of the things I am going to need to
-look at later, and the only way to look at it later is to have it
-clean now.
 
 ---
 
@@ -192,41 +165,31 @@ were ahead by enough that someone had to be hiding it."
 
 ---
 
-Brother, I want you to know what I did while Pete was talking.
+While Pete talked I did nothing. I sat. I tossed a second stick
+into the fire. I nodded at Kennedy when she looked over to see
+whether she was allowed to find this funny, and I made the face
+Pete and I have been making at each other since the eighth grade —
+the *did you really just say that out loud* face — and I let him
+see me make it, because Pete needed to see me make it. Pete was
+performing for Kennedy. He was also performing for me. He was also
+performing, though I do not think he knew he was, for our great-
+great-grandfathers, who built this dock and carved a fire pit into
+it in 1908 and never wrote down a single sentence about why.
 
-I did nothing. I sat. I tossed a second stick into the fire. I
-nodded at Kennedy when she looked over to see whether she was
-allowed to find this funny. I made the face Pete and I have been
-making at each other since the eighth grade — the *did you really
-just say that out loud* face — and I let him see me make it,
-because Pete needed to see me make it. Pete was performing for
-Kennedy. He was also performing for me. He was also performing,
-though I do not think he knew he was, for our great-great-
-grandfathers, who built this dock and carved a fire pit into it
-in 1908 and never wrote down a single sentence about why.
+I had heard Pete tell that legend nine separate times before that
+night, and I had laughed at it eight of them. I did not laugh that
+night. I did not even smile. I do not yet know what I want to do
+with that.
 
-I want to say — and I am writing it here under Rule Number One —
-that I had heard Pete tell that legend nine separate times before
-that night, and I had laughed at it eight of them.
-
-I did not laugh that night.
-
-I did not even smile.
-
-I do not yet know what I want to do with that.
-
-(Flag: *the founding families.* Snyder. Stone. Zanaty. Wittle.
-Taylor. Underline these with me, Joel. Five names. Only one of
-them is at this fire pit tonight — Snyder, and Snyder again. Four
-of the five will lose someone before Christmas Eve.)
+Five names, though. Snyder. Stone. Zanaty. Wittle. Taylor. Only one
+of those names was at the fire that night, and it was there twice:
+Rachel, and the brother who had not come in yet. Four of the five
+will lose someone before Christmas Eve.
 
 ---
 
 After the legend the talk went where the talk on our dock always
-goes — to football and to who was angry at whom — and I want to
-hand you that part of the night the way I would hand you a
-photograph. I am not going to interpret it. I am just going to put
-it down.
+goes — to football and to who was angry at whom.
 
 Pete: "Anyone else ready for Honey and the Pot Friday?"
 
@@ -239,29 +202,24 @@ Pete, to no one in particular: "We will."
 Lamar, in the small voice she uses when she is voting for the
 person she loves: "We will."
 
-Two *we wills* on top of each other. Pete's confident. Lamar's
-quiet. I want you to hold the second one in your hand.
-
-She had not taken her hood off.
-
-I had not noticed yet.
+Two *we wills* on top of each other, Pete's confident and Lamar's
+quiet. She had not taken her hood off. I had not noticed yet.
 
 ---
 
 That is when Arcadia came in.
 
-You could hear his outboard a quarter mile out. Arcadia ran a
-tuned little Mercury he had built himself out of two donor engines
-sophomore year, and he was the only person on our water who could
-make a 90-horse sound like a small, well-fed cat. The cat noise got
-closer. The cat noise tied off. The cat noise stepped out onto the
-dock in his older sister's coat and walked straight to the fire,
-and Joel, the first thing he did was put both his hands over the
-flames. He did not say hello. He did not look at Rachel. He warmed
-his fingers.
+You could hear his outboard a quarter mile out. Arcadia Snyder is
+Rachel's kid brother, a sophomore. He ran a tuned little Mercury he
+had built himself out of two donor engines sophomore year, and he
+was the only person on our water who could make a 90-horse sound
+like a small, well-fed cat. The cat noise got closer. The cat noise tied
+off. The cat noise stepped out onto the dock in his older sister's
+coat and walked straight to the fire, and the first thing he did
+was put both his hands over the flames. He did not say hello. He
+did not look at Rachel. He warmed his fingers.
 
-I should have known then. I am writing it down so we both know
-that I did not.
+I should have known then.
 
 He looked up across the fire. He found me. Only me.
 
@@ -294,20 +252,26 @@ arrive in Tuxedo within three to five days."
 
 ---
 
-I am going to pull on the moment.
+Nevermere has no police. It never has; the town was built without
+them, and the Board does what a police force would do, by its own
+hands. Pinkerton Law is the thing past that: the outside force the
+Board sends for when a thing is bigger than the water can manage.
+They come by train, into Tuxedo, the smallest of the seven suburbs
+and the only one the track reaches, and no train had come in my
+lifetime. A town built without police had just been told its police
+were coming.
 
-Joel — I want to walk you through what happened in the half-second
-after he said *Pinkerton Law*, because the half-second contained
-information I did not understand at the time.
+The half-second after he said it is the one I keep going back over,
+because the half-second contained information I did not understand
+at the time.
 
 Pete sat back on the bench. Sat *back*. Pete is six-three and Pete
 sitting back is a small act of weather. Rachel did not move. Matt
 went still in the particular way Matt goes still — bald-headed
 mannequin, one hand on Kennedy's shoulder, his eyes on the canal
-and not on Arcadia. Kennedy stopped
-chewing her hair, and her hands went into her lap, and her hands
-did not look like her hands. She looked, for the only time I have
-ever seen, *young*.
+and not on Arcadia. Kennedy stopped chewing her hair, and her hands
+went into her lap, and her hands did not look like her hands. She
+looked, for the only time I have ever seen, *young*.
 
 Lamar.
 
@@ -324,12 +288,6 @@ house, that the look on Lamar's face when Arcadia delivered the
 news was not the face of a girl who had just heard new news.
 
 It was the face of a woman watching her boyfriend hear it.
-
-That is the sentence I have been trying to put down for two days.
-
-I am going to leave it there.
-
-(Flag: *Lamar's face, Pinkerton Law, Sunday Dec 1.*)
 
 ---
 
@@ -349,9 +307,6 @@ She did not look at Matt when she said it.
 
 Matt did not look at her.
 
-(Flag: *Kennedy on Sunday Dec 1, the way she said* before my
-parents notice.)
-
 ---
 
 We did not stay long after that.
@@ -366,43 +321,25 @@ which was the long way, and which I had taken her down a hundred
 times for no other reason than that the willows over the canal in
 December are the closest thing I have on this water to a cathedral.
 
-I was going to take her down it again. I knew I was going to take
-her down it again. I knew, even with the announcement still
-sitting on my dock like a coat we had not yet decided to claim,
-that I was going to take the long way home with my girlfriend
-because the long way home with my girlfriend was the part of my
-life I had been most willing to defend up until that night.
+I knew I was going to take it again. Even with the announcement
+still sitting on my dock like a coat we had not yet decided to
+claim, I knew I was going to take the long way home with Mar,
+because the long way home with her was the part of my life I had
+been most willing to defend up until that night. I still am.
 
-I am still willing to defend it.
+We left the dinghy tied at my dock and loaded the Fon Brun. The
+Fon Brun is the boat my parents had made me: a FonFon, which is the
+best boat this water builds, each one custom to the hand that owns
+it, with a cabin you could live in and a hull that will take half
+of itself under the lake if you ask. I do not like to take her out.
+She is the kind of boat people look at. But I run the little boat
+alone, and a night with all of us in it has always been a Fon Brun
+night. The fire went down. Arcadia stayed at the dock alone, hands
+over what was left of the heat, holding the look he had been
+holding since he hit the dock, watching us pull out of our own
+canal. I will come back to him. Not tonight.
 
-I want you to know that, Joel.
-
-I want you to know that whatever else this notebook has to find,
-the long way home with Lamar through the Limerock Channel on the
-night of December the first — *that* I will not let the
-investigation take from me.
-
-I will not let it.
-
-We left the dinghy tied at my dock and loaded the Fon Brun. I run
-the little boat alone; a night with all of us in it has always
-been a Fon Brun night. The fire went down. Arcadia stayed at the
-dock alone, hands over what was left of the heat.
-
-I want to come back to that, brother. I want to come back to
-Arcadia at our fire pit alone, watching us pull out of our own
-canal in the boat my parents had made me, holding the look he had
-been holding since he hit the dock.
-
-I am going to.
-
-But not tonight.
-
-That is the entry.
-
-We will pick up in the channel.
-
-Goodnight, Joel.
+We pick up in the channel.
 
 ---
 
