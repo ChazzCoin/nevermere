@@ -52,7 +52,7 @@ Ben Lee said, "My people want to know what we're doing."
 
 So I told them. I do not know yet whether it was right, but I said it, and I have to live beside it.
 
-"Nobody at this table is from outside this water," I said. "Nobody at this table's father is. Nobody at this table's grandfather is. I'll tell you what I believe, and you can take it back to your suburbs or not. Whoever is doing this is *not from here*. I do not believe this water does this to itself. Something came onto the lake in the fall, and when the Pinkertons get here they are going to find it, because it will be the one thing on the water that does not belong, and that is a thing you can find."
+"Nobody at this table is from outside this water," I said. "Nobody at this table's father is. Nobody at this table's grandfather is. And I will tell you what I believe, and you can take it back to your suburbs or not. Whoever is doing this is *not from here*. I do not believe this water does this to itself. I do not believe it. Something came onto the lake in the fall, and it is doing this, and when the Pinkertons get here they are going to find it, because it will be the one thing on the water that does not belong here, and that is a thing you can find."
 
 Graham Canova, from Bridgewater, which is not inside the wall and has never forgotten it, said quietly: "Or it's always been here."
 
@@ -110,7 +110,7 @@ I did not know what I meant by that. It came out of me in the voice the Step pul
 
 Nobody wanted to say *go back up*, so I did.
 
-"Nobody comes down here alone," I said. "Nobody comes down here without telling the table. And nobody" — to the freshmen, with their faces — "*nobody* says a word about this past the boathouse door. Not to a brother. Not to a girl. You found it. It's yours. Keep it yours."
+"Nobody comes down here alone," I said. "Nobody comes down here without telling the table. And nobody —" to the freshmen, with their faces — "*nobody* says a word about this past the boathouse door. Not to a brother. Not to a girl. You found it. It's yours. Keep it yours."
 
 They nodded. They would have nodded at anything I said in that corridor. That is the thing I am fucking afraid of about the voice.
 

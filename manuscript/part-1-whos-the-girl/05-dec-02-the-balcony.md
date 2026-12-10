@@ -28,7 +28,7 @@ The snow from the night before was still on the willows and the docks, and the c
 
 She handed me the second mug. Black coffee, the way my father drank it and the way I started drinking it the week after. I held it under my nose a second before I drank. Chicory. She had found the tin my mother kept behind the flour.
 
-"Everything in your mother's kitchen is behind the flour," she said.
+"It was behind the flour," she said. "Everything in your mother's kitchen is behind the flour."
 
 We stood and watched them come in. A dead man's name was somewhere in the house behind us like a coat on a chair, and she did not pick it up and she did not make me pick it up. She was barefoot on the stone in my fleece, the iron of the rail under her forearms and her not minding it, seventeen and ancient and mine. She leaned her shoulder into mine. She named the boats. *That's Fisher's little brother, he's going to hit the Pond dock, watch. No, he saved it.*
 
@@ -40,13 +40,15 @@ I thought she was watching the way you watch rain. I am less sure now. What I kn
 
 "School isn't for forty minutes."
 
-"Project meeting. Junior Board." The Junior Board is the Board's teenage wing: seniors picked to shadow the grown members, run the civic projects, and learn the seats they will one day sit in. Lamar is one of them. "We're doing the Park Walk theme and Mrs. Taylor wants it by Thursday and nobody has anything." She turned her mug upside down over the rail and watched the last of it fall two stories into the canal. "I told you Friday."
+"Project meeting. Junior Board. We're doing the Park Walk theme and Mrs. Taylor wants it by Thursday and nobody has anything." The Junior Board is the Board's teenage wing: seniors picked to shadow the grown members, run the civic projects, and learn the seats they will one day sit in. Lamar is one of them. She turned her mug upside down over the rail and watched the last of it fall two stories into the canal. "I told you Friday."
 
 <!-- CANON? Mrs. Taylor (Whitney's mother, Board-adjacent) as the adult advising the Junior Board's Park Walk committee. -->
 
 She had, Friday at the Rock Cafe, and I had nodded, and it had gone wherever the things go that I nod at.
 
-"I have my boat," she said, kindly, before I could offer. "You'll have company anyway. The Board's sending somebody by."
+"Take the dinghy if you want," I said.
+
+"I have my boat." She said it kindly. She always said it kindly. "You'll have company anyway. The Board's sending somebody by."
 
 "How do you know that?"
 
@@ -86,7 +88,7 @@ When we were clear of the willows he said, "They asked me to tell you what we ha
 
 "Who's we?"
 
-"The Board. The liaison office. Me." He had the grace to hear how that sounded. "They said you'd want the names."
+"The Board. The liaison office. Me." He had the grace to hear how that sounded. "Mostly things people have said to the Board that the Board hasn't said to anybody. They thought you should have it. They said you'd want the names."
 
 "Whose names?"
 
@@ -98,15 +100,15 @@ He meant the killings. I am still carrying the phrase.
 
 He had the list in his head. He did not open the satchel.
 
-"Arcadia Snyder." Rachel's kid brother, a sophomore. I kept my hands on the wheel. "He was first with it last night, before the Board had read it out to anyone. He was at your dock with it before nine o'clock. He was out on the water in the fall more than a sophomore has reason to be, and nobody's sure why. The Board wants to know how he had the curfew before the curfew was signed."
+"Arcadia Snyder." Rachel's kid brother, a sophomore. I kept my hands on the wheel. "He was first with it last night. Before the Board had read it out to anyone. He was at your dock with it before nine o'clock." He looked at me to see if I knew that. I knew it. "He was out on the water in the fall more than a sophomore has reason to be, and nobody's sure why. The Board wants to know how he had the curfew before the curfew was signed."
 
 *So do I*, I did not say.
 
-"Kennedy Votolato. And her father."
+"Kennedy Votolato." A beat. "And her father."
 
 "Kennedy is fifteen."
 
-"Her father isn't. He's been off the water three nights that nobody can put him anywhere. The Board watches the fuel docks and they don't have him." Then, more carefully: "She's always talking about getting home before they notice. People hear that and wonder what there is to notice."
+"Her father isn't. He's been off the water three nights that nobody can put him anywhere. The Board watches the fuel docks. They don't have him anywhere." Then, more carefully: "She's always talking about getting home before they notice. People hear that and wonder what there is to notice."
 
 I thought about the fire the night before, and the way she had said *before my parents notice*, and here was the Board saying it back to me in daylight like a line in a ledger.
 
@@ -114,9 +116,13 @@ I thought about the fire the night before, and the way she had said *before my p
 
 "Mrs. Zanaty."
 
+"Ron's mother."
+
+"Yes sir."
+
 "Ron's mother has fed half of South Cove out of her own kitchen."
 
-"Yes sir. She's also been to the Board twice since October asking what they know. People who ask questions the Board hasn't answered yet go on a list. I don't make the list."
+"Yes sir. She's also been to the Board twice since October asking what they know. Nobody else has come asking. People who ask questions the Board hasn't answered yet go on a list. I don't make the list."
 
 I let that one go by. I was not going to put Ron's mother on anything because she had asked the Board a question I had been too much of a coward to ask myself.
 
@@ -140,9 +146,17 @@ I kept my face. I am good at that, and I have been good at it too long. I will n
 
 He stopped there. The school came up over the trees, the flags first, and I waited, because the names had been rising and the rising had not finished.
 
-"That's four," I said. "You don't stop on a name with no face."
+"That's four," I said.
 
-He had both hands on the satchel strap again. "The Board didn't want me to say the last one to you."
+"Yes sir."
+
+"You said names. You've been building to something. You don't stop at Van Buuren. Nobody stops on a name with no face."
+
+He had both hands on the satchel strap again.
+
+"Vance."
+
+"The Board didn't want me to say the last one to you."
 
 "Then why did they send you to say the others?"
 
@@ -160,13 +174,13 @@ I did not take my hands off the wheel. I had heard the shape of the list before 
 
 "Why," I said.
 
-"Her hours." He said it fast, the way you take off a bandage. "Where she is when she isn't with you. The Board has her leaving the Park three times in November after midnight and coming back before light, and nobody can say where. She had a meeting this morning that isn't on the Junior Board's calendar, and the Junior Board puts everything on the calendar, that's what it's for." A breath. "And she's not from here. She came onto the water when she was fourteen and nobody knows from where, and the Board has never been able to find the before."
+"Her hours." He said it fast, the way you take off a bandage. "Where she is when she isn't with you. There's a lot of it. The Board has her leaving the Park three times in November after midnight and coming back before light and nobody can say where. She had a meeting this morning that isn't on the Junior Board's calendar, and the Junior Board puts everything on the calendar, that's what it's for." A breath. "And she's not from here. She came onto the water when she was fourteen and nobody knows from where and the Board has never been able to find the before."
 
 The senior dock was coming up, the slot with my name on it that my father paid for the year I was born.
 
 "That's all of it?"
 
-"That's what I have, sir. I don't believe it. I want to say that. I'm telling you what I have."
+"That's what I have, sir. I don't have -- I don't believe it. I want to say that. I'm telling you what I have."
 
 "I know what you're doing."
 
@@ -180,7 +194,7 @@ Here is what I owe you, Joel. I set it aside. I did not argue and I did not defe
 
 He said thank you to the boards of the dock.
 
-"The names stay on the boat. All of them. Especially the last one. If I hear the last one in that building --" I nodded at the school, the flags, the doors -- "I'll know where it walked in from."
+"And the names stay on the boat. All of them. Especially the last one. If I hear the last one in that building --" I nodded at the school, the flags, the doors -- "I'll know where it walked in from."
 
 "They won't, sir. I don't talk."
 

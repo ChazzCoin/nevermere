@@ -34,6 +34,10 @@ The school reporter caught me at the top of the stairs with a steno pad already 
 
 "We win."
 
+"By how much."
+
+"Enough."
+
 "Does the Machine rig the games."
 
 I laughed. I have had that laugh ready since I was fifteen. A girl going past, a junior from Plantation Walk by the coat, said over her shoulder without slowing, "They do," and the reporter looked at me with her pen up.
@@ -62,7 +66,7 @@ Who finds a man dead eleven hours before his house does? I did not have the answ
 
 "Sir."
 
-"Middle school. Go. Now. Find him before somebody tells him in a hallway. Sit with him until somebody who loves him gets there."
+"Middle school. Go. Now. Find him before somebody tells him in a hallway. Sit with him until somebody who loves him gets there. Do not leave him with a teacher."
 
 "Yes sir."
 
@@ -82,11 +86,11 @@ Dash started before I had the door shut. "Is it true. Was it the same as the oth
 
 He stopped.
 
-"Nothing changes," I said. "Everybody goes back to class. Everybody has the face they had on Friday. If a teacher asks, you heard it the same time as everyone else and you are very sad about it, and you are. Nobody in this school sees a Machine boy do one thing differently today than he did Friday. *Nobody raises anything.*"
+"Nothing changes," I said. "Everybody goes back to class. Everybody has the face they had on Friday. Nobody asks anybody anything in a hallway. If a teacher asks, you heard it the same time as everyone else and you are very sad about it, and you are, because it is sad. Nobody in this school sees a Machine boy do one thing differently today than he did Friday. *Nobody raises anything.*"
 
 Billy nodded. Neko did not turn from the window.
 
-"That's the whole plan? Go back to class?" Dash said.
+"That's it?" Dash said. "That's the whole plan? Go back to class?"
 
 "That's the whole plan."
 
@@ -114,13 +118,15 @@ Up on the gate behind us, not with us but near us, with her back to the wall and
 
 Friday was the talk.
 
-Pete said Bridgewater had the Dawson kid at tackle and the Dawson kid had a knee he was not telling anybody about.
+Pete said, "Bridgewater's got the Dawson kid at tackle and the Dawson kid's got a knee he's not telling anybody about."
 
 Matt said, "Who told you that."
 
 "Nobody told me that. I have eyes. He favors it coming out of his stance."
 
-Billy said if he had a knee *they* knew he had a knee and would protect it.
+Fake, four inches from Billy now, said, "If he's got a knee we run at him all night."
+
+Billy said, "If he's got a knee *they* know he's got a knee and they protect it."
 
 Neko, from the wall, the only sentence I remember him saying that afternoon: "They don't know. Their coach is his uncle. Nobody tells the uncle."
 
