@@ -20,7 +20,7 @@ The Monday's pages were in. The next were a week off. There was a hull I had bee
 
 You said not going where, and I said anywhere, school, we're not going, and you started to give me the first of your hundred reasons, and I put two fingers on your mouth.
 
-I had the reasons already. I had counted them while you slept. A curfew on the water, a train in the hills, a dead man two days old, and a boy who had been President of something since he was fifteen and had never in his life missed a Tuesday. I knew every one of them and I knew that none of them would hold against two fingers, because I knew you, and I said the building stays up, and it did.
+I had the reasons already. I had counted them while you slept. A curfew on the water, a train in the hills, a dead man a day and a half old, and a boy who had been President of something since he was fifteen and had never in his life missed a Tuesday. I knew every one of them and I knew that none of them would hold against two fingers, because I knew you, and I said the building stays up, and it did.
 
 Then I said I wanted one day with you where nothing was happening, and I said I wanted it before, and I stopped.
 
@@ -36,7 +36,7 @@ I had closed them two mornings before, against a sun I could not have my face in
 
 I do not know what that looked like from the bed, and I am not going to guess at it. I will tell you what it was from inside.
 
-I was not reading the water. For the first time since I came I stood at a window on the Limerock and did not look for a boat. The snow was lying in the canal in long rotten pieces with the light coming through them, and I looked at the light coming through them, and that was all I was doing. If the hull I had been told about was out there that morning I did not see it, because I was not looking, and I can say that about one morning in three years and this is the morning.
+I was not reading the water. For the first time since I came I stood at a window on the Limerock and did not look for a boat. The old snow lay broken up in the canal and the sun came through it from behind, and I looked at the sun coming through it, and that was all I was doing. If the hull I had been told about was out there that morning I did not see it, because I was not looking, and I can say that about one morning in three years and this is the morning.
 
 I did not know whether you were awake. I did not check. I always checked. I knew the sound of you asleep and the sound of you pretending, and that morning I stood with my back to you and let you be either one, and that is the exit I did not take at the window: I could have turned around with your father's canal behind me and said the first sentence, the one I have had since October, into a room where nothing was happening yet. Instead I stood there until my feet told me the floor was cold, and then I went and found your shirt.
 
@@ -46,7 +46,7 @@ Eggs, the last of the chicory, the sun on the kitchen.
 
 I ate standing. I always ate standing, and I had told you once that sitting down to eat was for people with nowhere to be, and you said that was who we were that day, and I said *that's different* and did not say how. Here is how. I stood because if I had sat down at that table with a plate, on that morning, I would have been a girl having breakfast in a house, and I did not trust myself to be that for one day and then stop. Standing, I was passing through. I have eaten standing in a great many kitchens for that reason. Yours was the first one where I minded.
 
-I had your father's chart off the wall before you were done. The linen-backed one, with his pencil all over it. I knew where it hung and I knew how it hung, and it had not been off the wall since June, and I took it down the way you take down a thing you have looked at every day and never touched.
+I had your father's chart off the wall before you were done. The old one on linen, with his pencil marks. I knew where it hung and I knew how it hung, and it had not been off the wall since June, and I took it down the way you take down a thing you have looked at every day and never touched.
 
 Seven times, with my finger. Three of them were houses. You know the rest. You were there for all of it and you took us to every one.
 
@@ -58,21 +58,21 @@ You said it was a long day. I said it was the only one we had. I have never said
 
 I wanted the Fon Brun. I said I wanted the cabin, and that was true, and under it was that I wanted the doorway of the light one more time, the one I had stood in on the Sunday with your father's blanket on my shoulders, and I was not going to get it from a dinghy.
 
-So you warmed her, and I stood on your dock with both hands around a mug and watched my breath go up, and the dinghy sat beside us and was not coming, and you took us out through the mouth of your water, and you looked back at the house.
+So you warmed her, and I stood on your dock with both hands around a mug and watched my breath go up, and the dinghy stayed where it was, and you took us out through the mouth of your water, and you looked back at the house.
 
 You always looked back at the house. I never did, at any house, for the reason I have given you. You looked at Hillside Manor from the wheel the way you looked at every old thing, like it had a thing in it you had been promised, and I came and stood against your back and told you it was just a house. Today it is just a house. Let it be a house for one day.
 
-I have told you what I had written under that house the morning before. I will not make you read the word again. I asked you to let it be a house because I needed it to be one. I had written it for three years as a dock with people on it, and I wanted one day of looking at it as the place you had learned to walk, with the sun full on the stone and the canal in every window, and nothing in a column. You let it. I felt you let it, through your back, and I timed how long it took after I asked, and it was no time at all, and I have that.
+I have told you what I had written under that house the morning before. I will not make you read the word again. I asked you to let it be a house because I needed it to be one. I had written it for three years as a dock with people on it, and I wanted one day of looking at it as the place you had learned to walk, with the morning on the stone and the water in the windows, and nothing in a column. You let it. I felt you let it, through your back, and I timed how long it took after I asked, and it was no time at all, and I have that.
 
 ---
 
 Three houses on the Limerock north.
 
-The Fisher boathouse with its six slips and the copper roof gone green. The Carrow place on the bend, grey, three floors of it, shuttered since the old woman died, and the single dock lamp that somebody still pays for. And a small white house up a cut, a rope swing hanging over the water, empty.
+The Fisher boathouse, the copper roof gone green. The Carrow place on the bend, grey, three floors of it, shuttered since the old woman died, with the one lamp still lit on the dock. And a small white house up a cut, a rope swing hanging over the water, empty.
 
-You asked nothing. You idled where I said and looked at the rooflines when I told you to and thought I was doing what you do with houses, and you were flattered, and I let you be flattered because it was the kindest reading available and you have always taken the kindest reading of me that the facts allowed.
+You asked nothing. You idled where I said and looked at the rooflines when I told you to, and whatever you made of it you kept, and I let you keep it, because you have always taken the kindest reading of me that the facts allowed, and I had stopped correcting you years before.
 
-I had written the first two. Not often. Enough. I knew what the Fisher boathouse was in the column and I knew that nobody had come or gone from the Carrow place in three years but the man who sees to the lamp. I wanted to look at them once as houses, the way I had asked you to look at yours. I looked for as long as I wanted. I was not coming back to them with you, and I knew it, and that is what the looking was, and you saw that it was long and read it as the light.
+I had written the first two. Not often. Enough. I knew what the Fisher boathouse was in the column and I knew that nobody had come or gone from the Carrow place in three years. I wanted to look at them once as houses, the way I had asked you to look at yours. I looked for as long as I wanted. I was not coming back to them with you, and I knew it, and that is what the looking was, and you saw that it was long, and said nothing about it.
 
 The white house I am not going to explain. It was not in any column of mine. It was mine to look at, and it is still mine.
 
@@ -80,7 +80,7 @@ The white house I am not going to explain. It was not in any column of mine. It 
 
 Melancholia Village at noon, because I was hungry and because the alleys were on the way, which were both true.
 
-The bakery on the corner of the second alley, the roofs nearly meeting over us and the light between them blue, and hot bread and cold ham eaten standing at the window. I tore the bread and gave you half without asking. It is the oldest thing I do. I did it the first night, on a dam, before I knew your name, and I have never once asked first. You looked at the bakery like it owed you money. I said so. You said you were allowed. I laughed, and it was the real laugh, and I know you kept it, because you keep things, and I am glad it was that one.
+The bakery on the corner of the second alley, the roofs nearly meeting over us and the light between them blue, and hot bread and cold ham eaten standing at the window. I tore the bread and gave you half without asking. It is the oldest thing I do. I did it the first night, on a dam, before I knew your name, and I have never once asked first. You looked at the bakery like it owed you money. I said so. You said you were allowed. I laughed, and it was the real laugh. If you kept one of mine I would want it to be that one.
 
 ---
 
@@ -92,11 +92,13 @@ I went to the iron pin first. I put my hand on it and left it there. You did not
 
 I said it still sounded like it knew something. You asked if it had told me yet. I said some of it.
 
-Then I said the thing about the first night, and that it had told me I would sit there with you, and that I had not believed it, and that I had sat there with you for three years and so now I did, and that this was a strange thing to find out about yourself at, and I stopped, and I said an age.
+Then I said the thing about the first night, and that it had told me I would sit there with you, and that I had not believed it, and I said *I was*, and stopped, and went round it, and said I had not been in a place in my life where I believed things like that, and that I had sat there with you for three years and so now I did, and that this was a strange thing to find out about yourself at, and I stopped again, and I said an age.
+
+That was the second of the four stops, the one on the lip of the dam. I went round it and you let me, and I am going round it here as well.
 
 I want to tell you about the age, because you heard the pause, and you were right to.
 
-I do not slip. I was made not to. I had said *seventeen* on this water for three years in every room that asked and I had never once had to think about it, and on the lip of that dam with my hand flat on the granite and your arm coming around me I opened my mouth to finish a true sentence and the number that came up to finish it was not seventeen. It was not a number I could say on a dam. I am not going to give it to you here. I turned it into something I could say in the time the pause took, and what I said was eighteen, and I was wrong by a year even at that, which tells you how far the true one was from any number that would have passed. It is the only slip I made in three years on this water, and I made it to you, and I made it because for one day I had stopped keeping the two things apart and the older one got to my mouth first.
+I do not slip. I was made not to. I had said my age on this water for three years in every room that asked, fourteen and then the next and the next, and I had never once had to think about it, and on the lip of that dam with my hand flat on the granite and your arm coming around me I opened my mouth to finish a true sentence and the number that came up to finish it was not seventeen. It was not a number I could say on a dam. I am not going to give it to you here. I turned it into something I could say in the time the pause took, and what I said was eighteen, and I was wrong by a year even at that, which tells you how far the true one was from any number that would have passed. It is the only slip I made in three years on this water, and I made it to you, and I made it because for one day I had stopped keeping the two things apart and the older one got to my mouth first.
 
 The exit I did not take on the dam was the number. I could have said it. You would have laughed, and then you would have looked at me, and then you would have waited, because you are the only person I have ever known who could wait for a dam. I said eighteen instead, and put my head on your shoulder, and the water went over.
 
@@ -106,25 +108,25 @@ The quarry is a mile up the back cut, and I went first on the steps.
 
 You never asked why. I noticed you not asking. You not asking a thing is louder than most people asking it. I will tell you. I go first on every stair I have ever gone down in my life, because I look at the bottom before anyone I am with can, and I have done it since long before this town had my name in it, and if you had asked I would have said it was manners. It is not manners. It is that a girl who checks the bottom of things is still alive to tell you so.
 
-I took my shoes off at the bottom and put my feet in the water to the ankle. It had a skin on it. I did not make a sound because I was not cold yet. I was listening to the quarry do what it does to a sound, and I was standing in the one place on this lake I had not been sent to, had not written, had not learned for anyone, where you had taught me to dive and I had taught you to stay under, and I said, with my back to you, that if I could keep one, this one.
+I took my shoes off at the bottom and put my feet in the water to the ankle. It had a skin on it. I did not make a sound because I was not cold yet. I was listening to the quarry do what it does to a sound, and I was standing in the one place on this lake I had not been sent to, had not written, had not learned for anyone, where you had taught me to dive and I had taught you how long a breath is, and I said, with my back to you, that if I could keep one, this one.
 
 You asked, one what, and I turned round with my shoes in my hand and told you a day. If I could keep one day of all of them I would keep that one, and I would keep it there.
 
-I meant the day. I meant the place. I meant the one thing in three years on this water that I had chosen for myself, with nobody's pages waiting, and I said it to you with my feet white and the granite going up two hundred feet in every direction and I did not stop before any part of that sentence, and I want you to notice that, because I stopped before so many. You said I could keep them all. It was the kind of thing you said. I came up the steps and put my cold feet on top of your boots and my face in your coat, and I want to tell you that my feet were on your boots because my feet were cold. Not everything was a second thing. Some of the day was only the day.
+I meant the day. I meant the place. I meant the one thing in three years on this water that I had chosen for myself, with nobody's pages waiting, and I said it to you with my feet white and the quarry walls going up all round us and I did not stop before any part of that sentence, and I want you to notice that, because I stopped before so many. You said I could keep them all. It was the kind of thing you said. I came up the steps and stood on your boots with my cold feet and my face against your coat, and I want to tell you that my feet were on your boots because my feet were cold. Not everything was a second thing. Some of the day was only the day.
 
 ---
 
-English Rock a little after four, with my hand in your coat pocket holding your hand inside it.
+English Rock a little after four, with my hand in your pocket, round yours.
 
 I walked you past the Rock Cafe. I said not today, today we walk, and you took it as a thing about walking, and it was that. It was also that the Rock Cafe was where I had sat across from you on the Friday and said *Monday, project meeting* between two other things, and I was not going to sit at that table with you on the one day I had decided not to be the woman who had said it. I have never told you that. The best coffee on the water, and I walked you past it for a reason three days old. There are smaller reasons under more of my day than you know, and most of them are that size.
 
 ---
 
-The passage is a cut in the mountain the width of two people, and it is dark in there at four in December, and I went ahead of you.
+The passage is a slot in the rock two people wide, and at four in December there is no light in it, and I went ahead of you.
 
-Halfway up I stopped. I found your hand without looking and I said, don't say anything, and you had not been going to, and we stood in the dark with the water somewhere and your breath and mine, and I held your hand the way I hold a thing when the ground is moving.
+Halfway up I stopped. I found your hand without looking and I said, don't say anything, and you had not been going to, and we stood in the dark with water running somewhere in the stone and your breathing and mine, and I held your hand the way I hold a thing when the ground is moving.
 
-I am going to tell you what that was, since you could not see my face and I could not see yours and the dark is the only place in this book where I can say it straight. I had the first sentence in my mouth. All of it, in order, the way I have had it since October. Halfway up a cut in a mountain with nobody on the water and a day behind us that owed nobody anything, I came as close as I have ever come to giving it to you, and the reason I did not was not fear and it was not the people I wrote for. It was that there were two places left on your father's chart and I wanted them. I wanted the hill. I was not willing to trade the hill for the truth, and I stood in the dark and knew that about myself, and said *okay* twice, once to the sentence and once to the hill, and we went up.
+I am going to tell you what that was, since you could not see my face and I could not see yours and the dark is the only place in this book where I can say it straight. I had the first sentence in my mouth. All of it, in order, the way I have had it since October. Halfway up a cut in a mountain with nobody on the water and a day behind us that owed nobody anything, I came as close as I have ever come to giving it to you, and the reason I did not was not fear and it was not the people I wrote for. It was that there was one place left on your father's chart and I wanted it. I wanted the hill. I was not willing to trade the hill for the truth, and I stood in the dark and knew that about myself, and said *okay* twice, once to the sentence and once to the hill, and we went up.
 
 That was the exit. I have named a good many in this book and that one is the only one I am ashamed of, because it was not taken for your sake. It was taken for mine.
 
@@ -132,7 +134,7 @@ That was the exit. I have named a good many in this book and that one is the onl
 
 The Red Hills.
 
-I am not going to give you the colours. You were there, and you look at skies the way I look at clocks. I will tell you that I stood on the clay with my hood back and my hands in your pockets from the front and let them go over me, and that I knew they were going over me because I was watching them go over you, and that I have stood in a great many sunsets, more than you would believe, and I had never once before stood in one as the thing somebody was looking at instead of the sky. You were looking at me. I let you. That was new too.
+I am not going to give you the colours. You were there, and you look at skies the way I look at clocks. I will tell you that I stood on the clay with my hood down and both hands in the front of your coat and let them go over me, and that I knew they were going over me because I was watching them go over you, and that I have stood in a great many sunsets, more than you would believe, and I had never once before stood in one as the thing somebody was looking at instead of the sky. You were looking at me. I let you. That was new too.
 
 Then we sat, and you started it.
 
@@ -140,11 +142,11 @@ You said why even go to school anymore, and it was not a question, and I said sa
 
 I asked if I could tell you what I saw and you would not argue until I was done, and you tried to argue about that, and I said until I'm done, and you said fine.
 
-You have the ladder. I gave it to you on the hill and I am not going to improve it. I want to put one thing under it. When I said that nobody was building you, that they had held the ladder and let you go up, and that you were standing on the thing you built and calling it the floor, I was not making a figure. I was telling you the one true thing I knew about your parents from the inside of their house, in words that would not tell you how I knew it. I had watched them hold the ladder. I had sat at that table while your father looked at you across it like a man looking at a drawing he was not finished with, and I had watched your mother watch him do it and say nothing, and I told you they were good, and they were. I have never said a truer thing to you than that they were good. I am going to need you to hold onto that sentence. There will be a place where you want to put it down.
+You have the ladder. I gave it to you on the hill and I am not going to improve it. I want to put one thing under it. When I said that nobody was building you, that they had held the ladder and let you go up, and that you were standing on the thing you built and calling it the floor, I was not making a figure. I was telling you the one true thing I knew about your parents from the inside of their house, in words that would not tell you how I knew it. I had watched them hold the ladder. I had sat at that table while your father looked at you across it like a man looking at a drawing he was not finished with, and I had watched your mother watch him do it and say nothing, and I told you they were good, and they were. I have never said a truer thing to you than that they were good. I am going to need you to hold onto that sentence.
 
 Then I said it was not over, that it was barely started, and I said *I have*, and I stopped, and I went another way, and said I had some experience with things feeling over.
 
-That is the second of the four. It was not a lie. It is the shortest true sentence I have, and it is not the hill's to give.
+That is the third of the four. It was not a lie. It is the shortest true sentence I have, and it is not the hill's to give.
 
 ---
 
@@ -160,19 +162,19 @@ I believed every word of that as I said it, and I believed it as someone who had
 
 Then you said the other one.
 
-I had asked you to. You always have a question behind the question and I had spent three years watching you not ask it, and on the hill I wanted it, because I had decided the day was the day for true things to be said out loud, even if only the ones I could afford. So I said say it, and you were afraid, and you said it anyway, because you have never refused me a true thing, and I knew that about you, and I used it.
+I had asked you to. You always have a question behind the question and I had spent three years watching you not ask it, and on the hill I wanted it, because I had decided the day was the day for true things to be said out loud, even if only the ones I could afford. So I said say it, and you took a long time, and you said it, and I knew what it cost you to, because in three years you had never once kept a true thing back from me when I asked for it straight, and I knew that about you, and I used it.
 
 What kind of person could you be loved into being. If somebody loved you right, for long enough. Does it change what you are, or only what you do.
 
-I went still. You felt it. I go still with my whole back when a thing reaches me, and I have never been able to train it out, and that question reached all the way in.
+I went still. You felt it. I go still all through my back when a thing reaches me, and I have never been able to train it out, and that question reached all the way in.
 
 Then I turned round on the clay and knelt and took your face in both my hands.
 
-I had never done that. You noticed, because you notice touch. I had never once in three years held your face. I touch lightly and I touch sideways, and I am going to tell you why, because it is a thing about me you deserve to have: a hand that lands square on a person is a hand that person remembers, and I was not supposed to be remembered. I was supposed to be the girl who was always there and left no print. On the hill, with the sun behind me so that you could not see my face and I could see all of yours, I put both my hands on you square and let you remember it.
+I had never done that. You noticed, because you notice touch. I had never once in three years held your face. I touch light and I touch from the side, and I am going to tell you why, because it is a thing about me you deserve to have: a hand that lands square on a person is a hand that person remembers, and I was not supposed to be remembered. I was supposed to be the girl who was always there and left no print. On the hill, kneeling, with the sun at my back so that you had the edge of my face and I had all of yours, I put both my hands on you square and let you remember it.
 
 And I said yes.
 
-I said I was the wrong person to ask and the only one who could tell you. I said it changes what you are. I said *I am*, and stopped, and that is the third of the four, and then I said I was a different thing than I was when I tied up at your dam. Not better behaved. Different. Something in me that was pointed one way is pointed another way, I said, and I did not do it, and you did not do it on purpose, and it was done and could not be undone and I would not undo it if I could.
+I said I was the wrong person to ask and the only one who could tell you. I said it changes what you are. I said *I am*, and stopped, and that is the fourth of the four, and then I said I was a different thing than I was when I tied up at your dam. Not better behaved. Different. Something in me that was pointed one way is pointed another way, I said, and I did not do it, and you did not do it on purpose, and it was done and could not be undone and I would not undo it if I could.
 
 Here is what the pointing was, since I am the only one who can say.
 
@@ -186,21 +188,21 @@ The exit on the hill was the whole truth. You had asked the one question that op
 
 ---
 
-The sun went. I kissed you on the clay in the dark. Then I put my forehead against your neck the way I had on the porch on the Sunday, and I stayed there.
+Then the sun was gone. I kissed you on the clay in the dark. Then I put my forehead against your neck the way I had on the porch on the Sunday, and I stayed there.
 
 I did not count it. You know I count. I have counted every one of those for you in this book so far and I will count the ones to come, and on the hill I did not, and it is the only one I have no number for, and I would not take the number now if it were offered.
 
 ---
 
-We came down the passage in the full dark with my hand back for yours on the steps, and walked English Lane under the lit doors in the mountain, and ran the Fon Brun home under the curfew with nobody on the water. I stood in the doorway of the light, where I always stood. I had got it twice in one week. I did not look at Hillside Manor coming up the bank, and I would bet you did not either, because you had promised, and your promises hold for the hour they were made for and a little past it, every time, which is a thing I have loved in you and have also counted on.
+We came down the passage in the full dark with my hand back for yours on the steps, and walked English Lane under the lit doors in the mountain, and took the Fon Brun home through the curfew with the lake empty. I stood in the cabin door with the light behind me, where I always stand. I had got it twice in one week. I did not look at Hillside Manor coming up the bank, and I would bet you did not either, because you had promised, and your promises hold for the hour they were made for and a little past it, every time, which is a thing I have loved in you and have also counted on.
 
 ---
 
-The stairs, me one at a time and you two, so that you caught me at the landing.
+The stairs, me one at a time and you two, and you caught me at the top.
 
 At the top the landing goes two ways, and I stopped at the fork.
 
-You felt me weigh it. I felt you feel it, through your hand. My head went right, a quarter turn, toward the short hall with the one door at the end of it and my name painted on the door in your mother's green, and it stayed there for a breath. I was not looking at the door. I had stopped seeing the name on it the first winter. I was looking at a night.
+You felt me weigh it. I felt you feel it, through your hand. My head went right, a quarter turn, toward the short hall and the door with my name on it in your mother's trim green, and it stayed there for a breath. I was not looking at the door. I had stopped seeing the name on it the first winter. I was looking at a night.
 
 I will tell you which.
 
@@ -212,7 +214,7 @@ Then I turned left and pulled you after me and said *your room*, and I meant it 
 
 Your room. Not the one with my name on it.
 
-I did the sheets corner by corner. I left the blinds up. I did not want the little set on, or any light but the canal's. We got out of our clothes in the grey the canal throws up at night and I put my back against your chest, and before I went I said thank you for the day.
+I made the bed the way I make it. I left the blinds up. No set at the foot of the bed. I wanted the canal's light and nothing else's. We got out of our clothes in the grey the canal throws up at night and I lay with my back to your chest, and before I went I said thank you for the day.
 
 I want to be exact about who was thanking whom. You thought I was thanking you for giving me a day. I was thanking you for letting me take one. I had taken it from your Tuesday, from your Machine and your chart and your curfew and your seven doors, and spent it on a list of my own, and you had gone to every item on it and asked me nothing, and I thanked you for that, and you said there would be more, which is what a boy says who has not yet had to count them, and I did not correct him.
 

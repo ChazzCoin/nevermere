@@ -1,7 +1,7 @@
 # Book 2, chapter 3 — *The Day We Skipped* — continuity sheet
 
 Drafted 2026-12-10 by entropy-drafter (crew voice-pass-and-entropy, item #50). File `manuscript/book-2-entropy/03-the-day-we-skipped.md`.
-Prose words: 5706 (headers and HTML comments stripped, the lead's ch 1 method; 5814 with them). CANON? flags: 0.
+Prose words: 5764 (headers and HTML comments stripped, the lead's ch 1 method; 5872 with them). CANON? flags: 0.
 Joel references: 0. Benchmark: ch 1 as revised. Rulings applied: 12, 22, 26, 27, 29, 34, 36 (E-2: no hull looked for), 42 (the bag at the fork).
 Spine options taken: 3-A (a) (she finishes "before it gets cold" once: before the next Monday); 3-B (a) (the white house unexplained, hers).
 
@@ -81,3 +81,11 @@ Line numbers are the working tree's on 2026-12-10 (the voice pass has moved Ep 3
 - The three stops left unfilled ("I was —", "I have —", "I am —") are now a device the book can pay in Movement III (the spine's 3-A (a) reasoning). The Movement III spine should assign them.
 - Ch 4 inherits: the fork's "night" is Dec 4 (ruling 42); the hull she did not look for on Dec 3 is whatever ch 4 does with "a boat behind hers".
 - Ch 19 inherits one fixed sentence: she "came to that dam the first night for my own reasons and found a boy on it with his legs over the drop", and tied too close under the spillway because she did not yet know what the water did there.
+
+## Review fixes (story-editor's review #51 of b502f96, 2026-12-10, applied by entropy-drafter under #54's claim)
+1. "two places left" → "one place left" (p1/11:7-9: the hill is the seventh and last).
+2. The four stops now follow Book 1's order: "before" (p1/09:52), "I was" (p1/10:231, added at the dam: "I said *I was*, and stopped, and went round it"), "I have" (now "the third of the four"), "I am" (now "the fourth of the four").
+3. "said *seventeen* ... for three years" → "said my age on this water for three years ... fourteen and then the next and the next" (p1/10:189; p1/12:65).
+4. Claims on his private thoughts removed: "you were flattered" (73), "read it as the light" (75), "I know you kept it" (83), "you were afraid ... you have never refused me a true thing" (163) are now observations or wishes. Lifts of his narration reworded (my own sweep of p1/09-12 against the chapter; the lead's cite list may name more): the rotten snow, the linen chart, the dinghy "not coming", "sun full on the stone ... canal in every window", the drowned-penny roof and the Carrow lamp man, "cold feet on top of your boots and my face in your coat", "granite going up two hundred feet", "stay under", "hand in my coat pocket holding my hand inside it", the passage "width of two people ... at four in December it is night", "the water somewhere", "hood back and hands in my coat pockets from the front", "whole back", "sun behind her so I could not see her face", "touches lightly, touches sideways", "The sun went.", "ran the Fon Brun home under the curfew with nobody on the water", "doorway of the light where she always stood", "one at a time and me two, so that I caught her at the landing", the Suite hall and sign, "sheets corner by corner ... little set ... light of anything but the canal", "fit her back against my chest".
+Notes taken: "two days old" → "a day and a half old" (p1/09:39-40); the Carrow lamp man cut; the "put it down" sentence cut (the "they were good" line stays).
+Prose words after the fixes: 5764. The one kept echo ("what a boy says who has not yet had to count them") stands.
