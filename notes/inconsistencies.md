@@ -1365,6 +1365,38 @@ only. All prose, the fixer's.
 accepted: the quarry `CANON?` is narrowed to **the iron door under the
 lip**, a fact no file places (standards rule 1).
 
+### Ep 11 drift, reopened for the fixer (R1 §91, keeper fold d73fe11)
+
+**Decided** (the manager's triage adopted; earlier pages and rulings
+win): (6) Ron's earphones "since the first grade" (`p2/13:353`,
+`p2/15:304`) and "second grade" (`p2/12:34`) are **since the eighth
+grade** (R1 §73). (2) "a hundred people on a cliff in the fog"
+(`p2/15:204-206`) is recast to Ep 1's **seven freshmen on the Step in
+the snow** (`04:75-81`, `01:119`), with the ECHO at `:214` fixed. (1)
+The party at the door: **one count, eleven or twelve**, carried
+through `p2/15:17-18`, `:108`, `:168`, `:244`. (4) The sleep seam
+(`p2/12:236-239` "I did not sleep" against `p2/13:16` "She was gone
+when I woke"): one clause. Rider: Ep 14 `26:203`'s ECHO path cites the
+porch line at `20-dec-05-the-rock-porch.md:232-235`, not the maroon
+window (`19-`); fixed here, waived from reopen under R1 §65. Parked for
+#100: (3) "two hours before" (`p2/15:299-301`, about five); (5) the
+Juztin first-outsider seam (`p3/05:38-40` stands); (7) the small counts
+(Page's two "at six", "nine days of sleeping beside her", the stale
+"five weeks / since the Step", Dev taken down against Dec 2's "Not to a
+girl", Kennedy's "told her parents" the day after the shooting); and
+one grep across `manuscript/` for "grade" and "years" within a line of
+the earphones (R1 §73 has broken in Ep 7, 10, 11, 20). Ep 20 `25:11`
+and `24:231` "ten years" are years of knowing Ron and Matt, not the
+earphones, and stand; #100 may make `25:11` "Years". CANON? Q154
+(Cherokee Bend), Q155 (Ron's words), Q157 (Dev's October words, the
+Mr. Bruce plant), Q158 (the door's opening), Q160 (Rachel's reason)
+accepted as drafted. All prose, the fixer's.
+
+### Two keepers (R1 §92)
+
+A crew rule, not story canon: the keeper and editor roster as
+`files/R1-rulings.md` §92 sets it.
+
 ---
 
 ## Open
