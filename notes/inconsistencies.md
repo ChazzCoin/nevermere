@@ -1163,6 +1163,70 @@ reopens** on the board, not by note. The Week 2 lane has no new
 episode after Ep 14; its remaining items are its reopens. Binds the
 crew, not the story.
 
+### Ep 9 and the curfew (R1 §79, ledger Q140)
+
+**Decided:** nothing exempts Lamar's boat or the Suite (the exceptions
+are game night and the Ball, R1 §55, §73). Clay **breaks the Board's
+ask on Dec 9 knowingly**, with her, and says so in **one line at the
+read-through**: it is Week 2, and the Board's word already weighs less
+on him than she does. No reopen now. Extends the Ep 9 sheet
+(`ledgers/episodes/s2e02-dec-09.md`).
+
+### Ep 9 small drift, parked for the read-through (R1 §80)
+
+**Decided:** parked for the read-through: Q134 (the door walked past a
+hundred times vs inside at twelve), Q139 (eight days / a week; three
+places called four), Q142 (stopped short once), Q143 (sunrise on both
+shores; Bridgewater facing east), Q144 (back-refs), Q145 (the wardrobe,
+for the Ep 12 fold). **CANON? Q132-Q138 accepted as drafted.** The
+read-through item on the board holds the list; its source is the
+"Read-through" heading in `ledgers/open-questions.md`. Extends the Ep 9
+sheet.
+
+### Ep 19 reopen, cuts only (R1 §81, review #89)
+
+**Decided:** prose at 10,797; cuts only. (1) Sophie's "He was wrong."
+(`22:155-173`) **cut**: 19-D (R1 §27) holds her silent on Bishop until
+Dec 21, as `19:331-336` says. (2) The quarry (`18:99-123`): Clay told
+it on Dec 3 (Ep 3 `10:297-346`), inside the wall, as `bible/world.md`
+has it; "I have told you nothing about it" becomes a back-reference
+and the `CANON?` goes. (3) The Week 1 page he quotes (`18:187-195`) is
+**English Rock going up** (Ep 3 `11-dec-03:43-64`), not under Flat Rock
+going down. (4) `19:223`, `19:312-313` **do not name Bishop** as the one
+who killed his parents or sent the May men: R1 §76 holds the killers
+unknown; Clay may suspect in a clause; nobody tells him. (5) The two
+children in a contract and the court (`19:283-284`) and "raised you
+inside it" (`19:270-272`) **cut**: who Clay is comes from Sophie on Dec
+21 (R1 §2). Of the eleven notes: Godrick is on the page (Ep 13
+`24:50`); `20:27-29` is Lamar; Bishop's death stays implied. All
+prose, the drafter's.
+
+### Claim files by name (R1 §82)
+
+A crew rule, not story canon: `.galt/crew/standards.md` rule 14.
+
+### Ep 11 and Ep 12 review notes (R1 §83)
+
+**Decided:** Ep 11: Ron "allows everything / says mine too / puts his
+mother to bed before he sneaks out" **stays** as texture; the
+`13:387` callback "Ron mine too" is lightened at the read-through; no
+plant added earlier. The missing ECHO markers (`13:165-170` to Ep 3
+`11:66`; `15:9-13`, `15:47`, `15:109` to Ep 2 `08:196-253`) are the
+read-through's (#100). Ep 12: `18:65`, the vice president's dinner
+jacket at eight in the morning, gets the one clause that makes it a
+Saturday image. **R1 §64 extends to all three weeks: no unowned
+plants.** The Whitney sheet in an unknown hand (`19:137-150`) takes the
+undated cut the drafter offered: a mystery no episode pays is debt,
+not texture.
+
+### Two Week 2 one-liners (R1 §84)
+
+**Decided:** Ep 8 `03:217` "Wednesday" (reads as Dec 4 where Dec 11 is
+meant) becomes **"by the eleventh"**: the Nov-2003 writer may point
+forward, but the reader must know where. Ep 11 `14:185` "the third day
+after" is **the fourth** (Arcadia died Dec 7). Plus the two Ep 12
+lines of R1 §83. Their own item; the drafter's.
+
 ---
 
 ## Open
