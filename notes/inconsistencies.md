@@ -1370,7 +1370,9 @@ lip**, a fact no file places (standards rule 1).
 **Decided** (the manager's triage adopted; earlier pages and rulings
 win): (6) Ron's earphones "since the first grade" (`p2/13:353`,
 `p2/15:304`) and "second grade" (`p2/12:34`) are **since the eighth
-grade** (R1 §73). (2) "a hundred people on a cliff in the fog"
+grade** (R1 §73). *(Amended by R1 §95: those three lines are years of
+knowing Ron (first grade, with Ep 20 `25:104`) and stand as the fixer
+cut them; the earphones are since the eighth grade.)* (2) "a hundred people on a cliff in the fog"
 (`p2/15:204-206`) is recast to Ep 1's **seven freshmen on the Step in
 the snow** (`04:75-81`, `01:119`), with the ECHO at `:214` fixed. (1)
 The party at the door: **one count, eleven or twelve**, carried
@@ -1397,12 +1399,103 @@ accepted as drafted. All prose, the fixer's.
 A crew rule, not story canon: the keeper and editor roster as
 `files/R1-rulings.md` §92 sets it.
 
+### Ep 21 reopen (R1 §93, review #93)
+
+**Decided** (week3-fixer; story-editor-4's three recommendations
+adopted; `ledgers/episodes/s3e07-dec-21.md`): (1) Scene 29 follows Ep
+14 28 and Ep 11: Clay went into the chamber on Dec 14 (`28:94-147`),
+was told how the twins opened it (`28:71-84`), saw **dark past the
+machine, not a wall** (`28:145-169`), and the girl at the sill is on
+the page (Ep 11 `14:167-191`, `15:108`; Ep 14 `28:15-27`). `29:65-74`
+becomes the first step **with her**, not his first; `29:59-61` he was
+told; `29:102-111` the twins' "wall" becomes what he saw; `29:27-29` the
+sill; `29:78-84`, `29:166-168` ECHO or cut back; `29:123` the oath cut
+or sourced. (2) `30:322-327` is written **from November 2003**, not
+from the dock. (3) `28:103-114`: the theme stays unknown (R1 §88 Q5);
+Rachel's four words unwritten. (4) `27:225-228`, the 1908 dock built
+for the boy, gets a `CANON?` flag (R1 §30 has the dock, not its
+purpose). Riders as the review lists them. **N1** Kennedy's hair: Ep 17
+`12:239-244`'s absolute is amended by one clause so the Ep 20 and Ep 21
+returns stand. **N2** the chalk wall: Ep 21 `27:26-51` stays as Clay's
+corrected page; Ep 20 `26:284-287` stands; `30:304-306` pays it. **N3**
+the VOTOLATO box and ARTARE folder (R1 §85 Q14): one clause in the
+not-asked list (`27:339-352`), **never opened**. Notes taken:
+`27:206-208` aims "it" at Melancholia (the kidnap is the Oust with Hark
+present, `bible/mythology.md`); `27:333-335` the doors per
+`bible/objects.md` (Andrew, Howl, Hark), not "he built" both;
+`28:218-221` "I had that from a girl" sourced on 27's page or cut; Eve
+pointed at once (keep `27:191-196`); "I loved her" once; one line in
+the not-asked list for whether his parents were the two Howl trusted;
+`27:283` one word so it is not the Nevermere loveseat before `29:288`.
+The bird's-foot mark as Howl's (`29:226`) stands. Who Clay is lands
+here, from Sophie (R1 §2); the coda per R1 §28; Sophie's wall line per
+R1 §27. "In the nineties" (`27:225-226`): see the Open entry *Clay's
+arrival: "the nineties" vs. seventeen years*. Under 11,000 after. All
+prose, the fixer's.
+
+### Ep 15-18 hard drift (R1 §94, keeper-3)
+
+**Decided:** every **A. HARD** item in
+`files/R1-keeper3-drift-ep15-18-raw.md` is fixed, **the earlier page
+or the ruling wins**, by week3-fixer-2 as reopens of the four episode
+items in order. Ep 15: (1) "not to a stranger" (he gave the Machine
+the ETA and Bishop aloud, Ep 14 `26:64-68`; R1 §85 Q2); (2) Ron's words
+were on the stone in English Lane (Ep 11 `13:318-340`), not from a
+bed; (3) the twins told him at the door (Ep 14 `28:52-87`); (4) the
+afternoon clock adds up; (5) the funeral boat named at `02:15`, not the
+Fon Brun (Ep 16 `05:73-79`); (6) `01:24` one clause: the Board buried
+the first dead when it chose (Ep 20 `25:197`); (7) Clay did not know
+where the Park buries until the fifteenth (Ep 8 `p2/03:121`, `01:38`;
+R1 §58); (8) the Wednesday ask at a door: cut or pointed at a page that
+has it. Ep 16: (1) **Alignment is written once** (Ep 13 `24:147-155`; Ep
+14 `28:108`); (2) "the fortress ... a wall of its own" becomes her house
+on the rock above South Cove; the wall line is Dec 21's (R1 §27); (3)
+"the thing your parents kept" becomes what they stood in front of (R1
+§60; the Bruns protect, they do not hold); (4) `06:132` stands: **R1
+§69 extended, Week 3 allows one cuss an episode, at Lamar or at
+himself.** Ep 17: (1) Willason seen once, on the slab on the
+thirteenth (Ep 13 `21:98-106`); (2) Page downstairs through the second
+wave; (3) the Royals joke and "boy-king" cut (R1 §2, §60). Ep 18: (1)
+`15:219` "what else you told them"; (2) palms down, the second time
+(Ep 15 `03:283`); (3) the look from the chair is the grey-haired
+woman's (Ep 16 `06:163`). **B. SMALL** items go to the Season 3
+read-through slice. **C. CANON?** accepted as drafted: Ep 15 `01:179`
+(the headstone standing, part of the staging), `03:87`, `04:82`; Ep 16
+`08:52`, `09:268`; Ep 17 `11:71`, `11:88`; Ep 18 `14:72`, `16:67`. Ep 18's
+fourteen beds and the empty fourteenth chair (`14:212`, `15:107-110`)
+are a plant: if Ep 21 does not pay it, the chair goes unremarked and
+the beds stay. Ep 17 `10:151` the washed wall stands (R1 §93 N2). All
+prose, the fixer's.
+
+### The read-through split by season (R1 §95)
+
+A crew rule: the read-through runs as three items (S1 Ep 1-7, S2 Ep
+8-14, S3 Ep 15-21) and one cross-season grep item, with the parked
+lines by slice as `files/R1-rulings.md` §95 lists them. Ep 14 Q7 (R1
+§85) is decided with no line: Ep 15 has Clay learn the Sunday rule on
+the fifteenth, so Dec 14 stays silent.
+
+**Amends R1 §91 (6):** the first-grade and second-grade lines are
+years of knowing Ron and stand; the earphones are since the eighth
+grade (R1 §73).
+
 ---
 
 ## Open
 
 ### Identity & cosmology
 
+- **Clay's arrival: "the nineties" vs. seventeen years.**
+  `bible/mythology.md` (*Hark hides each child*, and *Clay = the
+  aligned boy*) places the boy in **"1990s Nevermere"**, and Ep 21
+  `27:225-226` has "in the nineties"; but Clay is **seventeen** in Dec
+  2002 and Ep 21 `29:259` says **"seventeen years"**, which puts him in
+  Nevermere from about 1985. Canon's own wrinkle: the prose is left as
+  written (R1 §93). Needs the writer: either the boy arrives in the
+  mid-1980s (and the bible's "1990s" changes), or he arrives older than
+  a baby in the 1990s (and "seventeen years" changes). Sophie's arrival
+  about 1998 (R1 §44) is not affected. (Logged 2026-12-10,
+  canon-editor, for Chazz.)
 - ~~**"Six months after the funerals" vs. November 2003.** The
   journal-frame canon and `voice/style-guide.md` gloss the writing
   vantage as "November 2003 (six months after the funerals; fall)."
