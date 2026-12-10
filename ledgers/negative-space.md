@@ -247,6 +247,69 @@ past one at night except twice at a distance at school.
 | Board launches (open lake) | None seen Wed night: "Nobody on the water ... a Board launch grey and silent going somewhere" was usual, "Wednesday there was nothing" (`16:121-128`) | Not stated; Shin's launches are on the Flat Rock shore nightly (`15:101-104`) | — | knowledge.md § McWaters | confirmed (Clay saw none); tentative (where they were) |
 | Pete, Rachel, Matt, Kennedy, Ron, Whitney, Fake after drop-off | Their docks (`16:208-219`) | Not shown | — | — | confirmed (dropped); tentative (after) |
 
+### Unit 5 — Ep 5, Thu Dec 5 (*Board Meeting, Meet Sophie*)
+
+Paths are `manuscript/part-1-whos-the-girl/`. Only what the prose or canon
+fixes; the rest marked tentative with its source. Spine rows are writer-side,
+never on the page. Lamar is not on the page at all; the last time she is seen
+is the Brun door on Wed morning (`13:71-92`) and, at a distance, at school
+(`13:121-131`). Sophie is on the page only from about seven in the evening.
+
+#### All day — Lamar, Wed morning to midnight Thu (`17:11-22`; `20:331-336`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar | Not on the page. Not at the Brun house in the morning (her mug still on the drainboard, `17:17-18`) or at night (the bed made, `20:336`); not named by anyone at the Board's table; not at the Board's hour; not seen on the water (`20:331-333`) | Not stated. Park Walk was due Thursday and Mrs. Taylor wanted it before the Board (`13:76-77`); Mrs. Taylor sits at the Board at eleven and does not mention it (`17:135-145`). Per the spine: "Most likely a long ETA contact day — possibly out of town. Or with Hark. Or running a private breakdown alone. (Currently un-pinned.)" (`plot/part-1-week-spine.md:326-332`) | not stated | FS-01; FS-19; Q74; knowledge.md § Lamar is ETA | confirmed (absence; no contact: `19:233-236`); tentative (everything else: spine options only) |
+| Lamar's own boat | Taken from the Brun bank on Wed morning (`13:88`); not on the page Thu | Not stated | — | Unit 4 row | tentative (where it is tonight) |
+| The Junior Board | Not on the page | Park Walk theme due Thursday, per Lamar (`13:76-77`); Mrs. Taylor at the Board's table | — | Q27 | confirmed (Mrs. Taylor at the table); tentative (the Park Walk's fate) |
+
+#### Morning — the summons and the monitor (`17:26-60`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The Board's secretary | Not on the page | Wrote the card "in a secretary's hand" (`17:33`) | — | — | confirmed (the card exists); tentative (who) |
+| The launch man | A grey Board launch at Clay's dock at 7:40 (`17:28-30`) | Dropped Vance; told someone "All of them", "the whole table" (`17:50`) | Vance | FS-13 | confirmed (he spoke to Vance); tentative (who he is) |
+| Vance | After the Fon Brun run: not stated (`17:52-53`) | Not stated | — | FS-13 | confirmed (delivered the summons); tentative (the rest of his day) |
+| The monitor | The doorway of Clay's third-period class, then the Vestavia walk (`17:57-80`) | Escorted Clay and left him under the flags (`17:332-336`) | — | Q29 | confirmed |
+| The Board's fourteen monitors | LPHS, seven doors | "A monitor will excuse you" (`17:35-36`) | — | Q29 | confirmed |
+
+#### Eleven o'clock and after — the Board (`17:84-336`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Mr. Wittle, Mr. Fisher, Eve Laswell, Mr. Smith, Mr. and Mrs. Taylor, Mr. Votolato | Vestavia, second floor, back, over the lake, at eleven (`17:84-170`) | Sat "the whole table" for Clay; decided martial law, the train and the three asks before eleven (`17:174-224`) | each other | FS-07; FS-06; Q6 (ruling 6) | confirmed (present at eleven; the notice); tentative (when and how they decided) |
+| Eve Laswell | After the meeting: not stated; told Sophie "the same day" what Clay said (`20:192-196`) | Told her niece; "She liked it" | Sophie | FS-30 | confirmed (she told Sophie, per Sophie); tentative (when, where) |
+| Votolato | The seventh chair; why he sits now when "the Board could not put [him] anywhere for three nights in November" (`17:151-153`) | Looked at his hands when Eve asked (`17:310-311`) | — | FS-06; Q6 | confirmed (at the table); tentative (why) |
+| Mr. Smith | The table | Did not look at Clay "once in the hour" (`17:131-133`, `17:327`) | — | — | confirmed (he did not look); tentative (why) |
+| The Pinkers | "As of tonight ... Laurel Park. Every dock, every gate, the wall walk, the school" (`17:188-190`); Flat Rock and Plantation Walk "with their own people" (`17:192-193`) | Not seen on the water by Clay at night (`20:331-333`) | — | FS-07; knowledge.md § McWaters | confirmed (the Board's statement); tentative (positions, numbers) |
+| The train | "arrives in Tuxedo and from Tuxedo it comes onto the water" (`17:199-202`) | Not arrived: "Soon. Days." | — | FS-07 | tentative (position) |
+| Zirconia, Valley Hill, Five Points | "standing up what they have" (`17:193-194`) | Not stated | — | — | confirmed (Wittle's phrase); tentative (all else) |
+| Whoever sets the *Panorama* card | The Board's table, a yard past the last chair (`17:343-353`) | "somebody had set a card for one" (`17:363-364`); "There's always been a card" (`20:117`) | — | FS-25; Q64 | confirmed (a card is there); tentative (who sets it, since when) |
+| Hark / Mr. Panorama | Not on the page, not named | Canon cover: Mr. Panorama; building Sophie's fortress; "someone I trust more than the Board" is unnamed (`20:81`) (`characters/hark.md:88-91`; `characters/sophie-laswell.md:190`) | — | FS-25, FS-31 | tentative (canon only) |
+| Whoever told the Board of Clay's hull and light | Not on the page | Wittle knows he "sit[s] down in his hull past the mouth of the Limerock with his running light off" (`17:210-212`) while on Wed night there was "nothing" else on the lake (`16:121-128`) | — | FS-33; Q75 | confirmed (Wittle knows); tentative (how: a watcher, Vance, a launch) |
+
+#### Afternoon — Clay's own hours, and Sophie's (`17:371`; `18:17-89`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Clay | From the wall at a quarter to three to the Snyder dock at half past six: four minutes at home (`18:17`); the rest not stated | Not stated (about three and a half hours) | — | Q76; Q63 | confirmed (the gap); tentative (what filled it) |
+| Sophie | Her room in the rock above South Cove (canon: `characters/sophie-laswell.md:186`); not at school | Sent the text at a quarter to three (`17:371-377`); "asked not to be" in school (`20:76-77`) | alone, as far as the page shows; Eve in the room at some point (the lavender, `19:96-102`) | FS-26, FS-31; Q68 | confirmed (the text; absent from school); tentative (the rest of the day) |
+| The other three told about the pine | Not on the page | "I've told four people about the pine. You're the first one who came" (`19:57-58`) | — | FS-09 orphan | confirmed (Sophie's claim); tentative (who; why they did not come) |
+| Whoever tied to the old iron ring | The foot of the pine | "worn where a line goes" for "a long time" (`18:102-111`) | — | FS-09 orphan; FS-25 | confirmed (the wear); tentative (who, how long; canon: Hark built the house, `characters/hark.md:90-91`) |
+
+#### Night — the water, the Park, the hill (`18:81-92`; `20:317-345`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Rachel | The Snyder dock, South Cove, window lit at half past six; the dock "dark now" later (`18:87-88`, `20:331`) | Not seen; "would have been in her own boat behind me inside a minute" (`18:89-91`: Clay's guess) | — | FS-24 | confirmed (lit, then dark); tentative (all else) |
+| Pete | Not stated. "Pete ties up there four nights out of seven" (`18:33-35`) | Not stated. Canon: taken Fri Dec 6 (`notes/inconsistencies.md § Pete Mart's kidnapping`) | — | knowledge.md standing "must not know" | confirmed (absence); tentative (tonight) |
+| Arcadia | Not on the page, not mentioned | Canon: killed Sat Dec 7; "in at four" (K-1204-07) | — | FS-02 | tentative (canon/spine only) |
+| Kennedy, Whitney, Matt Smith, Fake, Ron | Not on the page; named only as relatives or through them (`17:131`, `17:135`, `17:151`, `17:106`) | Not stated | — | — | confirmed (absence) |
+| The Machine's reps and Avatars | Not on the page. Ordered to put eyes on Valley Hill docks by Friday (K-1204-15) | Not stated; Clay has not carried the Board's asks (`17:323-325`) | — | Q63 | confirmed (absence); tentative (the order's execution) |
+| Sophie's lamp | The window above the cove | Goes out "just once", off "a few seconds", then on, after Clay is in the boat (`20:322-326`) | — | FS-09 orphan | confirmed (on page); tentative (who or what: "A hand on a switch") |
+| Sophie, after Clay leaves | Her room (`20:289-291`) | Not seen after the window | — | FS-26 | tentative |
+| Pinkers on the water | None seen on the run home (`20:331-333`) | Not stated | — | FS-07 | confirmed (Clay saw none); tentative (where they are) |
+
 ---
 
 ## Off-page arcs

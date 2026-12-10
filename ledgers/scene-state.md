@@ -1091,6 +1091,303 @@ projected into Dec 5 (forward hints are Nov-2003 Clay's and are marked).
 
 ---
 
+## Ep 5 — Thu Dec 5 (end of day; last scene 20-dec-05-the-rock-porch)
+
+Paths are `manuscript/part-1-whos-the-girl/` (`17`-`20`). Each character as
+of their last scene that day. On the page: Clay all day; Vance at the dock
+(morning); one monitor; the Board's seven at Vestavia at eleven (Wittle,
+Fisher, Eve Laswell, Smith, Mr. and Mrs. Taylor, Votolato); Sophie in the
+evening. Lamar is not on the page. Recorded as shown; nothing is projected
+into Dec 6. Forward hints are Nov-2003 Clay's and are marked.
+
+### Clay Brun — as of Ep 5 / Scene 4 (his bed, in his clothes, Thu Dec 5)
+
+- **Location:** The Brun house, his bed, in his clothes, alone, the blinds up;
+  the bag on the chair, unopened (`20:336-345`). He came home "up my own
+  water" in the dinghy (`20:331-333`); where it is tied is not stated. The Fon
+  Brun was not taken ("dont bring the big boat", `17:374`).
+- **Emotional state:** Counting. Warm things (the door, the glass), "a card
+  with no chair", "a window that went out and came back", "nobody in my bed"
+  (`20:341-349`). The second question asked inwardly, unanswered
+  (`20:272-284`). "I did not think about the thing I was not thinking about"
+  (`20:344-345`).
+- **Physical state:** Smoked a blunt on the porch (`20:53-60`); climbed forty
+  minutes up the hill and down in the dark; "the chalk still in my nose"
+  (`20:340`); pine needles on his coat (`19:17`); lay down in his clothes,
+  "which I never do" (`20:338-339`); slept.
+- **Knowledge update:** see ledgers/knowledge.md, K-1205-00 to K-1205-33. New:
+  the Pinkers' "martial law" from tonight and the train (K-1205-05); three asks
+  (K-1205-06); 1913 (K-1205-07, -08); Votolato and Eve Laswell at the Board's
+  table (K-1205-04, -09); the Panorama card (K-1205-11); the way up, the
+  fortress, the chalk, *Enemies* (K-1205-15 to -22); Sophie's answers and
+  prediction (K-1205-25 to -28); "Mondamin. Tomorrow. Daytime" (K-1205-30).
+- **Pending decision:** The folder, unopened, in the bag on the chair
+  (`20:338`). Wittle's ask: speak to the reps before Friday's game; he said he
+  would (`17:323-325`); the three asks not yet carried. The Mondamin meeting
+  tomorrow by day (`20:292-297`). The drawing of the wall's shape he cannot
+  yet make (`20:46-49`).
+- **Plans:** Mondamin, Friday, daytime, per Sophie (`20:292`). Nov-2003 hint:
+  "Friday has a football game in it. I am going to try to let it"
+  (`20:351`). Not Dec-5 Clay's plan beyond that.
+- **Open with:** Lamar: no contact all day, nothing on his phone (`19:233-236`),
+  not home (`20:336`); unchanged on the surface; the absence not named
+  (`19:240-241`). Sophie: "a guest" in her room (`19:250-254`); asked once and
+  stopped (`20:97-99`, `20:150-152`). The Board: "Sir"; he withheld his theory
+  from Eve (`17:300-308`). Rachel: not looked at (`18:87-92`).
+- **Notes:** Nose to the room at Vestavia, once (`17:94-96`); to the wall,
+  once (`18:148-149`); to Sophie's room, once, "I will stop telling you I do
+  this" (`19:92`): three sniffs in the Ep 1 form. Opens every scene with
+  "Joel." (`17:9`; `18:7`; `19:7`; `20:7`). No cuss. "I am not going to say
+  more about that" (`19:240`). A burst caught and taken back: "I am putting
+  the wrong girl on her" (`20:145-148`). Broke Wittle's first ask that night (on the water
+  after dark, `18:84-86`, `20:331-333`).
+
+### Sophie Laswell — as of Ep 5 / Scene 4 (her room above South Cove, Thu Dec 5)
+
+- **Location:** Her room in the rock above South Cove: last on the page at the
+  window with the blanket round her, then unseen after Clay leaves
+  (`20:289-291`). Her lamp goes out once and comes on again a few seconds
+  later (`20:322-326`). Alone, as far as the page shows; her aunt's lavender in
+  the room (`19:96-102`).
+- **Emotional state:** As Clay sees it: composed, "choosing which true thing to
+  give you, not whether" (`20:82-84`); happy only at the cup (`19:202-205`);
+  flat, "not frightened", when she predicts (`20:236-237`); "the long look"
+  (`20:93`). She smiles once at his arrival, "mostly in the eyes"
+  (`19:47-51`), and once more, "the small Sophie smile ... gone almost before
+  it came" (`20:128`).
+- **Physical state:** In a grey oversized sweater, bare feet on warm stone,
+  dark hair down, no makeup, a thin gold chain at her throat going under the
+  sweater (`19:39-45`); in bed under covers with the set on, then with a
+  blanket on the loveseat (`19:160-163`; `20:53`). Smoked with Clay. The room
+  and glass are warm "from somewhere" (`19:61-62`).
+- **Knowledge update:** She says and does K-1205-12, -18 to -23, -25 to -28,
+  -30. Not shown learning anything on Dec 5 except what Eve tells her, which
+  she says she was told "the same day" (K-1205-27).
+- **Pending decision:** Mondamin tomorrow by day, "so you can't say I
+  cancelled" (`20:292-297`).
+- **Plans:** Per her: Mondamin Friday, daytime (`20:292`). "Before." What she is
+  waiting to do "before" is not stated (`20:308-313`).
+- **Open with:** Clay: he is "the first one who came" (`19:57-58`); she needs
+  "to know if I was right" that he would find the pine (`20:308-309`); she
+  asks him no question about Lamar. Eve: "She tells me everything. She's my
+  aunt" (`20:203`).
+- **Notes:** Does not smile at most people (`19:47`); the small smile for "about
+  three people" (`19:49-50`). Embeds: the house is invisible unlit (`18:184-188`).
+  Over-analyzes *Enemies* ("thirty minutes out of three seconds"): the cup scene
+  run back three times, narrates "the nothing" through the episode (`19:165-224`).
+  Pauses to choose (`20:81-84`, `20:203-204`, `20:296`). Stands at a seam in the
+  rock and opens a door (`19:257-261`). Half-beat stillness at the wall's shape
+  is not shown; "she let me" look (`20:43-44`).
+
+### Eve Laswell — as of Ep 5 / Scene 1 (Vestavia, the Board's table)
+
+- **Location:** Vestavia, second floor, back room, Wittle's left, at eleven
+  (`17:115-122`). Not seen leaving. Per Sophie, later in the day she told
+  Sophie what Clay said (`20:192-196`; place and hour not stated).
+- **Emotional state:** "Amused, in the way a person is amused who has read the
+  last page" (`17:120-121`); "Dry. Amused" (`17:279`). Held Clay's eye "a half
+  second longer than the sentence needed" and said "Of course it does"
+  (`17:313-316`).
+- **Physical state:** Gray hair cut short; no jewelry; reading glasses pushed
+  up, then down for her question, then up again (`17:119-120`, `17:279`,
+  `17:316`). Lavender (`17:97-98`, `17:128`).
+- **Knowledge update:** She does not learn anything new on the page. She
+  "already know[s] the answer to a question she lets others ask" (`17:302-305`,
+  as Clay reads it). Sophie reports she "liked" his answer (`20:194-196`).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Wittle: "Eve." / "It's one question, Stephen" (`17:282-284`);
+  they use first names. Clay: "a woman I knew by sight and had never been
+  introduced to" (`17:117-118`). Sophie: tells her everything (`20:203`).
+- **Notes:** Treasurer; the card at her place read *E. Laswell* (`17:121-122`);
+  not "Miss" or "Ms." The only person at the table who looked amused. Clay: "a
+  woman I did not understand on Thursday" (`17:115-116`).
+
+### Mr. Wittle (Stephen) — as of Ep 5 / Scene 1 (Vestavia)
+
+- **Location:** Vestavia, the center chair, at eleven (`17:106`). Not seen
+  leaving.
+- **Emotional state:** "Still, exact" (`17:108-109`); "almost smiled" at Clay's
+  answer (`17:310`); did not look at his paper until the third ask
+  (`17:187-188`, `17:219-221`).
+- **Physical state:** A single sheet in front of him, hands flat either side
+  (`17:109-110`).
+- **Knowledge update:** Not shown learning. He knows the Fon Brun's sit-down
+  and the dark running light (`17:210-212`; Q75).
+- **Pending decision:** The Board's three asks stand (`17:208-224`); the
+  reps to be spoken to before Friday's game (`17:323-325`).
+- **Plans:** The train into Tuxedo "Soon. Days." (`17:199`); the Pinkers on the
+  water from tonight (`17:188-190`).
+- **Open with:** Clay: "Clay. Thank you for coming" (`17:176`); "You know your
+  history" (`17:230`). Eve: "Eve." / "Stephen" (`17:282-284`). Fake: Clay calls
+  him "Fake's father ... everything Fake is not" (`17:106-109`).
+- **Notes:** "He said *lengthened* the way my father would have said it"
+  (`17:205`). Never lost a key. President of the Board; before that President
+  of the Machine, "in the chair I sit in now" (`17:106-108`). Sophie: "Mr.
+  Wittle says what he's told" (`20:188`). Alive on the page.
+
+### Mr. Fisher — as of Ep 5 / Scene 1 (Vestavia)
+
+- **Location:** Vestavia, Wittle's right, at eleven (`17:112`). Not seen
+  leaving.
+- **Emotional state:** Not stated beyond the breath: "stopped breathing
+  through his mouth for a moment" at "1913" (`17:228`); "breathed" when Clay
+  answered Eve (`17:310`).
+- **Physical state:** "A heavy man who breathes through his mouth and watches
+  you while he does it" (`17:112-113`).
+- **Knowledge update:** None shown.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: watched; not addressed. Wittle: his president.
+- **Notes:** Vice President (`17:112`). Not the freshman Shin Fisher (ruling
+  25); Clay names him only "Mr. Fisher". Silent.
+
+### Mr. Smith — as of Ep 5 / Scene 1 (Vestavia)
+
+- **Location:** Vestavia, the Board's table, at eleven (`17:131`). Not seen
+  leaving.
+- **Emotional state:** "Cold the way Matt does not feel cold" (`17:132`). Did
+  not look at Clay "once in the hour" and "did not look up" at the close
+  (`17:132-133`, `17:327`).
+- **Physical state:** "Polished the way Matt is polished" (`17:131-132`).
+- **Knowledge update:** None shown.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "which I noted, and have not resolved" (`17:133`). Matt
+  Smith: his son.
+- **Notes:** First name not given. Said nothing on the page.
+
+### Mr. Taylor — as of Ep 5 / Scene 1 (Vestavia)
+
+- **Location:** Vestavia, at the end of the table beside Mrs. Taylor, at
+  eleven (`17:135-137`). Not seen leaving.
+- **Emotional state:** Composed; not stated beyond that.
+- **Physical state:** "In the good black the old families wear"; "hands
+  folded" (`17:135-137`).
+- **Knowledge update:** None shown.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: not addressed. Whitney: his daughter (Mrs. Taylor says
+  "Give Whitney our love", `17:325-326`).
+- **Notes:** Silent. First name not given.
+
+### Mrs. Taylor — as of Ep 5 / Scene 1 (Vestavia)
+
+- **Location:** Vestavia, at the end of the table, at eleven (`17:135`). Not
+  seen leaving.
+- **Emotional state:** Composed; "She did not look like a woman who had done
+  that" (stood on her dock Tuesday night, `17:140-145`).
+- **Physical state:** In good black, hands in her lap (`17:136-137`).
+- **Knowledge update:** She does not know Clay knows of the dock light
+  (`17:326-327`; Clay learned it in K-1204-08).
+- **Pending decision:** Park Walk: Lamar said Mrs. Taylor would want it before
+  the Board (`13:76-77`); not mentioned at the table.
+- **Plans:** None stated.
+- **Open with:** Clay: "Give Whitney our love" "landed on me like a hand"
+  (`17:325-327`). Whitney: her daughter. Lamar: not mentioned.
+- **Notes:** Spoke once, at the close, as Clay stood. "That is the whole
+  Board, in one woman's hands in her lap" (`17:144-145`).
+
+### Mr. Votolato — as of Ep 5 / Scene 1 (Vestavia, the far right)
+
+- **Location:** Vestavia, the seventh chair, far right, at eleven (`17:147-149`).
+  Not seen leaving.
+- **Emotional state:** Looked at his own hands when Eve asked her question
+  (`17:310-311`). Not stated otherwise.
+- **Physical state:** Seated; not described beyond that.
+- **Knowledge update:** None shown.
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: nodded to him, once, "a father's nod, the nod of a man
+  whose daughter has been on your boat" (`17:327-329`); Clay nodded back.
+  Kennedy: his daughter (`17:151`).
+- **Notes:** Kennedy's father; on the Board's Monday list for three unaccounted
+  nights in November (`17:151-153`; K-1202-03); "Sitting at the Board's table"
+  (`17:155`). Ruling 6; CANON? at `17:170`. Silent.
+
+### Vance — as of Ep 5 / Scene 1 (Clay's dock, 7:40 a.m.)
+
+- **Location:** Last on the page on Clay's Fon Brun, being run in to school
+  "because the rule is the rule" (`17:52-53`); later not on the page.
+- **Emotional state:** "He looked at the card in my hand and not at me"
+  (`17:44-45`); said nothing the whole way (`17:52-53`).
+- **Physical state:** Dropped by a grey launch that backed away "before his
+  second foot was down" (`17:28-30`).
+- **Knowledge update:** Not shown learning; says the Board did not tell the
+  liaison office, "They don't, when it's the whole table" (`17:44-46`), and that
+  "all of them" were to be present, "That's what I heard the launch man say"
+  (`17:50`).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Clay: "Do you know what it's about" / "No sir"; Clay "let him
+  say" nothing (`17:42-53`). The Board: its liaison; "sir" to Clay.
+- **Notes:** Brings the summons at 7:40 as he did at 7:52 on Dec 2
+  (`05:162-172`); the launch leaves before his second foot. "Sir" (`17:44`,
+  `17:50`). FS-13.
+
+### The monitor (unnamed, one of the fourteen) — as of Ep 5 / Scene 1 (under the flags)
+
+- **Location:** Under the flags at the school's west door, where he left Clay
+  after walking him back across the lawn (`17:332-336`). The meeting room's
+  outside door beforehand (`17:332`).
+- **Emotional state:** Silent.
+- **Physical state:** Grey coat, hands behind his back (`17:57-58`).
+- **Knowledge update:** None shown.
+- **Pending decision:** None.
+- **Plans:** None.
+- **Open with:** Clay: "two steps behind me" on the walk (`17:77-78`); the
+  teacher: said "Mr. Brun" at sight of him (`17:59`).
+- **Notes:** One of the fourteen (Ep 2, K-1202-04), here an escort.
+
+### Walk-ons — as of Ep 5
+
+- **Location / notes:** The grey launch and its "launch man" who told Vance
+  "the whole table" (`17:28-30`, `17:50`); the teacher who says "Mr. Brun"
+  without being asked (`17:59-60`); the Board's secretary, whose hand wrote the
+  card (`17:33`). Not on the page: Pinkers (none seen on the water,
+  `20:331-333`). None carries state forward.
+
+### Mentioned only: Lamar, Rachel, Pete, Whitney, Kennedy, Matt Smith, Fake, Mr. and Mrs. Brun, Audrey Stone, Mr. Panorama, Hark's absence
+
+- **Lamar Artare:** Not on the page; Clay "had Lamar" when he did not look at
+  Sophie (`19:34-35`); "Lamar is" the prettiest girl in the Park, "and Audrey
+  Stone, and Whitney when she sings" (`19:41-43`); holds out bread "the way
+  Lamar holds out bread" (`20:55`); "the way Lamar looks at a thing she will not
+  see again; no; I am putting the wrong girl on her" (`20:145-148`). Her mug
+  washed and put away (`17:18-20`, `18:19`). Whereabouts unstated; Q74.
+- **Rachel Snyder:** Her window lit at the Snyder dock at half past six; Clay
+  avoids her (`18:87-92`); the dock "dark now" on his return (`20:331`).
+- **Pete Mart:** Ties up at South Cove "four nights out of seven" (`18:33-35`);
+  Sophie: "the way Pete does" (`20:108`); "Ask Pete" (`20:129`); lists the five
+  founding families "at fires" (`20:133-134`); calls *Enemies* "the one where
+  nothing happens" (`19:153-154`).
+- **Whitney Taylor:** Told Clay of her mother's dock light in the back room
+  (`17:138-142`); "Whitney tried [*Enemies*] and stopped" (`19:153`); Mrs. Taylor's
+  "Give Whitney our love" (`17:325`).
+- **Kennedy Votolato:** The Board's Monday list, via her father (`17:151-153`);
+  "whose daughter has been on your boat" (`17:329`).
+- **Matt Smith:** His father at the table (`17:131-132`).
+- **Fake Wittle:** Mr. Wittle is "Fake's father ... everything Fake is not"
+  (`17:106-109`). Not on the page.
+- **Mr. Brun:** "My father sat at this table" (`17:205-206`); told Clay about
+  1913 (`17:232`); "the handle of my father's lantern is worn where his thumb
+  went" (`18:104-105`). **Mrs. Brun:** "my mother taught me" to smell a room
+  (`17:94-95`). Both dead since May 2002. Clay's grandfather "would have
+  approved" the roofless porch (`20:24`).
+- **Audrey Stone:** One of the prettiest girls in the Park (`19:42`). Not on the
+  page.
+- **Mr. Panorama:** A name, a card at the Board's table, a family, land, "a
+  man, or there isn't" (K-1205-11, -26). Not on the page.
+- **Hark:** Not named on the page on Dec 5. Canon: Mr. Panorama is Hark
+  (`bible/factions.md:309-313`); Sophie's "someone I trust more than the
+  Board" is unnamed (`20:81`). Not Clay's knowledge.
+- **Arcadia, Mrs. Zanaty, Page Pinker, Van Buuren, Huron, Evan, Shin, Ben,
+  Matt Aurthur, Graham, Ron, Doyle:** Not on the page and not mentioned.
+  Clay's order to put eyes on Valley Hill docks by Friday (Ep 4) is not
+  recalled.
+
+---
+
 ## Drift warnings
 
 <!-- Optional running list: characters who haven't been

@@ -396,6 +396,146 @@ Ep 4 fold.
   page it is about 6:35 p.m. (`14:271-274`) and Rachel asks "around eleven"
   (`16:170`), about four and a half hours. See open-questions Q57.
 
+### Day 5 — Thu Dec 5, 2002 (Ep 5, *Board Meeting, Meet Sophie*)
+
+Paths are `manuscript/part-1-whos-the-girl/`. Hours are given only where
+the prose gives them; the rest say "hour not given". Added 2026-12-10,
+Ep 5 fold.
+
+- Nov 2003 frame, scene 1 opening: "Thursday. I woke up alone and I am
+  going to say that once"; the day "had the Board in it and a house I had
+  never been inside" (`17:11-14`). Scene 4 closes on "Friday has a
+  football game in it" (`20:351`).
+- Morning, hour not given, the Brun kitchen: Clay wakes alone; the blinds
+  up since Tuesday; the bag on the chair; her mug on the drainboard,
+  which he washes and puts away; his own coffee, eaten standing. Present:
+  Clay. [`17:16-22`]
+- Seven-forty, Clay's dock: Vance, set down by a grey launch that backs
+  away "before his second foot was down", brings the Board's grey envelope
+  (wax seal, the wall): "The Board requests Mr. Clay Brun at Vestavia at
+  eleven o'clock this morning. A monitor will excuse you from class."
+  "They didn't tell the liaison office. They don't, when it's the whole
+  table." Clay runs him in on the Fon Brun. Present: Clay, Vance.
+  [`17:26-53`]
+- Third period, LPHS (the hour of the day not given beyond "third
+  period"): one of the fourteen monitors in the doorway, grey coat, hands
+  behind his back; the teacher: "Mr. Brun". [`17:57-60`]
+- Before eleven, the walk: the school's west door, the stone apron, the
+  hedge gate, the lawn up to Vestavia (white, three storeys, columns), "next
+  door" to the school and looking down on it; no year known for the house
+  (1914 for the school). Present: Clay, the monitor two steps behind.
+  [`17:62-80`]
+- Eleven o'clock ("at eleven", `19:96-97`), Vestavia, second floor, back,
+  over the lake: the mahogany table with the wall inlaid down it; seven
+  chairs on the far side, one on the near. Present: Clay; Mr. Wittle
+  (center), Mr. Fisher, Eve Laswell ("E. Laswell", Treasurer), Mr. Smith,
+  Mr. and Mrs. Taylor, Mr. Votolato. CANON?-flagged (`17:170`, ruling 6).
+  [`17:84-170`]
+- Same, "the hour": Wittle's notice: from tonight the Pinkers hold Laurel
+  Park (every dock, every gate, the wall walk, the school), "martial law";
+  Flat Rock and Plantation Walk "the same arrangement with their own
+  people"; Zirconia, Valley Hill and Five Points "standing up what they
+  have"; the train comes in to Tuxedo "Soon. Days." with men "ours ... the
+  Board's hands, lengthened". [`17:174-206`]
+- Same, the three asks: no Machine boy on the water after dark (Wittle
+  names the hull sat down past the mouth of the Limerock with the running
+  light off); the Machine's eyes are the Board's, the same hour, through
+  the liaison; the Machine to understand it is "protected". [`17:208-224`]
+- Same, 1913: "The only time outside law ever stood in the Park. A few
+  months. One death." (Clay, from his father; Wittle agrees); "We have done
+  this before." Clay's arithmetic held open: four dead in a month and no
+  names, the law brought in on the fifth. [`17:226-271`]
+- Same, Eve Laswell's question: "What does the Machine *think*?" Clay
+  withholds his "came onto the water in the fall" and answers "The Machine
+  thinks what the Board tells it to think, ma'am." Present: as above.
+  [`17:275-319`]
+- Same, the close: Wittle asks him to speak to the reps before Friday's
+  game; Mrs. Taylor: "Give Whitney our love"; Mr. Smith does not look up;
+  Votolato nods once. [`17:323-330`]
+- Just after, hour not given (past noon), the lawn under the flags: Clay
+  counts the far side again and finds a place with no chair and a card,
+  *Panorama*. CANON?-flagged (`17:355`). Present: Clay, the monitor (who has
+  walked him back). [`17:332-367`]
+- A quarter to three, "at the wall": Sophie's text, "tonight. come up ...
+  dont bring the big boat. —S". Present: Clay. [`17:371-377`]
+- After school, hour not given: Clay home "four minutes"; the dinghy key
+  and a hooded coat; the bag put on the kitchen table, picked up again,
+  carried. Present: Clay. [`18:17-29`]
+- "Half past six" (`18:89`), South Cove: the dinghy at idle, no light, hood
+  up, past the Snyder dock, Rachel's window lit; he does not look. Under the
+  curfew, with the Pinkers to hold the Park "as of that night". Present:
+  Clay. [`18:81-92`]
+- Same, the end of South Cove: the leaning pine, the five-step stair into
+  the water, the worn iron ring; the dinghy tied to it. [`18:94-113`]
+- Same, the climb: forty minutes, straight up through packed needles; the
+  wall met halfway from inside, smelling of nothing; the wall as a handrail
+  for fifty yards, on his right going up. [`18:117-162`]
+- "The hill at seven" (`19:99`), the rock face and the ledge: the window up
+  close (a lamp), glimpse of a black wall with pale marks, the cut stair and
+  iron rail, the warm glass; two knocks. [`18:166-210`]
+- Same, Sophie's room: she opens the sash; "You found the pine"; "I've told
+  four people about the pine. You're the first one who came." The room, the
+  chalk wall, the lavender; *Enemies* on the set at the foot of the bed; the
+  eleven-second cup scene run back three times; the rest of the episode
+  (an hour-long show, `19:146`); Clay's attention to the window twice.
+  Present: Clay, Sophie. CANON?-flagged (`19:135`). [`19:14-241`]
+- Same, "When the episode ended": "You're sitting like a guest"; the seam
+  in the rock wall; the porch. [`19:245-261`]
+- Hour not given, the rock porch: the view of all seven suburbs and the
+  wall's whole shape; the blunt; why she is out of school; Mr. Panorama
+  ("Ask me something else"); the Poinsettias; Eve told Sophie his table
+  answer; Sophie's prediction of the Board; Clay's inward second question.
+  By Clay's count he has been on the hill "two hours" at the table talk
+  (`20:198`) and the cup scene was "two hours before" (`20:252`). Present:
+  Clay, Sophie. [`20:16-284`]
+- Hour not given, Sophie's room, then the descent: "Mondamin. Tomorrow.
+  Daytime"; "Because you're the one who'd find the pine ... Before."; "Keep
+  the wall on your left going down." Fifty yards of wall under his hand;
+  the leaning tree, the ring, the boat; from the boat the window goes out
+  once and comes back. Present: Clay (Sophie at the window, then
+  unseen). [`20:288-329`]
+- Hour not given (late; the Nov-2003 prose names none), the Brun house:
+  home by South Cove and the Limerock, no Pinker seen; dark; the bed made,
+  nobody in it; the bag on the chair, unopened; he lies down in his clothes
+  "which I never do" with the blinds up and sleeps. Present: Clay.
+  [`20:331-345`]
+- [off-page] Lamar from the Brun kitchen (Wed morning, `13:71-92`) through
+  the whole of Thu Dec 5: not at the house in the morning (her mug still on
+  the drainboard, `17:17-18`) or at night (`20:336`); not mentioned on the
+  page between. See `ledgers/negative-space.md` Unit 5.
+- [off-page] Thu Dec 5, between the Board's hour (about noon) and the
+  evening: Eve Laswell tells Sophie what Clay said at the table
+  (`20:192-196`; "She told me ... the first sensible thing a Machine
+  president had said at that table in thirty years"). Hour unstated.
+- [off-page] Thu Dec 5 (the Board's own morning, before eleven): the
+  Board sits "the whole table" (`17:44-50`); who decided the martial law
+  and when is not on the page.
+- [off-page] "As of tonight" (Thu Dec 5): the Pinkers hold Laurel Park,
+  Flat Rock and Plantation Walk "the same arrangement with their own
+  people" (`17:188-195`); none seen on the water by Clay at night
+  (`20:331-333`). The train: not yet arrived, "Soon. Days." (`17:199`).
+- [off-page] Afternoon, about three to half past six: Clay's own hours are
+  not accounted for between the text at a quarter to three, four minutes
+  at home, and the boat at South Cove at half past six (`17:371`;
+  `18:17`; `18:89`). Open-questions Q76.
+- [off-page] The sixties: the Board's argument "about taking [the
+  Panorama card] off" with "nobody would be the one to lift it" (`20:117-120`,
+  Sophie's aunt's account). "Since before the Board was the Board."
+- [off-page] Sophie's lamp: goes out "once" a few seconds after Clay is in
+  the boat, then comes back on (`20:322-326`).
+- Clock notes inside Ep 5: (1) The card says eleven; the monitor comes in
+  third period; the hour holds. (2) Clay says the lavender he did not place
+  "for an hour" (`17:97`) and that he knows it "later that morning"
+  (`17:128-129`); the meeting began at eleven and "the hour" ends near
+  noon, so "that morning" is the last minutes of the meeting or just after.
+  Within rounding; no contradiction. (3) The text is at a quarter to three
+  (`17:371`); the South Cove pass is at half past six (`18:89`); a forty-minute
+  climb (`18:128`) puts him at the window about a quarter past seven, and
+  `19:99` says "the hill at seven": within rounding. (4) Mrs. Taylor's dock
+  light "on Tuesday night" (`17:140-141`) agrees with Ep 4 (Tue Dec 3,
+  `14:186-191`). (5) "The Ball was Saturday" (`20:173`) and "hold the Ball
+  Saturday" (`20:233`) are Sat Dec 7, as the spine has it.
+
 ---
 
 ## Off-page events of significance
@@ -509,6 +649,38 @@ As established on the page in Ep 1 (the bible holds the deep past):
   - "For years": Ron in love with Whitney, in silence (`14:132-136`).
   - Not dated on the page: the Machine's static filing "since there was a
     Radio Room" (`15:59-60`).
+
+- Ep 5 additions (Thu Dec 5 prose; paths `manuscript/part-1-whos-the-girl/`):
+  - 1913: outside law "stood in the Park" "a few months" for "one death",
+    brought in by the Board (Wittle), told to Clay by his father
+    (`17:226-239`). The first time the year is on the page; no 1913 line in
+    Ep 1-4 (`notes/inconsistencies.md:836` places it in an Ep 1 patrol-boat
+    dialogue that is not in the drafted text). Clay's arithmetic against
+    "four dead in a month" (`17:250-260`). See open-questions Q71.
+  - "A long time ago": Mr. Wittle was President of the Machine, in the chair
+    Clay now sits in (`17:106-108`); Clay's father sat at the Board's table
+    (`17:205-206`, undated; not flagged).
+  - Before Clay was thirteen (about 1998): the Laswell aunt "came onto the
+    water with the girl four years ago and bought the hill" (`17:124-126`;
+    `18:69-73`); the maroon window "has been there since I was thirteen"
+    (`18:60`).
+  - Longer than four years: the iron ring at the foot of the pine, worn
+    smooth by a line (`18:99-111`); the cut stair and rail up the rock
+    (`18:190-194`); the path used by someone "before there were lights"
+    (`18:161-162`).
+  - About 1972 ("in thirty years", `20:195-196`): the last time a Machine
+    president said a "sensible thing" at the Board's table, per Eve via
+    Sophie.
+  - The sixties: the Board's argument about taking the Panorama card off
+    the table (`20:117-120`); "since before the Board was the Board". Not
+    dated more closely.
+  - Clay's boyhood: receptions, "the Christmas thing", at Vestavia's gate a
+    hundred times with his father (`17:74-76`).
+  - Four seasons of *Enemies* watched, "more than once" each by Sophie
+    (`19:156-158`, `19:191-192`); the man set a cup down "eleven times"
+    with the handle toward himself (`19:192-194`). Dates unstated.
+  - Not dated: Vestavia's build year ("Nobody has ever told me a year for
+    the house", `17:79-80`); the school is 1914.
 ---
 
 ## See also
