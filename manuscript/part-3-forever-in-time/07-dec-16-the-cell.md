@@ -4,23 +4,20 @@
 
 ---
 
-Joel.
-
-The cell. I have to give you Simone Westgrey, and I have about an
-hour of her, and I am going to try to give her to you whole in it,
-because nobody else is going to. She has no people on this water that
-I have ever found. She has a stone now, and I will come to the stone
-in its day. Tonight she has this.
+The cell. I had about an hour of Simone Westgrey, and nobody else is
+going to tell her. She has no people on this water that I have ever
+found. She has a stone now, and I will come to it in its day. Tonight
+she has this.
 
 ---
 
 Dark. Wet stone under my socks. Iron at my back where the door had
 shut. The smell of it after the white room came at me like weather:
 old water, rust, cold rock, and under it, faint, the iron that is
-under everything here, the Step and the Cup and the door, and I
-want you to know that I stood in the dark with my mouth bleeding and
-let that smell through my nose once, slowly, and was *comforted* by
-it. By rust. That is what the white room does to a person.
+under everything here, the Step and the Cup and the door, and I stood
+in the dark with my mouth bleeding and let that smell through my nose
+once, slowly, and was *comforted* by it. By rust. That is what the
+white room does to a person.
 
 The hood was off. They had not bothered to put it back. There was
 nothing to see.
@@ -41,21 +38,19 @@ I sat down.
 
 ---
 
-I am going to give her the way I got her, in the dark, by voice,
-because that is how I had her for the whole of that hour and I did
-not see her face until the end, and the end is not the place to meet
-someone.
+I had her by voice, in the dark, for the whole of that hour, and I
+did not see her face until the end, and the end is not the place to
+meet someone.
 
-My age, or a year on it, with the kind of voice that has decided to
-be older than it is and has nearly managed. The vowels were ours and
-the speed was not. She talked the way the twins work a wrench, quick
-and sure and a little pleased with herself, tied up in a cell under
-the ground with the people who had hit me on the other side of an
-iron door, and she was *not afraid*, Joel. I have
-thought about that. Lamar was never afraid either and I have learned
-what that was made of. This was a different thing. This was a girl
-who had done the arithmetic on being afraid and found it did not
-pay.
+My age, or a year on it, with the kind of voice that has decided to be
+older than it is and has nearly managed. The vowels were ours and the
+speed was not. She talked the way the twins work a wrench, quick and
+sure and a little pleased with herself, tied up in a cell under the
+ground with the people who had hit me on the other side of an iron
+door, and she was *not afraid*. I have thought about that. Lamar was
+never afraid either and I have learned what that was made of. This was
+a different thing. This was a girl who had done the arithmetic on
+being afraid and found it did not pay.
 
 "Simone," she said. "Westgrey. You can say mine; they already have
 it."
@@ -73,9 +68,6 @@ She did not answer that right away. Then:
 "The old man."
 
 ---
-
-I want to stop and tell you what that did, because you have been with
-me a long time now and you know what the old man is in this notebook.
 
 On Sunday a man in a chair had asked me where she was and I had said
 nothing and he had said *good*. On Monday a man with no face had
@@ -98,19 +90,16 @@ this with me, if there's a later."
 you, and you wouldn't believe the half of it anyway. Ask him. He'll
 tell you less and it'll make more sense."
 
-I laughed. I want that on the page. In a cell, with my mouth cut, I
-laughed, because a girl in the dark had just said about Hark almost
-the exact sentence Oasii had said about him on Sunday, and I had
-begun to understand that everyone who had ever dealt with the old man
-came away with the same complaint.
+I laughed. In a cell, with my mouth cut, I laughed, because a girl in
+the dark had just said about Hark almost the exact sentence Oasii had
+said about him on Sunday, and I had begun to understand that everyone
+who had ever dealt with the old man came away with the same complaint.
 
 ---
 
-Here is what she told me. I am going to do with her what I did with
-him: not the hour, the lines. She talked for most of it and I am
-giving you perhaps six things, and I have turned each of them over
-more than I have turned over most of what the living have said to me
-this year.
+Not the hour, the lines. She talked for most of it, and six things
+have stayed, and I have turned each of them over more than most of
+what the living have said to me this year.
 
 The first. *This is their house.*
 
@@ -131,10 +120,9 @@ the old man's doing, and it's the only reason she's alive." A pause.
 said you matter. That's the whole of what he said and I've stopped
 asking him for more."
 
-(Flag: *he said you matter.* I am boxing it with the others. I have
-three boxes now from three mouths in two days and I am not opening
-any of them, and I want you to notice that I am not, because the boy
-in the dark could have and did not.)
+*He said you matter.* I boxed it with the others. Three boxes now
+from three mouths in two days, and the boy in the dark could have
+opened them and did not, and I am not opening them here either.
 
 The third. *Bishop.*
 
@@ -157,8 +145,8 @@ I did not say anything. The word she had not said had been said to me
 on Friday by the old man himself, among a great many other things, and
 I had carried it since like a stone in a pocket, and here it was again
 in the mouth of a girl in a cell, who called it *the one word* and did
-not say it, the way I gave it to you on the thirteenth and am not
-going to again.
+not say it, the way I wrote it on the thirteenth and am not going to
+again.
 
 "That's a long time to be angry," I said.
 
@@ -177,11 +165,11 @@ ever saw at being two things at once." A pause, and then, quieter,
 not for the people who listen: "I'm sorry. For what it's worth from a
 stranger in a hole."
 
-Two in two days, Joel. Oasii in his chair and Simone in the dark. An
+Two in two days. Oasii in his chair and Simone in the dark. An
 enemy and a friend, both of them sorry about the girl, both of them
 sure she was good, and me with a folder under the floorboards of a
 dead boat that said THERE IS NO BEFORE. I am not going to reconcile
-that. I have stopped trying to reconcile things in this entry.
+that.
 
 The fifth. *What she would not say.*
 
@@ -199,7 +187,7 @@ said I ended up in a cell next to the person I was supposed to be
 rescuing. I've learned." The short laugh again. "You'll get it. From
 him or from her. Not from me in a hole. It's not mine."
 
-The sixth, and the one I came to the page for.
+The sixth.
 
 "Are you scared," I said. I do not know why I asked it. I was.
 
@@ -219,11 +207,10 @@ you don't look back for me. Say yes."
 
 ---
 
-I am going to leave her there, Joel, in the dark, with the *yes*. I
-have the rest of her and you will have it, but not in this entry,
-because I want one entry in this notebook where Simone Westgrey is
-alive at the end of it and talking in the dark about a man who never
-sends just one of anything.
+I am leaving her there, in the dark, with the *yes*. The rest of her
+comes in the next entry, because I want one entry in this notebook
+where Simone Westgrey is alive at the end of it and talking in the
+dark about a man who never sends just one of anything.
 
 We sat a while longer. She hummed. Not a tune. The way you hum to
 tell the dark you are still in it.
@@ -241,10 +228,7 @@ The lock.
 
 ---
 
-That is the cell. The door is next, and what came through it, and I
-am going to need the night to be ready for what happened after.
-
-Goodnight, brother.
+That is the cell. The door is next, and what came through it.
 
 ---
 

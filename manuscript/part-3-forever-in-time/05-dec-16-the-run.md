@@ -8,14 +8,7 @@
 
 Joel.
 
-I told you last night I should not have gone alone. Here is the
-going.
-
-I am going to do this day in short pieces, because that is how it
-came, and because the long sentences I have been building for you
-since the first of the month do not survive what happened on the
-sixteenth. They break. I have tried. So: pieces. You will put them
-together faster than I did.
+I should not have gone alone. Here is the going.
 
 ---
 
@@ -24,7 +17,7 @@ I did not sleep.
 The folder went back in the bag after one and I lay with the blinds
 up and a man's voice saying *good* and a girl's saying *yes*. Around
 six I stopped pretending and went down and made the coffee, plain,
-and drank it standing up, the way she used to.
+and drank it standing up, the way Mar used to.
 
 I noticed that. I put the cup down.
 
@@ -33,12 +26,11 @@ I noticed that. I put the cup down.
 The meeting was at nine. Plantation Walk.
 
 Not the Captive Mind. I had called it to the Walk on Sunday afternoon
-from the Brook's boat, through Huron, and I am going to tell you why,
-because the why is the first piece.
+from the Brook's boat, through Huron.
 
-A man had stood at the end of our tunnel with his hands on our door. I
-have told you the house has never been breached by a coat not ours; a
-Pinker walked it on the eleventh and that is a different thing. Every
+A man had stood at the end of our tunnel with his hands on our door.
+The house has never been breached by a coat not ours; a Pinker walked
+it on the eleventh and that is a different thing. Every
 boy who has ever sat at that table has been told it, the way you are
 told a house is dry: nobody checks, because nobody has ever been wet.
 And on Sunday morning a man in a Board coat had walked down a quarter
@@ -52,9 +44,6 @@ moved the table across the lake to the second place, the one on the
 Walk we keep for when the first cannot be used and have never once
 needed in my lifetime.
 
-(Flag: *the first president to move the table.* I am not proud. I am
-recording.)
-
 ---
 
 The dinghy.
@@ -63,8 +52,8 @@ Alone, so the dinghy. The rule is the rule and it was my father's,
 and on the sixteenth it nearly killed me, and I would run it the
 same way tomorrow.
 
-She had sat at my dock since Saturday. I want you to hold that. I had
-not been in her since Saturday night; Sunday was the Pinkers' launch
+She had sat at my dock since Saturday. I had not been in her since
+Saturday night; Sunday was the Pinkers' launch
 and Evan's hull and Matt's hull and the Brook's. She had sat at the
 inside of the Fon Brun with three Pinkers on the bank above her for
 the whole of Sunday, and I went down to her at half past eight on
@@ -88,7 +77,7 @@ and it lasted as far as the bend.
 
 The boat was behind me at the bend.
 
-I am going to be careful. I did not see it. I *heard* it, the way
+I did not see it. I *heard* it, the way
 Rachel hears boats, which I had never done before Sunday and have
 not stopped doing since. An engine behind me at idle, matching
 mine. Not a school boat; there were no school boats. Not a Board
@@ -100,19 +89,15 @@ and everyone knows whose.
 I did not look back. You do not look back on the Limerock; the
 willows hide everything anyway. I opened the throttle a quarter at
 the mouth where the Park's water meets the lake, and I listened, and
-it opened a quarter behind me.
-
-(Flag: *matched me.* A boat that matches you is not lost.)
+it opened a quarter behind me. A boat that matches you is not lost.
 
 ---
 
 I did what you do. I went to Five Points.
 
 Five Points is the only place on the lake where a small boat can
-lose a bigger one, because Five Points is stone corridors with
-bridges you duck under and turns that go nowhere and canals that
-end in a wall with a window in it, and the dinghy was built for
-exactly that, and whatever was behind me was not. I ran straight
+lose a bigger one, and the dinghy was built for exactly that, and
+whatever was behind me was not. I ran straight
 across the open water with the throttle full open and the spray
 freezing on my hands and the lake grey to the mountains, and the
 boat behind me came on, not closing, not falling back, *matching*,
@@ -135,13 +120,13 @@ only the stick-boat men and Laurel Park boys know, into the open
 channel on the far side of the Points, with the Walk a mile ahead
 of me across flat grey water and nothing behind me at all.
 
-I want you to have what I felt, because it is the last clean thing in
-the day. I felt *good*. I had lost a boat in Five Points at seventeen
-in a dinghy my parents built me, the way I had lost Board launches
-and Zirconia boys and once, at fifteen, Pete, and I came out into
-the open channel with the Walk ahead and the sun trying to come
-through over the Hill, and I opened her up, and she went, and I was
-the fastest thing on the water and nobody knew where I was.
+The last clean thing in the day: I felt *good*. I had lost a boat in
+Five Points at seventeen in a dinghy my parents built me, the way I
+had lost Board launches and Zirconia boys and once, at fifteen, Pete,
+and I came out into the open channel with the Walk ahead and the sun
+trying to come through over the Hill, and I opened her up, and she
+went, and I was the fastest thing on the water and nobody knew where I
+was.
 
 Thirty seconds.
 
@@ -160,7 +145,7 @@ the Walk a long grey line ahead that was not getting any closer.
 
 I pulled. She did not catch. I pulled again. Not fuel; I had filled
 her Saturday. I got the cowling up with my hands shaking and looked,
-and I am not a mechanic, Joel, Pete is the mechanic, but I have had my
+and I am not a mechanic, Pete is the mechanic, but I have had my
 hands in that engine since I was fourteen and I know what it looks
 like when it is right, and it was not right. A line that should have
 been whole was not whole. A thing that should have been tight was not
@@ -172,9 +157,9 @@ Ten minutes. Enough to get me out of the Park. Enough to get me
 through the Points. Enough to get me alone in the middle of the
 widest water on the lake, and not one minute more.
 
-(Flag: *under three Pinkers, at my own dock, since Saturday.* I am
-not drawing the line. I am looking at where it would go, and I do not
-like one end of it.)
+Under three Pinkers, at my own dock, since Saturday. I am not drawing
+the line. I am looking at where it would go, and I do not like one
+end of it.
 
 ---
 
@@ -189,13 +174,13 @@ cowling up the way you close on a thing that has already stopped.
 
 I put the cowling down. I do not know why. You put the cowling down.
 
-I had the bag. My father's bag, the folder in it, the chemistry book
-I had not opened since the eleventh. I had a ring on a chain under my
+I had the bag. My father's bag, the folder in it, the chemistry book I
+had not opened since the eleventh. I had a ring on a chain under my
 shirt. I had a tiller with no engine behind it and a mile of water in
-every direction too cold to swim and I had, Joel, I want to be
-honest, about nine seconds in which I thought about the water
-anyway. December water. Two minutes, maybe three, before your hands
-stop. I thought about it. I am not ashamed of thinking about it.
+every direction too cold to swim and I had, Joel, about nine seconds
+in which I thought about the water anyway. December water. Two
+minutes, maybe three, before your hands stop. I thought about it. I am
+not ashamed of thinking about it.
 
 I did not go in. I sat in my boat with my hands on the gunwales and I
 watched them come, and I made my face do the thing it does, and I
@@ -211,7 +196,7 @@ whole day I did that I am sure was right.
 
 They were not Board boats. Dark boats, a kind I did not know, low,
 three men in the first and two in each of the others, in dark clothes
-with nothing on them, no letters, no name, which I flagged even then,
+with nothing on them, no letters, no name, which I noticed even then,
 with the first boat's bow coming up alongside and a man standing in
 it with his legs apart the way a man stands who has done this
 before.
@@ -225,23 +210,18 @@ permission, which you do not do, which is the first thing a child
 on this lake is taught not to do, and the dinghy rolled under him
 and he did not care, and his hand came down on my shoulder.
 
-Not my father's hand. I have told you about the man's hand on my
-shoulder in May that I did not shake off. This was the other kind.
+Not my father's hand. Not the hand on my shoulder in May that I did
+not shake off. This was the other kind.
 
-I tried to shake it off. I am recording that. I got halfway up with
+I tried to shake it off. I got halfway up with
 my fist going and a second man had my other arm from the second
 boat and something came over my head that smelled of oil and
 somebody else's sweat and the inside of a boat, and the light went,
 and I was hit, once, on the side of the head, not hard, the way you
 hit a thing to let it know it has been hit.
 
-I am going to stop there.
-
-That is the run, Joel. The Limerock, the Points, thirty seconds of
-being the fastest thing on the water, and a hand. I have a white
-room to give you and I am going to need to be ready for it.
-
-Goodnight.
+That is the run. The Limerock, the Points, thirty seconds of being
+the fastest thing on the water, and a hand. The white room is next.
 
 ---
 

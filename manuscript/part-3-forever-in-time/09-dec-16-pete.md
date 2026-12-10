@@ -4,11 +4,8 @@
 
 ---
 
-Joel.
-
-The last of the sixteenth. Short. I have given you the hard part and
-this is only two boys in a kitchen, and that is the only reason I can
-give it to you at all.
+The last of the sixteenth. Only two boys in a kitchen, after the hard
+part, and that is the only reason I can write it at all.
 
 ---
 
@@ -33,13 +30,11 @@ That is all they said. I have thought about it. It was enough.
 
 ---
 
-They took Simone. The Pinkers and Mr. Taylor. I am not going to give
-you where. Mr. Taylor put his hand on the top of her head once before
+They took Simone. The Pinkers and Mr. Taylor. I am not going to say
+where. Mr. Taylor put his hand on the top of her head once before
 they lifted her, the way you put your hand on a child's head going
 past, and I thought about Whitney under the clay since yesterday and
 could not look at him, and he did not need me to.
-
-I will come to her stone. I have said that. I am holding to it.
 
 ---
 
@@ -47,8 +42,8 @@ The house.
 
 Rachel in the kitchen door with her arms crossed and her face doing
 nothing, which is how Rachel's face does everything, and then Pete
-came up the dock behind me into the light. I am not going to give you
-that. It is theirs. She did not run. He did not say *of course you
+came up the dock behind me into the light. That is theirs. She did
+not run. He did not say *of course you
 did*. They stood a yard apart for the length of a breath and then
 there was no yard, and I went past them into my own kitchen and left
 them the dark.
@@ -91,8 +86,8 @@ less often.
 
 "I know."
 
-(Flag: *where you could find her.* I am not boxing this one. I am
-leaving it out on the table.)
+*Where you could find her.* I am not boxing that one. I am leaving it
+out on the table.
 
 ---
 
@@ -105,20 +100,14 @@ without asking, and he put both his hands around it and did not
 drink, and we looked at each other across my mother's table for the
 first time since the sixth of December.
 
-I am going to give you what he told me the way I have given you the
-old man and Oasii and Simone. Not the hour. The lines. And I am going
-to tell you first what was *different*, because the lines are not the
-chain. The difference is.
+Not the hour. The lines. But what was *different* comes first,
+because the lines are not the chain. The difference is.
 
-Pete tells a story the way other men lay tile. He did not do that. He
-sat with the coffee and told it looking at the coffee, in pieces,
-with the smile left off the back of every one, and he stopped in
-places and did not start again until he had decided to, and I had
-never once seen Pete Mart decide whether to say a thing. That was
-Pete.
-
-(Flag: *Pete deciding.* The biggest flag of the day and the smallest
-thing on the page.)
+He did not tell it the way Pete tells things. He sat with the coffee
+and told it looking at the coffee, in pieces, with the smile left off
+the back of every one, and he stopped in places and did not start
+again until he had decided to, and I had never once seen Pete Mart
+decide whether to say a thing. That was Pete.
 
 ---
 
@@ -149,22 +138,21 @@ Step."
 "No."
 
 Not *I can't*. Not *later*. *No.* Pete Mart said no to me across my
-mother's table and I want you to have that, because he had never said
-it to me about anything, not a boat, not a girl, not a dare off the
-rock at fourteen, and he said it about this the way Simone had said it
-in the dark, the way Oasii had said *above the chair*. Everyone this
-week has had a thing they would not give me and every one of them
-has said so to my face.
+mother's table, and he had never said it to me about anything, not a
+boat, not a girl, not a dare off the rock at fourteen, and he said it
+about this the way Simone had said it in the dark, the way Oasii had
+said *above the chair*. Everyone this week has had a thing they would
+not give me and every one of them has said so to my face.
 
 "Then what."
 
 "His name is Andrew Copeland."
 
-I had never heard it. I want that plain. I had sat across from the old
-man on Friday in my own front room and he had talked of a company and
-a founder and had not once said the founder's name, and I had not
-asked, and on the sixteenth my best friend said it across a table and
-it was only a name. Two words. A man in a white suit.
+I had never heard it. I had sat across from the old man on Friday in
+my own front room and he had talked of a company and a founder and had
+not once said the founder's name, and I had not asked, and on the
+sixteenth my best friend said it across a table and it was only a
+name. Two words. A man in a white suit.
 
 "He taught me things," Pete said. "I'm not going to tell you what,
 because you'd think I'd gone off my head, and because he said the
@@ -191,10 +179,8 @@ Pete looked at me.
 
 Joel.
 
-I am going to tell you what I did with that, and I am going to give
-it to you the way the boy did it, and I am going to ask you to do
-what you have been doing for eleven months, which is to see what he
-did not.
+What I did with that, I am giving you the way the boy did it. See
+what he did not.
 
 I heard it as a job.
 
@@ -220,15 +206,11 @@ telling a legend, and had been taken on an island by a white suit, and
 had come back with a tiller in his hand, and the question was
 closed.
 
-I closed it. I put it on the shelf, and I want you to notice that I
-had told you yesterday the shelf was gone, and here I am putting a
-thing on it, and I did not notice that on the sixteenth, and I notice
-it now, and I am leaving it.
-
-(Flag: *so that's the boy.* I am not boxing it. I am not underlining
-it. I am writing it exactly as big as the boy wrote it in his head,
-which was small, and closed, and certain, and I am asking you to
-look at it for longer than he did.)
+I closed it. I put it on the shelf I had written yesterday was gone,
+and did not notice. I am not boxing it. I am not underlining it. I
+am writing it exactly as big as the boy wrote it in his head, which
+was small, and closed, and certain, and I am asking you to look at it
+for longer than he did.
 
 ---
 
@@ -240,8 +222,6 @@ like under the suit, or whether he had said anything about my
 parents, or about an old man in a house. I did not ask whether he had
 seen Lamar.
 
-I want that last one on the page by itself.
-
 I did not ask Pete whether, wherever he had been, he had seen Lamar.
 
 I do not know why I did not ask it. I have a guess and the guess is
@@ -252,31 +232,28 @@ he did not spend the breath, and he went up to bed.
 
 ---
 
-Pete slept in the Artare Suite.
-
-I am putting that down and I am not going to say anything about it.
-Rachel took him up. The door at the end of the right-hand hall closed
-behind the two of them, and I stood at the fork at the top of the
-stairs where Lamar had turned her head a quarter turn on the third of
-December and looked down a hall at a time, and I turned left.
+Pete slept in the Artare Suite. Rachel took him up. The door at the
+end of the right-hand hall closed behind the two of them, and I stood
+at the fork at the top of the stairs where Lamar had turned her head a
+quarter turn on the third of December and looked down a hall at a
+time, and I turned left.
 
 The ring on its chain. The blinds up. The canal grey. The folder under
 the floorboards of a boat I will never see again, in the middle of
 the widest water on the lake, and I did not think about it once that
 night, and I am thinking about it now.
 
-My hands are not steady. I am going to stop.
+My hands are not steady.
 
-That is the sixteenth, Joel. A run, a room, a cell, a shore, a
+That is the sixteenth. A run, a room, a cell, a shore, a
 kitchen. A woman who asked me about a boy, and a boy who came back
 knowing something I do not, and a girl who hit me off my feet and did
 not get up. And the one I had kept my mouth shut for all day, up a
 hill, where I could find her.
 
-Tomorrow I went and found her. I am going to tell you now, from where
-I sit, that I should have left her there.
+Tomorrow I went and found her. I should have left her there.
 
-Goodnight, brother.
+Goodnight.
 
 ---
 

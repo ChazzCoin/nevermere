@@ -4,13 +4,11 @@
 
 ---
 
-Joel.
-
 The room.
 
-I have given you rooms in this notebook by what they smelled of and
-what the light did in them. This room defeats the method. It had no
-smell, and the light was *all of it*.
+I know rooms by what they smell of and what the light does in them.
+This room defeated the method. It had no smell, and the light was
+*all of it*.
 
 ---
 
@@ -21,7 +19,7 @@ had died and that this was what they had not told us about it. Walls
 white. Floor white, a hard white, painted stone or something like
 it. Ceiling white with lights in it that were not lamps and were not
 the tubes they put in the school ceilings in the sixties; they were
-*panels*, Joel, flat, the whole ceiling giving light the way the sky
+*panels*, flat, the whole ceiling giving light the way the sky
 gives light, from everywhere, so that nothing in the room had a
 shadow. I had never seen a room with no shadows. I did not know a
 room could be built that way. I have thought since about what kind of
@@ -43,8 +41,7 @@ feet instead of the door.
 My head hurt where it had been hit. My lap was still wet from the
 channel. I was cold in a room with no cold in it.
 
-That is the room. There is nothing else to give you. That was the
-point of it.
+That is the room. There was nothing else in it. That was the point.
 
 ---
 
@@ -56,9 +53,8 @@ built not to remember, the way Sophie has the kind you are built to
 look past, and I have wondered since whether that was the same trick
 worn two ways.
 
-He asked two questions. He asked them for two hours. I am going to
-give you the questions and not the two hours, because the two hours
-were the questions.
+He asked two questions. He asked them for two hours, and the two
+hours were the questions.
 
 "Where is the old man."
 
@@ -71,12 +67,9 @@ anyone pretends*.
 
 ---
 
-Here is what I knew, and here is what it cost.
-
 I knew a house. I had sat in it on Friday with the Pinkers in a ring
 and an old man in his door. I am not going to give it to you and I
-did not give it to him, and I want to be exact about the not-giving,
-because I have told you I say things well, and in that room I said
+did not give it to him. I say things well; in that room I said
 nothing well. I said nothing at all. I had decided it on the water
 with the hood coming down: whatever they asked, there was one answer,
 and the answer was my face doing the thing it does. The furniture
@@ -84,14 +77,12 @@ face. The one I had taught three boys in a projection booth to wear.
 
 I wore it.
 
-He hit me for it. I am going to say that once and then move on, and I
-am going to say it plainly, because you did not come here for me to
-make it pretty or to make it worse than it was. He hit me with his
-open hand, across the face, the way you hit a boy, and then again,
-and then with the other hand, and after a while not with his hand. He
-did not enjoy it. That was the worst of him. A man who enjoys it you
-can hate. He did it the way Mr. Fisher read names on a slope: a thing
-that had to be got through, in order.
+He hit me for it. He hit me with his open hand, across the face, the
+way you hit a boy, and then again, and then with the other hand, and
+after a while not with his hand. He did not enjoy it. That was the
+worst of him. A man who enjoys it you can hate. He did it the way Mr.
+Fisher read names on a slope: a thing that had to be got through, in
+order.
 
 "Where is the old man."
 
@@ -101,7 +92,7 @@ Nothing.
 
 Nothing.
 
-I am not going to tell you it did not hurt. It hurt. My mouth was
+It hurt. My mouth was
 bleeding by the second hour the way Oasii's had been, and I thought
 about Oasii, in his chair, with his palms up, and I understood for
 the first time what he had meant by *good*, and I would have given a
@@ -109,12 +100,11 @@ great deal to be able to tell him so.
 
 ---
 
-I want to tell you what I thought about, because it was not the
-house and it was not the girl.
+What I thought about was not the house and not the girl.
 
 I thought about my father's rule. *You do not carry a passenger in a
 boat that is only big enough for your own mistakes.* I had been so
-proud of that rule. I had explained it to you twice. And on the
+proud of that rule. And on the
 sixteenth of December I was in a white room with my arms around a
 pole because I had run a boat that was only big enough for my own
 mistakes, alone, across the widest water on the lake, with a man in
@@ -127,7 +117,7 @@ I am not going to blame the rule. I am going to blame the boy who
 heard an enemy tell him the shape of the war and went out the next
 morning as if the war were somewhere else.
 
-I was so fucking *sure* of myself, Joel. The fastest thing on the
+I was so fucking *sure* of myself. The fastest thing on the
 water. Thirty seconds of it. That is what it cost.
 
 ---
@@ -170,20 +160,16 @@ the way you look at a chart of water you have run before.
 I did not say anything.
 
 "He asks the wrong questions. He always has. He asks where things
-are. Things move." She took one hand out of her coat and, Joel, she
-wiped the blood off my chin with her thumb. Like a mother. Like a
+are. Things move." She took one hand out of her coat and she wiped
+the blood off my chin with her thumb. Like a mother. Like a
 woman checking a child's face before church. Then she wiped her thumb
 on a handkerchief and put the handkerchief away. "I ask who. Who
 doesn't move."
 
 ---
 
-Different questions.
-
-I am going to give them to you in order, the way she asked them,
-because the order is the whole of it and because I have had eleven
-months to understand the order and I understood it, finally, in
-November, writing this, and not before.
+Different questions, in an order that is the whole of it. I
+understood the order in November, writing this, and not before.
 
 "You were with her three years."
 
@@ -205,10 +191,10 @@ face. "What you don't know is that she was looking for something
 else too, and she didn't tell us, and I want to know whether she
 told you."
 
-Nothing. But I want to be honest with you, brother: it was a
-different nothing. The first man's questions had hit a wall. This one
-went *in*, because I did not know what she meant, and she saw that I
-did not know, and that was what she had come to find out.
+Nothing. But it was a different nothing. The first man's questions had
+hit a wall. This one went *in*, because I did not know what she meant,
+and she saw that I did not know, and that was what she had come to
+find out.
 
 "A boy," she said.
 
@@ -216,10 +202,10 @@ did not know, and that was what she had come to find out.
 
 *A boy.*
 
-Joel, I did not know what she meant. I want you to have that
-absolutely plain, with no later me laid over it, because the later me
-is sitting here with the pen and is not allowed to put what he has in
-the mouth of the boy against the pole. The boy against the pole heard
+I did not know what she meant. I want that absolutely plain, with no
+later me laid over it: the later me is sitting here with the pen and
+is not allowed to put what he has in the mouth of the boy against the
+pole. The boy against the pole heard
 *a boy* and had nothing. Not a shelf. Not a column. Nothing. An old
 man, yes: I had met him. A girl, yes: she was in my house, or I
 thought she was. A *boy* — Lamar had been looking for a boy, for
@@ -236,8 +222,8 @@ anywhere.
 
 "I don't know what you're talking about," I said.
 
-The first words I had said in that room. I want that on the page. Two
-hours of a man hitting me for a house and a girl and I said nothing,
+The first words I had said in that room. Two hours of a man hitting
+me for a house and a girl and I said nothing,
 and a woman asked me about a boy I had never heard of and I *answered
 her*, because it was true, because I was so completely empty of the
 thing she was asking for that the emptiness came out of me on its
@@ -249,12 +235,10 @@ She looked at me a long time.
 
 ---
 
-She did not sound pleased. I want to be careful about that, because
-with Oasii the *good* had sounded pleased and I have boxed it and not
-known the box. The woman's *you don't* was not pleased. It was the
-voice of a person who has checked a thing off a list and did not want
-it checked off. As if my not knowing was a problem for her and not a
-relief.
+She did not sound pleased. Oasii's *good* had sounded pleased. The
+woman's *you don't* was the voice of a person who has checked a thing
+off a list and did not want it checked off, as if my not knowing was
+a problem for her and not a relief.
 
 "Your friend," she said. "The big one. The captain. The one who went
 missing at the island and nobody noticed for three days."
@@ -276,36 +260,29 @@ and we didn't take him, and someone did." She put her hand back in
 her coat. "You don't know that either. All right."
 
 She turned and went behind me, heels on the stone, and I heard the
-door do its thing, and she was gone, and I never saw her again, Joel,
-not that day and not any day, and I do not know her name and I am
+door do its thing, and she was gone, and I never saw her again, not
+that day and not any day, and I do not know her name and I am
 not going to give her one.
 
-(Flag: *a boy. Possibly Pete. You don't know that either.* I am
-boxing it. I am boxing it beside *good* and I am not opening either
-box in this entry, because I did not open them in that room, and he
-is the one I promised you.)
+*A boy. Possibly Pete. You don't know that either.* I boxed it beside
+*good*, and I am not opening either box in this entry, because I did
+not open them in that room.
 
 ---
 
-I want to say one thing before they moved me, and I am going to say
-it to you and not to the room.
-
 I had stood on the Step and asked seven boys *what is it all*, as
 though I were a man who already knew. I had stood in front of a wall
-and called it a thesis. I have been so sure, brother, for so many
-pages, of what I did not know, and so pleased with the shape of my
-not knowing it.
+and called it a thesis. I have been so sure, for so many pages, of
+what I did not know, and so pleased with the shape of my not knowing
+it.
 
 And on the sixteenth a woman with grey hair asked me about a boy, and
 about Pete, and I had *nothing*. Not the form of an answer. Not a
 silhouette in the fog. She knew more about what the girl I had slept
 beside for three years had been looking at than I did, and the thing
-was somewhere on this water and I could not see it, and I want you to
-have the bottom of that, because this notebook has been a long walk
-downhill and that room is where the ground was.
-
-I did not know what was in my own life. I am writing that sentence
-at the bottom of the hill and I am leaving it there.
+was somewhere on this water and I could not see it. This notebook
+has been a long walk downhill, and that room is where the ground was.
+I did not know what was in my own life.
 
 They came for me after that. Two men. They cut the line off the pole
 and put the hood back on and walked me in my socks down a corridor
@@ -315,8 +292,6 @@ and shut it, and I was in the dark for the first time since the
 channel, and I have never been so glad of anything.
 
 That is the room. The cell is next. There was somebody in it.
-
-Goodnight, Joel.
 
 ---
 

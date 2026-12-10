@@ -4,11 +4,8 @@
 
 ---
 
-Joel.
-
-The door. I have put this off for two nights and I have the date
-written on three pages, and I am going to do it now in the shortest
-pieces I have, because that is all I can carry it in.
+The door. I have put this off for two nights, and I am going to do it
+in the shortest pieces I have, because that is all I can carry it in.
 
 ---
 
@@ -19,8 +16,8 @@ shape I would know in a dark room full of strangers, and it said:
 
 Pete.
 
-I am not going to tell you what I did. I will tell you what I saw,
-because I have promised you what I saw. Pete Mart in the door of a
+I am not going to tell you what I did. I will tell you what I saw.
+Pete Mart in the door of a
 cell under the ground with a flashlight in one hand and something in
 the other hand that was not a stick, bigger than I remembered him,
 which is not possible, thinner in the face, which is, with ten days
@@ -40,8 +37,8 @@ hand, and his voice did not have the smile on the back of it.
 
 Behind him, in the corridor, in the shaking light: Mr. Taylor, with
 a shotgun, in the coat he had worn on the slope the morning before to
-bury his daughter. I want that on the page and I am not going to say
-anything about it, because he did not. He nodded to me. That was
+bury his daughter. I am not going to say anything about that,
+because he did not. He nodded to me. That was
 all. Mr. Bruce, the superintendent of our schools, the man who signs
 the thing that says you have graduated, with a ring of keys in one
 hand and a pistol in the other held the way a man holds a thing he
@@ -59,9 +56,9 @@ that. He had the key.
 ---
 
 She came out of the dark with her hands still tied in front of her
-and Tinanthony cutting the line, and I saw her for the first time,
-and I am going to give you her face once and then I am not going to
-describe it again, because of what the face did an hour later.
+and Tinanthony cutting the line, and I saw her for the first time.
+Her face, once, and not again, because of what it did an hour
+later.
 
 Small. Dark hair cut short, shorter than Sophie's, shorter than any
 girl's in the Park. A long face, plain and quick, with a mouth that
@@ -96,13 +93,12 @@ count at ninety when the air changed.
 
 Cold. Wet. *Outside.* Lake water in December, which is the smell of
 my whole life, coming down a stone throat toward seven people climbing
-up it, and I nearly wept, Joel, at the smell of the lake, and I am
-putting that down because you did not come here for the brave
-version.
+up it, and I nearly wept at the smell of the lake. You did not come
+here for the brave version.
 
 ---
 
-The mouth of it was a door in a bank. That is all I will give you.
+The mouth of it was a door in a bank. That is all of it you get.
 Stone, and a door, and past the door a strip of shore in the dark
 with the water black beyond it and a boat on the water with its
 engine running and nobody in it, which is a thing the Pinkers know
@@ -118,22 +114,19 @@ Forty feet.
 
 ---
 
-I am going to do this in the order it happened and at the speed it
-happened, and the speed is the problem, because it happened at a
-speed nothing in this notebook has happened at, and I have had eleven
-months to slow it down and I cannot.
+It happened at a speed nothing in this notebook has happened at, and
+I have had eleven months to slow it down and I cannot.
 
 A light. From the left, up the shore, where the bank came down. White,
 hard, the kind from the ceiling of the room, in somebody's hand.
 
 Juztin said one word that I am not going to write down.
 
-Then the noise. I had never heard it before. You have not, I think,
-if you are who I think you are, and I am not going to try to give it
-to you. It is not like the films. It is flatter and it is faster and
-it does not stop when you expect it to, and it was coming from the
-light and from a second place to the right of the light, and the
-stones on the shore were jumping.
+Then the noise. I had never heard it before. You have not, I think, if
+you are who I think you are. It is not like the films. It is flatter
+and it is faster and it does not stop when you expect it to, and it
+was coming from the light and from a second place to the right of the
+light, and the stones on the shore were jumping.
 
 Mr. Taylor's shotgun went off beside my head and I could not hear
 anything after that for a while, so what I have of the next part is
@@ -165,9 +158,8 @@ She hit me.
 Not pushed. *Hit*, the whole of her, from my right, the way a boat
 takes you off a dock when you are not watching the water, and I went
 down on the stones with her on top of me and my head rang off the
-shore, and I thought, Joel — I want this exactly — I thought *she's
-knocked me down to get me down*, and I was grateful, and I started to
-say so.
+shore, and I thought *she's knocked me down to get me down*, and I was
+grateful, and I started to say so.
 
 She did not get up.
 
@@ -184,8 +176,7 @@ I said her name. I do not know if I said it out loud.
 
 ---
 
-I am going to give you one minute, and then I am going to stop,
-because the minute is all I have that I trust.
+One minute. It is all I have that I trust.
 
 I got her over onto her back on the stones with my arm under her
 head. Her eyes were open. Her face was the face from the corridor,
@@ -195,13 +186,12 @@ face did not know yet. There was blood. I am not going to tell you
 where. Enough that I knew, the way you know a dam has gone before
 you see the water, by the sound the ground makes.
 
-She said something. I have been honest with you for eleven months
-and I am going to be honest now: I do not know what it was. I have
-tried. I have lain in the dark in a house with no one in it and tried
-to hear it again, and what I have is her mouth moving and the shape of
-two words, maybe three, and no sound, because my ears were still full
-of Mr. Taylor's gun and because she did not have the breath to put
-behind them.
+She said something. I do not know what it was. I have tried. I have
+lain in the dark in a house with no one in it and tried to hear it
+again, and what I have is her mouth moving and the shape of two words,
+maybe three, and no sound, because my ears were still full of Mr.
+Taylor's gun and because she did not have the breath to put behind
+them.
 
 I have decided what they were. I am not going to tell you. It is the
 one thing in this notebook I have decided instead of recorded, and I
@@ -217,8 +207,8 @@ And let go.
 Pete's hands under my arms. "Clay. *Clay.* Up. Bring her, we're
 bringing her, but up, *now*."
 
-We brought her. I want that on the page before anything else about
-the boat. Mr. Taylor took her shoulders and I took the rest and we
+We brought her. That comes before anything else about the boat. Mr.
+Taylor took her shoulders and I took the rest and we
 carried Simone Westgrey forty feet across a shore in the dark to a
 boat I did not know, and Mr. Bruce had the line, and Juztin was at
 the water with his coat open facing the bank and not moving, and we
@@ -229,12 +219,12 @@ went, and the door in the bank went, and the light that had gone out
 stayed out, and the engine came up, and Pete had the tiller.
 
 Pete had the tiller. I noticed that. On the first of December he had
-sat on my bench and told a legend like a man laying tile, and on the
-sixteenth he brought a boat full of men and a dead girl off a shore
-in the dark with his hand steady on the tiller and his eyes on the
-water and nothing on his face at all, and I did not know him, Joel. I
-sat in the bottom of a boat with my hand on a dead girl's face and
-looked up at my best friend and did not know him.
+sat on my bench and told a legend with the smile on the back of every
+line, and on the sixteenth he brought a boat full of men and a dead
+girl off a shore in the dark with his hand steady on the tiller and
+his eyes on the water and nothing on his face at all, and I did not
+know him, Joel. I sat in the bottom of a boat with my hand on a dead
+girl's face and looked up at my best friend and did not know him.
 
 He looked down at me once. "She the one who got you down?"
 
@@ -243,14 +233,12 @@ He looked down at me once. "She the one who got you down?"
 He looked back at the water. "Then she did her job," he said, and
 that is a sentence Pete Mart would not have known how to say on the
 first of December, and I have thought about where he learned it, and
-I am going to let him tell you himself.
+I am going to let him tell it himself.
 
 ---
 
-That is the door and the shore, Joel. I have Pete to give you, and
-the night, and I will. Not now. I have to stop. My hand.
-
-Goodnight.
+That is the door and the shore. Pete is next, and the night. I have
+to stop. My hand.
 
 ---
 
