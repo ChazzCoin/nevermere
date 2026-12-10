@@ -1710,6 +1710,26 @@ settles who laid it. The commit is listed in the PR body; its fixes
 are struck from the rough-edges list when it lands. Amends R1 §102 for
 the lead only.
 
+### Ep 21 fold finds and the second freeze exception (R1 §108, ledger Q251)
+
+**Decided:** lead commit **35136c8** (the second freeze exception):
+Ep 21 `30:99-100` Sophie "had sat once before, on the fifteenth" (Ep 15
+`02:40-42`; Ep 20 `24:125-127`). Resolved by **55f14b4** and so not
+listed: Q251 (3), Willason laid the fire (Ep 20 now agrees). Already
+Open and not re-listed: Page told Sophie at noon (Q222 item 4); "in
+the nineties". To *Known rough edges after the freeze* as the Ep 21
+group: the wall "laid in a ring" (`p3/29:254-256`) against "Not a
+circle" (`p3/27:81-82`); the library on the Dec 21 page only partly
+meets Q246 item 3; "the mansion" (`p3/28:80`) appears nowhere else;
+"Her" under the cloth (`p3/30:21-23`) never named. **Struck from the
+list, naming the commits:** Q222 items 1-2 and Q245 item 1 (55f14b4),
+Q251 item 1 (35136c8).
+
+**Final ledger figures:** **991** K-IDs; **FS-1..FS-137**;
+**Q1..Q253**; **114** decision entries; cites re-pointed to 55f14b4 in
+9fe124e at **93.6%** quoted-cite accuracy. Ep 21 keeps **9** accepted
+flags; **28** remain in the book.
+
 ---
 
 ## Open
@@ -1758,11 +1778,12 @@ when it lands.
     source in Week 1 or 2 (Ep 1 `02:96` is "You're late, Mr.
     President").
 - **Ep 17, from ledger Q222 (keeper-2's fold; R1 §103):**
-  - The hair clause "two days" (`p3/12:239-243`) against its return
-    "on the twentieth" (Ep 20 `p3/24:162-165`): Dec 17 to Dec 20 is
-    three.
-  - The vow's "six weeks" (`p3/11:222`) against Ep 15's "seven weeks"
-    (`p3/03:262`, R1 §101) and Ep 2's fifth week on Dec 2 (`08:96-101`).
+  - FIXED in 55f14b4: ~~The hair clause "two days" (`p3/12:239-243`)
+    against its return "on the twentieth" (Ep 20 `p3/24:162-165`): Dec
+    17 to Dec 20 is three.~~
+  - FIXED in 55f14b4: ~~The vow's "six weeks" (`p3/11:222`) against Ep
+    15's "seven weeks" (`p3/03:262`, R1 §101) and Ep 2's fifth week on
+    Dec 2 (`08:96-101`).~~
   - "She has not said his name to me since" (`p3/12:148-151`, Page of
     Willason) against Page saying "Willason" at `p3/21:45` and
     `p3/30:136`.
@@ -1797,11 +1818,11 @@ when it lands.
   - The twins' lantern lights the cellar party (`p3/18:94-95`) while
     the twins go with Kennedy (`p3/18:138`, `p3/20:22`).
 - **Ep 20, from ledger Q245 (keeper-2's fold; R1 §107):**
-  - **Worth the writer's eye:** "the Pinker who laid it on Sunday was
-    in a line on a slope with his brother in the ground"
-    (`p3/24:130-132`) has the Dec 15 fire-layer alive, while Ep 21
-    `p3/30:136` has Page say Willason (dead Dec 17) laid it; Ep 15
-    `p3/02:19-23` says only "one of the brothers".
+  - FIXED in 55f14b4: ~~**Worth the writer's eye:** "the Pinker who
+    laid it on Sunday was in a line on a slope with his brother in the
+    ground" (`p3/24:130-132`) has the Dec 15 fire-layer alive, while Ep
+    21 `p3/30:136` has Page say Willason (dead Dec 17) laid it; Ep 15
+    `p3/02:19-23` says only "one of the brothers".~~
   - Mr. Bruce told the Board "on Wednesday night" (`p3/23:124-126`)
     against Ep 18's leaving at nine (`p3/15:46-60`).
   - No page carries the party from the hospital (`p3/24:247-250`) to
@@ -1813,6 +1834,22 @@ when it lands.
   - "The Park has arranged, over a hundred years, not to" see Hark
     (`p3/23:218-220`) against Hark embedded as Mr. Panorama from 1992
     (`characters/hark.md`).
+- **Ep 21, from ledger Q251 (keeper-2's fold; R1 §108):**
+  - FIXED in 35136c8: ~~Sophie on the fire bench "where she had never
+    sat" (`p3/30:99-100`) against Ep 15 (`p3/02:40-42`) and Ep 20
+    (`p3/24:125-127`).~~
+  - "A hundred feet of stone laid in a ring" (`p3/29:254-256`) against
+    "Grey on grey. Not a circle." (`p3/27:81-82`).
+  - The library on the Dec 21 page only partly meets ledger Q246 item
+    3.
+  - "the mansion" (`p3/28:80`, "on the Board's dock below the
+    mansion") appears nowhere else in the manuscript; which house is
+    not given.
+  - "Her" under the cloth (`p3/30:21-23`) is never named (Ep 20
+    `p3/25:80-90`, the woman in white).
+  - Already listed and not repeated: Page told Sophie at noon (the Ep
+    17 group); "in the nineties" (*Clay's arrival* under Identity &
+    cosmology).
 
 ### Identity & cosmology
 
