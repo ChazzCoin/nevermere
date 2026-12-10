@@ -217,7 +217,7 @@ I do not yet know what I want to do with that.
 
 (Flag: *the founding families.* Snyder. Stone. Zanaty. Wittle.
 Taylor. Underline these with me, Joel. Five names. Only one of
-them is at this fire pit tonight — Snyder, and Snyder again. Three
+them is at this fire pit tonight — Snyder, and Snyder again. Four
 of the five will lose someone before Christmas Eve.)
 
 ---
@@ -304,7 +304,7 @@ Pete sat back on the bench. Sat *back*. Pete is six-three and Pete
 sitting back is a small act of weather. Rachel did not move. Matt
 went still in the particular way Matt goes still — bald-headed
 mannequin, one hand on Kennedy's shoulder, his eyes on the canal
-and not on his brother-in-law-by-our-conventions. Kennedy stopped
+and not on Arcadia. Kennedy stopped
 chewing her hair, and her hands went into her lap, and her hands
 did not look like her hands. She looked, for the only time I have
 ever seen, *young*.
