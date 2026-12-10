@@ -12,7 +12,7 @@ get there I have run out of ways to put it off.
 
 ---
 
-Her finger had gone down on my father's chart four times. The first
+Her finger had gone down on my father's chart seven times. The first
 three were not places. They were *houses*.
 
 I want to tell you about that, because I did not understand it
@@ -49,7 +49,7 @@ Melancholia Village at noon, for food, because she was hungry and
 because the alleys were on the way.
 
 We tied the Fon Brun at the slough stair, where I had tied the
-dinghy the night before, and I did not look at the Mondamin deck
+dinghy on Monday, and I did not look at the Mondamin deck
 and I did not tell her why I was not looking at it. I want that on
 the page. Tuesday was the first time I kept a thing from her on
 purpose, and the thing was an old woman and a word, and I kept it
@@ -260,11 +260,11 @@ pause she took before a thing she had decided to say — "I was not
 in a place in my life where I believed things like that. And then I
 did sit here with you. For three years. So now I believe it, which
 is a strange thing to find out about yourself at —" and she said an
-age, and the age was eighteen, and I am recording that she said it
+age, and the age was seventeen, and I am recording that she said it
 the way I recorded the heron, because I have promised you I will
 record what was said.
 
-(Flag: *the pause before* eighteen.)
+(Flag: *the pause before* seventeen.)
 
 I put my arm around her. She let her head come down on my shoulder.
 We sat on the oldest thing in the Park with our legs over the drop
