@@ -86,9 +86,9 @@ The bakery on the corner of the second alley, the roofs nearly meeting over us a
 
 Then the dam.
 
-You can hear it before you see it. It has not stopped since before anyone living heard it start, and I have stood in a great many places where the one sound stopped, and I came to that dam the first night for my own reasons and found a boy on it with his legs over the drop, and that is the one sentence of the first night you are getting here. It has its own chapter and I am not going to spend it on a Tuesday.
+You hear it a long way before you come to it. It has not stopped since before anyone living heard it start, and I have stood in a great many places where the one sound stopped, and I came to that dam the first night for my own reasons and found a boy on it with his legs over the drop, and that is the one sentence of the first night you are getting here. It has its own chapter and I am not going to spend it on a Tuesday.
 
-I went to the iron pin first. I put my hand on it and left it there. You did not ask. I had tied to that pin the first night with the boat too close under the spillway, because I did not yet know what the water did at the foot of a dam, and I had tied to it since and never once touched it with my hand, and on the Tuesday I stood with my hand on cold iron and let it be the thing it was, which was the first thing on this water I had ever made fast to. Then we went up the stair in the dam's face and sat where we had sat.
+I went to the iron pin first. I put my hand on it and left it there. You did not ask. I had tied to that pin the first night with the boat in too close under the spillway, because I had not yet learned what water does at the foot of a dam, and I had tied to it since and never once touched it with my hand, and on the Tuesday I stood with my hand on cold iron and let it be the thing it was, which was the first thing on this water I had ever made fast to. Then we went up the stair in the dam's face and sat where we had sat.
 
 I said it still sounded like it knew something. You asked if it had told me yet. I said some of it.
 
@@ -118,7 +118,7 @@ I meant the day. I meant the place. I meant the one thing in three years on this
 
 English Rock a little after four, with my hand in your pocket, round yours.
 
-I walked you past the Rock Cafe. I said not today, today we walk, and you took it as a thing about walking, and it was that. It was also that the Rock Cafe was where I had sat across from you on the Friday and said *Monday, project meeting* between two other things, and I was not going to sit at that table with you on the one day I had decided not to be the woman who had said it. I have never told you that. The best coffee on the water, and I walked you past it for a reason three days old. There are smaller reasons under more of my day than you know, and most of them are that size.
+I walked you past the Rock Cafe. I said not today, today we walk, and you took it as a thing about walking, and it was that. It was also that the Rock Cafe was where I had sat across from you on the Friday and said *Monday, project meeting* between two other things, and I was not going to sit at that table with you on the one day I had decided not to be the woman who had said it. I have never told you that. The Rock's coffee, which everyone on this water will tell you is the best there is, and I walked you past it for a reason three days old. There are smaller reasons under more of my day than you know, and most of them are that size.
 
 ---
 
@@ -218,7 +218,7 @@ I made the bed the way I make it. I left the blinds up. No set at the foot of th
 
 I want to be exact about who was thanking whom. You thought I was thanking you for giving me a day. I was thanking you for letting me take one. I had taken it from your Tuesday, from your Machine and your chart and your curfew and your seven doors, and spent it on a list of my own, and you had gone to every item on it and asked me nothing, and I thanked you for that, and you said there would be more, which is what a boy says who has not yet had to count them, and I did not correct him.
 
-I fell asleep first. The real one, the second night running, which had not happened since the autumn. I do not know what you did while I slept. You may have counted. I would not blame you. I would have.
+I slept first, and it was the real one, the second night running, which had not happened since the autumn. I do not know what you did while I slept. You may have counted. I would not blame you. I would have.
 
 I had seen the clay on your mother's floor when I took my boots off, red, off the Red Hills, three pieces of it by the bed, and I had looked at it, and I had left it there.
 
