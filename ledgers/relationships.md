@@ -87,6 +87,22 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     not disbelieve.
   - Ep 2 / Night: she is in real sleep in his bed; he does not ask
     where she has been since a quarter to eight (`08:291-301`).
+  - Ep 3 / Morning: she wakes him and takes the day: "We're not going";
+    "I want it before —" stopped (`09:36-73`). Blinds up, breakfast
+    standing, the chart (`09:77-129`).
+  - Ep 3 / The Dam: "the thing" and the bread, the old woman kept from her
+    on purpose, "the first time I kept a thing from her" (`10:53-79`). The
+    first night retold; she goes to the iron pin; "It told me I was going
+    to sit here with you"; "eighteen" with a pause (`10:167-275`). The
+    quarry: "If I could keep one day of all of them, I'd keep this one"
+    (`10:297-330`).
+  - Ep 3 / The Red Hills: the spoken peak. "Look up"; "built ... that's
+    engineering"; "What kind of person could you be loved into being" /
+    "Yes", her hands on his face for the first time; "a different thing
+    than I was when I tied up at your dam" (`11:112-270`). Forehead to his
+    neck, the longest (`11:274-278`).
+  - Ep 3 / The Suite: they go to his room, not hers; the head turns right
+    at the fork; "Thank you for the day"; she sleeps first (`12:90-142`).
 - **Knowledge tension:** She knows she is ETA; he does not
   (knowledge.md § Lamar is ETA). He has told her the ring's meaning;
   she now knows it (K-1201-05).
@@ -95,6 +111,13 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   only residue (`05:103-104` "I am less sure now"). Knowledge tension
   added: he knows she is on the Board's list; she is not shown knowing
   that he knows (K-1202-03).
+  Ep 3: the first meeting is now on the page (the dam, summer 1999,
+  `10:167-225`); the History line above ("not yet on the page") is
+  satisfied. The spine's "deepening" beat is met. Knowledge tension added
+  on the page: Clay keeps one thing from her (the old woman and the word,
+  K-1203-05) and says nothing of the dam stone (K-1203-06); the Board's
+  list is not mentioned between them. Nov 2003 Clay says "she is not here
+  to say which" (`09:38-39`), consistent with the Dec 13 canon.
 
 ### Clay ↔ Pete
 
@@ -109,6 +132,8 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   - Ep 1 / Dock: Clay does not laugh at the legend for the first time
     in ten tellings (`02:208-214`).
 - **Knowledge tension:** none on the page.
+  - Ep 3 / Red Hills: mentioned only: "Pete thinks I'm being romantic" about
+    the dam night (`11:188`).
 - **Notes:** Canon: Pete is taken Fri Dec 6 (`notes/inconsistencies.md`).
 
 ### Pete ↔ Rachel
@@ -235,6 +260,55 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **Notes:** Seeds the plot's Dec 4 disagreement (sheet s1e02 open
   question 4).
 
+### Lamar ↔ the Bruns (Clay's parents)
+
+- **Current status:** Both parents dead since May 2002. In memory only
+  (`12:31-86`).
+- **Public face:** "Your friend" (his mother, `12:49-53`); "It's a guest
+  room, Lamar" / "No sir. It has my name on it" (`12:61-62`).
+- **Real dynamic:** Clay, Nov 2003: his father looked at her "like a
+  well-cut stone", never as "a question he had been asked too early"
+  (`12:76-79`); inside five weeks they gave a fourteen-year-old a room "in
+  the first house in Laurel Park" (`12:74-76`). Clay has "only begun,
+  only this month" to wonder whether love and that look are two things
+  (`12:81-83`).
+- **History:** Dec 1999: the east room; the card; a year later the painted
+  sign (`12:43-67`). Lamar stood before the card "a long time ... and then
+  said 'Thank you, Mr. Brun,' very formally" (`12:59-60`).
+- **Trajectory:**
+  - Ep 3 / The Suite: the naming story. Flagged under *why this house*
+    (`12:85-86`).
+- **Knowledge tension:** Canon: she was among the killers of both
+  (`characters/supporting.md:90-91`). Not on the page, and the Nov-2003
+  Clay's wondering is about his parents, not her.
+- **Notes:** Mother alive in Dec 1999 (`12:37`). The Suite sign was
+  painted by Mrs. Brun (`12:65-67`); `characters/supporting.md:94`
+  has the parents naming it.
+
+### Clay ↔ his parents
+
+- **Current status:** Dead; the grief is the subject of his Red Hills
+  question (`11:118-128`).
+- **Public face:** A house with "a brass plate on it and nobody in it"
+  (`11:120`).
+- **Real dynamic:** "My father used to look at me like he was building a
+  thing" (`11:125-126`) and "like I was a question he had been asked too
+  early" (`10:175-177`; `12:76-77`). He suspects they "knew more about
+  that house than they ever told me" and has found "not one page that says
+  *why this house*" (`09:197-200`). Lamar's answer: "Nobody was building
+  you. ... They were holding the ladder" (`11:147-150`).
+- **History:** Restoration of Hillside Manor over his childhood
+  (`09:182-188`); the lake chart with his father's pencil (`09:113-115`);
+  his mother's trim green and flour (`12:47-48, 66`).
+- **Trajectory:**
+  - Ep 3 / Morning, Red Hills, Suite: the first extended picture of them
+    on the page.
+- **Knowledge tension:** Canon: Godricks, Hark's placed guardians
+  (`characters/supporting.md:85-89`). Clay holds only the column of dates
+  and the missing "why".
+- **Notes:** Ep 1 has them handing him the ring the night before they died
+  (`04:94-98`); Ep 3 does not mention the ring in connection with them.
+
 ---
 
 ## Group / ensemble dynamics
@@ -252,6 +326,8 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - The two "we will"s, Pete's and Lamar's (`02:237-243`).
 - Ep 2: the gang is not together. Pete and Matt are at the stadium
   wall; Lamar is off page; Kennedy and Arcadia are on the Board's list.
+- Ep 3: the gang is not on the page. Only Pete is named, once, from the
+  dam night's retelling (`11:188`).
 
 ### The Machine (Clay, the Basement Table, the school circle, Sunday's seven)
 

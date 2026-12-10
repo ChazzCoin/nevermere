@@ -192,6 +192,145 @@ ledgers cite these IDs. Paths are `manuscript/part-1-whos-the-girl/`.
   not ask, or think to ask, where she was since a quarter to eight
   (`08:291-297`).
 
+**Tue Dec 3 (Ep 3)**
+
+Paths for this block are `manuscript/part-1-whos-the-girl/` (`09`-`12`).
+Only Clay and Lamar are on the page. "Nov 2003" marks what Clay says he
+sees now and did not see on the day.
+
+- **K-1203-00** (prior state shown on the page). Clay: he is the Machine's
+  President; six boys stood before the door the night before and he told
+  them "nobody raises anything" (`09:50-52`; K-1202-13). A curfew on the
+  water, a train "somewhere in the hills with men on it", and a principal
+  "dead for a day and a half", the Board "had not changed the furniture"
+  (`09:53-56`; K-1201-02, K-1202-06). He has not slept properly since
+  Saturday (`09:40-41`; Q17). He has been through every drawer of the
+  house since June and found no page saying why this house
+  (`09:197-200`). He knows the old woman at Mondamin and her word and has
+  told no one (`10:53-59`; K-1202-10). The Board's list and Lamar's place
+  on it are not mentioned on the page today (K-1202-03). He has walked the
+  vault corridor the night before (`10:124`; K-1202-13). Pete "thinks I'm
+  being romantic" about the dam night (`11:188`).
+- **K-1203-01** Bedroom, from Lamar. Present: Clay, Lamar. "We're not
+  going." One day with nothing happening: "I want it before —", stopped;
+  "Before it gets cold." (`09:44-73`). Dec-2002 Clay lets her have the
+  sentence; Nov 2003 flags "I did not hear the gap then" (`09:72-73`).
+- **K-1203-02** Kitchen, observed. The father's lake chart is out; she
+  puts a finger down four times; "It's the only one we've got"
+  (`09:113-129`). Dec-2002 Clay reads "the only day we're skipping";
+  Nov 2003 flags it and does not say what he thinks it means
+  (`09:126-129`).
+- **K-1203-03** Hillside Manor, observed from the Fon Brun. Present: Clay,
+  Lamar. The gatepost plate (name and *Laurel Park Historical Trust*, no
+  date); "said to be the first home built in Laurel Park"; the Park's
+  records have years for the dock, the balcony, 1895 and 1914 and none for
+  the house (`09:159-180`). His parents restored it for ten years and made
+  it a monument; no page anywhere says why this house (`09:182-203`).
+  Clay's observation, flagged CANON? (`09:164`). From Clay's own search
+  since June, not new today; new is that it is said to the audience.
+- **K-1203-04** The Limerock, observed. Present: Clay, Lamar. Three
+  houses she has him idle at (Fisher boathouse, old Carrow place, white
+  house with a rope swing); she looks "longer than a favorite thing
+  needs ... the way you look at a thing you are not going to see again"
+  (`10:21-42`). Dec-2002 Clay: "I thought it was the light"; he took them
+  for her favorite things (`10:35-42`). Nov 2003: "I think I know what she
+  was doing now. I am not going to write it" (`10:34`).
+- **K-1203-05** Melancholia Village, Clay's choice. Present: Clay, Lamar.
+  He does not look at the Mondamin deck and does not tell her about the
+  old woman and the word: "the first time I kept a thing from her on
+  purpose" (`10:53-59`). Lamar is not shown knowing about her. She feeds
+  him bread "the way she had been doing for three years" (`10:63-67`).
+- **K-1203-06** The dam, Clay's own reading (no document). Present: Clay,
+  Lamar (he tells her none of it). The dam is granite, the same as the
+  dock and quarry, not the wall's stone; "cut *older*", bigger courses,
+  tighter joints; its tool marks match those in the corridor under Flat
+  Rock, which he walked the night before and did not connect until he
+  stood on the dam (`10:110-131`). "Somebody held the water up *first*";
+  the iron again: "the Step and the Cup and the door and now the dam"
+  (`10:151-154`). He "said nothing" and would do it again (`10:149-163`).
+  CANON?-flagged (`10:131`).
+- **K-1203-07** The dam, from Lamar. Present: Clay, Lamar. She goes to the
+  iron pin and puts her hand on it. "It still sounds like it knows
+  something." "Some of it." "It told me I was going to sit here with you
+  ... The first night. I didn't believe it. I was —" (the small pause) "I
+  was not in a place in my life where I believed things like that"
+  (`10:229-256`). She gives her age as eighteen, with a pause before it
+  (`10:257-262`); Nov 2003 flags the pause and records it "the way I
+  recorded the heron". Her hand flat on the granite is set beside "the
+  way she had put it over the ring in the dark two nights before",
+  which Clay says he thought of only now (`10:242-246`).
+- **K-1203-08** The dam, retold (Nov 2003, audience). The first night:
+  Clay fourteen and three weeks a Machine member, on the lip at night;
+  Lamar in a small aluminum boat with a hand light; "What are you
+  doing?" "Listening."; she tied to the iron pin; bread torn and shared;
+  "It sounds like it knows something." "It does." "Then we'd better stay
+  until it tells us." Neither asked the other's name (`10:167-225`). Clay
+  "never once, until this entry, told anyone what she said"
+  (`10:224-225`). Not new to Clay on Dec 3.
+- **K-1203-09** The Brun quarry, observed. Present: Clay, Lamar. She goes
+  first down the steps, as always; stands ankle-deep in the water; "If I
+  could keep one day of all of them, I'd keep this one, and I'd keep it
+  here." Clay answers "you can keep them all", "the kind of thing a boy
+  says who has never had to choose" (`10:297-330`).
+- **K-1203-10** English Rock passage, observed. Present: Clay, Lamar. A
+  two-person-wide cut a quarter mile long, unsigned, dry; Clay, for the
+  first time, does not ask who cut it (`11:43-54`). "Don't say anything"
+  (`11:66`); she holds his hand "the way you hold a thing on a boat when
+  the boat moves" (`11:73-74`).
+- **K-1203-11** The Red Hills, from Clay to Lamar and back. Present: Clay,
+  Lamar. Clay says aloud that he does not know what school is for since
+  his father died and "nobody's holding the trowel" (`11:112-128`). Lamar:
+  "Nobody was building you. You were building you. They were holding the
+  ladder ... You're *up*. ... Look up." (`11:142-153`). "It's not over ...
+  I have —" (pause) "some experience with things feeling over. They almost
+  never are." "The beginning. Of the part where it's yours."
+  (`11:157-167`).
+- **K-1203-12** The Red Hills, from Lamar. Present: Clay, Lamar. Why it
+  felt like they already knew each other: she used to think "pattern",
+  now "there are people you're built to recognize ... like a lock is built
+  for one key ... That's not romance. That's engineering." "Who made us."
+  "I don't know, Clay. Whoever makes things. Ask the dam." (`11:195-216`).
+  Nov 2003: "I am underlining these in November and I did not underline
+  them in December" (`11:218-220`).
+- **K-1203-13** The Red Hills, from Lamar. Present: Clay, Lamar. "What kind
+  of person could you be loved into being?" "Yes." She takes his face in
+  both hands, which she had never done (`11:238-251`). "I am —" (pause)
+  "I am a different thing than I was when I tied up at your dam. Not
+  better behaved. *Different.* Something in me that was pointed one way is
+  pointed another way, and I didn't do it, and you didn't do it on
+  purpose, and it's done, and it can't be undone, and I would not undo it
+  if I could." Love is "the only thing that ever has" changed what a
+  person is (`11:255-270`). Dec-2002 Clay takes it as love; "I did not
+  extrapolate" (`11:280`).
+- **K-1203-14** The Red Hills, observed. Forehead to the side of his neck,
+  the way she did on the porch on Sunday; he counts; "longer than any of
+  them" (`11:274-278`).
+- **K-1203-15** The Artare Suite, from Clay's memory. Present: Clay,
+  Lamar. The sign at a tall woman's eye height; how the east room came to
+  carry her name: the fifth week of Lamar staying late, his mother's "Your
+  friend", his father's index card, "No sir. It has my name on it", the
+  sign painted a year later (`12:22-67`; CANON?-flagged, `12:69`). Nov
+  2003: his parents gave a fourteen-year-old a room "inside five weeks";
+  his father never looked at her "like a question he had been asked too
+  early" but "the way he looked at a well-cut stone"; Clay has "only
+  begun, only this month" to wonder whether love and that look "were ever
+  two different things" (`12:74-86`). The Dec-2002 Clay does not hold the
+  wondering.
+- **K-1203-16** The landing, observed. Present: Clay, Lamar. At the fork her
+  head turns right, a quarter turn, toward the Suite's hall, for a breath;
+  "Your room." Dec-2002 Clay "thought nothing of it"; Nov 2003 reads it as
+  looking at "a *time*" (`12:90-113`).
+- **K-1203-17** Clay's bed, observed. She does the sheets corner by corner,
+  leaves the blinds up, leaves the set at the foot of the bed off;
+  "Thank you for the day"; she sleeps first, "the real one"; he lies
+  awake counting what he has (`12:117-142`).
+- **K-1203-18** The coda (Nov 2003, audience). Four times she stopped
+  short of the end of a sentence (*Before. Eighteen. Some experience. I
+  am.*) and once her head turned right; Clay did not hear them on the
+  day, laid them on the page "where it fell", "The column has a name now.
+  I have not written the name on it", "I am not drawing the line"
+  (`12:146-171`; `12:109-113`).
+
 ### Secret: Lamar is ETA
 
 **What it is:** Lamar Artare is an ETA infiltrator. She was among the
@@ -208,6 +347,9 @@ ETA agents who killed the Bruns.
 | Clay (Ep 2) | no | — | — | Dec 2: the Board's list names her (K-1202-03); he shelves it, neither believing nor disbelieving. Not a half-knowing: no line is drawn (`05:417-438`). |
 | Vance / the Board (Ep 2) | suspect | before Dec 2, Board sources unstated | — | On the list for her hours, three November departures, an off-calendar meeting, no "before" (`05:390-398`). Vance: "I don't believe it" (`05:405`). |
 | Audience (Ep 2) | suspects (flagged) | Ep 2, Fon Brun | — | "I am less sure now" of her watching the boats "the way you watch rain" (`05:103-104`). |
+| Clay (Ep 3) | no | — | A girl who loves him; the day is "the whole case for the defense" (`09:28-30`) | Dec 3: he is given four stopped sentences, three long looks at houses, "pointed one way ... pointed another" (K-1203-01, -04, -07, -11, -13, -16) and reads none as a line: "I did not extrapolate" (`11:280`); "I am not drawing the line" (`12:163`). The Board's list is not mentioned on the page today. No half-knowing on the page. |
+| Lamar (Ep 3) | yes | before the story | — | On the page, only residue: she tells him she is "a different thing than I was when I tied up at your dam" (`11:258-263`). She is not shown acting on anything. The spine's off-page reading ("saying goodbye without saying it") is writer-side. |
+| Audience (Ep 3) | suspects (flagged) | Ep 3, all four scenes | — | Nov-2003 Clay tells the audience he thinks he knows what she was doing (`10:34`) and refuses to write it, and lays the stops and the head turn side by side (`12:157-163`). Third plant of this weight in Week 1: see foreshadow FS-01. |
 
 ### Secret: Hark is real and still on the water
 
@@ -225,6 +367,9 @@ in Nevermere.
 | Clay (Ep 2) | no | — | The name exists outside the legend (K-1202-10) | "Not a suspect… not a legend… not a man. A sound" (`07:217-220`). Says it once aloud, alone (`07:227-230`). |
 | The old woman at Mondamin | not shown | — | — | Says it at the water until it is all that is left of her (`07:110-169`). What she knows is not on the page. |
 | Audience (Ep 2) | name only | Ep 2, Mondamin | — | Episode title *Oh Hark!*; still nothing explained. |
+| Clay (Ep 3) | no | — | The old woman and "a word" he keeps from Lamar (`10:56-59`) | The word is not spoken on Dec 3; he does not look at the Mondamin deck (`10:54-55`). |
+| Lamar (Ep 3) | not shown | — | — | Not told about the old woman. Shown nothing about Hark. |
+| Audience (Ep 3) | name only | — | — | Not repeated; "an old woman and a word". |
 
 ### Secret: the ring is the key
 
@@ -240,6 +385,8 @@ the time machine).
 | Audience | no | — | — | Only the hand beat. |
 | Clay (Ep 2) | no | — | — | Sees the door (K-1202-13); the ring is not mentioned on Dec 2 and the door is not connected to it. "Nobody builds a wall and calls it a door" (`08:259-260`). |
 | Audience (Ep 2) | no | — | — | Iron at the Step, the Cup and the door, laid side by side, no line drawn (`08:234-237`). |
+| Clay (Ep 3) | no | — | — | The ring is not in the Dec 3 scenes. Nov 2003 only: her hand flat on the dam stone is set beside "the way she had put it over the ring in the dark two nights before ... I did not think of that on Tuesday; I am thinking of it now" (`10:242-246`), and "the hand over the ring" is listed again in the coda (`12:109-111`). No inference drawn. |
+| Audience (Ep 3) | no | — | — | Two backward cross-references to the Ep 1 hand beat (FS-03). |
 
 ### Public fact: McWaters dead, curfew, Pinkerton Law
 
@@ -256,6 +403,7 @@ signed a water-wide curfew. Pinkerton Law arrives by train in Tuxedo.
 | Clay (Ep 2) | yes, plus the official version | Dec 2, chemistry (K-1202-06) | — | "Found dead in his home this morning", eleven hours after the dock; flagged, unresolved (open-questions Q19). |
 | Huron, the chemistry class, the school | yes | Dec 2 morning; Huron's source unstated | — | The hallway already had *Pinkerton* from the night before (`06:67-71`). |
 | Donnie McWaters | not shown | — | — | Clay sends Huron to sit with him (`06:182-188`). |
+| Clay (Ep 3) | yes | Dec 3 morning, recalled | — | "A principal had been dead for a day and a half and the Board had not changed the furniture" (`09:53-56`); "on Monday a man I knew was dead and I told three boys to pretend they were furniture" (`11:120-122`). Nothing new on the cause. "Day and a half" from the Sunday-night killing fits (Q19 unchanged). |
 
 ### Secret: Van Buuren
 
@@ -283,6 +431,23 @@ the Captive Mind; the ring opens it.
 | The lantern freshman + four of Sunday's seven | the door exists | Dec 2, found it | — | Under Clay's silence order (`08:270-274`). |
 | Clay, Evan, Shin, Ben, Matt Aurthur, Graham | the door exists | Dec 2 (K-1202-13) | "There's a mechanism" (Clay) / "no mechanism" (Evan) (`08:253-260`) | Same silence order. No one connects it to the ring. |
 | Audience | the door exists | Ep 2 | — | "You are going to be in them a great deal later" (`08:167-169`). |
+| Clay (Ep 3) | the door exists; the corridor's tool marks | Dec 3, at the dam (K-1203-06) | — | He links the corridor's tool marks to the dam's, and the door to the iron count ("the Step and the Cup and the door and now the dam", `10:153`), and tells no one. The ring is not in the link. |
+
+### Secret: the dam predates the wall / why this house (Clay's own inferences)
+
+**What it is:** Two open columns in Clay's chain of dates, both Clay's
+inference with no document: the dam was cut before the wall, by whoever cut
+the vault corridor (K-1203-06); and Hillside Manor has no recorded building
+year and no page saying why the Bruns restored it (K-1203-03, -15).
+**Source / canonical location:** `bible/world.md` gives the dam only as the
+meeting place and Hillside Manor only as "said to be the first home"; neither
+inference is canon (both CANON?-flagged, open-questions Q38, Q36).
+
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|-----------|--------|---------------------|------------------------------|-------|
+| Clay | suspects | Dec 3, at the dam (`10:110-131`); since June in the drawers (`09:197-200`) | — | Tells no one. "I am building a column" (`09:202-203`). Under *why this house* he now also files "the east room in five weeks" (`12:85-86`). |
+| Lamar | not shown | — | — | Clay says nothing of the dam to her (`10:145-149`). She says "Ask the dam" (`11:216`) and "It sounds like it knows something" (`10:211, 238`); the page does not show she means the stone. |
+| Audience | suspects | Ep 3 | — | The tool-mark link is the day's Benchmark 1 passage. |
 
 ---
 
@@ -348,14 +513,42 @@ key. Any Nov-2003 line implying Lamar lives.
   of substance; Clay's "not from here" position, which the plot puts on
   Dec 4, is already stated on Dec 2 (sheet s1e02 open question 4).
 
-### End of Tue Dec 3 (Ep 3): spine
+### End of Tue Dec 3 (Ep 3): drafted
 
-- Nothing new on the mysteries; the plot does not move
-  (`part-1-week-spine.md:214`). Place knowledge: the dam where
-  they first met, Melancholia Village, the Brun quarry, English Rock
-  passage, the Red Hills and Hillside Manor (first home in Laurel
-  Park, restored by the Bruns).
-- Must not know: that Lamar is saying goodbye.
+- Knows: K-1203-00 to K-1203-18. Nothing new on the mysteries. Place
+  knowledge on the page: Hillside Manor (plate, no date, no recorded year,
+  K-1203-03); the Melancholia Village bakery (K-1203-05); the dam, the
+  Park as a shelf over the lake, the iron pin (K-1203-06, -08); the Brun
+  quarry (K-1203-09); the English Rock passage (K-1203-10); the Red Hills
+  (K-1203-11 to -14); the Artare Suite's naming (K-1203-15).
+- From Clay's own observation only: the dam's granite matches the dock and
+  the quarry and not the wall, it is "cut *older*", and its tool marks
+  match the corridor's (K-1203-06); Hillside Manor has no recorded
+  building year (K-1203-03); the Suite was given in five weeks, not yet
+  read as anything on the day (K-1203-15 is a Nov-2003 wondering).
+- From Lamar, what she chose to say: "a different thing than I was when I
+  tied up at your dam"; "some experience with things feeling over";
+  "eighteen"; the dam "told me I was going to sit here with you"
+  (K-1203-07, -11, -13). Four sentences stopped short and a head turned
+  at the fork, none heard or read on the day (K-1203-01, -07, -11, -13,
+  -16, -18).
+- Held, on the page: the old woman and the word, kept from Lamar
+  (K-1203-05). The dam/corridor link, told to no one (K-1203-06). The ring
+  is not mentioned on Dec 3 beyond two Nov-2003 back-references
+  (K-1203-07, -18). No line drawn between Lamar and the Board's list; the
+  list is not mentioned on the page. Hark, Van Buuren and Sophie do not
+  appear.
+- Must not know (unchanged): Lamar is ETA or killed his parents; she is
+  saying goodbye; the ring opens the door; Van Buuren is Hark; Mr.
+  Panorama is Hark; Sophie is the girl.
+- Replaces the spine entry for Dec 3. Differences from the spine:
+  the spine's place list has "a piece of Flat Rock" (`part-1-week-spine.md:198`; also `plot/part-1-whos-the-girl.md:177-178`);
+  Ep 3 stays inside Laurel Park (English Rock is in the Park, bible/world.md
+  lists it so). The spine's "Hillside Manor ... Brun family restoration"
+  is rendered as his parents' restoration and as his own home (Q36). Nov-2003
+  Clay says he "thinks he knows what she was doing" (`10:34`), which the
+  spine's "she is fully present" does not say outright (Q41). The Dec 4
+  entry, "Holds: an Abyss member's papers", is unchanged.
 
 ### End of Wed Dec 4 (Ep 4): spine
 

@@ -571,6 +571,161 @@ their last scene that day.
 
 ---
 
+## Ep 3 — Tue Dec 3 (end of day; last scene 12-dec-03-the-suite)
+
+Paths are `manuscript/part-1-whos-the-girl/` (`09`-`12`). Each character as
+of their last scene that day. On the page: Clay and Lamar. Everyone else
+below is a voice in Clay's memory or a name only. Recorded as shown; nothing
+is projected into Dec 4.
+
+### Clay Brun — as of Ep 3 / Scene 4 (his bed, night Tue Dec 3)
+
+- **Location:** His bedroom, end of the landing at the top of the stairs,
+  over the canal, Brun house ("Hillside Manor", `09:157`; Q36); not the
+  Artare Suite (`12:117-119`). The Fon Brun came up to the bank at
+  night (`11:289-296`); the dinghy was left tied at the dock in the morning
+  (`09:145-147`). Nothing says where Lamar's own outboard is (Ep 2:
+  foot of the Brun bank, `05:142-143`).
+- **Emotional state:** Happy and says so: "I was happy. ... Hold it for me.
+  I am going to need it back" (`09:226-231`); "the luckiest man who has ever
+  lived in this town" (`11:282-285`). Holding a day he promised her where
+  "nothing is happening" and keeping the investigation off it by promise
+  (`10:56-59, 146-149`; `12:163-167`). Lying awake "from the opposite" of
+  anything wrong, counting what he has, then asleep (`12:137-142`).
+- **Physical state:** Rested at morning ("the only real sleep I had had
+  since Saturday", `09:40-41`, Q17). Cold through the coat from the clay
+  (`11:98`, `11:282-283`). Laugh "under my ribs" (`10:78`). Writes, in Nov
+  2003, with "my hand flat on the table to keep it still" (`10:128-129`)
+  and "My hand" (`10:336`).
+- **Knowledge update:** see ledgers/knowledge.md, K-1203-00 to K-1203-18.
+  Nothing new on the mysteries. He now holds, from his own reading, the
+  dam/corridor tool-mark link and no recorded year for the house
+  (K-1203-03, -06).
+- **Pending decision:** Said nothing to Lamar about the dam stone or the
+  old woman (`10:53-59, 145-149`). "The investigation" is set down "even
+  here" (`12:163-167`). Wednesday "has the Machine in it, and the Machine
+  can wait until I have slept" (`12:170-171`).
+- **Plans:** None stated beyond sleep.
+- **Open with:** Lamar: the deepest on the page. He asked what kind of
+  person love could make of someone and she said "Yes" (`11:238-251`); he
+  has told her he is lost without his father's building (`11:118-128`).
+  Not told her about the old woman or the dam (K-1203-05, -06).
+- **Notes:** Nose to the thing, once at the dam ("let the smell of the dam
+  through my nose once", `10:151-154`), the alleys' mineral smell passive
+  (`11:33-35`), and "my nose to the top of her head once" (`12:126-129`);
+  never the bare verb. The chart's four marks and the day's seven stops do
+  not line up (see ledgers/open-questions Q48). "I am sorry"
+  catch used (`09:97`; `11:282`), refused once at the quarry (`10:328-330`).
+  Says Joel's name to open each scene (`09:9`; `10:7`; `11:7`; `12:7`).
+
+### Lamar Artare — as of Ep 3 / Scene 4 (Clay's bed, night Tue Dec 3)
+
+- **Location:** Clay's bed, her back against his chest, asleep before him
+  (`12:124-137`). Not in the Suite (`12:117-119`, `12:90-113`).
+- **Emotional state:** As Clay sees it: fully present; "came out of sleep
+  ... all at once and entirely" (`09:82-85`); warm, teasing ("You're doing
+  the thing"), tender ("Thank you for the day"). Four sentences stopped
+  short (`12:157-161`): "I want it before —" (`09:67`), the age
+  (`10:257`), "I have —" some experience (`11:158`), "I am —" a different
+  thing (`11:257`). She asked for one day where nothing happens and said
+  "If I could keep one day of all of them, I'd keep this one"
+  (`09:66-67`; `10:316-317`). Looks at three houses "the way you look at a
+  thing you are not going to see again" (`10:39-42`). Stood at the
+  landing and her head turned right, a quarter turn, "toward ... a
+  *time*" (`12:98-104`).
+- **Physical state:** Cold feet from the quarry water ("white with the
+  cold", `10:311-312`), shoes in hand; cold hands on his face (`11:246`).
+  Real sleep, "her breathing going heavy on the exhale" (`12:137-141`).
+  Clay's clothes and hers off (`12:124-125`).
+- **Knowledge update:** K-1203-07, -11, -12, -13, -16 are things she said or
+  did. She is not shown learning anything on Dec 3.
+- **Pending decision:** None stated. She did not take the Suite; chose
+  "Your room" (`12:106-107`).
+- **Plans:** None stated. Per her, Dec 3 is "the only one we've got"
+  (`09:124`).
+- **Open with:** Clay: said "Yes" to being "loved into being" and "I am a
+  different thing than I was when I tied up at your dam" (`11:255-263`). He
+  has not told her about the old woman or the dam (K-1203-05, -06).
+- **Notes:** Eats standing: "sitting down to eat was for people with
+  nowhere to be" (`09:108-110`). Stairs one at a time up (`12:14-15`; Ep 2
+  `05:140-141`). Sheets corner by corner, as on Dec 1 (`12:121`;
+  `04:153`). Wore nothing at the window (`09:94`). Touches "lightly and
+  sideways"; had never held his face (`11:246-249`). Tears bread and feeds
+  him half unasked (`10:63-64`, `10:206-208`). Goes first on the quarry
+  steps "always" (`10:297-299`). Gives her age as eighteen after a pause
+  (`10:257-262`); Clay's own dates make her seventeen (Q44). The "kept
+  hour" in the morning is withheld (`09:38-40`; `12:148-149`).
+
+### Mr. Brun (Clay's father, dead) — as of Ep 3 (memory only)
+
+- **Location:** Dead since May 2002 (`11:126`, `11:143`). In memory: Dec
+  1999, driving Lamar home through the Limerock four nights out of seven
+  and mentioning it at breakfast (`12:36-41`); in the cellar with a
+  trowel for ten years (`09:184-186`); across the dinner table "like I was
+  a question he had been asked too early" (`10:175-177`).
+- **Emotional state:** In memory: dry, joking, formal with Lamar ("It's a
+  guest room, Lamar", `12:61`). Looks at Lamar "like a well-cut stone"
+  (`12:78-79`).
+- **Physical state:** —
+- **Knowledge update:** Per Clay: "more about that house than they ever
+  told me" (`09:197`). Nothing else on the page.
+- **Pending decision:** —
+- **Plans:** —
+- **Open with:** Clay (the lake chart "with his pencil on it in a hundred
+  places", `09:113-115`; "like he was building a thing", `11:124-126`) and
+  Lamar (the index card, `12:55-63`).
+- **Notes:** Writes in draftsman's capitals (`12:56`). Canon: killed May 9
+  (`characters/supporting.md:90-91`); the page says May.
+
+### Mrs. Brun (Clay's mother, dead) — as of Ep 3 (memory only)
+
+- **Location:** Dead since May 2002. In memory: Dec 1999, in the kitchen
+  "behind the flour" (`12:47-48`); in the county archive in cotton gloves
+  (`09:185-186`); painting the Suite sign in trim green (`12:65-67`).
+- **Emotional state:** In memory: oblique; "My mother was not a woman who
+  said *girlfriend* about a fourteen-year-old. She had other ways"
+  (`12:52-53`).
+- **Physical state:** —
+- **Knowledge update:** Per Clay: "more about that house than they ever
+  told me" (`09:197`).
+- **Pending decision:** —
+- **Plans:** —
+- **Open with:** Lamar ("Your friend can stop making your father drive the
+  canal", `12:49-50`); Clay.
+- **Notes:** Made up the east room the fifth week of Lamar staying late
+  (`12:43`); the flour recalls the chicory tin "behind the flour" in Ep 2
+  (`05:83-85`).
+
+### Mentioned only: the old woman at Mondamin, Pete, McWaters, the three boys
+
+- **Old woman (Mondamin):** Named only as "an old woman and a word"; Clay
+  keeps her from Lamar (`10:56-59`). No state change; last state is Ep 2's
+  (seizure, medical launch).
+- **Pete Mart:** "Pete thinks I'm being romantic" (`11:188`). Not on the
+  page; no state change.
+- **McWaters:** "a principal ... dead for a day and a half" (`09:54`); "a
+  man I knew" dead on Monday (`11:120-121`). Dead; no state change.
+- **"Three boys":** "I told three boys to pretend they were furniture"
+  (`11:121`): the projection booth trio, not named on the page (Ep 2
+  `06:203-266`).
+- **Fisher, Carrow:** the Fisher boathouse (six slips, copper roof) and the
+  old Carrow place (shuttered "since the grandmother died", one dock lamp
+  still paid for) are houses, not persons on the page (`10:23-27`).
+
+### Walk-ons — as of Ep 3
+
+- **Location / notes:** The bakery on the corner of the second alley, a
+  window counter (`10:61-63`): no person shown. The Rock Cafe, "one of those
+  doors" in the mountain, passed (`11:23-26`); the "somebody's kitchen"
+  lights along English Lane and "other people's suppers" (`11:21-23, 31-33`);
+  no person shown. Nobody on the water on the way home, under the curfew
+  (`11:291-292`). The great-grandfather's men, who cut the quarry steps
+  (`10:287-288`). A chemistry teacher "tells me about covalent bonds"
+  (`11:118-119`, from the school day he skipped, not on the page). None
+  carries state forward.
+
+---
+
 ## Drift warnings
 
 <!-- Optional running list: characters who haven't been
