@@ -41,7 +41,7 @@ that.
 We went down the stair together. I had Mar's hand.
 
 The last time I
-had her hand was the stone stair down to the boathouse at a few minutes past midnight on the eighth of December
+had her hand before any of it was the stone stair down to the boathouse at a few minutes past midnight on the eighth of December
 by the clock and the seventh by the Park, which does not change
 the day until you have slept. I had her hand on the stair. I had
 her in the dark at the foot of it, against me, with the lake grey
@@ -249,8 +249,7 @@ been there, I think now, since before anyone turned on the lights.
 I said — I was on the floor and I said it up at the nearest grey
 coat — "Where are you taking him," and the coat did not stop and
 did not look down and did not answer, and nobody in that room knew,
-and nobody in that room asked again, and I have asked since and I
-have not been told. Where they take everybody: the second time I had
+and nobody in that room asked again, and I have asked since. Where they take everybody: the second time I had
 not known. The first was a Monday, on a deck.
 
 The launch went off the dock without a light on it. The stereo on
