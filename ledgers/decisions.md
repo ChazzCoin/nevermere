@@ -1001,6 +1001,16 @@ decided, this is where to look.
 - **Promoted to:** notes/inconsistencies.md Open (canon-editor)
 - **Notes:** Closes Q218; Q222 parked as known rough edges.
 
+
+### 2026-12-10 — Ruling 104: Ep 18 fold finds under the freeze
+
+- **Category:** process
+- **Decision:** Keeper-2's Q229 (Ep 18) sends three seams to the "Known rough edges after the freeze" Open entry (ruling 102), no scene file opened: the morning count has the girls "alive, and in my house" (`p3/15:24`, `p3/15:39-40`) before Oasii tells it at the evening meeting (`p3/17:214-221`), a knowledge-order slip; "left off that list the first time" (`p3/15:29-31`) points at the Dec 17 house list (`p3/11:74-104`), which names only the living; sheet `s3e04` is stale in three rows (Pete said Rachel's name, the Snyder-bank row, the `14:212` flag row). Q224 and Q225 are accepted (ruling 94 C); their comments (`p3/14:72`, `p3/16:67`) stay in the frozen prose and count among the remaining flags.
+- **Why:** Prose is frozen (ruling 102); the same treatment as ruling 103 for the Ep 17 fold's finds.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** `notes/inconsistencies.md` Open, "Known rough edges after the freeze (R1 §102)" (canon-editor); the PR body's known-rough-edges list
+- **Notes:** Settles Q229 items 1, 2 and 7 (parked as known rough edges); items 3-6 and 8-10 hold as vantage or texture and need no entry. Q224 and Q225 stay decided. The Ep 19 fold's noticed list (Q234) follows the same pattern and awaits its own ruling.
+
 ---
 
 ## Promoted to canon

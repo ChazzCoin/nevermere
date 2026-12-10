@@ -3854,7 +3854,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   9. **"twice this month"** (`p3/14:94`): the feeling of being "taken *into* something", "twice this month and ... not since the second of the month at the bottom of a tunnel": the two earlier instances are not named; the second is not on any page checked. Holds as vantage.
   10. **Oasii and the "way they don't know"** (`p3/17:235`): Dec 19 has Oasii tell Bishop "they would come by the cellar" (`p3/19:338-345`), so the "way ... they don't" know turns on the page; Ep 18 gives only the Dec 18 line (ruling 75). The reader's Dec 19 discovery; not a defect.
 - **Options:** Items 1, 2: one clause or word each; 3-5, 8-10 hold; 6, 7 mechanical.
-- **Status:** open (ruling 102: logged for the PR body's known rough edges; no scene file opens)
+- **Status:** parked (ruling 104: items 1, 2 and 7 go to the "Known rough edges after the freeze" Open entry; items 3-6 and 8-10 hold; no scene file opens)
+- **Decided:** ruling 104 (2026-12-10).
 - **Notes:** Q226; Q227; Q228; Q230; FS-106; FS-109; K-1218-21, -22; timeline Day 18 clock notes.
 
 ### Q230. Forward constraints Ep 18 sets on Ep 19 and later
@@ -3878,6 +3879,115 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** None needed.
 - **Status:** open
 - **Notes:** Q223 (Ep 17's list, answered at K-1218-00); Q227; Q229; FS-106 to FS-112.
+
+### Q231. The Ep 19 CANON? flags: the one that remains and the eight the sheet logged
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 19 fold (sheet `ledgers/episodes/s3e05-dec-19.md` "CANON? flags", Reopen 2, #119 and #129 notes; keeper-3 raw, Ep 19 C; `grep -n "CANON?" manuscript/part-3-forever-in-time/1[89]-* manuscript/part-3-forever-in-time/2[0-2]-*` finds only `p3/18:126`; `grep -n "ECHO"` finds none)
+- **Why it matters:** The sheet logs eight CANON? rows; the current prose carries one comment. Each is decided; none is open:
+  1. **The passage's mouth, an iron door under the quarry lip** (`p3/18:126`, sheet `:127`): remains as one comment (ruling 90 tail narrowed it to the mouth; ruling 97 (f) restored it after the read-through stripped it while open). The quarry itself is Ep 3's (`10:297-346`; `bible/world.md:154`), inside the wall (ruling 81). Accepted; counts among the remaining flags the PR body lists (ruling 103 names `p3/10:151` the same way). Decided (FS-115).
+  2. **19-D placed: the girls bound on the bottom stair of the front room, two days** (sheet `19:101`; current text `p3/19:79-93`, `p3/21:55-57`, `p3/21:66-67`): accepted as drafted (ruling 97 (g)); flag stripped (#119). Decided.
+  3. **Bishop's appearance, grey, fifty or sixty, dark suit, Board-like** (sheet `19:165`; current `p3/19:148-159`): accepted (ruling 97 (g)); stripped (#119, "stripped as decided 19:161 Bishop's appearance"). Decided. No file describes him (`characters/bishop.md`, `coherence.md:206-208`).
+  4. **The second route, the Dec 17 breach run backward** (sheet `20:30`; current `p3/20:21-28`): accepted (ruling 97 (g)); stripped under ruling 100 (5) (#129, "20-dec-19:30"). Decided (FS-110).
+  5. **Kennedy's gun is Pete's** (sheet `20:100`, the #119 note `20:98`; current `p3/20:89-90`; ruling 97 (g)): accepted; stripped (#129). The spine's Q19.3 (a) "a gun taken in the fight" stays as the written option; the prose follows Ep 17 and Ep 18 (Pete's gun in her hand). Decided.
+  6. **The two bodies, Willason and Mr. Fisher, recovered Dec 19** (sheet `21:149`; current `p3/21:130-145`): accepted (ruling 97 (g)); stripped (#119, "21:147 the two bodies"). Decided. (Ep 17's end-state said "left, or carried"; both were left.)
+  7. **"Godrick" said aloud for the first time by Juztin** (sheet `21:229`; current `p3/21:200-225`): Q19.2 (a) is covered by ruling 33; ruling 81 note 1 accepted the Dec 13 first writing (Ep 13 `p2/24:50-66`) and "I am writing it again" (`p3/21:207-215`); the flag is gone. Decided.
+  8. **Valley Hill, the night of Dec 19** (sheet `22:31`; current `p3/22:16-32`): the spine's END-STATE option; accepted (ruling 97 (g): Ep 20 opens on that floor; locked); stripped (#129, "22-dec-19:29"). Decided.
+  **ECHO markers:** the sheet's nine (`18:26`, `22:29` and the seven added under #86) were settled and removed by #100; none remains (grep, this fold). Nothing to append to the Read-through section beyond its Ep 19 line.
+- **Options:** None needed.
+- **Status:** decided (rulings 33, 81, 90, 97 (f), 97 (g), 100 (5)); the iron door stands as the one remaining comment
+- **Decided:** rulings 33, 81, 90, 97, 100 (2026-12-10).
+- **Notes:** FS-110; FS-115; Q224; Q226; Q232; Q233; K-1219-09.
+
+### Q232. The Ep 19 sheet's open questions: dispositions
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 19 fold (sheet `ledgers/episodes/s3e05-dec-19.md`, Open questions 1-11, Reopen #86 (ruling 81), Reopen 2 (#88, ruling 97), the #119 read-through and #129 (ruling 100 (5)))
+- **Why it matters:** The sheet's eleven items, as they stand:
+  1. **Previous-day end-state match (Ep 18 `p3/17`):** match (K-1219-00): Valley Hill, midnight, the hour four, Oasii tied in the pantry with Roytoy outside, Eve upstairs, Kennedy on the back step with Matt, "They'll answer". One seam (Oasii tied at midnight and untied by the boat; "who" unsaid) is the page's own flag (`p3/18:72-73`). Decided.
+  2. **The quarry:** ruling 81 (the quarry is Ep 3's, inside the wall; the CO back-references Dec 3); ruling 90 narrowed the flag to the mouth. Decided (Q231 item 1).
+  3. **Bishop's lines (19-C):** seven lines (ruling 81 cut "I have been to it", "raised you inside it", the two children in a contract; ruling 97 (d): "your people"). "Your old man" stays in Bishop's mouth; Clay hears the Pinkers' "old man" and does not read it. Decided (FS-113; K-1219-35 to -41).
+  4. **Sophie's "He was wrong" (S5):** cut under ruling 81 (19-D); "Not today" on the step stands (`p3/21:88-92`; not an answer to Bishop); ruling 97 (d) dropped "and not that night" (`p3/19:319-320`, now "not then and not the next day"). Decided (FS-114).
+  5. **Kennedy's weapon:** Pete's gun since Dec 17; ruling 97 (g). Decided (Q231 item 5).
+  6. **Oasii's betrayal beat (S2):** kept as drafted; ruling 81 note 7 ("I am not going to tell you what I felt. You know.", `p3/19:135`) removed the Nov-2003 "I was wrong" so his side waits for S3-S4. Decided (FS-116). The sheet's option (cut Bishop's "you told me they would come by the cellar") is not taken.
+  7. **Votolato's word:** "Kennedy.", once, hand open (`p3/20:108`); no ruling cuts it (the sheet's alternative is silence "as the Dec 17 pattern"); stays under the freeze (ruling 102). Decided by omission; parked in FS-06's payoff.
+  8. **The bodies:** Votolato and Bishop left in the front room "whom I did not ask about and will not" (`p3/22:41-43`); Willason and Fisher recovered (Q231 item 6). The sheet's one-line option for Bishop's body on Dec 20 is not taken (ruling 102: no scene file opens); negative-space Unit 19 lists it. Parked.
+  9. **The Lamar accusation (CO):** "I believe they came up the bank because you told them you could. I have no paper." (`p3/18:200-205`): belief, not fact; no ruling reopens it; FS-101 and FS-111 are untouched; the sheet's option to hold it at Ep 18's level is not taken. Decided as drafted (Q234 item 8 notes the step it takes past Ep 18).
+  10. **Length:** the sheet says 10,646 prose; this fold's count (`grep -h -v -e '^#' -e '^<!--' 18-22 | wc -w`) is 10,655, after #119 and #129 touched wording. Inside the spine's 9,500-10,800 band and under the 11,000 ceiling (R1 §50). Decided.
+  11. **Previous-episode fixes:** none required; Ep 17 `p3/13:287-290` ("I went back in by it two days later") and Ep 18 `p3/17:305` ("tomorrow I went home") are paid at `p3/18` (FS-98; FS-09 Ep 17 and Ep 18 additions). Decided.
+  - **Reopen items:** every cut of ruling 81 is landed (keeper-3 and this fold: `grep` of `p3/18`-`p3/22` for "He was wrong", "been to it", "contract", "raised you inside", "in May", "under Flat Rock", "illegal", "Melancholia", "ark", "library", "1889", "Plackers" finds none; "ended" finds none). Ruling 97 (d) landed (`p3/18:120-124`, `p3/19:235-236`, `p3/19:319-320`); 97 (f) landed (`p3/18:126`); 97 (g) landed (six flags stripped, Q231); #119 landed (`p3/18:104-105` "The stone for the balcony."; `p3/21:219-220` "three days late"); ruling 100 (5) landed.
+  - **The sheet is stale in these places** (sheets are not edited by this fold): the CANON? table keeps eight rows and the ECHO list nine (seven and nine gone); the end-of-day row for Kennedy says "hair reached for twice" (the page has three: boat `p3/18:142-143`, after `p3/20:208-210`, stair `p3/22:73`; its quirks table says three); the row "Graham Canova, Evan Stone, the twins, Dash's nineteen, Matt Aurthur, Shin Fisher, Ben Lee ... in the fight by door and boat" names three the prose does not (Aurthur, Shin Fisher, Ben Lee: "the Hill in the other [door]" is unnamed, `p3/20:177`; Dash is only at the creek mouth, `p3/18:45-46`); the "On-page facts" row "The cellar party ... Kennedy's party ... Kango and Kongo" has "the twins" only; "Willason Pinker, Mr. Fisher. Carried out of the house; to the slope tomorrow" is the page's own forward line, not state.
+- **Options:** None needed; items 7 and 8 parked.
+- **Status:** decided (items 1-6, 9-11); items 7 and 8 parked (ruling 102)
+- **Decided:** rulings 26, 27, 32, 33, 76, 81, 90, 97, 100, 102 (2026-12-10).
+- **Notes:** FS-98; FS-113 to FS-116; K-1219-00 to -81; Q230 (Ep 18's forward constraints, answered at K-1219-00); Q231; Q233; Q234.
+
+### Q233. Ep 19 drift (keeper-3)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 19 fold (ruling 92: this fold runs no drift check of its own; it records keeper-3's `files/R1-keeper3-drift-ep19-20-raw.md` (the "===== Ep 19 =====" section, lines 1-61 of that file) and verifies each item against the current prose, which this fold read end to end)
+- **Why it matters:** **A. HARD (ruling 97 (d); every item fixed; week3-fixer, #88).** Verified landed in `p3/`:
+  1. **The Dec 17 night under stone** (A.1; was `p3/18:122-124`): **fixed**: "On the seventeenth, in the dark, with twelve people and nothing to say, I did not see it, and I have told you where we spent that night as far as I am going to. On the nineteenth I stood over it" (`p3/18:120-124`); "came out on the seventeenth" and "against the stars" are gone (`grep -n stars` over `p3/18`-`p3/19`: none); Ep 18 `p3/14:17-19`, `p3/14:36-45` stand. The "steps going up grey above us" now describes Dec 19.
+  2. **"the people who raised you were children about it, every one"** (A.2; was `p3/19:243-244`): **fixed**: "your people were children about it, every one, for a very long time" (`p3/19:235-236`); the plural "every one" stays; "raised you" is gone (ruling 97 (d); rulings 2, 81).
+  3. **"not then and not that night and not the next day"** (A.3; was `p3/19:327-329`): **fixed**: "not then and not the next day" (`p3/19:319-320`); "Not today" on the step (`p3/21:88-92`) is not an answer to Bishop (ruling 81 holds; lead nod given by ruling 97 (d)).
+  **B. SMALL (keeper-3; sent to #119 under ruling 96; verified in the current prose):**
+  - **Sheet end-state row** ("six nights by morning", "anger absent since Dec 13"): **fixed** in the sheet: "five nights by morning" and "since Sunday Dec 15 (22:105, 22:112)" (sheet lines 46-50); the prose says "the first night since the fifteenth" (`p3/22:108`) and "since Sunday" (`p3/22:101-102`).
+  - **ECHO `p3/22:29` Huron and the keeper:** **fixed** (marker removed under #100; the prose asks nobody: "I did not ask whose, and I am not asking now", `p3/22:31-32`); Huron has no half-line and is not on the Dec 19 page at all (went to Q234 item 7 and negative-space Unit 19).
+  - **ECHO `p3/21:196` "the one who sits nearest":** **fixed** (marker removed); the in-text flag reads "In the chair, about Bishop. On my dock, about the old man." (`p3/21:192-194`), matching Ep 15 `p3/03:225` (Oasii at the Brook); Ep 18 `p3/17:247` is the recall.
+  - **`p3/18:105` "the stone for the dam":** **fixed**: "The stone for the dock came out of it. The stone for the balcony." (`p3/18:104-105`; Ep 3 `10:297-301`); "tool marks still in it the way they are in the dam" stays at `p3/18:168-169` (Ep 3 `10:151-154`).
+  - **`p3/21:226` "buried his brother two days late":** **fixed**: "three days late" (`p3/21:220`; Willason died Tue Dec 17, the slope is Fri Dec 20). The sentence reads as Clay's authority for the word at the dock (Juztin), against the "old man on the thirteenth" (`p3/21:207`); holds.
+  **C. CANON? (keeper-3: eight logged; open: 19:101, 19:165, 20:30, 20:100, 21:149, 22:31):** all accepted under ruling 97 (g) and stripped (Q231); `p3/18:126` (ruling 90) stands as one comment; `p3/21:229` decided (ruling 33; ruling 81 note 1).
+  **Held (keeper-3, verified by this fold's reading, not re-run line by line):** ruling 81's fixes landed (grep, Q232); the seam: Ep 18's end (four o'clock, Oasii tied in the pantry, Kennedy on the step, "tomorrow I went home") matches the Cold Open (K-1219-00); weekday and date (Thu Dec 19) and the back-references (Tuesday, Monday, Sunday, "the fifth", "the third") check; the ECHO targets exist (`p3/13:132`, `13:205`, `13:178`, `12:260-264`, `16:155`, `17:226` all say what is cited); rulings 27 (19-A to 19-D), 32, 75 and 76 hold: the seven lines contain no ark, library, Melancholia, "humanity already ended" or "illegal appeal"; Bishop is not named as the parents' killer (`p3/19:214-215`, `p3/19:297-298`); Clay hears "prolonged the crime" as a riddle (`p3/19:295-309`); Sophie is silent in the room (`p3/19:315-321`); Arcadia carried "out of a boathouse on the seventh" (`p3/21:136-138`; Ep 7 `p1/28:51`, `28:255`; ruling 62 holds: where and how he died is not stated); the facts that check (Votolato in the boat with his hand up, Ep 17 `p3/12:219-230`; Kennedy fifteen, "Okay", Rachel's sweater, Matt's flat hand, Ep 15 `p3/04:236-290`; Fake shot Dec 10, Ron Dec 11; the Fon Brun "first pull", Ep 5 `05:74`; the half-beat at the wall, Ep 10 `p3/10:191`; "the column"; the wish for her hand on Dec 15, `p3/01:326-337`); the quirks (Kennedy's hair reaches; Clay sniffs at the seam and the Valley Hill door; the other quirk characters are not on the page; Lamar is not on the page; ring and age claims clean).
+- **Options:** Items A.1-A.3 and B closed. Noticed while folding: see Q234.
+- **Status:** A. HARD decided and verified fixed (ruling 97 (d)); B. SMALL fixed (#119, ruling 96); C. accepted (Q231)
+- **Decided:** ruling 97 (d), (f), (g), ruling 96, ruling 100 (5) (2026-12-10).
+- **Notes:** FS-09 "Ep 19 additions"; FS-98; FS-113; FS-114; FS-116; Q231; Q232; Q234.
+
+### Q234. Seen while folding Ep 19 (not a drift pass: ruling 92 gives drift to keeper-3; ruling 102: rough edges go to the PR list, no scene file opens)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 19 fold
+- **Why it matters:** Items this fold noticed while reading the five files and the sheet, for keeper-3 to adopt or reject; prose is frozen (ruling 102), so any fix is the PR list's ("Known rough edges after the freeze", ruling 102/103):
+  1. **"Twenty men" against "I did not count them":** Clay says "I did not count them" three times about the ETA men (`p3/19:72`, `p3/21:115`, `p3/22:38`) and about the Pinkers' hulls (`p3/18:41-44`), but states "twenty men" six times (`p3/19:84`, `p3/19:115`, `p3/19:325`, `p3/20:91`, `p3/20:148`, `p3/20:179`). It reads as an estimate; "some twenty" would close it. Holds.
+  2. **Sophie's ring "under her coat"** (`p3/22:131-132`: "the ring on its chain under my shirt and hers under her coat"): the first page that names a *ring* on Sophie's chain. Earlier plants say only "a chain at her throat" (FS-28; Ep 5 `19:44-45`, `20:290-291`; Ep 6; Ep 7), and ruling 3 puts the matching ring on Dec 21 (the deepest door). It can be read as Nov-2003 knowledge or Clay's inference; the line does not say he saw it. "hers under her coat" -> "her chain under her coat" would close it. Open for the PR list.
+  3. **The ring's temperature:** "It was warm. It is always warm now; I have stopped flagging that" (`p3/18:226-227`; Ep 17 `p3/13:308` "warm in my fist") against "cold the way the ring is cold" for Sophie's hands (`p3/21:68`; Dec 20 `p3/26:171`) and the Week 1-2 ring "cold" (Ep 7 `28:128`, Ep 9 `p2/08:126`, Ep 15 `p3/04:194`). Reads as: warm in his fist at a door, cold as a simile against his chest; not reconciled on the page. Holds as texture; FS-27.
+  4. **Which boat Clay is in after the creek mouth:** "I stood in the bow of a farm boat at five in the morning" (`p3/18:42`), then "Oasii was in my boat" (`p3/18:50`) who "got into a Pinker hull beside me" (`p3/18:56-57`), with Pete at the tiller (`p3/18:69`). One clause ("we changed to a Pinker hull at the creek mouth") would close it. Holds.
+  5. **The twins' lantern and the cellar party:** "the twins' lantern shuttered to a slit" lights the back cut (`p3/18:94-95`) while the twins go "the other way" with Kennedy (`p3/20:22`; `p3/18:138`). A lent lantern reads. Holds.
+  6. **The ETA's dining room:** Bishop enters "through my mother's dining room door" (`p3/19:139`) and Mr. Fisher's body is later "brought out of my dining room on a door" (`p3/21:142-143`; Ep 17: on the dining-room floor under the cove window): Bishop sat two days beside the body, which the page does not mention. Texture; holds.
+  7. **Huron, Ben Lee, Neko, Shin Fisher, Matt Aurthur:** Huron (at the house Dec 18, Ep 18 `p3/15:18`, `p3/14:22-26`) is not on the Dec 19 page; the reps appear only as "Bridgewater" (Canova named, `p3/21:142`), "the Walk" (Evan's boat, `p3/21:235`), "the Park" (Dash, `p3/18:45`) and "the Hill" (`p3/20:177`). The sheet lists Aurthur, Shin Fisher and Ben Lee "in the fight"; the prose names none. The ruling 96 B choice (give Huron a half-line or leave him unplaced) landed as unplaced. Holds; negative-space Unit 19.
+  8. **The Lamar line one step past Ep 18:** Ep 18 `p3/15:213-215` ("I do not know what else you told them") and Ep 19 `p3/18:203-205` ("I believe they came up the bank because you told them you could. I have no paper") both state a suspicion; Ep 19's is a belief about the Snyder bank only. Not a contradiction; flagged as the sheet's own open question 9. Holds (FS-111).
+  9. **Who untied Oasii, and Roytoy:** Roytoy guards Oasii's pantry door at midnight (Ep 18 `p3/17:296-297`) and is in Kennedy's boat at five (`p3/18:139-141`); "Somebody untied them and I did not ask who" (`p3/18:72-73`). Clay's own flag. Holds.
+  10. **Page's hand and Ep 17:** the boot on her right hand is Ep 17 `p3/13:203-205`; "wrapped in a dish towel of my mother's" (`p3/19:86-87`) is two days later: who wrapped it, the ETA or the girls, is not on the page (negative-space Unit 19). Holds.
+  11. **The sheet's "Reopen" about `18:193` and Ep 3's "I am going to remember this one":** the page now says "in the first week ... a boy who wrote *I am going to remember this one* and underlined it" (`p3/18:190-192`; Ep 3 `09:121-122`); the line is Ep 3's, same day; holds.
+  12. **"Tomorrow" and the dead:** "that the Board will stand on a slope for tomorrow" (`p3/22:40-41`) and "The dead are tomorrow" (`p3/22:163`) are Clay's Nov-2003 forward lines, read by the sheet as end-state; the on-page Dec 19 night does not have the arrangement said aloud. Holds as vantage.
+  13. **Bishop's age and Oasii's:** "sixty, or a good fifty" (`p3/19:150`) and Oasii "a man of fifty" (`p3/20:64`); "longer than you have been alive" (`p3/21:177-178`) fits both. Holds.
+  14. **Nights without sleep:** the page stops counting ("I had stopped counting", `p3/18:21-22`); five at Wed midnight; no number for Dec 19. Not a seam; Dec 20 may restart a number (Ep 20 `p3/26:288` "since the twelfth" is keeper-3's B item).
+- **Options:** Item 2: one word. Items 1 and 4: one clause or word each. Items 3, 5-14 hold.
+- **Status:** open (ruling 102: logged for the PR body's known rough edges; no scene file opens)
+- **Notes:** Q231; Q232; Q233; Q235; FS-27; FS-28; FS-101; FS-111; K-1219-00, -18, -25, -75; negative-space Unit 19.
+
+### Q235. Forward constraints Ep 19 sets on Ep 20 and later
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 19 fold (the sheet's "Forward hints planted" and end-of-day state)
+- **Why it matters:** Lines in Ep 19 bind what Ep 20 onward may write (Ep 20 is drafted; the folds go in order):
+  1. **Dec 20 opens** (spine; `plot/part-3-week-spine.md:1007`) on the Valley Hill house floor after the night of Dec 19: Clay (no weapon; Pete's knife not accounted for after the dock; the ring on its chain), Sophie (coat unbuttoned, wrists wrapped, hair down; her hand in his), Kennedy and Matt (the back stair), Eve and the hosts; the dead are "tomorrow" and Clay "will be on the slope" (`p3/22:163`). Ruling 97 (g): locked.
+  2. **The dead and left:** Bishop (in Clay's mother's chair) and Mr. Votolato (foot of the stairs) are left in the front room, "not asked about"; Willason (a Pinker hull) and Mr. Fisher (the Board's launch) recovered for the slope. No Clay-side death today (ruling 26).
+  3. **Kennedy:** has killed her father and Bishop; the weapon (Pete's) is "gone out of her hands ... I did not see where" (`p3/21:236-237`); "Don't." / "I know. Don't anyway." (`p3/22:80-84`); the hair returns on the Dec 20 dock (ruling 93 N1, `p3/24:162-165`); Matt's head against her boot; her mother not on the page.
+  4. **Sophie:** "Not today" (`p3/21:92`); "not then and not the next day, and when she did say it, it was not to answer him" (`p3/19:319-321`: the Dec 21 patio, 19-D); her hand placed; the ring "under her coat" (Q234 item 2); no line on Bishop until Dec 21.
+  5. **Oasii:** with the group (ruling 27), hands untied; named a Godrick by Juztin; "the one who sits nearest ... this morning I got up" (`p3/21:188-190`); not on the page at Valley Hill; Dec 21 may touch the second read (FS-116).
+  6. **The girls:** Rachel with Pete; Page's right hand "seen to" by Clay (`p3/21:99`), dish towel, "I think so" broken; Sophie's wrists "raw", then wrapped (`p3/22:118-119`).
+  7. **The house:** wrecked (windows out, plaster down, chairs put back and not burned, preserves broken, the cove window boarded); "the Trust owns the outside" (`p3/21:149-150`); the Dec 21 "house still being repaired" (part-3:132-133); Ep 20 `p3/24:86` already has "Men on my house. The Board's men, or the Trust's".
+  8. **Fake and Ron:** "two across the water in beds ... *they are the safe ones*" (`p3/22:48-53`): Ron dies Dec 20 (the spine; Ep 20 `p3/25`); Fake's loyalty (Q18.3 (a)) is untouched; Dec 22.
+  9. **Anger:** absent "the first night since the fifteenth"; "I am going to be angry again tomorrow" (`p3/22:105-106`); Clay's Lamar anger returns Dec 20 (Ep 20 `p3/24:69`, one cuss, keeper-3).
+  10. **The Fon Brun:** started on the first pull at the Brun dock, Sophie aboard, Clay at the wheel (`p3/21:248-258`); where it is at Valley Hill is not said.
+  11. **The hosts:** Illene and Laila (Laila's wrappings); Eve at the table; nobody says who keeps the house (Q18.2 (a)).
+  12. **The vows and vantage lines to honour:** "I had her back" (`p3/21:265`); "I have had eleven months" (`p3/19:198`); "I have read it since. I am not going to tell you what it says" (`p3/19:300-301`); "Hold that sentence" (`p3/22:53`); "I know what it means and I am not writing it yet" (`p3/22:108-109`).
+  13. **Nights, cusses, counts:** no number for the sleepless nights today; the day's one cuss is `p3/18:200` (at Lamar; ruling 69); Week 3 allows one an episode.
+  14. **Bishop and the doctrine are closed on the page:** no later page may put Melancholia, the ark, the library, "humanity already ended" or "illegal appeal" in his mouth; Bishop is not named as the killer of Clay's parents (ruling 76).
+- **Options:** None needed.
+- **Status:** open
+- **Notes:** Q230 (Ep 18's list, answered at K-1219-00); Q232; Q234; FS-113 to FS-121.
 
 ---
 
@@ -3971,6 +4081,7 @@ and its status: **holds** (checked against the Week 1 prose that exists), **pend
 - **Ep 17** (`ledgers/episodes/s3e03-dec-17.md`; paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`): **no ECHO marker remains** in `p3/10`-`p3/13` (`grep -n ECHO`, 2026-12-10, this fold). The sheet logged three: `p3/11:125` (the Royal word given "at half"; Ep 12 `p2/19:237`, `p2/19:331`; Ep 13 `p2/24:54-64`), `p3/12:218` (the Dec 15 slope, cafe and bell door; Ep 15 `p3/04:140-216`) and `p3/12:256` (Kennedy's "I'm not going home"; Ep 15 `p3/04:260`); all three were settled and removed in #100 (ruling 96), and the text each leaned on still holds against the lines named (keeper-3 verified; this fold read `p3/12:216-227`, `p3/12:252-262` against them). Nothing to append. Q219 item 6; Q221.
 
 - **Ep 18** (`ledgers/episodes/s3e04-dec-18.md`; paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`): **no ECHO marker remains** in `p3/14`-`p3/17` (`grep -n ECHO`, 2026-12-10, this fold). The sheet logged none ("None needed"): Pete's earlier "Hear him" is Ep 4 `14:214` (Dec 4, Five Points; the Dec 9 boat version was an error, review #66, and is gone from `p3/17:184-187` and Ep 17 `p3/11:248`), checked against the page; the Ep 2 leans (Ben Lee's farm hands folded on the oak, `08:54-56`; Matt Aurthur in a suit, `08:56`; Billy, Neko and Dash, `06:216-222`; the balcony, `05:28`) hold against Week 1 prose. Nothing to append. Q226; Q228.
+- **Ep 19** (`ledgers/episodes/s3e05-dec-19.md`; paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`): **no ECHO marker remains** in `p3/18`-`p3/22` (`grep -n ECHO`, 2026-12-10, this fold). The sheet logged nine (`p3/18:26` Ep 18's house and the hour; `p3/22:29` the keeper and Huron; and under #86 `p3/18:156` Ep 17 `p3/13:132`, `p3/19:103` Ep 17 `p3/13:205`, `p3/19:178` Ep 18 `p3/17:226`, `p3/20:42` Ep 18 `p3/16:155`, `p3/20:134` Ep 17 `p3/12:260-264`, `p3/21:101` Ep 17 `p3/13:178`, `p3/21:196` Ep 15 `p3/03:225`), all settled and removed by #100; keeper-3 checked the targets (`p3/13:132`, `13:205`, `13:178`, `12:260-264`, `16:155`, `17:226`: **hold**; `p3/22:29` and `p3/21:196`: fixed, Q233 B). Nothing to append. Q231; Q233.
 
 
 ---
