@@ -4,14 +4,6 @@
 
 ---
 
-Joel.
-
-I am going to do this one in short lines. Not for effect. Because it
-happened in short lines, and because every time I have tried to
-write it in long ones the long ones have lied.
-
----
-
 Dusk. The Smith dock. A quarter to five.
 
 The grey had never lifted all day. The lake was the color of the
@@ -35,12 +27,11 @@ with her boat's line in her hand and looked back up the bank.
 
 Fake was beside her.
 
-Fake was always beside somebody. I have told you he stands too
-close. He had been standing too close to people for seven hours; he
-had stood too close to Matt and to Whitney and to me and to the men
-in grey, and now at the end of the dock in the grey light he was
-standing too close to Kennedy, four inches off her shoulder,
-telling her something about a boat.
+Fake was always beside somebody. He had been standing too close to
+people for seven hours; he had stood too close to Matt and to
+Whitney and to me and to the men in grey, and now at the end of the
+dock in the grey light he was standing too close to Kennedy, four
+inches off her shoulder, telling her something about a boat.
 
 I was ten feet back. Lamar was beside me. Rachel was behind us.
 Whitney and Ron were at the Zanaty boat.
@@ -68,9 +59,8 @@ I saw a shape stand up in it.
 
 Fake moved.
 
-I want to be exact, Joel, because I have gone back to this second
-more than any other second of the month and I am going to give you
-only what I saw.
+I have gone back to this second more than any other second of the
+month. Here is only what I saw.
 
 Fake was four inches from Kennedy's shoulder, talking. The boat was
 sixty feet out and closing. The shape stood up. And Fake, who loses
@@ -86,9 +76,8 @@ to block a draft, and he was in front of her.
 
 Two shots.
 
-I am not going to describe the sound. You know the sound. Everybody
-knows the sound, and it is not like anything, it is only itself,
-twice, flat, across water.
+You know the sound. Everybody knows the sound, and it is not like
+anything, it is only itself, twice, flat, across water.
 
 Fake went down.
 
@@ -135,7 +124,7 @@ is about to pat himself down for it.
 He did not finish it. I am glad he did not finish it. I do not know
 what he was going to say he dropped.
 
-Behind him Kennedy was sitting up. Sitting up, Joel. Rachel had her,
+Behind him Kennedy was sitting up. Sitting up. Rachel had her,
 Rachel was already there with both hands on her, and Kennedy had
 her left hand clamped over her right arm above the elbow and there
 was blood coming through her fingers and she was looking at Fake
@@ -147,9 +136,6 @@ He had.
 ---
 
 Lamar.
-
-I am going to give you what she did, and I am going to give it to
-you plainly, because it was plain.
 
 She was not on her knees. She was standing. She had my coat off me
 — I did not feel her take it — and she was folding it, fast, into a
@@ -201,8 +187,6 @@ the water.
 
 Like his father.
 
-I am putting that down. I am not doing anything with it.
-
 ---
 
 The medical launch was eleven minutes.
@@ -236,23 +220,16 @@ where Fake had been, and then she went in.
 
 That is the dock.
 
-I have been sitting here a long time with the pen, Joel, trying to
-write the next sentence, which is the one about what I said on my
-knees with my hand on his chest, because I did say something, and
-the boy on the dock said it, and I have promised to give you him.
+I said something on my knees with my hand on his chest, and the boy
+on the dock said it, and I have promised to give you him.
 
 I said, "Fake, you —"
 
 I did not finish it.
 
-I did not finish it on the dock and I have sat here for an hour and
-I am not going to finish it here. There are sentences you do not
-get to finish, and that is one, and I am leaving it the length it
-was.
-
-The launch is next. I am going to need the night.
-
-Goodnight.
+I did not finish it on the dock and I am not going to finish it
+here. There are sentences you do not get to finish, and that is
+one, and I am leaving it the length it was.
 
 ---
 

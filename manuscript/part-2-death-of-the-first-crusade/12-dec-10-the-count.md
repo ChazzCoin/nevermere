@@ -4,8 +4,6 @@
 
 ---
 
-Joel.
-
 I have put a line across the top of this page before writing a word
 on it. You cannot see it. I want you to know it is there.
 
@@ -13,13 +11,11 @@ on it. You cannot see it. I want you to know it is there.
 
 *Where is Pete.*
 
-I am going to give you the corridor after she said it, and I am
-going to give it to you as what it was, which was five people
-discovering at the same moment that they had each been standing
-on a hole for four days and calling it floor.
+The corridor after she said it was five people discovering at the
+same moment that they had each been standing on a hole for four
+days and calling it floor.
 
-Nobody answered her. I have said that. Let me tell you what the
-not-answering was made of.
+The not-answering was made of this.
 
 Matt said, "He's — isn't he with —" and stopped, because the end of
 the sentence was *you*, and he was looking at Rachel, and Rachel
@@ -30,15 +26,12 @@ was coming. I kept thinking he was coming and I'd look up."
 
 Ron took his earphones out.
 
-I want you to understand what that means. I have known Ron Zanaty
-since the first grade and I have told you he has worn dead
-earphones since the eighth so that people will say things near him
-they would not say near a boy who could hear. I have seen him take
+I have known Ron Zanaty since the first grade. I have seen him take
 one out in company a handful of times in all those years, and never
-for long, and I had seen him take out both exactly once, three nights
-before, on a boathouse floor, with the cord hanging out of his fist.
-He took them out, both, and held them in his fist, and said, in the
-kindest voice in the Park:
+for long, and I had seen him take out both exactly once, three
+nights before, on a boathouse floor, with the cord hanging out of
+his fist. He took them out, both, and held them in his fist, and
+said, in the kindest voice in the Park:
 
 "I haven't seen Pete since Friday."
 
@@ -47,10 +40,8 @@ Bricks*. It stopped.
 
 ---
 
-Let me count it with you, brother, the way we counted it on the
-bench, because the count is the chain, and because I have promised
-to show you my arithmetic even when the arithmetic is the worst
-thing about me.
+The count, the way we made it on the bench, because the count is
+the chain.
 
 *Friday.* The sixth. The game, and the island after. Honey and the
 Pot. Pete was there. Everybody had him there. Matt had him on the
@@ -92,7 +83,7 @@ Four days.
 
 ---
 
-Here is the thing under the count. I am going to say it once.
+Here is the thing under the count.
 
 Pete has nobody at his house.
 
@@ -113,15 +104,14 @@ I am the President of the Machine. I count things. I had counted
 boats on a dock and bricks on a path and the strokes of an engine I
 would not let myself hear, and I had not counted my best friend.
 
-That is the fucking arithmetic, brother. That is the whole of it. I
-am not going to dress it.
+That is the fucking arithmetic. That is the whole of it. I am not
+going to dress it.
 
 ---
 
 Rachel.
 
-I have to give you Rachel, and I am going to do it badly, because
-she did not do anything a sentence can hold.
+Rachel did not do anything a sentence can hold.
 
 She did not cry. She had cried for six hours on Saturday night and
 she was not going to do it in a corridor. She stood in front of us
@@ -158,8 +148,8 @@ said it on the last brick, and walked.
 
 What we did.
 
-I am going to give you this fast, because it was fast, and because
-it is the one part of the night where I was any use.
+It was fast, and it is the one part of the night where I was any
+use.
 
 I sent Whitney and Ron to the Mart house in the Zanaty boat, which
 Page's brothers had brought round from the Smith dock with the rest
@@ -173,16 +163,14 @@ was still in the pot.
 I went to the telephone at the end of the corridor and I called
 Huron, at his house, at eleven at night, and I said four words to
 him, which were *Pete Mart. Since Friday*, and he said *yes sir* and
-hung up, and I am not going to tell you what Huron did with those
-four words, because I did not see it, and because what the Abyss does
-with four words is mine to tell you about and not tonight.
+hung up. What Huron did with those four words I did not see, and
+what the Abyss does with four words is not tonight's.
 
 I told Page. Page told the Board, I suppose. There is no one else to
-tell. There are no police in Nevermere. I have told you that as a
-fact about where we live and I am telling you now as a fact about
-what it costs: when a boy goes missing in this town, the people
-who go looking for him are the people who did not notice he was
-gone.
+tell. There are no police in Nevermere. That is a fact about where
+we live, and here is what it costs: when a boy goes missing in this
+town, the people who go looking for him are the people who did not
+notice he was gone.
 
 Matt said, from the bench, to nobody: "He'd have been at my house.
 Today. If he was anywhere. He'd have been the first one up the
@@ -212,9 +200,8 @@ for it.
 I had a number instead. I had eleven, and I had four, and I had a
 column of her small sentences with one more line in it from that
 morning — *it's Matt*, from the window, before I had my eyes open,
-as though she had already known what engine it was.
-
-I am not reading any of them. I am telling you I had them.
+as though she had already known what engine it was. I had them. I
+did not read them.
 
 ---
 
@@ -234,7 +221,7 @@ window and I did not sleep, and I did not count, because I had
 counted enough for one night and the numbers had not helped
 anybody.
 
-That is the tenth, Joel.
+That is the tenth.
 
 A boy in shorts at my dock saying *my mother*. A woman under a sheet
 I did not look at. Two shots across grey water and Fake stepping
@@ -249,11 +236,9 @@ accounted for.
 
 ---
 
-Here is the line.
-
-I have drawn it across the page under that sentence, and I want to
-tell you what it is, because you are going to turn the page and
-find the other side of it.
+Here is the line. I have drawn it across the page under that
+sentence, and you are going to turn the page and find the other side
+of it.
 
 Everything above the line, I could still have told myself a story
 about. A principal. Adults with chairs, and a dead boy kept out of the count
