@@ -219,7 +219,7 @@ not need more.
 
 Nobody said anything. That was the answer.
 
-"They've been killing this water for six weeks to find her. They
+"They've been killing this water for seven weeks to find her. They
 have taken one of us already and given him back
 changed, and they have a man in a chair across the lake who told me
 to my face they are not a boat. They are here. They will come here.

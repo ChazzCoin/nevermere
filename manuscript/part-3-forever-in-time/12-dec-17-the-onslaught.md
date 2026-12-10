@@ -238,7 +238,7 @@ Kennedy took the hair out of her mouth.
 That is what she did. I want it exact. She took the front piece of her
 hair out of her mouth with two fingers, slowly, the way you take a
 thing out that you have finished with, and she did not put it back,
-and she did not put it back for two days, not once, and when it went
+and she did not put it back for three days, not once, and when it went
 back on my dock on the twentieth I was glad of it, and I did not know
 until I wrote that sentence that it was true.
 

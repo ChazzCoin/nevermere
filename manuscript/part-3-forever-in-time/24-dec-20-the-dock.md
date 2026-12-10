@@ -129,7 +129,7 @@ on my mother's bench. I am recording the bench.
 
 Six on the dock. None in the house. Nobody at the fire pit,
 because nobody had laid a fire, because the Pinker who laid it on
-Sunday was in a line on a slope with his brother in the ground.
+Sunday had gone into the ground on the slope that morning.
 
 Matt was not there. I am going to come back to Matt.
 
