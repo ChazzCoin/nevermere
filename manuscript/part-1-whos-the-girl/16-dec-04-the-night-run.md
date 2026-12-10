@@ -4,12 +4,8 @@
 
 ---
 
-Joel.
-
-The boat. The end of Wednesday. I have a bag in it that I am not
-going to open, and seven friends, and a lake with nobody on it, and
-I am going to give it to you quickly, because it was quick, and
-because the only thing in it that matters is who was not there.
+The boat, and the end of Wednesday. The only thing in it that
+matters is who was not there.
 
 ---
 
@@ -30,9 +26,7 @@ blankets. I did not go upstairs.
 
 I stood in the kitchen a minute with the bag on my shoulder and
 the folder in the bag and the chart on its nail and her mug on
-the drainboard from the morning, and I did not turn on a light,
-and I want to tell you what I thought, because it is small and it
-is the truth.
+the drainboard from the morning, and I did not turn on a light.
 
 I thought: *she said late.*
 
@@ -47,9 +41,7 @@ turn on when she came in.
 
 ---
 
-I am going to give you the pickups as a list, the way I gave you the
-drop-offs on Sunday, because it is the same list run backward and
-you have the shape of it now.
+The pickups: the Sunday list run backward.
 
 South Cove. Pete and Rachel, on her dock with a bag of something
 that clinked. Pete tied us off himself. Rachel came aboard and went
@@ -61,8 +53,8 @@ with her coat over her head, the way she does when she has gone out
 a window she was not supposed to go out of, and the first thing
 she said on my deck was, "I have to be back by one. One, Clay. Not
 one-fifteen." She had the front of her hair in her mouth before she
-finished the sentence. Matt behind her, in shorts, Joel, on the
-fourth of December, on a boat, at night.
+finished the sentence. Matt behind her, in shorts, on the fourth of
+December, on a boat, at night.
 
 Then up the Zanaty cut for Ron, who was standing on his mother's
 dock with his earphones in and a six-pack and a look on his face I
@@ -85,25 +77,21 @@ back from the war.
 
 Seven. And me. Eight on a boat built for ten.
 
-Nobody said her name at the pickups. I noticed that. Every one of
-them came over the rail and looked at the cabin door and saw it was
-dark and looked at me and did not say it. Seven people, Joel. Seven
-people who had never once in three years come onto that boat on a
-Wednesday without her in the cabin doorway with a blanket, and
-seven people who, on the fourth of December, each separately
-decided not to ask.
-
-I am flagging that. I am flagging it hard. (Flag: *seven people did
-not ask.* They had all been asked where she was by then, I think.
-By each other. On the docks, before I came. I think they had agreed
-on something. I did not know it then.)
+Nobody said her name at the pickups. Every one of them came over
+the rail and looked at the cabin door and saw it was dark and
+looked at me and did not say it. Seven people who had never once in
+three years come onto that boat on a Wednesday without her in the
+cabin doorway with a blanket, and who, on the fourth of December,
+each separately decided not to ask. I think they had been asking
+each other, on the docks, before I came. I think they had agreed on
+something. I did not know it then.
 
 ---
 
 The run.
 
-The Fon Brun does a thing my parents had built into her that I have
-not told you about and that the whole lake knows anyway. She can
+The Fon Brun does the thing my parents had built into her, the
+thing the whole lake knows about anyway. She can
 take water into her lower hull and sit down in it, so that her
 deck is a foot off the surface and her cabin roof is lower than a
 dock lamp, and from any distance at all in the dark she is not a
@@ -118,7 +106,7 @@ Park's water opens into the lake proper, and I killed everything
 but the little running light that the law here does not require
 and that my father did, and we drifted.
 
-Nobody on the water. I want you to have that. I have run that lake
+Nobody on the water. I have run that lake
 at night a hundred times and there is *always* somebody — a Zirconia
 boat with its music going, a fisherman from the Hill, a Board launch
 grey and silent going somewhere. Wednesday there was nothing. The
@@ -138,13 +126,12 @@ the guitar out.
 
 ---
 
-She did not sing *out*. I want to be exact. There was a curfew and
+She did not sing *out*. There was a curfew and
 we were a low thing on the water and sound goes a mile on a lake
 at night. She sang the way she sings at the wall, under her
 breath, with the guitar barely touched, something old, something
 nobody our age should have known and that she knew all the words
-to. I am not going to tell you what it was. It would date us and
-it would not help you. It was slow. It had water in it.
+to. I am not going to tell you what it was. It was slow. It had water in it.
 
 Ron did not look at her. Ron looked at the lake with his dead
 earphones in and his head turned a quarter toward her and his whole
@@ -153,10 +140,7 @@ cellar, looking at a lintel he had decided was original.
 
 I thought: *Ron.* Just that. *Ron.*
 
-I am sorry. That is not investigation. That is a boy on a boat
-watching his friend love somebody with his whole quiet face.
-
-Let me put it plainer. Whitney sang. Ron listened. Nobody else
+Whitney sang. Ron listened. Nobody else
 spoke for the length of the song, and when it was done nobody
 clapped, because clapping would have carried, and Pete said, very
 low, "Hear her," and that was the applause.
@@ -201,8 +185,6 @@ was not a pattern. I am not going to say what three is. I am going to let you
 say it, because you have the whole week in front of you and I only
 had Wednesday.
 
-(Flag: *three.* Boxed.)
-
 ---
 
 Kennedy was home by one. Twelve fifty-two, by her watch, which she
@@ -223,8 +205,8 @@ Then it was me, and the Fon Brun, and the bag.
 I brought her up out of the water — it takes a while; the pumps
 are slow by design, so the sound stays under the engine — and I
 ran home through the Limerock with the willows black and nothing
-on the water, and I did not take the long way. I want that on the
-page. It was the first time that week I had not taken the long way.
+on the water, and I did not take the long way. It was the first time
+that week I had not.
 
 ---
 
@@ -239,9 +221,7 @@ thing that had changed in it was me.
 I went up. The bed was made, the way she had made it Tuesday
 night, corner by corner. Nobody in it.
 
-I stood and looked at it. I want to tell you about the corners,
-because the corners are her and I have not given you them. She
-makes a bed the way the dam was built, as if someone would be
+I stood and looked at it. She makes a bed the way the dam was built, as if someone would be
 checking in a hundred years. The sheet pulled so the fold runs true
 the whole edge. The blanket squared at the foot. The pillow set,
 not thrown. My mother made a bed like that and nobody else I have
@@ -258,8 +238,7 @@ blinds she had left up and I got into a made bed alone for the
 first time that week, and I lay there, and I did the arithmetic a
 boy does, which is: *she said late.*
 
-I will tell you the truth, because that is the one rule. I slept.
-Not well, and not soon, but I slept, with the bag on the chair six
+I slept. Not well, and not soon, but I slept, with the bag on the chair six
 feet away and her name in it, and I did not dream about any of it.
 I dreamed about the dam.
 
@@ -279,8 +258,8 @@ meant.
 I have failed in one place. You know where. I am leaving the
 failure on the page.
 
-Goodnight, brother. Thursday I am alone, and I go to a house I have
-never been in, and I will need to have slept.
+Thursday I am alone, and I go to a house I have never been in, and
+I will need to have slept. Goodnight.
 
 ---
 

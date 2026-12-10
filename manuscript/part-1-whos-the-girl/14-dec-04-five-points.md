@@ -4,15 +4,6 @@
 
 ---
 
-Joel.
-
-The back room. I promised you Whitney, and Five Points, and I am
-going to give you both, and I am going to give you the first time
-that week that I saw the fear with my own eyes instead of hearing
-about it from a boy on a boat.
-
----
-
 Five Points is the only part of Nevermere that admits to being a
 city.
 
@@ -39,10 +30,6 @@ could be lonely in a crowd, and that he found that restful.
 
 I came in at a quarter to six with the light gone.
 
-And here is the thing I saw, brother, before I saw anything else,
-and I am going to give it to you plainly because it is a fact and
-not a feeling.
-
 The decks were empty.
 
 A Wednesday in December at a quarter to six, and Five Points is
@@ -57,12 +44,9 @@ The stick boats were tied up along the wall by the fish market in a
 row, poles racked, nobody standing in any of them.
 
 Three days of curfew, and the only city on the lake had put its
-chairs up.
-
-(Flag: *the chairs stacked.* I had heard the fear for three days. I
-had not seen it. Fear is a thing you can see, it turns out. It
-looks like a restaurant deck at a quarter to six with the chairs
-stacked.)
+chairs up. I had heard the fear for three days. I had not seen it.
+Fear is a thing you can see, it turns out. It looks like a
+restaurant deck at a quarter to six with the chairs stacked.
 
 ---
 
@@ -93,49 +77,29 @@ And Whitney.
 
 ---
 
-I owe you Whitney.
+Taylor: one of the names from Pete's legend at the fire, and the
+third of those names to come to me that week without my meaning to
+collect them. Snyder at the fire. Zanaty on a boy's list. Taylor in
+the back room. The founding families are not a legend in this town.
+They are the people you drink with.
 
-Whitney Taylor. Taylor, Joel — one of the names from Pete's legend
-at the fire, and I want you to notice that I have handed you three
-of those names now without meaning to. Snyder at the fire.
-Zanaty on a boy's list. Taylor in the back room. The founding families are not a legend in this
-town. They are the people you drink with.
-
-She is the one everybody likes. That is a cheap sentence and I am
-keeping it because it is true in a way that is hard to improve. In
-a group of people who are each, in our way, difficult — Pete too
+In a group of people who are each, in our way, difficult — Pete too
 loud, Rachel too sharp, Matt too polished, Fake too close, Ron too
-quiet, me too whatever I am — Whitney is the one who is simply
-*kind*, in the old sense, the sense that means *of a kind with you*.
-She remembers what you said last week. She brings the thing you
-forgot. She lends you her coat and does not ask for it back.
-
-And she sings.
-
-I do not mean she is in a choir. I mean that she sings the way Ron
-listens, as a condition of being in a room. Under her breath, at
-the wall, over a glass. And when she decides to sing *out*, at a
-party, on a dock, the room stops. It is the only thing I have ever
-seen stop a Laurel Park party that was not a death.
+quiet, me too whatever I am — Whitney is the one who remembers what
+you said last week, brings the thing you forgot, lends you her coat
+and does not ask for it back. And when she decides to sing *out*,
+at a party, on a dock, the room stops. It is the only thing I have
+ever seen stop a Laurel Park party that was not a death.
 
 I have been told, by Pete, by Rachel, by Lamar once in a voice I
-could not read, that Whitney Taylor is in love with me. I am
-putting that on the page because you would hear it from them if
-you could, and because it is relevant to things that come later,
-and because I want to say now, on the fourth day, where it cannot
-look like an alibi: I did not know what to do with it then and I
-did not do anything with it. I had Lamar. There was nothing else to
-have.
-
-And Ron was in love with Whitney, and everybody knew it but
-Whitney, and Ron sat in his corner with his dead earphones and
-watched her the way a plant watches a window, and said nothing,
-for years. That is Ron. That is the kindest person I know, loving
-the kindest person I know, in silence, from a corner.
-
-I am giving you the three of us — Whitney, Ron, me — as a triangle
-because that is how the room saw it. I did not see it that way on
-Wednesday. I saw two friends.
+could not read, that Whitney Taylor is in love with me. I did not
+know what to do with it then and I did not do anything with it. I
+had Mar. There was nothing else to have. And Ron was in love with
+Whitney, and everybody knew it but Whitney, and Ron sat in his
+corner with his dead earphones and watched her, and said nothing,
+for years. That is the kindest person I know, loving the kindest
+person I know, in silence, from a corner. The room saw the three of
+us as a triangle. I saw two friends.
 
 ---
 
@@ -160,18 +124,12 @@ and you are counting the days between like they're innings." She did not stop wa
 night this week. Did you know that? Every night. He comes in at
 four. He won't say where. He won't say to *me*."
 
-The room did a thing.
-
-I want to flag it. Rachel said *Arcadia has been out every night
+The room did a thing. Rachel said *Arcadia has been out every night
 this week*, in a back room in Five Points, on the fourth day, and
 every one of us heard it and none of us said anything, and I had
 his name on a list in my head from Monday morning, first on the
 list, and I did not say that either. I drank my bourbon. Fake found
 something to say about the Dawson kid. The room moved on.
-
-(Flag: *Arcadia, out every night, in at four.* From Rachel. Put it
-under his name. Under Vance's name for him. I am building his
-column too and I did not want to be.)
 
 ---
 
@@ -198,9 +156,7 @@ him saying in that room:
 Mrs. Zanaty. On the Board's list for asking questions. Standing on
 a dock with a light.
 
-I am not going to tell you what I felt, because I have promised not
-to make Wednesday mean more than it meant. I will tell you what I
-did. I finished my bourbon and I stood up and I said what I said at
+I finished my bourbon and I stood up and I said what I said at
 the table an hour later, and I said it here first, to six people
 who loved me, to see if it would hold.
 
@@ -222,11 +178,8 @@ That's your comfort?"
 
 The room did the thing again, harder.
 
-I want to give that to you exactly, Joel, because Rachel said it,
-and Rachel does not say things to be cruel, and it was not cruel.
-It was *accurate*, and it was the first time in seven months
-anyone in that room had said it in front of me, and I stood there
-with my coat half on and let it land.
+Rachel does not say things to be cruel, and it was not cruel. I
+stood there with my coat half on and let it land.
 
 "Yes," I said. "They did."
 
@@ -235,11 +188,11 @@ down the room to me, and put her hand flat on my chest for a second,
 over the coat, and said, "I'm sorry. I'm not sorry. Be careful,"
 and went back to the window.
 
-(Flag: *your parents had chairs.* I am not flagging the hurt. I am
-flagging that she is *right*, and that I had been saying *no
-teenager* for three days as though the line I was drawing were
-between the safe and the dead, and Rachel Snyder had just drawn it
-where it belonged. Between the dead and the *next*.)
+It was *accurate*, the first time in seven months anyone in that
+room had said it in front of me. I had been saying *no teenager*
+for three days as though the line I was drawing were between the
+safe and the dead, and Rachel Snyder had just drawn it where it
+belonged. Between the dead and the *next*.
 
 ---
 
@@ -273,8 +226,8 @@ And then I thought: *that is not a pattern. That is two people.*
 
 I started the engine. I went to Flat Rock.
 
-Goodnight, Joel. The table is next, and the thing I have been not
-telling you about, and a folder.
+The table is next, and the thing I have been not telling you about,
+and a folder.
 
 ---
 

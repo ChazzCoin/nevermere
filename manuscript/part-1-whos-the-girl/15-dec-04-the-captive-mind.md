@@ -4,32 +4,23 @@
 
 ---
 
-Joel.
-
-The table, and then the folder.
-
-I have been putting off the folder since the first page of this
-notebook, and I did not know I was doing it until I sat down
-tonight and found I had written the date and nothing else for an
-hour. So I am going to do the table quickly and honestly, and then
-I am going to do the folder slowly and honestly, and then I am
-going to go and stand on the dock for a while.
+The table, and then the folder. I have been putting off the folder
+since the first page of this notebook, and I did not know I was
+doing it until I sat down tonight and found I had written the date
+and nothing else for an hour.
 
 ---
 
 The boathouse door was open. The lamps were lit on the water under
 the house. I put the dinghy in the slip with no suburb on it and
-went up, and the house did the thing it does when you come in from
-the water, which is to be bigger inside than you remembered, so
-that you lose a hallway you were sure of and find one you were not.
-I have been coming to the Captive Mind since I was fourteen and I
-have never once walked straight from the slips to the Basement
-Table without a turn I did not plan. I used to think I was bad at
-the house. I have begun to think the house is good at me.
+went up, and lost a hallway I was sure of on the way to the
+Basement Table, the way I always do in that house. I used to think
+I was bad at the house. I have begun to think the house is good at
+me.
 
 They were all there. All six chairs, and the Seat Member's empty
 at the far end as it is most Wednesdays, and for the first time
-since I had taken the President's chair, Joel, the room was
+since I had taken the President's chair, the room was
 *full* — not the chairs, the *room*. Boys along the walls. The
 Avatars, the scouts, the ones who are not Machine and want to be
 and do the watching for us. Twenty of them. Twenty-five. They had
@@ -59,12 +50,9 @@ description out. It was static. It had a shape. We filed it, the
 way the Machine has filed shaped static since there was a Radio
 Room, and I am not going to describe the shape for you, because I
 could not then and I do not want you hearing a word in a thing that
-had none.
-
-(Flag anyway. *The Radio Room, three nights, the same hour, filed.*
-The Machine has been filing static since there was a Machine and
-nobody has ever asked who we are listening for. I am asking. Not
-tonight.)
+had none. The Machine has been filing static since there was a
+Machine, and nobody has ever asked who we are listening for. I have
+started to.
 
 Then the thing.
 
@@ -141,17 +129,14 @@ hands.
 
 Three of six.
 
-I want that on the page, Joel. On Monday it was Graham alone,
+On Monday it was Graham alone,
 across the oak, saying a true sentence I could not answer. On
 Wednesday it was three reps out of six who did not believe the
 killer had come from outside, and none of them said so, because I
 was in the chair and I say things well, and they let me have the
 room.
 
-I have thought about what it cost them to let me have it. I am
-still thinking.
-
-(Flag: *three of six.* On Monday, one. Count it with me as it goes.)
+I have thought about what it cost them to let me have it.
 
 ---
 
@@ -165,24 +150,16 @@ I went to the Tech Room.
 
 ---
 
-Now the thing I have not told you.
-
-I have mentioned it twice. On Monday, when a boy from the Board
-said a name on my boat that lives in one place. On Tuesday,
-indirectly, when I told you I had a hundred photographs of mortar
-and no page that said *why*. I said I had built something and was
-not ready to put it in the notebook. I am going to put it in now,
-because the folder makes no sense without it, and because the
-folder is the thing this week was actually about, under the
-football and the eggs.
+Now the thing I have not told you. On Monday I said I had built
+something and was not ready to put it in the notebook. The folder
+makes no sense without it, and the folder is the thing this week
+was actually about, under the football and the eggs.
 
 After my parents died, I built a thing I call the Abyss.
 
-I do not know why I called it that. The word was in my head. I want
-to flag that honestly — I reached for a name and that was the name
-that was there, as though it had been left out for me, and I have
-wondered since where I got it. (Flag: *the Abyss. Where did I get
-the word.*)
+I do not know why I called it that. I reached for a name and that
+was the name that was there, as though it had been left out for me,
+and I have wondered since where I got it.
 
 It is five people. It is the only thing in my life I have ever kept
 from Lamar, and I kept it from her the way you keep a weapon from a
@@ -250,10 +227,9 @@ wrist, in block capitals, one word.
 
 *ARTARE.*
 
-I am going to try to give you the next minute as it was, Joel, and
-I am going to fail, because the next minute is the minute I have
-gone back to more than the door, more than the dam, more than the
-hill, and the going back has worn it.
+The next minute is the one I have gone back to more than the door,
+more than the dam, more than the hill, and the going back has worn
+it.
 
 I took it. In my hand, as instructed. The boy had done his job and
 he stood there with his hands at his sides and I said "Thank you,"
@@ -263,8 +239,7 @@ down canals in the dark and they want to know what it was for.
 
 I did not open it.
 
-I want to be exact about the mechanics, because the mechanics are
-the whole of it. The rubber band was doubled. My thumb went under
+The mechanics are the whole of it. The rubber band was doubled. My thumb went under
 it. I felt the band give — that small stretch, the give of a thing
 that is about to come off — and I felt the edge of the manila under
 the band, and the edge of the paper inside the manila, a quarter
@@ -275,8 +250,7 @@ bench with a hundred folders, and my thumb *stopped*.
 It stopped under the band.
 
 I held it there. I looked at the one word on the tab. I lifted the
-folder — I am telling you this and I know what it is — and I put
-my nose to the edge of it, once, where the paper showed, the way I
+folder and put my nose to the edge of it, once, where the paper showed, the way I
 do, and it smelled of nothing. Manila and cold and the boy's coat.
 No cedar. No her. Nothing in it that had ever been in a room with
 her — not the fleece, not the chicory, not the clean of her I would
@@ -292,7 +266,7 @@ with the rubber band still on. I closed the bag. I buckled it.
 
 ---
 
-Here is what I did not do, in order, so that you have it.
+Here is what I did not do, in order.
 
 I did not open it. I did not ask the boy what was in it. I did not
 ask Huron, the next day or any day that week, what Van Buuren had
@@ -307,9 +281,6 @@ I carried it. Half an inch of paper behind my chemistry book, flat,
 with a grey rubber band on, in a bag I opened six times a day for
 other things.
 
-I am going to say the hard sentence now and then I am going to the
-dock.
-
 On Monday a boy from the Board put her on a list and I set it on a
 shelf. On Wednesday my own people — the thing I built, with money I
 hid, to find out who killed my parents — put her in a folder and
@@ -322,18 +293,12 @@ Joel. Not of what was in it. Of the morning after I knew what was
 in it, whatever it was, and had to go downstairs to a kitchen and
 eat eggs.
 
-She had told me on Sunday to wait until I was ready.
-
-I was not ready. I knew it with my thumb under the band.
-
-So I waited.
-
-(Flag: *ARTARE, in his hand, unopened, in the bag.* I am not
-underlining this one. It does not need it.)
+She had told me on Sunday to wait until I was ready. I was not
+ready. I knew it with my thumb under the band. So I waited.
 
 ---
 
-That is the table and the folder, brother.
+That is the table and the folder.
 
 I went up through the house and out through the boathouse and sat
 in the dinghy in the slip with the lamps going on the water and the
@@ -344,9 +309,7 @@ Then I ran home to get the Fon Brun, because it was Wednesday, and
 there were seven people waiting on docks in the cold for me to sneak
 them out onto a lake under curfew, and that is what I was for.
 
-The boat is next. Then I am going to sleep.
-
-Goodnight, Joel.
+The boat is next.
 
 ---
 
