@@ -149,8 +149,7 @@ He was awake. Propped, grey, thinner, with a shape under the sheet
 on the right side that was not the shape of him, and he saw me in
 the door past Matt's shoulder and his hand came off the sheet and
 reached, across six feet of hospital air, the way Fake reaches,
-too close from a bed, and I went and let him have my wrist. That is
-three on the eleventh and one on the twentieth, and the fourth was Fake.
+too close from a bed, and I went and let him have my wrist.
 
 "Where's my —" he said, and stopped, because it was the thing he
 says and he heard it, and his face did a thing I have never seen it
