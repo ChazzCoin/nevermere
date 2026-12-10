@@ -228,8 +228,8 @@ wanted to see her for a very long time."
 "Which door."
 
 He looked at me then. Not at the drawing. The look from the chair on
-Sunday, the one that takes the second instead of giving it, and his
-tied hands turned over on the wood, palms down, which is the first
+Sunday, at my face and not my eyes, the way you read a chart, and his
+tied hands turned over on the wood, palms down, which was the second
 time I had seen him do that.
 
 "You know a way into your own house they don't. Use it."
