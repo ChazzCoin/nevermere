@@ -1654,9 +1654,39 @@ diff-only re-review, the prose is frozen:** nothing opens a scene file
 again before the PR. #128 reduces to a final verify of the re-point
 already run in fd93637. All prose, the fixer's.
 
+### Prose frozen (R1 §102)
+
+**Decided:** **the prose is frozen at 6d34133** (freeze re-review #132
+PASS; R1 §101). Keeper-2's ledger Q215 (six small Ep 16 seams noticed
+while folding) **does not reopen prose**: it is logged under Open,
+*Known rough edges after the freeze*, and listed in the PR body for the
+writer's next pass. The same treatment applies to anything a fold
+surfaces from here: Open entry, PR list, no scene file opened. #128
+runs once after #94 as the verify of fd93637.
+
 ---
 
 ## Open
+
+### Known rough edges after the freeze (R1 §102)
+
+Seams found after the prose froze at 6d34133. Not fixed in the draft
+(R1 §102); listed in the PR body for the writer's next pass. Later
+fold finds are added here.
+
+- **Ep 16, from ledger Q215 (keeper-2's fold):**
+  - "I had him back before the next sunset" (Ep 15 `p3/02:172`) against
+    Pete's boat home "a little after ten" (`p3/08:105-107`, `p3/09:15`).
+  - Oasii's "almost the exact sentence" about Hark (`p3/07:101-105`)
+    has no Ep 15 line to match (Oasii, `p3/03:142-309`).
+  - "I had never heard it before" (`p3/08:131-132`, the gunfire)
+    against Ep 10 `p2/10:87`, `p2/10:100`, `p2/12:240`.
+  - The woman's "three days" (`p3/06:259-260`) against Clay's four, Fri
+    to Tue (Ep 10 `p2/12:50-91`).
+  - "that afternoon" against "twelve hours later" (`p3/09:210-212`).
+  - "Can you walk" (`p3/08:29-37`) reads as a Dec 1 line; it has no
+    source in Week 1 or 2 (Ep 1 `02:96` is "You're late, Mr.
+    President").
 
 ### Identity & cosmology
 
