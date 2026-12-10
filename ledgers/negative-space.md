@@ -341,8 +341,8 @@ Nothing on the page says anyone is missing, so the Pete rows are canon and spine
 
 | Character | Location | Activity | With | Hint / payoff link | Status |
 |-----------|----------|----------|------|---------------------|--------|
-| Arcadia and Dev | The cat, Clay's dock (house end) from the arrivals to loading (`22:96-128`); then the lake and not on the page at the game; at the island about ten (`24:112-117`) | Watched the dock. Ep 8: "He told me Friday. After the game, before the island. He got me by the arm on the school dock with everybody going past" and said he had "something" and would tell Clay himself "Saturday, after the ball" (`part-2-death-of-the-first-crusade/02-dec-08-the-red-bricks.md:287-297`) | Dev; Rachel (Ep 8) | FS-02; Q92 | confirmed (at the house end; at the island at ten); tentative (the school dock with Rachel: Rachel's report on Dec 8 only; `23:228-252` has room for it) |
-| Rachel | The pontoon, the stadium, the island | Asked Lamar "Where were you yesterday?" (`22:282-288`); per Ep 8, heard Arcadia at the school dock before the island | Arcadia (Ep 8) | FS-24; Q92 | confirmed (on the page); tentative (the school-dock exchange) |
+| Arcadia and Dev | The cat, Clay's dock (house end) from the arrivals to loading (`22:96-128`); then the lake and not on the page at the game; at the island about ten (`24:112-117`) | Watched the dock. Ep 8: "He told me Friday. After the game, before the island. He got me by the arm on the school dock with everybody going past" and said he had "something" and would tell Clay himself "Saturday, after the ball" (`part-2-death-of-the-first-crusade/02-dec-08-the-red-bricks.md:287-297`) | Dev; Rachel (Ep 8) | FS-02; Q92 | confirmed (at the house end; at the island at ten); tentative (the school dock with Rachel: Rachel's report on Dec 8 only; `23:228-252` has room for it); [superseded 2026-12-10 by the Ep 8 reopen (#27): Rachel places it at the house end of Clay's dock before loading, see Unit 8] |
+| Rachel | The pontoon, the stadium, the island | Asked Lamar "Where were you yesterday?" (`22:282-288`); per Ep 8, heard Arcadia at the school dock before the island | Arcadia (Ep 8) | FS-24; Q92 | confirmed (on the page); tentative (the school-dock exchange) [superseded by Unit 8: the exchange is at the house end of Clay's dock before loading] |
 | Mr. Smith's pontoon | Clay's dock, game dock, island, Clay's dock | The Smiths' pontoon, Matt driving (`22:130-140`; CANON?, Q83) | the gang | — | confirmed (on the page); tentative (whether Mr. Smith lent it) |
 | The Zanaty runabout and Fake's boat | Tied at Clay's dock from the arrivals (`22:57-92`) and not described leaving | Not stated; Clay is put on his dock at twenty past one and nothing is said about them (`24:229`) | — | Q94 | confirmed (they were tied there); tentative (when and by whom they were taken) |
 | The senior girls (three) | A boat "one of the girls had brought", from the game dock (`23:248-250`); the island at eleven; away at midnight (`24:132`, `24:163`) | The Poinsettia Ball preparations: a fitting "at eight" (`23:237-238`); Whitney at the wheel | Whitney; Lamar | FS-32; Q90 | confirmed (they carried Whitney and Lamar); tentative (what they did between the win and eleven; the fitting's hour) |
@@ -362,6 +362,60 @@ Nothing on the page says anyone is missing, so the Pete rows are canon and spine
 | Kennedy | The island stone, asleep on the pontoon at one (`24:104-111`, `24:211-213`) | The thing she had been not-saying all week (Clay's guess) | Matt | FS-09 orphan | confirmed (she did not say it); tentative (what it is; sheet: Dec 10 or 12) |
 | The man whose cup Pete took | The island | Gave a cup to Pete, "and the other man let him" (`24:75-77`) | — | — | confirmed (he exists); tentative (who) |
 | Clay's house | Dark when he walks through it twice (`22:27-29`, `24:231`) | Not stated | — | Q89 | confirmed (dark, bed made at 1:20) |
+
+### Unit 8 — Ep 8, Sun Dec 8 (*The Dock, Rachel "Red Bricks" Clay*; Season 2 opens)
+
+Ep 7 (Sat Dec 7) not yet drafted; its fold goes before this block. Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Only what the
+prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page. Clay is on the page all day; Lamar from about half past six; Rachel in the kitchen, on the
+Bricks and at the fire; Pete, Sophie and Hark not at all. What Ep 8 says about Sat Dec 7 is "recounted; Ep 7 undrafted".
+
+#### Pete: gone, and nobody notices (`p2/01:284-289`; `p2/02:270-277`; `p2/03:98-110`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Pete | Not on the page; not at the Snyder house, the Snyder dock, the Bricks or the Brun fire | Canon: taken Fri Dec 6 at Honey and the Pot by Andrew Copeland (FS-35; `notes/inconsistencies.md § Pete Mart's kidnapping`, Closed; ruling 10, never on the page). Clay assumes "here at dawn and gone again ... to a boat" (`p2/01:284-289`); Rachel: "Pete's giving me room. He does that" (`p2/02:270`); Clay expects "grease to the elbow" "tonight" (`p2/02:276`) and the fire has no Pete, no count (`p2/03:98-110`) | Andrew (never on the page) | FS-35; Q86; Q-W3 (a); K-1208-09, -16 | confirmed (absent from the page and unmissed: the one notice is Clay's own, wrong, assumption); tentative (everything else: canon and character file only) |
+| Rachel's not asking | The Snyder house, the Bricks | Does not ask where Pete is; says he is "giving me room"; walks with no Pete on the path | Clay | FS-35; FS-24 | confirmed (she says it); tentative (what she believes: the page has her cover for him, which is the spine's "unnoticed") |
+| The Snyder house | South Cove | Receives people: nine non-Snyders, food, "the ham"; no parent on the page (Q15) | Mrs. Zanaty, the women, Dev, Whitney, Fake | Q15; Q8.2 (a) | confirmed (the room); tentative (the parents' whereabouts: dead, upstairs, away, not stated) |
+
+#### Lamar — Sat night to Sunday evening (`p2/01:39-65`; `p2/03:15-17`; `p2/03:164-231`; `p2/04:67-140`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar, Sat night after the discovery to about half past three | Not stated; not with Clay (he "did not once turn my head to look for Lamar"; "I do not know when she left", `p2/01:37-46`); not in his bed at about half past three or four (`p2/01:57-59`); boat not at the foot of the bank (`p2/01:58-59`) | Canon (`characters/lamar-artare.md:88-100`; `plot/part-1-week-spine.md:398-446`): Arcadia confronts her "earlier in the day"; she kills him; "sits in Clay's room afterward"; goes to the Artare Suite to write the letter; Hark arrives with the needle and the deal. Ruling 31: the letter is written Dec 7, found Dec 12. None of it is on the page | Hark (canon) | FS-01; FS-19; Q103; Q104 | confirmed (absent from Clay's side and her boat gone by 3-4 a.m.); tentative (everything else: canon and spine only; "boat gone" against "the Suite" is Q103) |
+| Lamar's boat | Not at the foot of the Brun bank at about 3:30 a.m. (`p2/01:58`) or after noon (`p2/03:16-17`); at the Brun dock, tied "at the inside of the dinghy", after a quarter past six (`p2/03:190`) | Not stated; heard "coming down" the Limerock "at idle" (`p2/03:164-175`) | — | FS-41; Q103; Q108 | confirmed (those three sightings); tentative (where it was between; whether the boat that left at 3:30 a.m. is the one that arrived at six) |
+| Lamar, Sunday daytime | In the Brun house "at some hour I had not been" (`p2/03:228-231`: chicory from behind the flour, in his mother's thermos); Clay is out from about nine to past noon (`p2/04:69-71`) | Fills the thermos; leaves again, boat unseen; not stated where she goes | Alone, as far as the page shows | FS-01; Q103 | confirmed (the thermos); tentative (hour; how she reached a house whose boat was gone; where she spent the day: the Suite? Hark?) |
+| Hark | Not on the page, not named | Canon: has given her the needle and the deal; she "has carried" it since Saturday night (`plot/part-2-week-spine.md:256`; `characters/lamar-artare.md:93-99`). Her composure at the fire is "the most extreme false coherence she will perform on a dock" (spine; `bible/coherence.md:176-182`) | Lamar (canon) | FS-01; FS-19 | tentative (canon and spine only) |
+| Lamar's "three or four words" to Rachel | The Brun dock (`p2/03:209-217`) | Said low, hands above Rachel's elbows; unheard by Clay | Rachel | FS-38 | confirmed (they were said); tentative (what they were: the page withholds them) |
+| Lamar's Monday mornings | Not on the page. Rachel: the "project meetings" are not the Junior Board's: the Park Walk committee meets Thursdays at lunch (`p2/02:244-250`) | Not stated | not stated | FS-01; Q27; Q112 | confirmed (Rachel's claim); tentative (where Lamar goes) |
+
+#### Arcadia and the Board (`p2/01:105-124`; `p2/03:98-127`; `p2/02:287-320`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Arcadia's body | Taken by the Board "where they take everybody" (`p2/03:112-124`); location unknown to Clay, Matt and the fire; Nov-2003 Clay "has since found out" and withholds it | Canon: dead Sat Dec 7; Dec 15 funeral, Arcadia buried with the Week 2 dead (Q8.2 (a); ruling 42) | the Board | FS-02; FS-09 Ep 8 additions | confirmed (taken; no funeral Dec 8); tentative (the place) |
+| The two Board men | A grey launch at the Snyder dock before nine, then up the cove (`p2/01:113-119`) | A leather folder "for the house to sign" (Clay's inference); "they had come to my house too, in May" (`p2/01:121-124`; CANON?, Q97) | the Snyder household (not on the page) | FS-33; Q97 | confirmed (the launch, the folder, two men); tentative (what the folder holds; who signed) |
+| Arcadia, Fri Dec 6 | The house end of Clay's dock, before the pontoon loaded (`p2/02:287-294`, per Rachel); Ep 6 has him there saying one sentence (`22:309-312`) | Whispered to Rachel "I've got something ... Saturday, after the ball, I'll find him" | Rachel | FS-02; FS-38; Q92 (answered); Q101 | confirmed (the report, Rachel's); tentative (what he had; when he last spoke with Lamar) |
+| Arcadia, Sat Dec 7 | Not on the page | Canon: confronts Lamar and is killed "earlier in the day" (spine; `characters/lamar-artare.md:88-90`); Rachel says "you were there and he was there" (`p2/02:302-303`; Q104) | Lamar (canon) | FS-01; FS-02 | tentative (canon; "he was there" is Rachel's wording) |
+| Rachel's Sunday: the sleepwalk | The end of the Snyder dock at four, coat on, shoes in hand, "looking for his boat" (`p2/01:157-159`) | Sleepwalked; Dev found her | Dev | FS-24 | confirmed (Page's report) |
+| Dev | Rachel's house, the Fon Brun at three, the kitchen at nine (`p2/01:31-32`, `p2/01:191-200`); wears Arcadia's coat | Silent; found Rachel at four | Rachel | FS-02 | confirmed (on the page); tentative (where she slept) |
+
+#### Sophie and the name (`p2/01:100-103`; `p2/04:142-153`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Sophie Laswell | Not named, not seen. "The top of the hill" above South Cove, which Clay "did not look for" (`p2/01:100-103`) | Canon: withdrawn from school at Hark's request since December (`characters/sophie-laswell.md:190`; ruling 47). The Ball was Sat Dec 7 (Ep 7 undrafted) and she said Friday she would be at it (`21:297-301`). Nothing of her Sunday is on the page | not stated | FS-39; FS-26; FS-32 | tentative (canon only) |
+| The drunk and the room that caught the name | The ball or the after-party, Sat Dec 7 (recounted; Ep 7 undrafted) | Told a middle-school story; "who else in that room caught it" (`p2/04:142-148`) | Lamar (spine: "catches it differently", `plot/part-1-week-spine.md:410-411`) | FS-39 | tentative (who; what they did with it) |
+
+#### The Snyder kitchen and the dock (`p2/01:165-364`; `p2/03:48-160`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Ron | The far end of the Snyder dock "since seven" (`p2/01:217-229`) | Listening, earphones in, no music, toward where the Board launch went | alone | FS-09 Ep 8 additions | confirmed (Whitney's report and Clay's sight); tentative (what he heard) |
+| Whitney and Fake | Rode over together to the Snyder house (`p2/01:249-254`) | Coffee in the Snyders' good cups; Fake's lost keys | the kitchen | — | confirmed (on the page); tentative (when they left; neither is at the fire) |
+| Mrs. Zanaty | The Snyder stove (`p2/01:174-182`) | Baking; the Board's list names her (K-1202-03) | the women | — | confirmed (on the page); tentative (when she left) |
+| Matt and Kennedy, Sunday | Kennedy home "at four in the morning" (`p2/03:85-86`); Kennedy's mother baked "this morning" (`p2/03:78-80`); Matt's boat to the Brun dock a little after five | Not stated before five | each other | FS-09 (Kennedy's unsaid thing) | confirmed (Kennedy's late return and the baking); tentative (what Matt did Sunday morning) |
+| The Brun house, Sunday | Daylight-empty after noon (`p2/03:15-17`); "the one light I had left on" at night (`p2/03:298`) | Lamar was in it at some hour (the thermos) | — | Q103 | confirmed (empty after noon; thermos); tentative (Lamar's hour) |
+| The Dec 4 folder (the bag) | The chair, then the floor under the window (`p2/03:19-21`; `p2/04:33-37`) | Unopened | — | FS-23 | confirmed |
 
 ---
 

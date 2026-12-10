@@ -59,6 +59,7 @@ The `continuity-discipline.md` rule reads this file. The
 -->
 
 Paths are `manuscript/part-1-whos-the-girl/`.
+Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-first-crusade/` as `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Ep 7 (Sat Dec 7) is not yet drafted; its fold goes before the Ep 8 entries, and anything Ep 8 says happened on Dec 7 is "recounted".
 
 ### Clay ↔ Lamar
 
@@ -138,6 +139,13 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     Her hand over his on the stone (`24:130-159`). About midnight, hand flat on his
     chest again: "Go to bed, Mr. President"; she is not at the house at twenty past one
     (`24:163-170`, `24:233`).
+  - Ep 8 (paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Ep 7 undrafted, so the start is "recounted"):
+    Saturday night she leaves the frame and he cannot find the minute (`p2/01:39-46`); at about half past three her side of the bed is cold
+    and her boat is gone (`p2/01:57-61`); she is in the Brun house at some hour that day (the thermos, `p2/03:226-231`) but not when he is
+    (`p2/03:15-17`). Her small engine comes down the Limerock at about half past six and he will not count the strokes (`p2/03:164-186`).
+    She goes to Rachel first, then sits against his side: "You're cold" (`p2/03:190-231`). She is "calm" and "a beat too long" (`p2/03:235-245`).
+    She does not say "not tonight": "Come in. It's cold." (`p2/03:284-294`). In the room: "How is she." / "She walked. She needed to walk." /
+    "Good." He does not say the Bricks (`p2/04:67-93`). She sleeps first, face in his neck; he does the sums he refuses to do (`p2/04:118-140`).
 - **Knowledge tension:** She knows she is ETA; he does not
   (knowledge.md § Lamar is ETA). He has told her the ring's meaning;
   she now knows it (K-1201-05).
@@ -172,6 +180,12 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   (K-1206-15, -20, -33). Her side, the goodbye, is writer-side only (negative-space Unit
   6). Slip: "which she had not done since the channel on Sunday" (`22:314-315`) is the
   pocket of Tue Dec 3 (`11:23-25`), not Sunday (`03:109`, arms under his coat): Q94.
+- Ep 8 note: the spine's "he chooses her over the truth without knowing it is a choice" is met in his own words ("a man who is choosing, brother,
+  and does not know he is choosing ... He is drinking coffee", `p2/03:253-255`; "I was protecting the shelf", `p2/04:86-93`). The bedroom close mirrors
+  Ep 1's (the ring on the mirror, `p2/04:44-52`; `04:50-53`). Knowledge tension on the page: Clay holds two lists about her (Vance's, `05:391-398`; Rachel's,
+  `p2/02:226-320`) and lays them side by side only as a rhyme ("I heard the two of them rhyme in my chest", `p2/02:252-261`); he withholds the Bricks from
+  her; he does not ask where she was Saturday night or Sunday morning (`p2/04:136-140`). She does not ask where he was either (`p2/04:69-73`). The Nov-2003
+  frame: "I have had eleven months and I have not decided which [fool or in love]" (`p2/04:155-159`). On the page the bed is empty Dec 4-6 and shared on Dec 8.
 
 ### Clay ↔ Pete
 
@@ -210,6 +224,10 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   only as an assumption and as banked coals (K-1206-36, -38). Canon: taken Fri Dec 6;
   missed Tue Dec 10 (`notes/inconsistencies.md § Pete Mart's kidnapping`). The Ep 1
   Notes line "Canon: Pete is taken Fri Dec 6" stands.
+- Ep 8 note: Pete is not on the page. Clay assumes he has been and gone "to a boat" and will be back by noon "with grease to the elbow" (`p2/01:284-289`) and
+  thinks he will be at the dock "tonight" (`p2/02:276`); he lays the fire as Pete taught him at thirteen and banks it "the way Pete would have wanted"
+  (`p2/03:41`, `p2/03:296`); the first Sunday's legend, Pete "planting himself to lay it down like tile", is the thing that is not repeated (`p2/03:98-103`).
+  Nothing marks the absence at the fire.
 
 ### Pete ↔ Rachel
 
@@ -234,6 +252,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     "something into her hair that made her stop walking" (`24:88-91`); she leaves with
     Arcadia at midnight and does not look back at the fire (`24:195-198`). What he said
     is not on the page (Q91).
+  - Ep 8 / Red Bricks: "Pete's giving me room. He does that. He knows I can't — he knows me." (`p2/02:270-271`). Clay nods. Rachel does not ask where he is and
+    does not mention him again; she walks, in her father's coat, with no gloves and no Pete (`p2/01:300-304`, `p2/01:353`). Pete is not at the Snyder house or the dock
+    on the page. Writer-side: gone since Fri Dec 6 (FS-35); who notices first on Tue Dec 10 is the spine's Q10.2 (unruled).
 - **Knowledge tension:** —
 - **Notes:** —
 
@@ -258,6 +279,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     stands in the lake on a dare and she watches "a girl about to say a thing she had
     been not-saying all week, and she did not say it" (`24:104-111`); she is asleep against
     the roof post on the way home (`24:211-213`).
+  - Ep 8 / Dock: Matt's boat brings Kennedy and Rachel; Kennedy: "She didn't ask where I was going." Matt "did not look at her when she said that"; at a quarter past six,
+    "home before my parents notice I'm gone", "Matt did not look at her, and she did not look at Matt" (`p2/03:76-94`, `p2/03:149-158`). The not-looking is the Dec 1 pattern
+    (K-1201-04). They leave together with Rachel at seven (`p2/03:262-276`).
 - **Knowledge tension:** Canon: her father is ETA, revealed Dec 17
   (`characters/supporting.md:38`). On the page, nothing.
 - **Notes:** —
@@ -279,12 +303,18 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     to him (`22:106-128`). Arcadia and Dev wait in the cat outside the raft and Rachel
     leaves with him: "Tell him I went with Arc" (`24:112-117`, `24:195-198`). Ep 8 has
     Rachel say he took her by the arm after the game and before the island (Q92).
+  - Ep 8 / Snyder house and Red Bricks: he is dead (recounted; Ep 7 undrafted). Dev wears his coat in the kitchen, nobody says his name, Rachel sleepwalks to the end of the dock
+    "looking for his boat" at four (`p2/01:157-159`, `p2/01:191-200`, `p2/01:261-267`). Rachel: she asked him in the fall to look at Lamar and he did, telling everybody "it was nothing,
+    he and Dev" (`p2/02:194-198`); on Friday he took her by the arm at the house end of Clay's dock before the pontoon and said "I've got something. I'm not telling you. I'm telling him.
+    Saturday, after the ball" (`p2/02:287-294`; CANON?, Q101; Q92 answered). The Ep 6 fold's "school dock after the game" is superseded by the Ep 8 reopen (#27).
 - **Knowledge tension:** —
 - **Notes:** *Corrected 2026-12-10 per review #13:* the earlier note
   said "older sister" fixes Rachel as older. It does not: `02:258`
   never names the sister, and another, older Snyder sister fits
   equally. Rachel's age relative to Arcadia is unrecorded; see
   open-questions Q20.
+  Ruling 14 (2026-12-10) settles it: Arcadia is the younger brother, living at home. Ep 8 reads it so: "his older sister's coat" (`p2/01:194-196`) and "Arcadia's sister" (`p2/04:102`)
+  are Rachel.
 
 ### Clay ↔ Arcadia
 
@@ -310,6 +340,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     raises a hand, "the hand you raise to a car" (`22:96-126`). At the island he raises
     his cup; Arcadia "did not see it, or did not raise his" (`24:112-117`). Clay "had not
     gone back to him the way I said I would" (`22:112-114`).
+  - Ep 8 / Snyder house: Arcadia is dead; Clay holds "a dead boy's house across the water with his sister in it" (`p2/01:81-82`) and "had flagged the coat" Arcadia wore on the first
+    (`p2/01:194-196`; Ep 1 mentions the coat and does not flag it, Q110). Rachel gives Clay Arcadia's Friday words, which Clay did not hear from the other end of his own dock
+    (`p2/02:287-294`; `22:309-312`). Clay to Rachel on the last brick: nothing. The promise to "come back to" Arcadia (`02:392-397`; `22:112-114`) is not kept on the page.
 - **Knowledge tension:** Canon: Arcadia suspects Lamar
   (`characters/supporting.md:8-12`). Not on the page Dec 1.
 - **Notes:** Canon: dead Sat Dec 7.
@@ -498,10 +531,18 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     and Whitney sings (`22:280-304`). Clay: "I did not do it for Lamar. I did it because I
     did not want to hear her answer in front of Rachel Snyder." On the island: "Clay. Tell
     him I went with Arc" and he says he will (`24:195-198`).
+  - Ep 8 / Snyder kitchen, the Bricks, the dock, the ride: Clay arrives; Rachel comes down at twenty past nine and says "Walk with me ... The Bricks" before nine people
+    (`p2/01:293-349`); the kitchen goes still; "Okay." The Bricks: she speaks, he is silent for "two miles"; she gives him her case (`p2/02:171-320`); "You count things ... you have never in
+    three years looked at her" (`p2/02:207-211`); at the last brick "You can talk now", he says nothing, she says "Okay" (`p2/02:339-362`). Walk back in silence; he runs her home
+    (`p2/02:394-408`). At the dock she "had said *okay* on the last brick and she was holding to it" (`p2/03:65-70`); asks Matt, not Clay, for the ride home; looks back at the fire
+    (`p2/03:262-269`). Clay: "My best friend's girl did it. In her dead brother's kitchen. In front of my whole water" (`p2/01:343-344`).
 - **Knowledge tension:** Clay holds a folder with the name she is asking
   about on the tab, and she does not know it (`16:186-190`).
 - **Notes:** The spine's Dec 8 red-bricking is foreshadowed here per the
   sheet (`ledgers/episodes/s1e04-dec-04.md`, forward hints).
+- Ep 8 note: the red-bricking (FS-24) is drafted. The spine's "Rachel ... has said it and not been believed" is met as "heard and refused": Clay hears every word and answers none;
+  Rachel's "Okay" is hers, not his (the same word he used in the kitchen). Clay does not defend Lamar and does not agree. Knowledge tension on the page: Clay knows what Rachel believes; Rachel
+  does not know whether he believes it. The Dec 11 hold (spine) is not on the page.
 
 ### Ron ↔ Whitney
 
@@ -525,6 +566,8 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     earphone out, "which I had never seen him do at a game" (`23:144-146`); on the island
     he sits on the stern of the Lees' boat watching the fire (`24:100-104`); Whitney leaves
     with the girls' boat, Ron faces the island's fire on the pontoon (`24:215-219`).
+  - Ep 8 / Snyder kitchen and dock: Whitney tells Clay "Ron's on the dock ... He's been out there since seven. He's listening to the water" (`p2/01:217-218`); Whitney does not sing (`p2/01:211-213`); Ron on his heels, earphones
+    in, no music, head "very slightly moving" (`p2/01:220-226`). They do not speak on the page; they are not at the fire.
 - **Knowledge tension:** Canon: Whitney dies Dec 11 and that flips Ron
   (`ledgers/decisions.md` ruling 13; `characters/ron-zanaty.md:40`). Not on
   the page.
@@ -671,6 +714,8 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **Trajectory:**
   - Ep 6 / Dock: the back; the look. Island: Arcadia stays in the cat; Lamar goes to the
     far rock (`24:112-117`, `24:130-137`).
+  - Ep 8: Arcadia is dead (recounted; Ep 7 undrafted). Lamar does not say his name on the page; she asks after "Arcadia's sister" (`p2/04:99-103`). Rachel: Arcadia "got close to something"
+    and said "Saturday" (`p2/02:314-317`).
 - **Knowledge tension:** Whether Arcadia has told anyone what he has (Ep 8, Q92).
 - **Notes:** Canon: Arcadia dead Sat Dec 7.
 
@@ -686,6 +731,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   continues it.
 - **Trajectory:**
   - Ep 6 / Dock: the question; "Here and there" (`22:284-288`).
+  - Ep 8 / Red Bricks and Dock: Rachel tells Clay her case: the engine at three, the Monday "project meetings", Arcadia's something (`p2/02:226-320`), and does not say *killed*. At the dock she
+    listens for Lamar's engine and stops walking when it comes in (`p2/03:182-186`); Lamar goes to Rachel first, both hands above her elbows, three or four unheard words; Rachel does not step back or
+    hit her and says "Thank you" "in a voice I have never heard Rachel Snyder use before or since" (`p2/03:209-224`). Lamar, in the room, asks "How is she" (`p2/04:67`). The two do not speak again on the page.
 - **Knowledge tension:** Canon: Rachel's knowing comes later (`characters/rachel-snyder.md`
   Drives). On the page: nothing she knows.
 - **Notes:** Whitney's singing ends it (`22:293-295`).
@@ -739,6 +787,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   Rachel breaks the silence on Lamar (`22:282-288`) and Clay steps in. Arcadia and Dev
   follow in the cat and stay apart (`22:106-128`; `24:112-117`). Pete is last seen at
   `24:91`; nobody counts him home.
+- Ep 8: the dock without Pete or Arcadia, and without Whitney, Ron or Fake. In the morning the gang is at the Snyder house: Dev, Whitney, Ron (on the dock), Fake, Mrs. Zanaty, Page Pinker, and Clay (`p2/01:165-289`). At the Brun
+  fire: Clay, Matt, Kennedy, Rachel, then Lamar ("the four of us ... and then five", `p2/03:98-110`, `p2/04:165-167`); no legend; the fire is laid by Clay "badly" (`p2/03:41`); Matt's boat unlit; Kennedy's line at a quarter past six; Lamar's
+  arrival "rearranged" the dock (`p2/03:198-205`). Nobody counts the empty places; the Ep 1 template is held by the order of arrival (`p2/03:9-10`). Pete's "tonight" (`p2/02:276`) does not happen and is not remarked.
 
 ### The Machine (Clay, the Basement Table, the school circle, Sunday's seven)
 

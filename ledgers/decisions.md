@@ -552,6 +552,69 @@ decided, this is where to look.
 - **Promoted to:** plot/part-2-week-spine.md
 - **Notes:** —
 
+### 2026-12-10 — Ruling 55: game night and the curfew (Ep 6, Q93)
+
+- **Category:** plot
+- **Decision:** Fri Dec 6 is a Board-sanctioned exception to the water curfew: escorted, lit, Pinkers on the water. One prose line in `23-dec-06-bridgewater.md` says so, and the menace comes with it.
+- **Why:** Ep 6 drift finding.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 6)
+- **Notes:** Closes Q93.
+
+### 2026-12-10 — Ruling 56: Ep 6 CANON? flags accepted
+
+- **Category:** canon
+- **Decision:** The Pinkers' look (Q82, `21:56`); the Smiths' pontoon (Q83, `22:140`); the golf-ball ritual as drafted (Q84, `22:186`).
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** canon-editor (pending)
+- **Notes:** Closes Q82-Q84.
+
+### 2026-12-10 — Ruling 57: commit, verify, then done
+
+- **Category:** process
+- **Decision:** A member commits, confirms the commit is on its branch (`git log -1`), and only then runs `done`; never in one chain. A `done` that merged nothing is repaired by the lead with `integrate`, and the member says so in a note.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** —
+
+### 2026-12-10 — Ruling 58: the Snyder parents (Q15)
+
+- **Category:** canon
+- **Decision:** Nothing on the page settles their fate, and nobody knows where Nevermere's dead go (Ep 7 `28:256-268`, Ep 8 `p2/03:112-124`, Ep 15 `p3/01:26-44`). Ep 7 `27:51` and `27:79-80` (South Cove graves) are cut or recast to the unknown.
+- **Why:** Three files against one.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 7)
+- **Notes:** Closes Q15.
+
+### 2026-12-10 — Ruling 59: Ep 11 (Dec 11) choices
+
+- **Category:** plot
+- **Decision:** Juztin's two plant lines (the ring, the way down) are cut. Accepted as drafted, with CANON? flags: who tells Fake, Sam Lovato as drafted, Dev taken down the corridor, the 4:45 sighting, the door left open with Evan at it, Rachel's sleepwalk held to Dec 12.
+- **Why:** Keeps Dec 13 and Dec 21 clean of minor-character foreshadowing.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** For the Ep 11 fold.
+
+### 2026-12-10 — Ruling 60: Ep 16 (Dec 16) objects
+
+- **Category:** plot
+- **Decision:** Accepted and logged: the ARTARE folder under the dead dinghy's floorboards; the sabotage "under three Pinkers" left undrawn; Mr. Bruce "had the key". The early reveal that Clay is the boy (`06:300, 06:306-308, 09:278` in Ep 16) is removed (spine 16-A, ruling 2). The Bruns do not hold Alignment (`bible/factions.md:217-223`): Ep 16 `07:148-149` recast or flagged.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** For the Ep 16 fold; FS-23.
+
+### 2026-12-10 — Ruling 61: "Unprecedented"
+
+- **Category:** voice
+- **Decision:** Fisher says it first, Dec 7 (`28:237`). Wittle's in Ep 10 (`11:180-201`) is the second time and the prose knows it. Ep 8 `p2/01:21-22` lights match Ep 7's lights up.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** —
+
 ---
 
 ## Promoted to canon

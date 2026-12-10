@@ -56,6 +56,7 @@ The `/foreshadow-trace` skill writes to it.
      Orphans should either get a payoff or be cut in revision.
 -->
 
+Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-first-crusade/` as `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Ep 7 (Sat Dec 7) is not yet drafted; its fold goes before the Ep 8 entries, and anything Ep 8 says happened on Dec 7 is "recounted".
 Paths are `manuscript/part-1-whos-the-girl/`. Ep 1 marks its plants
 as "(Flag: …)" in the prose; most chains below start at one.
 
@@ -226,6 +227,23 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **POV note:** The spine's unspoken peak (`plot/part-1-week-spine.md:390-393`);
       Dec-2002 Clay reads it as love and "I have it. I keep it where I keep the channel".
       Nov 2003 does not say what it was.
+  - Ep 8, South Cove and the Brun house, `p2/01:37-48`; `p2/01:57-65` — medium
+    - **Content:** "I did not look for Lamar ... I do not know when she left ... I have tried since to find the minute she went out of the frame of that night and I cannot find it ... I am recording
+      that. I am not reading it. Not this entry."; her side of the bed "Cold"; "Her boat was not at the foot of the bank."
+    - **POV note:** Dec-2002 Clay does "nothing" with either fact; Nov-2003 Clay records, does not read. Paths `manuscript/part-2-death-of-the-first-crusade/` (cited `p2/NN:lines`).
+  - Ep 8, the Red Bricks, `p2/02:226-261`; `p2/02:302-320` — heavy (the spine's mandated "Rachel's case, heard, refused")
+    - **Content:** Lamar's small outboard "catches on the third stroke, every time" going out the Limerock at three, "more times since the fall than I have fingers"; "Project meetings ... Monday mornings. Junior
+      Board" the Park Walk committee meets Thursdays; "I am saying she is *hiding* something, and my brother was looking at it"; "you are going to go home tonight and she is going to be in your bed and you are
+      not going to look either."
+    - **POV note:** a character's accusation, not a narrator plant; Clay hears it "rhyme" with Vance's "hours" and "shut the shelf". Counted as the seventh heavy plant (see Notes).
+  - Ep 8, the dock, `p2/03:164-258` — medium
+    - **Content:** the engine heard and not counted; "It rearranged itself. Not the people. The *dock*"; hands on Rachel's arms, three or four unheard words, "Thank you"; chicory in his mother's thermos, "so she had
+      been in my house that day after all"; "She was calm"; "(Flag: nothing. I have no flag for this. I am leaving the space where it would go.)"
+    - **POV note:** "I did not read her." Nov 2003: "all worse" than "calm".
+  - Ep 8, the room, `p2/04:67-114`; `p2/04:126-140` — medium
+    - **Content:** "How is she." / "Good."; "the kindest voice I have ever heard her use ... steady"; "The column of her small sentences is getting long and I have not drawn a line through any of them"; the boat
+      "not ... at the bank at dawn and ... at the bank at dusk" and the thermos: "I did not add them."
+    - **POV note:** Dec-2002 Clay refuses the arithmetic; the audience has every number.
 - **Notes:** Week 1 continues on Dec 2 (Vance), Dec 4 (papers) and
   Dec 7 (absent at the body). See FS-03 for the ring beat.
   Canon, payoff **not scheduled**: Lamar was among the Bruns' killers
@@ -254,6 +272,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   `12:146-171`, `15:242-334`, `24:130-170`). The other Ep 6 Lamar plants are medium or
   subtle. A Dec 7 drafter should add none at heavy weight. Dec-2002 Clay still half-knows
   nothing on the page: the hood, "Water" and the minute are each read as love or not read.
+  Ep 8 count check: Rachel's case on the Bricks (`p2/02:226-320`) is the spine-mandated heavy plant ("Rachel's case against Lamar (heard, refused)", `plot/part-2-week-spine.md:217-228`) and is counted as the
+  seventh heavy plant by the end of Dec 8 (`02:312-332`, `05:377-438`, `11:255-270`, `12:146-171`, `15:242-334`, `24:130-170`, `p2/02:226-320`); the dock and room plants are medium. A Dec 9-10 drafter should add none at
+  heavy weight. Dec-2002 Clay half-knows nothing on the page: he hears the case and does not answer; "it does not go on the shelf" is about the name, not about her (`p2/04:149-151`).
 
 ### FS-02 Arcadia's death (Sat Dec 7)
 
@@ -288,12 +309,22 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 6, the island, `24:112-117`; `24:195-198` — subtle
     - **Content:** Arcadia and Dev in the cat, outside the raft, "face turned toward the
       beach"; the cup not seen; Rachel leaves with him at midnight.
+  - Ep 8, the Snyder house, `p2/01:81-83`; `p2/01:130-161`; `p2/01:191-200`; `p2/01:261-267` — payoff, recounted (see Notes)
+    - **Content:** "a dead boy's house across the water with his sister in it"; Dev in "the coat *he* had worn, too big across the shoulders"; Rachel sleepwalking "looking for his boat"; "Nobody said his name."
+    - **POV note:** the death is not narrated (Clay refuses to re-tell Saturday night, `p2/01:18-26`); the page is the morning after.
+  - Ep 8, the Red Bricks, `p2/02:287-320` — medium
+    - **Content:** Rachel: "He told me Friday. Before the game ... at the house end of your dock ... *I've got something. I'm not telling you. I'm telling him. Saturday, after the ball, I'll find him ...*"; "He didn't find
+      you. You were there and he was there and he was going to find you and he didn't."
+    - **POV note:** CANON?-flagged (`p2/02:296`, Q101). "He was there" against the spine's earlier-in-the-day killing: Q104.
 - **Notes:** —
   Ep 6: Arcadia is silent on the page except one sentence ("he would follow", `22:309-312`).
   Ep 8 (`part-2-death-of-the-first-crusade/02-dec-08-the-red-bricks.md:287-297`) has Rachel
   say he took her by the arm on the school dock after the game and said he had "something"
   to tell Clay "Saturday, after the ball"; nothing in Ep 6 contradicts it and nothing
   shows it (Q92).
+  Ep 8 reopen (#27, 2026-12-10): Rachel's aside is now "before the game, before we were on the pontoon ... at the house end of your dock, with everybody going down to the boat and you counting us" (`p2/02:287-294`),
+  which fits `22:306-312` (Arcadia at the house end, the one sentence he said on that dock, Clay counting nine aboard); the "school dock after the game" version above is superseded and Q92 is answered in the prose.
+  Payoff status: Ep 7 is not drafted. Ep 8 recounts the death as happened and found (K-1208-00); the payoff is drafted only when Ep 7 lands. Status stays planned until then.
 
 ### FS-03 The ring as key / when Clay wears it
 
@@ -330,6 +361,10 @@ as "(Flag: …)" in the prose; most chains below start at one.
       ring" listed in the coda.
     - **POV note:** back-references only; the ring is not in any Dec 3
       scene. No inference drawn.
+  - Ep 8, the room, `p2/04:44-52` — subtle
+    - **Content:** "The ring was on the corner of the mirror ... no stripe of light coming off the canal ... to find the ring and leave it out for me. It hung on its chain in the dark ... it had nothing to say to me that
+      night, and I had nothing to say to it ... It was where it had been for seven months, and I let it be."
+    - **POV note:** the Ep 1 bedroom (`04:50-53`) mirrored and inverted: no moon, no pull. "Seven months" is ruling 40. ECHO `p2/04:54` holds against Ep 1-6 (the ring appears only in Ep 1). Q-W1: he wears it from Dec 9 (ruling 3).
 - **Notes:** The "morning it's ready" line is a payoff promise. Whoever
   drafts the ring-on day should echo it.
 
@@ -354,6 +389,10 @@ as "(Flag: …)" in the prose; most chains below start at one.
       names Fisher, who is not a canon founding family: Q54.
     - **POV note:** Nov 2003 forward-hint register; Clay does not say what
       will happen to Whitney.
+  - Ep 8, the Snyder house, `p2/01:165-229`; `p2/01:261-280` — medium
+    - **Content:** the Snyders' house in mourning with Mrs. Zanaty (Zanaty) at the stove, Whitney (Taylor) in the Snyders' good cups, Fake (Wittle) hugging and not finding his keys, Ron (Zanaty) listening on the dock;
+      "nobody in that room said *Arcadia*" and "We go quiet for all of them."
+    - **POV note:** the first of the five losses is on the page as aftermath (recounted; Ep 7 undrafted). The prose does not count the families.
 - **Notes:** The count depends on the Q11 ruling.
 
 ### FS-05 Hark
@@ -490,6 +529,10 @@ as "(Flag: …)" in the prose; most chains below start at one.
       will not come out right."
     - **POV note:** an ownerless promise (Q70). Canon cue not shown: Sophie's
       half-beat of stillness at the wall (`characters/sophie-laswell.md:111-120`).
+  - Ep 8, the Bricks, `p2/02:100-166` — heavy
+    - **Content:** "I have given you the wall as a thesis. A hundred feet of it, built against a memory. I have not taken any of that back. I am now telling you there is one hole in it ... In the whole perimeter";
+      the passage two people wide, a hundred feet long, not straight, no name; nose to the stone inside it: "Nothing ... The wall told me nothing. It is the one stone in Nevermere that has decided not to."
+    - **POV note:** CANON?-flagged (`p2/02:116`, Q100). Conflicts to log: boats cross the wall by water (Q105); the wall listed as "granite ... Grey with the black fleck" against Ep 3 `10:118-121` (Q106). Also FS-37, FS-12.
 - **Notes:** Thematic spine. It may stay open by design. Ep 3 adds the dam
   as an older cut stone (also FS-17) and moves the question from the wall to
   who held the water up first.
@@ -620,6 +663,16 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `24:121-122` — *"a boy at the end of my dock I had not gone back to"* (FS-02).
     - Orphan flags: the boats (`21:32-35`), the old coins (`21:307-320`), the early bowl
       (`23:202-203`), the island's names (`24:28-34`), Kennedy's unsaid thing (`24:106-111`).
+  - Ep 8 additions (paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`):
+    - `p2/01:121-124` — *the Board's folder*: "I have never known anyone who signed one to tell me" (Q97). Beside FS-33. No payoff planned.
+    - `p2/01:100-103` — *"I did not look for the top of the hill"*: Sophie's hill above South Cove, not looked for. No payoff planned (Sophie's hill is the Ep 5 chain; see FS-28 and Q65).
+    - `p2/01:261-280` — *"who taught the Park to go quiet"* and "The two of them are starting to touch" (the Board flag and the quiet-Park flag, first at `06:362-375`). No payoff planned.
+    - `p2/01:220-229` — *Ron "following a sound none of the rest of us can hear"* (earphones, no music). Tentative link to the Radio Room static (FS-21); the page does not link them. Ron's canon turn is Dec 11.
+    - `p2/02:60-61`; `p2/02:137-138` — *"the Park's one confession, and it is a path"*; *"the hole has no name"* beside *the Step* (FS-37).
+    - `p2/03:124` — *"I have since found out. I am not giving it to you tonight"* (where the Board takes the dead; second time, after `07:179-183`; K-1202-10). A withheld Nov-2003 fact; no payoff planned.
+    - `p2/03:257-258` — *"Flag: nothing. I have no flag for this. I am leaving the space where it would go."* (FS-01).
+    - `p2/04:149-151` — *"it goes somewhere I have not built yet"* (FS-39). `p2/04:173-175` — *"any room in this house but one"* (FS-40).
+    - Orphan flags: the Board's folder (`p2/01:121-124`), the top of the hill (`p2/01:100-103`), the Park's quiet (`p2/01:261-280`), Ron's sound (`p2/01:220-229`), where they take everybody (`p2/03:124`).
 - **Notes:** Clay's own frame says "there are no false flags in a
   study" (`01:131-133`; `04:160-161`), so some may stay open. Each
   needs a payoff, a deliberate never-confirm ruling, or a cut.
@@ -702,6 +755,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
       back-reference to Ep 5 that does not match its text (Q94). The golf club is iron
       (`22:177-179`); Fake's ball strikes the iron basket and "rang" (`22:216-219`): not
       counts.
+  - Ep 8, inside the passage, `p2/02:146-166` — medium
+    - **Content:** "Wet rock. Cold. Not iron; not the Step, not the Cup, not the door under Flat Rock that was the temperature of a hand. Not *anything*."
+    - **POV note:** the wall inside the hole is silent, as at South Cove (`18:135-156`); no new iron. The count stays four irons and two warms; the nose beat is a test with a null result. FS-08, FS-37.
 - **Notes:** Needs a payoff, a never-confirm ruling, or a cut.
 
 ### FS-13 Vance
@@ -981,6 +1037,10 @@ as "(Flag: …)" in the prose; most chains below start at one.
       liking the house with things in it I had not read"; at the island, "a folder in a bag on
       a chair at home that I had not opened".
     - **POV note:** the folder stays shut; the bag goes to school and home.
+  - Ep 8, the house, `p2/03:15-22`; `p2/04:31-40` — medium
+    - **Content:** "the bag was on the chair where it had been since Wednesday with the papers in it I had not opened, and I looked at the bag the way you look at a bag"; that night moved by the strap to the floor under the
+      window so her coat can have the chair: "I am recording that. It is a bag on a floor."
+    - **POV note:** the folder stays shut; the bag moves because Lamar's coat needs the chair. ECHO `p2/03:24` holds against Ep 4 (`15:242-334`). "Since Wednesday" is loose (Q110).
 - **Notes:** `15:301-302` quotes "*and her family*" with no source on the
   page: Q60. The bag recurs as a physical object each day through Dec 13 (the
   spine, `plot/part-2-week-spine.md:194-198`).
@@ -988,7 +1048,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 ### FS-24 Rachel looks back at the dark cabin door
 
 - **Payoff:** Sun Dec 8, "Rachel Red Bricks Clay" (`plot/part-2-death-of-the-first-crusade.md:49-58`;
-  `characters/rachel-snyder.md:27-28`) — planned
+  `characters/rachel-snyder.md:27-28`) — drafted (Ep 8, `p2/01:293-349`; `p2/02:171-362`)
 - **Payoff content:** Rachel tells Clay; the third asker becomes the first
   teller.
 - **Plants:**
@@ -1006,6 +1066,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
       between them. On the island: "Clay. Tell him I went with Arc"; she does not look back.
     - **POV note:** Clay: "I did not do it for Lamar. I did it because I did not want to hear
       her answer in front of Rachel Snyder." (Flag: *Rachel asked. I stepped in.*)
+  - Ep 8, the kitchen and the Bricks, `p2/01:293-349`; `p2/02:171-362` — payoff
+    - **Content:** "Walk with me." / "The Bricks."; the kitchen goes still; she speaks for two miles and he says nothing at the last brick; "Okay." Rachel does not say *killed* (Q8.1 (a)).
+    - **POV note:** "the third asker becomes the first teller" is met; Clay refuses it (K-1208-19).
 - **Notes:** The sheet calls this "her Dec 8 red-bricking in miniature".
 
 ### FS-25 Mr. Panorama: the card and "a man, or there isn't"
@@ -1242,6 +1305,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 5, Vestavia, `17:289-293` — subtle
     - **Content:** Eve knows "six suburbs' worth of boys at a table under a house
       in Flat Rock every Wednesday", "you sit at the end of it and listen".
+  - Ep 8, the Snyder dock, `p2/01:113-124` — subtle
+    - **Content:** a grey Board launch backing off the end of the dock; "One of them looked at the dinghy, and at me in it, and looked away."
+    - **POV note:** the Board sees Clay's boat on the morning after; no inference drawn.
 - **Notes:** Ties to the Board's "eyes" ask (`17:216-219`) and the grey launches
   on the Flat Rock shore (K-1204-14).
 
@@ -1305,6 +1371,10 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 6, Clay's dock, `24:229-231` — medium
     - **Content:** "The coals Pete had banked were still warm under their two splits; I put my
       hand over the basket and felt it."
+  - Ep 8, the kitchen, the Bricks and the dock, `p2/01:284-289`; `p2/02:270-277`; `p2/03:98-110`; `p2/03:296` — medium
+    - **Content:** "I thought he had probably been here at dawn and gone again, the way Pete goes when a thing is too big for his hands ... That is what I thought. I am putting down what I thought."; Rachel: "Pete's giving me
+      room. He does that. He knows I can't — he knows me."; Clay: "*he'll be at the dock tonight with grease to the elbow*"; no Pete at the fire, no count ("the four of us"); "I banked the fire the way Pete would have wanted."
+    - **POV note:** two mis-explanations, one Clay's and one Rachel's; the dock scene does not count the absence (Q-W3 (a); Q86). Dec-2002 Clay does not know; the vantage line is Rule One ("I am putting down what I thought").
 - **Notes:** The man in the white suit and green tie is not on the page. Clay must not know until
   Dec 10; Nov-2003 Clay writes what he saw (Rule Number One, `22:122-126`). Q86 is the volume
   question; Q91 owns what Pete said into Rachel's hair.
@@ -1332,6 +1402,66 @@ as "(Flag: …)" in the prose; most chains below start at one.
       reader's, not the page's.
 - **Notes:** FS-07 (the Pinkers), FS-26 (the prediction), FS-33 (the Board's eyes). Needs a
   payoff, a never-confirm ruling, or a cut.
+
+### FS-37 The Red Bricks and the one hole in the wall (Ep 8)
+
+- **Payoff:** none scheduled in the files read — orphan (the custom, the passage and the landing may recur; the Red Bricks appear only on Dec 8 in `plot/part-2-week-spine.md`).
+- **Payoff content:** how a footpath crosses a hundred-foot wall; what "red bricked" is for.
+- **Plants:**
+  - Ep 8, the Bricks, `p2/02:19-61`; `p2/02:100-166` — heavy
+    - **Content:** "Everything in Laurel Park is granite ... And then there is one path. And it is brick." "Granite is *found* ... Brick is *made*." "The only thing inside the wall that admits it was built by people." The rules
+      (caller on the left; silence until the last brick; nobody stops or turns; what is said stays), "self-enforcing"; the unnamed passage, "one hole" in the whole perimeter.
+    - **POV note:** CANON?-flagged (rules `p2/02:81`, verb `p2/02:83`, passage `p2/02:116`; Q98, Q99, Q100). Clay's flags: "the Park's one confession, and it is a path"; "the hole has no name".
+  - Ep 8, the last brick, `p2/02:324-390` — medium
+    - **Content:** "They end in a line ... as though somebody had said *this far*"; "the path does not make you honest. It only makes you walk."
+- **Notes:** FS-08 (the wall), FS-12 (the nose beat). The passage is the largest new world fact in Ep 8 (sheet open question 5); boats cross the wall (Q105) and the wall's stone (Q106) are unreconciled. Needs a payoff, a
+  never-confirm ruling, or a cut.
+
+### FS-38 Rachel's "other thing" and Arcadia's "something" (Ep 8)
+
+- **Payoff:** Wed Dec 11 (Dev tells Clay, `characters/supporting.md:13`; the Pinker's accusation, ruling 1: heard and set aside) and Fri Dec 13 (the confession) — planned.
+- **Payoff content:** what Arcadia had; the word Rachel will not say.
+- **Plants:**
+  - Ep 8, the Bricks, `p2/02:287-320` — heavy
+    - **Content:** Arcadia on Friday: "I've got something. I'm not telling you. I'm telling him. Saturday, after the ball, I'll find him ... he has to hear it from somebody who isn't us"; Rachel: "I am not saying the other thing, I
+      will never say the other thing, I am saying she is *hiding* something."
+    - **POV note:** CANON?-flagged (`p2/02:296`, Q101). Clay hears it and "shut the shelf" (`p2/02:252-261`).
+  - Ep 8, the dock, `p2/03:209-224` — medium
+    - **Content:** Lamar's hands on Rachel's arms, three or four unheard words; Rachel's "Thank you" in a voice "I have never heard Rachel Snyder use before or since".
+    - **POV note:** the unheard words are a withheld Nov-2003 detail; Clay "did not hear and am not going to guess at" them.
+- **Notes:** FS-02, FS-24, FS-01. Q8.1 (a) taken (Q102). "He was there" (`p2/02:302-303`) against the spine's earlier-in-the-day killing: Q104.
+
+### FS-39 The name Clay will not write, and "who else in that room caught it" (Ep 8)
+
+- **Payoff:** Fri Dec 13 ("the shape is there, the click is held for Dec 13", `plot/part-2-week-spine.md:822-826`; knowledge.md End of Fri Dec 13: spine) and Sat Dec 21 (who she is, from Sophie) — planned
+- **Payoff content:** Clay learns what "the girl" is and who else knew.
+- **Plants:**
+  - Ep 8, the room, `p2/04:142-153` — medium
+    - **Content:** "A name. A drunk had said it Saturday, in the back of a room, in a story about a girl in middle school who never came to parties, and I had caught it the way you catch a dropped glass ... the question ... *who
+      else in that room caught it*. I am not writing the name tonight ... It is not hers, and it does not go on the shelf; it goes somewhere I have not built yet."
+    - **POV note:** recounted; Ep 7 undrafted (ECHO `p2/04:153`). Ruling 37: the name is "Sophie Laswell" and he does not yet know what she is. The page withholds the name.
+- **Notes:** Ties to FS-26 (Sophie's foreknowledge), FS-32 (the Ball, the Poinsettias). The spine says Lamar "catches it differently" (`plot/part-1-week-spine.md:410-411`); the page holds only Clay's question.
+
+### FS-40 "Any room in this house but one" (Ep 8)
+
+- **Payoff:** none scheduled — an owed Nov-2003 reveal.
+- **Plants:**
+  - Ep 8, the room, `p2/04:173-175` — medium
+    - **Content:** "I have gone back to that ceiling more than I have gone back to any room in this house but one, and I am not going to tell you which one yet."
+    - **POV note:** Nov-2003 Clay. Candidates, my guess and not canon: the Artare Suite (FS-18; the letter is found there Dec 12, ruling 31) or his parents' room. The page does not say.
+- **Notes:** Needs a payoff, a never-confirm ruling, or a cut. FS-18.
+
+### FS-41 "The third stroke": Lamar's engine (Ep 8)
+
+- **Payoff:** none scheduled — the drafter's sheet suggests Dec 10 or 11 for Clay to count the strokes; not committed (sheet s2e01 open question 6).
+- **Payoff content:** Clay finally counts; what the engine says.
+- **Plants:**
+  - Ep 8, the Bricks, `p2/02:226-238` — medium
+    - **Content:** "Small outboard. She keeps it lean. It catches on the third stroke, every time ... going *out* the mouth of the Limerock ... Not coming home."
+  - Ep 8, the dock, `p2/03:164-186` — medium
+    - **Content:** "I did not once ... let myself count the strokes. I shut my ears to the third one the way I had shut the shelf on the Bricks." Rachel stops walking to listen.
+    - **POV note:** Clay refuses to test Rachel's claim.
+- **Notes:** FS-01, FS-24. Needs a payoff, a never-confirm ruling, or a cut. Also in Q108.
 
 ---
 
