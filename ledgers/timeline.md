@@ -66,8 +66,10 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - Morning, porch of the Brun house: Lamar presses her forehead to
   Clay's neck fifteen minutes, silent, toast going cold. Present:
   Clay, Lamar. Recounted, not a scene. [`01-dec-01-cold-open.md:226-232`]
-- Afternoon: Clay walks up alone to the Step by the Reader's Path.
-  [`01-dec-01-cold-open.md:160-164`]
+- Before dusk (hour not given; corrected 2026-12-10 per review #13,
+  was "Afternoon", inferred): Clay walks up alone to the Step by the
+  Reader's Path. The prose fixes only the Jump at the first hour after
+  dusk (`01:280-282`). [`01-dec-01-cold-open.md:160-164`]
 - First hour after dusk, the Step above the Cup (granite shelf over
   a thermal kettle; snow, fog): the Jump. Present: Clay, Billy (got
   there first, left the Brun lantern at the lip of the cut), seven
@@ -76,6 +78,10 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - After the Jump: Clay alone on the Step, then about an hour walking
   back down the Reader's Path with his father's lantern.
   [`01-dec-01-cold-open.md:553-570, 670-679`]
+- Order note: the cold open ends "Lamar was waiting for me at the
+  house" right after the walk down (`01:694-695`); the dock entry has
+  her there first (`02:62-64`) and `04:30-31` retrofits the line to the
+  bedroom. Recorded in on-page order below; open-questions Q23.
 - Evening, Clay's stone dock (south end of the Brun property, built
   1908, fire pit): Clay arrives alone by dinghy. Present: Clay,
   Lamar, Pete, Rachel, Matt, Kennedy. Pete tells the

@@ -76,10 +76,10 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **Emotional state:** In love and held. He has said the true thing
   about the ring aloud for the first time (`04:117-119`). He put the
   McWaters news down "for the length of the Limerock" (`03:128-133`).
-- **Physical state:** Up since Sunday morning (the porch,
-  `01:228-230`), then the Step at dusk, the dock and the channel.
-  Asleep at sunrise (`04:183-187`), so he goes into the Mon Dec 2
-  school day on little or no sleep.
+- **Physical state:** Asleep at sunrise (`04:183-187`), subject to
+  open-questions Q17. *Corrected 2026-12-10 per review #13: "up since
+  Sunday morning" is not shown, and "little or no sleep into Mon Dec 2"
+  projected into an undrafted day; both removed.*
 - **Knowledge update:** see ledgers/knowledge.md — K-1201-00 to
   K-1201-06
 - **Pending decision:** The ring stays on the mirror; he is "in the

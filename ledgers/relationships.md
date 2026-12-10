@@ -128,8 +128,8 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 
 ### Rachel ↔ Arcadia
 
-- **Current status:** Siblings. He wears his older sister's coat
-  (`02:258`).
+- **Current status:** Siblings (`02:276-277`, "her brother"). He
+  wears "his older sister's coat" (`02:258`); the sister is not named.
 - **Public face:** —
 - **Real dynamic:** He does not look at her when he arrives (`02:260`).
   She asks twice whether he is serious (`02:280-286`).
@@ -137,9 +137,11 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **Trajectory:**
   - Ep 1 / Dock: the news.
 - **Knowledge tension:** —
-- **Notes:** "Older sister" fixes Rachel as older than Arcadia. Check
-  against `characters/supporting.md:8-10` ("comes home… to visit
-  Rachel"); see open-questions § "Arcadia's age".
+- **Notes:** *Corrected 2026-12-10 per review #13:* the earlier note
+  said "older sister" fixes Rachel as older. It does not: `02:258`
+  never names the sister, and another, older Snyder sister fits
+  equally. Rachel's age relative to Arcadia is unrecorded; see
+  open-questions Q20.
 
 ### Clay ↔ Arcadia
 

@@ -63,8 +63,11 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 - **Payoff:** Ep 11 or Ep 13 (Dec 11 Pinker or Dec 13 confession,
   open-questions Q1) — planned
-- **Payoff content:** Lamar is ETA, killed Arcadia, and was among the
-  Bruns' killers.
+- **Payoff content:** Lamar is ETA and killed Arcadia (the Book 1
+  reveal: Dec 13 confession is Arcadia only, `plot/part-2-death-of-the-first-crusade.md:196-198`).
+  *Corrected 2026-12-10 per review #13: the earlier text added "and was
+  among the Bruns' killers", which no Book 1 plot file reveals; moved to
+  Notes.*
 - **Plants:**
   - Ep 1, Cold Open, `01:228-261` — medium
     - **Content:** the forehead-to-neck silences, "a kind of
@@ -86,6 +89,11 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** "she told me to wait"
 - **Notes:** Week 1 continues on Dec 2 (Vance), Dec 4 (papers) and
   Dec 7 (absent at the body). See FS-03 for the ring beat.
+  Canon, payoff **not scheduled**: Lamar was among the Bruns' killers
+  (`characters/supporting.md:90-91`). No Book 1 plot file reveals it
+  (the Dec 13 confession is Arcadia only; the Hark list
+  `plot/part-2-death-of-the-first-crusade.md:199-208` omits it; the letter `:155-157` only
+  hints). A drafter must not pay it off in Ep 11 or Ep 13.
 
 ### FS-02 Arcadia's death (Sat Dec 7)
 
@@ -112,6 +120,11 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 1, Bedroom, `04:77-81` — subtle
     - **Content:** on the Step he called the ring "the key to it all"
     - **POV note:** rhetoric to Clay
+    - **Source note (2026-12-10, review #13):** recounted only; the
+      cold open (`01:269-551`) never shows the ring on the Step. The
+      line is canon (`bible/jump-speech.md:31-33`); how the ring was
+      in his hand on the Step when `04:50-53` has it on the mirror is
+      open-questions Q22.
   - Ep 1, Bedroom, `04:149-161` — heavy
     - **Content:** Lamar's hand stops an inch above the ring
     - **POV note:** "I thought nothing of it that night"
