@@ -4,37 +4,20 @@
 
 ---
 
-Joel.
-
-I left you on the ledge with your hand on warm glass. Here is the
-room.
-
----
-
 She opened the window from the bottom, the old way, with both hands
 on the sash, and stood back, and I came in over the sill with my
 boots first and the bag after me and stood up in Sophie Laswell's
 bedroom with pine needles on my coat.
 
-I want to give you her first, and then the room, and I want to be
-careful with both, because I had known this girl for four years and
-I had never once seen her anywhere that was *hers*.
-
-Sophie.
-
-You have not met her. I have put her off twice. She was supposed to
-be at Mondamin on Monday and was not, and I have mentioned her the
-way you mention a friend who is not in the room, and I have not
-told you what she is like, because — I am going to be honest, since
-that is the rule — I had not, until Thursday, thought very hard
-about what she is like. She was the quiet one. The one in the back
-of the room. The one you were glad was there and did not look at.
-The one who had not been in school since the first of the month,
-and whom I had noticed not being there and had not asked after. I had
-Lamar. I had Pete and the dock and the Machine. Sophie was in the
-corner of my eye for four years and I let her stay there, and I am
-not proud of that, and she did not seem to mind it, and I have come
-to think the not-minding was the most deliberate thing about her.
+Sophie. I had known her four years and had never once seen her
+anywhere that was *hers*, and I had not, until Thursday, thought
+very hard about what she is like. She had not been in school since
+the first of the month, and I had noticed and had not asked after
+her. I had Mar. I had Pete and the dock and the Machine. Sophie was
+in the corner of my eye for four years and I let her stay there,
+and I am not proud of that, and she did not seem to mind it, and I
+have come to think the not-minding was the most deliberate thing
+about her.
 
 She was small. Smaller than I remembered, in a grey sweater too big
 for her and bare feet on a stone floor in December. Dark hair down,
@@ -63,9 +46,8 @@ on that hill was warm that should not have been.
 
 ---
 
-Now the room, Joel, and I am going to have to do this slowly,
-because I had a room in my head already that week and this one went
-into me like a key into a lock I had not known was there.
+The room went into me like a key into a lock I had not known was
+there.
 
 Small. Low. Cut into the mountain so that the back wall was rock,
 living rock, grey and dry, and the other three were plaster the
@@ -81,25 +63,18 @@ A girl in her bed. A little set at the foot of it, low. The light
 of it on the ceiling.
 
 I had been in that room on Sunday. Not this room. The *shape* of
-it. I stood in my socks with my coat on and I want to tell you,
-brother, what went through me, and it was not a thought. It was the
-feeling you get on the water when you have turned down a canal you
-know and the houses are on the wrong side.
+it. What went through me was not a thought. It was the feeling you
+get on the water when you have turned down a canal you know and the
+houses are on the wrong side. I did not go to the bed. I stood
+where I was.
 
-I did not go to the bed. I want that plain, and I am not going to
-say it twice. I stood where I was.
-
-I let the room through my nose once — I will stop telling you I do
-this; you know — and it was chalk. The whole room was chalk, dry
+I let the room through my nose once, and it was chalk. The whole room was chalk, dry
 and mineral and school-smelling, and under the chalk something
 burnt and sweet I would place in an hour on a porch, and under that,
 faint, the lavender I had smelled across a mahogany table at eleven
-that morning.
-
-(Flag: *the lavender. Vestavia at eleven, the hill at seven.* The
-aunt had been in this room. Of course she had; it was her house.
-I am flagging it anyway, because I smelled a Board member in a
-bedroom on a mountain and did not like how the two rooms rhymed.)
+that morning. The aunt had been in this room; of course she had, it
+was her house. I had smelled a Board member in a bedroom on a
+mountain, and I did not like how the two rooms rhymed.
 
 ---
 
@@ -112,7 +87,7 @@ yellow and a blue gone grey, in a hand that was small and upright
 and did not slant, in rows that were not quite rows and columns
 that bent where they met something already written.
 
-I could not read it. I want to be precise. I could read the
+I could not read it. I could read the
 *letters*. They were our letters, most of them, and some of the
 words were our words — I saw *water*, I saw *before*, I saw a
 column of dates with no years on them, only days — but they did not
@@ -136,10 +111,9 @@ it's about the show."
 
 The show.
 
-I have to give you *Enemies*, because Sophie cannot be given to
-you without it, and because I have come to think the way she
-watches that show is the truest thing I learned about her on
-Thursday, and I learned it in the first ten minutes.
+*Enemies.* The way she watches that show is the truest thing I
+learned about her on Thursday, and I learned it in the first ten
+minutes.
 
 It is a television show. That is all it is. An hour, once a week,
 on one of the channels you only get if you have the dish, about —
@@ -160,8 +134,8 @@ wall, the way she had been — and turned the sound up one notch,
 and pointed me at the chair by the window, the only chair, and I
 sat in it with my coat still on, and we watched a scene.
 
-I will give you the scene. It was eleven seconds long. I know
-because she ran it back three times.
+The scene was eleven seconds long. I know because she ran it back
+three times.
 
 A woman at a kitchen table, in a house in the show, alone. The
 back door opens behind her. She does not turn around. A man's hand
@@ -180,8 +154,8 @@ when the door opened. It did not move when the cup came down.
 
 "She knew he was coming. Yes. Now watch the cup."
 
-The cup. Set down. The handle turned toward the woman, Joel, the
-way you set a cup down for someone who is going to drink it, not
+The cup. Set down. The handle turned toward the woman, the way
+you set a cup down for someone who is going to drink it, not
 the way you set one down for yourself.
 
 "He turned the handle," I said.
@@ -198,7 +172,7 @@ and everybody's crying, it'll be because of this cup, and nobody
 will remember the cup. I'll remember the cup."
 
 I looked at her. She was watching the cup with her whole face, and
-she was — I am going to use the word — she was *happy*. It was the
+she was *happy*. It was the
 only time all night I saw her happy, and it was over a coffee cup
 in a show where nothing happens.
 
@@ -208,22 +182,17 @@ She did not look away from the screen. "Because I've seen how
 things end. You can always tell from the small ones. Nobody ever
 watches the small ones."
 
-(Flag: *I've seen how things end.* She was talking about television.
-I am recording that she was talking about television. I am
-recording it the way I recorded *eighteen*.)
+She was talking about television.
 
 ---
 
-We watched the rest of the episode. I am not going to give it to
-you. Nothing happened in it, exactly as Pete says, and Sophie
+We watched the rest of the episode. Nothing happened in it, exactly as Pete says, and Sophie
 narrated the nothing to me from her bed in a low voice — *watch
 where he stands; see, she didn't take the chair he pulled out;
 that's the third time they've shown that boat and it's never had
 anybody in it* — and I sat in my coat in the one chair with the bag
 between my feet and the blue light on the ceiling and the maroon
-lamp on the sill, and I want to tell you where my attention was.
-
-It was in the room. Mostly.
+lamp on the sill. My attention was in the room. Mostly.
 
 It went to the window twice. Not to the view — to the glass, to the
 lake past it, to the dark down there where my own house was with no
@@ -234,9 +203,6 @@ checked the window instead, twice, for a light that was not going
 to be there because I had not left one, and then I brought my
 attention back to a girl explaining a television show, and it
 stayed, mostly.
-
-I am not going to say more about that. The spine of this entry is
-the room. The room was the room. I was in it.
 
 ---
 
@@ -258,10 +224,8 @@ rock I had not seen, and her hand on it, and it went in, and the
 cold came through, and the smell of a fire, and the whole of
 Nevermere below us in the dark.
 
-That is the room, Joel. The porch is next, and the last of
-Thursday, and the thing I went up there to ask.
-
-Goodnight.
+That is the room. The porch is next, and the thing I went up there
+to ask.
 
 ---
 

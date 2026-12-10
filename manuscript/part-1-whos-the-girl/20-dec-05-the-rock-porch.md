@@ -4,15 +4,6 @@
 
 ---
 
-Joel.
-
-The porch. The end of the fifth day. I am going to give you the
-view first, because she did, and then the talk, and then I am going
-to climb down a mountain in the dark and go home to a house with
-nobody in it, and that will be Thursday.
-
----
-
 The door in the rock opens onto a shelf.
 
 A ledge of the mountain, natural, the size of my dock, with a low
@@ -23,7 +14,7 @@ and going. A loveseat facing it, old, leather gone soft, with a
 blanket on the back. Two chairs nobody sat in. The whole thing
 roofed by nothing. My grandfather would have approved.
 
-And past the wall, Joel, the lake.
+And past the wall, the lake.
 
 All of it.
 
@@ -33,7 +24,7 @@ the Step and seen the Cup. I had never stood anywhere and seen
 them, laid out on black water with their lamps on, from the Park at
 my feet to Five Points' lit stone in the middle to the far shore
 where Bridgewater sits outside everything with its chairs up. And
-the wall. You could see the wall from there, Joel. Not a stretch of
+the wall. You could see the wall from there. Not a stretch of
 it. The *shape* of it, the whole perimeter, grey in the dark, a
 ring on the water with the Park inside it like a thing being kept.
 
@@ -41,20 +32,16 @@ I had never seen the shape before. Nobody sees the shape. You live
 inside it.
 
 I stood at the low wall with my hands on it and did not say
-anything for a long time, and she let me.
-
-(Flag: *the shape of the wall from above.* It is not a circle. I had
-always assumed a circle. It is not. I am going to draw it for you
-when I can hold a pencil steady; I have tried twice tonight and the
-line will not come out right.)
+anything for a long time, and she let me. It is not a circle. I had
+always assumed a circle. I have tried twice tonight to draw it for
+you and the line will not come out right.
 
 ---
 
 She sat on the loveseat with the blanket over her knees and lit
 something, and the burnt-sweet smell from the room was explained,
-and she held it out to me without looking, the way Lamar holds out
-bread, and I took it, and we smoked, and I am not going to make
-anything of that either. It was 2002. We were seventeen. It was a
+and she held it out to me without looking, the way Mar holds out
+bread, and I took it, and we smoked. It was 2002. We were seventeen. It was a
 Thursday with a curfew on and the Pinkers in the Park and we were
 on a mountain nobody could get to, and we smoked, and the lake did
 not mind.
@@ -63,11 +50,6 @@ I sat down beside her because there was nowhere else to sit that
 was not a chair nobody sat in.
 
 ---
-
-I am going to give you the talk the way I gave you the hill — close
-to the words, in order, and I am going to flag as I go, because the
-talk is where I began to learn what I had been not-looking at for
-four years, and I want you to learn it at the speed I did.
 
 I started with the easy one.
 
@@ -104,7 +86,7 @@ Then I asked the one I had carried up the mountain.
 
 "Who's Mr. Panorama?"
 
-She did not move. I want to be exact. She had been reaching toward
+She did not move. She had been reaching toward
 the fire with a stick, the way Pete does, and the stick stopped in
 the air, and then went on, and poked the fire, and came back, and
 she said, "Where did you hear that name today?"
@@ -151,17 +133,9 @@ a way to describe, and then she said:
 
 And I did, God help me. I asked her something else.
 
-(Flag: *she did not say no.* Underlined. Boxed. I have put more ink
-on this flag than on the old woman's, and I did not think that was
-possible on Monday.)
-
 ---
 
 "The Poinsettias," I said. "What do they think?"
-
-I am going to explain why I asked that, because you may be from a
-place where a boy does not ask a girl in a grey sweater what a
-secret society thinks.
 
 The Poinsettias are the girls' Machine. That is how the boys say
 it. That is how I had said it for four years. A society for senior
@@ -206,13 +180,6 @@ wanted to know what you'd say when you were sitting in a room full
 of people who could make you say anything. You said the smart
 thing. I was glad."
 
-(Flag: *the aunt tells her everything. She wanted to know what I
-would say.* I am going to leave this flag exactly as big as it is
-and not one line bigger, because if I make it bigger I will start
-drawing lines, and I promised the boy on the loveseat I would give
-you what he had, and what he had was a girl who knew what he'd said
-at a table and a feeling in his chest he did not have the word for.)
-
 ---
 
 "What will the Board do," I said. The last one. The easy one, I
@@ -220,10 +187,8 @@ thought.
 
 She told me.
 
-I am going to give it to you as she said it, and I am going to tell
-you now that nearly every word of it was true by the following Thursday,
-and I am going to let you decide what that means, because I have
-decided twice and changed my mind both times.
+Nearly every word of it was true by the following Thursday. I have
+decided twice what that means and changed my mind both times.
 
 "They'll bring the train in. Tuxedo, in the dark, so nobody counts
 the men. The Pinkers hold the Park and the Board says *protected*
@@ -252,41 +217,23 @@ things end. You can always tell from the small ones."
 She had said that about a coffee cup two hours before. She said it
 about the Board in exactly the same voice.
 
-(Flag: *the cup and the Board, the same voice.* I did not know what
-to do with it Thursday. I am recording that she said the two things
-in one voice, and that when I asked her how she knew she said she
-had watched a television show.)
-
 ---
 
-I am going to say the thing now that I climbed up there without
-knowing I had come to learn, and I am going to say it badly, because
-I have no good version.
-
-I had known Sophie Laswell for four years and had not once asked
-myself a second question about her. Where she came from. Why the
-hill. Why the window was always lit. Why a girl who could watch
-eleven seconds of a bad show and tell you the end of it sat in the
-back of every room in Laurel Park and let the rest of us talk.
-
-On the porch, with the thing burning down between us and the wall's
-shape on the water, I asked the second question. Not out loud. In
-myself. *Who is this.*
-
-And I did not get an answer, Joel. I want to be honest. I got the
-*form* of one. The silhouette of a building in fog. The same shape I
-had on the Step on Sunday night after the boys had gone, standing
-over the Cup with the lantern.
-
-The same shape.
-
-I am flagging that and I am not drawing from it. (Flag: *the form of
-the question, on the Step and on the porch. The same form.*)
+Four years, and I had not once asked myself a second question about
+her. Where she came from. Why the hill. Why the window was always
+lit. Why a girl who could watch eleven seconds of a bad show and
+tell you the end of it sat in the back of every room in Laurel Park
+and let the rest of us talk. On the porch, with the thing burning
+down between us and the wall's shape on the water, I asked it. Not
+out loud. *Who is this.* I did not get an answer. I got the *form*
+of one, the silhouette of a building in fog, the same shape I had on
+the Step on Sunday night after the boys had gone, standing over the
+Cup with the lantern. The same shape. I am not drawing from it.
 
 ---
 
 I did not stay. She did not ask me to and I did not want to be
-asked. I want that down plainly. I put my boots on in the maroon
+asked. I put my boots on in the maroon
 room and she stood by the window with the blanket around her and
 the chain at her throat going down under the sweater, and she said,
 "Mondamin. Tomorrow. Daytime, so you can't say I cancelled."
@@ -325,8 +272,7 @@ and the window went out.
 Just once. The lamp. Off, and after a few seconds on again, the
 maroon back on the water.
 
-I do not know what that was. A hand on a switch. I am recording it.
-(Flag: *the window went out once and came back.*)
+I do not know what that was. A hand on a switch.
 
 I ran home up South Cove at idle past the Snyder dock, dark now, and
 up the Limerock under the willows, and the Pinkers held the Park and
@@ -344,7 +290,7 @@ card with no chair, and I thought about a window that went out and
 came back, and I did not think about the thing I was not thinking
 about, and I slept.
 
-That is Thursday, brother. A table and a hill. Two rooms with the
+That is Thursday. A table and a hill. Two rooms with the
 wall in them, one inlaid in mahogany and one in chalk words and
 marks I could not read. Two women
 who knew my answer before I gave it. And nobody in my bed.

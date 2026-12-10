@@ -8,18 +8,10 @@
 
 Joel.
 
-Thursday. I woke up alone and I am going to say that once and then
-get on with the day, because the day had the Board in it and a
-house I had never been inside, and those are the entry. The bed is
-not the entry.
-
 I woke up alone. The blinds were up because she had left them up on
 Tuesday. The bag was on the chair. Her mug was still on the
-drainboard when I went down, and I washed it, and put it away, and
-I am not going to tell you what that was like, because I do not
-know. I made my own coffee. I ate standing up.
-
-That is the bed. On with the day.
+drainboard when I went down, and I washed it, and put it away. I
+made my own coffee. I ate standing up.
 
 ---
 
@@ -35,8 +27,7 @@ card in a secretary's hand:
 *The Board requests Mr. Clay Brun at Vestavia at eleven o'clock
 this morning. A monitor will excuse you from class.*
 
-*Requests.* I want to flag the word and not stop on it. The Board
-does not request. The Board sends a boy in a grey launch with a card
+*Requests.* The Board does not request. The Board sends a boy in a grey launch with a card
 that says *requests* and a monitor to make sure you heard it.
 
 "Do you know what it's about," I said to Vance, on the dock.
@@ -59,8 +50,8 @@ coat, hands behind his back, in the doorway, not speaking, until
 the teacher looked up and saw him and said, "Mr. Brun," without
 being asked anything, and I got my bag and went.
 
-I want to say this about the walk, Joel, because I have walked it a
-thousand times and had never once done it under escort.
+I had walked it a thousand times and had never once done it under
+escort.
 
 Vestavia is next door. That is the whole of the geography. You come
 out of the school's west door under the flags and there is the
@@ -93,15 +84,13 @@ I knew which one was mine.
 
 I let the room through my nose once before I sat, because my mother
 taught me, and it was cigar and floor wax and the cold-ash smell of
-a fireplace laid and not yet lit, and under that, Joel, faintly,
+a fireplace laid and not yet lit, and under that, faintly,
 something I did not place for an hour and then did. Lavender. One of
 them wore lavender.
 
 ---
 
-I am going to give you the table left to right, the way I read it,
-because I read it before anyone spoke and I want you to have my
-read and not my later one.
+The table, left to right, as I read it before anyone spoke.
 
 Mr. Wittle, in the center. Fake's father. President of the Board,
 and before that President of the Machine, a long time ago, in the
@@ -112,10 +101,8 @@ paper in front of him and his hands flat on either side of it.
 Mr. Fisher to his right. Vice President. A heavy man who breathes
 through his mouth and watches you while he does it.
 
-To Wittle's left — and I want to be careful here, brother, because
-I am going to describe a woman I did not understand on Thursday and
-I am going to try not to put Friday's understanding or anybody's
-on her — a woman I knew by sight and had never been introduced to.
+To Wittle's left, a woman I knew by sight and had never been
+introduced to.
 Gray hair cut short. No jewelry. Reading glasses pushed up. She was
 the only person at the table who looked *amused*, in the way a
 person is amused who has read the last page. Treasurer, the card at
@@ -125,8 +112,8 @@ Sophie's aunt. I knew that. Everybody in the Park knows the Laswell
 aunt who came onto the water with the girl four years ago and bought
 the hill. I had never been in a room with her.
 
-The lavender was hers. I know that now because I know it later that
-morning, and I am allowing myself that much.
+The lavender was hers. I knew that later that morning, and I am
+allowing myself that much.
 
 Mr. Smith. Matt's father. Polished the way Matt is polished, and
 cold the way Matt does not feel cold, and he did not look at me
@@ -135,7 +122,7 @@ once in the hour, which I noted, and have not resolved.
 Mr. and Mrs. Taylor, together, at the end. Whitney's parents. He
 with his hands folded, she with hers in her lap, both in the good
 black the old families wear to a table like this one. And I looked
-at Mrs. Taylor, Joel, and I knew — because Whitney had told me in
+at Mrs. Taylor, and I knew — because Whitney had told me in
 a back room in Five Points the night before — that this composed
 woman in black had stood on her own dock on Tuesday night in her
 coat over her nightgown with a light until her daughter came home,
@@ -160,12 +147,10 @@ map and I put my bag at my feet with a folder in it that said
 *ARTARE*, in a room with a man in it who was on the same list, and
 I folded my hands.
 
-(Flag: *Votolato at the table.* I am not going to tell you what I
-think it means. I am going to tell you that on Monday the Board put
-a man on a list and on Thursday the Board sat him at its table, and
-that those are both true, and that I have been raised by people who
-taught me that when two true things do not fit, the shelf you put
-them on is the wrong shelf.)
+On Monday the Board put a man on a list and on Thursday the Board
+sat him at its table. Both of those are true, and I was raised by
+people who taught me that when two true things do not fit, the
+shelf you put them on is the wrong shelf.
 
 ---
 
@@ -214,7 +199,7 @@ I did not move.
 "Two: the Machine's eyes are the Board's eyes until this is over.
 Whatever the Hill sees, whatever Flat Rock sees, whatever your boys
 on the walls see, the Board sees it the same hour, through your
-liaison. Three —" and here, Joel, he did look at the paper, for the
+liaison. Three —" and here he did look at the paper, for the
 first time, and I do not know what was on it — "three. The Board
 would like the Machine to understand that it is *protected*. That
 nothing that has happened on this water in five weeks has touched a
@@ -238,36 +223,22 @@ before. That is what I want your boys to carry out of this room.
 
 ---
 
-I am going to stop the table here, the way I stopped the boat on
-Monday, because something went through me when he said *one death*
-and I did not show it and I need to show you.
-
-The Board does not go quiet for one death. I have said that. I
-have built half this notebook on it.
-
-In 1913, Mr. Wittle told me, the Board brought outside law into
-Laurel Park for *one death*.
-
-In 2002, the Board let four people die on the water in a month,
-every name a grown man or a grown woman, and brought outside law in
-on the fifth.
-
-Both of those cannot be the same Board, Joel.
-
-Either the Board of 1913 was a different animal — frightened of
-one death the way a town is frightened before it has learned to
-count — or 1913 was not one death. Or this is not five.
-
-I am not going to tell you which. I did not know on Thursday and I
+Something went through me when he said *one death* and I did not
+show it. The Board does not go quiet for one death; I have built
+half this notebook on it. In 1913, Mr. Wittle told me, the Board
+brought outside law into Laurel Park for *one death*. In 2002 the
+Board let four people die on the water in a month, every name a
+grown man or a grown woman, and brought outside law in on the
+fifth. Both of those cannot be the same Board. Either the Board of
+1913 was a different animal, frightened of one death the way a town
+is frightened before it has learned to count, or 1913 was not one
+death. Or this is not five. I did not know which on Thursday, and I
 am not putting a later knowing in the mouth of the boy in the one
-chair. I am going to tell you that I sat across a map of my own
-wall from seven of the most powerful people on the water and
-listened to the President of the Board tell me *we have done this
-before* as a comfort, and that it was the least comforting sentence
-I had heard all week, and that he did not know that, and that I
-did not let him see it.
-
-(Flag: *1913. One death. Underlined until the paper gives.*)
+chair. I sat across a map of my own wall from seven of the most
+powerful people on the water and listened to the President of the
+Board offer me *we have done this before* as a comfort, and it was
+the least comforting sentence I had heard all week, and he did not
+know that, and I did not let him see it.
 
 ---
 
@@ -298,8 +269,7 @@ that does not belong.*
 
 I looked at her and I did not say it.
 
-I want to tell you why, and I am not sure I can. Something in the
-way she asked. Not a trap. The opposite. The way you ask a boy a
+Why, I am not sure I can say. Something in the way she asked. Not a trap. The opposite. The way you ask a boy a
 question when you already know his answer and are curious whether
 he will have the sense not to give it to this particular room.
 
@@ -312,10 +282,9 @@ end, looked at his own hands.
 Eve Laswell held my eye a half second longer than the sentence
 needed — the Taylor way, the Whitney way, the giving-you-room way —
 and then she said, "Of course it does," and put her glasses back up,
-and that was the end of her part in it.
-
-(Flag: *she knew my answer and asked anyway. And I did not give it.*
-I do not know which of those two is the flag. Both.)
+and that was the end of her part in it. She knew my answer and
+asked anyway, and I did not give it. I do not know which of those
+two is the thing. Both.
 
 ---
 
@@ -330,7 +299,7 @@ thought about that nod more than I would like.
 
 The monitor was outside the door. He walked me back across the long
 lawn and through the gate in the hedge and left me under the flags,
-and I stood there a minute, Joel, with the bag on my shoulder and
+and I stood there a minute with the bag on my shoulder and
 the whole school going on behind the granite without me, and I
 thought about the seventh chair.
 
@@ -360,11 +329,9 @@ the name at all, says it the old way, the way you would say it of a
 man, *Mr. Panorama*, and I had never once asked why a cove needed a
 title.
 
-But somebody had set a card for one.
-
-(Flag: *Panorama. A card and no chair.* Boxed. I am going to ask
-somebody about that tonight, and I already know who, and I did not
-know yet that I was going to see her.)
+But somebody had set a card for one. I meant to ask somebody about
+it, and I knew who, and I did not know yet that I would see her
+that night.
 
 ---
 
@@ -373,10 +340,9 @@ My phone went at a quarter to three, at the wall.
 *tonight. come up. the window — you know which. the stair under
 the leaning pine, then straight up. dont bring the big boat. —S*
 
-That is the summons I obeyed, Joel. Not the Board's. I want that
-down.
+That is the summons I obeyed, Joel. Not the Board's.
 
-Goodnight. South Cove is next, and the hill.
+South Cove is next, and the hill.
 
 ---
 
