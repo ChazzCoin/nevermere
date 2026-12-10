@@ -110,6 +110,88 @@ ledgers cite these IDs. Paths are `manuscript/part-1-whos-the-girl/`.
   above the ring and draws back. "I thought nothing of it that night"
   (`04:149-161`).
 
+**Mon Dec 2 (Ep 2)**
+
+- **K-1202-00** (prior state shown on the page). Clay: Lamar told him on
+  Fri Nov 29 at the Rock Cafe about a Monday Junior Board meeting
+  (`05:124-126`). He knows the name Van Buuren from "a thing I built";
+  it lives "in exactly one place, and the place is mine" (`05:316-326`;
+  the how withheld). Sophie Laswell is a senior and a friend; she asked
+  him to meet her at Mondamin at five, which she had never done
+  (`07:79-88`). Ron's earphones carry no music, since eighth grade;
+  Clay has never told him he knows (`06:80-84`). Huron is from the
+  Park, a year younger (`06:150`). The Machine has walked the tunnels
+  under the Captive Mind for a hundred and seven years and never
+  reached an end (`08:171-180`). The school monitors were "the
+  furniture" to him until this day (`06:38-43`).
+- **K-1202-01** Balcony, from Lamar. Present: Clay, Lamar. She has a
+  Junior Board project meeting (Park Walk theme, Mrs. Taylor wants it by
+  Thursday); "The Board's sending somebody by"; the Board "tell[s] us
+  everything" (`05:113-137`).
+- **K-1202-02** Clay's dock, observed. A Board launch drops Vance at
+  7:52; "The Board does not send anyone anywhere before nine"
+  (`05:162-172`, flagged).
+- **K-1202-03** Fon Brun, from Vance. Present: Clay, Vance. Vance is the
+  Board's liaison to him (`05:197-202`). The Board's list "for the
+  water", with Vance's reasons: Arcadia (first with the news before the
+  Board read it; back on the water in the fall; had the curfew before
+  it was signed); Kennedy and her father (father off the water three
+  nights, untraced at the fuel docks); Mrs. Zanaty (to the Board twice
+  since October asking); Van Buuren ("three directions and no face",
+  Flat Rock); and, after a hesitation and Clay's pressing, Lamar (her
+  hours; three November departures from the Park after midnight; this
+  morning's meeting not on the Junior Board calendar; on the water
+  since fourteen with no "before") (`05:250-398`). Clay tells Vance
+  "Never heard of him" of Van Buuren (`05:331`). He sets Lamar's name
+  "on a shelf": neither believes nor disbelieves (`05:417-432`). Vance
+  says he does not believe it (`05:405-406`).
+- **K-1202-04** LPHS entrance, observed. Fourteen Board monitors, two to
+  each of seven doors, the same as any Monday, the morning after the
+  curfew (`06:34-61`, flagged).
+- **K-1202-05** Hallway and stairs, observed. Nobody says *who*
+  (`06:73-78`). A passing junior girl says the Machine rigs games
+  (`06:106-112`).
+- **K-1202-06** Chemistry, from Huron. Present: Clay, Huron, the class.
+  "Mr. McWaters has been found dead in his home this morning"
+  (`06:161`). McWaters has a son, Donnie, at the middle school
+  (`06:182-188`). Clay's arithmetic: Arcadia and the Board had him dead
+  before nine Sunday; his house found him Monday morning: "eleven
+  hours", flagged, no answer drawn (`06:165-180`).
+- **K-1202-07** PROJECTION booth, observed. Vance arrives without being
+  called: followed, or knew where to go; Clay did not ask
+  (`06:224-226`).
+- **K-1202-08** Stadium wall, from Pete and Neko. Present: Clay, Pete,
+  Matt, Fake, Billy, Neko, Page, Vance. Bridgewater's tackle, the Dawson
+  kid, has a hidden knee; their coach is his uncle (`06:313-329`).
+  Clay's inference, flagged "softly": the Board knows the way the
+  Machine knows; "the Board is a Machine" (`06:339-346`).
+- **K-1202-09** Brun house, observed. Empty, before a quarter to five (hour not given);
+  Lamar's mug on the drainboard; no word of where she is
+  (`07:17-25`).
+- **K-1202-10** Cafe Mondamin, witnessed. An unnamed old woman, a
+  Monday regular, says "Hark" to the slough four times, rising, then
+  seizes and goes on breathing the word; a medical launch takes her
+  "where they take everybody", a place Clay does not know
+  (`07:94-183`). The name is no longer only Pete's legend
+  (`07:125-132, 210-220`).
+- **K-1202-11** Cafe Mondamin, from Sophie by text. *cant make it
+  tonight. im sorry. another day. —S*. No reason (`07:190-199`).
+- **K-1202-12** Basement Table, from the table. Present: Clay, Evan,
+  Shin, Ben, Matt Aurthur, Graham. "Five weeks": one so far
+  (`08:94-110`). Clay says the killer is "not from here"; Graham:
+  "Or it's always been here." Clay has no answer (`08:117-142`).
+- **K-1202-13** Vault corridor, from the lantern freshman, then
+  witnessed. Present: Clay, the five Basement Table members above, five
+  of Sunday's seven. The corridor has an end: a metal door, floor to
+  ceiling and wall to wall, no handle, hinge or seam seen; the
+  temperature of a hand; smells of iron like the Step and the Cup; a
+  knock goes in and does not come back; six pushing do not open it
+  (`08:155-265`). The air turns warm partway down, at a fixed place
+  (`08:196-197, 280-282`). The ring is not mentioned.
+- **K-1202-14** Clay's bedroom, observed. Lamar in real sleep. He does
+  not ask, or think to ask, where she was since a quarter to eight
+  (`08:291-297`).
+
 ### Secret: Lamar is ETA
 
 **What it is:** Lamar Artare is an ETA infiltrator. She was among the
@@ -123,6 +205,9 @@ ETA agents who killed the Bruns.
 | Clay | no | — | Girlfriend of three years (`04:32`) | Dec 1: he records both residues and reads neither. Must not half-know in Week 1 (audit § Knowledge-curve spoilers). |
 | Pete, Rachel, Matt, Kennedy, Arcadia | not shown | — | — | The Dec 1 prose gives no on-page sign. Canon puts Arcadia's suspicion and Rachel's knowing later (`characters/supporting.md:8-12`; `characters/rachel-snyder.md` Drives). |
 | Audience | suspects (flagged) | Ep 1, dock (`02:312-332`) and bedroom (`04:149-161`) | — | The Nov-2003 flags point at her without naming anything. |
+| Clay (Ep 2) | no | — | — | Dec 2: the Board's list names her (K-1202-03); he shelves it, neither believing nor disbelieving. Not a half-knowing: no line is drawn (`05:417-438`). |
+| Vance / the Board (Ep 2) | suspect | before Dec 2, Board sources unstated | — | On the list for her hours, three November departures, an off-calendar meeting, no "before" (`05:390-398`). Vance: "I don't believe it" (`05:405`). |
+| Audience (Ep 2) | suspects (flagged) | Ep 2, Fon Brun | — | "I am less sure now" of her watching the boats "the way you watch rain" (`05:103-104`). |
 
 ### Secret: Hark is real and still on the water
 
@@ -137,6 +222,9 @@ in Nevermere.
 | Kennedy | no | — | Hears it as new on Dec 1 (`02:115-121`) | — |
 | Lamar, Rachel, Matt | not shown | — | — | Present; no reaction on the page. |
 | Audience | name only | Ep 1, dock (`02:166`) | — | Name planted; nothing explained. |
+| Clay (Ep 2) | no | — | The name exists outside the legend (K-1202-10) | "Not a suspect… not a legend… not a man. A sound" (`07:217-220`). Says it once aloud, alone (`07:227-230`). |
+| The old woman at Mondamin | not shown | — | — | Says it at the water until it is all that is left of her (`07:110-169`). What she knows is not on the page. |
+| Audience (Ep 2) | name only | Ep 2, Mondamin | — | Episode title *Oh Hark!*; still nothing explained. |
 
 ### Secret: the ring is the key
 
@@ -150,6 +238,8 @@ the time machine).
 | Clay | no | — | A keepsake. On the Step he calls it "the key to it all" as rhetoric (`04:77-81`) | — |
 | Lamar | not shown | — | — | Her hand stops over it (K-1201-06). The spine reads this as her choosing not to take it (`plot/part-1-week-spine.md:128-131`); that reading is writer-side, not on the page. |
 | Audience | no | — | — | Only the hand beat. |
+| Clay (Ep 2) | no | — | — | Sees the door (K-1202-13); the ring is not mentioned on Dec 2 and the door is not connected to it. "Nobody builds a wall and calls it a door" (`08:259-260`). |
+| Audience (Ep 2) | no | — | — | Iron at the Step, the Cup and the door, laid side by side, no line drawn (`08:234-237`). |
 
 ### Public fact: McWaters dead, curfew, Pinkerton Law
 
@@ -163,6 +253,36 @@ signed a water-wide curfew. Pinkerton Law arrives by train in Tuxedo.
 | Arcadia | yes | before he reaches the dock; source unstated | — | Says "I hear" of the Pinkertons (`02:292`). |
 | Clay, Lamar, Pete, Rachel, Matt, Kennedy | yes | Dec 1, dock (K-1201-02) | — | Huron's Mon Dec 2 announcement at school comes after this. See open-questions § "McWaters: dock Sunday vs found Monday". |
 | Audience | yes | Ep 1, dock | — | — |
+| Clay (Ep 2) | yes, plus the official version | Dec 2, chemistry (K-1202-06) | — | "Found dead in his home this morning", eleven hours after the dock; flagged, unresolved (open-questions Q19). |
+| Huron, the chemistry class, the school | yes | Dec 2 morning; Huron's source unstated | — | The hallway already had *Pinkerton* from the night before (`06:67-71`). |
+| Donnie McWaters | not shown | — | — | Clay sends Huron to sit with him (`06:182-188`). |
+
+### Secret: Van Buuren
+
+**What it is:** Van Buuren is the operational alias inside Clay's Abyss;
+Van Buuren is Hark.
+**Source / canonical location:** `characters/supporting.md:46-49`;
+`bible/factions.md:140-143`; `characters/hark.md:9`
+
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|-----------|--------|---------------------|------------------------------|-------|
+| Clay | partly | before the story; "a thing I built" (K-1202-00) | — | Knows the name as his own; does not know Van Buuren is Hark (canon reveal Dec 13). The Abyss is not named on the page. Tells Vance "Never heard of him" (`05:331`). |
+| Vance / the Board | name only | before Dec 2, "from three directions" | A suspect, "no face", Flat Rock (`05:333-335`) | How the Board has it is unexplained (sheet s1e02 open question 3). |
+| Audience | name only | Ep 2, Fon Brun | — | Told Clay knows the name and that he is withholding how (`05:316-321`). |
+
+### Secret: the Captive Mind door
+
+**What it is:** a giant metal door at the end of the vault corridor under
+the Captive Mind; the ring opens it.
+**Source / canonical location:** `bible/captive-mind.md`;
+`notes/inconsistencies.md § The ring` (Closed);
+`plot/part-1-whos-the-girl.md:150-163`
+
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|-----------|--------|---------------------|------------------------------|-------|
+| The lantern freshman + four of Sunday's seven | the door exists | Dec 2, found it | — | Under Clay's silence order (`08:270-274`). |
+| Clay, Evan, Shin, Ben, Matt Aurthur, Graham | the door exists | Dec 2 (K-1202-13) | "There's a mechanism" (Clay) / "no mechanism" (Evan) (`08:253-260`) | Same silence order. No one connects it to the ring. |
+| Audience | the door exists | Ep 2 | — | "You are going to be in them a great deal later" (`08:167-169`). |
 
 ---
 
@@ -205,20 +325,28 @@ key. Any Nov-2003 line implying Lamar lives.
   gives the answer on Dec 7 but not the day the question opens
   (open-questions Q24).
 
-### End of Mon Dec 2 (Ep 2): spine
+### End of Mon Dec 2 (Ep 2): drafted
 
-- Learns: McWaters "found dead in his home this morning" is made
-  official at school by Huron, and his son is Donnie
-  (`plot/part-1-whos-the-girl.md:141-143`). Vance's suspect list is
-  Arcadia, Kennedy + her father, Mrs. Zanaty, Van Buuren and Lamar
-  (Lamar given last, after a hesitation). Clay sets it aside
-  (`part-1-week-spine.md:157-160`). The old woman at Cafe Mondamin
-  whispers "Hark" and has a seizure. Sophie cancels. A tunnel under
-  the Captive Mind leads to a giant metal door that does not open
-  (`plot/part-1-whos-the-girl.md:150-163`).
-- Lamar's "project meeting" is all he is told (`part-1-week-spine.md:152-153`).
-- Must not know: that the ring opens the door. The plot's "(The ring is
-  the key.)" note is writer-side.
+- Knows: K-1202-00 to K-1202-14. The Board has a list of five for the
+  killings and Lamar is last on it; he has shelved it, neither believing
+  nor disbelieving (K-1202-03). The Board holds the name Van Buuren,
+  which he knows as his own (K-1202-00, -03). McWaters "found dead in
+  his home this morning", eleven hours after the dock news, flagged and
+  unresolved (K-1202-06). Fourteen monitors unchanged (K-1202-04). The
+  name "Hark" outside the legend, from a stranger (K-1202-10). Sophie
+  cancelled without reason (K-1202-11). The Machine's tunnels end at a
+  metal door that does not open (K-1202-13). "Not from here" against
+  "always been here", both on the table (K-1202-12).
+- Lamar's day: "project meeting" is all she told him (K-1202-01); he
+  does not ask (K-1202-14).
+- Held, on the page: the ring is not mentioned on Dec 2 and never tied
+  to the door. Van Buuren is linked to no one. Hark is a sound and a
+  legend's name. No line drawn between Lamar's name and her absence.
+- Must not know (unchanged): that the ring opens the door; that Van
+  Buuren is Hark; Lamar is ETA.
+- Replaces the spine entry for Dec 2. Differences from the spine: none
+  of substance; Clay's "not from here" position, which the plot puts on
+  Dec 4, is already stated on Dec 2 (sheet s1e02 open question 4).
 
 ### End of Tue Dec 3 (Ep 3): spine
 

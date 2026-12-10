@@ -87,6 +87,21 @@ as "(Flag: …)" in the prose; most chains below start at one.
       which thing I needed to be let out of"
   - Ep 1, Bedroom, `04:134-141` — subtle
     - **Content:** "she told me to wait"
+  - Ep 2, Balcony, `05:98-109` — subtle
+    - **Content:** she knows the name of every boat on the Limerock; "I
+      thought then that she was watching the way you watch rain. I am
+      less sure now"
+    - **POV note:** Nov 2003 doubt, stated and left (review #14 softened
+      it from "I know that now")
+  - Ep 2, Fon Brun, `05:377-438` — heavy
+    - **Content:** the Board's list ends on her name: three November
+      departures after midnight, an off-calendar meeting, no "before"
+    - **POV note:** Dec 2002 Clay shelves it; "the third thing is what I
+      have been trying to understand about myself for eleven months"
+      (`05:423-425`). Vance's claims, not facts
+  - Ep 2, Captive Mind, `08:291-297` — subtle
+    - **Content:** he does not ask where she was all day; "The boy in the
+      doorway did not think of it"
 - **Notes:** Week 1 continues on Dec 2 (Vance), Dec 4 (papers) and
   Dec 7 (absent at the body). See FS-03 for the ring beat.
   Canon, payoff **not scheduled**: Lamar was among the Bruns' killers
@@ -107,6 +122,11 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 1, Dock / Channel, `02:392-397`; `03:13-18` — medium
     - **Content:** Arcadia alone at the fire, holding the look; "I want
       to come back to that"
+  - Ep 2, Fon Brun, `05:257-267` — medium
+    - **Content:** Arcadia on the Board's list: he had the curfew before
+      it was signed; "came back onto the water in the fall"; "*So do I*,
+      I did not say"
+    - **POV note:** Clay shares the question; no inference
 - **Notes:** —
 
 ### FS-03 The ring as key / when Clay wears it
@@ -131,6 +151,12 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 1, Bedroom, `04:127-132, 191-192, 201-202` — medium
     - **Content:** "you'll do the clasp without thinking… that's the
       morning"
+  - Ep 2, Captive Mind, `08:203-265` — heavy (the payoff site, planted)
+    - **Content:** the metal door with no handle, hinge or seam, the
+      temperature of a hand; "Nobody builds a wall and calls it a door"
+    - **POV note:** the ring is not mentioned on Dec 2 and the door is
+      not tied to it. Ep 2 sets up the door; the opening-with-the-ring
+      payoff is still ahead (open-questions Q3)
 - **Notes:** The "morning it's ready" line is a payoff promise. Whoever
   drafts the ring-on day should echo it.
 
@@ -156,6 +182,12 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** the legend: one man, still on the water, the Gilded
       Age "old man named Hark", the steam engine ahead of its time
     - **POV note:** legend; Clay does not laugh
+  - Ep 2, Cafe Mondamin, `07:94-176` — heavy
+    - **Content:** an old woman says "Hark" to the water four times,
+      seizes, and goes on breathing it; "more ink around this flag than
+      any other in the first week"
+    - **POV note:** a sound, not a suspect or a man (`07:217-220`); title
+      of the episode, *Oh Hark!*
 - **Notes:** Next: the Ep 2 "Hark" whisper at Cafe Mondamin.
 
 ### FS-06 Kennedy's father
@@ -166,6 +198,10 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 1, Dock, `02:336-353` — subtle
     - **Content:** "before my parents notice I am gone", landing "like a
       sentence about her parents not knowing what *was* out"
+  - Ep 2, Fon Brun, `05:269-282` — medium
+    - **Content:** Kennedy and her father on the Board's list: "He's
+      been off the water three nights that nobody can put him anywhere"
+    - **POV note:** Clay connects it only to her line at the fire
 - **Notes:** A recurring Part I beat (`plot/part-1-whos-the-girl.md:94-95`).
 
 ### FS-07 Pinkerton Law / the train
@@ -176,6 +212,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 1, Dock, `02:292-293` — medium
     - **Content:** "Train load should arrive in Tuxedo within three to
       five days."
+  - Ep 2, School and Basement Table, `06:49-50`; `08:122-125` — subtle
+    - **Content:** "the Pinkertons on a train somewhere"; "when the
+      Pinkertons get here they are going to find it"
 - **Notes:** Three to five days from Dec 1 puts the arrival at Dec 4-6.
   Ep 4-6 should account for it.
 
@@ -207,9 +246,106 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - `02:22-24` — *1908*, the dock
   - `01:74` — a "third possibility" Clay is "not yet ready to write
     down"
+  - Ep 2 additions:
+    - `05:70-75` — *the water healing* ("I do not know what I am
+      flagging"); the sheet ties it to `bible/coherence.md`
+    - `05:170-172` — *the Board sends its boy at seven fifty-two*
+    - `06:19-20` — "You are going to need the building later"
+    - `06:22-24` — *1914*, beside 1895 and 1908 ("inside one man's
+      lifetime")
+    - `06:60-61` — *fourteen monitors, no change*
+    - `06:133-134` — *when you know enough, it looks rigged*
+    - `06:346` — *the Board is a Machine*
+    - `07:181-183` — "where they take everybody", a place Clay does not
+      know
+    - `08:182` — *the Machine walks downhill. Why.* (may meet Q3, the
+      library)
+    - `08:196-197, 280-282` — the warm point in the corridor, "always
+      the same place"
 - **Notes:** Clay's own frame says "there are no false flags in a
   study" (`01:131-133`; `04:160-161`), so some may stay open. Each
   needs a payoff, a deliberate never-confirm ruling, or a cut.
+
+
+### FS-10 Van Buuren
+
+- **Payoff:** Ep 13 (Fri Dec 13: Clay sees Van Buuren once and learns
+  Van Buuren is Hark, `characters/supporting.md:46-49`) — planned
+- **Payoff content:** the name Clay owns inside his Abyss belongs to
+  Hark.
+- **Plants:**
+  - Ep 2, Fon Brun, `05:306-342` — heavy
+    - **Content:** "Van Buuren is a name I know… It lives… in exactly
+      one place, and the place is mine"; the Board has it "from three
+      directions and no face. Flat Rock"
+    - **POV note:** Clay withholds the how ("the how is a thing I
+      built"); the Abyss is not named
+- **Notes:** How the Board has the name is unexplained (sheet s1e02
+  open question 3; spine `part-1-week-spine.md:173-175`, Hark may have
+  seeded it).
+
+### FS-11 The eleven hours
+
+- **Payoff:** none planned — orphan pending open-questions Q19
+- **Payoff content:** who knew McWaters was dead before his house did.
+- **Plants:**
+  - Ep 2, School, `06:165-180` — heavy
+    - **Content:** "Who finds a man dead eleven hours before his house
+      does?"
+  - Ep 2, Captive Mind, `08:305-306` — subtle
+    - **Content:** "A dead man found eleven hours after he was dead"
+- **Notes:** Ties to FS-02 (Arcadia had it first) and K-1202-03.
+
+### FS-12 Iron: the Step, the Cup, the door
+
+- **Payoff:** none planned — orphan
+- **Plants:**
+  - Ep 1, Cold Open, `01:288-305` — the rock chosen for its iron smell
+    (listed in FS-09)
+  - Ep 2, Captive Mind, `08:227-237` — heavy
+    - **Content:** "Iron. The way the Cup smells in December, the way
+      the Step smells… Three places I have smelled it now"
+    - **POV note:** "I am not yet drawing the line"
+- **Notes:** Needs a payoff, a never-confirm ruling, or a cut.
+
+### FS-13 Vance
+
+- **Payoff:** none planned — orphan
+- **Plants:**
+  - Ep 2, Balcony, `05:178-180` — medium
+    - **Content:** "I have changed my mind about him twice since"
+  - Ep 2, School, `06:224-226` — subtle
+    - **Content:** at the projection booth unbidden: "He had followed me.
+      Or he had known where to go… I have asked myself since"
+  - Ep 2, School, `06:388-389` — subtle
+    - **Content:** the Board launch "that had not been there at three"
+- **Notes:** `characters/supporting.md:18-20` gives Vance only the Dec 2
+  list. Two changes of mind promised; nothing in `plot/` pays them.
+
+### FS-14 "Not from here" or "always been here"
+
+- **Payoff:** Ep 4 (Wed Dec 4, the Machine split over "someone from outside the waters", `plot/part-1-whos-the-girl.md:206-208`)
+  — planned; thematic beyond
+- **Plants:**
+  - Ep 2, Basement Table, `08:117-142` — heavy
+    - **Content:** Clay: "Whoever is doing this is *not from here*";
+      Graham: "Or it's always been here"
+    - **POV note:** "I want them both on the table for a long time"
+- **Notes:** The plot's verdict: "*In the end, both are right*"
+  (`plot/part-1-whos-the-girl.md:208`). Stated on Dec 2, ahead of the plot's Dec 4 beat (sheet
+  s1e02 open question 4). Lamar is "not from here" by Vance's account
+  (`05:396-398`).
+
+### FS-15 The lantern freshman's name
+
+- **Payoff:** none planned — orphan
+- **Plants:**
+  - Ep 2, Captive Mind, `08:155-157` — medium
+    - **Content:** "I did not know his name then. I know it now and I am
+      not going to give it to you yet"
+- **Notes:** "The second from the right on the Step". Compare the
+  chipped-tooth boy who "sits next to a part of [the chain]"
+  (`01:375-376`, FS-09).
 
 ---
 
