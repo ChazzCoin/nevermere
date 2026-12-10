@@ -197,9 +197,9 @@ Evan said, behind me, very quietly, "Clay."
 
 "You walked up to it on the second."
 
-"Not all the way." I heard what it meant and did not take it back.
-"On the second I stopped at three feet and put a lantern on it.
-Tonight I stopped at one."
+"All the way." I heard what it meant and did not take it back. "On
+the second I had my hand flat on it and my shoulder in it with five
+of you. Tonight I never touched it."
 
 Nobody said *the ring*. I did not say it. I had said it myself to a
 hundred people on a cliff in the fog on the first of December, *this
@@ -227,10 +227,7 @@ Nobody heard him come. A man came down a quarter mile of corridor
 under Flat Rock in boots and nobody heard him until he was behind Dev
 and said my name. The Captive Mind has never once been walked into by
 anyone the Machine did not bring, and it was that night, by a man
-with a gun under his coat who did not have to ask the way.
-
-(Flag: *he knew the way down.* I am not going to say who else knew
-it. I am leaving it.)
+with a gun under his coat.
 
 Juztin Pinker. The oldest of them. I knew him by the way he stood,
 which is the way Page stands, where he can see every way in. He
@@ -282,14 +279,9 @@ were already on the Park." He did not look away. "He said if it came
 to it we were to let it come to it. He'd rather be dead and have it
 known than alive and have it kept. I don't know what *it* is, Clay.
 I'm telling you what we saw: her following him, and him going down,
-and her going away. And I'm telling you because you're the one who's
-wearing the ring, and somebody told me a long time ago that when the
-boy with the ring asks, you answer."
+and her going away."
 
-<!-- CANON? Juztin's lines past the canon dialogue (plot/part-2:132-143, used as written): Arcadia asked and chose to be let die; Juztin answers because of the ring; he knew the way down; the 4:45 sighting by a Board man on the docks. The ring and the way down are plants for Dec 13 (Pinkers/Hark) in no file; cut if the lead wants that unhinted. Q11.6 (a). -->
-
-(Flag: *he knew about the ring.* Two days under my shirt. Nobody but
-Lamar had seen me put it on. I am leaving it.)
+<!-- CANON? Juztin's lines past the canon dialogue (plot/part-2:132-143, used as written): Arcadia asked and chose to be let die; the 4:45 sighting by a Board man on the docks. The ring and the way-down lines were cut under ruling 59 (reopen #38). Q11.6 (a). -->
 
 ---
 
@@ -346,8 +338,8 @@ I believed that when I said it.
 
 Juztin Pinker looked at me, and at the room behind me, and at me,
 and said, "Yes sir," the way Huron says it, and I understood that
-the Pinkers had just taken an order from a boy, and that it was the
-ring, and I did not say so.
+the Pinkers had just taken an order from a boy, and I did not ask
+why.
 
 ---
 

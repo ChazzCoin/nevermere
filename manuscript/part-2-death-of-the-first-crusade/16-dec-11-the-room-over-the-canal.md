@@ -220,8 +220,10 @@ toward the clasp, and it is the opposite of the clasp.
 I fell asleep.
 
 With my girl's name in a column for the first time and a man's
-sentence at the bottom of it and a dead girl's coat on a chair
-downstairs and Ron Zanaty in a bed with a hole in him and Fake Wittle in another not knowing his father was dead, and Rachel Snyder's hand on my wrist so that I
+sentence at the bottom of it and a dead girl's blood on my coat on a
+chair downstairs and Ron Zanaty in a bed with a hole in him and Fake
+Wittle in another not knowing, I thought then, that his father was
+dead, and Rachel Snyder's hand on my wrist so that I
 would not go out on the water and find Lamar, I did not go out on
 the water and find Lamar. I did not lie awake until the light the
 way I had lain awake in the Suite on Monday because I could not

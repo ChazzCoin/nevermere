@@ -249,8 +249,9 @@ She looked at me a long moment.
 Rachel's word. The Snyder word, I have begun to think; the one you
 say when you have decided to let a thing stand that you cannot
 carry. She said it, and she put her hands back in Arcadia's sister's
-coat, and I understood for the first time whose coat it was and why
-it was too big, and I did not say anything about that either.
+coat, and I understood that she was not going to take it off for
+the Board or for anybody, and I did not say anything about that
+either.
 
 (Flag: *not the Board, not his sister, not her father.* Three
 places Arcadia would not send her. I am laying them in a row beside
