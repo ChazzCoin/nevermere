@@ -66,8 +66,6 @@ The Machine has been filing static since there was a Machine and
 nobody has ever asked who we are listening for. I am asking. Not
 tonight.)
 
-<!-- CANON? A Radio Room fragment caught Dec 2-4, static with a shape and no parseable word, filed and described at the Dec 4 table; per the lead's note (bible/melancholia.md:46-64), static only. -->
-
 Then the thing.
 
 ---
@@ -211,8 +209,6 @@ said *Van Buuren* as a name the Board had from three directions and
 no face.
 
 I did not say that to anyone. I am saying it to you.
-
-<!-- CANON? Clay has seen four of the five Abyss members and never Van Buuren; Van Buuren asked through Huron not to be met and communicates by paper in a distinctive hand; the Abyss is paid through a Machine-money route Clay built. Builds on bible/factions.md:124-145 (Van Buuren "the mastermind no one ever sees, including Clay"); the route and the paper are not in bible/. -->
 
 ---
 

@@ -4,6 +4,8 @@
 
 ---
 
+**Friday, December 6, 2002.**
+
 Joel.
 
 Friday. December the sixth. I told you it had a football game in it
@@ -52,8 +54,6 @@ Board's monitors in their grey, so that you walked up out of your
 boat between two colors of grey and under the flags.
 
 They did not check anything. Not a bag. Not a face.
-
-<!-- CANON? The Pinkers' look on the water: grey unnamed launches, men in long hull-grey coats, two to a side at the senior dock beside the Board's monitors. bible/world.md:183-184 gives only "elite military / enforcement group under The Board's hand." -->
 
 I want to flag this and I want to be careful how. A girl on a
 mountain had told me the night before: *they'll stand men at the

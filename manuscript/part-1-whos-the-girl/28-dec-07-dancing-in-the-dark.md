@@ -28,8 +28,6 @@ stern of a boat tied outside the doors, and four hundred people who
 have spent four hours in candlelight being looked at go down the
 stone stair into the dark and dance where nobody can see them.
 
-<!-- CANON? Dancing in the Dark rendered as the after-party in the Country Club's boathouse under the ballroom: launches moved out, lights off, lake doors open, a stereo on a boat outside. Canon gives only the name and that it is the after-party (plot/part-1-whos-the-girl.md:283). -->
-
 That is the whole of it. That is why it is called what it is called.
 There is no light in there but what the lake gives through the open
 doors, which in December with no moon is the color of the inside of
@@ -73,10 +71,9 @@ minute. There is her, and then there is Ron saying my name.
 
 Ron does not say my name.
 
-Ron Zanaty has stood at the edge of every room I have been in for
-ten years, since the eighth grade with the earphones in and nothing
-in them, and in ten
-years I can count on one hand the times he has said my name without
+Ron Zanaty has stood at the edge of every room I have been in
+since the eighth grade, with the earphones in and nothing in them,
+and in all that time I can count on one hand the times he has said my name without
 being spoken to first. He watches. He was the only one of us in
 that boathouse to *see*, because he had not come down the stair to
 be in the dark; he had come down to watch four hundred people be in

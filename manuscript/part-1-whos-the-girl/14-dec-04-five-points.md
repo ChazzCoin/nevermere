@@ -78,8 +78,6 @@ Laurel Park boys for thirty years and has never once been asked
 about it by anyone, because this is Nevermere, and there is nobody
 to ask.
 
-<!-- CANON? Aurthur's: a Five Points restaurant owned by Matt Aurthur's family, with a back room that serves the Laurel Park boys; the barman Doyle. Texture built on bible/factions.md's Matt Aurthur (Five Points Rep); not in bible/. -->
-
 They were there. Pete, with his boots on the rail of the next
 chair. Rachel beside him, not sitting, walking the length of the
 window and back with a glass in her hand, because Rachel does not

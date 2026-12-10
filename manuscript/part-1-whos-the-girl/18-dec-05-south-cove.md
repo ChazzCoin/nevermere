@@ -74,8 +74,6 @@ Park has been looking at that window for four years and not one of
 us has asked the second question. The first one is allowed here. The
 second one is where Nevermere keeps everything.
 
-<!-- CANON? The maroon window as a Laurel Park landmark visible from the water, known since about 1998 and never approached; Clay's prior knowledge that it is the Laswell house. bible/world.md gives the fortress hidden in woods above South Cove, reached by hidden boat and a long hike. -->
-
 ---
 
 *The stair under the leaning pine.*

@@ -6,8 +6,6 @@
 
 The walk, then. The girls.
 
-<!-- CANON? The form of the walk is the draft's: no speech; a woman at the top table stands; each girl in white walks the floor with one woman of her family a step behind, stops before the old women, turns, walks back; the oldest woman reads the inducted names "off the air"; the inducted are given a small red thing. Canon gives only "~50 girls walking," "old Southern bella dresses," and two to five inducted (plot/part-1-whos-the-girl.md:273-276; bible/factions.md:86-88). -->
-
 I am going to give it to you the way the Park gives it, which is
 without explanation, because nobody in Laurel Park has ever
 explained the walk to anybody and I am not going to be the first.
@@ -84,10 +82,7 @@ had a girl in my bed for three years whose family was a name on a
 boat and a suite in my house, and I had never once asked her who
 would stand behind her at the Ball, and she walked the floor alone
 with her chin exactly where Rachel's had been, and the old women
-looked at her, and one of them — the one in the center, with the
-reading glasses — looked a half second longer than the sentence
-needed, the way she had looked at me on Thursday, and Lamar turned,
-and walked back, and did not look at me on the way.
+looked at her, and Lamar turned, and walked back, and did not look at me on the way.
 
 (Flag: *two girls walked alone. I had only ever thought about one
 of them.* The flag is on me. They are all on me tonight.)
@@ -130,8 +125,6 @@ people with the candles going, and I had watched it every year of
 my life and thought it was a dance.
 
 Whitney was the second name.
-
-<!-- CANON? Whitney Taylor is one of the two to five girls inducted into the Poinsettias at the Dec 7 Ball. Canon gives the number (bible/factions.md:86-88) and no names. The other three are left unnamed on the page. -->
 
 Mrs. Taylor's face did nothing. Whitney's did, and what was on it
 when she came back to the side with the red thing held low in her two hands

@@ -132,8 +132,6 @@ you'll get a headache and you'll think it's about you."
 wall the way you look at a thing you have stopped seeing. "Most of
 it's about the show."
 
-<!-- CANON? The chalk wall's contents as Clay sees them Dec 5: mixed legible English words, dates without years, and non-letter marks in an upright hand; Sophie says most of it is about *Enemies*. characters/sophie-laswell.md gives only "chalk wall in her bedroom (recurring visual)". Nothing is made legible. -->
-
 ---
 
 The show.
