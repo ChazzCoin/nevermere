@@ -1686,6 +1686,13 @@ freeze* under Open (R1 §102); no scene file opened. The first (Sophie's
 ring, `p3/22:130-133`) is the one worth the writer's eye. The s3e05
 prose count is **10,655**. `p3/18:126` stays as a remaining flag.
 
+### Ep 14 fold finds under the freeze (R1 §106, ledger Q239)
+
+**Decided:** keeper-2's Ep 14 drift (Q239) goes to *Known rough edges
+after the freeze* under Open (R1 §102); no scene file opened. The first
+two (the twins at the battery; "four men in no coats whom I knew by
+face") are the ones worth the writer's eye.
+
 ---
 
 ## Open
@@ -1696,6 +1703,26 @@ Seams found after the prose froze at 6d34133. Not fixed in the draft
 (R1 §102); listed in the PR body for the writer's next pass. Later
 fold finds are added here.
 
+- **Ep 14, from ledger Q239 (keeper-2's fold; R1 §106):**
+  - **Worth the writer's eye:** the twins stay with their battery all
+    night with Evan on Dec 14 (`p2/28:171-173`; down since nine,
+    `p2/28:114-118`), but Ep 15 has them "gone down at seven that
+    morning ... back before church" (`p3/03:37-41`).
+  - **Worth the writer's eye:** "four men in no coats whom I knew by
+    face" (`p2/25:187-189`) against Ep 13's "Men in no coats I knew,
+    four of them ... Not Pinkers. Not Pinkertons." (`p2/23:182-186`),
+    where the men are unidentified.
+  - "two boys I had met once, in the Tech Room" (`p2/26:26-28`): no
+    page shows it; Ep 4 `15:217-218` has the twins absent from the Tech
+    Room.
+  - Ep 16 `p3/05:48-56` "the first president to move the table"
+    against Dec 14's move (`p2/26:20-21`).
+  - Small: Rachel's "same dress" (`p2/26:240`) against her mother's
+    black dress (`p2/27:51`); the blanket on the arm and over Sophie at
+    once (`p2/26:11`, `p2/26:32`); "three days running" (`p2/25:124`,
+    two pages on the page); "one in the morning on the fourteenth"
+    (`p2/27:260`, the fifteenth by the clock); six lanterns with three
+    named (`p2/28:148`).
 - **Ep 16, from ledger Q215 (keeper-2's fold):**
   - "I had him back before the next sunset" (Ep 15 `p3/02:172`) against
     Pete's boat home "a little after ten" (`p3/08:105-107`, `p3/09:15`).
