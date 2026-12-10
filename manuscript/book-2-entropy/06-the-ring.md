@@ -86,7 +86,7 @@ But I am going to add one thing to that now, since this is the chapter for it. I
 
 The autumn. The room. I am going to give you as much of this as the ring needs and no more.
 
-A man you had not yet met, in a room I had no business in, told me what you were. I have said that. He said other things, and most of them are for later, and one of them was about the ring. He asked me whether you knew what it was. He asked me, if you did not, to bring it to him, so that it would be safe from the people who would come for it and so that you would be. He said it was a key. He did not say to what, and I did not ask, because I had been three years on this water not asking men what things were for, and I was not going to begin with him.
+A man you had not yet met, in a room I had no business in, your parents' office at the back of the ground floor, told me what you were. I have said that. He said other things, and most of them are for later, and one of them was about the ring. He asked me whether you knew what it was. He asked me, if you did not, to bring it to him, so that it would be safe from the people who would come for it and so that you would be. He said it was a key. He did not say to what, and I did not ask, because I had been three years on this water not asking men what things were for, and I was not going to begin with him.
 
 I said I would find out whether you knew. I did not say I would bring it. He noticed that, I think. He is a man who notices what a sentence leaves out, and he let it go, and I have wondered since whether he let it go because he already knew what I would do with my hand on the first of December, and I have decided I would rather not know.
 

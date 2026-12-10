@@ -1,7 +1,7 @@
 # Book 2, chapter 6 — *The Ring* — continuity sheet
 
 Drafted 2026-12-10 by entropy-drafter (crew voice-pass-and-entropy, item #56). File `manuscript/book-2-entropy/06-the-ring.md`.
-Prose words: 4067 (headers and HTML comments stripped, the lead's ch 1 method; 4320 with them). CANON? flags: 1.
+Prose words: 4077 (headers and HTML comments stripped, the lead's ch 1 method; 4330 with them; ruling 66 line added). CANON? flags: 1.
 Joel references: 0. Benchmark: ch 1 as revised. Rulings applied: 11 ("three years"), 26 (times as felt: "three minutes and some",
 "the longest short thing I have timed on this water"), 29 (nothing of lineage or the alternate self), 30, 34, 35 ("the people I wrote
 for", "handing up a canal on Monday morning"; no handler named), 42 (the wardrobe empty: "one thing in it, for seven weeks, in the
@@ -104,7 +104,7 @@ the plan, "I did not know what it was for" → autumn 2002: the room, what she w
   "the first of December").
 
 ## Checks
-- `grep -v '^#' FILE | grep -v '^<!--' | wc -w` → 4067 (floor 4000).
+- `grep -v '^#' FILE | grep -v '^<!--' | wc -w` → 4077 (floor 4000).
 - `grep -c "CANON?" FILE` → 1.
 - Every Book 1 line in the table re-read at current HEAD (the voice pass has moved lines; the cites are to the current files).
 - p2/08 facts kept in order: landing → door lines → room inventory → lamp → sheets/blinds → he goes → he returns → clasp → "There." →
@@ -114,5 +114,7 @@ the plan, "I did not know what it was for" → autumn 2002: the room, what she w
 - The index card is CANON? at p1/12:63; ch 6 leans on it as ground. If the Book 1 flag is ever reversed, Ch:9 goes with it.
 - "He said it was a key" (Ch:89): ch 1 implied it ("whatever it opened"); ch 6 makes it text under the same CANON?. If the lead would
   rather she not have the word "key" from the man, Ch:89, 93 and 121 ("the key and the boy") change and the chapter still stands.
+- Ruling 66 (M3-5, after the chapter was done): the autumn room is the Bruns' office; Ch:89 now names it ("your parents' office at the
+  back of the ground floor"), one place with ch 20 (ruling 70 puts the May 9 room there too). Added 2026-12-10 in a post-done commit.
 - The spine's 12-E (Movement II) has the man ask "Is he wearing it?" on Dec 11-12 and her answer "yes, since Monday". Ch 6 leaves room
   for that: she never says she reported the clasp to anyone.
