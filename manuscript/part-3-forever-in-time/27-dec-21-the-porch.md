@@ -354,9 +354,10 @@ was never going to know, and that the not knowing was not a door she
 was keeping shut. It was the wall itself.
 
 Whether the two people he trusted were the two in the ground up the
-Limerock. I did not ask. I have a folder under the boards of my
-boathouse with her name on the tab that I read on the fifteenth and
-still do not understand, and I put the question in with it.
+Limerock. I did not ask. There is a folder under the floorboards of a
+boat I never got back, with her name on the tab, that I read on the
+fifteenth and still do not understand, and I put the question in with
+it.
 
 (Flag: nothing. I have put the last flag on the last space. There is
 no space.)

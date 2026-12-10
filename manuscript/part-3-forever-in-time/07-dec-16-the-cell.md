@@ -157,7 +157,7 @@ I did not say anything. The word she had not said had been said to me
 on Friday by the old man himself, among a great many other things, and
 I had carried it since like a stone in a pocket, and here it was again
 in the mouth of a girl in a cell, who called it *the one word* and did
-not say it, the way I have written it once in this notebook and am not
+not say it, the way I gave it to you on the thirteenth and am not
 going to again.
 
 "That's a long time to be angry," I said.
