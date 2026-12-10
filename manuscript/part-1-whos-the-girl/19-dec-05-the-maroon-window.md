@@ -29,8 +29,8 @@ told you what she is like, because — I am going to be honest, since
 that is the rule — I had not, until Thursday, thought very hard
 about what she is like. She was the quiet one. The one in the back
 of the room. The one you were glad was there and did not look at.
-The one who had not been in school since before Thanksgiving and
-whom I had noticed not being there and had not asked after. I had
+The one who had not been in school since the first of the month,
+and whom I had noticed not being there and had not asked after. I had
 Lamar. I had Pete and the dock and the Machine. Sophie was in the
 corner of my eye for four years and I let her stay there, and I am
 not proud of that, and she did not seem to mind it, and I have come
