@@ -30,3 +30,11 @@ until Chazz says otherwise.
 10. **Order of drafting.** Chapter 1 now as the benchmark. The rest after Book 2's Movement I chapters are drafted, so
     the entropy-drafter and the silence-drafter never write the same week; one story-editor reads both voices.
 11. **Audio.** Deferred (everything written first). Her narrator will need its own pick; softer than either.
+
+
+## Rulings 2026-12-10 (lead, CANON? for Chazz)
+
+- **Q5:** the aunt is true (p3/27:187); the Laswell family on the water is Eve alone; Eve tells her once, at a table, the first winter (ruling 103 / P-22, P-23).
+- **Q6 overturned:** Clay's ring dates from May 8 2002 and Book 1 has four years of friendship, so no ring on his chain in 1998 and no year of silence. First sight: autumn 1998, a boy going down to the water with his hand on the Park's wall; she knew him by the hand (P-26). The ring stays hidden four years (P-27).
+- **Q7 held:** names in ch 4, 5, 9 only (ruling 100).
+- Movement edges: II = ch 8-14, III = ch 15-21 (ruling 103).

@@ -22,9 +22,9 @@ shortest in the book.
 - **Movement I — The house and the ark (chapters 1–7).** What she was told and what she remembers: the rubble she
   cannot remember, Laurel's house before 1807, the two women, Melancholia from inside, the Poinsettias, the shape of
   a fall before it fell.
-- **Movement II — The Fall (8–11).** 1889. The walls, the two women's deaths, the passage, and what Nevermere had
+- **Movement II — The Fall and the arrival (8–14).** 1889. The walls, the two women's deaths, the passage, and what Nevermere had
   made of it by the time she arrived.
-- **Movement III — Nevermere (12–21).** 1998 to December 22, 2002. The Laswells, the window on the hill, the boy,
+- **Movement III — Nevermere (15–21).** 1998 to December 22, 2002. The Laswells, the window on the hill, the boy,
   the title, the girl who was sent for her, the spree she recognized, and the three weeks.
 
 ## Reveal-cadence rules (bind Book 3 as hard as Book 1; `bible/melancholia.md` § Reveal-cadence)
@@ -57,13 +57,13 @@ shortest in the book.
 | 5 | The Other Wall | Melancholia from inside: a sealed city built to a design, water in it, a door under it, the same hundred feet of stone. Alicia. Never where. | to 1889 | p3/27:118-128 (her words to Clay); melancholia.md |
 | 6 | Poinsettias | 1888: what Hark built in Nevermere in Laurel's memory, and what Melancholia had of its own. The Royals as she knew them. | 1888 | mythology.md § Howl; factions.md |
 | 7 | One Board at a Time | The shape of a fall before the fall: the old families first, then the people who kept the water, then the door. She learns to read it. | 1888–89 | p3/27:149-157 (her words to Clay, quoted exactly or not at all) |
-| 8 | Lower Walls | The Fall begins. The transmissions. | 1889 | melancholia.md § fragments |
+| 8 | The Fragments | The Fall begins. The transmissions. | 1889 | melancholia.md § fragments |
 | 9 | Two Women | Aretha and Alicia die so she can go. Their names, once each, the way they are to be said. | 1889 | p3/27:170-178 |
-| 10 | Through | The passage. "The girl is through." What she carried: the ring on its chain. Waking in 1998. The one rule, kept. | 1889 → 1998 | melancholia.md; sophie-laswell.md § quirks (the ring) |
-| 11 | One Death | What Nevermere remembered: the Board's lie, the police of 1913, the train into the woods, a village and a wall named for her home. | 1998 | melancholia.md § the "one death" lie; p1/07, p1/10 (the village as a place) |
-| 12 | The Laswells | Embedding as a daughter. The aunt who is not an aunt **(Q5)**. | 1998 | eve-laswell.md |
+| 10 | The Door | The passage. "The girl is through." What she carried: the ring on its chain. Waking in 1998. The one rule, kept. | 1889 → 1998 | melancholia.md; sophie-laswell.md § quirks (the ring) |
+| 11 | Through | The passage, the hole in the mountain, autumn 1998; then what Nevermere remembered: the Board's lie, the police of 1913, the train into the woods, a village and a wall named for her home. | 1998 | melancholia.md § the "one death" lie; p1/07, p1/10 (the village as a place) |
+| 12 | The Family | Embedding as a daughter. The aunt, and what else she is **(Q5)**; the family is Eve (ruling 103). | 1998 | eve-laswell.md |
 | 13 | The Window | The fortress Hark built years before she needed it; the maroon lamp; the chalk wall; music at night; *Enemies*. | 1998–2002 | p1/19:20-60; p3/10:150-228 |
-| 14 | The Boy | Finding him; the first sight **(Q6)**; four years a foot off him with her coat buttoned; the matching ring. | 1998–2002 | p3/27:315-321 ("standing a foot off you for four years") |
+| 14 | The Boy | Finding him; the first sight, autumn 1998, by his hand on the Park's wall (ruling 103, Q6 overturned); four years a foot off him with her coat buttoned; the matching ring. | 1998–2002 | p3/27:315-321 ("standing a foot off you for four years") |
 | 15 | The Howl | Taking the title; the real power on the water as the quiet girl in the back. | 2000–02 **(CANON?)** | sophie-laswell.md; factions.md |
 | 16 | The Girl Who Was Sent | Lamar, from Sophie's side: watching her not know what she had found. Only what Sophie saw and was told. | 1999–2002 | p3/27:255-263 (her words on Lamar, exact); Book 2 untouched |
 | 17 | The First Board | May 9 and the spree from August; the Bruns; she recognizes the shape; Hark asks her to withdraw in December. | 2002 | mythology.md § 1990s–2002; sophie-laswell.md § triggers |
