@@ -153,9 +153,11 @@ anyway.)
 
 Mr. Wittle came at seven.
 
-By the Board's launch; I heard it in the slip. I had seen him once
-in my life before that night, five days before, at the far end of a
-table with a wall inlaid in it, and I had not seen him stand up.
+By the Board's launch; I heard it in the slip. I had known him all my life the
+way you know your friend's father, from doorways and the far ends of
+rooms at Fake's house, and five days before I had sat across from
+him at a table with a wall inlaid in it, and in all of it I had not
+once seen him stand up for anything.
 He came down the corridor the way he had sat, still and exact, a
 tall man in a dark coat who had never lost a key, and he went past
 the five of us as though we were the furniture, and through Fake's
@@ -183,15 +185,19 @@ saying so tonight. I wanted you to hear it from me first."
 
 *Unprecedented.*
 
-Joel, I had heard that word before he said it. I had heard it five
-nights earlier on a rock porch over the whole of Nevermere, from a
-girl with a blanket around her, who had told me the Board would
+Joel, I had heard that word twice before he said it. On Saturday
+night, from Mr. Fisher in a dinner jacket over Arcadia on the
+boathouse floor, word for word, with Rachel's face in my jacket. And
+before that, five nights earlier, on a rock porch over the whole of
+Nevermere, from a girl with a blanket around her, who had told me the Board would
 bring the train in in the dark and stand men at doors who checked
 nothing and hold the Ball as a point and then, when somebody our age
-was hurt, say *unprecedented*, and that it would not be that either.
+died, say *unprecedented*, and that it would not be that either.
 
-And standing in a corridor the color of skimmed milk with a Board
-president saying her word to my face, what I felt was not vindication
+Fisher had been handed the sentence. Wittle said it to me on
+purpose, as a thing he had decided. And standing in a corridor the
+color of skimmed milk with a second Board man saying her word to my
+face, what I felt was not vindication
 and not fear. It was that I wanted her there. Sophie. On the spot,
 with the blanket. More than I wanted anyone else in that building,
 for about the length of a breath, I wanted the girl from the porch
