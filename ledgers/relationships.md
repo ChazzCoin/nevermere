@@ -147,6 +147,11 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
     She goes to Rachel first, then sits against his side: "You're cold" (`p2/03:190-231`). She is "calm" and "a beat too long" (`p2/03:235-245`).
     She does not say "not tonight": "Come in. It's cold." (`p2/03:284-294`). In the room: "How is she." / "She walked. She needed to walk." /
     "Good." He does not say the Bricks (`p2/04:67-93`). She sleeps first, face in his neck; he does the sums he refuses to do (`p2/04:118-140`).
+  - Ep 9 (Mon Dec 9; paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`): the visible peak. At half past four she wakes him, her hand flat on his chest: "We're not going." / "Lamar. It's Monday." / "I know what day it is." (`p2/05:33-58`); "Nine places." He does not argue and says why (`p2/05:91-106`).
+    Rabbit Island: she ties the boat, hand flat on the ring; she looks at "all of it" and finishes every sentence (`p2/05:174-267`). Five Points at seven, the balcony breakfast she laid before four and "timed us" to miss the school boats (`p2/06:14-32`); the Rock Cafe, where she is "Miss Artare", puts her hand on the rock: "This was here first. They came and sat down next to it",
+    "When you come here without me, sit on this side. The wall's warmer", and leaves a bill: "He's been here a long time" (`p2/06:155-211`). The Walk, the stick boat and lunch (`p2/07:14-40`). Bridgewater, "I was waiting for it", and on the sand: "Don't sell the house. ... Stay in the house. ... It was always going to be yours. Stay in it." (`p2/07:162-192`, `p2/07:232-248`).
+    The drive-in, "nine boats", the film he does not remember (`p2/08:13-37`). The landing: she goes right with no turn of the head, "Here. Tonight. ... It has my name on it ... One night. Before —", the one stopped sentence of the day (`p2/08:41-63`). In the east room she sits on the bed; he goes back across the landing for the ring and puts it on; she says "There." and "the rest is ours"
+    (`p2/08:100-196`). She sleeps first, face in his neck over the ring (`p2/08:200-204`).
 - **Knowledge tension:** She knows she is ETA; he does not
   (knowledge.md § Lamar is ETA). He has told her the ring's meaning;
   she now knows it (K-1201-05).
@@ -188,6 +193,10 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   `p2/02:226-320`) and lays them side by side only as a rhyme ("I heard the two of them rhyme in my chest", `p2/02:252-261`); he withholds the Bricks from
   her; he does not ask where she was Saturday night or Sunday morning (`p2/04:136-140`). She does not ask where he was either (`p2/04:69-73`). The Nov-2003
   frame: "I have had eleven months and I have not decided which [fool or in love]" (`p2/04:155-159`). On the page the bed is empty Dec 4-6 and shared on Dec 8.
+- Ep 9 note: the spine's "last good day, the visible peak" is met, and Tue Dec 3's "We're not going" is mirrored and inverted: she finishes every sentence where Tuesday stopped four, then stops once at the Suite door on the same word, *Before* (`p2/05:256-267`; `p2/08:61-67`; `12:146-155`). The spine's three second reads
+  are on the page as plant and none as a reading: "needs to control Clay's location" is the 4:30 wake, the balcony laid before four and the school boats "timed" (`p2/05:33`; `p2/06:26-31`); "saying goodbye without saying goodbye" is "sit on this side", the bill, "Stay in it" and the looking at all of it (`bible/macro.md:430-434`); "borrowing hope" is not shown. The ring: Clay puts it on with her watching and she says "There."
+  (K-1209-30, -31; FS-03). Knowledge tension on the page: Clay lists the Dec 3 stops and the day's one stop and writes "I am not drawing the line"; he still does not know what she is or that the ring opens a door (K-1209-08, -27). Nov 2003 Clay: "I looked ... for fourteen hours ... a girl having the best day of her life ... If it was there, she put it where I could not reach it"
+  (`p2/07:208-225`). The pair sleeps in the Suite, not his room: the first night in the east room, and by the spine the last night they share a bed (`plot/part-2-week-spine.md:365-366`; not marked on the page).
 
 ### Clay ↔ Pete
 
@@ -231,6 +240,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   thinks he will be at the dock "tonight" (`p2/02:276`); he lays the fire as Pete taught him at thirteen and banks it "the way Pete would have wanted"
   (`p2/03:41`, `p2/03:296`); the first Sunday's legend, Pete "planting himself to lay it down like tile", is the thing that is not repeated (`p2/03:98-103`).
   Nothing marks the absence at the fire.
+- Ep 9 note: Pete is named once, as "Pete's legend says the whole place is man-made", in the Bridgewater paragraph (`p2/07:72-73`). He is not on the page and not asked for; nobody mentions him at Rabbit Island, Five Points, the Gardens or the beach. Clay's Dec 8 expectation "at the dock tonight" is not recalled. Canon: taken Fri Dec 6; missed Tue Dec 10 (FS-35).
 
 ### Pete ↔ Rachel
 
@@ -461,6 +471,8 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
     across the field Graham touches two fingers to his temple and Clay returns it, "the
     Board's three sentences delivered to Bridgewater"; Clay files it with "Or it's always
     been here" (`23:151-166`).
+  - Ep 9 / Bridgewater Beach: Graham is not on the page. Clay recalls "a boy from Bridgewater" and "*Mine have been across the water watching you for a hundred years*" (`08:135-137`) on the sand and ties it to the only natural shore: "Bridgewater is the edge nobody built" (`p2/07:48-92`; ECHO `p2/07:59`; CANON?, Q136);
+    "I did not think of Graham Canova once until I was writing this page" (`p2/07:88-89`). Graham's "Or it's always been here" (`08:130`) is not recalled.
 - **Knowledge tension:** —
 - **Notes:** Seeds the plot's Dec 4 disagreement (sheet s1e02 open
   question 4).
@@ -484,6 +496,8 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   - Ep 3 / The Suite: the naming story. Flagged under *why this house*
     (`12:85-86`).
   - Ep 7 / Bedroom: her thumb on the old hem of Mr. Brun's dinner jacket, left sleeve, once, and then away; she says nothing about it (`25:190-196`).
+  - Ep 9 / The Suite: Clay gives the room "once, plainly": the east room, the blue quilt, "A wardrobe with nothing of hers in it", "Three years with her name on the door and not one thing of hers" (`p2/08:71-96`); Lamar's "It has my name on it" in "the voice she had used to my father, three years before, standing in front of an index card. Formal." (`p2/08:59-61`; `12:55-62`).
+    Mr. Brun's "when a stone sat true" is the register of "There." (`p2/08:181-182`). The lamp "on the other side of the table from where it had always been" is Clay's, moved back (`p2/08:95-96`).
 - **Knowledge tension:** Canon: she was among the killers of both
   (`characters/supporting.md:90-91`). Not on the page, and the Nov-2003
   Clay's wondering is about his parents, not her.
@@ -510,6 +524,9 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   - Ep 3 / Morning, Red Hills, Suite: the first extended picture of them
     on the page.
   - Ep 7 / Kitchen and Ball: his father's dinner jacket, the sleeves his mother "took up for him in 1989" and Clay let down with her scissors, the old hem a half inch above the cuff (`25:190-194`); at the first dance Lamar's hand is "on my shoulder where my mother's hem showed" (`26:223-224`).
+  - Ep 9 / The day and the ring: his father brought him to the Rock Cafe at twelve (`p2/06:121-124`); "My father's chart" on its nail (`p2/05:83`); the hull his father built to ride low (`p2/05:112-114`); his mother's fig preserve "from the back of the pantry" and her "good quilt, the blue one"
+    (`p2/06:28-29`; `p2/08:85-86`); his grandmother in the east room at Christmas (`p2/08:73-75`). The ring: "One from my parents" (`p2/08:125`); the clasp his mother "did every morning for twenty years" (`p2/08:146-147`; Ep 1 has her doing it "for him", `04:99-101`; Q144). He puts it on, "without thinking",
+    for the first time since they died (`p2/08:135-150`); "the way my mother said it over a finished seam. The way my father said it when a stone sat true" is how he hears Lamar's "There." (`p2/08:181-184`).
 - **Knowledge tension:** Canon: Godricks, Hark's placed guardians
   (`characters/supporting.md:85-89`). Clay holds only the column of dates
   and the missing "why".
@@ -555,6 +572,8 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - Ep 8 note: the red-bricking (FS-24) is drafted. The spine's "Rachel ... has said it and not been believed" is met as "heard and refused": Clay hears every word and answers none;
   Rachel's "Okay" is hers, not his (the same word he used in the kitchen). Clay does not defend Lamar and does not agree. Knowledge tension on the page: Clay knows what Rachel believes; Rachel
   does not know whether he believes it. The Dec 11 hold (spine) is not on the page.
+- Ep 9 note: Rachel is not on the page. Lamar says "Rachel is not going to be at school. Nobody from South Cove is going to be at school" (`p2/05:53-54`); Clay answers "I should be there." He recalls her line on the Bricks, "you are going to go home tonight and she is going to be in your bed and you are not going to look either", and answers it for the record:
+  "I looked" (`p2/07:200-228`). He does not call, send word or go to South Cove on Dec 9. "The last stair" is loose: the line is said on the brick path (`p2/02:317-319`; Q144).
 
 ### Ron ↔ Whitney
 
@@ -773,6 +792,17 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **Knowledge tension:** Why they know her; what the coins are. Clay does not ask.
 - **Notes:** Not tied to the Ep 2 old woman's word (K-1202-10).
 
+### Clay and Lamar ↔ the Rabbit Island man and the Rock Cafe proprietor (unnamed)
+
+- **Current status:** Both unnamed, both nearly silent. The Rabbit Island man says "Brun" and nothing else on the page; the Rock Cafe man says "Miss Artare" and "nothing to me" (`p2/05:185-188`; `p2/06:155-157`).
+- **Public face:** A man Clay has known by face since he was eight; a man who knows Lamar as a regular.
+- **Real dynamic:** The Rabbit Island man never says *Mr.*: "the only adult on the water who never did, before or after" (`p2/05:187-188`). The Rock Cafe man takes a bill "that would have bought the table" without a word (`p2/06:207-211`). Lamar's "He's been here a long time" is hers to say (`p2/06:209`).
+- **History:** Clay's father brought him to the Rock Cafe at twelve (`p2/06:122-123`); the Rabbit Island light has been on "every morning I have ever come" (`p2/05:166-168`). Lamar at the Rock Cafe: Fri Nov 29 per Ep 2 (`05:124`; Q46), not recalled in Ep 9 (Q134).
+- **Trajectory:**
+  - Ep 9 / Rabbit Island, Rock Cafe: first on the page. The island man puts two cups down unasked and later fills them (`p2/05:185`, `p2/05:274-275`); the Rock man fills the pot from the warm pipe (`p2/06:118-120`) and says her name.
+- **Knowledge tension:** Whether the Rock Cafe man knows what Lamar is or why she has been "here"; Clay lets it be "a man knowing a regular customer" (`p2/06:156-158`; CANON?, Q134).
+- **Notes:** No character file for either. Q134.
+
 ---
 
 ## Group / ensemble dynamics
@@ -811,6 +841,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - Ep 8: the dock without Pete or Arcadia, and without Whitney, Ron or Fake. In the morning the gang is at the Snyder house: Dev, Whitney, Ron (on the dock), Fake, Mrs. Zanaty, Page Pinker, and Clay (`p2/01:165-289`). At the Brun
   fire: Clay, Matt, Kennedy, Rachel, then Lamar ("the four of us ... and then five", `p2/03:98-110`, `p2/04:165-167`); no legend; the fire is laid by Clay "badly" (`p2/03:41`); Matt's boat unlit; Kennedy's line at a quarter past six; Lamar's
   arrival "rearranged" the dock (`p2/03:198-205`). Nobody counts the empty places; the Ep 1 template is held by the order of arrival (`p2/03:9-10`). Pete's "tonight" (`p2/02:276`) does not happen and is not remarked.
+- Ep 9: the gang is not on the page. Clay and Lamar alone all day; Rachel named by Lamar ("not going to be at school") and recalled on the sand; Pete named once as the legend's teller (`p2/05:53-54`; `p2/07:72`, `p2/07:200-204`). Nobody else is mentioned: Matt, Kennedy, Whitney, Ron, Fake and Dev are off the page (the sheet: "their own Monday"). The dock is not visited.
 
 ### The Machine (Clay, the Basement Table, the school circle, Sunday's seven)
 

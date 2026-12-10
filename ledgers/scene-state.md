@@ -2260,6 +2260,83 @@ about Sat Dec 7 is "recounted; Ep 7 undrafted".
 - **The Board / the Junior Board:** the folder (`p2/01:113-124`); "the Junior Board" has no Monday-morning meeting (`p2/02:244-250`). Not on the page.
 - **Not on the page and not mentioned:** Hark, Eve Laswell, Van Buuren, Huron, Andrew, Graham, Evan, Shin, Ben, Mr. Wittle, Mr. Taylor, the Pinkers' launches on the water.
 
+## Ep 9 — Mon Dec 9 (end of day; last scene 08-dec-09-the-artare-suite)
+
+Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Each character as of their last scene that day. On the page: Clay and Lamar all day (scenes 1-4 and the list); the Rabbit Island man (scene 1), the Rock Cafe proprietor
+(scene 2), the stick-boat man and the Bridgewater dock boy (the list, scene 3), and the other boats at the drive-in (scene 4) as walk-ons. Four named or grouped characters carry state. Rachel, Pete, Arcadia (dead), Whitney, Ron, Matt, Kennedy, Fake, Sophie and Hark are not on the page. Recorded as shown; nothing is projected into
+Dec 10. Forward hints are Nov-2003 Clay's and are marked. **Clay now wears the ring** (`p2/08:135-158`; ruling 3, R-a).
+
+### Clay Brun — as of Ep 9 / Scene 4 (the east room of the Artare Suite, Lamar asleep against him, about eleven and after)
+
+- **Location:** The east room of the Artare Suite, in the bed under his mother's blue quilt, the blinds up on the lake, Lamar's face in his neck (`p2/08:196-204`). The bag with the folder is on the floor under the window of his own room across the landing, unopened (`p2/08:116-118`). The Fon Brun is not placed after the drive-in ("home, across the black lake, low,
+  with nobody on it", `p2/08:37`); Lamar's own boat was last seen tied inside the dinghy on Dec 8 (`p2/03:190`) and is not mentioned Dec 9. The chart is on its nail (`p2/05:83`). The lamp in the Suite he moved back (`p2/08:95-96`).
+- **Emotional state:** "Let it be the last good day for as long as it would hold, and it held until the light" (`p2/08:209-211`); "a girl having the best day of her life" is all he saw in fourteen hours (`p2/07:208-228`); glad to have gone and not able to make that one thing with the guilt (`p2/05:103-106`); "I do not know what I am flagging" (`p2/05:269-270`).
+  He did not cry at the clasp (`p2/08:152`). Nov 2003: "I know what the next entry has in it. You do not" (`p2/08:215`).
+- **Physical state:** Up since half past four (`p2/05:33`); about fourteen hours on the water and on foot by his own count (`p2/07:208`); fed (coffee at five, the balcony breakfast at nine, a late lunch, a thermos at the drive-in). Cold hands at the beach (hers; his coat round both, `p2/07:122-124`, `p2/07:256-257`). **The ring is on its chain on his chest under his shirt**
+  (`p2/08:149-150`; "cold, and then it was not"). Not hurt. Not asleep.
+- **Knowledge update:** see ledgers/knowledge.md, K-1209-00 to K-1209-33. New: nothing told him; his own readings of the Rock Cafe's back wall, its warm water, its tool marks, and Bridgewater's sand (K-1209-12, -13, -17, -20); Lamar's "sit on this side", "Don't sell the house", "Before —", "There." (K-1209-15, -23, -27, -31). Not known: that Pete is gone; where Lamar was Sat night or Sun; who killed Arcadia; what the girl in the name is;
+  that the ring opens anything.
+- **Pending decision:** The folder, unopened, chosen against in a dark room (`p2/08:118`, `p2/08:127-131`). The column of warm water with the line "not drawn" (`p2/06:140-143`). The column under *why this house* now holds "Stay in it" (`p2/07:189-192`). The column of her small sentences has "there" (`p2/08:187-190`). Rachel's case still shelved: he "looked" and saw nothing
+  (`p2/07:204-228`). He does not tell Lamar the tool marks (`p2/06:228-230`).
+- **Plans:** None stated beyond sleeping in the Suite; Lamar's own "Nine. One more. Then home" (`p2/07:259`) is met. "Goodnight, brother. Sleep in the east room with us. It is warm" (`p2/08:220`).
+- **Open with:** Lamar: slept in her named room with her for the first time; she watched the clasp and said "There."; the rest "is ours" (`p2/08:164-196`). Rachel: not seen; Lamar says she will not be at school (`p2/05:53-54`); he answers her last line "I looked" (`p2/07:204`). Pete: named once as the legend's teller (`p2/07:72`); not asked for.
+  The Rabbit Island man: "Brun", two cups, a refill (`p2/05:185`, `p2/05:274-275`). The Rock Cafe man: says "Miss Artare" "and nothing to me" (`p2/06:155-157`). Graham Canova: recalled at the beach, "I did not think of Graham Canova once until I was writing this page" (`p2/07:88-89`).
+- **Notes:** Nose to the thing once on the page, "let it through my nose once" at the Rabbit Island mat (`p2/05:181-183`); refused and named at the Rock ("I did not put my nose to it ... because she was watching me", `p2/06:131-138`); declined at the ring ("I did not put it to my nose", `p2/08:136`). Counts: nine places, nine boats, forty buoys, "six hundred words" (`p2/05:72`; `p2/08:28`;
+  `p2/08:18`; `p2/07:36`). Opens every scene "Joel." (`p2/05:9`; `p2/06:7`; `p2/07:7`; `p2/08:7`); one restart per scene at most: "That was mood. Back down to the fact" (`p2/05:134`); the Rabbit Island burst stops on the page (`p2/05:208-214`); "Let me put it down plainer" (`p2/07:151-152`). Cusses once, as self-judgment: "That is the fucking pattern" (`p2/06:234`).
+  "I am sorry. I have been doing so well" (`p2/07:150`). Flags and columns: the column of warm water, *the wall is what they built*, *the edge nobody built*, *stay in the house*, *there*. Does not sniff the ring (`p2/08:136`). His coat goes under them on the sand (`p2/07:122`) and round his shoulders after she shakes it out (`p2/07:256-257`); her hand is in its pocket on English Lane (`p2/06:58`).
+
+### Lamar Artare — as of Ep 9 / Scene 4 (the Artare Suite bed, asleep, her face in his neck)
+
+- **Location:** The Artare Suite, the east room, "the room they made her", in the bed under the blue quilt with Clay, her face in his neck over the ring (`p2/08:196-204`). Where her own boat is: not placed (tied inside the dinghy at the Brun dock on Dec 8, `p2/03:190`; she rode in the Fon Brun all day).
+- **Emotional state:** As Clay sees it: happy, present, "a girl having the best day of her life" (`p2/07:216`); finishing every sentence (`p2/05:259-267`; `p2/07:180-182`) except the one at the Suite door, "Before —" (`p2/08:61-63`); her face "did not do anything" at the clasp (`p2/08:171-175`). "She looked at all of it ... slowly" (`p2/05:220-225`). Looks "at home long after there was nothing to see"
+  (`p2/07:243-248`). Nothing is shown of what she feels about any of it.
+- **Physical state:** Up before four (`p2/06:26`; `p2/05:78-80`); cold hands at the beach, hood up (`p2/07:121-123`, `p2/07:168-169`); drank coffee and ate bread she tore (`p2/05:248`; `p2/07:33`); hands in her lap on the bed's edge at the clasp (`p2/08:169-170`); sleeps "the real one, heavy on the exhale" (`p2/08:200-201`). Not hurt.
+- **Knowledge update:** Not shown learning anything. Does and says K-1209-02, -03, -07, -10, -15, -16, -21, -23, -25, -27, -31. Watches the ring go on (K-1209-30). She knows the Rock Cafe by name and is known there (K-1209-14).
+- **Pending decision:** None stated. "Nine. One more. Then home" is done (`p2/07:259`). She said "One night. Before —" and did not finish it (`p2/08:61-63`).
+- **Plans:** None stated.
+- **Open with:** Clay: slept first in "the room they made me", said "There" at the clasp, held his hand on the stairs "one at a time" while he took two (`p2/08:41`); coat round his shoulders on the sand (`p2/07:256-257`); "When you come here without me, sit on this side" (`p2/06:183-184`); "Don't sell the house" (`p2/07:166-182`). The Rock Cafe man: "Miss Artare" (`p2/06:155-157`); she leaves "a bill ... that would have bought the table"
+  (`p2/06:207-209`). The Rabbit Island man: ties the boat, hand on the ring, up the dock "ahead of me into the light" (`p2/05:174-177`); he does not call her by name on the page.
+- **Notes:** Her hand flat on things all day: the Rabbit Island ring (`p2/05:176`), the Five Points door ring (`p2/06:18-19`), the Rock Cafe wall (`p2/06:162-168`), the glasshouse glass (`p2/07:23-24`); Clay lists them. Pays everywhere (`p2/06:204-211`). Always has a plan and acts as if events just happen: the breakfast before four, the nine in her head, the chart left on its nail (`p2/05:66-87`). Takes the stairs "one at a time" (`p2/08:41`); does the sheets "corner by corner"
+  (`p2/08:100`; K-1203-17; K-1208-29). Eats bread she tore (`p2/07:33`). Ties the boat herself and "wanted to" (`p2/05:174`). Stands in the cabin doorway with a mug "where she stands" (`p2/05:119`). The "eighteen" tell is not on the page; she is not asked her age. Not stated: her clothes beyond a coat and a hood.
+
+### The Rabbit Island man — as of Ep 9 / Scene 1 (the dock end, refilling the coffee)
+
+- **Location:** Rabbit Island, the nameless building and the one dock, off Tuxedo's shore (`p2/05:158-170`), after he fills Clay and Lamar at the dock's end and goes back up (`p2/05:274-276`).
+- **Emotional state:** Not shown; silent but for "Brun." "I have thought about that man more than he would believe" (`p2/05:188-189`, Clay).
+- **Physical state:** Not described beyond "a man I have known the face of since I was eight and never once the name of" (`p2/05:180-181`). The window lit "at five" (`p2/05:166-170`).
+- **Knowledge update:** Not shown learning anything.
+- **Pending decision:** None stated.
+- **Plans:** None stated; he keeps the light on "every morning".
+- **Open with:** Clay: calls him "Brun", never "Mr." (`p2/05:185-188`). Lamar: puts two cups down without being asked and does not speak to her on the page.
+- **Notes:** Unnamed; "he is the only adult on the water who never did [say *Mr.*], before or after" (`p2/05:187-188`). Coffee, bacon fat, woodsmoke (`p2/05:181-184`). Six stools, a stove, a counter (`p2/05:179-180`).
+
+### The Rock Cafe proprietor — as of Ep 9 / Scene 2 (behind the counter, the table left with a bill under the cup)
+
+- **Location:** The Rock Cafe, English Lane, English Rock: a room "the width of a boathouse" with the living rock for a back wall; fills the pot from the iron pipe (`p2/06:70-120`).
+- **Emotional state:** Not shown. He says "Miss Artare" and "nothing to me"; he "did not say anything" when she leaves the bill (`p2/06:155-157`, `p2/06:209-211`).
+- **Physical state:** Not described.
+- **Knowledge update:** Not shown learning anything; he knows her name and, by implication, her (`p2/06:155-158`; CANON?, Q134).
+- **Pending decision:** None stated.
+- **Plans:** None stated.
+- **Open with:** Lamar: "Miss Artare"; "He's been here a long time" (`p2/06:155`, `p2/06:209`). Clay: nothing said to him.
+- **Notes:** Unnamed. Runs the place; Clay's father brought Clay at twelve (`p2/06:122-123`). Clay "has thought about" the silence (`p2/06:156-157`).
+
+### Walk-ons — as of Ep 9
+
+- **Location / notes:** The stick-boat man who poles from the stern, "an hour" round Five Points (`p2/07:29-32`); the Bridgewater dock boy "I did not know", who looks at the Fon Brun and then at Clay "and then went back inside" (`p2/07:118-120`); the people in the eight other boats in the drive-in lagoon, not seen (`p2/08:28`). None carries state forward.
+
+### Mentioned only: Rachel Snyder, Pete Mart, Arcadia Snyder, Graham Canova, Mr. and Mrs. Brun, the grandmother, the Zirconia boy, the Board
+
+- **Rachel Snyder:** "Rachel is not going to be at school" (Lamar, `p2/05:53-54`); "his sister had walked me two miles on red brick the morning before and laid her whole case down" (`p2/05:98-100`); her last-stair line recalled and answered (`p2/07:200-204`). Not on the page.
+- **Pete Mart:** "Pete's legend says the whole place is man-made" (`p2/07:72-73`). Gone since Fri Dec 6 (writer-side; FS-35). Unnoticed: nobody asks for him all day.
+- **Arcadia Snyder:** "A boy was dead a day and a half" (`p2/05:98`). Dead; the Board has him.
+- **Graham Canova:** "a boy from Bridgewater" and "*Mine have been across the water watching you for a hundred years*" (`p2/07:50-54`; `08:135-137`). Not on the page.
+- **Mr. Brun (Clay's father):** brought Clay to the Rock Cafe at twelve (`p2/06:122-123`); "built her to take water into the lower hull" (`p2/05:112-114`); the chart "My father's chart" (`p2/05:83`); the Suite's index card (`p2/08:59-61`); "the way my father said it when a stone sat true" (`p2/08:181-182`). Dead since May 2002. **Mrs. Brun:** the fig preserve "from the back of the pantry" (`p2/06:28-29`); the good quilt, the blue one
+  (`p2/08:85-86`); the clasp "every morning for twenty years" (`p2/08:146-147`; Q144); "the way my mother said it over a finished seam" (`p2/08:181`). Dead since May 2002. **Clay's grandmother:** slept in the east room at Christmas (`p2/08:73-75`).
+- **The Zirconia boy:** the source of the train rumour, "if a Zirconia boy was to be believed" (`p2/05:126-127`; `13:111-114`).
+- **The Board:** "Board launches somewhere; men in grey on docks" (`p2/05:124-126`). Not on the page.
+- **Not on the page and not mentioned:** Whitney, Ron, Matt, Kennedy, Fake, Dev, Sophie, Hark, Eve Laswell, Van Buuren (but "a hand I know", `p2/08:125-126`), Huron, Vance, Andrew, Evan, Shin, Ben, Mr. Wittle, the Pinkers, Page Pinker, Mr. Snyder.
+
 ---
 
 ## Drift warnings

@@ -259,6 +259,27 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** "How is she." / "Good."; "the kindest voice I have ever heard her use ... steady"; "The column of her small sentences is getting long and I have not drawn a line through any of them"; the boat
       "not ... at the bank at dawn and ... at the bank at dusk" and the thermos: "I did not add them."
     - **POV note:** Dec-2002 Clay refuses the arithmetic; the audience has every number.
+  - Ep 9, the wake and the preparation, `p2/05:33-106`; `p2/05:78-87`; `p2/06:26-31` — medium
+    - **Content:** "We're not going." at half past four; "Nobody is going to need the President of anything today, Clay. The building stays up."; her side "not warm", two mugs filled, the key off its nail, the chart left on its nail ("she had the whole lake in her head and did not need the paper"); the breakfast "laid ... before four" and "she had timed us to miss [the school boats]. I did not think about that."
+    - **POV note:** the spine's "needs to control Clay's location" (`bible/macro.md:430`). Dec-2002 Clay is "proud of her"; Nov 2003 records "I did not think about that" once. No heavy weight.
+  - Ep 9, Rabbit Island, `p2/05:216-230`; `p2/05:256-270` — medium
+    - **Content:** she looks at "all of it ... slowly, the way you look at a room before you turn off the light in it"; she finishes every sentence "like a clock that has stopped ticking"; Flag: *she looked at all of it. Under the three houses.*
+    - **POV note:** Dec-2002 Clay: "I thought she was happy." "Under the three houses" is Ep 3's three long looks from the Limerock, "the way you look at a thing you are not going to see again" (`10:21-42`; K-1203-04). The cataloguing (`characters/lamar-artare.md:97-99`) is writer-side.
+  - Ep 9, the Rock Cafe, `p2/06:155-211` — medium
+    - **Content:** "Miss Artare" and nothing to Clay; hand flat on the rock: "This was here first. They came and sat down next to it."; "When you come here without me, sit on this side. The wall's warmer."; a bill "that would have bought the table": "He's been here a long time."
+    - **POV note:** Clay "took it as a small thing"; Nov 2003: "I have had eleven months with that sentence, Joel. It has not gotten smaller." FS-48.
+  - Ep 9, Bridgewater, `p2/07:162-192`; `p2/07:232-252` — medium
+    - **Content:** "Don't sell the house ... Whatever happens. Stay in the house ... It was always going to be yours. Stay in it."; the first lamp, "I was waiting for it"; she looks at home "for a long time after there was nothing left to see".
+    - **POV note:** Clay: "I was right for the wrong reason." FS-49.
+  - Ep 9, Clay's record, `p2/07:196-228` — subtle
+    - **Content:** "I looked ... I looked at her as hard as I have ever looked at a wall or a dam or a door ... And what I saw was a girl having the best day of her life ... If it was there, she put it where I could not reach it."
+    - **POV note:** answers Rachel's line (`p2/02:317-319`); Nov-2003 vantage, no solution.
+  - Ep 9, the landing and the Suite, `p2/08:41-67` — medium
+    - **Content:** she goes right with no turn of the head ("as if right were the way we had always gone"); "Here. Tonight. ... It has my name on it ... One night. Before —", the one stopped sentence of the day.
+    - **POV note:** Clay lays it beside Tuesday's "Before"; FS-20; FS-18.
+  - Ep 9, the ring, `p2/08:164-192` — medium (the day's strongest; see the count check)
+    - **Content:** she watches him put on the ring, "her face did not do anything"; "There." Clay: "A word for a thing done, said by the person who has been waiting for it to be done. I heard that in it on Monday and I thought it was love, and I am not telling you it was not."
+    - **POV note:** Dec-2002 Clay reads it as love; Nov 2003 adds it to the column of her small sentences (*there he is*, *not tonight*, *how is she*, *there*). FS-03.
 - **Notes:** Week 1 continues on Dec 2 (Vance), Dec 4 (papers) and
   Dec 7 (absent at the body). See FS-03 for the ring beat.
   Canon, payoff **not scheduled**: Lamar was among the Bruns' killers
@@ -291,6 +312,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   Ep 8 count check: Rachel's case on the Bricks (`p2/02:226-320`) is the spine-mandated heavy plant ("Rachel's case against Lamar (heard, refused)", `plot/part-2-week-spine.md:217-228`) and is counted as the
   seventh heavy plant by the end of Dec 8 (`02:312-332`, `05:377-438`, `11:255-270`, `12:146-171`, `15:242-334`, `24:130-170`, `p2/02:226-320`); the dock and room plants are medium. A Dec 9-10 drafter should add none at
   heavy weight. Dec-2002 Clay half-knows nothing on the page: he hears the case and does not answer; "it does not go on the shelf" is about the name, not about her (`p2/04:149-151`).
+  Ep 9 count check: no heavy plant added. The day's Lamar plants are medium or subtle: the wake and the school boats, "all of it", the Rock Cafe lines, the sand, "Before —", and "There." The spine asks for a Lamar track of looking "a beat too long" and not stated (`plot/part-2-week-spine.md:338-340`), which the page keeps. "There." (`p2/08:177`) is the nearest to heavy:
+  if the lead rates it heavy the count is eight (`02:312-332`, `05:377-438`, `11:255-270`, `12:146-171`, `15:242-334`, `24:130-170`, `p2/02:226-320`, `p2/08:164-192`), above the Ep 8 note's seven; this ledger rates it medium because Clay reads it as love and draws no line. A Dec 10-12 drafter should add none at heavy weight before the Dec 13 confession.
+
 
 ### FS-02 Arcadia's death (Sat Dec 7)
 
@@ -355,7 +379,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 - **Payoff:** Ep 2 (the Captive Mind door does not open without it,
   `plot/part-1-whos-the-girl.md:160-163`); the day he wears it is
-  unpinned (open-questions Q3) — planned
+  unpinned (open-questions Q3) — planned — drafted (`p2/08:135-158`)
 - **Payoff content:** the ring opens the vault door and the time
   machine.
 - **Plants:**
@@ -393,8 +417,11 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** "The ring was on the corner of the mirror ... no stripe of light coming off the canal ... to find the ring and leave it out for me. It hung on its chain in the dark ... it had nothing to say to me that
       night, and I had nothing to say to it ... It was where it had been for seven months, and I let it be."
     - **POV note:** the Ep 1 bedroom (`04:50-53`) mirrored and inverted: no moon, no pull. "Seven months" is ruling 40. ECHO `p2/04:54` holds against Ep 1-6 (the ring appears only in Ep 1). Q-W1: he wears it from Dec 9 (ruling 3).
+  - Ep 9, the Artare Suite, `p2/08:105-158`; `p2/08:164-192` — payoff, drafted (the day he wears it; "that's the morning" answered)
+    - **Content:** the bag with the folder and the ring on the mirror, "two things in [the room] that were about her"; "My hand went to the mirror"; "The ring was cold the way only metal gets cold ... I did not put it to my nose. I did not look at it." The clasp "without thinking"; "I did not cry."; "It was not morning. It was eleven at night in a room with her name on the door. I have decided she was close enough." Lamar, on the bed's edge, "There."
+    - **POV note:** ruling 3, R-a (Dec 9). ECHO `p2/08:160` against `04:127-132` holds (the line is quoted verbatim, apart from "with her back to me", `04:120-123`: Q144). The ring is not linked to the door or to her hand over it on Dec 1 (K-1201-06). If the writer prefers a literal morning the beat moves to first light Dec 10 (`p2/08:110-192`; sheet open question 1; Q141). He wears it from here.
 - **Notes:** The "morning it's ready" line is a payoff promise. Whoever
-  drafts the ring-on day should echo it.
+  drafts the ring-on day should echo it. *Ep 9 (2026-12-10): echoed and answered in the text, "close enough" (`p2/08:154-158`); the beat is the night of Dec 9, not the morning. Ep 1's "that's the morning" (`04:127-132`) is answered.*
 
 ### FS-04 The founding families lose someone
 
@@ -516,6 +543,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 7, the Club dock and the boathouse, `26:27-37`; `28:222-229` — medium
     - **Content:** "two to a door, the long grey coats, beside the Board's men in the shorter grey, taking nothing, reading faces"; a launch off the point with its light bow to stern; Clay chooses not to count. In the boathouse six Pinkers "did not ask one question".
     - **POV note:** the Pinkers are now at the Ball and at the body; the train is not seen (Q93).
+  - Ep 9, the lake and Tuxedo, `p2/05:110-137`; `p2/05:139-156` — subtle
+    - **Content:** "There were Board launches somewhere; there were men in grey on docks; there had been, if a Zirconia boy was to be believed, a train"; nobody on the water at five; Tuxedo, "going to the train, and there had not been a train in anybody's lifetime until, if the Zirconia boy was right, that week"; Flag: *the only suburb the track reaches is the one nobody goes to. I am not doing anything with that this morning.*
+    - **POV note:** the train is still a rumour on Dec 9; ECHO `p2/05:132` places its arrival on the page in Ep 12 (lead, #37 reopen). The Board's "no Machine boy on the water after dark" (`17:210`) is not mentioned on a day Clay runs the lake in the dark: Q140.
 - **Notes:** Three to five days from Dec 1 puts the arrival at Dec 4-6.
   Ep 4-6 should account for it.
   Ep 5: the Board announces martial law and the train (`17:188-203`); the
@@ -527,6 +557,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
   (Sophie's "Tuxedo, in the dark", `20:224-225`). The curfew and Wittle's "no boy on the
   water after dark" are not mentioned on a night when two hundred boats cross the lake
   (Q93).
+  Ep 9: Clay and Lamar cross the whole lake before light and after dark under the curfew and see no Board launch and no Pinker (`p2/05:122-130`; `p2/08:37`); the Pinkers' count (FS-36) is not on the page. The drive-in has "nine boats" (`p2/08:28`). Ruling 55 excepts only Fri Dec 6; Q140.
 
 ### FS-08 The wall: "built against a memory"
 
@@ -567,6 +598,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** "I have given you the wall as a thesis. A hundred feet of it, built against a memory. I have not taken any of that back. I am now telling you there is one hole in it ... In the whole perimeter";
       the passage two people wide, a hundred feet long, not straight, no name; nose to the stone inside it: "Nothing ... The wall told me nothing. It is the one stone in Nevermere that has decided not to."
     - **POV note:** CANON?-flagged (`p2/02:116`, Q100). Conflicts to log: boats cross the wall by water (Q105); the wall listed as "granite ... Grey with the black fleck" against Ep 3 `10:118-121` (Q106). Also FS-37, FS-12.
+  - Ep 9, the Rock Cafe, `p2/06:63-107` — heavy (the day's Benchmark 1)
+    - **Content:** "The back wall of the Rock Cafe is the mountain"; "English Rock is the only place in the Park that admits what it was built *against*"; "You go into the rock when the weather is coming, and you want to be inside something that cannot be moved. What weather, Joel."; Flag: *the wall is what they built. English Rock is where they went.* Boxed.
+    - **POV note:** CANON?-flagged (`p2/06:109`; Q132). Beside the wall as "a thesis ... built against a memory" (`01:578-613`; `p2/02:100-166`). FS-47.
 - **Notes:** Thematic spine. It may stay open by design. Ep 3 adds the dam
   as an older cut stone (also FS-17) and moves the question from the wall to
   who held the water up first.
@@ -724,6 +758,21 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p2/03:257-258` — *"Flag: nothing. I have no flag for this. I am leaving the space where it would go."* (FS-01).
     - `p2/04:149-151` — *"it goes somewhere I have not built yet"* (FS-39). `p2/04:173-175` — *"any room in this house but one"* (FS-40).
     - Orphan flags: the Board's folder (`p2/01:121-124`), the top of the hill (`p2/01:100-103`), the Park's quiet (`p2/01:261-280`), Ron's sound (`p2/01:220-229`), where they take everybody (`p2/03:124`).
+  - Ep 9 additions (paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`):
+    - `p2/05:154-156` — *the only suburb the track reaches is the one nobody goes to*: "I am not doing anything with that this morning." Beside FS-07; the arrival is placed in Ep 12 (ECHO `p2/05:132`).
+    - `p2/05:187-189` — *the Rabbit Island man*, "the only adult on the water who never [said *Mr.*], before or after. I have thought about that man more than he would believe." No payoff planned.
+    - `p2/05:229-230` — *she looked at all of it. Under the three houses. Under the way she looked at them.* Beside FS-01; "the three houses" are Ep 3's three long looks from the Limerock (Fisher boathouse, Carrow place, rope-swing house; `10:21-42`; K-1203-04), so Ep 9's "all of it" is that look made large: holds.
+    - `p2/06:106-107` — *the wall is what they built. English Rock is where they went.* Boxed (FS-47; FS-08).
+    - `p2/06:140-143` — *warm water out of the rock ... The column has four in it* (FS-27; Q139).
+    - `p2/06:155-158` — the proprietor's "Miss Artare" and "nothing to me" (FS-48; Q134). `p2/06:193-194` — *when you come here without me* (FS-48).
+    - `p2/07:84-92` — *the edge nobody built. Under the wall. Under the dam. It is a strange column and it is getting long.* (FS-47; FS-14).
+    - `p2/07:118-120` — "a boy I did not know looked at the Fon Brun and then at me and then went back inside" at the Bridgewater dock. No payoff planned.
+    - `p2/08:23-24` — *the drive-in, with no drive. Beside the Step. Beside the hole with no name.* (FS-37; FS-12). No payoff planned.
+    - `p2/08:65-67` — *before.* "The same word she stopped on Tuesday morning" (FS-20).
+    - `p2/08:122-124` — "any room in this house but one", reused (FS-40).
+    - `p2/08:192` — *there.* (FS-01; FS-03).
+    - `p2/08:213-220` — "I know what the next entry has in it. You do not." (FS-51).
+    - Orphan flags: the Rabbit Island man (`p2/05:187-189`), the Bridgewater dock boy (`p2/07:118-120`), the drive-in flag (`p2/08:23-24`).
 - **Notes:** Clay's own frame says "there are no false flags in a
   study" (`01:131-133`; `04:160-161`), so some may stay open. Each
   needs a payoff, a deliberate never-confirm ruling, or a cut.
@@ -809,6 +858,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 8, inside the passage, `p2/02:146-166` — medium
     - **Content:** "Wet rock. Cold. Not iron; not the Step, not the Cup, not the door under Flat Rock that was the temperature of a hand. Not *anything*."
     - **POV note:** the wall inside the hole is silent, as at South Cove (`18:135-156`); no new iron. The count stays four irons and two warms; the nose beat is a test with a null result. FS-08, FS-37.
+  - Ep 9, the Rock Cafe, `p2/06:149-153`; `p2/06:126-129` — medium
+    - **Content:** the coffee's "taste I have never been able to name ... Iron, maybe. The mountain."; "the Step ... with the Cup breathing iron up at me, and it was all the same thing, Joel, it is all the same water".
+    - **POV note:** a taste, not a nose beat; he does not put his nose to the warm water ("because she was watching me and she was happy", `p2/06:131-138`). The iron count stays at four irons; the nose is refused and named. FS-27.
 - **Notes:** Needs a payoff, a never-confirm ruling, or a cut.
 
 ### FS-13 Vance
@@ -864,6 +916,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 7, the Club dock and the back of the room, `26:83-95`; `27:211-247` — heavy (the shape caught)
     - **Content:** "She was not from here. I have told you that." Then the drunk's love story of the girl who "just showed up, in the fall, nobody knew from where": "What I caught was a *shape* ... *Not from here. Showed up in the fall. Nobody knew from where. The one thing that did not belong.* I had said it about men on a train. He said it about a girl." Lamar is "not from here" too (the dam, `10:167-225`).
     - **POV note:** Clay catches his own sentence in another mouth and does not turn it over: "I did not know yet that it was a thing you could turn over." The Dec 4 and Dec 7 uses now point at two girls, Lamar and Sophie.
+  - Ep 9, Bridgewater, `p2/07:48-92` — medium
+    - **Content:** "I have had a boy from Bridgewater say a true sentence to me across the oak that I could not answer ... *Mine have been across the water watching you for a hundred years.* Bridgewater is the eighth town ... and it has a beach, which none of the seven has"; "Bridgewater is the edge nobody built"; "a boy from across the water told me his people had been watching mine for a hundred years from the only natural shore on the lake ... and I did not think of Graham Canova once until I was writing this page."
+    - **POV note:** Clay does not recall "Or it's always been here" on the sand, only the hundred years. CANON?-flagged (`p2/07:94`; Q136); ECHO `p2/07:59` holds (`08:130-137`). FS-47.
 - **Notes:** The plot's verdict: "*In the end, both are right*"
   (`plot/part-1-whos-the-girl.md:208`). Stated on Dec 2, ahead of the plot's Dec 4 beat (sheet
   s1e02 open question 4). Lamar is "not from here" by Vance's account
@@ -909,6 +964,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 5: none by name. "The house was the house. Dark, held" (`18:19`); "My
     father sat at this table" (`17:205-206`) and receptions at Vestavia's gate
     as a boy (`17:74-76`) put the Bruns among the Board's circle (Q78).
+  - Ep 9, the sand and the Suite, `p2/07:162-192`; `p2/08:87-96` — medium
+    - **Content:** "Don't sell the house ... You should be in that house. It's yours. It was always going to be yours. Stay in it." Flag: *stay in the house. Under why this house ... the column under why this house has been waiting for a line in her voice and now it has one.* The Suite's wardrobe "with nothing of hers in it".
+    - **POV note:** the first line in Lamar's voice under this column. FS-49; FS-50.
 - **Notes:** Ties to Q36 (do the Bruns live there; the great-grandfather's
   1908 dock and balcony make the house older than "my parents bought the
   house"). Needs a payoff, a never-confirm ruling, or a cut.
@@ -936,13 +994,16 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** "Who made us." "Whoever makes things. Ask the dam."
     - **POV note:** "I am underlining these in November and I did not
       underline them in December."
+  - Ep 9, the Rock Cafe, `p2/06:215-234` — heavy (the one-builder claim)
+    - **Content:** "They are the dam's ... whoever cut the dam cut the back of the Rock Cafe, and the corridor under Flat Rock, and I have now put my hand on all three inside of eight days, and I did not tell her"; "That is the fucking pattern, brother ... I went."
+    - **POV note:** CANON?-flagged per the #28 reopen (`p2/06:232`; Q135): Clay's inference from tool marks (`10:110-131`; `08:280-282`). Told to no one. The "eight days" holds (Dec 2 to Dec 9 is seven). FS-47.
 - **Notes:** Links FS-08 (wall) and FS-12 (iron).
 
 ### FS-18 The Artare Suite: "you are going to need this room"
 
 - **Payoff:** the Suite gets weight on Mon Dec 9 ("they sleep in the
   Artare Suite", `characters/lamar-artare.md:234-238`) and in the Dec 7
-  letter (`plot/part-1-week-spine.md:250-255`) — planned. Date conflict:
+  letter (`plot/part-1-week-spine.md:250-255`) — planned; the Dec 9 night is drafted (`p2/08:41-103`). Date conflict:
   `notes/inconsistencies.md § Lamar's letter timing` has the letter found
   Thu Dec 12.
 - **Payoff content:** Clay sleeps or stays in Lamar's named room; the
@@ -958,6 +1019,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 7, the walk, `27:81-85` — subtle
     - **Content:** "a girl in my bed for three years whose family was a name on a boat and a suite in my house."
     - **POV note:** the Suite named in passing as the one thing Lamar has in the house; the letter is written there this night (ruling 31; off-page).
+  - Ep 9, the landing and the east room, `p2/08:41-103` — payoff, drafted (the Dec 9 night; "walked into it with me on a good night")
+    - **Content:** "She went right"; "It has my name on it ... I want to sleep in the room they made me, Clay. One night. Before —"; "I am going to give it to you once, plainly, because you are going to be in it again and I would rather you knew it on a good night" (echoing `12:17-27`); the east room, the lake-side window, the blue quilt, the writing table and lamp, the empty wardrobe; "The lamp was on the other side of the table from where it had always been ... I moved it back."
+    - **POV note:** the Ep 3 promise is kept. The letter is not on the page (ruling 31: written Dec 7, found Dec 12); the moved lamp is residue. FS-50.
 - **Notes:** The spine's open call is resolved toward the bedroom
   (`12:117-119`; Q47).
 
@@ -1008,6 +1072,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **POV note:** a second girl's "before" in a week; an echo of Lamar's "I
       want it before —" (`09:66-73`). Clay does not set them side by side on
       the page. Payoff: not scheduled for Sophie's.
+  - Ep 9, the dock, the landing, `p2/05:256-267`; `p2/08:55-67` — medium
+    - **Content:** "On Tuesday I counted four places where she stopped short ... *Before. Eighteen. Some experience. I am.* ... On Monday ... she did not stop short once"; then at the Suite door, "One night. Before —", "that is the one time all day she did"; Flag: *before. The same word she stopped on Tuesday morning* (`09:68`).
+    - **POV note:** "Eighteen" appears only as one of Tuesday's recalled stops (`p2/05:262`); she says eighteen and is seventeen, the pause her tell (ruling 36), and she is not asked her age on Dec 9. Internal tension: `p2/05:263-266` says she did not stop short from half past four "until she slept", `p2/08:61-63` has the one stop before she sleeps; Q142.
 - **Notes:** `12:157-158` lists *Before* and *Eighteen* as two of the four
   stopped sentences.
 - *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); the stated age is now *seventeen* (`10:263-267`), consistent with fourteen in 1999; read "eighteen" above as seventeen.*
@@ -1104,6 +1171,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** "the bag was on the chair where it had been since Wednesday with the papers in it I had not opened, and I looked at the bag the way you look at a bag"; that night moved by the strap to the floor under the
       window so her coat can have the chair: "I am recording that. It is a bag on a floor."
     - **POV note:** the folder stays shut; the bag moves because Lamar's coat needs the chair. ECHO `p2/03:24` holds against Ep 4 (`15:242-334`). "Since Wednesday" is loose (Q110).
+  - Ep 9, the dark room, `p2/08:105-131` — medium
+    - **Content:** "The bag on the floor under the window ... with the folder in the back pocket behind the chemistry book, with her name on the tab, unopened since Wednesday"; "One from a hand I know and have never seen attached to a wrist ... One I had never been able to open"; he chooses the ring.
+    - **POV note:** the folder stays shut on the fifth day; ECHO `p2/08:133` holds against `15:242-293`. "A hand I know" echoes `15:200-207` (Van Buuren's block capitals).
 - **Notes:** `15:301-302` quotes "*and her family*" with no source on the
   page: Q60. The bag recurs as a physical object each day through Dec 13 (the
   spine, `plot/part-2-week-spine.md:194-198`).
@@ -1249,8 +1319,12 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** Clay files "the warm floor" among his flags; the coals Pete banked are "still
       warm under their two splits" at twenty past one.
     - **POV note:** an ordinary warm; not counted. No new warm thing in the Ep 5 sense.
+  - Ep 9, the Rock Cafe, `p2/06:113-145` — heavy
+    - **Content:** the pipe in the back wall; the water "warm. Not hot ... The temperature of a hand"; "I had put my palm flat on a door under Flat Rock eight days before and it had been the same temperature, and I had stood on the Step a week before that with the Cup breathing iron up at me ... it is all the same water, warm, coming out of the rock in a place where water has no business being warm in December." Flag: *warm water out of the rock. The Cup. The door. The Rock. The column has four in it ... where it would go is under the whole Park.*
+    - **POV note:** the first warm thing since Sophie's room (the glass, the floor) and the first named water: but the flag names three and says four, the dam was not warm (`10:110-131`), and Sophie's glass and floor (the Ep 5 count of two) are omitted: Q139. The day arithmetic is loose ("eight days" is Dec 1, the door is Dec 2). CANON?-flagged (`p2/06:145`; Q133). FS-47.
 - **Notes:** The warms are a second counted list beside the iron list. Needs a
   payoff, a never-confirm ruling, or a cut.
+  Ep 9: the Rock Cafe's pipe adds a third warm place (the door, Sophie's glass and floor, the Rock) and the Cup's thermal water as a fourth, in a column of *water*; the Ep 5 count of "two warm things" (`18:204-206`) is not recalled. Q139.
 
 ### FS-28 Sophie's chain at her throat
 
@@ -1456,6 +1530,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** "I thought he had probably been here at dawn and gone again, the way Pete goes when a thing is too big for his hands ... That is what I thought. I am putting down what I thought."; Rachel: "Pete's giving me
       room. He does that. He knows I can't — he knows me."; Clay: "*he'll be at the dock tonight with grease to the elbow*"; no Pete at the fire, no count ("the four of us"); "I banked the fire the way Pete would have wanted."
     - **POV note:** two mis-explanations, one Clay's and one Rachel's; the dock scene does not count the absence (Q-W3 (a); Q86). Dec-2002 Clay does not know; the vantage line is Rule One ("I am putting down what I thought").
+  - Ep 9, Bridgewater, `p2/07:72-73` — subtle
+    - **Content:** "I have told you Pete's legend says the whole place is man-made. I have told you I did not laugh."
+    - **POV note:** the only mention of Pete on Dec 9, as the legend's teller (`02:146`). Nobody asks for him all day; Clay does not remember Sunday's "at the dock tonight" (`p2/02:276`). Day four of the absence by the calendar (the spine says "day three").
 - **Notes:** The man in the white suit and green tie is not on the page. Clay must not know until
   Dec 10; Nov-2003 Clay writes what he saw (Rule Number One, `22:122-126`). Q86 is the volume
   question; Q91 owns what Pete said into Rachel's hair.
@@ -1516,6 +1593,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 8, the dock, `p2/03:209-224` — medium
     - **Content:** Lamar's hands on Rachel's arms, three or four unheard words; Rachel's "Thank you" in a voice "I have never heard Rachel Snyder use before or since".
     - **POV note:** the unheard words are a withheld Nov-2003 detail; Clay "did not hear and am not going to guess at" them.
+  - Ep 9, the sand, `p2/07:200-228` — subtle
+    - **Content:** "Rachel had said, on the last stair of the Bricks, *you are going to go home tonight and she is going to be in your bed and you are not going to look either.* I looked."
+    - **POV note:** Clay answers the case without opening it ("There is nothing to flag"); the line is quoted accurately but "last stair" is loose (`p2/02:283-285`, `p2/02:317-319`; Q144).
 - **Notes:** FS-02, FS-24, FS-01. Q8.1 (a) taken (Q102). "He was there" (`p2/02:302-303`) against the spine's earlier-in-the-day killing: Q104.
 
 ### FS-39 The name Clay will not write, and "who else in that room caught it" (Ep 8)
@@ -1539,6 +1619,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 8, the room, `p2/04:173-175` — medium
     - **Content:** "I have gone back to that ceiling more than I have gone back to any room in this house but one, and I am not going to tell you which one yet."
     - **POV note:** Nov-2003 Clay. Candidates, my guess and not canon: the Artare Suite (FS-18; the letter is found there Dec 12, ruling 31) or his parents' room. The page does not say.
+  - Ep 9, the dark room, `p2/08:122-125` — medium
+    - **Content:** "I have gone back into it more than I have gone back into any room in this house but one."
+    - **POV note:** the formula of Ep 8 (`p2/04:173-175`) reused for Clay's own room on the ring night; the "one" is still unnamed. The Suite is described once and "you are going to be in it again" (`p2/08:80-82`), which makes it a candidate for the "one", my guess and not canon.
 - **Notes:** Needs a payoff, a never-confirm ruling, or a cut. FS-18.
 
 ### FS-41 "The third stroke": Lamar's engine (Ep 8)
@@ -1621,6 +1704,76 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** Matt: "They took him where they take everybody." "Where is that." "I don't know. I thought you'd know." "I have since found out. I am not giving it to you tonight." Flag: "Second time."
     - **POV note:** both Ep 7 and Ep 8 flag "Second time"; one is the third (Q126).
 - **Notes:** Ep 15 `p3/01:38` has "I asked you on the second where they take everybody, and again on the eighth" and omits the seventh (Q126). Ruling 58.
+
+### FS-47 English Rock: "what it was built against" and what was here first (Ep 9)
+
+- **Payoff:** none scheduled — never-confirm candidate (`bible/macro.md § Reveal-cadence rules`; the wall's origin) or cut; the sheet offers the pipe paragraph as a one-cut removal (sheet open questions 3 and 4).
+- **Payoff content:** who cut the Rock Cafe's back wall and what "weather" the people went into the rock for; whether Bridgewater's sand is the lake's own; whether one hand cut the dam, the Rock and the corridor.
+- **Plants:**
+  - Ep 9, the Rock Cafe, `p2/06:63-107` — heavy (Benchmark 1)
+    - **Content:** the back wall is "the living rock ... not finished, with the tool marks still in it"; "the only place in the Park that admits what it was built *against*"; "What weather, Joel."; Flag: *the wall is what they built. English Rock is where they went.* CANON?-flagged (`p2/06:109`; Q132).
+    - **POV note:** Clay's speculation: "I do not have the answer. I have the back wall."
+  - Ep 9, the Rock Cafe, `p2/06:113-145` — heavy
+    - **Content:** the warm pipe; "it is all the same water"; Flag: *under the whole Park*. CANON?-flagged (`p2/06:145`; Q133). FS-27.
+  - Ep 9, the Rock Cafe, `p2/06:170-177` — medium
+    - **Content:** Lamar: "Everything else in this town, somebody put there. The dock. The wall. Your house. Somebody decided, and then there it was. This was here first. They came and sat down next to it."
+    - **POV note:** the page does not show she means more than a regular's liking.
+  - Ep 9, the Rock Cafe, `p2/06:215-234` — heavy
+    - **Content:** "They are the dam's ... whoever cut the dam cut the back of the Rock Cafe, and the corridor under Flat Rock." CANON?-flagged (`p2/06:232`; Q135). FS-17.
+  - Ep 9, Bridgewater, `p2/07:48-92` — medium
+    - **Content:** "if you build a lake, you build its edges ... Bridgewater is the edge nobody built." CANON?-flagged (`p2/07:94`; Q136). FS-14.
+- **Notes:** All four CANON? flags are Clay's inference, reversible, and lean on the man-made-lake legend (`02:146`). The Ep 3 dam plants (FS-17) and the Ep 8 wall plants (FS-08) are the same family. Needs a payoff, a never-confirm ruling, or a cut.
+
+### FS-48 Lamar at the Rock Cafe: "sit on this side" and "He's been here a long time" (Ep 9)
+
+- **Payoff:** none scheduled — an owed line: a later scene with Clay alone at the Rock Cafe sitting "on this side" (not in `plot/`); otherwise never-confirm. Dec 13-15 (the confession and the staged death) frame it in Nov-2003 retrospect.
+- **Payoff content:** what "without me" meant; who "he" is who "has been here a long time" (the page says the proprietor).
+- **Plants:**
+  - Ep 9, the Rock Cafe, `p2/06:155-160` — subtle
+    - **Content:** "he said 'Miss Artare' and nothing to me, which I have thought about, and which I am going to let be a man knowing a regular customer."
+    - **POV note:** CANON?-flagged (`p2/06:160`; Q134); against Ep 2's Rock Cafe on Fri Nov 29 (`05:124`; Q46).
+  - Ep 9, the Rock Cafe, `p2/06:181-194` — medium
+    - **Content:** "When you come here without me, sit on this side. The wall's warmer." Clay: "I thought she meant *when you skip school alone* ... I have had eleven months with that sentence, Joel. It has not gotten smaller." Flag boxed.
+    - **POV note:** the spine's sign-off ("reads as small now and will not later").
+  - Ep 9, the Rock Cafe, `p2/06:198-211` — medium
+    - **Content:** a bill under the cup "that would have bought the table": "He's been here a long time."
+    - **POV note:** "I noticed it on the day and did nothing with it, which is the pattern of the day."
+- **Notes:** FS-01. Needs a payoff, a never-confirm ruling, or a cut.
+
+### FS-49 "Don't sell the house. Stay in it." (Ep 9)
+
+- **Payoff:** Thu Dec 12, the letter (ruling 31; `plot/part-1-week-spine.md:250-255`) — planned. Another lane's Ep 12 prose already echoes it ("I said that to you on the sand", `p2/17:136-138`); to be checked at the Ep 12 fold.
+- **Payoff content:** Lamar's instruction to Clay to keep the house, and the reason it is "the safest place on this water" (Ep 12).
+- **Plants:**
+  - Ep 9, Bridgewater, `p2/07:162-192` — medium
+    - **Content:** "Don't sell the house ... Whatever happens. Stay in the house ... You should be in that house. It's yours. It was always going to be yours. Stay in it." Flag under *why this house*.
+    - **POV note:** Clay: "I said all right ... the way you say all right to a thing that does not need saying." The one Lamar line of the day that points at plot (sheet open question 5); the writer may want it softer.
+- **Notes:** FS-16; FS-01; FS-19; FS-50.
+
+### FS-50 The Suite's wardrobe and the moved lamp (Ep 9)
+
+- **Payoff:** Thu Dec 12, Clay and Rachel find the letter (ruling 31) — planned. Another lane's Ep 12 prose pins it inside the wardrobe door and has "the lamp on the wrong side of the table" (`p2/17:62-87`); to be checked at the Ep 12 fold.
+- **Payoff content:** where the letter was and what Lamar left in her own room.
+- **Plants:**
+  - Ep 9, the east room, `p2/08:83-96` — medium
+    - **Content:** "A wardrobe with nothing of hers in it; I want that on the page, because it is strange and I did not think it was strange on Monday ... She kept nothing there. She had never kept anything there."; "The lamp was on the other side of the table from where it had always been. I noticed it the way you notice furniture. I moved it back."
+    - **POV note:** the lamp is residue of the Dec 7 letter-writing (ruling 31), unremarked; the wardrobe is "strange" in Nov-2003 retrospect. Ep 12's "I had thought that strange on Monday night for the first time" (`p2/17:69-72`) disagrees with "I did not think it was strange on Monday": Q145.
+- **Notes:** FS-18; FS-01. Sheet open question 6.
+
+### FS-51 "The last good day" and "the next entry has in it" (Ep 9)
+
+- **Payoff:** Tue Dec 10, the entry after (`plot/part-2-week-spine.md` Tuesday Dec 10: Mrs. Smith dies, Fake and Kennedy shot, Pete's absence noticed) — planned.
+- **Payoff content:** what the next entry has in it.
+- **Plants:**
+  - Ep 9, cold open, `p2/05:9-29` — medium
+    - **Content:** "I know what it was and I know what it was the last of"; "It was the last good day. There. Now let me give it to you as if I did not know that."
+    - **POV note:** the allowed forward hint, once, at the top; the reason is never given.
+  - Ep 9, Bridgewater, `p2/07:261-263` — subtle
+    - **Content:** "the tenth is not on the list and is the one I have been writing toward all week."
+  - Ep 9, the Suite, `p2/08:206-220` — medium
+    - **Content:** "I let it be the last good day for as long as it would hold, and it held until the light." "I know what the next entry has in it. You do not. I am going to let you have one more night of not knowing, the way I had one."
+    - **POV note:** closes on dread without content; nothing states a solution.
+- **Notes:** FS-01; FS-35 (Pete). The Dec 10 drafter owns the opening in the Suite or Clay's room (Q145).
 
 ---
 
