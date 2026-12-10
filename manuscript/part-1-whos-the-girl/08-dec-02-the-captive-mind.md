@@ -39,9 +39,9 @@ Then I went up.
 The Basement Table.
 
 Long. One seat for each of the seven, the President's at the end
-under the lamp, the Seat Member's at the other end, empty, as it
-is most Mondays; the Seat Member comes when he chooses and not when
-he is asked. Old oak. Initials cut into the underside going back to
+under the lamp, the Seat Member's at the other end, empty; the
+Seat Member comes to the Wednesday table when he chooses, not to a
+called one, and not when he is asked. Old oak. Initials cut into the underside going back to
 before anybody's grandfather, and if you run your hand under your
 own place you can feel your father's, and I do, every time.
 
@@ -56,7 +56,8 @@ Fisher for Flat Rock, who is host in that house and sits like it.
 Ben Lee, Valley Hill, farm hands folded on the oak. Matt Aurthur
 for Five Points, in a suit, because Five Points boys come to
 everything in a suit. Graham Canova down from Bridgewater, two
-hours of open water each way for a Monday meeting.
+hours of open water each way for a meeting called on a Monday, two
+nights before the table's own.
 
 "Gentlemen," I said. "I'm late. I know."
 

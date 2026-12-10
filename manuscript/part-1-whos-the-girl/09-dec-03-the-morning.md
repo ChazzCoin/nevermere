@@ -49,8 +49,8 @@ the first full sentence I heard on the third of December was:
 
 I want you to understand what she was asking. I was the President
 of the Machine, the morning after six boys had stood in front of a
-door under a mountain and I had told them nobody speaks of it past the boathouse door.
-There was a curfew on the water. There was a train somewhere in the
+door under a mountain and I had told them nobody speaks of it past
+the boathouse door. There was a curfew on the water. There was a train somewhere in the
 hills with men on it. A principal had been dead for a day and a
 half and the Board had not changed the furniture. I had a hundred
 reasons to be in a granite building by eight o'clock with my Friday

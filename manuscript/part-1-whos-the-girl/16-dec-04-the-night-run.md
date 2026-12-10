@@ -20,10 +20,10 @@ I came up our water at a quarter past nine with the curfew on and
 nobody to enforce it — there is no one to enforce anything in
 Nevermere; a curfew here is a sentence the Board says and everyone
 decides to hear — and the house was dark. Not the one light I
-leave. Dark. I had left in the morning with her in the kitchen and
-she had left after me and neither of us had turned a lamp on for
-the night, because neither of us had expected the other to come
-home to a dark house.
+leave. Dark. She had left in the morning before me, down the bank
+to her boat, and I had left after her, and neither of us had turned
+a lamp on for the night, because neither of us had expected the
+other to come home to a dark house.
 
 I tied the dinghy. I went up for the Fon Brun's key and the
 blankets. I did not go upstairs.
@@ -123,7 +123,7 @@ at night a hundred times and there is *always* somebody — a Zirconia
 boat with its music going, a fisherman from the Hill, a Board launch
 grey and silent going somewhere. Wednesday there was nothing. The
 lake was black glass to the mountains and we were the only thing on
-it, sat down in our own hull with our running light off, eight kids
+it, sat down in our own hull under one small running light, eight kids
 on a raft that cost more than a house, and the whole of Nevermere
 dark around us with its chairs stacked.
 
@@ -196,8 +196,8 @@ She went back to the bow.
 Pete said, "Rach," to her back, soft, and she did not turn around.
 
 Three, Joel. A boy on a boat, a girl at a door, a girl on a bow. I
-said to you two hours earlier in this entry that two was not a
-pattern. I am not going to say what three is. I am going to let you
+said to you at Five Points, four and a half hours before, that two
+was not a pattern. I am not going to say what three is. I am going to let you
 say it, because you have the whole week in front of you and I only
 had Wednesday.
 

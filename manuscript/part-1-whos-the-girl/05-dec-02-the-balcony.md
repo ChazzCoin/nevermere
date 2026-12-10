@@ -260,8 +260,9 @@ I did not say anything. I kept my hands on the wheel.
 
 "He was first with it last night. Before the Board had read it out
 to anyone. He was at your dock with it before nine o'clock." He
-looked at me to see if I knew that. I knew it. "He came back onto
-the water in the fall and nobody's sure why. The Board wants to
+looked at me to see if I knew that. I knew it. "He was out on the
+water in the fall more than a sophomore has reason to be, and
+nobody's sure why. The Board wants to
 know how he had the curfew before the curfew was signed."
 
 *So do I*, I did not say.

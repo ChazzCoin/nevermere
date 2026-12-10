@@ -47,10 +47,10 @@ day.*
 
 ---
 
-The ring hung on the corner of the dresser mirror where it has
-hung on its chain since they went in the ground, a year and a half
-of me routing my eyes around it the way you route yourself past a
-grave in a churchyard. That night my eyes landed there. There was
+The ring hung on the corner of the dresser mirror where it had
+hung on its chain since they went in the ground, seven months of me
+routing my eyes around it the way you route yourself past a grave
+in a churchyard. That night my eyes landed there. There was
 a stripe of moon coming off the canal through the blinds, the way
 it does when the water is glass, and it found the ring and left it
 out for me, the way the house leaves out everything I am not ready
@@ -125,7 +125,7 @@ with her face — no arranging me a soft version of herself. She
 just looked.
 
 "Then don't," she said. "Don't wear it for me, and don't wear it
-for them, and don't wear it because you think a year is long
+for them, and don't wear it because you think it's been long
 enough. Trust your heart. It'll tell you the morning it's ready
 and you'll do the clasp without thinking, and you won't cry, and
 that's the morning. Not before. Waiting isn't the same as being
