@@ -283,7 +283,8 @@ folder — I am telling you this and I know what it is — and I put
 my nose to the edge of it, once, where the paper showed, the way I
 do, and it smelled of nothing. Manila and cold and the boy's coat.
 No cedar. No her. Nothing in it that had ever been in a room with
-her. Paper *about*.
+her — not the fleece, not the chicory, not the clean of her I would
+know blind. Paper *about*.
 
 And I took my thumb out from under the band.
 

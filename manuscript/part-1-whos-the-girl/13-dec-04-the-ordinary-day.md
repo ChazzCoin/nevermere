@@ -60,11 +60,18 @@ and the nearest I have come is that we were *already*. We had
 skipped the part where you find out. We were on the far side of
 it, at seventeen, in a kitchen.
 
-I thought that was luck.
+I thought that was luck. I think it still. Whatever else is true of
+Wednesday, it does not get to say that a girl in my dead mother's
+kitchen at seven in the morning in my shirt with a pencil in her
+hair telling me to eat was anything other than the best thing that
+had happened in that house since my mother stood where she was
+standing. The eggs were bad. The coffee was plain. The radio said
+the weather with no words in it. I would take that kitchen over the
+hill, over the channel, over every lit room I have given you and
+every one I have not, and I would take it knowing everything, and I
+am not going to be talked out of that by my own later pages.
 
-I am going to leave the sentence there. You know by now what I do
-with sentences like that. I am not going to do it this morning.
-This morning she made eggs.
+This morning she made eggs. I am leaving it there.
 
 ---
 

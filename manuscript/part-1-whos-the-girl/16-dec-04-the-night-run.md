@@ -239,6 +239,19 @@ thing that had changed in it was me.
 I went up. The bed was made, the way she had made it Tuesday
 night, corner by corner. Nobody in it.
 
+I stood and looked at it. I want to tell you about the corners,
+because the corners are her and I have not given you them. She
+makes a bed the way the dam was built, as if someone would be
+checking in a hundred years. The sheet pulled so the fold runs true
+the whole edge. The blanket squared at the foot. The pillow set,
+not thrown. My mother made a bed like that and nobody else I have
+ever known did, until a girl in a bad boat came up my stairs at
+fourteen and started doing it without being asked, and I have slept
+in that work for three years and never once said thank you for it,
+and I am saying it here, to a made bed with nobody in it, at half
+past one in the morning, in the only place I have left to say
+things.
+
 I put the bag on the chair by the door. I did not take the folder
 out. I undressed in the dark with the canal coming grey through the
 blinds she had left up and I got into a made bed alone for the
