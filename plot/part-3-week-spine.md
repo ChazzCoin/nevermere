@@ -188,7 +188,7 @@ lines.
 | Mon 12/16 | The ETA wants Hark's location and the girl's (his interrogators). The ETA is hunting *a boy* Lamar had been searching for, "possibly Pete" (the woman). Simone was Hark's agent, sent to save him, and some of the ETA's and Hark's past *(16-B)* (Simone). Simone is dead (she died in his arms). Pete was taken by a man in a white suit, Andrew Copeland, and sent back to help protect Clay and Sophie *(16-A, R1 §10)* (Pete). | That he is the boy. Where Pete went in time. |
 | Tue 12/17 | Votolato is ETA (he saw it). The ETA took Sophie and other girls because they could not tell which was she (he saw it, and inferred). Rachel and Page Pinker taken with her; Mr. Fisher and Willason Pinker dead *(17-A)*. | Where the girls are held (until the plan); who gave the house away. |
 | Wed 12/18 | The Valley Hill house is a well-kept allies' hideout (Illene and Laila). Who will fight (the meeting). | Same as Dec 17. |
-| Thu 12/19 | Bishop is real; his doctrine: "the two of them can't live" (Bishop). His parents "prolonged the crime" (Bishop) *(19-C)*. Kennedy killed her father and Bishop (he saw it). Oasii is on their side, a Godrick *(19-B, Q19.2)* (Oasii, in action; the word as they get out). | *Why* the two of them. Melancholia, the ark, the boy. |
+| Thu 12/19 | Bishop is real; his doctrine: "the two of them can't live" (Bishop). His parents "prolonged the crime" (Bishop) *(19-C)*, heard as threat or riddle, not decoded (R1 §32). Kennedy killed her father and Bishop (he saw it). Oasii is on their side, a Godrick *(19-B, Q19.2)* (Oasii, in action; the word as they get out). | *Why* the two of them. Melancholia, the ark, the boy. |
 | Fri 12/20 | Ron is dead, and he knows why: the turn he has known of since Dec 11 (*20-B*). Sophie is more than he thought (felt at the Fairway, `part-3…md:124-126`), not told. | Same as Dec 19. |
 | Sat 12/21 | Who he is: the boy Hark saved, Andrew Copeland's alternate self, the one the prophecy means (Sophie). Melancholia: the paired ark, her life there, its fall, her guardians (Sophie). Nevermere is an ark (Sophie). How she knew him; her side (Sophie). The library (he and Sophie opened it) *(21-C, R1 §3)*. | Lamar lives. Where Melancholia was; the train track; the stone's origin; the catastrophe's name (never, `bible/melancholia.md:184-233`). The name of the archive (never on the page). |
 | Sun 12/22 | Same as Dec 21. | Same. |
@@ -935,7 +935,8 @@ first time they are named a pair, it is by the man who wants them dead.
 
 **What Clay knows by the end of the day:** Bishop is real and led the
 ETA (he saw him). His doctrine: the two of them can't live; their
-lives are the price (Bishop). His parents "prolonged the crime" (Bishop).
+lives are the price (Bishop). His parents "prolonged the crime" (Bishop),
+heard as threat or riddle, not decoded (R1 §32).
 Kennedy killed her father and Bishop (he saw it). Oasii is on their
 side, a Godrick (19-B in action; Q19.2, the word as they get out).
 Sophie, Rachel and Page are back (19-D).

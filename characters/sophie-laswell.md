@@ -114,7 +114,9 @@ Sophie sees Laurel Park's wall, she is looking at her dead home. The
 wall is *visible from most of Nevermere*. This means **she is
 triggered constantly** — at the dock, on boats, walking school paths,
 on her own hilltop. Every wide shot in Season 1 is, for Sophie, a
-ghost shot.
+ghost shot. *(Said to Clay on Sat Dec 21, not earlier (R1 §27). She
+says the walls are the same; the stone's origin is never confirmed,
+`bible/melancholia.md` § 5.)*
 
 Drafting cue: in scenes where the wall is on-screen and Sophie is
 present, give her a half-beat of stillness, a held breath, a slight
@@ -198,7 +200,8 @@ destroys time.
 
 - Sophie knows everything from the start.
 - Clay knows nothing.
-- She has to keep all of it from him until Hark tells him directly.
+- She has to keep all of it from him until she tells him herself, Sat
+  Dec 21 on her back patio (R1 §2).
 
 This is one of the most important things in the show: the texture of
 their early scenes is *her holding back*. **Drafting rule for Season

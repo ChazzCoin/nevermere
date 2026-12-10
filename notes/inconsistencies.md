@@ -815,6 +815,77 @@ above) is written as a **coda after Clay's last entry, outside the
 journal**, and marked as such. Standards rule 7 governs Clay's
 entries; the coda is the one piece of the book that is not one.
 
+### The Table's standing night (R1 §35)
+
+Open: Ep 2 called the Captive Mind's meeting "most Mondays" and "a
+Monday meeting"; Ep 4 and `plot/part-1-whos-the-girl.md` (Wed Dec 4,
+"the regular weekly meeting") make Wednesday the standing night.
+**Decided:** **Wednesday** is the Captive Mind's standing meeting. **Mon
+Dec 2 was a called meeting.** The Ep 2 prose recast
+(`08-dec-02-the-captive-mind.md:43, 58`) is the drafter's. No bible
+file states the night.
+
+### Lamar's age (R1 §36)
+
+**Decided:** Lamar is **seventeen**. Ep 3's "the pause before
+eighteen" is her tell and stays; Ep 9 matches it (drafter's).
+
+### Sophie's name, Dec 7-8 (R1 §37)
+
+**Decided:** Clay catches **"Sophie Laswell" on Sat Dec 7** (Week 1
+spine). On **Dec 8** he has the name and does not yet know what she
+is; Week 2 prose treats it so.
+
+### How Clay learns Ron is ETA (R1 §38, Week 2 spine Q11.5)
+
+**Decided:** **Wed Dec 11**: Ron, wounded, tells Clay **himself**
+after Whitney dies. Nobody else carries it. The **Dec 14 end state**
+includes it. Refines *Ron's ETA reveal (R1 §13)* above.
+
+### Andrew's name on Dec 13 (R1 §39, Week 2 spine Q13.5)
+
+**Decided:** **not spoken.** Hark does not name Andrew Copeland on
+Dec 13; the name arrives with **Pete on Mon Dec 16** (R1 §10).
+
+### The ring on the mirror (R1 §40)
+
+**Decided:** the ring hung on the dresser mirror **seven months**
+(May 2002 to December), until Clay took it down; he wears it from
+**Mon Dec 9** (R1 §3). Every "a year and a half" about the ring on a
+December date is **"seven months."** `04-dec-01-bedroom.md:50-51`
+("had hung ... seven months") was made by the Week 1 drafter (#77).
+The cold open's "my mother a year and a half in the ground" is the
+Nov-2003 vantage, not the ring, and stands.
+
+### Ep 4 CANON? flags accepted (R1 §41)
+
+**Decided:** accepted as canon as drafted in Ep 4 (Wed Dec 4):
+**Aurthur's back room and Doyle** (ledger Q51); **the static
+fragment** (Q52); **the Abyss as Clay tells it to Joel** on Dec 4
+(Q53).
+
+### Dec 15 funerals (R1 §42)
+
+**Decided:** Sun Dec 15 buries **Lamar** (closed casket, R1 §4),
+**Whitney** and **Mrs. Smith**. **Pete has none:** he is missing, and
+back on Mon Dec 16. Arcadia's funeral is not among them; when it
+happens stays open (see *Pete's "Sunday funeral aftermath"* under
+Open).
+
+### What Fake learns about his family (R1 §43)
+
+Open: see *What Fake learns about his family (after R1 §22)* under
+Open. **Decided:** on **Wed Dec 11, when his father dies**, Fake
+learns that Mr. Wittle was **Sacred Society** (`bible/factions.md`).
+Fake's Week 2-3 beats follow from that and nothing else.
+`characters/fake-wittle.md` § Hidden weight reads so.
+
+### Register arc: Sophie's history (R1 §44)
+
+**Decided:** "since they were small" is wrong. Sophie arrived about
+**1998**; Clay has known her **four years**. Applied in
+`voice/register-arc.md` (commit 4627170).
+
 ---
 
 ## Open
@@ -864,20 +935,24 @@ entries; the coda is the one piece of the book that is not one.
   in source.
 - **Mr. Panorama vs. The Panorama family.** Hark is the only known
   member. Are there others?
-- **What Fake learns about his family (after R1 §22).** With Mr.
+- ~~**What Fake learns about his family (after R1 §22).** With Mr.
   Wittle ruled Sacred Society, `characters/fake-wittle.md`'s "Learns at
   some point that his family is ETA-affiliated. Chooses Clay anyway"
   has no footing, and no file says what replaces it. The Week 3 spine
   (Q18.3, CHOSEN (a)) lands the cost on the Dec 22 dock: his father,
   killed Dec 11 for the side Fake took a bullet for. Needs a ruling
   before the line in Fake's file is rewritten. (Logged 2026-12-10,
-  canon-editor.)
+  canon-editor.)~~ **Closed 2026-12-10 (R1 §43):** on Dec 11, when his
+  father dies, Fake learns Mr. Wittle was Sacred Society. See *What
+  Fake learns about his family (R1 §43)* under Closed.
 - **Pete's "Sunday funeral aftermath" (Week 2 spine Q8.2).**
   `characters/pete-mart.md` has "the Sunday funeral aftermath" masking
   his absence Dec 8-10; the beat-out has no funeral Dec 8, and Dec 15
   is titled *Funerals*. No ruling covers it; the spine leans (a), no
   funeral Dec 8. Pete's line is left as is until ruled. (Logged
-  2026-12-10, canon-editor.)
+  2026-12-10, canon-editor.) R1 §42 sets the **Dec 15** funerals
+  (Lamar, Whitney, Mrs. Smith) and does not include Arcadia's, so it
+  does not settle Dec 8; still open.
 
 ### World
 
@@ -886,7 +961,8 @@ entries; the coda is the one piece of the book that is not one.
   story are open.
 - **"Red Bricks" as a verb.** Rachel "Red Bricks" Clay on Sun Dec 8.
   Define.
-- **The Brook.** Where Oasii is held. Inside which suburb?
+- **The Brook.** Where Oasii is held. Inside which suburb? Unplaced
+  for now (Week 3 spine Q15.2 (a), R1 §33); drafters flag it.
 - ~~**Howl** = Laurel Lay's original name (resolved). But the
   Poinsettias' charter cites "ideas from Howl" — was she a thinker /
   did she leave writings, or is "Howl's ideas" the colloquial name for

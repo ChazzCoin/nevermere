@@ -66,7 +66,10 @@ Closed 2026-05-04:
   on Dec 3 even though it's nostalgia, not active.
 - **Vestavia.** Resolved as the Board's mansion next to the high
   school. Used Thu Dec 5.
-- **The Brook.** Where Oasii is held. Inside which suburb?
+- **The Brook.** Where Oasii is held. Inside which suburb? Unplaced
+  for now (Week 3 spine Q15.2 (a), R1 §33): drafters flag `<!-- CANON?
+  where the Brook is -->` and give only the boat time; the lead may
+  place it at a fold.
 
 ## Society
 

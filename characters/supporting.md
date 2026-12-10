@@ -123,8 +123,8 @@ weight.
 
 - **Evan Stone** — Plantation Walk Rep, VP. Comes to fetch Clay on Sun
   Dec 15.
-- **Stephen Wittle** — former president, Seat Member. (Fake's father —
-  also see above under deaths.)
+- **Stephen Wittle** — former president, Seat Member until his death
+  Wed Dec 11. (Fake's father — also see above under deaths.)
 - **Graham Canova** — Bridgewater Rep.
 - **Ben Lee** — Valley Hill Rep.
 - **Shin Fisher** — Flat Rock Rep. Addressed as Shin, never "Mr.
