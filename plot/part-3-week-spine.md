@@ -13,11 +13,16 @@ episode-drafter a day they can write without inventing canon. Every day
 carries its beats with their sources, a scene budget, an end-state and
 a knowledge-by-date line for Clay.
 
-Where the beat-out contradicts itself or another file, the day carries
-an **OPTION BLOCK**: the options, what each implies, and the lead's
-recommended option marked **RECOMMENDED (lead)**. Where the lead made
-no recommendation, the block says **Spine lean**. A recommendation is
-not canon until the writer rules; once ruled, the ruling belongs in
+The writer's rulings of 2026-12-10 (`files/R1-rulings.md`, cited as
+**R1 §n**) settle the questions that gated this week. Where a ruling
+decides a block, the block is written as the line, marked **RULED
+(R1 §n)**, and the alternative survives as one line in the day's open
+questions. Where the beat-out contradicts itself or another file and no
+ruling decides it, the day carries an **OPTION BLOCK** with the line
+this spine chose for the story marked **CHOSEN** (R1 §23: the lead
+confirms at review) and the alternative with what it implies. The
+Dec 17 and Dec 19 casualties are two named options with no choice
+marked: the lead picks (R1 §9). Rulings belong in
 `notes/inconsistencies.md` Closed, not here. A day whose sources leave
 a bible-level fact missing is marked **THIN** in its heading with the
 gap named. Proposals that are not in any source are labelled *option*;
@@ -171,20 +176,21 @@ plan; it is budgeted at the bottom of the band, not below it.
 
 ## Clay's knowledge, by date (summary)
 
-The per-day lines below are the authority; this is the index. Under
-the recommended options throughout, and on the Week 2 spine's
-recommended options (11-A, 12-A, 13-A, 13-B (A), 13-C (A), 14-B (A)).
+The per-day lines below are the authority; this is the index. On the
+rulings (R1 §1-4, 13: the Week 2 spine's 11-A, 12-A, 13-A, 13-B (A),
+13-C (A), 14-B (A), and Ron's reveal on Dec 11) and this spine's CHOSEN
+lines.
 
 | End of | Clay knows (and who told him) | Clay does not know |
 |---|---|---|
-| Sat 12/14 *(Week 2 end)* | Hark = Mr. Panorama = Van Buuren · Sophie is the girl; protect her · Lamar was ETA and killed Arcadia (confessed) · Lamar is dead (believed) · Hark has lived ~5,000 years; time is a god; the Oust turned BC into the ETA · his parents were Godricks · the Abyss opened the vault without him (the Week 2 spine, Dec 13–14). | He is the boy / Andrew's alternate self. Melancholia, the ark. Lamar lives. Pete was taken by Andrew. Votolato is ETA. |
+| Sat 12/14 *(Week 2 end)* | Hark = Mr. Panorama = Van Buuren · Sophie is the girl; protect her · Lamar was ETA and killed Arcadia (confessed) · Lamar is dead (believed) · Hark has lived ~5,000 years; time is a god; the Oust turned BC into the ETA · his parents were Godricks · the Abyss opened the vault without him (the Week 2 spine, Dec 13–14) · Ron had been ETA-aligned and Whitney's death turned him (Dec 11, R1 §13). | He is the boy / Andrew's alternate self. Melancholia, the ark. Lamar lives. Pete was taken by Andrew. Votolato is ETA. |
 | Sun 12/15 | Oasii was caught trying to get into the room at the end of the tunnel (Evan Stone). What Oasii gives up *(15-A)* (Oasii). Votolato met a figure and walked into a Flat Rock Village store and did not come out (he was there). | Oasii is a Godrick. Votolato is ETA (suspected, not known). |
-| Mon 12/16 | The ETA wants Hark's location and the girl's (his interrogators). The ETA is hunting *a boy* Lamar had been searching for, "possibly Pete" (the woman). Simone was Hark's agent, sent to save him, and some of the ETA's and Hark's past *(16-B)* (Simone). Simone is dead (she died in his arms). Pete was taken by a man in a white suit, Andrew Copeland, and sent back to help protect Clay and Sophie *(16-A (A))* (Pete). | That he is the boy. Where Pete went in time. |
-| Tue 12/17 | Votolato is ETA (he saw it). The ETA took Sophie and other girls because they could not tell which was she (he saw it, and inferred). Who died at the house *(17-A)*. | Where the girls are held (until the plan); who gave the house away. |
+| Mon 12/16 | The ETA wants Hark's location and the girl's (his interrogators). The ETA is hunting *a boy* Lamar had been searching for, "possibly Pete" (the woman). Simone was Hark's agent, sent to save him, and some of the ETA's and Hark's past *(16-B)* (Simone). Simone is dead (she died in his arms). Pete was taken by a man in a white suit, Andrew Copeland, and sent back to help protect Clay and Sophie *(16-A, R1 §10)* (Pete). | That he is the boy. Where Pete went in time. |
+| Tue 12/17 | Votolato is ETA (he saw it). The ETA took Sophie and other girls because they could not tell which was she (he saw it, and inferred). Rachel and Page Pinker taken with her; Mr. Fisher and Willason Pinker dead *(17-A)*. | Where the girls are held (until the plan); who gave the house away. |
 | Wed 12/18 | The Valley Hill house is a well-kept allies' hideout (Illene and Laila). Who will fight (the meeting). | Same as Dec 17. |
-| Thu 12/19 | Bishop is real; his doctrine: "the two of them can't live" (Bishop). His parents "prolonged the crime" (Bishop) *(19-C)*. Kennedy killed her father and Bishop (he saw it). Oasii is on their side *(19-B)* (Oasii, in action). | *Why* the two of them. Melancholia, the ark, the boy. |
-| Fri 12/20 | Ron is dead (*20-B*). Whether Ron had been ETA-aligned depends on Q11.5 (the Week 2 spine) and 20-B. Sophie is more than he thought (felt at the Fairway, `part-3…md:124-126`), not told. | Same as Dec 19. |
-| Sat 12/21 | Who he is: the boy Hark saved, Andrew Copeland's alternate self, the one the prophecy means (Sophie). Melancholia: the paired ark, her life there, its fall, her guardians (Sophie). Nevermere is an ark (Sophie). How she knew him; her side (Sophie). The library (he and Sophie opened it) *(21-C (A))*. | Lamar lives. Where Melancholia was; the train track; the stone's origin; the catastrophe's name (never, `bible/melancholia.md:184-233`). The name of the archive (never on the page). |
+| Thu 12/19 | Bishop is real; his doctrine: "the two of them can't live" (Bishop). His parents "prolonged the crime" (Bishop) *(19-C)*. Kennedy killed her father and Bishop (he saw it). Oasii is on their side, a Godrick *(19-B, Q19.2)* (Oasii, in action; the word as they get out). | *Why* the two of them. Melancholia, the ark, the boy. |
+| Fri 12/20 | Ron is dead, and he knows why: the turn he has known of since Dec 11 (*20-B*). Sophie is more than he thought (felt at the Fairway, `part-3…md:124-126`), not told. | Same as Dec 19. |
+| Sat 12/21 | Who he is: the boy Hark saved, Andrew Copeland's alternate self, the one the prophecy means (Sophie). Melancholia: the paired ark, her life there, its fall, her guardians (Sophie). Nevermere is an ark (Sophie). How she knew him; her side (Sophie). The library (he and Sophie opened it) *(21-C, R1 §3)*. | Lamar lives. Where Melancholia was; the train track; the stone's origin; the catastrophe's name (never, `bible/melancholia.md:184-233`). The name of the archive (never on the page). |
 | Sun 12/22 | Same as Dec 21. | Same. |
 
 ---
@@ -206,6 +212,8 @@ meets is unnamed (`part-3…md:32-33`).
    finish at his parents' graves (`part-3…md:24-27`).
 2. **The Sunday dock.** Everyone is on the dock (`part-3…md:28`); the
    Sunday dock ritual (`part-2…md:54`; `bible/coherence.md:96-102`).
+   The golf balls toward the school, first reprise of the ritual
+   planted Dec 6 or 7 (R1 §27; `part-3…md:149-150`).
 3. **Evan Stone arrives by boat.** Clay has to come to the Brook now:
    they have captured a man trying to get into the room at the end of
    the tunnel. Oasii (`part-3…md:28-30`; `characters/supporting.md:122-123`).
@@ -220,10 +228,11 @@ meets is unnamed (`part-3…md:32-33`).
    `characters/kennedy-votolato.md:41-42`). It continues Kennedy's
    Dec 12 evidence (`characters/kennedy-votolato.md:39-40`).
 
-**OPTION BLOCK 15-A — what Oasii gives up (audit gap 5, the Dec 15
-candidate)**
+**15-A — what Oasii gives up. The bound is RULED (R1 §5: the meaning of
+Melancholia and the ark lands Dec 21, from Sophie); the content is
+CHOSEN.**
 
-- **(A) Spine lean: the war's shape, not its history.** Oasii talks as
+- **CHOSEN: the war's shape, not its history.** Oasii talks as
   Bishop's right-hand man would, to a captor: the ETA is in Nevermere
   in force; it wants the girl; Bishop is real and close; the killings
   are chosen, not random (the second read is the node list,
@@ -237,13 +246,8 @@ candidate)**
   *Implies:* the day's "understand what they are dealing with" is
   scale and intent; Clay goes into Dec 16 knowing he is at war and not
   knowing why he matters to it.
-- **(B) Oasii names Melancholia and the ark.** The Season 3 mythos
-  break lands on Dec 15 from an enemy's mouth
-  (`bible/melancholia.md:197-206`).
-  *Implies:* the word arrives first from the ETA's side, and Sophie's
-  Dec 21 telling is no longer the first time; `characters/sophie-laswell.md:81`
-  ("She does not tell him any of this until Sat Dec 21") still holds
-  for her own story only. Not recommended by the lead (see 21-A).
+- *Alternative, now closed by R1 §5:* Oasii names Melancholia and the
+  ark (audit gap 5's Dec 15 candidate). Do not draft it.
 
 **OPTION BLOCK 15-B — where Sophie goes after the graveyard**
 
@@ -260,7 +264,7 @@ two she goes home to the fortress Hark built
   asking for the girl's location, the guard moves her to the fortress.
   *Implies:* Clay learns it on his return; Dec 17's fetch has a cause
   (he wants her where he can see her).
-  *Spine lean:* (B).
+  **CHOSEN:** (B).
 
 **Arc beat:** the first casualty. "Clay realizing Lamar was the first
 casualty of a war he didn't know he was in" (`bible/macro.md:314-315`).
@@ -268,9 +272,8 @@ The day opens on her grave and closes on a man walking into a shop and
 out of the world.
 
 **Clay/Lamar line:** the tombstone. Two days after the confession.
-Under 13-C (A) the casket was closed and he never saw the body again
-(the Week 2 spine, 13-C); if the writer rules 13-C (B) the funeral
-changes. Grief is specific and logistical before it is lyrical (the
+The casket was closed and he never saw the body again (RULED, R1 §4;
+the Week 2 spine, 13-C (A)). Grief is specific and logistical before it is lyrical (the
 Week 2 spine, Principle 4). Nov-2003 Clay does not know she lives
 (`characters/lamar-artare.md:102-103`). *Never* a wink.
 
@@ -292,12 +295,12 @@ Functional before romantic (`bible/coherence.md:283-284`).
 
 **What Clay knows by the end of the day:** everything of Dec 14, plus:
 Oasii was caught trying to get into the vault room (Evan Stone); the
-ETA's shape and intent under 15-A (A) (Oasii); Votolato talked to
+ETA's shape and intent under 15-A (Oasii); Votolato talked to
 someone and vanished into a Flat Rock Village store (he was there). He
 suspects Votolato; he does not know.
 
 **KNOWLEDGE-BY-DATE (Clay, end Dec 15):** + Oasii caught · the ETA in
-force, wanting the girl, Bishop close (15-A A) · Votolato's
+force, wanting the girl, Bishop close (15-A) · Votolato's
 disappearance. *Not:* Oasii a Godrick; Votolato ETA (confirmed Dec 17);
 the boy; Melancholia.
 
@@ -309,10 +312,11 @@ the boy; Melancholia.
    ending at his parents. The cold stone; the smell of turned earth to
    his nose, once. About 2,200 words. *Sign-off:* at his parents'
    graves, what he doesn't say aloud to them.
-2. **The dock.** Everyone there and the empty places counted. Short.
-   About 1,600 words. *Sign-off:* Evan Stone's boat coming in too fast.
+2. **The dock.** Everyone there and the empty places counted; a few
+   golf balls hit at the school, half-hearted, the week's first reprise.
+   Short. About 1,600 words. *Sign-off:* Evan Stone's boat coming in too fast.
 3. **The Brook: Oasii.** The man in the chair. Pulled lines under
-   15-A (A). Clay does not enjoy this (`bible/captive-mind.md:62-67`
+   15-A. Clay does not enjoy this (`bible/captive-mind.md:62-67`
    sets the register for the Machine's interrogations). About 2,600
    words. *Sign-off:* the line of Oasii's that Clay could not stop
    hearing.
@@ -327,7 +331,7 @@ the boy; Melancholia.
 
 **END-STATE (night):**
 - *Clay* — home, Laurel Park; ring on (the Week 2 spine, 11-B).
-- *Sophie* — at Clay's house under 15-B (B); at her fortress under (A).
+- *Sophie* — at Clay's house (15-B); moved to her fortress tomorrow.
 - *Oasii* — held at the Brook.
 - *Mr. Votolato* — gone from sight in Flat Rock Village.
 - *Kennedy* — with Clay's group; her father missing.
@@ -345,16 +349,21 @@ the boy; Melancholia.
 `plot/part-2-death-of-the-first-crusade.md:54`; the Week 2 spine, Dec 13–14.
 
 **Open questions:**
-- **Q15.1 The casket.** Carries the Week 2 spine's 13-C.
-  (a) Closed, and nobody says why (13-C (A)). *Implies:* the grief is
-  whole and the second read sees the staging.
-  (b) Open, under 13-C (B). *Implies:* the staged body is seen up close
-  and needs a mechanism the page cannot give without spoiling.
+- **Q15.1 The casket.** RULED closed (R1 §4). *Alternative not taken:*
+  an open casket, which would show the staged body up close.
+- **Q15.1b Does anyone say why it is closed?**
+  (a) No one; Clay does not ask. *Implies:* the second read sees the
+  staging; the first read sees grief.
+  (b) Someone gives a reason Clay accepts. *Implies:* a cover story,
+  which is Hark's work, unseen; it must not wink.
+  **CHOSEN:** (a).
 - **Q15.2 Where the Brook is.**
   (a) Unplaced: the drafter flags `<!-- CANON? where the Brook is -->`
   and gives only the boat time. *Implies:* nothing invented.
   (b) The writer places it in a suburb. *Implies:* a new fact for
   `bible/world.md`.
+  **CHOSEN:** (a); the lead may place it at the fold (standing
+  delegation, R1 preamble).
 - **Q15.3 When Clay opens the Dec 4 papers on Lamar's family**
   (the Week 2 spine, Q-W2, lean (a): Week 3).
   (a) Tonight, after the grave. *Implies:* the papers read as an
@@ -362,11 +371,17 @@ the boy; Melancholia.
   Lamar being alive.
   (b) Never in Book 1; they stay in the bag. *Implies:* the setting-aside
   ends unresolved, a Book 2 door.
+  **CHOSEN:** (a). Ep 4 put them unopened in his father's school bag
+  (`manuscript/part-1-whos-the-girl/15-dec-04-the-captive-mind.md:289-291`).
+  What they hold is in no file: the drafter flags
+  `<!-- CANON? the Dec 4 papers' contents -->` and keeps them short of
+  anything the confession didn't already give.
 - **Q15.4 Who is "a few others" on the tail?**
   (a) Matt and Page Pinker. *Implies:* Matt beside Kennedy on the day
   her father vanishes; a Pinker's eye for a figure.
   (b) Abyss members (Huron, Dev). *Implies:* the tail is a Machine
   operation, and Clay keeps the gang out of it.
+  **CHOSEN:** (a).
 
 ### Monday December 16 — *Clay is Taken / Simone Westgrey / Pete Returns* — OPTION BLOCK — THIN
 
@@ -401,11 +416,10 @@ Mon Dec 16).
    Simone dives in front of Clay and dies in his arms while the gang
    fights; they take her body and run (`part-3…md:57-59`).
 
-**OPTION BLOCK 16-A — Andrew and what Pete tells (audit gap: Andrew
-in Book 1)**
+**16-A — Andrew and what Pete tells. RULED (R1 §10): Andrew never
+appears on the page in Book 1; Pete tells it, today.**
 
-- **(A) RECOMMENDED (lead): Andrew never appears on the page in Book
-  1; Pete tells it, today.** After the breakout, Pete gives Clay the
+- After the breakout, Pete gives Clay the
   told version (`bible/book-of-alignment.md:116-122`: the ten days are
   Pete's own volume). Pete *may* say: he was taken at Honey and the
   Pot by a man in a white suit and a bright green tie
@@ -425,17 +439,17 @@ in Book 1)**
   *Implies:* Clay hears "protect Clay and Sophie" the same night the
   woman asked him about a boy. Heard, set aside, the Week 2 pattern
   (the Week 2 spine, Principle 1): he does not put them together until
-  Sophie does on Dec 21. Ep 16's budget takes a fifth scene.
-- **(B) Andrew is seen once, at a distance.** A white suit at the edge
-  of the breakout, never speaking (`characters/andrew-copeland.md:54-56`,
-  "may or may not appear directly"; `notes/open-questions.md:42-44`).
-  *Implies:* Clay meets his other self without knowing it, a strong
-  second-watch image; it is new canon the writer must rule, and it
-  crowds the most crowded day.
+  Sophie does on Dec 21. *Why he doesn't:* the woman herself named the
+  boy as "possibly Pete" (`part-3…md:48-49`), and that night Pete walks
+  back in, taken by a time traveler, so the boy in Clay's head is
+  Pete; and "protect Clay and Sophie" sounds to him like the job Hark
+  gave him on Dec 13 (protect her) with his own name on the guard
+  list. The drafter gives Clay that reading on the page, once, and
+  lets the reader doubt it. Ep 16's budget takes a fifth scene.
 
 **OPTION BLOCK 16-B — what Simone says**
 
-- **(A) Spine lean: Bishop and Hark.** That Bishop was once Hark's
+- **(A) CHOSEN: Bishop and Hark.** That Bishop was once Hark's
   protégé and travel partner, and that the break was over Alignment as
   a gift or a weapon (`characters/hark.md:182-184`;
   `characters/bishop.md:9-27`). ETA intel at the level of a prisoner:
@@ -457,27 +471,26 @@ himself and he has nothing to give.
 
 **Clay/Sophie line:** the question he can't answer, and won't. *Where
 is the girl.* Every blow in the white room is a question about her.
-Under 15-B (B) she is moved while he is gone; he learns it at night.
+She is moved to her fortress while he is gone (15-B); he learns it at night.
 
 **Negative-space track:**
-- *Andrew* — off-page under 16-A (A); known only as Pete tells him.
+- *Andrew* — off-page under 16-A; known only as Pete tells him.
 - *Who Clay is.* The woman's "boy" is about him; neither of them says
   so.
 - *The woman.* Unnamed; the page does not explain her.
 - *Hark* — Simone's sender. Not on the page.
-- *Sophie* — under 15-B (B), moved without him.
+- *Sophie* — moved without him (15-B).
 
 **What Clay knows by the end of the day:** the ETA wants Hark's
 location and the girl's (his interrogators); the ETA is hunting a boy
 Lamar searched for, maybe Pete (the woman); Simone was Hark's agent,
 sent to save him, plus 16-B (Simone); Simone is dead (he held her);
 Pete was taken by Andrew Copeland, a man in a white suit, and was sent
-back to help protect Clay and Sophie (Pete, under 16-A (A)).
+back to help protect Clay and Sophie (Pete, under 16-A).
 
 **KNOWLEDGE-BY-DATE (Clay, end Dec 16):** + the ETA wants Hark and the
 girl · a boy Lamar was hunting · Simone was Hark's · Simone dead ·
-Pete back; Andrew Copeland took him; "protect Clay and Sophie" (16-A
-A). *Not:* that he is the boy; where Pete went; Melancholia.
+Pete back; Andrew Copeland took him; "protect Clay and Sophie" (16-A). *Not:* that he is the boy; where Pete went; Melancholia.
 
 **Suggested scenes:**
 1. **The run.** Laurel Park to Five Points to open channel; the boat
@@ -493,7 +506,7 @@ A). *Not:* that he is the boy; where Pete went; Melancholia.
    Pinkers; the shots; Simone in front of him; her weight; they carry
    her. About 2,200 words. *Sign-off:* her body in the boat, or her
    hand going slack.
-5. **Night: Pete.** Somewhere safe; Pete's told version under 16-A (A).
+5. **Night: Pete.** Somewhere safe; Pete's told version under 16-A.
    About 1,600 words. *Sign-off:* "protect Clay and Sophie", and what
    Clay does not ask.
 
@@ -508,7 +521,7 @@ lengthen the torture.
 - *Pete* — back, with Clay.
 - *Simone* — dead; her body with them (buried Dec 20).
 - *Mr. Taylor, Mr. Bruce, the Pinkers* — with Clay's group.
-- *Sophie* — at her fortress under either 15-B option.
+- *Sophie* — at her fortress (15-B).
 - *Oasii* — held at the Brook. *Votolato* — unseen.
 - *Fake, Ron* — hospital.
 
@@ -528,17 +541,23 @@ lengthen the torture.
   is shaken in Clay's eyes, not proven wrong.
   (b) No reason given; it is a scheduled meeting there. *Implies:*
   nothing added; the reader may wonder.
+  **CHOSEN:** (a).
 - **Q16.2 Where is the white room?**
   (a) Unplaced, flagged `<!-- CANON? where the white room is -->`; Clay
   never learns. *Implies:* it stays Pete's and Book 2's.
   (b) The writer places it. *Implies:* a new location, and a reason
   Pete knew it.
+  **CHOSEN:** (a).
 - **Q16.3 Does the woman return?**
   (a) No; she is the day's alone. *Implies:* unexplained menace.
   (b) She is at the house on Dec 17 or Dec 19. *Implies:* she needs a
   name and a side, both new canon.
+  **CHOSEN:** (a).
+- **Q16.4 Andrew on the page.** RULED never in Book 1 (R1 §10).
+  *Alternative not taken:* a white suit seen once at the edge of the
+  breakout (`characters/andrew-copeland.md:54-56`).
 
-### Tuesday December 17 — *Sophie!* — OPTION BLOCK — THIN
+### Tuesday December 17 — *Sophie!* — RULED — THIN
 
 **THIN:** who the "couple of other girls" taken with Sophie are, and
 who the "few" who die are (`part-3…md:72-74`); where the house's secret
@@ -563,8 +582,7 @@ passage leads (`:74`); who the "group of Royals" are beyond Eve Laswell
    real one; the defenders escape through a secret passage; a few die
    (`part-3…md:72-74`).
 
-**OPTION BLOCK 17-A — the girls taken and the dead (audit, Other gaps,
-Tue Dec 17)**
+**17-A — the girls taken and the dead. RULED (R1 §26, closing §9).**
 
 Bound by canon: nobody on the closing dock can die (Clay, Sophie, Pete,
 Rachel, Matt, Kennedy, Billy Pond, Page Pinker, Fake; `part-3…md:144-146`);
@@ -574,47 +592,33 @@ Oasii walks out on Dec 19 (`bible/factions.md:275-278`); Eve Laswell is
 Sophie's future self (`characters/eve-laswell.md`;
 `bible/mythology.md:482-495`) and cannot die before her.
 
-*The girls taken with Sophie:*
-- **(A) Spine lean: Rachel and Page Pinker.** Both are canonically in
-  the house (`characters/rachel-snyder.md:36-37`;
+- **Taken with Sophie: Rachel and Page Pinker.** Both are canonically
+  in the house (`characters/rachel-snyder.md:36-37`;
   `characters/supporting.md:24-25`) and both are on the closing dock,
-  so both come back on Dec 19.
-  *Implies:* Pete, back one day, loses Rachel the next; Page, who
-  "usually plays guard duty" (`characters/supporting.md:57-58`), is
-  taken as a guard; Billy Pond, her boyfriend, has a stake in Dec 19.
-- **(B) Dev Lavoie and Audrey Stone.** Named in canon
-  (`characters/supporting.md:13-14, 76-80`) but not placed at the
-  house by any source.
-  *Implies:* two new placements; Audrey, a guardian who "isn't as young
-  as she appears", opens a door the page can't close in Book 1.
+  so both come back on Dec 19. Pete, back one day, loses Rachel the
+  next; Page, who "usually plays guard duty"
+  (`characters/supporting.md:57-58`), is taken as a guard; Billy Pond,
+  her boyfriend, has a stake in Dec 19.
+- **Dead in the assault: Mr. Fisher and Willason Pinker.** Mr. Fisher,
+  Board vice president (R1 §6), "Dies." with no date until now
+  (`characters/supporting.md:84`); he is in the Sacred Society's adult
+  network (`bible/factions.md:240-247`), so among the "group of
+  Royals". One Pinker brother, not two (R1 §26); the spine names
+  Willason, first of the three brothers listed
+  (`characters/supporting.md:55-56`), not Juztin, who knows Clay. Both
+  are buried Dec 20. Shin Fisher, the Flat Rock rep, is addressed as
+  Shin and is not ruled kin (R1 §25).
+- *Alternatives not taken:* Dev Lavoie and Audrey Stone as the taken
+  girls (`characters/supporting.md:13-14, 76-80`), unplaced at the
+  house; unnamed Royals and guards as the dead.
 
-*The few who die:*
-- **(A) Spine lean: Mr. Fisher and one or two of the Pinker brothers.**
-  Mr. Fisher, Board vice president, "Dies." with no date
-  (`characters/supporting.md:84`), is in the Sacred Society's adult
-  network (`bible/factions.md:240-247`), i.e. among the "group of
-  Royals"; the Pinker brothers are Willason, Roytoy and Tinanthony
-  (`characters/supporting.md:55-56`), not Juztin, who knows Clay.
-  *Implies:* Mr. Fisher's undated death gets a date (resolves the story
-  editor's #11 note 3); the Pinkers pay for the house; the dead are
-  buried Dec 20.
-- **(B) Unnamed Royals and Pinker guards.** Mr. Fisher's death goes to
-  Dec 19 or stays undated.
-  *Implies:* invents nothing, but "a few die" lands as a number. The
-  Week 2 principle that deaths are short and specific
-  (the Week 2 spine, Principle 4) argues for names.
-
-**OPTION BLOCK 17-B — "bunker in" and the Captive Mind's Bunker**
-
-`bible/captive-mind.md:97-100` opens the Captive Mind's Bunker "Tue Dec
-17 onward"; `part-3…md:65-68` puts the defense at Clay's house.
-- **(A) Spine lean: both.** The Machine's younger members and those who
-  cannot fight go to the Captive Mind's Bunker from today; Clay's
-  people "bunker in" at his house. *Implies:* no conflict; one line of
-  the meeting scene sends the others below.
-- **(B) The defense is at the Captive Mind.** *Implies:* contradicts
-  the beat-out's house (`part-3…md:65-74`) and Dec 21's "Clay's house
-  is still being repaired" (`:132-133`). Not recommended.
+**17-B — the two bunkers. RULED (R1 §27).** Both exist. The Captive
+Mind's Bunker opens today (`bible/captive-mind.md:97-100`): the
+Machine's younger members and those who cannot fight go below there.
+Clay's house has its own, and his people bunker in at the house
+(`part-3…md:65-68`). One line of the meeting scene sends the others to
+Flat Rock. *Alternative not taken:* the defense at the Captive Mind,
+which contradicts the house (`part-3…md:65-74, 132-133`).
 
 **Arc beat:** the siege (`bible/macro.md:229`). "Kennedy confronting her
 father" (`bible/macro.md:318`) begins with him on the wrong side of the
@@ -638,9 +642,9 @@ that she comes.
 - *Hark* — not on the page.
 
 **What Clay knows by the end of the day:** Votolato is ETA (he saw it);
-the ETA took Sophie and other girls (17-A) because they could not tell
-which was she (he saw them take several, and drew it); who died (he saw
-or was told, 17-A).
+the ETA took Sophie, Rachel and Page Pinker because they could not tell
+which was she (he saw them take several, and drew it); Mr. Fisher and
+Willason Pinker are dead (he saw or was told, 17-A).
 
 **KNOWLEDGE-BY-DATE (Clay, end Dec 17):** + Votolato ETA · Sophie and
 the girls taken · the dead. *Not:* where the girls are held (learned by
@@ -669,10 +673,10 @@ the Dec 18 plan, Q18.1); Oasii's side; the boy.
 - *Clay, Pete, Kennedy, Matt, the surviving Pinkers, Royals, Mr. Taylor,
   Mr. Bruce* — out through the passage; in hiding *(option: a night on
   the way, reaching Valley Hill Dec 18, `part-3…md:80`)*.
-- *Sophie and the girls (17-A)* — held by the ETA in Clay's house
+- *Sophie, Rachel, Page Pinker* — held by the ETA in Clay's house
   (`part-3…md:86-87`).
 - *Mr. Votolato* — with the ETA, at the house.
-- *The dead (17-A)* — left, or carried.
+- *Mr. Fisher, Willason Pinker* — dead; left, or carried.
 - *Oasii* — the Brook. *Fake, Ron* — hospital.
 
 **Sources:** `plot/part-3-forever-in-time.md:63-74, 86-87, 102-103,
@@ -691,11 +695,12 @@ the Dec 18 plan, Q18.1); Oasii's side; the boy.
   inside (`bible/coherence.md:206-208`, infiltrators in trusted
   institutions). *Implies:* he is the reason the house falls; needs a
   reason he is let in two days after vanishing.
-  *Spine lean:* (a).
+  **CHOSEN:** (a).
 - **Q17.2 Is Eve Laswell at the house?**
   (a) Yes, among the Royals, unexplained (`characters/eve-laswell.md:41-44`).
   *Implies:* Clay sees an aunt protecting a niece; Dec 21 may recast it.
   (b) No. *Implies:* her Season 3 surfacing waits for Dec 21's telling.
+  **CHOSEN:** (a), unexplained; under 21-D (B) she stays an aunt.
 
 ### Wednesday December 18 — *Machine Meeting (Valley Hill)* — THIN
 
@@ -746,9 +751,10 @@ air.
 - *Sophie and the girls,* held. Nothing of their day reaches the page.
 - *Kennedy's night.* What she decides is seen only in what she does
   and doesn't do in front of Clay.
-- *Fake* — in hospital, and his family question open (Q-W5, carried).
-  "Fake's loyalty becoming costly" (`bible/macro.md:320`) has no dated
-  beat in any file; see Q18.3.
+- *Fake* — in hospital; his father, killed Dec 11, was Sacred Society
+  (R1 §22; `bible/factions.md:240-247`). "Fake's loyalty becoming
+  costly" (`bible/macro.md:320`) has no dated beat in any file; see
+  Q18.3.
 - *Hark* — not on the page. Whose house this is, and why it is kept,
   is a second-watch question.
 
@@ -767,7 +773,7 @@ Melancholia; Oasii's side; Bishop's face.
    wax, polish, someone's care (*option* detail). About 2,000 words.
    *Sign-off:* the door shutting on a house that was ready for them.
 2. **The count.** Who is here; who isn't. Pete and the empty space
-   where Rachel should be (17-A (A)); Billy Pond, if Page was taken.
+   where Rachel should be; Billy Pond, with Page taken (17-A).
    Grief as logistics. About 2,000 words. *Sign-off:* the names said
    once, aloud.
 3. **Kennedy.** Dusk on a porch or a stair; Matt near; Kennedy chewing
@@ -780,8 +786,8 @@ Melancholia; Oasii's side; Bishop's face.
 
 **SCENE BUDGET:** 4 scenes, 8,000–9,000 words. Not quiet: the floor is
 the band's floor (`.galt/crew/standards.md` rule 11), held by beats
-4–7 above. If under 8,000, scene 2 takes Pete's told version from Dec
-16 (16-A, moved here).
+4–7 above. If under 8,000, scene 2 holds longer on Pete back and Rachel
+gone; Pete's telling stays on Dec 16 (R1 §10).
 
 **END-STATE (night):**
 - *Clay and the survivors* — the Valley Hill house.
@@ -803,26 +809,31 @@ the band's floor (`.galt/crew/standards.md` rule 11), held by beats
   `bible/factions.md:275-278` puts him; his side stays unreadable.
   (b) The Abyss scouts it: Kango and Kongo are Valley Hill's
   (`bible/factions.md:136-139`). *Implies:* Oasii's Dec 19 presence
-  needs another route (19-B (B)).
-  *Spine lean:* (a).
+  needs another route.
+  **CHOSEN:** (a) (R1 §27 confirms Oasii comes along Dec 19).
 - **Q18.2 Whose house is it?**
   (a) Unstated; flagged `<!-- CANON? who keeps the Valley Hill house -->`.
   *Implies:* Hark's hand is felt, never named.
   (b) The writer names a keeper. *Implies:* new canon.
-- **Q18.3 Fake's loyalty.**
-  (a) A call or a visit: Fake, from the hospital, tells Clay his family
-  is ETA and he is with Clay anyway (`characters/fake-wittle.md:3, 15-17`).
-  *Implies:* the Week 2 spine's Q-W5 is ruled (b) or the Wittle line
-  is split; Votolato's reveal yesterday gets its mirror.
-  (b) Not in Book 1. *Implies:* Fake's arc closes on the Dec 10 bullet
-  and the dock; the macro line goes unpaid.
+  **CHOSEN:** (a); the lead may name a keeper at the fold.
+- **Q18.3 Fake's loyalty.** Mr. Wittle was Sacred Society (R1 §22), so
+  Fake's "family is ETA" line (`characters/fake-wittle.md:3-4`) is being
+  brought into line and is not used.
+  (a) The cost is paid on Dec 22: among the stories of the ones they
+  loved (`part-3…md:148`), Fake's is his father, killed Dec 11 for the
+  side Fake took a bullet for on Dec 10. *Implies:* the macro line
+  lands on the dock, in his own mouth, without a new beat this week.
+  (b) A hospital call to Clay at Valley Hill. *Implies:* one more
+  scene on a day already full; the line lands earlier and smaller.
+  **CHOSEN:** (a).
 
-### Thursday December 19 — *The Day of Days* — OPTION BLOCK — THIN
+### Thursday December 19 — *The Day of Days* — RULED — THIN
 
 **THIN:** "This is the climax. Treat it that way" (`part-3…md:106`),
 governed by 142 words (audit, Readiness, Ep 19). How the girls are
-recovered is not stated. Where the fight is contradicts between files
-(19-A). How Kennedy kills is not in canon.
+recovered was not stated and where the fight is contradicted between
+files; both are now RULED (19-A, 19-D). How Kennedy kills is not in
+canon (Q19.3).
 
 **Beats:**
 1. **The attack.** They attack the home; Clay and a few others go back
@@ -848,87 +859,69 @@ recovered is not stated. Where the fight is contradicts between files
    Oasii out alive; they escort Clay at the end
    (`bible/factions.md:275-278`; location per 19-A).
 
-**OPTION BLOCK 19-A — where the Day of Days happens**
+**19-A — where the Day of Days happens. RULED: Clay's house, Laurel
+Park (R1 §27).** The beat-out says it twice: "head back to Clay's
+house and ambush the ETA to rescue the girls" (`part-3…md:86-87`) and
+"back through the secret passage" (`:93-94`); Dec 21's "Clay's house is
+still being repaired" (`:132-133`) needs the damage. The Pinkers'
+"everyone around the ETA Estate in Plantation Walk"
+(`bible/factions.md:275-278`) is read as the ETA's hold on his house,
+and that line needs correcting (logged below). Clay fights through his
+own rooms; the passage he fled by is the way back in. *Alternative not
+taken:* an ETA Estate in Plantation Walk, which needs a move of the
+girls no source shows.
 
-- **(A) Spine lean: Clay's house, Laurel Park.** The beat-out says it
-  twice: "head back to Clay's house and ambush the ETA to rescue the
-  girls" (`part-3…md:86-87`) and "back through the secret passage"
-  (`:93-94`); Dec 21's "Clay's house is still being repaired"
-  (`:132-133`) needs the damage. The Pinkers' "everyone around the ETA
-  Estate in Plantation Walk" (`bible/factions.md:275-278`) is read as
-  the ETA's hold on his house.
-  *Implies:* Clay fights through his own rooms; the passage he fled by
-  is the way back in; `bible/factions.md:276-277` needs correcting
-  (logged below).
-- **(B) An ETA Estate in Plantation Walk** (`bible/factions.md:275-278`).
-  *Implies:* the girls were moved from Clay's house, a move no source
-  shows; "the secret passage" would be the Estate's, and Dec 18's plan
-  (`part-3…md:86-87`) changes. An "ETA Estate" is not in
-  `bible/world.md`.
+**19-B — Oasii on the Day of Days. RULED: he comes along as the man
+who knows the ETA (R1 §27).** `bible/factions.md:277` gets "Clay and
+Oasii" out alive; he is "a Godrick all along"
+(`bible/factions.md:188-189`). He comes from the Brook with them (Q18.1),
+and his side shows in action: in the trap he does something Bishop's
+right hand would not. Clay learns he is on their side by what he sees;
+whether anyone says the word *Godrick* today is Q19.2. Second watch,
+his Dec 15 "capture" reads as Hark's move
+(`characters/supporting.md:42-44`). *Alternative not taken:* back
+inside the ETA before Dec 19 by an off-page escape.
 
-**OPTION BLOCK 19-B — Oasii on the Day of Days**
-
-`bible/factions.md:277` gets "Clay and Oasii" out alive; he is "a
-Godrick all along" (`bible/factions.md:188-189`).
-- **(A) Spine lean: he comes with them as the man who knows the
-  ETA's ways (Q18.1 (a)), and his side shows in action.** In the trap
-  he does something Bishop's right hand would not. Clay learns he is on
-  their side by what he sees; whether anyone says the word *Godrick*
-  today is Q19.2.
-  *Implies:* his Dec 15 "capture" reads, second watch, as Hark's move
-  (`characters/supporting.md:42-44`).
-- **(B) He is back inside the ETA before Dec 19,** released or
-  "escaped" as cover, and turns in the trap.
-  *Implies:* an off-page escape no source shows; Bishop is betrayed by
-  his right hand in front of Clay.
-
-**OPTION BLOCK 19-C — what Bishop may say (audit gaps 2 and 5, the
-Dec 19 candidates)**
-
-- **(A) Spine lean: the doctrine, not the history.** Rendered under the
-  Jump-speech discipline: Clay-from-Nov-2003 pulls the lines that
-  mattered, no more than about eight (`bible/jump-speech.md:88-104`;
-  audit, Voice risk 3). He is wrong; he isn't lying; his philosophy
-  should shake Clay (`characters/bishop.md:61-63`), and the narrator
-  does not rebut him. Bishop *may* say: the beat-out's lines
-  (`part-3…md:98-101`); "Humanity already ended because it deserved
-  to end. Nevermere is an illegal appeal" (`characters/bishop.md:42-43`);
-  judgment, a verdict, in the biblical register
-  (`characters/bishop.md:46`; `bible/melancholia.md:189-195`); time
-  travel as blasphemy (`characters/bishop.md:47`); that Clay and Sophie
-  are loopholes (`:50`); the line about Clay's parents (`:59-60`).
-  Bishop *stops short of*: naming the catastrophe (rule 1, never);
-  Melancholia, 1889, and the word *ark* (held for Dec 21, 21-A); the
-  library by name (`characters/bishop.md:52` is his belief, not his
-  speech); the boy, and Andrew (21-B); his birth name, Dale Plackers
+**19-C — what Bishop may say. RULED: doctrine only, never the ark
+premise (R1 §27, corrected).** Rendered under the Jump-speech
+discipline: Clay-from-Nov-2003 pulls the lines that mattered, no more
+than about eight (`bible/jump-speech.md:88-104`; audit, Voice risk 3).
+He is wrong; he isn't lying; his philosophy should shake Clay
+(`characters/bishop.md:61-63`), and the narrator does not rebut him.
+- Bishop *may* say: the beat-out's lines (`part-3…md:98-101`): in the
+  future the two of them can't live; a power that shouldn't be
+  touched by man; humanity's destiny isn't living forever or a miracle
+  for life; "this is playing God". Judgment, a verdict, in the biblical
+  register, without content (`characters/bishop.md:46`;
+  `bible/melancholia.md:189-195`). Time travel as blasphemy (`:47`).
+  Clay and Sophie as loopholes (`:50`). The line about Clay's parents
+  (`:56-60`).
+- Bishop does *not* say: "Humanity already ended because it deserved
+  to end", or "Nevermere is an illegal appeal"
+  (`characters/bishop.md:42-43`): both carry the ark premise, which is
+  Dec 21's (R1 §5, §27). Nor the catastrophe's name (never);
+  Melancholia, 1889, or the word *ark*; the library
+  (`characters/bishop.md:52` is his belief, not his speech); the boy,
+  and Andrew (21-B); his birth name, Dale Plackers
   (`notes/inconsistencies.md:320-330`, writer-side).
-  *Implies:* Clay leaves the room knowing he and Sophie are *the two
-  of them* and not knowing why. The why is Sophie's, Dec 21.
-- **(B) Bishop names Melancholia and the ark.** *Implies:* the Season 3
-  mythos break comes from the villain at the climax; Sophie's Dec 21
-  telling becomes her side of a story Clay has already heard. See 21-A
-  (C).
+- Clay leaves the room knowing he and Sophie are *the two of them* and
+  not knowing why. The why is Sophie's, Dec 21. *Alternative not
+  taken:* Bishop names Melancholia and the ark (closed by R1 §5).
 
-**OPTION BLOCK 19-D — how the girls come back**
-
-- **(A) Spine lean: the girls are the bait, in the room.** "They fight
-  through to where the girls are being held. It's a trap"
-  (`part-3…md:94-96`): the girls are there, bound, when Bishop speaks,
-  so *the two of them* are both in front of him. After Kennedy, the
-  girls are cut free where they sit.
-  *Implies:* Sophie hears Bishop's doctrine with Clay; she says
-  nothing on the page (her silence holds to Dec 21).
-- **(B) The room is empty; the girls are elsewhere in the house,**
-  found after Bishop dies.
-  *Implies:* a search through the house after the climax; Ep 19 runs
-  long; Sophie is absent for the doctrine.
+**19-D — how the girls come back. RULED: the girls are the bait, in
+the room (R1 §27).** "They fight through to where the girls are being
+held. It's a trap" (`part-3…md:94-96`): Sophie, Rachel and Page are
+there, bound, when Bishop speaks, so *the two of them* are both in
+front of him. After Kennedy, the girls are cut free where they sit.
+Sophie hears the doctrine with Clay and says nothing on the page; her
+silence holds to Dec 21. *Alternative not taken:* an empty room and a
+search of the house after Bishop dies.
 
 **Arc beat:** the Day of Days, the climax (`part-3…md:91, 106`). The
 ancient conflict becomes visible (`bible/macro.md:229`): the war has a
 face, and the face dies in Clay's house.
 
-**Clay/Sophie line:** through the trap to her. Under 19-D (A) she is
-the thing Bishop is talking about, sitting where Clay can see her. The
+**Clay/Sophie line:** through the trap to her. She is the thing Bishop is talking about, sitting where Clay can see her. The
 first time they are named a pair, it is by the man who wants them dead.
 
 **Negative-space track:**
@@ -944,10 +937,11 @@ first time they are named a pair, it is by the man who wants them dead.
 ETA (he saw him). His doctrine: the two of them can't live; their
 lives are the price (Bishop). His parents "prolonged the crime" (Bishop).
 Kennedy killed her father and Bishop (he saw it). Oasii is on their
-side (19-B, in action). The girls are back (19-D).
+side, a Godrick (19-B in action; Q19.2, the word as they get out).
+Sophie, Rachel and Page are back (19-D).
 
 **KNOWLEDGE-BY-DATE (Clay, end Dec 19):** + Bishop's face and doctrine
-(19-C (A)) · "the two of them" · his parents and the "crime" · Votolato
+(19-C) · "the two of them" · his parents and the "crime" · Votolato
 and Bishop dead · Oasii theirs · Sophie and the girls recovered. *Not:*
 why the two of them; Melancholia; the ark; the boy; Andrew's alternate
 self.
@@ -975,7 +969,7 @@ lengthen the killings.
 **END-STATE (night):**
 - *Clay* — out; sleeping away from his ruined house *(option: the
   Valley Hill house, or Sophie's fortress)*.
-- *Sophie and the girls (17-A)* — recovered.
+- *Sophie, Rachel, Page Pinker* — recovered.
 - *Kennedy* — has killed her father and Bishop. *Matt* — with her.
 - *Mr. Votolato, Bishop* — dead.
 - *Oasii* — out, on their side.
@@ -990,33 +984,34 @@ lengthen the killings.
 `notes/inconsistencies.md:320-330`.
 
 **Open questions:**
-- **Q19.1 Does anyone on Clay's side die today?**
-  (a) No; the dead are Votolato, Bishop and the ETA's. *Implies:* Dec
-  20's burials are Simone and Dec 17's dead.
-  (b) One, named from `characters/supporting.md` (Mr. Fisher if 17-A
-  (B) left him undated). *Implies:* the climax has a cost on Clay's
-  side; one more grave Dec 20.
+- **Q19.1 Does anyone on Clay's side die today?** RULED no (R1 §26
+  names the casualties and none on Dec 19): the dead are Votolato,
+  Bishop and the ETA's. Dec 20's burials are Simone, Mr. Fisher and
+  Willason Pinker. *Alternative not taken:* a Clay-side death at the
+  climax.
 - **Q19.2 Is Oasii called a Godrick on the page?**
   (a) Yes, by Oasii or a Pinker, as they get out. *Implies:* Clay can
   name his side from Dec 19; the word lands among the people who would
   know it.
   (b) No; Clay knows only what he saw. *Implies:* "Godrick all along"
   (`bible/factions.md:188-189`) stays a second-read fact in Book 1.
+  **CHOSEN:** (a).
 - **Q19.3 How Kennedy kills.**
   (a) A gun taken in the fight; two shots. *Implies:* fast, unlovely,
   short on the page.
   (b) The writer names the weapon. *Implies:* a canon choice the
   drafter must not make alone.
+  **CHOSEN:** (a); the lead confirms at the fold.
 
 ### Friday December 20 — *Ron Zanaty Dies / Sunset Arrival / Park Walk* — OPTION BLOCK — THIN
 
 **THIN:** how Ron is killed is not in canon (audit, Readiness, Ep 20).
-Park Walk and Sunset Arrival dates conflict between files (20-A). Who
-is buried, beyond the week's dead, is set by 17-A and Q19.1.
+Park Walk and Sunset Arrival dates conflicted between files; RULED
+(20-A).
 
 **Beats:**
 1. **The dead are buried. There is a ceremony** (`part-3…md:112`).
-   Simone (`:58-59`) and the dead of Dec 17 (17-A).
+   Simone (`:58-59`), Mr. Fisher and Willason Pinker (17-A).
 2. **Ron is killed.** Wounded Dec 11 and survived; the ETA finishes him
    off today once they realize he has defected after Whitney's death
    (`part-3…md:113-116`; `notes/inconsistencies.md:36-40`). It lands
@@ -1034,30 +1029,22 @@ is buried, beyond the week's dead, is set by 17-A and Q19.1.
    will become greatness" (`part-3…md:124-126`). A feeling, not a
    telling; the telling is tomorrow's.
 
-**OPTION BLOCK 20-A — Park Walk and Sunset Arrival (audit W3-a)**
-
-- **(A) RECOMMENDED (lead): both on Sat Dec 21.** Four sources:
-  `CLAUDE.md:36-38` (the finale "covers both Sat Dec 21 (Park Walk) and
-  Sun Dec 22"); `plot/overview.md:15-16`; `bible/coherence.md:94-95`
-  ("Park Walk + Sunset Arrival (Sat Dec 21)"); `bible/world.md:194-196`
-  ("Held December 21st"). Dec 21's own title is *Walk in the Park /
-  Laurel Park Celebration* (`part-3…md:130`). Dec 20 keeps what the
-  beat-out and Ron's file both call *preparations*
-  (`part-3…md:118-119`; `characters/ron-zanaty.md:31-32`), and the
-  Fairway kiss, whose Dec 20 date is in three character and world files.
-  *Implies:* Dec 20's title reads as the eve of both; the attendance
-  line (`part-3…md:120-121`) moves to Dec 21, before the library; Ep 21
-  carries the citywide ritual, which `bible/coherence.md:285-288` puts
-  before the pair's door.
-- **(B) Both on Fri Dec 20, as `part-3…md:110, 120-121` has it.** The
-  kiss follows Sunset Arrival.
-  *Implies:* Ep 21's budget eases (Dec 21 is the patio and the door);
-  four files need correcting; the community ritual and the door fall on
-  different days.
+**20-A — Park Walk and Sunset Arrival. RULED: both on Sat Dec 21
+(R1 §8).** Four sources agree: `CLAUDE.md:36-38` (the finale "covers
+both Sat Dec 21 (Park Walk) and Sun Dec 22"); `plot/overview.md:15-16`;
+`bible/coherence.md:94-95` ("Park Walk + Sunset Arrival (Sat Dec 21)");
+`bible/world.md:194-196` ("Held December 21st"). Dec 21's own title is
+*Walk in the Park / Laurel Park Celebration* (`part-3…md:130`). Dec 20
+keeps what the beat-out and Ron's file both call *preparations*
+(`part-3…md:118-119`; `characters/ron-zanaty.md:31-32`), and the
+Fairway kiss, whose Dec 20 date is in three character and world files.
+Dec 20's title reads as the eve of both; the attendance line
+(`part-3…md:120-121`) moves to Dec 21, before the library. *Alternative
+not taken:* both on Dec 20, as `part-3…md:110, 120-121` has it.
 
 **OPTION BLOCK 20-B — Ron's death and how Clay learns it**
 
-- **(A) Spine lean: in his hospital bed, while the others prepare.**
+- **(A) CHOSEN: in his hospital bed, while the others prepare.**
   He has been in hospital since Dec 11 (the Week 2 spine, Dec 14
   END-STATE). Clay is told; he goes; he sees what there is to see.
   *Implies:* the news cuts into the preparations, which is the
@@ -1068,41 +1055,27 @@ is buried, beyond the week's dead, is set by 17-A and Q19.1.
   *Implies:* Clay witnesses it; the death is on-page and public, a
   second violence after the war "ended", heavier on Ep 20's budget.
 
-**Ron's ETA alignment: writer ruling pending (carried from the Week 2
-spine, Q11.5).** `characters/ron-zanaty.md:40` pins the reveal: "The
-ETA reveal (his own affiliation) lands when she dies", i.e. Wed Dec 11.
-The Week 2 spine leaned the other way (Week 3, "Ron breaking",
-`bible/macro.md:319`); the story editor's #11 review asks that this be
-a writer question, not a lean. Both readings, for this day:
-- *If ruled Dec 11:* Clay has known since English Lane; today he buries
-  the dead knowing the friend in the hospital was once on the other
-  side and turned; Ron's death is the price of the turn, and Clay knows
-  it.
-- *If ruled Week 3:* Clay learns it in Week 3, from Ron himself before
-  he dies (*option*: a hospital visit Dec 15–18) or after, from someone
-  who knew. Not on Dec 20 by default: learning the betrayal and the
-  death the same afternoon crowds the day.
-**Blocks Ep 20's Ron scene until ruled.**
+**Ron's ETA past. RULED: revealed Dec 11 (R1 §13;
+`characters/ron-zanaty.md:40`).** Whitney's death on English Lane is
+what turned him. Clay has known since then: today he buries the dead
+knowing the friend in the hospital was once on the other side and
+turned, and that this is what the ETA kills him for
+(`part-3…md:113-116`). "Ron breaking" (`bible/macro.md:319`) is
+already done; Week 3 shows the price. *Alternative not taken:* the
+reveal held to Week 3.
 
-**OPTION BLOCK 20-C — Hark on the page in Week 3**
-
-"Hark's calm starting to look less like omniscience and more like grief
-management" (`bible/macro.md:322-323`) has no dated beat in
-`part-3…md`. Hark "may allude obliquely, late — *'one day you'll have
-to recount all of this,'* or similar" (`bible/book-of-alignment.md:157-160`);
-he commissions Clay's account in 2003 (`notes/inconsistencies.md:478-484`).
-- **(A) Spine lean: at the burials, at a distance.** Simone was his
-  agent (`part-3…md:53-54`); he comes to her grave. One short exchange
-  with Clay; the oblique line, if the writer wants it here.
-  *Implies:* Clay sees the calm as grief; the line seeds the journal
-  without naming it (the phrase *Book of Alignment* is never spoken,
-  `part-3…md:183-186`).
-- **(B) At the Park Walk sky box, Dec 21,** where he recruited Whitney
-  (`characters/hark.md:156-157`; `characters/whitney-taylor.md:13-14`).
-  *Implies:* Hark sits in the middle of the celebration; under Q12.7
-  (a)/(b) of the Week 2 spine, Clay may or may not know the sky box's
-  meaning.
-  If neither, the macro line goes unpaid in Book 1.
+**20-C — Hark on the page in Week 3. RULED: at Simone's burial (R1
+§27).** "Hark's calm starting to look less like omniscience and more
+like grief management" (`bible/macro.md:322-323`) has no dated beat in
+`part-3…md`. Simone was his agent (`part-3…md:53-54`); he comes to her
+grave, stands at a distance, and has one short exchange with Clay. He
+"may allude obliquely, late — *'one day you'll have to recount all of
+this,'* or similar" (`bible/book-of-alignment.md:157-160`); he
+commissions Clay's account in 2003 (`notes/inconsistencies.md:478-484`).
+**CHOSEN:** the oblique line is said here, once, and the phrase *Book
+of Alignment* is not (`part-3…md:183-186`). Clay sees the calm as
+grief. *Alternative not taken:* Hark at the Park Walk sky box on Dec
+21, where he recruited Whitney (`characters/hark.md:156-157`).
 
 **Arc beat:** the price of surviving. "Ron breaking"
 (`bible/macro.md:319`) ends in his murder; "Sophie becoming a person,
@@ -1120,22 +1093,23 @@ as the measure of how fast the week went, not as a rival.
 
 **Negative-space track:**
 - *Ron's last hours.* Who came for him; how they knew he had turned.
-- *Hark's grief,* if 20-C (A): seen, not explained.
+- *Hark's grief* (20-C): seen, not explained.
 - *Sophie at the Fairway.* What she knows and isn't saying, one night
   before she says it.
 - *Lamar* — writer-side, alive. Never a wink.
 
-**What Clay knows by the end of the day:** Ron is dead (20-B: told, or
-saw). Ron's ETA past per the ruling above. Hark's oblique line, if 20-C
-(A). Sophie is more than he knew (felt, not told).
+**What Clay knows by the end of the day:** Ron is dead, killed for
+turning (20-B: told, then he went to the room). Hark grieves, and once
+said Clay would have to recount all of this (Hark, 20-C). Sophie is
+more than he knew (felt, not told).
 
-**KNOWLEDGE-BY-DATE (Clay, end Dec 20):** + Ron dead · (Ron's ETA past,
-per ruling) · (Hark's line, 20-C A). *Not:* who he is; Melancholia; the
+**KNOWLEDGE-BY-DATE (Clay, end Dec 20):** + Ron dead for his turn
+(known since Dec 11, R1 §13) · Hark's line (20-C). *Not:* who he is; Melancholia; the
 ark; the library.
 
 **Suggested scenes:**
 1. **The burials.** Simone's grave and the Dec 17 dead; the ceremony;
-   Hark at the edge (20-C (A)). About 2,300 words. *Sign-off:* the last
+   Hark at the edge (20-C). About 2,300 words. *Sign-off:* the last
    shovel, or Hark's line.
 2. **Preparations, and the news.** The city getting ready for Park
    Walk as if nothing happened; the gang deciding to go; then word
@@ -1158,7 +1132,7 @@ ark; the library.
 - *Ron* — dead.
 - *The gang* — ready for Park Walk.
 - *Clay's house* — under repair.
-- *Hark* — seen, if 20-C (A); gone again.
+- *Hark* — seen at Simone's grave (20-C); gone again.
 - *Fake* — hospital, mending toward the dock.
 
 **Sources:** `plot/part-3-forever-in-time.md:53-59, 110-133, 183-186`;
@@ -1169,7 +1143,7 @@ ark; the library.
 `bible/alignment.md:76-87`; `bible/macro.md:316, 319, 322-323`;
 `bible/book-of-alignment.md:157-160`; `plot/overview.md:15-16`;
 `CLAUDE.md:36-38`; `voice/benchmarks/clay-brun.md:126-152`; the Week 2
-spine, Q11.5 and Q12.7.
+spine, Q12.7; `files/R1-rulings.md` §8, §13, §27.
 
 **Open questions:**
 - **Q20.1 Who tells Clay about Ron?**
@@ -1178,12 +1152,13 @@ spine, Q11.5 and Q12.7.
   (b) Mrs. Zanaty. *Implies:* Ron's mother, on Vance's Dec 2 suspect
   list (`characters/supporting.md:19-20`), on the page in grief; her
   side is not in canon and must not be supplied.
+  **CHOSEN:** (a).
 - **Q20.2 Where Clay sleeps tonight.**
   (a) At Sophie's house, the first night of it. *Implies:* Dec 21's
   "wake up together" is the morning after the Fairway.
   (b) Elsewhere; he comes to her house before dawn. *Implies:*
   `part-3…md:132-133` reads loosely; nothing gained.
-  *Spine lean:* (a).
+  **CHOSEN:** (a).
 
 ### Episode 21 — Saturday December 21 + Sunday December 22 — two days, one episode, one ceiling
 
@@ -1195,10 +1170,10 @@ below the two day blocks.
 #### Saturday December 21 — *Walk in the Park / Laurel Park Celebration* — OPTION BLOCK — THIN
 
 **THIN:** "the big idea" is unspecified beyond its headings
-(`part-3…md:134-136`); the library opening is on no day in the beat-out
-(audit, gap 3); the Melancholia/ark reveal day is unpinned (audit,
-gap 5). The block below assembles the telling only from canon; the
-day's order (patio, the city, the door) is the spine's.
+(`part-3…md:134-136`). The library and the Melancholia/ark reveal were
+on no day in the beat-out (audit, gaps 3 and 5); both are now RULED for
+today (R1 §3, §5). The block below assembles the telling only from
+canon; the day's order (patio, the city, the door) is the spine's.
 
 **Beats:**
 1. **Waking at Sophie's.** Sophie and Clay wake up together at her
@@ -1215,47 +1190,37 @@ day's order (patio, the city, the door) is the spine's.
    at once" (`bible/mythology.md:434-439`).
 4. **Park Walk.** The Laurel Park celebration (title, `part-3…md:130`),
    "held December 21st" (`bible/world.md:194-195`), a citywide
-   coherence event (`bible/coherence.md:94-95`), under 20-A (A). Its
+   coherence event (`bible/coherence.md:94-95`) (20-A, R1 §8). Its
    theme was planned by the Junior Board, Lamar's (`bible/factions.md:256-265`).
 5. **Sunset Arrival.** The public ceremony tied to Park Walk
    (`bible/world.md:196`); they enjoy the view together; quiet relief
-   that it's over (`part-3…md:120-121`, moved here under 20-A (A)).
+   that it's over (`part-3…md:120-121`, moved here by 20-A).
 6. **The deepest door.** Clay and Sophie open the door beneath
    Nevermere and find the library (`bible/macro.md:186-188`;
-   `bible/objects.md:168-180`; `bible/coherence.md:280-281`), under
-   21-C (A).
+   `bible/objects.md:168-180`; `bible/coherence.md:280-281`) (21-C,
+   R1 §3).
 
-**OPTION BLOCK 21-A — the Melancholia / ark reveal day (audit gap 5)**
+**21-A — the Melancholia / ark reveal. RULED: Dec 21, from Sophie
+(R1 §5).** Her *Book of Silence* is "the volume where **Melancholia** is
+named and described" (`bible/book-of-alignment.md:99-114`;
+`characters/sophie-laswell.md:16-24`); she tells him "on her back
+patio" and "the audience realizes they've been watching Melancholia
+haunt her in plain sight" (`characters/sophie-laswell.md:156-166`). The
+reveal is "sudden, late, total" (`bible/melancholia.md:204-206`). The
+word's *meaning* (the lost place, the ark) lands today for the first
+time; Dec 15–20 never give it (15-A, 19-C). The place names
+(Melancholia Village, the Stone of Melancholia, the cafe) are exempt
+and may appear any day as places (R1 §5). *Alternatives not taken:*
+Dec 15 from Oasii; Dec 19 from Bishop.
 
-- **(A) RECOMMENDED (lead): Dec 21, from Sophie.** Her *Book of
-  Silence* is "the volume where **Melancholia** is named and described"
-  (`bible/book-of-alignment.md:99-114`; `characters/sophie-laswell.md:16-24`);
-  she tells him "on her back patio" and "the audience realizes they've
-  been watching Melancholia haunt her in plain sight"
-  (`characters/sophie-laswell.md:156-166`). The reveal is "sudden,
-  late, total" (`bible/melancholia.md:204-206`).
-  *Implies:* the word *Melancholia* lands on Clay's page for the first
-  time today; Dec 15–20 never say it (15-A (A), 19-C (A)).
-- **(B) Dec 15, from Oasii** (15-A (B)). *Implies:* the enemy names it
-  first; Sophie's telling is her side of a fact he already holds.
-- **(C) Dec 19, from Bishop** (19-C (B)). *Implies:* the villain names
-  it at the climax, as accusation; the word arrives soaked in his
-  doctrine, and Sophie spends Dec 21 correcting it.
+**21-B — who Clay is. RULED: Dec 21, from Sophie (R1 §2).** Consistent
+with the Week 2 spine's 13-B (A), `part-3…md:50-51, 134-136`,
+`bible/premise.md:67-69` and `characters/sophie-laswell.md:81`. Dec 16's
+blank and Dec 19's "the two of them" pay off here; the woman's *boy*,
+Pete's "protect Clay and Sophie", and Bishop's doctrine are the three
+things heard and set aside. *Alternative not taken:* Dec 13, from Hark.
 
-**OPTION BLOCK 21-B — who Clay is (audit gap 2)**
-
-- **(A) RECOMMENDED (lead): Dec 21, from Sophie.** Consistent with the
-  Week 2 spine's 13-B (A), `part-3…md:50-51, 134-136`,
-  `bible/premise.md:67-69` and `characters/sophie-laswell.md:81`.
-  *Implies:* Dec 16's blank and Dec 19's "the two of them" both pay off
-  here; the woman's *boy*, Pete's "protect Clay and Sophie", and
-  Bishop's doctrine are the three things heard and set aside.
-- **(B) Dec 13, from Hark,** under the Week 2 spine's 13-B (B).
-  *Implies:* Dec 16 must be rewritten (he cannot be clueless); today
-  carries only Sophie's side and Melancholia.
-
-**What Sophie may say, and where she stops (under 21-A (A) and 21-B
-(A)).** Rendered in her own register: "She names what she has to name,
+**What Sophie may say, and where she stops (21-A, 21-B).** Rendered in her own register: "She names what she has to name,
 and stops" (`bible/book-of-alignment.md:107-111`). Short lines; Clay
 pulls them; no lecture (audit, Voice risk 3;
 `voice/benchmarks/clay-brun.md:161-162`).
@@ -1282,22 +1247,23 @@ pulls them; no lecture (audit, Voice risk 3;
   `bible/mythology.md:339` is stale), though Sophie need not say either.
 - *Stops short of:* the catastrophe's name (`bible/melancholia.md:189-195`);
   where Melancholia was (`:210-215`); the train track (`:217-223`); the
-  stone's origin (`:225-233`): she may say walls like Laurel Park's
-  stood around her home (`characters/sophie-laswell.md:111-113`), never
-  that this stone came from there; Andrew's pre-cycle origin
+  stone's origin (`:225-233`): she may say that the same megalithic
+  walls that ring Laurel Park ringed Melancholia
+  (`characters/sophie-laswell.md:111-113`; a Dec 21 line, not earlier,
+  R1 §27), never where the stone was quarried or made; Andrew's pre-cycle origin
   (`notes/inconsistencies.md:342-350`); anything that says Lamar lives
   (`characters/lamar-artare.md:102-103`); the archive's name
   (`part-3…md:183-186`); the contents of Howl's journal, which only
   Hark holds (`notes/inconsistencies.md:288-299`).
 
-**OPTION BLOCK 21-C — the library (audit gap 3)**
+**21-C — the library. RULED: Sat Dec 21, the day she tells him
+everything (R1 §3).**
 
-- **(A) RECOMMENDED (lead): Sat Dec 21, the day she tells him
-  everything.** `bible/macro.md:186-188` ends the story on the two of
+- `bible/macro.md:186-188` ends the story on the two of
   them opening the door beneath Nevermere and finding the library;
   `bible/coherence.md:280-281` and `bible/objects.md:168-180` make the
   deeper threshold open only to "both, present, in resonance", "the
-  Season 3 finale's mythic climax". *Spine lean on the hour:* after
+  Season 3 finale's mythic climax". **CHOSEN, the hour:** after
   Sunset Arrival, at night, because "the library opens because the pair
   holds. The pair holds because the community holds"
   (`bible/coherence.md:285-288`).
@@ -1314,11 +1280,9 @@ pulls them; no lecture (audit, Voice risk 3;
   and seen only in the closing image. "To read Howl is to read the
   city" (`bible/book-of-alignment.md:132-137`): Clay may feel he has
   been reading it since the Jump; the page does not explain it.
-  *Implies:* Ep 21 carries the mythic climax and the dock; the macro
-  ending is on the page in Clay's hand.
-- **(B) Sun Dec 22, before the dock.** *Implies:* the patio and the
-  door fall on different days; the day the story ends holds the door and
-  the dock both; Dec 21 is lighter.
+  Ep 21 carries the mythic climax and the dock; the macro ending is on
+  the page in Clay's hand. *Alternative not taken:* Sun Dec 22, before
+  the dock.
 
 **OPTION BLOCK 21-D — Eve Laswell**
 
@@ -1329,6 +1293,8 @@ the Sat Dec 21 reveal scene" (`characters/eve-laswell.md:41-44`).
   budget.
 - **(B) She doesn't.** *Implies:* Eve stays an aunt in Book 1; Sophie's
   silence keeps one thing.
+  **CHOSEN:** (B). The telling is already the episode's longest scene,
+  and her register is to stop (`bible/book-of-alignment.md:107-111`).
 
 **Arc beat:** the lie was architecture (`bible/macro.md:333`). The
 city he ruled "was built to hide him" (`characters/clay-brun.md:29-31`).
@@ -1339,7 +1305,7 @@ both. The pull felt at the Fairway gets its name
 
 **Clay/Lamar line:** Park Walk's theme was her Junior Board's work
 (`bible/factions.md:256-265`). He walks through her plans the day he
-learns what she was sent to find. Under 21-B (A) he can now see that
+learns what she was sent to find. He can now see that
 she was hunting the girl and found him (`bible/macro.md:338-343`), only
 as far as Sophie's telling and Lamar's confession reach.
 
@@ -1354,8 +1320,8 @@ as far as Sophie's telling and Lamar's confession reach.
 **What Clay knows by the end of the day:** who he is: the boy, Andrew's
 alternate self, the one the prophecy means (Sophie). Melancholia: the
 paired ark, Sophie's life there, its fall, her guardians (Sophie).
-Nevermere is an ark (Sophie). How she knew him; her side (Sophie). Eve,
-if 21-D (A). The library is real; he has stood in it with her (he was
+Nevermere is an ark (Sophie). How she knew him; her side (Sophie). Not
+Eve (21-D). The library is real; he has stood in it with her (he was
 there).
 
 **KNOWLEDGE-BY-DATE (Clay, end Dec 21):** + who he is · Melancholia
@@ -1393,7 +1359,7 @@ under repair.
 `bible/factions.md:256-265`; `bible/captive-mind.md:121-138`;
 `notes/inconsistencies.md:288-299, 342-359, 466-509`; `bible/premise.md:67-69`.
 
-#### Sunday December 22 — *The Dock* + the closing image — OPTION BLOCK
+#### Sunday December 22 — *The Dock* + the closing image — RULED
 
 **Beats:**
 1. **The dock.** Clay, Sophie, Pete, Rachel, Matt, Kennedy, Billy Pond,
@@ -1412,25 +1378,17 @@ under repair.
    — Clay Brun*; other spines; cut to black (`part-3…md:157-193`;
    `notes/inconsistencies.md:466-476`).
 
-**OPTION BLOCK 22-A — how the closing image is written in a book that
-is Clay's journal**
-
-Clay cannot witness a student generations from now
-(`notes/inconsistencies.md:486-498`); the image is a cut "without
-explanation" (`part-3…md:159-161`).
-- **(A) Spine lean: a short coda outside the journal.** No *I*, no
-  *Joel*, present tense, unsigned, under 400 words, after the Dec 22
-  entry. The spines as `part-3…md:165-174` gives them (see Q22.2). No
-  one names the artifact (`part-3…md:183-186`).
-  *Implies:* the only page in the book not in Clay's hand; it breaks
-  `.galt/crew/standards.md` rule 7 ("every scene is ... its own
-  journal entry"), so the writer must rule it.
-- **(B) The image stays a screen direction.** The manuscript ends on
-  Clay's last address to Joel at the dock; the image lives in `plot/`
-  for the show.
-  *Implies:* the book and the show end differently; the third meaning
-  of Joel (`part-3…md:188-193`) must land through the address alone,
-  without saying it.
+**22-A — the closing image in a book that is Clay's journal. RULED: a
+coda outside the journal (R1 §28).** Clay cannot witness a student
+generations from now (`notes/inconsistencies.md:486-498`); the image is
+a cut "without explanation" (`part-3…md:159-161`). The coda follows
+Clay's last entry: no *I*, no *Joel*, present tense, unsigned, under
+400 words, marked as the one piece of the book that is not a journal
+entry; standards rule 7 governs Clay's entries, not this (R1 §28). The
+spines as `part-3…md:165-174` gives them, *The Book of Entropy* read as
+Lamar Artare's (Q22.2). No one names the artifact
+(`part-3…md:183-186`). *Alternative not taken:* the image as a screen
+direction only, the book ending at the dock.
 
 **Arc beat:** "Paradise survived, but innocence did not"
 (`bible/macro.md:202`). The dock is a coherence ritual
@@ -1461,7 +1419,7 @@ weight (the Week 2 spine, 13-C (A)).
    (`characters/kennedy-votolato.md:52-53`); the golf balls; the last
    address to Joel. About 2,300 words. *Sign-off:* a ball falling short
    in the water, or the last line to Joel.
-5. **The closing image** *(22-A)*. Under 400 words. *Sign-off:* "Cut to
+5. **The closing image: the coda** *(22-A)*. Under 400 words. *Sign-off:* "Cut to
    black" (`part-3…md:181`), rendered as the end of the page.
 
 **END-STATE (end of Book 1):** the nine on the dock
@@ -1484,15 +1442,15 @@ Andrew. Hark, writer-side, about to commission the accounts in 2003
 | 2 Park Walk to Sunset Arrival | Dec 21 | ~2,000 |
 | 3 The deepest door | Dec 21 | ~2,200 |
 | 4 The dock | Dec 22 | ~2,300 |
-| 5 The closing image (22-A) | — | ≤400 |
+| 5 The coda: the closing image (22-A) | — | ≤400 |
 | **Total** | | **~9,500** |
 
 If over: scene 2 drops to about 1,500 (Park Walk as a list in Clay's
 voice, the Dec 9 method, the Week 2 spine, Mon Dec 9); then the telling
-loses lines, never the door or the dock. Under 20-A (B) or 21-C (B), the
-day split changes and the budget moves with it. Files: scenes 1–3 are
-`NN-dec-21-<slug>.md`, scene 4 `NN-dec-22-<slug>.md`; scene 5's file
-waits on 22-A.
+loses lines, never the door or the dock. Files: scenes 1–3 are
+`NN-dec-21-<slug>.md`, scene 4 `NN-dec-22-<slug>.md`; scene 5 is the
+coda (22-A), its own file after scene 4, marked as outside the journal
+(R1 §28).
 
 **Open questions (Episode 21):**
 - **Q21.1 Does anyone else come down to the door?**
@@ -1500,23 +1458,16 @@ waits on 22-A.
   told.
   (b) The gang waits at the first door. *Implies:* witnesses to the
   pair crossing; the community at the threshold.
-  *Spine lean:* (a).
-- **Q22.1 The golf-ball ritual is unplanted.** `bible/macro.md:195-196`
-  calls it "the Week 1 ritual"; no Week 1 or Week 2 plot day and no
-  drafted scene has it (`grep -rn golf plot manuscript`: only
-  `part-3…md:149`).
-  (a) Plant it on an undrafted Sunday dock: Dec 8 (Ep 8) or Dec 15
-  (Ep 15, scene 2). *Implies:* Dec 22 reprises, as the macro says.
-  (b) Dec 22 carries it as old habit in Clay's narration.
-  *Implies:* nothing new, but "reprises" is told, not felt.
-  *Spine lean:* (a), Dec 15.
-- **Q22.2 "The Book of Entropy (Mar)."** `part-3…md:172` attributes it
-  to "Mar"; the volume is Lamar Artare's (`bible/book-of-alignment.md:76`;
-  `notes/inconsistencies.md:437-445`).
-  (a) A slip for Artare; the spine reads *The Book of Entropy* with no
-  name, or "(Artare)". *Implies:* nothing new.
-  (b) Deliberate: the spine is only half-readable (`part-3…md:174-176`
-  allows "half-readable" authors). *Implies:* the writer confirms it.
+  **CHOSEN:** (a).
+- **Q22.1 The golf-ball ritual.** RULED (R1 §27): planted Dec 6 or 7
+  by the Week 1 drafter, reprised Dec 15 (scene 2) and Dec 22, so
+  "the Week 1 ritual reprises" (`bible/macro.md:195-196`) holds.
+  *Alternative not taken:* old habit told only on Dec 22.
+- **Q22.2 "The Book of Entropy (Mar)."** RULED (R1 §27): a slip;
+  `part-3…md:172` reads Lamar Artare (`bible/book-of-alignment.md:76`;
+  `notes/inconsistencies.md:437-445`). The coda shows the spine as
+  *The Book of Entropy* with Artare, or no name. *Alternative not
+  taken:* a deliberately half-readable "Mar".
 
 ---
 
@@ -1525,42 +1476,29 @@ waits on 22-A.
 Carried from the Week 2 spine where they bear on Week 3, plus new.
 Parked, not blocking, unless marked.
 
-- **Q-W5 (carried) Which side is Mr. Wittle on?** `characters/fake-wittle.md:3`
-  vs `bible/factions.md:240-247`. Blocks Fake's Week 3 beat (Q18.3).
-  (a) Sacred Society. *Implies:* "the family is part of the ETA" needs
-  narrowing; Fake's choice is about someone else in the family.
-  (b) ETA-affiliated. *Implies:* Q18.3 (a) plays as written.
-- **Q-W6 (carried) The founding-family count.** Ron's Dec 20 death
-  completes Ep 1's "three of the five ... before Christmas Eve"
-  (`notes/inconsistencies.md:551-556`); with Mr. Wittle it is four.
-  (a) The writer fixes Ep 1 to four. (b) Mr. Wittle is ruled outside
-  the founding Wittle line. *Implies:* (a) edits approved prose; (b)
-  adds a genealogy fact.
-- **Q-W8 Ron's ETA reveal day (carried from Q11.5; writer only).**
-  Pinned Dec 11 by `characters/ron-zanaty.md:40`; leaned to Week 3 by
-  the Week 2 spine. See Fri Dec 20. **Blocks Ep 11 and Ep 20's Ron
-  scenes until ruled.**
-- **Q-W9 The radio-room fragments are unplanted.** Season 3 makes them
-  legible (`bible/captive-mind.md:53-61`; `bible/melancholia.md:297-309`);
-  Ep 1–2 have none (`grep -n -i radio` on the scene files: none in the
-  Captive Mind sense).
-  (a) Plant static in Week 1–2 drafts (Ep 3 onward); Dec 21's library
-  holds the "final transmissions" record (`bible/objects.md:158`), and
-  a phrase like *"The girl is through"* (`bible/melancholia.md:56`)
-  lands as Sophie's.
-  *Implies:* a payoff across the whole show.
-  (b) Leave them out of Book 1. *Implies:* the library's record lands
-  cold, and the S3 legibility rule goes unused.
+- **Q-W5 (closed) Mr. Wittle's side.** Sacred Society, per
+  `bible/factions.md:240-247` (R1 §22). See Q18.3.
+- **Q-W6 (closed) The founding-family count.** Four of the five lose
+  someone (R1 §11): Snyder (Arcadia), Taylor (Whitney), Wittle (Mr.
+  Wittle), Zanaty (Ron, Dec 20). Ep 1's dock line becomes "four".
+- **Q-W8 (closed) Ron's ETA reveal day.** Dec 11 (R1 §13;
+  `characters/ron-zanaty.md:40`). See Fri Dec 20.
+- **Q-W9 (closed) The radio static.** Planted in Week 1 (static only,
+  no words, at the Dec 4 table; `manuscript/part-1-whos-the-girl/15-dec-04-the-captive-mind.md:57-59`,
+  its flag at :69); Week 3 may assume it (lead, 2026-12-10). Dec 21's
+  library holds the "final transmissions" record
+  (`bible/objects.md:158`), and a phrase like *"The girl is through"*
+  (`bible/melancholia.md:56`) may land there as Sophie's. **CHOSEN:**
+  the static pays off in the library, not before; no Week 3 day
+  before Dec 21 makes it legible (R1 §5).
 - **Q-W10 Clay's house.** Siege Dec 17, fight Dec 19, "still being
   repaired" Dec 21 (`part-3…md:132-133`). Where Clay sleeps Dec 17–20
   is open (END-STATEs). (a) The Valley Hill house to Dec 19, then
   Sophie's. (b) Wherever the Pinkers put him. *Implies:* (a) gives the
-  week a geography; (b) costs nothing.
-- **Q-W11 Mr. Fisher and Shin Fisher.** If 17-A (A), Mr. Fisher dies
-  Dec 17; Shin Fisher is the Flat Rock rep (`bible/factions.md:56-57`).
-  No file says they are kin. (a) Unrelated, said by no one. (b) The
-  writer rules them father and son. *Implies:* (b) puts a grieving son
-  at the Dec 18 meeting.
+  week a geography; (b) costs nothing. **CHOSEN:** (a).
+- **Q-W11 Mr. Fisher and Shin Fisher.** RULED two Mr. Fishers: Shin is
+  addressed as Shin, never Mr. Fisher (R1 §25); no kinship is ruled,
+  and none is written. *Alternative not taken:* father and son.
 
 ---
 
@@ -1581,8 +1519,9 @@ Parked, not blocking, unless marked.
    Pete's "protect Clay and Sophie" (Dec 16), Bishop's "the two of
    them" (Dec 19). Clay does not assemble them; Sophie does, Dec 21.
    The Week 2 pattern (the Week 2 spine, Principle 1) runs to its end.
-4. **The word waits.** Under 21-A (A), *Melancholia* is not on Clay's
-   page from Dec 15 to Dec 20. The never-confirms hold to the last
+4. **The meaning waits.** Melancholia as a lost place, and the ark,
+   are not on Clay's page from Dec 15 to Dec 20 (21-A, R1 §5); the
+   place names are exempt. The never-confirms hold to the last
    page, the library included (`bible/melancholia.md:184-233`), and
    nobody names the archive (`part-3…md:183-186`).
 5. **Deaths short, action in short lines, grief logistical.** Simone,
@@ -1603,7 +1542,8 @@ Parked, not blocking, unless marked.
    coherence ritual in the show (`bible/coherence.md:100-102`).
 9. **The quirks stay alive under the weight.** Clay puts things to his
    nose, once (audit, Voice risk 6). Kennedy chews her hair. Rachel
-   can't sit still and sleepwalks, even in captivity if taken. Ron's
+   can't sit still and sleepwalks; what she did while taken reaches
+   Clay only as she or Page tells it after Dec 19. Ron's
    earphones carry no music, to the end. Fake loses things and stands
    too close, on the dock. Matt doesn't feel the cold. Pete's jovial
    baseline is how his change shows.
@@ -1631,19 +1571,28 @@ This file edits nothing else (`.galt/crew/standards.md` rule 9).
 - `characters/sophie-laswell.md:201` ("until Hark tells him directly")
   vs `:81, 233-235` (Sat Dec 21, from her).
 - `characters/sophie-laswell.md:111-113` — "the same megalithic stone
-  walls ... surrounded Melancholia", stated as fact, sits against reveal
-  rule 5 (`bible/melancholia.md:225-233`) if it reaches the page.
+  walls ... surrounded Melancholia": a Dec 21 line, not earlier (R1
+  §27); worth a note in the file that it never confirms the stone's
+  origin (`bible/melancholia.md:225-233`).
 - `characters/clay-brun.md:22-23` and `bible/mythology.md:432` —
-  "Doesn't know any of this until Friday December 13": wrong under 13-B
-  (A) / 21-B (A).
+  "Doesn't know any of this until Friday December 13": wrong under R1
+  §2 (13-B (A), 21-B).
 - `characters/clay-brun.md:91-93` — "Source disagreement" on the ring's
   giver, closed as the parents (`notes/inconsistencies.md:54-58`).
 - `bible/mythology.md:337-339` — Aretha "a fellow BC traveler" (stale,
   `notes/inconsistencies.md:352-359`).
 - `bible/macro.md:195-196` — "the Week 1 ritual" (golf balls) is in no
-  Week 1 day (Q22.1).
+  Week 1 plot day; the Week 1 drafter plants it Dec 6 or 7 (R1 §27,
+  Q22.1).
 - `notes/open-questions.md:69` — the Brook (Q15.2).
-- `characters/supporting.md:84` — Mr. Fisher's death undated (17-A).
+- `characters/supporting.md:84` — Mr. Fisher, Board vice president,
+  dies Tue Dec 17 (R1 §6, §26; 17-A); and `:55-56`, Willason Pinker
+  dies the same day.
+- `characters/fake-wittle.md:3-4` — "The family is part of the ETA",
+  against Mr. Wittle in the Sacred Society (R1 §22; Q18.3).
+- `plot/part-3-forever-in-time.md:72-74` — "a couple of other girls"
+  and "a few die" can name Rachel, Page Pinker, Mr. Fisher and Willason
+  Pinker (R1 §26).
 
 ---
 
@@ -1653,7 +1602,7 @@ This file edits nothing else (`.galt/crew/standards.md` rule 9).
   overlay, not replacement.
 - `plot/part-2-week-spine.md` — the Dec 14 end-state and knowledge
   index this week opens on; option blocks 11-B, 13-B, 13-C, 14-B and
-  Q11.5, Q12.7, Q13.5, Q-W2, Q-W5, Q-W6 carried here.
+  Q12.7, Q13.5 and Q-W2 carried here; 13-B, 13-C, Q11.5, Q-W5 and Q-W6 closed by `files/R1-rulings.md`.
 - `plot/part-1-week-spine.md` — the model.
 - `bible/macro.md` — the Week 3 mode and list, the ending direction,
   the reveal-cadence rules, the prism.
