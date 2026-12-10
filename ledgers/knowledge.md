@@ -211,6 +211,7 @@ sees now and did not see on the day.
   on it are not mentioned on the page today (K-1202-03). He has walked the
   vault corridor the night before (`10:124`; K-1202-13). Pete "thinks I'm
   being romantic" about the dam night (`11:188`).
+  *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); `09:50-52` now reads "nobody speaks of it past the boathouse door".*
 - **K-1203-01** Bedroom, from Lamar. Present: Clay, Lamar. "We're not
   going." One day with nothing happening: "I want it before —", stopped;
   "Before it gets cold." (`09:44-73`). Dec-2002 Clay lets her have the
@@ -220,6 +221,7 @@ sees now and did not see on the day.
   (`09:113-129`). Dec-2002 Clay reads "the only day we're skipping";
   Nov 2003 flags it and does not say what he thinks it means
   (`09:126-129`).
+  *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); the chart now has seven marks, matching the seven stops (Q48).*
 - **K-1203-03** Hillside Manor, observed from the Fon Brun. Present: Clay,
   Lamar. The gatepost plate (name and *Laurel Park Historical Trust*, no
   date); "said to be the first home built in Laurel Park"; the Park's
@@ -228,6 +230,7 @@ sees now and did not see on the day.
   it a monument; no page anywhere says why this house (`09:182-203`).
   Clay's observation, flagged CANON? (`09:164`). From Clay's own search
   since June, not new today; new is that it is said to the audience.
+  *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); `09:182` now reads "My family has held the house" (ruling 30).*
 - **K-1203-04** The Limerock, observed. Present: Clay, Lamar. Three
   houses she has him idle at (Fisher boathouse, old Carrow place, white
   house with a rope swing); she looks "longer than a favorite thing
@@ -259,6 +262,7 @@ sees now and did not see on the day.
   recorded the heron". Her hand flat on the granite is set beside "the
   way she had put it over the ring in the dark two nights before",
   which Clay says he thought of only now (`10:242-246`).
+  *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); the age is now *seventeen* (`10:263-267`), not eighteen (Q44).*
 - **K-1203-08** The dam, retold (Nov 2003, audience). The first night:
   Clay fourteen and three weeks a Machine member, on the lip at night;
   Lamar in a small aluminum boat with a hand light; "What are you
@@ -330,6 +334,7 @@ sees now and did not see on the day.
   day, laid them on the page "where it fell", "The column has a name now.
   I have not written the name on it", "I am not drawing the line"
   (`12:146-171`; `12:109-113`).
+  *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); where this entry says eighteen, the prose now says seventeen.*
 
 **Wed Dec 4 (Ep 4)**
 
@@ -511,6 +516,314 @@ Melancholia.
   the chair by the door, folder inside, unopened; he sleeps alone, dreams of
   the dam (`16:231-251`). Not told: where Lamar is.
 
+**Thu Dec 5 (Ep 5)**
+
+Paths for this block are `manuscript/part-1-whos-the-girl/` (`17`-`20`).
+Clay is on the page all day; Lamar is not on it at all. Sophie is on it
+only in the evening (`19`-`20`). "Nov 2003" marks what Clay says he sees
+now and did not see on the day. Nothing on the page names ETA, Hark, the
+ring as a key, or Melancholia as a lost place; "Mondamin", "Melancholia
+Village" and the Cafe are place names (ruling 5). Mr. Panorama is a name,
+a card and a family; never a face.
+
+- **K-1205-00** (prior state shown on the page). Clay: Lamar is not at the
+  house; her mug is on the drainboard, the blinds up since Tuesday, the
+  bag on the chair (`17:16-18`; K-1204-26). He holds the folder tabbed
+  *ARTARE*, unopened, in the bag (`17:159-161`; K-1204-19). The Board put
+  Votolato on its list "on Monday" for three unaccounted nights in November
+  (`17:151-153`; K-1202-03). Mrs. Taylor stood on her dock with a light on
+  Tuesday night; Whitney told him "in a back room in Five Points the night
+  before" (`17:138-142`; K-1204-08). He has said "not from here ... came
+  onto the water in the fall" twice in two days (`17:296-298`; K-1202-12,
+  K-1204-15). He knows Mr. Wittle as Fake's father, and as a past President
+  of the Machine (`17:106-108`), and the Laswell aunt "by sight" as the one
+  who "came onto the water with the girl four years ago and bought the
+  hill" (`17:124-126`). He knows the maroon window as the Laswell house
+  since he was thirteen (`18:56-75`). He knows Panorama as a name for land:
+  "the cove, the old island nobody lands on, a family that was ancient when
+  the founding families were young and that nobody has seen in my lifetime"
+  (`17:357-361`; Panorama Cove is Matt's and Kennedy's water, `02:362`). He
+  holds 1913 from his father: "The only time outside law ever stood in the
+  Park. A few months. One death." (`17:232-233`). He has smelled iron at the
+  Step and the Cup, the door "the temperature of a hand", and counts
+  (`18:146-150`, `18:205-206`; K-1202-13, K-1203-06). He knows the Poinsettias
+  as "the girls' Machine", the Ball a Saturday in December, "two or five of
+  the fifty" taken in (`20:166-176`). He has been to the Step and had "the
+  form of a question" on Sunday (`20:277-281`; `01:566-575`). Sophie
+  cancelled Monday by text and gave no reason (`19:25-27`; K-1202-11). He
+  noticed her absence from school Monday and did not ask (`19:32-34`;
+  `07:81-84`).
+- **K-1205-01** Brun kitchen, observed. Present: Clay. He wakes alone,
+  says it "once"; the blinds are up "because she had left them up on
+  Tuesday"; her mug is still on the drainboard and he washes it and puts it
+  away: "I am not going to tell you what that was like, because I do not
+  know." He eats standing. Nov 2003: "The bed is not the entry"
+  (`17:11-22`). Not told: where she is.
+- **K-1205-02** Clay's dock, from Vance. Present: Clay, Vance. The Board's
+  grey envelope, the wax seal ("the wall, in wax"), one card in a
+  secretary's hand: the Board "requests" him at Vestavia at eleven; a
+  monitor will excuse him. Vance: "They didn't tell the liaison office.
+  They don't, when it's the whole table." Clay: *requests* is a word the
+  Board does not use (`17:26-53`). Vance says nothing on the run in.
+- **K-1205-03** LPHS and the lawn, observed. Present: Clay, one of the
+  fourteen monitors. Third period: a grey coat in the doorway; Clay is
+  walked, under escort, through the hedge gate to Vestavia, "the biggest
+  house in Laurel Park", the Board's, "next door" to the school; the school
+  is 1914 and "Nobody has ever told me a year for the house" (`17:57-80`).
+- **K-1205-04** Vestavia, the room, observed. Present: Clay, the Board's
+  seven. A mahogany table with the wall inlaid in a lighter wood; seven
+  chairs on the far side, one on the near. Left to right as Clay reads it:
+  Mr. Wittle (center; President of the Board, before that of the Machine);
+  Mr. Fisher (Vice President; breathes through his mouth); a woman "I knew
+  by sight and had never been introduced to", gray hair short, reading
+  glasses, "amused ... in the way a person is amused who has read the last
+  page", the card *E. Laswell*, Treasurer; Mr. Smith (Matt's father);
+  Mr. and Mrs. Taylor in black (Whitney's parents); Mr. Votolato, far
+  right, Kennedy's father, "on a list", "sitting at the Board's table"
+  (`17:84-170`). Clay "let the room through my nose once": cigar, floor wax,
+  cold ash, and under it lavender he places later as the Treasurer's
+  (`17:94-98`, `17:128-129`). He sits, bag at his feet with the *ARTARE* folder
+  in it (`17:157-161`). His reading of Votolato: two true things that do not
+  fit, "the shelf you put them on is the wrong shelf" (`17:163-168`).
+  CANON?-flagged (`17:170`); roster per ruling 6, Q6.
+- **K-1205-05** Vestavia, from Mr. Wittle. Present: as K-1205-04. "As of
+  tonight, the Pinkers hold Laurel Park. Every dock, every gate, the wall
+  walk, the school. Martial law is the phrase." Flat Rock and Plantation
+  Walk "have the same arrangement with their own people"; Zirconia, Valley
+  Hill and Five Points "are standing up what they have"; the train comes in
+  to Tuxedo: "Soon. Days ... it has men on it ... those men are *ours*. The
+  Board called them ... They are the Board's hands, lengthened." Clay
+  recognizes *lengthened* as his father's word and remembers his father sat
+  at this table (`17:185-206`). The train is not yet here (K-1201-02,
+  K-1204-03).
+- **K-1205-06** Vestavia, from Mr. Wittle: the three asks. (1) No Machine
+  boy on the water after dark, "not on a dock, not in a boat, not sitting
+  down in his hull past the mouth of the Limerock with his running light
+  off" (Clay "did not move": the Board knows the Fon Brun's sit-down;
+  K-1204-24; Q75). (2) The Machine's eyes are the Board's, the same hour,
+  through the liaison. (3) The Board "would like the Machine to understand
+  that it is *protected*", that "nothing that has happened on this water in
+  five weeks has touched a child", and the Board "has kept it that way
+  before" (`17:208-224`). Wittle looks at his paper for the first time on
+  the third.
+- **K-1205-07** Vestavia, from Clay and Mr. Wittle: 1913. Clay: "1913 ...
+  My father told me. The only time outside law ever stood in the Park. A few
+  months. One death." Wittle: the Board "brought in the law for it, and the
+  law stood here until the Board was satisfied, and then it left ... *We
+  have done this before.*" Fisher stops breathing through his mouth for a
+  moment (`17:226-239`). Wittle adds: speak to the reps before Friday's
+  game (`17:323-324`); Clay says he will.
+- **K-1205-08** Vestavia, Clay's arithmetic. In 1913 the Board brought law
+  for one death; in 2002 it "let four men die on the water in a month and
+  read no names, and brought outside law in on the fifth. Both of those
+  cannot be the same Board." Either 1913 was a different Board, "or 1913
+  was not one death. Or this is not five." "I am not going to tell you
+  which. I did not know on Thursday" (`17:243-269`). Flag: *1913. One death.
+  Underlined until the paper gives* (`17:271`). Dec-2002 Clay holds the
+  inference open; Q71.
+- **K-1205-09** Vestavia, from Eve Laswell. Present: as K-1205-04. "What does
+  the Machine *think*? ... Who does the Machine think is doing this?" She
+  asks it of "six suburbs' worth of boys at a table under a house in Flat
+  Rock every Wednesday" who "talk, and you sit at the end of it and listen"
+  (`17:275-293`; Q58, Q75). Clay has his answer ("Not from here. Came onto
+  the water in the fall") and does not give it; he says "The Machine thinks
+  what the Board tells it to think, ma'am. That's what it's for." She says
+  "Of course it does." Clay: she "knew my answer and asked anyway. And I did
+  not give it. I do not know which of those two is the flag. Both"
+  (`17:295-319`). Wittle "almost smiled".
+- **K-1205-10** Vestavia, observed: the close. Mrs. Taylor, standing: "Give
+  Whitney our love", which "landed on me like a hand, because I knew about
+  the light and she did not know I knew". Mr. Smith does not look up (he
+  did not look at Clay "once in the hour", `17:131-133`). Votolato "nodded to
+  me, once, a father's nod, the nod of a man whose daughter has been on your
+  boat". Nov 2003: "I have thought about that nod more than I would like"
+  (`17:323-330`). Not told: why Smith avoids him.
+- **K-1205-11** The lawn, observed and recalled. Present: Clay (the monitor
+  has left him under the flags, `17:332-336`). Seven chairs counted; where an
+  eighth would go, "the table ran on another yard ... and there was no chair,
+  and there was a card": *Panorama*. Clay "had seen the card when I sat" and
+  reads it "in my head, from the lawn" (`17:338-353`). Dec-2002 Clay: "I did
+  not know what it meant"; the name is a place, "*The Panorama place.* Not a
+  person. But somebody had set a card for one" (`17:357-363`). Flag: "I am
+  going to ask somebody about that tonight, and I already know who"
+  (`17:365-367`). CANON?-flagged (`17:355`); Q64, Q69.
+- **K-1205-12** The wall, from Sophie by text, at a quarter to three: *tonight.
+  come up. the window — you know which. the stair under the leaning pine,
+  then straight up. dont bring the big boat. —S*. "That is the summons I
+  obeyed, Joel. Not the Board's" (`17:371-377`).
+- **K-1205-13** The Brun kitchen, Clay's choice. Present: Clay. Home "four
+  minutes"; the dinghy key and a hooded coat; the bag put on the table, looked
+  at, picked up again and carried: "I do not know why ... I carried a folder
+  with her name on it up a mountain to another girl's window, and I did not
+  open it there either" (`18:17-29`). The house is "dark, held, her mug put
+  away because I had put it away".
+- **K-1205-14** South Cove, observed. The cove "does a thing coves do not do
+  in the Park, which is end" a quarter mile past the Snyder dock: houses
+  stop, docks stop, black pine to the water, "the wall is somewhere in those
+  trees" (`18:39-47`). The window: "Everybody in Laurel Park knows the
+  window": maroon, lit "every night", since he was thirteen; the dock boys
+  call it "a lighthouse, or a Pinker post, or the Panorama place, or a dare";
+  nobody has gone up, "there is no up"; he took it for the Laswell house and
+  "the second question is where Nevermere keeps everything" (`18:53-75`).
+  CANON?-flagged (`18:77`); Q65. Passing the Snyder dock he does not look at
+  Rachel's lit window, to avoid being followed (`18:84-92`).
+- **K-1205-15** The leaning pine, observed. Last tree before the rock, lying
+  out over the water; under it a stone stair, five steps, the bottom one
+  under water, "the same arrangement as Mondamin's"; an iron ring "worn where
+  a line goes, worn smooth". Clay: "Longer than four years. Much longer ...
+  I know what a hundred years of hands does to iron" (`18:94-111`). He ties
+  the dinghy to it. Flag: *the ring under the pine, worn.*
+- **K-1205-16** The climb, observed. Forty minutes straight up through packed
+  needles, no switchbacks, bare rock twice; "right both times, and I do not
+  know how" (`18:119-133`). Halfway his palm hits cut stone: "*the* wall",
+  from inside. It smells "of nothing. Cold stone and pine", unlike the iron
+  at the Step and the Cup; his nose to it once; "I think the iron is not the
+  stone's. I think the iron is something the stone is *near*" (`18:135-156`).
+  The path runs beside the wall fifty yards, "used ... as a rail", on his
+  right going up (`18:158-162`).
+- **K-1205-17** The rock face, observed. A face "about as high as my house";
+  at the top the window, "not maroon" close: "a window with a lamp in it" (the
+  color is the old thick glass and a low red-shaded lamp). Past a half-drawn
+  curtain "a surface ... black, matte, with pale marks on it in rows and
+  loops". The house is built into the rock and "you would not know there was
+  a house unless the window were lit". A cut stair and an iron rail to a
+  ledge under the sill. From the ledge his own house's light is "one I had not
+  left on, so that I could not find it". The glass is warm: "the second warm
+  thing in a week that should have been cold", the door under Flat Rock the
+  first (`18:166-206`). Two knocks; the curtain moves (`18:208-210`).
+- **K-1205-18** Sophie's room, from Sophie. Present: Clay, Sophie. She opens
+  the sash from the bottom, "the old way". Small, grey sweater too big, bare
+  feet on stone in December, dark hair down, no makeup, a thin gold chain at
+  her throat "going down under the sweater to something I could not see";
+  the small smile "I have since learned she keeps for about three people".
+  "You found the pine." "I've told four people about the pine. You're the
+  first one who came." "Take your boots off. The floor's warm" (`19:14-62`).
+  Dec-2002 Clay on her: "the quiet one"; not seen "very hard" till Thursday
+  (`19:25-37`).
+- **K-1205-19** Sophie's room, observed. Back wall living rock, three plaster
+  walls "the color of a shell"; a maroon floor lamp "that I had been looking
+  at from my balcony for four years and that was, up close, a lamp"; a low
+  bed against the rock, covers thrown back; a small television on a chair at
+  the foot of the bed, on, sound nearly off, blue on the ceiling. "I had been
+  in that room on Sunday. Not this room. The *shape* of it": the wrong side of
+  a canal. He does not go to the bed (`19:70-90`). Smell: chalk, "something
+  burnt and sweet", and faint lavender, "a Board member in a bedroom on a
+  mountain" (`19:92-102`). Not told: why the room is warm.
+- **K-1205-20** The chalk wall, observed and from Sophie. The fourth wall, floor
+  to ceiling, flat black, written in white, yellow and a grey-gone blue in "a
+  hand that was small and upright"; legible words (*water*, *before*, "a
+  column of dates with no years on them, only days") that do not make
+  sentences; between them "loops and bars and a shape like a bird's foot that
+  came back and back". Sophie: "Don't. You'll try to read it and you'll get a
+  headache and you'll think it's about you." "Is it?" "Some of it ... Most of
+  it's about the show" (`19:106-133`). CANON?-flagged (`19:135`); Q66.
+- **K-1205-21** Sophie's bed, from Sophie: *Enemies*. An hour a week on a
+  dish-only channel about two families at war so long nobody remembers why;
+  "the one where nothing happens" (Pete); Whitney tried it and stopped; Sophie
+  has watched every episode more than once, told "as though it were a
+  confession" (`19:141-158`). The scene: eleven seconds, run back three
+  times; a woman at a kitchen table, a man's hand sets a cup of coffee with
+  the handle turned toward her, "the first one he's turned" in four seasons
+  (eleven cups, handle toward himself before). "That's the whole war, Clay.
+  That's the end of it ... I'll remember the cup." She is "*happy*" (`19:160-205`).
+  Clay: "How do you know that's the end of it." "Because I've seen how things
+  end. You can always tell from the small ones. Nobody ever watches the small
+  ones." Flag: she was talking about television, "recorded ... the way I
+  recorded *seventeen*" (`19:207-215`). Q67.
+- **K-1205-22** Sophie's room, Clay's attention. For the rest of the episode
+  Sophie narrates the nothing ("watch where he stands ... that's the third
+  time they've shown that boat and it's never had anybody in it"); Clay's
+  attention "went to the window twice ... to the dark down there where my own
+  house was with no light in it", "the way your hand goes to a pocket"; he
+  does not take out his phone: "There was nothing on it." "I am not going to
+  say more about that" (`19:219-241`). Lamar is not named.
+- **K-1205-23** Sophie's room, from Sophie: the invitation. "You're sitting
+  like a guest." "I am a guest." "You're the first one. I don't know how
+  guests sit ... Come outside. I'll show you why the house is here." A seam
+  in the rock wall becomes a door; cold, wood smoke, and "the whole of
+  Nevermere below us in the dark" (`19:245-261`).
+- **K-1205-24** The rock porch, observed. A natural shelf "the size of my
+  dock", a low built stone wall at the lip, a fire pit ringed in the Park's
+  granite with a fire "already laid and going", an old leather loveseat with
+  a blanket, two chairs nobody sat in, no roof. All seven suburbs on black
+  water, "Five Points' lit stone in the middle", Bridgewater's far shore,
+  and the wall's whole perimeter, "a ring on the water with the Park inside
+  it like a thing being kept" (`20:16-41`). "It is not a circle. I had always
+  assumed a circle." He will draw it "when I can hold a pencil steady; I have
+  tried twice tonight" (`20:46-49`; Q70). They share a blunt (`20:53-63`).
+- **K-1205-25** The porch, from Sophie: why she is out of school. "I was asked
+  not to be." "By your aunt." "By someone I trust more than the Board ...
+  That's not an answer. I know it's not. It's the one I have." Is it the
+  killings? "Yes." Is she in danger? "Everyone on this lake is in danger.
+  I'm just the one who was told." Clay does not ask by whom twice
+  (`20:72-99`). Q72.
+- **K-1205-26** The porch, from Sophie: Mr. Panorama (discussed, not told).
+  Clay: "Who's Mr. Panorama?" The stick stops in the air; "Where did you hear
+  that name *today*?"; "The Board. There's a card on the table with it. A
+  place, and no chair." "There's always been a card ... Since before the Board
+  was the Board. My aunt says they argued about taking it off in the sixties
+  and nobody would be the one to lift it." "Who is he?" "Nobody sees him." "It's
+  the one everybody has. Ask Pete. Ask Mr. Wittle." "There's a family. Old.
+  Older than the five your friend Pete lists at fires. There's land ... There's
+  a card at the Board's table. And there's a man, or there isn't, and if there
+  is he's old, and nobody sees him." "Do you?" She looks at the lake and does
+  not answer. "Ask me something else." Clay asks something else
+  (`20:103-152`). Flag: *she did not say no*, "Underlined. Boxed"
+  (`20:154-156`). No face, no link to anyone; Q69.
+- **K-1205-27** The porch, from Sophie: the Poinsettias, and Eve. Clay asks
+  what they think of the water. "They think what they always think. That it's
+  been handled before. That's not the same as thinking it'll be handled
+  again ... They think the old way is the only one anybody remembers how to
+  do." "Mr. Wittle says what he's told." Then: "You said it yourself. To my
+  aunt. At the table. *The Machine thinks what the Board tells it to think.*
+  She told me. She liked it. She said it was the first sensible thing a
+  Machine president had said at that table in thirty years." He had not told
+  her he was at the table. "She tells me everything. She's my aunt ... I
+  wanted to know what you'd say when you were sitting in a room full of people
+  who could make you say anything" (`20:160-207`). Clay: "a girl who knew what
+  he'd said at a table and a feeling in his chest he did not have the word
+  for" (`20:209-214`). He does not know Sophie leads the Poinsettias; she
+  speaks of them as "they".
+- **K-1205-28** The porch, from Sophie: what the Board will do. "They'll bring
+  the train in. Tuxedo, in the dark, so nobody counts the men. The Pinkers
+  hold the Park and the Board says *protected* and reads no names. They'll
+  stand men at the doors and the men won't check anything. They'll let the
+  schools stay open ... They'll hold the Ball Saturday ... they'll make a
+  *point* of holding the Ball ... And they'll tell your Machine it's
+  protected, and they'll mean it, and it won't be ... And then somebody our
+  age will die, and they'll say *unprecedented*, and it won't be that either."
+  "How do you know all that?" "I don't know it. I've just seen how things end.
+  You can always tell from the small ones." Nov 2003: "every word of it was
+  true by the following Thursday ... I have decided twice and changed my mind
+  both times" (`20:218-258`). Q67.
+- **K-1205-29** The porch, Clay's inward second question. He had known her four
+  years and not asked "a second question". "I asked the second question. Not
+  out loud. In myself. *Who is this.*" He gets "the *form* of one. The
+  silhouette of a building in fog. The same shape I had on the Step on Sunday
+  night" (`20:262-284`; `01:566-575`). "I am flagging that and I am not drawing
+  from it."
+- **K-1205-30** Sophie's room, from Sophie: leaving. "Mondamin. Tomorrow.
+  Daytime, so you can't say I cancelled." "You did cancel." "I did. I'm sorry.
+  There was something I had to [stops] there was a reason." "Why did you ask me
+  up?" "Because you're the one who'd find the pine. I needed to know if I was
+  right about that. Before." "Before what?" "Go home, Clay. Keep the wall on
+  your left going down" (`20:288-313`). The chain still goes down under the
+  sweater (`20:291`).
+- **K-1205-31** The descent, observed. Fifty yards of wall under his hand, "cold
+  and smelling of nothing"; the tree, the ring, the boat. Sitting in the boat,
+  "the window went out. Just once. The lamp. Off, and after a few seconds on
+  again". "A hand on a switch. I am recording it" (`20:317-329`).
+- **K-1205-32** The Brun house, observed. Home by South Cove and the Limerock;
+  "the Pinkers held the Park and I did not see one"; the house dark, no light
+  turned on; the bed made, nobody in it; the bag on the chair, unopened; he
+  lies down in his clothes "which I never do", blinds up, "the chalk still in
+  my nose", and sleeps (`20:331-345`). Not told: where Lamar is.
+- **K-1205-33** Nov-2003 audience, the day's count. "A table and a hill. Two
+  rooms with maps of the wall in them, one in mahogany and one in chalk. Two
+  women who knew my answer before I gave it. And nobody in my bed." "Friday has
+  a football game in it. I am going to try to let it" (`20:347-351`). The
+  chalk wall is not described as a map on the page (`19:106-133`); Q66.
+
 ### Secret: Lamar is ETA
 
 **What it is:** Lamar Artare is an ETA infiltrator. She was among the
@@ -535,6 +848,11 @@ ETA agents who killed the Bruns.
 | Whitney, Rachel (and Vance, Dec 2) | not shown | — | — | Each asks where she is (K-1204-10, -25; K-1202-03). Nothing on the page says what any of them suspects. The seven at the pickups "had agreed on something" (K-1204-22): Nov-2003 guess, not shown. |
 | Van Buuren (the folder's author) | not shown | — | — | Someone in the Abyss has put together a folder under her family name and sent it up (K-1204-18); who ordered it is not on the page (`15:299-303`). Canon: Van Buuren is Hark (`bible/factions.md:140-143`); Clay does not link them. |
 | Audience (Ep 4) | suspects (flagged) | Ep 4, scenes 1, 3, 4 | — | The folder (`15:242-334`), the trophy case (`13:121-131`), the dark house and "she said late" (`16:37-42`, `16:246`). The spine asks the reader to "notice" (`plot/part-1-week-spine.md:268-270`). The folder is the plot-mandated heavy plant; weight accounting in foreshadow FS-01. |
+| Clay (Ep 5) | no | — | A girl who is away all day; he washes her mug and sleeps in his clothes | Dec 5: Lamar is not on the page at all. Clay wakes alone and washes her mug (K-1205-01), checks "the window" twice for a light at his own house (K-1205-22), and comes home to a made bed (K-1205-32). He carries the *ARTARE* folder to Vestavia and up the mountain and does not open it (K-1205-04, -13, -32). The Board's meeting does not mention her; Mrs. Taylor, who wanted Park Walk first (K-1204-02), does not raise it. No line drawn; he does not name the absence (spine: `plot/part-1-week-spine.md:308-310`, `317-319`, and its drafting note). |
+| Lamar (Ep 5) | yes | before the story | — | Not on the page. Her mug on the drainboard is the only trace (`17:17-18`); the bed is made (`20:336`). |
+| Sophie (Ep 5) | not shown | — | — | Clay says nothing of Lamar to her and she does not ask (K-1205-22). Canon: Sophie is the girl ETA hunts and Lamar is ETA; neither is stated on the page. |
+| Mr. Votolato / the Board (Ep 5) | not shown | — | — | Votolato, on the Board's Monday list (K-1202-03), sits at the Board's table (K-1205-04); the Board does not mention Lamar. No link drawn by Clay (`17:163-168`). Canon: Votolato is ETA (`bible/factions.md:186`); not on the page. |
+| Audience (Ep 5) | suspects (flagged) | Ep 5, scenes 1, 3, 4 | — | The mug (`17:16-20`), the made bed (`20:336`), the window checked twice (`19:230-238`), and "nobody in my bed" (`20:349`). Medium and subtle weight only; no heavy plant added (foreshadow FS-01). |
 
 ### Secret: Hark is real and still on the water
 
@@ -557,6 +875,10 @@ in Nevermere.
 | Audience (Ep 3) | name only | — | — | Not repeated; "an old woman and a word". |
 | Clay (Ep 4) | no | — | — | The word does not appear on Dec 4. Van Buuren, who sent the folder, is not linked to Hark or to anyone (K-1204-17, -18). |
 | Audience (Ep 4) | name only | — | — | Nothing new on Hark. |
+| Clay (Ep 5) | no | — | Mr. Panorama is a card, a place and a family, "a man, or there isn't" | Dec 5: Panorama has a chairless place at the Board's table (K-1205-11); Sophie confirms the card "has always been" there and "nobody sees him", and "a man, or there isn't"; she does not answer "Do you?" (K-1205-26). Clay does not link Mr. Panorama to Hark, to the legend, to the old woman's word or to anyone. Hark is not named on Dec 5. |
+| Sophie (Ep 5) | not shown (what she knows is withheld on the page) | — | — | She asks "Where did you hear that name *today*?", stops a stick in the air, says "Ask me something else" (`20:107-150`). Someone she trusts "more than the Board" asked her to stay out of school (K-1205-25). The page does not say who; canon: Hark's request (`characters/sophie-laswell.md:190`). |
+| Eve Laswell (Ep 5) | not shown | — | — | On the Board whose table has the card; the card has been argued about "in the sixties" by her account (`20:117-120`). Not shown reacting to Panorama. |
+| Audience (Ep 5) | name only, now with a card | Ep 5, scenes 1 and 4 | — | Hark is not named on Dec 5. Mr. Panorama is planted as an unseen old family (K-1205-11, -26); FS-25. |
 
 ### Secret: the ring is the key
 
@@ -575,6 +897,8 @@ the time machine).
 | Clay (Ep 3) | no | — | — | The ring is not in the Dec 3 scenes. Nov 2003 only: her hand flat on the dam stone is set beside "the way she had put it over the ring in the dark two nights before ... I did not think of that on Tuesday; I am thinking of it now" (`10:242-246`), and "the hand over the ring" is listed again in the coda (`12:109-111`). No inference drawn. |
 | Audience (Ep 3) | no | — | — | Two backward cross-references to the Ep 1 hand beat (FS-03). |
 | Clay (Ep 4) | no | — | — | The ring does not appear on Dec 4. The word occurs only as iron rings beside Five Points doors (`14:25`) and as Lamar's "boat key" (`13:72`). |
+| Clay (Ep 5) | no | — | — | The word occurs only as the iron mooring ring under the pine (`18:99-111`) and the wall's shape "like a ring" (`20:37-38`, `20:244`). Sophie wears a thin gold chain under her sweater with a pendant Clay cannot see; he does not connect it to anything (`19:44-45`, `20:291`; K-1205-18). Canon: a ring matching Clay's (`characters/sophie-laswell.md:178`); not stated on the page. FS-28. |
+| Audience (Ep 5) | no | — | — | A chain with a hidden pendant is set beside Clay's own chain only in this ledger; the prose does not set them side by side. |
 
 ### Public fact: McWaters dead, curfew, Pinkerton Law
 
@@ -593,6 +917,9 @@ signed a water-wide curfew. Pinkerton Law arrives by train in Tuxedo.
 | Donnie McWaters | not shown | — | — | Clay sends Huron to sit with him (`06:182-188`). |
 | Clay (Ep 3) | yes | Dec 3 morning, recalled | — | "A principal had been dead for a day and a half and the Board had not changed the furniture" (`09:53-56`); "on Monday a man I knew was dead and I told three boys to pretend they were furniture" (`11:120-122`). Nothing new on the cause. "Day and a half" from the Sunday-night killing fits (Q19 unchanged). |
 | Clay (Ep 4) | yes | recalled | — | "A dead man is news for one day and furniture by the third"; the hall's word is now *train* (`13:108-111`; K-1204-03). The Board's launches patrol Flat Rock "every night since Sunday" (K-1204-14). Pete: "Nobody's dead since Sunday" (`14:148`); Rachel: "the last one was a Sunday" (`14:160`), consistent with Q19. The Pinkertons have not yet "gotten off that train" (`15:134-136`). |
+| Clay (Ep 5) | yes, plus the Board's version | Dec 5, Vestavia (K-1205-05, -06) | — | The Board confirms the Pinkertons: "martial law" in Laurel Park from tonight, the same "arrangement" in Flat Rock and Plantation Walk, Zirconia/Valley Hill/Five Points "standing up what they have"; the train comes into Tuxedo "Soon. Days."; its men are "ours" (`17:188-203`). Sophie predicts the Board's conduct in advance (K-1205-28). No Pinker seen on the water Dec 5 (`20:331-333`). Chain: FS-07. |
+| The Machine, the reps (Ep 5) | not told | — | — | Wittle's three asks are for Clay to carry (K-1205-06); he has not yet (`17:323-325`). Shin (Flat Rock) will want to know of the Board's launches (K-1204-14). |
+| Audience (Ep 5) | yes | Ep 5, scene 1 | — | The Board owns the Pinkers' arrival (`17:200-203`); the Pinkers are "the Board's hands, lengthened". Not yet arrived. |
 
 ### Secret: Van Buuren
 
@@ -610,6 +937,7 @@ Van Buuren is Hark.
 | Vance / the Board (Ep 4) | name only | — | — | Not on the page Dec 4. How the Board has the name remains unexplained (Q32). |
 | Huron (Ep 4) | yes (the go-between) | before the story | — | Named only as the one through whom Van Buuren asked "not to be met" (`15:205`) and as the person Clay "did not ask" (`15:300`). Not on the page. |
 | Audience (Ep 4) | yes (the Abyss's shape) | Ep 4, scene 3 | — | Told the Abyss exists, has five, and Clay has never seen the fifth (`15:181-213`). No link to Hark. |
+| Clay (Ep 5) | partly | unchanged | — | Not on the page by name. Clay carries the Van Buuren folder tabbed *ARTARE* to Vestavia and to the mountain, unopened (`17:159-161`, `18:20-29`, `20:338`). |
 
 ### Secret: the Captive Mind door
 
@@ -626,6 +954,7 @@ the Captive Mind; the ring opens it.
 | Audience | the door exists | Ep 2 | — | "You are going to be in them a great deal later" (`08:167-169`). |
 | Clay (Ep 3) | the door exists; the corridor's tool marks | Dec 3, at the dam (K-1203-06) | — | He links the corridor's tool marks to the dam's, and the door to the iron count ("the Step and the Cup and the door and now the dam", `10:153`), and tells no one. The ring is not in the link. |
 | Clay (Ep 4) | the door exists | Dec 2 (K-1202-13) | — | Not mentioned on Dec 4. The Machine's Radio Room static (K-1204-13) is not connected on the page to the vault. |
+| Clay (Ep 5) | the door exists | Dec 2 (K-1202-13) | — | Recalled once, as the first of two warm things: "the door under Flat Rock was the temperature of a hand" beside the warm glass on the hill (`18:204-206`). Not linked to the ring. |
 
 ### Secret: the dam predates the wall / why this house (Clay's own inferences)
 
@@ -642,6 +971,7 @@ inference is canon (both CANON?-flagged, open-questions Q38, Q36).
 | Clay | suspects | Dec 3, at the dam (`10:110-131`); since June in the drawers (`09:197-200`) | — | Tells no one. "I am building a column" (`09:202-203`). Under *why this house* he now also files "the east room in five weeks" (`12:85-86`). |
 | Lamar | not shown | — | — | Clay says nothing of the dam to her (`10:145-149`). She says "Ask the dam" (`11:216`) and "It sounds like it knows something" (`10:211, 238`); the page does not show she means the stone. |
 | Audience | suspects | Ep 3 | — | The tool-mark link is the day's Benchmark 1 passage. |
+| Clay (Ep 5) | suspects (adds the wall) | Dec 5, the climb and the porch (K-1205-16, -24) | — | The wall "was not the mountain. It was cut", met from inside; it smells of nothing at South Cove against iron at the Step and the Cup: "the iron is something the stone is *near*" (`18:135-156`). From the porch the wall's whole perimeter is seen, "It is not a circle" (`20:36-49`). The drawing is promised and not made (Q70). Not tied to the dam. |
 
 ---
 
@@ -787,19 +1117,65 @@ key. Any Nov-2003 line implying Lamar lives.
   nobody smokes on the page (a lost lighter only). (5) Lamar is not on the
   run, as the spine's default has it.
 
-### End of Thu Dec 5 (Ep 5): spine
+### End of Thu Dec 5 (Ep 5): drafted
 
-- Learns, from the Board at Vestavia: the Pinkers take over martial
-  law for Laurel Park, Flat Rock and the major three do the same, and
-  a train full of soldiers is coming (`plot/part-1-whos-the-girl.md:224-229`;
-  roster open, see open-questions Q6). First visit to Sophie's
-  hilltop fortress (maroon window, *Enemies*, fire pit). They talk
-  about why she has been out of school and who Mr. Panorama is
-  (`:230-245`). He first feels "who Sophie actually is"
-  (`part-1-week-spine.md:324`).
-- No word from Lamar all day (`part-1-week-spine.md:308-309`).
-- Must not know: that Sophie is the girl, or that Mr. Panorama is
-  Hark. Sophie holds back (`part-1-week-spine.md:330-332`).
+- Knows: K-1205-00 to K-1205-33. The Board has put the Pinkers in Laurel Park
+  "as of tonight" under the word "martial law", with the same arrangement in
+  Flat Rock and Plantation Walk and a train of men "ours" due in Tuxedo "Soon.
+  Days." (K-1205-05); three asks of the Machine, which he has not yet carried
+  (K-1205-06); "1913 ... one death" and his own arithmetic, held open
+  (K-1205-07, -08); Eve Laswell is the Board's Treasurer, the Laswell aunt, and
+  asks the one real question (K-1205-04, -09); Votolato sits at the Board's
+  table (K-1205-04); the Board keeps a chairless place carded *Panorama*
+  (K-1205-11). He has found the pine, the ring, the path, the wall from inside,
+  the window and its warm glass (K-1205-15 to -17); been inside Sophie's room,
+  the chalk wall, *Enemies* and the cup (K-1205-18 to -22); the rock porch and
+  the wall's shape, "not a circle" (K-1205-24). From Sophie: she was asked not
+  to attend school by "someone I trust more than the Board"; "I'm just the one
+  who was told" (K-1205-25); Mr. Panorama is "nobody sees him", a family, land,
+  a card, "a man, or there isn't"; she does not say whether she sees him
+  (K-1205-26); the Poinsettias "think it's been handled before"; her aunt told
+  her his table answer (K-1205-27); her prediction of the Board (K-1205-28);
+  Mondamin tomorrow by day (K-1205-30). No word from Lamar and no Lamar on the
+  page; a made bed at the end (K-1205-32).
+- Held, on the page: Clay does not read Sophie. He asks the second question
+  inwardly and gets "the form of one", the same as on the Step (K-1205-29). He
+  does not open the folder (K-1205-13, -32) and does not connect the chain at
+  Sophie's throat to anything (K-1205-18). Mr. Panorama is a name, a card, a
+  family and "a man, or there isn't"; never a face, and no link to Hark, to the
+  legend or to Van Buuren. No ring, no ETA, no Hark, no Melancholia as a lost
+  place, no Howl. Lamar's absence is not narrated; his attention is
+  (K-1205-22). He has not told Rachel, Pete or anyone of the Board's asks or
+  of the hill.
+- From Nov-2003 Clay only (not known on the day): "I know that now because I
+  know it later that morning" (the lavender, `17:128-129`); "I have thought
+  about that nod more than I would like" (Votolato, `17:329-330`); "I would
+  know in ten minutes" (the black wall, `18:180-182`); "the kind I have since
+  learned she keeps for about three people" (`19:49-50`); "every word of it
+  was true by the following Thursday ... I have decided twice and changed my
+  mind both times" (`20:223-226`); "I am going to try to let it" (Friday's game,
+  `20:351`). The "Friday's understanding" aside (`17:117-118`) is Nov-2003 too.
+- Must not know (unchanged): that Sophie is the girl or that Mr. Panorama is
+  Hark; that Lamar is ETA or killed his parents; that Votolato is ETA; that the
+  ring opens the door; that Van Buuren is Hark; that Eve is Sophie's adult self;
+  Melancholia, the ark; who Clay is. Sophie holds back (spine
+  `part-1-week-spine.md:330-332`).
+- Replaces the spine entry for Dec 5. Differences from the spine: (1) The
+  spine has the Pinkers take over martial law for "Laurel Park, Flat Rock and
+  the major three" (`plot/part-1-whos-the-girl.md:224-229`); the page has
+  Laurel Park by the Pinkers directly, Flat Rock and Plantation Walk by the
+  same arrangement "with their own people", and Zirconia, Valley Hill and Five
+  Points "standing up what they have" (`17:188-195`; Q77). (2) The spine's
+  "a train full of soldiers will be arriving soon" is drafted as men "the Board
+  called", not named soldiers, and "Soon. Days." (`17:199-203`). (3) The
+  roster is closed: ruling 6 (Q6 decided) with a chairless *Panorama* card the
+  spine does not have (`17:340-353`; Q64). (4) "Clay first feeling who Sophie
+  actually is" (`part-1-week-spine.md:324`) is drafted as a second question
+  asked inwardly and unanswered (`20:272-284`). (5) The spine's "No word from
+  Lamar all day" (`part-1-week-spine.md:308-309`) is drafted as no Lamar on the
+  page at all; the phone is checked in the mind only (`19:233-238`). (6) The
+  spine's "hides the boat at the bottom of South Cove edge" is a dinghy tied
+  to an iron ring under a leaning pine (`18:94-113`).
 
 ### End of Fri Dec 6 (Ep 6): spine
 

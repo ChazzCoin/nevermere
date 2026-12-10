@@ -187,6 +187,17 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** the dark house, her mug, the chart on its nail, "*she said
       late*", a made bed, nobody in it.
     - **POV note:** "the whole of the arithmetic" (`16:41-42`).
+  - Ep 5, Brun kitchen, Sophie's room, the Brun house, `17:16-22`;
+    `19:219-241`; `20:336-349` — medium
+    - **Content:** Lamar is not on the page all day. He washes and puts away
+      her mug; his attention "went to the window twice ... to the dark down
+      there where my own house was with no light in it"; "I did not take my
+      phone out. There was nothing on it"; at midnight "The bed was made.
+      Nobody in it" and "nobody in my bed".
+    - **POV note:** Dec 2002 Clay narrates his own attention and does not name
+      the absence (spine, `plot/part-1-week-spine.md:308-310, 317-319`). The
+      folder is carried to the Board and the mountain and not opened
+      (FS-23).
 - **Notes:** Week 1 continues on Dec 2 (Vance), Dec 4 (papers) and
   Dec 7 (absent at the body). See FS-03 for the ring beat.
   Canon, payoff **not scheduled**: Lamar was among the Bruns' killers
@@ -207,6 +218,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   (`02:312-332`, `05:377-438`, `11:255-270`, `12:146-171`, `15:242-334`).
   Dec-2002 Clay still half-knows nothing: the folder is unread. A Dec 5-6
   drafter should add none at heavy weight.
+  Ep 5 count check: no heavy plant added; the day's Lamar plants are medium
+  (the window checked twice, the made bed, "nobody in my bed") and the heavy
+  count stays at five. A Dec 6-7 drafter should add none at heavy weight.
 
 ### FS-02 Arcadia's death (Sat Dec 7)
 
@@ -314,6 +328,14 @@ as "(Flag: …)" in the prose; most chains below start at one.
       does not look at the Mondamin deck and keeps it from Lamar: "the
       first time I kept a thing from her on purpose".
     - **POV note:** the word is not repeated; Hark is not named on Dec 3.
+  - Ep 5, Vestavia and the porch, `17:338-367`; `20:103-156` — heavy
+    - **Content:** the Board's chairless place carded *Panorama*; Sophie:
+      "Nobody sees him ... There's a family. Old ... And there's a man, or
+      there isn't, and if there is he's old, and nobody sees him." "Do you?"
+      She does not answer. Hark is not named. The chain for Mr. Panorama
+      itself is FS-25.
+    - **POV note:** Clay links it to nothing. Payoff: Dec 13 (Mr. Panorama is
+      Hark).
 - **Notes:** Next: the Ep 2 "Hark" whisper at Cafe Mondamin. Ep 3 keeps the
   name off the page and plants only the withholding.
 
@@ -329,6 +351,13 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** Kennedy and her father on the Board's list: "He's
       been off the water three nights that nobody can put him anywhere"
     - **POV note:** Clay connects it only to her line at the fire
+  - Ep 5, Vestavia, `17:147-168`; `17:327-330` — medium
+    - **Content:** Votolato at the Board's table, "Whom the Board had on a
+      list. Sitting at the Board's table"; Clay: "when two true things do not
+      fit, the shelf you put them on is the wrong shelf"; his "father's nod"
+      at the close, "I have thought about that nod more than I would like".
+    - **POV note:** a forward hint from Nov 2003; Dec 2002 Clay draws no line.
+      CANON?-flagged for the roster only (`17:170`; Q6, ruling 6).
 - **Notes:** A recurring Part I beat (`plot/part-1-whos-the-girl.md:94-95`).
 
 ### FS-07 Pinkerton Law / the train
@@ -347,8 +376,23 @@ as "(Flag: …)" in the prose; most chains below start at one.
       heard it in the night in the cut above Tuxedo; Clay: "(Flag: *the
       train, heard.* Unverified.)" At the table: "when the Pinkertons get off
       that train they are going to find it."
+  - Ep 5, Vestavia and the porch, `17:174-206`; `20:218-239` — heavy (the
+    payoff in progress: the announcement, not the arrival)
+    - **Content:** Wittle: "As of tonight, the Pinkers hold Laurel Park ...
+      Martial law is the phrase"; Flat Rock and Plantation Walk "the same
+      arrangement with their own people"; the train comes in to Tuxedo
+      "Soon. Days ... those men are *ours* ... the Board's hands, lengthened."
+      Sophie, before and after: "They'll bring the train in. Tuxedo, in the
+      dark, so nobody counts the men ... men at the doors who check
+      nothing."
+    - **POV note:** Clay is told in a room; no Pinker on the water that
+      night (`20:331-333`). The train is not yet here.
 - **Notes:** Three to five days from Dec 1 puts the arrival at Dec 4-6.
   Ep 4-6 should account for it.
+  Ep 5: the Board announces martial law and the train (`17:188-203`); the
+  train has not arrived by midnight on Dec 5 and "Soon. Days." leaves its
+  arrival to Ep 6 or later. The spine's "major three" is drafted as a
+  three-way split (Q77).
 
 ### FS-08 The wall: "built against a memory"
 
@@ -372,6 +416,19 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **POV note:** Clay's inference, no document (`10:112`);
       CANON?-flagged (`10:131`, Q38). The sheet calls this the day's
       Benchmark 1 passage.
+  - Ep 5, The climb, `18:135-162` — medium
+    - **Content:** the wall met from inside in the dark, "the stone was not
+      the mountain. It was cut"; it smells of nothing at South Cove, iron at the
+      Step and the Cup (also FS-12); the path "used the wall as a rail".
+    - **POV note:** "the hundred feet of it, the thesis" (`18:139-140`).
+  - Ep 5, The rock porch, `20:30-49`; `20:243-245` — heavy
+    - **Content:** "the *shape* of it, the whole perimeter ... a ring on the
+      water with the Park inside it like a thing being kept"; "It is not a
+      circle. I had always assumed a circle"; "I am going to draw it for you
+      when I can hold a pencil steady; I have tried twice tonight and the line
+      will not come out right."
+    - **POV note:** an ownerless promise (Q70). Canon cue not shown: Sophie's
+      half-beat of stillness at the wall (`characters/sophie-laswell.md:111-120`).
 - **Notes:** Thematic spine. It may stay open by design. Ep 3 adds the dam
   as an older cut stone (also FS-17) and moves the question from the wall to
   who held the water up first.
@@ -453,6 +510,34 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - Orphan flags: the trophy case (`13:130-131`), Page off the gate
       (`13:147-150`), "agreed on something" (`16:96-99`), *one at a time,
       going down* (`13:92`, Q56).
+  - Ep 5 additions:
+    - `17:271` — *1913. One death. Underlined until the paper gives* (see
+      FS-29)
+    - `17:318-319` — *she knew my answer and asked anyway* (FS-30)
+    - `17:365-367` — *Panorama. A card and no chair.* "Boxed" (FS-25)
+    - `18:109-111` — *the ring under the pine, worn*: "Longer than four years.
+      Much longer ... a hundred years of hands". No payoff planned; who tied to
+      it is unsaid.
+    - `18:180-182` — *the black wall with the marks*, "I would know in ten
+      minutes": met at `19:106-135`, content left unpinned (Q66)
+    - `18:204-206` — *the second warm thing in a week* (FS-27)
+    - `19:57` — "I've told four people about the pine": the other three are
+      not on the page
+    - `19:96-102` — *the lavender in the bedroom* (FS-30)
+    - `19:213-215`; `20:255-258` — *I've seen how things end*; *the cup and the
+      Board, the same voice* (FS-26)
+    - `20:46-49` — *the shape of the wall from above*, "I am going to draw it
+      for you" (FS-08, Q70)
+    - `20:154-156` — *she did not say no* (FS-25)
+    - `20:209-214` — *the aunt tells her everything* (FS-30)
+    - `20:283-284` — *the form of the question, on the Step and on the porch*
+      (callback to `01:566-575`)
+    - `20:328-329` — *the window went out once and came back*
+    - `17:116-118` — "Friday's understanding" (Clay will understand Eve better
+      on Friday; Q80)
+    - Orphan flags: the window out and back (`20:328-329`), the other three of
+      "four people" told about the pine (`19:57`), the drawing of the wall
+      (`20:46-49`), the ring under the pine (`18:109-111`).
 - **Notes:** Clay's own frame says "there are no false flags in a
   study" (`01:131-133`; `04:160-161`), so some may stay open. Each
   needs a payoff, a deliberate never-confirm ruling, or a cut.
@@ -518,6 +603,15 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 4, Five Points, `14:25-26` — subtle (not a count)
     - **Content:** "the front doors have iron rings beside them instead of
       steps". Clay does not smell or count it; not part of his iron list.
+  - Ep 5, The climb and the ledge, `18:99-111`; `18:146-156`; `18:190-206` —
+    heavy
+    - **Content:** the iron ring under the pine, worn smooth; the wall at South
+      Cove smells "of nothing", unlike the Step and the Cup: "I think the iron
+      is not the stone's. I think the iron is something the stone is *near*"; the
+      iron rail up the rock; the glass "warm", "the second warm thing in a week
+      that should have been cold" (the door under Flat Rock the first).
+    - **POV note:** the count is now four irons and two warms; still no line
+      drawn. Also FS-27 for the warms.
 - **Notes:** Needs a payoff, a never-confirm ruling, or a cut.
 
 ### FS-13 Vance
@@ -535,6 +629,12 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** Evan's "You did well" "the way I had said it to Vance on
       Monday"; "a boy from the Board stood on my boat and said *Van Buuren*".
     - **POV note:** Vance is not on the page Dec 4.
+  - Ep 5, Clay's dock, `17:26-53` — subtle
+    - **Content:** Vance brings the Board's summons at 7:40 and says "They
+      didn't tell the liaison office. They don't, when it's the whole table";
+      he looks at the card "and not at me"; silent on the run in.
+    - **POV note:** Clay watches him and says nothing of the mind he has
+      changed about him; no payoff planned.
 - **Notes:** `characters/supporting.md:18-20` gives Vance only the Dec 2
   list. Two changes of mind promised; nothing in `plot/` pays them.
 
@@ -554,6 +654,12 @@ as "(Flag: …)" in the prose; most chains below start at one.
       On Monday, one. Count it with me as it goes."
     - **POV note:** Q33's "Ep 4 builds" is met as silence, not argument. The
       count is Q59.
+  - Ep 5, Vestavia, `17:295-319` — medium
+    - **Content:** Eve asks who the Machine thinks is doing this; Clay has the
+      answer ("Not from here. Came onto the water in the fall. The one thing
+      that does not belong"), "had said it twice in two days", and does not
+      give it: "The Machine thinks what the Board tells it to think, ma'am."
+    - **POV note:** Clay withholds his own theory from the Board; Eve reads it.
 - **Notes:** The plot's verdict: "*In the end, both are right*"
   (`plot/part-1-whos-the-girl.md:208`). Stated on Dec 2, ahead of the plot's Dec 4 beat (sheet
   s1e02 open question 4). Lamar is "not from here" by Vance's account
@@ -596,9 +702,13 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 4: none. The house is not named (ruling 16 allows it from Ep 4 on).
     `13:55` "my dead mother's kitchen" and `15:289` "my father's" school bag
     are the only house-and-parents touches.
+  - Ep 5: none by name. "The house was the house. Dark, held" (`18:19`); "My
+    father sat at this table" (`17:205-206`) and receptions at Vestavia's gate
+    as a boy (`17:74-76`) put the Bruns among the Board's circle (Q78).
 - **Notes:** Ties to Q36 (do the Bruns live there; the great-grandfather's
   1908 dock and balcony make the house older than "my parents bought the
   house"). Needs a payoff, a never-confirm ruling, or a cut.
+- *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); `09:182` now reads "My family has held the house" (ruling 30); the tension with the 1908 dock is gone.*
 
 ### FS-17 The dam: older than the wall; "it knows something"
 
@@ -676,8 +786,16 @@ as "(Flag: …)" in the prose; most chains below start at one.
       like that"; the age, "eighteen", with a pause.
     - **POV note:** Clay's own dates (fourteen in 1999) make her seventeen
       now (Q44).
+  - Ep 5, Porch, `20:308-313`; `19:23-37` — medium
+    - **Content:** Sophie: "Because you're the one who'd find the pine. I needed
+      to know if I was right about that. *Before*." "Before what?" "Go home,
+      Clay."
+    - **POV note:** a second girl's "before" in a week; an echo of Lamar's "I
+      want it before —" (`09:66-73`). Clay does not set them side by side on
+      the page. Payoff: not scheduled for Sophie's.
 - **Notes:** `12:157-158` lists *Before* and *Eighteen* as two of the four
   stopped sentences.
+- *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); the stated age is now *seventeen* (`10:263-267`), consistent with fourteen in 1999; read "eighteen" above as seventeen.*
 
 ### FS-21 The Radio Room's shaped static (Week 1 distress-fragment plant)
 
@@ -747,6 +865,15 @@ as "(Flag: …)" in the prose; most chains below start at one.
       about on the tab"; "the only person on that boat who knew what was in
       my bag was me, and I did not know either"; the bag on the chair "six
       feet away and her name in it".
+  - Ep 5, Vestavia and the mountain, `17:157-161`; `18:20-29`; `20:338` —
+    medium
+    - **Content:** "a folder in it that said *ARTARE*, in a room with a man in it
+      who was on the same list"; he takes the bag off his shoulder, puts it on
+      the table, "looked at it", picks it up and carries it "up a mountain to
+      another girl's window, and I did not open it there either"; at the end
+      "I put the bag on the chair. I did not open it."
+    - **POV note:** the Ep 4 forward hint (`15:304-306`) is kept: not opened on
+      Thursday.
 - **Notes:** `15:301-302` quotes "*and her family*" with no source on the
   page: Q60. The bag recurs as a physical object each day through Dec 13 (the
   spine, `plot/part-2-week-spine.md:194-198`).
@@ -767,6 +894,205 @@ as "(Flag: …)" in the prose; most chains below start at one.
       looks "not at me, at the dark cabin door".
     - **POV note:** Dec 2002 Clay does not read the look.
 - **Notes:** The sheet calls this "her Dec 8 red-bricking in miniature".
+
+### FS-25 Mr. Panorama: the card and "a man, or there isn't"
+
+- **Payoff:** Fri Dec 13 (Mr. Panorama is Hark, `plot/part-2-week-spine.md:158`;
+  `plot/part-2-death-of-the-first-crusade.md:33, 180`) — planned
+- **Payoff content:** the present-day "Mr. Panorama" is Hark, hiding in plain
+  sight (`bible/factions.md:309-313`; `characters/hark.md:88-91`).
+- **Plants:**
+  - Ep 5, The lawn, `17:338-367` — heavy
+    - **Content:** "at the far left, past Mrs. Taylor, where an eighth would have
+      gone, the table ran on another yard ... and there was no chair, and there
+      was a card ... *Panorama.*" Clay knows the name as land: "the cove, the old
+      island nobody lands on, a family ... that nobody has seen in my lifetime".
+      "But somebody had set a card for one."
+    - **POV note:** CANON?-flagged (`17:355`; Q64). Clay: "I am going to ask
+      somebody about that tonight, and I already know who."
+  - Ep 5, South Cove, `18:60-62` — subtle
+    - **Content:** the dock boys guess the maroon window is "a lighthouse, or a
+      Pinker post, or the Panorama place, or a dare".
+    - **POV note:** Clay lists the guess without comment; canon: Hark built the
+      fortress and is Mr. Panorama (`characters/hark.md:88-91`,
+      `characters/sophie-laswell.md:186`).
+  - Ep 5, The rock porch, `20:103-156` — heavy
+    - **Content:** "Who's Mr. Panorama?" "Where did you hear that name *today*?"
+      "There's always been a card ... Since before the Board was the Board." "Nobody
+      sees him." "There's a family. Old. Older than the five your friend Pete lists
+      at fires. There's land ... And there's a man, or there isn't, and if there is
+      he's old, and nobody sees him." "Do you?" She does not answer. "Ask me
+      something else."
+    - **POV note:** Clay: "she did not say no. Underlined. Boxed." The first use
+      of "Mr." is Clay's (`20:105`; Q69).
+- **Notes:** Two heavy plants in one day, as the plot day asks
+  (`plot/part-1-whos-the-girl.md:240`, "who Mr. Panorama is"). No later Week 1
+  plant is scheduled; Week 2 asks what sends Clay there (`plot/part-2-week-spine.md:906`).
+  Hark is not named on Dec 5 and must not be.
+
+### FS-26 Sophie has "seen how things end"
+
+- **Payoff:** The prediction runs Dec 6-12 ("true by the following Thursday",
+  `20:223-224`): the train, the schools open, the Ball held Sat Dec 7, "somebody
+  our age will die", "unprecedented" — planned across Ep 6-12 but not yet tied to
+  this line. The source of her seeing is Dec 21 (ruling 2, "Who Clay is, from
+  Sophie") — planned, unscheduled for this plant.
+- **Payoff content:** Sophie sees how things end because she has seen them end
+  (Melancholia; time asymmetry, `characters/sophie-laswell.md:58`); Eve is
+  her adult self (`characters/eve-laswell.md:1-20`).
+- **Plants:**
+  - Ep 5, Sophie's room, `19:195-215` — medium
+    - **Content:** "In a year, when the two of them are standing on the dock in
+      the finale and everybody's crying, it'll be because of this cup, and nobody
+      will remember the cup. I'll remember the cup." "Because I've seen how things
+      end. You can always tell from the small ones. Nobody ever watches the small
+      ones."
+    - **POV note:** "She was talking about television. I am recording that she was
+      talking about television." A dock finale also closes the book
+      (`CLAUDE.md`, Dec 22); the echo is ours, not Clay's.
+  - Ep 5, The rock porch, `20:218-258` — heavy
+    - **Content:** the prediction of the Board's conduct in full; "How do you
+      know all that?" "I don't know it. I've just seen how things end. You can
+      always tell from the small ones." The same voice as for the cup.
+    - **POV note:** Nov 2003: "every word of it was true by the following
+      Thursday ... I have decided twice and changed my mind both times"
+      (`20:223-226`). Stacked four times in one day (`19:209`, `20:224`, `20:249`,
+      `20:257`; Q67).
+- **Notes:** Ep 6-12 must honor: the train in at night through Tuxedo; Pinkers
+  hold the Park; "protected" and no names read; men at doors who check nothing;
+  the schools stay open; the Ball is held on Sat Dec 7 "as a point"; somebody
+  Clay's age dies and the word is "unprecedented" (Arcadia, Dec 7; a sophomore).
+
+### FS-27 The warm things: the door, the glass, the floor
+
+- **Payoff:** none planned — orphan. The drafter's sheet offers
+  `bible/coherence.md:143` (the fortress as "tuning chamber"; Q73).
+- **Plants:**
+  - Ep 2, The vault corridor, `08:196-197, 280-282` and the door "the
+    temperature of a hand" (K-1202-13) — medium
+  - Ep 5, The ledge and Sophie's room, `18:202-206`; `19:59-62` — heavy
+    - **Content:** the glass is warm: "the second warm thing in a week that
+      should have been cold. I am counting. (Flag: *the door under Flat Rock was
+      the temperature of a hand. The glass on the hill was warm.*)"; "Take your
+      boots off. The floor's warm ... Everything on that hill was warm that
+      should not have been."
+    - **POV note:** Clay is counting, as he counted iron (FS-12); no line drawn.
+      The porch door lets in "the cold" (`19:260`).
+- **Notes:** The warms are a second counted list beside the iron list. Needs a
+  payoff, a never-confirm ruling, or a cut.
+
+### FS-28 Sophie's chain at her throat
+
+- **Payoff:** Not scheduled in Book 1. Canon: she wears a ring on a chain that
+  matches Clay's (`characters/sophie-laswell.md:178`); the nearest ring beat is
+  the deepest door, Sat Dec 21 (ruling 3) — planned only by canon.
+- **Payoff content:** the chain carries the matching ring.
+- **Plants:**
+  - Ep 5, Sophie's room, `19:44-45` — medium
+    - **Content:** "a chain at her throat, thin, gold, going down under the
+      sweater to something I could not see."
+    - **POV note:** Clay does not set it beside his own chain; the ring is not
+      named on the page (FS-03).
+  - Ep 5, The porch door, `20:290-291` — subtle
+    - **Content:** "the chain at her throat going down under the sweater."
+- **Notes:** No ring is named on the Dec 5 page; the word occurs only as the
+  mooring ring and the wall's shape "like a ring".
+
+### FS-29 1913: "one death"
+
+- **Payoff:** none planned in `plot/` — orphan thread. `notes/inconsistencies.md:836`
+  says "keep as a thread, develop later"; the bible gives only a numerology note
+  (`bible/alignment-framework/vocabulary.md:124`).
+- **Plants:**
+  - Ep 5, Vestavia, `17:226-239` — heavy
+    - **Content:** "1913," I said ... "The only time outside law ever stood in the
+      Park. A few months. One death." "We have done this before."
+    - **POV note:** the first appearance of 1913 in the drafted text (Q71).
+  - Ep 5, Vestavia, `17:243-271` — heavy
+    - **Content:** "Either the Board of 1913 was a different animal ... or 1913
+      was not one death. Or this is not five." Flag: *1913. One death.
+      Underlined until the paper gives.*
+    - **POV note:** held open; "I am not putting a later knowing in the mouth of
+      the boy in the one chair" (`17:262-264`).
+- **Notes:** The bible's `22-travelers.md:43` gives Lucy Thrash (1913 AD) as a
+  traveler; nothing on the page ties it. Needs a payoff, a never-confirm ruling,
+  or a cut.
+
+### FS-30 Eve Laswell: the question, the lavender, "two women who knew my answer"
+
+- **Payoff:** Sat Dec 21, the back patio (Sophie tells Clay Eve is her future
+  self, `characters/eve-laswell.md:41-44`) — planned (canon)
+- **Payoff content:** Eve is Sophie's adult self, on the Board to steer it.
+- **Plants:**
+  - Ep 5, Vestavia, `17:115-129` — medium
+    - **Content:** "a woman I did not understand on Thursday ... the only person
+      at the table who looked *amused*, in the way a person is amused who has read
+      the last page"; the lavender.
+    - **POV note:** "I am going to try not to put Friday's understanding or
+      anybody's on her" (Q80).
+  - Ep 5, Vestavia, `17:275-319` — heavy
+    - **Content:** "What does the Machine *think*?" "The Machine thinks what the
+      Board tells it to think, ma'am." "Of course it does." "she knew my answer
+      and asked anyway."
+    - **POV note:** no CANON? flag on this passage.
+  - Ep 5, Sophie's room, `19:92-102` — medium
+    - **Content:** the lavender in the bedroom: "The aunt had been in this room.
+      Of course she had; it was her house ... I smelled a Board member in a
+      bedroom on a mountain and did not like how the two rooms rhymed."
+  - Ep 5, The porch, `20:190-214` — medium
+    - **Content:** "She told me. She liked it ... She tells me everything. She's
+      my aunt." Clay: "a girl who knew what he'd said at a table".
+  - Ep 5, The porch, `20:347-349` — subtle
+    - **Content:** "Two women who knew my answer before I gave it."
+- **Notes:** `characters/eve-laswell.md:40`: "Clay does not register her
+  significance." The page keeps him there.
+
+### FS-31 "Someone I trust more than the Board"
+
+- **Payoff:** Fri Dec 13 (Hark tells Clay directly, `characters/sophie-laswell.md:201`) —
+  planned (canon: she leaves school on Hark's request, `:190`); the day she
+  withdrew is Q68's.
+- **Payoff content:** the person is Hark.
+- **Plants:**
+  - Ep 5, The rock porch, `20:72-99` — heavy
+    - **Content:** "I was asked not to be." "By your aunt." "By someone I trust more
+      than the Board ... That's not an answer. I know it's not. It's the one I
+      have." "Everyone on this lake is in danger. I'm just the one who was told."
+    - **POV note:** "By whom, she did not say. I did not ask twice." Q72.
+- **Notes:** She rejects "your aunt" without a word: Clay does not read it.
+
+### FS-32 Sophie leads the Poinsettias (The Howl)
+
+- **Payoff:** none in Book 1. Canon: Sophie (The Howl) sits at the apex; "Clay
+  does not know this in Season 1" (`bible/factions.md:76-92, 312`) — planned for
+  Season 3.
+- **Payoff content:** Sophie is the Poinsettias' leader.
+- **Plants:**
+  - Ep 5, The rock porch, `20:160-196` — medium
+    - **Content:** Clay asks "what the Poinsettias thought about the water the way
+      I would have asked Rachel" and she answers in the third person: "They think
+      what they always think. That it's been handled before ... They think the old
+      way is the only one anybody remembers how to do."
+    - **POV note:** "He does not know Sophie leads them." Clay's own
+      understanding: senior girls, the Ball, "two or five of the fifty"
+      (`20:166-176`); "She would walk, or she would not" (`20:173-175`).
+- **Notes:** The Poinsettia Ball is Sat Dec 7 (Ep 7).
+
+### FS-33 Who watches Clay's boat (the Board's eyes)
+
+- **Payoff:** none planned — orphan.
+- **Plants:**
+  - Ep 5, Vestavia, `17:208-214` — medium
+    - **Content:** Wittle's first ask names "sitting down in his hull past the
+      mouth of the Limerock with his running light off"; Clay "did not move".
+    - **POV note:** on Wed night "Nobody on the water ... a Board launch grey and
+      silent" was not there (`16:121-128`; Q75). How the Board knows is not on
+      the page.
+  - Ep 5, Vestavia, `17:289-293` — subtle
+    - **Content:** Eve knows "six suburbs' worth of boys at a table under a house
+      in Flat Rock every Wednesday", "you sit at the end of it and listen".
+- **Notes:** Ties to the Board's "eyes" ask (`17:216-219`) and the grey launches
+  on the Flat Rock shore (K-1204-14).
 
 ---
 

@@ -114,6 +114,16 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     (`16:19-46`, `16:231-246`); he holds a folder about her, unopened
     (`15:242-334`). The surface is unchanged; the distance is the page's
     subject (`16:255-267`).
+  - Ep 5 / Kitchen, house, Sophie's room: Lamar is not on the page. Clay
+    wakes alone ("I am going to say that once"), washes and puts away her mug
+    (`17:11-22`), checks the window twice for a light at his own house "that
+    was not going to be there because I had not left one" (`19:230-238`), and
+    comes home to a made bed, "Nobody in it", and "nobody in my bed"
+    (`20:336`, `20:349`). He carries the *ARTARE* folder with her name to the
+    Board and up the mountain and does not open it (`18:26-29`, `20:338`). The
+    spine's drafting note is met: he narrates his own attention, not the absence
+    (`plot/part-1-week-spine.md:317-319`, `19:240-241`). No contact, nothing on
+    his phone (`19:233-236`).
 - **Knowledge tension:** She knows she is ETA; he does not
   (knowledge.md § Lamar is ETA). He has told her the ring's meaning;
   she now knows it (K-1201-05).
@@ -137,6 +147,10 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   "*fucking afraid*" of "the morning after I knew" (`15:322-325`). "She had
   told me on Sunday to wait until I was ready" is now echoed (`15:327`;
   `04:121-137`).
+- Ep 5 note: Lamar is not named by Clay to Sophie, and Sophie does not ask. The
+  day's last word on it is Clay's "I did not think about the thing I was not
+  thinking about" (`20:344-345`). The warm door and the warm glass are "counted"
+  (`18:204-206`); not tied to her.
 
 ### Clay ↔ Pete
 
@@ -154,6 +168,12 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     (`14:216`); "Hear her" after Whitney sings (`16:162`). Pete keeps the day
     count like innings (`14:148-161`) and ties the boat off himself
     (`16:54-55`, `16:215-216`).
+  - Ep 5: not on the page. Named three times: Pete ties up at South Cove
+    "four nights out of seven" (`18:33-35`); Sophie, "the way Pete does" (stick
+    at the fire, `20:108`), "Ask Pete" about Mr. Panorama (`20:129`), and Pete's
+    list of the five families "at fires" (`20:133-134`); Pete calls *Enemies* "the
+    one where nothing happens" (`19:153-154`). Clay tells him nothing; Pete does
+    not know of the hill.
 - **Knowledge tension:** none on the page.
   - Ep 3 / Red Hills: mentioned only: "Pete thinks I'm being romantic" about
     the dam night (`11:188`).
@@ -262,6 +282,12 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   - Ep 4: not on the page. Recalled twice: "You did well" said to him on
     Monday (`15:162-164`) and "a boy from the Board" who named Van Buuren
     and Lamar (`15:209-211`, `15:315`).
+  - Ep 5 / Clay's dock: Vance brings the Board's summons at 7:40, silent in
+    his answers ("No sir"), looking "at the card in my hand and not at me",
+    and says nothing "the whole way" in on the Fon Brun (`17:26-53`). The Board
+    sends its summons through the liaison who is not told what it is for: "They
+    didn't tell the liaison office." Wittle's second ask routes the Machine's
+    eyes "through your liaison" (`17:216-219`).
 - **Knowledge tension:** Clay lied to him about Van Buuren
   (`05:331`). Vance knows what the Board told him; how the Board has
   Van Buuren is unexplained.
@@ -281,12 +307,32 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **Trajectory:**
   - Ep 2 / Mondamin: the missed meeting (`07:79-199`).
   - Ep 4: not on the page; not thought of.
+  - Ep 5 / Sophie's room and the porch: the first scene with her on the page.
+    She texts "tonight. come up" (`17:371-377`); Clay climbs to the window and
+    is told "You found the pine ... I've told four people about the pine.
+    You're the first one who came" (`19:53-58`). He is "sitting like a guest";
+    he does not go to the bed (`19:89-90`, `19:250-254`). She shows him *Enemies*
+    and "the cup" (`19:139-215`), the porch and the wall's whole shape
+    (`20:16-49`); she answers once and no more ("the second question is the one
+    she will not have", `20:97-99`); she does not answer "Do you?" about Mr.
+    Panorama (`20:139-152`); her prediction of the Board is "true by the
+    following Thursday" (`20:218-258`). She apologizes for cancelling Monday and
+    names tomorrow, "Mondamin ... Daytime" (`20:292-297`). "Because you're the one
+    who'd find the pine ... Before" (`20:308-309`). Clay asks "*Who is this*"
+    inwardly and gets "the form of one", the Step's shape (`20:272-284`).
 - **Knowledge tension:** Canon: she is the girl ETA hunts and Hark is
   her guardian (`plot/part-1-whos-the-girl.md:32`;
   `characters/sophie-laswell.md:212`). Clay knows none of it.
 - **Notes:** Clay holds her introduction for "her own hour" (`07:81-82`):
   Thu Dec 5 per plot. Sheet s1e02 open question 7: who asked for the
   meeting.
+- Ep 5 note: the spine's "Clay first feeling who Sophie actually is" is drafted
+  as the second question (`20:272-284`); Sophie is "small", "listening", with a
+  chain at her throat (`19:39-45`). Her prior line in Ep 2 ("cant make it
+  tonight", K-1202-11) is answered by Thursday's "I did. I'm sorry" (`20:296`).
+  The Ep 2 History line is now satisfied: she "arrives on these pages in her own
+  hour" (`07:81-82`; `19:23-37`). Q35 (who asked for Mondamin) stands: Ep 5 does
+  not say.
 
 ### Clay ↔ Graham Canova
 
@@ -372,6 +418,11 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   - Ep 4 / Boat: "Where's Lamar, Clay?" "Okay." The third asker; she looks
     "a second too long ... *taking*" (`16:170-194`). At her dock she looks
     back at the dark cabin door (`16:216-219`).
+  - Ep 5 / South Cove: Clay passes the Snyder dock at half past six "with
+    Rachel's window lit and I did not look at it", because she "would have been
+    in her own boat behind me inside a minute" (`18:84-92`); the dock "dark now"
+    on the way home (`20:331`). He does not explain the hill "to Rachel", nor "to
+    myself" (`18:91-92`).
 - **Knowledge tension:** Clay holds a folder with the name she is asking
   about on the tab, and she does not know it (`16:186-190`).
 - **Notes:** The spine's Dec 8 red-bricking is foreshadowed here per the
@@ -413,6 +464,10 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **Trajectory:**
   - Ep 4 / Back room: the first asking (K-1204-10). The Nov-2003 line "it is
     relevant to things that come later" (`14:126`).
+  - Ep 5 / Vestavia: Mrs. Taylor's "Give Whitney our love" lands "like a hand",
+    because Clay knows of the dock light and "she did not know I knew"
+    (`17:325-327`). Whitney is also the one who "tried" *Enemies* "and stopped"
+    (`19:153`). Whitney is not on the page.
 - **Knowledge tension:** Canon: Whitney dies Dec 11 (`FS-04`).
 - **Notes:** "Where it cannot look like an alibi" (`14:127-128`).
 
@@ -433,9 +488,88 @@ Paths are `manuscript/part-1-whos-the-girl/`.
     does not open (`15:235-293`). Nov 2003: "my own people ... put her in a
     folder and handed it to me *in my hand*, and I put it in a bag"
     (`15:316-318`).
+  - Ep 5: the folder in the bag is carried to Vestavia and up the mountain,
+    unopened (`17:159-161`, `18:20-29`, `20:338`). Van Buuren and Huron are not
+    named on the page.
 - **Knowledge tension:** Canon: Van Buuren is Hark, whom Clay sees once on
   Fri Dec 13 (`bible/factions.md:140-145`). On the page, no link.
 - **Notes:** Huron is not on the page Dec 4 (`15:205`, `15:300`).
+
+### Clay ↔ the Board (Mr. Wittle presiding)
+
+- **Current status:** New on the page. The Board sits "the whole table" for
+  Clay (`17:44-50`); he is "the President of the Machine and the Machine is nine
+  hundred boys and their sisters and their friends" (`17:185-187`).
+- **Public face:** "Clay. Thank you for coming." The card "requests"
+  (`17:35-39`, `17:176`).
+- **Real dynamic:** Clay answers "Sir" and "ma'am" and withholds: he does not
+  say "not from here" (`17:295-308`), does not move at the hull and light
+  (`17:214`), does not let his face do anything at Votolato (`17:157-161`).
+  Wittle hands him three asks and a line, "We have done this before"
+  (`17:208-239`). Clay: "the least comforting sentence I had heard all week"
+  (`17:266-269`).
+- **History:** "My father sat at this table. I had forgotten that until the
+  word" (`17:205-206`; unflagged, Q78). Receptions at the gate "a hundred times
+  as a boy" (`17:74-76`). Vestavia is the Board's, "next door" to the school.
+- **Trajectory:**
+  - Ep 2: the Board is a name and a boy (Vance) and a list (`05:250-398`);
+    Clay: "the Board is a Machine" (`06:339-346`).
+  - Ep 5 / Vestavia: first time at the table as Machine President. Wittle,
+    Fisher, Eve Laswell, Smith, Mr. and Mrs. Taylor and Votolato (`17:102-170`).
+    Votolato's nod; Mrs. Taylor's "Give Whitney our love"; Smith avoids him
+    (`17:323-330`).
+- **Knowledge tension:** Clay holds "four dead in a month" and 1913 against each
+  other and tells no one (`17:243-271`). The Board's list (Votolato, Lamar,
+  Mrs. Zanaty) is not mentioned across the table.
+- **Notes:** The Board has not told the liaison its purpose (`17:44-46`). Wittle
+  knows the Fon Brun's sit-down habit (Q75).
+
+### Clay ↔ Eve Laswell
+
+- **Current status:** New. "A woman I knew by sight and had never been
+  introduced to" (`17:117-118`); "Sophie's aunt" (`17:124`).
+- **Public face:** The Board's Treasurer; "E. Laswell" on the card; she and
+  Wittle use first names (`17:121-122`, `17:282-284`).
+- **Real dynamic:** She asks the one question and reads his non-answer:
+  "something in the way she asked ... The way you ask a boy a question when you
+  already know his answer and are curious whether he will have the sense not to
+  give it to this particular room" (`17:302-305`). He gives the line "The
+  Machine thinks what the Board tells it to think, ma'am"; she says "Of course
+  it does". Clay: "she knew my answer and asked anyway. And I did not give it"
+  (`17:318-319`). She told her niece the answer the same day (`20:192-196`).
+- **History:** None before Dec 5 beyond "the Laswell aunt who came onto the water
+  with the girl four years ago and bought the hill" (`17:124-126`).
+- **Trajectory:**
+  - Ep 5 / Vestavia: the question; the lavender, placed later as hers
+    (`17:94-98`, `17:128-129`); smelled again in Sophie's room (`19:96-102`).
+  - Ep 5 / Porch: her opinion arrives by Sophie: "the first sensible thing a
+    Machine president had said at that table in thirty years" (`20:194-196`).
+- **Knowledge tension:** Canon: Eve is Sophie's adult self (`characters/eve-laswell.md:1-20`);
+  Clay does not know and the page gives no sign. He registers her as the aunt
+  and as the only amused person at the table, nothing more. Nov-2003 aside:
+  "I am going to try not to put Friday's understanding or anybody's on her"
+  (`17:116-118`); Q80.
+- **Notes:** Clay at the end of the day: "Two women who knew my answer before I
+  gave it" (`20:348-349`).
+
+### Sophie ↔ Eve Laswell
+
+- **Current status:** Aunt and niece on the page; "She tells me everything.
+  She's my aunt" (`20:203`).
+- **Public face:** Sophie lives on the hill "with her aunt, and the aunt bought
+  the hill" (`18:69-71`). Sophie answers "By your aunt" with "By someone I trust
+  more than the Board" (`20:79-81`).
+- **Real dynamic:** Eve's lavender is in Sophie's room (`19:96-102`); Eve tells
+  Sophie what was said at the Board's table the same day; Sophie "wanted to know
+  what you'd say" (`20:203-207`). Sophie gives the Panorama card's history
+  as "my aunt says" (`20:117-120`).
+- **History:** Came onto the water together about four years ago.
+- **Trajectory:**
+  - Ep 5 / Porch: first on the page.
+- **Knowledge tension:** Canon: Eve is Sophie's adult self; neither the page nor
+  Clay has it. Whether the "someone I trust more than the Board" is Eve is open
+  (Q72).
+- **Notes:** The aunt is never seen with Sophie on the page.
 
 ---
 
@@ -462,6 +596,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   aboard, look at the dark cabin door and do not ask for Lamar
   (`16:88-99`); Nov 2003: "I think they had agreed on something". Rachel
   breaks it (`16:166-194`). Kennedy home by 12:52 (`16:208-210`).
+- Ep 5: the gang is not on the page. Rachel's lit window, Pete's South Cove
+  nights, Whitney, Kennedy and Matt are mentioned only (`18:33-35`, `18:87-88`,
+  `19:153`, `17:131`, `17:135`, `17:151`). Clay tells none of them of the hill.
 
 ### The Machine (Clay, the Basement Table, the school circle, Sunday's seven)
 
@@ -481,6 +618,12 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   Hill (`15:121-125`). Three reps (Graham, Ben Lee, Shin) silently decline
   his "outside" theory; "they let me have the room" (`15:139-156`). Evan:
   "You did well" (`15:162-164`). Q59 on the "three of six" count.
+- Ep 5 / Vestavia: the Board gives the Machine three asks through its President:
+  no boy on the water after dark; the Machine's eyes are the Board's; "protected"
+  (`17:208-224`). Clay carries none of it to the reps on the page; Wittle asks him
+  to speak to them before Friday's game and he says he will (`17:323-325`). Eve:
+  "six suburbs' worth of boys at a table under a house in Flat Rock every
+  Wednesday" (`17:290-292`; Q58).
 
 ---
 

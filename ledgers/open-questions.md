@@ -157,7 +157,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   Seat Member?
 - **Status:** decided
 - **Decided:** ruling 6, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Eve Laswell (Treasurer) replaces Mr. Laswell; Votolato at the table; Mr. Wittle president, Mr. Fisher vice president; Mr. Bruce chairs the separate Laurel Park Board.
-- **Notes:** —
+- **Notes:** Ep 5 fold (2026-12-10): the roster is on the page at `17:102-170` (Wittle president, Fisher VP, Eve Laswell Treasurer "E. Laswell", Smith, Mr. and Mrs. Taylor, Votolato at the far right) and the CANON? flag at `17:170` follows ruling 6; no new question. Mr. Bruce is not on the page. The chairless *Panorama* card is Q64.
 
 ### Q7. Midnight Ball (Sat Dec 14): an event, or a title to drop?
 
@@ -640,7 +640,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** Confirm Sophie asked (Dec 6 can say why); or make it
   Clay's ask.
 - **Status:** open
-- **Notes:** Also small: Fake has Clay's lighter (`06:299-300`), a prop
+- **Notes:** Ep 5 fold: Sophie names "Mondamin. Tomorrow. Daytime, so you can't say I cancelled" and apologizes (`20:292-297`) without saying who asked or why she cancelled ("there was a reason"). Also small: Fake has Clay's lighter (`06:299-300`), a prop
   available to a later beat or ignorable (sheet open question 6).
 
 ### Q36. Do the Bruns live in Hillside Manor?
@@ -853,8 +853,10 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** Cover age eighteen (a lie Clay does not catch; ties to
   "no 'before'", `05:396-398`, FS-20); or a birthday before Dec 22 she is
   rounding toward; or change the number.
-- **Status:** open
-- **Notes:** Foreshadow FS-20. Senior year fits eighteen.
+- **Status:** decided
+- **Decided:** prose fixed in commit d736a4c (lead, under the standing delegation, 2026-12-10): seventeen.
+- **Notes:** Foreshadow FS-20. Senior year fits eighteen. Ep 5 fold: the prose now says *seventeen* (`10:263-267`; edit in d736a4c); this entry and K-1203-07 still read "eighteen" (Q81).
+  continuity-keeper-2: with seventeen, the age conflict is closed; the cover-age option is moot unless the writer reopens it.
 
 ### Q45. The old Carrow place
 
@@ -912,9 +914,11 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** Make the finger go down seven times; or make the three
   houses, dam, quarry and hill the marks and the bakery unmarked
   ("the alleys were on the way", `10:49`); or leave.
-- **Status:** open
+- **Status:** decided
+- **Decided:** prose fixed in commit d736a4c (lead, under the standing delegation, 2026-12-10): the chart has seven marks.
 - **Notes:** Low severity. The sheet's "she marks four places" matches the
   prose literally.
+  Ep 3 prose now has seven marks (commit d736a4c).
 
 ### Q49. The spine's "a piece of Flat Rock" on Dec 3
 
@@ -957,8 +961,10 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   "nobody goes down alone"; `10:54` to "the evening before"); or leave
   as Clay's
   Nov-2003 looseness.
-- **Status:** open
+- **Status:** decided
+- **Decided:** prose fixed in commit d736a4c (2026-12-10).
 - **Notes:** Related: Q25.
+  Item 1 fixed: `09:50-52` now reads "nobody speaks of it past the boathouse door" (commit d736a4c). Item 4 fixed: `10:52` now reads "on Monday". Items 2 and 3 needed no fix.
 
 ### Q-W4. Kennedy shot Dec 10 and active Dec 11-13 (Week 2 spine)
 
@@ -1177,7 +1183,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   is most nights" or "most weeks" and `08:58` to "a called meeting"; or the
   Table meets Monday and Wednesday and Ep 4 adds "again" at `13:37`.
 - **Status:** open
-- **Notes:** Low severity. Foreshadow none.
+- **Notes:** Low severity. Foreshadow none. Ep 5 fold: Eve says "every Wednesday" (`17:290-292`), which agrees with Ep 4 (`13:37`) and against Ep 2's Monday.
 
 ### Q59. "Three of six": the table has five reps (Ep 4 drift check)
 
@@ -1276,10 +1282,341 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
      (`13:111-114`); not arrived (`15:134-136`).
 - **Options:** None needed; the Ep 5 drafter reads this list.
 - **Status:** open
-- **Notes:** The "Thursday ... when she was gone all day" line states Dec 5
+- **Notes:** Ep 5 fold (2026-12-10): item 1 is met except for the "hours alone in the Brun house" (four minutes at home, `18:17`; Q76); the folder stays shut. Items 3 and 4 are not on the page; item 7 (the train) is met as "Soon. Days." (`17:199`). Item 2 is not shown. Next list: Q80. The "Thursday ... when she was gone all day" line states Dec 5
   ahead of its day (permitted forward hint). Where the Dec 5 "house I have
   never been in" is (Vestavia, Sophie's fortress, or another) is the Ep 5
   drafter's to choose; the page does not say.
+
+### Q64. The Board's chairless place carded *Panorama* (Ep 5 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold (`17-dec-05-vestavia.md:355`; sheet s1e05
+  open question 1)
+- **Why it matters:** The page gives Mr. Panorama a public footprint: a place at
+  the Board's table, a yard past the last chair, carded *Panorama* (`17:340-353`),
+  confirmed by Sophie as "always" there, "since before the Board was the Board",
+  argued over "in the sixties" (`20:117-120`). `bible/factions.md:309-313` has only
+  "a legendary ancient family almost no one sees anymore"; no table, no card. It
+  sets up the Dec 13 payoff (Mr. Panorama is Hark, FS-25) and the Week 2 question of
+  what sends Clay there (`plot/part-2-week-spine.md:906`).
+- **Options:**
+  - Ratify into `bible/factions.md § The Board` as texture (recommended: small,
+    consistent with "nobody sees him", and it gives Dec 13 a visible hook).
+  - Cut `17:338-367` and have Clay hear the name from Sophie without the card.
+  - Keep and have a later scene say who sets it.
+- **Status:** open (the lead rules on the flag under the standing delegation; the keeper's
+  recommendation is ratify)
+- **Notes:** FS-25. The drafter's sheet recommends confirming.
+
+### Q65. The maroon window as a Park landmark since about 1998, never approached (Ep 5 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold (`18-dec-05-south-cove.md:77`)
+- **Why it matters:** `bible/world.md` gives the fortress "hidden in woods above South
+  Cove, reached by hidden boat and a long hike". The page makes the window the one thing
+  the Park can see: "Everybody in Laurel Park knows the window" (`18:53-75`), lit "every
+  night", "since I was thirteen" (about 1998, the year the Laswells came), with dock-boy
+  guesses (a lighthouse, a Pinker post, "the Panorama place", a dare) and Clay's own
+  knowledge that it is the Laswell house. "Hidden" now means "known and unapproached".
+  Also: "It is there every night" (`18:60`) against the lamp going out once
+  (`20:322-326`).
+- **Options:** Ratify (the window as Park lore; "hidden" means no path); or soften "every
+  night" and "everybody"; or keep "the Panorama place" as a dock-boy joke only.
+- **Status:** open (the lead rules; recommendation is ratify)
+- **Notes:** Q12 (maroon) is decided, ruling 19. FS-25 (the dock guess), FS-27.
+
+### Q66. The chalk wall as Clay sees it (Ep 5 CANON?); and a closing line that calls it a map
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold (`19-dec-05-the-maroon-window.md:135`;
+  sheet s1e05 open question 5)
+- **Why it matters:** `characters/sophie-laswell.md:189` gives only "chalk wall in her
+  bedroom (recurring visual)"; `:143-146` leaves "specific words from Melancholia's last
+  days" to be pinned per scene. The page pins: *water*, *before*, "a column of dates with
+  no years on them, only days", loops, bars and "a shape like a bird's foot that came back
+  and back", in a small upright hand; Sophie: "Most of it's about the show"
+  (`19:106-135`). Nothing is made legible. Separately, the day's close says "Two rooms
+  with maps of the wall in them, one in mahogany and one in chalk" (`20:347-348`), but the
+  chalk wall on the page is words, dates and marks, not a map of the wall (`19:106-133`).
+- **Options:** Ratify the contents (and keep the bird's-foot mark as a recurring pin);
+  and either describe a wall-shape in the chalk at `19:106-133` (a recurring loop) or
+  change `20:347-348` to "two rooms with the wall in them" or cut "and one in chalk".
+- **Status:** open (the lead rules on the flag; recommendation: ratify; fix the close)
+- **Notes:** FS-08, FS-09. Related Q70.
+
+### Q67. Sophie's foreknowledge, stacked four times in one day; and the prediction commits Ep 6-12 (story editor review #17)
+
+- **Category:** voice
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold, from the story editor's review #17
+- **Why it matters:** "I've seen how things end. You can always tell from the small ones"
+  is said at `19:209-211`, recorded by Clay at `20:223-226` ("true by the following
+  Thursday"), said again at `20:249-250`, and flagged at `20:255-258`: four hits in about a
+  hundred and twenty lines. The prediction at `20:228-239` (train in at night, Pinkers hold the Park,
+  "protected" and no names, men at doors who check nothing, schools stay open, the Ball
+  held Sat Dec 7 "as a point", "somebody our age will die ... *unprecedented*") is a
+  commitment Ep 6-12 must keep (FS-26). It also makes "somebody our age will die" a
+  Dec 7 beat (Arcadia, a sophomore). The Nov-2003 line is a forward hint that states a
+  settled fact, not a solution (sheet open question 3).
+- **Options:** Keep all four; or trim to three (cut the `20:255-258` flag) and let the
+  second statement carry the weight; or soften `20:228-239` so it commits fewer beats
+  (drop the Ball and "unprecedented").
+- **Status:** open (voice; the writer decides)
+- **Notes:** The "forward hints" register (`notes/inconsistencies.md § Forward-hint
+  register`) permits the Nov-2003 line. The "dock in the finale" in the cup speech
+  (`19:197-199`) echoes the book's last scene, which Clay cannot know; ours, not his.
+
+### Q68. "Not in school since before Thanksgiving" against "In December she withdraws" (story editor review #17)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold
+- **Why it matters:** `19:32` says Sophie had "not been in school since before Thanksgiving"
+  (Thanksgiving was Thu Nov 28); `characters/sophie-laswell.md:190` says "In December she
+  withdraws from school entirely on Hark's request". Ep 2 only says she "had not been at
+  school that day" (Mon Dec 2, `07:81-84`) and that he had noticed; he had not asked.
+  Both hold if she stopped on Dec 2 and only on Dec 2.
+- **Options:** Change `19:32` to "since the first of December" or "since Monday" (agrees
+  with canon and Ep 2); or amend `characters/sophie-laswell.md:190` to "from late
+  November".
+- **Status:** open
+- **Notes:** FS-31. The line `19:32-34` also says Clay "had noticed not being there"; Ep 2
+  `07:83-85` agrees.
+
+### Q69. From "the Panorama place" to "Mr. Panorama": the jump on the page (story editor review #17)
+
+- **Category:** voice
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold
+- **Why it matters:** At `17:357-363` Clay knows Panorama only as land and a family
+  "that nobody has seen in my lifetime": "*The Panorama place.* Not a person", and the
+  card reads *Panorama* without "Mr." (`17:351`). At `20:105` he asks "Who's Mr.
+  Panorama?" The title "Mr." has no source on the page before that line (Ep 1-4 use
+  "Panorama" only for the cove, `02:362`, `03:32`). The porch scene then asks the
+  question the lawn scene said he would ask (`17:365-367`).
+- **Options:** Add a line at `17:361-363` ("somebody in the Park says *Mr. Panorama*, as a
+  joke") or have the dock boys say it at `18:61-62`; or change `20:105` to "Who is
+  Panorama?" and let Sophie supply "Mr."; or leave it (a name Clay has always heard and
+  never examined).
+- **Status:** open
+- **Notes:** FS-25.
+
+### Q70. The wall's shape "not a circle": a promised drawing with no owner (Ep 5)
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold (sheet s1e05 open question 6)
+- **Why it matters:** `20:46-49`: "It is not a circle ... I am going to draw it for you when I
+  can hold a pencil steady; I have tried twice tonight and the line will not come out
+  right." The shape of the wall is Howl's design (writer-side); no episode is scheduled to
+  show Clay's drawing. A promise to the audience with no payoff.
+- **Options:** Pay off with a drawing described in a later entry (Season 3 at the earliest);
+  or cut the "I am going to draw it" sentence (keep "not a circle"); or a never-confirm
+  ruling.
+- **Status:** open
+- **Notes:** FS-08, FS-09. The half-beat of stillness that Sophie owes at the wall
+  (`characters/sophie-laswell.md:111-120`) is not shown; Clay looks, "she let me"
+  (`20:43-44`).
+
+### Q71. "Four men ... read no names" and Ep 4's "man or woman"; 1913, "one death" (story editor review #17)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold
+- **Why it matters:** `17:253-254`: "the Board let four men die on the water in a month and read
+  no names". Ep 4 has Clay say "every name is a grown man or a grown woman ... somebody
+  with a *chair*" (`14:205-214`; K-1204-09); Ep 1 has "Four dead ... No name read out"
+  (`01:194-215`). "Men" against "man or woman", and "no names" against "every name".
+  Separately, 1913 and "one death" (`17:226-239`) are new on the page; `notes/inconsistencies.md:836`
+  says the 1913 interlude is "established in Sun Dec 1 patrol-boat dialogue", which is not
+  in Ep 1-4 as drafted; the bible gives 1913 only as a numerology note
+  (`bible/alignment-framework/vocabulary.md:124`).
+- **Options:** Change `17:253` "men" to "people"; make "every name" at `14:205` "every
+  one"; and either add a 1913 line to the Ep 1 patrol-boat scene or amend
+  `notes/inconsistencies.md:836` to "established in Ep 5 (Wittle)". Decide whether 1913 was
+  a prior ETA attempt (the notes' reading) or a different Board's fear.
+- **Status:** open
+- **Notes:** FS-29. Clay's inference at `17:253-260` stays open by design.
+
+### Q72. Who asked Sophie to stay out of school (sheet s1e05 open question 2)
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold
+- **Why it matters:** Canon: Hark's request (`characters/sophie-laswell.md:190`). The page:
+  "By your aunt." "By someone I trust more than the Board" (`20:79-81`). It rejects "your
+  aunt" silently. The lead may want Eve as a stated cover later.
+- **Options:** Keep unnamed through Dec 12 and name Hark on Dec 13; or let Eve be the cover
+  Sophie accepts on Dec 6; or let Clay ask "Is it Mr. Panorama?" and be refused.
+- **Status:** open
+- **Notes:** FS-31, FS-25.
+
+### Q73. The warm things: a counted thread (sheet s1e05 open question 4)
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold
+- **Why it matters:** The door (Dec 2) and the glass (Dec 5) are both "warm when they should
+  be cold", and the floor and "everything on that hill" (`18:202-206`; `19:59-62`). Clay says "I
+  am counting". It starts a second thread beside the iron (FS-12) and hands Season 3 the
+  fortress as a "tuning chamber" (`bible/coherence.md:143`) if wanted.
+- **Options:** Keep and plan a payoff (the warm is the coherence field); or leave as
+  texture and have Clay stop counting; or cut the "second warm thing" count at `18:204-206`.
+- **Status:** open
+- **Notes:** FS-27. Related Q30.
+
+### Q74. Where is Lamar on Thursday Dec 5? (sheet s1e05 open question 7; spine Q1)
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold
+- **Why it matters:** On the page: no Lamar, no text, no sighting, not home at midnight
+  (`17:16-20`; `19:233-236`; `20:336`). The spine leaves it "un-pinned" with three options
+  (a long ETA contact day, Hark, a private breakdown, `plot/part-1-week-spine.md:326-332`).
+  Friday evening she "joins" at the dock (spine). Ep 6 should open with her return
+  unexplained.
+- **Options:** Leave unpinned (the spine's lean) and never explain; or pin it as a Hark day
+  (Dec 13 or Dec 21); or pin it as Park Walk plus ETA contact.
+- **Status:** open
+- **Notes:** FS-01, FS-19; negative-space Unit 5. Q63 binds Ep 6's opening.
+
+### Q75. How does the Board know about the Fon Brun's sit-down, and the Wednesday table?
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold
+- **Why it matters:** Wittle's first ask names "sitting down in his hull past the mouth of the
+  Limerock with his running light off" (`17:210-212`). Ep 4 has the Fon Brun sit down on
+  Wed night with "Nobody on the water" and no Board launch (`16:105-128`). Eve knows "six
+  suburbs' worth of boys at a table under a house in Flat Rock every Wednesday"
+  (`17:289-293`); Ep 2's table is the Basement Table under the Captive Mind (Q58). Neither
+  line says how the Board knows.
+- **Options:** A watcher (Vance or a launch) is on the Machine; or the Board has always known
+  the table and the boat (Clay's "the Board is a Machine", `06:339-346`); or Clay's own
+  boat was reported by a neighbor.
+- **Status:** open
+- **Notes:** FS-33, FS-13, Q28.
+
+### Q76. Clay's unaccounted afternoon, and his breaking the Board's first ask the same night
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold; Q63 item 1
+- **Why it matters:** The text is at a quarter to three (`17:371`); Clay is at home "four
+  minutes" (`18:17`); he is on the water past the Snyder dock at "half past six" (`18:89`),
+  in the dark under a curfew, after Wittle's "no Machine boy on the water after dark" (`17:210`).
+  The Ep 4 hint says "when she was gone all day and I had the house and the hours and the
+  reason" (`15:304-306`); on the page he has the hours and spends four minutes in the house.
+  Q63 item 1 expected "hours alone in the Brun house with the bag".
+- **Options:** Leave (the hours are Clay's and the hint states opportunity, not use); or add
+  a sentence at `18:17-24` that he sat with the bag some part of the afternoon; or move the
+  hour of the text.
+- **Status:** open
+- **Notes:** Low severity. Timeline Day 5 clock notes; negative-space Unit 5.
+
+### Q77. The spine's "major three" against the drafted three-way split; "troop train" against "men on it"
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold
+- **Why it matters:** The plot has "Pinkers are taking over martial law for Laurel Park, and
+  Flat Rock and the major three are doing the same. A train full of soldiers" (`plot/part-1-whos-the-girl.md:224-229`).
+  The page: Laurel Park by the Pinkers, Flat Rock and Plantation Walk "the same arrangement
+  with their own people", Zirconia, Valley Hill and Five Points "standing up what they have",
+  "a train, and it has men on it" (`17:188-203`). Later spines may cite the plot's wording.
+- **Options:** Treat the page as the canon and update the plot line; or restate in a later
+  scene that the "major three" took the same measure.
+- **Status:** open
+- **Notes:** FS-07. Low severity. Also: Ep 1-2 say "Pinkerton Law" arrives by train
+  (`02:292`; K-1201-02) while Ep 5 has "the Pinkers" (the local enforcer family: Page
+  Pinker is on the Ep 4 gate, `13:147-150`; `bible/factions.md:274-290`) holding the Park
+  tonight and a separate train of men "the Board called". The page keeps the two apart;
+  a later scene should say whether the train's men are the "outside law" of 1913.
+
+### Q78. Unflagged canon-adjacent additions at the Board's table
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold
+- **Why it matters:** None carries a CANON? flag, each is new on the page:
+  1. "the Machine is nine hundred boys and their sisters and their friends" (`17:185-187`):
+     a figure with no source in `bible/` or Ep 1-4.
+  2. "My father sat at this table" (`17:205-206`): Mr. Brun on the Board. The bible lists the
+     Brun parents among the Sacred Society's "ADULTS 1" (`bible/factions.md:242-246`) but not
+     on the Board; ruling 6's roster has no Brun.
+  3. Mr. Wittle was President of the Machine, "in the chair I sit in now" (`17:106-108`),
+     consistent with `bible/factions.md:55` (Seat Member, former president, Stephen Wittle).
+  4. Clay's boyhood receptions at Vestavia's gate "a hundred times" (`17:74-76`), against
+     "a house I had never been inside" (`17:13`): holds if the receptions were on the lawn;
+     the page does not say.
+  5. "Vestavia ... Nobody has ever told me a year for the house" (`17:79-80`).
+- **Options:** Ratify 1-3 as texture in `bible/world.md` or `characters/clay-brun.md`; add "on
+  the lawn" at `17:74-76`; or leave.
+- **Status:** open
+- **Notes:** FS-16 (Hillside Manor), Q36.
+
+### Q79. Small Ep 5 slips and back-references (continuity-keeper-2 Ep 5 drift check)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 drift check
+- **Why it matters:** Checked and holding: Ep 4's end state against `17:11-22` (blinds, bag,
+  mug, bed); the Board's list in Ep 2 against `17:151-153` (Votolato's three nights); Mrs.
+  Taylor's dock on Tuesday night against Ep 4 (`14:186-191`); "I had said it twice in two
+  days" against Ep 2 and Ep 4 (`08:117-142`; `15:128-137`); the little set at the foot of the
+  bed against `04:165` (Sunday) and `12:123` (Tuesday); "the form of a question" on the
+  Step against `01:566-575`; Sophie's absence from school against `07:81-84`; "since I was
+  thirteen" and "four years" (`18:60`, `18:73`); "a hundred feet" (`01:584`); the passage at
+  English Rock, kitchens in the mountain (`11:23`, `11:291`); "seventeen" against `10:263`
+  (the reopen edit). Small items that do not fit:
+  1. `19:99` says "the hill at seven" while a forty-minute climb from a half-past-six
+     pass puts him at the window near a quarter past seven (`18:89`, `18:128`): within
+     rounding.
+  2. `17:128` "I know it later that morning": the lavender is placed during the hour
+     or just after; within rounding.
+  3. `17:116-118` "Friday's understanding" (Q80).
+  4. `17:13` "a house I had never been inside" against `17:74-76` (Q78 item 4).
+- **Options:** None needed.
+- **Status:** open
+- **Notes:** Related Q57, Q50.
+
+### Q80. Forward constraints Ep 5 sets on Ep 6 and Ep 7
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold
+- **Why it matters:** Lines in Ep 5 bind what the next drafters may write:
+  1. Mondamin, Fri Dec 6, daytime, with Sophie (`20:292-297`); Sophie must be there, and
+     the Dec 2 cancellation answered (Q35).
+  2. "Friday has a football game in it. I am going to try to let it" (`20:351`) and Wittle's ask:
+     speak to the reps before Friday's game (`17:323-325`); the three asks are not yet carried
+     (K-1205-06). Eyes on every Valley Hill dock by Friday (K-1204-15).
+  3. "I am going to try not to put Friday's understanding ... on her" (`17:116-118`): Ep 6
+     owes Clay some understanding of Eve Laswell (or the line is loose).
+  4. The prediction (FS-26): the train in at night through Tuxedo, the Ball held on Sat Dec
+     7, schools open, "somebody our age will die", "unprecedented".
+  5. The folder stays shut (FS-23). The Fon Brun and the sit-down: Wittle forbids the water
+     after dark and Clay broke it (Q76).
+  6. Lamar returns Friday evening at the dock (spine), unexplained (Q74).
+  7. The golf-ball dock plant is still owed, Ep 6 or Ep 7 (ruling 27).
+  8. Pete is taken Fri Dec 6 (notes/inconsistencies.md); the gang does not notice until
+     Tue Dec 10 (`notes/inconsistencies.md § Pete Mart's kidnapping`).
+- **Options:** None needed; the Ep 6 drafter reads this list.
+- **Status:** open
+- **Notes:** Q63 (the same list for Ep 5) is met: the Board at Vestavia, a first visit to
+  Sophie, the folder shut, Lamar absent, the train unarrived. Q63 item 2 (Park Walk due
+  Thursday, Mrs. Taylor sees it first) is not shown or mentioned on Dec 5.
+
+### Q81. Ledger entries now out of step with the prose edits in the Ep 5 commit (d736a4c)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 5 fold
+- **Why it matters:** The Ep 5 commit also edited Ep 3 and Ep 4 prose (`git show d736a4c`:
+  rulings 30 and 34, Q44, Q48, Q50). The Ep 3 and Ep 4 ledger text, written before it, still
+  reads the old way:
+  1. K-1203-07, K-1203-18, Q44 and FS-20: "eighteen"; `10:263-267` now says *seventeen* (Q44's
+     "change the number" option taken). Ep 5 `19:215` ("the way I recorded *seventeen*")
+     agrees with the prose.
+  2. K-1203-02 and Q48: "four marks, seven stops"; `09` now has "seven times" and "seven
+     times" at the count.
+  3. K-1203-00: "nobody raises anything" (`09:50-52`); the line is now "nobody speaks of it
+     past the boathouse door".
+  4. K-1203-03 and FS-16/Q36: "my parents bought the house" is now "My family has held the
+     house" (ruling 30).
+  5. Q54: Fisher at `14:100-104` is now Zanaty on a boy's list (ruling 34).
+  6. K-1203-05: the dinghy "the night before" at `10:53-59` is now "on Monday" (Q50).
+- **Options:** Rewrite the stale K-lines and FS-20 to the new prose at the next Ep 3 touch;
+  mark Q44, Q48, Q50 and Q54 decided with "applied in d736a4c".
+- **Status:** decided
+- **Decided:** ledgers brought in step by inline correction notes, 2026-12-10 (entries kept, not overwritten).
+- **Notes:** Not edited in this fold (append-only). Ledger authors read the live prose.
+  continuity-keeper-2 (2026-12-10): correction notes appended inline to K-1203-00, -02, -03, -07, -18, FS-16, FS-20, Q44, Q48, Q50; Q54 already decided under ruling 34.
 
 ---
 
