@@ -172,17 +172,19 @@ I knew where it was. It was in a manila folder with a grey rubber
 band around it in the back pocket of his school bag behind a
 chemistry book on the floor of my bedroom over the canal, where it
 had been since the fourth of December, unopened, because I had not
-been able to, and I stood in his room and understood for the first
-time that he had taken her out of here. That the one file in this
-house my father had not left on a shelf in alphabetical order was
-hers, and that he had put it in the bag he carried, and had been
-carrying it on the ninth of May.
+been able to. It had not come out of this room. A boy of fifteen had
+put it in my hand at the Captive Mind, with the name on the tab in a
+hand I know and have never seen attached to a wrist, and I had put
+it in the bag myself, behind the chemistry book, and buckled it. I
+stood in his room and understood that the one name this house should
+have had on a shelf in alphabetical order, it did not have, and that
+the only copy I knew of had come to me from somebody else's hand.
 
-<!-- ECHO: Ep 4 — 15-dec-04-the-captive-mind.md, the ARTARE folder in the back pocket of the father's school bag behind the chemistry book, "the hand I know and have never seen attached to a wrist." Who put it in the bag is open; Clay's inference here (his father) is Clay's, and is wrong or right in the Week 3 lane's reading. -->
+<!-- ECHO: Ep 4 — 15-dec-04-the-captive-mind.md:243-293, 317-320: a fifteen-year-old Machine boy hands Clay the ARTARE folder on Dec 4, the tab in "the hand I know and have never seen attached to a wrist"; Clay puts it in his father's school bag behind the chemistry book himself (15:291-293). Ep 15 04:356 repeats it. The father-carried-it inference was cut under reopen #39; Q60 on whose hand wrote the tab stays open. -->
 
 I did not go upstairs and get it. I am telling you that too.
 
-(Flag: *no ARTARE.* Beside *the Suite in five weeks*. The column
+(Flag: *no ARTARE.* Beside *the east room in five weeks*. The column
 with the name I have not written on it has two more lines tonight
 and I am still not writing the name.)
 

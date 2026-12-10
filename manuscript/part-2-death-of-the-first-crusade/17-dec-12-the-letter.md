@@ -134,16 +134,11 @@ waited out, and this time it will not wait. Do not be on the water
 after dark. Not for me. Not for anyone. Keep Rachel close to you.
 She is right about more than you know and wrong about the one thing
 she is sure of, and she will not believe that from me, so you will
-have to carry it for her. Do not sell the house. Stay in it. I said
-that to you on the sand and you thought it was a girl saying a thing
-on a beach. Stay in it. It is the safest place on this water and
+have to carry it for her. Do not sell the house. Stay in it. I mean
+that the way I mean the rest of this page, not the way a girl says a
+thing. Stay in it. It is the safest place on this water and
 your parents knew that, and so does everyone who matters, which is
 why none of them have ever come through the door.*
-
-*I moved the lamp. You noticed and you moved it back and I moved it
-again, and I owe you that one at least. The light fell on your face
-from the other side and I wanted to watch you sleep without it on
-you. That is all that was. Put it back.*
 
 *Now the thing I have never once been allowed to say to you, because
 you walk out of the room.*
@@ -179,7 +174,7 @@ you will know more about me than I have ever told you and less than
 you think.*
 
 *I am not going to say I am sorry, because you would hear it as a
-girl saying a thing on a beach, and it is not that.*
+girl saying a thing, and it is not that.*
 
 *Here is the last of it, and it is the only order I will ever give
 you. Fight back. With everything you have, with everyone you have,
@@ -275,7 +270,7 @@ get to the end.
 
 "Yes."
 
-"She means it. That's not a girl on a beach either."
+"She means it. That's not a girl saying a thing either."
 
 "No."
 
