@@ -17,27 +17,29 @@ The building. I gave it to you once, on the tenth, and said I would
 not give you the smell again, and I am keeping to that. A long low
 grey thing with its feet in the lake and four slips, two of them
 with launches in and their lights off. The side door, the one I went
-through on the night of the eleventh to stand outside Fake's room for
-twenty minutes and not go in. I went through it on Friday with Matt
+through on the morning of the eleventh to stand outside Fake's room
+for twenty minutes and not go in. I went through it on Friday with Matt
 ahead of me, and I let the corridor through my nose once at the door,
 and it was the same corridor, sharp over something and iron under
 both, and I did not turn my face from it this time. I am recording
 that. It is the only piece of investigation in this entry and it is
 not one.
 
-Nine days.
+Six days.
 
 I want the number on the page by itself, because it is mine. Ron
-Zanaty lay in a bed in that building from the night of the eleventh
-to the afternoon of the twentieth with a hole in him and his
-earphones in my coat, and I did not go once. Not the Sunday, when I
-buried the girl he had loved from a corner and said to you *there is
-no place at a graveside for a corner* and went home and did not go
-to the corner. I named it to you on the fourteenth as a thing I had
-failed at and did nothing about having named it, and I am not going
-to name it a third time. I am going to give you the number. Nine.
+Zanaty lay in a bed in that building from the night of the eleventh to
+the afternoon of the twentieth with a hole in him and his earphones in
+my coat, and I went once. The fourteenth. I sat an hour with Fake and
+then I stood in Ron's door and did not go in, because there was
+nothing to go in for, I told you, and I went home. Not the Sunday,
+when I buried the girl he had loved from a corner and said to you
+*there is no place at a graveside for a corner* and went home and did
+not go to the corner. I put *I did not go* on this page three days
+running and then *I went* once, and stood in a door, and I am not
+going to name it a third way. I am going to give you the number. Six.
 
-<!-- ECHO: Ep 14 — Clay naming Fake and Ron unvisited a third day as his own failing (R1 §77); the Week 2 lane's prose governs the words. -->
+<!-- ECHO: Ep 14 25:125-176, the one visit: an hour with Fake, Ron's door and not in; Ep 15 01:82, "no place at a graveside for a corner." -->
 
 ---
 
@@ -124,17 +126,22 @@ hanging down the way it had hung down out of his fist at the last
 slip on the left on the seventh when he said my name across a dark
 boathouse at the volume you say a name across a table.
 
+<!-- ECHO: Ep 7 28:83-91, the last slip on the left, Ron saying his name. -->
+
 There has never been anything in them. I had known that for a year
 before he told me, and he told me on the stone anyway, with his hand
 on my wrist: *I had them in the whole time. I heard everything
 anybody said. All of you. For years.*
 
-He was listening to us. That is what was in them. Ten years of a
-boy at the edge of every room I have ever been in with a dead
-cord in his ears so that we would talk the way you talk when a
-person cannot hear, and he heard, and he was going to tell me what
-he heard, and he said so with the breath he had, and then he had
-nine days in a bed with nothing in his ears and I did not come.
+<!-- ECHO: Ep 11 13:346-348, English Lane: "I had them in the whole time. I heard everything anybody said." -->
+
+He was listening to us. That is what was in them. Years of a boy at
+the edge of every room I have been in since the eighth grade with a
+dead cord in his ears so that we would talk the way you talk when a
+person cannot hear, and he heard, and he was going to tell me what he
+heard, and he said so with the breath he had, and then he had nine
+days in a bed with nothing in his ears and I stood in his door once
+and did not come in.
 
 I put them on the table. I meant to. I put them down on the table
 by the bed where a cup was, and I looked at them there with the cord
@@ -182,7 +189,7 @@ I'm not missing the Walk for a hole."
 "You're not walking anywhere, Fake."
 
 "Then carry me." Which is Fake. Which is the whole of Fake, in a bed,
-nine days from a bullet, with his father in the ground and his best
+ten days from a bullet, with his father in the ground and his best
 friend dead through a wall, planning to be carried to a party so he
 would not be left out of it. I said yes. I am recording that I said
 yes to a thing I had no idea how to do, and that we will get to it,
