@@ -17,7 +17,9 @@ come up out of the lake to be looked at.
 <!-- CANON? The LP Country Club House rendered as a long white columned building on its own point on the lake side of the Park with a full-width lantern dock. Canon has only the name and that the Ball is held there (bible/factions.md:86-88). -->
 
 Every boat in the Park was on the water again, for the second night
-running, red and green in one current, and this time the current
+running, by the Board's own say-so again, the Ball being the other
+night it lets its curfew go, lit and watched, red and green in one
+current, and this time the current
 was dresses. You could see them in the bows. White, every boat,
 one or two to a boat, with their coats over their shoulders and
 their mothers behind them, and the boys at the wheels in black,
@@ -132,7 +134,7 @@ room goes the color of the inside of a shell.
 
 Gardenias. In December. The Club brings them in from somewhere
 under glass and there are bowls of them on every table, and the
-smell of them in a candlelit room with three hundred people in wool
+smell of them in a candlelit room with four hundred people in wool
 and silk is a thing I put to my nose, once, going through the door,
 and have not smelled since without stopping where I stand.
 
@@ -179,7 +181,7 @@ when I cannot give you the rest.
 (Flag: *the top table. Her aunt's right hand. The old women knew
 where she was.* Six old people at a brazier knew her name. Eleven
 old women at the top of the Ball knew her place. I have two rooms
-now in which the old of this Park know Sophie Laswell and I do not
+now in which the old of this Park know the girl from the hill and I do not
 know why, and I am putting them in the same drawer and closing it,
 because the band had started.)
 
@@ -194,7 +196,7 @@ the kind of thing this notebook is for.
 The Club has a piano older than the building and a band that comes
 every year from somewhere and plays the same opening, and the
 opening is one chord, held, on the piano alone, before anything
-else — one chord, and the room stops, and three hundred people who
+else — one chord, and the room stops, and four hundred people who
 have been talking stop talking inside the one second it takes to
 hear it, and then the band comes in under it and the Ball has
 begun. I have heard that chord every December of my life. I had
@@ -271,7 +273,7 @@ it is true, and because the next thing is not.
 ---
 
 The chord again. The band stopped on it, the same one, held, and
-the room stopped with it, and three hundred people stood still on
+the room stopped with it, and four hundred people stood still on
 a pale floor and the music was gone and I looked down.
 
 You look down when the music stops. Everyone does; it is what a

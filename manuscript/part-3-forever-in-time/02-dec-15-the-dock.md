@@ -98,18 +98,22 @@ o'clock, and *we'll be there*. I want you to have how small it was.
 
 The clubs.
 
-My father's irons had come out of the boathouse two Fridays before,
-on a night that had a football game in it, and had not gone back.
-Somebody had hit a ball off my dock up the canal toward the school,
-and then everybody had, and it had become a thing the way things
-become things here, in one night, forever. You stand at the seaward
-end. You take one of a dead man's clubs. You hit a ball up the
-Limerock toward where the school is, two miles off behind the
-willows and the bend and the whole of the Park, and it goes into
-the water a hundred yards out, and everyone watches the ring it
-makes, and the next one goes.
+Pete's father's seven-iron had been in my boathouse since the sixth,
+laid across the green range bucket from the Fairway the way he
+leaves it, because he had carried it to my dock on game night the
+way he has every game night since we were fourteen, and had not come
+back for it. You know the rule; I have given it to you. You stand at
+the seaward end. You take a dead man's club. You hit a ball down the
+last hundred yards of our canal and out across a mile and a quarter
+of black water at the school on its hill, and nobody has ever hit the
+school, and the ball goes into the canal two hundred yards out on a
+good night, and everyone watches the ring it makes if there is light
+enough to see it and listens if there is not, and the next one goes.
 
-<!-- ECHO: Ep 6/7 — the golf-ball dock ritual's first night, planted by the Week 1 lane on Dec 6 or 7 (R1 §27); the Week 1 prose governs who hit the first one and why Clay's father's irons were out. -->
+It was not a game night. There was no rule that said we had to. Pete
+was not there to say *who's up*.
+
+<!-- ECHO: Ep 6 — the golf-ball ritual as planted at 22:160-262: Pete's late father's wooden-shafted seven-iron, the green Fairway range bucket, every game night since fourteen, a mile and a quarter to the lit stadium (R1 §72). -->
 
 Nobody has ever come near the school. That is the ritual.
 

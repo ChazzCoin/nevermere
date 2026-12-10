@@ -101,7 +101,7 @@ did, which is all at once, in the dark.
 
 I went to Flat Rock at one, because the Board's three sentences had
 a fourth under them that Mr. Wittle had not said and Shin had
-heard anyway, which was that the Captive Mind's slips were to be
+heard anyway, at home, from Mr. Fisher himself, which was that the Captive Mind's slips were to be
 counted and the house dark on the night of the Ball. I counted
 them. I locked the boathouse door. I did not go down the stair. I want that plain: a boy with a bag he will not
 open and a door under a mountain he will not go back to, standing
@@ -134,7 +134,9 @@ was looking at the window with the canal in it and the amber going
 out of the canal, and she did not turn when I came up the stairs,
 and she did not turn when I stood in the door.
 
-I had never in three years seen her sit still.
+I had never in three years seen her sit still like that. She had
+sat a minute on a rock the night before, with me, and that was a
+different stillness.
 
 I want to say that exactly. I have given you Rachel, who cannot sit.
 Lamar could sit. Lamar sat the way she did everything, completely,
@@ -189,7 +191,8 @@ you a little past it. I am going to stop here and dress.
 
 My father's dinner jacket fit everywhere but the sleeves. My mother
 had taken the sleeves up for him in 1989 and I had let them down
-in the kitchen with her scissors on Saturday afternoon and the
+in the kitchen with her scissors on Saturday morning, before Flat
+Rock, and the
 line of the old hem showed, a shade darker, a half inch above the
 cuff, and Lamar saw it when I came down and said nothing about it
 and put her thumb on it once, on the left sleeve, and then took

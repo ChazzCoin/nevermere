@@ -74,7 +74,8 @@ minute. There is her, and then there is Ron saying my name.
 Ron does not say my name.
 
 Ron Zanaty has stood at the edge of every room I have been in for
-ten years with the earphones in and nothing in them, and in ten
+ten years, since the eighth grade with the earphones in and nothing
+in them, and in ten
 years I can count on one hand the times he has said my name without
 being spoken to first. He watches. He was the only one of us in
 that boathouse to *see*, because he had not come down the stair to
@@ -127,7 +128,7 @@ to help you turn it.
 
 He was cold.
 
-Not cool. Cold, the way the ring on my mirror is cold — colder than
+Not cool. Cold, the way the ring on my mirror was cold — colder than
 the air round it, a cold that has been in a thing for hours and is
 not going anywhere. I had my hand on his neck under the jaw where
 you put a hand, and there was nothing
@@ -172,9 +173,9 @@ and the long room came up white and flat all at once, and four
 hundred people in white and black stood on oiled planks with their
 faces back, and looked.
 
-A boy in a white shirt on the floor at the back slip. Two boys on
-their knees beside him. A third standing against the stone with a
-cord in his fist.
+A boy in a white shirt on the floor at the back slip. One boy on his
+knees beside him, and one behind him with a lighter. A third standing
+against the stone with a cord in his fist.
 
 ---
 
@@ -185,8 +186,8 @@ know because I saw her start. The whole length of the boathouse,
 through the still people, in white, and I saw her face change
 across sixty feet of planks in the time it takes to say a name — I
 saw her understand it from the far end of the room, before she
-could have seen him, from nothing but two boys on their knees and
-where they were kneeling, the way you understand a thing from the
+could have seen him, from nothing but a boy on his knees and
+where he was kneeling, the way you understand a thing from the
 small ones — and she came down the room through four hundred people
 who moved for her the way the lantern path moves, without deciding
 to, and I got up off my knees to meet her because somebody had to
