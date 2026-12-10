@@ -30,15 +30,16 @@ Page said, from the bow, "They've started."
 ---
 
 The Pinkers first, because they were on the bank before the boat
-touched. All four brothers. I had had three on my bank for a week
-and had not once seen the fourth, and there he was, Willason, the
-one between Juztin and the young ones, the one who looks the most
-like their father, with his coat open and the shape under it and a
-face like a man checking the weather. He nodded to me. I had never
-spoken to him in my life. He went back to looking at the mouth of
-the water.
+touched. All four brothers. I had had three on my bank for a week and
+had seen the fourth once, on the slab at Panorama Cove on the
+thirteenth, one of three men I knew by shape until Page gave me their
+names afterward, and there he was again, Willason, the one between
+Juztin and the young ones, the one who looks the most like their
+father, with his coat open and the shape under it and a face like a
+man checking the weather. He nodded to me. I had never spoken to him.
+He went back to looking at the mouth of the water.
 
-<!-- CANON? Willason Pinker rendered as the brother "who looks the most like their father," arriving Dec 17; characters/supporting.md:55-56 gives his name and his death today and nothing else. -->
+<!-- CANON? Willason Pinker rendered as the brother "who looks the most like their father," with the weather face; seen once before, unnamed, on the slab at Panorama Cove Dec 13 (Ep 13 21:98-106), named by Page afterward; characters/supporting.md:55-56 gives his name and his death today and nothing else. -->
 
 I want you to hold Willason on the bank, Joel. With the weather face.
 I am going to need you to have him there.
@@ -117,12 +118,11 @@ way I had it on the seventeenth, which is half.
 
 On the twelfth I found a room in my parents' house that I had not
 known was there. In it there were papers. Some of the papers used a
-word about my family that I had heard my whole life as a joke the
-Park made about us, *the Royals of Laurel Park*, the boy-king, and in
-my parents' hand it was not a joke. It was a *name*. The name of a
-thing you could belong to. And on the thirteenth the old man had used
-it in his house, with the Pinkers in a ring, and had used another
-word beside it that was my parents', and had not said much more.
+word about my family that I had not heard before that night, and in my
+parents' hand it was a *name*. The name of a thing you could belong
+to. And on the thirteenth the old man had used it in his house, with
+the Pinkers in a ring, and had used another word beside it that was my
+parents', and had not said much more.
 
 So when I say *the Royals* were in my dining room, I mean this: there
 were six grown people sitting at my mother's table at seven in the
