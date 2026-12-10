@@ -32,7 +32,7 @@ the reader. He rants, and the rant is the evidence.
 
 | Week | Register | On the page |
 |---|---|---|
-| **1** | **Love and care, as for someone he has known since they were small.** Warm, exact, protective; nothing romantic and nothing withheld. | He notices her the way he notices a place he grew up in: without comment on noticing. |
+| **1** | **Love and care, as for someone he has known four years and trusts completely.** Warm, exact, protective; nothing romantic and nothing withheld. | He notices her the way he notices a place he grew up in: without comment on noticing. |
 | **2** | **Care that keeps catching on something.** He writes a line about her and it comes out warmer than he meant; he notices, names it as strange, and moves on. He does not understand it and does not try to. | One such catch per episode where she is on the page, rising to two by Dec 13-14. He never explains it. |
 | **3** | **Romantic, and he knows it, and he does not know why.** The warmth is unmistakable to the reader and admitted by him in plain words, with no theory attached. After Dec 20 (the Fairway) he stops pretending not to know. On Dec 21 he learns why and does not need to say it. | "I don't know what this is. I am writing it down anyway." The Lamar anger and the Sophie warmth sit in the same entries and he does not reconcile them. |
 
