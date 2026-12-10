@@ -372,6 +372,96 @@ decided, this is where to look.
 - **Promoted to:** prose fix pending (Ep 4)
 - **Notes:** Closes Q54.
 
+### 2026-12-10 — Ruling 35: the Table's standing night
+
+- **Category:** structure
+- **Decision:** Wednesday is the Captive Mind's standing meeting (Ep 4). Mon Dec 2 was a called meeting; `08-dec-02-the-captive-mind.md:43, 58` recast.
+- **Why:** Ep 4 drift finding.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 2)
+- **Notes:** Closes Q58.
+
+### 2026-12-10 — Ruling 36: Lamar's age
+
+- **Category:** character
+- **Decision:** Seventeen. Ep 3's "the pause before eighteen" is her tell and stays; Ep 9 matches it.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** Closes Q44.
+
+### 2026-12-10 — Ruling 37: Sophie's name
+
+- **Category:** plot
+- **Decision:** Clay catches "Sophie Laswell" on Dec 7 (Week 1 spine :410-411). On Dec 8 he has the name and does not yet know what she is; Week 2 prose treats it so.
+- **Why:** Knowledge-by-date disagreement.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** ledgers/knowledge.md Dec 8
+- **Notes:** —
+
+### 2026-12-10 — Ruling 38: how Clay learns Ron is ETA (Q11.5)
+
+- **Category:** plot
+- **Decision:** Dec 11: Ron, wounded, tells him himself after Whitney dies. Nobody else carries it. The Dec 14 end state includes Ron.
+- **Why:** Knowledge-by-date disagreement.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** ledgers/knowledge.md Dec 11, Dec 14
+- **Notes:** —
+
+### 2026-12-10 — Ruling 39: Andrew's name on Dec 13 (Q13.5)
+
+- **Category:** plot
+- **Decision:** Not spoken. Hark does not name him; the name arrives with Pete on Dec 16.
+- **Why:** Knowledge-by-date disagreement.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** ledgers/knowledge.md Dec 13, Dec 16
+- **Notes:** —
+
+### 2026-12-10 — Ruling 40: the ring on the mirror
+
+- **Category:** canon
+- **Decision:** `04-dec-01-bedroom.md:51`: it hung there seven months, until he took it down (he wears it from Dec 9, ruling 3). Every "a year and a half" about the ring on a December date is "seven months".
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 1)
+- **Notes:** Bears on Q22.
+
+### 2026-12-10 — Ruling 41: Ep 4 CANON? flags accepted
+
+- **Category:** canon
+- **Decision:** Aurthur's back room and Doyle (Q51); the static fragment as drafted (Q52); the Abyss as Clay tells it to Joel on Dec 4 (Q53).
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** canon-editor (pending)
+- **Notes:** Closes Q51-Q53; settles Q60 part (1).
+
+### 2026-12-10 — Ruling 42: Dec 15 funerals
+
+- **Category:** plot
+- **Decision:** Lamar's (closed casket), Whitney's, Mrs. Smith's. Pete has none: he is missing, and back on Dec 16.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** —
+
+### 2026-12-10 — Ruling 43: what Fake learns about his family
+
+- **Category:** character
+- **Decision:** On Dec 11, when his father dies, that Mr. Wittle was Sacred Society (`bible/factions.md`). Fake's Week 2-3 beats follow from that and nothing else.
+- **Why:** `characters/fake-wittle.md:14`.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** With ruling 22.
+
+### 2026-12-10 — Ruling 44: Sophie's history
+
+- **Category:** character
+- **Decision:** "Since they were small" is wrong: she arrived about 1998. Four years.
+- **Why:** Register arc.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** Bears on Q68.
+
 ---
 
 ## Promoted to canon

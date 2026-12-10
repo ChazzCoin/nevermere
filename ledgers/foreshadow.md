@@ -117,12 +117,19 @@ as "(Flag: …)" in the prose; most chains below start at one.
       look at a thing you are not going to see again. I thought it was the
       light." "I think I know what she was doing now. I am not going to
       write it" (`10:34`).
+    - *Re-pointed 2026-12-10 (editor's #74 note): the prose was revised;
+      "I think I know what she was doing now" no longer exists. The
+      passage is now `10:28-35`: "I thought she was doing what I do with
+      houses, and I was flattered, and I was wrong. I am not going to
+      write what I thought about it later." Weight unchanged.*
     - **POV note:** Nov 2003 reading; Dec 2002 Clay: "a girl's favorite
       things". Q41.
   - Ep 3, The Dam, `10:252-262` — medium
     - **Content:** "It told me I was going to sit here with you ... I was
       not in a place in my life where I believed things like that"; the
       age "eighteen", with the pause. Flagged, no inference.
+    - *Re-pointed 2026-12-10: now `10:258-268`; "eighteen" stands as her
+      tell (ruling 36: she is seventeen).*
   - Ep 3, The Quarry, `10:306-317` — medium
     - **Content:** "If I could keep one day of all of them, I'd keep this
       one, and I'd keep it here." Clay: "you can keep them all", "the
@@ -474,6 +481,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `09:103` — "I am not often right about which ones" (the days he will
       remember)
     - `10:34` — "I think I know what she was doing now" (see FS-01, Q41)
+      *(line removed in revision; see FS-01 `10:28-35`)*
     - `10:225` — "I have never once, until this entry, told anyone what she
       said": what she said on the dam lip
     - `10:259-260` — *the heron* again: "the way I recorded the heron";
@@ -796,6 +804,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 - **Notes:** `12:157-158` lists *Before* and *Eighteen* as two of the four
   stopped sentences.
 - *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); the stated age is now *seventeen* (`10:263-267`), consistent with fourteen in 1999; read "eighteen" above as seventeen.*
+- *Corrected again 2026-12-10 per ruling 36: the prose was restored to "the pause before *eighteen*" (`10:264-268`); she says eighteen, her age is seventeen, and the pause is her tell. The Q81 note above that the prose says seventeen is superseded.*
 
 ### FS-21 The Radio Room's shaped static (Week 1 distress-fragment plant)
 

@@ -446,6 +446,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
     date the writer fixes.
 - **Status:** open
 - **Notes:** FS-03's first plant (`04:77-81`) cites this recounted beat.
+  Ruling 40 (2026-12-10): the ring hung on the mirror seven months until he took it down; he wears it from Dec 9 (ruling 3); every "a year and a half" about the ring on a December date becomes "seven months". The Step logistics (how it was in his hand on Dec 1) are not ruled.
 
 ### Q23. Ep 1: Lamar "waiting at the house" after the Step, or at the dock?
 
@@ -854,9 +855,10 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   "no 'before'", `05:396-398`, FS-20); or a birthday before Dec 22 she is
   rounding toward; or change the number.
 - **Status:** decided
-- **Decided:** prose fixed in commit d736a4c (lead, under the standing delegation, 2026-12-10): seventeen.
+- **Decided:** ruling 36, `files/R1-rulings.md` (2026-12-10): seventeen; "the pause before eighteen" is her tell and stays.
 - **Notes:** Foreshadow FS-20. Senior year fits eighteen. Ep 5 fold: the prose now says *seventeen* (`10:263-267`; edit in d736a4c); this entry and K-1203-07 still read "eighteen" (Q81).
   continuity-keeper-2: with seventeen, the age conflict is closed; the cover-age option is moot unless the writer reopens it.
+  *Corrected again 2026-12-10 per ruling 36: the prose was restored to "the pause before *eighteen*" (`10:264-268`); she says eighteen, her age is seventeen, and the pause is her tell. The Q81 note above that the prose says seventeen is superseded.*
 
 ### Q45. The old Carrow place
 
@@ -1021,11 +1023,13 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   (recommended: it is small, local and consistent with `15:96-99`, where
   Matt Aurthur reports Doyle's news); or rename the barman; or leave
   unnamed.
-- **Status:** open (the lead rules on the flag at this fold under the
+- **Status:** decided
+- **Decided:** ruling 41, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): accepted as canon: Aurthur's back room and Doyle; the canon-editor records it.
   standing delegation; the keeper's recommendation is ratify)
 - **Notes:** Doyle appears nowhere else. Matt Aurthur is not in the back
   room on the page (the Matt there is Matt Smith, `14:88`) but is at the
   table at the Captive Mind later (`15:96`).
+
 
 ### Q52. The Radio Room's shaped static, three nights, the same hour (Ep 4 CANON?)
 
@@ -1041,11 +1045,13 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** Ratify as the plant (recommended; foreshadow FS-21); or hold
   the filing lore (the "older members" and the "since there was a Radio
   Room") for a Book 3 ruling and trim to the static alone.
-- **Status:** open (the lead rules at this fold)
+- **Status:** decided
+- **Decided:** ruling 41, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): accepted as canon: the static fragment as drafted.
 - **Notes:** The golf-ball dock ritual (`bible/macro.md:195-198`) is a
   separate plant, owed in Ep 6 or Ep 7 (ruling 27, `files/R1-rulings.md`);
   the sheet confirms it is not placed in Ep 4. Static after Dec 4 is not
   scheduled in any file read.
+
 
 ### Q53. The Abyss as Clay tells it (Ep 4 CANON?)
 
@@ -1062,12 +1068,14 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   namesake; the money route, the paper and Huron as go-between are new.
 - **Options:** Ratify into `bible/factions.md` § Clay's Abyss (recommended); or
   trim the route and the paper.
-- **Status:** open (the lead rules at this fold)
+- **Status:** decided
+- **Decided:** ruling 41, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): accepted as canon: the Abyss as Clay tells it to Joel on Dec 4.
 - **Notes:** `15:198`, "I have never met one of them", reads against
   `15:201`, "I have seen four of the five", unless it means one of the
   five; the next line ("I have never met Van Buuren") supports that
   reading. Wording only. Foreshadow FS-10, FS-22. Not a spoiler: Van Buuren is
   linked to no one.
+
 
 ### Q54. Fisher among the founding families at 14:100-104 (story editor review #16)
 
@@ -1182,8 +1190,10 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** Ep 2's Monday was a called meeting: change `08:43` to "as it
   is most nights" or "most weeks" and `08:58` to "a called meeting"; or the
   Table meets Monday and Wednesday and Ep 4 adds "again" at `13:37`.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 35, `files/R1-rulings.md` (lead, under the standing delegation, 2026-12-10): Wednesday is the standing meeting; Mon Dec 2 was a called meeting; `08:43, 58` recast.
 - **Notes:** Low severity. Foreshadow none. Ep 5 fold: Eve says "every Wednesday" (`17:290-292`), which agrees with Ep 4 (`13:37`) and against Ep 2's Monday.
+
 
 ### Q59. "Three of six": the table has five reps (Ep 4 drift check)
 
@@ -1229,6 +1239,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Notes:** FS-23. The spine's Q-W2 lean is that the folder stays unopened
   through Dec 13 (`plot/part-2-week-spine.md:1299-1306`). Q34 (the November
   departures) is not answered by Ep 4.
+  Ruling side (2026-12-10): ruling 41 accepts the Ep 4 Abyss as drafted, so part (1) is settled: the unnamed runner stays. Part (2), the unsourced "*and her family*" at `15:301-302`, is a prose fix still open.
 
 ### Q61. Whitney's song stays unnamed (sheet s1e04 open question 6)
 
@@ -1380,6 +1391,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Status:** open
 - **Notes:** FS-31. The line `19:32-34` also says Clay "had noticed not being there"; Ep 2
   `07:83-85` agrees.
+  Ruling 44 (2026-12-10): Sophie arrived about 1998, four years; "since they were small" is wrong. The "before Thanksgiving" withdrawal date is not ruled.
 
 ### Q69. From "the Panorama place" to "Mr. Panorama": the jump on the page (story editor review #17)
 
@@ -1617,6 +1629,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Decided:** ledgers brought in step by inline correction notes, 2026-12-10 (entries kept, not overwritten).
 - **Notes:** Not edited in this fold (append-only). Ledger authors read the live prose.
   continuity-keeper-2 (2026-12-10): correction notes appended inline to K-1203-00, -02, -03, -07, -18, FS-16, FS-20, Q44, Q48, Q50; Q54 already decided under ruling 34.
+  Superseded in part 2026-12-10: ruling 36 restored "eighteen" as her tell; the K-1203-07/-18, FS-20 and Q44 notes are corrected again.
 
 ---
 

@@ -263,6 +263,7 @@ sees now and did not see on the day.
   way she had put it over the ring in the dark two nights before",
   which Clay says he thought of only now (`10:242-246`).
   *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); the age is now *seventeen* (`10:263-267`), not eighteen (Q44).*
+  *Corrected again 2026-12-10 per ruling 36: the prose was restored to "the pause before *eighteen*" (`10:264-268`); she says eighteen, her age is seventeen, and the pause is her tell. The Q81 note above that the prose says seventeen is superseded.*
 - **K-1203-08** The dam, retold (Nov 2003, audience). The first night:
   Clay fourteen and three weeks a Machine member, on the lip at night;
   Lamar in a small aluminum boat with a hand light; "What are you
@@ -335,6 +336,7 @@ sees now and did not see on the day.
   I have not written the name on it", "I am not drawing the line"
   (`12:146-171`; `12:109-113`).
   *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); where this entry says eighteen, the prose now says seventeen.*
+  *Corrected again 2026-12-10 per ruling 36: the prose was restored to "the pause before *eighteen*" (`10:264-268`); she says eighteen, her age is seventeen, and the pause is her tell. The Q81 note above that the prose says seventeen is superseded.*
 
 **Wed Dec 4 (Ep 4)**
 
@@ -1219,8 +1221,10 @@ Cafe) is exempt and carries no charge; the word's meaning waits for Dec
 - Learns, from Rachel on the Red Bricks walk: she believes Lamar is
   hiding something and that Arcadia was looking into her, at Rachel's
   asking (`p2:153`, `p2:268-275`). Clay hears it and says nothing
-  (`p2:240-241`). He suspects the girl at the centre is Sophie, without
-  knowing how, and wonders who else knows (`p2:152-153`, `p2:226-228`).
+  (`p2:240-241`). He has had the name "Sophie Laswell" for "the girl"
+  since Dec 7 and does not yet know what she is; he wonders who else
+  knows (ruling 37, which sets aside the spine's "suspects... without
+  knowing how", `p2:152-153`, `p2:226-228`).
   Papers on Lamar's family still unread in his bag (`p2:228, 253-254`).
 - Must not know: that Lamar killed Arcadia; that Pete is gone (his
   absence goes unnoticed, `p2:228, 259`); Lamar's needle or deal
@@ -1256,8 +1260,10 @@ Cafe) is exempt and carries no charge; the word's meaning waits for Dec
 ### End of Wed Dec 11 (Ep 11): spine
 
 - Learns: Whitney is dead and Ron is gravely wounded and alive; he
-  was there (`p2:549-553`, `p2:647-649`). Ron was ETA-aligned and
-  Whitney's death turned him (ruling 13; `p3:186, 1058-1062`). The door
+  was there (`p2:549-553`, `p2:647-649`). Ron, wounded, tells him
+  himself after Whitney dies that he was ETA-aligned and her death
+  turned him; nobody else carries it (rulings 13, 38; `p3:186,
+  1058-1062`). The door
   opens to him when he walks up to it: the time-machine vault, the first
   door; machine and vent seen, nothing further opened or named (ruling
   3; `p2:564-569`, `p2:606-613`). Arcadia told Dev to trust only Clay
@@ -1276,11 +1282,8 @@ Cafe) is exempt and carries no charge; the word's meaning waits for Dec
   `p2:701-712`).
 - Alternatives (unruled): Q11.1 (a) news of Mr. Wittle and Sam Lovato
   at the Captive Mind Dec 11 (spine lean for Wittle if budget holds),
-  (b) held to Dec 12 (`p2:701-712`); Q11.5 how Ron's turn reaches
-  Clay: the only route the spine offers is (b) Ron tells Clay something
-  on English Lane only an insider would know (`p2:734-742`; the spine
-  leaned (a), "not this week", which ruling 13 overrides on the day but
-  not on the mechanism).
+  (b) held to Dec 12 (`p2:701-712`). Q11.5 is settled by ruling 38
+  (Ron tells him himself).
 
 ### End of Thu Dec 12 (Ep 12): spine
 
@@ -1336,7 +1339,7 @@ Cafe) is exempt and carries no charge; the word's meaning waits for Dec
   `p2:1069`). From Hark, in fragments Clay pulls and turns over (ruling
   2, option 13-B (A); `p2:982-1000`): time is a god, "the mother nature
   of the universe. Always wins"; the word Alignment; the Oust, by which
-  Born Curious (founded 2,829 AD by a team led by Andrew Copeland) was
+  Born Curious (founded 2,829 AD; its founder is not named, ruling 39) was
   taken over by Bishop and became the ETA; that Hark has lived about
   five thousand years; that Clay's parents were Godricks, of the
   Sacred Society called the Royal Godricks (`p2:985-998`). That night
@@ -1348,10 +1351,10 @@ Cafe) is exempt and carries no charge; the word's meaning waits for Dec
   beyond "the girl"; the library; that Lamar lives or that her death
   was staged; that Pete was taken by Andrew; that Votolato is ETA; who
   the telling partner is (`p2:1064`).
-- Alternatives (unruled): Q13.5 whether Hark names Andrew Copeland:
-  (a) yes, as BC's founder only, (b) "the founder", unnamed until Week 3
-  (`p2:1151-1155`; `p2:990-992` lists the name under what Hark may say,
-  and `p3:430-431` conditions Dec 16 on (a)); Q13.3 the partner:
+- Andrew Copeland's name is not spoken on Dec 13; it arrives with Pete
+  on Dec 16 (ruling 39, settling Q13.5; `p2:990-992` and
+  `p3:430-431` are superseded on this point).
+- Alternatives (unruled): Q13.3 the partner:
   (a) present and unnamed, (b) named (`p2:1137-1143`); Q13.1 the safe
   question: (a) the writer supplies it, (b) Clay will not write it
   down (`p2:1126-1130`); Q12.7 (b) puts Whitney into Hark's telling.
@@ -1364,7 +1367,9 @@ Cafe) is exempt and carries no charge; the word's meaning waits for Dec
   `p2:1230-1231`). A Midnight Ball is held, a real society ball with
   the old families closing ranks (ruling 7, option 14-A (A);
   `p2:1181-1190`). The Machine meets in his living room; the assignment
-  is to find the ETA (`p2:1242-1244`).
+  is to find the ETA (`p2:1242-1244`). The end state includes Ron's
+  turn, from Ron himself on Dec 11 (ruling 38; `p2:1233-1235` omits
+  it).
 - Must not know: as Dec 13; the deeper threshold, which answers only to
   Sophie and him, stays shut and unnamed (`p2:1206-1208`); who Clay is
   waits for Dec 21 (`p2:1227`); Lamar is "dead", casket closed Dec 15
