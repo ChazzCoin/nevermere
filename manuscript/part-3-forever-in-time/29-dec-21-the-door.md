@@ -28,8 +28,6 @@ Two girls had come into that house in one month, by the boathouse
 steps, and I gave you both. This one came in by the front door, in a
 buttoned coat, without looking round, and the house let her.
 
-<!-- ECHO: Ep 11 14:167-191 (Dev at the bottom of the basement stairs); Ep 14 28:15-27 (Rachel up the boathouse steps, "two had, in one week"). -->
-
 Down. The table, long, with nobody at it and the chairs pushed in,
 and the far end where the stone opens, and two lanterns off the
 hooks.
@@ -64,8 +62,6 @@ face of it gone back into the mountain in its pieces, and the room
 beyond, and the warmth coming out of the room onto my face like a
 stove across a kitchen.
 
-<!-- ECHO: Ep 14 28:57-84, the battery, the leads and the coil; the twins' one cold square. -->
-
 I stopped at the threshold. I want you to have that I stopped, the way
 I had on the eleventh, with the same boots on the same stone a yard
 from the same warm dark. I had gone in on the fourteenth, with Rachel
@@ -79,16 +75,12 @@ with her, Joel, and I am recording that I had not wanted to on the
 eleventh, and had not been meant to on the fourteenth, and that both
 times I had been right.
 
-<!-- ECHO: Ep 14 28:94-169, the fourteenth: in with Rachel and Evan, round the machine, the dark past the pipes and its *not yet*. -->
-
 ---
 
 The room. You have had it twice and I said I would not give it again.
 The thing in it, hand-warm, nothing lit, nothing moving. I walked
 along it with my lantern up and my hand six inches off it the whole
 way and never touched it.
-
-<!-- ECHO: Ep 11 15:147-156 and Ep 14 28:122-144, the room: a church, water in a cup, the stove, the sleeping animal; not re-given. -->
 
 She touched it. Flat. The way she had touched Whitney's stone and
 the living rock her bed is against and my chain through my coat.
@@ -178,8 +170,6 @@ the way the first one had on the eleventh, and I am not giving you
 that twice either, and there was a room on the other side, and it was
 lit.
 
-<!-- ECHO: Ep 11 15:119-134, the first door's grey seams and the pieces going back into the mountain. -->
-
 <!-- CANON? The second threshold (bible/objects.md:168-180; alignment.md:66-74): rendered as a seamless face of the door's metal between the machine's pipes at the back of the chamber, answering neither of them alone and both together, with the ring's movement and the first door's sound and seams. No file gives its look. -->
 
 ---
@@ -234,8 +224,6 @@ She was looking at it too.
 way I learned the humming. I used to put it on the wall when I was
 frightened. It means a thing I don't have an English word for."
 She looked at me. "Something like *still here*."
-
-<!-- CANON? The bird's-foot mark from Sophie's chalk wall (Ep 5 19:120-121; Ep 17 10:121-122) appears among the cut marks on the second door's frame and is Howl's: the drafter's smallest reading of mythology.md:214-240 (the journal's glyph language) and ruling 48 (the wall holds words, dates and marks). The meaning given is Sophie's paraphrase, nothing more. -->
 
 The second. A shelf, low, on the right as you come in, with a plate
 on it in a hand I could read, one word, and the word was the one she

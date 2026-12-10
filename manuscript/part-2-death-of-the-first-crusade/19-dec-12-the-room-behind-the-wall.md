@@ -39,8 +39,6 @@ speak. And under it, seven months on, with the door shut the whole
 time, *them*. I did not put anything to my nose. I did not need to.
 The room had been holding it for me.
 
-<!-- CANON? The office rendered: ground floor, lake side, under the stairs; the father a draftsman with a drafting table and flat drawers of house plans (Ep 3 12-dec-03-the-suite.md:55-56 "his draftsman's capitals"); the mother's desk with the Board's envelopes. bible/objects.md:217-218 gives "the parents' office" only. -->
-
 The sheet on the drafting table was the house.
 
 I want to be exact. The ground floor, in plan, in his hand, the drawing from the
@@ -91,8 +89,6 @@ once pushed on a wall. That is the kind of fucking investigator I
 am, Joel. I want that where you can see it before I give you what was
 inside, so that you weigh what I found against who found it.
 
-<!-- CANON? The passage: a two-foot wall on the father's own plan, an iron catch behind a gap in the trim, a door on oiled runners behind the mother's desk. bible/objects.md:217-218 gives "a hidden room behind a passage in the parents' office" only. -->
-
 ---
 
 The room.
@@ -107,8 +103,8 @@ The files in the order I read them, because I promised a girl on a
 page I would.
 
 Boxes first. Grey, the kind the Board uses, labelled in his
-capitals along the spine. SNYDER. ZANATY. TAYLOR. SMITH. WITTLE.
-VOTOLATO. MART. FISHER. STONE. CANOVA. LEE. AURTHUR. LASWELL. Every
+capitals along the spine. AURTHUR. CANOVA. FISHER. LASWELL. LEE.
+MART. SMITH. SNYDER. STONE. TAYLOR. VOTOLATO. WITTLE. ZANATY. Every
 family on the dock. Every family at the oak. Every family at the
 mahogany table. In alphabetical order, Joel, which is how I knew it
 was his and not hers, because she filed by what mattered and he
@@ -206,7 +202,7 @@ and I am not going to describe the shape.)
 ---
 
 Two things more, and then the word, and then I am going to go
-upstairs and sit at the drafting table until Kennedy's boat.
+back in and sit at the drafting table until Kennedy's boat.
 
 A box on the top shelf, alone, not alphabetical, not labelled with a
 family. One word on the spine in his capitals.
@@ -227,8 +223,6 @@ it was written, because I have it by heart.
 
 *Sworn to the girl. Until she is grown or until it is finished,
 whichever is first.*
-
-<!-- CANON? The ROYAL box: bible/factions.md:232-238 gives that Clay realizes "Royal" is the name of an organization sworn to protect a young girl on the lake and gets it half right; the Godricks and his parents' side land Dec 13 (ruling 2). The line "Sworn to the girl..." and the list of names are the drafter's smallest rendering; no name on the list is given on the page. "Melancholia" appears nowhere in the room (bible/melancholia.md:197-206). -->
 
 I stood there with it.
 
@@ -293,11 +287,9 @@ by side. That was the first thing. The second thing I thought, and wrote, and be
 and for some days after, was that a man who does not exist on paper and has been on
 this water longer than the records is the man that *them* answers
 to. That he was the one. That the thing Ron was with and the thing
-Lamar wrote in capitals had a man at the top of it, and that my
+Lamar wrote of had a man at the top of it, and that my
 father had been looking for the man, and had not found him, and was
 dead.
-
-<!-- CANON? Clay's two theories about the single page (bible/objects.md:222-224; the Dec 12 beat-out): right that the man is Hark, wrong that Hark leads "them." The ETA is never named; Clay has "them" from Ron and from the letter. The mother's note "he knew I had seen him, and he let me" is the drafter's. -->
 
 I am leaving it as I wrote it. I am not going to tell you tonight
 what I think of it now. You will see.

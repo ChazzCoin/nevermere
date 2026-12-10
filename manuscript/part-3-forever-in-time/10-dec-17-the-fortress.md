@@ -56,9 +56,9 @@ the hill this time, Joel. I want that on the page against the other
 two times I did not.
 
 The leaning pine. The five steps into the water. The iron ring, worn
-to a shine by the old man's hand, whose age I now knew. I tied the Fon Brun to it
-and she sat there in the cove like a house tied to a fence post, and
-Page stayed in her with her hand in her coat, and I went up.
+to a shine by the old man's hand, whose age I now knew. I tied the Fon
+Brun to it and she sat there in the cove like a house tied to a fence
+post, and Page stayed in her with her hand in her coat, and I went up.
 
 ---
 
@@ -188,10 +188,11 @@ and I am leaving it.
 
 The wall under her left hand going down, under my right. Fifty yards.
 It smelled of nothing and she did not look at it once, which I
-noticed, because she looks at it. Every time. The half-beat. She went
-down fifty yards of it with her hand on it and her eyes on her boots
-and did not give it the half-beat once, and I do not know what that
-means, and I am putting it beside the washed wall in the new column.
+noticed, because she looks at it, the half-beat I saw on Sunday. She
+went down fifty yards of it with her hand on it and her eyes on her
+boots and did not give it the half-beat once, and I do not know what
+that means, and I am putting it beside the washed wall in the new
+column.
 
 The leaning pine. The steps. Page in the Fon Brun with her hand in
 her coat, who looked at Sophie and said, "Morning," and Sophie said,

@@ -41,8 +41,6 @@ the same black wall in lamplight and called it chalk because I
 wanted there to be something left on it I had not read, so that I
 could be the one who chose not to.
 
-<!-- ECHO: Ep 17 10:118-127, the washed wall: the bucket by the door, the pale streaks, slate. -->
-
 I read it on the twenty-first, in the grey that comes in under a
 door in the rock, lying still so as not to wake her. A black wall
 with the marks of water going down it. Four years of her, in a hand

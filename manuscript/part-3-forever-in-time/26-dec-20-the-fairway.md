@@ -11,8 +11,8 @@ you that I was not, and you have let me, and I am going to stop
 pretending now, in the first line, so that the rest of the entry
 does not have to carry it.
 
-I kissed her. On a golf course. In the dark, in December, a mile
-from the place where I caught a grey boat a week before to the day
+I kissed her. On a golf course. In the dark, in December, below
+the place where I caught a grey boat a week before to the day
 with her in the bottom of it. I am giving you the fact first, the
 way I gave you the wall, so that we can read it together and I do
 not have to sneak up on it.
@@ -29,8 +29,8 @@ open a door.
 Shin Fisher had shut it on Tuesday on my word: the Bunker under the
 Captive Mind, eleven boys under sixteen with the twins' lamps and a
 week of food, and the door closed on them while their president's
-house came down across the water, and their president did not once in
-three days think about them. Shin had. He told me at a table on
+house came down across the water, and their president did not once,
+until Wednesday, think about them. Shin had. He told me at a table on
 Wednesday, as a host reports a house, and I nodded.
 
 So at seven on Friday night the Fon Brun went into Flat Rock, Sophie
@@ -279,7 +279,7 @@ pocket, and I let her.
 
 I am not giving you the rest of the room. It is the hour I am
 keeping. I will tell you that I slept, the second night in a row,
-and that I had not slept two nights in a row since the fourteenth,
+and that I had not slept two nights in a row since the twelfth,
 and that I woke once in the dark with the music still going and the
 ring warm and her back against my chest the way another back had
 been in another room on the second of December with a different sun

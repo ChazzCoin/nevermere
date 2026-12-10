@@ -118,8 +118,8 @@ it. Nobody else on that slope did, and that is a fact about this
 water I had been standing on top of for seventeen years, and it was
 not the largest thing I knew by Friday, and I am letting it go.
 
-Mr. Bruce read. Not Mr. Fisher, who had read on Sunday at the
-president's shoulder, because Mr. Fisher was the second box. Mr.
+Mr. Bruce read. Not Mr. Fisher, who had read on Sunday with Mr.
+Votolato at his shoulder, because Mr. Fisher was the second box. Mr.
 Bruce, in his hat, which he took off to read and put back on after,
 and who had carried the news of the second box to the Board on
 Wednesday night from a haunted house on the Hill and had not been

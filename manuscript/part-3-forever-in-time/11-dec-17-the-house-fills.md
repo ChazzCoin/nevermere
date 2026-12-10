@@ -30,8 +30,8 @@ Page said, from the bow, "They've started."
 ---
 
 The Pinkers first, because they were on the bank before the boat
-touched. All four brothers. I had had three on my bank for a week and
-had seen the fourth once, on the slab at Panorama Cove on the
+touched. All four brothers. I had had three on my bank since Saturday
+and had seen the fourth once, on the slab at Panorama Cove on the
 thirteenth, one of three men I knew by shape until Page gave me their
 names afterward, and there he was again, Willason, the one between
 Juztin and the young ones, the one who looks the most like their
@@ -69,8 +69,6 @@ and I thought, in words, *of course*, and I did not know whether I
 meant it the way Pete says it or the other way, and I let it go,
 because the house was filling and I had a Board launch at my dock.
 
-<!-- CANON? Sophie and Rachel are put in the Artare Suite on Dec 17; no file assigns the rooms. Reversible, but the passage mouth and the taking below depend on the girls being upstairs. -->
-
 ---
 
 The house.
@@ -85,8 +83,6 @@ shotgun, in the same coat. Huron, who had come up the Limerock at
 some hour in the night and had not said how, and who stood at the
 boathouse door with his hands in his pockets and his eyes on the
 willows. He is sixteen, Joel. I am recording that he is sixteen.
-
-<!-- CANON? Huron is sixteen; characters/supporting.md:15 gives no age. Texture; it also sets the Bunker's under-sixteen cutoff below. -->
 
 *The kitchen.* Kennedy, in Rachel's sweater still, making coffee for
 people who had not asked, which was Whitney's job, and I saw her
@@ -125,7 +121,7 @@ the Pinkers in a ring, and had used another word beside it that was my
 parents', and had not said much more.
 
 So when I say *the Royals* were in my dining room, I mean this: there
-were six grown people sitting at my mother's table at seven in the
+were five grown people sitting at my mother's table at seven in the
 morning who had come to my house because a girl was coming to it, and
 who had not been asked by me, and who I had a word for since Thursday
 and had not said out loud, and I stood in the door and said it in my
@@ -305,7 +301,7 @@ I had heard that engine before. Behind me. At the bend. Matching.
 
 "That one shouldn't be on the water," Page said beside me, with her
 hand in her coat, and that is the sentence I am going to leave you
-with, because it was the last plain sentence anyone said in my house.
+with, because it was the last quiet sentence anyone said in my house.
 
 Goodnight, Joel. Hold Willason on the bank.
 

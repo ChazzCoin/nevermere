@@ -32,16 +32,16 @@ I noticed that. I put the cup down.
 
 The meeting was at nine. Plantation Walk.
 
-Not the Captive Mind. I had called it to the Walk on Sunday night
+Not the Captive Mind. I had called it to the Walk on Sunday afternoon
 from the Brook's boat, through Huron, and I am going to tell you why,
 because the why is the first piece.
 
-A man had stood at the end of our tunnel with his hands on our door.
-I have told you the house has never been breached by a coat not
-ours; a Pinker walked it on the eleventh and that is a different
-thing. Every boy who has ever sat at that table has been told it, the way you are told a
-house is dry: nobody checks, because nobody has ever been wet. And
-on Sunday morning a man in a Board coat had walked down a quarter
+A man had stood at the end of our tunnel with his hands on our door. I
+have told you the house has never been breached by a coat not ours; a
+Pinker walked it on the eleventh and that is a different thing. Every
+boy who has ever sat at that table has been told it, the way you are
+told a house is dry: nobody checks, because nobody has ever been wet.
+And on Sunday morning a man in a Board coat had walked down a quarter
 mile of our corridor and put his palms on the one thing under this
 water that matters, and nobody had seen him go in.
 
@@ -160,12 +160,13 @@ the Walk a long grey line ahead that was not getting any closer.
 
 I pulled. She did not catch. I pulled again. Not fuel; I had filled
 her Saturday. I got the cowling up with my hands shaking and looked,
-and I am not a mechanic, Joel, Pete is the mechanic, but I have had
-my hands in that engine since I was fourteen and I know what it looks
-like when it is right, and it was not right. A line that should have been whole was not whole. A
-thing that should have been tight was not tight. Somebody who knew
-engines had been into mine and had done to it exactly as much as
-would let it run hard for ten minutes and then stop.
+and I am not a mechanic, Joel, Pete is the mechanic, but I have had my
+hands in that engine since I was fourteen and I know what it looks
+like when it is right, and it was not right. A line that should have
+been whole was not whole. A thing that should have been tight was not
+tight. Somebody who knew engines had been into mine and had done to it
+exactly as much as would let it run hard for ten minutes and then
+stop.
 
 Ten minutes. Enough to get me out of the Park. Enough to get me
 through the Points. Enough to get me alone in the middle of the

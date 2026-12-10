@@ -43,8 +43,6 @@ because she was wrong twice, Joel, and I want that down: the Board
 read names at noon, and it shut the school for a day to do it. The
 rest is complete. I am not adding to the flag.)
 
-<!-- CANON? The Pinkertons' arrival rendered as forty to sixty men off a dark platform at three a.m. onto Board launches, posted one to a dock at Board families' docks on the Limerock, checking nothing. bible/world.md:189-192 gives the train and Tuxedo only. -->
-
 ---
 
 "And the Board's called a day," Page said. "No school. No Machine, no
@@ -158,8 +156,6 @@ looking at the dock, and I did not know then what I was looking at
 in either of them, and I am not going to tell you I did.
 
 "Samuel Lovato."
-
-<!-- CANON? Mrs. Smith's and McWaters' first names (Margaret, Thomas) and Sam Lovato's full name as read by the Board: no file gives them. Supply or cut. -->
 
 I want to stop on that name, because it is where the spine of the
 day is.
