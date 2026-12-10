@@ -65,7 +65,8 @@ down on the school the way a parent looks down on a crib.
 I had been through the gate a hundred times as a boy, for
 receptions, for the Christmas thing, for my father's hand on my
 shoulder steering me toward men I was supposed to shake hands with.
-I had never been through it alone with a man in a grey coat two
+I had never been inside the house. I had never been through the gate
+alone with a man in a grey coat two
 steps behind me, and the lawn was longer that way. I had never once
 thought about which of the two buildings was built first. 1914 for
 the school. Nobody has ever told me a year for the house.
