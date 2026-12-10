@@ -14,7 +14,10 @@ Trained for centuries by Andrew and Hark as a traveler; broken and re-made by Da
 sent to Nevermere to find a girl; fell in love with a boy who turned out to be the other half of the thing she
 was sent to find. She reported Sophie to the ETA, and that report is what started the killing. She killed
 Arcadia Snyder on Dec 7. She took Hark's needle on Dec 13 and died on Clay's front-room floor in front of him,
-and did not die. Andrew brought her in.
+and did not die. Andrew brought her in. **From the needle on she is Hark's** (Chazz, 2026-12-10): the staged death
+is her transition from the ETA to Hark's right hand. Her off-page track in Book 1 runs ETA-based until Dec 7 and
+Hark-based after; Dec 7 to Dec 13 is the crossing. Hark turned her by using Clay against her (the mechanism is in
+`plot/book-2-entropy/overview.md` § The turn).
 
 She writes from the other side of that: alive, hidden, forbidden to see Clay for years, with nothing to do
 but tell the truth for the first time in her life. She names her state in the title. *Entropy* is not a
@@ -54,16 +57,17 @@ By the end the reader can lay her account over Clay's day by day; she never does
   she is tired the older cadences come through (formal, eighteenth-century plainness). A reader
   should feel the accent is a coat.
 
-## Address **(proposed)**
+## Address (canon, Chazz 2026-12-10)
 
 She writes to Clay. Not "Brother Joel," not a reader, not God: the one person who cannot read it, because
 Hark has forbidden it for years and because he believes she is in the ground. She says *you* and means him.
-That gives the book its ache and its honesty: she can say everything, since the one it is for will not see
-it until it no longer matters, or until it matters most. She never explains the address; the first page
-makes it plain. She does not expect an answer and does not perform for one.
+Chazz's words: *a long drawn out love letter turned story.* It begins as a letter, the kind she could not leave
+him on Dec 7, and becomes the whole account because a letter cannot hold what she owes him. The love is the
+frame; the confession is what fills it. She never explains the address; the first page makes it plain. She does
+not expect an answer and does not perform for one.
 
-(Alternatives considered: to Andrew, who found her twice; to Sophie, whom she hunted. Both would make the book
-a report. To Clay makes it a confession. Chazz decides.)
+**Her name on the page.** She calls herself **Mar**, or **Marmar**, because Clay did. Clay's pet names for her
+are the only names she keeps; Sylvie is a fact about someone else, Lamar is the cover's. She signs nothing.
 
 ## The two things she never does
 
@@ -74,6 +78,14 @@ a report. To Clay makes it a confession. Chazz decides.)
    life was arranged; this was not.
 
 ## What she knows that Clay does not (the content)
+
+**This is the book that shows the ETA's inner workings** (Chazz, 2026-12-10). Clay's book is the timeline and the
+overview; everything that follows is built from it. Lamar's is the other side of his view, the darker side of what
+was going on under it: how the ETA runs an agent on the water, how a report is made and to whom, what the list
+meant, what M83 is from inside a body, what Dale Plackers did and how it felt to be done to, how May 9 was planned
+and carried out, how Arcadia died. Where the bible is thin on the ETA, the Book 2 spines propose the mechanics,
+the lead rules under Chazz's delegation, and the canon-editor writes the ruled facts into `bible/`. The ETA on
+the page is never a cartoon: it is an organization that believes it is right, and she believed it with them.
 
 Everything in Clay's negative space: the Junior Board mornings that were not Junior Board; the ETA contact
 and how reports were made; what the Board's list meant to her when she learned of it; the school records

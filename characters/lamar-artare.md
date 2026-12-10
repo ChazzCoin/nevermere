@@ -2,7 +2,8 @@
 
 **Birth name:** Sylvie Shaman.
 **Born:** 1756 AD.
-**Traveler codename:** Lamar Artare (a.k.a. **Mar**).
+**Traveler codename:** Lamar Artare (a.k.a. **Mar**; Clay's names for her are **Mar** and **Marmar**, and in
+Book 2 those are the only names she uses for herself; Chazz 2026-12-10).
 **Role today:** Clay's girlfriend of three years. Secretly an ETA
 infiltrator sent to find Sophie and the boy. Eventually a defector,
 through suicide — by her own design and Hark's arrangement.
@@ -127,7 +128,11 @@ The shape of her whole life, in order:
    *remembers*. Her real self, her original allegiance, her actual
    recruiter wakes up underneath the brainwashing.
 6. **The Hark needle.** She agrees to die to protect Clay. Her last
-   act on the surface.
+   act on the surface. **This is her transition from the ETA to Hark's
+   right hand** (Chazz, 2026-12-10). Her off-page track in Book 1 is
+   ETA-run until Dec 7 and Hark-run after; Dec 7 to 13 is the crossing.
+   Hark turns her by using Clay against her: the lever is proposed in
+   `plot/book-2-entropy/overview.md` § The turn (CANON? until confirmed).
 7. **Andrew brings her in (again).** Picks her up after the death.
    New path. The arc closes where it began — with Andrew.
 

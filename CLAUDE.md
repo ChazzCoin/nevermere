@@ -130,9 +130,14 @@ beat to keep alive in prose.
   episodes). Revisions from here are voice passes, not restructures.
 - **Book order:** Book 1 Clay (*Stone of Melancholia*, *The Book of
   Coherence*); **Book 2 Lamar** (*The Book of Entropy*): same Dec 1–22
-  timeline from Lamar's side, a confessional that skips around, not a
-  day-by-day journal; **Book 3 Sophie** (*The Book of Silence*). Hark's
-  volume later, possibly. Book 2 structure: `plot/book-2-entropy/`.
+  timeline from Lamar's side, a love letter to Clay (who thinks she is
+  dead) turned confession, skipping around, not a day-by-day journal; the
+  other side of Clay's view, with the ETA's inner workings; she calls
+  herself Mar or Marmar because Clay did; from the staged death on she
+  is Hark's right hand. **Book 3 Sophie** (*The Book of Silence*): the
+  deeper backstory of Nevermere, a girl's search for the boy who would
+  protect her; voice seed `voice/sophie-voice.md`. Hark's volume later,
+  possibly. Book 2 structure: `plot/book-2-entropy/`.
   Lamar's voice: `voice/lamar-voice.md`. Book 2 chapters go in
   `manuscript/book-2-entropy/`. Book 2 may not contradict a Book 1 page.
 - **Audiobook narrator (Clay):** OpenAI `gpt-audio-1.5`, voice `ash`, read

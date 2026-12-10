@@ -98,9 +98,15 @@ confirms. Hark holds the discipline even in his own testimony.
 
 ### The Book of Silence — *Sophie Laswell*
 
-Rare. Short. Hard to read because of the pain. The volume where
-**Melancholia** is named and described — the Fall, who she lost, what
-was done to her. Sophie's core register is **faith maintained through
+Hard to read because of the pain. The volume where **Melancholia** is
+named and described — the Fall, who she lost, what was done to her.
+**Chazz (2026-12-10):** this is Book 3, after Lamar's, and it is the
+deeper backstory of Nevermere and how things got there: a girl's story
+of struggle and pain, trying to find the boy who would apparently
+protect her, building up and into the events of Clay's story. So it is
+not short as a book; it is quiet. The brevity below is her register,
+sentence by sentence, not the volume's length. Voice seed:
+`voice/sophie-voice.md`. Sophie's core register is **faith maintained through
 suffering**: she watched the worst happen and kept waiting for the
 prophecy she trusted. She never lost faith.
 

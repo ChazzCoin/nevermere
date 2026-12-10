@@ -403,8 +403,8 @@ Book 1 is **Clay's story**. Two more books are planned:
 | Order | POV | Genre | Core feeling |
 | --- | --- | --- | --- |
 | Book 1 | **Clay** | Coming-of-age mystery thriller | "My world is not what I thought it was." |
-| Book 2 | **Lamar** | Romantic tragedy / spy collapse | "I loved him before I was allowed to." |
-| Book 3 | **Sophie** | Hidden-soul / mythic intimacy | "How do you live like a normal girl when your entire personality is engineered around not being found?" |
+| Book 2 | **Lamar** | Romantic tragedy / spy collapse; the other side of Clay's view, the ETA's inner workings, the darker side of what was going on | "I loved him before I was allowed to." |
+| Book 3 | **Sophie** | Hidden-soul / mythic intimacy; the deeper backstory of Nevermere and how things got there, a girl's struggle to find the boy who would protect her | "How do you live like a normal girl when your entire personality is engineered around not being found?" |
 | (Later, possibly) | **Hark** | Strategic / mythic / immortal-fixer | "How much suffering do I allow today to prevent catastrophe tomorrow?" |
 
 *Order set by Chazz 2026-12-10: Lamar's version next, then Sophie's. Hark's moved to "later, possibly." Book 2 planning lives in

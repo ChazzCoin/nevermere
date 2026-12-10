@@ -1732,7 +1732,42 @@ flags; **28** remain in the book.
 
 ---
 
+### Book 2 and Book 3 frame: author decisions (Chazz, 2026-12-10)
+
+**Decided by Chazz in conversation, recorded verbatim in `plot/book-2-entropy/open-questions.md` and
+`voice/sophie-voice.md`:**
+1. Lamar's volume is addressed to Clay, after the events, when he does not know she is alive: "a long drawn out
+   love letter turned story." (`voice/lamar-voice.md` § Address.)
+2. She calls herself **Mar** or **Marmar** because Clay did. The rough draft never uses either name; the voice pass
+   plants them sparingly where Clay is tender with her (voice-reviser card). (`characters/lamar-artare.md` header.)
+3. Book 2 shows "a nice amount of the inner workings of the ETA": the other side of Clay's view, the darker side.
+   Where `bible/` is thin the Book 2 spines propose, the lead rules under delegation, the canon-editor writes the
+   ruled facts into `bible/`. (`plot/book-2-entropy/overview.md`.)
+4. From the staged death (Dec 13) on, Lamar is Hark's right hand: the needle is her transition from the ETA to Hark.
+5. Her Book 1 absences run ETA-based until Dec 7 and Hark-based after; Hark turns her by using Clay against her.
+   The lever is the lead's proposal (`overview.md` § The turn), CANON? until Chazz confirms.
+6. Book 3 is Sophie's: the deeper backstory of Nevermere, a girl's struggle to find the boy who would protect her,
+   building into Clay's story. Voice: softer, loving, the quiet girl at the back of the room saying what she sees
+   with little emotion; writing it brings the old feelings back, not joy. (`voice/sophie-voice.md`.)
+
+**Reconciled:** `bible/book-of-alignment.md` § The Book of Silence said "Rare. Short." Chazz's Book 3 is a full
+backstory volume. Resolved as: the brevity is her register sentence by sentence, not the book's length; the section
+now says so. `bible/macro.md` order table updated (Lamar, Sophie, then Hark later if at all).
+
+**Binds:** Book 2 chapters, the Movement spines, the voice pass (the Mar/Marmar planting), and any later Book 3 work.
+
+---
+
 ## Open
+
+### Glossary "Lamar" entry names a Lamar Brun with a sister (2026-12-10)
+
+`bible/glossary.md:44-49` has a character entry "Lamar": aliases "Lamar Brun (full); Mar (his sister's nickname)",
+source of truth `characters/lamar.md` (no such file). Lamar Artare is the only Lamar in the cast and Clay is the
+Brun. Looks like a stale early-draft entry; Chazz has now made Mar/Marmar Clay's names for Lamar Artare. Left as is
+pending a ruling: delete the entry, or re-point it to `characters/lamar-artare.md` with Clay as the source of the
+nickname.
+
 
 ### Known rough edges after the freeze (R1 §102)
 
