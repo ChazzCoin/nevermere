@@ -4,15 +4,6 @@
 
 ---
 
-Joel.
-
-Short lines. I have done the dock and the Lane this way and I am
-going to do the water this way, because it is the only shape that
-does not lie, and because for forty minutes on Friday I did not have
-a thought in my head that was longer than a line.
-
----
-
 The Fon Brun, Juztin aboard, Rachel in the stern. The Pinkers' launch
 ahead with three in it. Page behind in hers.
 
@@ -34,8 +25,6 @@ A boat was leaving the step.
 
 ---
 
-I want to be exact about the boat, because I have had to be.
-
 Long. Low. Grey, the grey the Board's launches are, so that for one
 breath I thought it *was* the Board's, and then I saw that it had no
 name on it and no flag and that the three men in it were not in long
@@ -54,17 +43,16 @@ Juztin saw it when I saw it. He did not say *Sophie*. He said,
 
 ---
 
-I am going to tell you what the Fon Brun can do, because my father
-built it and never once told anyone, and on Friday I found out.
+What the Fon Brun can do, my father never once told anyone, and on
+Friday I found out.
 
 It can run flat out. It can run flat out with its lower hull flooded
 so that it sits down in the water and does not pound, and it can turn
 inside its own length at speed, and none of that is what it was built
 for. It was built so that a boy could get home quiet. I used it to
-run a grey boat down, and I am telling you that my father's quiet
-boat caught a boat built to run inside four minutes, and that I do
-not know what that says about my father, and that I have put it in
-the column.
+run a grey boat down, and my father's quiet boat caught a boat built
+to run inside four minutes, and I do not know what that says about my
+father, and I have put it in the column.
 
 Out of South Cove. The grey boat ahead, the Pinkers' launch beside me
 and then behind me, because the launch could not do what the Fon Brun
@@ -77,12 +65,7 @@ And then we were out of Laurel Park and the water changed.
 
 ---
 
-Flat Rock.
-
-I have given you Flat Rock from the Bricks, from above, coming down
-the red stair with its roofs coming up to meet you. I had not given
-you Flat Rock from the water at thirty knots, because nobody had, and
-I am going to give it to you now in the lines I had.
+Flat Rock, from the water, at thirty knots.
 
 Granite. Everything. The canals are cut, not dug, and they turn where
 the stone made them turn, so that you cannot see a hundred yards
@@ -101,13 +84,13 @@ Left, and a boathouse door open ahead and the grey boat going past it
 and a man in the door with a mop who did not have time to be
 surprised.
 
-I did not know Flat Rock's canals. I want that on the page. I had
-walked the Bricks down into it and tied the dinghy at the Captive
-Mind's slip a hundred times by one way, and the grey boat was taking
-me through the town by a way I had never seen, turn after turn, and I
-stayed on it because it could not go faster than I could and could
-not turn tighter, and because Juztin, at my shoulder, was saying the
-turns a half-second before the boat ahead made them.
+I did not know Flat Rock's canals. I had walked the Bricks down into
+it and tied the dinghy at the Captive Mind's slip a hundred times by
+one way, and the grey boat was taking me through the town by a way I
+had never seen, turn after turn, and I stayed on it because it could
+not go faster than I could and could not turn tighter, and because
+Juztin, at my shoulder, was saying the turns a half-second before the
+boat ahead made them.
 
 *Left. Right. Left here.*
 
@@ -157,10 +140,10 @@ A man of no age. Grey, like the boat; grey coat, grey hair under a
 grey cap pulled down, a face that could have been fifty and could
 have been seventy and had been arranged, I thought even then, to be
 neither. Not tall. Nothing you would see twice. A face you would
-forget on a dock and I have not forgotten it, Joel, I have it, every
-line, and I am not going to describe it further than that, because I
-have learned since what it costs the man to be seen and I am not
-going to spend it for him on a page.
+forget on a dock and I have not forgotten it, I have it, every line,
+and I am not going to describe it further than that, because I have
+learned since what it costs the man to be seen and I am not going to
+spend it for him on a page.
 
 He looked at me for the length of a breath.
 
@@ -186,11 +169,8 @@ He was not in the water that I could see. He was not on the barge.
 Juztin was in the grey boat with the man with his hands up and the
 man in the bottom and did not look round for him, and I understood
 that Juztin was not going to look round for him, and I did not ask
-why.
-
-(Flag: *the fourth man.* Nobody counted him onto the boat and nobody
-saw him off it. I am leaving the flag. I am going to come back to it
-tonight.)
+why. The fourth man: nobody counted him onto the boat and nobody saw
+him off it. I am coming back to him tonight.
 
 ---
 
@@ -208,8 +188,7 @@ She looked at me.
 The long look. The one from the sill, the one from the porch, the one
 I have been trying to describe for a week and could not. I had it a
 foot from my face in the stern of my father's boat in a Flat Rock
-canal with a dead man in the next boat and I am going to tell you
-what was in it, which is less than you want.
+canal with a dead man in the next boat.
 
 Not fear. Not relief.
 
@@ -227,17 +206,16 @@ going to pretend on this page that I could.
 
 "Who."
 
-She did not answer. I want you to have that she did not answer, Joel.
-I have given you that about her before and I am giving it to you
-again, in a boat, with the cord still on the deck between us.
+She did not answer, in a boat, with the cord still on the deck
+between us, the way she had not answered before.
 
 "Ask me something else," she said.
 
 I did not. For the first time, I did not. I sat in the stern of the
 Fon Brun with her and I looked at her hands, which were in her lap,
 with the cord-marks going red on the wrists, and I did not ask her
-anything, and I am going to tell you that this is the one thing on
-the thirteenth I did right, and that I did not know it then.
+anything, and it is the one thing on the thirteenth I did right, and
+I did not know it then.
 
 Rachel, beside her, uncrossed her arms and put her coat over Sophie's
 shoulders.
@@ -247,10 +225,6 @@ shoulders.
 I took us home.
 
 ---
-
-Here is the thing I am going to put at the end of this scene, and
-then I am going to go up the bank into my own house, and you are
-going to have to come with me.
 
 Her weight. Across the water, between two boats, in a grey man's
 hands and then in mine. I have carried Rachel Snyder on a boathouse
@@ -262,10 +236,8 @@ breath, and I have been trying for three nights to write what it was
 and the only thing I have is that it was *right*, the way a word is
 right, the way a line is right when the stone sits true, and that I
 have no business writing that about a girl on the day I am about to
-give you, and I have written it, and I am leaving it.
-
-(Flag: *right.* I do not know what kind of flag this is. I am leaving
-it with the other one from the corridor, the one I called *wanted*.)
+give you, and I have written it, and I am leaving it. *Right*, beside
+*wanted* from the corridor. I do not know what kind of thing that is.
 
 ---
 

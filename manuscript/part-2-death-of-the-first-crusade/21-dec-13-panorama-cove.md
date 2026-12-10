@@ -10,13 +10,9 @@ Joel.
 
 This is the middle of the book.
 
-I have counted the pages on both sides of this one and I am telling
-you so that you know I know. Everything before it I have given you
-as a boy who did not know. Everything after it I am going to have to
-give you as a boy who did, and I have been putting this entry off for
-three nights, and I am not going to put it off a fourth. I am going
-to give you Friday in order, in the plain voice, and where I cannot I
-am going to say so and go on.
+I have counted the pages on both sides of this one. Everything before
+it I have given you as a boy who did not know. Everything after it I
+am going to have to give you as a boy who did.
 
 Here is Friday.
 
@@ -27,10 +23,10 @@ and put the kettle on in my kitchen without asking, and said, "Well?"
 
 "I'm going to ask the Pinkers where Mr. Panorama is."
 
-She did not laugh. I want that on the page. Any other week of our
-lives Rachel Snyder would have laughed at a boy who said that
-sentence in a kitchen, and on Friday she poured the water and said,
-"Page's on the dock," and that was all.
+She did not laugh. Any other week of our lives Rachel Snyder would
+have laughed at a boy who said that sentence in a kitchen, and on
+Friday she poured the water and said, "Page's on the dock," and that
+was all.
 
 Page was on the dock. I went down in my coat, which had come back up
 the Limerock at first light in Neko's boat, folded, with nothing said,
@@ -60,30 +56,26 @@ inside a minute and did not believe it.
 
 Panorama Cove.
 
-I have given you the name. Kennedy lives on it. Matt's boat has
-waited at her dock a hundred nights. It is a long cove on the north
-side of the Park with a dozen docks along the near shore and the far
-shore nothing, pine to the water, and at the head of it, where the
-cove narrows and turns and you cannot see from any dock, there is a
-place nobody goes, and the reason nobody goes is the same reason
-nobody lifts the card off the Board's table. It has always been like
-that. You do not go to the head of Panorama Cove. Nobody tells you
-not to.
+Kennedy lives on it. Matt's boat has waited at her dock a hundred
+nights. It is a long cove on the north side of the Park with a dozen
+docks along the near shore and the far shore nothing, pine to the
+water, and at the head of it, where the cove narrows and turns and
+you cannot see from any dock, there is a place nobody goes, and the
+reason nobody goes is the same reason nobody lifts the card off the
+Board's table. It has always been like that. You do not go to the
+head of Panorama Cove. Nobody tells you not to.
 
 We passed the Votolato dock. Kennedy was on it, with her arm, with a
 Pinkerton at the foot of it and her father's boat in the slip, and
 she saw the Fon Brun go by behind a Pinker launch toward the head of
-the cove and her hair came out of her mouth and she did not wave.
-
-(Flag: *Kennedy on the dock as we went up.* I am putting it here
-because she was on my dock by three and I want you to know she saw
-where we went.)
+the cove and her hair came out of her mouth and she did not wave. She
+was on my dock by three. She had seen where we went.
 
 ---
 
 The house.
 
-Once, Joel, and badly, the way I do the things I cannot do.
+Once, and badly, the way I do the things I cannot do.
 
 Stone. Not our stone; older, darker, the grey-black of the Step and
 the Cup, set without mortar that I could see, two storeys with a roof
@@ -111,8 +103,7 @@ And in the door of the house, an old man.
 
 ---
 
-I am going to give him to you once, and I am going to tell you first
-that I have tried for three nights and that this is the best I have.
+Once; I have tried for three nights and this is the best I have.
 
 Old the way the stone was old. Not frail. A man who had been tall and
 had decided at some point to be less so. White hair cut short. A face
@@ -142,17 +133,16 @@ He said it.
 
 I am not going to write it here, Joel.
 
-I want to be exact about why, because I have broken my own rule on
-every other page of this book and I am keeping it on this one. It is
-my parents'. My mother taught it to me in the kitchen when I was
-seven, the way you teach a child what to say to a stranger at the
-door, and my father made me say it back to him on the dock until I
-had it, and they never once told me what it was for, and on Friday
-morning an old man in a door at the head of Panorama Cove said the
-first half of it to me in my mother's words, and I said the second
-half back in my father's, and I am not putting either half on this
-page. It is the one thing of theirs I have that nobody else has
-read. You will forgive me one.
+I have broken my own rule on every other page of this book and I am
+keeping it on this one. It is my parents'. My mother taught it to me
+in the kitchen when I was seven, the way you teach a child what to
+say to a stranger at the door, and my father made me say it back to
+him on the dock until I had it, and they never once told me what it
+was for, and on Friday morning an old man in a door at the head of
+Panorama Cove said the first half of it to me in my mother's words,
+and I said the second half back in my father's, and I am not putting
+either half on this page. It is the one thing of theirs I have that
+nobody else has read. You will forgive me one.
 
 I answered him.
 
@@ -171,11 +161,10 @@ meant. Come inside."
 
 ---
 
-I am going to give you the room in one line, because it is not the
-room's morning. Books to the ceiling. A fire. Paper. The smell of a
-place where paper has been kept warm for a very long time: woodsmoke
-and old paper and under them something I did not have on Friday and
-have now, and will give you tonight, at the end.
+The room, in one line. Books to the ceiling. A fire. Paper. The smell
+of a place where paper has been kept warm for a very long time:
+woodsmoke and old paper and under them something I did not have on
+Friday and have now, and will give you tonight, at the end.
 
 He did not sit. I did not. Rachel stood in the door with her arms
 crossed and the Pinkers did not come in.
@@ -207,9 +196,9 @@ a man who is troubled by a thing looks after it. He looked after you."
 
 I had put them side by side on a stool at eleven o'clock the night
 before and had not drawn the line, and the line drew itself in a
-room full of books before I had my coat off. I am recording that I
-did not feel clever. I felt the way you feel when a stair is not
-where your foot thought it was.
+room full of books before I had my coat off. I did not feel clever. I
+felt the way you feel when a stair is not where your foot thought it
+was.
 
 "There's a name," I said. "In a legend. Pete tells it at fires."
 
@@ -225,10 +214,9 @@ father had never once said to his face.
 
 "They do," he said. "We can have a beer sometime about why."
 
-Pete's line. Word for word. In an old man's mouth, in a house nobody
-lands at, on the thirteenth of December. I am not going to tell you
-what it did to me. I am going to tell you that I have not been able
-to hear Pete's legend since without hearing it in this voice.
+Pete's line, word for word, in an old man's mouth, in a house nobody
+lands at, on the thirteenth of December. I have not been able to hear
+Pete's legend since without hearing it in this voice.
 
 ---
 
@@ -252,12 +240,11 @@ yet. You are going to find out this afternoon."
 
 I stood in his room.
 
-I have told you I had the name since Saturday. I have told you I had
-the shape since a porch on a Thursday. I have told you I drew a box
-around two words in a two-foot room and left the inside empty. Here
-is the inside of the box, Joel, and it is a girl in a grey sweater
-who passed me a thing on a porch without looking and said *ask me
-something else*, and I did.
+I had had the name since Saturday, and the shape since a porch on a
+Thursday, and I had drawn a box around two words in a two-foot room
+and left the inside empty. Here is the inside of the box: a girl in a
+grey sweater who passed me a thing on a porch without looking and
+said *ask me something else*, and I did.
 
 I did not say anything for a while. He let me.
 
@@ -265,10 +252,10 @@ Then I said the only thing I had, which was: "She didn't tell me."
 
 "No," said the old man. "She will. Not today."
 
-(Flag: *she will. Not today.* I am putting it where I put *before*,
-and *there*, and *ask me something else*. The column with no name on
-it has a name now, and it is not the name I thought it would be, and
-I am not writing it on the column tonight either.)
+*She will. Not today.* It went where I had put *before*, and *there*,
+and *ask me something else*. The column with no name on it had a name
+now, and it was not the name I thought it would be, and I was not
+writing it on the column that night either.
 
 ---
 
@@ -288,7 +275,7 @@ It rang.
 
 It rang.
 
-It rang out at her end, Joel, and the old man unfolded his hands.
+It rang out at her end, and the old man unfolded his hands.
 
 ---
 

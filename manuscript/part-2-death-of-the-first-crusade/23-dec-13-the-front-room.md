@@ -4,16 +4,6 @@
 
 ---
 
-Joel.
-
-I am going to do this one badly. I have told you that about other
-things and then done them well enough. I am telling you now that I
-have tried this one eleven ways and I am giving you the twelfth, and
-it is the shortest, and it is the one I can stand behind, because it
-is the one with the least of me in it.
-
----
-
 My house, at three.
 
 Rachel took Sophie up the bank with her coat on her. Page was on the
@@ -47,8 +37,7 @@ in the window going grey toward dark, and nobody saying anything,
 because the thing to say was *who were they* and the one person who
 knew was looking at the fire.
 
-I am going to give you the room like that for a while. We had it like
-that for about forty minutes.
+We had it like that for about forty minutes.
 
 ---
 
@@ -73,19 +62,15 @@ who says the thing, and he said it. "She killed Arcadia. They say
 they saw it. I'm sorry. She killed him, and they're saying so where
 the whole school can hear, and they're —"
 
-I had heard the sentence before.
-
-Forty-four hours before, near enough, under a mountain, from a man in
-boots, and I had put it where I keep the papers. I had heard a boy in
-a gutter say *them* and I had put it beside the sentence. I had read a
-letter with a Saturday at the bottom of it and had put the Saturday at
-the top of a column and not drawn the line under it. I had set a thing
-down three times in three days, Joel, and here it was a fourth time in
-my own front room from the mouth of a boy I had sent after someone
-else, and I am going to tell you what I had learned about setting a
-thing down, because I learned it then, standing, with my hands at my
-sides.
-
+I had heard the sentence before. Forty-four hours before, near
+enough, under a mountain, from a man in boots, and I had put it where
+I keep the papers. I had heard a boy in a gutter say *them* and I had
+put it beside the sentence. I had read a letter with a Saturday at
+the bottom of it and had put the Saturday at the top of a column and
+not drawn the line under it. Three times in three days I had set a
+thing down, and here it was a fourth time in my own front room from
+the mouth of a boy I had sent after someone else, and I learned then,
+standing, with my hands at my sides, what setting a thing down costs.
 You can set a thing down. You cannot keep it there. That is the
 fucking cost of it. It gets up, and it walks in.
 
@@ -109,21 +94,20 @@ Huron stopped talking. Page's hand went inside her coat and stayed
 there. Kennedy's hair came out of her mouth. Rachel stood up off the
 arm of the couch.
 
-Sophie did not move. I want that on the page. Sophie Laswell sat on
-my mother's couch with a blanket over Rachel's coat and watched Lamar
-Artare come into the room, and her face did nothing, and Lamar
-looked at her once, the length of a breath, and I did not know then
-what passed and I know now that something did, and I am not going to
-tell you what I think it was.
+Sophie did not move. Sophie Laswell sat on my mother's couch with a
+blanket over Rachel's coat and watched Lamar Artare come into the
+room, and her face did nothing, and Lamar looked at her once, the
+length of a breath, and I did not know then what passed and I know
+now that something did, and I am not going to tell you what I think
+it was.
 
 Then Lamar looked at me.
 
 ---
 
 Here is what she said. All of it. I have it the way I have *there*
-and *before* and *not tonight*, and it is the last of the column, and
-I am going to give it to you plainly and then I am going to stop
-giving you her sentences, because there are no more.
+and *before* and *not tonight*, and it is the last of the column.
+After this there are no more of her sentences.
 
 "Clay."
 
@@ -141,20 +125,19 @@ knowing it, and now you know it, and so."
 
 Her right hand was closed.
 
-I saw it. I am recording that I saw it and did not know what I was
-seeing, the way I did not know what I was seeing at the fork on
-Thursday morning. Her right hand, closed, at her side, the way she
-holds a thing she is about to give you. I thought she had something
-for me. I want that on the page, Joel. I thought she had brought me
-something, the way she brought bread.
+I saw it, and did not know what I was seeing, the way I did not know
+what I was seeing at the fork on Thursday morning. Her right hand,
+closed, at her side, the way she holds a thing she is about to give
+you. I thought she had something for me. I want that on the page,
+Joel. I thought she had brought me something, the way she brought
+bread.
 
 "Don't —" she said.
 
 Her hand opened.
 
 Something fell out of it onto my mother's floor, small, bright, and
-rang once on the boards, the way a pin rings. I am going to tell you
-what I saw and no more than what I saw. A needle. Not a sewing
+rang once on the boards, the way a pin rings. A needle. Not a sewing
 needle. The other kind.
 
 And she went down.
@@ -177,8 +160,6 @@ And I remember hands under my arms.
 
 ---
 
-Here is the part I can give you, and then the part I cannot.
-
 The front door, which nobody uses, had men in it. Not Pinkers. Not
 Pinkertons. Men in no coats I knew, four of them, who had come up the
 path through the pine and not the water, and who came into my front
@@ -192,13 +173,13 @@ under the arms.
 the Smith dock with my hand on Fake's chest when the launch came.
 *Let them.* "Clay. Let them. Come away."
 
-I did not let them. I want that on the record. I held on to her, and
-Juztin Pinker, who is the oldest of them and the strongest, lifted
-me off the floor of my own front room with my hands still reaching,
-and turned me, and walked me backward out of the room into the hall,
-and the men in no coats closed around the place on the floor where
-she was, and I saw her hand once, on the boards, open, and then I saw
-four backs, and then I saw the hall.
+I did not let them. I held on to her, and Juztin Pinker, who is the
+oldest of them and the strongest, lifted me off the floor of my own
+front room with my hands still reaching, and turned me, and walked
+me backward out of the room into the hall, and the men in no coats
+closed around the place on the floor where she was, and I saw her
+hand once, on the boards, open, and then I saw four backs, and then
+I saw the hall.
 
 That is the last time I saw her.
 
@@ -209,8 +190,8 @@ That is the last time I saw Lamar Artare.
 
 ---
 
-They did not let me back into the room. I want to give you the
-arithmetic of that, because I have not got anything else.
+They did not let me back into the room. What I have of it is the
+arithmetic.
 
 The hall. Juztin's hands. Rachel beside me, not crossing her arms,
 holding my wrist again, the same wrist. Kennedy in the kitchen door
@@ -232,24 +213,20 @@ needle-tin was on the mantel where it had been since May and the
 needle that had rung on the floor was not anywhere.
 
 I did not ask where they had taken her. I have asked since. I have
-not been told.
-
-(Flag: *where they take everybody.* The third time. I have put it
-under the other two and I have put my name beside it, because this
-time it was my floor.)
+not been told. Where they take everybody: the third time, and this
+time it was my floor.
 
 ---
 
 I sat on the bottom stair.
 
-I am going to tell you what I did, and it is the thing I did not do
-on English Lane and did not do at the door and did not do on the
-boathouse floor, and I did it on the bottom stair of my own house
-with four people watching.
+What I did is the thing I did not do on English Lane and did not do
+at the door and did not do on the boathouse floor, and I did it on
+the bottom stair of my own house with four people watching.
 
-I did not count. I did not flag. I did not reach for the sentence, or
-the other sentence, or the column. I did not do the arithmetic and I
-did not refuse the arithmetic.
+I did not count. I did not reach for the sentence, or the other
+sentence, or the column. I did not do the arithmetic and I did not
+refuse the arithmetic.
 
 I sat on the stair with my hands open on my knees, the way hers had
 been open on the floor, and I looked at the front door, and Rachel

@@ -4,15 +4,12 @@
 
 ---
 
-Joel.
-
-I am going to give you the telling the way I gave you the Step, the
-way I gave you the porch. Not as a transcript. I could not take one;
-I was a boy on a stair who had just been carried out of a room. As
-the lines I pulled out of it then and have turned over since, in the
-order I have them and not the order he said them, and I am going to
-hold myself to eight, because the voice would like to give you forty
-and the voice is not in charge of this page.
+The telling, not as a transcript; I could not take one. I was a boy
+on a stair who had just been carried out of a room. The lines I
+pulled out of it then and have turned over since, in the order I have
+them and not the order he said them, eight of them, because the voice
+would like to give you forty and the voice is not in charge of this
+page.
 
 The front room. The fire. The blanket picked up off the floor by
 Kennedy and folded over the arm of the couch, because that is what
@@ -37,9 +34,8 @@ second question, and I have not asked twice.
 is all I am going to say about her tonight, and you are going to hate
 me for it, and you are allowed."
 
-I hated him for it. I am recording that. I hated an old man in my
-father's chair for the length of the fire, and then I stopped, and I
-do not know when.
+I hated him for it, for the length of the fire, and then I stopped,
+and I do not know when.
 
 *Two.*
 
@@ -57,9 +53,9 @@ hand kept this house. That is as much as I am going to give you of
 it, and it is more than your father ever had from me, and he earned
 more than you have."
 
-(Flag: *Royals and Godricks.* The word in my father's box, and the
-word my father was. I have put them side by side the way he taught
-me, and for once I am going to let them sit.)
+Royals and Godricks: the word in my father's box and the word my
+father was, side by side the way he taught me, and for once I let
+them sit.
 
 *Three.*
 
@@ -70,9 +66,8 @@ hear the other, so hear it from me. They call themselves the ETA."
 
 I had the word. I had had it since a gutter on Wednesday and a letter
 on Thursday, with a capital letter and nothing under it, and an old
-man gave me three letters to put under it, and I am telling you that
-it did not help. A name is not a thing. I had learned that from a
-card on a table.
+man gave me three letters to put under it, and it did not help. A
+name is not a thing. I had learned that from a card on a table.
 
 *Four.*
 
@@ -98,11 +93,11 @@ it."
 "I have lived about five thousand years."
 
 He said it the way Rachel had said *through* in a corridor on Tuesday.
-A fact about a body. I am going to tell you that nobody in my front
-room laughed, and that Kennedy, who is a sophomore and a force, took
-her hair out of her mouth and said, "Okay," the Snyder word, and that
-the old man looked at her for the first time and something in his face
-did the thing it had done when I said *Hark*.
+A fact about a body. Nobody in my front room laughed, and Kennedy,
+who is a sophomore and a force, took her hair out of her mouth and
+said, "Okay," the Snyder word, and the old man looked at her for the
+first time and something in his face did the thing it had done when
+I said *Hark*.
 
 "I am telling you so that you stop counting," he said to me. "You
 count. Your father counted. It is a good habit and it will not help
@@ -124,11 +119,9 @@ You have had a week in which it won six times in your sight. You are
 going to want to fight it. Everyone does. The ones who last are the
 ones who learn to stand where it is going to be."
 
-I am not going to add anything to that. I was told to let it land
-and I am letting it land. I have turned it over for eleven months and
-I have not got to the bottom of it and I have stopped trying to. It
-is the only thing anyone said to me in December that has got larger
-instead of smaller.
+I have turned that over for eleven months and I have not got to the
+bottom of it and I have stopped trying to. It is the only thing
+anyone said to me in December that has got larger instead of smaller.
 
 *Seven.*
 
@@ -145,10 +138,9 @@ of it and you will not believe that until you have felt it twice, and
 you have felt it once."
 
 *Alignment.* I wrote it on the back of my hand that night so that I
-would have it in the morning. I have it. I did not need to write it.
-
-(Flag: *Alignment.* On a page by itself. I am not putting anything
-under it. He said not to, and for once I am doing what I am told.)
+would have it in the morning. I did not need to write it. It is on a
+page by itself, with nothing under it. He said not to, and for once I
+did what I was told.
 
 *Eight.*
 
@@ -188,40 +180,33 @@ Sophie on my mother's couch, in the front room, by the fire, with the
 blanket Kennedy had folded, in a room where a girl had died at four
 o'clock.
 
-I offered her the east room. I want that on the page. I stood in the
-door of the front room at eleven and said, "There's a room upstairs,"
-and did not say whose, and Sophie Laswell looked at me from the couch
-the long look and said, "No. Here," and I understood that she knew
-whose, and that she was not going to sleep in it, and that she was
-not going to say why, and I did not ask her something else.
+I offered her the east room. I stood in the door of the front room at
+eleven and said, "There's a room upstairs," and did not say whose,
+and Sophie Laswell looked at me from the couch the long look and
+said, "No. Here," and I understood that she knew whose, and that she
+was not going to sleep in it, and that she was not going to say why,
+and I did not ask her something else.
 
 I sat in my father's chair where the old man had sat and I watched
 her go to sleep.
 
-I am going to tell you two things about that and then I am going to
-give you the last thing of the thirteenth and stop.
-
-The first is that she went to sleep the way Lamar did not. Not heavy
-on the exhale, gone somewhere. Lightly. The way a person sleeps who
-has slept in rooms where things happened before and expects to again.
-I had the two of them side by side in my head, the two ways of
-sleeping, and I am recording that I had them side by side, and that I
+She went to sleep the way Lamar did not. Not heavy on the exhale,
+gone somewhere. Lightly. The way a person sleeps who has slept in
+rooms where things happened before and expects to again. I had the
+two of them side by side in my head, the two ways of sleeping, and I
 did not do anything with it.
 
-The second is that I watched her for an hour, Joel, in my father's
-chair, with the fire going down, a girl I had carried across water
-that afternoon, with the cord-marks on her wrists gone dark, and that
-what I felt watching her is a thing I have written down twice this
-week already and called *wanted* and *right*, and I am not going to
-call it anything tonight. I am going to tell you that it was there,
-in the chair, on the worst night of my life, and that I did not
-understand it, and that I did not try to, and that it was the only
-warm thing in the room besides the fire.
-
-(Flag: *the chair.* With *wanted* and *right*. Three now. I am not
-drawing anything between them and I am not going to, and I am telling
-you that this is a different kind of not-drawing from the other kind,
-and that I do not know how.)
+I watched her for an hour, in my father's chair, with the fire going
+down, a girl I had carried across water that afternoon, with the
+cord-marks on her wrists gone dark, and what I felt watching her is a
+thing I have written down twice this week already and called *wanted*
+and *right*, and I am not going to call it anything tonight. It was
+there, in the chair, on the worst night of my life, and I did not
+understand it, and I did not try to, and it was the only warm thing
+in the room besides the fire. The chair, with *wanted* and *right*.
+Three now. I am not drawing anything between them, and it is a
+different kind of not-drawing from the other kind, and I do not know
+how.
 
 ---
 
@@ -273,7 +258,7 @@ going to be how it was with her.
 
 ---
 
-That is Friday, brother. The middle of the book.
+That is Friday. The middle of the book.
 
 A question I will not write down, answered in a door. Five Pinkers
 laughing on a stone. *They call him Hark.* A phone ringing out. A grey
