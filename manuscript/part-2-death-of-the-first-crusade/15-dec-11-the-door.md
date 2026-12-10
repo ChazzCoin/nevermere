@@ -22,8 +22,9 @@ the back, because I had turned at the top of the stairs and said
 boy's sister's coat.
 
 She is the only person not Machine who has ever walked it, that I
-know of, and I took her down without asking the table, because I did
-not want her alone in a kitchen on the night she had said *only Clay*
+know of, and I took her down without asking the table, against my
+own word on the second, *not to a girl*, because I did not want her
+alone in a kitchen on the night she had said *only Clay*
 to me. I did not think it that clearly. I thought: *she comes.* The
 voice that arrives early.
 
@@ -57,8 +58,6 @@ I was not angry at a freshman. I was angry at the chalk, and I knew while I was 
 if I had been down here nine nights with a stethoscope instead of on
 Rabbit Island and in the Rock Cafe and at a drive-in with no drive,
 I would have chalked it too.
-
-
 
 ---
 
@@ -136,8 +135,6 @@ and there was a room on the other side.
 
 Nobody behind me made a sound. None of them remembers breathing.
 
-<!-- CANON? The door's opening: a sound that comes back, seams of grey light where Ep 2 found none (08-dec-02:206-219), the face going inward and parting. objects.md:124-131 gives "engages, unlocking itself" only. -->
-
 ---
 
 The room. Once, plainly, and I am not going to name anything in it,
@@ -159,8 +156,6 @@ And on the far side, high, where the wall met what I could not see
 of the ceiling, a hole in the rock the size of a door, round, going
 away into the mountain. Air was moving in it. I could hear the air
 and nothing else.
-
-
 
 I did not go in.
 
@@ -211,8 +206,6 @@ had worn two days, and a door that had not opened for six boys with
 their shoulders in it and opened for one boy with his hands in his
 pockets, and I am putting those two things side by side the way I
 put the eighth beside the eleventh, and looking at where they are.
-
-<!-- ECHO: Ep 1 — 04-dec-01-bedroom.md:75-81 ("I had held that same ring up to seven freshmen... on the Step, in the snow... that it was the key to it all") and 01-dec-01-cold-open.md:119 ("The Step. The snow. The seven boys."); the Jump speech, bible/jump-speech.md:31-33. -->
 
 Dev said, from the back, the only thing she said under the mountain:
 
@@ -282,8 +275,6 @@ known than alive and have it kept. I don't know what *it* is, Clay.
 I'm telling you what we saw: her following him, and him going down,
 and her going away."
 
-<!-- CANON? Juztin's lines past the canon dialogue (plot/part-2:132-143, used as written): Arcadia asked and chose to be let die; the 4:45 sighting by a Board man on the docks. The ring and the way-down lines were cut under ruling 59 (reopen #38). Q11.6 (a). -->
-
 ---
 
 Now the second part. Slowly.
@@ -298,7 +289,7 @@ I heard it the way I heard Vance on the second of December say
 *Lamar* at the bottom of a list on my boat with the sun not up. The
 way I had carried a folder with her name on the tab in the back
 pocket of my father's bag for a week and not opened it. The way I
-had heard, two hours before, with my hand inside him, Ron Zanaty
+had heard, five hours before, with my hand inside him, Ron Zanaty
 tell me he had been with *them* since the summer.
 
 That is the thing I promised you on English Lane. Both at once. A
@@ -363,8 +354,6 @@ since the door.
 "Because I know what I'd do if I believed it. And I don't know yet
 what I'd do if I didn't. So I'm going home to find out which one I
 am."
-
-
 
 "He said you'd hear it and not already know what you thought." She
 got into the launch. "I don't know if that's a good thing, Clay. I

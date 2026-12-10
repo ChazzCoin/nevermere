@@ -14,8 +14,6 @@ lit and the dock has a lantern on every third piling, so that from
 the water it looks less like a house than like a thing that has
 come up out of the lake to be looked at.
 
-<!-- CANON? The LP Country Club House rendered as a long white columned building on its own point on the lake side of the Park with a full-width lantern dock. Canon has only the name and that the Ball is held there (bible/factions.md:86-88). -->
-
 Every boat in the Park was on the water again, for the second night
 running, by the Board's own say-so again, the Ball being the other
 night it lets its curfew go, lit and watched, red and green in one
@@ -248,8 +246,6 @@ over and under itself without a break — and I had been under it my
 whole life and I looked up and saw it for the first time and
 thought *that is one line*, and she said, into my collar, "Look at
 me, not the ceiling," and I looked at her.
-
-<!-- CANON? Clay's eye lands on the pentagram in the Country Club's coffered ceiling (bible/alignment-framework/motifs-visual.md:221) during the first dance; rendered as a five-point star drawn in one unbroken gilt line. He reads it as a figure, not a name. -->
 
 I looked at her. The band was doing something under us I could not
 have told you the name of, and the floor was going round, and the

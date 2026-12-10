@@ -74,8 +74,6 @@ father had gone after he put his hat back on, and came back.
 
 She had come to me on Thursday. You know what with, or you will.
 
-<!-- ECHO: Ep 12 — Kennedy's Dec 12 evidence about her father and the scout mission that confirmed nothing; the Week 2 lane's prose governs what it was. -->
-
 "He goes out Sundays," she said, to the fire, around the hair. "Four
 o'clock. He says it's the Board."
 
@@ -112,8 +110,6 @@ enough to see it and listens if there is not, and the next one goes.
 
 It was not a game night. There was no rule that said we had to. Pete
 was not there to say *who's up*.
-
-<!-- ECHO: Ep 6 — the golf-ball ritual as planted at 22:160-262: Pete's late father's wooden-shafted seven-iron, the green Fairway range bucket, every game night since fourteen, a mile and a quarter to the lit stadium (R1 §72). -->
 
 Nobody has ever come near the school. That is the ritual.
 

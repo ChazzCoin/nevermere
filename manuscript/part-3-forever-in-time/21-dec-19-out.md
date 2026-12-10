@@ -98,8 +98,6 @@ Tuesday when I said *at all costs*, and I understood that she was
 checking again, and that this time I had passed, and I do not know
 what the test was. I let go of her hands. I went and saw to Page's.
 
-<!-- ECHO: Ep 17 13:178, noon on the bottom step, *at all costs*, and she checked. -->
-
 (Flag: *not today.* The column. It is a page long now and I have
 stopped pretending I am going to name it before she does.)
 
@@ -193,8 +191,6 @@ man who never sends just one of anything. You've met some of the
 others. I'm the one who sits nearest, and I have sat there a long
 time, and this morning I got up."
 
-<!-- ECHO: Ep 18 17:247, "the one who sits nearest" at the Valley Hill table, boxed there. -->
-
 (Flag: *I'm the one who sits nearest.* In the chair, about Bishop.
 On my dock, about the old man. Same sentence. I have put the two on
 one line.)
@@ -225,8 +221,6 @@ Godrick.
 That is what my father was. I had the word for it from the mouth of
 the man who buried his brother two days late, and I have no better
 authority on this water, and I am not going to look for one.
-
-<!-- CANON? Q19.2 (a): the word "Godrick" is said aloud, in company, for the first time, by Juztin Pinker on the Brun dock as they leave. Clay had it from Hark on Dec 13 and wrote it once that night (Ep 13 24:50-66, "Your parents were Godricks"; 13-B (A)); this is its second writing. -->
 
 I looked at Oasii. He was looking at the water.
 

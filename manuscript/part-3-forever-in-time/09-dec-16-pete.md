@@ -79,8 +79,6 @@ the girl. I wasn't keeping her in the one house on this water
 everybody knows she's in. She didn't argue." A beat. "She said to
 tell you she'd be where you could find her."
 
-<!-- CANON? 15-B (B): Sophie moved to her fortress at noon Dec 16 on Page Pinker's call, under Juztin's escort, when Clay went missing; Sophie's message is the smallest rendering of the Dec 17 fetch's cause. -->
-
 I had been in a white room all day with a man asking me where the
 girl was, and I had not told him, and I had come home with a dead
 girl in the boat, and the one I had kept my mouth shut for was not
@@ -144,8 +142,6 @@ to not make a sound, and I'm sorry about the party.*"
 I went, Clay. I've had ten days to figure out why I went and I don't
 have it. He said my name and I went. Like the brave ones off the
 Step."
-
-<!-- ECHO: Ep 6 — Pete leaves the prose of Honey and the Pot at 24:91 with no search or count; the Week 1 lane's prose governs the last anyone saw of him. -->
 
 ---
 

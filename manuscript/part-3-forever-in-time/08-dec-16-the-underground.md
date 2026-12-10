@@ -108,8 +108,6 @@ with the water black beyond it and a boat on the water with its
 engine running and nobody in it, which is a thing the Pinkers know
 how to leave.
 
-<!-- CANON? Q16.2 (a): the underground's exit is a door in a bank onto the lake; the shore is unplaced and Clay never learns where. -->
-
 Mr. Bruce went out first. Then Pete, with the light off, who turned
 and put his hand back for me the way Lamar used to on the passage
 steps, and I took it and came out into the air, and Simone behind me

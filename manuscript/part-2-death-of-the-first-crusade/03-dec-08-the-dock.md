@@ -22,8 +22,6 @@ and that I had not opened,
 and I looked at the bag the way you look at a bag, and I went back
 downstairs.
 
-<!-- ECHO: Ep 4 — the Abyss member's papers on Lamar's family, handed over Wed Dec 4 and left unread (plot/part-1-week-spine.md:268-270, 295-297); the Week 1 lane's prose governs the handover. -->
-
 ---
 
 The thaw went out of the day at about four.

@@ -74,8 +74,6 @@ and she didn't say and I didn't ask." He had his hands in his lap.
 to us either. They said *and Sam Lovato* like we'd know, and nobody
 at this table knows."
 
-<!-- CANON? Sam Lovato: characters/supporting.md:116 gives the name and the date only. Rendered as a man found with Mr. Wittle whom the Machine cannot place. Q11.1 (a): the news comes at the Captive Mind, under 300 words. -->
-
 I sat with it.
 
 I want to give you what I did with it, because I have thought about
@@ -154,8 +152,6 @@ not the other one, and I was glad of that too. "That's all I've got.
 I'm not going to tell you what I think. I've told you what I think
 twice at this table and I was wrong both times."
 
-
-
 (Flag: *I was wrong both times.* The first sentence I had said at
 that table in five weeks that every boy believed, and I knew it while
 I said it, and I am not sure I did not say it a little for that.)
@@ -177,8 +173,6 @@ coat, tied to the outside of the raft at Honey and the Pot, with
 his face turned toward the beach. And on Saturday night, at the end
 of the Ball, in a way I am not going to give you here because I gave you Saturday once, or did not, and I am not going
 to give it twice.
-
-<!-- ECHO: Ep 7 — Dev at the Poinsettia Ball and at the finding of Arcadia's body; the Week 1 lane's prose governs what Clay saw of her Dec 7. -->
 
 The superintendent's daughter, which in our Park means something
 and did not mean anything to her at the bottom of the stairs; she looked like a girl who had come across the
@@ -232,8 +226,6 @@ happens* and I thought he meant to him, and I think now he meant
 me to go to." Her hands came out of the pockets, empty. "That's
 all. That's the whole thing. He didn't give me anything to give
 you. He said *trust only Clay*. I'm here. I don't know if I do."
-
-<!-- CANON? Dev's words: canon gives "trust only Clay if anything happened" (supporting.md:13-14); the when (October), the exclusions (Board, Rachel, her father) and her waiting until Dec 11 are the drafter's. -->
 
 I am going to give you what I said, and I am going to tell you that
 it was the first true thing I had said to anyone all day that was

@@ -66,8 +66,6 @@ boat caught a boat built to run inside four minutes, and that I do
 not know what that says about my father, and that I have put it in
 the column.
 
-<!-- ECHO: Ep 2 / Ep 8 — the Fon Brun's flooded lower hull and running low (05-dec-02-the-balcony.md; 01-dec-08-south-cove.md); its speed at full throttle is the drafter's, the boat being Clay's parents' build (bible/objects.md:207-209). -->
-
 Out of South Cove. The grey boat ahead, the Pinkers' launch beside me
 and then behind me, because the launch could not do what the Fon Brun
 did. Down the Limerock with the willows going over. The mouth. The gap in the wall where the Limerock goes out, and the

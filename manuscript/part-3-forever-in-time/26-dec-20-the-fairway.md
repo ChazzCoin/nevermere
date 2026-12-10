@@ -33,10 +33,6 @@ house came down across the water, and their president did not once in
 three days think about them. Shin had. He told me at a table on
 Wednesday, as a host reports a house, and I nodded.
 
-<!-- ECHO: Ep 18 — the Bunker opened Dec 17 on Clay's word, eleven under-sixteens below with lamps and a week of food (17:50-53); the Week 3 lane's prose governs it. -->
-
-<!-- CANON? The Captive Mind's Bunker (R1 §27, 17-B) is opened by the Machine on the evening of Dec 20; no file gives when the eleven come up. The smallest choice that brings Clay and the gang to Flat Rock for the Fairway. -->
-
 So at seven on Friday night the Fon Brun went into Flat Rock, Sophie
 in the cabin door, Pete and Rachel in the stern, Kennedy and Matt
 behind us in the grey runabout, and I went down into the stone with
@@ -267,8 +263,6 @@ hurt the way it had on the nineteenth, and that I noticed that it did
 not, and that I am not reading it.
 
 The window. From below, maroon. Up close, a lamp.
-
-<!-- CANON? Q20.2 (a): Clay sleeps at Sophie's fortress the night of Dec 20, the first night of it (part-3:132-133, "wake up together" Dec 21). Nothing of Eve, or of who else is in the house, is on the page. -->
 
 Her room, which you have, from the fifth: the lamp, the low bed
 against the rock, the chalk wall. I did not try to read the wall. I

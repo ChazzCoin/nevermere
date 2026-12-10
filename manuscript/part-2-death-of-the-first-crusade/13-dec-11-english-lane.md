@@ -76,8 +76,6 @@ since before any of us, for no reason anyone wrote down. A landing,
 a wall to sit on, a stand of bare oaks, and the water. There is
 nothing there to be anyone else's. That is what makes it ours.
 
-<!-- CANON? Cherokee Bend rendered as a stone landing with a sitting wall and oaks on the Limerock side south of the school water; bible/world.md:148 gives "within Laurel Park; a gathering spot" only. Smallest rendering. -->
-
 On Wednesday it was for Mrs. Smith.
 
 Nobody called it. Matt would not be in the Smith house with the
@@ -104,8 +102,6 @@ The way she did.
 
 Rachel was at South Cove with her own house to be in. Fake was in a
 bed. Pete was not anywhere.
-
-<!-- ECHO: Ep 7 — whether the Snyder house received people Dec 7-8 in the Week 1 lane's prose; Ep 8 has it so (01-dec-08-south-cove.md). -->
 
 Lamar was not there, and nobody asked. On the eighth Rachel had
 asked. On the eleventh, forty people who had all seen her drive the
@@ -134,8 +130,6 @@ waiting for people to notice me. I noticed him. That's what I've got."
 
 She got up and went and stood by Matt, and neither of them said
 anything, and they stood there.
-
-
 
 ---
 
@@ -348,8 +342,6 @@ light:
 moved on the stone toward the earphones. "I heard everything anybody
 said. All of you. For years. I was going to tell you what I heard."
 
-<!-- CANON? Ron's words: "with them" since the summer, passed on where the group would be, Whitney never to be touched, done. Rulings 38 and 13 give the beat, no file the words. He does not name the ETA; no claim that he brought them to English Lane. -->
-
 I am not reading it for you. I heard a boy I had known since the
 first grade tell me, with my hand inside him, that he had been a
 thing I did not have a word for, and had stopped being it on a street
@@ -385,7 +377,7 @@ been anything in them.
 Whitney.
 
 I have left her for last because I do not have her. I have Fake's
-*where's my* and Ron's *mine too* and Kennedy's hair and Matt's
+*where's my* and Ron's corner and Kennedy's hair and Matt's
 shorts in the frost. I have been trying for eleven months to find
 the one thing of Whitney's that is hers the way those are theirs,
 and the only thing I have is the singing,

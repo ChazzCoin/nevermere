@@ -85,8 +85,6 @@ and that noticing is all I have to offer you about it on the
 fourteenth of December. I do not understand it. I am not going to
 try to. I have a day to give you.
 
-<!-- CANON? Sophie's first morning in Clay's house (bible/coherence.md:277-284: scenes alone "quieter, more attentive, slightly out-of-time," functional before romantic). The coffee, the two mugs and "I always do, after" are the drafter's. -->
-
 ---
 
 Rachel came down at seven with Kennedy behind her, and the kitchen
@@ -155,8 +153,6 @@ hand kept finding my sleeve, and that when I got up to go he said,
 her hair in her mouth once," and I said, "I know," and he said,
 "Good," and shut his eyes.
 
-<!-- CANON? Fake's state Dec 14 (ruling 43: he learns on Dec 11 that his father was Sacred Society; what that does to him is "the Week 2-3 beats that follow from it"): on the page he does not speak of his father to Clay and Clay does not raise it; the drafter leaves Fake's knowledge off the page for Week 3. -->
-
 Ron second.
 
 Ron was not awake. Ron was in a bed at the far end of the corridor
@@ -214,8 +210,6 @@ living room in Laurel Park and said *all right* and hung up, and I am
 recording that the Machine stopped being one kind of thing and
 started being another on that telephone call, and that I did not
 notice at the time, and that I notice now.
-
-<!-- CANON? Kango and Kongo (bible/factions.md:136-139, the Abyss's engineers, Valley Hill) called to the table for the first time; the Abyss "reporting only to Clay" and not sitting with the Machine is the drafter's reading of factions.md:124-126. -->
 
 ---
 

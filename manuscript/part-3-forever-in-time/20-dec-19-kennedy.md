@@ -39,8 +39,6 @@ yourself between us.* I was on my face on my mother's floor under my
 best friend's arm, and I kept it, and I would like to tell you I kept
 it on purpose.
 
-<!-- ECHO: Ep 18 16:155, the porch ask: "Don't put yourself between us." -->
-
 ---
 
 From the floor.
@@ -130,8 +128,6 @@ decided, and it had been decided, and she had taken the hair out of
 her mouth and had not put it back, and on Thursday morning on the
 third step of my stairs there was nothing left to say and she did
 not say it.
-
-<!-- ECHO: Ep 17 12:260-264, "Okay" at the kitchen window, the hair out of her mouth. -->
 
 ---
 

@@ -62,8 +62,6 @@ Whitney Taylor.
 
 And last.
 
-<!-- ECHO: Ep 12 — Arcadia, Mr. Wittle and Sam Lovato are already in the ground by Dec 15 (R1 §42 names only three funerals today); the Week 2 lane's prose governs when and how the Park buried them. -->
-
 The whole Park came. Whatever I think of the Board, and I think a
 great deal, the Board stood a thousand people on a cold slope in
 December and said three names and nobody left before the third. Mr. Fisher read. Mr. Votolato stood at his shoulder with his
@@ -83,8 +81,6 @@ for a corner. He had told me a thing from that bed on Wednesday that
 I am not going to write twice, and I stood on the slope with it in
 me and watched them lower the reason he had told it.
 
-<!-- ECHO: Ep 11 — Ron tells Clay himself, wounded, that he was ETA, after Whitney dies (R1 §38); the Week 2 lane's prose governs the words. -->
-
 Rachel stood on the slope without Pete. Her brother was already in
 the ground a row over, and she stood for Whitney and for Mrs. Smith
 with her arms crossed and nobody's arm around her. Pete was
@@ -92,8 +88,6 @@ somewhere. I have told you that and I am going to keep telling you
 that until it is not true, and I am not going to tell you tonight
 how long it took, because the girl on the slope did not know, and
 neither did the boy beside her.
-
-<!-- ECHO: Ep 10 — Pete's absence realized Tue Dec 10; the Week 2 lane's prose governs what Clay and Rachel said about it. -->
 
 ---
 
@@ -133,8 +127,6 @@ past and I thought, in words, *I am not going to ask*, the way you
 decide not to open a door you have been told is unlocked. I had
 opened every door in my parents' house since June. I did not open
 that one. I am recording the decision. I am not reading it.
-
-<!-- CANON? Q15.1b (a): no one gives a reason for the closed casket and Clay does not ask; the smallest rendering of R1 §4. -->
 
 ---
 
@@ -317,8 +309,6 @@ head. Not *I found the room*. Not the thing I have most wanted to say to them si
 which is *what did you know, and when were you going to tell me*. I
 was empty of all of it. There was nothing on the shelf. The shelf
 was gone.
-
-<!-- ECHO: Ep 9 — Clay began wearing the ring Mon Dec 9 (R1 §3, option R-a); the Week 2 lane's prose governs the morning he did the clasp. -->
 
 Here is what I had instead, and I am going to write it and not
 explain it, because I cannot.

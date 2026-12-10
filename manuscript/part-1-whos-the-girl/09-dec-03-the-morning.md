@@ -183,8 +183,6 @@ of the bank with the two words on it, and under the words it says
 *Laurel Park Historical Trust*, and under that there is a space
 where a date would go, and there is no date.
 
-<!-- CANON? Hillside Manor's trust plaque with no date, and "no date in the Park's record" for its building year: Clay's observation. bible/world.md gives only "said to be the first home built in Laurel Park". -->
-
 It is said to be the first home built in Laurel Park.
 
 I am going to do what I did with the wall, brother, and I am going

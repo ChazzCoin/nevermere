@@ -50,8 +50,6 @@ the glass, and it had nothing to say to me that night, and I had
 nothing to say to it. I did not pick it up. It was where it had
 been for seven months, and I let it be, and I got into bed.
 
-<!-- ECHO: Ep 4-7 — whether the ring moved off the mirror on any Week 1 night; the Week 2 spine keeps it on the mirror through Dec 8 (Q-W1). -->
-
 ---
 
 She did the sheets.
@@ -148,8 +146,6 @@ she* but *who else in that room caught it*. I am not writing the
 name tonight. I did not write it on the eighth either. It is not
 hers, and it does not go on the shelf; it goes somewhere I have not
 built yet.
-
-<!-- ECHO: Ep 7 — the drunk's middle-school story at the ball and the name Clay caught (plot/part-1-whos-the-girl.md:278-282); the Week 1 lane's prose governs what exactly he heard. Spine knowledge line for Dec 8: suspicion, not knowledge; wonders who else knows. -->
 
 A man who has just been handed two lists about the woman in his bed
 and does not do the arithmetic is either a fool or in love. I have

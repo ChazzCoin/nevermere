@@ -4,6 +4,8 @@
 
 ---
 
+**Saturday, December 7, 2002.**
+
 Joel.
 
 Saturday. December the seventh. The last day of the first week, and

@@ -130,8 +130,6 @@ with her hand in mine.
 (Flag: *the dam's tool marks and the corridor's.* I am writing this
 with my hand flat on the table to keep it still.)
 
-<!-- CANON? The dam holds an upper pool at the Park's south end, canals at lake level (files/R1-rulings.md ruling 24, applied). Its granite the same as the dock and quarry and unlike the wall's stone; its tool marks like the vault corridor's: Clay's observations, no document. -->
-
 So: somebody cut a dam before somebody built a wall.
 
 Somebody held the water up *first*.

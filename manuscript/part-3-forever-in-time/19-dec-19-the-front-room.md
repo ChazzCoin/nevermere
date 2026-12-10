@@ -98,10 +98,6 @@ was in it. And when I was in it her face did the thing, and I am
 going to describe it once and not read it: *there you are*. Not
 relief. A girl checking a clock.
 
-<!-- CANON? 19-D (R1 §27) placed: the girls are held bound on the bottom stair of Clay's front room, unhooded, two days; Page's hand bandaged from the Dec 17 boot (13:205). The spine gives the room and not the place in it. -->
-
-<!-- ECHO: Ep 17 13:205, the boot on Page's hand on the right-hand hall floor. -->
-
 I am going to say the next thing plainly, because I have stopped
 having a way not to. I wanted her off that step more than I wanted
 to be out of that room.
@@ -174,8 +170,6 @@ for. *He has wanted to see her for a very long time*, Oasii had said
 at a table on the Hill. He looked. She looked back at him and gave
 him nothing, and he nodded, a little, as though that were what he had
 come for.
-
-<!-- ECHO: Ep 18 17:226, Oasii at the Valley Hill table: "He has wanted to see her for a very long time." -->
 
 Then me, the way Oasii had in the chair, reading the face.
 

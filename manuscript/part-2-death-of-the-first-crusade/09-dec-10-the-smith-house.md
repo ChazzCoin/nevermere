@@ -24,7 +24,7 @@ so that the wake hit our dock before the boat did and I heard the
 dinghy knock against the granite twice.
 
 I was in the east room. I had never woken in the east room. The
-sun comes straight in off the open lake on that side and there is
+light comes straight in off the open lake on that side and there is
 nothing to close against it, and I came up out of the first real
 sleep I had had since Saturday into a room full of light with a
 weight on my chest that was not her head.
@@ -190,8 +190,6 @@ off, and Page Pinker on the end piling with her back to the house,
 the way she had stood on the Snyder dock two days before, and two
 of her brothers at the top of the bank with their coats open.
 
-<!-- CANON? The Smith house placed on the Limerock in Laurel Park, north of the school water, near the Fisher boathouse; no file places it. Smallest choice; reversible. -->
-
 That is the second dead house I had come to in three days, and the
 Pinkers were at both, and I am going to say one thing about that
 and then go in.
@@ -205,8 +203,6 @@ walking up the Smith bank between two armed Pinkers who had not
 been able to keep a woman alive in her own kitchen, and I did not
 know which sentence I was walking inside of, and I think now I was
 walking inside of both.
-
-<!-- ECHO: Ep 5 — 17-dec-05-vestavia.md (Wittle's "protected," the Pinkers holding the Park from Thu Dec 5) and 20-dec-05-the-rock-porch.md (Sophie's prediction); read. -->
 
 ---
 
@@ -271,7 +267,7 @@ him nod.
 
 She had buried nobody yet. Her brother was still wherever they take
 everybody. And she came to the Smith house on the tenth with her
-own dead not two days old and held Matt Smith, and I am recording
+own dead three days old and held Matt Smith, and I am recording
 that about Rachel Snyder because the rest of what I am going to
 record about her today is harder.
 

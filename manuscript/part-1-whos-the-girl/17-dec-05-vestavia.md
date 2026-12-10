@@ -167,8 +167,6 @@ that those are both true, and that I have been raised by people who
 taught me that when two true things do not fit, the shelf you put
 them on is the wrong shelf.)
 
-<!-- CANON? Votolato seated at the Dec 5 Board table and Mr. Wittle as Board president follow files/R1-rulings.md ruling 6; flagged here as the card asked, for the fold. The Board's grey envelope and wax seal, the inlaid table, the Panorama chair (below) are texture. Also the draft's, not canon's: Sophie's Dec 5 account that the card has been there "since before the Board was the Board" and was argued over in the sixties (20-dec-05-the-rock-porch.md:117-120). -->
-
 ---
 
 Mr. Wittle spoke. Nobody else did, for a long time.
@@ -352,8 +350,6 @@ my head, from the lawn, the way you read a thing after the fact.
 *Panorama.*
 
 A place at the table with a name and no chair.
-
-<!-- CANON? The Board keeps a chairless place at its table carded "Panorama": a Clay-side rendering of bible/factions.md:309-313 ("a legendary ancient family almost no one sees anymore"). Not in bible/. -->
 
 I did not know what it meant. I knew the name the way everybody in
 the Park knows it — the cove, the old island nobody lands on, a

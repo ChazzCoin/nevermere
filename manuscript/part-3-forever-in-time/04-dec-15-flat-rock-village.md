@@ -31,8 +31,6 @@ My brothers have the house. I'm coming."
 
 She was right. She usually is.
 
-<!-- CANON? Q15.4 (a): the tail is Clay, Kennedy, Matt and Page Pinker; Rachel stays at the house with Sophie under the Pinker brothers' guard. -->
-
 Sophie was in the house. I did not go up.
 
 I had been gone two hours with a man's voice in my head saying
@@ -283,8 +281,6 @@ book she was not reading and the lamp off, and when I came through
 the door she looked up, the long look, and I said, "He's gone," and
 she said, "Yes," as if I had told her the time.
 
-<!-- ECHO: Ep 13-14 — where Sophie, Rachel and Kennedy have been sleeping in the Brun house since Fri Dec 13; the Week 2 lane's prose governs the rooms. -->
-
 I had wanted her hand at my parents' feet that morning and I had her
 face in the dark of my front room that night and I did not go to her
 then either, and I went up the stairs alone, and turned left.
@@ -303,8 +299,6 @@ night of the fifteenth with Lamar in the ground and
 Kennedy's father in a dark shop and a man in a chair saying *she was
 ours*, I sat on the edge of my bed and took the bag onto my knees and
 put my thumb under the band and this time it came off.
-
-<!-- CANON? Q15.3 (a): Clay opens the Dec 4 ARTARE folder tonight; its contents are in no file and are kept short of everything the Dec 13 confession did not already give. -->
 
 Here is what I knew before I opened it that I had not known on the
 fourth, and it is the whole of why I could.

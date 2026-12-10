@@ -23,16 +23,12 @@ not have.
 (Flag: *the drive-in, with no drive.* Beside *the Step*. Beside the
 hole with no name.)
 
-<!-- CANON? The Tuxedo drive-in rendered as a float-in: a screen on posts over a lagoon, boats tied to mooring buoys, sound from horns on the posts. bible/world.md:118 gives "Drive-in theater" and the world has no cars; this is the smallest rendering. -->
-
 Nine boats in the lagoon, nine more than I expected. We tied in the
 back row, low. The picture was the one about the man who stops
 believing and the shapes cut in the field and the water in the
 glasses, the only one Tuxedo had, and she watched it with the thermos lid in both hands and her
 shoulder against mine, and I watched her, and I do not remember
 the end of the picture at all.
-
-<!-- CANON? The film is *Signs* (released August 2002), a plausible second-run picture for a December 2002 drive-in; no file names the film (Q9.3). Named only by description in the prose. -->
 
 Nine. Then home, across the black lake, low, with nobody on it.
 
@@ -42,15 +38,13 @@ The stairs. Her one at a time. Me two. The landing.
 
 She went right.
 
-I want to be exact, because I have given you this landing three
-times now and each time she went left, and the one time her head
+I want to be exact, because I have given you this landing twice
+now and each time she went left, and the one time her head
 turned right I flagged it and did not fill it. On Monday she did
 not turn her head. She did not stop at the fork. She came up the
 last stair and went right, down the short hall toward the one door
 with the painted sign on it, with my hand in hers, as if right were
 the way we had always gone, and I went with her.
-
-<!-- ECHO: Ep 3 — 12-dec-03-the-suite.md, the fork at the landing and her quarter-turn right; Ep 8 (04-dec-08-the-room.md) has them go left. -->
 
 "Here," she said, at the door. "Tonight."
 
@@ -63,7 +57,7 @@ One night. Before —" and she stopped, and that is the one time all
 day she did, and she did not finish it, and she opened the door.
 
 (Flag: *before.* The same word she stopped on Tuesday morning. The
-first unfinished sentence in sixteen hours, and it is the same one.
+first unfinished sentence in eighteen hours, and it is the same one.
 I am putting it beside the other, and I am putting the pen down.)
 
 ---
@@ -72,16 +66,15 @@ I had never slept in the Artare Suite.
 
 I want that understood. I had been in it a thousand times, as a
 boy, when it was the east guest room and my grandmother slept in
-it at Christmas; I had been in it since, when it was hers, to bring
-her a thing or to find her reading. I had never once spent a night
-in it. It was not a room you slept in. It was a room with her name
+it at Christmas, and not once since it was hers; I have told you I
+never went down that hall. I had never spent a night in it. It was not a room you slept in. It was a room with her name
 on it.
 
 I am going to give it to you once, plainly, because you are going
 to be in it again and I would rather you knew it on a good night.
 
 The east room. A window on the lake side, not the canal side, so
-that in the morning the sun comes straight in off the open water
+that in the morning the light comes straight in off the open water
 and there is nothing to close against it. My mother's good quilt,
 the blue one. A writing table under the window with a lamp on it.
 A chair. A wardrobe with nothing of hers in it; I want that on the
@@ -130,8 +123,6 @@ them, because I did not; I have told you I did not do the
 arithmetic on Monday and I did not do it then. My hand went to the
 mirror.
 
-<!-- ECHO: Ep 4 — 15-dec-04-the-captive-mind.md, the folder marked ARTARE in the back pocket of his father's school bag behind the chemistry book, "the hand I know and have never seen attached to a wrist." -->
-
 The ring was cold the way only metal gets cold. The chain ran
 through my fingers. I did not put it to my nose. I did not look at
 it. I crossed the landing with it in my hand and I came back into
@@ -143,21 +134,20 @@ I did it without thinking.
 
 I want to be very exact. I have told you I got it halfway once, in
 June, and could not do the clasp, because my mother had done that
-clasp every morning for twenty years and now nobody did. On Monday
-night in the east room I did it with my hands behind my neck in
-the dark the way you do a thing you have done ten thousand times,
+clasp for him every morning for twenty years and now nobody did. On
+Monday night in the east room I did it with my hands behind my neck
+in the dark the way you do a thing you have watched done ten
+thousand times,
 and it caught, and the ring came down against my chest under my
 shirt, and it was cold, and then it was not.
 
 I did not cry.
 
 She had said I would not. On the first night of December, in my
-bed, with her back to me, she had said *you'll do the clasp without
+bed, turned over to face me, she had said *you'll do the clasp without
 thinking, and you won't cry, and that's the morning.* It was not
 morning. It was eleven at night in a room with her name on the
 door. I have decided she was close enough.
-
-<!-- ECHO: Ep 1 — 04-dec-01-bedroom.md:127-132, "you'll do the clasp without thinking… that's the morning." Ruling 3 (files/R1-rulings.md): Clay begins wearing the ring Dec 9 in the Artare Suite with Lamar watching (R-a). -->
 
 ---
 

@@ -8,7 +8,7 @@ Joel.
 
 Short. I have earned the right to say that about a scene and I am
 using it here, because Ron would have wanted it short, because Ron
-never once in ten years took up more of a room than the corner he
+never once, in all the years I had him, took up more of a room than the corner he
 was standing in.
 
 ---
@@ -38,8 +38,6 @@ when I buried the girl he had loved from a corner and said to you
 not go to the corner. I put *I did not go* on this page three days
 running and then *I went* once, and stood in a door, and I am not
 going to name it a third way. I am going to give you the number. Six.
-
-<!-- ECHO: Ep 14 25:125-176, the one visit: an hour with Fake, Ron's door and not in; Ep 15 01:82, "no place at a graveside for a corner." -->
 
 ---
 
@@ -74,8 +72,6 @@ hand inside him, and they came quietly, the way they do, and that is
 what the ETA is, Joel, and I have known what it is since a gutter on
 the eleventh and I knew it again in a door on the twentieth, and
 knowing it twice did not make it smaller.
-
-<!-- CANON? How Ron was killed is in no file (spine THIN; 20-B (A) gives the bed). Rendered as unseen: a woman in white with a tray, unknown to the staff, at four. No method, no wound, no face. Reversible. -->
 
 ---
 
@@ -126,14 +122,10 @@ hanging down the way it had hung down out of his fist at the last
 slip on the left on the seventh when he said my name across a dark
 boathouse at the volume you say a name across a table.
 
-<!-- ECHO: Ep 7 28:83-91, the last slip on the left, Ron saying his name. -->
-
 There has never been anything in them. I had known that for a year
 before he told me, and he told me on the stone anyway, with his hand
 on my wrist: *I had them in the whole time. I heard everything
 anybody said. All of you. For years.*
-
-<!-- ECHO: Ep 11 13:346-348, English Lane: "I had them in the whole time. I heard everything anybody said." -->
 
 He was listening to us. That is what was in them. Years of a boy at
 the edge of every room I have been in since the eighth grade with a

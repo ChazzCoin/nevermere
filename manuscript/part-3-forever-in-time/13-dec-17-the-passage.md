@@ -62,8 +62,6 @@ At the back of the cellar, behind the racks my mother kept the
 preserves on, there is a wall. There has always been a wall. I had
 run my hand over it a hundred times as a boy and it was a wall.
 
-<!-- CANON? Hillside Manor's own bunker and passage (17-B, R1 §27) are placed behind the cellar's back wall, the cellar Clay's father restored (Ep 3 09:); the door opens to the ring (the spine's option, bible/objects.md:7-8). Where the passage leads is unplaced. -->
-
 ---
 
 I am going to give you the order of the house falling, and I am going
@@ -238,8 +236,6 @@ bottom of Flat Rock had not gone in on the second of December for six
 boys pushing, and that there was cold behind it and a smell I knew,
 stone and iron and the dark, and that Pete said, "*Go*," and they
 went.
-
-<!-- CANON? Pete knows the cellar wall opens to the ring ("He said you'd have the ring"): the smallest line that lets Andrew's teaching bear on the escape without Andrew on the page (R1 §10); who "he" is is not said. -->
 
 Roytoy and Tinanthony first, backward, firing up the cellar stair.
 Mr. Bruce with the two I did not know. Eve Laswell, walking, who

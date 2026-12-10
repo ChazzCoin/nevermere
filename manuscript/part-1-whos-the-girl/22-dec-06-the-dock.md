@@ -137,8 +137,6 @@ ever needed. Matt drove it. Matt, in shorts, in December, with his
 bald head bare to the dark and his hand on the throttle the way
 you would rest it on a dog.
 
-<!-- CANON? The pontoon for the Dec 6 crossing belongs to the Smiths and Matt drives it; it has a roof and a bar. plot/part-1-whos-the-girl.md:257 says only "travel in a pontoon." Also: Matt picks Pete and Rachel up at South Cove on the way, so no Mart boat is left at Clay's dock. -->
-
 Kennedy beside him in a coat to her ankles with the front piece of
 her hair already in her mouth. And in the stern, standing, with
 one hand on the roof post and the other round a bucket —
@@ -182,8 +180,6 @@ and does not have to, because every game night since we were
 fourteen, Pete has brought his father's seven-iron to my dock in a
 bucket of somebody else's golf balls and made every one of us hit
 one at the school.
-
-<!-- CANON? The golf-ball dock ritual (bible/macro.md:195-198, ruling 27) planted here as Pete's game-night rule, begun freshman year, with his dead father's seven-iron and a range bucket from the Flat Rock Fairway. Canon says only "the Week 1 ritual" of hitting golf balls across the water toward the school. Origin, club and bucket are the draft's. -->
 
 You cannot hit the school. That is the point of it. From the
 seaward end of my dock you look down the last hundred yards of our

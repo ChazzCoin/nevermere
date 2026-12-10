@@ -22,8 +22,6 @@ Evan had never run a boat at in his life, and the cold off the open
 lake so hard my face stopped being mine, and a shore, and a door.
 That is all the chart you get.
 
-<!-- CANON? Q15.2 (a): the Brook is unplaced; Clay gives the boat time only and withholds the suburb on purpose. Lead may place it at the fold (notes/open-questions.md:69). -->
-
 What it is, I will tell you. The Machine has had it longer than the
 Captive Mind has had names for its rooms. It is where the Machine
 puts what cannot be put in Flat Rock. For a hundred and seven years
@@ -39,8 +37,6 @@ the Hill, the two loud boys who had got the door open the night
 before by a route I did not understand then and have not been told
 since, gone back down before church to look at what they had done,
 with the lanterns and a wrench the size of a leg.
-
-<!-- ECHO: Ep 14 — the Abyss's engineers opened the vault without Clay on the night of Sat Dec 14 (Week 2 spine 14-B (A)); the Week 2 lane's prose governs how. -->
 
 And at the end of the corridor, at the door, with the door open the
 way they had left it and the dark of the room beyond, a man. Not in

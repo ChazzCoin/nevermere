@@ -16,10 +16,8 @@ you I would do it this way. Here is the first half of the list.
 The city that admits to being a city, empty: the chairs still
 stacked from Wednesday, the light sideways and gold, nobody in it
 but us. She had me stop at a door with an
-iron ring in it and she put her hand on the ring. She did not say
+iron ring beside it and she put her hand on the ring. She did not say
 why. Forty minutes, and I could draw you every bridge.
-
-<!-- ECHO: Ep 4 — Five Points as 14-dec-04-five-points.md gives it (the five canals, the iron rings, the stacked chairs); Clay cross-references his own Wednesday. -->
 
 *Three. Home, for breakfast.*
 
@@ -43,8 +41,6 @@ it is the one I have been waiting a week to write and the one she
 had been saving, I think, since Tuesday, when she walked me past
 the door and said *not today*.
 
-<!-- ECHO: Ep 3 — 11-dec-03-the-red-hills.md, Lamar walking Clay past the Rock Cafe ("Not today. Today we walk."); this scene pays that walk-past. -->
-
 ---
 
 English Rock at eleven in the morning.
@@ -56,7 +52,8 @@ doors in it, and the doors shut, and the light on the house-fronts
 on your right, and the stone of the Lane worn to a shine down the
 middle. We tied the Fon Brun where we had tied her Tuesday. She had
 my hand in her coat pocket again. We walked up the Lane to the door
-I had walked past a hundred times and she opened it and we went in.
+I had walked past a hundred times and been through twice, and she
+opened it and we went in.
 
 ---
 
@@ -106,8 +103,6 @@ I do not have the answer. I have the back wall.
 (Flag: *the wall is what they built. English Rock is where they
 went.* Boxed. I have been afraid to box it. I am boxing it.)
 
-<!-- CANON? The Rock Cafe's interior (the back wall as unfinished living rock with tool marks) and Clay's reading of English Rock as shelter are his observation and speculation only; bible/world.md:146-147 gives "built into the rock side" and nothing more. -->
-
 ---
 
 Now the coffee, because I have told you it is the best on the water
@@ -122,8 +117,8 @@ Not hot. Warm. The temperature of a hand. I put my fingers under it
 once when I was twelve, when my father brought me, and I did not
 understand what I was feeling, and I understood on Monday standing
 at that counter with her beside me, because I had put my palm flat
-on a door under Flat Rock eight days before and it had been the same
-temperature, and I had stood on the Step a week before that with
+on a door under Flat Rock a week before and it had been the same
+temperature, and I had stood on the Step the day before that with
 the Cup breathing iron up at me, and it was all the same thing,
 Joel, it is all the same water, warm, coming out of the rock in a
 place where water has no business being warm in December.
@@ -138,11 +133,9 @@ flag in front of her.
 I am flagging it now, where she cannot see.
 
 (Flag: *warm water out of the rock. The Cup. The door. The Rock.*
-The column has four in it. I am not drawing the line. I am looking
+The column has three in it. I am not drawing the line. I am looking
 at where it would go, and where it would go is *under the whole
 Park*, and I am putting the pen down on that.)
-
-<!-- CANON? The Rock Cafe's water drawn warm from a pipe in the living rock, and Clay's tying it to the Cup's thermal springs and the vault door's temperature: Clay's observation; no bible file gives a spring at English Rock. Smallest reversible texture. -->
 
 ---
 
@@ -156,8 +149,6 @@ We had the corner table. The man who runs it knew her; he said
 "Miss Artare" and nothing to me, which I have thought about, and
 which I am going to let be a man knowing a regular customer, because
 that is what it was on the day.
-
-<!-- CANON? Lamar as a regular at the Rock Cafe, known by name to the proprietor; nothing in characters/lamar-artare.md places her there, and Ep 3 walked past it. Texture, reversible. -->
 
 She put her hand flat on the rock.
 
@@ -228,8 +219,6 @@ Rock Cafe, and the corridor under Flat Rock, and that I have now put
 my hand on all three inside of eight days, and that I did not tell
 her, because she was in the door with the light behind her waiting
 for me, and I went.
-
-<!-- CANON? The one-builder claim: that the dam, the back wall of the Rock Cafe and the vault corridor were cut by the same hand or with the same tools is Clay's inference from tool marks (Ep 2 08-dec-02, Ep 3 10-dec-03). No bible file says who cut any of them or that one builder did all three. Flagged per the #28 reopen. -->
 
 That is the fucking pattern, brother. I am not going to pretend I do
 not see it. I went.

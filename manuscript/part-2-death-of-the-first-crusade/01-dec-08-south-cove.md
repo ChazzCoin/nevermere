@@ -24,8 +24,6 @@ coming onto me
 all at once like a boat taking water. You have it. I cannot carry
 it twice.
 
-<!-- ECHO: Ep 7 — the ball, Dancing in the Dark, the gang finding Arcadia; the Week 1 lane's prose governs the particulars Clay refuses to re-tell here. -->
-
 What I will put down is the arithmetic of the hours after it,
 because the arithmetic is the chain and the grief is not.
 
@@ -192,8 +190,6 @@ heat.
 That is the smell of a house the morning after. I knew it from my
 own.
 
-<!-- CANON? Q15 is open (the Snyder parents, dead or alive); the house is written with no parent on the page and nobody named as the head of it, so either ruling holds. -->
-
 ---
 
 Dev was at the end of the long table where the light did not reach,
@@ -207,8 +203,6 @@ worn, too big across the shoulders, the sleeves down over her
 hands. She looked up at me when I came in and did not say anything
 and did not have to. We had been in a boat together at three in the
 morning.
-
-<!-- ECHO: Ep 7 — Dev's presence at the ball and after-party; Ep 1's "older sister's coat" (02-dec-01-the-dock.md:258) is the cross-reference here. -->
 
 ---
 
@@ -313,8 +307,6 @@ pulled back wet. Her face was the color a face goes when it has
 been crying for six hours and has finished, and her eyes were dry,
 and they went around the kitchen once the way Page Pinker's eyes go
 around a dock, and they found me.
-
-<!-- CANON? "her father's old canvas coat" is a texture choice that implies nothing about whether Mr. Snyder lives; see Q15. -->
 
 She did not sit. She stood in the door of her own kitchen with nine
 people looking at her and she said to me, across all of them:

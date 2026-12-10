@@ -29,8 +29,6 @@ the dark side of the room is there. I have asked since who he was and
 I have been told *a partner*, in the voice that does not take a
 second question, and I have not asked twice.
 
-<!-- CANON? Hark's partner (Q13.3 a): present, unnamed, undescribed; no white suit, no green tie, nothing that would make him Andrew on the page (ruling 10, 39). -->
-
 ---
 
 *One.*
@@ -58,8 +56,6 @@ Sophie, and everyone in the room knew who *her* was — "and the other
 hand kept this house. That is as much as I am going to give you of
 it, and it is more than your father ever had from me, and he earned
 more than you have."
-
-<!-- CANON? Hark's line on the Godricks (bible/factions.md:232-238; 13-B (A)): names the order's two hands and that Clay's parents were Godricks; stops short of what the Godricks guard and who Clay is (ruling 2). "kept this house" is the drafter's smallest rendering. -->
 
 (Flag: *Royals and Godricks.* The word in my father's box, and the
 word my father was. I have put them side by side the way he taught
@@ -94,8 +90,6 @@ is what came onto your water in the fall, and what killed Whitney
 Taylor, and the Snyder boy, and what sent a girl onto this water three years ago to look for
 something that was not you." He did not look at me when he said that. He looked at the fire. "That is the Oust. I am not going
 to tell you tonight what they wanted. You would build a house on it."
-
-<!-- CANON? Hark on the Oust and BC (13-B (A), ruling 2): Born Curious, founded 2,829 AD; Bishop's takeover is the Oust; what he made of it is the ETA; the founder is not named (ruling 39). Stops short of the ark, Melancholia, the catastrophe and the two children. The year is said as words. -->
 
 *Five.*
 
@@ -133,8 +127,6 @@ I have not got to the bottom of it and I have stopped trying to. It
 is the only thing anyone said to me in December that has got larger
 instead of smaller.
 
-<!-- CANON? Hark's "time is a god" per characters/hark.md:106-116 and the beat-out; the rendering is the drafter's and is kept to one passage without rebuttal. -->
-
 *Seven.*
 
 "There is a word for what you felt at the door."
@@ -165,8 +157,6 @@ away, and did not say anything, the whole of it.
 water around it until it is over. Her aunt knows. Her people know,
 and they will be angry with me, and I have been managing angry people
 since before their grandmothers were born. She stays here."
-
-<!-- CANON? Hark's closing instruction: Sophie stays at Clay's house under the Pinkers (END-STATE: Sophie at Clay's house, recovered; the Pinkers around it). "The old women on the hill" (no file) and the "Not you... then it will stop being true" sentence were cut under ruling 76; who Clay is lands Dec 21, from Sophie (ruling 2), unhinted here. -->
 
 ---
 

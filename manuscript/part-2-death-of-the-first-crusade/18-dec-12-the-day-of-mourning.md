@@ -41,8 +41,6 @@ following Thursday. I wrote that sentence in the Thursday entry a
 week ago and I did not know what I was writing. I am not adding to
 the flag. There is nothing left to add to it. It is complete.)
 
-<!-- ECHO: Ep 5 — 20-dec-05-the-rock-porch.md:228-239, Sophie's prediction; the Pinkerton train's arrival placed here on the page per the lead (#37 reopen note), closing Ep 9's Tuxedo ECHO (05-dec-09:126-152). bible/world.md:189-192: Pinkerton Law arrives by train into Tuxedo. -->
-
 <!-- CANON? The Pinkertons' arrival rendered as forty to sixty men off a dark platform at three a.m. onto Board launches, posted one to a dock at Board families' docks on the Limerock, checking nothing. bible/world.md:189-192 gives the train and Tuxedo only. -->
 
 ---
@@ -72,8 +70,6 @@ I did not go to the hospital on Thursday either. I am putting it in
 the column with Wednesday. Two days. Fake Wittle lay in a bed and I
 did not go, and the reasons were good both days, and I have stopped
 believing in good reasons.
-
-<!-- CANON? The Day of Mourning (Q12.3 a): called by the Board, the lake-wide bodies suspended for the day, the names read at noon from the school dock to boats on the water; Mr. Fisher Board president from Dec 12 (ruling 6 made him vice president; Mr. Wittle died Dec 11) and the one who tells Fake. No file defines the day or who tells Fake; smallest renderings, both. -->
 
 ---
 
@@ -109,8 +105,6 @@ The Board on the dock. Fisher in front, in the dinner jacket's
 daytime brother. Mr. Votolato at the right-hand end, where he had
 sat at the table, with his hands behind him. Eve Laswell beside
 Fisher with a sheet of paper. No Smith. No Wittle.
-
-<!-- ECHO: Ep 5 — 17-dec-05-vestavia.md, the Board roster per ruling 6 (Fisher vice president, Eve Laswell Treasurer, Votolato at the table); who stood where on Dec 12 is the drafter's. -->
 
 And us. The Fon Brun, in the second row, low, with Rachel in the bow
 in her father's coat and me at the wheel and nobody in the stern.

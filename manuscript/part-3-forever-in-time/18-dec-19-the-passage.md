@@ -23,8 +23,6 @@ I had stopped counting and I am holding to it. Pete's boot against
 mine at half past three in a dark room on the Hill was not a waking.
 It was a change of position.
 
-<!-- ECHO: Ep 18 — the Valley Hill house, who came from Bridgewater and the Walk, the plan on the table and the hour are the Week 3 lane's; this entry leans on its Dec 18 only as far as the spine's end-state and the drafted Ep 18. -->
-
 Four. The hour Pete gave. The house behind us with one lamp in it and
 Eve Laswell not on the porch, which I noticed and did not ask about.
 Down through the black wood behind the Hill girls' lantern, an hour,
@@ -124,8 +122,6 @@ twelve people and nothing to say, out of a drain into my own quarry,
 with the water black in the bottom of the cut and the steps going up
 grey above us against the stars.
 
-<!-- CANON? The passage's mouth only: an iron door the size of a stooping man under the quarry lip, on the side away from the steps, which Clay's father called "a drain." The quarry itself is Ep 3's (10:297-346: a mile up the back cut from the dam, inside the wall; bible/world.md:154 places it in Laurel Park). Ep 17 left the mouth unplaced; reversible. -->
-
 ---
 
 Who went in.
@@ -152,8 +148,6 @@ held out to me butt first the way you hand a man a tool.
 
 "I said it in my mother's house on Tuesday and I am saying it in my
 father's quarry on Thursday. No."
-
-<!-- ECHO: Ep 17 13:132, the thing Pete tried to put in his hands on Dec 17, refused. -->
 
 He looked at me a while in the slit of the lantern. Then he put it
 away, and said, "Then you stay behind me, and when I say down you
