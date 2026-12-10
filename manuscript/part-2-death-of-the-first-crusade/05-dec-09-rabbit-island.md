@@ -8,21 +8,14 @@
 
 Joel.
 
-I have told you I put Tuesday off because I did not know how to
-write an easy day for someone reading to find out what went wrong.
+I have put Monday off. I know exactly how to write it. I have known
+for eleven months. I know what it was and I know what it was the
+last of, and the knowing sits on the pen, and I have had to learn,
+this week, how to write a day as the boy who lived it and not as
+the man who knows what it cost.
 
-I have put Monday off for the opposite reason. I know exactly how
-to write it. I have known for eleven months. I know what it was and
-I know what it was the last of, and the knowing sits on the pen,
-and I have had to learn, this week, how to write a day as the boy
-who lived it and not as the man who knows what it cost.
-
-I am going to try. If I slip, you will see me slip. I am not going
-to hide the slips from you. I am only going to try not to make them
-the entry.
-
-Here is the one I will allow myself, once, at the top, so that it is
-out of the way.
+Here is the one slip I will allow myself, once, at the top, so that
+it is out of the way.
 
 It was the last good day.
 
@@ -32,9 +25,7 @@ There. Now let me give it to you as if I did not know that.
 
 She woke me at half past four.
 
-Not the way she had on Tuesday; I am not going to tell you how she
-did it on Tuesday and I am not going to tell you how she did it on
-Monday either, except that it was different, and quieter, and that
+Not the way she had on Tuesday. It was different, and quieter, and
 the first thing I knew was her hand flat on my chest in the dark
 and her voice very close.
 
@@ -88,60 +79,46 @@ of her for.
 
 ---
 
-I want to do one thing here and then I am going to get in the boat.
-
 I did not argue.
 
-I have shown you myself arguing with her over a chart on a Tuesday
-and losing, and I showed it to you because losing to her was one of
-the pleasures of my life. On Monday I did not even do that. A boy
-was dead a day and a half and his sister had walked me two miles on
-red brick the morning before and laid her whole case down and I had
-given her nothing, and the next morning, in the dark, the girl the
-case was about said *we're not going* and I got up and went.
+On Tuesday I had argued with her over a chart and lost, and losing
+to her was one of the pleasures of my life. On Monday I did not
+even do that. A boy was dead a day and a half and his sister had
+walked me two miles on red brick the morning before and laid her
+whole case down and I had given her nothing, and the next morning,
+in the dark, the girl the case was about said *we're not going* and
+I got up and went.
 
-I am not going to tell you what I think of that. You know what I am
-not going to tell you by now. I am going to tell you that I went,
-and that I was glad to go, and that both of those are true, and that
-I have stopped trying to make them one thing.
+I went, and I was glad to go, and both of those are true, and I
+have stopped trying to make them one thing.
 
 ---
 
 The Fon Brun, before light, under a curfew, with the lake black.
 
-I have told you she can sit down in her hull. My father built her
-to take water into the lower hull and ride a foot off the surface
-with the running light only, for nights you do not want to be a
-shape on the water, and I had used it the Wednesday before with
-seven people aboard and a folder between my boots. I used it
-Monday with one. The Board had asked the whole lake to stay off the
-water after dark, and I knew it, and she knew I knew it, and I took
-her out anyway; it was the second week, and the Board's word already
-weighed less on me than she did. We went out the mouth of our water low and dark
-and turned down the Limerock under the bare willows, and she stood
-in the cabin doorway with a mug, where she stands, and we did not
-pass a single boat.
+I took her down in her hull, a foot off the water with the running
+light only, the way I had the Wednesday before with seven people
+aboard and a folder between my boots. I used it Monday with one.
+The Board had asked the whole lake to stay off the water after
+dark, and I knew it, and she knew I knew it, and I took her out
+anyway; it was the second week, and the Board's word already
+weighed less on me than she did. We went out the mouth of our water
+low and dark and turned down the Limerock under the bare willows,
+and she stood in the cabin doorway with a mug, where she stands,
+and we did not pass a single boat.
 
 Nobody was on the water at five in the morning on the ninth of
-December. I want you to have that as a fact and not as a mood. The
-curfew had been on for eight days. There were Board launches
-somewhere; there were men in grey on docks; there had been, if a
-Zirconia boy was to be believed, a train. And the whole of the
-lake, from the Park to Tuxedo, which is as far as you can go and
-still be in Nevermere, was ours, and black, and silent, with the
-stars going out one at a time ahead of us where the sky was
-starting.
-
-That was mood. Back down to the fact. Nobody was on the water. We ran the whole lake in the dark and saw
-no one.
+December. The curfew had been on for eight days. There were Board
+launches somewhere; there were men in grey on docks; there had
+been, if a Zirconia boy was to be believed, a train. And the whole
+of the lake, from the Park to Tuxedo, which is as far as you can go
+and still be in Nevermere, was ours, and black, and silent, with
+the stars going out one at a time ahead of us where the sky was
+starting. We ran the whole lake in the dark and saw no one.
 
 ---
 
 Tuxedo.
-
-I have not given you Tuxedo and I am going to be quick with it,
-because it does not want to be looked at and I have learned to
-respect that in a place.
 
 It is the smallest of the seven. It is the one they added last and
 liked least. The lake goes shallow and brown at that end and the
@@ -151,10 +128,9 @@ from the shore on stilts as if they do not entirely trust it.
 Nobody from the Park goes to Tuxedo unless they are going to the
 drive-in or going to the train, and there had not been a train in
 anybody's lifetime until, if the Zirconia boy was right, that week.
-
-(Flag: *the only suburb the track reaches is the one nobody goes
-to.* I am not doing anything with that this morning. I have a day
-to get through.)
+The only suburb the track reaches is the one nobody goes to. I did
+not do anything with that on Monday morning. I had a day to get
+through.
 
 Rabbit Island sits off Tuxedo's shore a quarter mile, in the brown
 water, a hump of rock and pine about the size of our stadium with
@@ -197,17 +173,14 @@ water and watched the lake come up out of the dark.
 
 ---
 
-Here is where I am going to let myself go for one paragraph, and
-then I am going to catch it, and you will watch me do both.
-
 The lake at first light from Rabbit Island. The black going to
 grey going to pewter going to the color of a blade, from the far
 shore toward us, so that the light came across the water as a
 line, and everything behind the line was already day and everything
 in front of it was still night, and the line came on, and came on,
 and reached the dock, and reached her feet, and I watched it climb
-her like it was reading her, and I had the next sentence, Joel. I had
-it on Tuesday at the dam and on the first night of the month with her
+her like it was reading her, and I had the next sentence. I had it
+on Tuesday at the dam and on the first night of the month with her
 back against me, and I would have given it to you then without
 stopping for breath, the one about what the light found when it got
 to her face, and I started it here, on this page, twice, and it did
@@ -218,17 +191,14 @@ Let me put it down plainer, since plainer is what I have. The sun
 came up and she had her feet over the water and she was looking at
 it.
 
-She was looking at *all* of it. That is the plain version. Not the
-sunrise. The lake. Her eyes went from the far shore to the Park's
-wall, grey and small at that distance, to the lights going out in
-Five Points, to Bridgewater's shore, to the black cypress of
-Tuxedo behind us, one after another, slowly, the way you look at a
-room before you turn off the light in it.
+She was looking at *all* of it. Not the sunrise. The lake. Her eyes
+went from the far shore to the Park's wall, grey and small at that
+distance, to the lights going out in Five Points, to Bridgewater's
+shore, to the black cypress of Tuxedo behind us, one after another,
+slowly, the way you look at a room before you turn off the light in
+it.
 
 I thought she was happy. I am writing down that I thought that.
-
-(Flag: *she looked at all of it.* Under the three houses. Under
-the way she looked at them.)
 
 ---
 
@@ -254,22 +224,17 @@ and I have never once seen the whole thing at once."
 
 "Then we'll be the first."
 
-I want you to notice something with me, Joel, that I did not notice
-on the dock.
-
 She finished every sentence.
 
-On Tuesday I counted four places where she stopped short of the end
-of one. *Before. Eighteen. Some experience. I am.* I flagged them. I
-did not draw the line. On Monday, from half past four in the
-morning until she slept, she did not stop short once, not until the
-last door of the day. Every sentence
-she started she finished, and finished plainly, and I did not hear
-the difference on the day, and I hear it now, on the page, like a
-clock that has stopped ticking in a room you have sat in for years.
-
-(Flag: *she finished every sentence.* I do not know what I am
-flagging. I know it goes beside the other one.)
+I did not notice it on the dock. On Tuesday I had counted four
+places where she stopped short of the end of one. *Before.
+Eighteen. Some experience. I am.* I did not draw the line. On
+Monday, from half past four in the morning until she slept, she did
+not stop short once, not until the last door of the day. Every
+sentence she started she finished, and finished plainly, and I did
+not hear the difference on the day, and I hear it now, on the page,
+like a clock that has stopped ticking in a room you have sat in for
+years.
 
 ---
 
@@ -283,12 +248,9 @@ She stood up. She put her hand down for mine.
 
 "Come on," she said. "Nine. We've done one."
 
-That is Rabbit Island, brother. Eight to go, and I am going to give
-you some of them whole and some of them as a list, because I cannot
-give you nine places at the speed I have been giving you one, and
-because some of them are hers.
-
-Goodnight.
+Eight to go. Some of them I have whole, and some of them only as a
+list, because I cannot give you nine places at the speed I have
+been giving you one, and because some of them are hers.
 
 ---
 

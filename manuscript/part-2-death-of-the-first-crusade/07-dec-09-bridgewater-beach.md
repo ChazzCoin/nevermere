@@ -4,13 +4,6 @@
 
 ---
 
-Joel.
-
-The second half of the list, and then the beach. I am rested. I am
-not sure it helped.
-
----
-
 *Six. Plantation Walk, the Cobble Way, the Ozark Gardens.*
 
 The Walk is the second suburb and knows it. The Cobble Way runs
@@ -33,10 +26,6 @@ hour, and she looked at every door. Late lunch on a deck over the main cut.
 Fish. Bread she tore. She did not say anything at lunch that I can
 use; she was happy, and I was, and the sun was on the cut.
 
-That is the list. Six hundred words, if I have counted right, for
-five places, which is a crime, and I have committed it on purpose,
-because the next place is the one I have to do whole.
-
 ---
 
 *Eight. Bridgewater Beach.*
@@ -45,66 +34,53 @@ because the next place is the one I have to do whole.
 
 Bridgewater is not ours.
 
-I want to begin there, because I have had a boy from Bridgewater
-say a true sentence to me across the oak that I could not answer,
-and I had it in my chest the whole way across the water on Monday
-afternoon. *Mine have been across the water watching you for a
-hundred years.* Bridgewater is the eighth town on the lake and not
-one of the seven, and it has never once wanted to be, and it has a
-beach, which none of the seven has, because the seven are stone to
-the waterline and Bridgewater, alone on this lake, is sand.
+I had a boy from Bridgewater say a true sentence to me across the
+oak that I could not answer, and I had it in my chest the whole way
+across the water on Monday afternoon. *Mine have been across the
+water watching you for a hundred years.* Bridgewater has a beach,
+which none of the seven has, because the seven are stone to the
+waterline and Bridgewater, alone on this lake, is sand.
 
 A long low curve of it on the lake's west shore, facing back toward
 us. Pale sand, and dune grass gone the color of rope, and a wooden
 walk from the Bridgewater dock down over the dunes to the water,
 and nothing else. No houses on it. No dock on it.
 
-I want to stop on the sand for a moment before I sit down on it,
-because it is the strangest thing on this lake and nobody I know
-has ever once called it strange.
-
 Every shore in Nevermere is stone. Seven suburbs, and every one of
 them goes down to the water in cut granite, or in the mountain
-itself, or in a wall somebody laid. I have told you Pete's legend
-says the whole place is man-made. I have told you I did not laugh.
-Here is a thing I did not have on the dock on the first of the
-month and had on the sand on the ninth: if you build a lake, you
-build its edges. You decide where the water stops and you put
-stone there to make it stop. And the one shore on this water that
-is not stone, that is sand the way a lake makes sand on its own,
-over a longer time than anyone has been counting, is the one shore
-that is not ours.
+itself, or in a wall somebody laid. Pete's legend says the whole
+place is man-made, and I did not laugh. Here is a thing I did not
+have on the dock on the first of the month and had on the sand on
+the ninth: if you build a lake, you build its edges. You decide
+where the water stops and you put stone there to make it stop. And
+the one shore on this water that is not stone, that is sand the way
+a lake makes sand on its own, over a longer time than anyone has
+been counting, is the one shore that is not ours. Bridgewater is
+the edge nobody built. I do not know what it means. I know that a
+boy from across the water told me his people had been watching mine
+for a hundred years from the only natural shore on the lake, and
+that I sat down on it with my girl to watch the sun go down on the
+thing my people built, and that I did not think of Graham Canova
+once until I was writing this page.
 
-Bridgewater is the edge nobody built.
-
-I am not going to say more than that. I do not know what it means.
-I know that a boy from across the water told me his people had
-been watching mine for a hundred years from the only natural shore
-on the lake, and that I sat down on it with my girl to watch the
-sun go down on the thing my people built, and that I did not think
-of Graham Canova once until I was writing this page.
-
-(Flag: *the edge nobody built.* Under the wall. Under the dam. It
-is a strange column and it is getting long.)
-
-mountain lake, facing east across the whole of the water toward the
-Park and the wall, so that you sit on Bridgewater's sand and the
-thing you are looking at, across four miles of lake, is *home*,
-small and grey with the sun going down behind you onto it.
+The beach lies on the west shore of the lake, facing east across
+the whole of the water toward the Park and the wall, so that you
+sit on Bridgewater's sand and the thing you are looking at, across
+four miles of lake, is *home*, small and grey with the sun going
+down behind you onto it.
 
 That is why she brought me there for the sun. I did not understand
-it until I was sitting on the sand.
-
-You cannot watch the sun set from the Park. The mountains are
-behind you. From the Red Hills on Tuesday we had watched it go down
-onto the far ridge and the lake go silver under it, and that was
-the best the Park can do. From Bridgewater you watch the sun go
-down *onto the Park*. You watch the light leave the thing you live
-in. You sit across the water from your own life and watch the day
-go out of it, window by window, and the wall go from grey to gold
-to grey again, and then the first lamps come on in Five Points and
-on the docks along the Park shore, and you are not in it. You are
-watching it from the one place on the lake that was never in it.
+it until I was sitting on the sand. You cannot watch the sun set
+from the Park. The mountains are behind you. From the Red Hills on
+Tuesday we had watched it go down onto the far ridge and the lake
+go silver under it, and that was the best the Park can do. From
+Bridgewater you watch the sun go down *onto the Park*. You watch
+the light leave the thing you live in. You sit across the water
+from your own life and watch the day go out of it, window by
+window, and the wall go from grey to gold to grey again, and then
+the first lamps come on in Five Points and on the docks along the
+Park shore, and you are not in it. You are watching it from the one
+place on the lake that was never in it.
 
 She knew that. She had known that for a week.
 
@@ -115,15 +91,12 @@ where a boy I did not know looked at the Fon Brun and then at me
 and then went back inside, and we walked down over the dunes on the
 boards with the wind coming off the water cold enough to make her
 put her hood up, and we sat on the sand above the waterline with my
-coat under us and her against my chest, the way we sit, and we
+coat under us and Mar against my chest, the way we sit, and we
 watched.
 
-I am going to try to give you the sunset, and I am going to fail,
-and I have told you that the colors the sky goes here are the one
-thing I have given up on. So I am not going to give you the sky. I
-am going to give you the water, because the water is the thing I
-can still see when I close my eyes, and because it is the thing she
-was looking at.
+The colors the sky goes here are the one thing I have given up on.
+The water is the thing I can still see when I close my eyes, and it
+is the thing she was looking at.
 
 ---
 
@@ -142,21 +115,13 @@ at the far side of it dark already, and she was lit along one edge
 by the water and not the sky, from below, so that the light on her
 face was coming up off the lake like the lake knew her.
 
-Joel. I am sorry. I have been doing so well. That is not the beach.
-That is what the beach does to the sentence when she is on it. Let
-me put it down plainer.
-
-The water held the light longer than the sky did. She watched the
-water. I watched her watch it.
-
-I am going to leave both versions on the page this once. I have
-earned one. Hold them both for me and do not make me choose.
+That is not the beach. That is what the beach does to the sentence
+when she is on it. The water held the light longer than the sky
+did. She watched the water. I watched her watch it.
 
 ---
 
-She did not say much on the sand, and I am going to give you what
-she said, because it was not much and because every word of it has
-grown.
+She did not say much on the sand, and every word of it has grown.
 
 "Don't sell the house."
 
@@ -179,18 +144,13 @@ house. It's yours. It was always going to be yours. Stay in it."
 I said all right. I said it the way you say all right to a thing
 that does not need saying. I had no intention of ever living
 anywhere else and she knew that and she said it anyway, to the
-water, with the light going.
-
-(Flag: *stay in the house.* Under *why this house*. I am putting it
-there because I do not have anywhere else to put it and because the
-column under *why this house* has been waiting for a line in her
-voice and now it has one.)
+water, with the light going. It went under *why this house*, where
+the column had been waiting for a line in her voice, and now it had
+one.
 
 ---
 
-Here is the other thing I want to put down from the sand, and it is
-not about her. It is about me, and it is the only place in this day
-I am going to do it.
+One more thing from the sand, and it is about me.
 
 Rachel had said, on the Bricks, *you are going to go home tonight and
 she is going to be in your bed and you are not going to look either.*
@@ -217,9 +177,6 @@ but a girl on a beach with cold hands who did not want the sun to
 go down. If it was there, she put it where I could not reach it.
 She was better at that than I was at looking. I have had to accept
 that. It has taken most of a year.
-
-I am not going to flag it. There is nothing to flag. That is the
-whole of what I have.
 
 ---
 
@@ -252,11 +209,8 @@ around my shoulders instead of her own.
 
 "Nine," she said. "One more. Then home."
 
-That is Bridgewater, brother. The ninth place is Tuxedo, and the
-tenth is not on the list and is the one I have been writing toward
-all week.
-
-Goodnight.
+The ninth place was Tuxedo. The tenth was not on her list, and it
+is the one I have been writing toward all week.
 
 ---
 

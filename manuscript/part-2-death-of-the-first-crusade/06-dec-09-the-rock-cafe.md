@@ -4,13 +4,6 @@
 
 ---
 
-Joel.
-
-Two, three and four, as a list, and then the Rock, whole. I told
-you I would do it this way. Here is the first half of the list.
-
----
-
 *Two. Five Points, on foot, at seven.*
 
 The city that admits to being a city, empty: the chairs still
@@ -36,77 +29,56 @@ late to the Rock because of it.
 
 ---
 
-That is the first half of the list. Now the Rock, slowly, because
-it is the one I have been waiting a week to write and the one she
-had been saving, I think, since Tuesday, when she walked me past
-the door and said *not today*.
+Now the Rock, slowly. It is the one she had been saving, I think,
+since Tuesday, when she walked me past the door and said *not
+today*.
 
 ---
 
 English Rock at eleven in the morning.
 
-I have given you the Lane at four in the afternoon in December with
-the kitchen doors lit in the mountain. In the morning the mountain
-is just the mountain. Grey rock going up on your left hand with
-doors in it, and the doors shut, and the light on the house-fronts
-on your right, and the stone of the Lane worn to a shine down the
-middle. We tied the Fon Brun where we had tied her Tuesday. She had
-my hand in her coat pocket again. We walked up the Lane to the door
-I had walked past a hundred times and been through twice, and she
-opened it and we went in.
+In the morning the mountain is just the mountain. Grey rock going
+up on your left hand with doors in it, and the doors shut, and the
+light on the house-fronts on your right, and the stone of the Lane
+worn to a shine down the middle. We tied the Fon Brun where we had
+tied her Tuesday. She had my hand in her coat pocket again. We
+walked up the Lane to the door I had walked past a hundred times
+and been through twice, and she opened it and we went in.
 
 ---
-
-Here is the thing about the Rock Cafe, and I have been walking up
-to it for eleven months the way I walked up to the dam.
 
 The back wall of the Rock Cafe is the mountain.
 
-Read that with me, brother. Not stone. Not *built of* stone, the
-way the dock is, the way the wall is, cut and carried and laid. The
-*mountain*. You go in the door off English Lane and you are in a
-room the width of a boathouse, with tables and a counter and lamps,
-and the floor is boards and the ceiling is boards and the two side
-walls are plastered and whitewashed like anybody's kitchen, and the
-back wall, the whole back wall, floor to ceiling, side to side, is
-the living rock of the hill that English Rock is named for, grey
-and seamed and not finished, with the tool marks still in it.
+Not stone. Not *built of* stone, the way the dock is, the way the
+wall is, cut and carried and laid. The *mountain*. You go in the
+door off English Lane and you are in a room the width of a
+boathouse, with tables and a counter and lamps, and the floor is
+boards and the ceiling is boards and the two side walls are
+plastered and whitewashed like anybody's kitchen, and the back
+wall, the whole back wall, floor to ceiling, side to side, is the
+living rock of the hill that English Rock is named for, grey and
+seamed and not finished, with the tool marks still in it.
 
 Somebody cut a room into a mountain and put a coffee pot in it.
 
-I have said the Bricks are the only made thing in the Park that
-admits it was built by people. I am going to say now that English
-Rock is the only place in the Park that admits what it was built
-*against*.
-
-Think about it with me. You do not cut a kitchen into granite for
-the view. There is no view; the window is in the front. You do not
-do it for the room; it is a harder way to get a room than any other
-way there is. You do not do it because you like stone; nobody who
-has cut a yard of granite by hand likes stone afterward.
-
-You cut into the mountain for one reason, and the reason is the one
-every animal on earth already knows.
-
-You go into the rock when the weather is coming, and you want to be
-inside something that cannot be moved.
-
-What weather, Joel.
-
-What weather does a people on a mountain lake in the Carolinas
-expect, that the wall is not enough for, so that they go to the one
-corner of the Park where the stone comes up out of the ground and
-*go into it*?
-
-I do not have the answer. I have the back wall.
-
-(Flag: *the wall is what they built. English Rock is where they
-went.* Boxed. I have been afraid to box it. I am boxing it.)
+The Bricks are the only made thing inside the wall that admits it
+was built by people. English Rock is the only place in the Park
+that admits what it was built *against*. You do not cut a kitchen
+into granite for the view; there is no view, the window is in the
+front. You do not do it for the room; it is a harder way to get a
+room than any other way there is. You do not do it because you like
+stone; nobody who has cut a yard of granite by hand likes stone
+afterward. You go into the rock when the weather is coming and you
+want to be inside something that cannot be moved. What weather does
+a people on a mountain lake in the Carolinas expect, that the wall
+is not enough for, so that they go to the one corner of the Park
+where the stone comes up out of the ground and *go into it*? I do
+not have the answer. I have the back wall.
 
 ---
 
-Now the coffee, because I have told you it is the best on the water
-and you are owed the reason, and the reason is the rock too.
+Now the coffee, and the reason it is the best on the water, and the
+reason is the rock too.
 
 The water comes out of the mountain.
 
@@ -119,23 +91,20 @@ understand what I was feeling, and I understood on Monday standing
 at that counter with her beside me, because I had put my palm flat
 on a door under Flat Rock a week before and it had been the same
 temperature, and I had stood on the Step the day before that with
-the Cup breathing iron up at me, and it was all the same thing,
-Joel, it is all the same water, warm, coming out of the rock in a
-place where water has no business being warm in December.
+the Cup breathing iron up at me, and it was all the same thing, it
+is all the same water, warm, coming out of the rock in a place
+where water has no business being warm in December.
 
-I did not put my nose to it. I want you to have that. I had done it
-on the Step and at the door and on the dam and I had the smell in
-me by then without needing it again, and I stood at the counter and
-did not lean in, because she was watching me and she was happy and
-I was not going to turn the best coffee on the water into another
-flag in front of her.
+I did not put my nose to it. I had done it on the Step and at the
+door and on the dam and I had the smell in me by then without
+needing it again, and I stood at the counter and did not lean in,
+because she was watching me and she was happy and I was not going
+to turn the best coffee on the water into another count in front
+of her.
 
-I am flagging it now, where she cannot see.
-
-(Flag: *warm water out of the rock. The Cup. The door. The Rock.*
-The column has three in it. I am not drawing the line. I am looking
-at where it would go, and where it would go is *under the whole
-Park*, and I am putting the pen down on that.)
+I am counting it now, where she cannot see. The Cup. The door. The
+Rock. Three warm waters, and the line between them, if I drew it,
+would run under the whole Park. I put the pen down on that.
 
 ---
 
@@ -152,11 +121,11 @@ that is what it was on the day.
 
 She put her hand flat on the rock.
 
-I have told you she does that. The dam, the pin, the ring at Five
-Points, the ring on Rabbit Island. She reached out from the corner
-table and laid her palm on the mountain where it came down behind
-her chair and left it there while she drank, and did not look at
-what she was doing, the way you rest a hand on a dog.
+The dam, the pin, the ring at Five Points, the ring on Rabbit
+Island. She reached out from the corner table and laid her palm on
+the mountain where it came down behind her chair and left it there
+while she drank, and did not look at what she was doing, the way
+you rest a hand on a dog.
 
 "It's warm," she said.
 
@@ -181,16 +150,9 @@ over coffee and I took it as a small thing.
 I have had eleven months with that sentence, Joel. It has not
 gotten smaller.
 
-(Flag: *when you come here without me.* I am not underlining it. I
-am putting a box around the whole thing and leaving it.)
-
 ---
 
 She paid.
-
-I want to put this down because I noticed it on the day and did
-nothing with it, which is the pattern of the day and I am going to
-keep showing you the pattern until you are as tired of it as I am.
 
 She paid at Rabbit Island. She paid at the Rock. She would pay at
 every one of the nine, and I let her, because she wanted to and
@@ -212,22 +174,15 @@ and I looked at the tool marks.
 
 They are the dam's.
 
-I am not going to make more of that than one sentence. I have made
-enough of tool marks in this notebook to build a second dam out of
-them. I am going to say that whoever cut the dam cut the back of the
-Rock Cafe, and the corridor under Flat Rock, and that I have now put
-my hand on all three inside of eight days, and that I did not tell
-her, because she was in the door with the light behind her waiting
-for me, and I went.
+I have made enough of tool marks in this notebook to build a second
+dam out of them, so one sentence: whoever cut the dam cut the back
+of the Rock Cafe, and the corridor under Flat Rock, and I had now
+put my hand on all three inside of eight days, and I did not tell
+her, because she was in the door
+with the light behind her waiting for me, and I went.
 
-That is the fucking pattern, brother. I am not going to pretend I do
-not see it. I went.
-
-That is the Rock. The Walk and the stick boat and the lunch are the
-second half of the list, and then Bridgewater, and I am going to
-need to sleep before I can give you Bridgewater.
-
-Goodnight.
+That is the fucking pattern. I am not going to pretend I do not see
+it. I went.
 
 ---
 
