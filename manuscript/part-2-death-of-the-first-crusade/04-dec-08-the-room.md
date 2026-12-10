@@ -25,6 +25,9 @@ by the strap with the papers in it that I had not opened and set it
 on the floor against the wall under the window, and she laid her
 coat on the chair. My hands did it without my asking them to.
 
+It is a bag on a floor. From here I am going to record where things
+were, and it was there.
+
 ---
 
 The ring was on the corner of the mirror.
