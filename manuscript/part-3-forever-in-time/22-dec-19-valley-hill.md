@@ -109,7 +109,7 @@ anger is a thing you can stand on and this was not.
 I am going to be angry again tomorrow; I can feel the shape of it
 waiting, in November as on the nineteenth. That night he did not have
 it. I am recording that he did not, because it was the first night
-since the thirteenth, and because I know what it means and I am not
+since the fifteenth, and because I know what it means and I am not
 writing it yet.
 
 ---
@@ -152,40 +152,14 @@ whole of the discipline I have left.
 
 ---
 
-She said one thing. Late, with the lamps going down and the house
-going quiet in sections.
-
-"Clay."
-
-"Yes."
-
-"He was wrong."
-
-I did not say anything. I did not ask her how she knew, or what
-about, or whether she meant the verdict or the crime or the two of
-us, because you ask Sophie once and I had not asked her anything,
-and because she had said on my step *not today*, and because her
-hand did not move in mine when she said it, and that was the whole of
-the evidence and it was enough.
-
-"Okay," I said.
-
-"Okay."
-
-(Flag: nothing. I have left the space. It is the last space I am
-leaving for her in this notebook, and I know it, and I am leaving it
-anyway.)
-
----
-
 That is the nineteenth, brother.
 
 A quarter mile of my father's stone walked the wrong way. My mother's
 chairs put back. A man in one of them telling me, kindly, what I was
 and what my parents were and what the two of us could not be, and me
-in the door with nothing in my hands, listening. A boot on iron. A girl on a stair, twice. A
-word said on my dock like the name of a boat. Three pairs of raw
-wrists. A heron in December.
+in the door with nothing in my hands, listening. A boot on iron. A
+girl on a stair, twice. A word said on my dock like the name of a
+boat. Three pairs of raw wrists. A heron in December.
 
 And the first quiet in a week, on a floor, with a hand in mine that
 I did not take and was given.

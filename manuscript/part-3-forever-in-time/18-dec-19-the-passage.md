@@ -85,31 +85,35 @@ once crossed this lake without it somewhere in the corner of my eye,
 and I did not know until it was gone that I had been using it to
 tell which way was home.
 
-Then the Park came up out of the dark. Not the dock. Not my water.
-The *back* of it, where nobody comes at it from, and the wall over
-us all at once, black on black, a hundred feet of it, and I put my
-hand on the gunwale and did not put it on the stone.
+Then the Park came up out of the dark. Not the dock. Not my water. The
+*back* of it, where nobody comes at it from: the south canals, under
+the spillway, with the dam going over stone somewhere ahead in the
+dark, the one sound in the Park that has never stopped, and the wall
+over us all at once, black on black, a hundred feet of it, and I put
+my hand on the gunwale and did not put it on the stone.
 
-A landing I am not giving you. A walk through black pines with the
-needles under my father's boots and the twins' lantern shuttered to
-a slit. Then the ground opened.
+A landing I am not giving you. A mile up the back cut from the dam
+through black pines with the needles under my father's boots and the
+twins' lantern shuttered to a slit. Then the ground opened.
 
 ---
 
 My family has a quarry.
 
-I have told you nothing about it because there has been nothing to
-tell. A cut in the hill behind the Park with water in the bottom of
-it, fenced, that nobody has worked in a hundred years. The stone for
-the dock came out of it. The stone for the dam. The grey with the
-black fleck, that the Board cuts names into on Saturdays. I had
-looked down into that cut a dozen times as a boy and seen a pond.
+You have had it. The third of December, the bowl two hundred feet
+across, the steps my great-grandfather's men cut for the carts, a
+hundred years of rain in the bottom gone the color of a bottle, where
+we swim in summer and where I taught her to dive. The stone for the
+dock came out of it. The stone for the dam. The grey with the black
+fleck, that the Board cuts names into on Saturdays. I had gone down
+those steps a hundred times and never once looked at the wall under
+the lip.
 
 I am going to say it again, because it is the only sentence in this
 notebook I have been sure of twice: you pass the answer a thousand
 times and call it a field.
 
-Under the lip of the cut, on the side away from the fence, there is
+Under the lip of the cut, on the side away from the steps, there is
 a door. Iron. The size of a man stooping. I had seen it from the top
 at nine and asked my father what it was, and he had said *a drain,
 Clay*, and gone on walking, and I had believed him, because he was
@@ -117,10 +121,10 @@ my father and what did I know about drains.
 
 That is where we came out on the seventeenth. In the dark, with
 twelve people and nothing to say, out of a drain into my own quarry,
-with the water black in the bottom of the cut and the fence I had
-climbed at nine above us against the stars.
+with the water black in the bottom of the cut and the steps going up
+grey above us against the stars.
 
-<!-- CANON? The Hillside Manor passage runs from the cellar wall to the Brun family's private quarry behind the Park (bible/world.md names the quarry and places nothing at it); its mouth is an iron door under the quarry lip that Clay's father called a drain. Reversible; the Dec 17 prose left the route and mouth unplaced. -->
+<!-- CANON? The passage's mouth only: an iron door the size of a stooping man under the quarry lip, on the side away from the steps, which Clay's father called "a drain." The quarry itself is Ep 3's (10:297-346: a mile up the back cut from the dam, inside the wall; bible/world.md:154 places it in Laurel Park). Ep 17 left the mouth unplaced; reversible. -->
 
 ---
 
@@ -148,6 +152,8 @@ held out to me butt first the way you hand a man a tool.
 
 "I said it in my mother's house on Tuesday and I am saying it in my
 father's quarry on Thursday. No."
+
+<!-- ECHO: Ep 17 13:132, the thing Pete tried to put in his hands on Dec 17, refused. -->
 
 He looked at me a while in the slit of the lantern. Then he put it
 away, and said, "Then you stay behind me, and when I say down you
@@ -184,7 +190,7 @@ and it was not Bishop and it was not the girls.
 
 It was her hand on the passage steps.
 
-Not this passage. The one under Flat Rock, going down, in the first
+Not this passage. The one up English Rock, going up, in the first
 week, when I was still a boy who wrote *I am going to remember this
 one* and underlined it. Her hand coming back for mine on the steep
 part, cold, sure, and the thought I had in my father's passage with
@@ -216,9 +222,9 @@ that I understood standing in front of it why a man would spend ten
 years of Saturdays on his knees with a trowel in a cellar that did
 not need him. He was not restoring joints. He was keeping a hinge.
 
-Pete put his hand flat on it, the way everyone has been putting
-their hands on things, and listened. Then he stepped back and looked at me and did not say *ring*, because he
-did not have to.
+Pete put his hand flat on it, the way everyone has been putting their
+hands on things, and listened. Then he stepped back and looked at me
+and did not say *ring*, because he did not have to.
 
 I got it out from under my shirt on its chain. It was warm. It is
 always warm now; I have stopped flagging that.

@@ -30,15 +30,14 @@ board over it and the radio gone off the sill, and nobody in it.
 
 Nobody.
 
-A house taken two days before by men in a line, held, slept in, and we came up out of its
-cellar at the end of the night and there was *nobody in the kitchen*.
-No man at the window. No boots in the hall. Pete stood in the kitchen
-door with his head turned and I watched him not like it.
+A house taken two days before by men in a line, held, slept in, and we
+came up out of its cellar at the end of the night and there was
+*nobody in the kitchen*. No man at the window. No boots in the hall.
+Pete stood in the kitchen door with his head turned and I watched him
+not like it.
 
 "Too easy," Tinanthony said. The first thing I had ever heard
 Tinanthony Pinker say. He was right.
-
-
 
 ---
 
@@ -88,7 +87,7 @@ life. Page in the middle, very straight, with her right hand wrapped
 in a dish towel of my mother's and her face doing what a Pinker's
 face does, which is weather. And on the right, nearest the post, nearest
 me, with her coat still buttoned to the chin as it had been at six
-in the morning on a mountain three days before and at noon on this
+in the morning on a mountain two days before and at noon on this
 step and in the door of a dead girl's room:
 
 Sophie.
@@ -99,7 +98,9 @@ was in it. And when I was in it her face did the thing, and I am
 going to describe it once and not read it: *there you are*. Not
 relief. A girl checking a clock.
 
-<!-- CANON? 19-D (R1 §27) placed: the girls are held bound on the bottom stair of Clay's front room, unhooded, two days; Page's hand bandaged from the Dec 17 boot (13:). The spine gives the room and not the place in it. -->
+<!-- CANON? 19-D (R1 §27) placed: the girls are held bound on the bottom stair of Clay's front room, unhooded, two days; Page's hand bandaged from the Dec 17 boot (13:205). The spine gives the room and not the place in it. -->
+
+<!-- ECHO: Ep 17 13:205, the boot on Page's hand on the right-hand hall floor. -->
 
 I am going to say the next thing plainly, because I have stopped
 having a way not to. I wanted her off that step more than I wanted
@@ -118,11 +119,10 @@ it, so that the five of us stood in the hall door with the girls on
 the step in front of us and twenty men against the walls and nothing
 at our backs but a shut door and a quarter mile of stone.
 
-Juztin had his out. Tinanthony. Pete, on one knee in my mother's
-hall. Three, and
-the men against the walls did not raise anything, and that is how I
-knew we were not going to be shot in the door. They had not put the
-chairs back for that.
+Juztin had his out. Tinanthony. Pete, on one knee in my mother's hall.
+Three, and the men against the walls did not raise anything, and that
+is how I knew we were not going to be shot in the door. They had not
+put the chairs back for that.
 
 Oasii walked past me.
 
@@ -136,9 +136,7 @@ wrench from hitting that man, and fed him, and brought him up my own
 passage, and he had crossed my mother's room to stand at the right
 hand of whoever was coming through that door.
 
-I am not going to tell you what I felt. You know. I have had eleven
-months and I can tell you that I was wrong, and that I had every
-reason in the world to feel it, and that both of those are true.
+I am not going to tell you what I felt. You know.
 
 ---
 
@@ -153,17 +151,16 @@ face, which almost nobody alive has had.
 
 Nothing.
 
-That is the first word and I am leaving it. A man of sixty, or a
-good fifty, in a dark suit without a coat over it, in December, in
-a house with the windows out, as though cold were a thing that
-happened to other people. Grey. Not tall. The kind of face that sits
-at the end of a mahogany table on a Thursday and passes you the
-water. He could have been on my Board. I had expected, God help me, something.
-A mark. The thing in the eyes you read about. There was nothing,
-Joel. There was a calm man in my mother's chair with his hands on
-his knees, and that is what the war had looked like all along, and
-I had been looking past it for a month because I had read the wrong
-books.
+That is the first word and I am leaving it. A man of sixty, or a good
+fifty, in a dark suit without a coat over it, in December, in a house
+with the windows out, as though cold were a thing that happened to
+other people. Grey. Not tall. The kind of face that sits at the end of
+a mahogany table on a Thursday and passes you the water. He could have
+been on my Board. I had expected, God help me, something. A mark. The
+thing in the eyes you read about. There was nothing, Joel. There was a
+calm man in my mother's chair with his hands on his knees, and that is
+what the war had looked like all along, and I had been looking past it
+for a month because I had read the wrong books.
 
 <!-- CANON? Bishop's appearance is in no file: rendered here as a grey, unremarkable man of fifty or sixty in a dark suit, Board-like, calm. The smallest choice that lets him pass for one of them (bible/coherence.md:206-208). Reversible. -->
 
@@ -177,6 +174,8 @@ for. *He has wanted to see her for a very long time*, Oasii had said
 at a table on the Hill. He looked. She looked back at him and gave
 him nothing, and he nodded, a little, as though that were what he had
 come for.
+
+<!-- ECHO: Ep 18 17:226, Oasii at the Valley Hill table: "He has wanted to see her for a very long time." -->
 
 Then me, the way Oasii had in the chair, reading the face.
 
@@ -220,11 +219,8 @@ He said it to me and he looked at her when he said *two*. That is the
 whole of how it was done. No name. A turn of the head toward the step
 and back, the way you indicate a thing on a table, and I understood,
 standing in my mother's hall door, that I was one half of a sentence
-and that the man who had killed my parents had just finished it for
-me.
-
-"I have been to it," he said. "I am telling you as a man who has
-looked."
+and that the man whose people had taken my house on the seventeenth
+had just finished it for me.
 
 ---
 
@@ -267,10 +263,9 @@ space the boy left empty.
 The fifth.
 
 "Every man who goes back along the line to mend what was judged is
-spitting at the one who judged it. Your old man has been spitting
-for five thousand years. He has made a religion of it and raised you
-inside it. This is playing God, Clay, and you are the piece he plays
-with."
+spitting at the one who judged it. Your old man has been spitting for
+five thousand years. He has made a religion of it. This is playing
+God, Clay, and you are the piece he plays with."
 
 That was the first time he used my name.
 
@@ -279,9 +274,7 @@ That was the first time he used my name.
 The sixth.
 
 "You are not saviors. Neither of you. I want you to hear that from
-someone who is not trying to keep you alive. You are *loopholes*.
-Two children a clever man found in a contract and has spent his life
-hiding from the court."
+someone who is not trying to keep you alive. You are *loopholes*."
 
 Pete said, from his knee, very low, "Clay, don't," and I did not know
 what he thought I was going to do, and I have thought since that he
@@ -309,16 +302,16 @@ I did not know what world.
 
 I want you to have that with nothing of mine laid over it. I did not
 know what world and I did not know what crime. I heard *your parents*
-and *destroyed* in one sentence out of the mouth of the man who had
-sent people into my house in May, and the rest was a riddle, the kind
-a man sets you before he kills you so that you die working it. A
-threat with a shape in it I could not read. I have read it since. I
-am not going to tell you what it says. The boy in the door heard a
-man tell him his mother and father had done a thing so large he did
-not have the word for it, and did not believe him, and did not *not*
-believe him, and stood in his mother's hall with nothing in his hands
-and nothing on the shelf and was *shaken*, and I am using that word
-because it is the right one and because he was right to be.
+and *destroyed* in one sentence out of the mouth of the man whose men
+had slept two nights in my mother's chairs, and the rest was a riddle,
+the kind a man sets you before he kills you so that you die working
+it. A threat with a shape in it I could not read. I have read it
+since. I am not going to tell you what it says. The boy in the door
+heard a man tell him his mother and father had done a thing so large
+he did not have the word for it, and did not believe him, and did not
+*not* believe him, and stood in his mother's hall with nothing in his
+hands and nothing on the shelf and was *shaken*, and I am using that
+word because it is the right one and because he was right to be.
 
 (Flag: *prolonged the crime.* I am not boxing it. I do not have a
 box that size.)
