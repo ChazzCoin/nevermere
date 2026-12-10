@@ -117,10 +117,13 @@ at nine and asked my father what it was, and he had said *a drain,
 Clay*, and gone on walking, and I had believed him, because he was
 my father and what did I know about drains.
 
-That is where we came out on the seventeenth. In the dark, with
-twelve people and nothing to say, out of a drain into my own quarry,
-with the water black in the bottom of the cut and the steps going up
-grey above us against the stars.
+That is the door. On the seventeenth, in the dark, with twelve people
+and nothing to say, I did not see it, and I have told you where we
+spent that night as far as I am going to. On the nineteenth I stood
+over it, with the water black in the bottom of the cut and the steps
+going up grey above us.
+
+<!-- CANON? The passage's mouth only: an iron door the size of a stooping man under the quarry lip, on the side away from the steps, which Clay's father called "a drain." The quarry itself is Ep 3's (10:297-346; world.md:154). Ep 17 left the mouth unplaced; no file places it. Restored under ruling 97 (f). -->
 
 ---
 

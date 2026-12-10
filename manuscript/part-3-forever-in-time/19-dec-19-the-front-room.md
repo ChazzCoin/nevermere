@@ -234,8 +234,8 @@ know, and nodded, as though I had answered.
 The third.
 
 "The destiny of men is not to live forever, Mr. Brun. It is not a
-miracle for life. Those are a child's wishes and the people who
-raised you were children about it, every one, for a very long time."
+miracle for life. Those are a child's wishes and your people were
+children about it, every one, for a very long time."
 
 ---
 
@@ -319,8 +319,8 @@ is loud and this is the quiet I have. Sophie Laswell sat
 on the bottom step of my stairs with her hands tied behind her and
 her coat buttoned to the chin and heard every word that man said
 about the two of us, and she did not say one word back, not then
-and not that night and not the next day, and when she did say it, it
-was not to answer him.
+and not the next day, and when she did say it, it was not to answer
+him.
 
 She looked at me. The long look. Through the whole of the seventh and
 after it. And the air did the thing, Joel. In my mother's front room

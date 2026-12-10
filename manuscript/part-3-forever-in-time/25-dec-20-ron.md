@@ -45,11 +45,11 @@ Matt went to Fake's door and stopped at it and did not go in, and
 looked at me, and I understood that he had done his part of the day
 and that the rest of the corridor was mine.
 
-The room was the fourth on the left. I know because Matt said so,
-and because I had never known, and because the woman in white at the
-end of the corridor who looked at us and did not stop us had a face
-that had already decided not to tell anyone anything, and I knew that
-face. I have taught it.
+The room was at the far end, where I had stood in its door on the
+fourteenth, and Matt did not have to tell me. The
+woman in white at the end of the corridor who looked at us and did not
+stop us had a face that had already decided not to tell anyone
+anything, and I knew that face. I have taught it.
 
 The door was open. Hospital doors are. I stood in it.
 
@@ -164,9 +164,9 @@ three on the eleventh and one on the twentieth, and the fourth was Fake.
 says and he heard it, and his face did a thing I have never seen it
 do, which was get out of the way of what was behind it.
 
-"He asked for you," Fake said. "Every day. I could hear him through
-the wall. He'd ask the nurse was Clay in the building. He said you'd
-come when you had something to say."
+"He asked for you," Fake said. "Every day. I could hear him down the
+corridor, the doors open. He'd ask the nurse was Clay in the building.
+He said you'd come when you had something to say."
 
 I had come when I had something to say. I had come with it in my
 coat and I had been two and a half hours on a dock finding the
@@ -182,7 +182,7 @@ I'm not missing the Walk for a hole."
 
 "Then carry me." Which is Fake. Which is the whole of Fake, in a bed,
 ten days from a bullet, with his father in the ground and his best
-friend dead through a wall, planning to be carried to a party so he
+friend dead down a corridor, planning to be carried to a party so he
 would not be left out of it. I said yes. I am recording that I said
 yes to a thing I had no idea how to do, and that we will get to it,
 and that it is one of the few promises in this notebook I know the
