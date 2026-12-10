@@ -52,12 +52,12 @@ chin went up a quarter inch, and that was the three of them.
 
 Then Sophie.
 
-I knelt on the bottom step of my own stairs in front of her. Her
-hands were behind her, around the post, and I had to reach past her
-to get at the line, so that for the length of it my face was beside
-hers and she smelled of my house, Joel, of two days of my house gone wrong, smoke
-and men and cold, and under it the thing I have no word for that is
-only hers, that I had on the fifth in a room with a maroon lamp and
+I knelt on the bottom step of my own stairs in front of her. Her hands
+were behind her, around the post, and I had to reach past her to get
+at the line, so that for the length of it my face was beside hers and
+she smelled of my house, Joel, of two days of my house gone wrong,
+smoke and men and cold, and under it the thing I have no word for that
+is only hers, that I had on the fifth in a room with a maroon lamp and
 have not been able to name since.
 
 I cut the line.
@@ -81,8 +81,9 @@ long look, and what she said was:
 
 That is Sophie. She sat in my house for two days as the thing a man
 had come to the end of the world to kill and when a boy cut her loose
-the first words out of her were about a Pinker's fingers. I did not let go yet. She let me
-not let go. Then she said, very low, so that it was only mine:
+the first words out of her were about a Pinker's fingers. I did not
+let go yet. She let me not let go. Then she said, very low, so that it
+was only mine:
 
 "Clay. I heard him."
 
@@ -96,6 +97,8 @@ She nodded, once, the way she had nodded on this step at noon on
 Tuesday when I said *at all costs*, and I understood that she was
 checking again, and that this time I had passed, and I do not know
 what the test was. I let go of her hands. I went and saw to Page's.
+
+<!-- ECHO: Ep 17 13:178, noon on the bottom step, *at all costs*, and she checked. -->
 
 (Flag: *not today.* The column. It is a page long now and I have
 stopped pretending I am going to name it before she does.)
@@ -146,9 +149,9 @@ of it, which was right, and which nobody had to decide.
 <!-- CANON? Willason Pinker's and Mr. Fisher's bodies are recovered from the house on Dec 19 by the Pinkers and Mr. Bruce for the Dec 20 burials (spine Dec 17 end-state: "left, or carried"; both were left). Reversible texture. -->
 
 Two days. I stood on my own dock with Pete's knife still in my hand
-and watched them go down to the boats, and I thought, in words, *I am going to have to burn
-every chair in that room*, and I have not, and the Trust owns the
-outside.
+and watched them go down to the boats, and I thought, in words, *I am
+going to have to burn every chair in that room*, and I have not, and
+the Trust owns the outside.
 
 ---
 
@@ -190,6 +193,8 @@ man who never sends just one of anything. You've met some of the
 others. I'm the one who sits nearest, and I have sat there a long
 time, and this morning I got up."
 
+<!-- ECHO: Ep 18 17:247, "the one who sits nearest" at the Valley Hill table, boxed there. -->
+
 (Flag: *I'm the one who sits nearest.* In the chair, about Bishop.
 On my dock, about the old man. Same sentence. I have put the two on
 one line.)
@@ -205,14 +210,15 @@ looking up at me on the dock, said it the way you name a boat.
 
 "He's a Godrick, Mr. Brun. Like your father was."
 
-I had it from an old man on the thirteenth, in a house I am not
-going to give you, beside the other word, the one I have used in this
-notebook for the people at my mother's table. I had carried it six
-days and not written it, because when I had it I did not know what it
-was and when I knew what it was I could not write, and I am writing
-it now because a Pinker said it on my dock in front of everyone who
-was on it like a man reading a name off a hull, and it stopped being a thing I
-was keeping and became a thing that was *said*.
+I had it from an old man on the thirteenth, in a house I am not going
+to give you, beside the other word, the one I have used in this
+notebook for the people at my mother's table. I wrote it down that
+night the way he gave it, and not once since, because when I had it I
+did not know what it was and when I knew what it was I could not
+write, and I am writing it again because a Pinker said it on my dock
+in front of everyone who was on it like a man reading a name off a
+hull, and it stopped being a thing I was keeping and became a thing
+that was *said*.
 
 Godrick.
 
@@ -220,7 +226,7 @@ That is what my father was. I had the word for it from the mouth of
 the man who buried his brother two days late, and I have no better
 authority on this water, and I am not going to look for one.
 
-<!-- CANON? Q19.2 (a): the word "Godrick" is said on the page for the first time, by Juztin Pinker on the Brun dock as they leave; Clay had it from Hark on Dec 13 (13-B (A), the Week 2 lane's prose governs what Hark said). -->
+<!-- CANON? Q19.2 (a): the word "Godrick" is said aloud, in company, for the first time, by Juztin Pinker on the Brun dock as they leave. Clay had it from Hark on Dec 13 and wrote it once that night (Ep 13 24:50-66, "Your parents were Godricks"; 13-B (A)); this is its second writing. -->
 
 I looked at Oasii. He was looking at the water.
 
@@ -241,17 +247,17 @@ beside her with his hand flat on her back the whole way out of my
 water, and his bald head bare, and not shivering. Mr. Taylor off the
 balcony last of the grown men, to the wheel of the Board's launch,
 past the door with the coat over it, and he put his hand on the coat
-once, going by, the way you put your hand on a child's head. Oasii in the
-Pinker hull with Juztin, who did not look at him, and who moved his
-boot an inch so the man could sit.
+once, going by, the way you put your hand on a child's head. Oasii in
+the Pinker hull with Juztin, who did not look at him, and who moved
+his boot an inch so the man could sit.
 
 And Sophie, in mine.
 
-The Fon Brun. She had sat at my dock two days with men going past
-her and nobody had touched her, and she started on the first pull,
-and Sophie came down the dock with her coat buttoned to the chin and
-her wrists raw and got in, and stood in the cabin doorway where
-everyone stands, and looked back at the house.
+The Fon Brun had sat at my dock two days with men going past and not
+one of them had touched the boat, and she started on the first pull.
+Sophie came down the dock with her coat buttoned to the chin and her
+wrists raw and got in, and stood in the cabin doorway where everyone
+stands, and looked back at the house.
 
 Not a long look. The half-beat. The one she gives the wall. Given to
 my house, with the windows out and the plaster down and two dead men

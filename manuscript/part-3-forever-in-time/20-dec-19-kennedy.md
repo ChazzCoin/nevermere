@@ -18,15 +18,14 @@ The only vain thing the old man ever built was the way in. I wrote
 that on Tuesday with the house coming down the stairs behind me, and
 on Thursday it was the way in again, and this time it was ours.
 
-They had gone up the Snyder bank the way the others had, in the
-dark, under the willows. Kennedy and Matt and Roytoy and Billy Pond
-and Mr. Taylor with the shotgun, and the twins, and boys from
-Bridgewater and the Walk and the Park whose faces I did not see until
-after. Up the bank. Up the iron
-rail my great-grandfather hung in 1908. Through my bedroom door, that
-I had slept under for seventeen years. Onto the landing, at the fork, where she had turned
-her head a quarter turn on the third of December and looked down a
-hall at a time.
+They had gone up the Snyder bank the way the others had, in the dark,
+under the willows. Kennedy and Matt and Roytoy and Billy Pond and Mr.
+Taylor with the shotgun, and the twins, and boys from Bridgewater and
+the Walk and the Park whose faces I did not see until after. Up the
+bank. Up the iron rail my great-grandfather hung in 1908. Through my
+bedroom door, that I had slept under for seventeen years. Onto the
+landing, at the fork, where Lamar had turned her head a quarter turn
+on the third of December and looked down a hall at a time.
 
 <!-- CANON? The second route (beat 4) is the Dec 17 breach run backward: the Snyder bank, the 1908 balcony rail, Clay's bedroom, the landing. No file gives Kennedy's route; this is the one the house already has. -->
 
@@ -39,6 +38,8 @@ She had asked me one thing on a porch on the Hill. *Don't put
 yourself between us.* I was on my face on my mother's floor under my
 best friend's arm, and I kept it, and I would like to tell you I kept
 it on purpose.
+
+<!-- ECHO: Ep 18 16:155, the porch ask: "Don't put yourself between us." -->
 
 ---
 
@@ -130,6 +131,8 @@ her mouth and had not put it back, and on Thursday morning on the
 third step of my stairs there was nothing left to say and she did
 not say it.
 
+<!-- ECHO: Ep 17 12:260-264, "Okay" at the kitchen window, the hair out of her mouth. -->
+
 ---
 
 Once.
@@ -137,12 +140,12 @@ Once.
 ---
 
 I am going to give you what I saw and nothing I did not, and what I
-saw was his hat on the floor, because it was on
-the floor already, and it moved, when he did, and then he was on my
-mother's floor at the foot of my stairs with his face toward the
-cove, and his daughter was standing on the third step above him with the thing still up and her face doing nothing, Joel, the
-furniture face, the one I taught three boys to wear in a projection
-booth, and she had not needed teaching.
+saw was his hat on the floor, because it was on the floor already, and
+it moved, when he did, and then he was on my mother's floor at the
+foot of my stairs with his face toward the cove, and his daughter was
+standing on the third step above him with the thing still up and her
+face doing nothing, Joel, the furniture face, the one I taught three
+boys to wear in a projection booth, and she had not needed teaching.
 
 Then she turned.
 
