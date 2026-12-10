@@ -1789,6 +1789,26 @@ year (2002)". LA's "senior year" realization (autumn 2002) stays.
 
 **Binds:** Ruling 11's "senior year (early 2002)" reads as junior; Book 2 pages say junior.
 
+### Book 2 Movement II: the ETA and the exit (2026-12-10)
+
+**Resolved 2026-12-10 (crew voice-pass-and-entropy, R1 rulings 48-58; canon-editor):** E-7 to E-13 accepted and written
+into `bible/eta.md` (the Dec 7 orders, how the ETA reads an agent's death, agents not told of each other and the two names
+Hark gives, the needle as M83, Arcadia's place and cause, the lever's evidence). § Not yet ruled now holds only Dale's
+program and May 9 as an operation (Movement III). `characters/lamar-artare.md` Dec 7 line gains "orders received
+Saturday morning at the leased house before Arcadia". Rulings 55-57 and 58 (a) (the letter pinned before she left in the
+small hours of Dec 8; the Dec 13 approach; the stair minute; the Brun house admits Hark because he is not "them") bind the
+chapters and change no canon file.
+
+**Binds:** Book 2 Movement II chapters; Movement III may extend `bible/eta.md` but not contradict it.
+
+### Week spine Dec 7 line "After the body is found, she goes home" is stale (2026-12-10)
+
+**Resolved 2026-12-10 (R1 ruling 58, M2-5):** `plot/part-1-week-spine.md:430` ("After the body is found, she goes home.")
+is superseded by Book 1: she was gone before the lights came on (`p1/28:60-68`, `p1/28:156`). The spine line is not
+edited (not the canon-editor's claim); logged here so no chapter builds on it.
+
+**Binds:** Book 2 Dec 7 chapters follow Book 1.
+
 ---
 
 ## Open

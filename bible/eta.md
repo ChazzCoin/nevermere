@@ -50,6 +50,48 @@ At the Dec 2 contact, from the handler. The ETA has someone who sits where the B
 Movement I. On the page: "I was told that morning, on the water, by the people I was told things by."
 *Fits:* p1/05:49-53, 163; Clay never told her (p1/05:175).
 
+## Her Dec 7 orders (E-7, ruling 48)
+
+They came Saturday morning, at the leased house, by a man come onto land: the one break in E-1's "never on land". Stay;
+the Mondays stop; before the Park Walk, bring the Brun boy, alone and alive, to a place and an hour she would be given.
+She is never told why, and never told the ETA knows he is the boy (it does not, p3/06:186-213). This is what Arcadia
+saw delivered. The orders come before Arcadia.
+*Fits:* p3/06:186-213; p2/17:126-135 (the house "none of them have ever come through the door"); ruling 13 (no report of
+hers named him).
+
+## How the ETA reads an agent's death (E-8, ruling 49)
+
+A dead agent reads as burned; her orders die with her and must be remade from outside, which takes time. On her page,
+only what Hark told her it would buy; never "until the Walk".
+*Fits:* p3/03:281-287; p3/06:192; Clay is taken Dec 16 (p3/06) and Bishop is in his front room Dec 19 (p3/19).
+
+## Agents not told of each other (E-9, ruling 50; E-10, ruling 51)
+
+Agents are not told of each other. In the two days Hark names two: Mr. Votolato and Ron Zanaty. She had sat a night in a
+hospital corridor beside both and known neither. Oasii is never named in Book 2. How Hark had her reports: on her page,
+"He had them. He did not tell me how, and I did not ask." The writer-side source stays open (Oasii is the candidate; not
+ruled).
+*Fits:* p2/11:109-115; `bible/factions.md` § The ETA; `characters/ron-zanaty.md`.
+
+## The needle (E-11, ruling 52)
+
+M83 at a dose no one survives without being held (see § M83 from inside, above). Ch 12 gives effect and duration; Ch 16
+names it. Never named in Movement I or II.
+*Fits:* p2/23:153-170, 228-232.
+
+## Arcadia's death (E-12, ruling 53)
+
+Before noon Dec 7, the back-left slip of the Club boathouse, down the stone stair; her hands at his neck, trained,
+quick, no blood; left as he fell. Book 1 never states place, movement or cause (R1 §62), so nothing here contradicts a
+page.
+*Fits:* p2/15:252-276, 312-319; p1/28:113-153, 205-212.
+
+## The lever (E-13, ruling 54)
+
+On the Suite's table: her weekly reports on the Brun household in her own hand, and the ETA's file on the Bruns. None of
+her sentences names Clay as the boy. Which line was read above her as a reason is not shown and not guessed.
+*Fits:* ruling 13; p3/06:199-213; § The two lists above.
+
 ## Not yet ruled
 
-Dale's program, May 9 as an operation, and the Dec 7 orders: Movements II and III. Nothing here states them.
+Dale's program and May 9 as an operation: Movement III.

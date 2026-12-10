@@ -87,6 +87,8 @@ murder spree. (See `bible/macro.md`.)
   After a long, deeply important talk, she's told **Clay is the boy.**
 - Freaks out. Runs home. Doesn't know what to do.
 - **Dec 7, 2002 (Sat) — kills Arcadia.** Decides to talk to ETA.
+  Orders received Saturday morning at the leased house before
+  Arcadia (Book 2 ruling 48).
   Arcadia confronts her on seeing her enter and leave the house. He
   threatens to tell Clay and everyone else if she doesn't confess
   what's going on. Lamar freaks under pressure and kills him.
