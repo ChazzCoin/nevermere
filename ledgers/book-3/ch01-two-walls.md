@@ -1,7 +1,7 @@
 # Book 3, chapter 1 — *Two Walls* — continuity sheet
 
 Drafted 2026-12-10 by the lead (benchmark chapter for the Book 3 voice). File `manuscript/book-3-silence/01-two-walls.md`.
-Prose words: 2467. Addressed to Laurel (Howl), per open-questions Q1 (proposed).
+Prose words: 2346. Addressed to Laurel (Howl), per open-questions Q1 (proposed).
 
 ## What it holds
 The frame (2003, the rock porch, the lamp lit again); the wall seen from the hill as her dead home's wall, said once;
@@ -43,3 +43,7 @@ the hand on the living rock.
 ## Open
 - Whether chapter 1 should name the rule at all before chapter 10 (it names it without explaining it).
 - What Sophie saw from the porch on Dec 1 that told her the shape had started (Movement III spine; must be something visible from the hill before dark on Dec 1: the fog on the Cup, the boats, the Board's silence).
+
+## Revision (2026-12-10, lead, per story-editor review #61)
+Reopen-grade fixed: (1) the lamp: off Dec 17, lit for two nights at the end of that week (p3/26:254, Dec 20), dark through the winter, relit spring 2003; "three months" gone. (2) Frame: she writes spring 2003 before Clay's November; every reference to his book or his word "half-beat" removed; what she knows of his way of seeing is from watching him talk. "That is how they are to be said" (his narration) rephrased. (3) Aretha no longer counts windows (Lamar's tic); she stands in a door and looks at each thing until she finds the one that is wrong, which is the one-wrong-thing method Sophie inherits; the Dec 13 line now reads where Lamar was looking. (4) Header CANON? list now carries the ages, the glass-of-water rule and the relit lamp.
+Notes taken: narrating-the-narration cut to the glass of water and the plan; the brief's mechanism shortened to the weather sentence; the address is Laurel throughout, the wall given as "You know the wall. You drew it."; the archive-reader slip in the plan removed; lamp date corrected to Dec 17. Words after: 2346.

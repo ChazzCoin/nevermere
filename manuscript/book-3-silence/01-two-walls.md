@@ -1,4 +1,4 @@
-<!-- when: 2003 (writing, the fortress); the first memory, Laurel's house before 1807 | agrees with: p3/27:93-110 (the same walls, the hand, smelled of nothing), p3/27:280 (the only one who heard her), p3/10:150-228 (the fortress, the lamp off Dec 16, the washed wall, the hand on the rock), p1/19:20-60 (the room) | CANON?: the lamp lit again in 2003; the first memory's content; what she saw from the porch on Dec 1 (Movement III spine to fix) -->
+<!-- when: spring 2003 (writing, the fortress; before Clay begins his in Nov 2003, so nothing of his book is known to her); the first memory, Laurel's house before 1807 | agrees with: p3/27:93-110 (the same walls, the hand, smelled of nothing), p3/27:280 (the only one who heard her), p3/10:150-228 (the fortress, the lamp off Dec 17, the washed wall, the hand on the rock), p3/26:254 (the lamp lit again Dec 20), p1/19:20-60 (the room) | CANON?: the lamp relit for the Dec 20-21 nights and again in spring 2003; the first memory's content; her ages (five in the glass-of-water memory, twelve going on thirteen at the Fall, thirteen in 1998; overview Q3); the glass-of-water rule; what she saw from the porch on Dec 1 (Movement III spine to fix) -->
 
 # Two Walls
 
@@ -8,17 +8,15 @@ He asked me to write it down. He has asked others. He said each of us in our own
 
 I am on the rock porch. The fire pit is cold. It is spring, and the lake is up, and the Park is doing what it does in the morning, which is to look like nothing has ever happened to it.
 
-I lit the lamp again last night. I had turned it off in December so that they would think I was somewhere else, and for three months the whole Park looked up at a dark place in the rock where it had looked at a red light for four years, and nobody climbed up to see why. I knew nobody would. That is the kind of thing I know. Last night I lit it, and this morning I can see the window from the porch if I lean, red in the daylight the way a church window is red when the sun is behind it, and I leaned, and I looked at it for a while, and then I came and sat down with this.
+I lit the lamp again last night. I had turned it off in December, the morning I left this house with the boy, so that they would think I was somewhere else, and I lit it for two nights at the end of that week for a reason I will come to, and then it was dark again until last night. For most of the winter the Park looked up at a dark place in the rock where it had looked at a red light for four years, and nobody climbed up to see why. I knew nobody would. That is the kind of thing I know. This morning I can see the window from the porch if I lean, red in the daylight the way a church window is red when the sun is behind it, and I leaned, and I looked at it for a while, and then I came and sat down with this.
 
 ---
 
 From here you can see the wall.
 
-I am going to say this once, at the start, so that I do not have to say it again, and so that you will know what I am looking at every time I say I looked up.
+You know the wall. You drew it. A hundred feet through, round the oldest of the seven, the way a hand goes round a cup, and from this hill it is the first thing the light finds. They call the stone by the name of the other place now. The same stone went round the other place. The same hundred feet. I used to put my hand on it when I was small, going down to the water, the way the boy puts his on this one going down the hill, and it smelled of nothing there either.
 
-The wall round Laurel Park is a hundred feet through. It is made of the stone they call the Stone of Melancholia, and it goes round the oldest of the seven suburbs the way a hand goes round a cup. From this hill it is the first thing the light finds. The same stone went round the place I grew up in. The same hundred feet. I used to put my hand on it when I was small, going down to the water, the way the boy puts his on this one going down the hill, and it smelled of nothing there either.
-
-So every morning, from this porch, I look at the wall of a city that is gone, and it is standing, and there are people living inside it who do not know what it is. I give it a moment. The boy noticed the moment before he knew what it was for. He calls it a half-beat. I did not know I did it until he told me I did.
+So every morning, from this porch, I look at the wall of a city that is gone, and it is standing, and there are people living inside it who do not know what it is. I give it a moment. The boy noticed the moment before he knew what it was for, and asked me once what I was looking at, and I said the wall, which was true. I did not know I did it until he asked.
 
 That is the first thing. Two walls, and I have only ever been able to see one of them at a time.
 
@@ -26,17 +24,15 @@ That is the first thing. Two walls, and I have only ever been able to see one of
 
 I should say what this is going to be, so that you are not waiting for something else.
 
-It is not going to be what the boy wrote. He writes the way he does everything, by taking a thing apart on a table to see what it is made of. I have watched him do it to a sentence. It is a good way. It is not mine.
+It is not going to be the way the boy would tell it. He takes a thing apart on a table to see what it is made of. I have watched him do it to a sentence somebody said at supper. It is a good way. It is not mine.
 
-I am going to say what I saw, in the order I saw it, and when I have said it I am going to stop. That is the only way I know how to do this. When I was small a woman told me that if I ever had to tell what happened, I should tell it the way you give someone a glass of water: fill it, hand it over, take your hand away. Do not hold the glass while they drink. I did not understand her. I was five. I understand her now, and I am going to try.
+I will say what I saw, in the order I saw it, and when I have said it I will stop. When I was small a woman told me that if I ever had to tell what happened, I should tell it the way you give someone a glass of water: fill it, hand it over, take your hand away. Do not hold the glass while they drink. I did not understand her. I was five. I understand her now, and I am going to try.
 
-You should know something else before I begin, because it is true and because it will be in every page whether I say it or not. Writing this does not make me feel better. I had thought it might. He thought it might; I could see him thinking it, in the door, not coming in. It does not. It brings the thing back exactly as it was, with the weather it had, and I sit on this porch and feel the thing I felt then, and then I write down what I saw, and the feeling stays until I stop for the day.
-
-I am telling you so that when I stop in the middle of something you will know why. It is not that I forgot. It is that I had to put the glass down.
+Writing this does not make me feel better. I had thought it might. He thought it might; I could see him thinking it, in the door, not coming in. It brings the thing back exactly as it was, with the weather it had, and I sit on this porch in the weather of a day that is gone, and when it is too much I stop for the day. When I stop in the middle of something, that is why. I had to put the glass down.
 
 ---
 
-There is one thing I will not say. You know which. Nobody who knows says it. It is the one rule all of us keep, and I will keep it here, and when I come to the place where it should be I will go round it the way the canal goes round the Park. I am not going to explain the rule. If you are reading this you were told it, or you will be.
+There is one thing I will not say. You know which. It is the one rule all of us keep, and I will keep it here, and when I come to the place where it should be I will go round it the way the canal goes round the Park.
 
 Everything else I will say.
 
@@ -56,7 +52,7 @@ That is you. At the window. With your hand on the sill. The light on the book. I
 
 There is a second part to the memory and it is shorter.
 
-Another woman is in the doorway. I cannot see her face from under the table, only her shoes and the bottom of her skirt and her hand on the frame. She does not come in. She is counting. I did not know then what she was counting and I know now: she was counting the windows she could see from the door, the way she did in every room we were ever in, so that she would know how many ways there were out of it. She did that until the day she died. I do that now. I did it in the boy's front room on the thirteenth of December with his friends all round me and a girl dying on the floor, and I knew where the one window was and how far the door was from it.
+Another woman is in the doorway. I cannot see her face from under the table, only her shoes and the bottom of her skirt and her hand on the frame. She does not come in. She never came into a room until she had stood in the door of it and looked, the way she did in every room we were ever in, at each thing in it in turn, until she had found the one that was wrong or found that there was none. Then she came in. She did that until the day she died. I do it now, and I did it in the boy's front room on the thirteenth of December with his friends all round me and a girl dying on the floor, and the one wrong thing in that room was where the girl was looking.
 
 The woman at the window stops humming and says something to the woman in the door, and the woman in the door says, "Not yet," and the humming starts again.
 
@@ -64,11 +60,11 @@ That is all of it. A table, a book, a sill, a hum, a doorway, two words. I have 
 
 ---
 
-I am going to put down who I am, plainly, so that it is somewhere.
+Who I am, plainly, so that it is somewhere.
 
 I was carried out of a place that had been destroyed when I was two years old. I do not remember the place. I do not remember being carried. I was told about it by the man who did the carrying and by the woman who counted doors, and I will tell you what they told me, but I will tell it as what I was told, because that is what it is. There was a boy carried out of the same place at the same age. I did not know that until I was older, and when I was told, it was told to me the way you are told that the sun will come up: not as a hope. As a fact about the shape of things.
 
-Two women raised me. I am going to say their names in this book, in the places where they are, and then I am going to stop saying them, because that is how they are to be said. I said each of their names once to the boy, on this porch, in December, and did not say them again, and he understood that without my telling him, which is one of the reasons he is the boy.
+Two women raised me. Their names are in this book where they are, and after the place where they stop, I stop saying them. I said each of their names once to the boy, on this porch, in December, and did not say them again, and he did not ask me to, which is one of the reasons he is the boy.
 
 I grew up inside a wall like that one, in a city like this one, built by the same hands at the same time for the same reason, with water in it and a door under it. It fell. I was twelve, going on thirteen. The two women did not come through. I did.
 
@@ -78,13 +74,13 @@ That is who I am. The rest of this is how.
 
 ---
 
-I want to say one thing about how I see, because the boy made a study of how he sees and you should have the other one.
+How I see, since you taught the two women and they taught me and you should know what became of it.
 
-There is a television show I watch. It does not matter what it is called. I watch it the way the woman in the doorway counted windows. In any scene there is one thing that is wrong, one thing a person does a half-second before they should or a half-second after, one cup set down on the wrong side of a plate, and if you find that thing you know the whole scene, and if you know the scene you know the show. I can get half an hour out of three seconds of it. The boy's friends think it is a joke I make about myself. It is not a joke. It is the only thing I know how to do.
+There is a television show I watch. It does not matter what it is called. I watch it the way the woman in the doorway looked at a room. In any scene there is one thing that is wrong, one thing a person does a half-second before they should or a half-second after, one cup set down on the wrong side of a plate, and if you find that thing you know the whole scene, and if you know the scene you know the show. I can get half an hour out of three seconds of it. The boy's friends think it is a joke I make about myself. It is not a joke. It is the only thing I know how to do.
 
 I learned it watching a city come apart. You learn to see the one wrong thing in a room because the one wrong thing is how it starts, and if you see it early enough you have time to find the door. I saw the one wrong thing on this water on the first of December, from this porch, before dark, and I knew the whole scene, and I knew the show, and I had seen the show before.
 
-I will come to that. It is near the end. Most of this is before it.
+That is near the end. Most of this is before it.
 
 ---
 
@@ -94,7 +90,7 @@ I am going to stop in a moment. Not because I have run out. Because of the thing
 
 Before I stop I will tell you what I am going to do, so that you can hold me to it.
 
-I am going to start in your house, because that is where I start. Then the woman who counted doors. Then the other wall, and the other city, and the other woman, and what the city was like inside before anyone pulled the first board. Then the boards. Then the two of them, and what they did, and the dark, and coming through. Then this water, and what it had made of what happened, and the family, and the window, and the boy. Then the girl who was sent for me, and what I saw her not know. Then the summer the boards started again here. Then the three weeks, which you will have from him already, and which I will give you short, from a foot away.
+I am going to start in your house, because that is where I start. Then the woman who counted doors. Then the other wall, and the other city, and the other woman, and what the city was like inside before anyone pulled the first board. Then the boards. Then the two of them, and what they did, and the dark, and coming through. Then this water, and what it had made of what happened, and the family, and the window, and the boy. Then the girl who was sent for me, and what I saw her not know. Then the summer the boards started again here. Then the three weeks, short, from a foot away, because they were his to live and I was only standing near them.
 
 Then the porch. Then I will stop for good.
 
