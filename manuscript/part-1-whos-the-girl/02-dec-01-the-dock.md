@@ -16,7 +16,8 @@ under for the wind. There is a low bench around it. There is no
 roof. There has never been a roof. My grandfather told my father
 that a man who needs a roof on his own dock has lost the argument.
 
-It is the most beautiful place I have ever stood. The dock at night
+It is the most beautiful place I have ever stood. I am not taking it
+back. The dock at night
 in December, with snow on the canal and the fire going and the
 boats coming in one after another out of the cold — that is the
 Nevermere I would die for. Whatever else this notebook has to put
