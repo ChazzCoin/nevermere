@@ -191,9 +191,7 @@ Lamar tied up at the inside of the dinghy and came up onto the dock
 with a thermos in both hands and her hood up and her face in the
 firelight.
 
-I am going to tell you what the dock did when she came onto it,
-because I have thought about it more than almost anything else in
-this entry, and I have not got to the bottom of it.
+Here is what the dock did when she came onto it.
 
 It rearranged itself.
 
@@ -201,7 +199,24 @@ Not the people. The *dock*. I know how that sounds. The fire drew
 better. I swear to you the fire drew better; it had been sulking in
 the wet wood and it stood up when she came up the granite. Matt's
 shoulders came down off his ears. Kennedy put the lid back on the
-tin, as though company had come and the room should be straight.
+tin, as though company had come and the room should be straight. The
+water under the dock, which had been slapping the pilings all evening
+the way it does in a thaw, went quiet, or I stopped hearing it, and
+the granite she came up was wet and black and she came up it the way
+she comes up everything, as if it had been put there for her, with
+her hood down and the fire finding the side of her face, and the
+whole cold cove with its eleven boats and its dead boy seemed for the
+length of a breath to have been waiting all day for exactly this, for
+her to come up the granite with a thermos, so that it could be a
+Sunday night again and not the morning after, and I was going to
+tell you that is what she does to a place, that she is the thing a
+place has been waiting for, I had the sentence —
+
+I have just read that back. The dock did not do any of it. I did. I
+am leaving it so you can see how far I got before I noticed, which
+was further than I would have got on Wednesday and not as far as I
+would have got on the first.
+
 Rachel —
 
 Rachel did not move.

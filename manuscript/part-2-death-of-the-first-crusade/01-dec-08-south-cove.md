@@ -19,7 +19,8 @@ I am not going to write Saturday night again.
 
 I wrote it. It is the entry before this one, and it cost me what it
 cost me, and I am not going back into that room with the music
-still going and the lights down and Rachel's weight coming onto me
+still going and the lights up white and flat and Rachel's weight
+coming onto me
 all at once like a boat taking water. You have it. I cannot carry
 it twice.
 
@@ -91,11 +92,16 @@ wall, and the wall goes with you on your left hand the whole way,
 grey and wet and a hundred feet of it, with the thaw running down
 its face in a thousand small lines so that for once the thing
 looked like it was doing something. It looked like it was weeping,
-Joel. The whole length of it, into the canal, the morning after.
+Joel. The whole length of it, into the canal, the morning after, a
+hundred feet of grey stone with the thaw coming off it in a thousand
+lines, the way I would have told you her face looked that week if I
+had still had the sentence I used to have for her face, and I reached
+for it going down the inside of the wall with Rachel's brother dead
+behind me, the sentence, the one from the dam and the first night of
+the month, and —
 
-Strike that. A wall does not weep. A wall drains. I am leaving the
-sentence so you can see where I reached, and I am not standing
-behind it.
+It did not come. A wall does not weep. A wall drains. I am leaving
+where I reached so you can see it, and I am not standing behind it.
 
 The cove opens on your right.
 The woods come down steep to the water on the far side, black pine
