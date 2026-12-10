@@ -1762,6 +1762,10 @@ now says so. `bible/macro.md` order table updated (Lamar, Sophie, then Hark late
 
 ### Glossary "Lamar" entry names a Lamar Brun with a sister (2026-12-10)
 
+**Resolved 2026-12-10 (lead, under delegation; crew voice-pass-and-entropy ruling 31):** the entry was a stale
+template pointing at a file that does not exist; deleted. Mar and Marmar are Clay's names for Lamar Artare (Chazz).
+The travelers' lists' "a.k.a. Mar" stays.
+
 `bible/glossary.md:44-49` has a character entry "Lamar": aliases "Lamar Brun (full); Mar (his sister's nickname)",
 source of truth `characters/lamar.md` (no such file). Lamar Artare is the only Lamar in the cast and Clay is the
 Brun. Looks like a stale early-draft entry; Chazz has now made Mar/Marmar Clay's names for Lamar Artare. Left as is

@@ -8,8 +8,8 @@ in `plot/book-2-entropy/open-questions.md`.
 
 ## Who is writing
 
-Sylvie Shaman, born 1756, who has been Lamar Artare on this water since her first year here (the year is not fixed in canon) and "Mar" to the two men who
-have known her longest. Two hundred and forty-six years old in a seventeen-year-old's body, kept there by M83.
+Sylvie Shaman, born 1756, who has been Lamar Artare on this water since the summer of 1999 (fixed by Book 1,
+p1/10:170-187), and Mar, and Marmar, to the one boy who named her so. Two hundred and forty-six years old in a seventeen-year-old's body, kept there by M83.
 Trained for centuries by Andrew and Hark as a traveler; broken and re-made by Dale Plackers after the Oust;
 sent to Nevermere to find a girl; fell in love with a boy who turned out to be the other half of the thing she
 was sent to find. She reported Sophie to the ETA, and that report is what started the killing. She killed
