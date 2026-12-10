@@ -154,7 +154,7 @@ moved it; nobody will — and Rachel touched it going past, every
 circuit, with two fingers, without looking, the way you touch a
 doorframe in a house you grew up in.
 
-I had him back before the next sunset. The boy on the bench watching
+I had him back before the next midnight. The boy on the bench watching
 his best friend's girl touch a stick did not know that.
 
 ---

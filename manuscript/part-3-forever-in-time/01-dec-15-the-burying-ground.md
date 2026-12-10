@@ -262,7 +262,7 @@ You can see it from everywhere. I did not look at it; I have looked
 at it enough for one notebook. She did. Once. A half-beat, going
 past Arcadia's stone, her head turning toward it and stopping and
 coming back, the way a boat checks on a line. Then she had her eyes
-on the grass again. I am not putting a word on that. It is the third
+on the grass again. I am not putting a word on that. It is another
 space I have left for her in this notebook instead of a word, and I
 am going to need a page for them.
 
