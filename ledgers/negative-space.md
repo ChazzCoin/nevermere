@@ -46,13 +46,40 @@ The `negative-space-discipline.md` rule reads this file. The
 <!-- Add per-block entries as scenes draft. Group by unit
      (chapter, episode, arc) if helpful. -->
 
-### Unit 1 — <name>
+### Unit 1 — Ep 1, Sun Dec 1 (*Initiation*)
 
-#### Scene 1 — <date / time block>
+Only what the prose or canon fixes. Anything else is marked tentative,
+with its source.
+
+#### Cold Open — Sun Dec 1, afternoon to the first hour after dusk (the Step)
 
 | Character | Location | Activity | With | Hint / payoff link | Status |
 |-----------|----------|----------|------|---------------------|--------|
-|           |          |          |      |                     |        |
+| Lamar | Not stated. She was on the porch that morning (`01:228-230`) and is at the dock before Clay arrives | Unseen | — | FS-01 | confirmed (absence only) |
+| McWaters | His home (`plot/part-1-whos-the-girl.md:142`) | Killed "Sun Dec 1 night" (`notes/inconsistencies.md § McWaters`); exact hour unstated, but before Arcadia reaches the dock | killer unstated | knowledge.md § McWaters | confirmed (date); tentative (hour) |
+
+#### Scene 2 — Sun Dec 1, evening (the dock)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Arcadia | On the water, a quarter mile out and closing; before that, unstated | Coming to tell Clay; has heard the Pinkerton news from an unstated source (`02:292`) | — | FS-02 | confirmed (arrival); source tentative |
+| Lamar | At the dock, on the page | Per the spine: "performing normal"; she has known Clay is the boy for weeks (`plot/part-1-week-spine.md:125-127`) | — | FS-01, K-1201-03 | tentative (spine, writer-side) |
+| The Board | Not stated | Signed a water-wide curfew; Pinkerton Law called in (`02:290-293`) | — | FS-07 | confirmed (fact); where and when unstated |
+
+#### Scene 3 — early Mon Dec 2, past midnight (the channel)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Arcadia | Clay's dock, at the coals, after the Fon Brun leaves | Unseen after the willows take him (`03:18`) | alone | FS-02 | confirmed (last sight) |
+| Kennedy | Panorama Cove, toward her house | Home "before my parents notice" | — | FS-06 | confirmed (destination) |
+| Matt | His own boat, Panorama Cove | Unseen after crossing over | — | — | confirmed (last sight) |
+| Pete, Rachel | South Cove | Up her dock; Pete's next movement unseen | — | — | confirmed (last sight) |
+
+#### Scene 4 — Mon Dec 2, toward dawn (the bedroom)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar | On the page; she goes up to the house ahead of Clay (`03:144-146`), unseen for a minute | Unseen interval between the bank and the bed | — | FS-03 (the ring room) | confirmed (interval only) |
 
 ---
 
