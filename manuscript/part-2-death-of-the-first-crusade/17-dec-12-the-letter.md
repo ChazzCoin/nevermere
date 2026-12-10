@@ -188,8 +188,6 @@ Avenge them.*
 
 *Saturday.*
 
-<!-- CANON? The letter's text: bible/objects.md:230-237 and the Dec 12 beat-out give its three parts (small details about what is going on; an account of the night Clay's parents died, readable two ways; "fight back with everything. Kill them all. Avenge them"); written Sat Dec 7 (ruling 31); read as farewell not confession (ruling 1, 12-A (A)). The May 9 details (the hall light, the pushed-back chair, the father's coat, Lamar at the dock at six) are invented here as the two-reading mechanism and are flagged: the Week 1 lane's Ep 1 refuses to describe that morning (01-dec-01-cold-open.md:19), so nothing contradicts them yet. Dec-2002 Clay does not catch the second reading (Q12.5 a). -->
-
 ---
 
 That is the letter.

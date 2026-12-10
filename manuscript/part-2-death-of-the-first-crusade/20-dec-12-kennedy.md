@@ -10,8 +10,6 @@ Kennedy came at dusk, alone, in the Votolatos' small boat, the
 outboard that lives behind their launch, with one arm, and tied up
 at my dock with her teeth.
 
-<!-- CANON? The Votolatos' second boat (a small outboard kept behind the launch): no file. The smallest way for Kennedy to take a boat her father does not miss while his launch stays in the slip for the Vestavia run. -->
-
 That is the whole of her. Eleven stitches and the sleeve pinned, a
 boat her father did not know she had taken, up the Limerock past a
 Pinkerton at every Board dock on the one day the Board had asked the
@@ -80,8 +78,6 @@ was cedar, the smell a good clothier's gives a coat, and under it,
 faint, the cold lake smell she had meant, which a card does not pick
 up from a coat unless the coat has been out in it a long time.
 
-<!-- CANON? Kennedy's evidence: no file says what it is (spine THIN; kennedy-votolato.md:39-40 gives only "evidence about her father"). Rendered as the smallest set: her father on the water four hours Dec 10 night in the family boat, a lie about the Board, and a Flat Rock Village clothier's ticket timed 11:15 p.m. The clothier is the Week 3 lane's Dec 15 store (part-3:31-34; Ep 15 04-dec-15-flat-rock-village.md) and is unnamed here. The mission must not confirm (Votolato revealed Dec 17). -->
-
 "And there's this." Her hair went back in. "He's got a key on his
 ring for a boat we don't have. Brass. Not ours, not the Board's. I've
 known every key on that ring since I could reach it. It wasn't there
@@ -114,8 +110,6 @@ She looked at me a long moment with the piling cold under her.
 "Neko." Billy and Dash were on the Pete work with Huron. Neko was
 the one who could sit in a boat for six hours and not be a shape.
 "You know him. You won't know him."
-
-<!-- CANON? Neko (characters/supporting.md:23-24, school-side Machine loyalist) as the Abyss boy put on Kennedy; the Abyss roster in Clay's Dec 12 use (Huron, Billy and Dash on Pete) is the drafter's. -->
 
 "Fine," Kennedy said. It was the first time anyone had said *fine* to
 me that week who meant it. "And the second thing."
