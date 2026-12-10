@@ -654,7 +654,7 @@ order, item 6). It records what Clay knows by the **end** of each day.
 `plot/part-1-whos-the-girl.md`, not yet prose: a drafter reads it
 as the target, and the fold replaces it with event IDs. "Must not know"
 lists the traps from `files/R1-audit.md` § Knowledge-curve spoilers.
-Weeks 2 and 3 are added when their spines land.
+Weeks 2 and 3 are added when their spines land (added 2026-12-10).
 
 **Standing "must not know" for Week 1:** Lamar is ETA or killed
 his parents. Sophie is the girl ETA hunts (until Sat Dec 7, when the
@@ -818,6 +818,348 @@ key. Any Nov-2003 line implying Lamar lives.
   (`part-1-week-spine.md:413-416`).
 - Must not know: who killed Arcadia (earliest Dec 11 or Dec 13,
   open-questions Q1). Pete is still unmissed.
+
+### Weeks 2 and 3 (spine-planned, on the writer's rulings of 2026-12-10, `files/R1-rulings.md`)
+
+Every entry below is **spine**: planned in `plot/part-2-week-spine.md`
+(Dec 8-14, cited `p2:`) and `plot/part-3-week-spine.md` (Dec 15-22,
+cited `p3:`), settled where an option block exists by the rulings in
+`files/R1-rulings.md` (cited "ruling N, option X"). No event IDs yet;
+the fold replaces each entry with them. Nothing here is earlier than
+the spine or the rulings place it. Ep 21 carries two days (Dec 21 and
+Dec 22).
+
+**Standing across Weeks 2-3.** Lamar lives, writer-side, and Clay never
+learns it in Book 1 (`p3:278`, `p3:1099`, `p3:1406`). Ring: Clay wears it
+from Mon Dec 9 (ruling 3; the Week 2 spine marks no RECOMMENDED between
+R-a and R-b, `p2:614-622, 1295-1298`, so R-a, Dec 9, applies); he may
+suspect it is the key and nobody confirms it to him
+(`p2:611-613`). Melancholia as a place name (the Village, the Stone, the
+Cafe) is exempt and carries no charge; the word's meaning waits for Dec
+21 (ruling 5).
+
+### End of Sun Dec 8 (Ep 8): spine
+
+- Learns, from Rachel on the Red Bricks walk: she believes Lamar is
+  hiding something and that Arcadia was looking into her, at Rachel's
+  asking (`p2:153`, `p2:268-275`). Clay hears it and says nothing
+  (`p2:240-241`). He suspects the girl at the centre is Sophie, without
+  knowing how, and wonders who else knows (`p2:152-153`, `p2:226-228`).
+  Papers on Lamar's family still unread in his bag (`p2:228, 253-254`).
+- Must not know: that Lamar killed Arcadia; that Pete is gone (his
+  absence goes unnoticed, `p2:228, 259`); Lamar's needle or deal
+  (`p2:256`).
+- Alternatives (unruled): Q8.1 (b), Rachel accuses Lamar of the murder
+  outright (`p2:276-279`); the default above is (a), the spine's lean
+  (`p2:280`).
+
+### End of Mon Dec 9 (Ep 9): spine
+
+- Learns: nothing new (`p2:348`). Clay puts the ring on, in the Artare
+  Suite, Lamar watching (ruling 3, R-a; `p2:615-619`); an act, not a
+  piece of knowledge.
+- Must not know: as Dec 8. The last night he and Lamar sleep in the
+  same bed (`p2:365-366`); the page does not mark it as such.
+
+### End of Tue Dec 10 (Ep 10): spine
+
+- Learns: Mrs. Smith is dead (the morning scene is the Smith house or
+  Matt coming to Clay; how she dies is Q10.3, `p2:461-462`, `p2:457`). Fake
+  and Kennedy were shot and live; the bullet was meant for Kennedy, Fake
+  stepped in, her wound is light, she is seen to and home that night, not
+  hospitalized (ruling 12, `p2:497-501`). Pete has been missing since
+  Fri Dec 6 (`p2:457-458`, `p2:473-475`).
+- Must not know: who took Pete; who shot (`p2:155`); that Andrew is
+  involved (`p2:259`).
+- Alternatives (unruled): who notices Pete first, Q10.2 (a) Rachel,
+  (b) Clay counting the five in a hospital corridor (`p2:509-515`); how
+  Mrs. Smith dies, Q10.3 (a) news only, (b) same incident as the
+  shooting (`p2:516-521`); whether Lamar is on the page, Q10.4 (a)
+  yes, the last ordinary sighting (spine lean), (b) no (`p2:522-528`).
+
+### End of Wed Dec 11 (Ep 11): spine
+
+- Learns: Whitney is dead and Ron is gravely wounded and alive; he
+  was there (`p2:549-553`, `p2:647-649`). Ron was ETA-aligned and
+  Whitney's death turned him (ruling 13; `p3:186, 1058-1062`). The door
+  opens to him when he walks up to it: the time-machine vault, the first
+  door; machine and vent seen, nothing further opened or named (ruling
+  3; `p2:564-569`, `p2:606-613`). Arcadia told Dev to trust only Clay
+  (Dev; `p2:561-563`). A Pinker says Lamar murdered Arcadia, and that
+  the Pinkers watched and stood down on Arcadia's order; Clay hears it
+  and sets it aside (ruling 1, option 11-A (A); `p2:570-572`,
+  `p2:583-597`, `p2:650-652`). Lamar cannot be found; he finds Rachel
+  in her place (`p2:629-631`).
+- Must not know: that Lamar is ETA or killed Arcadia (the sentence is
+  heard, not accepted; ruling 1); where Lamar is (with Hark, never
+  shown, `p2:634-635`); that Whitney was Hark's Godrick (`p2:636-639`);
+  that the ring is the key (he may suspect, `p2:611-613`); the deeper
+  threshold and the library (`p2:609-611`).
+- Mr. Wittle and Sam Lovato are dead; Clay learns it today at the
+  Captive Mind weekly, or on Dec 12 (see alternatives; `p2:556-558`,
+  `p2:701-712`).
+- Alternatives (unruled): Q11.1 (a) news of Mr. Wittle and Sam Lovato
+  at the Captive Mind Dec 11 (spine lean for Wittle if budget holds),
+  (b) held to Dec 12 (`p2:701-712`); Q11.5 how Ron's turn reaches
+  Clay: the only route the spine offers is (b) Ron tells Clay something
+  on English Lane only an insider would know (`p2:734-742`; the spine
+  leaned (a), "not this week", which ruling 13 overrides on the day but
+  not on the mechanism).
+
+### End of Thu Dec 12 (Ep 12): spine
+
+- Learns: Lamar's letter, read as farewell, not confession (ruling 1,
+  option 12-A (A); `p2:791-800`); found by Clay and Rachel (`p2:760`),
+  written Dec 7 (ruling 31). It holds an account of the night his
+  parents died, which he reads as a girl remembering the worst night of
+  his life; he does not catch the second reading (`p2:794-798`), and
+  *fight back ... avenge them* (`p2:765-766`). The hidden room off his
+  parents' office: files on every friend and every friend's family, a
+  database of the lake (`p2:770-773`). "Royal" is an organization
+  sworn to protect a young girl living on the lake; he gets it half
+  right and does not yet know his parents were Godricks (`p2:774-778`).
+  A single page on an untraceable man; he guesses Hark, and guesses Hark
+  leads the ETA, which is wrong (`p2:779-781`, `p2:841-842`). Kennedy
+  comes to him with evidence about her father; he has her followed and
+  scouts with her; the mission does not confirm it (`p2:782-786`,
+  `p2:842-844`). A Day of Mourning is in the title (`p2:787`; its form
+  is Q12.3, below). The name Mr. Panorama keeps turning over
+  (`p2:863`).
+- Must not know: that the letter was planted as Hark's exit cover
+  (`p2:760-762`, `p2:829-832`); that his guess about Hark leading the ETA is
+  wrong (`p2:781`, `p2:848`); that his parents were Godricks
+  (`p2:776-777`); that Votolato is ETA (`p2:785-786`); "Melancholia"
+  appears nowhere in the room (`p2:777-778`); where Lamar is
+  (`p2:872`); Sophie is the girl (the shape is there, the click is held
+  for Dec 13, `p2:822-826`).
+- Alternatives (unruled): Q12.3 the Day of
+  Mourning: (a) public and lake-wide, with a roll-call of Mrs. Smith,
+  Whitney, Mr. Wittle and Sam Lovato, (b) the gang's own private day
+  (`p2:883-892`); Q12.5 whether Nov-2003 Clay has caught the
+  letter's second reading: (a) no, he reads it as he read it then, (b)
+  yes, forward hint in tone only (`p2:898-905`); Q12.6 what sends him to
+  Mr. Panorama: (a) a file points there, (b) his own leap
+  (`p2:906-915`); Q12.7 Whitney's Godrick role: (a) her file in the
+  hidden room is unlike the others, (b) Hark tells him Dec 13
+  (`p2:916-921`); Q11.1 (b) puts Mr. Wittle and Sam Lovato's news here
+  rather than Dec 11.
+
+### End of Fri Dec 13 (Ep 13): spine
+
+- Learns, from Hark and the Pinkers at Mr. Panorama's: Mr. Panorama is
+  Hark, the Pinkers have long known him; Hark tells him a family
+  secret, a question his parents taught him, and Clay confirms it
+  (`p2:939-942`). Sophie is the girl;
+  protect her at all costs (`p2:943-944`). He rescues her from the boat
+  in Flat Rock; Van Buuren hands her over and shows his face
+  (`p2:945-951`). From Huron and then Lamar herself, in his house:
+  Lamar was ETA and killed Arcadia; this is the first time Clay knows
+  (ruling 1, option 13-A (A); `p2:954-958`, `p2:971-975`). He sees her
+  fall, is pulled from the room in the chaos, and never sees the body
+  again; Lamar is dead to him (ruling 4, option 13-C (A); `p2:1030-1039`,
+  `p2:1069`). From Hark, in fragments Clay pulls and turns over (ruling
+  2, option 13-B (A); `p2:982-1000`): time is a god, "the mother nature
+  of the universe. Always wins"; the word Alignment; the Oust, by which
+  Born Curious (founded 2,829 AD by a team led by Andrew Copeland) was
+  taken over by Bishop and became the ETA; that Hark has lived about
+  five thousand years; that Clay's parents were Godricks, of the
+  Sacred Society called the Royal Godricks (`p2:985-998`). That night
+  he realizes Hark and Van Buuren are the same man (`p2:961-962`,
+  `p2:1071-1072`).
+- Must not know (ruling 2, option 13-B (A); `p2:1001-1010`,
+  `p2:1072-1074`): that he is the boy or Andrew Copeland's alternate
+  self; Melancholia and the ark; the catastrophe; Sophie's origin
+  beyond "the girl"; the library; that Lamar lives or that her death
+  was staged; that Pete was taken by Andrew; that Votolato is ETA; who
+  the telling partner is (`p2:1064`).
+- Alternatives (unruled): Q13.5 whether Hark names Andrew Copeland:
+  (a) yes, as BC's founder only, (b) "the founder", unnamed until Week 3
+  (`p2:1151-1155`; `p2:990-992` lists the name under what Hark may say,
+  and `p3:430-431` conditions Dec 16 on (a)); Q13.3 the partner:
+  (a) present and unnamed, (b) named (`p2:1137-1143`); Q13.1 the safe
+  question: (a) the writer supplies it, (b) Clay will not write it
+  down (`p2:1126-1130`); Q12.7 (b) puts Whitney into Hark's telling.
+
+### End of Sat Dec 14 (Ep 14): spine
+
+- Learns: all of Dec 13, plus that the Abyss opened the vault door
+  without him, by their own means: the first door, relocked to anyone
+  without the ring (ruling 3, option 14-B (A); `p2:1197-1208`,
+  `p2:1230-1231`). A Midnight Ball is held, a real society ball with
+  the old families closing ranks (ruling 7, option 14-A (A);
+  `p2:1181-1190`). The Machine meets in his living room; the assignment
+  is to find the ETA (`p2:1242-1244`).
+- Must not know: as Dec 13; the deeper threshold, which answers only to
+  Sophie and him, stays shut and unnamed (`p2:1206-1208`); who Clay is
+  waits for Dec 21 (`p2:1227`); Lamar is "dead", casket closed Dec 15
+  (`p2:1224`, `p2:1263`).
+- Alternatives (unruled): Q14.1 who goes to the ball: (a) Clay alone,
+  (b) Clay with Rachel (`p2:1274-1280`); Q14.2 whether Sophie goes down
+  the tunnel: (a) no (spine lean), (b) yes (`p2:1281-1287`).
+
+### End of Sun Dec 15 (Ep 15): spine
+
+- Learns: the funeral and the graveyard, with Sophie a step behind
+  him: Lamar's tombstone, closed casket (ruling 4; `p3:210-212`,
+  `p3:274-278`). Evan Stone brings word of a man captured trying to
+  reach the room at the end of the tunnel, Oasii (`p3:217-219`). From
+  Oasii, the war's shape and not its history: the ETA is in Nevermere in
+  force, wants the girl, Bishop is real and close, the killings are
+  chosen, not random (15-A, CHOSEN, ruling 33; `p3:235-239`). Votolato
+  is tailed through innocuous places, speaks to a suspicious figure, and
+  walks into a clothing store in Flat Rock Village and does not come out
+  (`p3:224-227`, `p3:296-300`). Clay suspects Votolato; he does not know
+  (`p3:300`). He opens the Dec 4 papers on Lamar's family tonight
+  (Q15.3 (a), ruling 33; contents flagged `<!-- CANON? -->` and kept
+  short of what the confession gave, `p3:367-378`). Nobody says why the
+  casket is closed (Q15.1b (a); `p3:354-359`).
+- Must not know: Melancholia and the ark (15-A, ruling 5; `p3:240`);
+  the boy (`p3:241`); Votolato is ETA (`p3:242`, `p3:304`); Oasii's
+  Godrick side (`p3:243`, `p3:289`); that Lamar lives (`p3:278, 288`).
+
+### End of Mon Dec 16 (Ep 16): spine
+
+- Learns, from his interrogators in the white room: the ETA wants
+  Hark's location and the girl's (`p3:402-404`, `p3:484-486`). From the
+  woman: the ETA hunts a *boy* Lamar had been searching for, "possibly
+  Pete"; Clay has nothing to give and does not know about a boy
+  (`p3:405-408`, `p3:486`). From Simone Westgrey in the next cell: she
+  is Hark's agent, sent to save him; Bishop was once Hark's protege and
+  travel partner and they broke over Alignment as a gift or a weapon;
+  the house is the ETA's and they are hunting a girl whose face they do
+  not know (16-B (A), CHOSEN, ruling 33; `p3:409-411`, `p3:452-459`).
+  Simone dies in his arms in the breakout (`p3:415-417`). From Pete,
+  that night: he was taken at Honey and the Pot by a man in a white suit
+  and a bright green tie, Andrew Copeland, taught "the ways of a
+  traveler", and sent back to help protect Clay and Sophie; he came back
+  with Mr. Taylor, Mr. Bruce and the Pinkers (16-A, ruling 10;
+  `p3:422-430`). Clay does not see Andrew; Andrew is never on the page
+  (ruling 10; `p3:556-558`). Sophie was moved to her fortress while he
+  was gone (15-B (B), CHOSEN; `p3:263-267`, `p3:472-474`).
+- Must not know: that he is the boy or Andrew's alternate self; he
+  reads the woman's "boy" as Pete and "protect Clay and Sophie" as the
+  job Hark gave him Dec 13 (`p3:432-447`, `p3:493`); where or when Pete
+  went; Pete's account of Bishop's machinery; anything of Lamar's exit
+  (`p3:432-436`); Howl, Melancholia, why Hark wants Clay alive beyond "he
+  said you matter" (`p3:457-459`); where the white room is, he never
+  learns (Q16.2 (a); `p3:545-550`); the woman's name (`p3:551-555`).
+
+### End of Tue Dec 17 (Ep 17): spine
+
+- Learns: the house fills with Pinkers, Royals, the gang and Rachel and
+  they vow to protect Sophie (`p3:570-573`). The ETA attacks; Mr.
+  Votolato reveals himself as ETA, seen across the water or the lawn
+  (Q17.1 (a); `p3:576-579`, `p3:690-698`). The house falls; the
+  defenders escape through a secret passage; the ETA takes Sophie,
+  Rachel and Page Pinker, because they cannot tell which girl is she
+  (ruling 26, 17-A; `p3:580-583`, `p3:595-601`, `p3:644-647`). Mr.
+  Fisher and Willason Pinker are dead (ruling 26; `p3:602-608`). Eve
+  Laswell is among the Royals, unexplained, an aunt protecting a niece
+  (Q17.2 (a); `p3:699-703`). The Captive Mind's bunker opens and the
+  younger members go below; Clay's house has its own bunker (ruling 27,
+  17-B; `p3:615-621`).
+- Must not know: where the girls are held (the Dec 18 plan gives it);
+  who gave the house away; Oasii's side; the boy (`p3:650-651`);
+  Eve is Sophie's future self (`p3:592-593`, `p3:703`).
+
+### End of Wed Dec 18 (Ep 18): spine
+
+- Learns: the Valley Hill house is an allies' hideout, kept up behind a
+  ruined face, reached through Illene and Laila (`p3:717-723`,
+  `p3:761-762`). The Machine meets, suburb by suburb, and the allies
+  from Valley, Bridgewater and Plantation will fight (`p3:726-733`,
+  `p3:762-763`). The girls are held in his own house; Oasii, brought
+  from the Brook as the man who knows the ETA, tells them (Q18.1 (a),
+  ruling 27; `p3:764-767`, `p3:805-813`). The plan: back to Clay's house
+  to ambush the ETA and rescue the girls (`p3:734-735`). Kennedy's
+  decision about her father forms tonight, seen only in what she does
+  and does not do (`p3:736-739`). Who is dead and who is taken is
+  counted aloud (`p3:724-725`, `p3:775-778`).
+- Must not know: as Dec 17; Bishop's face (`p3:768`); whose house this
+  is (Q18.2 (a), unstated; `p3:814-816`); Oasii's side; the boy;
+  Melancholia (`p3:767-768`).
+
+### End of Thu Dec 19 (Ep 19): spine
+
+- Learns, at Clay's house (ruling 27, 19-A): the girls are bait in the
+  room, bound, when Bishop speaks (19-D; `p3:911-915`). Bishop is real
+  and led the ETA; Clay sees his face (`p3:843-844`, `p3:936-937`). His
+  doctrine only (19-C, ruling 27): in the future the two of them can't
+  live; a power that shouldn't be touched by man; humanity's destiny
+  isn't in living forever or a miracle for life; "this is playing God";
+  Clay and Sophie as loopholes (`p3:845-848`, `p3:891-898`). Bishop
+  also says, "Your parents did not save the world, Clay. They prolonged
+  the crime that destroyed it" (`p3:848-851`); Clay hears it as threat
+  or riddle, not history (ruling 32). He leaves knowing he and Sophie
+  are "the two of them" and not why (`p3:907-909`, `p3:943-945`).
+  Kennedy kills her father and then Bishop, and Clay watches both
+  (`p3:854-857`, `p3:939`). Oasii does something in the trap Bishop's
+  right hand would not; Clay learns he is on their side by what he sees
+  and by the word Godrick, said as they get out (19-B, Q19.2 (a),
+  ruling 27; `p3:874-883`, `p3:992-998`). Sophie, Rachel and Page are
+  recovered; the Pinkers get Clay and Oasii out (`p3:858-860`,
+  `p3:941`). Nobody on Clay's side dies (Q19.1; `p3:987-991`).
+- Must not know: why the two of them; Melancholia; the ark; the boy;
+  Andrew's alternate self (`p3:945-947`). Bishop does not say "Humanity
+  already ended because it deserved to end" or "Nevermere is an illegal
+  appeal" (ruling 27, 19-C; `p3:899-906`), nor Melancholia, 1889, the
+  word ark, the library, or the name Dale Plackers. Sophie says nothing
+  on the page (`p3:916-917`).
+
+### End of Fri Dec 20 (Ep 20): spine
+
+- Learns: Simone, Mr. Fisher and Willason Pinker are buried
+  (`p3:1013-1014`). At Simone's grave Hark stands at a distance and has
+  one short exchange with Clay, oblique: "one day you'll have to recount
+  all of this" or similar; the phrase *Book of Alignment* is not said;
+  Clay sees the calm as grief (20-C, ruling 27; `p3:1067-1078`).
+  Matt tells him Ron is dead, killed in his hospital bed; Clay goes and
+  sees the room after (20-B (A), CHOSEN, ruling 33, Q20.1 (a);
+  `p3:1045-1052`, `p3:1101-1103`, `p3:1149-1155`). He already knew Ron
+  had been ETA-aligned and turned (since Dec 11, ruling 13;
+  `p3:1058-1063`, `p3:1106-1107`). Preparations for Park Walk; the
+  Fairway with Sophie, the first kiss; he feels she is more than he
+  thought, and is not told (`p3:1021-1030`, `p3:1103-1104`). He sleeps
+  at Sophie's house (Q20.2 (a); `p3:1156-1161`).
+- Must not know: who he is; Melancholia; the ark; the library
+  (`p3:1107-1108`); who came for Ron or how they knew (`p3:1095`);
+  that Lamar lives (`p3:1099`).
+
+### End of Sat Dec 21 (Ep 21): spine
+
+- Learns, from Sophie, on her back patio, in her own register ("She
+  names what she has to name, and stops"; ruling 2, ruling 5, 21-A, 21-B;
+  `p3:1179-1190`, `p3:1203-1226`): that he is the boy she was always told
+  she would find; that two children were taken from the burning village
+  and Hark took them from Bishop; that he is Andrew Copeland's alternate
+  self and the one the prophecy means, fated to save a girl who can
+  "unlock everything"; Melancholia, the paired ark, where she was raised,
+  its fall in 1889, and Aretha and Alicia dying so she could escape
+  forward to about 1998; that Nevermere is an ark; that she knew Howl and
+  Hark before 1807 and why she is called The Howl; why she withdrew from
+  school; what lies past the second door; and that the same megalithic
+  walls ringed Melancholia (`p3:1227-1247`, `p3:1250-1252`, ruling 27).
+  Her side, and how she knew him (`p3:1323`). At night, after Sunset
+  Arrival, he and Sophie alone open the deepest door and find the
+  library, and he stands in it (ruling 3, 21-C, Q21.1 (a); `p3:1198-1201`,
+  `p3:1259-1285`, `p3:1455-1461`). Clay can now see that Lamar was
+  hunting the girl and found him, as far as Sophie's telling and Lamar's
+  confession reach (`p3:1306-1310`).
+- Must not know: that Lamar lives; where Melancholia was; the train
+  track; the stone's origin; the catastrophe's name; Andrew's pre-cycle
+  origin; the archive's name; the contents of Howl's journal
+  (`p3:1248-1257`, `p3:1327-1330`); that Eve Laswell is Sophie's future
+  self (21-D (B), CHOSEN; `p3:1287-1297`, `p3:1323-1324`).
+
+### End of Sun Dec 22 (Ep 21): spine
+
+- Learns: nothing new (`p3:1411-1413`). The dock with the nine
+  (`p3:1365-1368`, `p3:1425-1426`); the stories of the ones they loved,
+  among them Fake's father, killed Dec 11 for the side Fake took a
+  bullet for (Q18.3 (a); `p3:822-825`).
+- Must not know: that Lamar lives (`p3:1406`); the same list as Dec 21.
+  The future student in the library is the coda, outside the journal;
+  Clay does not know it (ruling 28; `p3:1381-1391`).
 
 ---
 
