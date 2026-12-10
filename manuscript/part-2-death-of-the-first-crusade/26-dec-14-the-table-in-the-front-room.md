@@ -54,7 +54,9 @@ knees, and I said it in the ordinary voice, and here it is.
 "Lamar Artare is dead. She died in this room yesterday afternoon. She
 told me first that she was one of the people who have been killing us
 since November and that she killed Arcadia Snyder, and then she died,
-and I don't know where they took her." Nobody moved. "I'm telling you
+and I don't know where they took her." Nobody moved. In the kitchen
+door Rachel's hand went to the frame and closed on it, and that was
+all, and I did not look at her again until I had finished. "I'm telling you
 because you'd hear it by tonight anyway and I'd rather you heard it
 from the chair. I'm telling you the rest because I need you to do
 something with it."
@@ -188,8 +190,8 @@ Ball, because the Ball is what the old families do when they're
 frightened. They put on the dresses.*
 
 She had said *Saturday* on a Thursday a week before and had meant the
-Poinsettia Ball, and the Board had held that one, and a boy had died
-under its floor, and here was another Saturday and another ball and
+Poinsettia Ball, and the Board had held that one, and a boy had been
+found under its floor, and here was another Saturday and another ball and
 the dresses going on again, and I understood that a girl on a porch
 had not predicted a week. She had described a *habit*. The Board does
 this. It has always done this. You can always tell from the small
@@ -197,6 +199,8 @@ ones.
 
 I did not flag it. I have told you I stopped flagging her on
 Thursday. I am recording that the habit held.
+
+<!-- ECHO: Ep 5 — 20-dec-05-the-maroon-window.md:232-235, Sophie on her porch, Thu Dec 5: "They'll hold the Ball Saturday... they put on the dresses"; Ep 12 18:204-206 "I had stopped flagging her by Thursday noon." The girl on the porch is Sophie, not Lamar. -->
 
 "I'm going," I said.
 
@@ -218,8 +222,9 @@ Huron, by the window.
 "I know."
 
 "I know you know. I'm saying it at the table so that it's said at the
-table. Pete Mart has been gone eight days and you found her instead,
-and I'm not sorry you did, and I want him found. That's the whole of
+table. Pete Mart has been gone eight days and what you brought me
+on Friday was the Pinkers' word about her, and I'm not sorry you
+brought it, and I want him found. That's the whole of
 the Abyss's work until he is. Not her. Not the man on the sheet. Pete."
 
 Huron said, "Yes sir," the way he says it.

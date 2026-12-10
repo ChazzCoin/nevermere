@@ -162,9 +162,10 @@ Ron second.
 Ron was not awake. Ron was in a bed at the far end of the corridor
 with a Pinkerton outside the door, which I noted and did not
 understand, and he was grey, and breathing with the
-catch still in it, and his earphones were not on the table beside him
-which I noticed because I have never once seen him without them, and
-I did not know where they were, and I stood in the door
+catch still in it, and his earphones were not on the table beside
+him, because they were in my coat, where I had put them on English
+Lane on Wednesday and where they still were, so that the table was
+empty because of me, and I stood in the door
 and did not go in, because there was nothing to go in for, and
 because I had his sentence already and did not need another.
 

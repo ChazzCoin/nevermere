@@ -36,9 +36,12 @@ the building all night.
 again. I am adding the second night to the flag and leaving it.)
 
 And midnight. The Poinsettia Ball begins in the evening, when the
-girls can still be girls in it. The old families had called theirs for midnight,
-and I understood on the dock with Rachel's arm through mine that the
-hour was the point. You hold a ball at midnight when you want it
+girls can still be girls in it. The old families had called theirs
+for midnight, two days after their own Board had told the whole town
+*home before dark*, and nobody at the Club said the word curfew,
+because the Board does not break its rules, it excepts itself from
+them; and I understood on the dock with Rachel's arm through mine
+that the hour was the point. You hold a ball at midnight when you want it
 known that you are not afraid of the dark, and you only want that
 known when you are.
 
