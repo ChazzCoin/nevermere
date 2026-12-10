@@ -128,10 +128,10 @@ Added late 1800s:
 
 **Bridgewater** is a separate town on the lake — **not** one of Nevermere's
 seven suburbs. It has its own beach (Bridgewater Beach, sunset scene
-Mon Dec 9), and it is a football rival (the Friday Dec 6 game is
-**Zirconia**, the Saturday Dec 7 win that triggers Honey and the Pot is
-the Bridgewater game — pin which is which when drafting; the post-win
-party is held on a private island).
+Mon Dec 9), and it is a football rival (the **Friday Dec 6** game is
+**Bridgewater**, the one that leads to Honey and the Pot; the
+**Saturday Dec 7** game is **Zirconia** (R1 §45); the post-game party
+is held on a private island).
 
 It has a Machine rep (Graham Canova) because the Machine is **lake-wide**
 — it does not stop at Laurel Park's wall. Bridgewater being a Machine

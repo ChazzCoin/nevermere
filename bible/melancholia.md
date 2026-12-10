@@ -154,8 +154,8 @@ This explains the architecture of present-day Nevermere:
 The current 2002 murder spree is **symbolically powerful** because
 death has *returned* to a place built around denying it.
 
-> The 1913 outside-police interlude (mentioned in the Sun Dec 1
-> patrol-boat dialogue) is part of this cover. The Board called in
+> The 1913 outside-police interlude (first on the page Thu Dec 5,
+> Mr. Wittle to Clay at Vestavia) is part of this cover. The Board called in
 > outside police for "a few months" — actually because the war was
 > still bleeding into present-time Nevermere through ETA scouts. The
 > public was told "one death." The reality was many.
