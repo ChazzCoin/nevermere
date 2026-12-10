@@ -1,0 +1,49 @@
+# Book 2, chapter 1 — *The Toast* — continuity sheet
+
+Drafted 2026-12-10 by the lead (benchmark chapter for the Book 2 voice). File `manuscript/book-2-entropy/01-the-toast.md`.
+Prose words: 4371. CANON? flags: 3. Joel references: 0 (must stay 0; she does not address him).
+
+## Confession at the center
+She had decided, before the toast on Dec 1, to leave Clay that morning with a packed bag, and could not.
+
+## Dates touched, in the chapter's order
+Dec 1 morning (porch) → Dec 1 afternoon/dusk (dock, Arcadia's news) → Dec 1 night (Limerock) → Dec 1 night to Dec 2
+dawn (bedroom: ring, clasp, "wait", the hand) → Dec 2 dawn (kitchen, balcony, "project meeting").
+
+## Book 1 moments doubled and the fact each keeps
+| Book 1 | file:line | Fact kept in ch 1 |
+|---|---|---|
+| Forehead on his neck, fifteen minutes, toast cold, said nothing; 3-4 times that week | 01:37-39 | "Fourteen minutes and some seconds"; more that week; says nothing |
+| Clay walks to the Step alone, the long way | 01:27 | She watches him go from the kitchen window |
+| Lamar in his old fleece, three sizes too big, hood up, thermos in both hands; saw him first; "There he is" | 02:64-78 | All kept; hood explained (Rachel looks; she had cried) |
+| "We will" in the small voice under Pete's | 02:239-242 | Kept; the small voice explained |
+| Arcadia's Pinkerton Law; Lamar looks at Clay, "not the face of a girl who had just heard new news" | 02:312-327 | She knew since Thursday; looked at Clay |
+| Limerock the long way; blanket off his father's chair; doorway of the cabin light; yellow room never reached | 03:66-100 | Kept; she counts 61 willows (texture) |
+| Pretending to sleep; "metronome doing an impression of a river"; the letting was the hello | 04:28-48 | Kept; she says he "called it something once" |
+| Ring on the dresser mirror, seven months; "You never wear it" | 04:52-72 | Kept; her reason given, marked incomplete |
+| The clasp speech; "never said that to another living person" | 04:88-118 | She refuses to copy his words; keeps the fact |
+| "Then don't... Some things you're supposed to wait for" | 04:122-130 | Kept; *Wait* as her own word (M83 motif, `characters/lamar-artare.md:11`) |
+| Closes the blinds against the rising sun; hand an inch above the ring; squares the sheets | 04:142-156 | Kept; she admits she was going to take it and why she did not |
+| Small set, scary movie, sound almost off, liked the light of them | 04:168-173 | Kept; reason withheld |
+| Back against his chest; heavy on the exhale | 04:175-186 | Kept |
+| Dec 2: chicory behind the flour; balcony 1908 "vain"; names the boats; project meeting / Junior Board / Park Walk / Mrs. Taylor / Thursday; mug over the rail two stories; cold kiss; stairs two at a time; never looked back | 05:9-60 | All kept; "watching the way you watch rain" answered: counting hulls |
+
+## What Lamar asserts that Book 1 did not say
+- A packed bag in the Artare Suite since October (CANON?).
+- Advance knowledge of the killings and of the Pinkerton Law declaration, via the ETA (CANON?; channel for the Movement I spine).
+- She knew Clay was the boy since the autumn room meeting with Hark (`characters/lamar-artare.md:81-85`, canon).
+- Asked that autumn to learn whether Clay knew what the ring was and if not bring it to the asker (CANON?; asker withheld; proposed Hark).
+- A report due Monday Dec 2; the "project meeting" is the ETA contact (open-questions Q7).
+- Clay's pet names Mar / Marmar (Chazz, 2026-12-10); "Marmar" into her hair that dawn.
+- She did not sleep Dec 1-2; she cried in the Suite the afternoon of Dec 1 (Book 2 only).
+- Texture: 61 willows; eleven minutes watching the bank; nine minutes at the dresser.
+- Withheld, named as withheld: the room and the man (ch 20), the ring (ch 6), the number's channel (ch 2), the man who found her (ch 15), why she liked the films' light, the boat that did not belong (ch 2/4), the first sentence never said.
+
+## Checks
+- Nothing from Clay's Dec 14-22 used. Sophie not named; Melancholia, the Fall, Dec 21 untouched.
+- No Joel; no flags; no forensic reasoning. Control breaks: the kitchen run-on; "written four times and crossed out three".
+- Age never in numbers. Period clean (the film is *The Ring*, Oct 2002, unnamed).
+
+## Open
+- Whether the "I was going to take it" admission belongs in ch 1 or should be held for ch 6.
+- Her claims that Clay said aloud two things Book 1 has only in the journal (the hour he would not apologize for; the metronome line). Acceptable as her memory; flag if Chazz prefers she not echo journal lines.
