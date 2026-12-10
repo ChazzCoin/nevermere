@@ -264,7 +264,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **POV note:** the spine's "needs to control Clay's location" (`bible/macro.md:430`). Dec-2002 Clay is "proud of her"; Nov 2003 records "I did not think about that" once. No heavy weight.
   - Ep 9, Rabbit Island, `p2/05:190-207`; `p2/05:227-236` — medium
     - **Content:** she looks at "all of it ... slowly, the way you look at a room before you turn off the light in it"; she finishes every sentence "like a clock that has stopped ticking"; Flag: *she looked at all of it. Under the three houses.*
-    - **POV note:** Dec-2002 Clay: "I thought she was happy." "Under the three houses" is Ep 3's three long looks from the Limerock, "the way you look at a thing you are not going to see again" (`10:10-23`; K-1203-04). The cataloguing (`characters/lamar-artare.md:97-99`) is writer-side.
+    - **POV note:** Dec-2002 Clay: "I thought she was happy." "Under the three houses" is Ep 3's three long looks from the Limerock, "She looked the way you look at a thing you are not going to see again." (`10:10-23`; K-1203-04). The cataloguing (`characters/lamar-artare.md:97-99`) is writer-side.
   - Ep 9, the Rock Cafe, `p2/06:117-164` — medium
     - **Content:** "Miss Artare" and nothing to Clay; hand flat on the rock: "This was here first. They came and sat down next to it."; "When you come here without me, sit on this side. The wall's warmer."; a bill "that would have bought the table": "He's been here a long time."
     - **POV note:** Clay "took it as a small thing"; Nov 2003: "I have had eleven months with that sentence, Joel. It has not gotten smaller." FS-48.
@@ -974,7 +974,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p2/26:248-249` — *Go.* "I have begun a column for her." (FS-128).
     - `p2/27:25` — *the Pinkers outside, the Pinkertons at the doors.* "Two lines again. I am adding the second night to the flag." (FS-07; Q239 item 9).
     - `p2/28:62-95` — *it did not move.* "Under *Alignment*." (FS-03; FS-73).
-    - Orphan plants: Audrey Stone's older companion, "a man beside her I did not know and who was not young" (`p2/27:82-84`; canon `characters/supporting.md:77-81`, "Dating a parent (revealed later)", not on any page); Whitney's parents "who had come, which I did not understand and have since" (`p2/27:85-86`); Mrs. Zanaty "alone, with no bread" (`p2/27:84-85`); the freshman "who looked at the floor" when the twins say the chalk was marked wrong (`p2/28:75-76`); the boat battery Clay "had once shorted on my own dock and had not told my father about" (`p2/28:43-45`); Kongo speaks and Kango's mouth moves with the words (`p2/26:130-133`); Rachel in stockings on the warm metal, "I am putting it where I put *Rachel's hand on my wrist*" (`p2/28:124-125`); "the way the needle had rung" (`p2/28:118-119`; FS-71); Eve's grey among the black (`p2/27:76-78`); the runner "in the Board's black" who "did not care, because he had a thing to say to the chair" (`p2/27:213-215`); "My parents had had the Board in it once, when I was small, and I had been sent upstairs" (`p2/26:35-37`); Clay's one cuss, on himself (`p2/27:118`).
+    - Orphan plants: Audrey Stone's older companion, "a man beside her I did not know and who was not young" (`p2/27:82-84`; canon `characters/supporting.md:77-81`, "Dating a parent (revealed later)", not on any page); Whitney's parents "who had come, which I did not understand and have since" (`p2/27:85-86`); Mrs. Zanaty "alone, with no bread" (`p2/27:84-85`); the freshman "who looked at the floor" when the twins say the chalk was marked wrong (`p2/28:75-76`); the boat battery Clay "which I knew from the Tech Room and from a boat battery I had once shorted on my own dock and had not told my father about." (`p2/28:43-45`); Kongo speaks and Kango's mouth moves with the words (`p2/26:130-133`); Rachel in stockings on the warm metal, "I am putting it where I put *Rachel's hand on my wrist*" (`p2/28:124-125`); "the way the needle had rung" (`p2/28:118-119`; FS-71); Eve's grey among the black (`p2/27:76-78`); the runner "in the Board's black" who "did not care, because he had a thing to say to the chair" (`p2/27:213-215`); "My parents had had the Board in it once, when I was small, and I had been sent upstairs" (`p2/26:35-37`); Clay's one cuss, on himself (`p2/27:118`).
     - **Not planted (stripped or cut):** the sheet's ten CANON? flags (accepted under ruling 85; stripped at #100) and five ECHO markers (settled at #100); Huron's "you found her instead" (cut, ruling 89 (1)); "a boy had died under its floor" (now "found", ruling 89 (2)); "I did not know where they were" and "never once seen him without them" (cut, ruling 89 (5)); "seven of us" and "seven lanterns" (now six, ruling 89 (7)).
   - Ep 15 additions (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded; Ep 14 folded 2026-12-10, above.):
     - `p3/01:141` — *my eye went past her. Twice.* "She had done something I do not have the mechanism to describe, and then undone it." (FS-26; FS-88).
@@ -987,7 +987,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p3/03:188-191` — *good.* "Boxed. I do not know what box it goes in." (FS-84).
     - `p3/04:112-113` — *he doesn't drink coffee.* Paid on the Ep 5 line (FS-86).
     - `p3/04:153-154` — *the hand flat on the table.* "Four of those now." (FS-87).
-    - Orphan plants: "I am not the boy who wrote it, and I am done pretending for your comfort that I can get back into his coat" (`p3/01:16-17`); "I wanted it the way you want water" (`p3/01:306`); the Brook's "still used" (`p3/03:12-13`; Nov-2003 Clay's present tense); "I have hated that room since" (`p3/03:111`); "I should not have gone alone" (`p3/04:357-358`; paid Dec 16).
+    - Orphan plants: "But I am not the boy who wrote it, and I am done pretending I can get back into his coat." (`p3/01:16-17`); "I wanted it the way you want water" (`p3/01:306`); the Brook's "still used" (`p3/03:12-13`; Nov-2003 Clay's present tense); "I have hated that room since" (`p3/03:111`); "I should not have gone alone" (`p3/04:357-358`; paid Dec 16).
     - **Not planted (fixed under ruling 94):** "had not said them aloud since" (now "once since, on Saturday"); Ron's "from that bed" (now the stone in English Lane); "by a route I did not understand" (now the battery and the cold square); the funeral hull unnamed (now the Pinkers' launch); "never had anyone in the row".
   - Ep 16 additions (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded):
     - `p3/05:41-45` — *the first president to move the table.* "I am not proud. I am recording." (Q16.1 (a); the Machine bullet in relationships).
@@ -1440,7 +1440,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 - **Notes:** `12:141` lists *Before* and *Eighteen* as two of the four
   stopped sentences.
 - *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); the stated age is now *seventeen* (`10:236-237`), consistent with fourteen in 1999; read "eighteen" above as seventeen.*
-- *Corrected again 2026-12-10 per ruling 36: the prose was restored to "the pause before *eighteen*" (`10:236-237`); she says eighteen, her age is seventeen, and the pause is her tell. The Q81 note above that the prose says seventeen is superseded.*
+- *Corrected again 2026-12-10 per ruling 36: the prose was restored to "and the small pause was there again before she said it." (`10:236-237`); she says eighteen, her age is seventeen, and the pause is her tell. The Q81 note above that the prose says seventeen is superseded.*
 
 ### FS-21 The Radio Room's shaped static (Week 1 distress-fragment plant)
 
@@ -2865,7 +2865,7 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
 
 ### FS-84 "Where is she?" / "Good." (Ep 15)
 
-- **Payoff:** none scheduled — orphan until ruled; the page boxes it ("I do not know what box it goes in", `p3/03:188-191`).
+- **Payoff:** none scheduled — orphan until ruled; the page boxes it ("I boxed it. I did not know what box it went in.", `p3/03:188-191`).
 - **Payoff content:** why Oasii is glad Clay does not know where "she" is; what the ETA knows of Sophie's location.
 - **Plants:**
   - Ep 15, the chair, `p3/03:174-190` — heavy
@@ -3099,11 +3099,11 @@ Ep 17 entries (Tue Dec 17) cite `manuscript/part-3-forever-in-time/` as `p3/10` 
 
 ### FS-97 "Hold Willason on the bank" (Ep 17)
 
-- **Payoff:** Tue Dec 17, the second wave (`p3/12:112-146`) — drafted: "I had held him on the bank for you, Joel. With the weather face. That is where he went." (`p3/12:145-146`); Thu Dec 19 (Willason carried out of the slip, "I had asked you to hold him on the bank with the weather face, and you did, and I am releasing you", `p3/21:123-133`) — drafted; Page's "Willason laid this fire on the fifteenth. Badly." (`p3/30:130`, Dec 22) is the return. Fri Dec 20 (Ep 20): the third box, in the Board's order, "Tuesday, on my dock, in the same wave as Mr. Fisher and before him" (`p3/23:92-107`); Juztin carries Simone's corner "when his brother was in the next box" (`p3/23:174-176`) — drafted. Ep 21 fold: Page's "Willason laid this fire on the fifteenth. Badly." (`p3/30:130-132`).
+- **Payoff:** Tue Dec 17, the second wave (`p3/12:112-146`) — drafted: "I had held him on the bank for you, Joel. With the weather face. That is where he went." (`p3/12:145-146`); Thu Dec 19 (Willason carried out of the slip, "I had held him on the bank for you with the weather face.", `p3/21:123-133`) — drafted; Page's "Willason laid this fire on the fifteenth. Badly." (`p3/30:130`, Dec 22) is the return. Fri Dec 20 (Ep 20): the third box, in the Board's order, "Tuesday, on my dock, in the same wave as Mr. Fisher and before him" (`p3/23:92-107`); Juztin carries Simone's corner "when his brother was in the next box" (`p3/23:174-176`) — drafted. Ep 21 fold: Page's "Willason laid this fire on the fifteenth. Badly." (`p3/30:130-132`).
 - **Payoff content:** the fourth Pinker brother, seen once on the Dec 13 slab, dies on Dec 17 (ruling 26; ruling 90: first).
 - **Plants:**
   - Ep 17, the bank, `p3/11:30-42` — heavy
-    - **Content:** "I want you to hold Willason on the bank, Joel. With the weather face. I am going to need you to have him there."; closes the scene "Goodnight, Joel. Hold Willason on the bank." (`p3/11:288`); "Hold Willason on the bank" (`p3/11:42`).
+    - **Content:** "I want you to hold Willason on the bank, Joel. With the weather face. I am going to need you to have him there."; closes the scene "Hold Willason on the bank." (`p3/11:288`); "Hold Willason on the bank" (`p3/11:42`).
     - **POV note:** Ruling 94 Ep 17 (1): seen once before, on the Dec 13 slab (Ep 13 `p2/21:90-98`); the look ("most like their father") is the CANON? at `p3/11:40` (unruled; Q218).
   - Ep 17, the first wave, `p3/12:29-33` — medium
     - **Content:** "He stood on the end of my dock with his coat open ... and Juztin was beside him ... like the men in the dock-fire legend who built the thing."
@@ -3462,7 +3462,7 @@ Ep 14 entries (Sat Dec 14) cite `manuscript/part-2-death-of-the-first-crusade/` 
     - **POV note:** FS-26; FS-86. Dec 14 reads it as "a habit" (`p2/26:172-184`).
   - Ep 7, the Poinsettia Ball, `26`-`28` — heavy
     - **Content:** the long white building on its point, four hundred people in white and black (`26:117`; `27:262`).
-    - **POV note:** the Dec 14 ball "was the same building" (`p2/27:9-10`); only the differences are given.
+    - **POV note:** the Dec 14 ball "The same long white building on its point with the columns down the water face and a lantern on every third piling, and not the same boy." (`p2/27:9-10`); only the differences are given.
   - Ep 12, the Day of Mourning, `p2/18:173-199` — medium
     - **Content:** "Go home before dark. Stay there. That is the whole of what the Board asks of you, and the Board has never asked it before."; "I did not flag it"; two lines of coats that do not look at each other (`p2/18:94`).
     - **POV note:** the curfew clause at `p2/27:28-33` names the exception.
@@ -3631,7 +3631,7 @@ Ep 20 entries (Fri Dec 20) cite `manuscript/part-3-forever-in-time/` as `p3/23` 
     - **POV note:** Dec 4.
   - Ep 20, the dock, `p3/24:39-54` — heavy
     - **Content:** "I did not know what the theme was. I do not know now. It is going up on every dock in the Park and I am going to walk under it tomorrow with a girl beside me and I am not going to look up."
-    - **POV note:** Addressed to Lamar; "You went to that meeting, Lamar. The morning after McWaters ... you planned a fucking party" (`p3/24:54-57`; the one cuss; rulings 69, 90 (4)).
+    - **POV note:** Addressed to Lamar; "She went to that meeting. The morning after McWaters, with a man dead across the water that both of us knew about and neither of us said, she went to a table at seven in the morning and planned a fucking party" (`p3/24:54-57`; the one cuss; rulings 69, 90 (4)).
   - Ep 21, the Walk, `p3/28:87-107` — heavy (payoff, held)
     - **Content:** "I said I would not look up and I did not ... Rachel told me ... 'I'm telling you anyway.' And she did not."
     - **POV note:** Ruling 88 Q5; ruling 93 (3).
@@ -3639,7 +3639,7 @@ Ep 20 entries (Fri Dec 20) cite `manuscript/part-3-forever-in-time/` as `p3/23` 
 
 ### FS-132 The Park does not see: Mr. Panorama and Sophie (Ep 15 to Ep 20)
 
-- **Payoff:** none scheduled — Clay: "I am not drawing the line. It is drawn. I am telling you I can see it." (`p3/23:207-208`); whether Dec 21's telling touches why the Park does not see Hark or Sophie: not verified for this fold. Ep 21: "I watched the Park not see her ... I knew what the trick was called and who had taught it to her and in what city" (`p3/28:131-138`); "everywhere a thousand people had agreed not to see" (`p3/28:81-83`); why the Park does not see Hark is unsaid.
+- **Payoff:** none scheduled — Clay: "I am not drawing the line. It is drawn." (`p3/23:207-208`); whether Dec 21's telling touches why the Park does not see Hark or Sophie: not verified for this fold. Ep 21: "I watched the Park not see her ... I knew what the trick was called and who had taught it to her and in what city" (`p3/28:131-138`); "everywhere a thousand people had agreed not to see" (`p3/28:81-83`); why the Park does not see Hark is unsaid.
 - **Payoff content:** what the arrangement is, and who made it ("the Park has arranged, over a hundred years, not to").
 - **Plants:**
   - Ep 15, the slope, `p3/01:139-145` — medium
