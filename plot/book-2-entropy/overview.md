@@ -95,10 +95,10 @@ and the only way to protect Clay is to die, and winks (§ Real history). What th
 
 **Lead's proposal (CANON? until Chazz confirms; the Movement II spine develops it):** the ETA found the boy through
 her. Every report she filed on Clay in three years on the water, none of them naming him as the boy (ruling 13), (the inventory Clay mistook for charm) is what put his parents on
-the May 9 list, and her Dec 7 orders, after Arcadia, are to deliver Clay himself before the Park Walk. Hark does
+the May 9 list, and her Dec 7 orders are to deliver Clay himself before the Park Walk. Hark does
 not argue with her. He shows her her own reports, in her own hand, laid against the Bruns' file, and then asks
 what the next one will say. Then the needle: her death takes the ETA's eyes out of the Brun house and tells the
-ETA their agent was burned, which stalls the order on Clay until the Walk. She can keep lying beside him and he
+ETA their agent was burned, which takes the order out of the house and out of an insider's hands. She can keep lying beside him and he
 dies by the 22nd, or she can die in front of him and he lives. Hark uses the one thing in her that Bishop did
 not build. She chooses in the Suite; the two days away (Dec 11 to 12) are with Hark, learning what she is now;
 Dec 13 is the crossing. From the floor on, her absences are Hark's.
