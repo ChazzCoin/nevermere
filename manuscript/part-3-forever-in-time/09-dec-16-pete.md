@@ -275,7 +275,7 @@ night, and I am thinking about it now.
 My hands are not steady. I am going to stop.
 
 That is the sixteenth, Joel. A run, a room, a cell, a shore, a
-kitchen. A woman who asked me who I was and a boy who came back
+kitchen. A woman who asked me about a boy, and a boy who came back
 knowing something I do not, and a girl who hit me off my feet and did
 not get up. And the one I had kept my mouth shut for all day, up a
 hill, where I could find her.

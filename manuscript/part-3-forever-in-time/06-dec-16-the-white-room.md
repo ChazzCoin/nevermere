@@ -157,8 +157,8 @@ the woman I can, and I have thought about why, and the answer is that
 she *wanted* to be seen, and he did not, and that tells you which of
 the two of them was in charge.
 
-Fifty, or past it. Grey hair cut short and plain, like a woman who
-has decided about her hair. A dark coat, buttoned. A face that had
+Fifty, or past it. Grey hair worn long and pinned up hard, like a
+woman who has decided about her hair. A dark coat, buttoned. A face that had
 been handsome and had let it go without regret. And eyes that did the
 thing Rachel's do, that *take* the second instead of giving it.
 
@@ -199,7 +199,8 @@ in it, and I understood that Sunday had been the easy one.
 
 "She was looking for something. The whole time she was on this
 water. You know that now; you've had the week to put it together.
-She was sent to find a girl, and she found the girl, and she told us,
+She was sent to find a girl, and she found that the girl was here,
+and she told us,
 and that is why we are here. You know all of that." She watched my
 face. "What you don't know is that she was looking for something
 else too, and she didn't tell us, and I want to know whether she
@@ -295,17 +296,16 @@ and called it a thesis. I have been so sure, brother, for so many
 pages, of what I did not know, and so pleased with the shape of my
 not knowing it.
 
-And on the sixteenth a woman with grey hair asked me a question about
-my own life and I had *nothing*. Not the form of an answer. Not a
+And on the sixteenth a woman with grey hair asked me about
+a boy, and about Pete, and I had *nothing*. Not the form of an answer. Not a
 silhouette in the fog. She knew more about what the girl I had slept
 beside for three years had been looking at than I did, and the thing
-was somewhere in my life and I could not see it, and I want you to
+was somewhere on this water and I could not see it, and I want you to
 have the bottom of that, because this notebook has been a long walk
 downhill and that room is where the ground was.
 
-I did not know who I was. I am writing that sentence and I do not
-mean it the way the boy would have meant it. I mean it the way she
-did.
+I did not know what was in my own life. I am writing that sentence
+at the bottom of the hill and I am leaving it there.
 
 They came for me after that. Two men. They cut the line off the pole
 and put the hood back on and walked me in my socks down a corridor
