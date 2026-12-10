@@ -4,19 +4,15 @@
 
 ---
 
-Joel.
-
-The last of the seventeenth. I have written the date and sat with it
-and I am going to do it now, and I am going to do it in the fewest
-pieces I can, because every piece of this one costs more than the
-last.
+The last of the seventeenth, in the fewest pieces I can, because
+every piece of this one costs more than the last.
 
 ---
 
 Full dark. A little after six.
 
-They did not come at the dock the third time. I want you to see why,
-because I did not until it was done. Two Pinkers flat on granite and
+They did not come at the dock the third time. I did not see why
+until it was done. Two Pinkers flat on granite and
 a shotgun on a balcony had made the mouth of my water a place a boat
 did not want to be, and so they stopped wanting to be there, and the
 boats on the dock side sat out on the dark water with their engines
@@ -34,11 +30,9 @@ the water. They put men ashore in the dark in the pines a hundred
 yards up the cove where nobody was looking and walked them along the
 bank under the willows, and the first we knew of it was Roytoy at the
 kitchen corner saying a word up the side of the house, and then the
-noise from a place the noise had not been.
-
-(Flag: *they knew the bank.* Nobody on the water comes at the house
-from the Snyder side. Somebody told them you could. I am not going to
-say the name I am not thinking.)
+noise from a place the noise had not been. Nobody on the water comes
+at the house from the Snyder side. Somebody told them you could. I am
+not going to say the name I am not thinking.
 
 ---
 
@@ -46,11 +40,11 @@ Pete said, "Cellar." One word, to the house, in the voice the Step
 pulls out of me, and I understood that he had given everyone a place
 that morning and that this was the place.
 
-I am going to give you the cellar, because you have had it twice in
-this notebook without knowing it, and I did not know it either.
+The cellar had been in this notebook twice without my knowing what
+it was.
 
-Ten years of my father on his knees in it with a trowel. I have
-written that. I wrote it on the third of December about a man I
+Ten years of my father on his knees in it with a trowel. I wrote
+that on the third of December about a man I
 thought loved old things. The Brun cellar is cut stone, our granite,
 the oldest work in the oldest house in the Park, and my father spent
 a decade of Saturdays restoring joints in it that did not need
@@ -64,9 +58,8 @@ run my hand over it a hundred times as a boy and it was a wall.
 
 ---
 
-I am going to give you the order of the house falling, and I am going
-to give it to you as a list, because that is how I have had to hold
-it.
+The order of the house falling, as a list, because that is how I
+have had to hold it.
 
 The cove side first. The kitchen window, already broken, and then the
 kitchen door, and Roytoy and Tinanthony coming back through the house
@@ -107,8 +100,6 @@ I had been sleeping under that door for seventeen years.
 
 The stairs.
 
-Here is the piece. I have been walking around it for a page.
-
 The girls were upstairs. Rachel had taken Sophie up at noon and Page
 had gone up after Willason, when there was nothing left for her on the
 bank, because Page plays guard and that is where the thing she was
@@ -126,21 +117,21 @@ the landing, between the right-hand hall and the stairs.
 
 They were on the landing before the girls were.
 
-I went up. I am recording that I went up. Three steps, four, with
+I went up. Three steps, four, with
 nothing in my hands, because I had refused the thing Pete had tried to
 give me that morning, because I had never held one and did not want
-to begin in my mother's house, and I would like you to hold that
-decision up beside Kennedy's with her hand out and look at them both.
+to begin in my mother's house. Hold that decision beside Kennedy's
+with her hand out.
 I went up four steps with nothing and Pete's hand came down on the
 back of my coat from below and *held*, and I could not go further,
 and from the fourth step I saw the landing.
 
 ---
 
-I am going to give it to you once.
+Once.
 
-The fork at the top of my stairs. Left to my room, right to hers. I
-have told you about that fork. Lamar stood at it on the third of
+The fork at the top of my stairs. Left to my room, right to hers.
+Lamar stood at it on the third of
 December and turned her head a quarter turn and looked down a hall at
 a time.
 
@@ -166,7 +157,7 @@ day, as it had been at six that morning on a mountain with the chalk
 in a bucket, and her bag on the floor of the room behind her, and her
 hands at her sides.
 
-She did not fight. I want that exactly. Page fought and Rachel fought
+She did not fight. Page fought and Rachel fought
 and Sophie Laswell stood in the door of a dead girl's room with her
 hands at her sides and let a man in a dark coat take her by the arm,
 and she did not look at him. She looked down the landing, past the
@@ -180,8 +171,8 @@ She did not call my name.
 I have gone back to that more than the white room. More than the
 shore. A man had her by the arm in my house and she had one breath
 to spend before the hood and she did not spend it on my name, she
-spent it on looking at me, and her face did a thing I am going to
-describe once and not read, and the thing was *not surprise*. It was
+spent it on looking at me, and her face did a thing, and the thing
+was *not surprise*. It was
 the face of a girl watching a boy see a thing she had already seen.
 
 Then the hood. Then they had the three of them, Page and Rachel and
@@ -217,9 +208,8 @@ I did not understand him.
 
 "Clay. The *ring*. Your father's wall. He said you'd have the ring."
 
-*He said.* I did not ask who. I have asked you to hold several things
-for me in this notebook, Joel, and I am asking you to hold that one
-with both hands: my best friend, back from ten days somewhere, standing
+*He said.* I did not ask who. Hold that one with both hands: my best
+friend, back from ten days somewhere, standing
 in my cellar with twelve people behind him and the house coming down
 the stairs, knew that the wall my father spent a decade on his knees
 in front of would open, and knew what to, and knew I would have it on
@@ -229,12 +219,11 @@ she was in the ground.
 
 I got it out from under my shirt on its chain. I put it to the wall.
 
-I am not going to tell you where. I am not going to tell you how it
-knew. I am going to tell you that the wall my father restored for ten
-years was not a wall, and that it went in, the way the door at the
-bottom of Flat Rock had not gone in on the second of December for six
-boys pushing, and that there was cold behind it and a smell I knew,
-stone and iron and the dark, and that Pete said, "*Go*," and they
+I am not going to say where, or how it knew. The wall my father
+restored for ten years was not a wall. It went in, the way the door
+at the bottom of Flat Rock had not gone in on the second of December
+for six boys pushing, and there was cold behind it and a smell I
+knew, stone and iron and the dark, and Pete said, "*Go*," and they
 went.
 
 Roytoy and Tinanthony first, backward, firing up the cellar stair.
@@ -256,9 +245,7 @@ Then Pete. Then me.
 
 ---
 
-I stopped in the wall.
-
-I want to tell you why, and it is not courage. I had brought a girl
+I stopped in the wall, and it was not courage. I had brought a girl
 into my house that morning to keep her and I had said *at all costs*
 to her face in my mother's front room, and it was twelve hours later
 and she was going out my bedroom door in a hood with two others and I
@@ -284,12 +271,9 @@ father's stone, and it was shut.
 
 ---
 
-I am going to stop there. I have the passage and the night and where
-it came out and I am not going to give you any of it, because I went
-back in by it two days later and you will have it then, and because
-if I write one more piece tonight I am going to write the word I have
-been not writing, and I am going to write it anyway, once, and then
-stop.
+The passage and the night and where it came out wait, because I went
+back in by it two days later and they belong there. One word, once,
+and then I stop.
 
 *Taken.*
 
@@ -298,6 +282,7 @@ the left-hand hall, toward my room and the balcony my
 great-grandfather built to look at his canal from. That is as far as
 I saw them go, and I am going to leave it there, because it is as far
 as the boy knew.
+
 Two men dead in the house I brought her to. One of them read the
 names on Sunday. One of them stood on my dock with his brother like
 the men in the legend.
@@ -308,15 +293,13 @@ a cove and up my own dock and gave a speech, and I was so fucking
 a hole in my cellar with the ring my parents handed me warm in my
 fist and nothing else of theirs left standing.
 
-She did not call my name. I keep coming back to that. She looked at
-me, and she did not call my name.
+She did not call my name. I have not decided what that means. I have
+put it with the others, and I am not telling you which others.
 
-I have not decided what that means. I have put it with the others,
-and I am not telling you which others.
+Tomorrow is where a passage goes when you walk it in the dark with
+twelve people and nothing to say.
 
-Goodnight, brother. I am going to find out tomorrow where a passage
-goes when you walk it in the dark with twelve people and nothing to
-say.
+Goodnight.
 
 ---
 

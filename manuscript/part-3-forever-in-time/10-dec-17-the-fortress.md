@@ -8,19 +8,16 @@
 
 Joel.
 
-I told you I should have left her there. Here is the fetching.
+I should have left her there. Here is the fetching.
 
-I am going to write this day the way I wrote the last one, in pieces,
-and I am going to tell you before I start that it is the day in this
-notebook I would most like to have back and do differently, and that
-I have gone over it enough times to know that I would do every piece
-of it the same, and that those two sentences are both true, and that
-I have stopped trying to make them not be.
+It is the day in this notebook I would most like to have back and do
+differently, and I have gone over it enough times to know that I
+would do every piece of it the same. Both of those are true. I have
+stopped trying to make them not be.
 
 ---
 
-I did not sleep. That is three nights. I am not going to keep
-counting them for you; count them yourself.
+I did not sleep. That is three nights.
 
 At five I was on the dock in boots I had found in the boathouse, my
 father's, a size too big, with the Fon Brun warming under me, because
@@ -47,13 +44,12 @@ understand that it is how she decides whether to let a thing happen.
 
 South Cove at first light with the fog on it.
 
-I have given you this water twice. The wall going with you on your
-left, grey and wet. The cove opening right. The Snyder dock, dark,
-with Arcadia's cat-engine never going to tie off there again. The
-woods coming down black to the water on the far side, and the top of
-the hill where you cannot see it for fog, and I looked for the top of
-the hill this time, Joel. I want that on the page against the other
-two times I did not.
+The wall going with you on your left, grey and wet. The cove opening
+right. The Snyder dock, dark, with Arcadia's cat-engine never going to
+tie off there again. The woods coming down black to the water on the
+far side, and the top of the hill where you cannot see it for fog, and
+I looked for the top of the hill this time, against the other two
+times I had not.
 
 The leaning pine. The five steps into the water. The iron ring, worn
 to a shine by the old man's hand, whose age I now knew. I tied the Fon
@@ -79,7 +75,7 @@ that until the glass went up.
 
 She was dressed.
 
-I want you to have that first. Six in the morning on a mountain in
+Six in the morning on a mountain in
 fog and Sophie Laswell opened her window dressed, in a dark coat
 buttoned to the chin, with her hair up and her boots on and a small
 bag on the floor by the bed, closed, and she stood back from the sill
@@ -111,9 +107,8 @@ them away.
 
 ---
 
-I am going to stop and tell you about the room, because I was in it
-for ten minutes and I do not think I will be in it again, and because
-it was not the room I had been in on the fifth.
+I was in the room ten minutes and I do not think I will be in it
+again, and it was not the room I had been in on the fifth.
 
 The chalk wall was gone.
 
@@ -143,10 +138,7 @@ about the show anyway."
 She said that the way she had said it on the fifth, and it was not
 true the way it had not been true on the fifth, and we both stood
 there knowing it, and I did not ask the second question, because you
-ask Sophie once.
-
-(Flag: *she washed the wall.* I have no column for this. I am
-starting one.)
+ask Sophie once. I had no column for the washed wall. I started one.
 
 <!-- CANON? Sophie washes the chalk wall clean the night of Dec 16 before leaving the fortress; characters/sophie-laswell.md:189 gives the wall as a recurring visual and nothing about its end. Reversible. -->
 
@@ -181,10 +173,9 @@ Down.
 
 She went first. She knows the path blind and I do not. Her hand came
 back for mine on the steep part the way Lamar's used to in the
-passage, and I took it, and I am going to tell you that I noticed
-whose hand I was thinking of while I held it and that I made myself
-stop, and that the stopping was not hard. That is the honest sentence
-and I am leaving it.
+passage, and I took it, and I noticed whose hand I was thinking of
+while I held it, and I made myself stop, and the stopping was not
+hard. That is the honest sentence and I am leaving it.
 
 The wall under her left hand going down, under my right. Fifty yards.
 It smelled of nothing and she did not look at it once, which I
@@ -204,12 +195,6 @@ I untied from the iron ring.
 
 She looked back once.
 
-I had been told she would. No. Strike that; nobody told me. I have
-*written* that she would, in the plan I made for this entry before I
-sat down to it, because I know how a scene like this goes, and I am
-leaving the sentence so you can see what I do when I am tired. Let me
-give you what happened.
-
 I had the Fon Brun turned and idling out of the cove with the wall on
 my right now and the fog beginning to come up off the water the way
 it does when the sun gets over the Hill, and Sophie was standing in
@@ -227,10 +212,9 @@ cove and not to me:
 
 "I've done this before."
 
-I did not ask. I have told you. You ask once.
+I did not ask. You ask Sophie once.
 
-I am going to tell you what I felt, because I have promised to, and
-because I have given up on the other thing. I felt that I had her.
+I felt that I had her.
 That she was in my boat and in my keeping and nobody was going to
 take her out of either, and that the whole of the week since Friday
 had been for this, a girl in a dark coat in the doorway of my cabin
@@ -245,9 +229,7 @@ I had her for twelve hours.
 ---
 
 That is the hill. The house is next, and the people in it, and the
-words I said in my living room that I am going to have to write down.
-
-Goodnight, brother.
+words I said in my living room.
 
 ---
 

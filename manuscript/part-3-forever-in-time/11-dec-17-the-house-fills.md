@@ -4,11 +4,9 @@
 
 ---
 
-Joel.
-
-The house. Every room of it. I am going to give you who was in it,
-because by the end of the day some of them were not, and I want them
-counted while they were standing.
+The house. Every room of it, and who was in it, because by the end of
+the day some of them were not, and I want them counted while they
+were standing.
 
 ---
 
@@ -41,8 +39,8 @@ He went back to looking at the mouth of the water.
 
 <!-- CANON? Willason Pinker rendered as the brother "who looks the most like their father," with the weather face; seen once before, unnamed, on the slab at Panorama Cove Dec 13 (Ep 13 21:98-106), named by Page afterward; characters/supporting.md:55-56 gives his name and his death today and nothing else. -->
 
-I want you to hold Willason on the bank, Joel. With the weather face.
-I am going to need you to have him there.
+Hold Willason on the bank, with the weather face. I am going to need
+him there.
 
 ---
 
@@ -61,9 +59,8 @@ decided that Sophie Laswell would sleep in the room with Lamar's name
 painted on the door, and I did not say anything, and I am saying it
 now.
 
-The Artare Suite. I have given you the story of the sign. I am not
-going to give it to you again. I am going to tell you that on the
-seventeenth of December I stood on my own dock and watched Rachel
+The Artare Suite. On the seventeenth of December I stood on my own
+dock and watched Rachel
 Snyder carry Sophie's bag up my stairs toward the right-hand hall,
 and I thought, in words, *of course*, and I did not know whether I
 meant it the way Pete says it or the other way, and I let it go,
@@ -73,16 +70,15 @@ because the house was filling and I had a Board launch at my dock.
 
 The house.
 
-I am going to do this as a list, because it was a list, because I
-made one that morning in my head standing in my own front hall and I
-have gone back to it since the way you go back to a photograph of a
-room before a fire.
+A list. I made one that morning in my head, standing in my own front
+hall, and I have gone back to it since the way you go back to a
+photograph of a room before a fire.
 
 *The dock and the bank.* Four Pinker brothers. Mr. Taylor with the
 shotgun, in the same coat. Huron, who had come up the Limerock at
 some hour in the night and had not said how, and who stood at the
 boathouse door with his hands in his pockets and his eyes on the
-willows. He is sixteen, Joel. I am recording that he is sixteen.
+willows. He is sixteen.
 
 *The kitchen.* Kennedy, in Rachel's sweater still, making coffee for
 people who had not asked, which was Whitney's job, and I saw her
@@ -90,8 +86,8 @@ know it was Whitney's job while she did it. Matt beside her in long
 pants, not touching her, with his bald head bare and his eyes on the
 cove window.
 
-*The front room.* Pete. He had moved the furniture. I want that
-plain. I came in from the dock and the front room my mother had
+*The front room.* Pete. He had moved the furniture. I came in from
+the dock and the front room my mother had
 arranged in the year I was born was arranged differently, the big
 chairs pulled off the windows and turned, a table on its side across
 the cove door with a blanket over it so you would not see what it was
@@ -105,12 +101,7 @@ she'd've been here."
 
 ---
 
-I have to stop and give you the word.
-
-I have used it twice in this notebook and I have not told you what it
-is, because when I learned it I did not know, and when I learned what
-it was I was not able to write. I am going to give it to you now the
-way I had it on the seventeenth, which is half.
+The word, the way I had it on the seventeenth, which is half.
 
 On the twelfth I found a room in my parents' house that I had not
 known was there. In it there were papers. Some of the papers used a
@@ -135,7 +126,7 @@ Mr. Bruce, with the assembly face, who had had the key.
 
 Two I did not know. A woman my mother's age in a coat I had seen on
 the slope. A man with a Flat Rock look to him who did not meet my eye.
-I am not going to invent them for you.
+I am not going to invent them.
 
 And at the end of my mother's table, in my mother's chair, with her
 hands folded on the wood and her reading glasses pushed up into her
@@ -157,18 +148,14 @@ folded them. "Sit down. You look like a boy who hasn't slept in three
 days and is about to make a speech."
 
 I sat down. I was. She was right about both. I have stopped being
-surprised when the Laswell women are right.
-
-(Flag: *the aunt at my mother's table, unexplained.* I am recording
-that I did not ask what Sophie's aunt was doing in my dining room
-with five people I had a word for. I had a word for her too and did
-not use it. I am boxing nothing. I am just putting her at the end of
-the table where she sat.)
+surprised when the Laswell women are right. I did not ask what
+Sophie's aunt was doing in my dining room with five people I had a
+word for. I had a word for her too and did not use it.
 
 ---
 
-Mr. Bruce said the thing about the house, and I am giving it to you
-because it is the one decision of the day I do not regret.
+Mr. Bruce said the thing about the house, and it is the one decision
+of the day I do not regret.
 
 "The Captive Mind," he said. "Your younger members. The ones who
 can't be here. They should be below, at the house, from today. The
@@ -186,17 +173,16 @@ And that is how the Captive Mind's Bunker came to be opened for the
 first time in anyone's memory, by a sentence at a breakfast table, by
 a boy who had moved the Machine out of its own house the day before
 and was now sending its children into the floor of it. I am not
-proud. I am recording. It was right.
+proud of it. It was right.
 
 ---
 
 The vow.
 
-I said I would have to write it down. Here it is, and I want to tell
-you first where I said it and to whom, because I have given speeches
-on rocks and at tables under mountains and I had never given one in my
-own house, in the front room, with my mother's chairs turned the
-wrong way and a table on its side across the door.
+Here it is. I have given speeches on rocks and at tables under
+mountains and I had never given one in my own house, in the front
+room, with my mother's chairs turned the wrong way and a table on its
+side across the door.
 
 Noon. Everyone who was in the house was in that room or in the door
 of it. The Pinkers along the back wall with their coats open. The
@@ -211,9 +197,8 @@ And Sophie, on the bottom step, with her coat still buttoned, where
 Rachel had put her, with everyone in the room having arranged
 themselves so that they could see the door and not look at her.
 
-I am not going to give you the speech. You know the rule. I am going
-to give you the lines, and there were only three, and the room did
-not need more.
+Not the speech. The lines, and there were only three, and the room
+did not need more.
 
 "You know why she's here."
 
@@ -228,7 +213,7 @@ Not for any of you. Not for the house. She stays with us until there
 is not one of them left on this water, and if that is a long time,
 then we are here a long time."
 
-Then the third, and I said it to her, Joel, not to the room. I looked
+Then the third, and I said it to her, not to the room. I looked
 down the length of my mother's front room at a small girl on a step
 with her coat buttoned to the chin and I said it to her.
 
@@ -237,21 +222,19 @@ with her coat buttoned to the chin and I said it to her.
 She looked back at me. The long look. And she nodded, once, the way
 you nod at a thing you have heard before and were waiting to hear
 again, and that is what I have thought about more than the speech:
-not that she agreed. That she was *checking*.
-
-(Flag: *she was checking.* Beside the washed wall. The column has
-three things in it now and I have not named it.)
+not that she agreed. That she was *checking*. It went beside the
+washed wall. The column had three things in it now and I had not
+named it.
 
 ---
 
 Nobody said *we swear*. This is not that kind of water. Pete said,
-"Hear him," low, the way he had said it at the table in Five Points
-on the fourth, and the Pinkers along the wall did not move, which from
+"Hear him," low, the way he had said it at the table in Five Points on
+the fourth, and the Pinkers along the wall did not move, which from
 Pinkers is the oath, and Eve Laswell looked at me from my mother's
-chair with the glasses folded in her hand and said nothing at all,
-and her face did a thing I am going to describe once and not read:
-it was *proud*. Not of me. I do not know of whom. I have put it in
-the column.
+chair with the glasses folded in her hand and said nothing at all, and
+her face did a thing: it was *proud*. Not of me. I do not know of
+whom. I have put it in the column.
 
 Then we went to our places, because Pete had given everyone a place,
 and I understood that my best friend had come back from ten days
@@ -262,8 +245,7 @@ did not ask him where he had learned it, because he had said no.
 
 The afternoon.
 
-I am going to give you the waiting in one breath, because that is
-what it was.
+The waiting, in one breath, because that is what it was.
 
 Grey. The fog gone and the sky come down to take its place. The cove
 flat and the Limerock flat and nothing on either. The Pinkers in
@@ -300,10 +282,10 @@ could have been anyone's.
 I had heard that engine before. Behind me. At the bend. Matching.
 
 "That one shouldn't be on the water," Page said beside me, with her
-hand in her coat, and that is the sentence I am going to leave you
-with, because it was the last quiet sentence anyone said in my house.
+hand in her coat, and that was the last quiet sentence anyone said
+in my house.
 
-Goodnight, Joel. Hold Willason on the bank.
+Hold Willason on the bank.
 
 ---
 

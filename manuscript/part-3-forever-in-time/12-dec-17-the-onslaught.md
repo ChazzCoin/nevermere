@@ -4,12 +4,9 @@
 
 ---
 
-Joel.
-
-The boats. I am going to do this fast and in pieces because it was
-fast and in pieces, and because I have found that if I slow it down I
-start to see things in it that I did not see at the time, and I have
-promised you the boy and not the man with the pen.
+The boats. Fast and in pieces, because it was fast and in pieces, and
+because if I slow it down I start to see things in it that I did not
+see at the time.
 
 ---
 
@@ -20,18 +17,16 @@ nothing on this water has ever been, low and dark and even, six of
 them, and more behind on the cove side where the Snyder water opens,
 so that they came at the house from both the ways a boat can come at
 it, and I understood standing on my own dock that somebody had drawn
-my house on a piece of paper and that this was the drawing.
-
-(Flag: *both ways at once. Somebody drew the house.* I am not drawing
-the line to who. Nobody has told me and I am not going to guess at it
-on this page.)
+my house on a piece of paper and that this was the drawing. I am not
+drawing the line to who drew it. Nobody has told me, and I am not
+going to guess at it on this page.
 
 ---
 
 Page said, "Inside," and I went inside, because she said it the way
 Pete says *up*.
 
-Willason did not go inside. I want that plain. He stood on the end of
+Willason did not go inside. He stood on the end of
 my dock with his coat open and the shape out of it and his weather
 face turned to the mouth of the water, and Juztin was beside him, and
 the two of them stood there on my great-grandfather's stone like the
@@ -47,14 +42,14 @@ my house like the shadows of men much taller, and I was at the front
 room window behind Pete's turned chair and I saw the light find them
 and I saw them not move.
 
-Then the noise, the one I will not give you, from the boats, and the
+Then the noise, the one I will not describe, from the boats, and the
 dock stones jumping, and Juztin and Willason going down flat on the
 granite not because they were hit but because that is what you do,
 and *answering*, both of them, from flat, and Mr. Taylor's gun from
 the balcony over my head so that the ceiling of my mother's front room
 shook plaster down onto the turned chairs.
 
-It held. I want you to have that. For a time I cannot measure, it
+It held. For a time I cannot measure, it
 *held*. The boats came into the mouth of my water in their line and
 the line broke, because two men flat on a dock and one in a chair on
 a balcony and two more at the corners of the house made the mouth of
@@ -65,8 +60,8 @@ that, and I am recording that I did not.
 
 The cove side held too. Pete at the cove door with the table on its
 side in front of him and the blanket off it now so you could see what
-it was for, and Roytoy and Tinanthony at the kitchen corner, and Matt,
-Joel, Matt Smith who had buried his mother on Sunday, on one knee in
+it was for, and Roytoy and Tinanthony at the kitchen corner, and
+Matt, Matt Smith who had buried his mother on Sunday, on one knee in
 my kitchen with a thing Pete had given him held the way Pete had shown
 him in an afternoon, with his bald head bare and no coat and the cold
 coming in through the broken cove window across him like water, not
@@ -81,8 +76,8 @@ heard the willows dripping.
 
 The letters.
 
-I have to give you this, because it is the first time I saw them
-written and I had had them in my mouth for four days.
+The first time I saw them written, after four days with them in my
+mouth.
 
 In the pause, Juztin came up the dock backward dragging a man by the
 collar, one of theirs, who had come over the gunwale of the lead boat
@@ -99,7 +94,7 @@ I had been told them by an old man in a house. I had had them read
 off my face by a man in a chair and a girl in a cell. I had never
 once seen them *written*, and here they were on the chest of a dead
 man on my gravel in the Park's last light, and they were just
-letters, Joel. Three white letters on a dark coat. The kind of thing
+letters. Three white letters on a dark coat. The kind of thing
 you would put on a uniform if you wanted the people you were killing
 to know whose idea it was.
 
@@ -109,21 +104,18 @@ I put my boot on the gravel beside his face and looked at him and he
 was nobody. Thirty. A jaw. The face you are built not to remember,
 the way the man in the white room had been nobody, and I thought,
 *they are all nobody, that is how they do it*, and Huron said,
-"Sir," and I went back in.
-
-(Flag: *three letters on a chest.* Plain. The war has a uniform and
-I had been counting it as weather.)
+"Sir," and I went back in. The war had a uniform, and I had been
+counting it as weather.
 
 ---
 
 Then Willason.
 
-I am going to say it the way it happened, which was that I did not see
-it. I was inside. I heard the noise start again on the dock side, the
-second time, and I heard Mr. Taylor's gun from over my head, and I
-heard Juztin say his brother's name once, not loud, the way Rachel
-had said her brother's name across a fire on the first of December
-when she already knew the answer.
+I did not see it. I was inside. I heard the noise start again on the
+dock side, the second time, and I heard Mr. Taylor's gun from over my
+head, and I heard Juztin say his brother's name once, not loud, the
+way Rachel had said her brother's name across a fire on the first of
+December when she already knew the answer.
 
 *Willason.*
 
@@ -157,7 +149,7 @@ is where he went.
 
 Mr. Fisher was in the dining room.
 
-I did not see that either. I am giving you what Mr. Bruce told me,
+I did not see that either. What I have is what Mr. Bruce told me,
 standing in the door of my mother's dining room with the assembly face
 gone off him at last, and what I saw when I looked past him.
 
@@ -176,16 +168,11 @@ her face doing nothing, and she looked at me in the door and said,
 "He read the names on Sunday," which was not a sentence that meant
 anything and was the only sentence that did.
 
-Two. In the house I brought her to. I want the number on the page.
+Two. In the house I brought her to.
 
 ---
 
 Kennedy.
-
-Here is the thing I came to this page for, and I have been walking
-toward it for three pages the way I walked toward my parents' graves,
-and I am going to put it down and stand on it, and I am going to do it
-the way she did, which was without a sound.
 
 The pause after the second wave. The boats back out on the dark water
 idling. Kennedy at the kitchen window on the cove side, where Matt
@@ -198,14 +185,13 @@ Mr. Fisher on the floor behind me and I was looking for Pete and I
 stopped in the door because of how Kennedy was standing.
 
 Still. Kennedy does not stand still. Kennedy is a force; Kennedy is
-always ready for action; I have written both of those sentences about
-her and they were true on the first of December and they were true on
-the fifteenth in a doorway in Flat Rock. On the seventeenth of
-December at a quarter to six she stood at my kitchen window and did
-not move, the way Rachel had stood still on my dock on the eighth
-listening to an engine, and I knew before I looked past her what she
-was looking at, because I have learned this month what a person looks
-like who is seeing the one thing.
+always ready for action; both of those were true on the first of
+December and on the fifteenth in a doorway in Flat Rock. On the
+seventeenth of December at a quarter to six she stood at my kitchen
+window and did not move, the way Rachel had stood still on my dock on
+the eighth listening to an engine, and I knew before I looked past her
+what she was looking at, because I have learned this month what a
+person looks like who is seeing the one thing.
 
 The lead boat on the cove side had come in closer. Into the edge of
 its own light. A man standing in the bow of it the way the first man
@@ -228,14 +214,14 @@ on Sunday and hold something off the same way.
 
 Mr. Votolato.
 
-(Flag: nothing. There is no flag. There was never going to be a flag
-for this one.)
+I have nothing to put beside that. There was never going to be
+anything.
 
 ---
 
 Kennedy took the hair out of her mouth.
 
-That is what she did. I want it exact. She took the front piece of her
+That is what she did. She took the front piece of her
 hair out of her mouth with two fingers, slowly, the way you take a
 thing out that you have finished with, and she did not put it back,
 and she did not put it back for three days, not once, and when it went
@@ -270,19 +256,14 @@ at a sophomore with her hand out and did not say no.
 
 He gave her one.
 
-I am not going to tell you what I think of that. I have had eleven
-months. I think several things and they are not the same thing and
-she is on the dock at the end of this with the rest of us and I am
-leaving the kitchen exactly as it was.
+I have had eleven months to decide what I think of that, and I think
+several things and they are not the same thing, and she is on the
+dock at the end of this with the rest of us.
 
 ---
 
-That is the onslaught, Joel. Two waves and a pause and a man in a bow
-with his head bare. The house is next, and the passage, and the thing
-I brought her to my house for, and I am going to need the rest of the
-night before I can write the word *taken*.
-
-Goodnight.
+That is the onslaught. Two waves and a pause and a man in a bow with
+his head bare. The passage is next, and the word I have not written.
 
 ---
 
