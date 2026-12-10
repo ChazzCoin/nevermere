@@ -319,8 +319,8 @@ I sat on his stool.
 What I had at four o'clock on the twelfth, in one place. A letter in my shirt with a day on
 it. A column with the day at the top. A lake in twenty ledgers. A
 family of boxes with one box missing and a folder upstairs I had not
-opened in its place. A sheet for a dead girl with a date on it in a
-dead man's hand. A man on a page who did not exist. And a word.
+opened in its place. A sheet for a dead girl with nothing on it but
+her name in a dead man's hand. A man on a page who did not exist. And a word.
 
 *Royal.*
 

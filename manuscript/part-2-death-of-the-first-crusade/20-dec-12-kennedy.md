@@ -6,8 +6,11 @@
 
 Joel.
 
-Kennedy came at dusk, alone, in the Votolato boat, with one arm, and
-tied up at my dock with her teeth.
+Kennedy came at dusk, alone, in the Votolatos' small boat, the
+outboard that lives behind their launch, with one arm, and tied up
+at my dock with her teeth.
+
+<!-- CANON? The Votolatos' second boat (a small outboard kept behind the launch): no file. The smallest way for Kennedy to take a boat her father does not miss while his launch stays in the slip for the Vestavia run. -->
 
 That is the whole of her. Eleven stitches and the sleeve pinned, a
 boat her father did not know she had taken, up the Limerock past a
@@ -34,8 +37,9 @@ stood, and she told it.
 She put her hair in her mouth first.
 
 Kennedy's hair goes in her mouth when she has gone off down a
-corridor of her own. I had not seen it there since Sunday night. On
-my dock at dusk it went back in, and she chewed it, and looked at the
+corridor of her own. I had seen it there once since Sunday night, at
+noon, across the water, in the launch. On my dock at dusk it went
+back in, and she chewed it, and looked at the
 water, and talked round it.
 
 "Tuesday night. After the hospital. He took me home and my mother
@@ -131,8 +135,10 @@ hood up so that from the water she was a shape and not a sophomore
 with a sling. Page in the Pinkers' launch a hundred yards back, not
 asked, not refused.
 
-The Votolato dock at six. His boat in the slip; the kitchen lit; the
-Pinkerton at the foot of the dock standing the way a post stands.
+The Votolato dock at six. The launch in its slip, and the small
+boat's place behind it empty, because the small boat was at my dock
+with a knot in its line made by teeth; the kitchen lit; the Pinkerton
+at the foot of the dock standing the way a post stands.
 We tied up in the dark on the far side of the canal under a willow
 and sat.
 
@@ -185,13 +191,15 @@ in. She chewed it. "I hate that one."
 
 "Probably."
 
-I ran her home. I put her off at her own dock under the Pinkerton's
-eye with my coat still on her, because she was cold and because I
-wanted something of mine on her when she went in that house, and she
-went up the dock with one arm and did not look back and the kitchen
-door opened before she reached it, and her father stood in the light
-of it, and looked past her at the Fon Brun on the water, and at me,
-and did not check anything, and shut the door.
+I ran her home with her father's small boat on a line behind the Fon
+Brun, and made it fast in its own place behind the launch, and put her
+off at her own dock under the Pinkerton's eye with my coat still on
+her, because she was cold and because I wanted something of mine on
+her when she went in that house, and she went up the dock with one arm
+and did not look back and the kitchen door opened before she reached
+it, and her father stood in the light of it, and looked past her at
+the Fon Brun on the water, and at me, and did not check anything, and
+shut the door.
 
 (Flag: *he looked at the boat, not at her.* I am putting that in the
 Votolato box in my head beside *he did not ask who*, and I am telling
