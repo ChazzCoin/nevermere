@@ -21,3 +21,7 @@ read "the check named in your member card". These lines replace base lines 4, 6 
 9. **Nobody edits** a previous episode's prose, `bible/`, `characters/`, `plot/` or `voice/` unless their card
    claims it. The needed fix is logged instead.
 10. **Rough is allowed; wrong is not.** Review reopens on a hard-rule break and notes on taste.
+11. **Length is a rule.** An episode is eight to ten thousand words in three to five scenes, hard ceiling eleven
+    thousand: over it, the day is cut before it is done. Under six thousand only when the spine makes the day quiet.
+12. **One branch, one PR.** All work lands on the crew branch; the lead opens one PR at the finish. Nobody opens
+    another.
