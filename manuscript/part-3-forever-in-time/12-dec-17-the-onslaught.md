@@ -215,6 +215,7 @@ letters on it that I could read from my kitchen, and no hat.
 
 No hat.
 
+<!-- ECHO: Ep 15 — the slope (01:69-70), the cafe window and the bell door (04:140-216). -->
 I had seen him on a slope on Sunday with his hat in his hands at Mr.
 Fisher's shoulder. I had seen him through a cafe window on Sunday at a table by
 the glass. I had watched him go through a door
@@ -252,6 +253,7 @@ time it takes a boat to drift ten feet, and then she said it.
 Not *Daddy*. I had thought, in the door, God help me, that she would
 say that, because I am seventeen and I have read the wrong books.
 
+<!-- ECHO: Ep 15 — Kennedy's hands on the glass and \"I'm not going home\" (04:260). -->
 She said, flat, to the glass, in the voice she had used on the Flat
 Rock street when she said she was not going home:
 

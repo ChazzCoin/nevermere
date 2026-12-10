@@ -297,9 +297,11 @@ stop.
 
 *Taken.*
 
-Sophie. Rachel. Page. Out of my house, out of the room with Lamar's
-name on it, over the balcony my great-grandfather built to look at
-his canal from, into boats I had heard coming on Monday and not known.
+Sophie. Rachel. Page. Out of the room with Lamar's name on it, down
+the left-hand hall, toward my room and the balcony my
+great-grandfather built to look at his canal from. That is as far as
+I saw them go, and I am going to leave it there, because it is as far
+as the boy knew.
 Two men dead in the house I brought her to. One of them read the
 names on Sunday. One of them stood on my dock with his brother like
 the men in the legend.
@@ -311,10 +313,10 @@ a hole in my cellar with the ring my parents handed me warm in my
 fist and nothing else of theirs left standing.
 
 She did not call my name. I keep coming back to that. She looked at
-me as though she had known, and she did not call my name.
+me, and she did not call my name.
 
-I have decided what that means too. I am not telling you that one
-either.
+I have not decided what that means. I have put it with the others,
+and I am not telling you which others.
 
 Goodnight, brother. I am going to find out tomorrow where a passage
 goes when you walk it in the dark with twelve people and nothing to

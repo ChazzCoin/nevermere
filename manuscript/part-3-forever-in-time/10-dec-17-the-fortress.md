@@ -56,7 +56,7 @@ the hill this time, Joel. I want that on the page against the other
 two times I did not.
 
 The leaning pine. The five steps into the water. The iron ring, worn
-to a shine by a hand I now knew the age of. I tied the Fon Brun to it
+to a shine by the old man's hand, whose age I now knew. I tied the Fon Brun to it
 and she sat there in the cove like a house tied to a fence post, and
 Page stayed in her with her hand in her coat, and I went up.
 
