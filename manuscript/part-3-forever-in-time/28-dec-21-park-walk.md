@@ -43,8 +43,6 @@ chair; he had lost it sitting still. Matt picked it up and put it
 back without a word, and I nearly laughed, and it was the first time
 since the eleventh that anything had got that near.
 
-<!-- CANON? How Fake reaches the Walk (R1 §88 Q8: the drafter's): fetched from the hospital at noon by Clay and Matt in the Fon Brun, in a wheeled chair the nurse found, carried up the dock steps by Pete and Matt. No file gives the hospital's leave or the chair. -->
-
 We got the chair into the Fon Brun with the nurse watching from the
 door with her face, and went up the Limerock with Fake in the cabin
 door where everyone stands, in a chair, at the pace you take a boat

@@ -124,8 +124,6 @@ thing you could belong to. And on the thirteenth the old man had used
 it in his house, with the Pinkers in a ring, and had used another
 word beside it that was my parents', and had not said much more.
 
-<!-- ECHO: Ep 12-13 — the hidden room's "Royal" (Week 2 spine Dec 12 beat 4) and Hark's naming of the Godricks (13-B (A)); the Week 2 lane's prose governs the words Clay actually saw and heard. -->
-
 So when I say *the Royals* were in my dining room, I mean this: there
 were six grown people sitting at my mother's table at seven in the
 morning who had come to my house because a girl was coming to it, and
@@ -193,8 +191,6 @@ first time in anyone's memory, by a sentence at a breakfast table, by
 a boy who had moved the Machine out of its own house the day before
 and was now sending its children into the floor of it. I am not
 proud. I am recording. It was right.
-
-<!-- CANON? 17-B (R1 §27): the Captive Mind's Bunker is opened Dec 17 by Clay's order through Shin Fisher and Huron for the Machine's younger members; bible/captive-mind.md:97-102 gives the room and the date, not the order. -->
 
 ---
 

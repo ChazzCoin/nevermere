@@ -209,8 +209,6 @@ folded her hands on the wood.
 (Flag: *she knew the house.* The column. I am not going to count what
 is in it any more. I am just going to keep putting things in.)
 
-<!-- CANON? Q18.2 (a): who keeps the Valley Hill house is not said; the house is lit, warmed, provisioned and bedded for fourteen before the group arrives; Eve Laswell sits at its table like her own. Hark's hand felt, never named. -->
-
 ---
 
 "Who keeps it," I said to Laila.

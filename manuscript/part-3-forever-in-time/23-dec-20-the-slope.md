@@ -43,8 +43,6 @@ do, and the arithmetic was: *they wanted them down before the Walk*.
 Not out of cruelty. Out of the thing the Board has instead of
 cruelty, which is a calendar.
 
-<!-- CANON? The Dec 20 burials fall on a Friday against Ep 15's "the Board buries on Sundays" (01:); rendered as the Board's exception for Park Walk eve, read by Clay as the Board's calendar. No file gives the Board's funeral mechanics. -->
-
 (Flag: *a Friday.* Beside *Sundays*. I have two of the Board's rules
 now that turned out to be the Board's habits, and I am starting a
 column for them, and I know how that goes.)
@@ -113,8 +111,6 @@ Mr. Fisher. Tuesday, under my window.
 Willason Pinker. Tuesday, on my dock, in the same wave as Mr. Fisher
 and before him, and carried into my boathouse by his brother.
 
-<!-- ECHO: Ep 17 12:119-164, Willason on the dock first, Fisher at the cove window after. -->
-
 I want you to hear the Board put its own man before the Pinker, and
 the Pinkers not remark on it, standing in a line at the third cut
 with their coats open and their faces doing weather. I remarked on
@@ -131,8 +127,6 @@ seen by me since. Eve Laswell apart, where she had stood on Sunday,
 with her hands in her coat. Mr. Taylor beside the second box with
 his shotgun not with him for the first time in four days and his
 hands not knowing where to go without it.
-
-<!-- CANON? Who reads the names on Dec 20: Mr. Bruce (the Board's Laurel Park chair, R1 §6; back with the Board since Dec 18 per Ep 18). Fisher read Dec 15 and is now the second box. No file names the reader. -->
 
 I did not count the Pinkers. There were more of them on that slope
 than I had ever seen in one place, in a line from the third cut
@@ -256,8 +250,6 @@ her voice in his mouth the way he had had Pete's on the thirteenth,
 word for word, and I understood, coming up the last of the grass,
 that he does that. That he has everyone's.
 
-<!-- ECHO: Ep 16 07:66-67, Simone in the cell: "I'm new at this." -->
-
 "She said so," I said.
 
 "She would."
@@ -285,8 +277,6 @@ on Friday I watched him remember.
 "I have buried a great many people, Mr. Brun," he said. "I have not
 got good at it. I would like that known by someone."
 
-<!-- CANON? Hark's words at Simone's burial are the drafter's (20-C gives the beat and the oblique line only; characters/hark.md:106-116 the register: careful, patient, tired). Nothing of Whitney's recruitment or Simone's errand is said. -->
-
 I did not say anything. There was nothing on the shelf for it, and
 I have stopped reaching for the shelf when it is bare.
 
@@ -310,8 +300,6 @@ not count will be gone, and the ones who do will be asked."
 "Asked by who."
 
 "You will know when you are asked."
-
-<!-- ECHO: Ep 13 24:110-112, Hark in his door: "You count. Your father counted. It is a good habit and it will not help you with me." -->
 
 ---
 

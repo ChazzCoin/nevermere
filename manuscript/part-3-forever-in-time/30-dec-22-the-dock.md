@@ -45,8 +45,6 @@ twenty-two days and a room under a mountain to take it back in, and
 I am giving it to you again. It is the same dock and I am not the
 same boy, and the dock does not mind.
 
-<!-- ECHO: Ep 1 02-dec-01-the-dock.md:16-36 — the dock as given on Dec 1 (1908, forty feet, the courses, the basket, the bench, the roof argument, "the most beautiful place I have ever stood"); the Week 1 prose governs the words. -->
-
 The house behind it with its windows boarded and no men on it,
 because it was Sunday. I did not go up.
 
@@ -207,8 +205,6 @@ Nobody had hit the school. Nobody ever has.
 Page, who had not, "nobody leaves this dock till somebody's hit the
 school. We've never left. We're still here. Who's up."
 
-<!-- ECHO: Ep 6 22-dec-06:160-262 — the ritual as planted (Pete's father's wooden-shafted seven-iron, the green Fairway bucket, "who's hit the school," "rule is," Lamar calling the water); Ep 15 02-dec-15:95-150 — the Dec 15 reprise (Sophie watches the ring heal). The earlier prose governs the words. -->
-
 It was not a game night. The school was unlit on its hill across a
 mile and a quarter of grey water with nothing to aim at. Nobody said
 so.
@@ -290,6 +286,15 @@ I heard it. Small, a long way out, the sound a thing makes going into
 the lake.
 
 (Flag: nothing. There is nothing to flag. I heard the splash.)
+
+---
+
+One more thing, because I promised you on the eighth to record where
+things were. The box with the Votolatos' name on it, the one I said
+on the twelfth I would open tomorrow: I never did. It is where I set
+it down. I have had ten tomorrows and I did not open it, and I am
+recording that I did not, and I am not going to tell you why,
+because I do not know.
 
 ---
 

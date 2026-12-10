@@ -25,8 +25,6 @@ boat and did not stop for. Boats at the docks with their canopies
 off and their brass out, being wiped, in December, by people who had
 stood on a slope two hours before.
 
-<!-- CANON? Park Walk eve: the Park dresses its docks with lanterns and line, greens its gates, and lights the whole canal the night before "to find the dead ones." No file gives the Walk's form; this is the smallest texture that lets Dec 21 walk through it. -->
-
 It was beautiful. I am going to say that plainly and once, because
 the boy in the boat thought it and I am not going to make him take it
 back for you. A canal of grey water a mile long with lanterns going
@@ -56,8 +54,6 @@ Board. We're doing the Park Walk theme*, and that on the fourth she
 said *Park Walk is due tomorrow and we have nothing* with her boat
 key in her teeth, and kissed me, and went, and that I nodded both
 times the way I nodded at everything she said that was not about me.
-
-<!-- ECHO: Ep 2 05:117 (the mug over the rail, "Project meeting. Junior Board. We're doing the Park Walk theme"); Ep 4 13:83 ("Park Walk is due tomorrow and we have nothing"). -->
 
 I did not know what the theme was. I do not know now. It is going up
 on every dock in the Park and I am going to walk under it tomorrow
@@ -107,8 +103,6 @@ to stop him either. I stood on my dock with my back to my house. I
 have not been in the front room since the nineteenth. I said I never
 would again and I have kept it, and I am not proud of how it was
 kept.
-
-<!-- CANON? Repairs begin Dec 20 (spine END-STATE: "under repair"): the Board's or the Trust's men board the windows and carry the front-room furniture out. Who repairs and who pays is in no file ("the Trust owns the outside," Ep 19 21:). -->
 
 The boathouse was open. The slip where Willason had lain two days
 was washed down, by somebody. Pete's father's seven-iron across the
@@ -237,8 +231,6 @@ have waited. I am going to give it to you the way he gave it to me,
 all at once and in the order he had it, and then I am going to go.
 
 "Ron's dead. Somebody went into his room. I was in Fake's."
-
-<!-- CANON? Q20.1 (a): Matt tells Clay. 20-B (A): Ron killed in his hospital bed while the others prepare; how, and by whom, is not in canon and is not given. Matt was in the building, in Fake's room, and saw nothing. The sentence is the drafter's. -->
 
 That is Matt's. The two of us who were standing on English Lane
 with our hands at our sides when the sound went into the stone, and

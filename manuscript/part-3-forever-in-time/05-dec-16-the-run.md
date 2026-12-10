@@ -55,8 +55,6 @@ needed in my lifetime.
 (Flag: *the first president to move the table.* I am not proud. I am
 recording.)
 
-<!-- CANON? Q16.1 (a): the meeting moves to the Machine's second location in Plantation Walk because Oasii reached the tunnel's end; the second location itself is unplaced beyond bible/world.md:109-110 and is not described. -->
-
 ---
 
 The dinghy.
@@ -181,7 +179,6 @@ like one end of it.)
 
 Then I heard them.
 
-<!-- ECHO: Ep 2 — Vance on the Board having the name Van Buuren \"from three directions\" (05:342 in the Week 1 lane). -->
 Not one engine. Three. From three directions, the way Vance had said
 the Board had the name Van Buuren, and I had thought that was a
 figure of speech. Three boats coming across the grey from the Points

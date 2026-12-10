@@ -28,8 +28,6 @@ room could be built that way. I have thought since about what kind of
 people build a room with no shadows and I have one answer and I am
 not writing it.
 
-<!-- CANON? Q16.2 (a): the white room is unplaced; Clay never learns where it is. Its shadowless panel lighting is texture (the world's technology runs ahead of 2002, bible/world.md:92-94), not a placed fact. -->
-
 No window. No door that I could see from the chair, which meant the
 door was behind me, which meant the pole was in front of it.
 
