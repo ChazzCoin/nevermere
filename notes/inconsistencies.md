@@ -1611,6 +1611,29 @@ mechanical re-point of ledger cites (per-file line map, one commit,
 all eight ledgers) runs as its own item after #119 and #121 land, right
 before the PR.
 
+### Last prose mop-up (R1 §100)
+
+**Decided** (week3-fixer, one item; its done merges ab9d83e): (1) Ep 13
+`21:187-189`: the sheet lives loose on the shelf behind the wall (Ep
+12 `19:258`, `19:302-303`); only the ROYAL box went to the drafting
+table (completes R1 §99 (6)). (2) Ep 12 `19:276-277` "that night"
+against its own `19:311` four o'clock: the afternoon. (3) Ep 13, R1
+§99 (9): the coat-shoulder grip (`24:249-250`) gets its plant or goes;
+the smell list at 22 adds the dam (Ep 3 `10:151-154`). (4) Ep 15 small:
+`01:38-39` the second, the seventh, the thirteenth; `01:258` two weeks
+before; `02:34-36` "Two I will never count again"; decided flags
+`01:40`, `01:176` stripped. (5) Ep 19 flags accepted under R1 §97 (g)
+stripped: `20-dec-19:30`, `20-dec-19:98`, `22-dec-19:29`. (6) Ep 20
+`24:75` "the thing in the first box" becomes "hers"; `24:63-64` the
+tense tightened. (7) The "wrong by one" promise (Ep 20 `23:99`, `23:342`;
+`30:22` dates it the twentieth): paid in one sentence in 30 beside the
+date (preferred), or the promise cut at `23:99`. (8) Sheet s3e07:198
+nine flags. **After this the prose is final:** one diff-only
+re-review, then nothing opens a scene file again except the PR pass.
+The bible calendar question it raises is logged Open (*The November
+killings: the bible's escalation vs. four dead on the page*). All
+prose, the fixer's.
+
 ---
 
 ## Open
@@ -1694,6 +1717,16 @@ before the PR.
 
 ### World
 
+- **The November killings: the bible's escalation vs. four dead on the
+  page.** `bible/world.md` § Calendar of the story has the killings
+  escalate before the story opens: a month before, one; a week later,
+  two; a week later, three; "each week worse", readers bracing for five
+  by Week 5. The page agrees with itself on **four dead on the water in
+  November**: Ep 1 `01:209`, Ep 5 `17:251`, Ep 12 `18:183`. The prose is
+  left as written and `bible/world.md` is not edited (R1 §100): the
+  bible is the writer's to change. Needs Chazz: bring the bible's
+  calendar to four, or say how the page's four sits inside it. (Logged
+  2026-12-10, canon-editor.)
 - **The unused train track.** Tuxedo's only rail. Surfaces with
   Pinkerton Law's arrival in early Part I — but its origin and longer
   story are open.
