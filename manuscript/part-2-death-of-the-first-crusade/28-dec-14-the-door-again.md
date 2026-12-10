@@ -40,7 +40,7 @@ The walk. Three sentences, the third time.
 Cut block, rougher block, the mountain. Cold, then warm at the same
 place, and I did not mark it, because I had stopped marking it, and
 because Rachel's heels on the stone behind me were the only sound and
-I was listening to them. Seven of us, with lanterns, one in a dress.
+I was listening to them. Six of us, with lanterns, one in a dress.
 
 And the smell, which I am giving you a fourth time because it had
 changed a third. Iron, as always. Oil under it, as on Wednesday. And
@@ -148,7 +148,7 @@ dark.
 
 Not a wall. Not a door. I want to be exact, Joel, because I know what
 you want me to have seen and I did not see it. Dark. The room went on
-past the thing into the mountain further than seven lanterns could
+past the thing into the mountain further than six lanterns could
 follow, and the air moving in the vent came from somewhere in it, and
 I stood at the edge of the light with Rachel barefoot beside me and
 Evan behind us and I did not go to see what the dark was.
