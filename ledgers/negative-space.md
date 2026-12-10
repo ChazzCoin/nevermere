@@ -479,6 +479,47 @@ Bricks and at the fire; Pete, Sophie and Hark not at all. What Ep 8 says about S
 | The Brun house, Sunday | Daylight-empty after noon (`p2/03:15-17`); "the one light I had left on" at night (`p2/03:298`) | Lamar was in it at some hour (the thermos) | — | Q103 | confirmed (empty after noon; thermos); tentative (Lamar's hour) |
 | The Dec 4 folder (the bag) | The chair, then the floor under the window (`p2/03:19-21`; `p2/04:33-37`) | Unopened | — | FS-23 | confirmed |
 
+### Unit 9 — Ep 9, Mon Dec 9 (*The visible peak*)
+
+Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Only what the prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page. Clay and Lamar are the only two on the page all day; everyone else below is off it.
+
+#### Pete: gone, day four, and nobody asks (`p2/07:72-73`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Pete | Not on the page; not at Rabbit Island, Five Points, the Rock Cafe, the Walk, Bridgewater or Tuxedo | Canon: taken Fri Dec 6 at Honey and the Pot by Andrew Copeland (FS-35; `notes/inconsistencies.md § Pete Mart's kidnapping`; ruling 10, never on the page). On the page: named once, as the teller of the man-made-lake legend (`p2/07:72-73`). Nobody asks for him; Clay does not recall Sunday's "at the dock tonight" (`p2/02:276`). The spine counts "day three"; by the calendar (Fri Dec 6) it is day four | Andrew (never on the page) | FS-35; Q86; Q-W3 (a) | confirmed (absent; unnoticed; named once); tentative (everything else: canon and character file only) |
+| Andrew Copeland / the man in the white suit | Not on the page | Holds Pete (canon) | Pete | FS-35; ruling 10 | tentative (canon only) |
+
+#### Lamar before and around the day (`p2/05:33-87`; `p2/06:26-31`; `p2/08:41-103`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar, Sun night to 4:30 a.m. | Not placed; in Clay's bed when he sleeps (Ep 8 close), "up ... for some time" before she wakes him (`p2/05:78-80`) | Two mugs filled, the Fon Brun's key off its nail (`p2/05:80-81`); at some hour before four she laid the balcony breakfast "under a cloth" (`p2/06:26-29`); the jar of his mother's fig preserve was found "at the back of the pantry" by her (`p2/06:28-29`). All this while Clay slept | Alone | FS-01; Q103 | confirmed (the mugs, the key, the breakfast); tentative (the hours; when she left the bed; whether she slept) |
+| Lamar's boat | Not mentioned Dec 9; last seen tied inside the dinghy at the Brun dock Dec 8 (`p2/03:190`); she rides in the Fon Brun all day | Not stated | — | Q103; Q108 | tentative (where it is on Dec 9; whether it moves) |
+| Lamar and the Dec 7 letter | The Artare Suite, the east room: a writing table under the window, a lamp, a wardrobe with nothing in it (`p2/08:83-96`) | Canon: she wrote the letter here Sat Dec 7 (ruling 31; `characters/lamar-artare.md:91-92`) and sleeps here tonight "before —". The lamp "on the other side of the table" is the residue; Clay moves it back. The letter's place is not on the page | Hark (canon: the visit that follows the letter) | FS-18; FS-50 | confirmed (the room, the lamp); tentative (that the letter is in the room tonight, where, and that she knew Clay would not find it before Dec 12) |
+| Lamar, the Monday "project meeting" | Not on the page. Rachel (Dec 8): "Monday mornings. Junior Board" (`p2/02:244-250`); Mon Dec 9 Lamar is with Clay from 4:30 a.m. | Does not go. The page does not remark it | Clay | FS-01; Q27; K-1208-15 | confirmed (she is with Clay all day, so the "meeting" is not attended); tentative (whether anyone expected her; where the meeting is) |
+| Hark | Not on the page, not named | Canon: has given her the needle and the deal; she "isn't allowed to see Clay for many years" after the staged death (`characters/lamar-artare.md:93-99`). The spine reads the day as "saying goodbye without saying goodbye", cataloguing the city (`plot/part-2-week-spine.md:338-340`; `bible/macro.md:430-434`); never stated | Lamar (canon) | FS-01; FS-19; FS-05 | tentative (canon and spine only) |
+| The needle | Not on the page | Canon: carried by Lamar since Sat night (spine :256); nothing of it is visible in Ep 9 | — | FS-01 | tentative |
+
+#### Sophie, and the Park's other watchers (`p2/05:122-130`; `p2/08:37`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Sophie Laswell | Not named, not mentioned | Canon: withdrawn from school at Hark's request since December (`characters/sophie-laswell.md:190`; ruling 47); "fortress, off-page" (spine END-STATE, `plot/part-2-week-spine.md:379`). Not placed by the page | not stated | FS-26; FS-32 | tentative (canon and spine only) |
+| The Board's launches and the Pinkers | "Somewhere"; not seen at five in the morning (`p2/05:122-130`) or on the way home after the drive-in (`p2/08:37`) | Enforcing a curfew that "had been on for eight days": men in grey on docks, launches somewhere (`p2/05:124-127`); nothing on the lake the two cross. Page Pinker is not on the page | — | FS-07; FS-33; FS-36; Q140 | confirmed (not seen on the page); tentative (where they are; whether a launch passed within sight and was dodged) |
+| The train | Not on the page. "If a Zirconia boy was to be believed" (`p2/05:126-127`; `p2/05:150-152`) | Rumour on Dec 9; the arrival is placed on the page in Ep 12 (ECHO `p2/05:132`; lead, #37 reopen) | — | FS-07 | confirmed (a rumour on Dec 9); tentative (when it arrives) |
+| The drive-in's other eight boats | The Tuxedo lagoon after dark (`p2/08:28`) | Watching the one film; the page does not say who they are, or how they got there under the curfew | the screen | FS-07; Q140 | confirmed (nine boats counted); tentative (who) |
+
+#### The school, the Machine and the Park's Monday (`p2/05:47-62`)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Clay's Monday: school, the Machine, the Board | Not on the page. Clay does not attend; no word sent is on the page | Lamar: "Nobody is going to need the President of anything today ... The building stays up" (`p2/05:57-58`). Whether Huron, Evan, Shin, Ben Lee, Graham or Vance noticed his absence is not on the page; Vance's Monday list (`05:390-398`) is Dec 2's | — | FS-13; FS-33 | confirmed (absent from school); tentative (who noticed; what the Board's boy did) |
+| Rachel | South Cove or the school; "not going to be at school" (Lamar, `p2/05:53-54`) | Canon: the day after the Bricks; she asked Matt, not Clay, to take her home Dec 8 (`p2/03:262-269`). Clay does not call or go | not stated | FS-24; FS-38 | confirmed (Lamar's statement, not Rachel's); tentative (everything else) |
+| The Snyder house | South Cove | Lamar: "Half the Park is going to be in that kitchen again by nine and the other half is going to be on the water pretending they aren't going to be" (`p2/05:54-57`): the house receives people for a second day, no funeral (Q8.2 (a); ruling 42: Dec 15) | the Park | Q15; Q8.2 (a) | tentative (Lamar's prediction; nothing on the page shows it) |
+| Whitney, Ron, Matt, Kennedy, Fake, Dev | Not on the page | Their own Monday: school or not, the water or not; canon puts Kennedy and Fake shot on Tue Dec 10 (ruling 12), Ron's turn Dec 11 (ruling 13), Dev's telling Dec 11 (`characters/supporting.md:13`) | not stated | FS-35; FS-02 | tentative (all canon and spine) |
+| The Rabbit Island man; the Rock Cafe man | On the page (see scene-state) | Rabbit Island's light "on at five" every morning (`p2/05:166-168`); the Rock Cafe proprietor "knew her" (`p2/06:155`). What either does after the page is not stated | — | FS-48 | confirmed (on the page); tentative (the Rock man's knowledge of Lamar) |
+
 ---
 
 ## Off-page arcs

@@ -687,6 +687,87 @@ decided, this is where to look.
 - **Promoted to:** none
 - **Notes:** Week 3 only; Ep 7's cuss is Clay's, on himself ("the whole fucking time", `28:150`), in the Week 1 register.
 
+### 2026-12-10 — Ruling 70: Sophie's name in Ep 7 (Q118)
+
+- **Category:** voice
+- **Decision:** Clay writes "Sophie Laswell" once, as the drunk said it (`27:222` area), and says so (`28:301-303`). `26:182` and `27:218` recast to the shape, not the name. Ruling 37 holds.
+- **Why:** Ep 7 drift finding.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 7)
+- **Notes:** Closes Q118.
+
+### 2026-12-10 — Ruling 71: Ep 7 CANON? flags accepted
+
+- **Category:** canon
+- **Decision:** The Club look (Q113, `26:17`); the pentagram seen (Q114, `26:250`); the walk form (Q115, `27:9`); the boathouse venue (Q120, `28:31`). Shin heard the Board's fourth sentence at home from Mr. Fisher (Q119): one clause.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** canon-editor (pending)
+- **Notes:** Closes Q113-Q115, Q119, Q120.
+
+### 2026-12-10 — Ruling 72: the golf-ball ritual
+
+- **Category:** canon
+- **Decision:** Ep 6 (`22:160-262`) is the plant and binds: Pete's late father's seven-iron, a custom since freshman year, a mile and a quarter. Ep 15 `p3/02:100-108` matches it.
+- **Why:** Cross-lane drift.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 15)
+- **Notes:** FS-34.
+
+### 2026-12-10 — Ruling 73: Ep 7 small fixes
+
+- **Category:** voice
+- **Decision:** Ron's earphones since the eighth grade (`06:82-84`), not ten years (`28:76-78`). `25:137` yields to her minute on the rock (`24:134-147`). `28:130` ring on the mirror past tense (ruling 3). Q125 counts reconciled; the Ball is the Board's own curfew exception, one clause (ruling 55).
+- **Why:** Ep 7 drift findings.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 7)
+- **Notes:** Closes Q122, Q124, Q125.
+
+### 2026-12-10 — Ruling 74: Huron's Dec 13 source (12-B)
+
+- **Category:** plot
+- **Decision:** The Pinkers' public word that morning at the school dock; Huron runs it as he ran McWaters on Dec 2. No new character.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** For the Ep 12-13 folds.
+
+### 2026-12-10 — Ruling 75: Ep 18 and Oasii
+
+- **Category:** plot
+- **Decision:** Oasii gives the girls' location and Bishop's presence and nothing of the trap. Pete's "Hear him" is Dec 4 (`14:216`); Pete was gone Dec 6-16. The count of the dead includes Simone and Lovato.
+- **Why:** Ruling 27 19-D is the reader's Dec 19 discovery.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** For the Ep 18 fold.
+
+### 2026-12-10 — Ruling 76: Ep 13 (Dec 13) lines
+
+- **Category:** plot
+- **Decision:** The confession never says where or when Arcadia was killed (ruling 62). Huron's source per ruling 74. Clay does not read Sophie's foreknowledge as fact (ruling 46). Hark's "she came to me on Saturday night, after" cut. "The wall one gap" yields to ruling 67. "The ETA killed your parents" cut. ECHO at Ep 13 `23:136` (Ep 3 `11:213`). Rachel registers the confession in Ep 14's opening.
+- **Why:** Review of Ep 13.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** For the Ep 13 fold.
+
+### 2026-12-10 — Ruling 77: Ep 13 sheet choices
+
+- **Category:** plot
+- **Decision:** Hark's eight pulled lines stand. The needle is an object on the page, never the word for her death. Fake and Ron unvisited a third day is Clay's own failing, named once in Ep 14. The VOTOLATO box stays as a plant for Dec 17. Ep 18 "Tell them the Hill" stays. Q126 and the Q125 leftovers close as they stand.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** Closes Q126.
+
+### 2026-12-10 — Ruling 78: Week 2 lane order
+
+- **Category:** process
+- **Decision:** Ep 14's review waits on the Ep 8, 11, 12 and 13 reopens on the board. The lane has no new episode after Ep 14; its remaining items are its reopens.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** —
+
 ---
 
 ## Promoted to canon
