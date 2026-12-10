@@ -59,7 +59,8 @@ Closed 2026-05-04:
   brick cobble stone path between Laurel Park and Flat Rock — the
   historic dispute-resolution route. To be "red bricked" = taken to
   the path and made to face the truth. See `bible/world.md`.
-- **The 1913 murder spree.** Established in Sun Dec 1 dialogue. Who did
+- **The 1913 murder spree.** Established Thu Dec 5 (Ep 5, Mr. Wittle at
+  Vestavia, `17-dec-05-vestavia.md:226-260`); Ep 1-4 do not have it. Who did
   it? Was that the ETA's previous attempt? Should there be a fragment of
   it in the secret room?
 - **The dam where Clay and Lamar first met.** Worth a detail-rich beat

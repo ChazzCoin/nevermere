@@ -829,6 +829,10 @@ file states the night.
 
 **Decided:** Lamar is **seventeen**. Ep 3's "the pause before
 eighteen" is her tell and stays; Ep 9 matches it (drafter's).
+**Clarified:** her real age is seventeen; she *says* eighteen, and the
+pause before it is her tell. Ep 3 (`10:264`, `10:268`) and Ep 5
+(`19:215`) read "eighteen" as said, not as true; Ep 9 `05:256`
+matches.
 
 ### Sophie's name, Dec 7-8 (R1 §37)
 
@@ -886,6 +890,42 @@ Fake's Week 2-3 beats follow from that and nothing else.
 **1998**; Clay has known her **four years**. Applied in
 `voice/register-arc.md` (commit 4627170).
 
+### Bridgewater and Zirconia (R1 §45)
+
+Open: `bible/world.md` had the Fri Dec 6 game as Zirconia and the Sat
+Dec 7 win as Bridgewater, "pin which is which". **Decided:**
+**Bridgewater is Fri Dec 6** (the game that leads to Honey and the
+Pot); **Zirconia is Sat Dec 7**. `bible/world.md § Bridgewater` is
+pinned so. Agrees with *Pete Mart's kidnapping* and *Bridgewater*
+above.
+
+### Sophie's foreknowledge on the page, Ep 5-6 (R1 §46)
+
+**Decided:** she knows everything and holds back; **Clay must not read
+her.** Dec-2002 Clay records her oddness as oddness. The Nov-2003
+undertow may touch it **at most once per scene**. The eight-beat stack
+across Ep 5-6 is trimmed to that in the register pass (drafter's).
+
+### Sophie's absence from school (R1 §47)
+
+**Decided:** she has been out **since the start of December**
+(`characters/sophie-laswell.md`, "In December she withdraws from school
+entirely"; Ep 2 `07:84-85`), not since before Thanksgiving. The Ep 5
+line (`19-dec-05-the-maroon-window.md:32`) is recast (drafter's).
+
+### Ep 5 CANON? flags (R1 §48)
+
+**Decided:** accepted as canon: **the Panorama card** (ledger Q64,
+`17:355`); **the maroon window as a landmark** (Q65, `18:77`). **The
+chalk wall holds words, dates and marks only** (Q66): `20:347-348`
+"map of the wall" is reworded (drafter's).
+
+### R2 runs on the one branch (R1 §49)
+
+**Decided:** the register-arc work is done as R1 items on the crew
+branch; **R2 is closed as a label**. Its canon, `voice/register-arc.md`,
+is already on the branch.
+
 ---
 
 ## Open
@@ -904,9 +944,11 @@ Fake's Week 2-3 beats follow from that and nothing else.
   correct regardless).~~ **Closed 2026-12-10 (R1 §21):** the gloss
   is dropped; the vantage is November 2003, eleven months on. See
   *The vantage gloss* under Closed (resolved 2026-12-10).
-- **The 1913 outside-police interlude.** Established in Sun Dec 1
-  patrol-boat dialogue (in the existing Part I file) — implied to be a
-  prior ETA attempt that fizzled. Keep as a thread, develop later.
+- **The 1913 outside-police interlude.** Established Thu Dec 5, Mr.
+  Wittle to Clay at Vestavia (`17-dec-05-vestavia.md:226-260`); Ep 1-4
+  do not have it (an earlier note placed it in Sun Dec 1 patrol-boat
+  dialogue; corrected 2026-12-10, lead) — implied to be a prior ETA
+  attempt that fizzled. Keep as a thread, develop later.
 - **Howl/Laurel murder paragraph vs. timeline (1807 vs 1827).** Going
   with 1807; flag if it should be 1827.
 - **Andrew's exact age.** "Thousands of years before Christ" is loose.
