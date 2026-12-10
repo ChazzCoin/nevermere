@@ -234,9 +234,9 @@ the morning on a Monday and there never has been and you *know*
 that, you've known the Junior Board since you were fourteen, and
 you let her tell you *project meeting* and you nodded."
 
-Park Walk is the Park's festival, the biggest day on the water's
+Park Walk is the Park's festival, a major day on the water's
 calendar, and it was two weeks off. The Junior Board plans the
-theme for it. I knew the committee. I had known it since I was
+theme for it. I knew the Junior Board. I had known it since I was
 fourteen, as she said.
 
 A boy from the Board had said *hours* to me on my own boat on the

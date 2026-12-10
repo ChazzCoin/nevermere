@@ -82,8 +82,8 @@ It was the kindest voice I have ever heard her use, and it was
 steady, and there was nothing in it that the boy in the bed could
 have held up to the light and called by a name. It went into the
 column with *not tonight* and *there he is*. The column of her
-small sentences was getting long, and I had not drawn a line
-through any of them.
+small sentences was getting long. I have not drawn a line through
+any of them.
 
 ---
 
