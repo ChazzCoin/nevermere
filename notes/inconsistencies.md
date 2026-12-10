@@ -1634,6 +1634,26 @@ The bible calendar question it raises is logged Open (*The November
 killings: the bible's escalation vs. four dead on the page*). All
 prose, the fixer's.
 
+### Freeze pass (R1 §101, ledger Q209)
+
+**Decided** (week3-fixer, #129 reopened; `ledgers/episodes/s3e01-dec-15.md`):
+(1) Ep 20 `24:74`: the first box on Friday is **Simone Westgrey's**
+(`23:107`, `23:142`): "Simone's", not "Sophie's", not "hers" (amends R1
+§100 (6)). (2) Ep 15 `04:305-307`: the handwriting-to-wrist link is
+unsourced (no Dec 13 page shows the grey man writing); the true chain
+is that **the Abyss's fifth man sent the folder and Friday gave Clay
+the face**, so he knows whose it was; one clause, word-neutral. **Q209
+is closed by this:** Van Buuren's name is Clay's own since Ep 2 and Ep
+4 `15:199-231`, the face is Dec 13 by the nose (Ep 13 `24:270`), and Dec
+15 joins them; Ep 13 `22:168`'s Van Buuren flag is decided and
+stripped (the keeper marks Q209 decided in `ledgers/open-questions.md`).
+(3) Ep 15 `03:238`, `03:246`: the woman who baked bread is **Mrs.
+Zanaty** (Ep 8 `p2/01:182-186`), alive, not Mrs. Smith; `03:262` "seven
+weeks" (Ep 2 `08:96-101`, the fifth week on Dec 2). **After this and one
+diff-only re-review, the prose is frozen:** nothing opens a scene file
+again before the PR. #128 reduces to a final verify of the re-point
+already run in fd93637. All prose, the fixer's.
+
 ---
 
 ## Open
