@@ -193,7 +193,8 @@ coming apart from the outside in, and the island getting smaller
 again toward noon.
 
 Rachel went with her brother. I saw that. She came across the
-beach with Arcadia's coat round her and said, "Clay. Tell him I
+beach with her own coat round her, the sister's coat, the one her
+brother had been wearing all week, and said, "Clay. Tell him I
 went with Arc," and I said I would, and she went out across the
 raft to the cat and did not look back at the fire. She never did
 tell me who *him* was. I knew who. Pete stays. Pete has stayed on
@@ -226,9 +227,12 @@ cold rock with a girl who had told me I was good, and I had, for
 the first time since my parents, a Friday in which I did not think
 about anything.
 
-Matt put me on my dock at twenty past one. The coals Pete had
-banked were still warm under their two splits; I put my hand over
-the basket and felt it. The house was dark. I went up through it
+Matt put me on my dock at twenty past one. Ron's runabout and
+Fake's boat were where they had tied them at four, and the two of
+them went off my dock in them, Fake still patting his coat, and
+Matt took Kennedy home asleep. The coals Pete had banked were still
+warm under their two splits; I put my hand over the basket and felt
+it. The house was dark. I went up through it
 without the lights. The bed was made and nobody was in it, and I
 got in with my clothes off this time and lay there with the blinds
 up and the canal grey and the smoke of two fires in my hair, and I

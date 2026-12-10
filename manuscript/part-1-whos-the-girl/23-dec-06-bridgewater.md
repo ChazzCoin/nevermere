@@ -18,7 +18,10 @@ o'clock it is black and absolutely flat, and the stadium on its
 hill is the only lit thing on the far shore, four towers of white
 light standing up out of the dark with the granite bowl between
 them going gold at the rim. Every boat in the Park was on the
-water, and every boat had its running lights on, and the lake from
+water — game night is the one night the Board lets its own curfew
+go, by its own say-so, lit and escorted, with the grey launches in
+among us to see that we went where we had been let go to — and
+every boat had its running lights on, and the lake from
 the pontoon's rail was two hundred pairs of red and green going the
 same direction at the same speed, so that it looked less like a
 crowd than a current.
@@ -105,7 +108,7 @@ let it stand without a flag under it. The girl in the aluminum boat
 who tore the bread without asking. The girl on the clay with the
 colors on her face. The girl on the path with her breath on the
 lanterns. Same girl. I had her arm. I was the luckiest man on that
-hill and there were fifteen thousand people on it.
+hill and there were ten thousand people on it.
 
 I know what the rest of this notebook is. I am leaving the sentence
 anyway.
@@ -144,7 +147,7 @@ The stadium.
 You know it, or you know ones like it, if you are who I think you
 are. The old men who built our schools built the stadiums first,
 the way the Romans did, and ours is cut down into the hill behind
-the school in a bowl of granite that holds fifteen thousand on a
+the school in a bowl of granite that holds ten thousand on a
 cold night with the whole Park in it and a third of Bridgewater
 across the field in their own color. Steps, not seats. You bring a
 blanket or you sit on the stone and the stone takes the heat out
@@ -153,7 +156,7 @@ of you by the second quarter and you do not care.
 I am going to let myself have one sentence about it and then I am
 going to behave.
 
-Fifteen thousand people breathing in a granite bowl at twenty
+Ten thousand people breathing in a granite bowl at twenty
 degrees is a weather of its own — the breath goes up white off
 every mouth and the towers catch it and you sit inside a lit cloud
 that the people around you are making, and you are making it too,
@@ -209,7 +212,7 @@ boy I had known since kindergarten, who I will not name because he
 would not want it, took a handoff and went up the middle into a
 wall of Bridgewater and then — I do not know how, nobody knew how —
 was through it, and the bowl *knew* before he was through, Joel,
-the whole fifteen thousand of us rose on the same breath a half
+the whole ten thousand of us rose on the same breath a half
 second before there was anything to rise for, as though the bowl
 had seen it and we were just the bowl's way of standing up. He went
 eighty yards. I did not see the last forty. I was watching the
@@ -253,7 +256,7 @@ Lamar stopped me at the top of the game dock with her hand flat on
 my chest.
 
 "I'm going with Whit and the girls," she said. "We've got the
-fitting at eight in the morning. I'll come to the island after. An
+fitting at eight tomorrow. I'll come to the island first. An
 hour."
 
 "You're coming."

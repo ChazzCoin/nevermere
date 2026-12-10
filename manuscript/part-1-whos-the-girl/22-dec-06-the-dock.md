@@ -313,7 +313,7 @@ only thing he said on my dock that night. I counted us as we went
 aboard. I count rooms. You know that by now. Nine.
 
 Lamar stood at the rail beside me with her hand in my coat pocket,
-which she had not done since the channel on Sunday, and the pontoon
+which she had not done since the alleys on Tuesday, and the pontoon
 came off my dock with the coals banked behind us and the house dark
 behind the coals and went down our canal toward the mouth, toward
 the lights, and the cold came over the bow and nobody minded it.

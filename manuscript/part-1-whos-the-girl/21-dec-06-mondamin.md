@@ -19,7 +19,7 @@ I woke in my clothes with the blinds up and the canal the color of
 a knife.
 
 Nobody had come in. The other side of the bed was the made side.
-I lay there a minute and did the thing I had been doing for three
+I lay there a minute and did the thing I had been doing for two
 mornings, which was to not go downstairs and look for a mug on the
 drainboard, and then I went downstairs and looked, and there was my
 mug from Thursday where I had left it, and nothing beside it.
@@ -167,8 +167,8 @@ This is for you."
 
 (Flag: *Mornings. The waitress's name. The old people.* She has a life in the Park
 that is not at the school, and the old people are in it, and I am
-not. Filed with the warm floor and the iron ring that fits my
-hand.)
+not. Filed with the warm floor and the ring at the pine stair,
+worn smooth where the lines have gone round it.)
 
 ---
 

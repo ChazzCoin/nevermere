@@ -48,8 +48,8 @@ top table with nobody behind her, and stopped, and the old women
 looked at her — and I will tell you that the room, which does not
 speak, did something under the not-speaking that I have no word
 for; a thing a room does with four hundred breaths when a girl
-whose parents are in the ground walks fifty yards of pale wood with
-nobody's hand near her back. She stood there and let them look.
+walks fifty yards of pale wood with nobody's hand near her back,
+and the room knows why, and does not say. She stood there and let them look.
 She did not fidget. Rachel, who cannot sit, who walked the dock
 bench every Sunday of my life, stood dead still in front of eleven
 old women with her chin up and her hands at her sides and let them
@@ -76,9 +76,10 @@ Nobody behind her.
 Two girls in one night. I have told you about the first and I am
 not going to tell you about the second the same way, because the
 second was mine and the room did not do the thing it had done for
-Rachel. It did not know to. Rachel's parents are in the ground in
-South Cove and every person in that room had stood at the graves.
-Lamar's — I did not know where Lamar's were. I had never asked. I
+Rachel. It did not know to. Whatever that room knew about the
+Snyders, it had known for years, and it did not need telling.
+Lamar's — I did not know what stood behind Lamar, or did not. I
+had never asked. I
 had a girl in my bed for three years whose family was a name on a
 boat and a suite in my house, and I had never once asked her who
 would stand behind her at the Ball, and she walked the floor alone
@@ -107,8 +108,7 @@ drawer with the brazier and the top table and I closed it again.
 
 She passed within six feet of me going back. She did not look. She
 had told me on Friday not to look for her and I had taken it to
-mean the island. I am recording that it may have meant more than
-the island, and that I do not know what.
+mean the island.
 
 ---
 
