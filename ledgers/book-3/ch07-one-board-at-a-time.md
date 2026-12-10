@@ -3,10 +3,11 @@
 Drafted 2026-12-10 by silence-drafter-2 (item #97). File `manuscript/book-3-silence/07-one-board-at-a-time.md`. Spine
 section: `plot/book-3-silence/movement-1-spine.md` § Ch 7 — *One Board at a Time*. Rulings in force: 82 (P-11: three boards
 in her Dec 21 order, each with Book 1's Dec 5 shape and none of Nevermere's names; 7-A (b) three items: the dresses, the men
-in the dark, the word said too late; p3/27:149-157 quoted not at all), 86 (M1-5: *protected* the one Melancholia word), 74
+in the dark, a girl her age dead; p3/27:149-157 quoted not at all), **101** (amends 82: the table's word is not said while the
+city stands; p3/27:155-156 is literal, so *unprecedented* moves to Movement II, ch 8; here the third board is the girl's death
+and the table saying nothing at all), 86 (M1-5: *protected* the one Melancholia word), **100** (nameless, as ch 6), 74
 (ages), 96, 72/72a. Spine options taken as recommended: 7-A (b); 7-B (a) stop at the door before any wall goes down; 2-D the
-man unnamed. Q7: Aretha and Alicia named (Aretha's third and last naming chapter is ch 9; this is Movement I's last use of
-both names before ch 9).
+man unnamed. Q7 / ruling 100: nameless ("the woman who carried me", "the woman with the lamp", "the other", "the one").
 Prose words (headers and HTML comments stripped): **3,525** (target 3,500-4,500). Whole file by `wc -w`: 3,975.
 
 ## What it holds
@@ -98,7 +99,7 @@ thirteen" is the Fall's, Movement II). The year said once in words. No month nam
 - Witness's account, forward, one board per section, each opening on the one wrong thing; the first missed and said so.
 - Told things as reported speech after "said:"; no quotation marks; Aretha's and Alicia's sentences short.
 - Address "you" to Laurel: "I promised you nothing here that I did not see"; "I have given it to you"; rare.
-- Names in prose: Aretha 7, Alicia 8, Melancholia 1; the boy 1 (Dec 5, no scene claimed). Joel, Nevermere, Clay, Sophie,
+- Names in prose: Aretha 0, Alicia 0 (ruling 100), Melancholia 1; the boy 1 (Dec 5, no scene claimed). Joel, Nevermere, Clay, Sophie,
   Hark, Bishop, Andrew, Eve, Lamar, ETA, Machine, Board (as a body), Pinker, Tuxedo, Ball, train, unprecedented, "Not yet",
   "the other city": 0 in prose (grep; "board" lowercase is the title's and the floorboards').
 - No reasoning on a table beyond her own method; feeling as the body ("I did not like it. I have not liked it since, and I am
@@ -130,9 +131,8 @@ going to", "X did not look at", "X did not need to". Every one reworded on her o
 replaced by "Here is ..." or a plain verb); none was a quoted line. Survivors: none.
 
 ## Open
-- **The word *unprecedented* withheld.** Ruling 82 lists "the table said unprecedented"; the chapter keeps the event (the
-  girl's death and the table's word on the doors) and refuses the word itself so that ruling 86's one word stands alone. If
-  the lead wants the word on the page, one sentence changes ("It used a word ... I will not put the word here" → the word).
+- **The word *unprecedented*** is Movement II's (ruling 101); ch 8 says it with the first wall down. Here the table says
+  nothing, and the chapter points forward once ("I will come to what it said").
 - **"I have seen that man since"** and **"I knew him before I knew his face"** claim a December 2002 sight of men at doors
   (p1/20's prediction); no Book 1 scene has Sophie at such a door. Reversible to "I have known that man since".
 - **Aretha's dresses line** as the origin of Sophie's Dec 5 sentence: a strong tie the reader will enjoy; cut "in nearly her
@@ -140,3 +140,6 @@ replaced by "Here is ..." or a plain verb); none was a quoted line. Survivors: n
 - **The few others as the door's keepers** gives P-10's Royals a task. Movement II (ch 9-10) should either use it or let it lie.
 - Length is at the floor of the range (3,525 of 3,500-4,500): she names what she has to and stops; the lead may
   want one more board-two beat (the schools kept open) which 7-A (b) excluded.
+
+## Reopen #97 (2026-12-10, silence-drafter-2, lead's rulings 100-101)
+(1) Names: nameless as ch 6 (ruling 100): the 7 Aretha and 8 Alicia in prose replaced by "the woman who carried me", "the woman with the lamp", "the other", "the one". (2) Ruling 101 amends 82: the table's word is not said while the city stands (p3/27:155-156 literal); the third board is now the girl's death and the table saying nothing at all, "the third wrong thing ... the first time the table had not held itself straight"; the paper on the doors with the word and the sentence "the people on this water who said it in December said it in the same voice" are cut; one forward pointer ("I will come to what it said, when it was too late to say anything"); *protected* stays as the table's word (ruling 86). (3) 07:91 "the city had no other way to come by" cut; "They came by water" alone. Five-gram rerun against p3/27, p1/20, p1/19, p2/24: 0 / 0 / 0 / 0. Prose words after: 3,541.

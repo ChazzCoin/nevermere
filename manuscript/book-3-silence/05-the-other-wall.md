@@ -154,7 +154,7 @@ I hummed it for her. At the table, with the lamp lit. I had never done it on pur
 
 She listened the way she listened to everything, with her whole face. Then she said she had never heard it. She said it was not a tune from that city. She said: Where did you get it? And I said, from a woman, in a house, before, and she looked at Aretha, and Aretha looked at the table, and Alicia said, Then it is yours, and asked me what I wanted to eat.
 
-That was the second of the three. Two women who had never heard it. I have said who the third was and that he did not know either, and I have said that after him I stopped asking.
+That was the second of the three. Two women who had never heard it. I will say who the third was, and that after him I stopped asking.
 
 ---
 

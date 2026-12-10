@@ -26,9 +26,9 @@ I am telling you I forgot it because it is the truth, and because it is the one 
 
 ---
 
-The second was a woman. In her own house, in the big houses on the water, one of the old names. They said she had fallen. The table said it, and the city said it after the table, and I was eleven and I heard it said at the landing by the woman with the bread, who said it to Alicia and not to me, and then looked at me, which she did not usually do, and gave me the loaf.
+The second was a woman. In her own house, in the big houses on the water, one of the old names. They said she had fallen. The table said it, and the city said it after the table, and I was eleven and I heard it said at the landing by the woman with the bread, who said it to the woman with the lamp and not to me, and then looked at me, which she did not usually do, and gave me the loaf.
 
-That was the thing. Not the woman who had fallen. The bread woman looking at me. I stood on the landing with the loaf in my hands and I knew the room had something wrong in it and I did not know what, and I went home, and I said to Alicia at the stove that the bread woman had looked at me, and Alicia said, Did she, and did not turn round, and that was the second thing.
+That was the thing. Not the woman who had fallen. The bread woman looking at me. I stood on the landing with the loaf in my hands and I knew the room had something wrong in it and I did not know what, and I went home, and I said to the woman with the lamp at the stove that the bread woman had looked at me, and she said, Did she, and did not turn round, and that was the second thing.
 
 I had found two in a morning. I had never found one before. I did not like it. I have not liked it since, and I am good at it now, and the two things have nothing to do with each other.
 
@@ -40,7 +40,7 @@ I have told you what it was: the old families, at a table in a house I never wen
 
 It held itself very straight. That is the only way I can say it. Two of the old names were dead in one autumn in ways the city called accidents, and the table did not change its face. It met when it met. The men from it went about in the streets the way they always had. And it let the city know, by a paper put up on the doors of the houses at the water, the way it let the city know anything, that the city was protected.
 
-That was the word. Protected. I had not heard it used about a city before. I read it on the door of our house with Alicia standing behind me, and I asked her what it meant, that the city was protected, and she said: It means they have said so.
+That was the word. Protected. I had not heard it used about a city before. I read it on the door of our house with the woman with the lamp standing behind me, and I asked her what it meant, that the city was protected, and she said: It means they have said so.
 
 I have heard that word since, on this water, in the same voice, said by people in the same kind of room about the same kind of thing, and every time it has done to me what it did on the step with the paper on the door. I am going to leave it at that. It is one word and I have given it to you, and it is the only word of that city I will give you, because it is the only one that came across with me and kept its meaning.
 
@@ -56,7 +56,7 @@ That year they held it. The house with the dead woman in it was the house it was
 
 Not what. I was eleven. I knew that it was wrong, and I knew it was the same wrong as the empty boat and the bread woman looking at me, and that they were one thing and not three, and I sat on the step and watched the lit boats go by with my hands flat on the stone on either side of me, and when the lamp was lit I stayed where I was, and nobody called me.
 
-Aretha came out and stood on the step above me. She said nothing. We watched the last of the boats go in. Then she said, to the water: That is what they do when they are frightened. They put the dresses on.
+The woman who carried me came out and stood on the step above me. She said nothing. We watched the last of the boats go in. Then she said, to the water: That is what they do when they are frightened. They put the dresses on.
 
 I have said that since, on this water, about a night in December, in nearly her words, to a boy who did not know where I had got it. That is where I got it.
 
@@ -76,9 +76,9 @@ The man who kept our landing had a name, and I will keep it. He swept the landin
 
 One morning in the cold part of that year the landing was not swept.
 
-That was the thing. Not a death. Not a paper. A landing with the night's leaves still on it, at the bottom of our street, at the hour when it had never once had leaves on it. I came down the street with the basket and I stopped at the top of the steps and I looked at the leaves, and I knew it the way I had known the dresses, and this time I did not go on to the boats. I went back up the street and in at the door, and Aretha was in the door of the kitchen, and I said: The landing is not swept.
+That was the thing. Not a death. Not a paper. A landing with the night's leaves still on it, at the bottom of our street, at the hour when it had never once had leaves on it. I came down the street with the basket and I stopped at the top of the steps and I looked at the leaves, and I knew it the way I had known the dresses, and this time I did not go on to the boats. I went back up the street and in at the door, and the woman who carried me was in the door of the kitchen, and I said: The landing is not swept.
 
-She did not ask what I meant. She looked at me for the length of a breath and then she went past me down to the water, and stood on the unswept landing, and looked at it, at each thing on it, and came back, and said to Alicia: It has started on the water.
+She did not ask what I meant. She looked at me for the length of a breath and then she went past me down to the water, and stood on the unswept landing, and looked at it, at each thing on it, and came back, and said to the other: It has started on the water.
 
 I did not know what had started. I knew that she had looked at the landing the way she looked at a room, and had found what she was looking for, and that I had found it first.
 
@@ -88,7 +88,7 @@ The men who kept the water were not seen at the water after that. One at a time,
 
 And then there were other men.
 
-I did not see them come. I want to be exact about that, because it matters, and because I promised you nothing here that I did not see. They came in the dark. They came by water; the city had no other way to come by, and I will not say what way on the water, because I did not see it and because I would not. One night there were no men at the doors of the houses at the water, and the next morning there were, and nobody had seen them come, and so nobody had counted them, and that was the point of the dark. You cannot say how many came if you did not see them come. The table did not say. The table said the city was protected, again, on the doors, and now there were men standing beside the doors with the paper on them.
+I did not see them come. I want to be exact about that, because it matters, and because I promised you nothing here that I did not see. They came in the dark. They came by water, and I will not say what way on the water, because I did not see it and because I would not. One night there were no men at the doors of the houses at the water, and the next morning there were, and nobody had seen them come, and so nobody had counted them, and that was the point of the dark. You cannot say how many came if you did not see them come. The table did not say. The table said the city was protected, again, on the doors, and now there were men standing beside the doors with the paper on them.
 
 They stood at the doors and they did not check anything. I went past one every morning with the basket and he looked at me and let me by, and he looked at the woman with the bread and let her by, and he looked at everyone and let everyone by, and he was not there to stop anyone, and what he was there for I did not know, and I will not say now, because I never knew, and the women did not tell me. He stood at the door of a house at the water and did nothing, every day, in a city whose landings were not swept, and the table had said we were protected, and the paper was on the door behind him.
 
@@ -98,7 +98,7 @@ I have seen that man since. Not him. A man standing at a door with nothing to do
 
 The third board was the people who kept the door.
 
-I have told you about the door under the city. That it was told to every child and shown to none; that it was under; that it was for later. I have told you that when it was spoken of at the table Aretha looked at the floor, once, and I did not know what the look was.
+I have told you about the door under the city. That it was told to every child and shown to none; that it was under; that it was for later. I have told you that when it was spoken of at the table the woman who carried me looked at the floor, once, and I did not know what the look was.
 
 Here is who kept it, and the way I knew it, which was late and from the side, because nobody told me.
 
@@ -108,11 +108,11 @@ The woman who kept the shop shut it. There was no paper on it. It was shut one m
 
 The man with the boat was not at the landing. He had not been one of the water men. He had been at the landing anyway, most mornings, with his boat, going nowhere, and I had learned to feel him there without turning. One morning there was nothing there to feel.
 
-I came home and said it. I had learned by then to say the thing I had found as soon as I had found it, which is the second half of what the woman in the door taught me and which she never put into words: find it, and then say it to someone who knows what it is. I said: The man with the boat is not at the landing. Alicia put her hand on the table. Aretha looked at the floor.
+I came home and said it. I had learned by then to say the thing I had found as soon as I had found it, which is the second half of what the woman in the door taught me and which she never put into words: find it, and then say it to someone who knows what it is. I said: The man with the boat is not at the landing. The woman with the lamp put her hand on the table. The other looked at the floor.
 
 And this time I looked where she was looking. I had never done that. For six years I had watched her look at the floor when the door was spoken of and my eyes had gone to her, because she was the thing in the room I knew. This time I looked at the floor. It was the floor. Boards, worn, the way the streets were worn. Nothing on it. Nothing under it that I could see.
 
-She saw me look. She did not stop me. She said, to Alicia, not to me: She has found it.
+She saw me look. She did not stop me. She said, to the woman with the lamp, not to me: She has found it.
 
 I had not found anything. I had looked at a floor. But I understood, standing in that kitchen at twelve with the basket still in my hand, that I had done the thing she did, in the order she did it, for a reason, without being told the reason, and that this was what the six years had been for, and that it was not a game, and had never been a game, and that she had known the day was coming when I would need to find the one wrong thing in a room by myself, and that the day had come, and it was a floor.
 
@@ -124,9 +124,9 @@ I am going to be short with this because it is a child, and because she is not m
 
 She sat in the row in front of me at the school, by the same window. I knew the back of her head the way you know the back of the head of a person you have sat behind for six years. She was my age. One morning in the spring of that year her place was empty, and nobody said anything, and the woman who taught us taught us, and at the end of the morning she said that the girl had died, and said it the way the table said things, straight, with nothing in it, and I knew from the voice that she had been told how to say it.
 
-The table said it too. On the doors. It used a word I had not heard before and have heard since, and I will not put the word here, because the people on this water who said it in December said it in the same voice, and it was not true then and it was not true in that city, and I knew it was not true in that city because I had seen the empty boat, and the leaves on the landing, and the shut shop, and the back of a girl's head every morning for six years, and a thing is not what that word says it is if you have watched it come one board at a time.
+The table said nothing. No paper on the doors. Two of the old names had got a paper, and the water men had got one twice, and a girl my age got nothing, and that was the third wrong thing, and it was the largest, because it was the first time the table had not held itself straight. It had nothing to say. It found something to say later, and I will come to what it said, when it was too late to say anything, and there was nobody left to say it to who did not already know.
 
-I walked home from the school with the word on the doors at the water and the men standing beside it, and I looked at nobody, and I did not stop in our door, which I had done every day of my life, because there was no need. I knew what was wrong in the room before I was in it. I knew it from the street.
+I walked home from the school past the doors at the water, with no new paper on them and the men standing beside them, and I looked at nobody, and I did not stop in our door, which I had done every day of my life, because there was no need. I knew what was wrong in the room before I was in it. I knew it from the street.
 
 ---
 
@@ -134,11 +134,11 @@ They were at the table. Both of them. They were not talking. The lamp was not li
 
 They were both looking at the floor.
 
-Not the way Aretha did, once, briefly. Both of them, together, at the same place on the boards, the way you look at something you are going to have to pick up and are deciding how. And I stood in the door with my hand on the frame, where it had never been, because in that house it had always been hers, and I looked at the room, at each thing in it in turn, slowly, the stove not lit, the lamp not lit, the two chairs, the two women, the place on the floor, and I found it.
+Not the way the one had, once, briefly. Both of them, together, at the same place on the boards, the way you look at something you are going to have to pick up and are deciding how. And I stood in the door with my hand on the frame, where it had never been, because in that house it had always been hers, and I looked at the room, at each thing in it in turn, slowly, the stove not lit, the lamp not lit, the two chairs, the two women, the place on the floor, and I found it.
 
 It was the floor. It had been the floor for six years. The one wrong thing in that room was that the two of them were looking at the same place, and I knew then what was under it, without knowing anything, the way you know where a door is in a dark house because of where the people are standing.
 
-I went in. I said nothing of what I had found. There was no need. Aretha looked up at me and then back at the floor, and Alicia reached out without looking and put her hand on my arm, above the elbow, the way Aretha's had been on hers at the window, and left it there, and the three of us looked at the place where the door was.
+I went in. I said nothing of what I had found. There was no need. The woman who carried me looked up at me and then back at the floor, and the woman with the lamp reached out without looking and put her hand on my arm, above the elbow, the way the other's had been on hers at the window, and left it there, and the three of us looked at the place where the door was.
 
 That is where I am going to stop. Nothing had gone down yet. The wall was standing. The water was the water. The city was protected, the doors said so, and a girl my age was dead, and the two women who were my mother were looking at the floor of a kitchen with the lamp not lit, and I was twelve, and I was looking at it too, and I knew what I was looking at.
 
