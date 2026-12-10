@@ -253,6 +253,11 @@ the ancient families. Has its own teen rep who comes to check in on
 Clay after his parents' deaths. Its mansion sits next to the high
 school — sometimes called *Vestavia*.
 
+**Roster (R1 §6).** **Mr. Wittle**, president. **Mr. Fisher**, vice
+president. **Eve Laswell**, Treasurer. **Mr. Votolato** sits at the
+table. **Mr. Bruce** chairs the **Laurel Park Board**, a separate
+body (`characters/supporting.md`).
+
 ### The Junior Board
 
 The Board's official **junior** body — a group of teenagers learning

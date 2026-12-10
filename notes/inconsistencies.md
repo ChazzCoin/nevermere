@@ -697,11 +697,15 @@ home.
 **Decided:** May 9, 2002 was a Thursday; the night before was a
 **Wednesday**. `04-dec-01-bedroom.md` "a Tuesday" → "a Wednesday".
 
-### Hillside Manor (R1 §16)
+### Hillside Manor (R1 §16, amended by §30)
 
-**Decided:** the **Brun family home**: bought before Clay was born,
-restored, lived in. Recorded in `bible/world.md` beside the monument
-line. Ep 3 stands; Ep 4 onward may name it.
+**Decided:** the **Brun family home**: restored and lived in. Recorded
+in `bible/world.md` beside the monument line. Ep 3 stands; Ep 4 onward
+may name it. **Tenure (§30, amends §16's "bought before Clay was
+born"):** the family has held it for **generations**; Clay's
+great-grandfather built the dock in 1908 and hung the balcony; Clay's
+parents restored it. The Ep 3 prose line (`09-dec-03-the-morning.md:182-183`,
+"my parents bought the house" → "my family") is the drafter's.
 
 ### Bedroom clock (R1 §17, ledger Q17)
 
@@ -775,6 +779,34 @@ every drafted boat route survives. The lip, the pin, the spillway,
 **dies Tue Dec 17** (Week 3 spine 17-A). The freshman **Shin Fisher**
 is addressed as **Shin**, never "Mr. Fisher". The Ep 2 prose line
 (`08-dec-02-the-captive-mind.md:159`) is the drafter's.
+
+### Lamar's letter: written Dec 7 (R1 §31)
+
+**Decided:** the letter is **written Sat Dec 7** and **found Thu Dec
+12**. *Lamar's letter timing* above binds; the Week 1 spine's Dec 7 is
+the writing, not the finding. Applied in `bible/objects.md § Lamar's
+letter` and the beat-out's Dec 12.
+
+### Bishop's parents line, Dec 19 (R1 §32)
+
+**Decided:** the canon line (`characters/bishop.md:59-60`, "they
+prolonged the crime that destroyed it") **stays on Dec 19**. The
+drafter renders Clay hearing it as threat or riddle, not as history;
+the knowledge row keeps Melancholia and the ark unknown until Dec 21.
+
+### Week 3 spine CHOSEN marks (R1 §33)
+
+**Decided:** all confirmed as chosen: 15-A, 15-B (B), 16-B (A), 20-B
+(A), 21-D (B), and Q15.1b through Q20.2 as `plot/part-3-week-spine.md`
+marks them.
+
+### Founding families on the page (R1 §34)
+
+**Decided:** the five are **Snyder, Stone, Zanaty, Wittle, Taylor**
+(`bible/mythology.md`; `plot/part-1-whos-the-girl.md:83`). **Fisher is
+not one.** The Ep 4 prose line
+(`14-dec-04-five-points.md:100-104`) swaps Fisher for Wittle or Zanaty;
+that edit is the drafter's.
 
 ### The closing image as a coda (R1 §28)
 

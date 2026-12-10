@@ -336,7 +336,8 @@ Hark hides each child:
   era — eventually placing him in **1990s Nevermere** as **Clay Brun**.
 - The **girl** he takes to **Howl**, who hides the baby in the past as
   **Sophie Laswell** — eventually with a travel guardian named
-  **Aretha** (a fellow BC traveler) who keeps Sophie safe across time.
+  **Aretha** (of Andrew's pre-cycle cohort, never a BC traveler) who
+  keeps Sophie safe across time.
 
 When Hark goes back to tell Andrew what is happening, Bishop captures
 him — strips him of his traveling — and ports him back to the day the
@@ -429,7 +430,8 @@ idea of any of it.
 
 He has:
 - **Full natural Alignment** (see `bible/alignment.md`).
-- No conscious knowledge of any of it until Fri Dec 13.
+- No conscious knowledge of who he is until Sat Dec 21, from Sophie
+  (R1 §2).
 
 > The "Clay = young Andrew Copeland's alternate self" framing still
 > lands as a final-reveal layer — Clay is, in this sense, also
@@ -445,7 +447,8 @@ is more complicated than Clay's because she was raised **inside
 Melancholia** — Nevermere's paired ark — under the protection of two
 **Royal** guardians (her wing of the Sacred Society):
 
-- **Aretha** — original BC Royal-side guardian.
+- **Aretha** — original Royal-side guardian; of Andrew's pre-cycle
+  cohort, not BC.
 - **Alicia** — Sophie's second Royal guardian.
 
 **Melancholia fell to Bishop.** Both of Sophie's Royal guardians
