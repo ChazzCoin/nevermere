@@ -154,11 +154,7 @@ almost nothing in it for the investigation to hold.
 
 Except this, which I will give you and then stop.
 
-Four times on Tuesday she stopped short of the end of a sentence.
-*Before.* *Eighteen.* *Some experience.* *I am.* And once, at the
-top of the stairs, her head turned right. I did not hear the stops
-on Tuesday and I did not see the turn. I have put each one on the
-page where it fell.
+I have put each thing on the page where it fell.
 
 I am not drawing the line.
 

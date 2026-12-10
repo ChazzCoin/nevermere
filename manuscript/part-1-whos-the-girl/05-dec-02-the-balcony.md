@@ -277,7 +277,7 @@ talking about getting home before they notice. People hear that
 and wonder what there is to notice."
 
 I thought about the fire. Her hands in her lap. The way she had
-said *before my parents notice* twelve hours before, and how I had
+said *before my parents notice* about eleven hours before, and how I had
 flagged it, and here was a boy from the Board saying it back to me
 in plain daylight as though it were a line in a ledger.
 
