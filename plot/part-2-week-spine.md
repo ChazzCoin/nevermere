@@ -153,7 +153,7 @@ the recommended options throughout.
 | Sun 12/8 | Rachel believes Lamar is hiding something and that Arcadia was looking into her (Rachel). He suspects the girl at the centre is Sophie; does not know how, wonders who else knows (`part-2…md:25-27`). | Pete is gone. Lamar has a needle. |
 | Mon 12/9 | Nothing new. | Same. |
 | Tue 12/10 | Mrs. Smith is dead; Fake and Kennedy were shot and live; Pete has not been seen since Honey and the Pot (whoever notices: open). | Who took Pete. Who shot. |
-| Wed 12/11 | Whitney is dead, Ron left for dead and alive (he was there). Mr. Wittle and Sam Lovato are dead *(option: news at the Captive Mind)*. The door opened when he walked up to it (he was there). Arcadia told Dev to trust only Clay (Dev). A Pinker says Lamar murdered Arcadia; the Pinkers followed both on Arcadia's order and stood down (the Pinker). He has heard it; he has not accepted it. He cannot find Lamar. | Whitney was a Godrick. Ron was ETA-aligned. Where Lamar is. |
+| Wed 12/11 | Whitney is dead, Ron left for dead and alive (he was there). Mr. Wittle and Sam Lovato are dead *(option: news at the Captive Mind)*. The door opened when he walked up to it (he was there). Arcadia told Dev to trust only Clay (Dev). A Pinker says Lamar murdered Arcadia; the Pinkers followed both on Arcadia's order and stood down (the Pinker). He has heard it; he has not accepted it. He cannot find Lamar. Ron had been ETA-aligned and Whitney's death turned him (Ron, wounded, telling him himself; R1 §13, §38). | Whitney was a Godrick. Where Lamar is. |
 | Thu 12/12 | Lamar's letter, read as farewell (the letter). His parents kept files on everyone; "Royal" is an organization sworn to protect a young girl on the lake; an untraceable man he guesses is Hark and guesses leads the ETA (the hidden room). Kennedy suspects her father (Kennedy). | That the letter was planted. That his guess about the ETA's leader is wrong. |
 | Fri 12/13 | Mr. Panorama is Hark (Hark, with the Pinkers). Sophie is the girl; protect her (Hark). Lamar was ETA and killed Arcadia (Lamar, confessing). Lamar is dead (he saw her fall). Hark has lived about five thousand years; time is a god; the Oust turned BC into the ETA; his parents were Godricks of the Royal Godricks (Hark, the telling). Van Buuren is Hark (realized that night). | He is the boy / Andrew's alternate self. Melancholia, the ark. Lamar lives. Pete was taken by Andrew. Votolato is ETA. |
 | Sat 12/14 | The Abyss opened the door without him (the Abyss). | Same as Dec 13. |
@@ -650,12 +650,13 @@ The door opened when he walked up to it (he was there). Arcadia told
 Dev to trust only Clay (Dev). A Pinker says Lamar murdered Arcadia; the
 Pinkers followed both on Arcadia's order and were told not to
 intervene (the Pinker). Under (A) he has heard it and not accepted it.
-He cannot find Lamar.
+He cannot find Lamar. Ron had been ETA-aligned and Whitney's death
+turned him (Ron, wounded, telling him himself; R1 §38).
 
 **KNOWLEDGE-BY-DATE (Clay, end Dec 11):** + Whitney dead · Ron
-wounded · Wittle and Lovato dead *(option)* · the door opens to him ·
-Dev's message · the Pinker's accusation (heard, not accepted) · Lamar
-missing.
+wounded · Ron's turn, from Ron (R1 §38) · Wittle and Lovato dead
+*(option)* · the door opens to him · Dev's message · the Pinker's
+accusation (heard, not accepted) · Lamar missing.
 
 **Suggested scenes:**
 1. **Cherokee Bend to English Lane.** The gathering (Q11.3), the walk,
@@ -739,7 +740,8 @@ Dev into scene 3.
   (b) Ron tells Clay something on English Lane only an insider would
   know. *Implies:* Clay holds a second betrayal on the same day as the
   Pinker's; Ep 11 over-runs.
-  *Spine lean:* (a).
+  *Spine lean:* (a). **RULED (R1 §38):** Ron, wounded, tells Clay
+  himself after Whitney dies; nobody else carries it.
 - **Q11.6 Which Pinker bursts in?** (a) Juztin, which explains why
   Clay calls him on Dec 13. (b) An unnamed Pinker. *Implies:* (a)
   makes Juztin's Dec 13 walk into his own family's ambush a choice he
@@ -988,7 +990,8 @@ the dinghy behind the Pinkers' boat, the rule holds.
     patient, a little tired.
   - The word *Alignment*.
   - The Oust: an organization called Born Curious, founded in
-    **2,829 AD** by a team led by Andrew Copeland, taken over by
+    **2,829 AD** by a team whose leader Hark does not name (R1 §39:
+    the name arrives with Pete on Dec 16), taken over by
     Bishop and turned into the **ETA** (`notes/inconsistencies.md:96-103`;
     `bible/mythology.md:93-97, 346-348`). No year for the Oust is in
     canon; do not supply one.
@@ -1153,6 +1156,7 @@ the confession.
   (b) "The founder", unnamed until Week 3.
   *Implies:* (a) means Dec 16's Pete, taken by "a man in a white suit",
   lands on a name Clay has heard; (b) keeps Andrew wholly for Week 3.
+  **RULED (R1 §39): (b).** Hark does not name him.
 
 ---
 
@@ -1228,11 +1232,12 @@ her side of the bed, the Artare Suite door, the letter in his pocket.
 - *Pete* — still missing, now noticed.
 
 **What Clay knows by the end of the day:** everything of Dec 13, plus
-that the Abyss opened the door without him (the Abyss).
+that the Abyss opened the door without him (the Abyss). Since Dec 11:
+Ron had been ETA-aligned and Whitney's death turned him (Ron; R1 §38).
 
 **KNOWLEDGE-BY-DATE (Clay, end Dec 14 = end of Part II):** as Dec 13 ·
-+ the Abyss's way into the vault. This is the state the Week 3 spine
-opens on.
++ the Abyss's way into the vault · Ron's turn (Dec 11, R1 §38). This is
+the state the Week 3 spine opens on.
 
 **Suggested scenes:**
 1. **Morning, Clay's house full.** Sophie, Rachel, Kennedy, Page; the
@@ -1334,16 +1339,21 @@ These cross days. Each is parked, not blocking, unless marked.
   block these drafts; it blocks Fake's Week 3 arc.
   (a) Sacred Society, killed as a node (`bible/coherence.md:163-170`).
   (b) ETA-affiliated, killed for something else.
+  **RULED (R1 §22, §43): (a).** Fake learns it Dec 11, when his father
+  dies.
 - **Q-W6 The founding-family count.** Ep 1's dock line is "three of
   the five will lose someone before Christmas Eve" (Snyder, Taylor,
   Zanaty; `notes/inconsistencies.md:551-556`). Mr. Wittle's Dec 11
   death makes four (`bible/coherence.md:166-168`). Writer's call; not
-  this file's to fix.
+  this file's to fix. **RULED (R1 §11): four.**
 - **Q-W7 "Melancholia."** The word appears nowhere in Week 2: not in
   Hark's telling, not in the files, not in the letter
   (`bible/melancholia.md:197-206`; `voice/benchmarks/clay-brun.md:172-174`).
-  Until the writer rules on place names (audit gap 5), no Week 2 scene
-  routes through Melancholia Village or Cafe Mondamin.
+  ~~Until the writer rules on place names (audit gap 5), no Week 2 scene
+  routes through Melancholia Village or Cafe Mondamin.~~ **RULED (R1
+  §5):** place names are exempt; Week 2 scenes may route through
+  Melancholia Village and Cafe Mondamin. The word's meaning stays out
+  until Dec 21.
 
 ---
 
