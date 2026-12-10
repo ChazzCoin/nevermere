@@ -1014,6 +1014,72 @@ Alignment** (`bible/factions.md § Godricks`: they protect it):
 Wittle's in Ep 10 (`11:180-201`) is the **second time**, and the prose
 knows it. Ep 8 `01:21-22`'s lights match Ep 7's lights up.
 
+### Arcadia's body (R1 §62, ledger Q3)
+
+**Decided:** where Lamar killed him, whether the body was moved, and
+the cause of death are **never stated in Book 1**. Clay knows he was
+cold and nothing else; the Dec 13 confession is ETA and Arcadia only.
+**No wound is ever described.** Negative space, by design.
+
+### Ep 7 choices (R1 §63)
+
+**Decided:** the journal header keeps the **shortened title** (Clay
+would not head his own entry "Arcadia Dies"; the plot's full title is
+the production title). Length **stands at 10,169 prose**, no cut.
+**Whitney's induction stays** (it plants Dec 11). **Sophie walks from
+the top table** (a ceremony detail; Clay does not know what it means).
+**Dev's coat chain** accepted; Ep 8's ECHO resolves against it.
+
+### Eve's look at Lamar (R1 §64)
+
+**Decided:** **cut** (`27:84-88`): canon has no Eve-Lamar contact, and
+Dec 2002 stays clean of unowned plants. The cut goes to the **final
+read-through pass**, with any other Week 1 line that surfaces after the
+lane closed.
+
+### Process: a must-fix is a reopen (R1 §65)
+
+**Decided:** the editor never writes "must-fix, no reopen." A line
+that **must** change **reopens the item** (narrowly, naming the line);
+a line that **may** change is a note. The commit-verify-done path (R1
+§57) then carries the fix. Binds the crew, not the story.
+
+### The wall's stone (R1 §66, ledger Q106)
+
+**Decided:** **the wall is not granite.** Ep 3 `10:117-121` binds ("The
+dam is granite. Our granite. The wall is not. The wall is something
+else"), as does the season's title. Ep 8 `p2/02:22-30` is recast
+(drafter's). No bible file calls the wall granite (granite in
+`bible/` is the dock and the Step only).
+
+### Ep 8 details (R1 §67, ledger Q103-Q105)
+
+**Decided:** **Q104:** Arcadia was killed **earlier on Dec 7,
+off-page**; Rachel's "he was there" (`p2/02:302-303`) is recast so it
+does not place him alive at the party. **Q105:** the "one hole in the
+wall" is the **land passage**; the water mouth at the Limerock is a
+separate thing, one clause. **Q103 closed:** Lamar writes the Dec 7
+letter **in the Suite before she leaves**; her boat gone at dawn
+conflicts with nothing (*Lamar's letter: written Dec 7 (R1 §31)*
+above).
+
+### Ep 17 details (R1 §68)
+
+**Decided:** **the girls are held in Clay's house** (Week 3 spine end
+state); `13:300-302` "out of the house into boats" is recast, and Clay
+saw no boats. `11:228-229` "They killed my parents in May for her, I
+think" is **cut** (FS-01: no Book 1 payoff of Lamar among the Bruns'
+killers). Pete's **"He said you'd have the ring" stays**: it is
+Andrew's foreknowledge, which Dec 21 pays; R1 §59 cut only
+minor-character plants.
+
+### Week 3 register, the cuss (R1 §69)
+
+**Decided:** in Week 3 the one cuss a scene is **for Lamar, not for
+himself** (`voice/register-arc.md`, Week 3 row). Ep 17's is on himself:
+degree, noted; **from Ep 18 on, it is hers.** Ep 16's Pete "last
+night" (ledger Q5) stays as drafted.
+
 ---
 
 ## Open
