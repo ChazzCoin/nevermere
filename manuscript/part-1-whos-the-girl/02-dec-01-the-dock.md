@@ -45,9 +45,9 @@ for three years that December, which at seventeen is most of the
 life you can remember choosing. Pete standing closest to the fire
 with a stick he had been throwing back into it and pulling out and
 throwing back in. Pete Mart is my best friend. He is the Captain of
-Laurel Park, which is a football title and also, the way this town
-uses it, the boy the other boys stand near without being asked to.
-He is Rachel's. Rachel on her feet, walking the perimeter of the
+Laurel Park, which is not a title anybody gave him: the way this
+town uses it, he is the boy the other boys stand near without being
+asked to. He is Rachel's. Rachel on her feet, walking the perimeter of the
 bench, because Rachel cannot sit still and has not been able to
 sit still since the seventh grade. Rachel Snyder is Pete's girl and
 a Snyder, which in Laurel Park is a name with money behind it and a
@@ -337,7 +337,7 @@ alone, and a night with all of us in it has always been a Fon Brun
 night. The fire went down. Arcadia stayed at the dock alone, hands
 over what was left of the heat, holding the look he had been
 holding since he hit the dock, watching us pull out of our own
-canal. I will come back to him. Not tonight.
+canal. I will come back to him.
 
 We pick up in the channel.
 

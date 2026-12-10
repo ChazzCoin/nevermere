@@ -13,8 +13,8 @@ back. Then the willows took him.
 
 ---
 
-She is a stupid boat to run three hundred yards of canal in. My
-father would have said so. She is built for the open lake and the
+The Fon Brun is a stupid boat to run three hundred yards of canal
+in. My father would have said so. She is built for the open lake and the
 deep water and the kind of night you want a cabin and a place to be
 warm; she is not built for creeping the Limerock at idle. But there
 were six of us and the cold had teeth by then. So we crept.
