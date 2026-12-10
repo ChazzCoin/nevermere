@@ -83,3 +83,14 @@ Survivors: see the run. Any "X am not going to" / "did not look at" generics wer
 - "A little before the day turned over" / "about eight hours": Hark at her bedside by the last hour of Dec 13 sits beside Book 1's Hark at Clay's fire that evening (p2/24); if the lead wants no overlap, make the waking "the small hours of the Saturday" and the hours "about ten".
 - "He never once asked me for you": her reading of the deal; if the lead reads ch 9's lever as an ask for Clay, soften to "he never asked me to give you up".
 - The report's "the man with two fingers": texture for the unnamed handler; cut if the lead wants no physical mark on him.
+
+Second rerun after the last generic reword (the hole "is not known to me"):
+
+```
+manuscript/part-2-death-of-the-first-crusade/23-dec-13-the-front-room.md 0
+manuscript/part-2-death-of-the-first-crusade/24-dec-13-the-telling.md 0
+manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 0
+manuscript/part-2-death-of-the-first-crusade/21-dec-13-panorama-cove.md 0
+manuscript/part-3-forever-in-time/01-dec-15-the-burying-ground.md 0
+manuscript/part-3-forever-in-time/03-dec-15-the-brook.md 0
+```
