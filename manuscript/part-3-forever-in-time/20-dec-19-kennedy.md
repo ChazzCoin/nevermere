@@ -172,7 +172,8 @@ landing so that the plaster came down on me on the floor, the Pinkers
 kitchen and finding Bridgewater in one door and the Hill in the other
 and the twins' wrench, and Pete's arm coming off my back and Pete up
 and gone into it. It did not last. A room of twenty men whose two
-reasons for standing in it were on the floor, and it did not last.
+reasons for standing in it were down, one on the floor and one in the
+chair, and it did not last.
 
 I lay on my face on my mother's boards with my cheek on the wood and
 my eyes on the step.
