@@ -454,7 +454,7 @@ Melancholia** — Nevermere's paired ark — under the protection of two
 **Melancholia fell to Bishop.** Both of Sophie's Royal guardians
 **died during the Fall, sacrificing themselves so she could escape
 forward.** She traveled ahead to **~1998 Nevermere**, embedded as
-the Laswell family's daughter, and found Clay there.
+the Laswell girl (Eve's niece, ruling 103, M2-10), and found Clay there.
 
 She is **Subject S-01** in Melancholia's final transmissions:
 *"the girl is through."*

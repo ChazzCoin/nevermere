@@ -1845,6 +1845,17 @@ Ch 2/3 swap, cite drift, drafting opens) change no canon file.
 
 **Binds:** Book 3 Movement I chapters; Movement III may not give Hark another reason for the lamp's colour.
 
+### Book 3 Movement II and the grey coats: ruled into bible/ (2026-12-10)
+
+**Resolved 2026-12-10 (crew voice-pass-and-entropy, R1 rulings 100-104; canon-editor; CANON? for Chazz):** P-17 to P-28
+written into `bible/melancholia.md` § The Fall and the arrival, with rulings 100 and 101 in § Reveal-cadence notes.
+"Daughter" softened to "the Laswell girl (Eve's niece)" in `bible/melancholia.md` § Sophie's path and `bible/mythology.md`
+(the spine cites mythology.md:486; the line is at :457). Ruling 102 (long grey coats for the Pinkers, shorter grey for the
+Board's men) written into `bible/factions.md` § The Pinkers. Rulings 103 (the spine's other fixes) and 104 (overview) change
+no further canon file.
+
+**Binds:** Book 3 ch 8-14; Book 2 ch 8's header and prose.
+
 ---
 
 ## Open

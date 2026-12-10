@@ -284,6 +284,10 @@ Park**, which the ETA has held since Dec 17 (R1 §27), helping Clay and
 Oasii get out of the house alive.
 They personally escort Clay home at the end.
 
+Dress (ruling 102, CANON? for Chazz): the Pinkers wear **long grey coats**; the Board's men wear shorter grey
+(p1/26:28-29). The two greys are never conflated. The Pinkers followed Lamar on Dec 7 (ruling 19), so Book 2 calls her
+followers "the long grey coats", never "the Board's grey coats".
+
 Named members:
 - **Juztin Pinker** — oldest male. Goes with Clay to Hark's house Fri
   Dec 13.

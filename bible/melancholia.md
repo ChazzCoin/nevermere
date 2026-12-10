@@ -164,6 +164,52 @@ page may say.
 - **"Protected" (ruling 86, M1-5).** The one Melancholia word. Book 2 and Movement II may not reuse it in Lamar's or the
   ETA's mouth about Sophie.
 
+## The Fall and the arrival (ruled 2026-12-10, CANON? for Chazz)
+
+Written from R1 rulings 103-104 (Book 3 Movement II, `plot/book-3-silence/movement-2-spine.md` § Proposed canon, P-17 to
+P-28, ruled as the spine recommends). Every line below is CANON? (Chazz). The reveal-cadence rules still govern what any
+page may say; no year of the Fall is written for 1998 (ruling 103, M2-2).
+
+- **The record (P-17, P-18).** In her first weeks on the water Hark let her read, in a room, the city's last
+  transmissions as received and kept here, written down; the fragments of § Possible final-transmission fragments are the
+  record verbatim, and there is nothing after "The girl is through." She never heard them sent. Who sent them is never
+  said (the reader may infer Aretha; Sophie does not say it).
+- **The last day (P-19).** Alicia stayed in the house with the lamp lit so the house would be found from the water and
+  the men would go to it; Aretha took the child to the last door and stood in it facing out. Sophie saw each stay and
+  saw neither die. The lamp was left lit.
+- **The door and the ring (P-20, P-27).** The door under the city: stone steps down from the water to a door; dark; no
+  mechanism, light, sound, glyph or likeness to any Nevermere door. Her ring on its chain had been hers since she came to
+  the city, put on her by the women and kept under her dress; at the door she was told it was the one thing not to lose.
+  It matches Clay's; how or why is not said in Movement II. She kept the ring hidden four years; the chain shows
+  (p1/26:138-142), the ring never does.
+- **The passage (P-21).** Through the door alone and awake with the bag; the dark for a time she could not count; out of
+  a hole in a mountain on a cold autumn morning in 1998, thirteen. The hole is unplaced and she never went back. Never a
+  train, never Book 1's time machine, never a Flat Rock door or the fortress seam.
+- **Eve at the top of the path (P-22, P-23).** Eve waited at the top because she had come up that path herself, and knew
+  the girl's name and the bag. In the first winter Eve tells her once, at a table, what she is. "Aunt" is true
+  (p3/27:186-188). On the water the Laswell family is Eve alone: a name with papers and money, one woman and one girl; the
+  story given to the water about the girl's parents is not repeated by Sophie; the girl was given a birthday, date unsaid.
+  No other Laswells and no invented dead parents. Sophie never asks Eve about the tune.
+- **The room (P-24).** Built by Hark before she needed it, the deed the aunt's. She came into it in the first weeks (late
+  1998) and lit the red-shaded lamp at the first dusk; it was lit every night until Dec 17, 2002. The chalk wall begun the
+  first winter. The floor's warmth unexplained; no reason given for the lamp's colour (ruling 79).
+- **What the water told her (P-25).** In her first weeks Hark and Eve told her what the water remembered: one death a
+  hundred years ago, the law of 1913 for a few months, the village and the stone named for her city, a track into the woods
+  nobody rides. She says the one death was a lie because she was there for what it covered. No count of the dead of 1889.
+- **First sight and the third wall (P-26).** Autumn 1998, a boy of thirteen going down to the water with his hand on the
+  Park's wall; she knew him by the hand. After, she put her own hand flat on the Park's wall: the third wall. No ring on
+  his chain and no year of silence (ruling 103, M2-13).
+- **The third asker of the tune (P-28).** A Royal man of Melancholia (the man with a boat), asked in the last winter before
+  the Fall; one sentence in ch 8. He did not know either, and after him she stopped asking.
+
+## Reveal-cadence notes (Book 3, rulings 100-101)
+
+- **The two women's names (ruling 100).** Used freely in ch 4, 5 and 9 only; ch 6 and 7 go nameless ("the woman who
+  carried me", "the woman with the lamp").
+- **The table's word (ruling 101, amends 82).** Not said while the city stands (p3/27:155-156 is literal); it comes in
+  ch 8, after the first wall. Ch 7's third board is a girl her age dying and the table saying nothing. *Protected* stays
+  the table's word (ruling 86). No route fact for Melancholia ("no other way to come by" cut).
+
 ## The "one death" lie
 
 Public Nevermere remembers **one death** about a hundred years ago —
@@ -305,7 +351,7 @@ This is the **load-bearing personal layer** of the Melancholia story:
   so she could escape forward.** The pair Sophie loses are her family
   in every meaningful sense.
 - Sophie traveled forward to ~**1998 Nevermere**, found Clay's town,
-  embedded as the Laswell daughter, met Clay.
+  embedded as the Laswell girl (Eve's niece; ruling 103, M2-10), met Clay.
 - For the world, the fall is "100 years ago" public memory.
 - **For Sophie, the fall is recent** — measured in subjective months
   to a few years. She arrived in Nevermere only four years before the
