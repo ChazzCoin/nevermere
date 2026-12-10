@@ -165,8 +165,8 @@ in the boat."
 Nobody said anything. Kennedy had stopped moving by the stove.
 
 "He sent me back," Pete said. "That's the whole of it. He kept me ten
-days and he taught me what he taught me and he put me on a shore last
-night with Mr. Taylor and Mr. Bruce waiting, like they'd been told
+days and he taught me what he taught me and he put me on a shore tonight
+with Mr. Taylor and Mr. Bruce waiting, like they'd been told
 where to stand, and he said one thing, and then I was here."
 
 "What thing."
