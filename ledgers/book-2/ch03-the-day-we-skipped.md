@@ -92,3 +92,7 @@ Prose words after the fixes: 5764. The one kept echo ("what a boy says who has n
 
 ## Reopen #50 (lead, 2026-12-10, from story-editor's #51 list): check against the fifteen cited lines of b502f96
 Already fixed in ab4430e: 39 (snow), 61 (dinghy), 65 (sun on the stone), 113 (granite two hundred feet), 117 (hand in the pocket), 123 (the passage), 167 (whole back), 171 (lightly/sideways), 189 (The sun went), 195 (Fon Brun home / doorway of the light), 215 (sheets, blinds, set). Fixed now: 89 ("You can hear it before you see it" → "You hear it a long way before you come to it"), 91 (the first-night boat "too close ... did not yet know what the water did at the foot of the dam" → "in too close ... had not yet learned what water does"), 119 ("the best coffee on the water" → "The Rock's coffee, which everyone on this water will tell you is the best there is"), 219 ("I fell asleep first. The real one" → "I slept first, and it was the real one"). Items (1) to (3) and the four thought-claims: see § Review fixes above. Kept echoes, named: one, "what a boy says who has not yet had to count them" (p1/12:116-117, bent). Prose words now 5779.
+
+## Ruling 98 / reopen #76 (2026-12-10)
+
+- 03:193 'it is the only one I have no number for' → 'I have no number for it' (ruling 98). Commit with ch 10.

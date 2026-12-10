@@ -190,7 +190,7 @@ The exit on the hill was the whole truth. You had asked the one question that op
 
 Then the sun was gone. I kissed you on the clay in the dark. Then I put my forehead against your neck the way I had on the porch on the Sunday, and I stayed there.
 
-I did not count it. You know I count. I have counted every one of those for you in this book so far and I will count the ones to come, and on the hill I did not, and it is the only one I have no number for, and I would not take the number now if it were offered.
+I did not count it. You know I count. I have counted every one of those for you in this book so far and I will count the ones to come, and on the hill I did not, and I have no number for it, and I would not take the number now if it were offered.
 
 ---
 

@@ -112,7 +112,7 @@ You know the place. Past the last lantern, where the island stops being beach an
 
 I said here, and made room.
 
-And then I did the one thing in this book I did not time.
+And then I did a thing I did not time.
 
 I want you to understand what that means from me. I time everything. You have had six chapters of it. I have given you the minutes on every dock and the hour on every stair and I will go on giving them, because they are how I know I was there. The rock I left uncounted. I sat beside you with the party at our backs and the lake ahead of us with nothing moving on it and the cold working up out of the stone into my feet and I let it be as long as it was, and how long that was I cannot tell you, and I have never since tried to work it out. Call it a minute.
 
@@ -130,9 +130,9 @@ You did not see me again that night. I saw you. From the bow of the girls' boat 
 
 Now the autumn, since this is Rachel's chapter and she has been in it from the first line without her own water.
 
-Her dock is at the head of South Cove. Beyond the Limerock's mouth the wall bends you south, and the cove opens on your left, and her family's dock is at the top of it, and from the top of that cove, on a quiet night, the mouth of the Limerock is as near as the next room. I knew that the first autumn. I knew every dock in the Park by the first autumn, because that is what I was for.
+Her dock is at the head of South Cove. Beyond the Limerock's mouth the wall bends you south, and the cove opens off that run, and her family's dock is at the top of it, and from the top of that cove, on a quiet night, the mouth of the Limerock is as near as the next room. I knew that the first autumn. I knew every dock in the Park by the first autumn, because that is what I was for.
 
-My engine went out that mouth at three in the morning on more nights that autumn than I will give you. And I knew, every time, as I came out from under the last of the willows and the water opened, that there was a girl at the head of the cove on my left who was not asleep. I never saw her. There was no need. A girl who walks in her sleep is talked about on a water this small, and I knew the hours she kept, and I knew what an outboard does on flat water at three in the morning, which is carry, and I knew that she would know it for mine, because I had let her learn my engine in daylight for three years without once thinking what that would cost me in the dark.
+My engine went out that mouth at three in the morning on more nights that autumn than I will give you. And I knew, every time, as I came out from under the last of the willows and the water opened, that there was a girl at the head of that cove who was not asleep. I never saw her. There was no need. A girl who walks in her sleep is talked about on a water this small, and I knew the hours she kept, and I knew what an outboard does on flat water at three in the morning, which is carry, and I knew that she would know it for mine, because I had let her learn my engine in daylight for three years without once thinking what that would cost me in the dark.
 
 <!-- CANON? She knew, going out the mouth of the Limerock at three in the morning that autumn, that Rachel was awake at the head of South Cove and would know the engine. She never saw her. Rachel's own account of hearing it is p2/02:206-220, reader-side, never heard by Lamar; Rachel's hours are characters/rachel-snyder.md (sleepwalks) and ch 2's "Rachel is awake at hours nobody is. I knew that about her." Geography: p2/01:83-84 (out of the Limerock, south along the wall), p1/18:23-37 (the Snyder dock at the head of South Cove). Spine ch 7 "CANON? light". Nothing of what Rachel made of it. -->
 

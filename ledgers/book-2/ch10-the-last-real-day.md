@@ -1,6 +1,6 @@
 # Book 2 ch 10 — The Last Real Day — continuity sheet
 
-File: `manuscript/book-2-entropy/10-the-last-real-day.md`. Prose words: 5,800. CANON? flags: 2. Ruling 72 (five-gram, normalised): p2/05 60 → 29, p2/06 61 → 20, p2/07 78 → 20, p2/08 20 → 0, p2/17 12 → 1 (the run is pasted under § Ruling 72a). Every survivor is her own spoken line, one of the two named echoes, or a line of Clay's she heard.
+File: `manuscript/book-2-entropy/10-the-last-real-day.md`. Prose words: 5502 (after reopen #76; was 5,800). CANON? flags: 3 (10-A, 10-B, the lintel woman). Ruling 72 (five-gram, normalised): p2/05 60 → 29, p2/06 61 → 20, p2/07 78 → 20, p2/08 20 → 0, p2/17 12 → 1 (the run is pasted under § Ruling 72a). Every survivor is her own spoken line, one of the two named echoes, or a line of Clay's she heard.
 
 ## Confession (one line)
 
@@ -167,3 +167,104 @@ manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 1
 - Whether "the best day I have had" (twice, close) wants to stay as her flat claim or be cut to once. Left as written: she says it and refuses to soften it.
 - 10-B's "who watched, and from where" is deliberately not on her page. If the lead wants the Pinkers' grey coats (ch 8) seen on the Monday, it is a one-sentence addition at the Fon Brun run; not added, since Book 1 has no boat on the water at five and she looked for one.
 - "Up since a little after three" sits inside Book 1's "before four"; if the lead prefers the page's phrase, change to "before four".
+
+## Reopen #76 (story-editor's list, lead rulings 97 and 98; 2026-12-10)
+
+Method (ruling 97): the Dec 9 scenes were rewritten from fact notes with the Book 1 pages closed, then the pages were reopened and the chapter read against them for bent narration.
+
+- (A) The twelve journal echoes, each: 10:93 "One in eighteen hours. I have counted them since." cut. 10:101 the bridges cut ("I was not looking at the bridges" stays as hers). 10:113 the jar: now "I saw you look at the empty water and not think about it, and I was glad. You thought about the jar." (lead's option: she saw him not think about it). 10:169 "The house was not in your head... Your hands" cut; "I said it to the water." 10:181 "right for a reason you did not have" cut. 10:75 "Not the sun. The lake." → "Not on the light coming. On what it was coming to." 10:61 the put-it-beside device and the list "The dam. A pin." cut → "to iron and to stone, and you saw me do it four times more before the day was out". 10:165 "My eyes were on the water and yours were on me" cut → "I kept my face toward the lake and not toward you, on purpose". 10:199 "and you did not, and I knew you did not" cut; she watched to the end "because I had decided that day to finish things". 10:135 "skip school alone... small thing" → "a thing about mornings... the size of a cup of coffee". 10:153 "nothing worth keeping" → "I said little." 10:159 "you worked it out on the sand" cut. Kept: the two named echoes ("Four is mine. I am keeping it."; "I finished every sentence that day.").
+- (B) 10:113 "I saw you understand it" → she saw him not think about it (p2/06:22-23 kept).
+- (C) 10:13 → "I said nine places, in the dark, and it was nine places." (p2/05:63 hers; his word was chart, kept at 10:43.)
+- (D) The bent narration lifts: every passage on the list rewritten in her own seeing. The run (10:51, 53): the doorway reason kept, the willows and the lake given as "the whole black length of the lake in front of us with the sky beginning to come apart from it at the far end", no stars. Rabbit Island (10:65, 69, 77, 83, 95): the window "lit, as it always is at that hour"; cups "to where the dock stops... the brown water under our boots and the island behind us"; no line of light, no day-behind-night-in-front; the eye-sweep as "I went round the whole of it once with my eyes", wall as "a grey thread with the Park laid out behind it", Five Points "the night's lamps going out as the day took their work from them", Tuxedo "black trees standing in the water", no knees; the nine said "the same way" she had said them to herself; the pot "He came out and filled us again without a word"; "The cold had set and the sky was clearing and it was going to hold." Balcony (10:109, 113): "laid in the dark and uncovered with the sun on it"; "The canal in front of us was empty." Rock (10:131): "I was facing the wall when I said it and not you." Walk (10:143): the Gardens as "nothing in them to look at but the shape of what would be there in May"; no hedges, beds, fountains, white panes. Stick boat (10:149): "a man to pole us, and the two of us in the bow of his boat with our knees together, and I looked at the doors". Lunch (10:153): "Lunch, late, on a deck in the sun with the water going by under the boards. I said little."; the fish only as "the one big thing over the fish"; "I tore bread instead, because my hands would not cut it." Bridgewater (10:161-181): "From the sand on the far side... the sun goes down behind you and lands on it"; no four miles; "cold enough that my hood went up, and you spread your coat for us to sit on"; "I will not describe the water"; "I knew what the light off the water was doing to [my face]"; "You said all right, and I heard you"; the lamps "come on along the Park shore at that hour one house at a time... for that one point to come up in it first"; "until the lake had gone black around it". Tuxedo (10:199, 203): "A picture-house for boats, which the lake calls by a name for a thing it has never had, and more boats in the water around us than I had wanted, and the one picture"; "home, the lake black and empty, and your father's boat low on it". The coat (10:211): "took your coat up off the sand and beat it out and put it on you, not on me".
+- (E) Ruling 98: 10:53 "the only hour of three years I can say that about" struck ("I have the run in me still and not one number on it"). Same commit: ch 3:193 "it is the only one I have no number for" → "I have no number for it"; ch 7:115 "the one thing in this book I did not time" → "a thing I did not time". Ch 8:89 and ch 9:15 say flatly that she did not time or count, with no uniqueness claim; unchanged.
+- (F) 10:33 "due nowhere at seven" → "due nowhere on the water before eight on a Monday"; "above the wall" → "on the open water under the wall" (ch 2:149); 10:101 → "on the open water under the wall by eight" (eta.md:13 after about 7:50; ch 2:9 a quarter to eight on the balcony).
+- (G) The lintel woman: CANON? comment added (ruling 62; new backstory, not texture).
+- (H) 10:73 → "I want to tell you where my eyes were." with no claim about where he took them to be.
+- Ch 7:133 and 7:135: the cove's side dropped ("the cove opens off that run"; "a girl at the head of that cove") against p2/01:84 (the wall on the left the whole way south).
+
+### § D, bent narration lifts after the rewrite (ruling 97 count)
+
+Read against p2/05-08 with the pages reopened. Beyond the two named echoes, these are the passages that still stand on a Book 1 observation in her own words: (1) 10:51 the cabin doorway as where she stands (p2/05:106-107, a fact of habit, her reason given); (2) 10:109 the breakfast laid before four under a cloth and the preserve from the pantry (p2/06:17-20, facts she did); (3) 10:149 the pole and the bow (p2/07:22-24, the fact of the boat); (4) 10:177 the first lamp was theirs and he had left it on (p2/07:183-185, a fact). Count: 4. Everything else on the story-editor's list of twelve and twenty-eight is cut or re-seen.
+
+Ruling 72 rerun (72a), after the reopen:
+
+```
+manuscript/part-2-death-of-the-first-crusade/05-dec-09-rabbit-island.md 30
+   X said nine we've done
+   again stick boat lunch in
+   be first X finished every
+   better start before light X
+   boat lunch in village bridgewater
+   bridgewater for sun going down
+   clay not this walk down
+   cobble way to gardens five
+   coffee clay not this walk
+   down cobble way to gardens
+   down tuxedo for picture home
+   first X finished every sentence
+   five points again stick boat
+   for sun going down tuxedo
+   gardens five points again stick
+   going down tuxedo for picture
+   in village bridgewater for sun
+   lunch in village bridgewater for
+   not this walk down cobble
+   points again stick boat lunch
+   real coffee clay not this
+   said nine we've done one
+   stick boat lunch in village
+   sun going down tuxedo for
+   this walk down cobble way
+   to gardens five points again
+   up home for breakfast which
+   village bridgewater for sun going
+   walk down cobble way to
+   way to gardens five points
+manuscript/part-2-death-of-the-first-crusade/06-dec-09-the-rock-cafe.md 20
+   X X am keeping it
+   X come here without X
+   X sit on this side
+   came sat down next to
+   come here without X sit
+   decided then there it was
+   first they came sat down
+   four four is X X
+   four is X X am
+   here first they came sat
+   here without X sit on
+   is X X am keeping
+   sat down next to it
+   somebody decided then there it
+   they came sat down next
+   this was here first they
+   was here first they came
+   what X was thinking X
+   when X come here without
+   without X sit on this
+manuscript/part-2-death-of-the-first-crusade/07-dec-09-bridgewater-beach.md 20
+   X it was always going
+   X knew that X had
+   X said X was waiting
+   X should be in that
+   X stay in it X
+   X was waiting for it
+   always going to be X
+   be X stay in it
+   going to be X stay
+   going to happen to house
+   happens they sell house go
+   have thing in it X
+   house go live somewhere that
+   it was always going to
+   said X was waiting for
+   sell house go live somewhere
+   should be in that house
+   they sell house go live
+   to be X stay in
+   was always going to be
+manuscript/part-2-death-of-the-first-crusade/08-dec-09-the-artare-suite.md 0
+manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 1
+   never once in three years
+```
+
+Survivors: her nine as spoken; "Then we'd better start before light"; "Nine. We've done one."; "Four is mine. I am keeping it." (echo one); "then we would be the first. I finished every sentence" (echo two); the Rock lines ("somebody decided and then there it was", "they came and sat down next to it", "sit on this side", "I said I knew, and that you had the face"); the house lines; "I said I was waiting for it"; "never once... in three years" (her dialogue); Clay's "nothing was going to happen to the house" and "that was what you had been thinking", heard. Nothing else.

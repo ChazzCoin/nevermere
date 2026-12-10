@@ -156,3 +156,7 @@ manuscript/part-2-death-of-the-first-crusade/01-dec-08-south-cove.md 0
 manuscript/part-1-whos-the-girl/18-dec-05-south-cove.md 0
 ```
 Every surviving hit is the kept echo two ("You did not see me again that night", four grams) or the quoted "Go to bed, Mr. President" (two grams).
+
+## Ruling 98 / reopen #76 (2026-12-10)
+
+- 07:115 'the one thing in this book I did not time' → 'a thing I did not time' (ruling 98). 07:133, 07:135: the cove's side dropped against p2/01:84 (lead's ch 10 reopen note). Commit with ch 10.
