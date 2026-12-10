@@ -68,7 +68,7 @@ shortest in the book.
 | 16 | The Girl Who Was Sent | Lamar, from Sophie's side: watching her not know what she had found. Only what Sophie saw and was told. | 1999–2002 | p3/27:255-263 (her words on Lamar, exact); Book 2 untouched |
 | 17 | The First Board | May 9 and the spree from August; the Bruns; she recognizes the shape; Hark asks her to withdraw in December. | 2002 | mythology.md § 1990s–2002; sophie-laswell.md § triggers |
 | 18 | The Cup | Dec 2 to Dec 7 compressed: the cancel, the hilltop night, the cafe, the Ball. What she saw in him. | Dec 2–7, 2002 | p1/07, p1/19-20, p1/21, p1/27 |
-| 19 | The Front Room | Dec 13: Lamar's look at her first; Hark's telling; "No. Here." | Dec 13 | p2/23, p2/24 |
+| 19 | The Front Room | Dec 13: Lamar's look at her first; Hark's telling; "No. Here." | Dec 13–15 (ruling 110, M3-1) | p2/23, p2/24 |
 | 20 | Twice | Dec 16–20: washing the wall, the lamp off, "I've done this before"; defended, taken, recovered; the Fairway. | Dec 16–20 | p3/10; p3/26 |
 | 21 | The Patio | Dec 21 from inside: what she told, what it cost, what she left out, and why that day. The second door. | Dec 21–22 | p3/27-29; p3/31 |
 
