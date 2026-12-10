@@ -974,6 +974,15 @@ decided, this is where to look.
 - **Promoted to:** prose fixes pending (Ep 12, 13, 15, 19, 20; sheet `s3e07`); the Open entry in `notes/inconsistencies.md` (canon-editor); the week3-fixer branch carries ab9d83e (not in this worktree)
 - **Notes:** Settles Q183 item 3 (the sheet loose on the shelf; item 3's "midnight at a drafting table" fix is now this clause, superseding ruling 99 (6)'s "at about four in the room") and item 9 (plant or goes), and the Ep 15 B. SMALL items 1-3 of Q208 (the asks' dates, "two weeks before", "Two I will never count again"); strips the decided CANON? comments of Q202 and Q203 (`p3/01:40`, `p3/01:176`). The bread (`p3/03:238`, `p3/03:246`) and "six weeks" (`p3/03:262`) of keeper-3's Ep 15 B. SMALL list are not in ruling 100 and stay open (Q208). The Ep 15 fold's cites are against the pre-#119 text of this worktree; the end-of-run re-point (ruling 99) re-maps them.
 
+### 2026-12-10 — Ruling 101: freeze pass
+
+- **Category:** process
+- **Decision:** (1) Ep 20 `p3/24:74` the first box on Friday is Simone Westgrey's. (2) Ep 15 `p3/04:305-307`: the handwriting-to-wrist link is unsourced; the true chain is that the Abyss's fifth man sent the folder and Friday gave Clay the face; one clause. Van Buuren's name is Clay's own since Ep 2 and Ep 4 `15:199-231`, the face is Dec 13 by the nose (Ep 13 `p2/24:270`), and Dec 15 joins them; the Ep 13 `p2/22:168` Van Buuren flag is decided and stripped. (3) Ep 15 `p3/03:238, 246` the woman who baked bread is Mrs. Zanaty (Ep 8 `p2/01:182-186`), alive; `p3/03:262` "seven weeks". After this and one diff-only re-review, prose is frozen before the PR. #128 reduces to a final verify of the re-point already run in fd93637.
+- **Why:** Keeper-2's Q209 and keeper-3's B. SMALL items.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 15, Ep 20)
+- **Notes:** Closes Q209 and Q198; settles the Q208 bread and weeks items.
+
 ---
 
 ## Promoted to canon

@@ -3313,7 +3313,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:**
   - Keep unnamed through Dec 14; the Abyss opens the door and Clay names him from the roster (sheet suggestion).
   - Name him on Dec 13 (one line after `p2/24:260`).
-- **Status:** open (ruling 99: Van Buuren is not named on Dec 13, "the ledger records the page"; when Clay links the two names is Ep 14's or Ep 15's: Ep 15 `p3/04:303-316` states he knows, Q209 item 1)
+- **Status:** decided
+- **Decided:** ruling 101 (2026-12-10): Van Buuren's name is Clay's own since Ep 2/Ep 4; the face is Dec 13 by the nose; Dec 15 joins them; the Ep 13 flag is stripped.
 - **Notes:** FS-10; Q189; K-1213-54.
 
 ### Q199. The sheet's remaining open questions, and Hark's "this afternoon"
@@ -3473,6 +3474,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Status:** A. HARD decided and verified fixed; B. SMALL: the first three decided by ruling 100 (4), prose pending; the bread and "six weeks" open (sent to the read-through; rulings 95, 96)
 - **Decided:** ruling 94 (A.1-A.9), ruling 95, ruling 96, ruling 100 (4) (B. SMALL items 1-3) (2026-12-10).
 - **Notes:** FS-09 "Ep 15 additions" ("Not planted (fixed under ruling 94)"); FS-46; Q126; Q209; Q210.
+  Ruling 101 (2026-12-10): the bread woman is Mrs. Zanaty, alive (`p3/03:238, 246`); `p3/03:262` becomes "seven weeks".
 
 ### Q209. Seen while folding Ep 15 (not a drift pass: ruling 92 gives drift to keeper-3)
 
@@ -3487,7 +3489,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   6. **Stale ledger text:** Q102 (Q8.2 (a)) and Q111 item 6 say "Arcadia is buried with the Week 2 dead on Dec 15 (ruling 42)". Ruling 42's text is three funerals (Lamar, Whitney, Mrs. Smith); the Ep 15 page has Arcadia already in the ground "a row over" (`p3/01:89-91`, `p3/01:256-258`) by the Board's exception (ruling 94 (6)). The older text is superseded; not edited (append-only).
   7. **The Nov-2003 vantage on Sophie's "tomorrow":** the spine's 15-B (B) has Sophie moved to her fortress "tomorrow, when Clay is taken"; the page ends "Tomorrow there is a meeting across the water ... I should not have gone alone" (`p3/04:377-380`) and does not say "taken" (K-1215-57). Ep 16 `p3/05` (not yet folded) opens it.
 - **Options:** Items 1-4 are the lead's or keeper-3's; item 5 holds; item 6 closed by ruling 94 (6); item 7 is Ep 16's.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 101 (2026-12-10): closed; the Ep 15 handwriting-to-wrist link recast to the true chain in one clause.
 - **Notes:** Q198; Q208; FS-10; FS-81; K-1215-07, -09, -53.
 
 ### Q210. Forward constraints Ep 15 sets on Ep 16 and later
@@ -3509,6 +3512,119 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** None needed.
 - **Status:** open
 - **Notes:** Q201 (Ep 13's list, still the Ep 14 fold's); Q208; Q209; FS-81 to FS-88.
+
+### Q211. Juztin and Tinanthony as the breakout's "couple of Pinkers" (CANON? `p3/08:52`)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 16 fold (sheet flag 3; keeper-3 raw, Ep 16 C)
+- **Why it matters:** "And two Pinkers, Juztin and the young one, Tinanthony, with their coats open and the shapes out of the coats and in their hands" (`p3/08:49-50`). The comment: "characters/pete-mart.md:24-26 and supporting.md:28-29 give the number and not the names. Mr. Taylor's shotgun and Mr. Bruce's keys are texture." (`p3/08:52`). Both names exist (`characters/supporting.md:53-56`); Juztin is the Pinker who accompanies Clay to Hark's on Dec 13 (`characters/supporting.md:27`) and escorts Sophie at noon (`p3/09:68-69`). Ruling 94 C: accepted as drafted (keeper-3: "No ruling accepts it. Open for the lead" before ruling 94). This is the only CANON? comment left in Ep 16's five files (grep, this fold).
+- **Options:** Accept as drafted (ruling 94 C). Or name different Pinkers in a later pass (touches `p3/08:49-50`, `p3/08:61-62`, `p3/08:129`, `p3/08:224-227`, `p3/09:68`).
+- **Status:** decided (ruling 94 C: accepted as drafted; the comment stays for the lead's confirmation, like Q202's)
+- **Decided:** ruling 94 C (2026-12-10).
+- **Notes:** K-1216-39; scene-state Juztin and Tinanthony; relationships Clay ↔ the Pinkers. Ruling 26: one named Pinker brother dies in the Dec 17 assault (Ep 17), not named here.
+
+### Q212. The other Ep 16 flags and objects, accepted: where each stands
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 16 fold (sheet "CANON? flags" 1, 2, 4, 5, 6; keeper-3 raw, Ep 16 C; `grep -n "CANON?" 0[5-9]-*` found only `p3/08:52`)
+- **Why it matters:** The sheet logged six comments; five are gone from the prose (the #100 strip, ruling 96). Each is decided; none is open:
+  1. **`p3/05:58` (now none), Q16.1 (a):** the meeting moves to the Machine's second location on Plantation Walk because Oasii reached the tunnel's end (`p3/05:33-53`). Spine Q16.1 (a) CHOSEN; ruling 33; consistent with `bible/world.md:109-110`. The location is undescribed (Clay never arrives). Decided.
+  2. **`p3/06:31`, Q16.2 (a):** the white room unplaced; its panel lighting is texture under the world's ahead-of-2002 technology (`bible/world.md:92-94`). Ruling 33. Decided (FS-95).
+  3. **`p3/08:111`, Q16.2 (a):** the underground exits by a door in a bank onto an unplaced lake shore (`p3/08:105-117`). Ruling 33. Decided.
+  4. **`p3/09:82`, 15-B (B):** Sophie moved to her house on Page's call at noon under Juztin's escort (`p3/09:67-79`; ruling 94 (2): "her house, on the rock above South Cove", not "fortress"). Ruling 33 confirms 15-B (B). Decided (FS-94).
+  5. **`p3/09:268`:** Pete and Rachel sleep in the Artare Suite (`p3/09:255-259`); no file assigns the rooms. Ruling 94 C: accepted as drafted. Decided. (Clay slept in the Suite Dec 9 and pushed its door Dec 12: Ep 9 `p2/08:71`, `p2/08:206`; Ep 12 `p2/17:49`; the sheet's "never gone down that hall" is corrected.)
+  6. **Ruling 60's objects carry no CANON? tag:** the ARTARE folder under the dead dinghy's floorboards (`p3/05:204-208`); the sabotage "under three Pinkers" undrawn (`p3/05:175-177`); Mr. Bruce "had the key" (`p3/08:56-57`). Accepted as drafted and logged (ruling 60); ruling 98 (1) fixes the folder's end (Ep 21).
+- **Options:** None needed.
+- **Status:** decided (rulings 33, 60, 94, 94 C, 96)
+- **Decided:** rulings 33, 60, 94 (2), 94 C, 96, 98 (1) (2026-12-10).
+- **Notes:** FS-23; FS-90; FS-93; FS-94; FS-95; K-1216-03, -13, -40, -43, -51, -63.
+
+### Q213. The Ep 16 sheet's open questions: dispositions
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 16 fold (sheet `ledgers/episodes/s3e02-dec-16.md`, Open questions 1-10, and its Reopen sections #62, #54, #119)
+- **Why it matters:** The sheet's ten items and one the fold adds, as they stand:
+  1. **The ARTARE folder is adrift** (`p3/05:204-208`): ruling 60 accepted the object; ruling 98 (1): the dinghy is lost and never recovered, "a folder under the floorboards of a boat I never got back" (Ep 21 `27:358-361`; Ep 17 `p3/10:27-29`, `p3/12:147`). Decided.
+  2. **The sabotage "under three Pinkers"** (`p3/05:175-177`): ruling 60 left it undrawn. No page names a saboteur; the Dec 17 Votolato reveal is not tied to it. Decided (undrawn); parked (a later sentence may point at Votolato; no ruling).
+  3. **Mr. Bruce "had the key"** (`p3/08:56-57`): ruling 60 accepted and logged; writer-side a traveler (`characters/supporting.md:74-77`). Decided; parked (no payoff scheduled; FS-90).
+  4. **The woman's reading of Lamar** (`p3/06:199-213`): consistent with `characters/lamar-artare.md:77-82`; nothing on the page says so. Noted; no action.
+  5. **Pete's "last night"** (`p3/09:181`): Dec 15, with a Dec 16 breakout: stands (ruling 69; keeper-3: "Ruling 69: Pete's 'last night' stands"). Decided.
+  6. **Simone's last words** (`p3/08:198-208`): "I have decided what they were. I am not going to tell you": a deliberate voice move, reversible; no ruling. Parked for the editor (FS-89).
+  7. **Clay's boots** (lost in the white room; wet socks): closed by Ep 17 `p3/10:25` ("boots I had found in the boathouse"; keeper-3's Ep 17 seam note). Decided.
+  8. **Length:** 10,950 prose, over the spine's 9,500-10,800 and under the 11,000 ceiling (ruling 50: prose; the sheet's cut list is not made). Decided.
+  9. **Previous-day end-state check:** match; the Ep 15 funeral launch is named (`p3/05:66-68`, ruling 94 (5); closes Q208 item 5 and Q210 item 1). Decided.
+  10. **Previous-episode fixes:** none; Ep 15's "meeting across the water ... should not have gone alone" is paid at `p3/05:11-12` (closes Q209 item 7). Decided.
+  11. **Clay's two readings written once** ("Protect Clay and Sophie" as "a job", a guard roster; "*so that's the boy*", `p3/09:199-231`; spine 16-A; rulings 2, 60): the reader is left to doubt; the page does not say they are wrong. Decided; the payoff is Dec 21 (FS-91; FS-92).
+- **Options:** Items 2, 3, 6: parked.
+- **Status:** decided (items 1, 4, 5, 7-11); items 2, 3, 6 parked
+- **Decided:** rulings 50, 60, 69, 94 (5), 98 (1), 2, 16-A (2026-12-10).
+- **Notes:** FS-23; FS-89; FS-90; FS-91; FS-92; FS-93; Q210.
+
+### Q214. Ep 16 drift (keeper-3)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 16 fold (ruling 92: this fold runs no drift check of its own; it records keeper-3's `files/R1-keeper3-drift-ep15-18-raw.md` (Ep 16 section, lines 37-87) and ruling 94's decisions, and verifies the A. HARD items against the current prose)
+- **Why it matters:** **A. HARD (ruling 94: every item fixed, the earlier page or the ruling wins; week3-fixer-2, reopen #54).** Verified landed in `p3/` as of this fold:
+  1. **Alignment written once** (A.1, `p3/07:159-161`): **fixed twice**. Reopen #54: "the way I have written it once in this notebook and am not going to again"; then ruling 98 (4) found "written it once" literally false (Ep 13 `p2/24:139-147` three times, Ep 14 `p2/28:106`) and the line is now "the way I gave it to you on the thirteenth and am not going to again" (`p3/07:159-161`, verified). Sheet corrected. Ruling 94 Ep 16 (1).
+  2. **"The fortress the old man built her ... a wall of its own"** (A.2, `p3/09:71-73`): **fixed**: "The hill. Her house, on the rock above South Cove, with the maroon window the whole Park has been looking at for four years." (`p3/09:71-72`); no "fortress" or "wall" in Ep 16 (grep). Ruling 94 Ep 16 (2); ruling 27 (the wall line is Dec 21's).
+  3. **"The thing your parents kept"** (A.3, `p3/07:148-149`): **fixed**: "The thing your parents stood in front of, that the girl has, that this whole place is built around." (`p3/07:148-150`). Ruling 94 Ep 16 (3); ruling 60; `bible/factions.md:217-223`.
+  4. **The cuss on himself** (A.4, `p3/06:132`, now `p3/06:130`): **stands**: "I was so fucking *sure* of myself, Joel" (`p3/06:130`); ruling 69 extended, Week 3 allows one cuss an episode, at Lamar or at himself. Ruling 94 Ep 16 (4). The Week 3 row of `voice/register-arc.md` is the lead's.
+  **B. SMALL (keeper-3; sent to the read-through, ruling 95; taken in the #119 read-through, ruling 96; verified in the current prose):**
+  - `p3/05:35` "Sunday night": **fixed**: "on Sunday afternoon from the Brook's boat, through Huron" (`p3/05:35-37`).
+  - `p3/08:98` and `p3/08:117` "six people": **fixed**: "seven people climbing" (`p3/08:98`) and "seven people on a shore" (`p3/08:115`).
+  - `p3/06:78-79` "pour": **fixed**: "the Pinkers in a ring and an old man in his door" (`p3/06:76-77`).
+  - `p3/09:168-170` the old man's house: **fixed**: "sat across from the old man on Friday in my own front room ... a company and a founder" (`p3/09:163-166`); no "turning". (Ep 13 `p2/24:79-82` gives "a company ... founded" and no founder as a person; "a founder" is Clay's inference and holds.)
+  - `p3/09:228-229` "two days ago": **fixed**: "I had told you yesterday the shelf was gone" (`p3/09:223-224`; Ep 15 `p3/01:318`).
+  - `p3/09:129-130` "back of the house": **fixed**: "the back of the beach" (`p3/09:127`).
+  - `p3/06:259` "your party": **fixed**: "the island" (`p3/06:259-260`).
+  - `p3/05:184` the ECHO path: **moot**: all ECHO markers in Ep 16 are gone (#100, ruling 96; grep).
+  - The sheet: "never gone down that hall" and the nose-beat and CANON? line refs: corrected in the sheet (ruling 96).
+  - ECHO candidates (`p3/08:114` Lamar's hand on the passage steps, Ep 3 `11:314-315`; `p3/09:265-266` the fork, Ep 3 `12:94-99`; `p3/06:230-231`, Ep 3 `11:243`, `11:283`, Ep 1 `04:136`): all verified true by keeper-3; markers gone.
+  **C. CANON? (ruling 94 C; keeper-3):** accepted as drafted `p3/08:52` (Q211) and `p3/09:268` (Q212 item 5); `p3/05:58`, `p3/06:31`, `p3/08:111`, `p3/09:82` covered by ruling 33 (Q212 items 1-4); ruling 60's objects (Q212 item 6).
+  **Held (keeper-3, verified by reading, not re-run here):** the opening date (Mon Dec 16); the Ep 15 seam (Oasii at the door at seven, the folder's text, three Pinkers on the bank, Sophie, Rachel and Kennedy in the house, Pete missing since Dec 6, Fisher reading names); ruling 60's early-reveal removal (`p3/06:299-300` "a boy, and about Pete"; `p3/06:307` "in my own life" left as reader doubt; `p3/09:270-271` "A woman who asked me about a boy"); rulings 10, 39 (Andrew's name first at `p3/09:161`; Hark's Dec 13 partner unnamed, `p2/24:32`); rulings 62, 68 (no Arcadia place or cause; no killers named); no Melancholia, ark, or "Clay is the boy"; Simone's Bishop split covered by 16-B (A); "ten days" consistent with Dec 6; Taylor buried Whitney the morning before; quirks (Clay sniffs at `p3/05:75`, `p3/07:21`, `p3/08:97`, `p3/09:16`; Kennedy's hair out of her mouth `p3/09:56`; Rachel's arms crossed `p3/09:48`); Ron and Fake off the page.
+- **Options:** Items A.1-A.4 closed. B. SMALL closed. Noticed while folding: see Q215.
+- **Status:** A. HARD decided and verified fixed (A.4 stands by ruling); B. SMALL fixed in #119 (ruling 96); C. accepted
+- **Decided:** ruling 94 (Ep 16 (1)-(4)), ruling 95, ruling 96, ruling 98 (4) (2026-12-10).
+- **Notes:** FS-09 "Ep 16 additions" ("Not planted (removed under ruling 60 ... ruling 94 Ep 16)"); Q211; Q212; Q213.
+
+### Q215. Seen while folding Ep 16 (not a drift pass: ruling 92 gives drift to keeper-3)
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 16 fold
+- **Why it matters:** Items this fold noticed while reading the five files, for keeper-3 to adopt or reject:
+  1. **"Before the next sunset"** (Ep 15 `p3/02:172`, "I had him back before the next sunset") against Pete reaching Clay "in the dark" in the underground and the boat home "a little after ten" (`p3/08:105-107`, `p3/09:15`): the Dec 16 sunset is about five; the page puts Pete's arrival at the cell door at no stated hour and the shore in the dark. If the cell door opened before five the shore would be light. Fix: "before the next midnight" in Ep 15 (one phrase), or leave (the "next sunset" can read as "the next night's"). Also logged in Q210 item 6 and Q216.
+  2. **"A girl in the dark had just said about Hark almost the exact sentence Oasii had said about him on Sunday"** (`p3/07:101-105`): Oasii's seven lines (Ep 15 `p3/03:142-309`) carry no sentence about Hark ("old man in a house" is in Oasii's line about Bishop, `p3/03:220`; Clay's own "the old man in the house on Friday", `p3/03:131`). Simone's "Ask him. He'll tell you less and it'll make more sense." has no Oasii twin on the page. Fix: recast to "a girl in the dark had just refused me almost the way Oasii had on Sunday" or cut the clause.
+  3. **"I had never heard it before"** (`p3/08:131-132`, the gunfire) against Ep 10 `p2/10:87`, `p2/10:100` ("Two shots", "Page fired") and `p2/12:240`. Defensible as "the noise" of sustained fire, "flatter and faster ... does not stop"; one word ("that noise" / "this") closes it.
+  4. **"The one who went missing at the island and nobody noticed for three days"** (the woman, `p3/06:259-260`) against Clay's own count "Four days", Fri to Tue (Ep 10 `p2/12:50-91`), and Huron's "three days" of looking (Ep 13 `p2/23:56-67`). The woman's "three" is a stranger's count and holds loosely.
+  5. **The day's clock** (`p3/09:210-212`): "that afternoon" for the woman and "twelve hours later" for Pete in the kitchen; with Clay taken about nine, the first man two hours, the woman after that, and the kitchen after ten p.m., "afternoon" is early or "twelve hours" loose. The page gives no hour for the woman, the cell or the breakout (timeline Day 16, clock note 1); nothing contradicts.
+  6. **"Can you walk"** (`p3/08:29-37`): "the thing he had said on my dock on the first of December with a stick in his hand" followed by "'Can you walk.'" reads as if "Can you walk" is the Dec 1 line; Ep 1 `02:96` has "You're late, Mr. President", already said at `p3/08:18`. "Can you walk" occurs nowhere in Week 1 or Week 2 (grep). One clause fixes it: "Then he said what he had never said on my dock".
+  7. **Mechanical:** `p3/09:166` doubled comma ("and I had not asked,,"); `p3/06:201-203` stray line break ("and she told us,\nand that is why we are here"); `p3/05:228` "the man's hand ... in May" is Ep 15 `p3/01:30-33` ("a man's hand on my shoulder that I did not shake off") and holds.
+  8. **Page says "they were asking for the girl"** (`p3/09:76-77`): "they" is not named; the ETA is the only candidate on the page; Hark's side "never asked" by name. Holds.
+  9. **"If you are who I think you are"** (`p3/08:132-133`): an address to Joel; no identity is stated. Holds (the "Joel = us = God" register).
+- **Options:** Items 1-3 and 6 are one phrase each; 4, 5, 8, 9 hold; 7 mechanical.
+- **Status:** open
+- **Notes:** Q210; Q213; Q214; Q216; FS-35; FS-79; K-1216-30, -38, -44.
+
+### Q216. Forward constraints Ep 16 sets on Ep 17 and later
+
+- **Category:** process
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 16 fold (the sheet's "Forward hints planted" and end-of-day state)
+- **Why it matters:** Lines in Ep 16 bind what Ep 17 onward may write:
+  1. **Dec 17 opens** (spine; `plot/part-3-week-spine.md:560`) with Clay in his room, hands unsteady, no sleep claimed, the ring on its chain, mouth cut, head bruised, hearing returned; boots lost (Ep 17 `p3/10:25`: boots from the boathouse); Pete and Rachel in the Artare Suite; Kennedy in the house; Page and the Pinker brothers on the bank; Sophie at her house on the rock above South Cove (not in the Brun house). The vantage line "Tomorrow I went and found her ... I should have left her there" (`p3/09:276-278`) is Ep 17's first beat; its title is *the fortress* (`p3/10-dec-17-the-fortress.md`).
+  2. **Pete**: back; changed (checks corners; "No"; decides); a coat Clay does not know; "something ... that was not a stick" (unnamed); beard; "I know what I can do now that I couldn't do on the sixth" (never shown in Ep 16). He is not to say where or when Andrew had him (ruling 10, 16-A: stops short); Clay "did not ask" five things (`p3/09:235-251`). "I am going to let him tell you himself" (`p3/08:244-246`: where he learned "Then she did her job") is a promise to the audience, paid only in part (`p3/09:169-175`).
+  3. **Andrew Copeland**: the name, the white suit, the green tie are Clay's; Andrew is never on the page (ruling 10). "Protect Clay and Sophie" is read as a guard roster (`p3/09:199-206`); Sophie puts it together Dec 21 (spine 16-A).
+  4. **The boy**: Clay holds "the boy was Pete" and shelved it (`p3/09:208-226`); nothing in Ep 17-20 may have him doubt it before Dec 21; Ep 17 must not carry "boy-king" or a Royals joke (ruling 94 Ep 17 (3); rulings 2, 60).
+  5. **Simone's body**: with the Pinkers and Mr. Taylor at a place Clay withholds; burial Fri Dec 20 (spine; ruling 27, 20-C: Hark on the page); "I will come to her stone ... in its day" (`p3/07:12-13`, `p3/09:42`). Her last words stay decided and unwritten unless a ruling lifts it (Q213 item 6).
+  6. **The ARTARE folder and the dinghy**: under the stern floorboards of a boat lost in the open channel; never recovered (ruling 98 (1)); the bag and chemistry book unaccounted after the hood; Ep 21 `27:358-361`.
+  7. **What Clay holds**: the ETA wants Hark and the girl; it does not know her face; this room is its house; Bishop was Hark's student and partner (a gift against a weapon); "he said you matter"; Lamar reported the girl to the ETA and was seeking "a boy"; "the letters" (he writes no "ETA" in Ep 16). Not held: Howl, Melancholia, the ark, the library, who the woman is, where the room is.
+  8. **The Machine**: the president moved the table to the second place on the Walk and never arrived; Huron "couldn't raise" him; the Machine's reaction Dec 16 is off the page; Oasii held at the Brook, not mentioned Dec 16.
+  9. **Mr. Bruce had the key**; Mr. Taylor's burying coat; Whitney "under the clay since yesterday". Juztin and Tinanthony alive and at the dock Dec 16 (ruling 26: one named Pinker brother dies in the Dec 17 assault).
+  10. **Votolato**: not mentioned Dec 16; Kennedy's father unmentioned; the Dec 17 reveal is his own.
+  11. **Vantage lines to honor:** "eleven months" (`p3/06:185`, `p3/08:123`, `p3/08:198`, `p3/09:195-196`); "in November, writing this" (`p3/06:185-186`); "I will come to her stone" (`p3/09:42`); "he is the one I promised you" (Pete; `p3/06:285-286`); "I want one entry ... where Simone Westgrey is alive" (paid by default); "I am saying it less often" (`p3/09:87-88`, Sophie).
+  12. **Closed by Ep 16 from Q210:** item 1 (the funeral launch named, `p3/05:66-68`); item 3 (the folder under the floorboards, ruling 98 (1)); item 7 (Sophie placed at her house, `p3/09:67-79`); item 11 ("I should not have gone alone" paid, `p3/05:11-12`). Item 6 (Pete "before the next sunset"): open, Q215 item 1.
+- **Options:** None needed.
+- **Status:** open
+- **Notes:** Q201 (Ep 13's list, still the Ep 14 fold's); Q210; Q213; Q215; FS-89 to FS-95.
 
 ---
 

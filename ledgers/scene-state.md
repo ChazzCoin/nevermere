@@ -3073,6 +3073,160 @@ Ep 14 (Sat Dec 14) not yet folded; its fold goes before this block. Paths are `m
 - **Hark / Van Buuren:** "the face of a man a legend on my dock says cannot leave this water" (`p3/04:310-312`); the hand on the tab (K-1215-53). **Bishop:** "closer to you than you'd like" (`p3/03:221-225`). **The old woman at Mondamin:** her flat hand on the deck, her name said to the water (`p3/03:297-298`; `p3/04:150-151`). **Vance:** "Mr. Brun" corrected on the second; "the before" (`p3/03:108-109`; `p3/04:348-349`). **Mrs. Zanaty:** "the woman with the bread" is the keeper-3 B. SMALL's reading, not named (`p3/03:246`). **Clay's parents:** the stones (`p3/01:289-319`); "my father was Mr. Brun"; "my father said [good] when I tied a knot right" (`p3/03:205`).
 - **Not on the page and not mentioned:** Andrew Copeland, Dev, Graham, Shin, Mr. Bruce, Juztin, Willason, Tinanthony, Neko, Billy, Dash, Mrs. Votolato, Mr. Votolato's side, Simone Westgrey.
 
+## Ep 16 — Mon Dec 16 (end of day; last scene 09-dec-16-pete)
+
+Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Ep 15 block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/05` to `p3/09`); Week 2 files are cited `p2/NN:lines`; Week 1 files are cited bare `NN:lines`. Line numbers are the current text after the #62 and #54 reopens, the #119 read-through and ruling 98 (4) (one CANON? comment remains, `p3/08:52`). Each character as of their last scene that day, on-page only; nothing is projected into Dec 17. On the page: Clay all day; the first man and the woman (the white room); Simone Westgrey (the cell, the shore); Pete, Mr. Taylor, Mr. Bruce, Juztin and Tinanthony Pinker (the breakout); Page Pinker, three Pinker brothers, Rachel and Kennedy (the Brun house); Sophie (reported by Page only; not on the page in person). Thirteen character blocks carry state (Clay, Pete, Simone, the woman, the first man, Mr. Taylor, Mr. Bruce, Juztin, Tinanthony, Page, Sophie, Rachel, Kennedy); walk-ons are grouped; one "Mentioned only" block follows. Recorded as shown, not as the spine plans.
+
+### Clay Brun — as of Ep 16 / Scene 5 (his room over the canal, awake, the ring on its chain, the blinds up; Pete and Rachel across the house in the Artare Suite, Kennedy in the house, Pinkers on the bank)
+
+- **Location:** His bedroom in the Brun house (he turns left at the fork at the top of the stairs, `p3/09:259-261`; "The ring on its chain. The blinds up. The canal grey." `p3/09:263-264`). Earlier the same day: his dock, the Limerock, Five Points, the open channel, a white room, a cell, a shore, a boat, the dock, the kitchen. The folder is under the stern floorboards of the dinghy in the open channel (`p3/05:204-208`); the bag (father's school bag, the chemistry book) went with him under the hood and is not placed again.
+- **Emotional state:** The knowledge nadir, said: "I did not know what was in my own life. I am writing that sentence at the bottom of the hill and I am leaving it there." (`p3/06:307-308`). Self-judgment: "I was so fucking *sure* of myself, Joel" (`p3/06:130`). Simone's death held as his: "I want one entry in this notebook where Simone Westgrey is alive at the end of it" (`p3/07:222-224`); "I have decided what they were. I am not going to tell you" (`p3/08:206`). Pete a stranger: "I did not know him, Joel" (`p3/08:235-236`). Wants Sophie in the house "so badly that I had to put my hand on the back of a chair" (`p3/09:84-85`). Has closed "the boy" as Pete and shelved it (`p3/09:217-226`). "My hands are not steady." (`p3/09:268`); "I should have left her there" (`p3/09:276-278`).
+- **Physical state:** Hit once on the side of the head in the dinghy (`p3/05:234-236`); beaten in the white room: open hand across the face, then the other hand, "after a while not with his hand" (`p3/06:87-94`); mouth "bleeding by the second hour" and cut (`p3/06:104`, `p3/09:250`); "bled on my own coat" (`p3/06:138`); head hurting where it was hit (`p3/06:43`); **boots taken, coat left; in wet socks** from the white room on (`p3/06:38-41`, `p3/08:36-37`, `p3/08:226-227`); lap wet from the channel (`p3/06:43`); no sleep since Saturday night (`p3/05:22`); not eaten on the page; hearing gone "for a while" after Mr. Taylor's shotgun beside his head (`p3/08:138-139`); "a dead girl's blood still on his sleeve" (`p3/09:249`); Kennedy washed his face with a cloth (`p3/09:56-60`). Wrists were tied behind him to the pole (injury not noted).
+- **Knowledge update:** see ledgers/knowledge.md, K-1216-00 to K-1216-66. New: the ETA wants the old man and the girl; the ETA says Lamar reported the girl and withheld a boy, and did not take Pete; Simone, Hark's agent, with six lines (the ETA's house; they do not know the girl's face; "He said you matter"; Bishop Hark's student and partner, gift against weapon; Lamar "two things at once"; "never just one"); Simone's death; Pete's account (the white suit, the name Andrew Copeland, the ways of a traveler, ten days, "Protect Clay and Sophie"); Sophie at her house. Not known: that he is the boy; where Pete was; that Lamar lives; Melancholia; the ark; the woman's name; where the white room is; who cut the dinghy's line.
+- **Pending decision:** The questions he did not put to Pete (where; what he can do; what Andrew looks like; whether he spoke of Clay's parents or the old man; whether he saw Lamar, last) (`p3/09:235-251`). Sophie: "Tomorrow I went and found her" (`p3/09:276`). Simone's burial ("I will come to her stone", `p3/09:42`). The meeting at the Walk never held; Oasii at the Brook not mentioned.
+- **Plans:** None stated beyond going up the hill tomorrow (a Nov-2003 line, not a plan of the night).
+- **Open with:** Pete: across the table at the end; did not ask; "No."; the Suite. Sophie: "She's right," I said. "You were right." (to Page); "where you could find her". Kennedy: "Jesus, Clay"; the cloth. Rachel: past her into the dark kitchen. Page: "Captain" / "Page"; "You were right." / "I know." Simone: dead in his arms; "Say yes." / "Yes." Mr. Taylor: "I could not look at him."
+- **Notes:** Nose beat rendered, not named: the cowling (`p3/05:73-75`), the cell's rust (`p3/07:17-23`), the lake "down a stone throat" (`p3/08:97-101`), his own chimney smoke (`p3/09:15-21`). Counts: three hundred (`p3/05:132`), ninety steps (`p3/08:94-95`), forty feet, pages ("written on three pages"), "eleven months". One cuss, at himself (`p3/06:130`). Flags drawn: *the first president to move the table*; *matched me*; *under three Pinkers*; *a boy. Possibly Pete.*; *he said you matter*; *Pete deciding*; *where you could find her* (not boxed); *so that's the boy* (neither boxed nor underlined). Opens every scene "Joel."; closes "Goodnight." (`p3/05:244`), "Goodnight, Joel." (`p3/06:319`), "Goodnight, brother." (`p3/07:247`), "Goodnight." (`p3/08:253`), "Goodnight, brother." (`p3/09:279`). Coffee standing up "the way she used to" (`p3/05:26-27`).
+
+### Pete Mart — as of Ep 16 / Scene 5 (the Artare Suite at the end of the right-hand hall, with Rachel; the door closed)
+
+- **Location:** The Artare Suite, "the door at the end of the right-hand hall", Rachel with him (`p3/09:255-259`; CANON? comment at `p3/09:268` stripped, ruling 94 C accepted: no file assigns the rooms). Earlier: the cell door and corridor (`p3/08:15-37`), the shore, the boat's tiller, the Brun dock, the kitchen table "in the coat he had come back in".
+- **Emotional state:** Changed; "his eyes doing a thing Pete's eyes had never done ... *check the corners*" (`p3/08:27-28`); "his voice did not have the smile on the back of it" (`p3/08:30-31`); nothing on his face at the tiller (`p3/08:233-235`); on the dock Rachel: "She did not run. He did not say *of course you did*" (`p3/09:52-53`); at the table he "told it looking at the coffee, in pieces, with the smile left off the back of every one", stopped and decided (`p3/09:113-118`); says "No" to "Where" (`p3/09:149-153`); "I don't know why I went" (`p3/09:140-143`); "Then she did her job" (`p3/08:243`).
+- **Physical state:** "bigger than I remembered him, which is not possible, thinner in the face, which is, with ten days of beard on him" (`p3/08:25-28`); a flashlight and "something in the other hand that was not a stick" (`p3/08:23-25`), "the thing in his hand" up on one knee on the shore (`p3/08:142`); a coat Clay does not know (`p3/09:102-103`); both hands around a cup of coffee he does not drink (`p3/09:104-105`). No injury noted.
+- **Knowledge update:** see ledgers/knowledge.md, K-1216-38, -53 to -59. On the page he gives: the island, the white suit and bright green tie, the whole name said "the way the Board says it", "I'm sorry about the party", "Andrew Copeland", "the ways of a traveler" (he does not know what it means), ten days, the shore "last night", "*Protect Clay and Sophie.*" He does not give: where, what he saw, anything of Lamar (Clay does not ask).
+- **Pending decision:** The telling "was mine to do when it was time and it isn't" (`p3/09:170-172`). "I know what I can do now that I couldn't do on the sixth" (`p3/09:172-173`), not said.
+- **Plans:** None stated.
+- **Open with:** Clay: "You're late, Mr. President."; "Can you walk." / "Socks."; "She the one who got you down?"; the table; "No." Rachel: the yard that closed (`p3/09:50-55`); she takes him up. Page: "Captain." Mr. Taylor, Mr. Bruce: "waiting like they'd been told where to stand".
+- **Notes:** Quirks: the natural leader deferred to (Page's "Captain"); jovial baseline shown by its absence; "Socks is walking." The legend-teller who "tells a story the way other men lay tile" does not (`p3/09:113`). Cusses: none beyond "piss" (`p3/09:127`). His father's seven-iron is still in Clay's boathouse (Ep 15); his stick on the bench since Dec 1 is not mentioned.
+
+### Simone Westgrey — as of Ep 16 / Scene 4 (dead; her body in the bottom of the boat on somebody's coat, then lifted at the Brun dock by the Pinkers and Mr. Taylor and taken to a place Clay withholds)
+
+- **Location:** Last seen carried off the Brun dock by "the Pinkers and Mr. Taylor", destination withheld (`p3/09:36-42`). Died on the shore outside the underground, on the stones, in Clay's arm (`p3/08:190-213`).
+- **Emotional state:** Alive: quick, "pleased with herself", unafraid ("a girl who had done the arithmetic on being afraid and found it did not pay", `p3/07:54-58`); "Of him being disappointed in me? Yes" (`p3/07:205`); humming "to tell the dark you are still in it" (`p3/07:228-229`); "I outrank you down here" (`p3/07:216`); at the last, her face "did not know yet", "still nearly laughing" (`p3/08:191-194`).
+- **Physical state:** About Clay's age "or a year on it"; small; dark hair cut short, shorter than Sophie's; a long plain quick face; an older bruise on the cheekbone; boots kept (`p3/07:49`, `p3/08:66-70`); hands tied in front of her, cut loose by Tinanthony (`p3/08:61-62`). **Dead**: shot on the shore diving onto Clay; "There was blood. I am not going to tell you where" (`p3/08:194-195`); eyes open; hand closed once on his sleeve and let go (`p3/08:210-213`). Her last words unheard; Clay "decided" them.
+- **Knowledge update:** see ledgers/knowledge.md, K-1216-28 to -37, -41, -45, -46. What she gave (six lines) is Clay's; what she knew of Hark's reasons, of "how" (she knew where Clay would be on the Walk) she kept: "Not from me in a hole. It's not mine."
+- **Pending decision:** None (dead). "He's going to be very dry about this with me, if there's a later." (`p3/07:92-93`).
+- **Plans:** None (dead).
+- **Open with:** Clay: "Say yes, Mr. President." / "Yes."; her hand flat between his shoulders for ninety steps; "She hit me." Pete: "Which way out."; "Then she did her job." Hark ("the old man"): her sender. Mr. Taylor, the Pinkers: "Her too."
+- **Notes:** "The vowels were ours and the speed was not" (`p3/07:50-51`); "new at this" (`p3/07:66-67`); "Told you. Never just one." (`p3/07:238`, `p3/08:74`). Dies Mon Dec 16; the page promises her stone "in its day" (`p3/07:12-13`; the Dec 20 burial is Ep 20's). Cuss: none.
+
+### The woman (unnamed, the ETA's) — as of Ep 16 / Scene 2 (left the white room by the door behind the pole; never seen again)
+
+- **Location:** Last "behind me, heels on the stone, and I heard the door do its thing, and she was gone" (`p3/06:278-280`). Not seen again that day "and not any day" (`p3/06:279-281`; Q16.3 (a)).
+- **Emotional state:** "Not sorry" (`p3/06:168`); "She did not sound pleased ... the voice of a person who has checked a thing off a list and did not want it checked off" (`p3/06:252-257`).
+- **Physical state:** "Fifty, or past it. Grey hair worn long and pinned up hard ... A dark coat, buttoned. A face that had been handsome and had let it go without regret", eyes that "*take* the second" (`p3/06:158-162`); heels; hands in her coat; wipes Clay's chin with her thumb, then the thumb on a handkerchief (`p3/06:173-176`).
+- **Knowledge update:** none on the page (she learns that Clay does not know about a boy).
+- **Pending decision:** None shown.
+- **Plans:** None shown.
+- **Open with:** Clay: "I ask who. Who doesn't move."; "No. You don't." The first man: "He asks the wrong questions. He always has."
+- **Notes:** Not Eve Laswell (the hair, sheet Reopen #62). Unnamed in every file (`plot/part-3-forever-in-time.md:48`). The page: "I do not know her name and I am not going to give her one" (`p3/06:280-281`).
+
+### The first man (unnamed, faceless) — as of Ep 16 / Scene 2 (went out behind Clay after two hours of two questions)
+
+- **Location:** "he went out behind me" (`p3/06:136-137`); off the page after.
+- **Emotional state:** "He did not enjoy it. That was the worst of him" (`p3/06:91-92`).
+- **Physical state:** "Forty. Fifty. A jaw. The kind of face you are built not to remember" (`p3/06:54-55`); hit with the open hand, then the other, "and after a while not with his hand" (`p3/06:89-92`).
+- **Knowledge update:** none on the page; "Where is the old man. / Where is the girl."
+- **Pending decision:** None shown. **Plans:** None shown.
+- **Open with:** Clay: two questions for two hours; "the same trick worn two ways" (with Sophie's unremarkable face, `p3/06:55-57`).
+- **Notes:** Not in the cell or on the shore on the page.
+
+### Mr. Taylor — as of Ep 16 / Scene 5 (the Brun dock; lifting Simone with the Pinkers)
+
+- **Location:** The Brun dock, with the Pinkers, taking Simone's body away to a place Clay withholds (`p3/09:36-42`). Earlier: the corridor, the shore.
+- **Emotional state:** "He nodded to me. That was all." (`p3/08:43-44`); "put his hand on the top of her head once before they lifted her, the way you put your hand on a child's head going past" (`p3/09:37-39`). "I thought about Whitney under the clay since yesterday and could not look at him, and he did not need me to."
+- **Physical state:** A shotgun, "in the coat he had worn on the slope the morning before to bury his daughter" (`p3/08:41-43`); fired beside Clay's head; took Simone's shoulders.
+- **Knowledge update:** none on the page (he was "told where to stand", by Pete's report, `p3/09:181-182`).
+- **Pending decision:** Simone's body; "not going to give you where".
+- **Plans:** None stated.
+- **Open with:** Clay: the nod; "I could not look at him." Pete: waited on the shore for him.
+- **Notes:** Whitney buried Dec 15 (Ep 15). Cuss: none.
+
+### Mr. Bruce — as of Ep 16 / Scene 4 (at the water line, hauling the boat's line, not looking back; not placed at the house)
+
+- **Location:** Last at the shore, "with the boat's line in his fist, hauling it in, not looking back" and later "Mr. Bruce had the line" as they carried Simone (`p3/08:145-147`, `p3/08:223-224`); not shown at the Brun house.
+- **Emotional state:** "his face was the face he wears at assemblies" (`p3/08:48`).
+- **Physical state:** A ring of keys in one hand and a pistol in the other "held the way a man holds a thing he knows how to hold" (`p3/08:45-48`); went out first (`p3/08:111`).
+- **Knowledge update:** none on the page. "He had the key" (`p3/08:56-57`).
+- **Pending decision:** None. **Plans:** None.
+- **Open with:** Clay: "Mr. Bruce had the key. I have thought about that." Pete: "waiting like they'd been told where to stand".
+- **Notes:** The superintendent of Clay's schools "the man who signs the thing that says you have graduated" (`p3/08:46-47`); canon: a traveler (`characters/supporting.md:74-77`); not on the page.
+
+### Juztin Pinker — as of Ep 16 / Scene 4 (the Brun dock, with the Pinkers who took Simone)
+
+- **Location:** The Brun dock with the Pinkers (`p3/09:36-42`); earlier at the shore with his coat open facing the bank "not moving" while the others carried Simone (`p3/08:223-225`). At noon he took Sophie "up the hill" (`p3/09:68-69`).
+- **Emotional state:** "Juztin said one word that I am not going to write down" at the light (`p3/08:129`).
+- **Physical state:** Coat open, a weapon in hand in the corridor (`p3/08:49-50`). No injury noted.
+- **Knowledge update:** none on the page.
+- **Pending decision:** None. **Plans:** None.
+- **Open with:** Clay: the escort at noon (Page reports); the breakout. Page: her call.
+- **Notes:** CANON? `p3/08:52` accepted (ruling 94 C): Juztin and Tinanthony as the breakout's "couple of Pinkers".
+
+### Tinanthony Pinker — as of Ep 16 / Scene 4 ("the young one"; pushed the boat off; at the dock with the Pinkers)
+
+- **Location:** The shore, then the Brun dock with the Pinkers (`p3/08:227`, `p3/09:36-42`).
+- **Emotional state:** None shown.
+- **Physical state:** Coat open, a weapon in hand; cut the line off Simone's wrists (`p3/08:61-62`). No injury noted.
+- **Knowledge update:** none on the page. **Pending decision:** None. **Plans:** None.
+- **Open with:** Clay: pushed the boat off.
+- **Notes:** "Juztin and the young one, Tinanthony" (`p3/08:49-50`).
+
+### Page Pinker — as of Ep 16 / Scene 5 (the Brun kitchen door, behind Clay)
+
+- **Location:** First at the end of the Brun dock, hand "not in her coat", then "at the door" of the kitchen "behind me" (`p3/09:25-28`, `p3/09:67-68`).
+- **Emotional state:** "she did not say anything, and then she looked at Pete at the tiller for a long time, and said, 'Captain.'" (`p3/09:27-28`); "'Mine.' Page did not move." (`p3/09:76`); "'I know.'" (`p3/09:92`).
+- **Physical state:** Standing; no injury noted.
+- **Knowledge update:** none on the page. She made the noon call "when you weren't on the Walk and Huron couldn't raise you" (`p3/09:68-69`).
+- **Pending decision:** Sophie at her house (done). **Plans:** None stated.
+- **Open with:** Clay: "Whose call." / "Mine."; "You were right." / "I know." Pete: "Captain." / "Page." Sophie: moved; "She didn't argue."
+- **Notes:** She knows boats by the engine ("They had known the engine", `p3/09:24`); makes the call and does not make a speech.
+
+### Sophie Laswell — as of Ep 16 / Scene 5 (reported at her house on the rock above South Cove since noon; not on the page in person)
+
+- **Location:** "The hill. Her house, on the rock above South Cove, with the maroon window the whole Park has been looking at for four years" (`p3/09:71-72`; ruling 94 (2)); there since noon (Page; Juztin took her up). Not on the page in person.
+- **Emotional state:** "She didn't argue." (`p3/09:78`).
+- **Physical state:** Not on the page.
+- **Knowledge update:** On the page only that she knew Clay was gone and the ETA was "asking for the girl" (Page).
+- **Pending decision:** None stated. **Plans:** "She'd be where you could find her" (`p3/09:78-79`).
+- **Open with:** Clay: the message; he wants her in the house "so badly" (`p3/09:84-85`).
+- **Notes:** The Dec 15 front-room chair (Ep 15) is where she was last on the page. "Her house", not "fortress", in Clay's mouth.
+
+### Rachel Snyder — as of Ep 16 / Scene 5 (the Artare Suite with Pete, the door closed)
+
+- **Location:** The Artare Suite (`p3/09:258-259`); earlier in the kitchen door "with her arms crossed and her face doing nothing" (`p3/09:48-49`); on the dock with Pete "theirs" (`p3/09:50-55`).
+- **Emotional state:** "She did not run" (`p3/09:52`); "a yard apart for the length of a breath and then there was no yard" (`p3/09:53-54`).
+- **Physical state:** No injury noted; her sweater is on Kennedy.
+- **Knowledge update:** none on the page (Pete is back).
+- **Pending decision:** None. **Plans:** Takes Pete up (`p3/09:258`).
+- **Open with:** Pete: the yard that closed. Clay: "left them the dark." Kennedy: her sweater.
+- **Notes:** Arms crossed, face doing nothing; "takes the stairs" as her way. Not at Pete's telling.
+
+### Kennedy Votolato — as of Ep 16 / Scene 5 (the Brun kitchen, by the stove, in Rachel's sweater)
+
+- **Location:** The Brun kitchen (`p3/09:56-60`, `p3/09:104-105`, `p3/09:177`).
+- **Emotional state:** "Jesus, Clay" (`p3/09:57`); "Kennedy had stopped moving by the stove" at "a dead girl in the boat" (`p3/09:177`).
+- **Physical state:** Fifteen; hair "out of her mouth" (`p3/09:56`); in Rachel's sweater; the arm not mentioned.
+- **Knowledge update:** She hears Pete's account (the white suit, the name, "Protect Clay and Sophie") and sees a dead girl's blood on Clay's sleeve. Her father is not mentioned.
+- **Pending decision:** None. **Plans:** None.
+- **Open with:** Clay: washed his face herself with a wet cloth (`p3/09:57-60`). Pete: put coffee in front of him "without asking" (`p3/09:104`).
+- **Notes:** Quirk: hair out of her mouth (not in, not chewed). "the way the woman had with her thumb": Clay's association, not hers.
+
+### Walk-ons — as of Ep 16
+
+- **Location / notes:** **The seven men of the three dark boats** (`p3/05:212-221`): three men in the first boat, two in each other; dark clothes, no letters, no names; silent; one steps onto the gunwale; one hit Clay once on the head. **The two men who moved Clay** from the white room "in my socks down a corridor" (`p3/06:310-312`). **The three (or more) Pinker brothers on the bank** at the Brun dock "with their coats open ... did not stand up together this time. They had known the engine" (`p3/09:23-25`). **Whoever lit the Brun chimney** ("somebody was in my house keeping it warm", `p3/09:17-19`; not named). **The ETA's shooters** on the shore bank: two firing positions, a hand light, one position goes out (`p3/08:126-148`); not seen. **The men on the Walk**, if any, at nine (not on the page).
+- **Not placed:** the boat Pete and the others came in (not Clay's; "a boat I did not know", `p3/08:223`).
+
+### Mentioned only: Hark ("the old man"), Bishop, Lamar Artare, Oasii, Huron, Andrew Copeland, Whitney Taylor, Mr. Fisher, Vance, Clay's father
+
+- **Hark ("the old man"; named once, `p3/07:102`):** the white room's first question; Simone's sender ("He sent me", "He never sends just one of anything", "very dry about this"); "He said you matter" (`p3/07:131-132`). Not on the page.
+- **Bishop:** Hark's "student ... partner ... and they broke" (`p3/07:143-154`); not on the page.
+- **Lamar Artare:** "I knew her longer than you did" (`p3/06:192`); "sent to find a girl ... and she told us"; "looking for something else too ... A boy" (`p3/06:199-213`); "the best I ever saw at being two things at once" (`p3/07:176`); the coffee "the way she used to"; Lamar's hand on the passage steps (Ep 3) and the fork (Ep 3). Clay does not ask Pete whether he saw her (`p3/09:245`).
+- **Oasii:** "good" (`p3/06:104-108`); "she was ours" (`p3/06:193`); at the Brook (not mentioned Dec 16).
+- **Huron:** "couldn't raise you" (`p3/09:68`).
+- **Andrew Copeland:** "His name is Andrew Copeland" (`p3/09:161`); a white suit, a bright green tie, "my whole name ... the way the Board says it".
+- **Whitney Taylor:** "Whitney under the clay since yesterday" (`p3/09:39`). **Mr. Fisher:** "the way Mr. Fisher read names on a slope" (`p3/06:93`). **Vance:** "the way Vance had said" (`p3/05:183`). **Clay's father:** the rule, the bag, "the place my father cut for the spare line" (`p3/05:205`); "Not my father's hand" (`p3/05:228`); "my father's rule" (`p3/06:115`).
+- **Not on the page and not mentioned:** Mr. Votolato, Matt Smith, Fake Wittle, Ron Zanaty, Evan Stone, Eve Laswell, Dev Lavoie, Kango and Kongo, Mrs. Votolato, Graham Canova.
+
 ---
 
 ## Drift warnings

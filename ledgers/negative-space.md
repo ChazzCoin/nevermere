@@ -812,6 +812,54 @@ Ep 14 (Sat Dec 14) not yet folded; its fold goes before this block. Paths are `m
 | The Pinkers, the Pinkertons, the Board's boats | The Brun bank; the Brook; the Park's ground | Three Pinker brothers on the bank; one at the Brook; "My brothers have the house" (`p3/04:25-26`); Page with Clay. The Pinkertons and the school water are not mentioned Dec 15 | — | FS-07; FS-33 | tentative |
 | Matt Aurthur, Graham, Shin, Ben, Dev, the Machine's table | Not on the page | The Machine carried Lamar and has Oasii at the Brook (`p3/01:114-120`, `p3/03:27-30`); whether the table meets Dec 15, what it knows of Oasii: not on the page | Evan | FS-22; FS-58 | tentative |
 
+### Unit 16 — Ep 16, Mon Dec 16 (*Clay is Taken / Simone Westgrey / Pete Returns*)
+
+Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Unit 15 block. Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/05` to `p3/09`); Week 2 files `p2/NN:lines`; Week 1 files bare. Only what the prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page. On the page: Clay all day; the first man and the woman (the white room, no names); Simone Westgrey (the cell, the shore); Pete, Mr. Taylor, Mr. Bruce, Juztin and Tinanthony (the breakout); Page, three Pinker brothers, Rachel and Kennedy (the Brun house); Sophie (reported only). Lamar (alive, canon-side), Hark, Andrew Copeland, Bishop, Oasii, Mr. Votolato and the shooters on the shore are not on the page in person.
+
+#### Lamar and the staged death: canon-side only
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar, Mon Dec 16 | Not on the page. Canon: with Hark's people and Andrew Copeland (`characters/lamar-artare.md:93-103`) | Alive. The woman and Simone speak of her only in the past tense ("I knew her longer than you did", `p3/06:192`; "She was good", `p3/07:173-178`); Clay does not ask Pete whether he saw her (`p3/09:245-248`). Nothing is a wink: the unasked question is "not flattering" cowardice (rulings 4, 13-C (A)). **Never on the page; Clay must not know** | Hark, Andrew (canon only) | FS-01; FS-81; FS-92 | tentative (canon only) |
+| The woman, the first man (the ETA) | Off the page after the white room | The woman believes Lamar reported the girl and withheld "a boy" (`p3/06:199-213`); she asks whether Lamar "ever looked at" Pete. Whether she believes Lamar dead or alive: not on the page (the Dec 13 staged death is Hark's; whether the ETA was fooled is not said) | each other | FS-01; FS-92 | tentative |
+
+#### Hark, "the old man", and Simone's death
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Hark | Not on the page; unplaced Dec 16 | Sent Simone "to get you out"; "He never sends just one of anything" (`p3/07:90-91`, `p3/07:210-211`); knew Clay would be on the Walk at nine ("I was supposed to be on the Walk when you got there"); sent Pete? (Pete says Andrew sent him; the page does not say Hark sent Taylor, Bruce and the Pinkers). When he learned Simone died, where he was: not on the page. Canon: Hark on the page at her burial Fri Dec 20 (ruling 27, 20-C) | Simone (his agent); the Pinkers (his, canon) | FS-05; FS-89 | tentative |
+| Simone Westgrey, before Dec 16 | Not on the page | "I've been watching you for a month ... I was watching her for him" (`p3/07:36-37`, `p3/07:173-175`). Where she lived, how she came to Hark, what the once she "didn't do what he said" was ("a cell next to the person I was supposed to be rescuing", `p3/07:196-199`): not on the page | Hark | FS-89 | tentative |
+| Simone's body, from about 10 p.m. | A place Clay withholds | Taken from the Brun dock by "the Pinkers and Mr. Taylor" (`p3/09:36-42`); Clay "will come to her stone"; canon: buried Fri Dec 20. Where it is kept Dec 16 to 20, who washes and who sits: not on the page | the Pinkers, Mr. Taylor | FS-89 | tentative (canon: Dec 20) |
+
+#### Andrew Copeland, Pete's ten days, Taylor and Bruce
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Andrew Copeland | Not on the page, not seen (ruling 10); named once (`p3/09:161`) | Took Pete "at one in the morning" on the island's back path; kept him ten days; "the ways of a traveler"; put him on a shore "last night" (Dec 15) with Mr. Taylor and Mr. Bruce waiting "like they'd been told where to stand"; said "*Protect Clay and Sophie.*" (`p3/09:125-188`). Where Andrew is Dec 16: not on the page. Canon: brings Lamar in personally after the staging (Unit 15) | Pete, Taylor, Bruce (by Pete's report) | FS-35; FS-79; FS-91 | confirmed (Pete's account, as told); tentative (all else) |
+| Pete, Dec 6 to Dec 16 | Not on the page until the cell door | Ten days "to figure out why I went" (`p3/09:141-142`); "I know how to hold a tiller with a dead girl in the boat"; "last night" on a shore with Taylor and Bruce; between that shore and the cell (a night and a day) Pete, Taylor, Bruce, Juztin and Tinanthony find the ETA's cells and exit and obtain a boat "left running" (`p3/08:105-109`). How they found them, whom they asked, the Pinkers' part, whether Hark's Simone and Pete's party coordinated: not on the page | Taylor, Bruce, Juztin, Tinanthony | FS-35; FS-91 | tentative (the sheet's Q5: "last night" is a day early) |
+| Mr. Taylor, Mr. Bruce, Dec 15 night to the breakout | Not on the page | Waiting on a shore "like they'd been told where to stand" (`p3/09:181-182`); Mr. Taylor was at Whitney's burial Dec 15 morning (the coat, `p3/08:41-43`). Writer-side: Mr. Bruce is a traveler (`characters/supporting.md:74-77`) and had the key to the ETA's cells: how he came by it is not on the page (ruling 60) | Pete; the Pinkers | FS-90 | tentative |
+
+#### The ETA: the ambush, the room, the shore
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The seven men of the three boats | The open channel between Five Points and the Walk, about 9 a.m.; then unplaced | Three dark low boats from three directions, "no letters, no name", took Clay after the engine died (`p3/05:181-236`). Whether they set the dinghy's fault themselves, who told them his route and hour, whether they were waiting at the Walk, where the boats went: not on the page | the woman, the first man (tentative) | FS-93; FS-95 | tentative |
+| The white room, the cell, the underground | Unplaced (Q16.2 (a)); below the white room by a descending corridor, about ninety steps up to a door in a bank onto a lake shore (`p3/06:310-315`, `p3/08:94-117`) | "This is their house" (`p3/07:115-121`); in use Dec 16 with the first man, the woman, two guards, at least two cells. Whether it is in the Park, on the water or beyond (the shore is a lake), whether the cells hold others, what the ETA does after: not on the page | the ETA | FS-95; FS-05 | tentative |
+| The ETA's shooters on the bank | The shore outside the underground, night | A hand light from the left and a second position to the right; the left goes out "all at once", the right does not; shots; Simone hit (`p3/08:126-148`); "They've got six [boats]" (`p3/08:80`). Who they were, whether one was killed, how many boats, where they went: not on the page | the ETA | FS-95; FS-89 | tentative |
+| The woman, the first man | After the white room | The first man "went out behind me"; the woman "heels on the stone"; neither seen again (`p3/06:136-137`, `p3/06:278-281`; Q16.3 (a)). Whether they learn Clay is out, report to Bishop or Votolato: not on the page | — | FS-95 | tentative |
+
+#### The Walk, the Machine, Sophie and the Brun house
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The Machine, nine a.m. | The second place on Plantation Walk (`p3/05:48-53`; `bible/world.md:109-110`) | The meeting at nine, "the one on the Walk we keep for when the first cannot be used", called through Huron Sunday afternoon; Clay never arrives. Who came, how long they waited, what Huron and Evan did, whether the Machine raised an alarm: not on the page ("Huron couldn't raise you", `p3/09:68-69`) | Huron, Evan (tentative) | FS-58; FS-33 | tentative |
+| Huron, Evan, the twins | Not on the page | Huron "couldn't raise" Clay by noon (`p3/09:68-69`); Oasii held at the Brook, Dec 16 not mentioned | Oasii | FS-83 | tentative |
+| Sophie, Mon Dec 16 | The Brun house (morning) to her house on the rock above South Cove (from noon) | Moved on Page's call, Juztin's escort (`p3/09:67-79`); what she did in the house, what Eve Laswell knew, whether Hark or the Pinkers told her of Clay's taking, whether she felt it: not on the page. "She didn't argue." | Page, Juztin | FS-94; FS-26 | confirmed (the move); tentative (the rest) |
+| Eve Laswell, Mr. Fisher | Not on the page | Not mentioned Dec 16 | — | FS-30 | tentative |
+| Page, three Pinker brothers, Rachel, Kennedy, the Brun house, Dec 16 day | The Brun house and bank | Three Pinkers on the bank above the dinghy through Sunday (`p3/05:69-70`); Page's noon call; the house lit and the chimney lit by "somebody" (`p3/09:15-19`). What Rachel, Kennedy and Page did all day, whether they searched or told the Board: not on the page | the Pinkers | FS-93; FS-33 | tentative |
+| Mr. Votolato, the Board, the Pinkertons | Not on the page | Dec 16 not mentioned; Mr. Votolato after 6:10 p.m. Dec 15 not mentioned (Kennedy silent about her father, `p3/09:56-60`, `p3/09:177`). Canon: reveal Dec 17 (spine) | — | FS-06; FS-87 | tentative |
+| Fake, Ron, Matt, Dev, Oasii's side | Not on the page | Fake and Ron hospital; Matt, Dev not mentioned | — | FS-04 | tentative |
+
 ---
 
 ## Off-page arcs

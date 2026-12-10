@@ -317,6 +317,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** Lamar through the front door; Sophie's face does nothing; "I killed him. Arcadia. He saw me go into a house and come out of it and he was going to tell you, and I could not have you told by him ... I am what they are. I have been theirs since before the dam. I was sent here. I was not sent for you ... I can't live with it. I can't live with you knowing it, and now you know it, and so." Her hand closed "the way she holds a thing she is about to give you"; "Don't —"; the needle; she goes down.
     - **POV note:** Dec-2002 Clay now knows (13-A (A)); Nov 2003 "I know now that something did [pass between her and Sophie]" (`p2/23:113-115`). CANON?-flagged `p2/23:160` (Q191). The Bruns are not mentioned (ruling 76; FS-61).
   - Ep 15 count check: the burial and the address are payoff and plant of the second read, not new heavy plants: the closed box, the stone and "I am recording the decision. I am not reading it" are FS-81; Oasii's "She was ours ... I'm sorry about the girl" and the folder's "no before" are FS-83 and FS-23. The one place on the hill "where I cannot find the lie" (`p3/01:219-224`) is a medium plant of her honesty; the second place is Oasii's (`p3/03:313-323`). Clay does not say she lives (ruling 4).
+  - Ep 16, the white room and the cell, `p3/06:188-213`; `p3/07:173-184` — medium (the second read's other side; counts with the Ep 15 payoff, not as a new heavy plant)
+    - **Content:** the woman: "I knew her longer than you did." "She was sent to find a girl, and she found that the girl was here, and she told us, and that is why we are here"; "she was looking for something else too, and she didn't tell us ... A boy." Simone: "She was good ... the best I ever saw at being two things at once ... I'm sorry." Clay: "Two in two days ... both of them sorry about the girl, both of them sure she was good"; "I did not ask Pete whether, wherever he had been, he had seen Lamar" (`p3/09:245`).
+    - **POV note:** the ETA's statement that she told them is the first from that side (Ep 18 `p3/15:224-225` leans on it). Past tense throughout; nothing in Ep 16 says she lives (ruling 4; FS-81). Ep 16 count check: no heavy plant added.
 - **Notes:** Week 1 continues on Dec 2 (Vance), Dec 4 (papers) and
   Dec 7 (absent at the body). See FS-03 for the ring beat.
   Canon, payoff **not scheduled**: Lamar was among the Bruns' killers
@@ -935,6 +938,25 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p3/04:163-164` — *the hand flat on the table.* "Four of those now." (FS-87).
     - Orphan plants: "I am not the boy who wrote it, and I am done pretending for your comfort that I can get back into his coat" (`p3/01:18-20`); "I wanted it the way you want water" (`p3/01:333`); the Brook's "still used" (`p3/03:19-20`; Nov-2003 Clay's present tense); "I have hated that room since" (`p3/03:123-124`); "I should not have gone alone" (`p3/04:378-380`; paid Dec 16).
     - **Not planted (fixed under ruling 94):** "had not said them aloud since" (now "once since, on Saturday"); Ron's "from that bed" (now the stone in English Lane); "by a route I did not understand" (now the battery and the cold square); the funeral hull unnamed (now the Pinkers' launch); "never had anyone in the row".
+  - Ep 16 additions (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded):
+    - `p3/05:55-56` — *the first president to move the table.* "I am not proud. I am recording." (Q16.1 (a); the Machine bullet in relationships).
+    - `p3/05:105` — *matched me.* "A boat that matches you is not lost." Paid at `p3/05:181-244`.
+    - `p3/05:175-177` — *under three Pinkers, at my own dock, since Saturday.* "I am not drawing the line." (FS-93; ruling 60).
+    - `p3/05:77-78` — "I am going to leave that paragraph exactly where it is. You will see why." Paid at `p3/05:150-173` (the engine).
+    - `p3/06:27-29` — "I have one answer and I am not writing it": the kind of people who build a room with no shadows. Orphan (FS-95).
+    - `p3/06:55-57` — the first man's faceless face and Sophie's "the same trick worn two ways". Orphan (FS-26).
+    - `p3/06:283-286` — *a boy. Possibly Pete. You don't know that either.* "I am boxing it beside *good*" (FS-92; FS-84).
+    - `p3/07:134-137` — *he said you matter.* "I have three boxes now from three mouths in two days and I am not opening any of them" (FS-05; FS-92).
+    - `p3/07:222-226` — "one entry in this notebook where Simone Westgrey is alive at the end of it" (FS-89).
+    - `p3/08:56-57` — "He had the key." (FS-90).
+    - `p3/08:129` — "Juztin said one word that I am not going to write down." Orphan.
+    - `p3/08:198-208` — Simone's last words: "I have decided what they were. I am not going to tell you." Orphan (the one decision over a record; Q213 item 6).
+    - `p3/08:244-246` — "I have thought about where he learned it, and I am going to let him tell you himself." (FS-91; paid in kind at `p3/09:169-175`, not in full).
+    - `p3/09:94-95` — *where you could find her.* "I am not boxing this one. I am leaving it out on the table." (FS-94).
+    - `p3/09:120-121` — *Pete deciding.* "The biggest flag of the day and the smallest thing on the page." (FS-91).
+    - `p3/09:228-231` — *so that's the boy.* "I am asking you to look at it for longer than he did." (FS-92).
+    - Orphan plants: "I have thought about it" (Page's and Pete's two words, `p3/09:32`); the Pinkers "taught by the same person" (`p3/08:143-144`); Mr. Taylor's hand on Simone's head (`p3/09:37-39`); "the one under Flat Rock goes down, and I am not going to think about that on this page" (`p3/08:86-87`).
+    - **Not planted (removed under ruling 60, reopen #62; ruling 94 Ep 16, reopen #54):** the early reveal that Clay is the boy (`06:300`, `06:306-308`, `09:278`: "a question about my own life", "in my life", "who I was", "I mean it the way she did"); "the fortress the old man built her ... a wall of its own" (now her house on the rock above South Cove, `p3/09:71-72`; ruling 27: the wall line is Dec 21's); "the thing your parents kept" (now "stood in front of", `p3/07:148-150`); "have not said it in this notebook" (now "the way I gave it to you on the thirteenth and am not going to again", `p3/07:159-161`); the guests' beds (stripped, ruling 94, #119).
 - **Notes:** Clay's own frame says "there are no false flags in a
   study" (`01:131-133`; `04:160-161`), so some may stay open. Each
   needs a payoff, a deliberate never-confirm ruling, or a cut.
@@ -1038,6 +1060,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 13, the slab ring and the coat, `p2/21:82-93`; `p2/24:234-240` — heavy
     - **Content:** the house "the grey-black of the Step and the Cup", the slab dock with an iron ring "The same ring as the one under the leaning pine below her window, iron, worn smooth. I had seen two of them now"; and at one a.m. "the cold mineral smell the stone gives off in December, that I have never smelled anywhere but English Rock and the Step and the Cup and the door".
     - **POV note:** the smell now carries the realization (K-1213-54). The iron ring under the leaning pine is Ep 5 `18:92-108`; Ep 5 `18:145-154` has the iron smell "at the Cup and nothing at South Cove" and "the iron is something the stone is *near*"; Ep 3 `10:149-152` smells it at the dam, which the one-a.m. list omits (Q183 item 9).
+  - Ep 16, the cell, `p3/07:17-23` — medium
+    - **Content:** "old water, rust, cold rock, and under it, faint, the iron that is under everything here, the Step and the Cup and the door ... let that smell through my nose once, slowly, and was *comforted* by it. By rust. That is what the white room does to a person."
+    - **POV note:** the iron list gains a *comfort* (not a warm): the ETA's cell smells of the same iron; the white room has "no smell" (`p3/06:11-13`). The nose beat is rendered, not named (sheet). FS-08.
 - **Notes:** Needs a payoff, a never-confirm ruling, or a cut.
 
 ### FS-13 Vance
@@ -1327,7 +1352,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 ### FS-23 The ARTARE folder: when it opens
 
 - **Payoff:** Week 3, after she is gone (`plot/part-2-week-spine.md:1299-1306`,
-  Q-W2 option (a), spine lean) — planned — **Dec 15 drafted** (`p3/04:290-358`; Q15.3 (a); ruling 97 (a))
+  Q-W2 option (a), spine lean) — planned — **Dec 15 drafted**; **Dec 16 drafted** (`p3/05:204-208`, `p3/09:263-266`): the folder is hidden under the dinghy's stern floorboards and the boat is left adrift (ruling 60 accepted; ruling 98 (1): never recovered) (`p3/04:290-358`; Q15.3 (a); ruling 97 (a))
 - **Payoff content:** what Van Buuren's folder on "Artare" holds.
 - **Plants:**
   - Ep 4, Tech Room, `15:239-291` — heavy
@@ -1382,6 +1407,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 15, Clay's room, `p3/04:290-358` — payoff (heavy)
     - **Content:** "Eleven days on the chair by my door and on the floor under the window and back on the chair ... this time it came off"; eleven pages (a school record "from a place I will not write because I do not believe it"; the aluminum boat registered "the June before"; the house leased that June "to a name that was not hers and was not anybody's"; "Money ... enough and no more"; the Junior Board's roll; "back to the summer she tied up under my spillway"); the half sheet THERE IS NO BEFORE. — V.B.; "Not this week".
     - **POV note:** Clay says he can open it because he now knows the hand is Hark's (K-1215-53; Q198; Q209). The folder says what Vance said on Dec 2 and adds nothing the confession did not give in kind; not burned (Rule Number One); back in the bag. Ep 21 27 pays with "the folder he has read and still does not understand" (ruling 97 (a)); ruling 98 (1): the folder goes under the dinghy's stern floorboards Dec 16 (Ep 16 `p3/05:203-205`) and the dinghy is lost.
+  - Ep 16, the open channel and the night, `p3/05:192-208`; `p3/07:180-184`; `p3/09:263-266` — plant, then loss (heavy)
+    - **Content:** "I took the folder out of the bag and I put it under the floorboards at the stern, in the place my father cut for the spare line, flat, with the band on. I put the chemistry book back. I buckled the bag. I do not know why I did that either. It is the only thing in the whole day I did that I am sure was right."; in the cell "a folder under the floorboards of a dead boat that said THERE IS NO BEFORE"; at night "The folder under the floorboards of a boat I will never see again, in the middle of the widest water on the lake".
+    - **POV note:** ruling 60: the object is accepted as drafted and logged. The dinghy is left dead in the open channel; the bag and its book go with Clay under the hood and are not placed again. Ruling 98 (1): never recovered; Ep 21 `27:358-361` reads "a folder under the floorboards of a boat I never got back, with her name on the tab, that I read on the fifteenth and still do not understand".
 - **Notes:** `15:299-300` quotes "*and her family*" with no source on the
   page: Q60. The bag recurs as a physical object each day through Dec 13 (the
   spine, `plot/part-2-week-spine.md:194-198`).
@@ -1734,7 +1762,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 
 - **Payoff:** Tue Dec 10, the gang realizes (`notes/inconsistencies.md § Pete Mart's kidnapping`;
   `characters/pete-mart.md:43-48`) — drafted (`p2/11:242-258`; `p2/12:14-117`; Q10.2 both). Return Mon Dec 16 (ruling 42); the name Andrew
-  arrives with him (ruling 39); never on the page (ruling 10).
+  arrives with him (ruling 39); never on the page (ruling 10) — **drafted** (Pete's account, `p3/09:125-188`; the cell door, `p3/08:15-37`; the name at `p3/09:161`).
 - **Payoff content:** Pete Mart was taken at Honey and the Pot by Andrew Copeland, "a man in
   a white suit and bright green tie" per `characters/pete-mart.md:21-23`; the page of Dec 6 has
   nobody notice.
@@ -1789,6 +1817,9 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 15, the dock and the slope, `p3/01:91-95`; `p3/02:100-104`; `p3/02:163-174` — medium
     - **Content:** "Pete was somewhere. I have told you that and I am going to keep telling you that until it is not true"; his father's seven-iron "had not come back for it"; his stick on the bench since the first, Rachel's two fingers every circuit; "I had him back before the next sunset. I did not know that on the fifteenth."
     - **POV note:** The forward hint states Pete's return as fact (Dec 16; ruling 42); Pete has no funeral. Nobody says his name at the fire "since the tenth".
+  - Ep 16, the cell door, the shore and the kitchen, `p3/08:15-37`; `p3/08:231-246`; `p3/09:99-188` — payoff (heavy)
+    - **Content:** "You're late, Mr. President." without the smile; "bigger than I remembered him ... thinner in the face ... ten days of beard", eyes that "*check the corners*"; "Socks is walking"; at the tiller "I did not know him"; "Then she did her job"; at the table the island, "White suit ... Bright green tie", "Pete, I need you to come with me ... I'm sorry about the party", "Like the brave ones off the Step", "Where." / "No.", "His name is Andrew Copeland", "the ways of a traveler", ten days, the shore "last night", "*Protect Clay and Sophie.*"
+    - **POV note:** 16-A (ruling 10): Andrew never on the page; the name arrives with Pete (ruling 39). Clay reads "Protect Clay and Sophie" as a guard roster and the boy as Pete (FS-91; FS-92). Pete's "last night" (Dec 15) against a Dec 16 breakout (the sheet's Q5): stands (ruling 69). The Ep 15 forward line "before the next sunset" (`p3/02:172`) against a shore "in the dark" and a dock "a little after ten": Q215.
 - **Notes:** The man in the white suit and green tie is not on the page. Clay must not know until
   Dec 10; Nov-2003 Clay writes what he saw (Rule Number One, `22:122-126`). Q86 is the volume
   question; Q91 owns what Pete said into Rachel's hair.
@@ -2427,6 +2458,9 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
   - Ep 13, line Seven, `p2/24:130-148` — heavy
     - **Content:** "There is a word for what you felt at the door ... The word is *Alignment*. I am going to give you the word and nothing else tonight, because the word is the whole of it and you will not believe that until you have felt it twice, and you have felt it once." Clay writes it on the back of his hand; flag *Alignment.* "On a page by itself."
     - **POV note:** Hark knows the Dec 11 door without being told. The ring is not said (K-1213-56). No CANON? flag of its own; the neighbouring flags are `p2/24:93` (Q195) and `p2/24:130` (Q196).
+  - Ep 16, the cell, `p3/07:139-165` — medium (the word withheld)
+    - **Content:** Simone: "Over the one word ... The thing your parents stood in front of, that the girl has, that this whole place is built around. The old man thought it was a *gift* ... Bishop thought it was a weapon." Clay: "The word she had not said had been said to me on Friday by the old man himself ... I had carried it since like a stone in a pocket ... the way I gave it to you on the thirteenth and am not going to again."
+    - **POV note:** *Alignment* is written once, Ep 13 `p2/24:144-148` (ruling 94 Ep 16 (1); ruling 98 (4), after keeper-3 and #121); not written in Ep 16. The Bruns "stood in front of" it (ruling 94 (3); `bible/factions.md:217-223`: they protect, they do not hold).
 - **Notes:** FS-58; FS-03; FS-27. The sheet's "felt it twice" is a forward hint (the second time is the Fairway, planned).
 
 ### FS-74 "Time is a god": "the ones who learn to stand where it is going to be" (Ep 13)
@@ -2483,12 +2517,15 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 
 ### FS-79 Hark's partner (Ep 13)
 
-- **Payoff:** Dec 16 (Pete returns; Andrew's name arrives, rulings 10, 39, 42) — planned; the partner is never named on the page before then (Q13.3 (a)).
+- **Payoff:** Dec 16 (Pete returns; Andrew's name arrives, rulings 10, 39, 42) — **drafted** (`p3/09:161`: "His name is Andrew Copeland"; "I had never heard it ... it was only a name", `p3/09:163-167`); the partner is never named on the page before then (Q13.3 (a)).
 - **Payoff content:** who the partner is (writer-side: Andrew Copeland).
 - **Plants:**
   - Ep 13, the telling, `p2/24:25-30`, `p2/24:166-168` — medium
     - **Content:** "a second man, behind him, by the window where the light was not, whom I am not going to describe ... I have been told *a partner*, in the voice that does not take a second question"; "The second man went with him and I did not see him go."
     - **POV note:** no white suit, no green tie. CANON?-flagged `p2/24:32` (Q193).
+  - Ep 16, the kitchen, `p3/09:161-167` — payoff (medium)
+    - **Content:** "His name is Andrew Copeland." / "I had never heard it. I want that plain. I had sat across from the old man on Friday in my own front room and he had talked of a company and a founder and had not once said the founder's name, and I had not asked,, and on the sixteenth my best friend said it across a table and it was only a name. Two words. A man in a white suit."
+    - **POV note:** the page does not say Hark's partner is Andrew (the "second man", `p2/24:25-30`, is still unnamed and undescribed); the link is the reader's. Ruling 39 held the name off Dec 13; the spine's Q13.5 (a) line ("the connection lands") is not taken. The doubled comma at `p3/09:166` is a typo (Q215).
 - **Notes:** FS-35; FS-05.
 
 ### FS-80 The broken "tomorrow": the VOTOLATO box on Dec 13 (Ep 12 to Ep 13)
@@ -2556,6 +2593,9 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
   - Ep 15, the chair, `p3/03:189-207` — heavy
     - **Content:** "Where is she?" (the only question he asked) / Clay "nothing with my face" / "No. I didn't think so. Good." "the way my father said it when I tied a knot right."
     - **POV note:** Clay reads that the ETA does not have the location (K-1215-36); Oasii's side (a Godrick) is the second read.
+  - Ep 16, the white room, `p3/06:104-108`; `p3/06:252-257` — payoff, first reading (medium)
+    - **Content:** "I understood for the first time what he had meant by *good*, and I would have given a great deal to be able to tell him so"; the woman's "No. You don't." "did not sound pleased ... with Oasii the *good* had sounded pleased and I have boxed it and not known the box".
+    - **POV note:** the *good* box gets a first reading (he is glad Clay does not know a name) and stays boxed (`p3/06:283-286`). Oasii's Godrick side is still the second read.
 - **Notes:** FS-83; FS-26; FS-05.
 
 ### FS-85 The dock legend is the list: reading, not shopping (Ep 15)
@@ -2603,6 +2643,114 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
     - **Content:** "the air did the thing it does when it is the two of us ... *quieter*, the way a room is quieter when somebody has turned off a thing you did not know was running"; "He's gone." / "Yes," "as if I had told her the time."
     - **POV note:** `bible/alignment.md:89-99`: the air "slightly *off*". Sophie's hum (`p3/02:134-137`) is a tune "I did not know"; her hand on Whitney's stone and her half-beat at the wall are the same family (FS-26; FS-82).
 - **Notes:** FS-26; FS-27; FS-28; Q207 item 5.
+
+
+Ep 16 entries (Mon Dec 16) cite `manuscript/part-3-forever-in-time/` as `p3/05` to `p3/09`; Week 2 files `p2/NN:lines`; Week 1 files bare. FS-89 to FS-95 are new at the Ep 16 fold; Ep 16 plants and payoffs on earlier chains are appended to those chains (FS-01, FS-12, FS-23, FS-35, FS-73, FS-79, FS-84, FS-09 "Ep 16 additions"). Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Ep 15 block. Line numbers are the current text after the #62 and #54 reopens, the #119 read-through and ruling 98 (4).
+
+### FS-89 Simone Westgrey: "a stone ... in its day" and the one entry where she is alive (Ep 16)
+
+- **Payoff:** Dec 16, the shore (`p3/08:157-213`) — drafted (the death); Fri Dec 20, her burial with Hark on the page (ruling 27, 20-C; `plot/part-3-week-spine.md` Dec 20) — planned.
+- **Payoff content:** Hark's agent dies diving onto Clay; the stone and the burial; what her unheard last words were (decided by Clay, never written).
+- **Plants:**
+  - Ep 16, the cell's opening, `p3/07:9-13` — medium
+    - **Content:** "I have to give you Simone Westgrey ... nobody else is going to. She has no people on this water that I have ever found. She has a stone now, and I will come to the stone in its day."
+    - **POV note:** Nov-2003 Clay writes the death before the scene: the first line of the cell says she has a stone.
+  - Ep 16, the cell, `p3/07:90-99`, `p3/07:202-226` — heavy
+    - **Content:** "He's going to be very dry about this with me, if there's a later"; "you do exactly what I say and you don't look back for me. Say yes." / "Say yes, Mr. President. I outrank you down here." / "Yes."; "I want one entry in this notebook where Simone Westgrey is alive at the end of it."
+    - **POV note:** Clay's "Yes" is the promise he keeps on the shore (she hits him down); the hum "to tell the dark you are still in it" (`p3/07:228-229`).
+  - Ep 16, the corridor, `p3/08:61-80` — medium
+    - **Content:** "I am going to give you her face once and then I am not going to describe it again, because of what the face did an hour later."
+  - Ep 16, the shore, `p3/08:157-213` — payoff (heavy)
+    - **Content:** "She hit me ... I thought *she's knocked me down to get me down*, and I was grateful ... She did not get up"; one minute: "the face did not know yet"; "I have decided what they were. I am not going to tell you. It is the one thing in this notebook I have decided instead of recorded"; "her hand ... closed on my sleeve. Once. Hard ... And let go."
+    - **POV note:** The unheard words are a deliberate voice move (the sheet's Open question 6; Q213 item 6): the journal admits a decision over a record.
+  - Ep 16, the dock, `p3/09:36-42` — medium
+    - **Content:** "Mr. Taylor put his hand on the top of her head once before they lifted her ... I will come to her stone. I have said that. I am holding to it."
+- **Notes:** FS-35; FS-05; FS-91; Q213. The Dec 20 payoff is Ep 20's; nothing in Ep 16 places her body.
+
+### FS-90 Mr. Bruce "had the key" (Ep 16)
+
+- **Payoff:** none scheduled — accepted as drafted and logged (ruling 60). Writer-side: Mr. Bruce is a traveler (`characters/supporting.md:74-77`); not on any page.
+- **Payoff content:** why the superintendent of Clay's schools can open the ETA's cells; what he is.
+- **Plants:**
+  - Ep 16, the corridor, `p3/08:45-57` — medium
+    - **Content:** "Mr. Bruce, the superintendent of our schools, the man who signs the thing that says you have graduated, with a ring of keys in one hand and a pistol in the other held the way a man holds a thing he knows how to hold, and his face was the face he wears at assemblies"; "Pete did not ask who. Mr. Bruce had the key. I have thought about that. He had the key."
+    - **POV note:** Clay "has thought about that" and does not say what he concluded; the page does not pursue.
+  - Ep 16, the shore, `p3/08:145-147`, `p3/08:223-224` — subtle
+    - **Content:** Mr. Bruce "at the water with the boat's line in his fist, hauling it in, not looking back, because that was his job and he did it".
+- **Notes:** FS-35; FS-91; Q213 item 3.
+
+### FS-91 "Protect Clay and Sophie," "the ways of a traveler," and Pete changed (Ep 16)
+
+- **Payoff:** Dec 21 (Sophie puts it together, spine 16-A "Implies"; ruling 2) — planned for the tie; Pete's ten days (where, what he learned, what he can do) are his own volume's (`bible/book-of-alignment.md:116-122`) — never on the page in Book 1.
+- **Payoff content:** what Andrew's order means; what "traveler" means; what Pete can do now.
+- **Plants:**
+  - Ep 16, the cell door, `p3/08:15-37` — heavy
+    - **Content:** "You're late, Mr. President" without the smile; "ten days of beard", "*check the corners*"; "Socks is walking."
+    - **POV note:** the jovial baseline is shown by its absence (the sheet's quirk row).
+  - Ep 16, the tiller, `p3/08:231-246` — heavy
+    - **Content:** "I did not know him, Joel."; "'Then she did her job,' he said, and that is a sentence Pete Mart would not have known how to say on the first of December, and I have thought about where he learned it, and I am going to let him tell you himself."
+  - Ep 16, the table, `p3/09:113-121`, `p3/09:147-188` — heavy
+    - **Content:** "I had never once seen Pete Mart decide whether to say a thing"; "Where." / "No."; "the ways of a traveler. I don't know what that means either. I know what I can do now that I couldn't do on the sixth ... I know how to hold a tiller with a dead girl in the boat"; "*Protect Clay and Sophie.*"; "(Flag: *Pete deciding.* The biggest flag of the day and the smallest thing on the page.)"
+    - **POV note:** Clay hears "a job", "a guard roster" with his name on it, "my house" (`p3/09:199-206`), the Dec 13 order "protect her at all costs" with his own name added (Ep 13). The reader is left to hold it with the boy (FS-92).
+- **Notes:** FS-35; FS-79; FS-92; FS-89; Q213 items 5 and 11; ruling 69 (Pete's "last night" stands).
+
+### FS-92 "A boy" and "*so that's the boy*": the early reveal removed (Ep 16)
+
+- **Payoff:** Dec 21 (Sophie tells Clay who he is: the boy, Andrew's alternate self; ruling 2, 21-B) — planned.
+- **Payoff content:** the boy Lamar looked for and did not report is Clay; the woman's "Possibly Pete" and Clay's "so that's the boy" are both wrong readings that look right.
+- **Plants:**
+  - Ep 16, the white room, `p3/06:204-248` — heavy
+    - **Content:** "she was looking for something else too, and she didn't tell us ... A boy."; "I did not know what she meant. I want you to have that absolutely plain, with no later me laid over it ... The boy against the pole heard *a boy* and had nothing."; "There was me and her and the dam. There was no boy anywhere."; "'I don't know what you're talking about' ... 'No,' she said. 'You don't.'"
+    - **POV note:** the page keeps the second read withheld by the "later me ... is not allowed to put what he has in the mouth of the boy" (`p3/06:221-223`). "for years, under the dam and the hill and the eggs" (`p3/06:226-227`) is Clay's gloss.
+  - Ep 16, the white room, `p3/06:259-276`, `p3/06:283-286` — medium
+    - **Content:** "Did she ever look at him?" / "Pete." / "Possibly. It fits some of it. He's the right age and he was taken, and we didn't take him, and someone did ... You don't know that either. All right."; "(Flag: *a boy. Possibly Pete. You don't know that either.* I am boxing it. I am boxing it beside *good*"
+  - Ep 16, the white room, `p3/06:290-308` — heavy
+    - **Content:** "a woman with grey hair asked me about a boy, and about Pete, and I had *nothing* ... the thing was somewhere on this water and I could not see it ... that room is where the ground was. I did not know what was in my own life."
+    - **POV note:** ruling 60: "in my own life" is the one clause left as reader doubt; the "I mean it the way she did" sentence is cut.
+  - Ep 16, the kitchen, `p3/09:208-231` — heavy
+    - **Content:** "*so that's the boy* ... Pete. The boy was Pete ... the question was closed. I closed it. I put it on the shelf"; "I am writing it exactly as big as the boy wrote it in his head, which was small, and closed, and certain, and I am asking you to look at it for longer than he did."
+    - **POV note:** written once (spine 16-A); the doubt stands alone.
+  - **Not planted (ruling 60, reopen #62):** `06:300` "a question about my own life"; `06:306-308` "in my life" and "I mean it the way she did"; `09:278` "who I was".
+- **Notes:** FS-91; FS-84; FS-01; ruling 2; ruling 16-A; Q213.
+
+### FS-93 The sabotaged dinghy: "under three Pinkers" (Ep 16)
+
+- **Payoff:** none scheduled — the line is left undrawn (ruling 60). The Dec 17 reveal (Votolato) may be read against it by a reader; no page connects them.
+- **Payoff content:** who cut or loosened the line and when; the boat is lost (ruling 98 (1)).
+- **Plants:**
+  - Ep 16, the dock and the channel, `p3/05:62-78`, `p3/05:150-177` — heavy
+    - **Content:** "She had sat at my dock since Saturday ... three Pinkers on the bank above her for the whole of Sunday ... she started on the first pull"; "A line that should have been whole was not whole. A thing that should have been tight was not tight. Somebody who knew engines had been into mine and had done to it exactly as much as would let it run hard for ten minutes and then stop."; "(Flag: *under three Pinkers, at my own dock, since Saturday.* I am not drawing the line. I am looking at where it would go, and I do not like one end of it.)"
+    - **POV note:** Clay does not name a saboteur; "I do not like one end of it" has an end he does not name.
+  - Ep 16, the white room, `p3/06:112-131` — medium
+    - **Content:** "in a boat that had sat for two days where anyone could get at her."
+- **Notes:** FS-33; FS-23; FS-06; Q213 item 2. Ruling 98 (1): the dinghy never recovered.
+
+### FS-94 "Where you could find her" and "I should have left her there" (Ep 16 into Ep 17)
+
+- **Payoff:** Tue Dec 17 (Clay fetches Sophie from the hill; Ep 17) — planned; the page: "Tomorrow I went and found her ... I should have left her there." (`p3/09:276-278`).
+- **Payoff content:** why he should have left her there; what the fetch costs.
+- **Plants:**
+  - Ep 16, the kitchen, `p3/09:62-95` — heavy
+    - **Content:** Page: "They moved her ... Noon ... Juztin took her up the hill ... She said to tell you she'd be where you could find her."; "I wanted her there so badly that I had to put my hand on the back of a chair. I did not know what that was. I am still saying that. I am saying it less often."; "(Flag: *where you could find her.* I am not boxing this one. I am leaving it out on the table.)"
+    - **POV note:** 15-B (B): Sophie at her house on the rock above South Cove (ruling 94 (2)); the CANON? at `p3/09:82` is stripped (ruling 33). The only flag of the day Clay does not box.
+  - Ep 16, the close, `p3/09:270-279` — heavy
+    - **Content:** "And the one I had kept my mouth shut for all day, up a hill, where I could find her. / Tomorrow I went and found her. I am going to tell you now, from where I sit, that I should have left her there."
+- **Notes:** FS-26; FS-88; FS-92; ruling 27 (the wall line is Dec 21's).
+
+### FS-95 The white room, the woman, and "I ask who" (Ep 16)
+
+- **Payoff:** none scheduled — Q16.2 (a) (the room unplaced) and Q16.3 (a) (the woman never returns) mean a dropped menace by ruling; orphan until a later page picks it up.
+- **Payoff content:** where the white room is; who the woman is; what kind of people build a room with no shadows.
+- **Plants:**
+  - Ep 16, the white room, `p3/06:9-47` — heavy
+    - **Content:** "This room defeats the method. It had no smell, and the light was *all of it*"; panels, no shadows; "I have thought since about what kind of people build a room with no shadows and I have one answer and I am not writing it."
+    - **POV note:** `bible/world.md:92-94` (technology ahead of 2002); the CANON? comment is stripped (ruling 33).
+  - Ep 16, the woman, `p3/06:146-286` — heavy
+    - **Content:** "Grey hair worn long and pinned up hard ... A face that had been handsome and had let it go without regret"; wipes his chin with her thumb; "I ask who. Who doesn't move."; "I never saw her again, Joel, not that day and not any day, and I do not know her name and I am not going to give her one."
+    - **POV note:** unnamed in every file. Ep 18 `p3/15` has "the look from the chair" re-attributed to her or cut (ruling 94, Ep 18 (3)).
+  - Ep 16, the cell, `p3/07:115-121` — medium
+    - **Content:** "This is theirs. Not a place they're using. *Theirs.* They've had it longer than you'd think and they'll have it after tonight whatever happens, so don't learn the corridors."
+- **Notes:** FS-05; FS-83; FS-09 "Ep 16 additions"; Q212.
 
 ---
 
