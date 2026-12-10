@@ -212,7 +212,7 @@ watches the small ones."
 
 (Flag: *I've seen how things end.* She was talking about television.
 I am recording that she was talking about television. I am
-recording it the way I recorded *seventeen*.)
+recording it the way I recorded *eighteen*.)
 
 ---
 

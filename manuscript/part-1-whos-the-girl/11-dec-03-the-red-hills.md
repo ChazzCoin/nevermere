@@ -8,8 +8,8 @@ Joel.
 
 The hill. I left us at the bottom of the quarry with her feet on
 my boots. We came up the steps. The light was going.
-Her finger had one more place on the chart, and the place was not a
-place you can take a boat to.
+Her finger had one more place on the chart, the seventh, and the
+place was not a place you can take a boat to.
 
 ---
 

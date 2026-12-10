@@ -232,8 +232,9 @@ dark under a curfew with a thing in his coat, and he stood by the
 bench with his hands at his sides the way the boys along the wall
 had stood, waiting to be told something.
 
-"From Van Buuren," he said. "He said give it to you and not leave it
-on the bench. He said in your hand."
+"From Van Buuren," he said. "On the Artare girl and her family. He
+said give it to you and not leave it on the bench. He said in your
+hand."
 
 He took it out of his coat.
 
