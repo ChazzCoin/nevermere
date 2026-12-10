@@ -1227,6 +1227,83 @@ forward, but the reader must know where. Ep 11 `14:185` "the third day
 after" is **the fourth** (Arcadia died Dec 7). Plus the two Ep 12
 lines of R1 §83. Their own item; the drafter's.
 
+### Ep 14 sheet (R1 §85, `ledgers/episodes/s2e07-dec-14.md`)
+
+**Decided:** **all ten CANON? accepted as drafted.** Q2: what Clay
+gives the Machine on Dec 14 (the ETA, Bishop in the Oust, "Mr.
+Panorama is a man I have met", his parents' room) and what he keeps
+(Sophie, Ron's name, the drawn line) **stand**; the keeper's fold (#98)
+flags any Ep 15-21 line that has the Machine ignorant of the four, and
+the Week 3 line changes, not Dec 14. Q3: the door's weak point stands
+(one cold square, a boat battery and a coil, slow, no sound, no light;
+the ring did not move); the door knowing being opened from being made
+to is the point (R1 §3). Q4: the door is **open to the Abyss at the end
+of Dec 14** while the current holds; the keeper reconciles against Ep
+15-17's door lines (17-B, R1 §27), **Week 3 wins**. Q7: the funerals
+(R1 §42) are decided at the read-through (#100) against Ep 15's
+opening: if Ep 15 has Clay hear of Sunday's burials on Dec 15, Dec 14
+stays silent; if Ep 15 assumes he knew, Graham gets "the Board's
+burying them tomorrow" and the Dec 14 knowledge row gains it. Q11: the
+Pinkerton at Ron's door stands and is owned (Pinkerton Law is the
+Board's, `bible/world.md`); no payoff owed. Q8-Q10 are Week 3's; the
+fold checks them. Q13: the twins in the tunnels since twelve stands
+(14-B (A)). Q14: the VOTOLATO box and ARTARE folder unopened; the
+read-through confirms Week 3 opens them or Clay says by Dec 21 that he
+never did. Midnight Ball per R1 §7.
+
+### Ep 10 drift, reopened for the fixer (R1 §86, keeper fold f867590)
+
+**Decided:** **earlier pages win.** Q149: Ron's earphones
+(`p2/12:36-38`) recast to what Ep 7 shows (`28:84-103`; one out at
+`22:91`, `23:172`, `27:142`): rarely, and never both for long; the
+s2e03 sheet's "first time in company" with it. Q150: Arcadia is a
+**sophomore** (`p2/09:167`; R1 §14), not seventeen. Q151.1: the kitchen
+that went still was the **Snyders'** (`p2/01:326-340`). Q151.4:
+Rachel's "third Okay in three days" made true or dropped. Q151.8: one
+clause fetches the boats left at the Smith dock at dusk; Fake's boat
+joins the dusk list or is said to be elsewhere. Riders from re-review
+#102: `s2e06-dec-13.md:202` marks "Not you... stop being true" cut;
+Ep 13 `24:70` "The ones who did this" ties to tonight's dead, not the
+parents (R1 §76). Parked for #100: Q151.3, Q151.5, the small counts,
+and Ep 11 `15:259` "Saturday". CANON? Q146 (the Smith house), Q147 (the
+hospital), Q148 (Pete alone) accepted as drafted. R1 §62 (no wound) and
+§64 (no unowned plants) hold. All prose, the fixer's; sheets s2e03 and
+s2e06.
+
+### Ron's burial (R1 §87)
+
+**Decided:** **Sunday morning, Dec 22, the Board's day, off the
+page.** Ep 15 made Sunday the Board's day and Ep 20 showed its one
+exception; Ron takes the rule. The nine are on the slope that morning;
+Clay gives it in **one paragraph at the top of the Dec 22 dock scene**,
+not as a scene (he has given Joel the slope twice, Dec 15 and Dec 20,
+and says he will not a third time). The dock follows the burial the
+same day; Ron's story on the dock is one of the stories of the dead.
+The Dec 22 budget stands (the dock about 2,300, the coda under 400, R1
+§28); no sixth scene. **The earphones are not in the box:** they are
+in Clay's coat on Sophie's chair, and in his desk drawer in Nov 2003
+(Ep 11, Ep 20 bind). Extends R1 §42's funerals.
+
+### Ep 20 sheet (R1 §88, `ledgers/episodes/s3e06-dec-20.md`)
+
+**Decided:** **nine CANON? accepted as drafted**: the Friday burials as
+the Board's exception; Mr. Bruce reads; Hark's words at Simone's grave
+(20-C, R1 §27); Park Walk eve lanterns; the Trust's men on the
+repairs; Matt tells Clay; the woman in white with a tray; the Bunker
+opened Dec 20 with the eleven sent home (17-B); the first night at
+Sophie's. Q4: Hark's commission stays bare, Clay's paragraph cut after
+the third line; the frame waits for the coda (R1 §28). Q5: the theme
+never known holds into Ep 21. Q6: at most one cuss a day (R1 §69). Q7:
+the kiss after dark stands. Q8: Fake carried is a plant Ep 21 pays (he
+reaches the Walk and the dock). Q9: Juztin at Simone's corner stands.
+Q10: "Tomorrow" stays. Q11: the Q4 cut first; if still over 10,000,
+trim the Bunker passage (`26:30-62`), do not cut it. Fix with the
+review #91 reopen: `25-dec-20-ron.md` "nine days unvisited" and its
+ECHO at `25:40` become **six days**: Ep 14
+(`25-dec-14-the-house-full.md:125-176`) has Clay at both beds on Dec
+14, so "I went on the fourteenth and not since" (R1 §77's
+unvisited-days count). All prose, the drafter's.
+
 ---
 
 ## Open
