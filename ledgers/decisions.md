@@ -1011,6 +1011,15 @@ decided, this is where to look.
 - **Promoted to:** `notes/inconsistencies.md` Open, "Known rough edges after the freeze (R1 §102)" (canon-editor); the PR body's known-rough-edges list
 - **Notes:** Settles Q229 items 1, 2 and 7 (parked as known rough edges); items 3-6 and 8-10 hold as vantage or texture and need no entry. Q224 and Q225 stay decided. The Ep 19 fold's noticed list (Q234) follows the same pattern and awaits its own ruling.
 
+### 2026-12-10 — Ruling 105: Ep 19 fold finds under the freeze
+
+- **Category:** process
+- **Decision:** Keeper-2's Q234 (Ep 19) sends five items to the "Known rough edges after the freeze" Open entry (ruling 102), no scene file opened. The first is the one worth the writer's eye: `p3/22:130-133` is the first page to put a ring on Sophie's chain ("hers under her coat"); Ep 21 `29` has both rings move at the second face, so the writer should check how Dec 21 introduces hers against this Dec 19 line. The rest: the ring "always warm" (`p3/18:226-227`) vs "cold the way the ring is cold" (`p3/21:68`); "I did not count them" vs "twenty men" said six times; which boat Clay is in after the creek mouth; the twins' lantern lighting the cellar party while the twins go with Kennedy. The s3e05 prose count is 10,655. `p3/18:126` stays as a remaining flag.
+- **Why:** Prose is frozen (ruling 102); the same treatment as rulings 103 and 104 for the Ep 17 and Ep 18 folds' finds.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** `notes/inconsistencies.md` Open, "Known rough edges after the freeze (R1 §102)" (canon-editor); the PR body's known-rough-edges list
+- **Notes:** Settles Q234 items 1-5 (parked as known rough edges); items 6-14 hold as texture and need no entry. `p3/18:126` counts among the remaining flags (Q231). The Ep 20 fold's noticed list (Q245) follows the same pattern and awaits its own ruling.
+
 ---
 
 ## Promoted to canon

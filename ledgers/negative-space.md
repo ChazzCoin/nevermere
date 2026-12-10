@@ -1072,6 +1072,71 @@ Ep 14 (Sat Dec 14) not yet folded; its fold goes before the Unit 15 block. Paths
 | Mr. Bruce and the Board | Not on the page | Mr. Bruce left for the Board Dec 18 (Ep 18 `p3/15:46-83`); "the Board will stand on a slope for tomorrow" (`p3/22:40-41`) is Clay's line: who decided the slope, who tells the Board of the dead, who is acting president: not on the page | — | FS-90; FS-69 | tentative |
 | Mrs. Votolato | Not on the page | Kennedy's mother ("My mom will have noticed by now", Ep 18); whether she knows her husband and her daughter's day: not on the page | — | FS-06 | tentative |
 
+### Unit 20 — Ep 20, Fri Dec 20 (*The Fairway*)
+
+Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/23` to `p3/26`; `p3/23` here is Ep 20's cold open); Week 2 files `p2/NN:lines`; Week 1 files bare. Only what the prose or canon fixes; the rest is marked tentative with its source. Spine rows are writer-side, never on the page; "canon-side" means the spine or a character file, not a page. On the page: Clay all day; Sophie (the boat, the slope, the bench, the Fairway, her room); Pete, Rachel, Kennedy and Matt Smith; Page Pinker, Billy Pond, Juztin and Tinanthony; Hark at the wall; Mr. Bruce, Eve Laswell and Mr. Taylor at the slope; Shin Fisher and Evan Stone at the Bunker; Fake Wittle in his bed; Ron Zanaty (dead), Simone Westgrey, Mr. Fisher and Willason Pinker (buried). Lamar (alive, canon-side), Andrew, Hark after the gate, Oasii, Huron, Ben Lee, Neko, Matt Aurthur, Mrs. Votolato, Ron's mother, Bishop's and Mr. Votolato's bodies and the ETA's remnants are not on the page.
+
+#### Ron's killing, the hospital and the corridor
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The woman in white (the ETA's) | The hospital's far-end room and corridor (`p3/25:44-54`, `p3/25:63-64`) | "A woman in white went in with a tray at four, the nurse said, and came out without it, and nobody knew her, and nobody knows her now." How she was let in, whether she wore the staff's white, what was on the tray, what was done (no wound, no method on the page, `p3/25:80-90`), how long she was in, which way she went: not on the page. Canon: the ETA finishes Ron "once they realize he has defected after Whitney's death" (spine; `characters/ron-zanaty.md:30-34`) | the ETA | FS-133; FS-118; FS-123 | tentative (the page gives the tray and the hour; the rest is the writer's; reversible, ruling 88) |
+| The ETA, before Dec 20 | Not on the page | How they knew he had turned: Ron said "I'm done. Tell them I'm done. Whoever you tell." on Dec 11 to Clay alone on English Lane (Ep 11 `p2/13:322-343`); Clay reads "because of what he told me" (`p3/25:70-71`). Whether someone in the hospital, the Pinkerton at his door (Ep 14 `p2/25:156-160`), or the three men on the Lane carried it: not on the page. Why four days after Bishop's death and one day after the Valley Hill house: not on the page | — | FS-62; FS-133 | tentative |
+| Ron, Dec 11 to Dec 20 | The far-end room; "a hole in him" (`p3/25:31-32`) | Awake or asleep, what the nurse gave him, who sat with him (Kennedy and Matt on Dec 11; his mother "been and gone, or had not come", `p3/25:105-106`): not on the page. Fake: "He asked for you. Every day ... He'd ask the nurse was Clay in the building" (`p3/25:167-169`) | Fake (down the corridor), the nurse | FS-56; FS-55 | tentative (the page gives the asking) |
+| Ron's mother (Mrs. Zanaty) | Not on the page | Whether she is told, whether she came, who bakes bread (Ep 12 `p2/18:121-122`; Ep 15 `p3/03:238`): "I am not giving you a woman I did not see" (`p3/25:105-106`; Q20.1 (b) not taken) | — | — | tentative (writer-side) |
+| The nurse | The hospital corridor | "had a face that had already decided not to tell anyone anything" (`p3/25:50-52`); told Clay the tray; why she let the woman in or did not stop Clay and Matt: not on the page; her name, whether she is the ETA's: not on the page | — | FS-133 | tentative |
+| Matt, Fake, Dec 20, two to half past four | Fake's room, the first on the corridor (`p3/25:156-161`); the Brun dock at half past four | Matt arrived "at two" alone (`p3/24:180`); in Fake's room "when it was done" (`p3/24:231`); saw nothing; who found Ron, who called whom, how long Matt waited before taking his boat to the Brun dock: not on the page | Fake | FS-55 | tentative |
+| Fake, after Clay leaves | The hospital | "Then carry me." (`p3/25:183`); what Fake does the rest of Friday night, whether he is told Clay will come, who is with him: not on the page | — | FS-130 | tentative |
+| The Board, the Pinkertons | Not on the page | Who reports Ron's death, whether the Board is told today, whether a Pinkerton (Ep 14) is still posted: not on the page. Burial "the twenty-second" is Clay's inference (`p3/25:195-198`; ruling 87) | — | FS-82 | tentative |
+
+#### Hark, Lamar, Andrew and Bishop's and Mr. Votolato's bodies
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Hark, before the burial | Not on the page | How he came to the top of the burying ground, whether the Board or Mr. Bruce knew, who told him of Simone's burial, how he knew "the boy on the Lane" (Ron) and "what the man in your mother's chair said to you" (Bishop's Dec 19 lines): not on the page; Pinkers or Simone's own people (canon: Simone was his agent, `plot/part-3-forever-in-time.md:53-54`) | — | FS-05; FS-129 | tentative (canon-side) |
+| Hark, after the gate | "at the gate he was not there" (`p3/23:318-319`) | Where he goes, whether he is in the Park for the Walk (Dec 21's sky box, `characters/hark.md:156-157`), what he does with Simone's grave, his grief ("I have not got good at it"): not on the page | — | FS-05; FS-25; FS-132 | tentative (canon-side) |
+| Lamar, Fri Dec 20 | Not on the page. Canon: with Hark's people and Andrew Copeland (`characters/lamar-artare.md:93-103`) | Alive. Clay addresses her ("You went to that meeting, Lamar", `p3/24:62-65`; "the thing going up on the docks was hers", `p3/24:73-74`); "a girl I had loved for three years" (`p3/23:153-154`); "a week to the day after a girl fell on my mother's floor" (`p3/26:162-163`). **Never on the page; Clay must not know** | Hark, Andrew (canon only) | FS-01; FS-111; FS-131 | tentative (canon only) |
+| Andrew Copeland | Not on the page, not named (ruling 10) | Where he is today; whether Pete's Dec 17 "He said you'd have the ring" is his: not on the page | Pete (canon) | FS-35; FS-91; FS-98 | tentative |
+| Bishop, after | Clay's mother's chair, dead by implication (ruling 81) | Not mentioned in Ep 20 (Clay: "frightened him more than Bishop had", `p3/26:221-222`). Who removes or buries him, whether the Board is told, whether the ETA collects him: not on the page; the three Dec 20 boxes are Simone, Mr. Fisher and Willason (`p3/23:104-112`) | — | FS-113; Q234 | tentative |
+| Mr. Votolato, after | The foot of Clay's stairs, dead (Dec 19) | Not mentioned except as the man who stood at Mr. Fisher's shoulder on Dec 15 (`p3/23:121-122`). Whether he is buried, by whom, whether the Board knows what he was, where Mrs. Votolato is: not on the page; Kennedy sits at Simone's grave and on the Fairway with no word of him (`p3/23:172`, `p3/26:99-101`) | — | FS-06; Q225 | tentative |
+| Mrs. Votolato | Not on the page | Kennedy's mother ("Mom", Ep 18 `p3/16:57`); whether she knows her husband and her daughter's Dec 19: not on the page | — | FS-06 | tentative |
+
+#### The ETA's remnants after Dec 19
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The ETA, Dec 20 | Not on the page except the woman at four | Who remains after Bishop and Mr. Votolato, whether the men on the Brun gravel and in the canal (Dec 19) were collected, who answers to whom, whether the woman in white is a remnant or a separate cell: not on the page; the ETA "finished Ron" (`p3/24:236-238`) the day after the house fell | the woman in white | FS-133; FS-104 | tentative |
+| The ETA's dead (Dec 19) | The Brun gravel, granite and canal | Not mentioned in Ep 20; the Board's men and the Trust's men work the house (`p3/24:86-91`) | the Board, the Trust | FS-104; FS-120 | tentative |
+| The Board's launch | The Brun dock to the Board's ground | Took Mr. Fisher Dec 19 (Ep 19 `p3/21:142-145`); who ordered the Friday burial, who dug Thursday's cuts "by men I did not see" (`p3/23:92-96`), who chose the order (Simone, Fisher, Willason): not on the page | Mr. Bruce | FS-46; FS-69 | tentative |
+
+#### The Park, the house and the Walk
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The Board's men | The Park's water gate, a scaffold (`p3/24:21-24`) | "doing a thing to the stone": what; who ordered; why the water gate: not on the page | — | FS-08 | tentative |
+| The Park's men and boats | Every Limerock dock | Lanterns and line, "green on the gates", brass wiped (`p3/24:16-26`); the theme on the posts (Clay never looks); who is on the Junior Board now (Lamar is "dead"), who finished the theme: not on the page | — | FS-131 | tentative |
+| The Board's or the Trust's men | The Brun house | Boards over the cove windows, a ladder at the 1908 rail, the chairs out under sheets (`p3/24:86-91`); who pays, where the chairs go, whether Bishop's or Mr. Votolato's marks are cleaned, the photograph of the front room: not on the page | — | FS-120; FS-101 | tentative |
+| The Fon Brun | Clay's dock, then Flat Rock (`p3/24:95-96`, `p3/26:36-38`) | Left at the Brun dock when Clay went in Matt's boat; at Flat Rock at seven with Sophie, Pete and Rachel aboard; who brought it, how the party met again after the hospital: not on the page | — | FS-77 | tentative |
+
+#### Sophie, Eve, the fortress and the Bunker
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Sophie, Dec 20 before the boat | The Valley Hill house | Woke before Clay, left the hand, put a blanket over him (nobody is named for it, `p3/23:17-18`: tentative: Sophie, Eve or Illene), lit or put out the lamps: not on the page | — | FS-114 | tentative |
+| Eve Laswell, Dec 20 | The slope, "apart ... with her hands in her coat" (`p3/23:126-127`) | Not on the page after; whether she is at the fortress at night, whether she knows Clay stays, what she and Sophie said at the table (Ep 19 `p3/22:26-27`): not on the page | — | FS-100; FS-30 | tentative |
+| Sophie, at the grave | The slope's foot, with Rachel (`p3/23:230-235`) | Why she does not climb to Hark: "it was not fear" (Clay's reading); what she knows of him (4 years; "What did he say.", `p3/23:330`): not on the page | Rachel | FS-26; FS-132 | tentative |
+| Evan Stone, Shin Fisher | The Captive Mind's Bunker at Flat Rock | Opened the door on Clay's word; what Evan and Shin did with the eleven after "Go home", whether the twins' lamps were collected, whether the eleven walked or were boated: not on the page | the eleven, Tinanthony | FS-126 | tentative |
+| Tinanthony Pinker | The top of the Bunker's stair | Stood at the stair; the Pinkers' hulls at Flat Rock for the party: not on the page | — | FS-60 | tentative |
+| Page, Billy Pond, Juztin | The slope and the dock; the Fairway's range | After the burial: what the Pinkers did with Willason's grave, whether Juztin sat at it: not on the page; Page and Billy "a shape at the edge of the range" | — | FS-105; FS-97 | tentative |
+
+#### The cast not on the page
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Oasii, Dec 20 | Not on the page (with the group, Dec 19 end, ruling 27) | In a Pinker hull with Juztin on Dec 19 (Ep 19 `p3/21:239-244`); not at the slope on the page, not mentioned; whether the Machine or the Pinkers hold him: not on the page | the Pinkers (canon) | FS-116 | tentative |
+| Huron, Ben Lee, Neko, Matt Aurthur, Graham Canova, Dash | Not named (Dash "Dash's six" in the flotilla only, `p3/23:55`) | Whether the Hill and the reps are on the slope: "a thousand people" is the page's count; who from the Hill, Bridgewater and the Walk: not on the page | — | FS-106 | tentative |
+| Pete's knife; Kennedy's gun; the weapon Oasii took | Not on the page | "Pete's knife in my hand" Thursday (`p3/24:82`); whether it went back to Pete, where Kennedy's weapon is, whether Oasii kept his: not on the page (Q235 item 3) | — | FS-102 | tentative |
+
 ---
 
 ## Off-page arcs
