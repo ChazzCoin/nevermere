@@ -57,6 +57,276 @@ decided, this is where to look.
 - **Promoted to:** none yet
 - **Notes:**
 
+### 2026-12-10 — Standing delegation
+
+- **Category:** process
+- **Decision:** Canon gaps surfacing from here on are resolved by the lead for the story, recorded in `notes/inconsistencies.md` (Closed) and `ledgers/decisions.md`, reviewed by the writer through the ledgers and the weekly PDF. Drafters still flag `<!-- CANON? -->`; the lead rules on the flags at each fold.
+- **Why:** Keeps drafting unblocked.
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** notes/inconsistencies.md (lead)
+- **Notes:** Rulings 24-29 were made under it.
+
+### 2026-12-10 — Ruling 1: Lamar knowledge sequence
+
+- **Category:** plot
+- **Decision:** Dec 11 accusation heard and set aside; Lamar absent Dec 11-12 (Hark arranging the exit, never shown); Dec 12 letter reads as farewell; Dec 13 confession is the first time Clay knows. Rachel's "Arcadia has been murdered" beat (part-2:146-147) is cut. Spine 11-A, 12-A, 13-A.
+- **Why:** Audit gap 1; keeps Week 1's set-aside pattern.
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** plot/part-2-week-spine.md (options marked)
+- **Notes:** Closes Q1.
+
+### 2026-12-10 — Ruling 2: who Clay is
+
+- **Category:** plot
+- **Decision:** Revealed Dec 21, from Sophie. Hark on Dec 13 speaks of time, Alignment and the Oust in fragments and stops short of Melancholia, the ark and Clay's identity. BC founded 2,829; ETA is BC after the Oust; Hark about 5,000 years. Spine 13-B.
+- **Why:** Audit gap 2.
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** Closes Q2; replaces stale 2,540/2,555/~3,000.
+
+### 2026-12-10 — Ruling 3: the doors and the ring
+
+- **Category:** canon
+- **Decision:** Dec 11: the time-machine vault door. Dec 14 "finally opened the door": the Abyss gets into the vault by other means. Clay and Sophie open the deepest door and find the library Sat Dec 21. Clay wears the ring after Dec 7 (spine's recommended option; else R-a, Dec 9).
+- **Why:** Audit gap 3.
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** Closes Q3.
+
+### 2026-12-10 — Ruling 4: the staged death
+
+- **Category:** plot
+- **Decision:** Clay sees Lamar fall, is pulled away, never sees the body again. Closed casket Dec 15. Nov-2003 Clay does not know she lives. Spine 13-C.
+- **Why:** Audit gap 4.
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** Closes Q4.
+
+### 2026-12-10 — Ruling 5: the word Melancholia
+
+- **Category:** canon
+- **Decision:** Place names (Melancholia Village, the Stone of Melancholia, the Cafe) are exempt. The word's meaning (the lost place, the ark) lands Dec 21 from Sophie. Carve-out CANON? flags in Ep 2-3 removed at the next touch.
+- **Why:** Audit gap 5.
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** bible/melancholia.md (pending)
+- **Notes:** Closes Q5, Q-W7. Flags at `07:34`, `10:51`.
+
+### 2026-12-10 — Ruling 6: Board roster, Dec 5
+
+- **Category:** canon
+- **Decision:** Eve Laswell (Treasurer) replaces "Mr. Laswell"; Votolato at the table; Mr. Wittle Board president; Mr. Fisher vice president; Mr. Bruce chairs the Laurel Park Board, a separate body.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** Closes Q6.
+
+### 2026-12-10 — Ruling 7: Midnight Ball, Dec 14
+
+- **Category:** plot
+- **Decision:** Real: a society ball held despite the emergency, mirroring the Poinsettia Ball. Spine 14-A.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** Closes Q7.
+
+### 2026-12-10 — Ruling 8: Park Walk and Sunset Arrival
+
+- **Category:** structure
+- **Decision:** Sat Dec 21.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** Closes Q8.
+
+### 2026-12-10 — Ruling 9: Dec 17 and Dec 19 casualties
+
+- **Category:** plot
+- **Decision:** Week 3 spine proposes named options from `characters/supporting.md`; the lead picks; no new names. Closed by ruling 26.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** See ruling 26.
+
+### 2026-12-10 — Ruling 10: Andrew Copeland on the page
+
+- **Category:** plot
+- **Decision:** Never in Book 1. Pete tells it on Dec 16.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** none yet
+- **Notes:** Closes Q10.
+
+### 2026-12-10 — Ruling 11: founding families
+
+- **Category:** canon
+- **Decision:** Four of the five lose someone. `02-dec-01-the-dock.md:220` "three" becomes "four".
+- **Why:** Mr. Wittle makes four.
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 1)
+- **Notes:** Closes Q11, Q-W6. FS-04.
+
+### 2026-12-10 — Ruling 12: Kennedy, Dec 10
+
+- **Category:** character
+- **Decision:** Fake took the bullet meant for her; her wound is light; home the same night, not hospitalized. `characters/kennedy-votolato.md:38` corrected.
+- **Why:** Plot has her active Dec 11-13.
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** characters/kennedy-votolato.md (pending)
+- **Notes:** Closes Q-W4.
+
+### 2026-12-10 — Ruling 13: Ron's ETA reveal
+
+- **Category:** character
+- **Decision:** Dec 11, per `characters/ron-zanaty.md:40`; Whitney's death flips him.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** characters/ron-zanaty.md (already)
+- **Notes:** —
+
+### 2026-12-10 — Ruling 14: Arcadia's age
+
+- **Category:** character
+- **Decision:** Younger than Rachel (a sophomore, in his older sister's coat). `characters/supporting.md:8-10` reworded: the younger brother living at home.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** characters/supporting.md (pending)
+- **Notes:** Closes Q20. Vance's "came back onto the water in the fall" (`05:263-264`) is a claim; see Q20 notes.
+
+### 2026-12-10 — Ruling 15: the ring night
+
+- **Category:** canon
+- **Decision:** May 9, 2002 was a Thursday; the night before a Wednesday. `04-dec-01-bedroom.md:98` "a Tuesday" becomes "a Wednesday".
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 1)
+- **Notes:** Closes Q18.
+
+### 2026-12-10 — Ruling 16: Hillside Manor
+
+- **Category:** canon
+- **Decision:** The Brun family home: bought before Clay was born, restored, lived in. Recorded in `bible/world.md` beside the monument line. Ep 3 stands; Ep 4 on may name it.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** bible/world.md (pending)
+- **Notes:** Closes Q36. The great-grandfather's 1908 dock and balcony (Q26) sit with "bought before Clay was born" only if the family held the property earlier; not ruled.
+
+### 2026-12-10 — Ruling 17: Ep 1 bedroom clock
+
+- **Category:** structure
+- **Decision:** `04-dec-01-bedroom.md:14-15` spans the night to dawn; hour counts at `04:77` and `04:135` made consistent (dusk to dawn, about thirteen).
+- **Why:** Sunrise is canon.
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 1)
+- **Notes:** Closes Q17 with ruling 29.
+
+### 2026-12-10 — Ruling 18: Matt's "brother-in-law-by-our-conventions"
+
+- **Category:** voice
+- **Decision:** Cut at `02-dec-01-the-dock.md:306` by the smallest edit that keeps the sentence.
+- **Why:** No referent in canon.
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 1)
+- **Notes:** Closes Q21.
+
+### 2026-12-10 — Ruling 19: Sophie's window
+
+- **Category:** canon
+- **Decision:** Maroon. `characters/_index.md:15` corrected.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** characters/_index.md (pending)
+- **Notes:** Closes Q12.
+
+### 2026-12-10 — Ruling 20: Aretha
+
+- **Category:** canon
+- **Decision:** `bible/mythology.md:337-339` brought into line with `notes/inconsistencies.md § Aretha`.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** bible/mythology.md (pending)
+- **Notes:** Closes Q13.
+
+### 2026-12-10 — Ruling 21: the vantage gloss
+
+- **Category:** voice
+- **Decision:** "Six months after the funerals" dropped wherever it appears (`notes/style-guide.md:95`, `notes/inconsistencies.md:482`); the vantage is November 2003, eleven months on.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** notes/ (pending)
+- **Notes:** Closes Q16.
+
+### 2026-12-10 — Ruling 22: Mr. Wittle, ETA or Sacred Society
+
+- **Category:** canon
+- **Decision:** `bible/factions.md` is the authority on faction membership; the canon-editor brings `characters/fake-wittle.md:4` into line with it, citing the read.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** characters/fake-wittle.md (pending)
+- **Notes:** Closes Q-W5.
+
+### 2026-12-10 — Ruling 23: Week 3 research conflicts
+
+- **Category:** structure
+- **Decision:** The Week 3 spine builder resolves each in an option block with the chosen line marked; the lead confirms at review. Closed by ruling 27.
+- **Why:** —
+- **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
+- **Promoted to:** plot/part-3-week-spine.md
+- **Notes:** See ruling 27.
+
+### 2026-12-10 — Ruling 24: the dam and the Park's height (lead, standing delegation)
+
+- **Category:** canon
+- **Decision:** The dam holds an upper pool at the Park's south end; the Limerock, the coves and the Brun water stay at lake level; every drafted boat route survives. Lip, pin, spillway, "older than the wall" and tool marks survive. `10-dec-03-the-dam.md:91-99` recast.
+- **Why:** Review #15 note 1.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
+- **Promoted to:** prose fix pending (Ep 3)
+- **Notes:** Closes Q40; bears on Q38.
+
+### 2026-12-10 — Ruling 25: two Mr. Fishers (lead)
+
+- **Category:** character
+- **Decision:** The Board VP is Mr. Fisher and dies Dec 17 (Week 3 spine 17-A). The freshman Shin Fisher is addressed as Shin, never Mr. Fisher: `08-dec-02-the-captive-mind.md:159`.
+- **Why:** Ep 2 drift finding.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
+- **Promoted to:** prose fix pending (Ep 2)
+- **Notes:** Closes Q37, Q14.
+
+### 2026-12-10 — Ruling 26: Dec 17 and Dec 19 casualties (lead; closes 9)
+
+- **Category:** plot
+- **Decision:** Taken with Sophie: Rachel and Page Pinker. Dead in the Dec 17 assault: Mr. Fisher and one named Pinker brother (the spine names him from `supporting.md`).
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
+- **Promoted to:** plot/part-3-week-spine.md
+- **Notes:** Closes Q9.
+
+### 2026-12-10 — Ruling 27: Week 3 conflicts (lead; closes 23)
+
+- **Category:** plot
+- **Decision:** Dec 19 fight at Clay's house (19-A); both bunkers exist, the Captive Mind's opens Dec 17 and Clay's house has its own (17-B); Oasii comes along Dec 19 (19-B); Bishop speaks doctrine only on Dec 19, never the ark premise (19-C, corrected); the girls are the bait in the room (19-D); Hark on-page at Simone's burial (20-C); golf-ball ritual planted Dec 6 or 7 and reprised Dec 15 and 22; "(Mar)" on the Book of Entropy is the Artare slip; Sophie's wall-is-the-stone line is Dec 21 only.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
+- **Promoted to:** plot/part-3-week-spine.md
+- **Notes:** The golf-ball plant is owed by the Ep 6 or Ep 7 drafter.
+
+### 2026-12-10 — Ruling 28: the closing image (lead)
+
+- **Category:** structure
+- **Decision:** The future student in the library is a coda after Clay's last entry, outside the journal, per `notes/inconsistencies.md § Closing image`; marked as the one non-entry piece.
+- **Why:** —
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
+- **Promoted to:** notes/inconsistencies.md (already)
+- **Notes:** —
+
+### 2026-12-10 — Ruling 29: Q17 sleep arithmetic (lead)
+
+- **Category:** structure
+- **Decision:** Off by about an hour between Ep 1 and Ep 2; left as is.
+- **Why:** Not worth a prose change.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
+- **Promoted to:** none
+- **Notes:** With ruling 17, closes Q17.
+
 ---
 
 ## Promoted to canon

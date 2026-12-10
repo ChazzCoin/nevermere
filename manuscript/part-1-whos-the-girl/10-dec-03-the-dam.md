@@ -31,8 +31,8 @@ She did not say why. She said *there* and *slow down* and *look at
 the roofline* and I did, and I thought she was doing what I do with
 houses, and I was flattered, and I was wrong.
 
-I think I know what she was doing now. I am not going to write it.
-I want you to look at the three houses with me the way I looked at them on
+I am not going to write what I thought about it later. I want you
+to look at the three houses with me the way I looked at them on
 Tuesday, which is as a girl's favorite things, and not the other
 way.
 
@@ -48,8 +48,6 @@ I thought it was the light.
 Melancholia Village at noon, for food, because she was hungry and
 because the alleys were on the way.
 
-<!-- CANON? Melancholia place-name carve-out pending writer ruling: the village keeps the name the plot gives it, against bible/melancholia.md:199-206. Second episode to carry the flag. -->
-
 We tied the Fon Brun at the slough stair, where I had tied the
 dinghy the night before, and I did not look at the Mondamin deck
 and I did not tell her why I was not looking at it. I want that on
@@ -63,7 +61,7 @@ the second alley. Hot bread and cold ham and the stone going blue
 over us where the roofs met. She tore the bread and fed me half of
 it without asking whether I wanted it, the way she had been doing
 for three years, and I remembered — standing there — the first time
-she had done it, on a dock, when I was fourteen, and how I had not
+she had done it, at the dam, when I was fourteen, and how I had not
 known what to do with my hands.
 
 "What," she said.
@@ -88,15 +86,18 @@ I am going to tell you first what it is, because you may be from a
 place where a dam is a wall across a river, and that is not what we
 have.
 
-Laurel Park sits above the rest of the lake. I have never said that
-plainly in here. The Park is a shelf. The whole walled suburb is a
-step up from the water the other six suburbs float on, and the step
-is held by the dam — a long curve of cut granite, maybe three
-hundred feet across, at the south end of the Park where our water
-would otherwise go down to theirs. On the Park side it is a quiet
-pool with a stone lip you can sit on. On the other side it is a
-drop of thirty feet to a spillway, and below the spillway, the
-open lake.
+Laurel Park keeps a shelf of water above itself. I have never said
+that plainly in here. The canals, the coves, my own water and the
+Limerock all sit at the lake's level, the same as the other six
+suburbs; you can run a boat from my dock to Flat Rock without ever
+climbing a foot. But at the south end of the Park, where the ground
+comes up toward the wall, there is a high pool — fed by the Cup's
+outflow and the quarry streams, held thirty feet above the canals —
+and the pool is held by the dam: a long curve of cut granite, maybe
+three hundred feet across. On the pool side it is quiet water with
+a stone lip you can sit on. On the other side it is a drop of thirty
+feet to a spillway, and below the spillway, our own canals, going on
+to the open lake.
 
 You can hear it before you see it. Water going over stone. It is
 the only sound in Laurel Park that has never once stopped.
@@ -128,7 +129,7 @@ with her hand in mine.
 (Flag: *the dam's tool marks and the corridor's.* I am writing this
 with my hand flat on the table to keep it still.)
 
-<!-- CANON? The dam as the Park's retaining wall between the walled suburb's upper water and the open lake; its granite the same as the dock and quarry and unlike the wall's stone; its tool marks like the vault corridor's. Clay's observations, no document. bible/world.md gives the dam only as the meeting place. -->
+<!-- CANON? The dam holds an upper pool at the Park's south end, canals at lake level (files/R1-rulings.md ruling 24, applied). Its granite the same as the dock and quarry and unlike the wall's stone; its tool marks like the vault corridor's: Clay's observations, no document. -->
 
 So: somebody cut a dam before somebody built a wall.
 
@@ -136,7 +137,7 @@ Somebody held the water up *first*.
 
 A people who build a wall a hundred feet thick have seen the
 alternative. I have said that. I will say now what I did not have
-on the Step: a people who hold a lake up on a shelf before they
+on the Step: a people who hold water up on a shelf before they
 build the wall have *decided where to stand*. You do not hold water
 up for the view. You hold it up because you need it high, or you
 need it still, or you need it *here*, and I do not know which, and
@@ -186,9 +187,10 @@ She came out of the dark in a boat.
 A little aluminum thing with a hand light clipped to the bow, which
 is what you have when you have been on the water a month and nobody
 has yet told you what to buy. I heard the engine before the light.
-She brought it right up to the lip — too close, Joel, a girl who
-did not yet know what the pool did near the dam — and she killed
-the engine and looked up at me with the light under her chin.
+She brought it right in under the spillway — too close, Joel, a
+girl who did not yet know what the water did at the foot of the
+dam — and she killed the engine and looked up at me, thirty feet
+above her on the lip, with the light under her chin.
 
 "What are you doing?"
 
@@ -196,10 +198,11 @@ I have thought about every answer I could have given.
 
 "Listening," I said.
 
-She did not laugh. She put a line around the iron pin on the lip
-that has been there longer than either of us and she came up out
-of the boat and sat down beside me with her legs over the drop, a
-stranger, and she listened.
+She did not laugh. She put a line around the iron pin at the foot
+of the dam stair, the one that has been there longer than either of
+us, and she came up the stair cut in the face of the dam and sat
+down beside me on the lip with her legs over the drop, a stranger,
+and she listened.
 
 We sat there, brother, for I do not know how long. The water went
 over. She did not ask me my name. I did not ask hers. At some point
@@ -228,12 +231,14 @@ I have never once, until this entry, told anyone what she said.
 
 She remembered. Of course she remembered.
 
-She stepped off the Fon Brun onto the lip and went straight to the
-iron pin and put her hand on it, and stood there with her hand on
-it, and did not say anything for a while.
+We tied the Fon Brun below the spillway, where she had tied the
+aluminum boat, and she stepped off and went straight to the iron
+pin and put her hand on it, and stood there with her hand on it,
+and did not say anything for a while.
 
-Then she sat where she had sat, with her legs over, and I sat where
-I had sat, and the water went over the stone and down.
+Then we went up the stair in the dam's face, and she sat where she
+had sat, with her legs over, and I sat where I had sat, and the
+water went over the stone and down.
 
 "It still sounds like it knows something," she said.
 

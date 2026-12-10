@@ -31,8 +31,6 @@ about them on this page.
 
 Melancholia Village is the oldest corner of the Park.
 
-<!-- CANON? Melancholia place-name carve-out pending writer ruling: the village and the cafe keep the names the plot gives them, against bible/melancholia.md:199-206 which bars the word in Seasons 1 and 2. -->
-
 If you are who I think you are, you know the alleys. Stone
 underfoot, stone either side, the houses leaning in close enough
 that in December the snow on the roofs meets in the middle and the

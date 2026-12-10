@@ -79,7 +79,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   - Dec 13 (Huron, then the confession): Dec 11 holds suspicion only.
   - Either way: is Rachel's "news that Arcadia has been murdered"
     (`plot/part-2-death-of-the-first-crusade.md:146-147`) cut?
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 1, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Dec 11 accusation heard and set aside; Lamar absent Dec 11-12; Dec 12 letter reads as farewell; Dec 13 confession is the first time Clay knows (spine 11-A, 12-A, 13-A).
 - **Notes:** —
 
 ### Q2. Does Hark tell Clay on Dec 13 that he is Andrew Copeland's alternate self?
@@ -91,7 +92,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:**
   - Dec 13, from Hark.
   - Held for Part III: Dec 21, from Sophie.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 2, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): No. Who Clay is lands Dec 21, from Sophie; Hark on Dec 13 speaks in fragments and stops short of Melancholia, the ark and Clay's identity (13-B).
 - **Notes:** —
 
 ### Q3. On which day do Clay and Sophie open the deepest door and find the library?
@@ -102,7 +104,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** writer to name the day. Also rule whether the Dec 14
   "finally opened the door" is a different door from the Dec 11 one,
   and when Clay starts wearing the ring (`foreshadow.md` FS-03).
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 3, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Sat Dec 21, Clay and Sophie. Dec 11 is the time-machine vault door; Dec 14 is the Abyss getting into the vault by other means. Clay wears the ring after Dec 7 (spine's recommended option; else R-a, Dec 9).
 - **Notes:** The Ep 1 bedroom promises "the morning it's ready"
   (`04:129-131`).
 
@@ -114,7 +117,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** writer to rule. Is there a body, is there a casket at the
   funeral, and does Nov-2003 Clay know Hark is collecting other
   survivors' volumes?
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 4, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): He sees her fall, is pulled away in the chaos, never sees the body again; closed casket Dec 15; Nov-2003 Clay does not know she lives (13-C).
 - **Notes:** Any Nov-2003 line implying she lives is a spoiler
   (`characters/lamar-artare.md:102-103`).
 
@@ -130,7 +134,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   - The rule does not exempt them, and the names are recast.
   - Also: the ark/Melancholia reveal lands on Dec 15 (Oasii), Dec 19
     (Bishop) or Dec 21 (Sophie).
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 5, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Place names (Melancholia Village, the Stone of Melancholia, the Cafe) are exempt; the word's meaning lands Dec 21 from Sophie. Carve-out CANON? flags in Ep 2-3 come out at the next touch.
 - **Notes:** —
   Ep 2 fold (2026-12-10): Ep 2 uses the village and cafe names under a
   CANON? flag pending this ruling (`07-dec-02-cafe-mondamin.md:34`;
@@ -150,7 +155,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** Mr. Laswell or Eve Laswell? Is Votolato at the table? Is
   Mr. Wittle Board president (`characters/supporting.md:82`) or a
   Seat Member?
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 6, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Eve Laswell (Treasurer) replaces Mr. Laswell; Votolato at the table; Mr. Wittle president, Mr. Fisher vice president; Mr. Bruce chairs the separate Laurel Park Board.
 - **Notes:** —
 
 ### Q7. Midnight Ball (Sat Dec 14): an event, or a title to drop?
@@ -160,7 +166,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Why it matters:** Whether Ep 14 can reach 6k words.
 - **Options:** a ball that actually happens during the emergency; or
   drop the title.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 7, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): An event: a society ball held despite the emergency, mirroring the Poinsettia Ball (14-A).
 - **Notes:** —
 
 ### Q8. Park Walk and Sunset Arrival: Fri Dec 20 or Sat Dec 21?
@@ -170,7 +177,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Why it matters:** Ep 20/21 content. `plot/part-3-forever-in-time.md:110,121`
   says Dec 20; `CLAUDE.md` and `bible/coherence.md:94` say Dec 21.
 - **Options:** Dec 20; Dec 21.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 8, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Sat Dec 21.
 - **Notes:** —
 
 ### Q9. Dec 17 and Dec 19 casualties
@@ -181,7 +189,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** writer to name which girls are taken with Sophie, who
   the "few" who die in the assault are, and how Sophie and the girls
   are recovered on Dec 19.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 26, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Ruling 9 deferred to the Week 3 spine; ruling 26 closes it: taken with Sophie, Rachel and Page Pinker; dead Dec 17, Mr. Fisher and one named Pinker brother.
 - **Notes:** —
 
 ### Q10. Does Clay ever meet Andrew on the page in Book 1?
@@ -191,7 +200,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Why it matters:** Ep 16 (what Pete tells him) and the identity
   thread (`notes/open-questions.md § Identity & cosmology`).
 - **Options:** yes (which day); no (Pete's account only).
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 10, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Never in Book 1; Pete tells it on Dec 16.
 - **Notes:** —
 
 ### Q11. Founding-family count: "three of the five", or four?
@@ -209,7 +219,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
     silent fix.
   - Rule that Mr. Wittle is not of the founding Wittle line, and keep
     "three".
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 11, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Four of the five. `02-dec-01-the-dock.md:220` changes "three" to "four".
 - **Notes:** Chain FS-04.
 
 ### Q12. Sophie's window: purple or maroon?
@@ -223,7 +234,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
     `plot/part-1-week-spine.md:311, 323`,
     `characters/sophie-laswell.md:187, 225`, `bible/macro.md:73`.
   - Purple: `characters/_index.md:15` ("the girl in the purple window").
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 19, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Maroon; `characters/_index.md:15` corrected.
 - **Notes:** Every source but the index says maroon. The likely fix is
   the index line, which needs a card that may edit `characters/`.
 
@@ -236,7 +248,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   from Andrew's pre-cycle cohort (`notes/inconsistencies.md § Aretha —
   Andrew's pre-cycle cohort`, Closed 2026-05-04).
 - **Options:** update the mythology line to the Closed ruling.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 20, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): `bible/mythology.md:337-339` brought into line with `notes/inconsistencies.md § Aretha`.
 - **Notes:** The text is stale, not undecided. A `bible/` edit needs a
   card that claims it.
 
@@ -249,7 +262,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   He is on the Thu Dec 5 Board roster
   (`plot/part-1-whos-the-girl.md:226`).
 - **Options:** writer to date it; or leave it off the page in Book 1.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 25, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Mr. Fisher (Board VP) dies Dec 17 (Week 3 spine 17-A; rulings 25, 26).
 - **Notes:** —
 
 ### Q15. The Snyder parents: dead or alive?
@@ -282,7 +296,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   `04-dec-01-bedroom.md:50-52`).
 - **Options:** drop or replace the gloss with "a year and a half after
   the funerals".
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 21, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): "Six months after the funerals" is dropped wherever it appears; the vantage is November 2003, eleven months on.
 - **Notes:** Related: `plot/part-1-whos-the-girl.md:24` says "six months
   ago" and `:47` says "seven months ago" for the same deaths, as of
   Dec 2002. May 9 to Dec 1 is closer to seven.
@@ -306,7 +321,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
     `:135`.
   - Keep the midnight hour and recast the blinds as moonlight.
     That conflicts with the plot beat.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 17, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Dawn. `04:14-15` spans the night to dawn; the hour counts at `04:77` and `04:135` made consistent (dusk to dawn, about thirteen). Ruling 29: the Ep 1/Ep 2 sleep arithmetic, off by about an hour, is left as is.
 - **Notes:** Prose fix for the Ep 1 drafter's card. It also sets Clay's
   sleep debt going into Ep 2.
   Ep 2 fold (2026-12-10): Ep 2 opens "I slept maybe two hours" under a
@@ -331,7 +347,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   to Wed May 8 (handed Tue May 7); or rule that the killing fell after
   midnight going into May 9, which still makes the night before a
   Wednesday.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 15, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Wednesday. `04-dec-01-bedroom.md:98` "a Tuesday" becomes "a Wednesday".
 - **Notes:** Ep 12's letter cites the night the parents died
   (`files/R1-audit.md` § Recommended order, item 7). Settle this
   before then.
@@ -379,7 +396,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   "older sister's" in the prose. Or the coat is another, older Snyder
   sister's (not Rachel's): no prose fix, but it adds a sibling
   `characters/` does not have.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 14, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Arcadia is younger than Rachel; `characters/supporting.md:8-10` reworded so he is the younger brother living at home.
 - **Notes:** Corrected 2026-12-10 per review #13: `02:258` never names
   the sister, so the prose does not by itself make Rachel older.
   Ep 2 fold: Vance says Arcadia "came back onto the water in the fall
@@ -398,7 +416,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   Rachel's brother, and Rachel dates Pete.
 - **Options:** name the referent and the convention in the prose; or
   cut the phrase.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 18, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): No referent; the phrase is cut at `02-dec-01-the-dock.md:306` by the smallest edit that keeps the sentence.
 - **Notes:** Low stakes, but a reader will trip on it.
 
 ### Q22. The ring on the Step: in his hand, or on the mirror?
@@ -633,7 +652,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Options:** They live in it (Ep 3 stands; Ep 2's "Brun house" is the
   same house); or they own it as a monument and live elsewhere (Ep 3
   needs recasting).
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 16, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Yes: the Brun family home, bought before Clay was born, restored and lived in; recorded in `bible/world.md`. Ep 3 stands; Ep 4 on may name it.
 - **Notes:** Needs a ruling before Ep 4 names the house again (drafter's
   note on #5).
   Ep 3 fold (2026-12-10): CANON? flag `09-dec-03-the-morning.md:164` (the
@@ -664,7 +684,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   later will merge them.
 - **Options:** Make Shin the Board VP's son (one family, said once); or
   have the freshman say "Sir. Shin." and keep the families separate.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 25, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): Shin Fisher is addressed as Shin, never Mr. Fisher (`08-dec-02-the-captive-mind.md:159`); Mr. Fisher is the Board VP.
 - **Notes:** Ep 3 fold (2026-12-10): a third Fisher. `10:23` has "the
   Fisher boathouse with its six slips and its copper roof" on the Limerock
   north, a Laurel Park house; Shin Fisher is Flat Rock's rep (Ep 2) and
@@ -746,7 +767,8 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   - Make the Park at lake level and the dam a lower weir; recast
     `10:91-99`.
   - Keep the shelf and add the route where Ep 2's boat runs leave the Park.
-- **Status:** open
+- **Status:** decided
+- **Decided:** ruling 24, `files/R1-rulings.md` (writer adopted the lead's recommendation, 2026-12-10): The dam holds an upper pool at the Park's south end; the Limerock, the coves and the Brun water stay at lake level; `10-dec-03-the-dam.md:91-99` recast.
 - **Notes:** Sheet open question 1 says nothing else in Ep 2-3 depends on
   the dam geography; the boat routes above do.
 
@@ -929,6 +951,46 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
   Nov-2003 looseness.
 - **Status:** open
 - **Notes:** Related: Q25.
+
+### Q-W4. Kennedy shot Dec 10 and active Dec 11-13 (Week 2 spine)
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, `plot/part-2-week-spine.md:1318`
+- **Why it matters:** `characters/kennedy-votolato.md:38` hospitalizes her Dec 10; the plot has her on English Lane Dec 11, scouting Dec 12, at Clay's Dec 13.
+- **Options:** see the spine.
+- **Status:** decided
+- **Decided:** ruling 12, `files/R1-rulings.md` (2026-12-10): Fake took the bullet meant for her; her wound is light; home the same night, not hospitalized. `characters/kennedy-votolato.md:38` is corrected.
+- **Notes:** —
+
+### Q-W5. Which side is Mr. Wittle on when he dies? (Week 2 spine)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, `plot/part-2-week-spine.md:1330`
+- **Why it matters:** `characters/fake-wittle.md:4` (Wittles are ETA) vs `bible/factions.md:240-247` (Sacred Society).
+- **Options:** see the spine.
+- **Status:** decided
+- **Decided:** ruling 22, `files/R1-rulings.md` (2026-12-10): `bible/factions.md` is the authority on faction membership; the canon-editor brings `characters/fake-wittle.md:4` into line with it.
+- **Notes:** —
+
+### Q-W6. The founding-family count (Week 2 spine)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, `plot/part-2-week-spine.md:1337`
+- **Why it matters:** Same as Q11, seen from Week 2.
+- **Options:** see Q11.
+- **Status:** decided
+- **Decided:** ruling 11, `files/R1-rulings.md` (2026-12-10): four of the five.
+- **Notes:** —
+
+### Q-W7. "Melancholia" in Week 2 (Week 2 spine)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, `plot/part-2-week-spine.md:1342-1346`
+- **Why it matters:** No Week 2 scene routes through Melancholia Village or Cafe Mondamin until place names are ruled.
+- **Options:** see Q5.
+- **Status:** decided
+- **Decided:** ruling 5, `files/R1-rulings.md` (2026-12-10): place names are exempt and may be used; the word's meaning stays out of Week 2 (lands Dec 21).
+- **Notes:** —
 
 ---
 

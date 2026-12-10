@@ -45,9 +45,10 @@ he is asked. Old oak. Initials cut into the underside going back to
 before anybody's grandfather, and if you run your hand under your
 own place you can feel your father's, and I do, every time.
 
-They had been waiting since five, because I had said five, and at
-five I had been on my knees on a deck in the Park holding an old
-woman's shoulder, and I did not tell them that.
+They had been waiting since half past six, because I had said half
+past six, and at half past five I had been on my knees on a deck in
+the Park holding an old woman's shoulder, and I did not tell them
+that.
 
 Evan Stone, my vice president, Plantation Walk, in the chair to my
 right, looking at his watch and then not looking at it. Shin
@@ -156,7 +157,7 @@ One of Sunday's seven. The second from the right on the Step. I
 did not know his name then. I know it now and I am not going to
 give it to you yet.
 
-"Sir. Mr. Fisher. Sir. We found it."
+"Sir. Shin. Sir. We found it."
 
 Shin stood up. "Found what."
 
