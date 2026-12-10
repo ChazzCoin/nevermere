@@ -92,7 +92,8 @@ going to walk later and are not walking yet.
 Then she turned left, and pulled me after her, and said, "Your
 room," and that was all.
 
-I thought nothing of it. A head goes where a head goes.
+I thought nothing of it. A head goes where a head goes. The column
+has a name now. I have not written the name on it.
 
 ---
 
