@@ -180,9 +180,9 @@ My house. The bank. The balcony.
 
 They came up the Snyder bank through the pines where nobody comes,
 and they went up the balcony rail into my room, and I wrote on
-Tuesday that I was not going to say the name I was not thinking. I
-have had a night in the dark and a morning in a stranger's hall, and
-here it is.
+Tuesday that somebody had told them you could and that I was not
+going to say the name I was not thinking. I have had a night in the
+dark and a morning in a stranger's hall, and here it is.
 
 Lamar knew the bank.
 
