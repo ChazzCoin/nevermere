@@ -117,7 +117,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
       time. Longer than a favorite thing needs. She looked the way you
       look at a thing you are not going to see again. I thought it was the
       light." "I think I know what she was doing now. I am not going to
-      write it" (`10:34 [cut in voice pass]`).
+      write it" (`10:34 [cut in voice pass; device only]`).
     - *Re-pointed 2026-12-10 (editor's #74 note): the prose was revised;
       "I think I know what she was doing now" no longer exists. The
       passage is now `10:17-23`: "I thought she was doing what I do with
@@ -612,7 +612,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
       fit, the shelf you put them on is the wrong shelf"; his "father's nod"
       at the close, "I have thought about that nod more than I would like".
     - **POV note:** a forward hint from Nov 2003; Dec 2002 Clay draws no line.
-      CANON?-flagged for the roster only (`17:170 [cut in voice pass]`; Q6, ruling 6).
+      CANON?-flagged for the roster only (`17:170 [cut in voice pass; device only]`; Q6, ruling 6).
   - Ep 10, the hospital doors, `p2/11:87-122` — medium
     - **Content:** Kennedy's parents "had noticed, and ... it had taken a bullet"; Mr. Votolato "stopped a yard short", gives "the nod he had given me across the Board's table on Thursday. A father's nod", "did not ask what had happened. He did not ask who." Flag: *he did not ask who*, filed under *the Board*: "I do not like how heavy that column is getting. I am putting it there anyway."
     - **POV note:** a Nov-2003 hint; Dec-2002 Clay files it and draws no line. ECHO `p2/11:115` holds against `17:296-298`. Ruling 74: the VOTOLATO box stays as a plant for Dec 17.
@@ -665,7 +665,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** two grey launches in the Limerock, four on foot at the senior dock beside
       the Board's monitors, a launch lighting each boat bow to stern, eight at the gates, a
       launch twice round the island; "They did not check anything" (CANON?-flagged,
-      `21:58 [cut in voice pass]`; Q82). Clay: "I took it, Friday, as men off a train learning a town"
+      `21:52-58`; Q82). Clay: "I took it, Friday, as men off a train learning a town"
       (`23:126-127`).
     - **POV note:** a Dec-2002 simile; the train itself is not on the page.
   - Ep 7, the Club dock and the boathouse, `26:27-34`; `28:211-218` — medium
@@ -673,16 +673,16 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **POV note:** the Pinkers are now at the Ball and at the body; the train is not seen (Q93).
   - Ep 9, the lake and Tuxedo, `p2/05:97-119`; `p2/05:121-132` — subtle
     - **Content:** "There were Board launches somewhere; there were men in grey on docks; there had been, if a Zirconia boy was to be believed, a train"; nobody on the water at five; Tuxedo, "going to the train, and there had not been a train in anybody's lifetime until, if the Zirconia boy was right, that week"; Flag: *the only suburb the track reaches is the one nobody goes to. I am not doing anything with that this morning.*
-    - **POV note:** the train is still a rumour on Dec 9; ECHO `p2/05:134 [cut in voice pass]` places its arrival on the page in Ep 12 (lead, #37 reopen). The Board's "no Machine boy on the water after dark" (`17:193`) is not mentioned on a day Clay runs the lake in the dark: Q140.
+    - **POV note:** the train is still a rumour on Dec 9; ECHO `p2/05:134 [cut in voice pass; unresolved]` places its arrival on the page in Ep 12 (lead, #37 reopen). The Board's "no Machine boy on the water after dark" (`17:193`) is not mentioned on a day Clay runs the lake in the dark: Q140.
   - Ep 10, the Smith dock and the corridor, `p2/09:154-173`; `p2/12:189-192` — subtle
     - **Content:** the Board's grey launch, two Pinker boats and Page on the piling at a dead house; "armed Pinkers who had not been able to keep a woman alive in her own kitchen"; at midnight "men on the Park's docks. None of them stopped us." No train is mentioned; Clay recalls Sophie's list including "bring the train in in the dark" (`p2/11:163-166`).
-    - **POV note:** the train is still owed, to Ep 12 (lead, #37 reopen; ECHO `p2/05:134 [cut in voice pass]`). Sophie's "by the following Thursday" (Dec 12) holds only if it lands then.
+    - **POV note:** the train is still owed, to Ep 12 (lead, #37 reopen; ECHO `p2/05:127-131`). Sophie's "by the following Thursday" (Dec 12) holds only if it lands then.
   - Ep 11, the vault corridor, `p2/15:203-207` — subtle
     - **Content:** "a man with a gun under his coat" walks the Machine's corridor unheard; the Board "has us on the Park".
     - **POV note:** no train on the page (owed early in Ep 12).
   - Ep 12, the Brun dock and the school water, `p2/18:7-25`; `p2/18:74-95`; `p2/18:173-182`; `p2/20:12-13`; `p2/20:129-130` — heavy (payoff)
     - **Content:** "The train came in. ... Three this morning. Tuxedo. In the dark. ... Forty men, or sixty. Nobody counted. The Board had the platform cleared and the lamps off ... There's one at the foot of every dock on the Limerock that has a Board family on it. They don't check anything. They stand there."; eleven men in long coats on the school dock, "Not Pinkers"; "the two lines did not look at each other"; Fisher: "There are men on the water now who are not ours and who answer to no one here, and they will stay until it is finished"; a Pinkerton at the foot of the Votolato dock "standing the way a post stands" and "did not check anything".
-    - **POV note:** Clay does not see the arrival; he has it from Page and sees one man at the Snyder dock. ECHO `p2/18:39` (Ep 5 `20:193-204`) closes the Ep 9 ECHO at `p2/05:134 [cut in voice pass]` (the arrival "placed on the page in Ep 12"). CANON? `p2/18:40`: forty to sixty, three a.m., onto Board launches, one to a dock (`bible/world.md:189-192` gives the train and Tuxedo only).
+    - **POV note:** Clay does not see the arrival; he has it from Page and sees one man at the Snyder dock. ECHO `p2/18:39` (Ep 5 `20:193-204`) closes the Ep 9 ECHO at `p2/05:127-131` (the arrival "placed on the page in Ep 12"). CANON? `p2/18:40`: forty to sixty, three a.m., onto Board launches, one to a dock (`bible/world.md:189-192` gives the train and Tuxedo only).
   - Ep 14, the Club doors, `p2/27:21-36`; `p2/26:215-218` — medium
     - **Content:** "Pinkertons at the doors. Two to a door, in the long coats, where a week before the Pinkers had stood in theirs. The Pinkers were on the water"; "the Board does not break its rules, it excepts itself from them" (the midnight ball two days after *home before dark*); "The Pinkers watched them go and did not check anything."
     - **POV note:** The third Board curfew exception on the page, named once, dry (ruling 89 (6)). Q239 item 9 (the flag's earlier occurrence).
@@ -773,34 +773,34 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `06:9` — "You are going to need the building later"
     - `06:9` — *1914*, beside 1895 and 1908 ("inside one man's
       lifetime")
-    - `06:60-61 [cut in voice pass]` — *fourteen monitors, no change*
+    - `06:60-61 [cut in voice pass; device only]` — *fourteen monitors, no change*
     - `06:17-45` — *when you know enough, it looks rigged*
-    - `06:346 [cut in voice pass]` — *the Board is a Machine*
+    - `06:127` — *the Board is a Machine*
     - `07:51` — "where they take everybody", a place Clay does not
       know
-    - `08:184 [cut in voice pass]` — *the Machine walks downhill. Why.* (may meet Q3, the
+    - `08:184 [cut in voice pass; device only]` — *the Machine walks downhill. Why.* (may meet Q3, the
       library)
     - `08:83, 117` — the warm point in the corridor, "always
       the same place"
   - Ep 3 additions:
     - `09:151-159` — *first is not a year. It is a position in a line*:
       Hillside Manor beside 1895, 1908 and 1914 (feeds FS-16)
-    - `09:222-223 [cut in voice pass]` — "I am building a column" (*why this house*, under
-      *1895*, under *1908*); `12:85-86 [cut in voice pass]` adds *the east room in five weeks*
+    - `09:222-223 [cut in voice pass; device only]` — "I am building a column" (*why this house*, under
+      *1895*, under *1908*); `12:65-67` adds *the east room in five weeks*
       to it (feeds FS-16)
     - `09:203` — the word *happy*: "Hold it for me. I am going to need
       it back."
     - `09:100` — "I am not often right about which ones" (the days he will
       remember)
-    - `10:34 [cut in voice pass]` — "I think I know what she was doing now" (see FS-01, Q41)
+    - `10:34 [cut in voice pass; device only]` — "I think I know what she was doing now" (see FS-01, Q41)
       *(line removed in revision; see FS-01 `10:17-23`)*
     - `10:203` — "I have never once, until this entry, told anyone what she
       said": what she said on the dam lip
-    - `10:275-276 [cut in voice pass]` — *the heron* again: "the way I recorded the heron";
-      `12:110-111 [cut in voice pass]` recalls "the heron in December" (the `01:23`
+    - `10:275-276 [cut in voice pass; device only]` — *the heron* again: "the way I recorded the heron";
+      `12:110-111 [cut in voice pass; device only]` recalls "the heron in December" (the `01:23`
       orphan, still no payoff)
     - `10:269` — "one of the thousand things I will never now ask"
-    - `11:52-54 [cut in voice pass]` — *the passage*: "Somebody cut a slot in a mountain and
+    - `11:38-41` — *the passage*: "Somebody cut a slot in a mountain and
       did not sign it, like everything else here"
     - `11:81` — the sky's colors, "the one thing in this notebook I have
       given up on"
@@ -831,25 +831,25 @@ as "(Flag: …)" in the prose; most chains below start at one.
       (`13:132-133`), "agreed on something" (`16:85-87`), *one at a time,
       going down* (`13:81`, Q56).
   - Ep 5 additions:
-    - `17:270 [cut in voice pass]` — *1913. One death. Underlined until the paper gives* (see
+    - `17:226-229` — *1913. One death. Underlined until the paper gives* (see
       FS-29)
     - `17:286` — *she knew my answer and asked anyway* (FS-30)
     - `17:333` — *Panorama. A card and no chair.* "Boxed" (FS-25)
     - `18:96-97` — *the ring under the pine, worn*: "Longer than four years.
       Much longer ... a hundred years of hands". No payoff planned; who tied to
       it is unsaid.
-    - `18:178-180 [cut in voice pass]` — *the black wall with the marks*, "I would know in ten
+    - `18:153-155` — *the black wall with the marks*, "I would know in ten
       minutes": met at `19:81-109`, content left unpinned (Q66)
     - `18:175` — *the second warm thing in a week* (FS-27)
     - `19:40` — "I've told four people about the pine": the other three are
       not on the page
     - `19:74-77` — *the lavender in the bedroom* (FS-30)
-    - `19:185`; `20:255-258 [cut in voice pass]` — *I've seen how things end*; *the cup and the
+    - `19:185`; `20:214-218` — *I've seen how things end*; *the cup and the
       Board, the same voice* (FS-26)
     - `20:35-37` — *the shape of the wall from above*, "I am going to draw it
       for you" (FS-08, Q70)
-    - `20:154-156 [cut in voice pass]` — *she did not say no* (FS-25)
-    - `20:209-214 [cut in voice pass]` — *the aunt tells her everything* (FS-30)
+    - `20:121-132` — *she did not say no* (FS-25)
+    - `20:177` — *the aunt tells her everything* (FS-30)
     - `20:226-231` — *the form of the question, on the Step and on the porch*
       (callback to `01:83-99`)
     - `20:270-275` — *the window went out once and came back*
@@ -902,16 +902,16 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p2/01:213-221` — *Ron "following a sound none of the rest of us can hear"* (earphones, no music). Tentative link to the Radio Room static (FS-21); the page does not link them. Ron's canon turn is Dec 11.
     - `p2/02:73`; `p2/02:126` — *"the Park's one confession, and it is a path"*; *"the hole has no name"* beside *the Step* (FS-37).
     - `p2/03:112` — *"I have since found out. I am not giving it to you tonight"* (where the Board takes the dead; "second time" in the prose, after `07:51-53`, but Ep 7 `28:253-254` also says "Second time": FS-46, Q126; K-1202-10). A withheld Nov-2003 fact; no payoff planned.
-    - `p2/03:271-272 [cut in voice pass]` — *"Flag: nothing. I have no flag for this. I am leaving the space where it would go."* (FS-01).
+    - `p2/03:271-272 [cut in voice pass; device only]` — *"Flag: nothing. I have no flag for this. I am leaving the space where it would go."* (FS-01).
     - `p2/04:125-127` — *"it goes somewhere I have not built yet"* (FS-39). `p2/04:141-143` — *"any room in this house but one"* (FS-40).
     - Orphan flags: the Board's folder (`p2/01:120-123`), the top of the hill (`p2/01:99-102`), the Park's quiet (`p2/01:252-270`), Ron's sound (`p2/01:213-221`), where they take everybody (`p2/03:112`).
   - Ep 9 additions (paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`):
-    - `p2/05:131-132` — *the only suburb the track reaches is the one nobody goes to*: "I am not doing anything with that this morning." Beside FS-07; the arrival is placed in Ep 12 (ECHO `p2/05:134 [cut in voice pass]`).
+    - `p2/05:131-132` — *the only suburb the track reaches is the one nobody goes to*: "I am not doing anything with that this morning." Beside FS-07; the arrival is placed in Ep 12 (ECHO `p2/05:128-132`).
     - `p2/05:164-166` — *the Rabbit Island man*, "the only adult on the water who never [said *Mr.*], before or after. I have thought about that man more than he would believe." No payoff planned.
     - `p2/05:207` — *she looked at all of it. Under the three houses. Under the way she looked at them.* Beside FS-01; "the three houses" are Ep 3's three long looks from the Limerock (Fisher boathouse, Carrow place, rope-swing house; `10:10-23`; K-1203-04), so Ep 9's "all of it" is that look made large: holds.
     - `p2/06:65` — *the wall is what they built. English Rock is where they went.* Boxed (FS-47; FS-08).
     - `p2/06:95-107` — *warm water out of the rock ... The column has four in it* (FS-27; Q139).
-    - `p2/06:117-120` — the proprietor's "Miss Artare" and "nothing to me" (FS-48; Q134). `p2/06:184-185 [cut in voice pass]` — *when you come here without me* (FS-48).
+    - `p2/06:117-120` — the proprietor's "Miss Artare" and "nothing to me" (FS-48; Q134). `p2/06:143` — *when you come here without me* (FS-48).
     - `p2/07:60-64` — *the edge nobody built. Under the wall. Under the dam. It is a strange column and it is getting long.* (FS-47; FS-14).
     - `p2/07:89-91` — "a boy I did not know looked at the Fon Brun and then at me and then went back inside" at the Bridgewater dock. No payoff planned.
     - `p2/08:15` — *the drive-in, with no drive. Beside the Step. Beside the hole with no name.* (FS-37; FS-12). No payoff planned.
@@ -921,15 +921,15 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p2/08:176-183` — "I know what the next entry has in it. You do not." (FS-51).
     - Orphan flags: the Rabbit Island man (`p2/05:164-166`), the Bridgewater dock boy (`p2/07:89-91`), the drive-in flag (`p2/08:15`).
   - Ep 10 additions (paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`):
-    - `p2/09:133-134 [cut in voice pass]` — *"(Flag: nothing. Not yet. I am putting the question on the page without a flag, because I do not know what kind of question it is.)"* (FS-53). Beside FS-01; no flag, no payoff planned beyond the Dec 13 confession.
-    - `p2/09:232-233 [cut in voice pass]` — *"Mr. Smith does not look ... I had it under the Board on Thursday. I am moving it. I do not know where to."* Mr. Smith's not-looking is re-filed; no payoff planned. Orphan.
+    - `p2/09:133-134 [cut in voice pass; device only]` — *"(Flag: nothing. Not yet. I am putting the question on the page without a flag, because I do not know what kind of question it is.)"* (FS-53). Beside FS-01; no flag, no payoff planned beyond the Dec 13 confession.
+    - `p2/09:188-191` — *"Mr. Smith does not look ... I had it under the Board on Thursday. I am moving it. I do not know where to."* Mr. Smith's not-looking is re-filed; no payoff planned. Orphan.
     - `p2/10:185-189` — *Matt looks at the water "like his father. I am putting that down. I am not doing anything with it."* Orphan; Matt's cold tolerance and his father (`characters/matt-smith.md:13-16`).
     - `p2/11:55-56` — *"eleven. Under where did she learn it. The two of them are the same flag and I know it."* (FS-53).
     - `p2/11:121-122` — *"he did not ask who ... under the Board. I do not like how heavy that column is getting."* (FS-06; ruling 74's VOTOLATO box). The Board column (Mr. Smith not looking, Votolato not asking, *protected*) is now three deep.
-    - `p2/11:237-238 [cut in voice pass]` — *"You know what I do with sentences like that. I am not going to do it tonight."* (FS-53).
+    - `p2/11:237-238 [cut in voice pass; device only]` — *"You know what I do with sentences like that. I am not going to do it tonight."* (FS-53).
     - `p2/12:193-203` — the column of her small sentences adds *it's Matt* (FS-01; FS-53).
     - `p2/12:243-251` — the line, "Everything below the line, I could not" (FS-51).
-    - Orphan flags: Mr. Smith not looking (`p2/09:232-233 [cut in voice pass]`), Matt "like his father" (`p2/10:185-189`), the Board column (`p2/11:121-122`), Page's round (`p2/10:92-94`; FS-54), "I think I dropped —" (`p2/10:116-120`; FS-55).
+    - Orphan flags: Mr. Smith not looking (`p2/09:188-191`), Matt "like his father" (`p2/10:185-189`), the Board column (`p2/11:121-122`), Page's round (`p2/10:92-94`; FS-54), "I think I dropped —" (`p2/10:116-120`; FS-55).
   - Ep 11 additions (paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`):
     - `p2/13:51` — *"the eleventh. Gone before I woke. Beside the eighth. I am not writing anything under them."* (FS-57; FS-01).
     - `p2/13:262-264` — *"they went up the passage ... the Park had Night of the Red Hills by Thursday morning; I did not choose it. We never got there."* Orphan; the title's name (Q11.2 a), no payoff planned.
@@ -948,12 +948,12 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p2/18:36-39` — *the train. Thursday.* "I am not adding to the flag. There is nothing left to add to it. It is complete." Closes the Ep 5 flag (FS-07; FS-26).
     - `p2/18:94-95` — *two lines of coats that do not look at each other.* "The Board's old hand and the Board's new one. I am going to leave it." Orphan (FS-36; FS-45).
     - `p2/18:163` — *Samuel Lovato.* "a space here the size of a man for whoever does." Orphan (FS-70; Q156).
-    - `p2/18:217 [cut in voice pass]` — *I turned round.* "Nothing under it." (FS-26; ruling 46).
-    - `p2/19:144-146 [cut in voice pass]` — *Whitney's sheet.* "Her name and nothing." Orphan (FS-04; Q174).
-    - `p2/19:163-165` — *no ARTARE.* "Beside *the east room in five weeks*" (Ep 3 `12:85 [cut in voice pass]`). "has two more lines tonight and I am still not writing the name" (FS-23; FS-16).
+    - `p2/18:199-201` — *I turned round.* "Nothing under it." (FS-26; ruling 46).
+    - `p2/19:122-127` — *Whitney's sheet.* "Her name and nothing." Orphan (FS-04; Q174).
+    - `p2/19:163-165` — *no ARTARE.* "Beside *the east room in five weeks*" (Ep 3 `12:65-67`). "has two more lines tonight and I am still not writing the name" (FS-23; FS-16).
     - `p2/19:183-185` — *they kept the lake.* Under *why this house* (FS-68; FS-16).
     - `p2/19:229-230` — *the girl.* A box drawn round two words with the inside empty (FS-26; FS-39).
-    - `p2/19:297-298 [cut in voice pass]` — *the man on the sheet.* "Under *Hark*, which is a flag I made on the second and have not touched since. I have touched it." (FS-67; FS-05).
+    - `p2/19:272-275` — *the man on the sheet.* "Under *Hark*, which is a flag I made on the second and have not touched since. I have touched it." (FS-67; FS-05).
     - `p2/20:195-197` — *he looked at the boat, not at her.* "the box is getting heavy" (FS-63; FS-06).
     - `p2/20:249-250` — *Mr. Panorama.* "I have had the card on the page since the fifth. I am turning it face up." (FS-25).
     - Orphan flags: Mrs. Zanaty's bread "for a dock that did not need bread" (`p2/18:112-113`); Matt "did not move" at his mother's name (`p2/18:131-133`; echoes the Ep 10 and Ep 11 Matt orphans); Kennedy "looked at the dock not her father" (`p2/18:107-108`); "He took ours" (the family boat; `p2/20:43-44`); the Votolato boat left at Clay's dock (`p2/20:7-13`; Q180 item 5); the clothier's unnamed shop (FS-63).
@@ -980,17 +980,17 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p3/01:141` — *my eye went past her. Twice.* "She had done something I do not have the mechanism to describe, and then undone it." (FS-26; FS-88).
     - `p3/01:249-250` — *the row.* "Three, and three, and one, and four." (FS-82).
     - `p3/01:267` — *nothing.* "I have left three spaces for her now and I am going to need a page for them." (FS-26).
-    - `p3/02:25-26 [cut in voice pass]` — *the fire laid by a Pinker.* "the thing is older than any of us and does not care who tends it." Orphan.
+    - `p3/02:11-14` — *the fire laid by a Pinker.* "the thing is older than any of us and does not care who tends it." Orphan.
     - `p3/02:133` — *she watched the ring all the way out.* "Nobody watches the ring ... She watched the water heal." Set beside Ep 2 `05:27-35` (the healing water, orphan above) and left; the pair is a plant, no payoff scheduled.
     - `p3/02:124` — the hum: "Something I did not know." Orphan (FS-88).
     - `p3/03:145-146` — *he read it off my face.* "Who else has been reading my face, Joel. I have been so proud of it." Orphan.
-    - `p3/03:206 [cut in voice pass]` — *good.* "Boxed. I do not know what box it goes in." (FS-84).
+    - `p3/03:188-191` — *good.* "Boxed. I do not know what box it goes in." (FS-84).
     - `p3/04:112-113` — *he doesn't drink coffee.* Paid on the Ep 5 line (FS-86).
     - `p3/04:153-154` — *the hand flat on the table.* "Four of those now." (FS-87).
     - Orphan plants: "I am not the boy who wrote it, and I am done pretending for your comfort that I can get back into his coat" (`p3/01:16-17`); "I wanted it the way you want water" (`p3/01:306`); the Brook's "still used" (`p3/03:12-13`; Nov-2003 Clay's present tense); "I have hated that room since" (`p3/03:111`); "I should not have gone alone" (`p3/04:357-358`; paid Dec 16).
     - **Not planted (fixed under ruling 94):** "had not said them aloud since" (now "once since, on Saturday"); Ron's "from that bed" (now the stone in English Lane); "by a route I did not understand" (now the battery and the cold square); the funeral hull unnamed (now the Pinkers' launch); "never had anyone in the row".
   - Ep 16 additions (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded):
-    - `p3/05:55-56 [cut in voice pass]` — *the first president to move the table.* "I am not proud. I am recording." (Q16.1 (a); the Machine bullet in relationships).
+    - `p3/05:41-45` — *the first president to move the table.* "I am not proud. I am recording." (Q16.1 (a); the Machine bullet in relationships).
     - `p3/05:92` — *matched me.* "A boat that matches you is not lost." Paid at `p3/05:92-100`.
     - `p3/05:160-162` — *under three Pinkers, at my own dock, since Saturday.* "I am not drawing the line." (FS-93; ruling 60).
     - `p3/05:66-67` — "I am going to leave that paragraph exactly where it is. You will see why." Paid at `p3/05:66-74` (the engine).
@@ -1004,14 +1004,14 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p3/08:189-198` — Simone's last words: "I have decided what they were. I am not going to tell you." Orphan (the one decision over a record; Q213 item 6).
     - `p3/08:234-236` — "I have thought about where he learned it, and I am going to let him tell you himself." (FS-91; paid in kind at `p3/09:157-163`, not in full).
     - `p3/09:89-90` — *where you could find her.* "I am not boxing this one. I am leaving it out on the table." (FS-94).
-    - `p3/09:120-121 [cut in voice pass]` — *Pete deciding.* "The biggest flag of the day and the smallest thing on the page." (FS-91).
+    - `p3/09:109-110` — *Pete deciding.* "The biggest flag of the day and the smallest thing on the page." (FS-91).
     - `p3/09:210-213` — *so that's the boy.* "I am asking you to look at it for longer than he did." (FS-92).
     - Orphan plants: "I have thought about it" (Page's and Pete's two words, `p3/09:29`); the Pinkers "taught by the same person" (`p3/08:136-137`); Mr. Taylor's hand on Simone's head (`p3/09:34-36`); "the one under Flat Rock goes down, and I am not going to think about that on this page" (`p3/08:83-84`).
-    - **Not planted (removed under ruling 60, reopen #62; ruling 94 Ep 16, reopen #54):** the early reveal that Clay is the boy (`06:300 [cut in voice pass]`, `06:113-128`, `09:214`: "a question about my own life", "in my life", "who I was", "I mean it the way she did"); "the fortress the old man built her ... a wall of its own" (now her house on the rock above South Cove, `p3/09:66-67`; ruling 27: the wall line is Dec 21's); "the thing your parents kept" (now "stood in front of", `p3/07:136-138`); "have not said it in this notebook" (now "the way I gave it to you on the thirteenth and am not going to again", `p3/07:147-148`); the guests' beds (stripped, ruling 94, #119).
+    - **Not planted (removed under ruling 60, reopen #62; ruling 94 Ep 16, reopen #54):** the early reveal that Clay is the boy (`06:300 [cut in voice pass; device only]`, `06:113-128`, `09:214`: "a question about my own life", "in my life", "who I was", "I mean it the way she did"); "the fortress the old man built her ... a wall of its own" (now her house on the rock above South Cove, `p3/09:66-67`; ruling 27: the wall line is Dec 21's); "the thing your parents kept" (now "stood in front of", `p3/07:136-138`); "have not said it in this notebook" (now "the way I gave it to you on the thirteenth and am not going to again", `p3/07:147-148`); the guests' beds (stripped, ruling 94, #119).
   - Ep 17 additions (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`; Ep 14 not yet folded):
     - `p3/10:141` — *she washed the wall.* "I have no column for this. I am starting one." (FS-96; paid `p3/27:23-45`).
     - `p3/10:185-186` — the missing half-beat "beside the washed wall in the new column." (FS-96).
-    - `p3/10:207-210 [cut in voice pass]` — the plan-sentence: "I have *written* that she would, in the plan I made for this entry ... so you can see what I do when I am tired." Orphan (voice).
+    - `p3/10:207-210 [cut in voice pass; device only]` — the plan-sentence: "I have *written* that she would, in the plan I made for this entry ... so you can see what I do when I am tired." Orphan (voice).
     - `p3/10:213-215` — "I've done this before." / "I did not ask. I have told you. You ask once." (FS-96; FS-26).
     - `p3/10:227` — "I had her for twelve hours." (paid `p3/13:290`).
     - `p3/11:42`, `p3/11:288` — "Hold Willason on the bank." (FS-97; paid `p3/12:145-146`).
@@ -1078,7 +1078,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p3/26:273-277` — "the two rooms ... One of them I had been in and one of them I was in." Orphan (the Dec 2 room, Lamar's; FS-01).
     - `p3/26:293-295` — "Tomorrow she told me. I am going to need a day to write it, and you are going to need one to read it, and I am asking you to take it, because I did not get one." (FS-114; the Dec 21 entry). Paid by Ep 21's length and its opening (not verified for this fold).
 - **Notes:** Clay's own frame says "there are no false flags in a
-  study" (`01:131-133 [cut in voice pass]`; `04:160-161 [cut in voice pass]`), so some may stay open. Each
+  study" (`01:131-133 [cut in voice pass; device only]`; `04:160-161 [cut in voice pass; device only]`), so some may stay open. Each
   needs a payoff, a deliberate never-confirm ruling, or a cut.
 
 
@@ -1164,7 +1164,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** "the iron ring ... worn to a bright on its underside, where a thousand
       lines have gone round it, and nowhere else. Somebody has tied to it every day since
       before my grandfather. I had never looked. I was looking at iron that week."
-    - **POV note:** Clay is looking; still no line drawn. Ring (`21:171 [cut in voice pass]`) is also named in a
+    - **POV note:** Clay is looking; still no line drawn. Ring (`21:171 [cut in voice pass; device only]`) is also named in a
       back-reference to Ep 5 that does not match its text (Q94). The golf club is iron
       (`22:150-152`); Fake's ball strikes the iron basket and "rang" (`22:187-190`): not
       counts.
@@ -1439,8 +1439,8 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **POV note:** "Eighteen" appears only as one of Tuesday's recalled stops (`p2/05:231`); she says eighteen and is seventeen, the pause her tell (ruling 36), and she is not asked her age on Dec 9. Internal tension: `p2/05:232-235` says she did not stop short from half past four "until she slept", `p2/08:47-49` has the one stop before she sleeps; Q142.
 - **Notes:** `12:141` lists *Before* and *Eighteen* as two of the four
   stopped sentences.
-- *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); the stated age is now *seventeen* (`10:274-278 [cut in voice pass]`), consistent with fourteen in 1999; read "eighteen" above as seventeen.*
-- *Corrected again 2026-12-10 per ruling 36: the prose was restored to "the pause before *eighteen*" (`10:274-278 [cut in voice pass]`); she says eighteen, her age is seventeen, and the pause is her tell. The Q81 note above that the prose says seventeen is superseded.*
+- *Corrected 2026-12-10 (Q81): the prose was edited after the fold (commit d736a4c); the stated age is now *seventeen* (`10:236-237`), consistent with fourteen in 1999; read "eighteen" above as seventeen.*
+- *Corrected again 2026-12-10 per ruling 36: the prose was restored to "the pause before *eighteen*" (`10:236-237`); she says eighteen, her age is seventeen, and the pause is her tell. The Q81 note above that the prose says seventeen is superseded.*
 
 ### FS-21 The Radio Room's shaped static (Week 1 distress-fragment plant)
 
@@ -1652,7 +1652,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **POV note:** Nov 2003: "every word of it was true by the following
       Thursday ... I have decided twice and changed my mind both times"
       (`20:190-191`). Stacked four times in one day (`19:181`, `20:190`, `20:214`,
-      `20:257 [cut in voice pass]`; Q67).
+      `20:257 [cut in voice pass; fact not in current prose]`; Q67).
   - Ep 6, the Limerock and the cafe, `21:53-60`; `21:159-175` — medium
     - **Content:** the men at the doors who check nothing, "watched ... come true in under
       twelve hours"; the schools open (`21:65`); "They won't."; "You can stop keeping
@@ -1705,7 +1705,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
   `21:36-52`; the schools open, `21:65`) and one is set (the Ball, "Tomorrow I am"). Still
   owed: the train "in the dark", "protected" and no names, "somebody our age will die",
   "unprecedented" (`20:190-204`). Foreknowledge beats, Ep 6 by this ledger: `21:53-60`,
-  `21:75-77 [cut in voice pass]`, `21:166-172`, `21:261-271`, `23:203`, `24:229-230`. The story editor
+  `21:75-77 [cut in voice pass; fact not in current prose]`, `21:166-172`, `21:261-271`, `23:203`, `24:229-230`. The story editor
   (review #18) counts eight across Ep 5-6; ruling 46 trims the stack in the register pass:
   Sophie knows everything and holds back, Clay records oddness as oddness, the Nov-2003
   undertow touches it at most once per scene (Q67).
@@ -1884,7 +1884,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
       (`20:140-150`); "She would walk, or she would not" (`20:147-149`).
   - Ep 7, the Club ballroom and the walk, `26:132-157`; `27:83-132` — medium
     - **Content:** Sophie at the center of the top table, "placed", among eleven old women who "knew to the inch where she was"; she walks last, from the top table, toward the doors and back, Eve behind her; the oldest woman, "known by sight at Mondamin", reads four names "off the air"; Whitney is the second.
-    - **POV note:** "He does not know Sophie leads them": Clay puts "the top table" and "the brazier" in one drawer and does not name the Poinsettias on the page. CANON?-flagged (`27:8 [cut in voice pass]`, `27:119`; Q115, Q117, Q128).
+    - **POV note:** "He does not know Sophie leads them": Clay puts "the top table" and "the brazier" in one drawer and does not name the Poinsettias on the page. CANON?-flagged (`27:90-93`, `27:119`; Q115, Q117, Q128).
   - Ep 21, the porch, `p3/27:271-288` — heavy (payoff)
     - **Content:** Howl drew the city and died in 1807; Sophie "heard her do it" (the humming); the Poinsettias "Hers. His, after"; the Machine built to keep him.
     - **POV note:** CANON? `p3/27:307` (the prophecy, Howl); FS-134 (the mark); Sophie's hum at the dock (`p3/30:241-243`).
@@ -2022,7 +2022,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - **Content:** Pete turns every forty steps: "a man who has been walked somewhere before, and is checking whether this is the same"; the jovial face "gone": "a man who had put a thing down somewhere ten days ago and come back for it and found the place empty" (Dec 6-16, Ep 16 `p3/09:130`).
     - **POV note:** "Andrew" is not named (ruling 10); "walked somewhere before" is Clay's reading. FS-91.
 - **Notes:** The man in the white suit and green tie is not on the page. Clay must not know until
-  Dec 10; Nov-2003 Clay writes what he saw (Rule Number One, `22:122-126 [cut in voice pass]`). Q86 is the volume
+  Dec 10; Nov-2003 Clay writes what he saw (Rule Number One, `22:96-98`). Q86 is the volume
   question; Q91 owns what Pete said into Rachel's hair.
 
 ### FS-36 The Pinkers count: "they are counting" (Ep 6)
@@ -2115,7 +2115,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 8, the room, `p2/04:118-128` — medium
     - **Content:** "A name. A drunk had said it Saturday, in the back of a room, in a story about a girl in middle school who never came to parties, and I had caught it the way you catch a dropped glass ... the question ... *who
       else in that room caught it*. I am not writing the name tonight ... It is not hers, and it does not go on the shelf; it goes somewhere I have not built yet."
-    - **POV note:** recounted; Ep 7 undrafted (ECHO `p2/04:150 [cut in voice pass]`). Ruling 37: the name is "Sophie Laswell" and he does not yet know what she is. The page withholds the name. (Ep 7 drafted, `27:160-220`; mismatch Q118.)
+    - **POV note:** recounted; Ep 7 undrafted (ECHO `p2/04:113-114`). Ruling 37: the name is "Sophie Laswell" and he does not yet know what she is. The page withholds the name. (Ep 7 drafted, `27:160-220`; mismatch Q118.)
   - Ep 12, the ROYAL box, `p2/19:218-230` — medium
     - **Content:** "I did not write a name under *the girl*. I had a name. I had had it since Saturday night, when a drunk said it on a walk and I caught it as a shape ... until I do [know what kind of page this is], she is a girl I have known for four years who lets the rest of us talk, and I am going to keep her that." "You will know when I fill it. I will tell you the day."
     - **POV note:** ruling 37 and ruling 70 hold; the name is not written; "I will tell you the day" promises Dec 13.
@@ -2518,7 +2518,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
 - **Plants:**
   - Ep 12, the letter, `p2/17:140-156` — medium
     - **Content:** "I was at your dock at six because I always was, and the house was wrong before I had tied up. The kitchen light was off and the hall light was on ... I sat in the boat and knew, and I did not come up ... You had your mother's chair pushed back from the table in your face ... Your father had his coat on ... I have thought about that coat every day since."
-    - **POV note:** Clay reads it as a girl remembering his worst morning from beside him; the second reading (the chair and the coat are what someone who had seen the kitchen would know; "something I could not hear from the door") is in the details and not in the narration (Q12.5 (a)). CANON?-flagged `p2/17:191 [cut in voice pass]` (Q167). Ep 1 refuses the morning (`01:13`, "the morning I found them"); Clay told Lamar the ring story on Dec 1 as "the true thing" he had never said to another living person (`04:79-104`), and the letter has her at the door that night.
+    - **POV note:** Clay reads it as a girl remembering his worst morning from beside him; the second reading (the chair and the coat are what someone who had seen the kitchen would know; "something I could not hear from the door") is in the details and not in the narration (Q12.5 (a)). CANON?-flagged `p2/17:191 [cut in voice pass; device only]` (Q167). Ep 1 refuses the morning (`01:13`, "the morning I found them"); Clay told Lamar the ring story on Dec 1 as "the true thing" he had never said to another living person (`04:79-104`), and the letter has her at the door that night.
   - Ep 12, the ring, `p2/17:158-160` — subtle
     - **Content:** "said something I could not hear from the door."
     - **POV note:** FS-03.
@@ -2779,7 +2779,7 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 - **Plants:**
   - Ep 13, the telling, `p2/24:22-27`, `p2/24:161-163` — medium
     - **Content:** "a second man, behind him, by the window where the light was not, whom I am not going to describe ... I have been told *a partner*, in the voice that does not take a second question"; "The second man went with him and I did not see him go."
-    - **POV note:** no white suit, no green tie. CANON?-flagged `p2/24:32 [cut in voice pass]` (Q193).
+    - **POV note:** no white suit, no green tie. CANON?-flagged `p2/24:32 [cut in voice pass; device only]` (Q193).
   - Ep 16, the kitchen, `p3/09:149-155` — payoff (medium)
     - **Content:** "His name is Andrew Copeland." / "I had never heard it. I want that plain. I had sat across from the old man on Friday in my own front room and he had talked of a company and a founder and had not once said the founder's name, and I had not asked,, and on the sixteenth my best friend said it across a table and it was only a name. Two words. A man in a white suit."
     - **POV note:** the page does not say Hark's partner is Andrew (the "second man", `p2/24:22-27`, is still unnamed and undescribed); the link is the reader's. Ruling 39 held the name off Dec 13; the spine's Q13.5 (a) line ("the connection lands") is not taken. The doubled comma at `p3/09:154` is a typo (Q215).
@@ -2790,7 +2790,7 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 
 ### FS-80 The broken "tomorrow": the VOTOLATO box on Dec 13 (Ep 12 to Ep 13)
 
-- **Payoff:** Dec 17 (Votolato revealed ETA; ruling 77: the box "stays as a plant for Dec 17"; ruling 85 Q14: Week 3 opens it or Clay says by Dec 21 he never did) — planned — **Dec 17 drafted without the box** (not mentioned in `p3/10`-`p3/13`; the only "box" word is `p3/11:165 [cut in voice pass]`, "I am boxing nothing"); ruling 93 N3 puts one clause in Ep 21's not-asked list. FS-63. Ep 21 drafted: answered, not opened: "I never did." (`p3/30:286-290`).
+- **Payoff:** Dec 17 (Votolato revealed ETA; ruling 77: the box "stays as a plant for Dec 17"; ruling 85 Q14: Week 3 opens it or Clay says by Dec 21 he never did) — planned — **Dec 17 drafted without the box** (not mentioned in `p3/10`-`p3/13`; the only "box" word is `p3/11:165 [cut in voice pass; device only]`, "I am boxing nothing"); ruling 93 N3 puts one clause in Ep 21's not-asked list. FS-63. Ep 21 drafted: answered, not opened: "I never did." (`p3/30:286-290`).
 - **Payoff content:** what the Bruns kept on the Votolatos; why Clay did not keep his promise on Dec 13. Settled by ruling 97 (b): Clay never handled the box (Ep 12 `p2/19:137-139`, `p2/20:204-207`); "ten tomorrows" is counted from the Nov-2003 desk, not from Dec 22.
 - **Plants:**
   - Ep 12, `p2/20:213-215` — the promise: "I will open the box tomorrow. I am writing that so that you can hold me to it."
@@ -2803,7 +2803,7 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
     - **Content:** The VOTOLATO box is not mentioned on Dec 15; Clay sees Votolato at the burial, the cafe and the clothier's and does not think of the box; Kennedy is under his roof tonight. Ruling 97 (b): Clay never handled the box.
     - **POV note:** The "tomorrow" stays unspoken; the plant stays for Dec 17. Q183 item 2.
   - Ep 17 (paths `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines`), absence, `p3/10`-`p3/13`
-    - **Content:** The box is not mentioned on Dec 17; Clay sees Votolato in the bow and does not think of it; "I am boxing nothing" (`p3/11:165 [cut in voice pass]`) is about Eve, not the box. Ruling 77: "stays as a plant for Dec 17"; ruling 85 Q14 and ruling 93 N3: Week 3 opens it or Ep 21's not-asked list says he never did (`p3/27:332-345`).
+    - **Content:** The box is not mentioned on Dec 17; Clay sees Votolato in the bow and does not think of it; "I am boxing nothing" (`p3/11:165 [cut in voice pass; device only]`) is about Eve, not the box. Ruling 77: "stays as a plant for Dec 17"; ruling 85 Q14 and ruling 93 N3: Week 3 opens it or Ep 21's not-asked list says he never did (`p3/27:332-345`).
     - **POV note:** The "tomorrow" stays unspoken. Q183 item 2; FS-63.
 - **Notes:** FS-63; FS-06.
 
@@ -2819,7 +2819,7 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
     - **POV note:** Q15.1b (a), CHOSEN: the first read sees grief, the second the staging. A Nov-2003 line; Clay does not say what the "door" is.
   - Ep 15, the stone, `p3/01:157-177` — medium
     - **Content:** "Her stone was already up ... The Board does not wait for stone ... LAMAR ARTARE. Two dates under it ... I do not *know* that it is a lie. I know that I do not know that it is true."
-    - **POV note:** CANON?-flagged `p3/01:176 [cut in voice pass]` (Q203, accepted as part of the staging, ruling 94 C). Read as her false biography ("no before"), not a doubt that she died; the last sentence sits on the edge of a wink (Q209 item 3).
+    - **POV note:** CANON?-flagged `p3/01:50-53` (Q203, accepted as part of the staging, ruling 94 C). Read as her false biography ("no before"), not a doubt that she died; the last sentence sits on the edge of a wink (Q209 item 3).
   - Ep 15, the address, `p3/01:182-215`; the second place, `p3/03:294-304` — medium
     - **Content:** "You held my face on the hill ... it is the one place in three years I cannot find [the lie]"; Oasii's "I'm sorry about the girl, Mr. Brun" "like a man at a graveside".
     - **POV note:** two places where Lamar's love cannot be unfound: the second read is that it was true (Book 2).
@@ -2865,7 +2865,7 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/01` to 
 
 ### FS-84 "Where is she?" / "Good." (Ep 15)
 
-- **Payoff:** none scheduled — orphan until ruled; the page boxes it ("I do not know what box it goes in", `p3/03:206 [cut in voice pass]`).
+- **Payoff:** none scheduled — orphan until ruled; the page boxes it ("I do not know what box it goes in", `p3/03:188-191`).
 - **Payoff content:** why Oasii is glad Clay does not know where "she" is; what the ETA knows of Sophie's location.
 - **Plants:**
   - Ep 15, the chair, `p3/03:174-190` — heavy
@@ -3027,7 +3027,7 @@ Ep 16 entries (Mon Dec 16) cite `manuscript/part-3-forever-in-time/` as `p3/05` 
   - Ep 16, the kitchen, `p3/09:194-213` — heavy
     - **Content:** "*so that's the boy* ... Pete. The boy was Pete ... the question was closed. I closed it. I put it on the shelf"; "I am writing it exactly as big as the boy wrote it in his head, which was small, and closed, and certain, and I am asking you to look at it for longer than he did."
     - **POV note:** written once (spine 16-A); the doubt stands alone.
-  - **Not planted (ruling 60, reopen #62):** `06:300 [cut in voice pass]` "a question about my own life"; `06:113-128` "in my life" and "I mean it the way she did"; `09:214` "who I was".
+  - **Not planted (ruling 60, reopen #62):** `06:300 [cut in voice pass; device only]` "a question about my own life"; `06:113-128` "in my life" and "I mean it the way she did"; `09:214` "who I was".
   - Ep 21, the porch, `p3/27:225-246` — heavy (payoff)
     - **Content:** "You're the boy, Clay." / "What went through me was a woman with grey hair against a pole saying *a boy* ... And then Pete at my mother's table with a cup, and me thinking *so that's the boy*."
     - **POV note:** The early reveal removed in Ep 16 (ruling 60) is paid at the planned place.
@@ -3405,7 +3405,7 @@ Ep 19 entries (Thu Dec 19) cite `manuscript/part-3-forever-in-time/` as `p3/18` 
 - **Plants:**
   - Ep 19, the passage, `p3/18:165-171` — heavy
     - **Content:** "Stone. Iron. The cold that is under everything here. The same three I had in the cell on Monday, and under the Captive Mind on the second with six boys pushing on a door, and off the Cup in the steam"; "(Flag: *one smell.* Not boxed. I am holding it in my hand.)"
-    - **POV note:** the Dec 2 door is Ep 2 `08:99`, `08:314 [cut in voice pass]`; the cell is Dec 16 (Ep 16).
+    - **POV note:** the Dec 2 door is Ep 2 `08:99`, `08:313-314`; the cell is Dec 16 (Ep 16).
 - **Notes:** FS-12; FS-27; FS-98; K-1219-14.
 
 ### FS-118 "They are the safe ones. Hold that sentence." (Ep 19)
@@ -3538,7 +3538,7 @@ Ep 14 entries (Sat Dec 14) cite `manuscript/part-2-death-of-the-first-crusade/` 
   - Ep 14, the call and the table, `p2/25:162-194`; `p2/26:86-107` — heavy
     - **Content:** "the Captive Mind is a house people live in now, not a house people meet in"; Shin the bunk rooms, Ben and Matt Aurthur the docks for *ours*, Graham the Board, Evan the door, Huron Pete; "the Machine stopped being one kind of thing and started being another on that telephone call."
     - **POV note:** "the shape the Machine took on the fourteenth of December and has had since" (`p2/26:89`).
-  - Ep 16, the Hill, `p3/05:55-56 [cut in voice pass]` — medium
+  - Ep 16, the Hill, `p3/05:41-45` — medium
     - **Content:** "the first president to move the table" (Q16.1 (a)).
     - **POV note:** Ep 14 had already moved the table to Clay's front room on Dec 14 (`p2/26:18-19`: "It had moved"); "the first president to move the table" and "unthinkable to every president before me" (`p3/05:40-46`) do not know it (Q239 item 14).
 - **Notes:** FS-58; K-1214-10, -16; K-1217 (the Bunker); Q230 item 9.
@@ -3676,7 +3676,7 @@ Ep 20 entries (Fri Dec 20) cite `manuscript/part-3-forever-in-time/` as `p3/23` 
 - **Plants:**
   - Ep 5, the maroon window, `19:91-96` — medium
     - **Content:** "a shape like a bird's foot that came back and back" on the black wall's chalk.
-    - **POV note:** FS-09 (`18:178-180 [cut in voice pass]`); the wall is read "in ten minutes" (Ep 20 `p3/26:252-255`).
+    - **POV note:** FS-09 (`18:153-155`); the wall is read "in ten minutes" (Ep 20 `p3/26:252-255`).
   - Ep 17, the washed wall, `p3/10:116-117` — medium
     - **Content:** "the bird's foot that came back and back, was black. Wet black."
     - **POV note:** FS-96.
