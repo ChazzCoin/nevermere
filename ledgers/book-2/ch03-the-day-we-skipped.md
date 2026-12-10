@@ -1,7 +1,7 @@
 # Book 2, chapter 3 — *The Day We Skipped* — continuity sheet
 
 Drafted 2026-12-10 by entropy-drafter (crew voice-pass-and-entropy, item #50). File `manuscript/book-2-entropy/03-the-day-we-skipped.md`.
-Prose words: 5709 (headers and HTML comments stripped, the lead's ch 1 method; 5817 with them). CANON? flags: 0.
+Prose words: 5706 (headers and HTML comments stripped, the lead's ch 1 method; 5814 with them). CANON? flags: 0.
 Joel references: 0. Benchmark: ch 1 as revised. Rulings applied: 12, 22, 26, 27, 29, 34, 36 (E-2: no hull looked for), 42 (the bag at the fork).
 Spine options taken: 3-A (a) (she finishes "before it gets cold" once: before the next Monday); 3-B (a) (the white house unexplained, hers).
 
