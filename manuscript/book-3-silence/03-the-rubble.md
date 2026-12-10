@@ -82,7 +82,7 @@ I want that down plainly, because I have been asked since, once, by someone who 
 
 I have one thing of my own in all of this, and it is not a memory. It is a thing I do.
 
-I do not like a door shutting behind me. I never have. I had it in the other city as a small girl, before anyone had told me anything: I would go through a door and stop and turn and look at it, and the woman I lived with would wait, and not ask. I had it in the house below yours; I remember turning on the step. I have it now. There is a seam in the rock at the back of this room that opens, and I have never once let it close with my back to it.
+I do not like a door shutting behind me. I never have. I had it in the other city as a small girl, before anyone had told me anything: I would go through a door and stop and turn and look at it, and the woman I lived with would wait, and not ask. I had it in the house below yours; I remember turning on the step. I have it now. There is a seam in the rock at the back of my room that opens, and I have never once let it close with my back to it.
 
 When he said, in that room, that the other man had been about to close the door, my hand had already moved. I noticed it afterwards. I had been standing with my hands at my sides the way he was, and at the word my right hand had come up a little from my side and turned, palm out, towards nothing, and I put it back.
 
@@ -94,6 +94,6 @@ The porch is dry this morning for the first time in a week. The wall is doing wh
 
 I have my hands on the low wall. I have been looking at them while I wrote the last part, which is not a thing I usually do, and I will say why, and then stop.
 
-They were the size of the hands in the story once. Two years old. In a pair of hands that were not his, and then in his, and then in yours. I have no memory of any of the three. I have these, on cold stone, in the morning, in a city built by the man who carried them, for the boy who was carried with them, and the boy knows now what I knew at eight at a table in the dark, and did not take it as a thing to hope for either, and that is the whole of what I was told, and I have told it as told, and I am putting it down.
+They were the size of the hands in the story once. Two years old. In a pair of hands that were not his, and then in his, and then in yours. I have no memory of any of the three. I have these, on cold stone, in the morning, in a city built by the man who carried them, for the two of us, and the boy knows now what I knew at eight at a table in the dark, and did not take it as a thing to hope for either, and that is the whole of what I was told, and I have told it as told, and I am putting it down.
 
 Next is the woman who kept me. She is the first thing in this I remember whole.

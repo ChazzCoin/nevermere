@@ -131,3 +131,6 @@ was a quoted line. Survivors: none.
 - **Hark's manner** ("his eyes on the wall above my head, the way he does when he is reading something that is not in
   front of him") shows his recall; it does not name it. Cut the clause if too knowing.
 - Frame furniture matched to Book 1 before commit: "the low wall" (p3/27:60), "a seam in the rock" (p3/10:170).
+
+## Post-review fixes (2026-12-10, silence-drafter-2, lead's note after #90; rulings 94-96)
+03:85 "at the back of this room" -> "at the back of my room" (she writes from the porch, 03:93-95). 03:97 "for the boy who was carried with them" -> "for the two of us" (p3/27:276-277, "with the two of us in it by shape"). Ruling 96 noted for ch 4-7: "the other city" means Melancholia only, until ch 5 names it and named after that; Nevermere seen from Melancholia is "this water" or "the new city". Ch 3 and the committed ch 4 already use "the other city" in that one sense.
