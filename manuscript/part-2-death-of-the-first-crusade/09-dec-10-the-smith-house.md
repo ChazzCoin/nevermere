@@ -164,7 +164,7 @@ I want you to see that I am underlining it with my teeth set.)
 
 You will have noticed who is not in that count. So have I, from
 here. A boy in a white shirt on a boathouse floor three nights
-before, seventeen, with no chair anywhere. I did not put him in it on
+before, a sophomore, with no chair anywhere. I did not put him in it on
 Tuesday morning in my mother's kitchen, and I am not going to put him
 in now and tell you I did then. I left him out so the theory would
 hold. I am telling you that I left him out. I am not telling you why,
