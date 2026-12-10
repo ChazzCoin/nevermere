@@ -1219,6 +1219,169 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/27` to 
 - `/negative-space-update` skill writes to it
 - `negative-space-tracker` agent audits it
 
+## Book 2 and Book 3 fills (chapters 7-10; Book 3 chapters 1-5)
+
+Rows the new chapters add or settle, each with the Book 1 line and the chapter line. Rows in the blocks above that these settle are named in the "Status" cell here, not edited above.
+
+Per-chapter tables follow, in the ledger's six-column shape.
+
+#### Book 2 ch 7, *Rachel*
+
+*Cites: lines of `manuscript/book-2-entropy/07-rachel.md` unless a Book 1 file is named (p1/p2/p3).*
+
+Existing-row note: no existing row for Dec 8 Lamar in the "Lamar, island and after" tentative sense exactly; see "settles" lines.
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Lamar, Dec 6 on the Brun dock (p1/22:97-99 "back to him the whole time" on the page) | Brun dock, canal-side, back to the house end (manuscript/book-2-entropy/07-rachel.md:35-39) | Back to Arcadia deliberately because he followed her Dec 4 and "said nothing that reached me" (manuscript/book-2-entropy/07-rachel.md:39); CANON? manuscript/book-2-entropy/07-rachel.md:41 | Arcadia at the far end (manuscript/book-2-entropy/07-rachel.md:37) | Ch 4 rehearsal; p2/02:272-280 | confirmed (Book 2, ch07), reason flagged CANON? |
+| Lamar, Dec 6 after the game (p1/23:247-249 girls' boat; p1/24:117-120) | The girls' boat, between the game dock and the island (manuscript/book-2-entropy/07-rachel.md:101) | Sat in the bow silent, "said nothing"; an hour "nobody's" | The girls | Fitting row (negative-space.md "The senior girls (three)", 348) | confirmed (Book 2, ch07) |
+| Lamar, Dec 6 at 11 p.m. (p1/24:118-155 far rock; p1/24:148-153) | The far slab; the girls' boat out through the raft (manuscript/book-2-entropy/07-rachel.md:111, manuscript/book-2-entropy/07-rachel.md:127) | The minute was goodbye; she saw Clay alone from the bow, hand on the stone (manuscript/book-2-entropy/07-rachel.md:121-127). Settles in part the tentative "the spine reading" in the row beginning "Lamar, island and after | The far rock at eleven" (negative-space.md:358): the spine "saying goodbye in real time" is now on the page | Clay; the girls | p1/24:154 "I did not see her again" | confirmed (Book 2, ch07) for the goodbye reading and her seeing him; "where she slept; the fitting; Arcadia's confrontation" stay tentative here, except the fitting is real (manuscript/book-2-entropy/07-rachel.md:101) |
+| Arcadia and Dev, Dec 6 at the island (p1/24:100-104) | A boat at the raft edge, engine dead, "two people in it under one coat" (manuscript/book-2-entropy/07-rachel.md:107) | Lamar passes it, knows "that engine silent," keeps eyes off | Dev (not named in 07; "a girl beside him wearing his sister's coat" manuscript/book-2-entropy/07-rachel.md:37) | | confirmed (Book 2, ch07), as Lamar's sighting. Row 344 "Arcadia and Dev | The cat, Clay's dock" "at the island about ten" is untouched, 07 adds only that she sees them at about eleven |
+| Lamar, Wed Dec 4 night (p1/16 Lamar not at the house) | On the water, shaken from Arcadia's tail "into the coves" (manuscript/book-2-entropy/07-rachel.md:39) | Out in a boat in curfew with Arcadia following | Arcadia (following) | Row 243 "Lamar | Not at the house at 9:15 or 1:30; not on the lake" (negative-space.md:243) | tentative (Book 2, ch07, partial: location only, "the coves"; also see CANON? manuscript/book-2-entropy/07-rachel.md:41) |
+| Lamar, Thu Dec 5 | "The house I lease," alone, all day, coat on (manuscript/book-2-entropy/07-rachel.md:67) | Nothing; alone | none | Ch 4's Thursday | confirmed (Book 2, ch07, restating ch 4) |
+| Lamar, autumn 2002 | The mouth of the Limerock at 3 a.m. (manuscript/book-2-entropy/07-rachel.md:135) | Out most nights "more nights than I will give you"; home always on the oars (manuscript/book-2-entropy/07-rachel.md:139) | none | Ch 2 02:113 "on the oars"; Rachel at South Cove (p2/02:206-243) | confirmed (Book 2, ch07), CANON? manuscript/book-2-entropy/07-rachel.md:137 |
+| Rachel, autumn nights | The head of South Cove, awake (manuscript/book-2-entropy/07-rachel.md:135, per Lamar) | Awake at 3 a.m.; never seen by Lamar | none | p2/02:206-243 (her account); characters/rachel-snyder.md sleepwalking | tentative (Lamar's inference; CANON? manuscript/book-2-entropy/07-rachel.md:137) |
+| Lamar, Sun Dec 8 afternoon (p2/03:229-235 "she had been in my house that day") | The Brun kitchen (manuscript/book-2-entropy/07-rachel.md:159) | Made the chicory, "an hour when you were somewhere else" | none | Ch 9's hour (sheet "Open") | confirmed (Book 2, ch07) as fact; hour tentative (deferred to ch 9) |
+| Lamar, Sun Dec 8 before 6:15 | The water above the willows on the Limerock (manuscript/book-2-entropy/07-rachel.md:11, manuscript/book-2-entropy/07-rachel.md:145) | "Settled it" there: go to Rachel first, hands, let her look | none | p2/03:148-158 | confirmed (Book 2, ch07) |
+| Lamar, Sat Dec 7 (p1/25:26-34 the fitting, p1/25:112-145 on the bed at five) | Not stated. The fitting was real at eight (manuscript/book-2-entropy/07-rachel.md:101) | The Saturday is "the day I will not open" (manuscript/book-2-entropy/07-rachel.md:15, manuscript/book-2-entropy/07-rachel.md:147) | | Row 377 "Lamar, from the fitting to five" | tentative (still unopened here; only the fitting real, and her admission "a girl whose brother I had taken from her" manuscript/book-2-entropy/07-rachel.md:153) |
+| Lamar's own boat Dec 8 (p2/03:174-176 tied inside the dinghy) | Tucked "in behind the dinghy where it lives" (manuscript/book-2-entropy/07-rachel.md:9) | Arrived by water down the Limerock | none | Row 498 "Lamar's boat" | confirmed (Book 2, ch07) |
+
+#### Book 2 ch 8, *The Saturday*
+
+*Cites: lines of `manuscript/book-2-entropy/08-the-saturday.md` unless a Book 1 file is named (p1/p2/p3).*
+
+Quoted tentative rows in ledgers/negative-space.md Unit 7 settled in part by this chapter:
+- "| Arcadia | Alive and at the island about ten Fri night" (Unit 7, "All day") : hour/place/cause now stated.
+- "| The body, all day | The Club boathouse "under the ballroom floor"" : the body lay where it fell (manuscript/book-2-entropy/08-the-saturday.md:111); no moving.
+- "| Lamar, from the fitting to five | The Club ballroom at eight for the fitting" : filled below.
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Lamar | On the page (Book 1): the Club ballroom at eight by Clay's report (p1/25:31-33), then at five on Clay's bed (p1/25:112-122). Ch 8: ballroom (manuscript/book-2-entropy/08-the-saturday.md:21-27) | Ch 8: the fitting beside Whitney (manuscript/book-2-entropy/08-the-saturday.md:25); to the leased house; the man; Arcadia; the killing; five hours on the lake; Clay's room [manuscript/book-2-entropy/08-the-saturday.md:35-147]. Settles the tentative row "Lamar, from the fitting to five" | Whitney; the man; Arcadia; grey coats | p1/25:112-122; p1/22:25-37 | confirmed (Book 2, ch8) |
+| Arcadia | p1/28:107-134: dead on his side at the edge of the last slip, face to the stone, one arm under, the other out, hand open, shirt, no coat | Killed Dec 7 before noon, back-left slip, stone stair, from behind, by Lamar [manuscript/book-2-entropy/08-the-saturday.md:107-111]; left as he fell [manuscript/book-2-entropy/08-the-saturday.md:111] | Lamar | p1/28:107-134; p2/23:116-118 | confirmed (Book 2, ch8). Settles the tentative "hour, place and cause not stated" row |
+| Arcadia, Fri Dec 6 and Sat morning | p1/22:80-99: house end of Clay's dock, "did not come to the fire"; p1/24 island | Watching the leased house since Wed Dec 4 [manuscript/book-2-entropy/08-the-saturday.md:67]; in the cat off her dock all of 40 minutes [manuscript/book-2-entropy/08-the-saturday.md:63]; at the Club dock and stair [manuscript/book-2-entropy/08-the-saturday.md:95] | alone | p1/22:80-99 | confirmed (Book 2, ch8) for Wed-Sat; why the Club: not known [manuscript/book-2-entropy/08-the-saturday.md:95] |
+| The Board's grey coats (two) | Not on the page in Book 1 for Dec 7 (Juztin reader-side p2/15:231-236, 246-255, 293-299) | Followed Lamar from the second corner [manuscript/book-2-entropy/08-the-saturday.md:85-87]; stood on the Club dock [manuscript/book-2-entropy/08-the-saturday.md:121] | Lamar | p2/15:231-255 | confirmed (Book 2, ch8) for what they did; why they did not move: not known [manuscript/book-2-entropy/08-the-saturday.md:121] |
+| The man (unnamed), Sat Dec 7 | Not on the page | By water to the leased house, a quarter to eleven; left up the Limerock [manuscript/book-2-entropy/08-the-saturday.md:39, 55] | Lamar | p3/06:186-213 (ruling 45) | confirmed (Book 2, ch8); unnamed |
+| Whitney | Not on the Dec 7 morning in Book 1 | Beside Lamar at the fitting, "no song in her"; once looked across [manuscript/book-2-entropy/08-the-saturday.md:25] | Lamar | p1/25:31-33 | confirmed (Book 2, ch8) |
+| Lamar's boat | Not on the page Dec 7 afternoon | In her own boat from the Club to the leased house [manuscript/book-2-entropy/08-the-saturday.md:37]; out onto the lake [manuscript/book-2-entropy/08-the-saturday.md:121]; to the Brun house from the lake side [manuscript/book-2-entropy/08-the-saturday.md:137] | -- | negative-space Unit 7 "Lamar's boat" row (about how she left the Club) is a different (night) question | tentative as to the night; day confirmed (Book 2, ch8) |
+| Lamar, the dress | p1/25:112-122: on the end of Clay's bed in the dress | In her boat all day in its bag [manuscript/book-2-entropy/08-the-saturday.md:139]; dressed in Clay's room [manuscript/book-2-entropy/08-the-saturday.md:139-141] | -- | p1/25:112-122 | confirmed (Book 2, ch8) |
+| Clay (Sat daytime) | p1/25:93-108: Flat Rock at one, Captive Mind boathouse, home at five | Lamar believed he was out; later learned "home all morning" [manuscript/book-2-entropy/08-the-saturday.md:81] | -- | p1/25:93-108 | confirmed (Lamar's belief only) |
+
+#### Book 2 ch 9, *The Suite*
+
+*Cites: lines of `manuscript/book-2-entropy/09-the-suite.md` unless a Book 1 file is named (p1/p2/p3).*
+
+Existing rows in ledgers/negative-space.md this chapter settles (grep): line 389 "| Hark | Arriving at the Artare Suite that night (spine" (tentative, canon and spine only) is settled by the first Hark row below; line 388 "| Lamar's letter | The Artare Suite, the Brun house (canon)" (tentative, ruling and canon only) by the second; line 655 "| Lamar, Sat Dec 7 night | The east room of the Artare Suite," ("tentative (the hour and the act of pinning") by the pinning row; line 656 "| Lamar, Dec 8 to the small hours of Dec 11 | Clay's house; the lake |" ("tentative (what she did on Dec 8") by the Dec 8 rows; line 440 "| Lamar, Sat night after the discovery to about half past three" by the walk/Suite rows; line 442 "| Lamar, Sunday daytime | In the Brun house" ("tentative" hour) by the thermos row; line 443 "| Hark | Not on the page, not named | Canon: has given her the needle" by the Hark row.
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Lamar | Club to Brun house, Sat night Dec 7 to Sun Dec 8 small hours | On page (Book 1): p2/01:32-41 (Clay does not know when she left; she is not in his bed by about 3:30), p2/01:50-52. Now: leaves the Club after the stair, walks home on foot through the Park inside the wall, under an hour, shoes on in the snow, arrives before Clay [manuscript/book-2-entropy/09-the-suite.md:35-37] | Alone | p2/01:62-66 (thaw by Dec 8 morning); settles 440 | confirmed (Book 2, ch9) |
+| Lamar | The Artare Suite, writing table, about 12:30 to 1 a.m. Dec 8 | On page (Book 1): p2/08:62-73 (lamp on the other side), p2/17:109-189 (letter). Now: moves the lamp left to write with light on the page and door in her eye; writes and signs the letter "Saturday" [manuscript/book-2-entropy/09-the-suite.md:45-57] | Alone | p2/08:71-73; p2/13:24-28 | confirmed (Book 2, ch9) |
+| Hark | Artare Suite, Brun house, "something after one" Dec 8 | On page (Book 1): nothing (not named, not hinted). Now: enters the Suite, lays her reports and a file on the Bruns on the table, asks "what will the next one say?", states the deal, hands her an object, winks, leaves [manuscript/book-2-entropy/09-the-suite.md:69-111] | Lamar | Settles line 389 (tentative) and 443 | confirmed (Book 2, ch9) |
+| Lamar | Artare Suite wardrobe, left door, Dec 8 small hours | On page (Book 1): p2/17:81-89 (envelope pinned, one pin, plain envelope, his name). Now: she pins it herself after Hark leaves, at the height of the sign on the door [manuscript/book-2-entropy/09-the-suite.md:119] | Alone | Settles line 655 hour/act; line 388 | confirmed (Book 2, ch9) |
+| Lamar | Brun bank and lake, "something after two" Dec 8 | On page (Book 1): p2/01:52-58 (bed cold, boat gone). Now: leaves on the oars then the engine; made his bed first [manuscript/book-2-entropy/09-the-suite.md:129-131] | Alone | p2/01:52-58 | confirmed (Book 2, ch9) |
+| Lamar | Lake, Dec 8 before light to dusk | On page (Book 1): p2/03 (she is absent by day). Now: alone in her boat watching for a hull; ate nothing [manuscript/book-2-entropy/09-the-suite.md:137] | Alone | Settles part of line 656 | confirmed (Book 2, ch9) |
+| Lamar | Brun kitchen, Dec 8 midday | On page (Book 1): p2/03:228-231 (chicory from behind the flour, his mother's thermos, at an hour he was not there), p2/04:56-58 (Clay out nine to past noon). Now: eleven minutes, kitchen only, not upstairs [manuscript/book-2-entropy/09-the-suite.md:139] | Alone | Settles line 442 hour ("midday, Clay out") | confirmed (Book 2, ch9) |
+| Arcadia (body) | Club boathouse floor, back-left slip, Dec 7 | On page (Book 1): p1/28:107-144 (dead, cold, in the boathouse). Now: Lamar put him there "in the morning" [manuscript/book-2-entropy/09-the-suite.md:21] | Lamar | p1/28:146 "I danced on him" | confirmed (Book 2, ch9; the morning placing) |
+
+#### Book 2 ch 10, *The Last Real Day*
+
+*Cites: lines of `manuscript/book-2-entropy/10-the-last-real-day.md` unless a Book 1 file is named (p1/p2/p3).*
+
+Existing tentative rows in ledgers/negative-space.md and what this chapter settles:
+- Line 497 "Lamar, Sun night to 4:30 a.m. | Not placed; in Clay's bed when he sleeps": settles the hours (up "a little after three", manuscript/book-2-entropy/10-the-last-real-day.md:25; downstairs an hour and a quarter; lay clothed on the quilt, manuscript/book-2-entropy/10-the-last-real-day.md:27). Her side "not warm" fits.
+- Line 498 "Lamar's boat | Not mentioned Dec 9": not touched (she rides the Fon Brun, manuscript/book-2-entropy/10-the-last-real-day.md:49-55); stays tentative.
+- Line 500 "Lamar, the Monday "project meeting"": settles that no Monday contact took place (10-A, manuscript/book-2-entropy/10-the-last-real-day.md:195, CANON?) and why: the Mondays ended Saturday (manuscript/book-2-entropy/10-the-last-real-day.md:33). Stays tentative until ruled.
+- Line 509 "The Board's launches and the Pinkers | "Somewhere"; not seen at five": chapter says no hull on the water at the run (manuscript/book-2-entropy/10-the-last-real-day.md:55); and "no one else on the water as far as I could see" at the dock (manuscript/book-2-entropy/10-the-last-real-day.md:95).
+- Line 511 "The drive-in's other eight boats": chapter confirms nine boats "that were not ours" (manuscript/book-2-entropy/10-the-last-real-day.md:199); who still unstated.
+- Line 521 "The Rabbit Island man; the Rock Cafe man": settles "knew her": she gave her name the first winter (manuscript/book-2-entropy/10-the-last-real-day.md:127); Rabbit Island man never knew her name (manuscript/book-2-entropy/10-the-last-real-day.md:65). Status "confirmed (Book 2, ch10)".
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Lamar | p2/05:69-78 (not in bed, mugs, key) | Up from a little after three; barefoot downstairs an hour and a quarter; balcony laid, mugs poured, key in coat (manuscript/book-2-entropy/10-the-last-real-day.md:25) | Alone | line 497 | confirmed (Book 2, ch10) |
+| Lamar | p2/05:26-35 | Lay clothed on the quilt, palm on his chest, waited (manuscript/book-2-entropy/10-the-last-real-day.md:27) | Clay | | confirmed (Book 2, ch10) |
+| Lamar | p2/05:97-107 | Stood in cabin door with mug to watch his hands; did not time the run (manuscript/book-2-entropy/10-the-last-real-day.md:51-53) | Clay | | confirmed (Book 2, ch10) |
+| Lamar | p2/05:151-166 (the man, "Brun") | Gave the island man no name; came alone on earlier mornings (manuscript/book-2-entropy/10-the-last-real-day.md:65) | Rabbit Island man | line 521 | confirmed (Book 2, ch10) |
+| Lamar | p2/06:116-119 ("Miss Artare") | Sat alone at the Rock's corner table on earlier mornings; gave her name the first winter (manuscript/book-2-entropy/10-the-last-real-day.md:127) | Rock owner | line 521 | confirmed (Book 2, ch10) |
+| Lamar | p2/06:156-164 (money under cup) | Left more than the morning cost because she was not coming back and had no other way to say it (manuscript/book-2-entropy/10-the-last-real-day.md:137) | Rock owner | | confirmed (Book 2, ch10) |
+| Lamar | p2/07:60-85 (Bridgewater) | Sat on Bridgewater sand alone once "in my first month on this water, before the dam", watched lights, picked out one light on one dock, did not know whose (manuscript/book-2-entropy/10-the-last-real-day.md:161) | Alone | dam summer 1999 (p1/10:170-187 per sheet) | confirmed (Book 2, ch10) |
+| Lamar | p2/07:183-199 (lamp) | Knew which window all afternoon and waited for the first light (manuscript/book-2-entropy/10-the-last-real-day.md:179) | Clay | | confirmed (Book 2, ch10) |
+| Lamar | p2/07:126-142 | "Don't sell the house" was the letter's line, written two nights before (manuscript/book-2-entropy/10-the-last-real-day.md:171) | Clay | p2/17:131-135 | confirmed (Book 2, ch10) |
+| Lamar | p2/08:28-49 | Landing: one line, "I went right" (manuscript/book-2-entropy/10-the-last-real-day.md:205) | Clay | ch 6 | confirmed (Book 2, ch10) |
+| ETA / the orderers | Not on the page Dec 9 | Gave orders on Sat Dec 7; did not know of her Sunday; treat her as working (manuscript/book-2-entropy/10-the-last-real-day.md:189) | Lamar | bible/eta.md E-7, E-8 (per manuscript/book-2-entropy/10-the-last-real-day.md:195) | tentative; who watched and from where is not on the page |
+
+#### Book 3 ch 1, *Two Walls*
+
+*Cites: lines of `manuscript/book-3-silence/01-two-walls.md` unless a Book 1 file is named (p1/p2/p3).*
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Sophie, Dec 1 2002 | Book 1: "Not fixed for Dec 1" (ledgers/negative-space.md:69; absent from the dock fire, characters/sophie-laswell.md:152-153) | On the rock porch of her room before dark, watching the water, sees "the one wrong thing" [81]; what it was not stated | alone as far as stated | Movement III spine; negative-space.md:69 | confirmed (Book 3, ch01) for place and act; tentative (what she saw) |
+| Sophie, morning Dec 17 (sheet date), leaving the fortress | Book 1: p3/10:150-228 (lamp off, hand flat on rock, washed wall) | Turned the lamp off "the morning I left this house with the boy, so that they would think I was somewhere else" [11] | Clay (the boy) | p3/10:150-228 | confirmed (Book 3, ch01) as to purpose and the lamp; the page gives "morning", no day (day from sheet only) |
+| Sophie, the end of that week | Book 1: p3/26:254 (lamp lit, Dec 20) | Lit the lamp "for two nights at the end of that week for a reason I will come to" [11] | not stated | p3/26:254 | tentative (reason withheld; ch to come) |
+| Sophie, Dec (a day) | porch of the fortress | Said the two women's names once to Clay [67] | Clay | p3/27:171 | confirmed (Book 3, ch01); day tentative |
+| Sophie, Dec 13 | Clay's front room (Book 1 p2/23:36, 235 per sheet) | Entered by pausing in the door, looking at each thing until the wrong one; found it: where the girl on the floor was looking [55] | Clay's friends; Lamar on the floor | p2/23 | confirmed (Book 3, ch01) |
+| Existing row settled: ledgers/negative-space.md:69 "| Sophie | Not fixed for Dec 1. Canon home: the hilltop fortress Hark" | ... | ... | ... | Location Dec 1 is now stated (rock porch, before dark) [81]; update "tentative (location)" to confirmed for before-dark; after dark still not stated |
+
+(I did not verify the p1/p2/p3 line cites beyond what the sheet lists; they are quoted from the sheet, not re-read.)
+
+#### Book 3 ch 2, *Laurel*
+
+*Cites: lines of `manuscript/book-3-silence/02-laurel.md` unless a Book 1 file is named (p1/p2/p3).*
+
+Book 1 never shows Sophie as a small child, Laurel's house years, or Hark's building before the city. Rows fill Book 1 gaps.
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Sophie | Book 1: "She used to come. She'd sit the way you're sitting and hum" [p3/27:278-279]; no place stated | Small house below the big one near the water; child, leaning on Laurel's side on the bench, learning the hum without knowing [manuscript/book-3-silence/02-laurel.md:15-39] | Laurel, the woman | p3/27:279-281 (why they call her by Laurel's name) [manuscript/book-3-silence/02-laurel.md:41] | confirmed (Book 3, ch2) |
+| Laurel | Book 1: "The woman called Howl drew this city ... before a stone was laid" [p3/27:273-277] | Draws with pen and ink in the long wooden room at the table, grey edge of her right hand [manuscript/book-3-silence/02-laurel.md:51-53]; comes down to the small house in the afternoons [manuscript/book-3-silence/02-laurel.md:25-27]; hums at the sill hand on stone [manuscript/book-3-silence/02-laurel.md:83] | Sophie, the woman; Hark outside | p3/27:273-277; book = the city before any of it [manuscript/book-3-silence/02-laurel.md:55] | confirmed (Book 3, ch2) |
+| Hark | Book 1: "Old the way the stone was old. Not frail." [p2/21:108]; "the old man has carried her since" [p3/27:276-277] | Setting stone outside from morning to dark, washing grey off his hands at the water each evening, kneeling to the child's height, giving stone chips [manuscript/book-3-silence/02-laurel.md:65-75]; "not young then and ... no older now" [manuscript/book-3-silence/02-laurel.md:73] | Sophie (child) | p2/21:108 agrees; Hark's building before the Park wall (manuscript/book-3-silence/02-laurel.md:69 does not say what) | confirmed (Book 3, ch2) as activity; what he built tentative |
+| Aretha (not named; "the woman I lived with") | Not verified against Book 1 for this pass; the house years are not on a Book 1 page I read | Goes to the water with her back to the house while Laurel is in [manuscript/book-3-silence/02-laurel.md:29]; sits at the far end of the long table [manuscript/book-3-silence/02-laurel.md:59]; stands in the door looking at each thing [manuscript/book-3-silence/02-laurel.md:59, 151]; stands against the shut door during the fever [manuscript/book-3-silence/02-laurel.md:105]; wakes Sophie before light on the last morning [manuscript/book-3-silence/02-laurel.md:145] | Sophie, Laurel | name not on page; for ch 4 | tentative (identity inferred from the sheet, not the prose) |
+| Laurel | p3/27:362-363 (a woman who died in 1807) | Last seen by Sophie as a child, walking up the path; "I did not see you again." [manuscript/book-3-silence/02-laurel.md:137-141] | Sophie | death off page (R83) | confirmed (Book 3, ch2) |
+
+Settles an existing tentative row in ledgers/negative-space.md: none found. The grep of the file for Laurel/Howl/1804/small house returns only 2002 rows (Sophie's fortress, Hark's cover); none concern the house years. No tentative row's first two cells match.
+
+#### Book 3 ch 3, *The Rubble*
+
+*Cites: lines of `manuscript/book-3-silence/03-the-rubble.md` unless a Book 1 file is named (p1/p2/p3).*
+
+No matching row found for these in ledgers/negative-space.md (grepped Hark/Sophie rows; none cover Hark's 1998 telling, Sophie's age-8 table scene, or the village). No existing tentative row is settled by this chapter. New rows:
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Sophie, Dec 21 "I have never heard him say the other man's name" gap | On the page (Book 1): she "did not say his name" about the man who took the village (p3/27:147-150; wording "She did not say his name. I had stood in a door and listened to him for a quarter of an hour") | Hark did not give the name to her in the 1998 room; she knows it and withholds it (manuscript/book-3-silence/03-the-rubble.md:31) | none | p3/27:149 | tentative-to-confirmed (Book 3, ch3): name known, not given |
+| Hark, 1998 telling | Book 1 on page: Sophie "came through ... In 1998, out of a hole in a mountain, with a bag, and a woman at the top of a path who said she was my aunt" (p3/27:180-181) | A room, unnamed; he stood and told her the whole story once, eyes on the wall above her head (manuscript/book-3-silence/03-the-rubble.md:13, 43) | Sophie | p3/27:199-201 (Oust his, he "stopped there") | confirmed (Book 3, ch3) |
+| Hark, the village's last visit | p3/27:205-212 (a village on a hill, a man with a company, two children, the door) | Hark arrives after the burning, takes both children from the man at the door (manuscript/book-3-silence/03-the-rubble.md:25-29) | the man with the company | p3/27:205-221 | confirmed (Book 3, ch3), consistent with Book 1, adds that he had known the village "over more years than I have been alive" (manuscript/book-3-silence/03-the-rubble.md:21), that the man held "both, one in each arm" (manuscript/book-3-silence/03-the-rubble.md:27) |
+| The woman who kept her (Laurel is "you" here; the table scene's woman is the other-city woman) | p3/27:216-221 (girl given to Howl, woman called Howl put her in a city with a wall) | Sits at the table at night, tells Sophie at about 8; hands both on the table (manuscript/book-3-silence/03-the-rubble.md:51-53, 63) | Sophie, the "other woman" in bed | p3/27:216-221 | confirmed (Book 3, ch3) |
+| Hark, after the hand-over | Book 1: none | "He was taken. It was a long time before he was anywhere again" (manuscript/book-3-silence/03-the-rubble.md:37) | not stated | p3/27:199-201 (the Oust "his") | confirmed in two sentences only (Book 3, ch3) |
+
+#### Book 3 ch 4, *Aretha*
+
+*Cites: lines of `manuscript/book-3-silence/04-aretha.md` unless a Book 1 file is named (p1/p2/p3).*
+
+Grep of ledgers/negative-space.md for Aretha/1881/fortress found no existing row for Aretha or the house years; the only Sophie rows are Book 1 Dec 1-8 location rows (e.g. line 69 "Sophie | Not fixed for Dec 1. Canon home: the hilltop fortress", line 508 "Sophie Laswell | Not named, not mentioned") which this chapter does not settle (spring 2003, after Book 1).
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Aretha | On the page (Book 1): named with Alicia and Royals, "my mother, between them" [p3/27:173-178] | Raised Sophie in the small house; did not age; not Hark's; looked at every room before Sophie entered [manuscript/book-3-silence/04-aretha.md:15-21] | Sophie | p3/27:173-178 | confirmed (Book 3, ch04) |
+| Sophie | On the page: "In 1998, out of a hole in a mountain, with a bag" [p3/27:180-182] | The one bag: brown, mended, never unpacked; "I came onto this water with it" [manuscript/book-3-silence/04-aretha.md:55-59] | Aretha | p3/27:180-182; p3/10:160-168 | confirmed (Book 3, ch04); tentative whether the bag is the same object as the 1998 bag (prose says "one bag since", not same) |
+| Sophie | On the page: the bag closed by the bed, lamp off, "I've done this before" [p3/10:160-168, 213] | Rules of the bag and "leave" learned from Aretha [manuscript/book-3-silence/04-aretha.md:57, 65, 67] | Aretha | p3/10 | confirmed (Book 3, ch04) as source; not stated on the page as the cause |
+| Sophie | On the page: hums, "learned it off her" [p3/27:277-281] | Found the tune in her own mouth, other city, first winter [manuscript/book-3-silence/04-aretha.md:101]; Aretha did not know it [manuscript/book-3-silence/04-aretha.md:103] | Aretha | p3/27:277-281 | confirmed (Book 3, ch04) |
+| Sophie | On the page: "standing a foot off you for four years with my coat buttoned" [p3/27:315-321] | Season rule: "fourth year of breaking it now", on someone else's permission [manuscript/book-3-silence/04-aretha.md:49] | none | p3/27:315-321 | confirmed (Book 3, ch04) as texture; permission-giver unnamed |
+| Sophie | On the page: chain under the sweater [p1/19:27-29] | "One thing on a chain" [manuscript/book-3-silence/04-aretha.md:67] | none | p1/19:27-29 | confirmed (Book 3, ch04) |
+
+#### Book 3 ch 5, *The Other Wall*
+
+*Cites: lines of `manuscript/book-3-silence/05-the-other-wall.md` unless a Book 1 file is named (p1/p2/p3).*
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Sophie | On the page (p3/27:95, 106-108, 112-135): "the place I grew up in", walls, "a door under it", "That one fell" | Lived in a house at the water, bottom of a street, two floors, room under the roof with a wooden sill (manuscript/book-3-silence/05-the-other-wall.md:37, 113); school, back row by the window with the wall in it (manuscript/book-3-silence/05-the-other-wall.md:69); rowed standing (manuscript/book-3-silence/05-the-other-wall.md:83); bread basket from about eight (manuscript/book-3-silence/05-the-other-wall.md:101); hand on the wall going down (manuscript/book-3-silence/05-the-other-wall.md:123) | Aretha, Alicia | p3/10:66-70; p1/19:47-60 (lamp) | confirmed (Book 3, ch05) |
+| Aretha | On the page (p3/27:170-178): named, "my mother, between them", died "on the last day of it" | In Melancholia: out by day, back at dusk before the lamp, stood in the door (manuscript/book-3-silence/05-the-other-wall.md:107); people stepped aside for her (manuscript/book-3-silence/05-the-other-wall.md:107); rowed seated, backward (manuscript/book-3-silence/05-the-other-wall.md:81) | Sophie, Alicia | Deaths not told here | confirmed (Book 3, ch05) |
+| Alicia | On the page (p3/27:170-178): named only | Born inside the wall, never outside (manuscript/book-3-silence/05-the-other-wall.md:19); lit the red lamp every dusk (manuscript/book-3-silence/05-the-other-wall.md:27); cooked, talked, asked questions (manuscript/book-3-silence/05-the-other-wall.md:39, 47); rowed standing (manuscript/book-3-silence/05-the-other-wall.md:81); took Sophie to school (manuscript/book-3-silence/05-the-other-wall.md:67); knew the families by first name (manuscript/book-3-silence/05-the-other-wall.md:141); called herself a Royal (manuscript/book-3-silence/05-the-other-wall.md:145) | Sophie, Aretha | "Then it is yours" (manuscript/book-3-silence/05-the-other-wall.md:157) | confirmed (Book 3, ch05) |
+| Sophie (fortress lamp) | p1/19:47-60: "floor lamp with a shade the dark red of a church" | Same lamp-red as the Melancholia house; origin recognised by Sophie only (manuscript/book-3-silence/05-the-other-wall.md:31) | | Movement III may not give Hark another reason (sheet) | confirmed (Book 3, ch05) as to Sophie's recognition; who chose it unstated |
+
+Existing rows this touches (ledgers/negative-space.md):
+- Line 1151, row "Aretha and Alicia | Not on the page | "They died on the last day of it so that I could get to the" (status "not on the page"): ch 5 adds their living years (manuscript/book-3-silence/05-the-other-wall.md:15-21, 107) but not the deaths or "last day"; row's "how, where, which last day" stays open.
+- Lines 69/105/168 "Sophie | Not fixed..." (tentative location, Dec 1-3): not settled; ch 5 is the childhood, not those dates.
+- No "tentative" row about Melancholia, Aretha or Alicia found by grep; nothing settled from tentative.
+
 ## Book 2 claims pending ruling
 
 Facts the Book 2 chapters 1-4 state that Book 1, the bible and the rulings do not settle. Each is `<!-- CANON? -->` in the chapter. Not rows above: they are not Book 1 negative space until ruled. Source column: the chapter's own comment.
@@ -1235,3 +1398,104 @@ Facts the Book 2 chapters 1-4 state that Book 1, the bible and the rulings do no
 | A small tuned-engine boat with no light behind hers the night of Dec 4, taken to be Arcadia's catamaran; she turned into the coves and lost it | `manuscript/book-2-entropy/04-what-the-board-knew.md:101` | CANON? (ruling 19 has her know she is followed on Dec 7) |
 | The finding is February 2002 (ruling 39): the tampered record set against the junior-year class roll and the Laswell aunt who came onto the water with her; "that winter" on the page, February only in the comment | `manuscript/book-2-entropy/05-the-girl.md:57` | CANON? |
 | The autumn room, ruling 43: the man (Hark, unnamed) asked whether Clay knew what the ring was and, if not, to bring it; said it was a key and not to what; she said she would find out and did not say she would bring it | `manuscript/book-2-entropy/06-the-ring.md:95` | CANON? (same fact as ch1:151) |
+
+### Claims in chapters 7-10 and Book 3 chapters 1-5 (the chapters' own CANON? comments and unflagged new canon-level facts)
+
+#### Book 2 ch 7, *Rachel*
+
+- manuscript/book-2-entropy/07-rachel.md:41 `<!-- CANON? -->`: She kept her back to Arcadia on Dec 6 because she knew he followed her out of the Limerock on Dec 4 night and kept it from her (ch 4's rehearsal CANON? there). New canon-level: Lamar knows of the Dec 4 following by Dec 6 and that he "said nothing that reached me" (manuscript/book-2-entropy/07-rachel.md:39); his boat is "a boat he had built with his own hands," he is "a sophomore" (manuscript/book-2-entropy/07-rachel.md:39). She never learns what he had or whom he told. Smallest reversible.
+- manuscript/book-2-entropy/07-rachel.md:137 `<!-- CANON? -->`: She knew, going out the mouth of the Limerock at 3 a.m. in autumn, that Rachel was awake at the head of South Cove and would know the engine; never saw her. New canon-level: Lamar's outbound engine at 3 a.m. "more nights that autumn" (manuscript/book-2-entropy/07-rachel.md:135); home on the oars with engine cut far out (manuscript/book-2-entropy/07-rachel.md:139); rowing out "would have cost the better part of an hour I did not have" (manuscript/book-2-entropy/07-rachel.md:139).
+- Other new canon-level facts not under a CANON? tag: Lamar saw Mr. Brun's stance across "three autumns of game nights" (manuscript/book-2-entropy/07-rachel.md:55); Pete made the rule "at fourteen out of his dead father's club and a bucket of other people's lost balls" (manuscript/book-2-entropy/07-rachel.md:49: check against Book 1 before taking as canon, flagged: "dead father" vs p1/22:118-146); the grey launch is read as making a list (manuscript/book-2-entropy/07-rachel.md:79); she says "a few words" to Rachel and keeps them (manuscript/book-2-entropy/07-rachel.md:149-151); the fitting at eight Sat Dec 7 is real (manuscript/book-2-entropy/07-rachel.md:101); Lamar made the chicory in the Brun kitchen on the afternoon of Dec 8 (manuscript/book-2-entropy/07-rachel.md:159); Lamar "I had decided on the Sunday to leave" Dec 1 (manuscript/book-2-entropy/07-rachel.md:123); the Dec 1 channel "thing" (manuscript/book-2-entropy/07-rachel.md:165).
+
+#### Book 2 ch 8, *The Saturday*
+
+- manuscript/book-2-entropy/08-the-saturday.md:33 CANON? The house Arcadia saw her enter and leave on Dec 7 is the leased house (ruling 18; p3/04:312-315). Canon-level new: that the leased house is the one Arcadia saw; the lease "in a name that belonged to nobody", she lived in it three years, slept there one night in the last month "on the floor, by a bag, ... the Thursday" (manuscript/book-2-entropy/08-the-saturday.md:31).
+- manuscript/book-2-entropy/08-the-saturday.md:53 CANON? Her Dec 7 orders as ruling 48: Saturday morning, at the leased house, by a man come onto land (the first break of "never on land" in three years); stay; the Mondays stop; bring the Brun boy alone and alive to a place and hour; never told why; ETA does not know he is the boy (ruling 45). "He said no", "He said stay" are her reading. The instruction to wait at the house on Saturday is the chapter's smallest addition, "reversible with one clause". New canon-level: the man by water; "the Mondays were finished" (manuscript/book-2-entropy/08-the-saturday.md:47); no more boats above the Park (manuscript/book-2-entropy/08-the-saturday.md:47); "how far they had come since May" (manuscript/book-2-entropy/08-the-saturday.md:55); she once told them "not yet ... about a girl" that winter and it cost "a week of silence" (manuscript/book-2-entropy/08-the-saturday.md:57).
+- manuscript/book-2-entropy/08-the-saturday.md:71 CANON? What Arcadia saw and said: 8-B (a). Watched the house since Wed; saw the man tie up, enter, leave; would tell Clay, not Rachel. Nothing of what he said to Rachel (p2/02:272-280) or Dev. New canon-level: he said "what I was he did not know" and "the thing his whole family had grown up being warned about"; "you would not believe it from him and would have to be made to" (manuscript/book-2-entropy/08-the-saturday.md:67).
+- manuscript/book-2-entropy/08-the-saturday.md:113 CANON? The cause and place as ruled: ruling 53, before noon Dec 7, Club boathouse back-left slip, stone stair, her hands at his neck, trained, quick, no blood; ruling 46: left as he fell. Launches in their slips by day is the chapter's reading of p1/28:20-21. New canon-level: killed from behind; hands "made, a long time before this water" (manuscript/book-2-entropy/08-the-saturday.md:107); "a second, not more" she did not stop them (manuscript/book-2-entropy/08-the-saturday.md:109); "a room I will come to" (manuscript/book-2-entropy/08-the-saturday.md:127).
+- Not flagged but new canon-level: two grey coats followed from the second corner, "told to be seen following"; Board "never once followed me in daylight" (manuscript/book-2-entropy/08-the-saturday.md:87); a little under five hours on the lake (manuscript/book-2-entropy/08-the-saturday.md:125); "I time things" (manuscript/book-2-entropy/08-the-saturday.md:125); her Thursday (Dec 5) decision and its reason (manuscript/book-2-entropy/08-the-saturday.md:129); the dress fetched/kept in her boat, not the Suite (manuscript/book-2-entropy/08-the-saturday.md:139; sheet says Suite, prose says boat); Arcadia "fifteen or sixteen" (manuscript/book-2-entropy/08-the-saturday.md:65).
+
+#### Book 2 ch 9, *The Suite*
+
+- manuscript/book-2-entropy/09-the-suite.md:39 CANON? Club to Brun house on foot through the Park, inside the wall, under an hour, shoes on, through the snow of Dec 7 night; by ways she learned her first autumn; no boat, no helper (9-A (a)). New canon-level: the Park route exists and she learned it in her first autumn; she walked.
+- manuscript/book-2-entropy/09-the-suite.md:47 CANON? Why the lamp was on the other side (Dec 9, p2/08:71-73): she moved it to write with the light on the page and the door in her eye. New canon-level: a furniture fact plus a trained habit; "it had stood on the right ... for three years because your mother put it there" (manuscript/book-2-entropy/09-the-suite.md:45).
+- manuscript/book-2-entropy/09-the-suite.md:73 CANON? Hark in the Brun house, small hours Dec 8, at the Suite door (ruling 58). New canon-level: the house admits him because he is not "them"; how he came in is not known; the thaw begun on his shoulders (manuscript/book-2-entropy/09-the-suite.md:69).
+- manuscript/book-2-entropy/09-the-suite.md:85 CANON? The lever: her three years of reports in her hand and the ETA's file on the Brun family laid on the table (ruling 54); "what will the next one say?" is the confession line. New canon-level: the reports were returned to her in person; the file has the Bruns' name on the tab (manuscript/book-2-entropy/09-the-suite.md:79); no line names Clay as the boy.
+- manuscript/book-2-entropy/09-the-suite.md:111 CANON? The deal as stated (ruling 49): dead where the boy can see; burned agent's orders die and must be remade, no length; kept; a man will take her from the floor of the front room; years, many; new road; the thing handed over; the wink. New canon-level: the "where the boy could see" and "a run agent's last orders stay live" logic (manuscript/book-2-entropy/09-the-suite.md:101).
+- manuscript/book-2-entropy/09-the-suite.md:123 CANON? Letter pinned inside the left wardrobe door before she left (ruling 55): one pin, plain envelope from the kitchen drawer "the kind she kept for the dues" (manuscript/book-2-entropy/09-the-suite.md:119). New canon-level: she pinned it herself, the night of Dec 8 small hours.
+- manuscript/book-2-entropy/09-the-suite.md:141 CANON? Dec 8 daytime (9-C (a)): alone on the water watching for a hull; the thermos, eleven minutes, not upstairs. New canon-level: the eleven minutes; "the house let me" (manuscript/book-2-entropy/09-the-suite.md:139).
+- Header comment (manuscript/book-2-entropy/09-the-suite.md:1) carries an eighth "CANON?" string as a cross-reference (the 9-A flag); not a separate claim.
+- Uncommented facts that are new at canon level: she killed Arcadia "before noon" Dec 7 and laid him under the floor (manuscript/book-2-entropy/09-the-suite.md:7, manuscript/book-2-entropy/09-the-suite.md:21); she was given an order that morning (manuscript/book-2-entropy/09-the-suite.md:53, manuscript/book-2-entropy/09-the-suite.md:89); the older face recalled by Hark's look, ch 15 (manuscript/book-2-entropy/09-the-suite.md:103); the stair minute is hers (manuscript/book-2-entropy/09-the-suite.md:29).
+- Internal tension to log: manuscript/book-2-entropy/09-the-suite.md:129 says "I did not look in on your room first, and I did not pause at your door", and manuscript/book-2-entropy/09-the-suite.md:131 says "I went into your room on my way down after all, for one minute, and I did not pause at the door". The second corrects the first in voice, but a reader could take them as contradictory. The sheet's Open section does not mention it.
+
+#### Book 2 ch 10, *The Last Real Day*
+
+- manuscript/book-2-entropy/10-the-last-real-day.md:191 `CANON? 10-B (a)`: the open day was also cover. An ETA agent seen all day with the boy she was ordered to deliver reads as working her order; no one moves on him while she has him. Admitted once, flatly. New canon: the order to deliver Clay "alone and alive" to "a place and an hour, before the Park Walk", given Saturday (manuscript/book-2-entropy/10-the-last-real-day.md:189); the ETA did not know of Hark's Sunday (comment cites ruling 45, bible/eta.md E-7, E-8).
+- manuscript/book-2-entropy/10-the-last-real-day.md:195 `CANON? 10-A (a)`: no Monday contact on Dec 9; the Dec 7 orders ended the Mondays; next contact is the delivery; no new hour or meeting.
+- Other new canon-level statements without a flag (per sheet "No flag"): the woman at the lintel in a kitchen "a long time ago" (manuscript/book-2-entropy/10-the-last-real-day.md:63); Lamar alone on Bridgewater sand in her first month, before the dam (manuscript/book-2-entropy/10-the-last-real-day.md:161); owner learned her name the first winter (manuscript/book-2-entropy/10-the-last-real-day.md:127); "the man who made me" distinct from "the man who gave me the thing in my coat" (manuscript/book-2-entropy/10-the-last-real-day.md:87); "more houses than I will tell you yet" (manuscript/book-2-entropy/10-the-last-real-day.md:63).
+
+#### Book 3 ch 1, *Two Walls*
+
+- Line 1, header comment, `<!-- ... CANON?: ... -->`: lamp relit for Dec 20-21 nights and again in spring 2003; the first memory's content; her ages (five in glass-of-water, twelve going on thirteen at the Fall, thirteen in 1998; overview Q3); the glass-of-water rule; what she saw from the porch on Dec 1 (Movement III spine to fix). That is the only CANON? comment in the file.
+- New canon-level facts on the page:
+  - Lamp off the morning she left with the boy; lit two nights end of that week; dark winter; relit spring 2003 [11]
+  - Frame: spring 2003, rock porch, at someone's asking, "he has asked others" [07-09]
+  - Wall "a hundred feet through, round the oldest of the seven" [17]; the stone is named "by the name of the other place now" [17]
+  - The first memory: under a long table, a dark bound open book "not for hands", stone sill, woman humming, second woman in doorway says "Not yet" [43-57]
+  - The tune is unknown to three people she asked [47]
+  - The doorway woman looks at each thing until she finds the one wrong, died [55], Sophie inherits it
+  - Glass-of-water telling rule, from "a woman", age five [29]
+  - Carried out at two, "a boy" too [65]; two women raised her [67]; her city "built by the same hands at the same time for the same reason, with water in it and a door under it" [69]
+  - Arrived at thirteen, "given a family and a name and a window on a hill, told to find a boy" [71]
+  - Television show she watches for the one-wrong-thing method [79]
+  - Clay's friends think her show remark "a joke I make about myself" [79]
+  - Hand on the back wall (the mountain) before leaving a room, "a thing you did" [101]; "three walls ... built to that sentence and two of them are still standing" [103]
+
+#### Book 3 ch 2, *Laurel*
+
+The chapter's only CANON? comment is the header comment at manuscript/book-3-silence/02-laurel.md:1. No inline CANON? in the prose. Items in it, with summary and whether new:
+- manuscript/book-3-silence/02-laurel.md:1, house years c. 1804 to before 1807, ages two to five (R74): new, ruled.
+- manuscript/book-3-silence/02-laurel.md:1, small house below the big one near the water; Laurel came down, they went up some days (R75): new, ruled. Prose [manuscript/book-3-silence/02-laurel.md:15, 23, 45].
+- manuscript/book-3-silence/02-laurel.md:1, tune hummed only with Hark out at the building, never with him in the house (R76): new, ruled [manuscript/book-3-silence/02-laurel.md:79-87].
+- manuscript/book-3-silence/02-laurel.md:1, "Stone lasts" said to the child at the sill: new moment; the words source MY:229-231 / Ch1:103 [manuscript/book-3-silence/02-laurel.md:117].
+- manuscript/book-3-silence/02-laurel.md:1, Hark washing stone off his hands at the water [manuscript/book-3-silence/02-laurel.md:71]: new texture.
+- manuscript/book-3-silence/02-laurel.md:1, the shut room at the back [manuscript/book-3-silence/02-laurel.md:57]: new texture.
+- manuscript/book-3-silence/02-laurel.md:1, ink on the edge of Laurel's hand [manuscript/book-3-silence/02-laurel.md:53]: new texture.
+- manuscript/book-3-silence/02-laurel.md:1, the woman in the door turning her back to the house only for Laurel [manuscript/book-3-silence/02-laurel.md:29]: new texture (character trait for Aretha).
+- manuscript/book-3-silence/02-laurel.md:1, the winter fever [manuscript/book-3-silence/02-laurel.md:105]: new texture.
+- manuscript/book-3-silence/02-laurel.md:1, stone chips kept on the small window [manuscript/book-3-silence/02-laurel.md:75, 149]: new texture. (Header says "on the small window"; prose line 75 "on the window of the small house".)
+- manuscript/book-3-silence/02-laurel.md:1, last day's hand on the child's head [manuscript/book-3-silence/02-laurel.md:137]: new texture.
+- manuscript/book-3-silence/02-laurel.md:1, leaving at the woman's word on an ordinary morning (3-A a) [manuscript/book-3-silence/02-laurel.md:127, 145]: new. The prose does not state "at the woman's word"; it shows the woman waking Sophie; the reason is not given.
+- manuscript/book-3-silence/02-laurel.md:1, child's hand on the doorstep, first time [manuscript/book-3-silence/02-laurel.md:155]: new texture.
+Other new-canon facts not in the comment list, on the page: Laurel barefoot once at the water [manuscript/book-3-silence/02-laurel.md:101]; Laurel's one laugh [manuscript/book-3-silence/02-laurel.md:59]; dog across the water [manuscript/book-3-silence/02-laurel.md:107]; Hark "not young then, no older now" [manuscript/book-3-silence/02-laurel.md:73] (ties to p2/21:108); Sophie is called by Laurel's name "on this water" [manuscript/book-3-silence/02-laurel.md:41]. Sheet count: 16 CANON? (3 ruled, 13 texture).
+
+#### Book 3 ch 3, *The Rubble*
+
+- manuscript/book-3-silence/03-the-rubble.md:1 (the only CANON? comment, header): 2-B(a) never told who her mother was, did not ask; 2-C(a) the boy and his keeping told by the woman at about eight, as a fact, without Andrew; 2-D(a) the man never named; ruling 83 Laurel's death in "Men came, after we had gone"; ruling 74/P-4 nothing of the carrying; texture: Hark told it in 1998 standing, in order, once; elders old and well, no number; village burned, how not said; woman's telling at the table at night; door-closing fear; the week of looking at boys; hands on the porch's low wall.
+- New canon-level facts stated (not in Book 1 per the sheet): Hark first came to the village "a long time before" for "a reason of his own" and visited over more years than Sophie has lived (manuscript/book-3-silence/03-the-rubble.md:21); the people were "well", some very old and not looking it (manuscript/book-3-silence/03-the-rubble.md:21); Hark found the village burned and the man holding both children (manuscript/book-3-silence/03-the-rubble.md:25-27); Hark told Sophie standing, in order, once, at 13 in autumn 1998 (manuscript/book-3-silence/03-the-rubble.md:13); the woman told her at about 8 (manuscript/book-3-silence/03-the-rubble.md:51); Laurel's death by "Men came, after we had gone" (manuscript/book-3-silence/03-the-rubble.md:61); Sophie's right hand rose at "door" in 1998 (manuscript/book-3-silence/03-the-rubble.md:87); the seam in the rock at the back of her room (manuscript/book-3-silence/03-the-rubble.md:85; Book 1 has the seam at p3/10:168-170); the city was built by the man who carried them ("a city built by the man who carried them", manuscript/book-3-silence/03-the-rubble.md:97).
+- Post-review edits (sheet): manuscript/book-3-silence/03-the-rubble.md:85 "my room"; manuscript/book-3-silence/03-the-rubble.md:97 "for the two of us".
+
+#### Book 3 ch 4, *Aretha*
+
+Only one CANON? comment, line 1 (single block comment, no separate CANON? lines in prose).
+- [manuscript/book-3-silence/04-aretha.md:1] CANON?: ruling 77 six rules in order (door-look; never past a season; one bag; own nothing you cannot leave in a room; be the chair, Hark's lesson; glass of water at five).
+- [manuscript/book-3-silence/04-aretha.md:1] CANON?: ruling 74/P-4 carried asleep; "Asleep" the only word she gave [manuscript/book-3-silence/04-aretha.md:137].
+- [manuscript/book-3-silence/04-aretha.md:1] CANON?: 4-A (a) Aretha told her the year; Sophie did not know what a year was; number never written [manuscript/book-3-silence/04-aretha.md:141].
+- [manuscript/book-3-silence/04-aretha.md:1] CANON?: ruling 78 arrival at night by water into a room with a woman waiting [manuscript/book-3-silence/04-aretha.md:145-153].
+- [manuscript/book-3-silence/04-aretha.md:1] CANON?: "You are not from a year. You are from us." said once [manuscript/book-3-silence/04-aretha.md:109].
+- [manuscript/book-3-silence/04-aretha.md:1] CANON?: Aretha did not age [manuscript/book-3-silence/04-aretha.md:15]; not one of Hark's people [manuscript/book-3-silence/04-aretha.md:17].
+- [manuscript/book-3-silence/04-aretha.md:1] CANON?: Aretha broke the season rule twice, for two houses, and said the rule was for the child [manuscript/book-3-silence/04-aretha.md:47].
+- [manuscript/book-3-silence/04-aretha.md:1] CANON?: Aretha did not know the tune [manuscript/book-3-silence/04-aretha.md:103].
+- New canon-level facts stated (not in Book 1 per sheet; verify against bible/characters): Aretha's "Asleep" as the how; the chair taught as Hark's game [manuscript/book-3-silence/04-aretha.md:73]; Sophie did not learn faces [manuscript/book-3-silence/04-aretha.md:95]; the school in the other city asking birthdays [manuscript/book-3-silence/04-aretha.md:107]; Sophie's birthday given by "the family that took me in on this water" [manuscript/book-3-silence/04-aretha.md:111]; Hark's stone-setting heard from the boat at dawn [manuscript/book-3-silence/04-aretha.md:121].
+
+#### Book 3 ch 5, *The Other Wall*
+
+The chapter has one CANON? comment, header, manuscript/book-3-silence/05-the-other-wall.md:1, covering:
+- Ruling 79: Alicia of Melancholia, a Royal, younger, waiting; lamp in their window red and Alicia lit it. New canon-level: Alicia born inside the wall, never outside (manuscript/book-3-silence/05-the-other-wall.md:19); lamp red glass, lit at dusk by Alicia only, match from a box on the sill, out at bedtime (manuscript/book-3-silence/05-the-other-wall.md:27); window "that looked at the water" (manuscript/book-3-silence/05-the-other-wall.md:27).
+- Ruling 80: interior floor and never-list; "the table" never a Board. New: the table is the grown people of old-named families meeting in a house Sophie never entered; "the city went the way they decided" (manuscript/book-3-silence/05-the-other-wall.md:139).
+- Ruling 81: Royal in present-day sense only, said once, meaning deferred. New: Alicia's line "I am a Royal. So is Aretha. So are you, in a way that is not ours" (manuscript/book-3-silence/05-the-other-wall.md:145); a man from the table touches his hat to her "Because of what I am" (manuscript/book-3-silence/05-the-other-wall.md:141).
+- 5-A (a) no train; 5-B (a) Sophie always her name (the child's name said by Alicia, not stated: manuscript/book-3-silence/05-the-other-wall.md:17); 5-C (a) no Hark (not mentioned).
+- Alicia did not know the tune; "not a tune from that city" (manuscript/book-3-silence/05-the-other-wall.md:157).
+- The door under the city told of, not taken to (manuscript/book-3-silence/05-the-other-wall.md:131); school and back row (manuscript/book-3-silence/05-the-other-wall.md:69).
+- Texture in the comment: the house (two floors, window on the water, red lamp glass, the table), Alicia's talk, laugh, asking, rowing, teaching to row; stone streets wet; fog and cold mornings; boats; the families; wall to the water, top never seen; hand on the wall at about eleven.
+- Other new facts not in the comment: Alicia "had been told what I was" (manuscript/book-3-silence/05-the-other-wall.md:51; the sheet flags it); Sophie rows standing "now", noticed by Clay (manuscript/book-3-silence/05-the-other-wall.md:89); unnamed teacher (manuscript/book-3-silence/05-the-other-wall.md:71); the lamp "red shade" in the fortress recognised at thirteen (manuscript/book-3-silence/05-the-other-wall.md:31).
