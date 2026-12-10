@@ -190,7 +190,7 @@ sentences, and I am leaving it where I heard it.
 
 *The old way is the only one anybody remembers how to do.*
 
-I had stopped counting her sentences by Thursday noon. Every one but
+I had stopped counting her porch sentences by Thursday noon. Every one but
 two of a girl on a porch had come true in a week and I sat in a boat
 and let the last of them go past me without putting a mark on the
 page, because there was nothing left to verify, and because for the
