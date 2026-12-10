@@ -36,8 +36,7 @@ needing to. **My room**: bed under the roof slope, chair, wooden sill; the two w
 the only wooden sill she has had. **The wall**: "You know the wall. You drew it"; round the whole city, down to the water at
 the bottom of her street; her hand on it every time going down, the second stone after the small house's step; "the same
 stone as this. I am saying the same. I am not saying anything else about it"; nobody said where it came from; never saw
-the top or the outside. **The door under it**: every child told; "under"; "for later"; none taken; Aretha's look at the
-floor, "not for here". **The families**: old names, big houses on the water, boats with two rowers; they met at "the
+the top or the outside. **The door under it**: every child told; "under"; "for later"; none taken; Aretha's look at the floor. **The families**: old names, big houses on the water, boats with two rowers; they met at "the
 table" in a house she never entered; the women not of it; a man from the table stopped to speak to Alicia, "Because of what
 I am": **"I am a Royal. So is Aretha. So are you, in a way that is not ours"**, said at the stove, meaning left for ch 6.
 **Alicia and the tune**: hummed for her at about nine, too fast then right; "not a tune from that city"; "Then it is yours";
