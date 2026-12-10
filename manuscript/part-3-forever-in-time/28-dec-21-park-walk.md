@@ -76,7 +76,8 @@ on the bank in a line that did not move while everything else did. Mr.
 Bruce on his own dock with his hat on. Mr. Taylor without his shotgun
 for the second day. Eve Laswell on the Board's dock below the mansion
 with her hands in her coat, who gave the Fon Brun a nod coming up the
-water, small, the way you nod at a hull you know.
+water, small, the way you nod at a hull you know. I tied up at the
+Board's dock under the mansion and we walked from there.
 
 I did not look for the old man at the gate. I knew where he was,
 which was everywhere a thousand people had agreed not to see, and I

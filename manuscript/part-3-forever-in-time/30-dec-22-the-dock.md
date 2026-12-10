@@ -46,8 +46,8 @@ because it was Sunday. I did not go up.
 ---
 
 I came in on the Fon Brun, with Fake in the cabin door in his chair
-and Matt behind me in the grey runabout, because we had gone back
-across for him after the slope, and the water at my canal was glass,
+and Matt behind me in the grey runabout, and the water at my canal
+was glass,
 and the fire was already going on my dock, and I had not lit it, and
 this time I knew who had.
 
