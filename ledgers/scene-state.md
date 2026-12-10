@@ -2653,6 +2653,116 @@ Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (
 - **Hark, Sophie, Vance, the Taylors:** Not mentioned except Vance's list (`p2/15:296-298`, `p2/16:193`). Sophie: not named.
 - **Not on the page and not mentioned:** Mrs. Zanaty, the Votolatos, Eve Laswell, Van Buuren, Andrew, Mr. Bruce (by name), the Board's president, the train.
 
+## Ep 12 — Thu Dec 12 (end of day; last scene 20-dec-12-kennedy)
+
+Paths are `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines` (`p2/17` to `p2/20`); Week 1 files are cited bare `NN:lines`. Each character as of their last scene that day. On the page: Clay all day; Rachel (scenes 1-2, to the Snyder dock; silent while sleepwalking); Page Pinker (scene 2 a voice and the end of the Pinkers' line, scene 4 a shape at the end of the dock and in the launch behind); Kennedy (scene 2 in her parents' boat, scene 4 at his dock and in the Fon Brun); Mr. Votolato (scene 2 on the Board's dock, scene 4 at his dock and at Vestavia); Mr. Fisher and Eve Laswell (scene 2, speaking and reading); Matt (scene 2, alone in the Smith boat). Lamar is not on the page; she is the letter. Eight character blocks carry state; walk-ons are grouped; one "Mentioned only" block follows. Recorded as shown; nothing is projected into Dec 13. Forward hints are Nov-2003 Clay's and are marked. Clay wears the ring (fourth night) and carries the letter against it from Dec 12 on (`p2/17:299-301`). 12-A (A), 12-B (A) as rendered, Q12.3 (a), Q12.4 (a), Q12.5 (a), Q12.6 (b), Q12.7 (a) are taken.
+
+### Clay Brun — as of Ep 12 / Scene 4 (his own bed over the canal, the letter and the ring on his chest, nobody's hand on his wrist, not sleeping well)
+
+- **Location:** His own bed in the room over the canal, "nobody's hand on my wrist" (`p2/20:284-286`); before that, at eleven, on his father's stool in the office with the ROYAL box on the drafting table under the lamp, unopened (`p2/20:222-226`). The Pinkers' launch at the dock, Page on the end of it "where she lives now" (`p2/20:222-223`). The letter is "in my shirt" all day (`p2/17:299`) and on his chest at night. His coat is on Kennedy at the Votolato dock (`p2/20:188-190`), so it is not on him or in the house. The Fon Brun is at his dock (last placed `p2/20:222`). The folder and bag: on the floor of his bedroom, unopened since Dec 4 (`p2/19:170-174`). The office wall is shut and the mother's desk back against it (`p2/19:316-321`). Ron's earphones were last placed "in my fist in my pocket" at the boathouse on Dec 11 (`p2/15:359-360`; K-1211-15; ruling 87); if the coat he puts on Kennedy is that coat they are on her, and the page does not say (Q180 item 16).
+- **Emotional state:** "I felt *held*. ... and I knew what I was feeling was wrong, and I felt it" (`p2/17:252-257`); "I have stopped believing in good reasons" (`p2/18:73-74`); the voice "early, the one I do not trust" (`p2/20:228-229`); "I was done with that" (`p2/20:249-250`); "It is a coward's reason" (`p2/20:216-217`); "glad" he did not sleep well, "the first thing all week I have been glad of that I should be" (`p2/20:285-287`). Not drawing the line "for the second day running" and "harder today than yesterday" (`p2/17:259-262`).
+- **Physical state:** Woke at six; on his feet and on the water from morning to about nine at night; "cold" on the dock at dusk (`p2/20:27-28`); no injury noted. The ring on its chain on his chest; the letter on top of it. The coat off him since the Votolato dock (`p2/20:188-190`). Last meal not noted. Slept "not well".
+- **Knowledge update:** see ledgers/knowledge.md, K-1212-00 to K-1212-52. New: Lamar's farewell, dated Saturday (Lamar); her May 9 account (Lamar); the train is in and the Board's day (Page); Fisher is president and told Fake (Page); the five names (Eve Laswell); his parents' room, the lake ledgers, ROYAL, the man on the sheet (found); Whitney's file is one sheet (found); no ARTARE box (found); Kennedy's evidence (Kennedy). Not known: where Lamar is, that she is ETA, who *them* is, who the girl is (a name he does not write), what the man on the sheet is to *them*.
+- **Pending decision:** The VOTOLATO box: "I will open the box tomorrow" (`p2/20:217`). The ARTARE folder, unopened (`p2/19:184`). The SNYDER file he put back and will not give Joel "before it is hers" (`p2/19:124-126`). The ROYAL box on the drafting table (`p2/19:316-317`). The man on the sheet: his two theories on the back (`p2/19:288-304`). Kennedy under Neko's watch (`p2/20:91-112`). The column: *Saturday* at the top, the line undrawn (`p2/17:259-262`). Fake and Ron unvisited, "Two days" (`p2/18:71-74`). Pete (Huron's work). The question for Mr. Panorama, which he does not have (`p2/20:261-265`).
+- **Plans:** "Friday I am going to find Mr. Panorama." (`p2/20:289`): by asking Juztin Pinker where he is (`p2/20:254-259`). Open the VOTOLATO box tomorrow. Rachel returns in the morning "to find out who *them* is" (`p2/18:232`). Nov 2003 sign-off: "Goodnight." (`p2/20:291`).
+- **Open with:** Rachel: she folds his fingers over the letter; "Not her. *Them.*"; she has gone home with a man in a coat at her dock (`p2/17:290-295`; `p2/18:236-241`). Kennedy: "Fine"; Neko on her; her father's door shut on them (`p2/20:116`, `p2/20:191-194`). Lamar: a letter; *Saturday*. Page: on the dock; she followed the scout unasked. Fisher: "He wants you there" and Clay went. Fake: unvisited, told by Fisher. Sophie: the empty stern (`p2/18:209-213`).
+- **Notes:** Nose beat: refused in the office ("I did not put anything to my nose", `p2/19:38-40`); used once, in the Ep 1 form, on the clothier's ticket (`p2/20:73-77`). Counts: three hundred boats, eleven coats, the five names, four minutes at the plan, thirteen boxes, twenty ledgers, "the second day", "two nights", forty minutes under the willow, a quarter to seven, a quarter to nine, "two hours". Opens every scene "Joel." (`p2/17:9`; `p2/18:7`; `p2/19:7`; `p2/20:7`); the last "Goodnight." "I am sorry": none in his voice (the letter's "I am not going to say I am sorry" is Lamar's). Cusses once, on himself (`p2/19:90`). "Say it": absent. Flags drawn: *Saturday.*; *the train. Thursday.* (not added to); *two lines of coats that do not look at each other*; *Samuel Lovato* ("a space ... the size of a man"); *I turned round.*; *Whitney's sheet.*; *no ARTARE*; *they kept the lake*; *the girl* (a box with nothing in it); *the man on the sheet*; *he looked at the boat, not at her*; *Mr. Panorama* ("turning it face up"). Restart move: none noted. Rachel's sentence in his mouth (`p2/20:101-103`).
+
+### Rachel Snyder — as of Ep 12 / Scene 2 (the Snyder dock, put off by Clay in the afternoon; the page leaves her there)
+
+- **Location:** The Snyder dock at South Cove, going home "to sit in my kitchen" (`p2/18:223-233`); a man in a long coat stands at the foot of the dock, "not Park" and not a Pinker (`p2/18:25-27`, `p2/18:236-237`). She has her father's coat on (`p2/18:116`). Not placed after "Go through your parents' things" (`p2/18:239-241`); not at Clay's house that night (`p2/20:284-286`).
+- **Emotional state:** Level: "Her voice was very level" (`p2/17:213`); the Snyder look (`p2/17:290`); arms crossed at the Mourning and when Arcadia is not read (`p2/18:184-186`). "It was not cruel. It was the thing she had decided on the water, said level." (`p2/18:229-230`). "That's what I've got, Clay. Pete's gone and my brother's gone and I've got *them*." (`p2/18:232-234`).
+- **Physical state:** Slept (as the page has it) from about midnight Dec 11 to six; sleepwalked at six in her clothes and socks, eyes open, arms at her sides, did not hear her name, woke standing "all at once" (`p2/17:30-98`). Not hurt. Did not eat on the page.
+- **Knowledge update:** see K-1212-03, -05, -14, -17, -29. She reads the letter (over his shoulder, then standing, then "again in my head"); knows it was written Saturday, "the night Arcadia died", and that Lamar stayed four days; hears nothing from Clay about Ron's *them*. She does not remember the sleepwalk (K-1212-03). She does not know the Brun room exists, or that her own file is in it (K-1212-35).
+- **Pending decision:** Come back tomorrow "and we're going to find out who *them* is" (`p2/18:231-232`).
+- **Plans:** Sit in her own kitchen and read the letter again in her head; return in the morning (`p2/18:231-232`).
+- **Open with:** Clay: she tells him "You'll sleep. You did last night" and does not stay (`p2/18:227-229`); the letter folded into his hand (`p2/17:290-295`); "Go through your parents' things" (`p2/18:239-241`). Lamar: "She wrote you goodbye on Saturday" (`p2/17:213-218`); "That's not a girl saying a thing either" (`p2/17:273`). Page: her brother's loss; Page's shape on the dock is Clay's. Kennedy: in her parents' boat at the Mourning, not near the Fon Brun (`p2/18:117-120`); not on the page together this day.
+- **Notes:** Sleepwalking: **on the page**, first seen by Clay at the fork (`p2/17:30-58`; ECHO `p2/17:56`); told Dec 8 (`p2/01:154-165`; Q180 item 1). Arms crossed all day; uncrossed once (`p2/17:290-292`). "Rachel sees everything a person does with their hands" (`p2/17:206-207`). Says "Okay": none this day. Her father's canvas coat (`p2/18:116`). She says "Arcadia" once, at the arithmetic: "The night Arcadia died" (`p2/17:215`).
+
+### Kennedy Votolato — as of Ep 12 / Scene 4 (the Votolato dock, going up it with one arm, Clay's coat on her, her father at the lit kitchen door)
+
+- **Location:** Her own dock, the kitchen door opening before she reaches it, her father "in the light of it", who "looked past her at the Fon Brun on the water, and at me ... and shut the door" (`p2/20:188-194`). The Votolato boat she took to Clay's dock at dusk (`p2/20:9-14`) is not placed again (Q180 item 5).
+- **Emotional state:** Hair in her mouth for the evening telling; "I'm not sorry, and I'm not going to be" (`p2/20:70-71`); "Fine" (`p2/20:116`); at the water: "I hate that one ... Because it's probably the true one" (`p2/20:179-184`); not chewing her hair in the willow's forty minutes ("watched her father's house the way Ron watches a thing", `p2/20:139-141`). "Did not look back" (`p2/20:191-192`).
+- **Physical state:** Right arm in a sling, sleeve pinned, eleven stitches (`p2/20:12`); ties a line with her left hand and teeth (`p2/20:10-17`); cold; in Clay's coat, hood up in the Fon Brun (`p2/20:129-130`). Nothing else.
+- **Knowledge update:** K-1212-45, -46, -49. She knows her father lied; has the ticket and the key; saw him at Vestavia (the scout shows it); does not know the Brun room exists or that her family has a box (K-1212-50).
+- **Pending decision:** To watch her father; Clay's order of "someone on you" accepted (`p2/20:91-116`).
+- **Plans:** Not stated beyond going in; "the second thing" was the scout (`p2/20:117-119`).
+- **Open with:** Clay: "I need you to find something out"; "Fine"; his coat on her. Mr. Votolato: "My father has never once looked at me while he told me a thing" (`p2/20:53`). Matt: not on the page together this day (he is alone in the Smith boat, `p2/18:117-118`). Neko: unseen, "from tonight". Page: behind the scout.
+- **Notes:** **Hair in her mouth** at the Mourning (`p2/18:119`) and at the dock (`p2/20:34-39`); out of her mouth at "He said the Board" (`p2/20:51-52`) and "On *him*" (`p2/20:93`), in again at the key and the dock's end (`p2/20:81`, `p2/20:179-180`). Pushes through one-armed, takes the boat. "Home before my parents notice" inverted: she goes through her father's coat (`p2/20:68-71`). At the Mourning she looks at the dock and not at her father (`p2/18:119-120`; flag Q180 item 4). Sophomore (`p2/20:100`, `p2/20:130`).
+
+### Mr. Votolato — as of Ep 12 / Scene 4 (the kitchen door of the Votolato dock, in the light, after two hours at Vestavia)
+
+- **Location:** The lit kitchen door of his own house; his dock light went off and his kitchen light came on at a quarter to nine (`p2/20:162-164`); he "stood in the light of it" as Kennedy reached the door, looked at the Fon Brun and shut the door (`p2/20:192-194`). Earlier: the Board's dock at the school at noon, right-hand end, "hands behind him" (`p2/18:109-110`, `p2/18:155-157`); Vestavia from about 6:45 to 8:45 p.m., "two hours with Fisher and the others" (`p2/20:145-164`).
+- **Emotional state:** Face "did nothing" when Mr. Wittle's name was read (`p2/18:156-157`); "did not check anything" (`p2/20:194`). Not otherwise shown.
+- **Physical state:** In a coat at his dock at a quarter to seven (`p2/20:145-147`). Nothing else.
+- **Knowledge update:** None on the page. He has "looked at the boat, not at her" (`p2/20:196`); the page does not say he knows she took it, scouted him, or has the ticket. Writer-side: ETA (not on the page).
+- **Pending decision:** None shown.
+- **Plans:** None shown.
+- **Open with:** Kennedy: shuts the door. Fisher and the Board: Vestavia, two hours. Clay: he looks at him and "did not check anything".
+- **Notes:** Out Tuesday night Dec 10 for four hours in the family boat and in at two (Kennedy; `p2/20:41-47`); a clothier's ticket in his coat, a brass key on his ring (`p2/20:60-84`); "has never once looked at me while he told me a thing" (`p2/20:53`). Nothing confirmed (Votolato revealed Dec 17).
+
+### Page Pinker — as of Ep 12 / Scene 4 (the end of Clay's dock, "where she lives now")
+
+- **Location:** On the Brun dock's end, in front of the Pinkers' launch (`p2/20:222-223`); earlier, in the Pinkers' launch "a hundred yards back" behind the Fon Brun on the scout, then "further back than us" (`p2/20:131-132`, `p2/20:151`); at the end of the Pinkers' line at the school dock (`p2/18:101-102`).
+- **Emotional state:** Not shown; "She did not turn round" (`p2/18:18`); "She looked at me the way she looks at a way in" (`p2/18:57`).
+- **Physical state:** On the dock "all night" Dec 11-12 with her back to the house, facing the Limerock (`p2/18:9-11`). Armed (Ep 10); not described.
+- **Knowledge update:** The train (she brought it); the Board's day; Fisher president and told Fake at eight, and sat an hour; Fake asked about his keys (`p2/18:14-69`). Not shown: what she knows of Votolato, Lamar, or Hark.
+- **Pending decision:** None stated.
+- **Plans:** Stay at the dock; followed the scout "not asked, not refused" (`p2/20:131-132`).
+- **Open with:** Clay: gives him the news on the dock "when we came down"; follows him unasked; "where she lives now". Rachel: Page speaks in her hearing (`p2/18:9-23`; Rachel is present, `p2/18:223`); no exchange. Juztin and the brothers: Clay's plan is to ask Juztin where Mr. Panorama is (`p2/20:254-259`); they are not on the page.
+- **Notes:** "stands where she can see the way in" (`p2/18:57`; Ep 10). Page "had been all night" on the dock (`p2/18:9`; Ep 11 `p2/16:152`). She is not at the hospital, the Mourning's Board dock (she is at the end of the Pinkers' line, `p2/18:101-102`), or the room.
+
+### Mr. Fisher — as of Ep 12 / Scene 2 (the school dock, the Board's front, after "Go home before dark")
+
+- **Location:** The Board's dock at the school at noon, in front, "in the dinner jacket's daytime brother", with Eve Laswell beside him (`p2/18:108-111`). After noon not placed on the page except by the scout: at Vestavia with Votolato "and the others" from about 6:45 to 8:45 p.m. (`p2/20:158-162`). At eight a.m. at the hospital, with Fake for an hour (Page's account, `p2/18:57-69`).
+- **Emotional state:** Said what he was handed: "The Board has done this before" (`p2/18:191`); "Go home before dark. Stay there." (`p2/18:198-200`). He "stood" at Mr. Wittle's name (`p2/18:155`). "He had done it right, Page said." (`p2/18:68-69`).
+- **Physical state:** Not described beyond the coat; "the dinner jacket he had worn on Saturday" is Clay's image, not what he wore (`p2/18:64-68`; ruling 83).
+- **Knowledge update:** None on the page. Board president "as of six this morning" (Page).
+- **Pending decision:** The Board's word: the men "will stay until it is finished" (`p2/18:196-198`).
+- **Plans:** None stated.
+- **Open with:** Eve Laswell: beside him with the paper. Votolato: the right-hand end; later Vestavia. Clay: "He wants you there" (`p2/18:53-57`). Fake: sat an hour.
+- **Notes:** Breathes through his mouth (Ep 5, Ep 7; not on the page this day). Is "the Board's vice president" again in Ep 17 (`p3/11:136`; Q180 item 11). Dies Dec 17 (ruling 25), not on this page.
+
+### Eve Laswell — as of Ep 12 / Scene 2 (the Board's dock at the school, folding the paper after the names)
+
+- **Location:** Beside Fisher on the Board's dock "with a sheet of paper" (`p2/18:110-111`); after reading, "when she had folded the paper" (`p2/18:191`). Not placed after.
+- **Emotional state:** Not shown; she reads in order and does not read Arcadia or the four from November (`p2/18:184-189`).
+- **Physical state:** Not described.
+- **Knowledge update:** None on the page.
+- **Pending decision:** None.
+- **Plans:** None.
+- **Open with:** Fisher: beside him. Clay: she is "the Board's treasurer" (`p2/18:172-173`). Sophie: not named on the page; the LASWELL box is in the room (`p2/19:111`).
+- **Notes:** Reads the names: "Thomas McWaters." ... "Samuel Lovato." (`p2/18:138-161`). "the Board's treasurer" is Clay's identification.
+
+### Matt Smith — as of Ep 12 / Scene 2 (alone in the Smith boat at the school water, bareheaded, in Whitney's coat)
+
+- **Location:** The Smith boat, two boats over from the Fon Brun, in the second row (`p2/18:117-118`); not placed after the boats untie.
+- **Emotional state:** "did not move" at his mother's name (`p2/18:144-146`). Not otherwise shown.
+- **Physical state:** Bareheaded "with the coat Whitney had put on him still on" (`p2/18:117-118`). Nothing else.
+- **Knowledge update:** None shown. He hears his mother's and Whitney's names read.
+- **Pending decision:** None shown.
+- **Plans:** None shown.
+- **Open with:** Clay: two boats over; he is "alone". Kennedy: she is in her parents' boat; "Matt and Kennedy" is not on the page together this day.
+- **Notes:** "He looked at the dock the way he had looked at the water from the Smith bank and he did not move" (`p2/18:144-146`; Ep 10 `p2/09`). Mr. Smith is not named; "No Smith" on the Board's dock (`p2/18:111`).
+
+### Walk-ons — as of Ep 12
+
+- **Location / notes:** The three hundred boats at the school water, "every boat in Laurel Park and most of Flat Rock and a line of Five Points launches" with their lights on (`p2/18:87-96`); the forty to sixty Pinkertons posted one to a Board family's dock, and the eleven on the school dock (`p2/18:18-23`, `p2/18:100-103`); the man in a long coat at the foot of the Snyder dock, "not Park and ... not a Pinker" (`p2/18:25-27`); Whitney's parents "in a boat I did not know", one sound from her mother (`p2/18:121-123`, `p2/18:150-151`); Mrs. Zanaty alone in the Zanaty boat with bread under a cloth, her hand on the cloth at Whitney's name (`p2/18:122-125`, `p2/18:151`); Mrs. Votolato in the Votolato boat (`p2/18:118-119`); Dev "somewhere behind us in the cat; I heard the Mercury" (`p2/18:120-121`); a Pinkerton at the foot of the Votolato dock and the Board's launch men on every dock (`p2/20:13-14`, `p2/20:134-135`); the Pinkers' own line with Page at the end (`p2/18:101-102`). None carries state forward.
+
+### Mentioned only: Lamar Artare, Fake Wittle, Ron Zanaty, Pete Mart, Sophie Laswell, Hark, Mr. Panorama, Neko, Huron, Billy, Dash, Juztin Pinker, Arcadia Snyder, Mr. Wittle, Sam Lovato, Mrs. Smith, Thomas McWaters, the Bruns, the Machine and the Board's others
+
+- **Lamar Artare:** Not on the page. The letter (`p2/17:114-187`); *Saturday*; "Lamar not anywhere" (`p2/18:127`); "the girl who watched him put the ring on" (`p2/17:303`); the east room's wardrobe (`p2/17:67-85`); "Three years in this house with her name on a door upstairs and no box" (`p2/19:167-168`).
+- **Fake Wittle:** In a bed (`p2/18:127`); told by Fisher at eight, asked where his keys were (`p2/18:57-69`); Clay did not go (`p2/18:71-74`).
+- **Ron Zanaty:** "in a bed" (`p2/18:123-127`); "the thing Ron was with" (`p2/19:301-302`); "a boy in a gutter had said *them*" (`p2/17:282-284`). Not visited.
+- **Pete Mart:** "Pete not anywhere" (`p2/18:127`); "Pete's gone" (`p2/18:233`); "Billy and Dash were on the Pete work with Huron" (`p2/20:110`); "Pete's legend" (`p2/19:294`); the MART box (`p2/19:111`).
+- **Sophie Laswell:** Not named in Clay's voice. The empty stern (`p2/18:209-213`); "a girl on a porch" (`p2/20:236-238`); *the girl* (`p2/19:246-264`); the LASWELL box (`p2/19:111`).
+- **Hark; Mr. Panorama:** *Hark* written on the back of the sheet (`p2/19:288-304`); the card "turned face up" (`p2/20:267-268`).
+- **Neko, Huron, Billy, Dash:** Neko "from tonight" on Kennedy (`p2/20:110-112`); Huron with Billy and Dash on Pete (`p2/20:110`). None is seen.
+- **Juztin Pinker:** "whose oldest had come down a quarter mile of corridor ... and had said *Yes sir* to a boy" (`p2/20:255-257`); the man Clay will ask where Mr. Panorama is.
+- **Arcadia Snyder, Mr. Wittle, Sam Lovato, Mrs. Smith, Thomas McWaters:** Dead; Arcadia "read on Saturday" and not today (`p2/18:184-187`); the other four read (`p2/18:138-161`).
+- **The Bruns:** the father's drafting table, plan, stool, capitals; the mother's desk, hand, note (`p2/19:26-60`, `p2/19:270-286`); "the royals of the Park" (`p2/19:222-226`).
+- **Not on the page and not mentioned:** Mr. Smith (by name), Graham Canova, Shin Fisher, Ben Lee, Matt Aurthur, Mr. Snyder, Mr. Bruce, Vance, Van Buuren (the folder's tab hand only, `p2/19:175-176`), Andrew, Oasii, Bishop. Evan Stone is named once, at the oak table the night before (`p2/18:169`); "the boys at the oak" is Lamar's phrase in the letter (`p2/17:181`).
+
 ---
 
 ## Drift warnings

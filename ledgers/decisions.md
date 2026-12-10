@@ -74,6 +74,7 @@ decided, this is where to look.
 - **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
 - **Promoted to:** plot/part-2-week-spine.md (options marked)
 - **Notes:** Closes Q1.
+- **Ep 12 fold (2026-12-10):** Applied in Ep 12: the letter reads as farewell, not confession (`p2/17:114-262`); Lamar absent Dec 11-12 and "not anywhere" at the Mourning (`p2/18:127`); Clay sends nobody after her (`p2/17:119-122`). The May 9 account carries a near-explicit second reading (Q167); Dec 13 stays the first knowing.
 
 ### 2026-12-10 — Ruling 2: who Clay is
 
@@ -119,6 +120,7 @@ decided, this is where to look.
 - **Source:** writer ruling: Chazz Romeo adopted every lead recommendation, "Go with all your recommendations. Whatever works for the story." (`files/R1-rulings.md`)
 - **Promoted to:** none yet
 - **Notes:** Closes Q6.
+- **Ep 12 fold (2026-12-10):** Ep 12 (`p2/18:57-59`) makes Fisher president "as of six this morning" (Mr. Wittle dead); Ep 17 `p3/11:136` has "vice president". Q169; Q180 item 11.
 
 ### 2026-12-10 — Ruling 7: Midnight Ball, Dec 14
 
@@ -344,6 +346,7 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md` § Added under the standing delegation)
 - **Promoted to:** notes/inconsistencies.md (already)
 - **Notes:** FS-18.
+- **Ep 12 fold (2026-12-10):** Applied: the letter is dated *Saturday* (`p2/17:185-187`); Rachel: "the night Arcadia died" (`p2/17:213-218`); the reopen (#39) cut the Dec 9 and Dec 11 references (the sand, the lamp). Found Thu Dec 12 at about six (`p2/17:67-98`).
 
 ### 2026-12-10 — Ruling 32: Bishop's parents line, Dec 19
 
@@ -452,6 +455,7 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none yet
 - **Notes:** With ruling 22.
+- **Ep 12 fold (2026-12-10):** Ep 12 puts the telling of the death at eight a.m. Dec 12, by Fisher (`p2/18:57-69`); the Sacred Society beat is still off the page. Q171.
 
 ### 2026-12-10 — Ruling 44: Sophie's history
 
@@ -596,6 +600,7 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none
 - **Notes:** For the Ep 11 fold.
+- **Ep 12 fold (2026-12-10):** Applied in Ep 12: the Juztin line is "to tell me what they saw, and had said *Yes sir* to a boy" (`p2/20:255-257`). "Rachel's sleepwalk held to Dec 12" is paid (`p2/17:30-98`), but Ep 8 already tells it (`p2/01:154-165`; Q180 item 1). "Who tells Fake" (accepted as drafted): Ep 12 has Fisher at eight on Dec 12, not the night of Dec 11 (Q171).
 
 ### 2026-12-10 — Ruling 60: Ep 16 (Dec 16) objects
 
@@ -731,6 +736,7 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** none
 - **Notes:** For the Ep 12-13 folds.
+- **Ep 12 fold (2026-12-10):** Ep 12 touches no line of it: Huron is on the page once, on the Pete work (`p2/20:110`); it lands in Ep 13 (#40). Settles the sheet's open question 2 (12-B) as to Huron's source (Q179 item 2).
 
 ### 2026-12-10 — Ruling 75: Ep 18 and Oasii
 
@@ -812,6 +818,7 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** read-through (pending; item #100); one clause at Ep 12 `18:65`; the undated cut at Ep 12 `19:137-150`
 - **Notes:** Settles Q163 (Ep 11 notes 5 and 6; decided, parked for the read-through). The Ep 12 items belong to the Ep 12 fold.
+- **Ep 12 fold (2026-12-10):** Verified landed: `p2/18:64-68` (the dinner jacket is Clay's image of Saturday) and `p2/19:136-152` (Whitney's sheet undated, no unknown hand); one leftover, `p2/19:328` "with a date on it" (Q181 item 8; Q180 item 6). Settles Q174 (decided).
 
 ### 2026-12-10 — Ruling 84: Two Week 2 one-liners the fixer flagged, as their own item
 
@@ -821,6 +828,7 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** Week 2 fixer's item #101 (prose pending)
 - **Notes:** Settles Q164. The ledgers carry the prose as written until the one-liner lands (`p2/14:185` still reads "third").
+- **Ep 12 fold (2026-12-10):** The two Ep 12 lines of this ruling are the two verified at ruling 83. The Ep 8 `p2/03:217` and Ep 11 `p2/14:185` one-liners are not Ep 12's and remain as at the Ep 11 fold.
 
 ### 2026-12-10 — Ruling 85: Ep 14 sheet (s2e07-dec-14.md), all ten CANON? accepted as drafted
 
@@ -875,6 +883,24 @@ decided, this is where to look.
 - **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
 - **Promoted to:** prose fix pending (Ep 20)
 - **Notes:** For the Ep 19-20 folds.
+
+### 2026-12-10 — Ruling 91: Ep 11 drift reopened for the fixer (manager's triage)
+
+- **Category:** structure
+- **Decision:** Earlier pages and rulings win. Ron's earphones are since the eighth grade (ruling 73) at `p2/13:353`, `p2/15:304`, `p2/12:34`; `p2/15:204-206` recast to Ep 1's seven freshmen and the ECHO at `:214` fixed; one party count through `p2/15:17-18, :108, :168, :244`; the sleep seam `p2/12:236-239` / `p2/13:16` closed by one clause; Ep 14 `26:203` ECHO path corrected to `20-dec-05-the-rock-porch.md:232-235`. Parked for #100: "two hours before" (`p2/15:299-301`), the Juztin first-outsider seam (`p3/05:38-40` stands), the small counts, and an earphones grep. CANON? Q154, Q155, Q157, Q158, Q160 accepted as drafted.
+- **Why:** Keeper fold d73fe11.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** prose fix pending (Ep 11)
+- **Notes:** Settles Q154, Q155, Q157, Q158, Q160; Q162 and Q165 items split between fix and #100.
+
+### 2026-12-10 — Ruling 92: two keepers
+
+- **Category:** process
+- **Decision:** continuity-keeper-2 keeps the folds in order (#47, #49, #98, then #61, #63, #65, #67, #90, #92, #94). continuity-keeper-3 runs drift checks only on Ep 15-21, read-only, notes to the lead; keeper-2's later folds of those episodes skip the drift check and cite keeper-3's note. story-editor-4 replaces story-editor-3.
+- **Why:** Contradictions reach the fixers while warm.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** none
+- **Notes:** —
 
 ---
 
