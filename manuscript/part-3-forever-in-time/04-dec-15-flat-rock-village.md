@@ -330,16 +330,14 @@ THERE IS NO BEFORE.
 ---
 
 That is what Vance had said on my boat on the second. *The Board has
-never been able to find the before.* I had put it on a shelf. On the
-fourth my own people put it in my hand and I put it in a bag. On the
-fifteenth I read it off a half sheet in the hand of a man who turned
-out to be five thousand years old, and I had carried it eleven days
-to find out what I had already been told twice.
-
-I did not burn it. I thought about it a long time, and I did not,
-because Rule Number One does not permit a man to burn the part of
-the study he does not like. The band went back around the folder and
-the folder went back in the bag. Not this week.
+never been able to find the before.* I had put it on a shelf, and on
+the fourth my own people put it in my hand and I put it in a bag, and
+on the fifteenth I read it off a half sheet in the hand of a man who
+turned out to be five thousand years old. I did not burn it. I
+thought about it a long time, and I did not, because Rule Number One
+does not permit a man to burn the part of the study he does not
+like. The band went back around the folder and the folder went back
+in the bag. Not this week.
 
 She had tied up under my spillway in a boat registered in June in a
 name that began in June, and she had come up the stair cut in the
@@ -356,8 +354,8 @@ and the only person who could tell me what the water said to her is
 in the ground up the Limerock under a stone I would not read, and
 there is no before.
 
-Tomorrow there is a meeting across the water, and I am going to it,
-and I should not have gone alone.
+Tomorrow there is a meeting across the water, and I am going to it.
+I should not have gone alone.
 
 Goodnight.
 
