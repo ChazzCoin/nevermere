@@ -131,9 +131,9 @@ who had not been asked by me, and who I had a word for since Thursday
 and had not said out loud, and I stood in the door and said it in my
 head and did not say it to them, and they looked up.
 
-Mr. Fisher, the Board's vice president, who breathes through his
-mouth, who had read three names on a slope on Sunday. He stood up when
-I came in. I do not know why he stood up.
+Mr. Fisher, the Board's president since the twelfth, who breathes
+through his mouth, who had read three names on a slope on Sunday. He
+stood up when I came in. I do not know why he stood up.
 
 Mr. Bruce, with the assembly face, who had had the key.
 
