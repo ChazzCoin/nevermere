@@ -19,8 +19,8 @@ the ground under the skipping:
 
 - **Movement I — the cover (confessions 1–7).** The surface she built and what it cost to hold. The book opens
   on the sharpest guilt, not on Dec 1.
-- **Movement II — the unravelling (8–14).** Dec 7 to Dec 13 from inside: the boy in the Snyder house, the
-  letter, Hark at the door, the needle, the fall.
+- **Movement II — the unravelling (8–14).** Dec 7 to Dec 13 from inside: the boy who saw her, the letter,
+  Hark at the door, the needle, the fall.
 - **Movement III — the before and the after (15–21).** Who she was before Nevermere (1756, Andrew, the
   training, the Oust, Dale Plackers), and the days after the floor, and the one night she circled the
   whole book: May 9, 2002.
@@ -41,27 +41,30 @@ her register: the lie each one corrects.
 
 | # | Working title | Confession at the center | Dates touched | Book 1 pages it doubles |
 |---|---|---|---|---|
-| 1 | The Toast | She kept her forehead on his neck for fifteen minutes because she had decided that morning to leave, and could not. | Dec 1 morning; Dec 2 dawn | Ep 1 sc1 porch; Ep 1 sc4 bedroom |
-| 2 | Junior Board | What the "project meetings" were: how an ETA agent on the water makes a report, to whom, and what it costs. The first report she ever made on him by name. | Dec 2; three November nights | Ep 2 sc1 balcony; Vance's list |
-| 3 | The Day We Skipped | Dec 3 from inside: she took him across the whole Park to make sure he was seen with her everywhere, and loved every hour of it. | Dec 3 | Ep 3 |
-| 4 | What the Board Knew | How she learned her name was on a list, and from whom; the night she rehearsed leaving. | Dec 2–4 | Ep 2 sc1; Ep 4 |
-| 5 | The Girl | Sophie. Four years of hunting her and the day she knew she had found her, and did not say so to anyone for a week. | Fall 2002; Dec 5–6 | Ep 5–6 |
-| 6 | The Ring | What she saw on his chain and when she understood it. | Dec 9 (Clay wears it); earlier | Ep 9; Ep 4 |
-| 7 | Rachel | The one person who looked. What Lamar did about being looked at. | Dec 1–8 | Ep 1, 5, 8 |
-| 8 | The Saturday | Dec 7 in the Snyder house: why she went, who saw her, what the boy said, what her hands did. | Dec 7 afternoon | Ep 7 (off page); Ep 13 confession |
-| 9 | The Suite | Sitting in Clay's room afterward; the Artare Suite; writing the letter; Hark at the door with her own reports in his hand. The turn (§ The turn). | Dec 7 evening | Ep 7 sc4 evening block; Ep 12 letter |
-| 10 | The Last Real Day | Dec 9 from inside: a farewell tour disguised as a date. Every stop chosen. | Dec 9 | Ep 9 |
-| 11 | The Night of the Red Hills | Dec 10–11: the hospital, Ron, the door; leaving at first light. | Dec 10–11 | Ep 10–11 |
-| 12 | Two Days | Dec 11–12 with Hark: what the other side is, what she is for now, the needle explained. The letter found without her. | Dec 11–12 | Ep 11–12 (absence) |
-| 13 | The Front Room | Dec 13: what she told him and what she left out; the needle; the floor; what she heard him say as she went down. | Dec 13 afternoon | Ep 13 sc3 |
-| 14 | Carried Out | The staged death from inside: what was done with the body, who carried, where she woke, the first thing she asked, and the first thing Hark asked of his right hand. | Dec 13 night–Dec 15 | Ep 13–15 (canon-side blocks) |
+| 1 | The Toast | She kept her forehead on his neck for fifteen minutes because she had decided that morning to leave, and could not. | Dec 1 morning to night; Dec 2 dawn | Ep 1 sc1 porch; Ep 1 sc2 dock; Ep 1 sc3 channel; Ep 1 sc4 bedroom; Ep 2 sc1 balcony |
+| 2 | Junior Board | What the Monday "project meetings" were: a real Junior Board seat with an off-calendar ETA contact under it (not Hark; ruling 21); how an agent on the water reports, to whom, and what it costs. Her Dec 2 report was the first that **left him out** (ruling 13); no report of hers ever named him as the boy. | Dec 2 (the balcony, the contact after eight, the night); three November nights; Fri Nov 29 | Ep 2 sc1 balcony; Ep 2 sc2 Vance's list (the items it names); Ep 2 night, asleep at his neck |
+| 3 | The Day We Skipped | Dec 3 from inside: one day off the ETA's clock, spent cataloguing the lake and saying goodbye without saying it (S1:218-221; ruling 22), and she loved every hour of it. She keeps the waking hour Clay keeps (ruling 27). | Dec 3 | Ep 3 |
+| 4 | What the Board Knew | How she learned her name was on the Board's list, and from whom, before Clay was told it; the night she rehearsed leaving; the day and night she was gone. | Dec 2 (the hour Vance told Clay); Dec 4 kitchen and door (ruling 24); Dec 4 night to Dec 6 about four | Ep 2 sc2 (the fact of the list); Ep 4 sc1 kitchen and door, the school sightings; Ep 5 (absence only); Ep 6 sc2 her return down the dock |
+| 5 | The Girl | Sophie: three years on the water before she found her; the week she knew and told no one; then the report that started the killing. Found and reported before May 9, 2002, early in the year (ruling 11, 30; month proposed in the Movement I spine, CANON?). Who Sophie is stays fenced (§ E). | Dec 7 (the name at the Ball); early 2002 (the finding, the week, the report); spring 2002 | Ep 7 the walk: the drunk's "Sophie Laswell" and her glass (p1/27:256-260) |
+| 6 | The Ring | What she saw on his chain and when she understood it. | Dec 9 (he does the clasp in the Suite); Dec 1 (the hand over the ring); May 8, 2002 (from the door, as her letter says); autumn 2002 | Ep 9 sc4 Suite; Ep 1 sc4 bedroom; Ep 12 letter (the ring paragraph only) |
+| 7 | Rachel | The one person who looked. What Lamar did about being looked at. | Dec 6; Dec 8 dusk (the words to Rachel, ruling 24); Dec 4 night; the autumn three-in-the-mornings | Ep 4 (Rachel asks for her, reader-side); Ep 6 (the question, the golf ball, the lantern path, the island minute); Ep 8 (the dock at dusk) (ruling 20) |
+| 8 | The Saturday | Dec 7: the leased house Arcadia saw her go into and come out of (ruling 18, CANON?), the Pinkers she knew were behind her and lost to the water (ruling 19, CANON?), what the boy said, what her hands did. Cause of death CANON?, consistent with p1/28:113-153. | Dec 6 dock (her back to him); Dec 7 from the fitting to before five | Ep 6 dock; Ep 7 (the body); Ep 11 (Juztin's account); Ep 13 confession |
+| 9 | The Suite | The afternoon before five on the end of his bed; the small hours after the Ball (about 12:05 to before 3:30 a.m. Dec 8): the Artare Suite, the letter ("Saturday" by the Park's reckoning), Hark at the door with her own reports in his hand. The turn (§ The turn). Runs into Dec 8, her first day with the needle (ruling 24). | Dec 7 before five; Dec 8 small hours and day (ruling 15) | Ep 7 sc1 the bed at five; Ep 7 the boathouse stair; Ep 8 (cold side of the bed, the thermos, the room); Ep 12 letter |
+| 10 | The Last Real Day | Dec 9 from inside: a farewell tour disguised as a date. Every stop chosen. Coffee at Rabbit Island, breakfast on the balcony laid before four (ruling 17). "Four is hers" stays hers (ruling 27). | Dec 9 | Ep 9 |
+| 11 | A Quarter to Five | Dec 10 from inside: the Smith house, the dock, the hospital, the eleven things; Ron as he is on Dec 10; leaving "a quarter to five, in the dark" on Dec 11. She witnesses nothing of Ron's turn, the vault door or the Red Hills (ruling 14). | Dec 10; Dec 11 to 4:45 a.m. | Ep 10; Ep 11 (the boat with no light, as told) |
+| 12 | Two Days | Dec 11–12 with Hark: what the other side is, what she is for now, the needle explained. The letter found without her (as Hark told her). | Dec 11 4:45 a.m. to Dec 13 afternoon | Ep 11–12 (absence) |
+| 13 | The Front Room | Dec 13: what she told him and what she left out; the needle; the floor. Sophie, Rachel, Kennedy, Page and Huron are in the room; her look at Sophie first is hers to account for, what Sophie is stays fenced (ruling 25). Her last words are "Don't —" (ruling 17). What she perceived after she fell is CANON?; she cannot narrate the room after the men close round her. | Dec 13 afternoon | Ep 13 sc3 |
+| 14 | Carried Out | The staged death from inside: where she woke, the first thing she asked, and the first thing Hark asked of his right hand. Who carried her and by what route only as she was told it (§ D). She does not know a funeral was held (ruling 28). | Dec 13 night–Dec 15 | Ep 13 (the men in no coats) |
 | 15 | Sylvie | 1756. An orphan in a war and a man named Andrew who found her. | 1756–1780s | — |
-| 16 | The Dose | M83; the training; what a traveler is for; Hark as teacher. | 1780s–1800s | — |
-| 17 | Dale | The Oust; capture; a man who did the work himself, under his own name. What he took and what he put in its place. | the Oust; the years after | — |
-| 18 | Stop Digging | The school records, the post-it, the tampered page; the first time she disobeyed the ETA without knowing why. | Junior year (2000–01) | — |
-| 19 | The Dam | How they met: a boy with his feet over the edge. The night she was not looking for him. | Her first year on the water (year not fixed in canon) | Ep 3 (the dam) |
-| 20 | The Room | May 9, 2002. The parents. The document in Hark's hand. And the night months later when she went back and Hark was waiting. | May 9; fall 2002 | Ep 13 (Hark tells Clay); Ep 21 |
-| 21 | Wait | After: Andrew's face; the years she was told to expect; what she asks of the one who will read this. The title is the word she has been saying under every chapter. | 2003 | Ep 21 coda (the spine on the shelf) |
+| 16 | The Dose | M83; the training; what a traveler is for; Hark as teacher. No chapter places her in or near 1888–1895 or gives her knowledge of the Fall (ruling 23). | 1780s onward | — |
+| 17 | Dale | The Oust as her own capture only; a man who did the work himself, under his own name. What he took and what he put in its place. Nothing of the village, the children or Hark's stripping (ruling 23). | the Oust; the years after | — |
+| 18 | Stop Digging | The school records, the post-it, the tampered page; the first time she disobeyed the ETA without knowing why. | Junior year (2001–02: she and Clay share a class, p1/01:93; arrival summer 1999, ruling 12) | — |
+| 19 | The Dam | How they met: a boy with his feet over the edge. The night she was not looking for him. | Summer 1999, her first month on the water; Clay 14 (ruling 12; p1/10:170-187) | Ep 3 (the dam, as Clay tells it) |
+| 20 | The Room | May 9, 2002. The parents. The document in Hark's hand. And the night months later when she went back and Hark was waiting. Says what her letter left out (the night before six, the room, the document); never makes the letter say what it did not (ruling 16). | May 8–9; autumn 2002 | Ep 1 sc4 (the ring night, as Clay tells it); Ep 12 (her letter's May 9 paragraph, p2/17:148-170) |
+| 21 | Wait | After: Andrew's face; the years she was told to expect; what she asks of the one who will read this. The title is the word she has been saying under every chapter. | 2003 | Ep 21 coda (the spine on the shelf; reader-side only: she does not know the library, § D) |
+
+Rows reconciled 2026-12-10 to the crew's R1 rulings 11-33 (`files/R1-rulings.md` in the crew folder) and the Lamar
+index § C. Movement I detail: `movement-1-spine.md`.
 
 Chapter 20 is the center of gravity the whole book circles; it is placed late on purpose. Chapter 21 earns the
 volume's name on its last page.
@@ -91,7 +94,7 @@ brainwashing (§ The arc, step 5); on Dec 7 in the Artare Suite Hark tells her t
 and the only way to protect Clay is to die, and winks (§ Real history). What the bible does not say is the lever.
 
 **Lead's proposal (CANON? until Chazz confirms; the Movement II spine develops it):** the ETA found the boy through
-her. Every report she filed on Clay in four years (the inventory Clay mistook for charm) is what put his parents on
+her. Every report she filed on Clay in three years on the water, none of them naming him as the boy (ruling 13), (the inventory Clay mistook for charm) is what put his parents on
 the May 9 list, and her Dec 7 orders, after Arcadia, are to deliver Clay himself before the Park Walk. Hark does
 not argue with her. He shows her her own reports, in her own hand, laid against the Bruns' file, and then asks
 what the next one will say. Then the needle: her death takes the ETA's eyes out of the Brun house and tells the
