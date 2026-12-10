@@ -44,7 +44,7 @@ Sacred Society):
 **Melancholia fell to Bishop.** Both of Sophie's Royal guardians
 **died during the Fall, sacrificing themselves so she could escape
 forward.** She traveled ahead to **~1998 Nevermere**, embedded as
-the Laswell family's daughter, found Clay, and has been near him
+the Laswell girl (Eve's niece; ruling 103, M2-10, CANON? for Chazz), found Clay, and has been near him
 ever since.
 
 She is **Subject S-01** in Melancholia's final transmissions:
