@@ -136,7 +136,7 @@ She put the bag into my hands. One bag. She did not say it. Her hand rested on i
 
 Then she put two fingers to the neck of my dress, where the chain went under it, and lifted the chain a little, so that I would feel what was on it against my skin, and let it fall back, and said: That is the one thing you do not lose. Everything else you can put down.
 
-I had worn it since my first winter in that city, under my dress, where it had been put by the two of them one evening at the table without a word about why, and I had not asked, because in that house a thing nobody said was a thing you asked once, and I had spent my once on the door. It is the one thing I own. I have told you that. I will say what it is in its place. She had never touched it before.
+I had worn it since my first winter in that city, under my dress, where it had been put by the two of them one evening at the table without a word about why, and I had not asked, because a thing done in that house without a word was a thing you did not ask about. It is the one thing I own. I have told you that. I will say what it is in its place. She had never touched it before.
 
 She said: Go down. Do not stop on the steps.
 

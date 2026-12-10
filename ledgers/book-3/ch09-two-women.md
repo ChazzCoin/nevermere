@@ -8,7 +8,7 @@ door as the one thing not to lose; M2-2 no year; M2-6 (a) no death on the page),
 4:9 promised, "once more after that"; the rest of the chapter nameless as ch 6-8), 79 (the lamp lit by the woman with the
 lamp, no reason for the colour), 77 (hand on stone Laurel's: not used here; no counting as tic), 74 (ages), 72/72a, 97 (§ D
 below). Item target 3,500-4,500 words (the spine's 2,000-2,500 superseded by the card).
-Prose words (headers and HTML comments stripped): **4,425**. Whole file by `wc -w`: 4,962 (after the ruling 106 pass below).
+Prose words (headers and HTML comments stripped): **4,420**. Whole file by `wc -w`: 4,957 (after the ruling 106 pass and the ring-line fix below).
 
 ## What it holds
 Frame: the porch before light, "I will have to sit through a whole day to reach" the dusk; "This is the part their names were
@@ -165,3 +165,8 @@ enough" cut; "the water in the street behind us" → "the water loud behind us";
 the boat came up it" → "the street ended in the water, as ours did, and the boat came along below it"; "the way the water
 went, down" → "along the water". The water is where it always was: at the steps, at the foot of every street, loud since the
 wall. Five-gram rerun vs p3/27, p3/10, p1/19, p1/20: 0. Prose words 4,425. Em dashes 0, numerals 0.
+
+## Fix with ch 10 (2026-12-10)
+09 ring paragraph: "a thing you asked once, and I had spent my once on the door" read as one question allowed in the house,
+against ch 3/4/5 (each thing asked once); now "a thing done in that house without a word was a thing you did not ask about".
+Ch 10 carries the matching line. Five-gram rerun 0.
