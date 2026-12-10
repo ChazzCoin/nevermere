@@ -79,10 +79,22 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   - Ep 1 / Bedroom: he tells her the ring's truth, which no one else
     has heard. She tells him to wait. Her hand over the ring
     (`04:94-161`).
+  - Ep 2 / Balcony: coffee from his mother's chicory tin, her shoulder
+    in his, the boats named (`05:79-109`). She leaves for a "project
+    meeting" and "did not perform leaving" (`05:113-148`).
+  - Ep 2 / Fon Brun: the Board names her last on its list; he shelves
+    it and tells no one (`05:377-438`). He does not defend her and does
+    not disbelieve.
+  - Ep 2 / Night: she is in real sleep in his bed; he does not ask
+    where she has been since a quarter to eight (`08:291-301`).
 - **Knowledge tension:** She knows she is ETA; he does not
   (knowledge.md § Lamar is ETA). He has told her the ring's meaning;
   she now knows it (K-1201-05).
 - **Notes:** The spine's arc beat for Dec 1, "Establishment", is met.
+  Ep 2: the spine's "small absence" beat for Dec 2 is met; her day is
+  only residue (`05:103-104` "I am less sure now"). Knowledge tension
+  added: he knows she is on the Board's list; she is not shown knowing
+  that he knows (K-1202-03).
 
 ### Clay ↔ Pete
 
@@ -122,6 +134,9 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - **History:** —
 - **Trajectory:**
   - Ep 1 / Dock: the not-looking (K-1201-04).
+  - Ep 2 (neither on the page together): Kennedy and her father are on
+    the Board's list; "before my parents notice" comes back to Clay from
+    Vance "as though it were a line in a ledger" (`05:269-282`).
 - **Knowledge tension:** Canon: her father is ETA, revealed Dec 17
   (`characters/supporting.md:38`). On the page, nothing.
 - **Notes:** —
@@ -155,9 +170,70 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   his sophomore year (`02:254-256`).
 - **Trajectory:**
   - Ep 1 / Dock, Channel: the look, held.
+  - Ep 2 / Fon Brun: Vance names Arcadia first on the Board's list: he
+    had the curfew before it was signed; he "came back onto the water in
+    the fall" (Vance's claim, `05:257-265`). "*So do I*, I did not say"
+    (`05:267`).
 - **Knowledge tension:** Canon: Arcadia suspects Lamar
   (`characters/supporting.md:8-12`). Not on the page Dec 1.
 - **Notes:** Canon: dead Sat Dec 7.
+
+
+### Clay ↔ Vance
+
+- **Current status:** New. The Board's freshman liaison to the Machine
+  president, seated "now" (`05:197-202`).
+- **Public face:** "Mr. Brun", then "sir" (`05:191-197`).
+- **Real dynamic:** Clay likes him for looking at him when he said
+  "I'm sorry about your parents" (`05:204-210`). Vance gives the list
+  well; Clay tells him so (`05:444`). Vance turns up at the projection
+  booth unbidden (`06:224-226`).
+- **History:** None before Dec 2. Not one of Sunday's seven
+  (`05:185-187`).
+- **Trajectory:**
+  - Ep 2 / Fon Brun: the list; "the names stay on the boat"; "I don't
+    talk" (`05:250-460`).
+  - Ep 2 / School: at Clay's side through the day; left by a Board
+    launch that "had not been there at three" (`06:388-389`).
+- **Knowledge tension:** Clay lied to him about Van Buuren
+  (`05:331`). Vance knows what the Board told him; how the Board has
+  Van Buuren is unexplained.
+- **Notes:** Forward hint: "I have changed my mind about him twice
+  since" (`05:178-180`). See foreshadow FS-13.
+
+### Clay ↔ Sophie
+
+- **Current status:** Friends (`07:83`). She asked to meet; she has
+  never asked before (`07:86-88`).
+- **Public face:** —
+- **Real dynamic:** He had been looking forward to it all day "without
+  once letting myself notice" (`06:384-386`). She cancels by text, no
+  reason; he has "known her long enough to know that and not long
+  enough to know why" (`07:196-199`).
+- **History:** Known for some time; not detailed.
+- **Trajectory:**
+  - Ep 2 / Mondamin: the missed meeting (`07:79-199`).
+- **Knowledge tension:** Canon: she is the girl ETA hunts and Hark is
+  her guardian (`plot/part-1-whos-the-girl.md:32`;
+  `characters/sophie-laswell.md:212`). Clay knows none of it.
+- **Notes:** Clay holds her introduction for "her own hour" (`07:81-82`):
+  Thu Dec 5 per plot. Sheet s1e02 open question 7: who asked for the
+  meeting.
+
+### Clay ↔ Graham Canova
+
+- **Current status:** Machine colleagues; Bridgewater rep.
+- **Public face:** Plays Laurel Park Friday; admits the Dawson knee
+  (`08:72-75`).
+- **Real dynamic:** "Or it's always been here." Clay has no answer
+  (`08:127-139`).
+- **History:** Bridgewater is outside the wall and "has never forgotten
+  it" (`08:127`).
+- **Trajectory:**
+  - Ep 2 / Basement Table: the two positions both left on the table.
+- **Knowledge tension:** —
+- **Notes:** Seeds the plot's Dec 4 disagreement (sheet s1e02 open
+  question 4).
 
 ---
 
@@ -174,6 +250,21 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   we always divided up" (`02:361-364`). A night with all of them is a
   Fon Brun night (`02:387-389`).
 - The two "we will"s, Pete's and Lamar's (`02:237-243`).
+- Ep 2: the gang is not together. Pete and Matt are at the stadium
+  wall; Lamar is off page; Kennedy and Arcadia are on the Board's list.
+
+### The Machine (Clay, the Basement Table, the school circle, Sunday's seven)
+
+- Ep 2 / Projection booth: the order assembles without a call in ninety
+  seconds, "because that is what the thing is *for*" (`06:213-216`).
+  Clay's order: be furniture (`06:240-256`).
+- Ep 2 / Stadium: the "eight of us who ran that school" put McWaters
+  away and talk about a knee (`06:363-373`). Clay: the Board is a
+  Machine (`06:339-346`).
+- Ep 2 / Basement Table: business done before the killing (`08:67-90`).
+  The Seat Member's chair empty "as it is most Mondays" (`08:42-44`).
+  Clay's word goes unquestioned at the door, which he fears
+  (`08:276-278`).
 
 ---
 

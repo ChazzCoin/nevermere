@@ -111,9 +111,75 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   arrival (`notes/inconsistencies.md § McWaters`, Closed). Not
   witnessed by Clay.
 
-### Day 2 — Mon Dec 2, 2002 (Ep 2)
+### Day 2 — Mon Dec 2, 2002 (Ep 2, *Oh Hark!*)
 
-<!-- Fold when Ep 2 is drafted. -->
+Paths are `manuscript/part-1-whos-the-girl/`.
+
+- Morning, Clay's bedroom, Brun house: Clay wakes on "maybe two hours"
+  of sleep (CANON?-flagged, open-questions Q17); Lamar's side of the
+  bed cool, balcony door open. [`05-dec-02-the-balcony.md:16-26`]
+- A quarter to eight, the stone balcony off Clay's room (built 1908,
+  CANON?-flagged): Clay and Lamar watch Laurel Park go to school by
+  boat down the Limerock; chicory coffee. Present: Clay, Lamar.
+  [`05-dec-02-the-balcony.md:30-109`]
+- Same, as the line thins: Lamar leaves for a Junior Board project
+  meeting in her own small outboard, up the Limerock. Last on-page
+  sight of her until night. [`05-dec-02-the-balcony.md:113-148`]
+- 7:52 a.m., Clay's dock: a grey Board launch drops Vance and backs
+  off. [`05-dec-02-the-balcony.md:154-172`]
+- Then, the Fon Brun from the Brun dock out the Limerock and the open
+  channel to the LPHS senior dock: Vance gives the Board's list.
+  Present: Clay, Vance. [`05-dec-02-the-balcony.md:212-460`]
+- School entrance, then hallway and stairs (Ron passes; the school
+  reporter; a passing junior girl). Present: Clay; Ron; the reporter.
+  [`06-dec-02-the-school.md:19-134`]
+- First period, chemistry, second-floor corner lab, about four minutes
+  in: Huron, "Mr. McWaters has been found dead in his home this
+  morning." Clay sends Huron to Donnie at the middle school, then
+  leaves class. Present: Clay, Huron, the class, the teacher
+  (unnamed). [`06-dec-02-the-school.md:138-199`]
+- About ninety seconds later, the PROJECTION booth behind the
+  auditorium: "Nobody raises anything." Present: Clay, Billy, Neko,
+  Dash, Vance. [`06-dec-02-the-school.md:203-266`]
+- Second through sixth period: no scene. [`06-dec-02-the-school.md:268-270`]
+- Three o'clock to sundown (about forty minutes on the page), the
+  stadium's south wall above the home tunnel. Present: Clay, Pete,
+  Matt, Fake, Billy, Neko, Page Pinker, Vance.
+  [`06-dec-02-the-school.md:274-382`]
+- After sundown: Vance leaves the senior dock in a Board launch that
+  "had not been there at three". Clay runs the Fon Brun home alone and
+  swaps to the dinghy. [`06-dec-02-the-school.md:388-393`]
+- About four minutes, Brun house kitchen: empty; Lamar's mug upside
+  down on the drainboard; Clay takes the dinghy key.
+  [`07-dec-02-cafe-mondamin.md:14-28`]
+- A quarter to five, Cafe Mondamin, upper deck over the slough,
+  Melancholia Village (CANON?-flagged name): Clay waits for Sophie for a
+  five o'clock meeting she asked for. The old woman at the next table
+  says "Hark" four times, then seizes; the medical launch takes her
+  within six minutes. Present: Clay, the old woman, the deck boy, two
+  medical-launch men. [`07-dec-02-cafe-mondamin.md:44-183`]
+- Then: Sophie's text, "cant make it tonight". Clay leaves by dinghy
+  south toward Flat Rock. [`07-dec-02-cafe-mondamin.md:187-228`]
+- After five (the table had waited "since five"), the Captive Mind,
+  Flat Rock: the Basement Table meeting. Present: Clay, Evan Stone,
+  Shin Fisher, Ben Lee, Matt Aurthur, Graham Canova; the Seat Member's
+  chair empty. [`08-dec-02-the-captive-mind.md:14-142`]
+- Same, during "five weeks": a freshman (one of Sunday's seven) comes
+  down with a lantern, "We found the end." Six go down the vault
+  corridor; four more freshmen wait at the first turn; the metal door
+  does not open. [`08-dec-02-the-captive-mind.md:146-282`]
+- Night, under the curfew: Clay runs the dinghy home alone, nobody on
+  the water. Lamar in his bed in real sleep; he does not wake her.
+  Present: Clay, Lamar. [`08-dec-02-the-captive-mind.md:286-311`]
+- [off-page] Lamar from about 7:50 a.m. to night: "project meeting",
+  per her; Vance says the meeting is not on the Junior Board calendar
+  (`05:394-396`). See `ledgers/negative-space.md` Unit 2.
+- [off-page] McWaters "found dead in his home this morning"
+  (`06:161`), eleven hours after the dock news (`06:171-175`;
+  open-questions Q19).
+- Clock conflict inside Ep 2: Clay is due at Mondamin at five
+  (`06:384-386`; `07:87`) and the Basement Table had been called for
+  five, "because I had said five" (`08:48-50`). See open-questions Q25.
 
 ---
 
@@ -136,6 +202,12 @@ As established on the page in Ep 1 (the bible holds the deep past):
   Reader's Path his first time on the Jump. [`01-dec-01-cold-open.md:166-177`]
 - 1908: Clay's great-grandfather builds the stone dock.
   [`02-dec-01-the-dock.md:19-22`]
+- 1908: the same great-grandfather hangs the stone balcony off the
+  second floor (CANON?-flagged). [`05-dec-02-the-balcony.md:30-38`]
+- 1914: Laurel Park High School built (canon, `bible/factions.md:32`).
+  [`06-dec-02-the-school.md:22-24`]
+- The year Clay was born: his father pays for the senior-dock slot with
+  Clay's name on it. [`05-dec-02-the-balcony.md:400-401`]
 - Clay's freshman year: his first Jump ("four years on the Jump").
   Elected Machine president by sophomore year.
   [`01-dec-01-cold-open.md:327-328, 510`]
@@ -148,6 +220,18 @@ As established on the page in Ep 1 (the bible holds the deep past):
   `ledgers/open-questions.md` § "The ring night: Tuesday or Wednesday".
 - June (year not stated on the page): Clay gets the ring chain halfway
   on and cannot do the clasp. [`04-dec-01-bedroom.md:98-101`]
+- Clay's eighth grade: Ron starts wearing dead earphones.
+  [`06-dec-02-the-school.md:82-84`]
+- The week after his parents' deaths: Clay starts drinking coffee black,
+  "the way my father drank it". [`05-dec-02-the-balcony.md:79-80`]
+- The fall of 2002: the Board seats Vance, a freshman, as Machine
+  liaison (CANON?-flagged, `05:189`). Arcadia "came back onto the water
+  in the fall" (Vance's claim, `05:263-264`). Mrs. Zanaty goes to the
+  Board twice "since October" (`05:294-295`).
+- November 2002: the Board has Lamar leaving the Park three times
+  after midnight and back before light (Vance's claim, `05:391-393`).
+- Fri Nov 29: Lamar tells Clay at the Rock Cafe about Monday's Junior
+  Board meeting. [`05-dec-02-the-balcony.md:117-126`]
 - About a month before Dec 1: the first killing on the water; two
   the next week, three the week after, four the week after that.
   "Four dead on the water in a month"; the Board silent.

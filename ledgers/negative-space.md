@@ -92,6 +92,45 @@ as fact.
 |-----------|----------|----------|------|---------------------|--------|
 | Lamar | On the page; she goes up to the house ahead of Clay (`03:144-146`), unseen for a minute | Unseen interval between the bank and the bed | — | FS-03 (the ring room) | confirmed (interval only) |
 
+### Unit 2 — Ep 2, Mon Dec 2 (*Oh Hark!*)
+
+Paths are `manuscript/part-1-whos-the-girl/`. Only what the prose or
+canon fixes; the rest marked tentative with its source.
+
+#### All day — about 7:50 a.m. to night (Lamar's absence)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Lamar | Not stated. Left the Brun dock in her own outboard, up the Limerock (`05:139-148`); not in the house before Mondamin (`07:17-23`); in Clay's bed by night (`08:291`) | Per her: Junior Board project meeting, Park Walk theme (`05:117-118`). Per Vance: not on the Junior Board calendar (`05:394-396`). Spine options, writer-side: real JB meeting, ETA contact, or Hark (`plot/part-1-week-spine.md:167-175`) | not stated | FS-01; knowledge.md § Lamar is ETA | confirmed (absence); tentative (activity) |
+| Sophie | Not stated. Not at school (`07:84-85`) | Cancels the five o'clock Mondamin meeting by text, no reason (`07:196`) | — | Q24; relationships § Clay ↔ Sophie | confirmed (absence, cancellation); tentative (all else) |
+| Hark | Not fixed | Spine: may have seeded the Board's suspicion (Vance's seam; Van Buuren "from three directions") (`plot/part-1-week-spine.md:173-175`) | — | FS-05, FS-10 | tentative (spine) |
+| Kennedy | Not on the page | On the Board's list with her father (`05:269-277`) | — | FS-06 | confirmed (absence only) |
+| Arcadia | Not on the page | On the Board's list; "came back onto the water in the fall" (Vance, `05:263-264`) | — | FS-02 | confirmed (absence only) |
+| Rachel | Not on the page | Not mentioned Dec 2 | — | — | confirmed (absence only) |
+
+#### Scene 2 — morning, LPHS (chemistry onward)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| McWaters' house | McWaters' home | Finds him "this morning" (`06:161`), eleven hours after the dock news | not stated | FS-11; open-questions Q19 | confirmed (prose claim); who found him unstated |
+| Huron | To the middle school | Finds Donnie and sits with him (`06:186-188`) | Donnie McWaters | — | tentative (ordered; not shown) |
+| Huron's source | Not stated | Huron had the news before first period | — | FS-11 | tentative |
+
+#### Scene 3 — about 4:45 p.m., Cafe Mondamin
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The old woman | "Where they take everybody" by medical launch (`07:181-183`) | Unstated after the launch; alive on the board, still breathing the word (`07:168-169`) | two medical-launch men | FS-05 | confirmed (departure); tentative (fate) |
+| Whoever called the launch | Not stated | Called it within six minutes; not Clay, not the deck boy (`07:164-165`) | — | FS-09 (`07:181-183`) | tentative |
+
+#### Scene 4 — evening, the Captive Mind
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The Seat Member | Not stated | Absent "as is most Mondays" (`08:42-44`); canon Seat Member is Stephen Wittle, Fake's father (`characters/supporting.md:124`) | — | — | confirmed (absence) |
+| Graham Canova | Two hours of open water back to Bridgewater under the curfew (`08:57-58`) | Not shown | — | — | tentative |
+| Vance | Left LPHS by a Board launch after sundown (`06:388-389`) | Not shown after | — | FS-13 | confirmed (departure) |
+
 ---
 
 ## Off-page arcs

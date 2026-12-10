@@ -132,6 +132,10 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
     (Bishop) or Dec 21 (Sophie).
 - **Status:** open
 - **Notes:** —
+  Ep 2 fold (2026-12-10): Ep 2 uses the village and cafe names under a
+  CANON? flag pending this ruling (`07-dec-02-cafe-mondamin.md:34`;
+  the flag cites `bible/melancholia.md:199-206`). The word appears only
+  as the village's name.
 
 ### Q6. Thu Dec 5 Board roster
 
@@ -300,6 +304,15 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Status:** open
 - **Notes:** Prose fix for the Ep 1 drafter's card. It also sets Clay's
   sleep debt going into Ep 2.
+  Ep 2 fold (2026-12-10): Ep 2 opens "I slept maybe two hours" under a
+  CANON? flag citing this question (`05-dec-02-the-balcony.md:16-18`),
+  and he is on the balcony at "a quarter to eight" (`05:51`). Two hours
+  of sleep ending at 7:45 means he slept by about 5:45, before a
+  December sunrise; Ep 1 has him asleep into the sunrise
+  (`04:146-148, 183-187`). The sheet (s1e02:250-251) reads the two as a
+  match. If the sunrise stands, "two hours" is closer to one; if the
+  ruling is midnight, two hours is short. Either ruling touches
+  `05:16`.
 
 ### Q18. The ring night: Tuesday or Wednesday?
 
@@ -338,6 +351,13 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
     rumor Clay heard Sunday.
 - **Status:** open
 - **Notes:** For the Ep 2 drafter. No prose edit needed in Ep 1.
+  Ep 2 fold (2026-12-10): Ep 2 drafted the first option's frame with the
+  "this morning" wording kept as a deliberate flag: Clay already knew,
+  and he counts "eleven hours" between the dock and the house
+  (`06-dec-02-the-school.md:165-180`; recap `08:305-306`). Sheet
+  s1e02 open question 2 asks the writer whether the gap is meant; if
+  not, Huron's line becomes "found last night" and both passages are
+  cut. Foreshadow FS-11.
 
 ### Q20. Arcadia's age relative to Rachel
 
@@ -357,6 +377,10 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Status:** open
 - **Notes:** Corrected 2026-12-10 per review #13: `02:258` never names
   the sister, so the prose does not by itself make Rachel older.
+  Ep 2 fold: Vance says Arcadia "came back onto the water in the fall
+  and nobody's sure why" (`05-dec-02-the-balcony.md:263-264`), which
+  leans toward "home from away" (the second option). It is Vance's
+  claim, not a fact.
 
 ### Q21. Matt's "brother-in-law-by-our-conventions"
 
@@ -439,6 +463,189 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Status:** open
 - **Notes:** Ep 2 (Dec 2, drafted) does not raise it either (grep
   "girl" over `05-` to `08-`: no hit refers to a sought girl).
+
+### Q25. Ep 2: Mondamin at five and the Basement Table at five
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 2 drift check
+- **Why it matters:** Clay is due to meet Sophie at Mondamin at five
+  (`06-dec-02-the-school.md:384-386`; `07-dec-02-cafe-mondamin.md:86-87`)
+  and the Basement Table "had been waiting since five, because I had
+  said five" (`08-dec-02-the-captive-mind.md:48-50`). The President set
+  both for the same hour, by his own word, on a day he had looked
+  forward to the first all day.
+- **Options:**
+  - Move the Basement Table to a later hour (six, or "after supper"),
+    and keep "I'm late. I know."
+  - Make the double-booking deliberate and say so in a line (he meant
+    to be late to the table).
+- **Status:** open
+- **Notes:** Prose fix for the Ep 2 drafter. No canon fixes the hour.
+
+### Q26. The balcony off Clay's room, built 1908 (Ep 2 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, `05-dec-02-the-balcony.md:38` (CANON?)
+- **Why it matters:** An invented date, "the same year as the dock", by
+  Clay's great-grandfather. It joins 1895 and 1908 in Clay's chain of
+  dates (`06:22-24`; foreshadow FS-09), so a reader may take it as a
+  clue.
+- **Options:** Keep 1908 as family lore and add it to `bible/`; or drop
+  the year from `05:30-31`.
+- **Status:** open
+- **Notes:** Review #14 fix 3.
+
+### Q27. Mrs. Taylor as adult adviser to the Junior Board (Ep 2 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, `05-dec-02-the-balcony.md:122` (CANON?)
+- **Why it matters:** "Mrs. Taylor wants it by Thursday" (`05:117-118`)
+  puts Whitney's mother over the Junior Board's Park Walk committee.
+  `characters/supporting.md` and `bible/factions.md` name Mrs. Taylor
+  but not this role.
+- **Options:** Ratify into `bible/factions.md § Junior Board`; or make
+  the adult unnamed.
+- **Status:** open
+- **Notes:** —
+
+### Q28. Vance's standing: Board-seated freshman liaison (Ep 2 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, `05-dec-02-the-balcony.md:189` (CANON?)
+- **Why it matters:** The prose makes Vance a freshman the Board
+  appointed in the fall as its liaison to Clay, not one of Sunday's
+  seven (`05:185-202`). `characters/supporting.md:18-20` says only
+  "Machine/Board liaison checking in with Clay".
+- **Options:** Ratify into `characters/supporting.md`; or make him one
+  of the Machine's own.
+- **Status:** open
+- **Notes:** Bears on foreshadow FS-13 ("changed my mind about him
+  twice").
+
+### Q29. The Board's school monitors: adult men at every door (Ep 2 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, `06-dec-02-the-school.md:36` (CANON?)
+- **Why it matters:** Fourteen men in Board grey, two to each of seven
+  doors, every school day since September (`06:34-52`). Later school
+  scenes inherit them.
+- **Options:** Ratify (bible/factions.md § Board); or recast (students,
+  or no monitors).
+- **Status:** open
+- **Notes:** —
+
+### Q30. The Captive Mind door's surface (Ep 2 CANON?)
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, `08-dec-02-the-captive-mind.md:217` (CANON?)
+- **Why it matters:** Clay reads unbroken metal, floor to ceiling and
+  wall to wall, no handle, hinge, lock or seam, the temperature of a
+  hand (`08:209-225`). The bible gives "giant metal door" only. The
+  day the ring opens it (Q3) must find a place for the ring on this
+  surface.
+- **Options:** Ratify the surface; or leave room (a recess Clay
+  misses by lantern).
+- **Status:** open
+- **Notes:** —
+
+### Q31. Ep 2 boat logistics: Fon Brun to school, dinghy to the Captive Mind
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, sheet s1e02 open question 1
+- **Why it matters:** The plot has Clay dock "his dinghy" at the
+  Captive Mind; Ep 2 takes Vance in the Fon Brun, runs it home after the
+  stadium and swaps to the dinghy (`06:391-393`; `07:17-25`). Rule: no
+  passenger in the dinghy (`05:216-219`).
+- **Options:** Confirm as drafted; or rule the Fon Brun fits the
+  President's slip.
+- **Status:** open
+- **Notes:** —
+
+### Q32. How does the Board have the name Van Buuren?
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, sheet s1e02 open question 3
+- **Why it matters:** The Board has it "from three directions and no
+  face" (`05:333-335`); Clay thought it lived only with him
+  (`05:323-326`). That implies a leak from the Abyss, or Hark seeding
+  it (`plot/part-1-week-spine.md:173-175`). Unexplained on the page.
+- **Options:** Hark seeded it (spine lean); or a leak inside the Abyss
+  (a later beat must name it).
+- **Status:** open
+- **Notes:** Foreshadow FS-10.
+
+### Q33. Clay's "not from here" stated Dec 2, ahead of the plot's Dec 4
+
+- **Category:** structure
+- **Surfaced:** 2026-12-10, sheet s1e02 open question 4
+- **Why it matters:** `plot/part-1-whos-the-girl.md:205-208` puts the
+  split on Dec 4; Ep 2 states it at the Dec 2 table, with Graham on
+  the other side (`08:117-142`). Ep 4 must build on it, not introduce
+  it.
+- **Options:** Ep 4 builds (the suburbs take sides); or Ep 2 trims to
+  a hint.
+- **Status:** open
+- **Notes:** Foreshadow FS-14.
+
+### Q34. Lamar's three November departures: honor or contradict?
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, sheet s1e02 open question 5
+- **Why it matters:** Vance's claim (`05:391-393`): she left the Park
+  three times after midnight in November and came back before light.
+  It is now on the page as a claim. Later days (the Dec 4 papers on
+  Lamar, `plot/part-1-whos-the-girl.md:209`) may honor or contradict it.
+- **Options:** Honor (the papers confirm); or contradict (the Board was
+  wrong, which bears on Q32).
+- **Status:** open
+- **Notes:** —
+
+### Q35. Who asked for the Mondamin meeting, Sophie or Clay?
+
+- **Category:** plot
+- **Surfaced:** 2026-12-10, sheet s1e02 open question 7
+- **Why it matters:** Ep 2 has Sophie asking, for the first time ever
+  (`07:86-88`). The Dec 6 cafe refers to "the meet-up they missed on
+  Mon Dec 2" (`plot/part-1-whos-the-girl.md:252-253`). Her
+  asking is a choice a later scene must account for.
+- **Options:** Confirm Sophie asked (Dec 6 can say why); or make it
+  Clay's ask.
+- **Status:** open
+- **Notes:** Also small: Fake has Clay's lighter (`06:299-300`), a prop
+  available to a later beat or ignorable (sheet open question 6).
+
+### Q36. Do the Bruns live in Hillside Manor?
+
+- **Category:** canon
+- **Surfaced:** 2026-12-10, review #14 and sheet s1e02 open question 10
+- **Why it matters:** Canon: the Bruns bought Hillside Manor, the first
+  home in Laurel Park, and restored it as a historical monument
+  (`plot/part-1-whos-the-girl.md:185-187`; `bible/world.md:149-151`).
+  Nothing says they live in it. Ep 2 calls Clay's home "the Brun house";
+  Ep 3 (`09-dec-03-the-morning.md:150-215`;
+  `12-dec-03-the-suite.md:80-90`) treats the Brun house as Hillside
+  Manor.
+- **Options:** They live in it (Ep 3 stands; Ep 2's "Brun house" is the
+  same house); or they own it as a monument and live elsewhere (Ep 3
+  needs recasting).
+- **Status:** open
+- **Notes:** Needs a ruling before Ep 4 names the house again (drafter's
+  note on #5).
+
+### Q37. Two "Mr. Fisher"s
+
+- **Category:** character
+- **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 2 drift check
+- **Why it matters:** The lantern freshman calls Shin Fisher, the Flat
+  Rock rep, "Mr. Fisher" (`08-dec-02-the-captive-mind.md:159`).
+  `characters/supporting.md:84` has a separate Mr. Fisher, Board vice
+  president, who dies (Q14). Ep 2 also has "Fisher's little brother"
+  on the Limerock (`05:98`). A reader meeting the Board's Mr. Fisher
+  later will merge them.
+- **Options:** Make Shin the Board VP's son (one family, said once); or
+  have the freshman say "Sir. Shin." and keep the families separate.
+- **Status:** open
+- **Notes:** —
 
 ---
 
