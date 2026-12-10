@@ -14,7 +14,8 @@ and nothing else for an hour.
 The boathouse door was open. The lamps were lit on the water under
 the house. I put the dinghy in the slip with no suburb on it and
 went up, and lost a hallway I was sure of on the way to the
-Basement Table, the way I always do in that house. I used to think
+Basement Table, the way I have every time since I was fourteen in
+that house. I used to think
 I was bad at the house. I have begun to think the house is good at
 me.
 
