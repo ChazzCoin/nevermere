@@ -1137,6 +1137,53 @@ Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/23` to 
 | Huron, Ben Lee, Neko, Matt Aurthur, Graham Canova, Dash | Not named (Dash "Dash's six" in the flotilla only, `p3/23:55`) | Whether the Hill and the reps are on the slope: "a thousand people" is the page's count; who from the Hill, Bridgewater and the Walk: not on the page | — | FS-106 | tentative |
 | Pete's knife; Kennedy's gun; the weapon Oasii took | Not on the page | "Pete's knife in my hand" Thursday (`p3/24:82`); whether it went back to Pete, where Kennedy's weapon is, whether Oasii kept his: not on the page (Q235 item 3) | — | FS-102 | tentative |
 
+### Unit 21 — Ep 21, Sat Dec 21 and Sun Dec 22 (*The Door* / *Park Walk* / *The Dock* / *The Library*)
+
+Paths are `manuscript/part-3-forever-in-time/`, cited `p3/NN:lines` (`p3/27` to `p3/31`); earlier files `p3/NN`, `p2/NN` or bare. Only what the prose or canon fixes; the rest is "not on the page". On the page: Clay; Sophie (the porch and loveseat, the chamber, the Walk, the dock); Pete, Rachel, Kennedy, Matt, Fake, Page and Billy Pond; Eve, Mr. Bruce and Mr. Taylor at the Walk; Ron (dead, buried); the student in the coda. Named but not met: Lamar (dead on the page, Clay's past tense, `p3/30:164-186`), Hark, Howl, Aretha and Alicia (given by first name, `p3/27:175-183`), Arcadia, Simone and Willason (said aloud on the dock). Andrew Copeland is named once, by Sophie (`p3/27:297-313`: "the line you're from"); Illene is not on the page in Ep 21 (grep). Not on the page at all: Oasii, Huron, Ben Lee, Neko, Matt Aurthur.
+
+#### Sophie's telling and the second door
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Sophie, the night of Dec 20 | The Valley Hill house (porch, `p3/27`) | What she did between the Fairway and the morning: not on the page; she opens the day with "I'm telling you everything of mine this morning" (`p3/27:191-196`) | — | FS-114 | tentative |
+| Hark, the second man | Not on the page | Named as the one who "hid them apart" (`p3/27:223`) and as carrier of Howl "since" (`p3/27:283-285`); where he is on Dec 21, whether he is at the Walk: not on the page (Clay "did not look for the old man at the gate", `p3/28:84-86`) | — | FS-05; FS-25; FS-132 | tentative (canon-side) |
+| The first man; the two guardians | Not on the page | "He gave the boy to two people he trusted" (`p3/27:223-224`); the first man is not named; whether the two are "the two in the ground up the Limerock" is a question Clay "did not ask" (`p3/27:356-360`) | — | FS-135 | not on the page, by design |
+| Aretha and Alicia | Not on the page | "They died on the last day of it so that I could get to the door" (`p3/27:175-183`); how, where, and which "last day": not on the page | — | FS-66 | not on the page |
+| Lamar, Dec 21 and Dec 22 | "in the ground on a slope inside the wall" (`p3/30:185-186`) | Clay's past tense; when and how she died, who buried her, whether the slope is Simone's: not on the page. Sophie: "I know she wrote you a letter and I know what week" (`p3/27:259-263`); letter's contents: not on the page (CANON? `p3/27:274`) | — | FS-01; FS-111 | tentative |
+| Eve Laswell, Dec 21 | The Board's dock at the Walk (`p3/28:80-82`) | "my aunt ... the rest is hers to tell you" (`p3/27:191-196`); what Eve withholds and why Sophie keeps it: not on the page | Mr. Bruce, Mr. Taylor | FS-30; FS-100; FS-106 | tentative |
+| The Machine, the first door and the second face | The chamber under the stone (`p3/29:42-171`) | Who built the machine, when "the Machine after that" (`p3/27:290-295`), what "the way it was built to keep you" keeps: not on the page beyond Sophie's one line | Sophie | FS-58; FS-125 | tentative |
+| The library, the shelf and the plate | Behind the second face (`p3/29:203-237`) | The one word on the plate (not on the page); who keeps the shelves, how many; why no iron (`p3/29:203-208`): not on the page | — | FS-135; FS-12 | not on the page, by design |
+
+#### Park Walk and Sunset Arrival
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The Board's men | The water gate scaffold (`p3/28:148-154`) | Set the lanterns "up" the face; who counted, who chose "one each", the number: not on the page (`p3/28:159-164`) | Page's brother | FS-136 | not on the page |
+| The Pinkers | The wall's bell (`p3/28:184-217`) | Who rings five, eight, thirteen, and the origin of the sequence: not on the page (CANON? `p3/28:210`; ruling 98 (6)) | — | FS-136 | not on the page |
+| Rachel and Pete, the four words | The Walk (`p3/28:90-110`) | What Rachel told Pete: "kept whatever the four words were" (`p3/28:103-106`); Clay never learns it | Rachel, Pete | FS-131 | held to the end |
+| Hark and the Park's not-seeing | The gate (`p3/28:84-86`, `p3/28:132-142`) | The trick's name and who taught it: not on the page | — | FS-132 | tentative |
+| Fake, after the hospital | The Walk, the dock (`p3/28:19-51`, `p3/30:54-58`) | Whether he is discharged or carried out; who signs; how he reaches the Walk: not on the page beyond "carried up every step" | Matt, Clay | FS-130 | tentative |
+
+#### Ron's burial and the last dock
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| Ron's mother | Not on the page | Whether she attends, whether she is told: not on the page (Q20.1 (b) not taken) | — | FS-56 | tentative |
+| The woman in white | Not on the page | Unnamed on both pages; "her" under the cloth is Clay's phrase (`p3/30:11-25`); not accounted for | the ETA | FS-133; FS-82 | tentative |
+| The Board | The burying ground (`p3/30:12-13`) | "The Board buries on Sundays": who dug the fourth cut, who said words, who stood: not on the page beyond the party | — | FS-46; FS-82 | tentative |
+| Willason, Arcadia, Simone | Said aloud on the dock (`p3/30:116`, `p3/30:130`, `p3/30:136`, `p3/30:140-143`) | Page's "Willason laid this fire on the fifteenth. Badly." (`p3/30:136-138`): layer of the fire, Q245 item 1; Arcadia's and Simone's stories as told: each party's own, not retold here | the party | FS-105; FS-112 | tentative |
+| Andrew Copeland | Named, not met (`p3/27:297-313`; CANON? `p3/27:314`) | Where he is, whether he lives, whether he is among the "others" in the coda's shelves: not on the page | — | FS-35; FS-91 | tentative |
+| The Votolatos' box, the folder, Clay's father's drawer | "Where it was" (`p3/30:292-297`); under the floorboards of a boat (`p3/27:356-360`) | Never opened; why: "I do not know" | — | FS-63; FS-23 | held |
+| The ETA's remnants | Not on the page | Not mentioned in Ep 21 (grep); the woman at four stays unaccounted | — | FS-133; FS-104 | tentative |
+
+#### The coda (Nov 2003)
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|-----------|----------|----------|------|---------------------|--------|
+| The student | The library, floor, back to the shelves (`p3/31:18-27`) | Who she is, how she came in, whose coat besides "a Laurel Park coat": "Looks up" (`p3/31:27`) and no more | — | FS-129 | not on the page |
+| Who asked Clay to write | Not on the page | "I was asked to put all of this down" (`p3/30:307-308`); asker, where it goes: not on the page | — | FS-129 | held |
+| The shelves' other authors | The library (`p3/31:32-46`) | Artare, Hark, Laswell, Mart; "Others ... Some with no name" | — | FS-137 | not on the page, by design |
+
 ---
 
 ## Off-page arcs

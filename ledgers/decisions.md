@@ -1020,6 +1020,15 @@ decided, this is where to look.
 - **Promoted to:** `notes/inconsistencies.md` Open, "Known rough edges after the freeze (R1 §102)" (canon-editor); the PR body's known-rough-edges list
 - **Notes:** Settles Q234 items 1-5 (parked as known rough edges); items 6-14 hold as texture and need no entry. `p3/18:126` counts among the remaining flags (Q231). The Ep 20 fold's noticed list (Q245) follows the same pattern and awaits its own ruling.
 
+### 2026-12-10 — Ruling 106: Ep 14 fold finds under the freeze
+
+- **Category:** process
+- **Decision:** Keeper-2's Q239 (Ep 14) goes to the "Known rough edges after the freeze" Open entry (ruling 102), no scene file opened. The first two are worth the writer's eye: (1) the twins stay at the battery all night with Evan on Dec 14 (`p2/28:171-173`) but Ep 15 has them "gone down at seven that morning ... back before church" (`p3/03:37-41`); (2) "four men in no coats whom I knew by face" (`p2/25:187-189`) vs Ep 13's "Men in no coats I knew ... Not Pinkers. Not Pinkertons." (`p2/23:182-186`). Then: Clay met the twins once in the Tech Room (`p2/26:26-28`) with no page showing it (Ep 4 `15:217-218` has them absent); Ep 16 `p3/05:48-56` "the first president to move the table" vs Dec 14's move (`p2/26:20-21`); the small ones (the "same dress" vs her mother's black dress, the blanket, "three days running", "one in the morning on the fourteenth", six lanterns with three named).
+- **Why:** Prose is frozen (ruling 102); the same treatment as rulings 103 to 105 for the Ep 17, Ep 18 and Ep 19 folds' finds.
+- **Source:** lead, under the writer's standing delegation (`files/R1-rulings.md`)
+- **Promoted to:** `notes/inconsistencies.md` Open, "Known rough edges after the freeze (R1 §102)" (canon-editor), recorded there in 049938e; the PR body's known-rough-edges list
+- **Notes:** Settles Q239 (parked as known rough edges); the "Closed" record of R1 §106 is in `notes/inconsistencies.md` (049938e). The Ep 20 (Q245) and Ep 21 (Q251) folds' noticed lists are posted to the lead and not yet ruled.
+
 ---
 
 ## Promoted to canon
