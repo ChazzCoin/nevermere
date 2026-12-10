@@ -76,8 +76,9 @@ drips, and the canals come up an inch, and the fog sits on the
 water at the height of a man's chest and will not lift until noon.
 My father called them *false springs*.
 
-I had slept in my coat. I went down to the dinghy. I went to South
-Cove.
+I had slept in my coat. The Fon Brun was still tied where I had
+left it in the dark, and I took it, not the dinghy, and did not ask
+myself why. I went to South Cove.
 
 That is all the deciding there was. There was a dead boy's house
 across the water with his sister in it, and it was Sunday morning,
@@ -120,7 +121,8 @@ A grey launch was backing off the end of the dock as I came in.
 Board grey, Board canopy, the engine note that costs money to make
 quiet. Two men in grey coats in the stern with a leather folder
 between them, not looking at the house they had come out of. One
-of them looked at the dinghy, and at me in it, and looked away. The
+of them looked at the Fon Brun, and at me alone in it, and looked
+away. The
 launch turned and went up the cove into the fog and was a sound and
 then was not.
 
@@ -142,7 +144,7 @@ lifted two fingers. I lifted two back. I did not ask her whose
 habit had put her on a dead boy's dock at nine in the morning with
 her back to his house.
 
-I tied the dinghy to the outside of a runabout I did not know and
+I tied the Fon Brun to the outside of a runabout I did not know and
 climbed across three boats to the dock, and when I came past her
 she said, not turning her head, "She's up. She hasn't been down."
 
@@ -198,7 +200,8 @@ Dev was at the end of the long table where the light did not reach,
 with a cup in front of her she was not drinking, in his coat.
 
 On the first of the month Arcadia had come onto my dock in his
-older sister's coat, and I had flagged the coat and not known why.
+older sister's coat, and I had written the coat down and not known
+why.
 Now his girl sat in the dark end of a kitchen in the coat *he* had
 worn, too big across the shoulders, the sleeves down over her
 hands. She looked up at me when I came in and did not say anything
