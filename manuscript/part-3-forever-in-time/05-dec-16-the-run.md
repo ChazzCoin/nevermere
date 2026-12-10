@@ -63,16 +63,16 @@ Alone, so the dinghy. The rule is the rule and it was my father's,
 and on the sixteenth it nearly killed me, and I would run it the
 same way tomorrow.
 
-She had sat at my dock since Saturday. I want you to hold that. I
-had not been in her since Saturday night; Sunday was Evan's hull and
-Matt's hull and the Brook's. She had sat at the inside of the Fon
-Brun with three Pinkers on the bank above her for the whole of
-Sunday, and I went down to her at half past eight on Monday with my
-father's bag over my shoulder and the folder in it and the ring on
-its chain, and she started on the first pull the way she always
-does, and I put my nose down to the cowling once out of habit, hot
-oil and cold water and nothing else, and I went out the mouth of my
-water into the Limerock at the speed the Limerock allows.
+She had sat at my dock since Saturday. I want you to hold that. I had
+not been in her since Saturday night; Sunday was the Pinkers' launch
+and Evan's hull and Matt's hull and the Brook's. She had sat at the
+inside of the Fon Brun with three Pinkers on the bank above her for
+the whole of Sunday, and I went down to her at half past eight on
+Monday with my father's bag over my shoulder and the folder in it and
+the ring on its chain, and she started on the first pull the way she
+always does, and I put my nose down to the cowling once out of habit,
+hot oil and cold water and nothing else, and I went out the mouth of
+my water into the Limerock at the speed the Limerock allows.
 
 I am going to leave that paragraph exactly where it is. You will see
 why.

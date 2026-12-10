@@ -140,25 +140,25 @@ The third. *Bishop.*
 
 I asked. She was quiet a while.
 
-"You've heard the name. All right. Here's what I've got, and it's
-his, not mine, so it's probably true and probably half of it. Bishop
-wasn't always the other side. He was the old man's. His student. His
-partner, for a long time, longer than you'd credit, the two of them
-going everywhere together. And they broke." Cloth on stone. "Over
-the one word. You've heard that too; I can tell. The thing your
-parents kept, that the girl has, that this whole place is built to
-keep. The old man thought it was a *gift*. Something you protect and
-pass on and don't touch. Bishop thought it was a weapon. Something
-you take and use. That's the war. That's all the war is, under
-everything. Two men who loved each other once and disagreed about
-what to do with a miracle."
+"You've heard the name. All right. Here's what I've got, and it's his,
+not mine, so it's probably true and probably half of it. Bishop wasn't
+always the other side. He was the old man's. His student. His partner,
+for a long time, longer than you'd credit, the two of them going
+everywhere together. And they broke." Cloth on stone. "Over the one
+word. You've heard that too; I can tell. The thing your parents stood
+in front of, that the girl has, that this whole place is built around.
+The old man thought it was a *gift*. Something you protect and pass on
+and don't touch. Bishop thought it was a weapon. Something you take
+and use. That's the war. That's all the war is, under everything. Two
+men who loved each other once and disagreed about what to do with a
+miracle."
 
-I did not say anything. The word she had not said had been said to
-me on Friday by the old man himself, among a great many other things,
-and I had carried it since like a stone in a pocket, and here it was
-again in the mouth of a girl in a cell, who called it *the one word*
-and did not say it, the way I have not said it in this notebook, and
-I am still not going to.
+I did not say anything. The word she had not said had been said to me
+on Friday by the old man himself, among a great many other things, and
+I had carried it since like a stone in a pocket, and here it was again
+in the mouth of a girl in a cell, who called it *the one word* and did
+not say it, the way I have written it once in this notebook and am not
+going to again.
 
 "That's a long time to be angry," I said.
 
