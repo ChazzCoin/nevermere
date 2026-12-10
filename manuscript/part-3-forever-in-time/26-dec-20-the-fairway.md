@@ -111,8 +111,8 @@ already looking at me.
 
 ---
 
-Her, once, and I am going to fail at it differently than I failed at
-Lamar in the first week.
+Her, once. I failed at Lamar in the first week. This is a different
+failure.
 
 A small girl in a buttoned coat on a brown hill in the dark with the
 lights of a city on her face from across a mile of water, and her

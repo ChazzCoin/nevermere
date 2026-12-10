@@ -200,8 +200,8 @@ thousand people on a slope, and the one man every one of them had
 heard of all their lives and none of them had seen, standing in plain
 sight at the top of it with the wall at his back, and not one head
 turned. Not because they did not see him. Because the Park has
-arranged, over a hundred years, not to. I have watched Sophie do it in
-a crowd. I watched a thousand people do it to him instead.
+arranged, over a hundred years, not to. I have watched what Sophie
+can do in a crowd. I watched a thousand people do it to him instead.
 
 I looked. I had been in his door. I had the right. The Park does not
 see Mr. Panorama. That goes beside *my eye went past her. Twice.* I
