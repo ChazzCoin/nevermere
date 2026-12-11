@@ -149,3 +149,26 @@ After:
 ```
 
 Kept over cap: a man/woman who 3 (17:81 twice, 17:83, the thesis lines).
+
+## Reopen (2026-12-10, shape-reviser, #153 after the #154 spot check)
+
+Fixed tool: a man/woman who 3 (kept, agreed: 17:81 'He made a woman who would. I was a woman who did.' and 17:83 'I was a woman who did things'), the one <noun> 2 (0.46/1k) over. 17:17 'the one piece of the whole of what followed that I saw' to 'all of what followed that I saw'; 17:61 'the one place in the world' kept. Lead's list: 17:29 'There is the first of what he took' (opener swap) to 'The first of what he took.' (That is would have gone 3 over); 'as I / as on' 5 to 1: 17:17 'and I knew, as I had known on a road in a war' to 'and I knew. On a road in a war I had known a soldier's step before I saw the coat, and this was that.'; 17:19 'gone back as I came' to 'by the road I came'; 17:31 'as on the floor at twelve' to 'the count of the floor at twelve'; 17:95 'as I had said it to myself' to 'the saying I had given it myself'; 17:83 'as on mine' kept, the one left. First-pass dodges of 'a man who' undone with the definite man, not the category: 17:19 'the man who had come and gone ... the man who had just said', 17:31 'by the man who knew what I was', 17:35 'by the man who corrected each line', 17:79 'by a man good at it'. 4,345 to 4,343 words.
+```
+== manuscript/book-2-entropy/17-dale.md  (4,343 prose words)
+  ok   the way                                 2   0.46/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.46/1k  (cap 0.5)
+  ok   the thing                               1   0.23/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.46/1k  (cap 0.5)
+  ok   which is/was                            1   0.23/1k  (cap 0.4)
+  OVER a man/woman who|with                    3   0.69/1k  (cap 0.3)
+  ok   the only                                1   0.23/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.23/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   1   0.23/1k  (cap 0.3)
+  ok   I think                                 1   0.23/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
