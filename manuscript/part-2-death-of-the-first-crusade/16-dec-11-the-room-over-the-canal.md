@@ -7,11 +7,11 @@
 We came up the Limerock at eleven with no light, the dinghy and the
 Pinkers' launch behind it, and the Park had men on every dock I
 passed and not one of them stopped us, and I knew now why they did
-not, and I did not look at them.
+not, and I looked at none of them.
 
 My dock. The Fon Brun where she had left it. The slip with the
 dinghy's space in it. Inside the dinghy, when I tied up, the empty
-place where her boat had been, and I looked at it the way I had
+place where her boat had been, and I looked at it as I had
 looked at it in my socks, and it was the same.
 
 There was a light in the kitchen.
@@ -75,8 +75,8 @@ I did not answer.
 
 It was the second thing on the eleventh I did standing still, and it
 is the one that matters. I sat at my mother's table and went through
-the places I knew to look for Lamar Artare, and I had them in a row
-the way I have everything: the dam; the hill; the Step; Rabbit
+the places I knew to look for Lamar Artare, and I had them in a row,
+as I have everything: the dam; the hill; the Step; Rabbit
 Island; the back booth at the Rock Cafe; the ninth place with no
 drive. And I understood, with my coat on, that every one of them was
 a place she had taken *me*. I did not know one place of hers that
@@ -152,8 +152,8 @@ I did the flags.
 
 Not the happy arithmetic. Not the column of her small sentences,
 which I had kept the way you keep a girl's letters. The other
-thing. The thing I do to rooms and tables and dead men. I lay there
-and I laid her out on the page in my head the way I had laid out
+thing. What I do to rooms and tables and dead men. I lay there
+and I laid her out on the page in my head as I had laid out
 the Step and the Cup and the door. Here are the first lines of it.
 
 *The eighth. Gone before I woke. Back by dusk. Did not say where.*
@@ -175,14 +175,14 @@ I had it in a column. For the first time. Her, in a column, with the
 other things, in the hand I use for everything else. And I lay there
 and looked at it with my eyes shut and I hated it. I felt like a boy
 who had just done to the one person on the water he had never
-counted the thing he does to everyone, and had found that he was
+counted what he does to everyone, and had found that he was
 good at it, and had found that he could not stop once he had
 started, and had found that the column did not say anything he did
 not already have, it only put it in a row.
 
 I put the Pinker's sentence at the bottom of the row.
 
-I put it where I keep the papers. That is the honest place for it.
+I put it where I keep the papers, the honest place for it.
 Not believed. Not refused. Kept, in the back pocket of a bag,
 behind a chemistry book, with a grey rubber band around it, for a
 morning when I could hold a pencil steady.
@@ -219,7 +219,7 @@ boys.
 
 ---
 
-That is Wednesday. The Night of the Red Hills, which we never
+Wednesday, then. The Night of the Red Hills, which we never
 reached.
 
 A quilt turned back. A low thing with no words coming up a street.

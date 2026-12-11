@@ -28,13 +28,13 @@ I went to the table to be the chair.
 The boathouse door was open. The lamps were lit on the water under
 the house. I put the dinghy in the slip with no suburb on it and
 went up, and the house did what it does, and I lost the hallway I
-was sure of and found the one I was not, and I did not mind it.
+was sure of and found the one I was not, and minded none of it.
 
 The room was full again. Fuller. The boys along the wall from the
 week before, and more, forty, and they had heard. You could see that
 they had heard. Nobody in the Captive Mind said *Whitney* to me as I
-came down the stairs; the wall just got quiet the way a wall gets
-quiet, from one end to the other, as the news that I was in the
+came down the stairs; the wall just went quiet as a wall does,
+from one end to the other, as the news that I was in the
 room went along it.
 
 Six chairs. Evan at my right. Graham, Ben, Shin, Matt Aurthur. Ben
@@ -56,7 +56,7 @@ That.
 
 I had said it to Vance on the second with the sun not up. I would
 say it again before the night was out, under a mountain, to a man I
-did not know. It is the sentence I have for when the thing coming is
+did not know. It is the sentence I have for when what is coming is
 bad and I would rather it came now.
 
 "Mr. Wittle," Evan said. "This afternoon. The Board's men found him
@@ -151,15 +151,15 @@ sure I did not say it a little for that.
 Then Dev.
 
 She came down the stairs during the dock fund, which we did, which
-we did because the Machine does the agenda, and I did not see her
-come because I was looking at Ben Lee's hands, and then there was a
+we did because the Machine does the agenda, and I missed her
+coming because I was looking at Ben Lee's hands, and then there was a
 girl standing at the bottom of the basement stairs in a coat too
 big for her with the collar up, and the wall went quiet at that end,
 and I looked up, and it was Arcadia's.
 
 The superintendent's daughter, which in our Park means something,
 and it did not mean anything to her at the bottom of the stairs; she
-looked like a girl who had come across the lake alone in the dark on
+looked like what she was, a girl come across the lake alone in the dark on
 the fourth day after and had been told at the boathouse door that
 this was a meeting, and had come down anyway.
 
@@ -172,7 +172,7 @@ and nobody moved to make room, and she stood there.
 I got up. Evan started to say something about the table and I put
 my hand on the oak and he stopped. I walked the length of the room
 to the stairs with forty boys watching the President of the Machine
-leave the agenda for a girl, and I did not care, and a week before I
+leave the agenda for a girl, and I cared nothing for it, and a week before I
 would have.
 
 ---
@@ -199,7 +199,7 @@ I stood there.
 about you. Everybody says you're hers. I waited to see if you'd come
 to Rachel's, and you came, and she took you to the Bricks, and you
 came back from the Bricks and went home with *her*." She said *her*
-the way you set a cup down hard. "So I didn't come."
+like a cup set down hard. "So I didn't come."
 
 "Why now."
 
@@ -210,8 +210,8 @@ me to go to." Her hands came out of the pockets, empty. "That's
 all. That's the whole thing. He didn't give me anything to give
 you. He said *trust only Clay*. I'm here. I don't know if I do."
 
-What I said was the first true thing I had said to anyone all day
-that was not *say it*.
+What I said was the first true thing I had said to anyone all
+day that was not *say it*.
 
 "I don't know what I think about it. About any of it. He was right
 about that much."
@@ -224,18 +224,18 @@ Rachel's word. The Snyder word, I have begun to think; the one you
 say when you have decided to let a thing stand that you cannot
 carry. She said it, and she put her hands back in Arcadia's sister's
 coat, and I understood that she was not going to take it off for
-the Board or for anybody, and I did not say anything about that
-either.
+the Board or for anybody, and I let that pass
+too.
 
 Not the Board, not his sister, not her father. Three places Arcadia
 would not send her. I laid them in a row beside the three men on the
-Lane who were not Park, and I did not draw anything between them,
+Lane who were not Park, and drew nothing between them,
 and the not-drawing was getting harder, and that was new.
 
 ---
 
 Shin Fisher was waiting at the top of the basement stairs when I
-came back, with a lantern not lit, which is a thing you do not carry
+came back, with a lantern not lit, and nobody carries one
 through the Captive Mind at nine o'clock on a Wednesday unless you
 are going somewhere a lantern is for.
 

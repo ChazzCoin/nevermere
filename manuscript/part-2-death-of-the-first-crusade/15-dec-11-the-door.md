@@ -13,7 +13,7 @@ it, two more who had come down since, me, and at the back, because I
 had turned at the top of the stairs and said *you can come or you
 can sit in the kitchen*, Dev Lavoie in her dead boy's sister's coat.
 
-She is the only person not Machine who has ever walked it, that I
+Nobody not Machine has ever walked it but her, that I
 know of, and I took her down without asking the table, against my
 own word on the second, *not to a girl*, because I did not want her
 alone in a kitchen on the night she had said *only Clay*
@@ -79,8 +79,8 @@ I did not put my hand out. Every boy in the corridor has told it
 since with my hand out, flat, and it is wrong. I walked up to it the
 way you walk up to a door you are going to open, hands in my coat
 pockets, the left one closed on Ron's earphones, the ring under my
-shirt, warm, and I was thinking — and this is the only thing I did
-right that night — *not without her*, again, the Cherokee Bend
+shirt, warm, and I was thinking — and nothing else I did
+that night was right — *not without her*, again, the Cherokee Bend
 thought, and it stopped me.
 
 I stopped a yard from it with my hands in my pockets.
@@ -104,7 +104,7 @@ Then the seams.
 There had been no seam. I had put a lantern to every edge of it on
 the second. On the eleventh there were seams, and not where edges
 should be: lines in the metal, where the chalk grid was not, as if
-the thing had a grid of its own and had been waiting to show it, and
+the metal had a grid of its own and had been waiting to show it, and
 the lines went *light*, not bright, a grey light like the lake at six
 in the morning, and the freshman's chalk letters sat on the dark
 squares between the grey lines like something a child had written on
@@ -161,7 +161,7 @@ from the metal, and then the metal opened.
 
 I am not drawing the line. For the first time in this book I have
 had to say that I am not drawing it, instead of just not drawing it.
-That is the eleventh. That is what the eleventh is.
+That is the eleventh, whatever else happened on it.
 
 ---
 
@@ -190,7 +190,7 @@ their shoulders in it and opened for one boy with his hands in his
 pockets, and I am putting those two things side by side the way I
 put the eighth beside the eleventh, and looking at where they are.
 
-Dev said, from the back, the only thing she said under the mountain:
+Dev said, from the back, her one sentence under the mountain:
 
 "He'd have wanted to see this."
 
@@ -206,8 +206,8 @@ and said my name. The Captive Mind has never once been walked into by
 anyone the Machine did not bring, and it was that night, by a man
 with a gun under his coat.
 
-Juztin Pinker. The oldest of them. I knew him by the way he stood,
-which is the way Page stands, where he can see every way in. He
+Juztin Pinker. The oldest of them. I knew him by his stance,
+Page's stance, where he can see every way in. He
 looked past me into the room once, the length of a breath, and his
 face did not do anything, and that is the thing I remember best
 about the whole night, and then he looked at me.
@@ -236,7 +236,7 @@ say. "I don't know what Arcadia saw. But Lamar came after him
 because of it. We were told not to intervene. Arcadia believed
 something bigger than his life or her life was worth it."
 
-The room behind me with the thing in it. The vent moving air. Dev
+The room behind me, and what filled it. The vent moving air. Dev
 Lavoie in Arcadia's sister's coat six feet from a man saying
 Arcadia had been followed to his death by men who were told to
 watch. I did not look at her. It is one of the things on this page

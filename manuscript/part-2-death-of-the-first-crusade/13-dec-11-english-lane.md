@@ -19,7 +19,7 @@ past four, without deciding to.
 The room.
 
 The east room. Grey in the window, the lake flat, no sun yet. The
-quilt on her side turned back, not thrown back; turned, the way you
+quilt on her side turned back, not thrown back; turned, as you
 turn a quilt when you are leaving a bed and mean the bed to be all
 right about it. Her boots gone from the foot of it. Her coat gone
 from the chair. The lamp on the writing table on the far side again,
@@ -31,7 +31,7 @@ not feel it until I sat up and it swung.
 
 I lay there and listened to the house. Not the kettle. Not the
 stairs. Not sheets being done in some other room, corner by corner.
-The house was holding its breath the way it does, and it was
+The house was holding its breath, its habit, and it was
 holding it for nobody.
 
 I went down and out onto the dock in my socks. The Fon Brun where
@@ -47,18 +47,18 @@ way. The way I count rooms.
 
 I did it in my socks. I had not decided to.
 
-I did not like it then and I do not like it now, and I have not
+I did not like it then and I like it no better now, and I have not
 stopped. The eleventh, gone before I woke, beside the eighth. I put
 them side by side and looked at where they were.
 
 ---
 
-The morning had nothing in it, which is the thing about it. I waited
+The morning had nothing in it; the nothing is what there is to tell. I waited
 for an engine until nine. I went to the hospital and stood outside
 Fake's door twenty minutes and did not go in, because he was asleep
 and I did not know what my face was doing. I came home and waited
-for an engine until two. That is how the afternoon started: a boy who
-had waited eight hours for a sound.
+for an engine until two. So the afternoon started: with a boy eight
+hours into waiting for a sound.
 
 ---
 
@@ -69,7 +69,7 @@ where the bank comes down easy to a stone landing somebody built
 before the Board was the Board, and the Park's young have gathered
 since before any of us, for no reason anyone wrote down. A landing,
 a wall to sit on, a stand of bare oaks, and the water. There is
-nothing there to be anyone else's. That is what makes it ours.
+nothing there to be anyone else's, and so it is ours.
 
 On Wednesday it was for Mrs. Smith.
 
@@ -131,7 +131,7 @@ anything, and they stood there.
 Whitney's idea. I want that on the page, because I have heard it
 told three ways since and in two of them it was mine.
 
-Coming up on four. The light going the way it goes in the Park in
+Coming up on four. The light going as it goes in the Park in
 December, not down but *out*, as if somebody is turning it slowly at
 the wall. The forty going home by twos and threes; a dead woman's
 afternoon does not have a close, it just gets dark. Whitney came
@@ -186,7 +186,7 @@ It was the same. The street did not know.
 We walked in a shape I have thought about since. Whitney and Matt
 ahead, her arm through his, saying things low that I have never asked
 him for. Kennedy behind them, alone in the middle of the street,
-walking the way she walks, which is like she is late. Ron at my
+walking her own walk, the one that looks late. Ron at my
 shoulder on the mountain side, earphones in, watching the doors.
 
 Me on the house side. Last. The chair at the end of the table, the
@@ -221,7 +221,7 @@ come out.
 
 Whitney went down.
 
-Not the way Fake went down, backward, with his hand up. She went
+Not as Fake went down, backward, with his hand up. She went
 down the way a coat slides off a chair.
 
 Matt was still holding her arm. He went down with it.
@@ -236,8 +236,8 @@ first one.
 
 The second sound.
 
-Ron turned halfway round, the way you turn when somebody calls your
-name, and went down on his knees in the gutter, and then onto his
+Ron turned halfway round, a boy hearing his name
+called, and went down on his knees in the gutter, and then onto his
 side, and his earphones came out and lay on the stone with the cord
 between them.
 
@@ -248,7 +248,7 @@ I was standing on the house side of English Lane with my hands at
 my sides.
 
 I did not step. I did not count. I did not have the voice that
-arrives early or the other one. I stood the way I had stood in the
+arrives early or the other one. I stood as I had stood in the
 Smith kitchen door while two men in grey closed it, and I watched
 three men look at the five of us, and I watched them decide.
 
@@ -267,7 +267,7 @@ right name anyway.
 ---
 
 I went to Whitney first. That is wrong. Ron was alive and Whitney
-was not, and I knew it before I had moved, the way you know, and I
+was not, and I knew it before I had moved, knew it outright, and I
 went to Whitney anyway, because Matt was making a sound I will not
 write down, and because I did not know where else to go.
 
@@ -278,11 +278,11 @@ time, and set them on the stone in a row. I do not know why.
 
 I did not look for where she was hit. I had put my hand on Fake's
 chest the day before because Lamar had told me where to put it, and
-nobody told me on Wednesday, and I did not look.
+nobody told me on Wednesday, and I kept my eyes off it.
 
 Kennedy was at Ron. Kennedy, with one arm, had got him onto his back
 in the gutter and had her good hand flat on him below the ribs and
-her whole weight on it, and I did not have to ask where she had
+her whole weight on it, and there was no need to ask where she had
 learned that. She had watched a woman do it on a dock twenty-four
 hours before.
 
@@ -366,7 +366,7 @@ Whitney.
 I have left her for last because I do not have her. I have Fake's
 *where's my* and Ron's corner and Kennedy's hair and Matt's
 shorts in the frost. I have been trying for eleven months to find
-the one thing of Whitney's that is hers the way those are theirs,
+something of Whitney's that is hers as those are theirs,
 and the only thing I have is the singing,
 the low thing with no words, coming up a canal not for anyone, and
 I cannot write it down. It does not go on a page. It was hers.
