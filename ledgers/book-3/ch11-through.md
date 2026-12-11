@@ -181,3 +181,47 @@ gone out by that hole again"; 11:143 kept; 11:171/197 unchanged. Five-gram rerun
 ## Note (lead note on #120, 2026-12-10)
 - **11:111** "I did not touch it for some weeks" (was "did not go near it": ch 14:17, 33 have her walking beside the wall every
   afternoon of those weeks). Five-gram rerun (p3/27, p3/29, p1/17, p3/10) 0.
+
+## Shape pass (2026-12-10, shape-reviser, #152)
+
+Shapes only. The six fragments in italics in their ruled order, every spoken line (You have the bag. Good. / I am your aunt. You will be cold. Come up. / Look. / For the one death. / Nobody knows.), the CANON? comment, and the pointed lines 11:5, 11:53, 11:55, 11:65, 11:91, 11:111, 11:127, 11:133, 11:143, 11:151, 11:161, 11:171, 11:195 are unchanged in content (11:5 opens on the same fog; 11:161 and 11:147 now There was the fourth / third thing; 11:171 on the way the cities spoke is now by the means the cities spoke by, as ch 8:7). The wrong-thing device runs uncounted (nothing wrong in her, 11:75). the way 26 to 2 (the way you know a face across a street, 11:103; the way you take a glass of water, 11:191). That-is openers 9 to 2 (That is the whole of the coming through, 11:7 and 11:213, the frame). the thing 7 to 2, kept: I was not the thing that had worked. I was the thing that was left (11:197), the parallel is the point. and I did not 12 to 2 (and I did not touch it again for four years, 11:31; and I did not let it do anything, 11:129). which is/was 5 to 1 (11:119). the one thing 2 to 0 (the one piece of the morning; in those weeks it is what I found for myself, and the rest I was told). the only 2 to 1 (the only sound, 11:19). I know now 3 to 0. I think 4 to 1 (though I think you know, and I may too). as if 2 to 1 (dry, as if she had come up it a long time before). the three said-nothing closers to 0 (I said nothing and neither did the woman; I did not speak; the comma at 11:207 stands). As-substitutes 13 to 15 after thinning. Prose words 4,992 to 4,932 (minus 1.2 percent).
+
+Before:
+```
+== /tmp/before-b3ch11.md  (4,992 prose words)
+  OVER the way                                26   5.21/1k  (cap 0.6)
+  OVER That is / That was opener               9   1.80/1k  (cap 0.5)
+  OVER the thing                               7   1.40/1k  (cap 0.4)
+  OVER and I did/do not                       12   2.40/1k  (cap 0.5)
+  OVER which is/was                            5   1.00/1k  (cap 0.4)
+  OVER the one thing/wrong                     2   0.40/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.20/1k  (cap 0.3)
+  OVER the only                                2   0.40/1k  (cap 0.4)
+  OVER I know now/that                         3   0.60/1k  (cap 0.15)
+  OVER as if                                   2   0.40/1k  (cap 0.3)
+  OVER I think                                 4   0.80/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  OVER and stopped/stayed/said nothing.        3   0.60/1k  (cap 0.1)
+```
+
+After:
+```
+== manuscript/book-3-silence/11-through.md  (4,922 prose words)
+  ok   the way                                 2   0.41/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.41/1k  (cap 0.5)
+  OVER the thing                               2   0.41/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.41/1k  (cap 0.5)
+  ok   which is/was                            1   0.20/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.20/1k  (cap 0.3)
+  ok   the only                                1   0.20/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.20/1k  (cap 0.3)
+  ok   I think                                 1   0.20/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: the thing 2 (11:197, I was not the thing that had worked. I was the thing that was left.).
