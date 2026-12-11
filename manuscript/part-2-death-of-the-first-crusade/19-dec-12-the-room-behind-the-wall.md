@@ -6,11 +6,11 @@
 
 I had not been in my father's office since the ninth of May.
 
-The afternoon stands on that fact. A boy who counts rooms had
+The afternoon stands on that fact. A boy counting rooms had
 a room in his own house he would not count. It is at the back of the
 ground floor on the lake side, through the door under the stairs,
 and I had walked past that door four times a day for seven months
-the way I routed my eyes around the ring, and I had not opened it,
+as I routed my eyes around the ring, and I had not opened it,
 and nobody had asked me to.
 
 The letter asked me to. *You will find things in this house.*
@@ -77,7 +77,7 @@ corner nearest the drafting table the trim did not meet. A gap. The
 width of a pencil. I had sat in this room a thousand hours as a boy
 and the trim in the corner did not meet and I had never seen it, and
 I put my finger in the gap and there was a catch in it, a small
-iron thing, and I pulled it the way you pull the pin on the dam, and
+iron thing, and I pulled it, a pin on a dam, and
 a door the width of my shoulders that had been a wall swung in on
 runners he had oiled so they would not speak.
 
@@ -158,7 +158,7 @@ hand I know and have never seen attached to a wrist, and I had put
 it in the bag myself, behind the chemistry book, and buckled it. I
 stood in his room and understood that the one name this house should
 have had on a shelf in alphabetical order, it did not have, and that
-the only copy I knew of had come to me from somebody else's hand.
+the copy I knew of had come to me from somebody else's hand.
 
 I did not go upstairs and get it. No ARTARE, beside the east room.
 The column with the name I have not written on it had two more lines
@@ -178,7 +178,7 @@ pages were in hers, and the last entry in the last ledger was a boat
 bought in Flat Rock in the first week of May.
 
 My parents had the lake in a room. Every boat on it. Every family.
-They had been keeping it the way the Machine keeps the tunnels, a
+They had been keeping it as the Machine keeps the tunnels, a
 little further each year, because somebody before them had, and
 nobody had written down why. It went under *why this house*. The
 column was long enough now that I could see the shape of it from
@@ -246,7 +246,7 @@ once, and a note beside her once in her hand, the only time in that
 room she wrote a thing *about* a thing and not just the thing: *he
 knew I had seen him, and he let me.*
 
-Dead-ends, all the way down the sheet, in his capitals, each one with
+Dead-ends, the whole length of the sheet, in his capitals, each one with
 a date, going back years. A man my father had looked for for years
 and could not find on paper, on a lake where my father had every boat
 on paper.
@@ -257,7 +257,7 @@ have done.
 
 I thought: *Hark.*
 
-Pete's legend at my fire on the first, a man who built this water and
+Pete's legend at my fire on the first, of the man who built this water and
 could not leave it; a stranger on a deck saying the name to the water
 four times; and my father's sheet about a man who did not exist on
 paper and let himself be seen. I put the legend and the sheet side by
@@ -265,7 +265,7 @@ side, and that was the first thing. The second thing I thought, and wrote,
 and believed on the twelfth and for some days after, was that a man
 who does not exist on paper and has been on this water longer than the
 records is the man that *them* answers to. That he was the one. That
-the thing Ron was with and the thing Lamar wrote of had a man at the
+what Ron was with and what Lamar wrote of had a man at the
 top of it, and that my father had been looking for the man, and had
 not found him, and was dead.
 

@@ -22,8 +22,8 @@ Rachel was not in the bed.
 
 Her father's coat was on the floor where she had dropped it. Her
 boots were by mine. The blankets on her side were not turned back,
-the way Mar turns them; they were simply left, the way a person
-leaves a bed who did not decide to.
+as Mar turns them; they were simply left, the leaving of a person
+who did not decide to.
 
 The door to my room was open.
 
@@ -74,7 +74,7 @@ The wardrobe with nothing of hers in it. Three years with her name on
 the door and not one thing of Lamar's in it, and I had not thought
 it strange on Monday night, and I thought it strange now. The doors
 were tall and dark and the inside of them was bare wood, and Rachel
-opened the left-hand door all the way back with her eyes open and
+opened the left-hand door right back with her eyes open and
 not seeing, and stood there.
 
 There was an envelope pinned to the inside of the door.
@@ -90,8 +90,8 @@ one word.
 I said her name a third time, Rachel's, and she woke.
 
 I have seen a person wake standing up now, and once was
-enough. She came back into her face all at once, the way the
-lights came up in the boathouse, and she looked at the wardrobe and
+enough. She came back into her face all at once, the boathouse
+lights coming up again, and she looked at the wardrobe and
 at the envelope and at me in the door and her arms came up and
 crossed, and she said, "Where —" and then, "Oh," and then, because
 she is Rachel:
@@ -189,7 +189,7 @@ am sure of about it.
 
 I read it once. I read it again with my thumb over the last five
 lines. Then I turned it over, as anyone does, and there was nothing
-on the back, and I looked at the one word under her name.
+on the back, and I looked at what was under her name, one word.
 
 *Saturday.*
 
@@ -234,10 +234,10 @@ I added the day to the column.
 
 And I looked at the column, Joel, with the Saturday at the top of it
 for the first time, and I understood that I had spent the best day
-of my life being driven round a lake by a girl who had already
+of my life being driven round a lake by a girl, and she had already
 written me this, and I did not feel what you would think. I did not
 feel lied to. I want that on the record even though it is not to my
-credit. I felt *held*. The way I had felt on Rabbit Island with the
+credit. I felt *held*. As I had on Rabbit Island with the
 light climbing her. She had known on Saturday night that she was
 leaving, and she had given me Monday anyway, all of it, nine places,
 and I sat there and was grateful to her for it, with Rachel Snyder
@@ -264,7 +264,7 @@ get to the end.
 
 I did not answer her, and she watched me not answer, and I knew why
 I did not. A boy in a gutter had said the same word sixteen hours
-before with my hand inside him, and now a girl who had gone before
+before with my hand inside him, and now a girl gone before
 light had written it as if it were a name, and I had been handed the
 word twice in a day and did not have the first idea what it was the
 name of.
@@ -273,7 +273,7 @@ name of.
 
 Rachel looked at me a long moment, the Snyder look, and then she
 uncrossed her arms, which she does not do, and put the letter back
-in my hands, and folded my fingers over it, the way my mother had
+in my hands, and folded my fingers over it, as my mother had
 folded my fingers over the ring.
 
 "Then that's the first thing," she said. "Not her. *Them.*"

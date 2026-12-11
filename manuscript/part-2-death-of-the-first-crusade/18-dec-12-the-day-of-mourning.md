@@ -22,7 +22,7 @@ on it. They don't check anything. They stand there."
 
 I looked down the Limerock. In the grey, at the foot of the Snyder
 dock across the water, a man in a long coat who was not Park and was
-not a Pinker, standing the way a post stands.
+not a Pinker, standing with a post's stillness.
 
 *They'll bring the train in. Tuxedo, in the dark, so nobody counts
 the men. They'll stand men at the doors and the men won't check
@@ -30,11 +30,11 @@ anything.*
 
 I had the count of her sentences finished on Saturday night on a
 boathouse floor, and I had set it down and sat beside it, and on
-Thursday morning on my own dock with a letter in my shirt the thing I
+Thursday morning on my own dock with a letter in my shirt what I
 had thought was finished went on without me and put the train in,
 and I stood there and watched it do it. I wrote in the Thursday entry
 a week ago that every word of it was true by the following Thursday,
-and I did not know what I was writing, and I am taking two words
+and I had no idea what I was writing, and I am taking two words
 back, because she was wrong twice: the Board read names at noon, and
 it shut the school for a day to do it. The rest is complete.
 
@@ -47,7 +47,7 @@ lights, in daylight." She turned round then. "He wants you there."
 
 "Who."
 
-"Fisher." She looked at me the way she looks at a way in. "He's
+"Fisher." She gave me her look for a way in. "He's
 president as of six this morning. He went to the hospital at eight
 and sat with Fake. Fake knew. The Board sent somebody up in the
 night after all, late; Fisher went to say it again as president. I
@@ -55,7 +55,7 @@ thought you'd want to know somebody had."
 
 I had been going to go. I had the letter in my shirt and I had been
 going to go to the hospital first, before anything, before the
-names, and sit with Fake and say the thing I had not said the night
+names, and sit with Fake and say what I had not said the night
 before, and somebody whose name Page did not have had done it for me
 in the night, and a Board vice president had done it again at eight
 o'clock while I was reading a letter in a wardrobe, and in my head
@@ -128,8 +128,8 @@ The water did not move.
 
 "Margaret Smith."
 
-Matt did not move either. I was watching him. He looked at the dock
-the way he had looked at the water from the Smith bank and he did
+Matt did not move either. I was watching him. He gave the dock
+the look he had given the water from the Smith bank and he did
 not move.
 
 "Whitney Taylor."
@@ -157,7 +157,7 @@ the twelfth I heard it read out over three hundred boats by the
 Board's treasurer, between Stephen Wittle's name and nothing,
 *Samuel*, with its whole weight on it, and I understood that a man
 had lived on this water my whole life and died on it the day before
-and I did not know what he looked like. Not a face. Not a dock. Not
+and I could not have told you what he looked like. Not a face. Not a dock. Not
 a suburb. A name read aloud over my head that I had not known
 belonged to anyone until it belonged to a dead man. He goes under
 nothing. He gets his own. I do not know who he was and I am leaving
@@ -212,7 +212,7 @@ Rachel said, in the bow, not turning: "I'm going home tonight."
 
 "I know I can." She watched the Snyder dock come up with its man in
 a long coat at the foot of it. "You'll sleep. You did last night. You
-don't need me for that." It was not cruel. It was the thing she had
+don't need me for that." It was not cruel. It was what she had
 decided on the water, said level. "I'm going to go and sit in my
 kitchen and read the letter again in my head, and then I'm going to
 come back tomorrow, and we're going to find out who *them* is. That's

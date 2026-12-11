@@ -10,7 +10,7 @@ at my dock with her teeth.
 
 The whole of her is in that. Eleven stitches and the sleeve pinned, a
 boat her father did not know she had taken, up the Limerock past a
-Pinkerton at every Board dock on the one day the Board had asked the
+Pinkerton at every Board dock on the day, of all days, the Board had asked the
 lake to be home before dark, and the line made fast with her left
 hand and her teeth, and a look up at me when she was done as if to
 say *well?*
@@ -134,7 +134,7 @@ We tied up in the dark on the far side of the canal under a willow
 and sat.
 
 Forty minutes. Kennedy did not chew her hair. She watched her
-father's house the way Ron watches a thing, and the cold came up off
+father's house with Ron's stillness, and the cold came up off
 the water into the hull, and I thought about a sheet with a man on it
 and a box that said ROYAL, and said nothing about either to the girl
 in my stern.
@@ -160,8 +160,8 @@ quarter to nine he came out, and got into his boat, and went home,
 and his dock light went off, and his kitchen light came on, and that
 was all.
 
-He had gone to the Board. On the one night I followed him, Mr.
-Votolato went exactly where he had told his daughter he was going on
+He had gone to the Board. On the night I followed him, and I followed
+him once, Mr. Votolato went exactly where he had told his daughter he was going on
 the night he had not.
 
 "That doesn't mean anything," Kennedy said, in the stern, flat.
@@ -219,7 +219,7 @@ you can hold me to it.
 The house. Dark. The Pinkers' launch at the dock and Page on the end
 of it where she lives now. I went in and did not turn on a light and
 went to the office and sat on my father's stool with the ROYAL box
-on the drafting table under the lamp, and I did not open it again. I
+on the drafting table under the lamp, and I left it shut. I
 had read it. I sat with it.
 
 What I kept turning over, in the early voice, because I was tired:
@@ -245,8 +245,8 @@ was a family with the Board's hand on them whose oldest had come
 down a quarter mile of corridor to tell me what they saw, and had
 said *Yes sir* to a boy. I was going to ask him where Mr. Panorama
 was. I did not have the question I would ask Mr. Panorama when I
-found him, and I have thought since that this was the only honest
-state to go up there in. I had had his card on the page since the
+found him, and I have thought since that no other state would have
+been honest to go up there in. I had had his card on the page since the
 fifth. I turned it face up.
 
 ---
