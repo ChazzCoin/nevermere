@@ -22,7 +22,7 @@ The Board does not change the furniture for one death. Either they thought the s
 
 Inside, the noise. Eight hundred kids who had all heard it the night before, each from somebody else's dock. The word *Pinkerton* went down the hall like a dropped tray. The Pinkers are the Board's own enforcers, a family of them. I heard it nine times before the stairs.
 
-Nobody said *who*. They said *did you hear*. They said *my dad says*. The question nobody in Nevermere asks out loud is the one question there is, and we have been trained out of it so well we do not notice.
+Nobody said *who*. They said *did you hear*. They said *my dad says*. The question nobody in Nevermere asks out loud is the only one, and we have been trained out of it so well we do not notice.
 
 Ron Zanaty went by me on the stairs with his earphones in and both hands in his pockets, nodding to something. There was no music in them. There never is. He has worn dead earphones since the eighth grade so people will say things near him they would not say near somebody who can hear. I have never told him I know. He lifted his chin and I lifted mine. I thought of his mother on the Board's list from the boat, and I was ashamed of the Board for it, and a little ashamed of myself for letting her name go by without a word.
 
@@ -72,7 +72,7 @@ Who finds a man dead eleven hours before his house does? I did not have the answ
 
 He was gone, and the door did not hit the wall going out. That is Huron.
 
-I said to the teacher, who was standing with her hand flat on her desk as you stand when the floor has moved, "Excuse me, ma'am," and I walked out of first-period chemistry with every eye in the room on my back. I did not run. I wanted to.
+I said to the teacher, who was standing with her hand flat on her desk, the stance for a floor that has moved, "Excuse me, ma'am," and I walked out of first-period chemistry with every eye in the room on my back. I did not run. I wanted to.
 
 ---
 
@@ -128,17 +128,17 @@ Fake, four inches from Billy now, said, "If he's got a knee we run at him all ni
 
 Billy said, "If he's got a knee *they* know he's got a knee and they protect it."
 
-Neko, from the wall, the one sentence I remember him saying that afternoon: "They don't know. Their coach is his uncle. Nobody tells the uncle."
+Neko, from the wall, the only sentence I remember him saying that afternoon: "They don't know. Their coach is his uncle. Nobody tells the uncle."
 
 Everybody looked at Neko. Neko shrugged.
 
-There is how the Machine rigs a football game. A quiet boy from Plantation Walk knows whose uncle coaches whom, and that a seventeen-year-old would rather tear a ligament than tell his mother's brother he is hurt. We did nothing to the Dawson kid. We knew.
+A football game, rigged by the Machine. A quiet boy from Plantation Walk knows whose uncle coaches whom, and that a seventeen-year-old would rather tear a ligament than tell his mother's brother he is hurt. We did nothing to the Dawson kid. We knew.
 
 Beside the list from the boat, it said something I had not let myself think before: the Board knows the way we know. They stand at the doors and listen and put people on lists. The Board is the Machine with grey coats and no sense of humor.
 
 ---
 
-Vance stood at the edge with his satchel and missed nothing. Twice I caught Page looking at him, as you look at a new boat in a cove you have known your whole life. *Whose is that.*
+Vance stood at the edge with his satchel and missed nothing. Twice I caught Page looking at him, the look you give a new boat in a cove you have known your whole life. *Whose is that.*
 
 Nobody said McWaters, not once in forty minutes. Eight hundred children had said his name all morning, and by three the eight of us who ran that school had put him somewhere and closed the door.
 

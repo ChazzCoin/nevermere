@@ -10,7 +10,7 @@ I did not go upstairs. I got the key and I went. I was in that house four minute
 
 ---
 
-Cafe Mondamin is in Melancholia Village, the oldest corner of Laurel Park, a knot of stone alleys where the houses lean in so close that in December the snow on the roofs meets in the middle and the alley goes blue at noon. There are no dock fronts. You come in the back way, through a slough off the Limerock where the willows give out and the cattails start and the water goes brown and slow and smells of cold mud and other people's chimneys. The cafe sits on that slough with its feet in it. A stone stair comes down out of the back of the building straight into the water, nine steps, and you tie your boat to an iron ring at the bottom and climb. The deck at the top hangs a yard above the surface. In winter they put a brazier on it, and nobody uses it but me and the old people, because the old people of the Park go to Mondamin like other old people go to church.
+Cafe Mondamin is in Melancholia Village, the oldest corner of Laurel Park, a knot of stone alleys where the houses lean in so close that in December the snow on the roofs meets in the middle and the alley goes blue at noon. There are no dock fronts. You come in the back way, through a slough off the Limerock where the willows give out and the cattails start and the water goes brown and slow and smells of cold mud and other people's chimneys. The cafe sits on that slough with its feet in it. A stone stair comes down out of the back of the building straight into the water, nine steps, and you tie your boat to an iron ring at the bottom and climb. The deck at the top hangs a yard above the surface. In winter they put a brazier on it, and nobody uses it but me and the old people, because Mondamin is church to the old people of the Park.
 
 I liked it that day because I had been looked at by eight hundred people since eight in the morning and wanted to be looked at by nobody.
 
@@ -18,15 +18,15 @@ I got there first. I ordered what I always order, black, no chicory, Mondamin do
 
 ---
 
-I was waiting for Sophie. Sophie Laswell, a senior, and my friend: four years of it, and I trust her as I trust the floor of my own house. She is the quiet one in the back of every room she has ever been in. She had not been at school that day. I had noticed and had not asked, because I meant to ask at Mondamin, where she had told me to meet her. Five o'clock. She had asked. I do not remember her ever having asked before.
+I was waiting for Sophie. Sophie Laswell, a senior, and my friend: four years of it, and my trust in her is the trust I put in the floor of my own house. She is the quiet one in the back of every room she has ever been in. She had not been at school that day. I had noticed and had not asked, because I meant to ask at Mondamin, where she had told me to meet her. Five o'clock. She had asked. I do not remember her ever having asked before.
 
 I had the coffee half down.
 
 ---
 
-The old woman was at the next table. She had been there when I came up the stair, and I had seen her and not seen her, as you do not see the furniture. Small. A black coat to her ankles, the good wool the old Park families bury each other in. White hair under a hat with a pin in it. A cup in front of her she had not touched, and her hands flat on the table either side of it, like a woman holding a table down.
+The old woman was at the next table. She had been there when I came up the stair, and I had seen her and not seen her, a piece of the furniture. Small. A black coat to her ankles, the good wool the old Park families bury each other in. White hair under a hat with a pin in it. A cup in front of her she had not touched, and her hands flat on the table either side of it, like a woman holding a table down.
 
-She was looking at the slough. She said a word, and I missed it. I thought she had cleared her throat. The second time I caught it: one syllable, breathed more than spoken, like you say a word to yourself to see whether you still know it.
+She was looking at the slough. She said a word, and I missed it. I thought she had cleared her throat. The second time I caught it: one syllable, breathed more than spoken, a word said to yourself to see whether you still know it.
 
 "*Hark.*"
 

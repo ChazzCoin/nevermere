@@ -14,7 +14,7 @@ Under the roofline is a boathouse door that looks like every other boathouse doo
 
 Inside the boathouse the canal keeps going. The water runs under the house, a stone channel forty feet long, lit by lamps in iron cages, with slips cut into either wall and a brass plate over each slip with a suburb on it. At the end, under the lowest lamp, is the one with no suburb. Mine. My father tied up in it. His father tied up in it before the plates were brass.
 
-I brought the dinghy in at idle. The engine echoed off the stone as an engine echoes in a church, so I shut it off early and let her drift the rest. The water was so still the drift took a full minute. Then I went up.
+I brought the dinghy in at idle. The engine echoed off the stone, an engine in a church, so I shut it off early and let her drift the rest. The water was so still the drift took a full minute. Then I went up.
 
 ---
 
@@ -74,7 +74,7 @@ Shin stood up. "Found what."
 
 "The end."
 
-Behind the far end of the table there is a door, and behind the door a corridor goes down into the stone under Flat Rock. The Machine has walked it longer than anyone alive can account for. Every class of freshmen is handed the tunnels like a chore: they map, they go a little further than the last class, and nobody has ever reached an end. A hundred and seven years of teenage boys walking downhill in the dark with lanterns, for no reason anybody ever wrote down.
+Behind the far end of the table there is a door, and behind the door a corridor goes down into the stone under Flat Rock. The Machine has walked it longer than anyone alive can account for. Every class of freshmen is handed the tunnels, a chore: they map, they go a little further than the last class, and nobody has ever reached an end. A hundred and seven years of teenage boys walking downhill in the dark with lanterns, for no reason anybody ever wrote down.
 
 "Show me," I said.
 
@@ -90,7 +90,7 @@ It is metal, all of it, floor to ceiling and wall to wall, so that the corridor 
 
 It was not cold. Everything else down there was cold, the stone, the whole mountain, and the lanterns were all the warmth in a quarter mile of it. I put my hand flat on the metal as the old woman had put her hands flat on the table, and it was the temperature of a hand.
 
-I leaned in and put my nose an inch off it, once, with five boys and five lanterns watching the President of the Machine smell a door. I do not care. You verify a thing before you name it, or you are only guessing with confidence. Iron. The way the Cup smells in December, the Step too: iron under cold air, almost like blood. Three places now. I put them side by side in my head and did not draw the line between them.
+I leaned in and put my nose an inch off it, once, with five boys and five lanterns watching the President of the Machine smell a door. I do not care. You verify a thing before you name it, or you are only guessing with confidence. Iron. The way the Cup smells in December, the Step too: iron under cold air, almost of blood. Three places now. I put them side by side in my head and did not draw the line between them.
 
 ---
 
@@ -124,7 +124,7 @@ The house was dark and held. I came up without the lights.
 
 She was in my bed, and this time she was sleeping. The real kind, heavy on the exhale, gone somewhere and not coming back until she needed the breath. I stood in the door and listened to it. I did not wake her, and I did not ask her where she had been since a quarter to eight that morning. I did not think to. I want that on the page. The boy in the doorway did not think of it.
 
-I got in beside her. She turned toward me in her sleep and put her face against my neck the way she had on the porch with the toast, and stayed there. None of Monday got past her, not a dead man, not a word said four times, not a door that would not open. She was that for me: the one piece of the house the day could not get past.
+I got in beside her. She turned toward me in her sleep and put her face against my neck the way she had on the porch with the toast, and stayed there. None of Monday got past her, not a dead man, not a word said four times, not a door that would not open. She was that for me: all of the house the day could not get past.
 
 A dead man found eleven hours after he was dead. An old woman saying a name to the water until it was all that was left of her. A door at the bottom of the mountain that was the temperature of a hand. And her, asleep, with her face in my neck.
 

@@ -10,7 +10,7 @@ Joel.
 
 I slept maybe two hours.
 
-When I opened my eyes the room was the color a room gets when the light has come off snow and then off water and then through blinds: white, then gold, then striped. Her side of the bed was cool. Not cold. Cool, as a stone is cool an hour after the fire goes out of it.
+When I opened my eyes the room was the color a room gets when the light has come off snow and then off water and then through blinds: white, then gold, then striped. Her side of the bed was cool. Not cold. Cool, a stone's cool an hour after the fire goes out of it.
 
 The balcony door was open a hand's width. I could hear engines.
 
@@ -74,7 +74,7 @@ Nobody calls me that. My father was Mr. Brun.
 
 "Clay," I said.
 
-"Yes sir. Vance. The Board asked me to --" He stopped and started again, as you do when you have been given a sentence and decided on the dock not to use it. "They asked me to come see how you were doing. After. And to ride in with you if that was all right. They said I'm your liaison now. I don't completely know what that means yet. I'm sorry about your parents."
+"Yes sir. Vance. The Board asked me to --" He stopped and started again, having been given a sentence and decided on the dock not to use it. "They asked me to come see how you were doing. After. And to ride in with you if that was all right. They said I'm your liaison now. I don't completely know what that means yet. I'm sorry about your parents."
 
 He said that last, and plainly, and looked at me when he said it. Grown men had not been able to get through it without looking at their shoes. This boy looked at me. I liked him for it.
 
@@ -164,7 +164,7 @@ He thought about that. "I think they wanted to see if you'd ask."
 
 "I'm asking."
 
-He looked at the water, not at me, as you look at it when you are about to say a thing you will not be able to take back.
+He looked at the water, not at me, the look of a man about to say a thing he will not be able to take back.
 
 "Lamar Artare."
 
@@ -174,7 +174,7 @@ I did not take my hands off the wheel. I had heard the shape of the list before 
 
 "Why," I said.
 
-"Her hours." He said it fast, like taking off a bandage. "Where she is when she isn't with you. There's a lot of it. The Board has her leaving the Park three times in November after midnight and coming back before light and nobody can say where. She had a meeting this morning that isn't on the Junior Board's calendar, and the Junior Board puts everything on the calendar, that's what it's for." A breath. "And she's not from here. She came onto the water when she was fourteen and nobody knows from where and the Board has never been able to find the before."
+"Her hours." He said it fast, a bandage pulled off. "Where she is when she isn't with you. There's a lot of it. The Board has her leaving the Park three times in November after midnight and coming back before light and nobody can say where. She had a meeting this morning that isn't on the Junior Board's calendar, and the Junior Board puts everything on the calendar, that's what it's for." A breath. "And she's not from here. She came onto the water when she was fourteen and nobody knows from where and the Board has never been able to find the before."
 
 The senior dock was coming up, the slot with my name on it that my father paid for the year I was born.
 
