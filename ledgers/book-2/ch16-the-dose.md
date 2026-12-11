@@ -115,3 +115,47 @@ Survivors, all exempt as her own spoken Book 1 lines: the six grams of "if I cou
 - 16:91 "fifteen, and I had been that number before, by the body" contradicted 16:25 and ruling 62 / eta.md:37 (the body fourteen in 1999, never older before the water). Now: "fifteen, which I had been by the years more times than I could tell you and never once by the body, and I had never once felt a number arrive, and I felt it arrive". The point of the passage (the first number her body ever reached while she felt it) is now what the sentence says.
 - **Ruling 113** (lead, for § Open 16-I): her paper birthday falls between January and early May (three birthdays by his mother before May 2002, and "seventeen now"); the date is never given on any page of Book 2. The chapter keeps the date ungiven ("on the day my paper said was mine").
 - Prose words after: 4576. Five-gram rerun (`.claude/scratch/ch16-72rerun3.txt`): 6 0 0 0 0 0 2 0 0 0 ; survivors unchanged, her own dam and floor lines.
+
+## Shape pass (2026-12-10, shape-reviser, #153, claimed under #152 on the lead's note)
+
+Shapes only. The spoken line (I found her. I will do this.), M83 once, the three CANON? comments, every count (a week; the seventh day; about thirteen; fourteen at the dam; eleven minutes; three birthdays; fifteen; perhaps six times; perhaps a dozen; a little under a minute) and the pointed lines 16:9, 16:19, 16:25, 16:57, 16:91, 16:93 are unchanged in content. The exits stay (answering wrong, 16:51; none on the journeys, 16:77; looking away first, 16:109). the way 11 to 2 (I loved him for it the way a girl loves the one grown person who never once lied to her, 16:67; the way your hand knows a door in the dark, 16:83). That-is openers 6 to 2 (That is the chapter, 16:7; That is what the drug was, 16:93). the thing 8 to 1 (the thing that had been in my arm all my life and never in my hand, 16:93). which is/was 3 to 0. the one thing 1 to 0 (the one part of it). a man/woman who 6 to 1 (a man who would not, 16:61). At 16:19 taking the thing from him is now taking the needle from him (the needle is named two sentences later). As-substitutes 10 to 13. Prose words 4,576 to 4,537 (minus 0.9 percent).
+
+Before:
+```
+== /tmp/before-b2ch16.md  (4,576 prose words)
+  OVER the way                                11   2.40/1k  (cap 0.6)
+  OVER That is / That was opener               6   1.31/1k  (cap 0.5)
+  OVER the thing                               8   1.75/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.44/1k  (cap 0.5)
+  OVER which is/was                            3   0.66/1k  (cap 0.4)
+  OVER the one thing/wrong                     1   0.22/1k  (cap 0.2)
+  OVER a man/woman who|with                    6   1.31/1k  (cap 0.3)
+  ok   the only                                1   0.22/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.22/1k  (cap 0.3)
+  ok   I think                                 1   0.22/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+After:
+```
+== manuscript/book-2-entropy/16-the-dose.md  (4,536 prose words)
+  ok   the way                                 2   0.44/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.44/1k  (cap 0.5)
+  ok   the thing                               1   0.22/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.44/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.22/1k  (cap 0.3)
+  ok   the only                                1   0.22/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.22/1k  (cap 0.3)
+  ok   I think                                 1   0.22/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: none.
