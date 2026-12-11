@@ -56,3 +56,44 @@ Prose words after revision: 4189.
 ## Edit under ruling 115 (entropy-drafter, item #136, 2026-12-10)
 
 - Ch 1:131 "I did not know I still had it until I heard myself say it to you" → "I did not know I still had it in my own mouth until I heard myself say it to you", so that ch 17:95 (the word heard in the girl's voice, in memory, in Dale's room before the water) and this line both hold: memory under Dale, speech in his bed. One clause; nothing else in the chapter touched. Five-gram rerun against p1/04 and p1/01 unchanged in count.
+
+## Shape pass (2026-12-10, shape-reviser, #150)
+Under `voice/sentence-shapes.md`, lightest hand (benchmark chapter): shapes only. No fact, hour, count, name or quoted line changed: "There he is", "Not tonight", "You never wear it", the *Trust your heart* italic, *Wait*, *Marmar*, fourteen minutes, sixty-one willows, nine minutes, eleven times, forty minutes all as they were. Pointed lines kept word for word: 1:23 ("It is the only thing about me that was ever entirely mine", the chapter's one "the only"), 1:37 ("three summers before, on a dam"; "the half nobody had told me existed", now its own sentence before "I did not know I had found it"), 1:125-131 and 1:183. The exit not taken (1:45, 1:89) and every duration stay. "the way" kept twice, both literal routes ("the long way", 1:49 and 1:79), every comparison on "the way" reworded or dropped. "That is" openers kept at 1:29 ("That is the whole confession of this chapter") and 1:181 ("That is the toast"); 1:61 "That is not true" is now "I lied." "and I did not" kept at 1:87 (before "Not tonight") and 1:131 ("and I did not, because I do not"). "a man who" kept once (1:27). Prose words 4,193 → 4128.
+
+Before:
+```
+== manuscript/book-2-entropy/01-the-toast.md (HEAD)  (4,193 prose words)
+  OVER the way                                17   4.05/1k  (cap 0.6)
+  OVER That is / That was opener              10   2.38/1k  (cap 0.5)
+  OVER the thing                               3   0.72/1k  (cap 0.4)
+  OVER and I did/do not                        4   0.95/1k  (cap 0.5)
+  ok   which is/was                            1   0.24/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  OVER a man/woman who|with                    4   0.95/1k  (cap 0.3)
+  OVER the only                                4   0.95/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  OVER I think                                 2   0.48/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/01-the-toast.md  (4,128 prose words)
+  ok   the way                                 2   0.48/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.48/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.48/1k  (cap 0.5)
+  ok   which is/was                            1   0.24/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.24/1k  (cap 0.3)
+  ok   the only                                1   0.24/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.24/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.

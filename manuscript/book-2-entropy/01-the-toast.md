@@ -8,11 +8,11 @@ I am going to leave that sentence alone for a while, because I have been told I 
 
 ---
 
-That Sunday. You know the morning. You were there for it and you remember it a certain way, and I am not going to argue with the way you remember it. I only want to tell you what was happening on my side of your neck.
+That Sunday. You know the morning. You were there for it and you remember it a certain way, and I am not going to argue with your memory of it. I only want to tell you what was happening on my side of your neck.
 
 Your mother's porch faces the water, and the water in December faces nothing, so in the mornings the whole house looks out at a grey sheet with the far bank drawn on it in pencil. You made toast. You always made the toast and I always made the coffee, and that morning I did not make the coffee. I sat down next to you on the top step with the plate between us and put my forehead against the side of your neck, under your ear, where the collar of the coat ends, and I stayed there.
 
-Fourteen minutes and some seconds. I counted. I count everything, you knew that about me without knowing you knew it, the way you knew I would see you first in any room. I counted the way I count when I am not sure I will be allowed to do a thing again.
+Fourteen minutes and some seconds. I counted. I count everything, you knew that about me without knowing you knew it, like my seeing you first in any room. It was the counting I do when I am not sure I will be allowed to do a thing again.
 
 You thought it was charm. You liked it. You let me.
 
@@ -20,13 +20,13 @@ Here is the first thing I have to tell you, and I am going to say it plainly, be
 
 I had decided, that morning, before the toast, to leave you.
 
-Not for a day. Not the way I left on the Mondays. I had decided to take my boat down the Limerock before you came downstairs, with the bag I had kept packed in the Suite since October, and go, and let you find the porch empty and the plate cold. I had the hour chosen. I had the route. I had what I would say to the people who would ask, and in what order they would ask it, and how many days it would take each of them to stop. I had a plan for the plan going wrong. I always have one. It is the only thing about me that was ever entirely mine.
+Not for a day. Not a Monday leaving. I had decided to take my boat down the Limerock before you came downstairs, with the bag I had kept packed in the Suite since October, and go, and let you find the porch empty and the plate cold. I had the hour chosen. I had the route. I had what I would say to the people who would ask, and in what order they would ask it, and how many days it would take each of them to stop. I had a plan for the plan going wrong. I always have one. It is the only thing about me that was ever entirely mine.
 
 <!-- CANON? A packed bag kept in the Artare Suite from October 2002 (Lamar's contingency, Book 2 only). Book 1 shows the Suite's wardrobe empty on Dec 9, "She had never kept anything there" (p2/08:80-86): the bag is gone by then: Ch 4's rehearsal of leaving takes it out on the night of Dec 4 and it never comes back to the wardrobe (ruling 42). -->
 
-And then I heard you on the stairs, and you came out with the plate, and you sat down the way you sit down, like a man who has decided the step is his and is being generous with the rest of the porch, and I put my head against your neck and could not do it.
+And then I heard you on the stairs, and you came out with the plate, and sat down like a man who has decided the step is his and is being generous with the rest of the porch, and I put my head against your neck and could not do it.
 
-That is the whole confession of this chapter. Everything else I am about to tell you about that day is only what it looked like from inside a woman who had decided to leave and did not.
+That is the whole confession of this chapter. Everything else I am about to tell you about that day is only what it looked like from inside the woman who had decided to leave and did not.
 
 ---
 
@@ -34,7 +34,7 @@ I should tell you why I had decided. Some of it. There are things I owe you in a
 
 By that Sunday I knew who you were.
 
-Not your name. I had your name three summers before, on a dam, with your feet over the edge and a look on your face like you were doing arithmetic on the drop. I mean the other thing. The other half of what I was sent here to find, the half nobody had told me existed, and I did not know I had found it until a man I had been taught to hate sat waiting for me in a room I had no business being in and told me. That was the autumn. I will tell you about the room. Not here.
+Not your name. I had your name three summers before, on a dam, with your feet over the edge and a look on your face like you were doing arithmetic on the drop. I mean the other thing. The other half of what I was sent here to find, the half nobody had told me existed. I did not know I had found it until a man I had been taught to hate sat waiting for me in a room I had no business being in and told me. In the autumn. I will tell you about the room. Not here.
 
 So on the first of December I had known for some weeks what you were, and what the people I worked for would do about it when they knew it too, and I had a report due on Monday morning.
 
@@ -42,7 +42,7 @@ You counted the dead that month. I watched you do it. You kept the number on you
 
 <!-- CANON? Lamar has advance knowledge, via the ETA, of the November and Dec 1 killings and of the Board's Pinkerton Law declaration before Arcadia announces it (consistent with Book 1's Ep 1 flag "not the face of a girl who had just heard new news", 02:323-327; the channel of her knowledge is for the Movement I spine). -->
 
-That was the why. A woman who knows what is coming to a house, and loves the boy in it, and has one more report to write, either leaves or stays. There is no third thing. I had chosen the first. I did the second. If you want the exit I did not take, it was the Limerock at half past six with the bag, and I know exactly how the morning would have gone, down to the hour Rachel would have asked where I was, because I had run it in my head eleven times. I am telling you that so you understand that nothing I did that day was carelessness. I am not a careless person. I was made not to be.
+The why, as far as I will give it here. If you know what is coming to a house, and love the boy in it, and have one more report to write, you either leave or stay. There is no third thing. I had chosen the first. I did the second. If you want the exit I did not take, it was the Limerock at half past six with the bag, and I know exactly how the morning would have gone, down to the hour Rachel would have asked where I was, because I had run it in my head eleven times. I am telling you that so you understand that nothing I did that day was carelessness. I am not a careless person. I was made not to be.
 
 ---
 
@@ -50,29 +50,29 @@ You walked up to the Step alone, the long way. You always did on the first Sunda
 
 I put the hood up. You noticed that later. You noticed everything and you read almost none of it, and I want you to know that I loved you for the second half of that and I have paid for the first.
 
-The hood was for Rachel. Rachel looks. She is the only one of you who ever looked at me and saw the second thing under the first, and I had cried in the Suite that afternoon, for the first time in longer than you would believe, and my face was not yet a face I could let Rachel have. So I put the hood up, and I held the thermos in both hands, and when your boat came around the bank I saw it before anyone else did, the way I always saw you first, because I had been watching the bank for eleven minutes.
+The hood was for Rachel. Rachel looks. She alone of you ever looked at me and saw the second thing under the first, and I had cried in the Suite that afternoon, for the first time in longer than you would believe, and my face was not yet a face I could let Rachel have. So I put the hood up, and I held the thermos in both hands, and when your boat came around the bank I saw it before anyone else did, first as always, because I had been watching the bank for eleven minutes.
 
 "There he is," I said.
 
-You have heard me say it a hundred times. I know what it sounded like to you, because I made it sound that way. Here is what it was. It was a woman who had decided that morning to be gone by now, saying the first true thing of the day out loud, to a fire, with your friends around it. *There he is.* He is still here. So am I.
+You have heard me say it a hundred times. I know what it sounded like to you, because I made it sound that way. Here is what it was. A woman had decided that morning to be gone by now, and was saying the first true thing of the day out loud, to a fire, with your friends around it. *There he is.* He is still here. So am I.
 
 Pete handed you the stick. Matt in his shorts. Kennedy with her hair in her mouth. You know all this. I only want to put one thing beside it.
 
-When the talk went round the fire about the game, and everybody said their piece, and Pete said *we will*, I said it too, under him, in the small voice. You asked me once why I had a small voice for some things and I said every girl does. That is not true. I had a small voice for the things I meant and could not afford to be heard meaning. You should go back through three winters and count how many times you heard it. I can tell you the number. I am not going to.
+When the talk went round the fire about the game, and everybody said their piece, and Pete said *we will*, I said it too, under him, in the small voice. You asked me once why I had a small voice for some things and I said every girl does. I lied. I had a small voice for the things I meant and could not afford to be heard meaning. You should go back through three winters and count how many times you heard it. I can tell you the number. I am not going to.
 
 ---
 
 Then Arcadia, in a coat that was not his.
 
-I knew what Arcadia Snyder was going to say before he had the boat tied, because I knew what had been done the night before and I knew what the old men in the mansion would do about it and by which day. I had known since Thursday. So when he said the words, and the dock went still the way a dock goes still when the water under it changes, I did not look at him. I had no need to look at him. I looked at you.
+I knew what Arcadia Snyder was going to say before he had the boat tied, because I knew what had been done the night before and I knew what the old men in the mansion would do about it and by which day. I had known since Thursday. So when he said the words, and the dock went still under us, I did not look at him. I had no need to look at him. I looked at you.
 
 I know you saw me do it. I saw you see it. There is a particular face you make when you have filed something and do not yet know what the file is for, and you made it, and then Arcadia was talking again and you turned back to him, and I breathed.
 
-I want to tell you what I was looking at. I was looking at the half I had not been sent for, hearing for the first time that the water had turned against it. I was looking at a boy learning that the town he was president of had just hired men with guns, and taking it the way you take everything, inward, where it could be worked on, while his face stayed exactly the same. Everybody else on that dock got younger when Arcadia said it. Kennedy took her hair out of her mouth and folded her hands like a child in a pew. You got older. I had watched one other man get older in a single breath like that, a long time ago, and you stood the way he stood.
+I want to tell you what I was looking at. I was looking at the half I had not been sent for, hearing for the first time that the water had turned against it. I was looking at a boy learning that the town he was president of had just hired men with guns, and taking it as you take everything, inward, where it could be worked on, while his face stayed exactly the same. Everybody else on that dock got younger when Arcadia said it. Kennedy took her hair out of her mouth and folded her hands like a child in a pew. You got older. I had watched one other man get older in a single breath like that, a long time ago, and your standing was his.
 
-What I was looking at, Clay, was a boy who was about to be hunted, hearing the horn, and not knowing it was for him. And I was the one who had blown it.
+What I was looking at, Clay, was a boy about to be hunted, hearing the horn, and not knowing it was for him. And I was the one who had blown it.
 
-That is a sentence I have written four times and crossed out three. I am leaving the fourth.
+I have written that sentence four times and crossed out three. I am leaving the fourth.
 
 ---
 
@@ -80,9 +80,9 @@ You took us home the long way, down the Limerock, under the willows.
 
 I think you kept that hour. I kept it. I knew while it was happening that it was the kind you keep.
 
-I came up from the cabin with the blanket off your father's chair. I stood in the doorway of the light. You have a picture of it, I expect, the way you had pictures of me, and I will not touch your picture. I will only tell you what I was doing inside it.
+I came up from the cabin with the blanket off your father's chair. I stood in the doorway of the light. You have a picture of it, I expect. You had pictures of me. I will not touch your picture. I will only tell you what I was doing inside it.
 
-I was counting willows. Sixty-one from the mouth to the bend, under snow, at idle. I had counted them before, in three other Decembers, and the number had never changed, and I needed one thing that night that did not change, so I counted them again. And I was watching your hands. You were holding the tiller too hard. You were correcting a boat that did not need correcting, every few seconds, the way a man does when the thing he is steering is not the boat.
+I was counting willows. Sixty-one from the mouth to the bend, under snow, at idle. I had counted them before, in three other Decembers, and the number had never changed, and I needed one thing that night that did not change, so I counted them again. And I was watching your hands. You were holding the tiller too hard. You were correcting a boat that did not need correcting, every few seconds, as a man does when what he is steering is not the boat.
 
 So I came up behind you and put my chin on your shoulder and my arms around you under your coat, and I did not ask you how you were, and I said, "Not tonight."
 
@@ -94,15 +94,15 @@ Then your room.
 
 You knew I was pretending to sleep. You always knew. I want to tell you what you knew, because you knew more than you let yourself.
 
-I have a sleep I do for you. Even, patient, a half-beat too regular. You called it something once, I think a clock doing an impression of a river, and I laughed and did not tell you how close you were. I have had that sleep a long time. I learned it in a house where being awake when a man came up the stairs was dangerous, and I have done it since in every house I have ever had reason to be awake in. It is not a lie exactly. It is a door I leave open a hand's width so you will come in without my having to ask you to.
+I have a sleep I do for you. Even, patient, a half-beat too regular. You called it something once, a clock doing an impression of a river, near enough, and I laughed and did not tell you how close you were. I have had that sleep a long time. I learned it in a house where being awake when a man came up the stairs was dangerous, and I have done it since in every house I have ever had reason to be awake in. It is not a lie exactly. It is a door I leave open a hand's width so you will come in without my having to ask you to.
 
-You came in. You did not call me on it. You never did. That was how we said hello, you and I, for three years: I pretended and you let me.
+You came in. You did not call me on it. You never did. We said hello that way for three years, you and I: I pretended and you let me.
 
 Then you stood at the dresser a long time. Nine minutes. I lay with my back to you and my eyes open and listened to a boy not breathe in front of a mirror, and I knew what he was looking at, because I had been looking at it for seven months myself, every time I passed the dresser, with my hands at my sides.
 
 I said, "You never wear it."
 
-I said it because I needed to know whether you knew what it was. And I said it because I had watched you walk your eyes around that ring for seven months the way you walk around a wet floor, and I could not watch it one more night. Both of those were in the sentence. You heard the second one. You were not wrong to.
+I said it because I needed to know whether you knew what it was. And I said it because I had watched your eyes go around that ring for seven months as feet go around a wet floor, and I could not watch it one more night. Both of those were in the sentence. You heard the second one. You were not wrong to.
 
 ---
 
@@ -116,9 +116,9 @@ And you lay there and told me that you could not do the clasp because your mothe
 
 I lay very still. I timed my breathing to the pretend sleep, out of habit, and then I stopped, because I could not do it and listen to you at the same time, and for once in my life I chose listening.
 
-Nobody else had ever heard it. I knew that from how you said it, the way you can tell a door has not been opened in years from the sound it makes.
+Nobody else had ever heard it. I knew that from how you said it. A door not opened in years has that sound.
 
-I knew it when you said it. I knew what I was being handed and I knew I had not earned it and I took it anyway, with both hands, and I have it still. You should know that it is the only thing I took out of that house that I did not have to take.
+I knew it when you said it. I knew what I was being handed and I knew I had not earned it and I took it anyway, with both hands, and I have it still. You should know that it is all I took out of that house that I did not have to take.
 
 ---
 
@@ -146,7 +146,7 @@ Not for me. I have never in my life wanted a thing for me. I was going to take i
 
 And I thought: he cannot do the clasp.
 
-That is all. That is the whole reason. A boy who could not do the clasp because his mother had done it for twenty years was not a boy I could take the ring from in the dark, whatever it was and whatever it opened and whoever wanted it. So I drew my hand back and I squared the sheets instead, corner by corner, because when I cannot do the thing I came to do I put a room in order. You noticed that about me too. You thought it was tidiness.
+No more than that. The whole reason. A boy who could not do the clasp because his mother had done it for twenty years was not a boy I could take the ring from in the dark, whatever it was and whatever it opened and whoever wanted it. So I drew my hand back and I squared the sheets instead, corner by corner, because when I cannot do what I came to do I put a room in order. You noticed that about me too. You thought it was tidiness.
 
 <!-- CANON? Lamar was asked (by Hark, in the autumn room meeting) to learn whether Clay knew what the ring was and, if not, to bring it to him for safekeeping; she chose not to take it (the spine's writer-side reading of K-1201-06, made text here; who asked is withheld on the page and ruled for the Movement I spine). -->
 
@@ -172,15 +172,15 @@ I knew where the chicory was. Behind the flour. Everything in your mother's kitc
 
 I took it up to the balcony. The boats were starting to come in. I stood with my bare feet on your great-grandfather's vain stone shelf and watched the whole Park go to school by water, and named the boats to myself to stay calm, and when you came out I named them to you.
 
-You thought I was watching the way you watch rain. I was counting hulls. I was looking for one that did not belong, because I had been told to expect one that week.
+You thought I was looking at the boats for the pleasure of it. I was counting hulls. I was looking for one that did not belong, because I had been told to expect one that week.
 
-Then I told you I had a project meeting. Junior Board. The Park Walk theme, Mrs. Taylor, Thursday. All of that was true as far as it went, and it went about as far as the bank. I turned my mug over the rail and watched the last of it fall two stories, which took one second and a little more, and I kissed you with the cold still on my mouth, and I went down the stairs two at a time, and I did not look back at the balcony.
+Then I told you I had a project meeting. Junior Board. The Park Walk theme, Mrs. Taylor, Thursday. All of that was true as far as it went, and it went about as far as the bank. I turned my mug over the rail and watched the last of it fall two stories, which took one second and a little more, and I kissed you with the cold still on my mouth, and I went down the stairs two at a time without looking back at the balcony.
 
-I never did. I want you to know that was not coldness. It was that if I had looked back once, in three years of leaving, I would not have been able to go, and I had to go, every time, because the thing I went to was the only thing standing between you and the men I went to.
+I never did. I want you to know that was not coldness. It was that if I had looked back once, in three years of leaving, I would not have been able to go, and I had to go, every time, because what I went to was all that stood between you and the men I went to.
 
-That is the toast. That is the whole of the first of December from my side of your neck.
+That is the toast. The whole of the first of December from my side of your neck.
 
-I have not told you what the meeting was. I have not told you about the room, or the man who waited in it, or the ring, or the number, or who found me when I was small and what he said. I have put down the shape of each of them and left it on the table, the way you left the ring on the mirror, so that it is still the middle of the sentence.
+I have not told you what the meeting was. I have not told you about the room, or the man who waited in it, or the ring, or the number, or who found me when I was small and what he said. I have put down the shape of each of them and left it on the table, as you left the ring on the mirror, so that it is still the middle of the sentence.
 
 I told you to wait for the morning it was ready, and that you would do the clasp without thinking when it came.
 
