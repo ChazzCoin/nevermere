@@ -85,3 +85,44 @@ Line numbers are the working tree's on 2026-12-10 (the voice pass has moved Ep 4
 3. Note: "You know I know every engine on this water" (Rachel's trait, p2/02:211-214) → "I knew the engines on this water, most of them".
 4. Note: Ch:125 marked as what she believed that Thursday ("as I believed them that Thursday: ... a boy had carried it to you"), so it no longer disagrees with Ch:47's "I do not know that he gave it to you".
 Prose words after the fixes: 4139.
+
+## Shape pass (2026-12-10, shape-reviser, #150)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or quoted line changed: "The Board had a list, and my name was on it", *you're here* / *where else*, "you lit it early", seven, after nine, half past five, going on four, seven weeks, a quarter mile. Pointed lines kept word for word in fact: 4:113-119 (the bag put down inside the door, never back into the wardrobe; Thursday not at school, not at the committee), 4:121 ("I have been taken apart, which is different, and the difference is that a thing that is taken apart does not come apart on its own", the chapter's one "which is", ch 17 finishes it). Every exit not taken (4:49, 4:67, 4:111, 4:127) stays. Twelve "a woman who / a girl who" cut to one, "A woman who is leaving does not need to find out whether she can" (4:93). "the way" kept at 4:91, the parallel pair ("the way I had gone in November. The way I would go again"). "That is" openers kept at 4:111 ("That is the exit I did not take") and 4:153 ("That is what the Board knew, Clay"). "the thing" kept at 4:135 ("the thing I do not do"). "and I did not" kept at 4:49 and 4:109. Prose words 4,139 → 4065.
+
+Before:
+```
+== manuscript/book-2-entropy/04-what-the-board-knew.md (HEAD)  (4,139 prose words)
+  OVER the way                                 8   1.93/1k  (cap 0.6)
+  OVER That is / That was opener               7   1.69/1k  (cap 0.5)
+  OVER the thing                               4   0.97/1k  (cap 0.4)
+  OVER and I did/do not                        6   1.45/1k  (cap 0.5)
+  OVER which is/was                            8   1.93/1k  (cap 0.4)
+  OVER the one thing/wrong                     2   0.48/1k  (cap 0.2)
+  OVER a man/woman who|with                   12   2.90/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  OVER I know now/that                         1   0.24/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  OVER I think                                 3   0.72/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/04-what-the-board-knew.md  (4,065 prose words)
+  ok   the way                                 1   0.25/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.49/1k  (cap 0.5)
+  ok   the thing                               1   0.25/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.49/1k  (cap 0.5)
+  ok   which is/was                            1   0.25/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.25/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
