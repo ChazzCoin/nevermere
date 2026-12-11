@@ -161,3 +161,26 @@ After:
 ```
 
 Kept over cap: none.
+
+## Reopen (2026-12-10, shape-reviser, #153 after the #154 spot check)
+
+Fixed tools/shapes.py (case-insensitive, swaps counted): the way 6 (1.20/1k), a girl who 2, the one <noun> 2 over; lead's list: recast at least three of 15:45/55/81/123/125, 123/125 two child likenesses in adjacent paragraphs. Five recast: 15:45 'The way you know which way is down' to 'Nobody counts to find which way is down'; 15:55 'the way you would hold a thing you were afraid to startle' to 'the hold you give a thing you are afraid of startling'; 15:81 'the way the nose is yours' to 'and the nose is yours'; 15:123 'the way you would hand a child a thing to hold' to 'handed it, a thing for a child to hold and not an order' (the child kept here); 15:125 'The way you would with a child and a thing to remember' to 'To make it stick' (the second child likeness dropped). Kept: 15:9 'The way I talked on your water was learned' (the chapter's subject, not a comparison). 15:75 'A girl who knew how long anything had lasted' to 'Knowing how long anything had lasted' (the act, not the category); 15:133 'a man who came across a room when a woman had not' kept (the chapter line). 15:133 'the one word that was mine' to 'the word that was mine'; 15:117 kept once. First-pass dodge undone: 15:35 'she had been the one who went down' to 'it was she who went down'. 15:31 'the only person left' to 'nobody else is left' (the only would have gone 0.40 over on the new count). No swaps. 5,015 to 4,997 words.
+```
+== manuscript/book-2-entropy/15-sylvie.md  (4,995 prose words)
+  ok   the way                                 1   0.20/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.40/1k  (cap 0.5)
+  ok   the thing                               1   0.20/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.20/1k  (cap 0.5)
+  ok   which is/was                            1   0.20/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.20/1k  (cap 0.3)
+  ok   the only                                1   0.20/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               1   0.20/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.20/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   1   0.20/1k  (cap 0.3)
+  ok   I think                                 1   0.20/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
