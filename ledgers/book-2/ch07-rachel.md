@@ -201,3 +201,28 @@ After:
   ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
 ```
 Kept over cap: none.
+
+## Reopen (2026-12-10, shape-reviser, #150 after the #154 spot check)
+
+Three of four 'the one <noun>' hits recast: 7:57 'of all the training it was what I could let you near'; 7:151 'the person who had earned them'; 7:157 'I am keeping it, alone of this chapter, for myself'; 7:15 'the one person there who had my number' (Rachel) stands, 1 = 0.21. 4,742 to 4,737 words. Run under the fixed tools/shapes.py (case-insensitive, swap patterns counted):
+```
+== manuscript/book-2-entropy/07-rachel.md  (4,737 prose words)
+  ok   the way                                 2   0.42/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.42/1k  (cap 0.5)
+  ok   the thing                               1   0.21/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.42/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.21/1k  (cap 0.3)
+  ok   the only                                1   0.21/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               1   0.21/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.21/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              2   0.42/1k  (cap 1.5)
+  ok   as if                                   1   0.21/1k  (cap 0.3)
+  ok   I think                                 1   0.21/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: none.

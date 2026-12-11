@@ -54,7 +54,7 @@ I hit one.
 
 I stood the way your father stood. I knew what I was doing. I had watched him from the bench on three autumns of game nights, with his coat open and his weight on his back foot and the club held like a thing he had respect for, and I had never once copied him while he was alive to see it, because that would have been a girl doing a thing to be seen, and I was not on that dock to be seen. On the Friday I copied him hooded, so nobody would see my face while I did it. It flew low and did not wander, and I kept my eyes on it until the dark closed over it, and I said the word before Pete had his mouth open. I have always been a half second early. It is not quickness. It is that I have never once been able to bear being the one who is told.
 
-It was one of the things in me you were easy with. The hardest thing in me to live beside, and you were easy with it, and I let you be, because it was the one piece of the training I could let you near without lying.
+It was one of the things in me you were easy with. The hardest thing in me to live beside, and you were easy with it, and I let you be, because of all the training it was what I could let you near without lying.
 
 ---
 
@@ -148,13 +148,13 @@ Not at the face I give people. At me. From as near as one person can stand to an
 
 So I held her, above the elbows, with both hands, and I said a few words to her, low, and I will not give them to you.
 
-They were hers. I have given you everything else I said that month, every lie in its order, and I will go on giving them, and I am keeping these, because in three years on this water they are the words I said to the one person who had earned them, and if I write them down they become yours, and they were not yours. You did not hear them. If you have guessed, you have guessed wrong. Do not guess now.
+They were hers. I have given you everything else I said that month, every lie in its order, and I will go on giving them, and I am keeping these, because in three years on this water they are the words I said to the person who had earned them, and if I write them down they become yours, and they were not yours. You did not hear them. If you have guessed, you have guessed wrong. Do not guess now.
 
 She let me. She did not pull away. Her arms stayed folded. She did not do the other thing, which I had left room for and would have taken. She looked at me, from a hand's width, with the fire lighting one side of each of our faces, for the length of one breath, and I timed the breath, because I am who I am, and it was the longest thing I have ever timed, and it was one breath. I let her look. I did nothing with my face. Not the face I give. Not the stillness I had held for you in the east room. Nothing at all. I let a girl whose brother I had taken from her look at what had done it, from a hand's width, and I held her up while she did, because that is what the hands were for.
 
 And she thanked me.
 
-I will not tell you what she was thanking me for, as I read it. I have an idea, and it is mine, and it is the one part of this chapter I am keeping for myself and not for her.
+I will not tell you what she was thanking me for, as I read it. I have an idea, and it is mine, and I am keeping it, alone of this chapter, for myself and not for her.
 
 I let go. I lifted the thermos off the bench and went round the fire to you and sat down against you and unscrewed it, and the chicory came up out of it, your mother's, which I had made in your kitchen that afternoon at an hour when you were somewhere else, and the hour is not this chapter's. I filled a cup for you and closed your hands round it and told you that you were cold, because you were.
 
