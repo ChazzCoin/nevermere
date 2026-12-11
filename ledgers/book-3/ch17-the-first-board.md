@@ -134,14 +134,14 @@ narration or dialogue bent into her sentences, beyond the five-gram gate (which 
 
 ## Ruling 119 run (sentence shapes)
 ```
-== manuscript/book-3-silence/17-the-first-board.md  (3,149 prose words)
+== manuscript/book-3-silence/17-the-first-board.md  (3,141 prose words)
   ok   the way                                 1   0.32/1k  (cap 0.6)
   ok   That is / That was opener               1   0.32/1k  (cap 0.5)
   ok   the thing                               1   0.32/1k  (cap 0.4)
   ok   and I did/do not                        0   0.00/1k  (cap 0.5)
   ok   which is/was                            0   0.00/1k  (cap 0.4)
   ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
-  OVER a man/woman who|with                    1   0.32/1k  (cap 0.3)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
   ok   the only                                1   0.32/1k  (cap 0.4)
   ok   I know now/that                         0   0.00/1k  (cap 0.15)
   ok   as if                                   0   0.00/1k  (cap 0.3)
