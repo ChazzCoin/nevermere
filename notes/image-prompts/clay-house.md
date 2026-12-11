@@ -21,8 +21,7 @@ Photorealistic photograph, early December morning, overcast. An old-money Southe
 in a mountain lake city with no cars and no roads, only water. The house sits above a stone bank: two storeys,
 two and a half storeys of dark cedar shingle over a rough granite foundation (Shingle style, 1880s), a round corner turret, copper gutters gone green, deep porch facing the water with wide wooden steps down toward
 the dock, a stone balcony with a thin iron rail on the upper floor outside one bedroom window. A long private dock
-built into the bank in 1908, weathered grey planks on stone pilings, with a small fire pit and a bench at the house
-end. Two boats tied up: a varnished wooden cabin cruiser from the 1950s and a small dinghy. Bare willows along the
+built into the bank in 1908, weathered grey planks on granite pilings, a small fire pit and a bench at the house end, converted carriage lamps on iron posts along it. Two boats tied up: a varnished wooden cabin cruiser from the 1950s and a small dinghy. Bare willows along the
 bank with a dusting of snow on the branches and on the dock boards. The inlet opens onto a wider canal, and beyond it,
 in the distance, the grey shoulder of an enormous ancient stone wall, a hundred feet thick, half lost in fog. The water
 is still as glass, reflecting the house. Mountain ridges faint behind the fog. No people, no cars, no power lines, no
