@@ -220,3 +220,26 @@ After:
 ```
 
 Kept over cap: the one thing/wrong 1 (the one thing in here that is not mine, 12:7, the device).
+
+## Reopen (2026-12-10, shape-reviser, #152 after the #154 spot check)
+
+Fixed tool: Now I know 1 (12:127), the one <noun> 3 (0.74/1k) over. 12:7 'the one thing in here that is not mine' kept (Sophie's device, once); 12:121 'you are the one person in all of this who has a right' to 'you alone, in all of this, have a right'; 12:127 'Now I know why.' folded into 'and the reason came later:' and 'It is the one room the method does not work in' to 'In that room, and no other, the method does not work.' Like-swaps undone: 12:83 'happen like the first frost' to 'happen, a first frost,'; 12:97 'I listened like the woman who carried me' to 'I listened, one hand busy and the rest of me still, the woman who carried me over again'. 4,048 to 4,044 words.
+```
+== manuscript/book-3-silence/12-the-family.md  (4,044 prose words)
+  ok   the way                                 2   0.49/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.49/1k  (cap 0.5)
+  ok   the thing                               1   0.25/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.49/1k  (cap 0.5)
+  ok   which is/was                            1   0.25/1k  (cap 0.4)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.25/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.25/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   1   0.25/1k  (cap 0.3)
+  ok   I think                                 1   0.25/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
