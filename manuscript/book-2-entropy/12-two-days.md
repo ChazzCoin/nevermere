@@ -16,7 +16,7 @@ Then a hull. No light on it either. I heard it before I saw it, an engine at idl
 
 <!-- CANON? 12-A (a): she was taken off the open water in the dark by a hull she did not know, a man she did not know, and brought by water to a room she can describe and cannot place; she was not told where, and did not ask; her small boat was towed off and she has not seen it since (Book 1 never finds it). No new location canon; fits the frame ("wherever Andrew and Hark keep her"). -->
 
-Where, who, how: I asked none of them. I will say that once for the whole of the two days and not again. I had asked the people I wrote for nothing in three years and had taken a soldier's pride in it, pride in a thing that is not a virtue, and I found, sitting in the stern of a strange hull in the dark with my boots wet, that it was the one habit of theirs I was going to keep. It is a good habit for a dead woman. I have it still.
+Where, who, how: I asked none of them. I will say that once for the whole of the two days and not again. I had asked the people I wrote for nothing in three years and had taken a soldier's pride in it, pride in a thing that is not a virtue, and I found, sitting in the stern of a strange hull in the dark with my boots wet, that I was going to keep this habit of theirs and none of the rest. It is a good habit for a dead woman. I have it still.
 
 The exit on the water was to row home. I had the oars in my hands for nineteen minutes and the mouth of the Limerock behind me and your house up it with a lamp out in one window and you asleep under the quilt I had folded back, and I could have turned the boat and been at your dock before you woke and said I had gone out to see the morning. You would have believed me. I sat.
 
