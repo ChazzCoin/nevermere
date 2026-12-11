@@ -333,7 +333,7 @@ Lamar's glass is Book 2's). Not the drunk's account.
 ### Ch 19 — *The Front Room*
 
 **What it holds.** Dec 13 from the step under her window to the couch, and (recommended, M3-1) on to Dec 15: the
-grey launch and three men; the bottom of a boat; the grey man under the cap, whom she knew; the boy's arms across the
+grey launch and the three men she counted (a fourth, the grey man, uncounted); the bottom of a boat; the grey man under the cap, whom she knew; the boy's arms across the
 water; the cord, the tape she took off herself; the front room and the fire; the girl who came in and looked at her
 first; the girl on the floor; the door of the room with her back to it; the old man's telling, the line he said to her;
 "No. Here." Then (if M3-1 (a)) Dec 14's coffee in his mother's pot, the hand on his head at three in the morning, and
@@ -350,16 +350,22 @@ and pities at once.
   "a shape in the bottom of the boat ... that was not a man"; the grey man in a grey cap "arranged ... to be neither"
   fifty nor seventy; "Take her. Go home. Don't stop."; hands tied in front with cord, mouth taped, grey sweater, hair over
   her face; she took the tape off herself, slowly; "You came," / "He said you would." / "Ask me something else,";
-  Rachel's coat; "never carried Sophie Laswell anywhere, in four years". **Keeps:** all. Who the three were: P-39.
+  Rachel's coat; "never carried Sophie Laswell anywhere, in four years". p2/22:121-129: "A fourth man. I had counted
+  three ... there were four men in the grey boat". **Keeps:** all; four in the boat: she counted three, as Clay did, and
+  the grey man is the uncounted fourth (ruling 116). Who the three were: P-39. **No hour for the taking** is given in any
+  text (ruling 117); ch 19 gives none.
 - p2/21:225-235 (Hark to Clay, the same afternoon: "The girl is Sophie Laswell ... Protect her. At all costs."). She was
   not present. **Keeps:** she does not report it as heard.
 - p2/23:24-27, 97-104, 202-204, 233-235: on his mother's couch, Rachel's coat and a blanket, hands in her lap, cord-marks
   "going from red to dark", saying nothing, looking at the fire; "Sophie did not move ... watched Lamar Artare come into
   the room, and her face did nothing, and Lamar looked at her once, the length of a breath ... something did [pass]";
   "Then Lamar looked at me"; after: "in the door of the front room, standing, with the blanket gone and Rachel's coat on
-  her, with her back to the room and her face to me"; "did not come to me and did not look away". **Keeps:** all; no
-  dialogue (she said nothing in the front room). Ruling 25: the look is Lamar's to account for in Book 2; Sophie gives
+  her, with her back to the room and her face to me"; "did not come to me and did not look away". **Keeps:** all; she said
+  nothing before or during the girl's entry and fall (her "No. Here." later that night, p2/24:186, stands; ruling 116). Ruling 25: the look is Lamar's to account for in Book 2; Sophie gives
   only her side: she looked back and gave nothing, and the one wrong thing was where the girl was looking (Ch1:55).
+  p2/23:149-151: on the floor the girl's eyes were "open and looking at a place over my shoulder where there was
+  nothing". **Keeps:** past the boy's shoulder stood Sophie at the door; what he recorded as nothing was her (ruling
+  117). Ch 19 drafts it so, and Sophie does not say he missed it.
 - p2/24:16, 50-51, 147-149, 183-195: back on the couch; "One hand is sworn to her" (he did not look at her); "She stays
   here." said to Sophie; "No. Here," (186) and Clay "understood that she knew whose" room upstairs it was; slept "Lightly.
   The way a person sleeps who has slept in rooms where things happened before". **Keeps:** all; she knew it was the
@@ -379,8 +385,9 @@ Why she would not sleep upstairs (sourced in Book 1: she knew whose room).
 
 **What she holds back.** The house on Dec 17 (ch 20). What the old man told her alone, if anything (recommend nothing).
 
-**Closing image (suggested).** The couch at night, the fire down, the boy asleep in his father's chair, and her awake,
-lightly, "after". CANON?
+**Closing image (suggested).** The couch at night, the fire down, the boy awake in his father's chair watching her, and
+her going to sleep, lightly, the way she always does "after" (p2/24:190-199, 277; p2/25:19, 34-38: she slept, he did
+not; ruling 116). CANON?
 
 **Cadence.** Clean. **Fence.** Lamar's inside (why she looked, what she knew); the needle; the staging; the letter's
 contents. The old man's telling to Clay is Book 1's; she gives only the line he said to her.
@@ -555,15 +562,18 @@ not know where (p3/27:340-342); "the ones who knew are in the ground" (the train
 - **P-38. The word (Ch8:71).** Dec 7 night, at the table on the hill, Eve came in from the island and said Fisher's
   sentence word for word (p1/28:226), and Sophie knew the word before Eve had finished. **Rules out:** Sophie at the
   island (p1/21:257-258). **Alternative:** Dec 10, from the Board, through Eve.
-- **P-39. Dec 13, the launch.** Three men she did not know took her from the step under her window; she did not fight
+- **P-39. Dec 13, the launch.** Men she did not know took her (she counted three, from the bottom of the boat; the
+  grey man was a fourth, uncounted, p2/22:121-129; no hour given anywhere) from the step under her window; she did not fight
   (the rule of the hood, as on Dec 17); the grey man under the cap was the old man and she knew him by how he stood; "He
   said you would" was true (he had told her the boy would come). Who the three were: men of the man's (ETA, unnamed).
   **Rules out:** a staged taking. **Alternative:** the three were the old man's, staged; rejected: nothing in Book 1 or 2
   supports it and it cheapens the cord-marks.
 - **P-40. The look (Ch1:55).** The girl looked at Sophie first and for the length of a breath; Sophie looked back and
   gave nothing; the one wrong thing in that room was where the girl was looking, because a girl dying does not look at
-  anyone but the one she loves first; Sophie went to the door and turned her back on the room so as not to watch him see
-  it. Sophie's reading, given as hers; Book 2 accounts for the girl. Dec 15's humming: she was told later she had hummed
+  anyone but the one she loves first; on the floor the girl's eyes went past the boy's shoulder to Sophie, which he
+  recorded as nothing (p2/23:149-151; ruling 117). Sophie went to the door and stood with her back to the room and her
+  face to him (p2/23:202-204), so as not to watch the floor and so that he would have one face in the room that was
+  not the floor; she watched him, and did not come to him and did not look away (p2/23:233-236; ruling 116). Sophie's reading, given as hers; Book 2 accounts for the girl. Dec 15's humming: she was told later she had hummed
   (by the boy, Ch1:47-49's line already), or she leaves it.
 - **P-41. She does not know Lamar lives** (as of spring 2003). Keeps p3/27:255-256 ("That's all I know about her") and
   Ch1:55 ("a girl dying on the floor") true. **Rules out:** Sophie in Hark's plan for the needle.
