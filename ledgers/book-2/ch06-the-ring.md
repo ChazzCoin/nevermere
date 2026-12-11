@@ -194,3 +194,44 @@ manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 21
    wrong to tell X to
 ```
 Every surviving hit is a quoted line: "It has my name on it" (p2/08, p1/12), "I want to sleep in the room they made me. One night. Before" (p2/08), "No sir" (p1/12), the letter sentence given verbatim and "your mother took it off" (p2/17, p1/04).
+
+## Shape pass (2026-12-10, shape-reviser, #150)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or quoted line changed: "There.", *before*, "it has my name on it", "no sir", eleven at night, three minutes and some, seven weeks, seven months, the two boards. Pointed lines kept word for word: 6:13 (the stop on *before*), 6:65-69 (the letter's May 8 sentence; the exit at the door, the knock), 6:89-91 ("He said it was a key. He did not say to what, and I did not ask"; "Bringing it I did not promise"). Every exit (6:37, 6:69, 6:97, 6:119) stays. "the thing" 12 → 2, the two kept being the pair at 6:117, "the thing I had been sent among and the thing I loved were in the same place". "That is" openers kept at 6:37 ("That was the exit") and 6:109 ("That is the whole of *there*"). "the way" kept at 6:35 (a boat in fog) and 6:41 (a thing swinging). "and I did not" kept at 6:89 (pointed) and 6:107 ("and I did not tell you, and *there* was also that"). "a woman who may have to leave in an hour does not hang her dresses" kept once. Prose words 4,066 → 4027.
+
+Before:
+```
+== manuscript/book-2-entropy/06-the-ring.md (HEAD)  (4,066 prose words)
+  OVER the way                                 4   0.98/1k  (cap 0.6)
+  OVER That is / That was opener               6   1.48/1k  (cap 0.5)
+  OVER the thing                              12   2.95/1k  (cap 0.4)
+  OVER and I did/do not                        9   2.21/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  OVER a man/woman who|with                    3   0.74/1k  (cap 0.3)
+  ok   the only                                1   0.25/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  OVER I think                                 2   0.49/1k  (cap 0.3)
+  OVER the kind of                             1   0.25/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  OVER and stopped/stayed/said nothing.        2   0.49/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/06-the-ring.md  (4,027 prose words)
+  ok   the way                                 2   0.50/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.50/1k  (cap 0.5)
+  OVER the thing                               2   0.50/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.50/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.25/1k  (cap 0.3)
+  ok   the only                                1   0.25/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.25/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: "the thing" 2 (0.50/1k): both in one sentence, 6:117, "the thing I had been sent among and the thing I loved", the chapter's parallel; the other ten are gone.
