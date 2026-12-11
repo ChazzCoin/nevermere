@@ -117,3 +117,47 @@ Survivors, all exempt as her own spoken Book 1 lines: "supposed to wait for you"
 ## Keeper's fix (item #136, 2026-12-10)
 
 - 15:19 "The baby had it a week after her" did not fit 15:21 (the mother four days, the baby two, and she alone with both in the one bed for the last day and the night). Now "two days after her": the mother sick on day one and gone on the fourth, the baby sick on the third and gone with her. 15:131 checked against ruling 115 and ch 17:95: no edit needed (it claims she did not know whose the word was, not that she had never heard the girl's voice).
+
+## Shape pass (2026-12-10, shape-reviser, #153, claimed under #152 on the lead's note)
+
+Shapes only. Every spoken line (How long have you been here, alone? / How do you know? / What were you doing, the thirteen days. Before I came. / Waiting. / For what. / the floor speech with It is the thing. / Wait. / Say it, so that I know it is yours.), the two Book 1 lines (I have some experience with things feeling over; about some things you are supposed to wait for), Sylvie Shaman once, Andrew once, Born Curious, every count (thirteen days and a third of a fourteenth; a little under a quarter of an hour; three breaths; four days) and both CANON? comments are unchanged. The exits stay: the path (15:39), the back wall (15:51, now There was the exit), the fire (15:135). the way 16 to 3 (his hands, the way you would hold a thing you were afraid to startle, 15:55; time is my sense, the way the nose is yours, 15:81; He gave it me the way you would hand a child a thing to hold, 15:123). That-is openers 5 to 2 (That is the chapter, 15:7 and 15:133). the thing 7 to 1 (It is the thing, his spoken). and I did not 5 to 1 (and I did not get up, 15:49). which is/was 7 to 1 (which was which, 15:79). the one thing 3 to 1 (the one thing of the whole of that life that was not taken out of me, 15:117). a man/woman who 8 to 1 (a man who came across a room when a woman had not, 15:133). the only 3 to 2 (the only order that holds; the only person left who is mine to give). as if 2 to 1 (Born Curious as a joke, 15:95). said-nothing closer 1 to 0 (I did not answer. I did not have it.). As-substitutes 4 to 7. Prose words 5,085 to 5,015 (minus 1.4 percent).
+
+Before:
+```
+== /tmp/before-b2ch15.md  (5,085 prose words)
+  OVER the way                                16   3.15/1k  (cap 0.6)
+  OVER That is / That was opener               5   0.98/1k  (cap 0.5)
+  OVER the thing                               7   1.38/1k  (cap 0.4)
+  OVER and I did/do not                        5   0.98/1k  (cap 0.5)
+  OVER which is/was                            7   1.38/1k  (cap 0.4)
+  OVER the one thing/wrong                     3   0.59/1k  (cap 0.2)
+  OVER a man/woman who|with                    8   1.57/1k  (cap 0.3)
+  OVER the only                                3   0.59/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  OVER as if                                   2   0.39/1k  (cap 0.3)
+  ok   I think                                 1   0.20/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  OVER and stopped/stayed/said nothing.        1   0.20/1k  (cap 0.1)
+```
+
+After:
+```
+== manuscript/book-2-entropy/15-sylvie.md  (5,015 prose words)
+  ok   the way                                 3   0.60/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.40/1k  (cap 0.5)
+  ok   the thing                               1   0.20/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.20/1k  (cap 0.5)
+  ok   which is/was                            1   0.20/1k  (cap 0.4)
+  ok   the one thing/wrong                     1   0.20/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.20/1k  (cap 0.3)
+  ok   the only                                2   0.40/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.20/1k  (cap 0.3)
+  ok   I think                                 1   0.20/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: none.
