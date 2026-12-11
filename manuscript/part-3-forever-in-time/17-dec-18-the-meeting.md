@@ -8,8 +8,8 @@ The Machine met on the eighteenth of December in a house on the Hill
 that nobody keeps, and I am going to give you the meeting without the
 plan, because the plan is tomorrow's and you will have it when it did
 or did not work. What I am going to give you is the room, because the
-room is the thing I would want back if I could have one thing out of
-this week, and I do not mean the house.
+room is what I would want back if I could have one thing out of
+this week, and the house is not what I mean.
 
 ---
 
@@ -33,7 +33,7 @@ Then the reps.
 Ben Lee did not come up out of the wood, because Ben Lee had been in
 the house since noon; he had come up the back way the Hill girls knew
 and had been sitting in the kitchen with his farm hands folded on the
-table the way he folds them on the oak at the Captive Mind, and had
+table as he folds them on the oak at the Captive Mind, and had
 said to me, when I found him, "Mr. President," and "The Hill's yours,"
 and nothing else, and had gone back to waiting, because the Hill
 waits.
@@ -47,9 +47,9 @@ life.
 Shin Fisher, Flat Rock, who had opened the Bunker on Tuesday on my
 word and came to tell me so: eleven below since Tuesday night, every
 member under sixteen, with the twins' lamps and a week of food, and
-the door shut on them, and he gave it to me the way a host reports a
+the door shut on them, and he gave it to me, a host reporting a
 house, and did not say a word about the other Fisher, the one under
-my window, and I did not say one to him, and I am not going to tell
+my window, and I said none to him, and I am not going to tell
 you whether that was because there was nothing to say or because
 there was too much.
 
@@ -58,7 +58,7 @@ Monday meeting in the Captive Mind had been a thing I noticed on the
 second of December. On the eighteenth he had come two hours across the
 open lake in the dark in December to a suburb of a town that is not
 his, to a wood, to a house with a reputation, to sit at a table with
-a boy who had lost his house, and he came up the porch steps with the
+a boy whose house was gone, and he came up the porch steps with the
 spray frozen on his coat and said, "Clay. Sorry about the house," and
 went in, and that was Bridgewater.
 
@@ -87,7 +87,7 @@ about.
 
 I did not answer that. He had not asked it to be answered. He looked
 at the house a moment longer, at the lit shutters, and I watched his
-face do nothing, carefully, the way a man's face does nothing when he
+face do nothing, carefully, as a man's face does nothing when he
 is making sure it does nothing, and then Evan took him in. He knew
 what the house was. Or he knew what a house like it is. Or he was a
 man looking at a lit house in the dark and I was reading him because
@@ -125,9 +125,9 @@ sent out of it.
 And at the foot of the table, with his hands tied in front of him on
 the wood, palms up, in a chair somebody had put a cushion on, Oasii,
 who smelled of the Brook's stone and lamp oil, and who looked at the
-room the way he had looked at the house.
+room as he had looked at the house.
 
-I went in. I sat down at the head. The room did the thing a room does.
+I went in. I sat down at the head. The room did what a room does.
 
 ---
 
@@ -185,7 +185,7 @@ And the room did not move, which from that room was the oath.
 
 ---
 
-The thing we needed we got from Oasii, and how he gave it matters.
+What we needed we got from Oasii, and how he gave it matters.
 
 The twins had the paper out and Kongo had drawn my house on it. On
 Tuesday I had stood on my dock and
@@ -200,8 +200,8 @@ house.
 "Where are they," I said. To the foot of the table.
 
 Oasii looked at the drawing. He did not need to; he had not been in
-my house. He looked at it anyway, a long time, the way you look at a
-chart of water you have sailed.
+my house. He looked at it anyway, a long time, a
+chart of water he had sailed.
 
 "In it."
 
@@ -220,8 +220,8 @@ wanted to see her for a very long time."
 "Which door."
 
 He looked at me then. Not at the drawing. The look from the chair on
-Sunday, at my face and not my eyes, the way you read a chart, and his
-tied hands turned over on the wood, palms down, which was the second
+Sunday, at my face and not my eyes, reading a chart, and his
+tied hands turned over on the wood, palms down, the second
 time I had seen him do that.
 
 "You know a way into your own house they don't. Use it."
@@ -230,7 +230,7 @@ time I had seen him do that.
 
 "Because you're sitting here."
 
-That was all. He turned his hands back over. Palms up. Nothing in
+No more. He turned his hands back over. Palms up. Nothing in
 them. And he did not say another word for the rest of the night, and
 he did not ask where he was, or where the Brook was, or where the
 girl was being kept beyond what he had told us, or what we would do
@@ -247,7 +247,7 @@ were, and I have stopped being surprised at the shape of this water.
 We drew it. That is all you get tonight. Two ways into my house, the
 one they used and the one they do not know about, and who goes by
 which, and when, and the twins' pencil going, and Juztin at the wall
-saying one sentence, which was, "You'll ask in the morning. They'll
+saying one sentence: "You'll ask in the morning. They'll
 answer," and I understood that there would be Pinkers on the water
 tomorrow who were not these three, and did not ask how many.
 
@@ -285,7 +285,7 @@ to have.
 The lamps were trimmed. The boys went up to the fourteen beds and the
 floor around them. Oasii was put in the pantry with the third door,
 with Roytoy outside it, who does not talk. Eve Laswell went up the
-oiled stairs without a word to anyone and I did not see which room.
+oiled stairs without a word to anyone, to a room I did not see.
 Kennedy stayed on the step she was on, and Matt below her, and when I
 went up past them at midnight she did not look at me and the hair was
 on her cheek and not in her mouth.

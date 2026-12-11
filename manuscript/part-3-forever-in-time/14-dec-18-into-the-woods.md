@@ -20,7 +20,7 @@ for the first hour. Then Mr. Taylor, who had not spoken since the
 balcony, said, "Sit down, all of you, you'll want your legs tomorrow,"
 and we sat, and that was the whole of the conversation until Huron
 went out at four by a way I did not watch and came back at five and
-said one word to me, which was "Hill," and I understood that the
+said one word to me, "Hill," and I understood that the
 Valley Hill rep had been reached and had answered, and that there
 would be boats.
 
@@ -49,7 +49,7 @@ ugly, with a square bow for loading, idling off the stones with their
 lights off. And at the tillers, two girls.
 
 I had been expecting Ben Lee. I had been expecting men. I had been
-expecting, I think, whatever the Hill's version of a Pinker was, and
+expecting, as near as I can tell, whatever the Hill's version of a Pinker was, and
 what the Hill sent was two girls of about my age in barn coats with
 their hair tied back and their faces doing nothing at all, who put
 the square bows up on the stones without a word and waited for
@@ -64,7 +64,7 @@ She looked at me a second. Then she looked at Pete, and at Kennedy
 behind him with the thing in her hand and the hair out of her mouth,
 and at Mr. Taylor with the shotgun, and at an old woman in a good
 coat with her glasses folded in her hand, and I watched her add it
-up the way Rachel adds up a room, and not say the sum.
+up, Rachel's arithmetic on a room, and not say the sum.
 
 "All right," she said. "Sit low."
 
@@ -74,7 +74,7 @@ up the way Rachel adds up a room, and not say the sum.
 
 The Hill is the one of the seven I had not looked at.
 
-It is the biggest of the seven and the emptiest. It rolls. That is
+It is the biggest of the seven and the emptiest. It rolls, and that is
 the word for it; the land goes up and down in long slow swells like
 the lake does in a wind, except brown, and bare in December, with the
 stubble of whatever they cut standing in rows, and fences, and now
@@ -118,14 +118,14 @@ Kennedy walked behind Matt. Matt did not look back at her. He had
 learned that in a day.
 
 Pete walked at the back. He kept turning round. I counted it. Every
-forty steps, the whole way, he turned and looked back the way we had
-come, and there was never anything there, and he turned again, and
+forty steps, the whole way, he turned and looked back down the track we had
+come by, and there was never anything there, and he turned again, and
 I thought: *that is a man who has been walked somewhere before, and
 is checking whether this is the same.*
 
 And the air. I walked an hour through a strange wood with twelve
 people I would have died for and the air was air, cold and still and
-smelling of leaves, and it did not do the thing, and I had not known
+smelling of leaves, and it did not do what it does, and I had not known
 until it did not that I had been counting on it to. I have no theory.
 She was in my house and I was in a wood and the wood was a wood.
 
@@ -137,7 +137,7 @@ You come on it from below. The wood goes up a last swell and the
 trees thin and you come out onto a slope of what was once a lawn and
 is now a field of grey grass to the knee, and the house is at the top
 of it against the white sky, and I stopped, and so did everyone,
-because it is the kind of house you stop for.
+because it is a house you stop for.
 
 Three storeys. Brick gone black. A porch the whole width of it with
 the roof come down at one end where a post had gone. Every window
@@ -161,13 +161,13 @@ on the door, which did not stick, and it opened.
 
 ---
 
-I had it before I saw it. The way I have everything.
+I had it before I saw it. Nose first, as always.
 
 Wax. Beeswax, the kind my mother used on the dining-room table twice
 a year on her knees with a cloth. Polish, the lemon kind. Woodsmoke,
-*fresh*, this morning's. Bread. And under all of it the thing a house
+*fresh*, this morning's. Bread. And under all of it what a house
 smells of when it has been lived in and cared for without a gap,
-which is not a smell exactly, it is the absence of the smell of
+not a smell exactly, the absence of the smell of
 dust, and I stood on the porch of a house that had been dead from the
 outside for fifty years and smelled a house my mother would have let
 me into without wiping my feet.
@@ -196,7 +196,7 @@ one.
 
 Eve Laswell came up the porch steps and through the door and took her
 glasses out of her coat and put them on and looked down the hall at
-the lamps the way you look down your own hall at your own lamps, and
+the lamps as you look down your own hall at your own lamps, and
 went past me, and went into the second room, and sat down at the end
 of the long table in the chair that was pulled out furthest, and
 folded her hands on the wood. She knew the house. Into the column; I
@@ -219,12 +219,12 @@ it's yours while you need it, and the Hill doesn't ask."
 "The Hill doesn't ask."
 
 "No." She looked at me then, and her face did something for the first
-time, which was get tired. "We've got a wall too, Mr. Brun. You just
+time: it got tired. "We've got a wall too, Mr. Brun. You just
 can't see ours."
 
 Then she went down the hall to see about the fires, and Illene shut
-the door behind the last of us, and the lock went over by itself, the
-way locks do in houses that are kept, and I stood in a dead house that
+the door behind the last of us, and the lock went over by itself, as
+locks do in houses that are kept, and I stood in a dead house that
 was ready for us and listened to it be quiet.
 
 I counted them in the morning.

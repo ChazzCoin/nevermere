@@ -23,13 +23,13 @@ Kennedy was on the steps.
 She had been there an hour. Matt had told me, in the hall, in the
 voice he uses for weather: "She's out back. She wants you. Not me."
 And had gone and sat where he could see the back door and not the
-porch, which is a thing I have watched Matt Smith learn this week
-with his whole body, how near to be and how far, and I do not think
-he will unlearn it.
+porch, a thing I have watched Matt Smith learn this week
+with his whole body, how near to be and how far, and it is not
+going to leave him.
 
 She was sitting on the second step with her boots on the first and
 the thing Pete had given her across her knees, with both hands on it,
-not holding it the way Pete holds his, holding it the way you hold a
+not Pete's hold, the hold you give a
 cat that is not yours. The front of her hair was down by her mouth
 where it always is. It was not in her mouth.
 
@@ -40,11 +40,11 @@ whatever she has eaten most recently and of Matt's jacket.
 
 ---
 
-I did not say much. The thing I did on that porch was not talk.
+I did not say much. What I did on that porch was not talk.
 
 "He taught me to fish."
 
-That was the first thing. To the field.
+The first thing, to the field.
 
 "Tuxedo. The swamp side, off a jon boat, before school, when I was
 little. Just him. Mom doesn't fish." Her hands did not move on the
@@ -64,7 +64,7 @@ wanted to know."
 
 "My mom will have noticed by now."
 
-She said that the way she had said *okay* at my kitchen window.
+She said that as she had said *okay* at my kitchen window.
 Flat, to the glass.
 
 Kennedy worries about getting home. Since the
@@ -101,14 +101,14 @@ came.
 
 The sun went. The field went grey and the far swell went black
 against a sky that was still a little light, and Kennedy was looking
-at it with her face doing nothing, the way she looks at a thing when
+at it with her face doing nothing, her look for when
 she is somewhere else, and her left hand came up off the metal and
-went to the front of her hair the way it has gone a thousand times,
-the way I have watched it go on my dock and in my kitchen and across
+went to the front of her hair, the thousandth time,
+the hand I have watched go on my dock and in my kitchen and across
 a fire, and took the piece between two fingers, and lifted it toward
 her mouth.
 
-And stopped. An inch off. Held there.
+And stopped an inch off. Held there.
 
 And I watched her come back from wherever she had gone and find her
 own hand in front of her face with her hair in it, and look at it the
@@ -124,14 +124,14 @@ would with a child.
 
 ---
 
-Then she said the thing she had sent Matt to get me for.
+Then she said what she had sent Matt to get me for.
 
 "Tomorrow. When we go in."
 
 "Yes."
 
-"I'm going in by the other way. Not where they'll be looking. Wherever
-that is, whatever Pete and you and the twins work out tonight, there's
+"I'm going in by the other way. Not where they'll be looking.
+Wherever that is, whatever Pete and you and the twins work out tonight, there's
 going to be a way they're not watching, and that's mine."
 
 "Kennedy —"
@@ -171,9 +171,9 @@ by dark. Because Pete had put a thing in her hands at my kitchen window
 and had been right to, and I had refused one that morning and had gone
 up four steps with nothing and had been *held back by my coat*. Because
 I have spent this notebook being the boy who says things well, and I
-was sitting on a porch on the Hill with a girl who had decided
-something and was not asking, and for once in my life I knew that
-saying the thing well would be the one unforgivable act available to
+was sitting on a porch on the Hill with a girl past deciding
+something and not asking, and for once in my life I knew that
+saying it well would be the one unforgivable act available to
 me.
 
 So I let her have it. I am not proud of it and I am not ashamed of it.
@@ -188,7 +188,7 @@ and I take it out sometimes.
 Matt came out when the light was gone. He did not ask. He sat down on
 the step below hers with his bare arms in the cold and his back to
 her knees, and she put one hand on his head, on the bald crown of it,
-the way you would on a dog you were fond of, and left it there, and
+a hand for a dog you were fond of, and left it there, and
 Matt Smith shut his eyes.
 
 I went in. The reps were due at dark, and it was dark.

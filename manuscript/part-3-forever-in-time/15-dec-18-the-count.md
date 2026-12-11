@@ -27,8 +27,8 @@ Mr. McWaters, Mr. Wittle, Sam Lovato. And Simone Westgrey, who I left
 off that list the first time I made it, in the hall, the day after she
 died in my arms, and I am putting her back on it with my own hand and
 telling you that I left her off. I am putting them all in the count
-because they were in the house in the sense that matters, which is
-that every person standing in that hall was carrying one of them.
+because they were in the house in the sense that matters: every
+person standing in that hall was carrying one of them.
 
 Not here, and in a bed across the lake: Fake, who would have lost
 something by now. Ron, who I am not going to write about today.
@@ -46,7 +46,7 @@ He came to me in the hall with his assembly face back on and said the
 Board had to be told. That Mr. Fisher was dead in a house in the Park
 and the Board did not know it, and that it would not hear it from
 Pinkers or boys, and that he was going, with the two from the slope,
-in one of the Hill's boats, now. He said it the way a man says a thing
+in one of the Hill's boats, now. He said it as a man says a thing
 he has already decided, and I said all right, because I had no
 standing to say anything else, and because he was right.
 
@@ -62,7 +62,7 @@ to know where you are."
 
 "That's what they get."
 
-He looked at me the way he looks at the whole school from the stage at
+He looked at me with his look for the whole school from the stage at
 assemblies, at a boy in a row of boys, and I was not that boy, and we
 both knew it, and he nodded, once, and went. The woman from the slope
 went with him. The Flat Rock man went last, and at the door he turned
@@ -103,9 +103,9 @@ eighteenth of December I watched that boy sit in a chair facing a
 door with a thing across his knees for nine hours and I did not see
 him smile once and I did not see him *not* smile either. The face was
 not sad. It was *gone*.
-It was the face of a man who had put a thing down somewhere ten days
-ago and come back for it and found the place empty, and who was not
-going to pick it up again until he had the thing.
+It was the face of a man come back for a thing he had put down somewhere
+ten days ago and found the place empty, and who was not
+going to pick anything up again until he had it in his hands.
 
 I did not say her name because I did not want to see what the face
 did.
@@ -126,11 +126,11 @@ blue from cold and the first thing out of his mouth was:
 
 "Where's Page?"
 
-I had known it would be. I have known Billy four years and the thing
-about Billy is that he does not hide what he has come for.
+I had known it would be. I have known Billy four years and Billy
+does not hide what he has come for.
 
-I told him. The landing. Four of them. The hoods. The way she had
-gone down and the way she had gone down *fighting*, which I gave him
+I told him. The landing. Four of them. The hoods. Her going
+down, and her going down *fighting*, which I gave him
 because I knew he would want it and because it was true. I did not
 give him the boot on her hand. He does not need it.
 
@@ -150,7 +150,7 @@ through what a face goes through, and then he said:
 "Good." He looked past me down the hall to where Juztin was sitting
 by the door with his back to the wall, and Juztin looked at him, and
 I watched the two of them have a conversation with no words in it
-that I was not part of, which was about a girl they both had a claim
+that I was not part of, about a girl they both had a claim
 on, and at the end of it Juztin lifted his chin a quarter inch, and
 Billy went and sat on the floor beside him, and that is where he
 stayed.
@@ -215,7 +215,7 @@ I made them say the names.
 Not a speech. I had given one and I was done with those. Noon in the
 long room with the bread gone and the fires up and
 Dash's boat not yet in. Everyone who was in the house was in the
-room, which was ten, and Billy, and Neko, and the two Hill girls
+room, ten, and Billy, and Neko, and the two Hill girls
 in the door, because it was their house in the sense that mattered
 and I was not going to shut them out of it.
 
@@ -263,10 +263,10 @@ Pete's eyes came off the door, to Kennedy, and went back.
 I said that one twice. The first time nobody said it after me, and
 I understood that nobody in that room had the standing, and that they
 knew it, and that they were leaving it to me. So I said it the second
-time, to the room, the way I had said *at all costs* to her, and Eve
+time, to the room, as I had said *at all costs* to her, and Eve
 Laswell at the end of the long table with her hands folded on the
 wood did not say it either, and did not look at me, and her face did
-the thing it had done on Tuesday in my mother's chair, and I am not
+what it had done on Tuesday in my mother's chair, and I am not
 going to name it. I have had eleven months and I still have not.
 
 "That's all of them," I said. "Eat. Sleep if you can. The reps come
