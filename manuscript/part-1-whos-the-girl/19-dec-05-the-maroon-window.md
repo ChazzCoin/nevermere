@@ -74,7 +74,7 @@ burnt and sweet I would place in an hour on a porch, and under that,
 faint, the lavender I had smelled across a mahogany table at eleven
 that morning. The aunt had been in this room; of course she had, it
 was her house. I had smelled a Board member in a bedroom on a
-mountain, and I did not like how the two rooms rhymed.
+mountain, and I disliked how the two rooms rhymed.
 
 ---
 
@@ -95,8 +95,8 @@ go together in any order I could make a sentence of, and between
 the words there were marks that were not letters, loops and bars
 and a shape like a bird's foot that came back and back.
 
-The black wall with the marks, from the ledge. Writing, or the way
-light falls on chalk. It was both.
+The black wall with the marks, from the ledge. Writing, or light
+falling on chalk. It was both.
 
 "Don't," she said, behind me. Not sharp. "You'll try to read it and
 you'll get a headache and you'll think it's about you."
@@ -104,25 +104,25 @@ you'll get a headache and you'll think it's about you."
 "Is it?"
 
 "Some of it." She came and stood beside me and looked at her own
-wall the way you look at a thing you have stopped seeing. "Most of
+wall, a thing she had stopped seeing. "Most of
 it's about the show."
 
 ---
 
 The show.
 
-*Enemies.* The way she watches that show is the truest thing I
+*Enemies.* How she watches that show is the truest thing I
 learned about her on Thursday, and I learned it in the first ten
 minutes.
 
-It is a television show. That is all it is. An hour, once a week,
+It is a television show, and no more than that. An hour, once a week,
 on one of the channels you only get if you have the dish, about —
 I am going to do this badly — about two families in a town who
 have been at war for so long that nobody in either family remembers
 why, and every week something small happens, a dinner, a sale of
 land, a girl from one house walking a boy from the other to his
 boat, and the small thing turns out to be the whole war. It is not
-good, exactly. It is slow. Whitney tried it and stopped. Pete
+good, exactly. It is slow. Whitney tried it and gave it up. Pete
 calls it *the one where nothing happens*.
 
 Sophie has watched every episode of it more than once. She told me
@@ -130,8 +130,8 @@ that on Thursday as though it were a confession, and I think it
 was.
 
 She got back into her bed — under the covers, against the rock
-wall, the way she had been — and turned the sound up one notch,
-and pointed me at the chair by the window, the only chair, and I
+wall, where she had been — and turned the sound up one notch,
+and pointed me at the chair by the window, there being no other, and I
 sat in it with my coat still on, and we watched a scene.
 
 The scene was eleven seconds long. I know because she ran it back
@@ -156,7 +156,7 @@ when the door opened. It did not move when the cup came down.
 
 The cup. Set down. The handle turned toward the woman, the way
 you set a cup down for someone who is going to drink it, not
-the way you set one down for yourself.
+a cup set down for yourself.
 
 "He turned the handle," I said.
 
@@ -172,8 +172,8 @@ and everybody's crying, it'll be because of this cup, and nobody
 will remember the cup. I'll remember the cup."
 
 I looked at her. She was watching the cup with her whole face, and
-she was *happy*. It was the
-only time all night I saw her happy, and it was over a coffee cup
+she was *happy*. I saw her happy at no
+other time all night, and it was over a coffee cup
 in a show where nothing happens.
 
 "How do you know that's the end of it," I said.
@@ -209,7 +209,7 @@ stayed, mostly.
 When the episode ended she turned the set off and the room went
 maroon, just the one lamp, and she sat up in bed with the covers
 around her and looked at me in the chair for a while without
-speaking, the way she had looked at me when I came over the sill.
+speaking, the sill's look again.
 
 "You're sitting like a guest," she said.
 
@@ -224,7 +224,7 @@ rock I had not seen, and her hand on it, and it went in, and the
 cold came through, and the smell of a fire, and the whole of
 Nevermere below us in the dark.
 
-That is the room. The porch is next, and the thing I went up there
+The room, then. The porch is next, and what I went up there
 to ask.
 
 ---

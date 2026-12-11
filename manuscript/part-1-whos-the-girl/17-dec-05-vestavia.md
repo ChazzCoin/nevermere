@@ -20,7 +20,7 @@ Vance brought the summons.
 He was at my dock at seven-forty, dropped by the same grey launch
 that backed away before his second foot was down, and he had an
 envelope, and the envelope was the Board's grey with the Board's
-seal on the flap — the wall, in wax, the way it has been since
+seal on the flap — the wall, in wax, unchanged since
 before anyone's grandfather — and inside it one card, and on the
 card in a secretary's hand:
 
@@ -53,14 +53,14 @@ being asked anything, and I got my bag and went.
 I had walked it a thousand times and had never once done it under
 escort.
 
-Vestavia is next door. That is the whole of the geography. You come
+Vestavia is next door, and that is the whole of the geography. You come
 out of the school's west door under the flags and there is the
 stone apron, and at the end of the apron a hedge, and a gate in the
 hedge, and through the gate a lawn going up to the biggest house in
 Laurel Park, which is the Board's, and which everybody calls
 Vestavia and nobody can tell you why. White. Three storeys. Columns
 again — this town cannot build a thing without columns. It looks
-down on the school the way a parent looks down on a crib.
+down on the school, a parent over a crib.
 
 I had been through the gate a hundred times as a boy, for
 receptions, for the Christmas thing, for my father's hand on my
@@ -104,8 +104,8 @@ through his mouth and watches you while he does it.
 
 To Wittle's left, a woman I knew by sight and had never been
 introduced to.
-Gray hair cut short. No jewelry. Reading glasses pushed up. She was
-the only person at the table who looked *amused*, in the way a
+Gray hair cut short. No jewelry. Reading glasses pushed up. She alone
+at the table looked *amused*, in the way a
 person is amused who has read the last page. Treasurer, the card at
 her place said. *E. Laswell.*
 
@@ -117,7 +117,7 @@ The lavender was hers. I knew that later that morning, and I am
 allowing myself that much.
 
 Mr. Smith. Matt's father. Polished the way Matt is polished, and
-cold the way Matt does not feel cold, and he did not look at me
+cold with the cold Matt does not feel, and he did not look at me
 once in the hour, which I noted, and have not resolved.
 
 Mr. and Mrs. Taylor, together, at the end. Whitney's parents. He
@@ -130,7 +130,7 @@ coat over her nightgown with a light until her daughter came home,
 because she could not sit in the house.
 
 She did not look like a woman who had done that. That is the
-Board. That is the whole Board, in one woman's hands in her lap.
+Board. The whole Board, in one woman's hands in her lap.
 
 And at the far right, the seventh chair.
 
@@ -201,7 +201,7 @@ I did not move.
 Whatever the Hill sees, whatever Flat Rock sees, whatever your boys
 on the walls see, the Board sees it the same hour, through your
 liaison. Three —" and here he did look at the paper, for the
-first time, and I do not know what was on it — "three. The Board
+first time, and I have no idea what was on it — "three. The Board
 would like the Machine to understand that it is *protected*. That
 nothing that has happened on this water in five weeks has touched a
 child, and that the Board intends to keep it that way, and that the
@@ -224,26 +224,26 @@ before. That is what I want your boys to carry out of this room.
 
 ---
 
-Something went through me when he said *one death* and I did not
-show it. The Board does not go quiet for one death; I have built
+Something went through me when he said *one death* and I kept it
+off my face. The Board does not go quiet for one death; I have built
 half this notebook on it. In 1913, Mr. Wittle told me, the Board
 brought outside law into Laurel Park for *one death*. In 2002 the
 Board let four people die on the water in a month, every name a
 grown man or a grown woman, and brought outside law in on the
 fifth. Both of those cannot be the same Board. Either the Board of
-1913 was a different animal, frightened of one death the way a town
-is frightened before it has learned to count, or 1913 was not one
+1913 was a different animal, frightened of one death, a town
+frightened before it has learned to count, or 1913 was not one
 death. Or this is not five. I did not know which on Thursday, and I
 am not putting a later knowing in the mouth of the boy in the one
 chair. I sat across a map of my own wall from seven of the most
 powerful people on the water and listened to the President of the
 Board offer me *we have done this before* as a comfort, and it was
 the least comforting sentence I had heard all week, and he did not
-know that, and I did not let him see it.
+know that, and I kept it from him.
 
 ---
 
-Then the Treasurer spoke, and it was the only other voice in the
+Then the Treasurer spoke, and nobody else did in the
 hour, and I have turned it over since more than anything Mr. Wittle
 said.
 
@@ -270,8 +270,8 @@ that does not belong.*
 
 I looked at her and I did not say it.
 
-Why, I am not sure I can say. Something in the way she asked. Not a trap. The opposite. The way you ask a boy a
-question when you already know his answer and are curious whether
+Why, I am not sure I can say. Something in how she asked. Not a trap. The opposite. It was the question you put to a boy
+when you already know his answer and are curious whether
 he will have the sense not to give it to this particular room.
 
 "The Machine thinks what the Board tells it to think, ma'am," I
@@ -285,11 +285,11 @@ needed — the Taylor way, the Whitney way, the giving-you-room way —
 and then she said, "Of course it does," and put her glasses back up,
 and that was the end of her part in it. She knew my answer and
 asked anyway, and I did not give it. I do not know which of those
-two is the thing. Both.
+two matters. Both.
 
 ---
 
-That was the hour. Mr. Wittle said the Board would be grateful if I
+The hour was over. Mr. Wittle said the Board would be grateful if I
 would speak to the reps before Friday's game. I said I would. Mrs.
 Taylor said, as I stood, "Give Whitney our love," which is a thing
 you say, and which landed on me like a hand, because I knew about
@@ -315,23 +315,23 @@ table ran on another yard with the inlaid wall going down it, and
 there was no chair, and there was a card.
 
 I had seen the card when I sat. I had not read it. I read it now, in
-my head, from the lawn, the way you read a thing after the fact.
+my head, from the lawn, a thing read after the fact.
 
 *Panorama.*
 
 A place at the table with a name and no chair.
 
-I did not know what it meant. I knew the name the way everybody in
-the Park knows it — the cove, the old island nobody lands on, a
+I did not know what it meant. I knew the name, and everybody in
+the Park knows it the same — the cove, the old island nobody lands on, a
 family that was ancient when the founding families were young and
 that nobody has seen in my lifetime. A name you say about land.
 *The Panorama place.* Not a person — though the Park, when it says
-the name at all, says it the old way, the way you would say it of a
-man, *Mr. Panorama*, and I had never once asked why a cove needed a
+the name at all, says it the old way, a man's title,
+*Mr. Panorama*, and I had never once asked why a cove needed a
 title.
 
 But somebody had set a card for one. I meant to ask somebody about
-it, and I knew who, and I did not know yet that I would see her
+it, and I knew who, not yet knowing I would see her
 that night.
 
 ---

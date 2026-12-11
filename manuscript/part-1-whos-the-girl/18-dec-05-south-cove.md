@@ -56,10 +56,10 @@ the pine.
 I had looked at it from my balcony a hundred times.
 
 I had never once asked myself whose it was, because I knew whose it
-was, the way you know a thing in the Park: Sophie Laswell lives on
+was, in the Park's manner of knowing a thing: Sophie Laswell lives on
 the hill with her aunt, and the aunt bought the hill when they came
 onto the water, and the house is up there somewhere, and the window
-is the house. That is as far as I had ever taken it. The whole
+is the house. I had never taken it further. The whole
 Park has been looking at that window for four years and not one of
 us has asked the second question. The first one is allowed here. The
 second one is where Nevermere keeps everything.
@@ -73,7 +73,7 @@ curfew was on and the Pinkers held the Park as of that night, Mr.
 Wittle had told me so himself, and I ran the dinghy down the last of
 South Cove at idle with no light and my hood up, and I passed the
 Snyder dock with Rachel's window lit
-and I did not look at it, because if Rachel had seen my boat go
+and I kept my eyes off it, because if Rachel had seen my boat go
 past her dock toward nothing at half past six under a curfew she
 would have been in her own boat behind me inside a minute, and I
 did not want to explain the hill to Rachel. I did not want to
@@ -89,7 +89,7 @@ one is under the surface — the same arrangement as Mondamin's,
 the same idea, bring the boat to the step and tie to the
 ring. There was a ring. Iron, old, set in the rock. I put my hand
 on it before I tied to it, and it was worn where a line goes, worn
-smooth, the way the handle of my father's lantern is worn where his
+smooth, the handle of my father's lantern where his
 thumb went.
 
 Somebody had been tying a boat to that ring for a long time. Longer
@@ -107,15 +107,15 @@ the pine where the needles are packed harder than the needles
 either side of it, and if you put your light on the ground and not
 on the trees you can follow it, and if you put your light on the
 trees you lose it at once. It goes up. It does not switch back. It
-goes straight at the mountain the way the passage at English Rock
-goes straight at it, as though whoever made it did not believe in
+goes straight at the mountain, and the passage at English Rock
+goes straight at it the same, as though whoever made it did not believe in
 going around things.
 
 It took me forty minutes. I am not slow. The hill is steep and the
-pine is close and twice the way went over bare rock where there was
+pine is close and twice the going was over bare rock where there was
 nothing to follow and I stood with the light off and my hand on the
 stone and waited until my eyes gave me the next dark gap in the
-trees, and went for it, and was right both times, and I do not know
+trees, and went for it, and was right both times, and cannot tell you
 how.
 
 Halfway up I came to the wall.
@@ -129,7 +129,7 @@ I stood there with my hand on it. At the Step, where it runs close
 to the Cup, the wall smells of iron. Here it smelled of nothing.
 Cold stone and pine. I put my nose to it anyway, once, in the dark,
 because you verify a thing or you are only guessing, and it was
-nothing. I think the iron is not the stone's. I think the iron is
+nothing. The iron is not the stone's, I think. The iron is
 something the stone is *near*.
 
 The path went along the wall for fifty yards and then away from it
@@ -151,12 +151,12 @@ Park knows. From thirty feet below it is a window with a lamp in it.
 A bedroom lamp. There was a curtain half across, dark, and past the
 curtain, on the wall inside, I could see a surface that was not a
 wall's color — black, matte, with pale marks on it in rows and
-loops that could have been writing or could have been the way
-light falls on chalk.
+loops that could have been writing or could have been light
+falling on chalk.
 
 The house around the window I could not see at all. It is built
-into the rock. I do not mean against it; I mean into it, the way
-the kitchens are at English Rock, so that from below there is stone
+into the rock. I do not mean against it; I mean into it, English Rock's
+kitchens over again, so that from below there is stone
 and a window and stone, and you would not know there was a house
 unless the window were lit, and the window is always lit.
 
@@ -169,14 +169,14 @@ thing I am going to attribute to the climb.
 I stood on the ledge under the window with my shoulder against the
 mountain and the whole of Laurel Park below me in the dark — the
 Limerock's lamps, the coves, my own house's one light that I had
-not left on, so that I could not find it, so that the only dark
-place on the water was mine — and I put my hand flat on the glass.
+not left on, so that I could not find it, so that my water
+alone was dark — and I put my hand flat on the glass.
 
-It was warm. That is the second warm thing in a week that should
+It was warm, the second warm thing in a week that should
 have been cold. The door under Flat Rock was the temperature of a
 hand.
 
-I knocked. Twice. The way you knock on a window and not a door.
+I knocked. Twice. A window's knock, not a door's.
 
 The curtain moved.
 

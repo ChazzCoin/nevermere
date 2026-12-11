@@ -20,7 +20,7 @@ All of it.
 
 I have stood on the Red Hills and seen the Park. I have stood on
 the Step and seen the Cup. I had never stood anywhere and seen
-*Nevermere* — the whole of the thing, every suburb, the seven of
+*Nevermere* — the whole of it, every suburb, the seven of
 them, laid out on black water with their lamps on, from the Park at
 my feet to Five Points' lit stone in the middle to the far shore
 where Bridgewater sits outside everything with its chairs up. And
@@ -137,8 +137,8 @@ And I did, God help me. I asked her something else.
 
 "The Poinsettias," I said. "What do they think?"
 
-The Poinsettias are the girls' Machine. That is how the boys say
-it. That is how I had said it for four years. A society for senior
+The Poinsettias are the girls' Machine. The boys say it like
+that, and I had said it like that for four years. A society for senior
 girls, old as the Park, with a Ball every December where two or
 five of the fifty who walk are *taken in*, and nobody knows which
 until it happens, and nobody who is taken in ever says a word about
@@ -146,8 +146,8 @@ it after. Every girl in Laurel Park knows more about the
 Poinsettias than any boy, and every boy knows that, and most of us
 have made our peace with it. The Ball was Saturday. Sophie was a
 senior. She would walk, or she would not. I asked her what the
-Poinsettias thought about the water the way I would have asked
-Rachel.
+Poinsettias thought about the water in the voice I would have used
+on Rachel.
 
 She took a long time with it.
 
@@ -199,7 +199,7 @@ Saturday — they'll make a *point* of holding the Ball — because the
 Ball is what the old families do when they're frightened, they put
 on the dresses. And they'll tell your Machine it's protected, and
 they'll mean it, and it won't be." She said it flat. Not frightened.
-The way you say a thing you have watched happen. "And then somebody
+She said it as a thing she had watched happen. "And then somebody
 our age will die, and they'll say *unprecedented*, and it won't be
 that either."
 
@@ -221,8 +221,8 @@ about the Board in exactly the same voice.
 
 Four years, and I had not once asked myself a second question about
 her. Where she came from. Why the hill. Why the window was always
-lit. Why a girl who could watch eleven seconds of a bad show and
-tell you the end of it sat in the back of every room in Laurel Park
+lit. Why, able to watch eleven seconds of a bad show and
+tell you the end of it, she sat in the back of every room in Laurel Park
 and let the rest of us talk. On the porch, with the thing burning
 down between us and the wall's shape on the water, I asked it. Not
 out loud. *Who is this.* I did not get an answer. I got the *form*
@@ -232,7 +232,7 @@ Cup with the lantern. The same shape. I am not drawing from it.
 
 ---
 
-I did not stay. She did not ask me to and I did not want to be
+I did not stay. She did not ask me to, and I had no wish to be
 asked. I put my boots on in the maroon
 room and she stood by the window with the blanket around her and
 the chain at her throat going down under the sweater, and she said,
@@ -249,7 +249,7 @@ pause — "there was a reason. I'll be there tomorrow."
 
 "Why did you ask me up?"
 
-She thought about it. She actually thought, the way she thinks, with
+She thought about it. She actually thought, and her thinking has
 her eyes on something past you.
 
 "Because you're the one who'd find the pine," she said. "I needed
