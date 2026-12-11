@@ -281,3 +281,8 @@ Fixed tool: the way 4 (0.99/1k), a man/woman who 2 (0.50/1k), the one <noun> 4 (
   ok   which is to say                         0   0.00/1k  (cap 0.05)
   ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
 ```
+
+
+## Ruling 131 (#82 reopen, keeper cross-check; entropy-drafter)
+
+- 13:123: the direction of her eyes at the end is dropped ("up where the wall met the ceiling" and "a corner of your mother's room" cut; "the corner" → "the place" twice; 13:143 "after the corner" → "after my eyes went to that place"). Kept: "a place past your shoulder, and there was nothing in it, nothing at all, no fire and no face and no window". Clay's p2/23:149-151 ("a place over my shoulder where there was nothing"), her account and Sophie's reading (Book 3 ch 19) now all stand together. No count, name, hour or quoted line changed; shapes rerun below.
