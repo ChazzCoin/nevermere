@@ -128,7 +128,7 @@ You caught that. You stood on a rock that afternoon and told seven boys never to
 
 I will tell you what you were underlining.
 
-*Wait* is the word I have said to myself every morning for longer than you have been alive. It is the word I was given when I was small, by the man who found me, and it is the word I kept when they took everything else out of me and put other things in. I did not know I still had it until I heard myself say it to you. *Trust your heart. It'll tell you the morning it's ready and you'll do the clasp without thinking, and you won't cry, and that's the morning. Not before.* I thought I was comforting you. I was hearing my own voice say the one true thing left in it, in your bed, in the dark, and I nearly came apart, and I did not, because I do not.
+*Wait* is the word I have said to myself every morning for longer than you have been alive. It is the word I was given when I was small, by the man who found me, and it is the word I kept when they took everything else out of me and put other things in. I did not know I still had it in my own mouth until I heard myself say it to you. *Trust your heart. It'll tell you the morning it's ready and you'll do the clasp without thinking, and you won't cry, and that's the morning. Not before.* I thought I was comforting you. I was hearing my own voice say the one true thing left in it, in your bed, in the dark, and I nearly came apart, and I did not, because I do not.
 
 I got up. I closed the blinds against the sun coming up off the water. It was a kindness. It was also that I could not have my face in that light.
 

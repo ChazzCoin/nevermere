@@ -96,3 +96,12 @@ Survivors: none.
 - **Who spoke the Nevermere order**: Dale, in the room (light; the bible is silent). If the lead rules it the ETA's by another mouth, "in his voice, across the table, in the room" becomes "in the room".
 - **"He said nothing of a boy"**: LA says "little knowledge"; ch 1:37 (drafted canon) says nobody told her. This chapter follows ch 1. Flag if "little" is meant to be "a hint".
 - "Seventeen chapters": she counts her own chapters (as ch 11-15 did by ordinal). Fine under section E (one letter).
+
+## Reopen #136 (lead, 2026-12-10, from story-editor review #137; ruling 115)
+
+- (1) 17:19 "a man I had not seen since a road" contradicted ch 15:87 ("all the years I was his"), 16:19 (his hand on the first needle) and 16:57 ("came and went"). Now "a man who had come and gone through all my years and was gone now".
+- (2) **Ruling 115**: 17:95 stands (the word heard in the girl's voice in Dale's room before the water, not known for what it was). Ch 1:131 amended by one clause: "I did not know I still had it in my own mouth until I heard myself say it to you" (memory under Dale; speech in his bed). Logged in the ch 1 sheet. Ch 15:131 checked: it says she "did not know for three years whose it was", which 17:95 does not contradict (she heard a girl's voice and "what I had just heard was not known to me"); no edit.
+- Fix in place: 17:35 "the chapter about the Saturday" read as ch 8; now "the chapter where I gave up the water, after the floor" (ch 14).
+- Ruling 70 constraint noted for ch 20: 17:81 ("I had eaten at your mother's table that evening ... nobody made my hands do what they did on that night but me") stands as long as ch 20 keeps her hands to the way in and the paper (E-16: how the Bruns died is not on her page).
+- Keeper's item, same commit: ch 15:19 "The baby had it a week after her" vs 15:21 (the mother four days, the baby two, both in the one bed for the last day and night) → "two days after her". Logged in the ch 15 sheet.
+- Prose words after: 4409. Five-gram rerun (`.claude/scratch/ch17-72rerun3.txt`): 0 0 0 0 0 0 0 0 0 0 .

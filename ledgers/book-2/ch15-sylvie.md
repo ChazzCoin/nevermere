@@ -113,3 +113,7 @@ Survivors, all exempt as her own spoken Book 1 lines: "supposed to wait for you"
 - Fix in place: 15:115 "the words and not the man, since for a long time I had the words without knowing whose mouth they had come out of", so that it agrees with 15:131 and ch 1:131 (she did not know for three years whose the word was).
 - 15:117 kept as it was.
 - Prose words after: 5085. Five-gram rerun (`.claude/scratch/ch15-72rerun3.txt`): 1 4 0 0 0 0 0 0 0 0 ; survivors unchanged, her own spoken lines ("supposed to wait for you"; "I have some experience with things feeling over").
+
+## Keeper's fix (item #136, 2026-12-10)
+
+- 15:19 "The baby had it a week after her" did not fit 15:21 (the mother four days, the baby two, and she alone with both in the one bed for the last day and the night). Now "two days after her": the mother sick on day one and gone on the fourth, the baby sick on the third and gone with her. 15:131 checked against ruling 115 and ch 17:95: no edit needed (it claims she did not know whose the word was, not that she had never heard the girl's voice).
