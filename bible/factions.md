@@ -188,6 +188,7 @@ girl (Clay and Sophie) and kill them both before the prophecy fulfills.
 - **Mr. Oasii** — doubles as an ETA agent and Bishop's right-hand man.
   **Reveal:** he is actually a **Godrick** all along, doubling as ETA.
 - **Bishop** (Dale Plackers) leads ETA. President and CEO.
+- How the ETA works on the water in 2002 (reports, the call, the lists): `bible/eta.md`.
 
 ## The Royal Godricks — a Sacred Society
 
@@ -253,6 +254,11 @@ the ancient families. Has its own teen rep who comes to check in on
 Clay after his parents' deaths. Its mansion sits next to the high
 school — sometimes called *Vestavia*.
 
+**Roster (R1 §6).** **Mr. Wittle**, president. **Mr. Fisher**, vice
+president. **Eve Laswell**, Treasurer. **Mr. Votolato** sits at the
+table. **Mr. Bruce** chairs the **Laurel Park Board**, a separate
+body (`characters/supporting.md`).
+
 ### The Junior Board
 
 The Board's official **junior** body — a group of teenagers learning
@@ -273,9 +279,14 @@ when it comes to fucking shit up. Operate under The Board's hand.
 Long-standing alliance with Hark.
 
 Clay calls on them on **Dec 19** for the Day of Days. The Pinkers are
-the ones who end up killing everyone around the ETA Estate in
-Plantation Walk, helping Clay and Oasii get out of the house alive.
+the ones who end up killing everyone around **Clay's house in Laurel
+Park**, which the ETA has held since Dec 17 (R1 §27), helping Clay and
+Oasii get out of the house alive.
 They personally escort Clay home at the end.
+
+Dress (ruling 102, CANON? for Chazz): the Pinkers wear **long grey coats**; the Board's men wear shorter grey
+(p1/26:28-29). The two greys are never conflated. The Pinkers followed Lamar on Dec 7 (ruling 19), so Book 2 calls her
+followers "the long grey coats", never "the Board's grey coats".
 
 Named members:
 - **Juztin Pinker** — oldest male. Goes with Clay to Hark's house Fri

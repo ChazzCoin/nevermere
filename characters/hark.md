@@ -92,7 +92,8 @@ past survival from 3,000 BC forward, plus his pre-Oust travel time).
 
 ## What he is waiting for
 
-To live long enough to reach **2,540 AD** again — where ETA began —
+To live long enough to reach **2,829 AD** again — where BC began, the
+company the Oust turned into ETA —
 and finish the story he was a part of from the beginning. Time is, to
 him, the only god.
 
@@ -198,9 +199,13 @@ viewing.
 - **Mon Dec 2** — episode is titled *Oh Hark!* The old woman at Cafe
   Mondamin whispering *"Hark"* before her seizure is the on-page
   introduction of the name to the audience. Plant, don't explain.
-- **Fri Dec 13** — full reveal. Clay and Juztin go to his house. The
+- **Fri Dec 13** — partial reveal (R1 §2). Clay and Juztin go to his house. The
   Pinker family is already there. Hark greets Clay with a "safe
   question" Clay's parents had taught him; Clay confirms. The Pinkers
   laugh; they already knew. Hark tells Clay Sophie is the girl. Then
-  he gives Clay his real history, timeline, and backstory. Long,
-  philosophical, unhurried.
+  he speaks of time, the Alignment and the Oust, in fragments Clay
+  pulls, and stops short of Melancholia, the ark and who Clay is (that
+  lands Sat Dec 21, from Sophie). Long, philosophical, unhurried.
+
+> *Hark and the child Sophie in the house years (he works the stone outside; he never heard the tune; he never visits
+> Melancholia): `bible/melancholia.md` § Sophie's early life (ruled 2026-12-10, CANON? for Chazz; R1 rulings 75-76, 80).*

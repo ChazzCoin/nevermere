@@ -23,6 +23,12 @@ name, and stops. The shortness is a discipline, not a lack. The only
 volume that can speak to Howl from inside love (see below). (See
 `bible/book-of-alignment.md`.)
 
+> *On the water (the title, Lamar, May 9, Dec 1-22): `bible/melancholia.md` § Sophie on the water (ruled 2026-12-10, CANON?
+> for Chazz; R1 ruling 110).*
+
+> *Early life (time chain, the small house, Aretha, Alicia, the red lamp): `bible/melancholia.md` § Sophie's early life
+> (ruled 2026-12-10, CANON? for Chazz; R1 rulings 74-86).*
+
 ## Identity (the layered version)
 
 A girl who, at age 2, was rescued by Hark from her destroyed aligned
@@ -41,7 +47,7 @@ Sacred Society):
 **Melancholia fell to Bishop.** Both of Sophie's Royal guardians
 **died during the Fall, sacrificing themselves so she could escape
 forward.** She traveled ahead to **~1998 Nevermere**, embedded as
-the Laswell family's daughter, found Clay, and has been near him
+the Laswell girl (Eve's niece; ruling 103, M2-10, CANON? for Chazz), found Clay, and has been near him
 ever since.
 
 She is **Subject S-01** in Melancholia's final transmissions:
@@ -49,7 +55,7 @@ She is **Subject S-01** in Melancholia's final transmissions:
 
 She **knew Howl and Hark personally before Howl's death in 1807** —
 not as distant elders but as a presence in her early life. The
-architects of her ark visited her there. Howl was real to Sophie in
+architects of her ark were present in her early life. Howl was real to Sophie in
 a way she has been real to no one else still alive. Sophie's volume
 of the Book of Alignment (***The Book of Silence***) is the only
 testimony in the archive that can speak to Howl from inside love.
@@ -114,7 +120,9 @@ Sophie sees Laurel Park's wall, she is looking at her dead home. The
 wall is *visible from most of Nevermere*. This means **she is
 triggered constantly** — at the dock, on boats, walking school paths,
 on her own hilltop. Every wide shot in Season 1 is, for Sophie, a
-ghost shot.
+ghost shot. *(Said to Clay on Sat Dec 21, not earlier (R1 §27). She
+says the walls are the same; the stone's origin is never confirmed,
+`bible/melancholia.md` § 5.)*
 
 Drafting cue: in scenes where the wall is on-screen and Sophie is
 present, give her a half-beat of stillness, a held breath, a slight
@@ -198,7 +206,8 @@ destroys time.
 
 - Sophie knows everything from the start.
 - Clay knows nothing.
-- She has to keep all of it from him until Hark tells him directly.
+- She has to keep all of it from him until she tells him herself, Sat
+  Dec 21 on her back patio (R1 §2).
 
 This is one of the most important things in the show: the texture of
 their early scenes is *her holding back*. **Drafting rule for Season

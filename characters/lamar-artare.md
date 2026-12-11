@@ -1,8 +1,9 @@
 # Lamar Artare
 
 **Birth name:** Sylvie Shaman.
-**Born:** 1756 AD.
-**Traveler codename:** Lamar Artare (a.k.a. **Mar**).
+**Born:** about 1767 AD (was 1756; moved so that a girl found in the Revolutionary War is a child and her body is fourteen in 1999 under M83 that slows but does not reverse; Book 2 ruling 62, CANON? for Chazz).
+**Traveler codename:** Lamar Artare (a.k.a. **Mar**; Clay's names for her are **Mar** and **Marmar**, and in
+Book 2 those are the only names she uses for herself; Chazz 2026-12-10).
 **Role today:** Clay's girlfriend of three years. Secretly an ETA
 infiltrator sent to find Sophie and the boy. Eventually a defector,
 through suicide — by her own design and Hark's arrangement.
@@ -44,7 +45,7 @@ murder spree. (See `bible/macro.md`.)
 
 ## Real history
 
-- **1756 AD** — born **Sylvie Shaman**.
+- **About 1767 AD** — born **Sylvie Shaman** (was 1756; moved so that a girl found in the Revolutionary War is a child and her body is fourteen in 1999 under M83 that slows but does not reverse; Book 2 ruling 62, CANON? for Chazz).
 - Found by **Andrew Copeland** as an orphan during the **Revolutionary
   War**.
 - Tested. They saw abilities she could have if trained.
@@ -61,7 +62,8 @@ murder spree. (See `bible/macro.md`.)
 - Released by ETA to Nevermere to find Sophie and the boy. Educated
   to see Hark as the enemy. Told to find a girl. Has little knowledge
   that a boy is part of all this.
-- **First year on the water** — exploring one night, finds the **Laurel
+- **Summer 1999** (Book 1, p1/10:170-187); the dam night, Clay 14 —
+  exploring one night, finds the **Laurel
   Park dam** with a boy sitting on it dangling his feet over the
   edge. The boy is **Clay**. They meet. They begin dating shortly
   after.
@@ -85,6 +87,8 @@ murder spree. (See `bible/macro.md`.)
   After a long, deeply important talk, she's told **Clay is the boy.**
 - Freaks out. Runs home. Doesn't know what to do.
 - **Dec 7, 2002 (Sat) — kills Arcadia.** Decides to talk to ETA.
+  Orders received Saturday morning at the leased house before
+  Arcadia (Book 2 ruling 48).
   Arcadia confronts her on seeing her enter and leave the house. He
   threatens to tell Clay and everyone else if she doesn't confess
   what's going on. Lamar freaks under pressure and kills him.
@@ -127,7 +131,11 @@ The shape of her whole life, in order:
    *remembers*. Her real self, her original allegiance, her actual
    recruiter wakes up underneath the brainwashing.
 6. **The Hark needle.** She agrees to die to protect Clay. Her last
-   act on the surface.
+   act on the surface. **This is her transition from the ETA to Hark's
+   right hand** (Chazz, 2026-12-10). Her off-page track in Book 1 is
+   ETA-run until Dec 7 and Hark-run after; Dec 7 to 13 is the crossing.
+   Hark turns her by using Clay against her: the lever is proposed in
+   `plot/book-2-entropy/overview.md` § The turn (CANON? until confirmed).
 7. **Andrew brings her in (again).** Picks her up after the death.
    New path. The arc closes where it began — with Andrew.
 
@@ -225,14 +233,15 @@ prose should not explain it for him. The unknown is the asset.
 - **Sun Dec 1** — present at the dock cold-open. Foreshadowing
   layered through her affect.
 - **Mon Dec 2** — domestic morning with Clay. Skips breakfast for an
-  early "project meeting" (cover; possibly Junior Board, possibly an
-  ETA contact).
+  early "project meeting" (cover; a real Junior Board member, and the
+  seven o'clock meeting is the off-calendar ETA contact).
 - **Tue Dec 3** — full day with Clay across Melancholia, English
   Rock, the dam they met at, the Brun's private quarry, the Red
   Hills. The "near-married bliss" day. Lamar wakes him with a morning
   delight and tells him they're skipping. The "pay-for-the-grief" day.
 - **Mon Dec 9** — their last full real day together. They skip school
-  again, do a tour of the entire city: Rabbit Island for breakfast,
+  again, do a tour of the entire city: Rabbit Island for coffee only
+  (p2/05:192; breakfast was on the balcony before four, p2/06:22-27),
   Five Points canals, English Rock for coffee at The Rock Cafe,
   Plantation Walk's Cobble Way and Ozark Gardens, Stick Boat in Five
   Points village, Bridgewater Beach for sunset, Tuxedo drive-in for a
@@ -242,5 +251,6 @@ prose should not explain it for him. The unknown is the asset.
   and Rachel.
 - **Fri Dec 13** — confesses to Clay she killed Arcadia. Tells him
   she can't live with herself. Drops a needle from her hand and falls
-  to the floor. Last words (per timeline): fight back, kill them all,
-  avenge his parents.
+  to the floor. Her last word on the page is "Don't —" (p2/23:151). The
+  letter closes "Fight back with everything. Kill them all. Avenge
+  them." (p2/17:184-186).

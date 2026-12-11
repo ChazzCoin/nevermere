@@ -128,10 +128,10 @@ Added late 1800s:
 
 **Bridgewater** is a separate town on the lake — **not** one of Nevermere's
 seven suburbs. It has its own beach (Bridgewater Beach, sunset scene
-Mon Dec 9), and it is a football rival (the Friday Dec 6 game is
-**Zirconia**, the Saturday Dec 7 win that triggers Honey and the Pot is
-the Bridgewater game — pin which is which when drafting; the post-win
-party is held on a private island).
+Mon Dec 9), and it is a football rival (the **Friday Dec 6** game is
+**Bridgewater**, the one that leads to Honey and the Pot; the
+**Saturday Dec 7** game is **Zirconia** (R1 §45); the post-game party
+is held on a private island).
 
 It has a Machine rep (Graham Canova) because the Machine is **lake-wide**
 — it does not stop at Laurel Park's wall. Bridgewater being a Machine
@@ -147,8 +147,10 @@ node is consistent with that.
   Rock Cafe** ("the best coffee on the water"), built into the rock side.
 - **Cherokee Bend** — within Laurel Park; a gathering spot.
 - **Hillside Manor** — said to be the first home built in Laurel Park. The
-  Brun family bought it long before Clay was born and restored it as a
-  historical monument.
+  Brun family has held it for generations: Clay's great-grandfather
+  built the dock in 1908 and hung the balcony; Clay's parents restored it
+  as a historical monument. It is also the **Brun family home**: restored
+  and lived in, the house Clay grew up in (R1 §16, §30).
 - **The Brun's private quarry** — somewhere in Laurel Park.
 - **Red Hills** — overlook reachable through English Rock passage.
 - **The Dam** — where Clay and Lamar first met years ago.
@@ -204,3 +206,20 @@ Murder pattern leading in: a month before the story, the first public murder.
 A week later, two murders. A week later, three. Each week worse. By Week 5
 (the story's start), readers are bracing for five — but only two land that
 week, because that's the week the most clues drop.
+
+## Visual register (Chazz, 2026-12-10: canon)
+
+*"Everything should feel very 1880-1890s Gilded Age with a mix of Roaring Twenties."* The built world is Gilded Age
+bone with a Jazz Age skin; 2002 is only the surface life inside it. This fits the founding dates: Nevermere 1888, the
+Machine 1895, the Brun dock and balcony 1908, the school 1914. Old money that has not rebuilt anything since 1929.
+
+- **1880s-1890s bones:** Richardsonian Romanesque granite and brownstone for public buildings (the school, the Club);
+  Queen Anne and Shingle-style lake houses with turrets, deep porches and copper gutters gone green; cast-iron railings;
+  carriage lamps converted to electric; mahogany and brass. Melancholia Village is older than all of it (its stone is
+  the wall's stone); the Gilded Age only furnished it (lamps, numerals, signs).
+- **1920s skin:** Art Deco bronze doors and lettering, jazz-age boathouses, long varnished mahogany runabouts and
+  launches with chrome and burgundy leather, dinner-jacket formality at the Ball, the Poinsettias' rooms.
+- **Never:** glass towers, mid-century, anything built 1930-2002 except boats and what people carry. Period-correct
+  2002 detail (Walkmans, letter jackets, outboards) sits inside the older frame and never dominates a frame.
+- The full visual bible is `visual/` (register, place sheets, characters' looks, boats, costume, prompts). Boats are the one
+  non-period thing (world.md:83): advanced under the waterline, mahogany and brass above it (visual/boats.md).

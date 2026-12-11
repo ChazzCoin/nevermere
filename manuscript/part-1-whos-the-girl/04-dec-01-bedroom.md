@@ -1,0 +1,179 @@
+# Episode 1 — *Initiation (Jump Into the Fog)*
+
+## Scene 4 — The Bedroom
+
+---
+
+The room at the top of the stairs. The night of December the first
+running out into the dawn of the second, and the hour I have gone
+back to more than any other since.
+
+The house was dark with the dark that house has now — not empty,
+held. You come up the stairs and you feel it holding its breath
+around you, and you cannot decide whether it is waiting for them
+to come home or whether it already knows the answer and is being
+kind enough not to say. I came up without the lights.
+
+---
+
+Lamar was in my bed with her back to me, pretending to sleep.
+
+Pretending is the correct word. Three years — you learn a person's
+real sleep, a tide you learn by watching it. Her real sleep is heavier on
+the exhale; she goes somewhere on the exhale and does not come back
+until she needs the next breath. This was the other thing. Her
+shoulder was too still. A sleeping person is never that composed;
+only a waking one manages it. What she was doing was the sleep she
+performs for me when she wants me to come to bed without being
+asked to — even, patient, a half-beat too regular. A metronome
+doing an impression of a river.
+
+I did not call her on it. It was part of the language too. She
+pretended, and I let her pretend, and the letting was its own kind
+of hello. It meant *you are late and I waited up and you do not
+have to be the President of anything for one more minute of the
+day.*
+
+---
+
+The ring hung on the corner of the dresser mirror where it had
+hung on its chain since they went in the ground, seven months of me
+routing my eyes around it, giving it the room you give a grave
+in a churchyard. That night my eyes landed there, on
+the stripe of moon the canal throws through the blinds
+when the water is glass, and it found the ring and left it
+out for me. The house leaves out everything I am not ready
+for and then waits.
+
+I picked it up. It had the cold only metal gets, colder
+than the air around it. I put it to my nose once, my
+mother's check, and under
+the iron of it there was still, I swear to you, the drawer in her
+dressing table where it had lived my whole childhood. Cedar and
+her hands. I do not expect you to believe a ring can hold that. I
+am telling you it did.
+
+---
+
+"You never wear it."
+
+Her voice, off the pillow, without the pretend in it anymore, and
+without turning over. Not *why don't you.* Just the fact, set down
+on a table she trusted to be there.
+
+I had held that same ring up to seven freshmen not thirteen hours
+before, on the Step, in the snow, and said out loud, in the voice
+the rock pulls out of me, that it was the key to it all — and then
+asked them, as though I already knew the answer and
+was only being generous with the question, *what is it all.* I had
+said it well. I say most things well, and that is the whole fucking
+trouble with me. And I did not know, until she asked me the small
+version of it in the dark with her back still turned, that I had
+never once heard my own sentence. Same object. One I performed. One
+I finally meant. The crowd holds it up for you. You never have to
+carry it yourself. She made me carry it.
+
+---
+
+So I told her the true thing.
+
+"They handed it to me the night before," I said. "The last thing
+either of them ever put in my hand. My mother took it off my
+father's neck and closed my fingers over it and did not make it a
+big thing, because she did not know it was the last thing. Neither
+of them knew. It was just a Wednesday. And I have not been able to
+put it on since. I got it halfway once, in June — I could not do
+the clasp. I could not do the clasp, because she did that
+clasp for him every morning for twenty years and now nobody does
+it. You don't get told which one is the last one. That's the whole
+cruelty of it. You spend the ordinary ones like they'll always be
+coming."
+
+The room did what rooms do when you have finally said a true
+thing in them. It got very still and very large.
+
+"And if I put it on," I said, "then it's the last thing. Then it's
+over and I wore it and that's the end of them handing me anything.
+But if I leave it on the mirror, then it's still — it's still the
+middle of the sentence. They're still about to hand it to me. Do
+you understand. It's not that I can't put it on. It's that putting
+it on ends something I'm not done in. Like it's mine now, instead
+of theirs on loan. And I can't. I can't sign that."
+
+I have never said that to another living person. I said it to her
+in the dark, and I have said it to you, and that is the entire
+list.
+
+---
+
+She turned over then. She looked at me and did not do anything
+with her face — no arranging me a soft version of herself. She
+just looked.
+
+"Then don't," she said. "Don't wear it for me, and don't wear it
+for them, and don't wear it because you think it's been long
+enough. Trust your heart. It'll tell you the morning it's ready
+and you'll do the clasp without thinking, and you won't cry, and
+that's the morning. Not before. Waiting isn't the same as being
+afraid. Some things you're supposed to wait for."
+
+I had stood on a rock thirteen hours earlier and told seven boys
+the exact opposite. *Don't wait until you're ready. You may never
+be ready.* I believed it when I said it. And the girl who never
+waited for anything in her life looked at me in my own bed and told
+me to wait.
+
+---
+
+Then she got up. She crossed to the window and closed the blinds
+against the sun that was coming up off the water, a book closed
+on someone else so they can sleep. Coming back she
+stopped at the dresser. I saw her hand go still above the ring.
+Just above it. Not on it — an inch off the metal, fingers open, a palm
+held over a fire to test the heat without
+committing to it. A held breath of a moment. Then she drew the hand
+back and squared the sheets instead, corner by corner, some order
+she carries that the rest of us do not have.
+
+It is all I saw. A hand near a thing and then not. I thought
+nothing of it that night; a hand goes where a hand goes. I have
+thought about it since, more than I have told anyone, and I have
+not gotten anywhere with it.
+
+---
+
+She turned on the little set at the foot of the bed, low, and
+found one of the scary ones — the kind that were everywhere that
+winter, all long black hair and water and a girl coming toward the
+camera slow. She kept the sound almost off. She liked the light of
+them more than the fright of them. She always had.
+
+We got out of our clothes. She fit her back against my chest, and
+the last thing I have of it clean is this: she was lit along one
+edge by that first grey coming off the water — one line of her,
+shoulder to hip, drawn in the cold light like the horizon draws
+itself, so that for a second I could not tell where she ended and
+the morning on the lake began. She was the most beautiful thing in
+a room that had my whole family's dead furniture in it.
+
+The sun was coming, and she was in front of it, and I loved her,
+and I felt her go heavy on the exhale — really gone this time, the
+real one — and I lay there with the fake terror flickering on the
+ceiling and the real sun pressing gold at the edges of the blinds
+she had closed for me.
+
+---
+
+The ring stayed on the mirror. I stayed in the middle of the
+sentence. For one more night, nobody had handed me the last thing.
+
+The whole of the first of December: the jump, the dock, the
+channel, the room. The sun is up now on the day I am writing from,
+too — a year on, and a different sun over a colder water.
+
+Goodnight, Joel. I mean it the way she meant it. Wait until you're
+ready.
+
+---
+
+*End scene.*

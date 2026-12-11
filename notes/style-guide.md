@@ -92,7 +92,7 @@ generic description:
   came, the witnesses must record their accounts, each in their own
   voice, while memory was fresh. The reader is reading Clay's volume.
 - **Tense:** **Past.** Clay writes from **November 2003** looking back
-  at December 2002. Six months after the funerals; fall.
+  at December 2002. Eleven months on; fall.
 - **The voice is testimony, not diary.** Clay is writing for canon —
   for someone to read this in the library beneath Nevermere
   generations later. Every page is considered. The tone is

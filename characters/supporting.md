@@ -5,8 +5,8 @@ weight.
 
 ## Allies & adjacent
 
-- **Arcadia Snyder** — Rachel's brother. Comes home with his girlfriend
-  Dev to visit Rachel; ends up staying when he gets pulled into
+- **Arcadia Snyder** — Rachel's younger brother; a sophomore who lives
+  at home (R1 §14). Girlfriend Dev. Gets pulled into
   investigating his parents' deaths. Suspects Lamar. Killed by Lamar
   Saturday Dec 7 (his body found at the after-party of the Poinsettia
   Ball).
@@ -53,7 +53,8 @@ weight.
 - **Juztin Pinker** — oldest male. Goes with Clay to Hark's house
   Fri Dec 13.
 - **Willason Pinker**, **Roytoy Pinker**, **Tinanthony Pinker** —
-  males.
+  males. Willason is killed Tue Dec 17 in the ETA assault on Clay's
+  house (R1 §26).
 - **Page Pinker** — only Pinker girl, usually plays guard duty. Close
   to Rachel. Dating Billy Pond.
 
@@ -81,7 +82,8 @@ weight.
 - **Mrs. Smith** — Matt's mother. Killed Tue Dec 10.
 - **Mr. Wittle** — Fake's father; former Machine president; Board
   president. Killed Wed Dec 11.
-- **Mr. Fisher** — Board vice president. Dies.
+- **Mr. Fisher** — Board vice president. Killed Tue Dec 17 in the ETA
+  assault on Clay's house (R1 §25, §26).
 - **Mr. Brun & Mrs. Brun** — Clay's parents. **Godricks** (the
   Clay-side wing of the Sacred Society) and **original travelers** on
   Andrew's and Hark's side. **Assigned by Hark to protect Clay** —
@@ -109,8 +111,8 @@ weight.
 - **The Board's teen rep** — visits Clay Mon Dec 2 to check in after
   his parents' deaths. Unnamed.
 - **Mrs. Smith** — Matt's mother. Killed Tue Dec 10.
-- **Mr. Wittle** — Fake's father; former Machine president; Seat
-  Member. Killed Wed Dec 11.
+- **Mr. Wittle** — Fake's father; former Machine president; Machine
+  Seat Member; Board president (R1 §6). Killed Wed Dec 11.
 - **Sam Lovato** — killed Wed Dec 11.
 - **McWaters** — Principal of the high school. Killed **Sun Dec 1** at
   night; news lands at school **Mon Dec 2** morning when **Huron** runs
@@ -121,11 +123,12 @@ weight.
 
 - **Evan Stone** — Plantation Walk Rep, VP. Comes to fetch Clay on Sun
   Dec 15.
-- **Stephen Wittle** — former president, Seat Member. (Fake's father —
-  also see above under deaths.)
+- **Stephen Wittle** — former president, Seat Member until his death
+  Wed Dec 11. (Fake's father — also see above under deaths.)
 - **Graham Canova** — Bridgewater Rep.
 - **Ben Lee** — Valley Hill Rep.
-- **Shin Fisher** — Flat Rock Rep.
+- **Shin Fisher** — Flat Rock Rep. Addressed as Shin, never "Mr.
+  Fisher" (that is the Board vice president; R1 §25).
 - **Matt Aurthur** — Five Points Rep.
 
 ## Way back in time

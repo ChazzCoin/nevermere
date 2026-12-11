@@ -139,7 +139,7 @@ dead news; Pinkerton Law incoming.
 **Drafting note:** the bedroom scene must hit Voice Benchmark 2 (the
 poetic-burst register) somewhere — Clay describing Lamar at the
 edge of sleep is exactly the place that earns the reach. See
-`memory/voice_clay_benchmark.md`.
+`voice/benchmarks/clay-brun.md`.
 
 ---
 
@@ -390,7 +390,7 @@ until Tue Dec 10.
 **Drafting note:** the one-minute scene must be **brief and
 under-narrated.** Don't let Clay write a paragraph about it. Two
 lines. Three at most. The *brevity is the weight*. November-2003 Clay
-will know what that minute was; June-2003 Clay would not have. The
+will know what that minute was; December-2002 Clay would not have. The
 prose should carry the unknowing.
 
 ---
@@ -495,7 +495,7 @@ naturally; the audience does not yet know to look for her.
   *The Book of Coherence.*
 - `notes/style-guide.md` — voice register; testimonial frame;
   knowledge-curve discipline.
-- `memory/voice_clay_benchmark.md` — Voice Benchmark 1 (forensic-
+- `voice/benchmarks/clay-brun.md` — Voice Benchmark 1 (forensic-
   structural) and Voice Benchmark 2 (poetic burst). Drafting target
   for Sun Dec 1 bedroom and Tue Dec 3 throughout.
 - `characters/clay-brun.md`, `characters/lamar-artare.md` — character

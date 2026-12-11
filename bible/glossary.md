@@ -41,13 +41,6 @@ the most common canon error and the easiest to prevent.
 
 Examples (delete or replace):
 
-### Lamar
-- **Type:** character
-- **Primary spelling:** Lamar
-- **Aliases / forms:** Lamar Brun (full); Mar (his sister's nickname)
-- **Source of truth:** characters/lamar.md
-- **Notes:** never "LaMar"
-
 ### Nevermere
 - **Type:** place
 - **Primary spelling:** Nevermere

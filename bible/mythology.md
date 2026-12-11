@@ -178,7 +178,7 @@ given a traveler codename. The full canonical list lives in
 - **#1 Francis Chap** (1453 AD Rome) → **Hark**
 - **#2 Dale Plackers** (2365 AD) → **Bishop** (later *Potent Bishop*)
 - **#3 Laurel Lay** (1264 AD Rome) → **Howl**
-- **#4 Sylvie Shaman** (1756 AD) → **Lamar Artare** (a.k.a. *Mar*)
+- **#4 Sylvie Shaman** (about 1767 AD (was 1756; moved so that a girl found in the Revolutionary War is a child and her body is fourteen in 1999 under M83 that slows but does not reverse; Book 2 ruling 62, CANON? for Chazz)) → **Lamar Artare** (a.k.a. *Mar*)
 - **#17 Brandon Lavoie** (1980 BC) → **Mr. Bruce**
 - **#19 Wazu Ozark** (328 AD) → **Oasii**
 
@@ -336,7 +336,8 @@ Hark hides each child:
   era — eventually placing him in **1990s Nevermere** as **Clay Brun**.
 - The **girl** he takes to **Howl**, who hides the baby in the past as
   **Sophie Laswell** — eventually with a travel guardian named
-  **Aretha** (a fellow BC traveler) who keeps Sophie safe across time.
+  **Aretha** (of Andrew's pre-cycle cohort, never a BC traveler) who
+  keeps Sophie safe across time.
 
 When Hark goes back to tell Andrew what is happening, Bishop captures
 him — strips him of his traveling — and ports him back to the day the
@@ -429,7 +430,8 @@ idea of any of it.
 
 He has:
 - **Full natural Alignment** (see `bible/alignment.md`).
-- No conscious knowledge of any of it until Fri Dec 13.
+- No conscious knowledge of who he is until Sat Dec 21, from Sophie
+  (R1 §2).
 
 > The "Clay = young Andrew Copeland's alternate self" framing still
 > lands as a final-reveal layer — Clay is, in this sense, also
@@ -445,13 +447,14 @@ is more complicated than Clay's because she was raised **inside
 Melancholia** — Nevermere's paired ark — under the protection of two
 **Royal** guardians (her wing of the Sacred Society):
 
-- **Aretha** — original BC Royal-side guardian.
+- **Aretha** — original Royal-side guardian; of Andrew's pre-cycle
+  cohort, not BC.
 - **Alicia** — Sophie's second Royal guardian.
 
 **Melancholia fell to Bishop.** Both of Sophie's Royal guardians
 **died during the Fall, sacrificing themselves so she could escape
 forward.** She traveled ahead to **~1998 Nevermere**, embedded as
-the Laswell family's daughter, and found Clay there.
+the Laswell girl (Eve's niece, ruling 103, M2-10), and found Clay there.
 
 She is **Subject S-01** in Melancholia's final transmissions:
 *"the girl is through."*
@@ -496,14 +499,17 @@ Aunt-niece is the public framing.)
 ## The 1990s–2002 setup
 
 - Hark places **Clay** in **1990s Nevermere** with the **Brun family**.
-- Clay grows up unaware. Mr. and Mrs. Brun are **Royals**, sworn to
+- Clay grows up unaware. Mr. and Mrs. Brun are **Godricks**, sworn to
   protect him. They are murdered inside their own home on **May 9th,
-  2002** by Lamar and other ETA agents. Clay tells everyone they died
-  in a car accident — only he knows the truth.
+  2002** by Lamar and other ETA agents. The water's story is that they
+  died in a car (Book 3 ch 17:19-21; ruling 126); only Clay knows the
+  truth. *(Was "Clay tells everyone they died in a car accident.")*
 - **Sophie** has been nearby since her 1998 arrival, embedded as the
   quiet senior at Laurel Park.
-- By **August 2002**, the murders begin: prominent people across the
-  lake. By October, multiple deaths.
+- About a **month before Dec 1, 2002**, the killing on the water begins:
+  one, then two, three, four in successive weeks (p1/01:31; ruling 123).
+  The summer and autumn before it are composure, not deaths. *(Was
+  "By August 2002, the murders begin ... By October, multiple deaths.")*
 - **December 2002** is when Clay finally catches a break. Where the
   story begins.
 
