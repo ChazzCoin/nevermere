@@ -17,7 +17,7 @@ stopped trying to make them not be.
 
 ---
 
-I did not sleep. That is three nights.
+I did not sleep. Three nights, now.
 
 At five I was on the dock in boots I had found in the boathouse, my
 father's, a size too big, with the Fon Brun warming under me, because
@@ -59,7 +59,7 @@ post, and Page stayed in her with her hand in her coat, and I went up.
 ---
 
 The path straight up through the needles. My palm hitting the wall
-from inside, cold, smelling of nothing, the way it had on the fifth.
+from inside, cold, smelling of nothing, as on the fifth.
 Fifty yards of it under my hand with the fog so thick that the wall
 was the only thing in the world. Then the rock, and the steps, and
 the worn rail, and the window.
@@ -94,7 +94,7 @@ to come."
 She looked at my face a while longer, at the mouth, at the side of
 the head, and she did not ask. She has never once asked me about my
 face. She put two fingers on the cut at the corner of my mouth, very
-light, the way you touch a thing to see if it is still wet, and took
+light, a touch to see if a thing is still wet, and took
 them away.
 
 "You have to come with me," I said.
@@ -107,7 +107,7 @@ them away.
 
 ---
 
-I was in the room ten minutes and I do not think I will be in it
+I was in the room ten minutes and I am not likely to be in it
 again, and it was not the room I had been in on the fifth.
 
 The chalk wall was gone.
@@ -135,8 +135,8 @@ smell of a thing being put away.
 to leave them a wall to read." She picked up the bag. "Most of it was
 about the show anyway."
 
-She said that the way she had said it on the fifth, and it was not
-true the way it had not been true on the fifth, and we both stood
+She said that as she had said it on the fifth, and it was not
+true, and it had not been true on the fifth either, and we both stood
 there knowing it, and I did not ask the second question, because you
 ask Sophie once. I had no column for the washed wall. I started one.
 
@@ -147,8 +147,8 @@ ask Sophie once. I had no column for the washed wall. I started one.
 She did one more thing and then we went.
 
 She went to the rock wall, the living one, the one the bed is
-against, and she put her hand flat on it. The way she had put her
-hand on Whitney's stone. The way everyone this month has been putting
+against, and she put her hand flat on it. Her hand on Whitney's stone
+over again. Everyone this month has been putting
 their hands flat on things, so that I have begun to think it is the
 one gesture this water teaches everybody and nobody. She stood with
 her hand on the mountain for the length of a breath with her eyes
@@ -171,7 +171,7 @@ seam in the rock. "Let them think I'm somewhere else."
 
 Down.
 
-She went first. She knows the path blind and I do not. Her hand came
+She went first. She knows the path blind. I do not. Her hand came
 back for mine on the steep part the way Lamar's used to in the
 passage, and I took it, and I noticed whose hand I was thinking of
 while I held it, and I made myself stop, and the stopping was not
@@ -181,8 +181,8 @@ The wall under her left hand going down, under my right. Fifty yards.
 It smelled of nothing and she did not look at it once, which I
 noticed, because she looks at it, the half-beat I saw on Sunday. She
 went down fifty yards of it with her hand on it and her eyes on her
-boots and did not give it the half-beat once, and I do not know what
-that means, and I am putting it beside the washed wall in the new
+boots and did not give it the half-beat once, and what that means
+is beyond me, and I am putting it beside the washed wall in the new
 column.
 
 The leaning pine. The steps. Page in the Fon Brun with her hand in
@@ -196,7 +196,7 @@ I untied from the iron ring.
 She looked back once.
 
 I had the Fon Brun turned and idling out of the cove with the wall on
-my right now and the fog beginning to come up off the water the way
+my right now and the fog beginning to come up off the water as
 it does when the sun gets over the Hill, and Sophie was standing in
 the cabin doorway where everyone stands, with her bag at her feet,
 and she turned her head and looked back up the cove at the hill, at
@@ -228,7 +228,7 @@ I had her for twelve hours.
 
 ---
 
-That is the hill. The house is next, and the people in it, and the
+The hill is told. The house is next, and the people in it, and the
 words I said in my living room.
 
 ---

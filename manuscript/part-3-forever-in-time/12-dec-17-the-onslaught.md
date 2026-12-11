@@ -23,14 +23,14 @@ going to guess at it on this page.
 
 ---
 
-Page said, "Inside," and I went inside, because she said it the way
+Page said, "Inside," and I went inside, because she said it as
 Pete says *up*.
 
 Willason did not go inside. He stood on the end of
 my dock with his coat open and the shape out of it and his weather
 face turned to the mouth of the water, and Juztin was beside him, and
 the two of them stood there on my great-grandfather's stone like the
-men in the dock-fire legend who built the thing, and the boats came on.
+men in the dock-fire legend who built it, and the boats came on.
 
 ---
 
@@ -62,8 +62,8 @@ The cove side held too. Pete at the cove door with the table on its
 side in front of him and the blanket off it now so you could see what
 it was for, and Roytoy and Tinanthony at the kitchen corner, and
 Matt, Matt Smith who had buried his mother on Sunday, on one knee in
-my kitchen with a thing Pete had given him held the way Pete had shown
-him in an afternoon, with his bald head bare and no coat and the cold
+my kitchen with a thing Pete had given him, held with an afternoon's
+teaching from Pete, with his bald head bare and no coat and the cold
 coming in through the broken cove window across him like water, not
 shivering.
 
@@ -94,7 +94,7 @@ I had been told them by an old man in a house. I had had them read
 off my face by a man in a chair and a girl in a cell. I had never
 once seen them *written*, and here they were on the chest of a dead
 man on my gravel in the Park's last light, and they were just
-letters. Three white letters on a dark coat. The kind of thing
+letters. Three white letters on a dark coat. What
 you would put on a uniform if you wanted the people you were killing
 to know whose idea it was.
 
@@ -102,7 +102,7 @@ I am not going to write them here either. You know them.
 
 I put my boot on the gravel beside his face and looked at him and he
 was nobody. Thirty. A jaw. The face you are built not to remember,
-the way the man in the white room had been nobody, and I thought,
+the man in the white room over again, and I thought,
 *they are all nobody, that is how they do it*, and Huron said,
 "Sir," and I went back in. The war had a uniform, and I had been
 counting it as weather.
@@ -119,18 +119,18 @@ December when she already knew the answer.
 
 *Willason.*
 
-That was all. Then Juztin's gun, a great many times, and then Page
+Only that. Then Juztin's gun, a great many times, and then Page
 going out the side door past me before I could stop her, and I went
 after her, and I came round the corner of my house onto the top of
 the bank and looked down at my dock.
 
-Juztin had him by the coat. Dragging him up the granite the way he
+Juztin had him by the coat. Dragging him up the granite as he
 had dragged the other one, except not by the collar, by the front of
 the coat, with both hands, with his own weapon slung and his back to
 the water and the light from the lead boat finding him and him not
 caring, and Willason's weather face turned up to the sky with the
 weather gone out of it, and his boots going over the courses of my
-great-grandfather's stone one at a time the way the dock is supposed
+great-grandfather's stone one at a time, as the dock is supposed
 to be read, like rings on a tree.
 
 Page got there first. She did not run. She has never run in my sight.
@@ -156,8 +156,8 @@ gone off him at last, and what I saw when I looked past him.
 The cove window. The second wave had come at it. Mr. Fisher, who
 breathes through his mouth, who had stood up when I came in that
 morning, had been at that window with a pistol I did not know he
-owned, doing what the Pinkers were doing, badly, the way a Board man
-does a thing a Pinker does, and he had done it long enough, and then
+owned, doing what the Pinkers were doing, badly, a Board man
+at a Pinker's work, and he had done it long enough, and then
 he had not. He was on the floor under the window with the glass over
 him and the Flat Rock man I had not been introduced to kneeling
 beside him not doing anything, because there was nothing.
@@ -188,15 +188,15 @@ Still. Kennedy does not stand still. Kennedy is a force; Kennedy is
 always ready for action; both of those were true on the first of
 December and on the fifteenth in a doorway in Flat Rock. On the
 seventeenth of December at a quarter to six she stood at my kitchen
-window and did not move, the way Rachel had stood still on my dock on
+window and did not move, Rachel on my dock on
 the eighth listening to an engine, and I knew before I looked past her
 what she was looking at, because I have learned this month what a
 person looks like who is seeing the one thing.
 
 The lead boat on the cove side had come in closer. Into the edge of
-its own light. A man standing in the bow of it the way the first man
-had stood in the bow of the first boat on Monday, legs apart, a man
-who had done this before, in the dark coat with the three white
+its own light. A man standing in the bow of it as the first man
+had stood in the bow of the first boat on Monday, legs apart, a
+stance used before, in the dark coat with the three white
 letters on it that I could read from my kitchen, and no hat.
 
 No hat.
@@ -221,12 +221,12 @@ anything.
 
 Kennedy took the hair out of her mouth.
 
-That is what she did. She took the front piece of her
-hair out of her mouth with two fingers, slowly, the way you take a
-thing out that you have finished with, and she did not put it back,
+Here is what she did. She took the front piece of her
+hair out of her mouth with two fingers, slowly, a thing taken out
+that you have finished with, and she did not put it back,
 and she did not put it back for three days, not once, and when it went
-back on my dock on the twentieth I was glad of it, and I did not know
-until I wrote that sentence that it was true.
+back on my dock on the twentieth I was glad of it, and the truth of
+that came to me only as I wrote the sentence.
 
 She did not make a sound. Matt was beside her and he did not touch
 her, because he had learned what I had learned about the one thing,
@@ -243,7 +243,7 @@ Rock street when she said she was not going home:
 
 "Okay."
 
-The word everyone on this water says when the thing is decided. Rachel
+The word everyone on this water says once it is decided. Rachel
 on the Bricks. Sophie at my parents' feet. Kennedy Votolato at my
 kitchen window with her father in a boat, and the hair out of her
 mouth for good.
@@ -262,7 +262,7 @@ dock at the end of this with the rest of us.
 
 ---
 
-That is the onslaught. Two waves and a pause and a man in a bow with
+The onslaught, whole: two waves and a pause and a man in a bow with
 his head bare. The passage is next, and the word I have not written.
 
 ---

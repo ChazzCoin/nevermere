@@ -11,9 +11,9 @@ were standing.
 ---
 
 We came up my water a little after seven and the dock was not a dock.
-It was a landing. Boats tied three deep off the stone the way they
+It was a landing. Boats tied three deep off the stone, as they
 had been at the Snyder house on the eighth, except that these were
-not the Park come to sit in a kitchen. These were the kind of boat
+not the Park come to sit in a kitchen. These were the boats
 that come to a house when the house is about to be a different kind
 of place. Two Pinker hulls, low and dark. Mr. Taylor's. A Board
 launch, grey, canopy down, that I had never once seen tied at a
@@ -48,7 +48,7 @@ Sophie came off the Fon Brun with her bag and went up the dock
 between the Pinkers without looking at any of them and without any of
 them looking at her, and I understood, watching it, that the Pinkers
 had been told who she was before I had. It was in how they did not
-look. You do not look at the thing you are guarding. You look at
+look. You do not look at what you are guarding. You look at
 everything else.
 
 Rachel met her at the top of the dock. Rachel, who does not stand
@@ -56,14 +56,14 @@ still, stood still. She took the bag off Sophie's shoulder without
 asking and put it on her own and said, "You're in the east room.
 With me," and Sophie said, "All right," and that was how it was
 decided that Sophie Laswell would sleep in the room with Lamar's name
-painted on the door, and I did not say anything, and I am saying it
+painted on the door, and I said nothing then, and I am saying it
 now.
 
 The Artare Suite. On the seventeenth of December I stood on my own
 dock and watched Rachel
 Snyder carry Sophie's bag up my stairs toward the right-hand hall,
-and I thought, in words, *of course*, and I did not know whether I
-meant it the way Pete says it or the other way, and I let it go,
+and I thought, in words, *of course*, and I could not tell whether I
+meant it as Pete says it or the other way, and I let it go,
 because the house was filling and I had a Board launch at my dock.
 
 ---
@@ -71,7 +71,7 @@ because the house was filling and I had a Board launch at my dock.
 The house.
 
 A list. I made one that morning in my head, standing in my own front
-hall, and I have gone back to it since the way you go back to a
+hall, and I have gone back to it since as you go back to a
 photograph of a room before a fire.
 
 *The dock and the bank.* Four Pinker brothers. Mr. Taylor with the
@@ -81,7 +81,7 @@ boathouse door with his hands in his pockets and his eyes on the
 willows. He is sixteen.
 
 *The kitchen.* Kennedy, in Rachel's sweater still, making coffee for
-people who had not asked, which was Whitney's job, and I saw her
+people who had not asked, Whitney's job, and I saw her
 know it was Whitney's job while she did it. Matt beside her in long
 pants, not touching her, with his bald head bare and his eyes on the
 cove window.
@@ -92,7 +92,7 @@ arranged in the year I was born was arranged differently, the big
 chairs pulled off the windows and turned, a table on its side across
 the cove door with a blanket over it so you would not see what it was
 for, and Pete standing in the middle of it with a thing in his hands
-he was loading, looking at the room the way he used to look at a
+he was loading, looking at the room with the look he gave a
 field before a game, and he said, without turning round, "Your
 mother'd kill me," and I said, "Yes," and he said, "Good. Means
 she'd've been here."
@@ -101,7 +101,7 @@ she'd've been here."
 
 ---
 
-The word, the way I had it on the seventeenth, which is half.
+The word, as I had it on the seventeenth: half of it.
 
 On the twelfth I found a room in my parents' house that I had not
 known was there. In it there were papers. Some of the papers used a
@@ -125,13 +125,13 @@ stood up when I came in. I do not know why he stood up.
 Mr. Bruce, with the assembly face, who had had the key.
 
 Two I did not know. A woman my mother's age in a coat I had seen on
-the slope. A man with a Flat Rock look to him who did not meet my eye.
+the slope. The second had a Flat Rock look to him and did not meet my eye.
 I am not going to invent them.
 
 And at the end of my mother's table, in my mother's chair, with her
 hands folded on the wood and her reading glasses pushed up into her
-hair, looking at me the way she had looked at me across the mahogany
-on the fifth, amused in the way a person is amused who has read the
+hair, with the look she had given me across the mahogany
+on the fifth, the amusement of a person who has read the
 last page:
 
 Eve Laswell.
@@ -154,14 +154,14 @@ word for. I had a word for her too and did not use it.
 
 ---
 
-Mr. Bruce said the thing about the house, and it is the one decision
+Mr. Bruce said his piece about the house, and it is the one decision
 of the day I do not regret.
 
 "The Captive Mind," he said. "Your younger members. The ones who
 can't be here. They should be below, at the house, from today. The
 room under the bunks."
 
-The Bunker. We have one. Every Machine boy knows we have one the way
+The Bunker. We have one. Every Machine boy knows we have one as
 you know your grandmother has a cellar: you have never been down and
 you could not say what is in it. It had not been opened in my
 presidency or my father's.
@@ -170,9 +170,9 @@ presidency or my father's.
 sends the word."
 
 And that is how the Captive Mind's Bunker came to be opened for the
-first time in anyone's memory, by a sentence at a breakfast table, by
-a boy who had moved the Machine out of its own house the day before
-and was now sending its children into the floor of it. I am not
+first time in anyone's memory, by a sentence at a breakfast table, from
+a boy a day past moving the Machine out of its own house
+and now sending its children into the floor of it. I am not
 proud of it. It was right.
 
 ---
@@ -202,7 +202,7 @@ did not need more.
 
 "You know why she's here."
 
-Nobody said anything. That was the answer.
+Nobody said anything, and the answer was in that.
 
 "They've been killing this water for seven weeks to find her. They
 have taken one of us already and given him back
@@ -229,7 +229,7 @@ named it.
 ---
 
 Nobody said *we swear*. This is not that kind of water. Pete said,
-"Hear him," low, the way he had said it at the table in Five Points on
+"Hear him," low, as he had said it at the table in Five Points on
 the fourth, and the Pinkers along the wall did not move, which from
 Pinkers is the oath, and Eve Laswell looked at me from my mother's
 chair with the glasses folded in her hand and said nothing at all, and
@@ -260,12 +260,12 @@ Sophie came down once. Three o'clock. She stood in the kitchen door
 and looked at the room and at me and said, "Clay. Where's your
 boat," and I said the Fon Brun was at the dock, and she said, "The
 other one," and I told her, the open channel, dead, Monday, and she
-nodded, and went back up, and I did not understand the question, and
+nodded, and went back up, and I understood nothing of the question, and
 I understand it now, and I am not telling you.
 
 ---
 
-A quarter past four. The light going the way it goes.
+A quarter past four. The light going out early, as it does.
 
 Huron, at the boathouse door, said one word up the bank, not loud,
 and Willason Pinker turned his weather face toward the mouth of our
@@ -276,7 +276,7 @@ An engine. On the Limerock. Coming down.
 Not a school boat; there were no school boats. Not a Board launch; the
 Board's launch was at my dock with its canopy down. Not Evan's walk
 boat, not Matt's grey runabout, not any of the forty hulls I know by
-sound the way Rachel knows them. Something middling. Something that
+sound now, Rachel's trick. Something middling. Something that
 could have been anyone's.
 
 I had heard that engine before. Behind me. At the bend. Matching.

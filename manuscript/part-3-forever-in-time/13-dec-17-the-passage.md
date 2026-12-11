@@ -63,7 +63,7 @@ have had to hold it.
 
 The cove side first. The kitchen window, already broken, and then the
 kitchen door, and Roytoy and Tinanthony coming back through the house
-firing behind them the way men do who have done it before, and Matt
+firing behind them, men who have done it before, and Matt
 with Kennedy by the arm, and Kennedy with the thing Pete had given her
 in her other hand and her face doing nothing and the hair out of her
 mouth.
@@ -80,7 +80,7 @@ I have put that in the column. The column has a name now and I am
 not writing it.
 
 The front room. Pete, backing from the cove door toward the hall,
-giving ground the way he gave it on a field, a yard at a time, the
+giving ground as he gave it on a field, a yard at a time, the
 table on its side gone over, my mother's turned chairs going down one
 after another as he came past them.
 
@@ -102,8 +102,8 @@ The stairs.
 
 The girls were upstairs. Rachel had taken Sophie up at noon and Page
 had gone up after Willason, when there was nothing left for her on the
-bank, because Page plays guard and that is where the thing she was
-guarding was, in the east room with the name on the door, and the plan
+bank, because Page plays guard and her charge was there, in the
+east room with the name on the door, and the plan
 — Pete's plan, which was a good plan, which I would have made myself
 if I knew how to make plans like that — was that the girls came down
 the stairs on Pete's word and went through the cellar first.
@@ -141,11 +141,11 @@ with the letters.
 Page in the right-hand hall door with her back to the room and her
 hand out of her coat at last, and I saw what came out of the hand and
 I saw her use it, and I saw it not be enough, because there were
-four, and she went down under two of them the way a dock goes under a
+four, and she went down under two of them, a dock going under a
 boat, fighting, with no sound at all.
 
-Rachel behind her, coming out of the door at a run the way Rachel
-comes down a stair, *through* it, and a man's arm, and her feet off
+Rachel behind her, coming out of the door at a run, Rachel's run
+down a stair, *through* it, and a man's arm, and her feet off
 the floor, and Rachel Snyder who will not be talked over making a
 sound I am not going to write.
 
@@ -171,7 +171,7 @@ She did not call my name.
 I have gone back to that more than the white room. More than the
 shore. A man had her by the arm in my house and she had one breath
 to spend before the hood and she did not spend it on my name, she
-spent it on looking at me, and her face did a thing, and the thing
+spent it on looking at me, and her face did a thing, and it
 was *not surprise*. It was
 the face of a girl watching a boy see a thing she had already seen.
 
@@ -190,9 +190,9 @@ I did not move.
 Pete said my name again and this time the hand in my coat was not
 holding, it was *pulling*, and I went down four steps backward with
 my eyes on the landing, and the last I saw of it was three hoods going
-left, toward my room, toward the balcony, toward the way in, and a
+left, toward my room, toward the balcony they had come in by, and a
 man's boot on Page's hand where it had gone open on the floor of the
-right-hand hall, the way Simone's had gone open on the shore.
+right-hand hall, as Simone's had gone open on the shore.
 
 ---
 
@@ -220,7 +220,7 @@ she was in the ground.
 I got it out from under my shirt on its chain. I put it to the wall.
 
 I am not going to say where, or how it knew. The wall my father
-restored for ten years was not a wall. It went in, the way the door
+restored for ten years was not a wall. It went in, as the door
 at the bottom of Flat Rock had not gone in on the second of December
 for six boys pushing, and there was cold behind it and a smell I
 knew, stone and iron and the dark, and Pete said, "*Go*," and they
@@ -228,7 +228,7 @@ went.
 
 Roytoy and Tinanthony first, backward, firing up the cellar stair.
 Mr. Bruce with the two I did not know. Eve Laswell, walking, who
-looked at the opened wall as she went into it the way you look at a
+looked at the opened wall as she went into it with the look for a
 door in your own house, and did not look at me. Huron, who had come
 down from the boathouse by a way I did not see, white in the face,
 sixteen. Matt, with Kennedy by the arm, and Kennedy going without
@@ -265,8 +265,8 @@ side. That's what this is for."
 the ring*, and I have not opened either.
 
 I went through. The wall came to behind me with no sound, and the
-cold took us, and I put my hand flat on the inside of it the way
-everyone has been putting their hands on things, and it was my
+cold took us, and I put my hand flat on the inside of it, one more
+hand flat on a thing this month, and it was my
 father's stone, and it was shut.
 
 ---
