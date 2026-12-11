@@ -1656,6 +1656,89 @@ Sheet note: no other existing ledgers/negative-space.md row quoted; the grep fou
 
 No existing tentative row in ledgers/negative-space.md was identified as settled by this chapter (grep for "slept against", "sent for", "27:251", "258-263" returned no matching rows).
 
+### Book 3 chapters 17-21: fills
+
+Six-column shape; "Status" names the tentative rows each settles.
+
+#### Book 3 ch 17, *The First Board*
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Sophie | Aunt's house on the hill, the table, May morning after (date unnamed) | Told of the Bruns' deaths by the aunt, M:13-25 | Aunt | Book 1 p1/01:11 "not the night my parents were killed"; mythology.md:501-509; sheet's P-33 | confirmed (Book 3, ch17) |
+| Sophie | The porch, dusk, May days after | Watches the Brun dock, boat tied, one upstairs window lit late, M:27 | alone | p1/12:25 (guest room; which window not said in Book 1). Prose sets only "upstairs" | confirmed (Book 3, ch17) |
+| Sophie | Away from the burying; "the hill" | Stays away, M:31-33 | alone | p3/01:125-131, 276-306 per sheet (she is at the slope in December) | confirmed (Book 3, ch17) |
+| Sophie | The women's room | Sits against the back wall, hears the oldest say "car", M:47 | the women | ch 15 per sheet; ruling 120 | confirmed (Book 3, ch17) |
+| Sophie | Back of rooms at school / the porch, summer and autumn | Watches Clay (boat with light off; closed face, "talking more, not less"), M:45, 75 | alone | p1/14-era Clay boat per sheet (ch 14:81) | confirmed (Book 3, ch17) |
+| Sophie | Wherever she finds "the man", place withheld | Tells him "It has started here" in June and again in the autumn; late Nov receives the request, M:51, 77, 83-85 | Hark (unnamed) | p1/20:56-77 ("someone I trust more than the Board"); p3/27:149-157 | confirmed (Book 3, ch17) |
+| Hark | Standing, in the dark, where Sophie finds him | Says "I know. Wait." (June, autumn); late Nov "From the first of December you are not at school.", M:51, 77, 83-85 | Sophie | Negative-space row "\| Hark \| Not fixed for Dec 1. Canon present-day cove" (ledgers/negative-space.md:70) is for Dec 1 itself, not settled: the chapter gives late Nov, not Dec 1 | confirmed (Book 3, ch17) for June-late Nov; row at :70 still tentative |
+| Sophie | The porch of the fortress, Sun Dec 1, afternoon and dusk | On the porch, sees the Board's grey boats, lights the lamp, M:99-113 | alone (aunt arrives late with news, M:109) | Settles in part the row "\| Sophie \| Not fixed for Dec 1. Canon home: the hil" (ledgers/negative-space.md:69): location Dec 1 is the porch (the fortress porch per sheet/ch 1:81; the prose says "the porch", "from the hill", M:99, 105). Not at the dock fire (p1/02) | confirmed (Book 3, ch17) |
+| The Board's grey launches | Under the big house beside the school; the Park's shore | Out Sun Dec 1 before dark, up and back, tie up nowhere, M:101-103 | | p1/15:88-91 (Shin: "every night since Sunday"; "Grey, no lights"); p1/01:34 (mansion next to the high school) | confirmed (Book 3, ch17) |
+| Aunt | Her hill house | Brings the news late Sun Dec 1; evenings gives the Board line, M:73, 109 | Sophie | p1/20 Eve per sheet | confirmed (Book 3, ch17) |
+| Clay | The fire, Dec 1 after dark | Gets the news "from a boy in a coat", M:109 | the boy in a coat | p1/02:229 "McWaters is dead. Water-wide curfew." | confirmed (Book 3, ch17) |
+| Clay | The open lake, summer 2002 | Sits in his boat with the light off, M:45; also M:53, 93 (last evening of Nov) | alone | ch 14:81 per sheet | confirmed (Book 3, ch17) |
+Existing-row quote settled: "| Sophie | Not fixed for Dec 1. Canon home: the hil" (ledgers/negative-space.md:69), partly (porch location only).
+
+#### Book 3 ch 18, *The Cup*
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Sophie | Her rock porch above South Cove (the porch), Mon Dec 2 dusk | Sends the cancel; first day out of school, watches the Park go to school (manuscript/book-3-silence/18-the-cup.md:21) | alone | On the page: p1/07:59-61 (the text, no reason); Mondamin Dec 2 | confirmed (Book 3, ch18) |
+| The man | not placed ("Where" unsaid in this chapter) | Gives the second request "Not Monday. Not yet with him." (manuscript/book-3-silence/18-the-cup.md:19) | Sophie | p1/07:61; p1/21:200 "asked not to"; ledger row for "Him" at ledgers/negative-space.md "| \"Him\" (whom she argued with on Thursday) | Not on" | confirmed (Book 3, ch18) |
+| Sophie | Hill, her table, Thu Dec 5 afternoon | Sends the text at a quarter to three after the argument (manuscript/book-3-silence/18-the-cup.md:35) | alone | p1/17:339; settles "| Sophie | Her room in the rock above South Cove (canon" | confirmed (Book 3, ch18) |
+| Eve Laswell | Sophie's room, Thu Dec 5 midday | Sits on the end of the bed, reports the boy's sentence, "She had liked it" (manuscript/book-3-silence/18-the-cup.md:31) | Sophie | p1/17:285; settles "| Eve Laswell | After the meeting: not stated; told Sophie" (the when and where: midday, her room) | confirmed (Book 3, ch18) |
+| Sophie | Down the hill, the man's place unsaid, Thu Dec 5 | Argues standing for some time, wins (manuscript/book-3-silence/18-the-cup.md:33-35) | the man | p1/21:200-203 "I argued with him on a Thursday"; settles "| \"Him\" (whom she argued with on Thursday)" (won; matter kept) | confirmed (Book 3, ch18) |
+| Sophie | Her room, Thu Dec 5 evening | Lamp lit, fire laid, grey sweater, show on small screen, watches water (manuscript/book-3-silence/18-the-cup.md:37) | alone until the pine | p1/19:22-23 (sweater too big, bare feet) | confirmed (Book 3, ch18) |
+| Sophie | Her porch/window, Thu Dec 5 late | Puts the lamp out and lights it again so he will see it from the water (manuscript/book-3-silence/18-the-cup.md:83) | Clay (below in boat) | p1/20:272-273; settles "| Sophie's lamp | The window above the cove" (who: Sophie, deliberate; why: "so that he would see it") | confirmed (Book 3, ch18) |
+| Sophie, after Clay leaves | Her room, Thu Dec 5 | Watches his light go down the pine, the dock, along the water, then lamp (manuscript/book-3-silence/18-the-cup.md:83) | alone | settles "| Sophie, after Clay leaves | Her room (`20:236-238`)" | confirmed (Book 3, ch18) |
+| The other three told of the pine | not placed | Told, did not come (manuscript/book-3-silence/18-the-cup.md:43, 81) | | p1/19:40-41; settles "| The other three told about the pine | Not on the page" only as count (who still unsaid) | confirmed (Book 3, ch18; who: tentative) |
+| Sophie, before the cafe, Fri Dec 6 | Not placed (alley route by choice) | Comes by the alley "because the steps are where you are seen coming" (manuscript/book-3-silence/18-the-cup.md:89) | alone | p1/21:118-132; settles "| Sophie, before the cafe | Not on the page; she comes to Mondamin" (the route's reason only; where she had been: not given) | confirmed (reason); tentative (origin) |
+| Sophie, after the cafe, Fri Dec 6 | not placed | Pays; "he looked at what I paid with" (manuscript/book-3-silence/18-the-cup.md:97); why not the island (:95) | | p1/21:261; settles "| Sophie, after the cafe | Down the alley" (reason for island only) | confirmed (Book 3, ch18) |
+| Sophie and Eve | Ball, then launch to the hill, Sat Dec 7 | Leave before the stories; the aunt puts Sophie on the hill, goes on to the island (manuscript/book-3-silence/18-the-cup.md:115) | Eve | p1/27:225-231; settles "| Sophie and Eve, after the walk | Gone from the top table before the drunk's story" (where: the hill, the island) | confirmed (Book 3, ch18) |
+| Eve Laswell | The island, then the house, Sat Dec 7 night | Hears Fisher's sentence, returns late in lavender with glasses, repeats it to Sophie (manuscript/book-3-silence/18-the-cup.md:123-125) | the man (unnamed), "the people who decide" (:115) | p1/28:226 "This is unprecedented." | confirmed (Book 3, ch18) |
+| Sophie | Her room, Sat Dec 7 night | Hears it; the dead one unnamed (manuscript/book-3-silence/18-the-cup.md:125-129) | Eve | p1/28:231 "They'll say unprecedented" | confirmed (Book 3, ch18) |
+
+#### Book 3 ch 19, *The Front Room*
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Sophie, Fri Dec 13 before Clay reaches South Cove | the hill with the maroon window; the step under the leaning pine at the foot of the rock | taken from the step in a grey sweater, hands roped, mouth taped, laid in the bottom of the grey boat (manuscript/book-3-silence/19-the-front-room.md:17-23). On the page = p2/22:24-42, p2/22:161-162 | three strangers (one downed by the man); the fourth man by his boots | FS-26, FS-78; settles ledgers/negative-space.md row "Sophie, Fri Dec 13, before Clay reaches South Cove" (and "Why she was at the step is not on the page": she sits on steps, manuscript/book-3-silence/19-the-front-room.md:17) | confirmed (Book 3, ch19) |
+| The grey man (Hark) | the grey boat on the water inside the wall | boards unseen, downs the third man, lifts and passes Sophie (manuscript/book-3-silence/19-the-front-room.md:25-33). On the page = p2/22:121-173 | Sophie, three strangers | settles ledgers/negative-space.md row "The grey man (Van Buuren; Hark)" gap "How he got onto the grey boat unseen": not seen; known by stance (manuscript/book-3-silence/19-the-front-room.md:25) | confirmed (Book 3, ch19), partial (how he boarded unstated) |
+| The three men in the grey boat | step under the pine, to the cove | "three men upright", strangers to her, "none of them a face from this water or any other" (manuscript/book-3-silence/19-the-front-room.md:19). On the page = p2/22:28-42 | Sophie | settles ledgers/negative-space.md row "The three men in the grey boat": strangers; one a sound and a weight | confirmed (Book 3, ch19), who sent them not stated |
+| Sophie, Fri Dec 13 front room | the Brun front room, couch | from the couch: Lamar's eyes to her first, the hand, the fall, her turn to the doorway (manuscript/book-3-silence/19-the-front-room.md:59-79). On the page = p2/23:95-152, 231-237 | Clay, Lamar, Rachel, Kennedy | pays ch1:55 (manuscript/book-3-silence/01-two-walls.md:55) | confirmed (Book 3, ch19) |
+| Sophie, Sat Dec 14 | the Brun front room | coffee, the quarter hour, the table on the couch, one word to Rachel (manuscript/book-3-silence/19-the-front-room.md:95-101). On the page = p2/25:17-104, p2/26:28-33, 237-244. Settles ledgers/negative-space.md row "Sophie, Sat Dec 14 | The Brun front room | The page shows the kitchen at dawn": the "Yes" and "Good" at three (manuscript/book-3-silence/19-the-front-room.md:103); why stay: her own (manuscript/book-3-silence/19-the-front-room.md:101: not given) | Clay, Rachel, Kennedy | | confirmed (Book 3, ch19) for the three a.m. and the sleep line; why she stays unexplained |
+| Sophie, Sat night Dec 14 into Sun | the Brun front room | awake on the couch when Clay comes at three, palm on his hair (manuscript/book-3-silence/19-the-front-room.md:103). On the page = p2/28:169-202 | Clay | settles ledgers/negative-space.md row "Sophie, Sun Dec 15 | The Brun house; the slope; the dock | On the pa": "where she was Sat Dec 14 night" | confirmed (Book 3, ch19) |
+| Sophie, Sun Dec 15 | the slope, the graves, the dock, the front window chair | behind Clay; hand flat on Whitney's stone, unnamed; the hum; "I had them"; the chair (manuscript/book-3-silence/19-the-front-room.md:107-121). On the page = p3/01:125-315, p3/02:28-131, p3/04:267-274 | Clay | same row as above, "whether she and Hark spoke": not addressed | confirmed (Book 3, ch19) |
+| Sophie, Dec 13 night | the Brun front room, couch, fire | refuses the upstairs room; sleeps lightly (manuscript/book-3-silence/19-the-front-room.md:87-91). On the page = p2/24:14-199, 275-279 | Clay in the chair | the man's eighth thing; second man withheld | confirmed (Book 3, ch19) |
+| Hark and a second man, Dec 13 night | the Brun front room | the man in the father's chair; the other standing at the dark end; both leave by the front door (manuscript/book-3-silence/19-the-front-room.md:83-87). On the page = p2/24:56-160 | Clay, Sophie, Clay's people | second man known to Sophie, unnamed (sheet: Andrew at p3/27:290) | confirmed (Book 3, ch19) for presence; name withheld |
+
+#### Book 3 ch 20, *Twice*
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Sophie | The Brun kitchen, then the hill (Mon Dec 16, noon) | Told by Page; gives one message "Where"; taken by "the oldest of the long grey coats" (manuscript/book-3-silence/20-twice.md:13) | Page, a long grey coat | On the page: p3/09:62-74. Settles in part ledgers/negative-space.md row "| Sophie, Mon Dec 16 | The Brun house (morning) to her house on th" | confirmed (Book 3, ch20) for her message and her stated reason; escort named Juztin in p3/09:64, here "the oldest of the long grey coats" |
+| Sophie | Fortress room (Mon Dec 16 night) | Washes the wall, packs, no sleep (manuscript/book-3-silence/20-twice.md:15) | alone | On the page: p3/10:89-90 ("Last night ... when Page said you hadn't come back"). Not in a prior row | confirmed (Book 3, ch20) |
+| Sophie | The east room, Brun house (Tue Dec 17) | Takes it "with herself in it" i.e. with Rachel (manuscript/book-3-silence/20-twice.md:35) | Rachel | On the page: p3/11:57-58, 196-227. Reason given: the safe room has the other girl | confirmed (Book 3, ch20) |
+| Sophie, Rachel, Page | The bottom step and post, Brun house (Dec 17 afternoon to Dec 19) | Bound with dock line, hooded, cold, nobody touching them (manuscript/book-3-silence/20-twice.md:57; manuscript/book-3-silence/20-twice.md:59) | Rachel, Page | On the page: p3/19:75-89, p3/21:26, 61. Settles in part ledgers/negative-space.md row "| Sophie, Rachel, Page, Dec 17 afternoon to Dec 19 dawn | The bot" (the "hoods off by Clay's arrival" half stays; when hoods came off is "by the time the man sat down" in the sheet, the chapter gives no hour) | confirmed (Book 3, ch20) for the step, post, line, hoods, cold, smell; hoods-off time not stated |
+| Sophie | The step, before the room (Dec 19) | "He looked at me before anything else ... it gave him what it gives a wall" (manuscript/book-3-silence/20-twice.md:61) | the man in the chair | Settles ledgers/negative-space.md row "| Sophie, before the room | The step | Coat buttoned to the chin throughout" (whether Bishop spoke to her before Dec 19): the chapter says the man arrived Thursday and took the chair, no earlier speech shown | tentative (before Thursday not shown) |
+| Sophie | Valley Hill hall, Dec 19 | Coat opened, hair down, wrists wrapped, hand in his (manuscript/book-3-silence/20-twice.md:76; manuscript/book-3-silence/20-twice.md:78); the aunt's table "is hers" (manuscript/book-3-silence/20-twice.md:74) | Clay, Eve, two valley girls | On the page: p3/22:5-30, 106-127 | confirmed (Book 3, ch20); the aunt exchange withheld |
+| Sophie | The slope's foot, Dec 20 | Does not go up to the man: rule, not fear (manuscript/book-3-silence/20-twice.md:84) | Clay (beside her) | Settles ledgers/negative-space.md row "| Sophie, at the grave | The slope's foot, with Rachel (`p3/23:21" (why she does not climb: "not fear") | confirmed (Book 3, ch20) as hers (note the row says with Rachel; chapter names only Clay at the box, manuscript/book-3-silence/20-twice.md:82) |
+| Sophie | The fortress, Fri Dec 20 last light | Alone, lights the lamp by match, reason given (manuscript/book-3-silence/20-twice.md:92; manuscript/book-3-silence/20-twice.md:94; manuscript/book-3-silence/20-twice.md:96) | alone | Pays ch 1:11 (`manuscript/book-3-silence/01-two-walls.md:11`); On the page: p3/26:254 (lamp red from below) | confirmed (Book 3, ch20), settling the ledger row quoting "Lit the lamp "for two nights at the end of that week for a reason" ; hour is hers (CANON?) |
+| Sophie | The Fairway, Dec 20 night | Seen from outside; kiss; hand flat on chain; eyes open (manuscript/book-3-silence/20-twice.md:104; manuscript/book-3-silence/20-twice.md:112) | Clay | On the page: p3/26:109-174, 236-267 | confirmed (Book 3, ch20) |
+| Sophie | Fortress room, Fri Dec 20 night | Music on, coat off Clay's arms onto the chair (manuscript/book-3-silence/20-twice.md:118; manuscript/book-3-silence/20-twice.md:120) | Clay | On the page: p3/26:262-267. Touches ledgers/negative-space.md row "| Sophie, the night of Dec 20 | The Valley Hill house (porch, `p3/27`)" (what she did between the Fairway and the morning): the chapter places the night in her fortress room, as p3/27:1-30 ("a room cut into a mountain") also does; the row's "Valley Hill house" location is wrong | confirmed (Book 3, ch20) for the evening; rest of the night not stated |
+
+#### Book 3 ch 21, *The Patio*
+
+| Character | Location | Activity | With | Hint / payoff link | Status |
+|---|---|---|---|---|---|
+| Sophie | the porch, Valley Hill/Fortress, Dec 21 morning | Wakes against Clay; lays the fire in the dark; lights and hands him a cigarette; "the whole look" at the wall (CH:9-21) | Clay | On the page: p3/27:56-60, p3/27:70-78; settles in part "Sophie, the night of Dec 20 | The Valley Hill house (porch, `p3/27`)..." (ledgers/negative-space.md:1148): she woke "against him in the grey", i.e. spent the night with him (CH:9) | confirmed (Book 3, ch21) |
+| Sophie | under Flat Rock, the chamber | Lays her palm on the machine "to know whether it was still the same warm"; tells him it was "the one I had climbed out of" (CH:117) | Clay | On the page: p3/29:85 ("I came out of this one"), p3/29:81-86. Settles in part "The Machine, the first door and the second face..." (negative-space.md:1154): she touched it because her hand was last on it at thirteen | confirmed (Book 3, ch21) |
+| Sophie | the second door, the chamber | Never went down alone in four years and a half because of what a nothing would mean (CH:127) | none | On the page: p3/29:124 ("I've never tried. I didn't want to know.") | confirmed (Book 3, ch21) |
+| Sophie | the Walk, the Park shore | Nobody looks at her; "learned it in a kitchen in another city from a woman nobody in a street ever looked at" (CH:99) | Clay, a thousand people | On the page: p3/28:137 ("who had taught it to her and in what city"). Settles in part "Hark and the Park's not-seeing | The gate (`p3/28:81-83`..." (negative-space.md:1164): the trick's teacher is a woman, a kitchen, another city, Aretha unnamed | confirmed (Book 3, ch21) |
+| Sophie | the wall at the water gate | Looks at the lit wall as long as she wants, then at Clay, "no glance" (CH:101) | Clay | On the page: p3/28:166-170 (the half-beat gone) | confirmed (Book 3, ch21) |
+| Sophie | the porch | Given the second door/why-that-day answers; the letter's week known, nothing more (CH:53) | Clay | On the page: p3/27:243-259 | confirmed (Book 3, ch21) |
+| Sophie | the room, low shelf | Hand flat on the stone beside the plate; Clay turns his back (CH:143) | Clay | On the page: p3/29 (the low shelf, one word) | confirmed (Book 3, ch21) |
+| Sophie | the Dec 22 dock | Tells no story (her once went to Clay on the mountain), listens to each as the first; humming told afterwards (CH:151) | the dock's company | On the page: p3/30:93-94, 237-250. Settles "Sophie, Dec 22: why no story" (no tentative row found) | confirmed (Book 3, ch21) |
+
 
 ## Book 2 claims pending ruling
 
@@ -2171,4 +2254,137 @@ Unflagged new canon-level facts:
 - Unflagged: manuscript/book-3-silence/16-the-girl-who-was-sent.md:67 two lights in the Brun house, hers higher, earlier, goes out first (reopen texture).
 - Unflagged: manuscript/book-3-silence/16-the-girl-who-was-sent.md:21 and manuscript/book-3-silence/16-the-girl-who-was-sent.md:23 the girl arrived summer 1999 "alone in a boat at fourteen".
 - Unflagged: manuscript/book-3-silence/16-the-girl-who-was-sent.md:45 lamp told at seven and twelve, understood on a step at thirteen.
+
+### Claims in Book 3 chapters 17-21 (CANON? comments and unflagged new canon-level facts)
+
+#### Book 3 ch 17, *The First Board*
+
+CANON? comment, M:1 (one list). Summary:
+- May 9 told by the aunt at the table the next morning: "two people dead in a house on a canal, in the night" and "the water will say a car" (M:13-19).
+- Sophie knew the shape at the table and said nothing; burial not gone to ("I do not go where I would be seen looking": the prose has "Where my looking would be seen, I do not go", M:33).
+- Boy seen once after, from the back of a room, no words (M:37).
+- Summer's quiet named the first board; said to aunt and to the man standing, both: Wait (M:43-51).
+- Autumn as sentences, no names, months or count (M:59-69).
+- Request in late November, standing, "From the first of December you are not at school" and more (M:83-89).
+- Dec 1 grey boats out before dark, seen from the porch; "I knew what they were for before anyone on a dock had been told" (M:107).
+- Lamp lit at dusk (M:113).
+Unflagged new canon-level facts:
+- The aunt's dock/house knowledge: the Bruns "had crossed [the dock], from here, small, in the evenings, going in" (M:17): Sophie watched them for "three years and a half".
+- The Brun house has "a balcony" (M:27); one lit window is "upstairs, every night, late" (M:27); Sophie knows which window "its place told me".
+- Dying begins "About a month before December" (M:71); the autumn's boards "are not deaths" (M:59). Differs from the M:1 comment (which says "late in the summer" first of the old families) only in framing; the prose keeps "late in the summer" for a dock going dark (M:61).
+- Mythology.md:501-509 already cites this chapter (ch 17:19-21) for the car story.
+- "The oldest" woman says "car" in the women's room (M:47).
+- The men whose work is the water "grew fewer" (M:65); "the thing they had under a house" the boys ran, Clay "ran it well" (M:75): Machine reference, Clay runs it before Dec 1 (check against p1).
+- "Later someone who knew told me the waiting had been right" (M:77).
+- "a hole in a mountain" (M:107) escape from the other city.
+- Chalk wall: May death day's space, washed off in December (M:35).
+
+#### Book 3 ch 18, *The Cup*
+
+CANON? comment at manuscript/book-3-silence/18-the-cup.md:1 (the header's CANON? list; no line-level CANON? comments after line 1):
+- :13 she asked in the last week of November for Monday five; his yes.
+- :19 the man's second request "Not Monday. Not yet with him."
+- :21 the cancel sent at dusk from the hill (note: "from the porch" in the prose; "the hill" in the comment).
+- :31 the aunt in at midday Thursday with the boy's sentence, she liked it.
+- :35 the argument with the man, won, content unsaid; text at a quarter to three.
+- :43 she heard him on the pine before seeing; fourth told, first came.
+- :45 latched: "A window a person has come in by is a door."
+- :37 sweater "not bought for me".
+- :57 the cup is a cup on a table in another city, a woman whose hands stayed still.
+- :59 she was happy and let him see.
+- :71 the Panorama name not answered "then or here".
+- :73 "I was not telling him what would happen. I was telling him what had."
+- :83 lamp out and in again "so that he would see it from the water".
+- :89 Friday by the alley; :93 handle toward him on purpose, unexplained.
+- :115 aunt put her on the hill, went on to the island.
+- :123-127 the aunt in the door with the sentence; last word known before reached.
+- Header-flagged but absent in prose: "the lamp left lit" kept at :131; "the fire laid before he came" at :37.
+
+Unflagged new canon-level facts:
+- Three words (not four) in Fisher's sentence: manuscript/book-3-silence/18-the-cup.md:125.
+- The Board table "met in the morning" Thu Dec 5 with "the boy at it": :31 (cf. p1/17:285).
+- The man took Sophie out of school "for it" (the day the boards reach the door): :15.
+- Sophie's telephone does "one thing", the grey letters: :13 (cf. p1/07:55-57).
+- Sophie "lived in" chalk "four years and a half": :47.
+- She lives a wall away from the room she sits in at the telling: :47.
+- Launch to the Ball from the dock; aunt and Sophie only: :105.
+- Door men: "long grey coats, two to a door, who are the Park's own" and shorter grey "from the big house beside the school": :105 (ruling 100/102).
+- Aunt dressed in lavender, glasses, "her part of the house": :123, 131.
+- Sophie's chin lift: "My chin came up, a little" :109 (p1/26:150 "a quarter inch").
+- "In four years of rooms it was the first time my eyes had gone looking for him": :109.
+- The Ball room: gold gone, candles ("a room full of candles"): :105.
+- Sophie's walk record: "the walk in my own letters, and your mark after it" (Laurel's mark): :121.
+- Pale thing she drinks; the quarter turn "learned from a woman you know": :93.
+- Six old people look up and know her at the cafe: :89.
+- The aunt "does not sit" on beds: :31.
+- Open per sheet: the second request's "Not yet with him" gives the man a "not yet" (ruling 83).
+
+#### Book 3 ch 19, *The Front Room*
+
+- manuscript/book-3-silence/19-the-front-room.md:1 (header comment, the only CANON? block; the file has no body-line CANON? comments). Summary of its flagged items:
+  - the man told her the week before that they would come and the boy would come after (manuscript/book-3-silence/19-the-front-room.md:13).
+  - she was on the step because she sits on steps (manuscript/book-3-silence/19-the-front-room.md:17).
+  - the three were strangers and she did not fight (manuscript/book-3-silence/19-the-front-room.md:19-21).
+  - the fourth known by how he stood in a boat (manuscript/book-3-silence/19-the-front-room.md:25).
+  - what was in her face in the boy's boat (manuscript/book-3-silence/19-the-front-room.md:39).
+  - Lamar's look read as hers, sent-for first (manuscript/book-3-silence/19-the-front-room.md:61).
+  - the words Lamar said, facts not words (manuscript/book-3-silence/19-the-front-room.md:65).
+  - she went to the door when Lamar fell so the floor would not have her eyes and he would have a face (manuscript/book-3-silence/19-the-front-room.md:79).
+  - the second man by the window known to her, not given (manuscript/book-3-silence/19-the-front-room.md:85).
+  - the room upstairs refused because of whose it was (manuscript/book-3-silence/19-the-front-room.md:89), now "the girl whose name was on its door had died on the floor below it" (ruling 127 per sheet).
+  - the hand on his head "to know he was there and whole" per header (manuscript/book-3-silence/19-the-front-room.md:103; the final prose reads "and that was all the hand wanted", the phrase "there and whole" is not in the file prose).
+  - the stone her hand went flat on, no reason (manuscript/book-3-silence/19-the-front-room.md:109).
+  - the hum told later (manuscript/book-3-silence/19-the-front-room.md:117).
+  - the club held as she holds a cup per header; prose reads "took it in both hands, with the whole of me on the far end of it" (manuscript/book-3-silence/19-the-front-room.md:113).
+  - the close: header says the couch again; prose ends on the chair by his front window (manuscript/book-3-silence/19-the-front-room.md:121). The header's "the couch again, sleep as it comes for her after" is stale.
+- Unflagged new canon-level facts:
+  - Sophie has watched the Brun house from the hill four years (manuscript/book-3-silence/19-the-front-room.md:51), and "the first time in four years he had carried me a yard" (manuscript/book-3-silence/19-the-front-room.md:33) = Hark carried her once before, then.
+  - she has searched Hark's face "four years and a half" for a change (manuscript/book-3-silence/19-the-front-room.md:27), consistent with ch 2 (manuscript/book-3-silence/02*.md:73).
+  - "Seven years under a roof a hand's width from my face, with the city coming apart under it at the end of them" (manuscript/book-3-silence/19-the-front-room.md:91).
+  - she calls a night sleep "the first night against this mountain" (manuscript/book-3-silence/19-the-front-room.md:91).
+  - she was a witness of "a street in another city" fighting (manuscript/book-3-silence/19-the-front-room.md:21), "a city where things were put on people" (manuscript/book-3-silence/19-the-front-room.md:35).
+  - Dec 15 dock: a boat came in too fast; she told Clay to go, "I had them", "nothing happened to any of them" (manuscript/book-3-silence/19-the-front-room.md:119). Source: p3/02:207-215 (sheet).
+  - the man at 3 a.m. door "had opened for him ... not for him ... dark past it", Clay's three things given as facts, her responses "the same word" twice and "the right one" (manuscript/book-3-silence/19-the-front-room.md:103).
+  - Clay's house includes a front window with a chair; the staircase turns left at the top (manuscript/book-3-silence/19-the-front-room.md:121).
+
+#### Book 3 ch 20, *Twice*
+
+CANON? comments (sheet header, line 1 of `ledgers/book-3/ch20-twice.md` and chapter line 1 comment):
+- CANON? P-44's hour: the lamp lit by her alone before dark on Fri Dec 20 after the dock; lit again Dec 21; dark from Dec 22 because she wintered in his house (ruling 110, reversible). manuscript/book-3-silence/20-twice.md:94; manuscript/book-3-silence/20-twice.md:96
+- CANON? P-43's few sentences of the two nights (step, post, line, no hoods off until Thursday); hood given as off by the man's sitting, the when not said. manuscript/book-3-silence/20-twice.md:57; manuscript/book-3-silence/20-twice.md:59; manuscript/book-3-silence/20-twice.md:61
+- CANON? she does not go up the slope to the man: "where my looking would be seen" (ch 17 rule, not Book 1). manuscript/book-3-silence/20-twice.md:84
+- CANON? the bench as her yes to walking the Walk beside him, narrower than Clay's "more than the Walk" (p3/24:161-163). manuscript/book-3-silence/20-twice.md:86
+- CANON? the lamp's purpose: so he could steer by it (P-44 as ruled). manuscript/book-3-silence/20-twice.md:96
+
+Unflagged new canon-level facts (verified in prose):
+- The man who tells her things once said the condition "in the autumn" (before Dec); the first feeling "told her later by the man" (p3/27:315-317 has her quote it with no date). manuscript/book-3-silence/20-twice.md:106
+- The man arrived in the room Thursday Dec 19 and took his mother's chair; "the somebody arrived on the Thursday". manuscript/book-3-silence/20-twice.md:59
+- The Dec 16 escort is "the oldest of the long grey coats", not named; Book 1 names Juztin (p3/09:64). manuscript/book-3-silence/20-twice.md:13
+- Rachel (unnamed, "the girl who walks") lifted by a man's arm and "made a sound" on the landing; Page "went down fighting and silent" under two of four men. manuscript/book-3-silence/20-twice.md:47
+- Sophie spoke first of Page's hand when cut free "because that hand was all that was left in that room to mend that day". manuscript/book-3-silence/20-twice.md:69
+- A promise "of that shape" was "made over my head once before, in a kitchen, in another city, by a woman to a woman, and kept, at the price it cost". manuscript/book-3-silence/20-twice.md:39
+- "two walls in my life had been left without a hand on them" (the palm on the rock). manuscript/book-3-silence/20-twice.md:27
+- Ron: "the one with the wires in his ears and nothing playing in them, whom I had sat behind in rooms for four years" (Sophie sat behind Ron in rooms). manuscript/book-3-silence/20-twice.md:88
+- She "never spoke to" the girl in the Friday box. manuscript/book-3-silence/20-twice.md:82
+- Sophie sleeps with the music on; Clay "had not known" it. manuscript/book-3-silence/20-twice.md:5; manuscript/book-3-silence/20-twice.md:120
+- She is on the Fairway "with all of them ... none of us could bear a house or a hull". manuscript/book-3-silence/20-twice.md:104
+- The frame: "the wall at my back black ... as it has stayed" (manuscript/book-3-silence/20-twice.md:5) vs ch 1's frame, whose header comment records "the chalk wall in front of her" (`manuscript/book-3-silence/01-two-walls.md:1`). Unresolved contradiction to check: does the wall stay black into spring 2003 or is it chalked again? Flag to lead.
+
+#### Book 3 ch 21, *The Patio*
+
+CANON? comments: the header comment (CH:1) states "CANON?: none new: every fact is Book 1's or an earlier Book 3 chapter's", then lists: the Dec 22 humming "told afterwards" (P-46); the shelf for this book (p3/31) as a pointer; the last line to you. The sheet's "New assertions" lists no flagged canon beyond these.
+
+Unflagged new canon-level facts:
+- CH:99 "learned it in a kitchen in another city from a woman nobody in a street ever looked at": Sophie's teacher of the not-looked-at trick (settles negative-space.md:1164 above). Drafter reads this as Aretha unnamed.
+- CH:93 the shelf word "his since that morning": Clay was told the word on the porch Dec 21; first Book 3 statement that Clay holds it.
+- CH:29 "No year has gone into this book and none goes in on its last morning": Sophie gave Clay "two numbers for when" and they are his.
+- CH:33, CH:41: "the man who tells me things once" (Hark) went less far back than Sophie did; Sophie "was at the end of the other city and the man was not".
+- CH:31: the man who took the other city apart "was dead by then".
+- CH:59: Sophie named the man in the white suit aloud to Clay for the first time ("which I had never said aloud either").
+- CH:117, CH:127 "four years and a half": consistent with ch 20 line 15 but arrival autumn 1998 (ch header) to Dec 2002 is about four years three months; possible rounding, flag for lead.
+- CH:41, CH:45: "four of those years I had spent a foot off him, knowing": Sophie knew Clay was the boy for four years.
+- CH:163 last line: "I am done, and I am still here" (drafter's; answers ch 1:105).
+- CH:159: "The third is in the ground, with the two women and the people who knew where it stood": the third wall (Melancholia's) is in the ground, location unknown to her.
+- CH:111 "the warmth": cf. p3/29; "It is the wall's smell, warm" at CH:109.
+- CH:141: Sophie "nearly" the nearest to a thing she does not do; the crying was cut (ledger Reopen 6).
 
