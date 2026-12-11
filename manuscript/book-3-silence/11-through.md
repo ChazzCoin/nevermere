@@ -24,11 +24,11 @@ I thought about nothing. I have said that about the step in the sun, and I am sa
 
 The warmth.
 
-It came before anything else. I was walking in a cold and then I was walking in a warmth, and the change was on my face first, like the cold at the door, and then round me, and the floor under my shoes was warm, and I had never in my life stood on a warm floor, and I stopped.
+It came before anything else. I was walking in a cold and then I was walking in a warmth, and the change was on my face first, where the cold at the door had been first, and then round me, and the floor under my shoes was warm, and I had never in my life stood on a warm floor, and I stopped.
 
 It was the first time I stopped since the woman who carried me had said not to. I stopped because I had come to the end of what I had been told, the steps, and the dark was not steps, and the warmth was not the dark, and I had no rule for warm, and I stood in it and let it be on my face.
 
-I was in a thing. I am going to say that and almost nothing else about it. I had come out of the dark into it without a door, as far as I could tell in the dark, and it had sides, and the sides were near me, nearer than the walls of the dark had been, and they were warm. I put my hand on one of them. Once. It was smooth, and it was warm like a hand, not like a stove, and I took my hand off it, and I did not touch it again for four years, and when I did I was not alone, and that is near the end and I will come to it. What it was I could not have told you that morning. What it is I will not say, because how it works is not mine to know and I will not pretend to it, and because the person who does know has never told me and I have never asked.
+I was in a thing. I am going to say that and almost nothing else about it. I had come out of the dark into it without a door, as far as I could tell in the dark, and it had sides, and the sides were near me, nearer than the walls of the dark had been, and they were warm. I put my hand on one of them. Once. It was smooth, and it was warm with a hand's warmth, not a stove's, and I took my hand off it, and I did not touch it again for four years, and when I did I was not alone, and that is near the end and I will come to it. What it was I could not have told you that morning. What it is I will not say, because how it works is not mine to know and I will not pretend to it, and because the person who does know has never told me and I have never asked.
 
 There was an opening in the side of it. I knew because the warm air was moving, as air moves in a room with a window open, going one way, and I went where the air went, and I was out of it and in a room.
 
@@ -68,7 +68,7 @@ It was not long. I could see the top of it from near the bottom, where the trees
 
 I stopped. The second time.
 
-I had not seen a person since the woman in the door. I had come down steps and through a dark and out of a warm thing and through a rock and up a path with nobody, and I had got used to nobody, like a sound you stop hearing, and now there was somebody, at the top, standing still, looking down the path at me, and I did what I had been taught by a stove with a shawl: nothing. I stood on a path in a dress with a bag and was a girl on a path, and I looked at the person at the top as the woman who carried me looked at a room, for what was wrong.
+I had not seen a person since the woman in the door. I had come down steps and through a dark and out of a warm thing and through a rock and up a path with nobody, and I had got used to nobody, a sound you stop hearing, and now there was somebody, at the top, standing still, looking down the path at me, and I did what I had been taught by a stove with a shawl: nothing. I stood on a path in a dress with a bag and was a girl on a path, and I looked at the person at the top as the woman who carried me looked at a room, for what was wrong.
 
 A woman. Not old. Not young. Standing like someone who has been standing a while and expects to stand a while longer. A long coat. Her hands at her sides. Not coming down.
 
@@ -84,7 +84,7 @@ I stopped a few steps below her. I did not answer, and she did not need me to.
 
 She said: You have the bag. Good.
 
-How she knew about the bag, or my name, or how she came to be standing at the top of a path at that hour, in a coat, dry, as if she had come up it a long time before and had been standing there since, I could not have said, and I asked none of it, because I was thirteen and I had been taught to ask once, and had not yet chosen which thing to spend my once on. Now I know how she knew. It is the next part, and it is hers, and I am going to tell it there once and not again.
+How she knew about the bag, or my name, or how she came to be standing at the top of a path at that hour, in a coat, dry, as if she had come up it a long time before and had been standing there since, I could not have said, and I asked none of it, because I was thirteen and I had been taught to ask once, and had not yet chosen which thing to spend my once on. How she knew is the next part, and it is hers, and I am going to tell it there once and not again.
 
 She said: I am your aunt. You will be cold. Come up.
 
@@ -138,13 +138,13 @@ The name.
 
 I saw it before I was told it. I want that in its order, because in those weeks it is what I found for myself, and the rest I was told.
 
-The woman took me out in a boat. This water has boats, like the other, and I had not been in one since the night of the lamp, and I sat in the back with the bag between my feet and she rowed, and we went along the water inside the wall, past the docks and the houses, and the stone of the wall going by on my right, grey, and I kept my eyes off it, and I looked at it.
+The woman took me out in a boat. This water has boats too, and I had not been in one since the night of the lamp, and I sat in the back with the bag between my feet and she rowed, and we went along the water inside the wall, past the docks and the houses, and the stone of the wall going by on my right, grey, and I kept my eyes off it, and I looked at it.
 
-There was a sign. On a stone alley going up from the water, in the oldest corner of the Park, where the stone was worn down the middle like our street, a painted name, and I read it from the boat, and it was the name of my city.
+There was a sign. On a stone alley going up from the water, in the oldest corner of the Park, where the stone was worn down the middle, the wear of our street, a painted name, and I read it from the boat, and it was the name of my city.
 
 I did not speak. The woman did not stop rowing. She had seen me read it. She said, after a while, that they called that corner by that name, and the village in it, and the stone of the wall too, and that nobody on the water knew why, and that it was a place people went for breakfast. She said it as a fact about the water, flat, and went on rowing, and I sat in the back of a boat and looked at the name of my city on a painted sign over a place to eat eggs, and I have told you in another part what I made of that.
 
-There was the third thing the water remembered. A name on a sign, and a stone, and nobody knew why.
+The third thing the water remembered was a name on a sign, and a stone, and nobody knew why.
 
 ---
 
@@ -158,7 +158,7 @@ He said: Nobody knows.
 
 I did not ask again. I have never gone to look at it. I know where the track comes in and I have never stood on it or walked beside it or gone into the woods after it, and I want to say why. I was afraid of two things. That I would walk into the woods along it and find where it went. And that I would walk into the woods along it and find that it did not go anywhere. Which of those I was more afraid of I cannot say, and I have never found out, and I have let the people who believe they know believe it, as I was told.
 
-There was the fourth thing. A track into the woods that nobody rode.
+The fourth thing was a track into the woods that nobody rode.
 
 ---
 
@@ -188,11 +188,11 @@ There were six. I have given you three of them, at the heads of the parts they b
 
 ---
 
-I read them standing. I read them once through without stopping, the way you take a glass of water, and then I read them again, slowly, and then I did not read them again, and I have not needed to, because they are in me like the tune.
+I read them standing. I read them once through without stopping, in one swallow, and then I read them again, slowly, and then I did not read them again, and I have not needed to, because they are in me now, with the tune.
 
 I will say three things about them and then put them down.
 
-The first. I knew the day of the first three. I have given you those. The fourth is the one I can tell you the use of, because it is about a thing I had just done. I had come through a door and the door had shut behind me and I had not seen it shut. Someone in my city had said, to this water, not to open it again from this side. What was done here with that I cannot say. I have never gone out by that hole again, and I never will, and that when I am asked why I say that I was told not to, and that is true, and the person who told me is on that paper and not in any room.
+The first. I knew the day of the first three. I have given you those. The fourth is the one I can tell you the use of, because it is about a thing I had just done. I had come through a door and the door had shut behind me and I had not seen it shut. Someone in my city had said, to this water, not to open it again from this side. What was done here with that I cannot say. I have never gone out by that hole again, and I never will, and when I am asked why I say that I was told not to, and that is true, and the person who told me is on that paper and not in any room.
 
 The second. The fifth line. I did not know, until I read it on that table, that they had failed. I want to be exact. I knew the city was gone. I had watched it go. I knew the two of them were not coming. But I had thought, in the dark, and on the path, and in the first weeks, that what had been done had worked, because I was here, and that was the purpose. Then I read the fifth line. They had not thought so. Whoever wrote it thought that if this water ever read it, it would be because the words were all that was left, and they were right, and I stood at a table and read the word failed in a stranger's copy of a hand that was dead, and I understood that I was not the thing that had worked. I was the thing that was left.
 
@@ -200,7 +200,7 @@ I have lived on that since. It is not as bad as it sounds. It is a plain thing t
 
 The third. The sixth line.
 
-It was sent after I was through. Somebody was alive, at the other end, in a city with men in its streets and its wall in the water, to know that I was through and to say so. How they knew I cannot say. Who, I cannot say. I have thought about who for four years and a half and I will not put a name on the paper that the paper did not have, and I would ask you not to either, though I think you know, and I may too. Whoever it was, it was the last thing my city said, and it was about me, and it was true. The city had said two true things in its life, and I have given you the first, and this was the other.
+It was sent after I was through. Somebody was alive, at the other end, in a city with men in its streets and its wall in the water, to know that I was through and to say so. How they knew I cannot say. Who, I cannot say. I have thought about who for four years and a half and I will not put a name on the paper that the paper did not have, and I would ask you not to either, though you know, I think, and so do I. Whoever it was, it was the last thing my city said, and it was about me, and it was true. The city had said two true things in its life, and I have given you the first, and this was the other.
 
 And under it there was nothing.
 
