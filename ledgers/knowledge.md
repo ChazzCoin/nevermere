@@ -5960,3 +5960,309 @@ P = manuscript/book-2-entropy/17-dale.md. No year or calendar date on the page (
 | Clay | Did not know there were two | n/a | Believed one girl at his side | "did not know there were two" (manuscript/book-3-silence/16-the-girl-who-was-sent.md:83) |
 | Lamar | First sight of Sophie: one look, in a room, December ("Once. At me.") | Sophie's account, deferred to ch 19 (manuscript/book-3-silence/16-the-girl-who-was-sent.md:89-91) | n/a | Also p3/27:251-256 context |
 
+---
+
+### Book 3 chapters 17-21 (Sophie; Book 3 complete)
+
+Folded by the keeper from the chapters and their sheets, same shape as the blocks above. Cites are full paths.
+
+#### Book 3 ch 17, *The First Board*
+
+##### Secret: Bruns dead May 9 2002 (told, not seen)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes | The morning after, at the aunt's table, from the aunt: "Two people are dead in a house on a canal. In the night. In their own house." (M:13-15). Date never given | none | Known before the sentence ended: "known for what it was before the aunt had finished the sentence" (M:7). Not at the house, not at the burying (M:23) |
+| Aunt (Eve, unnamed in prose: "the aunt") | Yes | Came in late the night before, stopped in Sophie's door and went on (M:13); how she learned is not stated | none | Her knowing within the hour left open (sheet, ruling 126). Whose house she said; Sophie withholds it: "the boy has said it himself" (M:17) |
+| Clay ("the boy") | Yes | Not shown; "his face had something else" (M:37) | none | Sophie asked nothing, no words (M:37) |
+| "the people who decide things on this water" | Silent: "send no boat, and read no name at the Club" (M:21) | not shown | the water's story is a car | Whether they know is not stated beyond the silence |
+| the water / the docks | Believe the car story | "the water takes the story and says it to itself until it is true" (M:21); "the true that nobody checks" (M:45) | the car (false) | "A car. On a water with no roads" (M:21) |
+
+##### Secret: "It has started here" / Wait
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes | Her own reading: the summer's quiet is "the first board" (M:49) | none | The first board of this city "was a quiet" (M:49) |
+| Aunt | Told | June, at the table, in one sentence from Sophie: "It has started here." Reply: "I know. Wait." (M:51) | none | Aunt "believing none of it" of the Board's line (M:73) |
+| the man (Hark, unnamed: "the man who tells me things once") | Told | June, standing, "where I find him when I need him, and the where stays with me" (M:51); reply "I know. Wait." | none | Place withheld on purpose (sheet Open) |
+| Aunt and man | Told again | The autumn, both: "Wait" (M:77) | none | "Later someone who knew told me the waiting had been right" (M:77), who unnamed |
+
+##### Secret: the autumn boards (no names, months, count)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes, by kind | Seen from the hill and the back of rooms (M:61-69): far-shore dock dark "late in the summer" (M:61); a name not read at the Club "in the first weeks of school" (M:63); the men whose work is the water fewer (M:65); "Then more" (M:67) | none | Order known before it went, "by kind": old families first, then the ones who keep the water (M:69). "They are not deaths" (M:59) |
+| the boys at school | Do not hear it | "none of them heard it" (M:69) | football and boats (M:69) | |
+| the aunt | Tells Sophie the Board line in the evenings | "It would be handled. It had been handled before. The water had seen worse." (M:73) | neither she nor Sophie believes it (M:73) | Aunt "knowing that I knew she did not" |
+
+##### Secret: the November dead
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes | "About a month before December, people began to die on this water" (M:71) | none | Not counted: "the boy will have counted them, and the number is his" (M:71). Also p1/17:226-236 (Clay's four in a month) |
+
+##### Secret: the request (late Nov)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes | Late November, "standing, in the dark, where I find him," from the man: "From the first of December you are not at school." (M:83-85) | none | "He said more. The more is the next part's, because it was about the boy" (M:89). Her reading of why: the room is where they will look, the chair taken out of the back (M:87). He "had always known the day they would start, or near it" (M:87) |
+| Sophie | asked for something | "in the last week of November ... I did a thing I had never once done on this water, and that was to ask for something" (M:91) | none | What asked: ch 18's. Agrees p1/07:21 |
+| Clay | Does not know of the request or of Dec 1 ("that he did not", M:93) | n/a | | Last evening of Nov: she on the porch knowing what the next day was, he in the boat (M:93) |
+
+##### Secret: Dec 1 grey boats and McWaters news
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes, before news | Sun Dec 1 afternoon, from the porch: "What the boats were for was plain to me before anyone on a dock had been told there was anything to be for" (M:107); "I knew the whole of what came next, and the end of it" (M:107) | none | The news itself had from the aunt, late, "not needed by then" (M:109) |
+| docks (people on them) | Do not know | Look up, look down, "went back to the Sunday" (M:105) | | "Nobody on any dock knew what they were looking at" (M:105) |
+| Clay | Learns after dark | "had it at a fire, the aunt told me afterward, from a boy in a coat" (M:109) | | Name of the news-bearer: none; McWaters not named in chapter. Agrees p1/02:229 |
+| Aunt | Brings it up the hill late | M:109 | | |
+| Sophie's feelings Dec 1 | Withheld | "What I felt will not be told. How I keep that, you know." (M:111) | | |
+
+#### Book 3 ch 18, *The Cup*
+
+##### Secret: the first asking was Sophie's, for Monday five at the cafe; Clay said yes
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | last week of Nov 2002; she asked, by the grey letters, "the man's sentence in me" (manuscript/book-3-silence/18-the-cup.md:13) | n/a | first thing she asked for on this water; her telephone "does one thing" (:13) |
+| Clay | yes | the text and his yes, last week of Nov (:13) | n/a | words of both texts not quoted |
+| Laurel (addressee) | yes | told in the chapter | n/a | "as the last part has it" (:15) |
+
+##### Secret: why she asked: a test of whether her hand would move before the week
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | her own purpose, Nov 2002 (manuscript/book-3-silence/18-the-cup.md:15) | n/a | the man "had taken me out of school for it" (:15) |
+| Clay | no | Fri Dec 6 got "the true reason that was not the one under it" (:95); p1/21:190-192 gives him "whether you'd come if you were asked" | that reason only | the test of the hand withheld from him |
+
+##### Secret: the second request, "Not Monday. Not yet with him." (the man to Sophie)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | from the man, after the hand "did it" (manuscript/book-3-silence/18-the-cup.md:17-19) | n/a | no reason given or asked (:21); she cancelled at dusk Mon Dec 2 (:21) |
+| Clay | no | got the cancel only, p1/07:59-61; at the cafe Dec 6 got "asked not to" and "I argued with him on a Thursday", p1/21:200-203 | "asked by the same person" | she gives no reason "here" either (manuscript/book-3-silence/18-the-cup.md:21) |
+
+##### Secret: the aunt's report of the boy's sentence at the Board table (Thu Dec 5 midday)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | the aunt, in her room, Thu midday, told her one sentence of his and that she liked it (manuscript/book-3-silence/18-the-cup.md:31) | n/a | matches p1/17:285 (Of course it does); sheet reads aunt "pleased by him", note in her voice (:31) |
+| Aunt | yes | was at the table (:31) | n/a | sat "on the end of the bed, a place she does not sit" (:31) |
+
+##### Secret: Sophie argued with the man on Thursday and won
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | she did it, Thu Dec 5, "standing, for some time" (manuscript/book-3-silence/18-the-cup.md:35) | n/a | the argument's content withheld: "It is mine" (:35); "a thing I had never done" (:35) |
+| The man | yes | party to it | n/a | "Then I went down to the man" (:33) |
+| Clay | partial | told Dec 6 only that she argued on a Thursday, p1/21:200-203; chapter: "the sentence about arguing on a Thursday" (:95) | n/a | not told she won; p1/21:203-204 "You came up the hill. That answered it." |
+
+##### Secret: the pine, "the fourth person told and the first who came"
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | three times in four years heard it in her head for people who never came; the fourth came through the glass Thu Dec 5 (manuscript/book-3-silence/18-the-cup.md:43) | n/a | matches p1/19:40-41; also manuscript/book-3-silence/13-the-window.md:143 |
+| Clay | yes | she told him, p1/19:40; Dec 5 pine reason again, manuscript/book-3-silence/18-the-cup.md:81 (the four told, three who had not come) | n/a | she says it is "true, and the whole of what he got" (:81) |
+
+##### Secret: the cup in the show was a cup in another city (what Sophie saw)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | saw it herself, a table, a kitchen, another city, "in the last year of it" (manuscript/book-3-silence/18-the-cup.md:57) | n/a | "Four seasons I had watched for it" (:57); matches p1/19:163-164 four seasons |
+| Clay | no (then) | Dec 5 "saw it without knowing it" (:57); told later, p3/27:164-166 | that it was "a thing about television" (:59) | she let him believe it |
+| Laurel | yes | "you know the kitchen and the table and the two women at it" (:57) | n/a | |
+
+##### Secret: the porch questions, what she gave and withheld (Thu Dec 5)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Clay | partial | school: "the asked-not-to, and no name"; he let it lie (manuscript/book-3-silence/18-the-cup.md:69) | that rule: learned "in a week" (:69) | cf. p1/20:56-63 |
+| Clay | no | the name (Panorama, unnamed in prose): "what anyone would have told him", then asked if she had seen the man and "got silence" (:71) | | cf. p1/20:87, 112 |
+| Clay | partial | the week: men at doors checking nothing, families putting dresses on from fear, "somebody our age" (:73) | took it for foresight; "it was not" (:73) | cf. p1/20:190-206 |
+| Clay | partial | how she knew: "I had seen how things end" (:75) | "a manner of speaking" (:75) | |
+
+##### Secret: the dresses words were another woman's (Aretha, a step in another city)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | "A woman said them to the water from a step, in another city, with me on the step below her" (manuscript/book-3-silence/18-the-cup.md:73) | n/a | pays manuscript/book-3-silence/07-one-board-at-a-time.md:59 |
+| Clay | no | | thinks the words hers | he heard her say them "in nearly her words" (:73) |
+
+##### Secret: Friday: she will not be at the island; she did not know the night
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | the Ball would be where he finds her; "the night I did not know" (manuscript/book-3-silence/18-the-cup.md:95) | n/a | reasons: "I do not go to things after" and the aunt in her chair (:95); p1/21:261 |
+| Clay | partial | "Don't look for me" (p1/21:261); Friday told her answers (manuscript/book-3-silence/18-the-cup.md:95) | | |
+
+##### Secret: Fisher's sentence at the island (Sat Dec 7 night): three words, the last known before reached
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | the aunt, late, in the door, whole, "three words long" (manuscript/book-3-silence/18-the-cup.md:125) | n/a | "the last of them was in me before she reached it" (:125); the word not written (:127) |
+| Aunt | yes | at the island, "a man's, from the island, handed to him and said as he was told" (:125) | n/a | man unnamed in prose |
+| Clay | not on page | he was at the Ball; p1/28:226 hears "This is unprecedented" | | not on the page here |
+| Laurel | no | | | "That word I said I would not write" (:127) |
+
+##### Secret: somebody her age was dead
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | by the sentence, Dec 7 night (manuscript/book-3-silence/18-the-cup.md:129) | n/a | "the word is all I have of it" (:129); she knows none of them: "none of them mine to know" (:129) |
+| Laurel | no | | | "Who, you will not get from me" (:129) |
+
+#### Book 3 ch 19, *The Front Room*
+
+##### Secret: the man's sentence (they will come, the boy will come after, go quietly as far as the boy)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | the week before Dec 13, standing, in the dark, from the man who tells me things once (Hark, unnamed) [manuscript/book-3-silence/19-the-front-room.md:11-13] | | "He said you would" was true by this sentence; she asked nothing [manuscript/book-3-silence/19-the-front-room.md:15, 41] |
+| Hark | yes (speaker) | | | foreknew the taking; whether he staged it is not stated; three strangers took her, one fell [manuscript/book-3-silence/19-the-front-room.md:13, 19, 27] |
+| Clay | partial | Dec 13 on the boat, from her: told the boy would come, "the words from the porch"; he asked who expected him, got silence [manuscript/book-3-silence/19-the-front-room.md:41] | | his week of taking "the first time" he asked, did not ask again [manuscript/book-3-silence/19-the-front-room.md:41] |
+
+##### Secret: the fourth man in the grey boat is the man who tells me things once
+| Character | Knows? | Learned (when, how) | Believes | Notes |
+|---|---|---|---|---|
+| Sophie | yes | Dec 13, in the bottom of the boat, by his boots and stance, "since a track, years back"; his face she kept her eyes off [manuscript/book-3-silence/19-the-front-room.md:25, 27] | | she was not afraid and "the fear had not come at the step either" [manuscript/book-3-silence/19-the-front-room.md:25] |
+| Clay | not on this page | | | he passed her across; her side only [manuscript/book-3-silence/19-the-front-room.md:29, 33] |
+
+##### Secret: what was in Sophie's face / what she told Clay in the boat
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie | yes | own account: "One who had been told the boy would come, looking at the boy, arrived" [manuscript/book-3-silence/19-the-front-room.md:39] | | "what he found in my face is his to say" [manuscript/book-3-silence/19-the-front-room.md:39] |
+| Clay | yes | Dec 13, she told him he had come and had been expected [manuscript/book-3-silence/19-the-front-room.md:41] | | |
+
+##### Secret: Lamar looked at Sophie first, and what she told Clay (facts given, words withheld)
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie | yes | Dec 13 in the front room, from the couch [manuscript/book-3-silence/19-the-front-room.md:59-65] | she is the one Lamar was sent for, and the sending "had not been for him" [manuscript/book-3-silence/19-the-front-room.md:61, 65] | gave Lamar nothing, two reasons [manuscript/book-3-silence/19-the-front-room.md:61]; boy dead by her hand and which boy, what she was and whose, sent here [manuscript/book-3-silence/19-the-front-room.md:65] |
+| Clay | yes | heard it directly [manuscript/book-3-silence/19-the-front-room.md:65] | | words withheld from Laurel [manuscript/book-3-silence/19-the-front-room.md:65] |
+| Lamar | yes | she was sent for Sophie, found her at last in his house [manuscript/book-3-silence/19-the-front-room.md:61] | | |
+
+##### Secret: Lamar is dead (Sophie's belief)
+| Character | Knows? | Learned | Believes (false version) | Notes |
+|---|---|---|---|---|
+| Sophie | no (she believes) | saw Lamar fall, eyes open, past Clay to the doorway [manuscript/book-3-silence/19-the-front-room.md:69-75] | "it is between two people, and one of them is dead" [manuscript/book-3-silence/19-the-front-room.md:75]; the girl "who had been sent for me and had found him first", at the grave of the third box [manuscript/book-3-silence/19-the-front-room.md:107] | P-41: she does not know Lamar lives; kept so neither page is false |
+| Clay | no | | same false version (grave, box) | [manuscript/book-3-silence/19-the-front-room.md:107] |
+
+##### Secret: the second man by the window, known to Sophie, withheld
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie | yes | seen at the dark end of the front room Dec 13 [manuscript/book-3-silence/19-the-front-room.md:85] | | withheld from Laurel: "whom I knew, and will not give you" [manuscript/book-3-silence/19-the-front-room.md:85]; he left with the man by the front door [manuscript/book-3-silence/19-the-front-room.md:87]; sheet: p3/27:290 names Andrew Copeland, unnamed here |
+| Laurel (addressee) | no | | | [manuscript/book-3-silence/19-the-front-room.md:85] |
+
+##### Secret: the eight things the old man (the man in the chair) told Clay
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie | yes | heard all eight, eyes on the man's hands [manuscript/book-3-silence/19-the-front-room.md:85] | | none set down: "a guest on the couch does not carry the house's words out of the house" [manuscript/book-3-silence/19-the-front-room.md:85] |
+| Clay | yes | Dec 13 [manuscript/book-3-silence/19-the-front-room.md:85] | | |
+| Sophie (the eighth) | yes | said to her, standing, that this house was where she stayed now; answered with her eyes [manuscript/book-3-silence/19-the-front-room.md:87] | | |
+
+##### Secret: whose the room upstairs is
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie | yes | Dec 13 night; "the girl whose name was on its door had died on the floor below it that afternoon" [manuscript/book-3-silence/19-the-front-room.md:89] | | refused in two words [manuscript/book-3-silence/19-the-front-room.md:89]; "That I knew whose, he understood" [manuscript/book-3-silence/19-the-front-room.md:89] |
+| Clay | partial | offered it, left out whose; understood she knew and that the why was not coming [manuscript/book-3-silence/19-the-front-room.md:89] | | |
+
+##### Secret: Dec 14 three-in-the-morning (door opened, not for him, dark past it)
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie | yes | Dec 14, three, from Clay in his father's jacket [manuscript/book-3-silence/19-the-front-room.md:103] | | "He said three things"; first two same word, third the right one; words not given; palm on his hair once [manuscript/book-3-silence/19-the-front-room.md:103] |
+| Clay | yes | | | [manuscript/book-3-silence/19-the-front-room.md:103] |
+
+##### Secret: the hum (told later)
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie | no | Dec 15 at the dock, hummed while looking up the water; told later by Clay, who asked working out or fear; she did not know [manuscript/book-3-silence/19-the-front-room.md:117] | | pays ch 1 (manuscript/book-3-silence/01-two-walls.md:45-47, 59) |
+| Clay | yes | heard it Dec 15 [manuscript/book-3-silence/19-the-front-room.md:117] | | |
+
+##### Secret: a man gone (Dec 15 night)
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie | yes | Dec 15 night, in the chair by his front window; Clay said it from the door, she said yes [manuscript/book-3-silence/19-the-front-room.md:121] | | no name given; p3/04:267-274 |
+| Clay | yes | | | went up alone, turned left [manuscript/book-3-silence/19-the-front-room.md:121] |
+
+##### Secret: what Sophie withholds from Laurel (refrain, ruling 124)
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie | yes | | | the hour of the taking ("The hour you will not get. Nobody has it") [manuscript/book-3-silence/19-the-front-room.md:19]; the second man [manuscript/book-3-silence/19-the-front-room.md:85]; the eight things [manuscript/book-3-silence/19-the-front-room.md:85]; the table of Dec 14 "I said one word ... to the girl who walks" and what was settled [manuscript/book-3-silence/19-the-front-room.md:101]; the why of the quiet quarter hour [manuscript/book-3-silence/19-the-front-room.md:99]; what she would have given at his two stones [manuscript/book-3-silence/19-the-front-room.md:111] |
+
+#### Book 3 ch 20, *Twice*
+
+##### Secret: Clay is missing / the Monday move to the hill (Dec 16)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes | Mon Dec 16, noon, from Page's call in Clay's kitchen; Page does not leave her in the house "the whole water knew held me" (manuscript/book-3-silence/20-twice.md:13) | - | Sends one message back: he "would know where to find me. Not come. Where." (manuscript/book-3-silence/20-twice.md:13); matches p3/09:62-74 |
+| Page | Yes | Mon Dec 16 noon, Clay not at the Walk, nobody could raise him (manuscript/book-3-silence/20-twice.md:13) | - | Called, in his kitchen, standing; carries Sophie's message as given (manuscript/book-3-silence/20-twice.md:13). Unnamed: "the one who guards doors" |
+| Clay | Yes | Told by Page, per p3/09:62-74 (not shown in this chapter) | - | Chapter shows only what Sophie gave Page to carry (manuscript/book-3-silence/20-twice.md:13) |
+
+##### Secret: the washed wall (Dec 16 night)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes (did it) | Mon Dec 16 night, bucket and cloth, floor to overhang, "four years and a half", by lamplight, barefoot (manuscript/book-3-silence/20-twice.md:15) | - | Reason: if they had him they would have where she was by morning; "None of it was needed. It was in me." (manuscript/book-3-silence/20-twice.md:15). Only the aunt had taught her the marks (manuscript/book-3-silence/20-twice.md:15) |
+| Clay | Yes, sees the result | Tue Dec 17 first light, eyes go to the wall; asks when and why (manuscript/book-3-silence/20-twice.md:23; manuscript/book-3-silence/20-twice.md:25) | - | Given a true reason and under it a second, "in the voice I use about the show"; he "let the second lie" (manuscript/book-3-silence/20-twice.md:25) |
+
+##### Secret: Sophie withholds what Bishop said
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes, every word | Thu Dec 19, in the room, "as one subject" (manuscript/book-3-silence/20-twice.md:63) | - | "Not one went back, that day or the next ... I will not here" (manuscript/book-3-silence/20-twice.md:63) |
+| Bishop (unnamed: "the man in the chair") | Knows her face | Thu Dec 19; "He was the one man under that roof who did" (manuscript/book-3-silence/20-twice.md:61) | - | Looks at her first, gets "what it gives a wall" (manuscript/book-3-silence/20-twice.md:61) |
+| Clay | Told only that she heard and will not speak of it | Thu Dec 19 after cutting loose, "low, for him alone" (manuscript/book-3-silence/20-twice.md:69) | - | "He knew. ... He knew that too, and he let it stand." (manuscript/book-3-silence/20-twice.md:69) |
+
+##### Secret: the Fairway condition ("twice")
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes | The man who tells her things once, "in the autumn", standing where she finds him: "Not before the second time he feels it" (manuscript/book-3-silence/20-twice.md:106) | - | Did not ask what (she knew) or when ("not his to know") (manuscript/book-3-silence/20-twice.md:106). Autumn timing is new (sheet Open) |
+| Sophie | Yes, the first | Told "later" by the man: Clay felt it once in the second week, "at a door", not knowing it (manuscript/book-3-silence/20-twice.md:106) | - | "Nine days I had been waiting for the other" (manuscript/book-3-silence/20-twice.md:106) |
+| Clay | No (not told in this chapter) | Feels it Dec 20 on the Fairway: "a thing that had been in him four years" came up; "I watched him understand" (manuscript/book-3-silence/20-twice.md:108) | - | Whether he is told the condition is outside this chapter; ch20 shows only her watching |
+
+##### Secret: why she does not go up the slope to the man (Dec 20)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes | Own rule: "Where my looking would be seen, I do not go" (manuscript/book-3-silence/20-twice.md:84) | - | "Fear had nothing to do with it, and he knew as much" (manuscript/book-3-silence/20-twice.md:84); Clay's knowing is her inference (sheet "Fix in place") |
+| Clay | Reads it as not fear | Dec 20 at the slope (manuscript/book-3-silence/20-twice.md:84); p3/23:205-217 | - | Her inference only |
+
+##### Secret: the lamp
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes | Out Tue Dec 17 "so that the men coming would think me somewhere else" (manuscript/book-3-silence/20-twice.md:27; manuscript/book-3-silence/20-twice.md:96); lit Fri Dec 20 by a match "so that it would be red by the time the dark came down" (manuscript/book-3-silence/20-twice.md:94) | - | Reason for lighting: "I wanted him to have the light to steer by"; "For two nights it said come" (manuscript/book-3-silence/20-twice.md:96). Dark "From the Sunday ... because I was not in this house to light it" (manuscript/book-3-silence/20-twice.md:96) |
+| Clay | Not told in this chapter | - | - | Chapter states no telling; nothing of his book claimed |
+
+##### Secret: the two shots (Kennedy) and Sophie's reading of them
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes, witness | Thu Dec 19: first sound puts a man down at the foot of the stairs "and who he was to her I knew, and it is hers to tell and not mine"; second kills the man in the chair "who did not lift a hand and said nothing" (manuscript/book-3-silence/20-twice.md:67) | - | Kennedy unnamed ("the small girl who chews her hair"). Sophie heard a like sound "once in my life in a street" (manuscript/book-3-silence/20-twice.md:67) |
+
+##### Secret: Sophie reads Clay as never armed
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes | "a boat on the Friday before" (Dec 13) told her "whatever this boy carried into a room, it would never be a weapon" (manuscript/book-3-silence/20-twice.md:65) | - | Her reason for no surprise at his empty hands (manuscript/book-3-silence/20-twice.md:65) |
+
+#### Book 3 ch 21, *The Patio*
+
+##### Secret: what Clay is told on the porch Dec 21 (the cost)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Clay | yes: the walls, the other city's name, two numbers for when, the boards in order, that the show "had never been the show" | Sat Dec 21, 7 a.m., porch, from Sophie (CH:27-31) | none | Numbers/year/word on the shelf not written (CH:29, CH:31) |
+| Clay | yes: the two women's names, one each | same, over the water (CH:33) | none | Names "stand where they were said in this book and not here" (CH:33) |
+| Clay | yes: how she came (dark, hole in a mountain, bag, aunt at top of a path); aunt "is my aunt", "what else she is belongs to her" | same (CH:35) | none | "the one thing I have ever asked him to keep" (CH:35); he "has put that where he puts things" |
+| Clay | yes: he is "the boy"; the village, two children, man holding them, the other man who took them, the girl to Howl and a walled city not yet built, the boy to two people and a house with a dock | same (CH:41, CH:45) | none | Costliest sentence: "Three words and his name after them, and the name made four" (CH:45). He looked at his hands (CH:45-47) |
+| Clay | yes: the girl sent for Sophie found him first and for a long time did not know; a letter and its week | same (CH:53) | none | "When she came to know it, I cannot say" (CH:53). Sophie gives no more (P-41) |
+| Clay | yes: Howl drew the city, Sophie and Howl "already in the drawing, by shape"; Howl hummed; why Sophie is called by Howl's name | same (CH:55) | none | "nobody else living heard you" (CH:55) |
+| Clay | yes: the women were Howl's, then the man's, then "what the man built after" (the Machine); the man in white suit named; the old words; the other one "in his mother's chair" | same (CH:57-59) | none | Sophie names the man in white suit aloud for the first time (CH:59); Clay "had stood in the hall door" (CH:59). Sophie says she was sorry (CH:57) |
+| Clay | yes: why that day (twice) | same (CH:65) | none | Man said not before the second time; first at a door, second on the hill of cut grass (CH:65) |
+| Clay | no: what was behind the second door | Sophie had no answer (CH:67) | none | "one door is his and the other needs the two of us" (CH:67) |
+
+##### Secret: what Clay does not ask / is not told
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Clay | no: what ended the other city | Not asked, "would not have been answered", the rule (CH:73) | none | Sophie "went round it on the porch" (CH:73) |
+| Clay | no: where the city stood | Told "I do not know... a thing gone" (CH:75) | none | Sophie "went in young... came out through another" (CH:75) |
+| Clay | no: the train, the stone | Sophie says those who could say "are under stone" (CH:77) | none | Not asked (CH:77) |
+| Sophie | no: where the city was | CH:75, CH:159 | none | Same not knowing "since I was thirteen" (CH:77) |
+
+##### Secret: Sophie's withholding (what she kept)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes: what the aunt is; the rule; the word on the shelf; what the man in the chair said about the two of them | held before Dec 21 | none | "Four things, and not one of them mine" (CH:93). Shelf word "his since that morning and kept from this page only" (CH:93): Clay was told it Dec 21 |
+| Sophie | yes: the girl's (Lamar's) week of the letter | before Dec 21 | none | Gives no more (CH:53) |
+| Laurel/Howl (addressee) | yes: the telling's pieces | this book (CH:25) | none | "this book has told you, piece by piece" (CH:25); "I have said that to you already, at the start of this book" (CH:55) |
+
+##### Secret: the second-door question and chamber
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes: she never tried the second door alone | CH:125, CH:127 | feared "whether it was waiting for two of us or whether there would never be two of us" (CH:127) | "The waiting cost that. Not the years. The not asking" (CH:127) |
+| Clay | yes: Sophie's turn, nothing; she stood "a breath longer than the nothing needed" so he would see (CH:129) | Dec 21 night | none | Clay tried alone first, nothing (CH:123); the door opened with both (CH:135) |
+| Clay | yes: the doorframe marks are Howl's; what they mean "as near as it can be got"; Sophie put it on her wall when frightened | Dec 21, in the room (CH:141) | none | Matches p3/29:217-218 ("Hers... I learned it off her") |
+| Sophie | yes: the shelf plate word is the word she said that morning | Dec 21 (CH:143) | none | Clay turned his back (CH:143); word unwritten |
+| Clay | yes: Sophie came out of the first-door machine at thirteen | Dec 21 (CH:117) | none | "this was mine, the one I had climbed out of" (CH:117); p3/29:85 |
+
+##### Secret: Dec 22 and the spring frame
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | no: that she was humming at the Dec 21 exit and the Dec 22 dock | told afterwards by Clay (CH:147, CH:151) | none | "I did not know it" (CH:147); "he told me afterwards" (CH:151) |
+| Clay (spring 2003) | no: what the shelf is for | CH:157 "He does not know yet what that shelf is for. I do." | none | cf. p3/31:15, p3/31:36 |
+
