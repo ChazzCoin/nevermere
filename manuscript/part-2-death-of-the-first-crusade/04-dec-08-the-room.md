@@ -6,7 +6,7 @@
 
 The last hour of the eighth.
 
-We came up the stairs in the dark the way we always came up them,
+We came up the stairs in the dark as we always came up them,
 her one at a time and me two, so that I caught her at the landing,
 and the house held its breath around us, and at the fork at the top
 of the stairs we went left.
@@ -68,7 +68,7 @@ Every word of that was true.
 I did not tell her where. I did not say *the Bricks*. I had stood in
 a kitchen that morning and watched nine people go still at the word
 and I lay in my own bed that night with the one person on the water
-the word had been about and I did not say it, and I have asked
+the word had been about and kept it from her, and I have asked
 myself for eleven months whether I was protecting Rachel or
 protecting her, and the honest answer, the Rule Number One answer,
 is that I was protecting the shelf. If I had said *the Bricks* she
@@ -94,9 +94,9 @@ She slept first.
 
 The real one. Heavy on the exhale. Gone somewhere and not coming
 back until she needed the breath, with her face turned into my neck
-the way it had been on the porch on the first with the toast going
+where it had been on the porch on the first with the toast going
 cold, and I lay in the dark with the blinds up and the canal black
-beyond them and I did not sleep.
+beyond them, awake.
 
 I did not do the arithmetic.
 
@@ -118,9 +118,9 @@ not decided which.
 There was a third thing in me too, and I am going to name the shape
 of it and not the thing. A name. A drunk had said it Saturday, in
 the back of a room, in a story about a girl in middle school who
-never came to parties, and I had caught it the way you catch a
-dropped glass without deciding to, and I had it still, lying there,
-and I had the question that comes with it, which is not *who is
+never came to parties, and I had caught it, a dropped
+glass, without deciding to, and I had it still, lying there,
+and I had the question that comes with it, not *who is
 she* but *who else in that room caught it*. I am not writing the
 name tonight. I did not write it on the eighth either. It is not
 hers, and it does not go on the shelf; it goes somewhere I have not
@@ -131,7 +131,7 @@ built yet.
 That is the eighth day.
 
 A kitchen that went still at a word. Two miles of red brick through
-the only hole in the wall, and a girl laying it down, and me saying
+the hole in the wall, and a girl laying it down, and me saying
 nothing at the end. A fire with four of us around it and then five.
 A shortbread tin. A thermos of my mother's chicory. The ring on the
 mirror in the dark with no moon to find it.

@@ -20,7 +20,7 @@ it, cut and laid and left, so that if you were dropped into the
 Park blind and put your hand on the first made thing you touched,
 you would know where you were by the stone.
 
-Everything but the wall, which is not our granite but something
+Everything but the wall. The wall is not our granite but something
 else, and nobody in this town will say what. Set it aside. It is
 the edge of the thing. I am talking about what is inside it.
 
@@ -54,8 +54,8 @@ built by people.
 
 The rules.
 
-My father gave them to me once, when I was eleven, in the way he
-gave everything, which was to say it one time in a plain voice and
+My father gave them to me once, when I was eleven, and he
+gave everything so: one time in a plain voice and
 never again, so that you had better have been listening. I was
 listening.
 
@@ -139,7 +139,7 @@ either end gives out before the middle and there are maybe thirty
 paces where you are walking on brick you cannot see, with your hand
 out to the side, and your hand finds the wall, and the wall is wet.
 
-I put my nose to it once. I stood in the middle of the only hole in
+I put my nose to it once. I stood in the middle of the hole in
 the wall with my palm flat on the stone and my face an inch from it
 and I breathed in.
 
@@ -161,7 +161,7 @@ She did not speak until we were through.
 A hundred feet of dark with her brother dead and the whole of what
 she had come to say in her, and she walked it in silence, because
 the Bricks inside the hole are something else, and she knew the
-difference the way you know not to speak in a church. We came out
+difference, the knowing that keeps you quiet in a church. We came out
 into the thaw and the grey light, and the path went down ahead of
 us red and wet between the pines with the snow going off it in the
 warm, and she said the first thing on the first brick that had sky
@@ -173,9 +173,9 @@ over it.
 
 What she said I have as near to her words as I can get it, with
 the Bricks between, because I cannot give you one without the
-other. She talked the way the path goes, which is downhill, in
+other. She talked the path's course: downhill, in
 sections, with level places where she got her breath, and I walked
-on the right and said nothing. You are going to have to be the one
+on the right in silence. You are going to have to be the one
 who answers her, Joel. I could not and did not.
 
 "He'd been looking at her since the fall because I asked him to. He
@@ -269,7 +269,7 @@ with grease to the elbow*, and I kept walking.
 The last drop. The Bricks go down steep here, in steps cut into the
 herringbone, so that for the last quarter mile you are going down a
 red stair with the roofs of Flat Rock coming up to meet you, and
-she said the rest of it on the stair, fast, the way you come down a
+she said the rest of it on the stair, fast, as fast as the
 stair.
 
 "He told me Friday. Before the game, before we were on the pontoon.
@@ -356,7 +356,7 @@ the Park's one confession from end to end with a girl laying hers
 down beside me, and when the custom turned to me at the end and
 said *now you*, I had nothing to confess. Not because I was clean.
 Because I had not opened the shelf. That is the fucking truth of
-the Bricks, and I did not learn it until I was standing on the last
+the Bricks, and I learned it only standing on the last
 one: the path does not make you honest. It only makes you walk.
 
 ---
@@ -365,19 +365,19 @@ We walked back.
 
 The Bricks only run one way. Going back up them you are two people
 on a path, and that is the mercy of them. She went ahead of me on
-the stair with her arms crossed, and I came behind, and I did not
-count. We went through the hole without speaking and came out at
+the stair with her arms crossed, and I came behind, not
+counting. We went through the hole without speaking and came out at
 the landing, and the fog had begun, at last, to lift off the water
 in long pieces like a sheet being taken off furniture.
 
 I ran her home to South Cove. Eleven boats had become fourteen. She
-went up her dock ahead of me without looking back, the way she had
-gone up it on the first of the month with Pete behind her, and Page
+went up her dock ahead of me without looking back, the climb she had
+made on the first of the month with Pete behind her, and Page
 Pinker on the last piling lifted two fingers, and I lifted two.
 
 Then I went home.
 
-That is the Bricks. I have given them to you against the fourth
+The Bricks, then. I have given them to you against the fourth
 rule, and I would do it again.
 
 ---

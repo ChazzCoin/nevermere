@@ -25,9 +25,9 @@ because the arithmetic is the chain and the grief is not.
 
 I got Rachel to South Cove a little after three. Dev was with us,
 in the stern, not speaking. I tied the Fon Brun at the Snyder dock
-myself, badly, because my hands were doing the thing hands do, and
-I got the two of them up the dock and into the house and I did not
-go in.
+myself, badly, because my hands were doing what hands do, and
+I got the two of them up the dock and into the house and stopped
+at the door.
 
 I did not look for Lamar.
 
@@ -47,8 +47,8 @@ did not care about the rule.
 
 The house was dark and held. I came up without the lights.
 
-Her side of the bed was cold. Not cool. Cold, the way a thing is
-cold that has not had anybody in it for hours. Her boat was not at
+Her side of the bed was cold. Not cool. Cold, the cold of a
+thing that has not had anybody in it for hours. Her boat was not at
 the foot of the bank. I stood in my own doorway and knew those two
 facts and did not do anything with them. I did not go back down and
 look at the water. I did not go down the right-hand hall and try
@@ -72,7 +72,7 @@ I had slept in my coat. The Fon Brun was still tied where I had
 left it in the dark, and I took it, not the dinghy, and did not ask
 myself why. I went to South Cove.
 
-That is all the deciding there was. There was a dead boy's house
+The deciding stopped there. There was a dead boy's house
 across the water with his sister in it, and it was Sunday morning,
 and you go. Nobody in Nevermere has ever had to be told that.
 
@@ -83,11 +83,11 @@ South Cove in a thaw, with the fog on it.
 You come out of the Limerock and turn south along the inside of the
 wall, and the wall goes with you on your left hand the whole way,
 grey and wet and a hundred feet of it, with the thaw running down
-its face in a thousand small lines so that for once the thing
+its face in a thousand small lines so that for once the wall
 looked like it was doing something. It looked like it was weeping.
 The whole length of it, into the canal, the morning after, a
 hundred feet of grey stone with the thaw coming off it in a thousand
-lines, the way I would have told you her face looked that week if I
+lines, and I would have told you that was her face that week if I
 had still had the sentence I used to have for her face, and I reached
 for it going down the inside of the wall with Rachel's brother dead
 behind me, the sentence, the one from the dam and the first night of
@@ -99,7 +99,7 @@ where I reached so you can see it, and I am not standing behind it.
 The cove opens on your right.
 The woods come down steep to the water on the far side, black pine
 with the snow going off them in clumps, and you cannot see the top
-of the hill for fog, and I did not look for the top of the hill.
+of the hill for fog, and I left the top of the hill alone.
 
 The Snyder dock had eleven boats on it.
 
@@ -178,7 +178,7 @@ the oven runs hot on the left, and under both the cold-mud smell of
 the thaw coming in through a window somebody had cracked for the
 heat.
 
-That is the smell of a house the morning after. I knew it from my
+The smell of a house the morning after. I knew it from my
 own.
 
 ---
@@ -198,7 +198,7 @@ morning.
 
 Whitney was making coffee for people who had not asked for it.
 
-That is Whitney. The one who lends a hand so that there is always a
+Whitney, entire. The one who lends a hand so that there is always a
 hand lent and nobody has to notice there was ever a gap. She had
 found the Snyders' good cups and was setting them in front of
 people and taking the empty ones away, and she did not sing. I
@@ -245,7 +245,7 @@ coat again — "Clay, did I ride over with Whitney?"
 turning around.
 
 "Then I don't have keys," Fake said, and looked relieved, and then
-looked at the ceiling, where Rachel was, and stopped.
+looked at the ceiling, where Rachel was, and went quiet.
 
 ---
 
@@ -255,8 +255,8 @@ Nine people, and the bread, and the cups going around, and Fake not
 finding his keys, and nobody in that room said *Arcadia*. Not once
 in the twenty minutes I stood in it. They said *she*. They said
 *upstairs*. They said *the Board came* and *who's bringing the
-ham*. They had put his name somewhere, the way the south wall of
-the stadium had put McWaters somewhere on the second of the month,
+ham*. They had put his name somewhere, where the south wall of
+the stadium had put McWaters on the second of the month,
 and I had been the one who taught them how. I stood in a dead boy's
 kitchen on the eighth and watched a whole suburb do what I had told
 three boys in a projection booth to do, and do it beautifully, and
@@ -272,7 +272,7 @@ now, and the two of them are starting to touch.
 ---
 
 I thought about Pete, standing there. I thought he had probably
-been here at dawn and gone again, the way Pete goes when a thing is
+been here at dawn and gone again, to wherever Pete goes when a thing is
 too big for his hands: to a boat, to an engine, to something he can
 take apart and put back right. He would be back by noon with grease
 to the elbow and a reason. That is what I thought.
@@ -291,7 +291,7 @@ slept; dressed to go out. Boots. Her father's old canvas coat that
 she has worn to every cold thing since she was fifteen. Her hair
 pulled back wet. Her face was the color a face goes when it has
 been crying for six hours and has finished, and her eyes were dry,
-and they went around the kitchen once the way Page Pinker's eyes go
+and they went around the kitchen once, Page Pinker's eyes going
 around a dock, and they found me.
 
 She did not sit. She stood in the door of her own kitchen with nine
@@ -321,7 +321,7 @@ the ridge and down to Flat Rock. It is where this water has always
 gone to lay a thing down: two people walk it, one of them says what
 has to be said, and the other has to hear it to the end. *You'll be
 red bricked*, people say here, and nobody has to ask what it means.
-You learn it the way you learn which way the river runs: somebody
+You learn it early and from nobody: somebody
 says *the Bricks* in a certain voice and the whole room goes still
 and nobody has to explain to you why.
 
@@ -337,7 +337,7 @@ front of my whole water.
 
 "Okay," I said.
 
-There is nothing else you can say. That is the whole point of the
+There is nothing else you can say, and that is the whole point of the
 word.
 
 ---
