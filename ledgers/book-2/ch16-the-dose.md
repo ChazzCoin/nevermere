@@ -109,3 +109,9 @@ Survivors, all exempt as her own spoken Book 1 lines: the six grams of "if I cou
 - Renewals "most often by Hark" in the training years: light; E-15 is silent on the hand. Flag if the lead wants it in bible/eta.md.
 - The sentence "the one person in that town who knew what the town was ... was you": her reading (RUL 29 register, a felt thing); it does not say what Clay is.
 - M83 is the one numeral in the prose; required by ruling 38 and 16-A (a).
+
+## Reopen #134 (lead, 2026-12-10, from story-editor review #135)
+
+- 16:91 "fifteen, and I had been that number before, by the body" contradicted 16:25 and ruling 62 / eta.md:37 (the body fourteen in 1999, never older before the water). Now: "fifteen, which I had been by the years more times than I could tell you and never once by the body, and I had never once felt a number arrive, and I felt it arrive". The point of the passage (the first number her body ever reached while she felt it) is now what the sentence says.
+- **Ruling 113** (lead, for § Open 16-I): her paper birthday falls between January and early May (three birthdays by his mother before May 2002, and "seventeen now"); the date is never given on any page of Book 2. The chapter keeps the date ungiven ("on the day my paper said was mine").
+- Prose words after: 4576. Five-gram rerun (`.claude/scratch/ch16-72rerun3.txt`): 6 0 0 0 0 0 2 0 0 0 ; survivors unchanged, her own dam and floor lines.
