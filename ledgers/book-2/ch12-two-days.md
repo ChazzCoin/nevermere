@@ -153,3 +153,44 @@ manuscript/part-2-death-of-the-first-crusade/11-dec-10-the-hospital.md 0
 
 - 12:149 "and it is the last minute in this book that I will give you the length of" → "and it was the last minute I stood still for" (ch 13 counts the dose down).
 - 12:111 "said what I had come to say" → "said my piece" (three five-grams against p2/14 removed; run 0 0 3 0 0 0 0 0, the three the letter's phrases).
+
+## Shape pass (2026-12-10, shape-reviser, #151)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or told line changed: nineteen minutes, fifty-seven hours, perhaps six, Whitney / Mr. Wittle / Lovato in that order, Votolato and the Zanaty boy, "Is he wearing it?", the letter found about six by the sleepwalker, the needle's effects as given (eyes open, warmth kept, no mark, fall from the hand), "they will say it out loud", "a few minutes before four", a little before three, one minute on the path. Pointed lines kept in fact: 12:39 (the correcting, "by a man who read my own account of myself back to me", the chapter's one "a man who"; "the enemy the way you know the shape of a wall", kept), 12:101 ("That is the sixteenth chapter's", kept as one of two openers), 12:111 (the room had to have heard it first), 12:137 (the Friday morning alone), 12:149 (the pines, the minute). Every exit (12:21, 12:31, 12:61 "That is the exit I have turned over most", 12:121, 12:151) stays. "the way" kept at 12:39 (the wall) and 12:103 ("stop a body the way a hand stops a clock"). "the thing" kept at 12:155 (the hand shut around it). "and I did not" kept at 12:55 ("I did not ask the man across the table") and 12:105. "I did not say how" (12:71) was a slip for not asking; now "the how went unasked". Prose words 4,525 → 4493.
+
+Before:
+```
+== manuscript/book-2-entropy/12-two-days.md (HEAD)  (4,525 prose words)
+  OVER the way                                 7   1.55/1k  (cap 0.6)
+  OVER That is / That was opener               4   0.88/1k  (cap 0.5)
+  OVER the thing                               4   0.88/1k  (cap 0.4)
+  OVER and I did/do not                        5   1.10/1k  (cap 0.5)
+  OVER which is/was                            2   0.44/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  OVER a man/woman who|with                    6   1.33/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.22/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/12-two-days.md  (4,493 prose words)
+  ok   the way                                 2   0.45/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.45/1k  (cap 0.5)
+  ok   the thing                               1   0.22/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.45/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.22/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.22/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
