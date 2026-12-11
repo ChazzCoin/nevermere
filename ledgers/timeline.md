@@ -2437,3 +2437,114 @@ Book 2: none (Book 3 chapter; no Lamar chain).
 - After the middle of December, the Brun house, "when his house had had me in it some days": Hark tells Sophie three things standing. Present: Sophie, Hark. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:97-103]
 - Spring 2003, the porch at dusk, lamp lit: Sophie writes. Present: Sophie. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:1, 5]
 
+---
+
+### Book 3 chapters 17-21
+
+Sophie 2000-2002 and Dec 1-22 from her side. Clock times only where the chapter gives them.
+
+#### Book 3 ch 17, *The First Board*
+
+- May 8 2002 night (date never given), the Brun house on the canal: two people killed in their own house. Present: Bruns (unseen). Sophie not present, "never seen" (M:15, 23). Date from sheet/mythology.md:501-509 only.
+- Night before the May morning, the aunt's house on the hill: aunt comes in late, stops in Sophie's door. Present: aunt, Sophie in bed. [M:13]
+- May (the morning after), the aunt's table, window open, "before the boat": aunt tells Sophie; "The water will say it was a car." Present: aunt, Sophie. [M:13-25]
+- May, days after, the porch at dusk: Sophie watches the Brun house: dock empty, boat tied "three evenings, four", balcony dark, one upstairs window lit late every night. Present: Sophie. [M:27]
+- May, the night of the death day (sheet: "that night"), the chalk wall: the day left with a space after it, "the first space on the wall"; it went in December "with the rest". Present: Sophie. [M:35]
+- The burying, date not given: Sophie "nowhere near" it; boy and "the whole Park" there. [M:31-33] Where they were put she learned in December, "standing behind him on the same slope" (M:33).
+- The week Clay "came back", a room: Sophie sees him once from the back, no words. Present: Clay, Sophie, others. [M:37]
+- Summer 2002: "Nothing ... it was the board"; school out; Clay on the open lake in his boat with the light off; Sophie watches from the porch. [M:43-45]
+- Summer, the women's room: Sophie against the back wall; the oldest woman says "car" once, head down. Present: the women. [M:47] (ruling 120)
+- June, aunt's table: Sophie says "It has started here"; aunt "I know. Wait." [M:51]
+- June, where she finds the man (place withheld): same sentence; "I know. Wait." Present: the man. [M:51]
+- "Late in the summer": a far-shore dock goes dark. [M:61]
+- "The first weeks of school": a name not read at the Club. [M:63]
+- Autumn evenings, the aunt's hill house, "the red light": aunt gives the Board line. [M:73]
+- Autumn: Sophie says it again to both; "Wait"; "the longest autumn of my life". [M:77]
+- "About a month before December": the dying begins on the water. [M:71]
+- Late November, in the dark, where she finds him: the man's request; the last week of November she asks for something. [M:83-91]
+- Last evening of Nov (Nov 30 2002), the porch: Sophie on the porch, Clay in his boat, no light. Pointed at, ch 14. [M:93]
+- Sun Dec 1 2002, afternoon before dark, the porch: cold, still, thin fog on the Cup, none on the lake; grey Board boats come out from under the big house beside the school, go the length of the Park's shore at walking pace, turn at the point, come back, tie up nowhere. Present: Sophie. [M:99-107] Sunday stated (M:99).
+- Sun Dec 1 after dark: news reaches the Park; Clay has it at a fire. Aunt brings it up the hill late. [M:109]
+- Sun Dec 1 dusk: Sophie goes in and lights the lamp. [M:113]
+- Ages/durations fixed: "three years and a half" watching the Brun dock every dusk (M:17); "my four years" (M:61, 63); the women's-room choice "made at fifteen" (M:53). Body seventeen is the sheet's, not the prose's.
+
+#### Book 3 ch 18, *The Cup*
+
+- Late Nov 2002 (the last week), Laurel Park (place unsaid): Sophie asks Clay by the grey letters to the cafe on the slough, Monday five; he says yes. Present: Sophie (text), Clay. [manuscript/book-3-silence/18-the-cup.md:13]
+- Late Nov, "the man's sentence in me": the man had named the day and taken her out of school for it. Sophie. [manuscript/book-3-silence/18-the-cup.md:13,15]
+- Sun Dec 1, by pointer: "The Sunday before it is in its own part, with the grey boats" (ch 17). [manuscript/book-3-silence/18-the-cup.md:23]
+- Mon Dec 2, her porch; dusk: first day she was not at school; she watches the Park go to school; the man's "Not Monday. Not yet with him."; the cancel sent by grey letters at dusk, lamp lit. Present: Sophie. Clay sits at the slough table with a cup "going cold". [manuscript/book-3-silence/18-the-cup.md:19-23]
+- Tue Dec 3 and Wed Dec 4: "Two days ... not mine"; lamp lit at dusk on both. Sophie. [manuscript/book-3-silence/18-the-cup.md:25]
+- Thu Dec 5, midday, her room: the aunt in from the Board table (met that morning with the boy at it), one sentence of his, "She had liked it". Present: Sophie, aunt. [manuscript/book-3-silence/18-the-cup.md:31]
+- Thu Dec 5, midday-afternoon, down the hill to the man (place unsaid): she argues standing, wins. [manuscript/book-3-silence/18-the-cup.md:33-35]
+- Thu Dec 5, a quarter to three, her table: grey letters tell Clay which window, tree, boat not to bring. [manuscript/book-3-silence/18-the-cup.md:35]
+- Thu Dec 5, dusk to night, her room and porch (lamp lit, fire laid, grey sweater not hers, bare feet): the pine heard, window opened, closed and latched; boots off; the show, the cup run back three times; "sitting like a guest"; the seam; fire talk, four questions. Present: Sophie, Clay. [manuscript/book-3-silence/18-the-cup.md:37-75]
+- Thu Dec 5, late, "before the fire was down": Clay leaves; the pine reason given; "wall on his left"; she puts the lamp out and lights it again from the window. [manuscript/book-3-silence/18-the-cup.md:79-83]
+- Fri Dec 6, cafe on the slough, daylight (p1/21 puts it about half past two): comes by the alley, long coat, six at the brazier; turns the cup a quarter, sets it down handle toward him; Ball and island talked. Present: Sophie, Clay, the six. [manuscript/book-3-silence/18-the-cup.md:89-97; p1/21:118-132]
+- Sat Dec 7, the Club's doors: they arrive by dock in the launch (aunt and Sophie); long grey and short grey men at the doors. [manuscript/book-3-silence/18-the-cup.md:105]
+- Sat Dec 7, the Ball: top table at the aunt's right hand; the chin exchange; the walk; going back she passes near Clay, eyes on the women. Present: Sophie, aunt, the women, Clay. [manuscript/book-3-silence/18-the-cup.md:107-113]
+- Sat Dec 7, after the names, before the stories: aunt and Sophie leave, launch; Sophie put on the hill, aunt on to the island. [manuscript/book-3-silence/18-the-cup.md:115]
+- Sat Dec 7, night, her room: lamp lit, the walk in her letters with "your mark" (Laurel's) after it, eyes open; the aunt late, lavender, glasses, in the door; Fisher's (unnamed) sentence, three words; somebody her age dead. Present: Sophie, aunt. [manuscript/book-3-silence/18-the-cup.md:121-129]
+- Sun Dec 8, morning: lamp still lit. [manuscript/book-3-silence/18-the-cup.md:131]
+- Spring 2003, night, the shelf, fire pit lit "for this part", the lamp red behind her, two chairs: telling. Present: Sophie. [manuscript/book-3-silence/18-the-cup.md:5; 131]
+- Ages: body seventeen ("a girl of seventeen lying in a bed", manuscript/book-3-silence/18-the-cup.md:127); "four years and a half on this water" (:47, :59); "four years" asked/with Clay (:13, :15).
+
+#### Book 3 ch 19, *The Front Room*
+
+- Spring 2003, at the table facing the lake, afternoon, door to the shelf open, lake grey: Sophie writes this chapter, one sitting. Present: Sophie. [manuscript/book-3-silence/19-the-front-room.md:5]
+- The week before Dec 13 (about Dec 6-12), "in the dark, where I find him": the man gives the sentence. Present: Sophie, the man. [manuscript/book-3-silence/19-the-front-room.md:11-13]
+- Fri Dec 13 2002, no hour, the step at the foot of the rock under her window, where the path meets the cove: grey boat, three strangers, no fight, wrists roped, mouth taped, laid in the bottom; she is in a grey sweater, no coat. Present: Sophie, three men. [manuscript/book-3-silence/19-the-front-room.md:17-23]
+- Fri Dec 13, in the grey boat: the fourth man, by his boots; the third man a sound and a weight down; she is lifted. Present: Sophie, the man, the third man (down). [manuscript/book-3-silence/19-the-front-room.md:25-27]
+- Fri Dec 13, across the gap to Clay's boat: first time in four years he had carried her a yard; rope cut, tape peeled at her own pace; the girl who walks on deck; the grey boat empty of the grey man. Present: Sophie, Clay, Rachel. [manuscript/book-3-silence/19-the-front-room.md:33-35]
+- Fri Dec 13, Clay's boat then the front room: Rachel's coat on her; couch, fire, rope marks; Clay stands the whole time; Rachel on the couch arm; Kennedy in his father's chair; she never been inside before (four years watching from the hill). Present: Sophie, Clay, Rachel, Kennedy. [manuscript/book-3-silence/19-the-front-room.md:43-53]
+- Fri Dec 13, afternoon (sheet: about four, sheet-sourced, not in this prose), front room: Lamar in by the land door, eyes to Sophie first; her words to Clay; the shut hand opened, something small rang on the boards; Lamar down. Present: Sophie, Clay, Lamar, Rachel, Kennedy, one of his boys. [manuscript/book-3-silence/19-the-front-room.md:53-71]
+- Fri Dec 13, after the fall: Sophie in the doorway in the borrowed coat; Lamar's eyes past Clay to her; men through the land door uncounted; the oldest of the long grey coats walks Clay out backward; Rachel follows; Sophie turns, back to the room, face to him. Present: Sophie, Clay, Lamar, the men. [manuscript/book-3-silence/19-the-front-room.md:71-79]
+- Fri Dec 13, night: Kennedy folds the blanket; the man in the father's chair tells Clay eight things, the second man at the window; the eighth to Sophie (stay here), answered with her eyes; the man and the other leave by the front door; Clay offers the room upstairs, refused in two words; she sleeps lightly, Clay in the chair. Present: Sophie, Clay, the man, the second man, Kennedy, Rachel. [manuscript/book-3-silence/19-the-front-room.md:83-91]
+- Sat Dec 14, morning: coffee in his mother's pot, two mugs; the sleep exchange ("two"); the stillest quarter hour; the house fills; table of thirteen (she kept the couch under the folded blanket) with one word to Rachel. Present: Sophie, Clay, Rachel, Kennedy, others. [manuscript/book-3-silence/19-the-front-room.md:95-101]
+- Sun Dec 15 (Sat Dec 14 into it), 3 a.m. (sheet says Dec 14 night; prose "Three in the morning", unnamed date): Clay in his father's jacket, three things, her palm on his hair once. Present: Sophie, Clay. [manuscript/book-3-silence/19-the-front-room.md:103]
+- Sun Dec 15, the slope: three boxes, behind him off his left shoulder; the third box the girl's; graves; her hand flat on one stone; wall looked at once; his two stones, one word. Present: Sophie, Clay, the Park in black. [manuscript/book-3-silence/19-the-front-room.md:107-111]
+- Sun Dec 15, the dock: bench, coat to the throat; club and ball; hum; the ball; collar button; boat in too fast, she sends him in it, "I had them". Present: Sophie, Clay, his people. [manuscript/book-3-silence/19-the-front-room.md:113-119]
+- Sun Dec 15, night: the chair by his front window, book on her knee, lamp off; he comes in late, "a man was gone", she says yes; he climbs the stairs alone and turns left. Present: Sophie, Clay. [manuscript/book-3-silence/19-the-front-room.md:121]
+- Subjective ages and spans: body seventeen (sheet, header manuscript/book-3-silence/19-the-front-room.md:1); four years and a half searching the man's face [manuscript/book-3-silence/19-the-front-room.md:27]; four years watching the house from the hill [manuscript/book-3-silence/19-the-front-room.md:51]; "seven years under a roof" [manuscript/book-3-silence/19-the-front-room.md:91].
+
+#### Book 3 ch 20, *Twice*
+
+- Written spring 2003, fortress, one sitting, night, lamp lit, music low, wall black behind her. Present: Sophie (to Laurel/Howl). [manuscript/book-3-silence/20-twice.md:5; ledger "When"]
+- Fri Dec 13 (four days before Tue), Brun house: she refuses the east room in two words because the girl whose name is on the door died on the floor below that afternoon. Present: Sophie (and whoever offered). [manuscript/book-3-silence/20-twice.md:35]
+- Sun Dec 15, Brun dock: she sends Clay with "the word I use for sending him" when a boat came in faster than it should. [manuscript/book-3-silence/20-twice.md:88]
+- Mon Dec 16, Brun kitchen, noon: Page calls; Sophie taken up the water and up the hill by "the oldest of the long grey coats"; gives Page "where" for Clay. Present: Page, Sophie. [manuscript/book-3-silence/20-twice.md:13]
+- Mon Dec 16 night, the fortress room: washes the wall by lamplight, packs the bag, dressed, boots on, lamp lit, no sleep. Present: Sophie alone. [manuscript/book-3-silence/20-twice.md:15]
+- Tue Dec 17, first light, fortress window by the pine: Clay arrives, cut at the corner of the mouth; two fingers; "the bag was packed"; palm on the rock; lamp out; down the path (her hand back on the steep part); Page in the boat; a true sentence said to the cove. Present: Sophie, Clay, Page. [manuscript/book-3-silence/20-twice.md:19; manuscript/book-3-silence/20-twice.md:21; manuscript/book-3-silence/20-twice.md:23; manuscript/book-3-silence/20-twice.md:25; manuscript/book-3-silence/20-twice.md:27; manuscript/book-3-silence/20-twice.md:29]
+- Tue Dec 17, Brun house: takes the east room with the girl who walks (Rachel, unnamed), "I slept under the name". Present: Sophie, Rachel. [manuscript/book-3-silence/20-twice.md:35]
+- Tue Dec 17, noon, bottom step: Clay says three things standing; the third to her, three words; she nods once, "checking". Present: the room, Clay. [manuscript/book-3-silence/20-twice.md:37; manuscript/book-3-silence/20-twice.md:39]
+- Tue Dec 17, three o'clock, kitchen door: asks where his boat is, then the other, "dead". [manuscript/book-3-silence/20-twice.md:41]
+- Tue Dec 17, a quarter past four, light going, Brun house: engine; the men enter from his side by "the door he climbs in by"; Page down under two of four, Rachel lifted; Sophie in the doorway under the name, coat buttoned, hands at sides, no fight; a hand on her arm; looks four steps down at Clay; the hood. Present: Sophie, Page, Rachel, four men, Clay. [manuscript/book-3-silence/20-twice.md:45; manuscript/book-3-silence/20-twice.md:47; manuscript/book-3-silence/20-twice.md:49; manuscript/book-3-silence/20-twice.md:51; manuscript/book-3-silence/20-twice.md:53]
+- Tue Dec 17 to Thu Dec 19, the step and post, dock line on wrists, hoods, cold, smoke; "two nights". Present: Sophie, Page, Rachel (hand hurt, wrapped in his mother's cloth). [manuscript/book-3-silence/20-twice.md:57; manuscript/book-3-silence/20-twice.md:59]
+- Thu Dec 19, Brun front room: the man arrives and takes the chair, looks at her first; she watches the hall door before Clay is in it; Clay on the floor under a friend's arm; two shots; cut loose; both hands in his; she speaks first of Page's hand; tells him low she heard the man, not today. Present: Sophie, Clay, Kennedy, the man, Page, Rachel. [manuscript/book-3-silence/20-twice.md:59; manuscript/book-3-silence/20-twice.md:61; manuscript/book-3-silence/20-twice.md:63; manuscript/book-3-silence/20-twice.md:65; manuscript/book-3-silence/20-twice.md:67; manuscript/book-3-silence/20-twice.md:69]
+- Thu Dec 19, Valley Hill house, evening: every lamp lit, two valley girls, the aunt at the long table's far end; hall floor beside Clay, coat opened (first time "since first light on the Tuesday"), wrists wrapped, hair down "for the first time in a week", her left hand in his right, eyes on the door. Present: Sophie, Clay, Eve, two valley girls. [manuscript/book-3-silence/20-twice.md:74; manuscript/book-3-silence/20-twice.md:76; manuscript/book-3-silence/20-twice.md:78]
+- Fri Dec 20, the slope: beside Clay at the box of a girl she never spoke to, "my shoulder an inch from his"; does not go up to the man. [manuscript/book-3-silence/20-twice.md:82; manuscript/book-3-silence/20-twice.md:84]
+- Fri Dec 20, Brun dock: sits on his mother's bench, coat done up, knees together, silent. [manuscript/book-3-silence/20-twice.md:86]
+- Fri Dec 20, late afternoon, light going, the dock: news of Ron's death brought by a boy; her one word sends Clay in another boy's grey boat. [manuscript/book-3-silence/20-twice.md:88]
+- Fri Dec 20, last of the light, fortress: alone up the hill "for the first time since the Tuesday"; lights the lamp with a match. [manuscript/book-3-silence/20-twice.md:92; manuscript/book-3-silence/20-twice.md:94; manuscript/book-3-silence/20-twice.md:96]
+- Fri Dec 20, by seven, his dock, then across by boat "with all of them" to the Fairway: Park seen across a mile of black water, wall with small lights at its foot; she looks and looks away. Present: Sophie, Clay, the others. [manuscript/book-3-silence/20-twice.md:98; manuscript/book-3-silence/20-twice.md:104]
+- Fri Dec 20, Fairway, frost: his name said; the kiss; her right hand flat on the chain at his throat, eyes open; half step back; the next day's name (hers), the settled word back (his). Present: Sophie, Clay. [manuscript/book-3-silence/20-twice.md:108; manuscript/book-3-silence/20-twice.md:110; manuscript/book-3-silence/20-twice.md:112; manuscript/book-3-silence/20-twice.md:114]
+- Fri Dec 20, night, fortress: stair, red window from below, music, coat eased off Clay onto the chair. Present: Sophie, Clay. [manuscript/book-3-silence/20-twice.md:118; manuscript/book-3-silence/20-twice.md:120; manuscript/book-3-silence/20-twice.md:122]
+- Sun Dec 22 and after: lamp dark "through the winter" because she was not in the house. [manuscript/book-3-silence/20-twice.md:96]
+- Subjective ages: none given. Years: "four years and a half" on the wall and the room (manuscript/book-3-silence/20-twice.md:15; manuscript/book-3-silence/20-twice.md:27); Clay "four years" in the Fairway reading (manuscript/book-3-silence/20-twice.md:108).
+
+#### Book 3 ch 21, *The Patio*
+
+- Autumn 1998, in a hole in a mountain / the machine: she climbed out at thirteen "with a bag on my shoulder and two women behind me under a city". Present: Sophie, two women. [CH:117; chamber cf. ch 11]
+- Autumn 1998-Dec 2002, the hill above the chamber: "four years and a half" (CH:117, CH:127) of walking the lake without trying the second door. [CH:127; cf. ch 20 line 15 "four years and a half"; see C]
+- Mon Dec 16, 2002, night, the fortress: her own letters washed off the wall ("five nights before"). Present: Sophie. [CH:11; ch 20:15]
+- Sat Dec 21, before sunrise ("in the grey"), the fortress bedroom: Sophie wakes against Clay; he is reading the black wall. Says he read it; "there was nothing on it"; "I knew". [CH:9-11; p3/27:56-60]
+- Sat Dec 21, seven a.m., the rock porch, shortest morning: fire laid in the dark by feel; she lights one cigarette and holds it out; lake "pewter"; "the whole look" at the Park's wall. Present: Sophie, Clay. [CH:17-21]
+- Sat Dec 21, porch, morning: the telling (the walls, the city name, numbers, boards, two women's names, aunt, the village, "you are the boy", the letter, Howl, the man, why today, second door). Sun clears the mountain; she puts it out, folds the blanket, stands; he asks his name; given both halves, not written. [CH:25-87]
+- Sat Dec 21, evening, the Walk: "A mile of the Park's shore under lanterns", a thousand on the docks, nobody looks at her; lights set up the wall at the water gate Friday by the Board's men, one per month's dead; she gives the wall no glance; "the word for the hour, and the hour was then". Present: Sophie, Clay, a thousand people; Rachel named only as "the girl who walks". [CH:99-103; p3/28:130-170, 245]
+- Sat Dec 21, night, the boys' house on the far shore, front door, corridor under Flat Rock: she was under that stone "once before, at thirteen, with a bag"; first door open; her hand flat on the machine; Clay tries second door alone; her turn; both; door opens to a lit room. Present: Sophie, Clay. [CH:107-143]
+- Sat Dec 21, night, the room: shelves, bound things, glass, table under glass (not looked at); frame marks, Howl's; low shelf plate with one word; her hand on stone beside it; Clay's back turned. [CH:137-143]
+- Sat Dec 21, late, the slip on the far shore: they leave, door left open; she hums unaware; "the settled word" both ways. [CH:147]
+- Sun Dec 22, the dock, the fire bench: she sits next to Clay "where I had sat the Sunday before", tells no story, listens, takes the club in both hands, hits the ball, "did up a button at my throat". Present: Sophie, Clay, the others. [CH:151; p3/30:93-94, 237-250]
+- Spring 2003, the rock porch, morning: lamp lit "two nights ago"; she writes this chapter; shelf "low, by a door" waits for the book. [CH:5, CH:157]; lamp relit per ch 1:11.
+- Subjective ages: thirteen at arrival (CH:109, CH:117); Clay "seventeen years the boy" (CH:45); "four years" with Clay near (CH:45, CH:101).
+
