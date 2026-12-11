@@ -134,3 +134,44 @@ was a quoted line. Survivors: none.
 
 ## Post-review fixes (2026-12-10, silence-drafter-2, lead's note after #90; rulings 94-96)
 03:85 "at the back of this room" -> "at the back of my room" (she writes from the porch, 03:93-95). 03:97 "for the boy who was carried with them" -> "for the two of us" (p3/27:276-277, "with the two of us in it by shape"). Ruling 96 noted for ch 4-7: "the other city" means Melancholia only, until ch 5 names it and named after that; Nevermere seen from Melancholia is "this water" or "the new city". Ch 3 and the committed ch 4 already use "the other city" in that one sense.
+
+## Shape pass (2026-12-10, shape-reviser, #149)
+Under `voice/sentence-shapes.md`. No fact, date, count, name or told line changed: Hark's telling and Aretha's keep their order and content ("Men came, after we had gone" untouched; "the way the water comes up in spring" kept as the chapter's one "the way", it is her sentence, and 3:71's echo of it now "like the fact that the water comes up in spring"). 3:63 "which she did not often do" kept (ch 8 points at it). The vehicle stays unnamed ("what he had come in"). "the only people he had ever known" now "never known any other people" (same fact, Hark's sense). Prose words 2,492 → 2423.
+
+Before:
+```
+== manuscript/book-3-silence/03-the-rubble.md (HEAD)  (2,492 prose words)
+  OVER the way                                 7   2.81/1k  (cap 0.6)
+  OVER That is / That was opener               8   3.21/1k  (cap 0.5)
+  OVER the thing                               1   0.40/1k  (cap 0.4)
+  OVER and I did/do not                        4   1.61/1k  (cap 0.5)
+  OVER which is/was                            4   1.61/1k  (cap 0.4)
+  OVER the one thing/wrong                     1   0.40/1k  (cap 0.2)
+  OVER a man/woman who|with                    1   0.40/1k  (cap 0.3)
+  OVER the only                                5   2.01/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  OVER as if                                   1   0.40/1k  (cap 0.3)
+  OVER I think                                 2   0.80/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-3-silence/03-the-rubble.md  (2,423 prose words)
+  ok   the way                                 1   0.41/1k  (cap 0.6)
+  OVER That is / That was opener               2   0.83/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.41/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: "That is / That was opener" 2 (0.83/1k): both are inside Aretha's telling at 3:53, "That is what he is for. That is what you are for.", her two-beat parallel in reported speech; every opener in Sophie's own narration (six) is cut to 0.
