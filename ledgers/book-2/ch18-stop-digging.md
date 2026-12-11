@@ -103,3 +103,47 @@ Survivors: none.
 - (2) **Free-period arithmetic**, one count: forty-two minutes; her own record leaves "twenty-three minutes of the period left" (18:29, was seven); the boy's record nine minutes (18:39, kept) leaves fourteen; the tampered record and the paper take twelve, "I had two minutes of the period left, which means I had stood at that drawer twelve, and I know it, and it did not feel like one" (18:61).
 - Fix in place: 18:43 the broken clause now "where I saw it again is the twentieth chapter's" (same target as 18:51); 18:69 the fleece "you had lent me my first winter" (ch 5:33), not "that autumn".
 - Prose words after: 4223. Five-gram rerun (`.claude/scratch/ch18-72rerun2.txt`): 0 0 0 0 0 0 0 0 0 0 .
+
+## Shape pass (2026-12-10, shape-reviser, #153)
+
+Shapes only. STOP DIGGING, female student, quiet, Then the roll, every count (two years and a season; forty-two minutes; three times; the fourth time; twenty-three minutes; nine minutes; a dozen; perhaps a minute; two minutes; twelve; the Thursday; fourteen words; a year) and all four CANON? comments are unchanged; the pointed lines 18:23-37, 18:29, 18:39, 18:43 (the hand of someone who wrote the way a man cuts, kept), 18:51 (That is the whole of what the paper said, kept; Now I know), 18:61, 18:69, 18:75 are unchanged in content. The four exits stand (that autumn 18:17, the drawer 18:53, the Monday 18:81). the way 4 to 2 (18:43; A woman made the way I was made, 18:79). That-is openers 5 to 2 (That is the chapter, 18:7; 18:51). the thing 10 to 1 (the words and not the thing, 18:57; This was the thing is now This was it). which is/was 7 to 1 (18:99). the one thing 3 to 0. a man/woman who 5 to 1 (the thought of a woman who wanted to stay, 18:17). the only 5 to 1 (The record with no name was the only thing I had, 18:97). and I did not 5 to 2 (18:59, 18:81). I know now 1 to 0. The said-nothing closer 4 to 3, kept: the three-step refrain at 18:93 (kept a paper and a drawer ... and said nothing. / kept another paper ... and said nothing. / kept a man, and said nothing.) is the ladder the paragraph climbs to quiet; the fourth, at 18:79, is now handed over none of it. Flagged for the #154 spot check: if the refrain is judged a tic, the second and third can go to and said nothing of it / and said nothing again. As-substitutes 2 to 3. Prose words 4,223 to 4,201 (minus 0.5 percent).
+
+Before:
+```
+== /tmp/before-b2ch18.md  (4,223 prose words)
+  OVER the way                                 4   0.95/1k  (cap 0.6)
+  OVER That is / That was opener               5   1.18/1k  (cap 0.5)
+  OVER the thing                              10   2.37/1k  (cap 0.4)
+  OVER and I did/do not                        5   1.18/1k  (cap 0.5)
+  OVER which is/was                            7   1.66/1k  (cap 0.4)
+  OVER the one thing/wrong                     3   0.71/1k  (cap 0.2)
+  OVER a man/woman who|with                    5   1.18/1k  (cap 0.3)
+  OVER the only                                5   1.18/1k  (cap 0.4)
+  OVER I know now/that                         1   0.24/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.24/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  OVER and stopped/stayed/said nothing.        4   0.95/1k  (cap 0.1)
+```
+
+After:
+```
+== manuscript/book-2-entropy/18-stop-digging.md  (4,202 prose words)
+  ok   the way                                 2   0.48/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.48/1k  (cap 0.5)
+  ok   the thing                               1   0.24/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.48/1k  (cap 0.5)
+  ok   which is/was                            1   0.24/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.24/1k  (cap 0.3)
+  ok   the only                                1   0.24/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.24/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  OVER and stopped/stayed/said nothing.        3   0.71/1k  (cap 0.1)
+```
+
+Kept over cap: and said nothing. 3 (18:93, the refrain).
