@@ -196,7 +196,7 @@ lamp on the sill. My attention was in the room. Mostly.
 
 It went to the window twice. Not to the view — to the glass, to the
 lake past it, to the dark down there where my own house was with no
-light in it. It went there the way your hand goes to a pocket to
+light in it. It went there, a hand going to a pocket to
 check a thing you know is in the pocket. I did not take my phone
 out. There was nothing on it. I knew there was nothing on it. I
 checked the window instead, twice, for a light that was not going

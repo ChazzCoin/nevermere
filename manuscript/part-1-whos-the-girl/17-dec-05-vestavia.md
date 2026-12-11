@@ -116,7 +116,7 @@ the hill. I had never been in a room with her.
 The lavender was hers. I knew that later that morning, and I am
 allowing myself that much.
 
-Mr. Smith. Matt's father. Polished the way Matt is polished, and
+Mr. Smith. Matt's father. Polished with Matt's polish, and
 cold with the cold Matt does not feel, and he did not look at me
 once in the hour, which I noted, and have not resolved.
 
@@ -186,7 +186,7 @@ water, and I want every boy in the Machine to know that those men
 are *ours*. The Board called them. They answer to this table. They
 are not an occupation. They are the Board's hands, lengthened."
 
-He said *lengthened* the way my father would have said it. My
+He said *lengthened* in my father's voice. My
 father sat at this table. I had forgotten that until the word.
 
 "What do you need from me."

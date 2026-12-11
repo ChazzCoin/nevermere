@@ -40,7 +40,7 @@ you and the line will not come out right.
 
 She sat on the loveseat with the blanket over her knees and lit
 something, and the burnt-sweet smell from the room was explained,
-and she held it out to me without looking, the way Mar holds out
+and she held it out to me without looking, as Mar holds out
 bread, and I took it, and we smoked. It was 2002. We were seventeen. It was a
 Thursday with a curfew on and the Pinkers in the Park and we were
 on a mountain nobody could get to, and we smoked, and the lake did
@@ -87,7 +87,7 @@ Then I asked the one I had carried up the mountain.
 "Who's Mr. Panorama?"
 
 She did not move. She had been reaching toward
-the fire with a stick, the way Pete does, and the stick stopped in
+the fire with a stick, Pete's habit, and the stick stopped in
 the air, and then went on, and poked the fire, and came back, and
 she said, "Where did you hear that name today?"
 
@@ -111,7 +111,7 @@ it."
 came. "It's the one everybody has. Ask Pete. Ask Mr. Wittle. Ask
 anyone on this water who Mr. Panorama is and they'll tell you
 nobody sees him, and they'll all be telling you the truth, and
-you'll know exactly as much as you knew." She passed the thing back
+you'll know exactly as much as you knew." She passed it back
 to me. "There's a family. Old. Older than the five your friend
 Pete lists at fires. There's land — the cove, the island nobody
 lands on, the name on half the old deeds in the Park. There's a
