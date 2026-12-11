@@ -2245,3 +2245,195 @@ Year and date not on the prose page. Header (manuscript/book-3-silence/09-two-wo
 - 1998 stage: not placed by this chapter's prose; "I have told the boy that I came out with a bag" (manuscript/book-3-silence/10-the-door.md:87) with "four years" of the bag unpacked (manuscript/book-3-silence/10-the-door.md:83), i.e. four years from the 1998 arrival to spring 2003 is not stated; only "four years" is. Flag: chapter does not name 1998.
 - Dec 21, 2002, the porch: Sophie tells Clay "I went in at two" and that she did not know where Melancholia was. Present: Sophie, Clay. [manuscript/book-3-silence/10-the-door.md:91, 95; manuscript/part-3-forever-in-time/27-dec-21-the-porch.md:340-342]
 
+---
+
+### Book 2 chapters 17-21 and Book 3 chapters 11-16
+
+Lamar from 1767 on (ch 15-17), the record and May 9 (ch 18, 20), Dec 13-22 (ch 21); Sophie 1998-2002 (Book 3 ch 11-16). Clock times only where the chapter gives them.
+
+#### Book 2 ch 17, *Dale*
+
+No date, year, or clock time appears on the page. Relative sequence only.
+- Before any date, a house ("the place we came back to between the places"), kitchen journey ends: she goes home alone, Hark parted earlier to somewhere unnamed. Present: Lamar, Dale at the door. [manuscript/book-2-entropy/17-dale.md:15-17]
+- Same arrival, the house: Dale opens the door, says her name, stands aside; she goes in. Present: Lamar, Dale. [manuscript/book-2-entropy/17-dale.md:17-19]
+- First night in the room: she tries the door, it opens, corridor man asks if she needs anything. Present: Lamar, corridor man. [manuscript/book-2-entropy/17-dale.md:27]
+- "Inside the first few days": she understands the method; the count holds "for a while" then is gone. Duration unknown. [manuscript/book-2-entropy/17-dale.md:31]
+- Daily accounts, unknown number of days: Dale reads aloud and corrects; day her own sentence is lost. Present: Lamar, Dale. [manuscript/book-2-entropy/17-dale.md:33]
+- After the room: conclusion in place, one late dose, one request. [manuscript/book-2-entropy/17-dale.md:39, 43]
+- Returns between assignments, uncounted, each shorter. Present: Lamar, Dale. [manuscript/book-2-entropy/17-dale.md:59-61]
+- The sending, in Dale's voice in the room (one of the returns). [manuscript/book-2-entropy/17-dale.md:63-65]
+- The last reading, "before the water," then the word. Present: Lamar, Dale, a man at the end of the corridor. [manuscript/book-2-entropy/17-dale.md:87-95]
+- "In the summer, fourteen by the body": placed on the water with "a boat and a house and a paper" (year not on the page; "nineteenth chapter's"). [manuscript/book-2-entropy/17-dale.md:69]
+- Retroactive vantage: "the year" since, i.e. she writes about a year after. [manuscript/book-2-entropy/17-dale.md:39, 81]
+- 1767 onward: not on this page. Book 3 Sophie chain: nothing in ch 17.
+
+#### Book 2 ch 18, *Stop Digging*
+
+- 2001 autumn (her third; "two years and a season"), the Monday boat: the question changes from whether to when; she nearly knows the exit (go on not finding her). Present: Lamar, the man in the boat. [manuscript/book-2-entropy/18-stop-digging.md:11-17]
+- 2001 autumn, three free periods, school records room off the office: three key requests, cabinet by the door (old Walk programmes). Present: Lamar, the woman in the office. [manuscript/book-2-entropy/18-stop-digging.md:23]
+- 2001 autumn, fourth free period (forty-two minutes), records room: her own folder pulled first (twenty-three minutes left); the boy's record (nine minutes, fourteen left); the tampered record with the yellow square, read about twelve minutes; two minutes left; square replaced, key returned. Present: Lamar. [manuscript/book-2-entropy/18-stop-digging.md:29, manuscript/book-2-entropy/18-stop-digging.md:39, manuscript/book-2-entropy/18-stop-digging.md:41-61]
+- 2001 autumn, the Thursday after, a free period, records room: she returns with the key and takes the square, into the inside pocket of Clay's lent fleece. Present: Lamar. [manuscript/book-2-entropy/18-stop-digging.md:63, manuscript/book-2-entropy/18-stop-digging.md:69]
+- 2001 autumn, the Thursday, the leased house: square folded twice, kept in the one empty drawer, "the only thing in that drawer for a year". Present: Lamar. [manuscript/book-2-entropy/18-stop-digging.md:71]
+- 2001 autumn, the Monday after, on the water: report handed over with no record or paper; question now "when", answer "not yet". Present: Lamar, the man in the boat. [manuscript/book-2-entropy/18-stop-digging.md:75-81]
+- 2001-02 winter: record with no name "the only thing I had"; the halls walked timed (count withheld). Present: Lamar. [manuscript/book-2-entropy/18-stop-digging.md:97-99]
+- Stops at "Then the roll." (February 2002, not re-told). [manuscript/book-2-entropy/18-stop-digging.md:101]
+- Forward, named only: third winter she finds the girl and reports (manuscript/book-2-entropy/18-stop-digging.md:93); spring (2002) another paper "from a room I am coming to" kept (manuscript/book-2-entropy/18-stop-digging.md:93; ch 20); the autumn after, a man kept (manuscript/book-2-entropy/18-stop-digging.md:93; ch 20); first Monday of December in her fourth year, *quiet* under Clay's house (manuscript/book-2-entropy/18-stop-digging.md:93; ch 2). The hand's owner is ch 20 (manuscript/book-2-entropy/18-stop-digging.md:43, manuscript/book-2-entropy/18-stop-digging.md:51).
+- Book 3: nothing in this chapter.
+
+#### Book 2 ch 19, *The Dam*
+
+Lamar's chain 1767 onward (ch 15-17) is not touched by this chapter beyond backward references; the chapter sits in the 1999 summer with one step forward to the first winter and one back to Dec 3. Book 3 (Sophie's chain 1998-2002): nothing in this chapter; Sophie is absent.
+
+- A June Monday, 1999 (header manuscript/book-2-entropy/19-the-dam.md:1; prose "a Monday in June", manuscript/book-2-entropy/19-the-dam.md:23), in a boat: she is told there will be no more needle, says yes. Present: Lamar, the man in the boat (unnamed here). [manuscript/book-2-entropy/19-the-dam.md:23]
+- About a month later, summer 1999 (prose "a month", manuscript/book-2-entropy/19-the-dam.md:17, manuscript/book-2-entropy/19-the-dam.md:19; Book 1 "the summer before my freshman year", p1/10:134; "on the water a month", p1/10:149): she has spent the month learning the water. Present: Lamar. [manuscript/book-2-entropy/19-the-dam.md:17-19]
+- Night, summer 1999, no clock time, weekday not given, after dark, just before grey the next morning "another hour" off at the end (manuscript/book-2-entropy/19-the-dam.md:31, manuscript/book-2-entropy/19-the-dam.md:91), on the water below the Park then the dam: first night. She comes round the point with no light, heard the dam, in too near the spillway, engine shut down, light under her chin, asks "What are you doing?" Present: Lamar; Clay on the lip (fourteen, manuscript/book-2-entropy/19-the-dam.md:57, manuscript/book-2-entropy/19-the-dam.md:77). [manuscript/book-2-entropy/19-the-dam.md:31-45]
+- Same night, at the foot of the dam stair and up: line to the iron pin (kitchen knot), wet steps (fourth, ninth), she sits an arm's length from Clay. Present: Lamar, Clay. [manuscript/book-2-entropy/19-the-dam.md:51]
+- Same night, on the lip: both lights out; bread torn and half given; her line to the spillway "that it sounded like it knew something"; his "it did"; her first look; "then we had better stay until it told us". Present: Lamar, Clay. [manuscript/book-2-entropy/19-the-dam.md:69-79]
+- Same night: sat an hour and fifty-one minutes, from the line round the pin to her hand on the line again; bread in the first quarter, her sentence a little past the half; she went down first; did not look up. Present: Lamar, Clay. [manuscript/book-2-entropy/19-the-dam.md:89-91]
+- The next Monday, summer 1999, on the water: report of canal and names with one line, "A boy on the dam above the Park. At night. Alone." Present: Lamar (reader: the man who read it, unseen). [manuscript/book-2-entropy/19-the-dam.md:103-107]
+- The third night (not dated beyond "third night"), at the pin: Clay gives his name unasked. Present: Lamar, Clay. [manuscript/book-2-entropy/19-the-dam.md:107]
+- The Monday after that third night: his name added to the report "under the house it belonged to". Present: Lamar. [manuscript/book-2-entropy/19-the-dam.md:107]
+- First winter (1999-2000 by "first winter", manuscript/book-2-entropy/19-the-dam.md:117; the sheet places the room at Dec 1999, p1/12:56 is Dec 3 2002): the room in the Brun house with a card on its door in Clay's father's capitals; Clay's mother says she can have it "when it was late"; she says it had her name on it. Present: Lamar, Clay's mother. [manuscript/book-2-entropy/19-the-dam.md:117; Book 1 p1/12:56]
+- Autumn 2001 ("two years and a season and a square of yellow paper", manuscript/book-2-entropy/19-the-dam.md:109, manuscript/book-2-entropy/19-the-dam.md:129): the first time anything is left out of the pages (ch 18's yellow square; ch 18 file dates it 2001 autumn). Backward reference only. [manuscript/book-2-entropy/19-the-dam.md:109]
+- December of the fourth year (manuscript/book-2-entropy/19-the-dam.md:107): the first report that left Clay out; the Monday she wrote "quiet" (manuscript/book-2-entropy/19-the-dam.md:109). Backward reference. [manuscript/book-2-entropy/19-the-dam.md:107, manuscript/book-2-entropy/19-the-dam.md:109]
+- Tuesday Dec 3 2002, the dam: her hand on the iron pin; "I have told you what the pin was". Present: Lamar, Clay. [manuscript/book-2-entropy/19-the-dam.md:13]
+- Writing frame, undated (no date line): "I have had three years and a year to find the words" (manuscript/book-2-entropy/19-the-dam.md:53), "a year to know it" (manuscript/book-2-entropy/19-the-dam.md:125); "I have kept it three years" (manuscript/book-2-entropy/19-the-dam.md:85). Nov 2003 is the project frame, not stated in this prose.
+
+#### Book 2 ch 20, *The Room*
+
+- 2002-05-06 (Monday), on the water: the order given by "the man in the boat". Present: Lamar, the man. [manuscript/book-2-entropy/20-the-room.md:25, :27]
+- 2002-05-08 (Wednesday), evening, Brun kitchen/table: supper; Lamar eats at the table, father asks about the Board. Present: Lamar, Clay, mother, father. [manuscript/book-2-entropy/20-the-room.md:33]
+- 2002-05-08, evening, hall and office: she leaves the table "going down to the boat", goes into the father's office in the dark, lifts the lake window latch, says goodnight to the mother from the hall. Present: Lamar. [manuscript/book-2-entropy/20-the-room.md:35]
+- 2002-05-08, evening, kitchen door: the mother takes the ring from the father's neck and closes it into Clay's hand; Lamar in the door with the latch lifted behind her; 11 seconds to put it down, not taken. Present: Lamar, Clay, parents. [manuscript/book-2-entropy/20-the-room.md:39, :41]
+- 2002-05-08, after: she goes down to her boat, home to "the house I was given", waits for the hull. [manuscript/book-2-entropy/20-the-room.md:39]
+- 2002-05-09, after midnight, foot of the Brun bank by the pine (not the dock): hull with three men; she goes first, up the lake side, raises the window, holds it. Present: Lamar, three men. [manuscript/book-2-entropy/20-the-room.md:45]
+- 2002-05-09, "a room at one in the morning", the office: the four in the room; Clay asleep on the second floor; "which floor". Present: Lamar, three men, the Bruns. [manuscript/book-2-entropy/20-the-room.md:49, :65]
+- 2002-05-09, the office: she stands at the door, back to the room; turns once, takes the half sheet from the mother's desk. [manuscript/book-2-entropy/20-the-room.md:65, :67]
+- 2002-05-09, before light: out by the window, latch not put down; hull to the leased house, "a little after four" by the wall clock; paper into the drawer below the yellow square's. Present: Lamar, three men to the hull. [manuscript/book-2-entropy/20-the-room.md:73]
+- 2002-05-09, 6:00, Brun dock: she ties up as always, sits in the boat; Clay comes out at ten past; she gets out of the boat when he says her name. Present: Lamar, Clay. [manuscript/book-2-entropy/20-the-room.md:83, :89, :91, :93]
+- 2002 summer: she sleeps in Clay's bed most nights from the ninth on; Mondays' reports continue; August the killings spread to other docks; paper untouched in leased-house drawer, weekly visits for clothes. [manuscript/book-2-entropy/20-the-room.md:107]
+- 2002-10, night, Brun house office (door under the stairs): she goes down from Clay's bed, opens the door for the first time since May; Hark in the second chair; returns the paper; says "yes" to "You were in this room in May"; Hark tells her what Clay is. Present: Lamar, Hark; Clay asleep upstairs. [manuscript/book-2-entropy/20-the-room.md:115, :117, :127, :133, :135, :137]
+- 2002-10, same night: she leaves by the door "my first time through it", up to Clay's room (does not lie down), back way to her boat, to the leased house, floor, back before light, eggs made. [manuscript/book-2-entropy/20-the-room.md:147]
+- 2002-10, the Monday after: report with "not one word of him" or of the boy. [manuscript/book-2-entropy/20-the-room.md:143]
+- 2002-10, the week after: she packs a bag in the bottom of the Suite wardrobe. [manuscript/book-2-entropy/20-the-room.md:147; cf. manuscript/book-2-entropy/01-the-toast.md:23]
+- 2002-12-01 (Sunday), before sunrise, Clay's bed: Clay tells the ring night ("just a Wednesday"); she shuts the blinds, hand stops an inch above the ring, squares the sheets. Present: Lamar, Clay. [manuscript/book-2-entropy/20-the-room.md:15, :153, :155; p1/04:84, p1/04:132]
+- 2002-12-07 (Saturday) referred only: the letter written "at a table in the Suite on the Saturday before I died". [manuscript/book-2-entropy/20-the-room.md:81]
+- 2002-12-08 (Sunday morning) referred only: the lever of her pages in the Suite. [manuscript/book-2-entropy/20-the-room.md:139]
+
+Book 3: nothing in this chapter on Sophie's chain.
+
+#### Book 2 ch 21, *Wait*
+
+- 2002-12-07, the Suite: a man says "years and many and new road" in one sentence. Present: Lamar, the man (Hark). [manuscript/book-2-entropy/21-wait.md:53, :59; manuscript/book-2-entropy/09-the-suite.md:103]
+- 2002-12-13 (Fri), night, the chair: Lamar asks Hark; he says Clay lives. Present: Lamar, Hark. [manuscript/book-2-entropy/21-wait.md:25; manuscript/book-2-entropy/14-carried-out.md:39]
+- 2002-12-13, about four p.m., Clay's front room: "died on a floor two days earlier on purpose" (as of Dec 15). Present: Lamar, Clay. [manuscript/book-2-entropy/21-wait.md:43, :87]
+- 2002-12-14 (Sat), a table: Hark tells her "Wait", "with my report under his hand". Present: Lamar, Hark. [manuscript/book-2-entropy/21-wait.md:105, :143; manuscript/book-2-entropy/14-carried-out.md:95-99]
+- 2002-12-15 (Sun), before light, a room with shutters closed, Dec: Andrew enters the lamplight in a white suit and green tie; hand warm; she does not ask "when". Present: Lamar, Andrew. [manuscript/book-2-entropy/21-wait.md:41-45, :53; manuscript/book-2-entropy/14-carried-out.md:105]
+- 2002-12-15: "he held out his hand, and I have told you I put mine in it" and "I was under" on the Friday (Andrew's three comings: once up a road in the war, once the Friday while she was under, once Sunday). Present: Lamar, Andrew. [manuscript/book-2-entropy/21-wait.md:41, :45]
+- War years, a floor: Andrew names the word, "across a fire when I was twelve or near it". Present: Lamar, Andrew. [manuscript/book-2-entropy/21-wait.md:43, :105, :143; manuscript/book-2-entropy/15-sylvie.md:119-123]
+- Summer 1999 to Dec 2002 ("three years"): dam, the bread, the first night face in his neck. Present: Lamar, Clay. [manuscript/book-2-entropy/21-wait.md:119]
+- 2002-12-03 (Tue), the hill, last of the sun: "I am —" and "a different thing than I was when I tied up at your dam". Present: Lamar, Clay. [manuscript/book-2-entropy/21-wait.md:101; p1/11:257-258; p1/11:173]
+- 2002-12-03, the dam: the number said "eighteen over it". Present: Lamar, Clay. [manuscript/book-2-entropy/21-wait.md:91; manuscript/book-2-entropy/03-the-day-we-skipped.md:101]
+- 2002-12-01, Clay's bed: she says "the word" over him in the dark. Present: Lamar, Clay. [manuscript/book-2-entropy/21-wait.md:151; p1/04:117-118 per the sheet, not re-verified]
+- 2002-12-08 (Sun morning), the Suite: Hark uses her own pages ("on the Sunday morning, with my own pages"). Present: Lamar, Hark. [manuscript/book-2-entropy/21-wait.md:117]
+- Spring 2003, "this room": Hark's visit: the Walk, the girl, the account. Present: Lamar, Hark. [manuscript/book-2-entropy/21-wait.md:27-29, :69]
+- Spring 2003, this room: Andrew's visit: "Many years"; the age question; the word. Present: Lamar, Andrew (Hark had gone). [manuscript/book-2-entropy/21-wait.md:59, :93, :143]
+- Before Nov 2003 (inferred only from header), place withheld: she writes; "I have had that sentence for a year". Present: Lamar. [manuscript/book-2-entropy/21-wait.md:1, :105]
+- Book 2 chain, ch 15-17 (1767 onward): not touched in ch 21 beyond callbacks: "thirteen days and the third of a fourteenth on a floor, and the four days in the house after". [manuscript/book-2-entropy/21-wait.md:87; manuscript/book-2-entropy/15-sylvie.md:49, :61, :89]
+- Ch 18/20 chain: "May 9" not named; "a boy's parents died in a room I stood in" and "people died on docks because of what I wrote on Mondays", one clause each. [manuscript/book-2-entropy/21-wait.md:121]
+- Book 3 (Sophie's chain 1998-2002): nothing. Sophie is "the girl", unnamed. [manuscript/book-2-entropy/21-wait.md:29]
+
+#### Book 3 ch 11, *Through*
+
+Book 2: none (Book 3 chapter; no Lamar chain).
+- 1998, end of the last day in Melancholia, after the door shut, just after the steps: Sophie walks the dark, floor level and dry, humming, no count. Present: Sophie alone. [manuscript/book-3-silence/11-through.md:13-21]
+- 1998, in the dark, then a warm floor: first stop since "not to stop"; the thing, one touch. Present: Sophie alone. [manuscript/book-3-silence/11-through.md:27-33]
+- 1998, a warm room in the rock, then a low hole on hands and knees: out onto a mountainside. Present: Sophie. [manuscript/book-3-silence/11-through.md:39-45]
+- 1998, a cold autumn morning, first light, frost, mountainside: Sophie out in her coat and a dress; second stop on the path; a woman at the top. Present: Sophie, the woman. [manuscript/book-3-silence/11-through.md:53-55, 67-75]
+- 1998, same morning, top of the path: the woman says her name, "I am your aunt", puts her coat on her, shows the wall over fog; they go down the other side to a boat. Present: Sophie, the aunt. [manuscript/book-3-silence/11-through.md:79-109]
+- 1998, "the first weeks", autumn, a table in a house not the fortress: the aunt tells the one death and the law. Present: Sophie, the aunt. [manuscript/book-3-silence/11-through.md:125-133]
+- 1998, "those weeks", the aunt's boat inside the wall: Sophie reads the sign. Present: Sophie, the aunt. [manuscript/book-3-silence/11-through.md:141-145]
+- 1998, "weeks in", autumn, a room, him standing: the track told, her once. Present: Sophie, he. [manuscript/book-3-silence/11-through.md:153-157]
+- 1998, autumn, his room (place unsaid): the paper, six fragments read standing. Present: Sophie, he (at the window). [manuscript/book-3-silence/11-through.md:169-207]
+- 1998, "some weeks" after arrival: she did not touch the wall for some weeks (deferred, ch 14). Present: Sophie. [manuscript/book-3-silence/11-through.md:111]
+- 2002 (year unwritten; "four years" after 1998), "near the end": second touch of the thing, "I was not alone". [manuscript/book-3-silence/11-through.md:31] (the Dec 21 date is the sheet's tie to p3/29:85-88, not stated in this prose)
+- Spring 2003, a fog morning, then after noon, the porch: the writing, two sittings; "four years and a half" of looking at the wall. Present: Sophie. [manuscript/book-3-silence/11-through.md:1, 5, 115, 119, 203]
+- Night since autumn 1998: the music on every night. [manuscript/book-3-silence/11-through.md:211]
+- Dec dates: none stated in the prose.
+
+#### Book 3 ch 12, *The Family*
+
+- Autumn 1998, the cove, first light and lifting fog: Eve rows Sophie (with a bag) onto the lake and past the Park docks inside the wall; people on the docks see them. Present: Eve, Sophie, dock watchers. [manuscript/book-3-silence/12-the-family.md:53]
+- First week on the hill, night: Eve stops in the door of Sophie's room, looks, finds nothing wrong, says it is cold and to keep the lamp lit "so that the house could be found from the water". Present: Eve, Sophie. [manuscript/book-3-silence/12-the-family.md:139-141]
+- First week, the table on the hill: papers with a seal, the name given ("Say it"). Present: Eve, Sophie. [manuscript/book-3-silence/12-the-family.md:17-19]
+- Same week, the table: birthday chosen by Eve; date unsaid. Present: Eve, Sophie. [manuscript/book-3-silence/12-the-family.md:29-31]
+- First morning of school (autumn 1998): Eve leaves her at the bottom of the steps; Sophie stops in the school door alone, goes in, sits at the back by the window. Present: Sophie, a woman teacher, many children. [manuscript/book-3-silence/12-the-family.md:61-67]
+- First weeks, "another day than the paper", Hark's room: the one-sentence rule. Present: Hark ("he"), Sophie. [manuscript/book-3-silence/12-the-family.md:77-79]
+- First autumn, evenings, the hill: Eve tells Sophie the Board's business ("the Board" named once). Present: Eve, Sophie. [manuscript/book-3-silence/12-the-family.md:97]
+- First winter, the table on the hill, lamp lit, window red: Sophie asks "Where did you learn to stop in a door"; Eve answers. Present: Eve, Sophie. [manuscript/book-3-silence/12-the-family.md:107-117]
+- December 2002 (reference), the porch, sun over the mountain: Sophie understands the rule; told "on the porch in December" she keeps what the aunt is from Clay. Present: Sophie, Clay. [manuscript/book-3-silence/12-the-family.md:89, 133]
+- Spring 2003 (sheet's date, comment line only; prose says afternoon, wind on the lake, porch not named as porch in the frame beyond "come out with a coat"): Sophie writes, expects Eve in "in an hour". [manuscript/book-3-silence/12-the-family.md:5, 143; comment manuscript/book-3-silence/12-the-family.md:1]
+- Duration markers: "four years and a half" answered to the name (manuscript/book-3-silence/12-the-family.md:21, 143); body thirteen ("a girl of thirteen") (manuscript/book-3-silence/12-the-family.md:97). No year is numbered.
+
+#### Book 3 ch 13, *The Window*
+
+- Late autumn 1998 (no year given; "a night in late autumn", 13:37), night, fog, the cove path and the room: the aunt brings Sophie up from the cove, lamp unlit, room long empty; the seam opened; Sophie stops in the door, hand on the stone frame; hand flat on rock; "Take your shoes off"; stone sill, hum; she lights the lamp. Present: Sophie, the aunt. [manuscript/book-3-silence/13-the-window.md:13-19, 27, 35-37, 55, 69]
+- First morning, same place: the aunt shows the porch door; fog lifts; Sophie sees the lake and the Park wall's shape. Present: Sophie (the aunt shows the door). [manuscript/book-3-silence/13-the-window.md:131-133]
+- First autumn, at dusk, the window: Sophie looks down at the Park for the boy. Present: Sophie. [manuscript/book-3-silence/13-the-window.md:159-163]
+- First winter, a day: first chalk, the hand on a desk seen at school; the show found one night; the music begun after "the paper in his room". Present: Sophie; the aunt (dish, sound). [manuscript/book-3-silence/13-the-window.md:85-93, 99, 123]
+- 1998 to December 2002: the four years as habits; the lamp lit every dusk; the pine told to four. Present: Sophie; the aunt most evenings. [manuscript/book-3-silence/13-the-window.md:71, 143, 149-153]
+- December 2002, dates not given: the lamp and the wall are "the ones in December I will come to"; wall begun again "since December". Present: Sophie. [manuscript/book-3-silence/13-the-window.md:7, 71]
+- Spring 2003, night, the room, on the bed: Sophie writes this chapter, lamp lit, music not yet on; Laurel's name written in the spring and washed off. Present: Sophie. [manuscript/book-3-silence/13-the-window.md:5-7, 165]
+- Sophie's age: thirteen at the window, first autumn. [manuscript/book-3-silence/13-the-window.md:163]
+- Sophie's earlier life: seven years behind the Melancholia wall and "against a slope of roof" (13:25, 45), and seven years under the red lamp in the other city (13:65). Present: Sophie. [manuscript/book-3-silence/13-the-window.md:25, 45, 65]
+- Long table room, early 19th century (house years about 1804 to before 1807 per p3/ch 2 header): Laurel hums at the stone sill, the pen sounds, Sophie under the table (13:55, 113). Date not stated in ch 13. [manuscript/book-3-silence/13-the-window.md:55, 113; manuscript/book-3-silence/02*.md:51]
+
+#### Book 3 ch 14, *The Boy*
+
+- Autumn 1998 (year never a number; "the first autumn", "some weeks in"), the school path where the wall meets it, an afternoon at the end of the school day: Sophie, thirteen, first sees the boy by his hand let run along the stone; then lays her own hand flat on the wall, the third wall. Present: Sophie, the boy (unaware); the aunt waiting at the dock after. [manuscript/book-3-silence/14-the-boy.md:17-39; "found him at thirteen" 14-the-boy.md:125]
+- First autumn, "every dusk", the porch window with the lamp: she looks for the boy at the Park, does not find him from there. [manuscript/book-3-silence/14-the-boy.md:13]
+- First weeks on this water (1998), his room, standing: told by "the man who tells me things once" that there are two rings. Present: Sophie, that man. [manuscript/book-3-silence/14-the-boy.md:101]
+- First spring (1999, unnamed), school, a desk: friends; "a seat near his"; no scene. [manuscript/book-3-silence/14-the-boy.md:47]
+- Second winter (1999-2000, unnamed): she "knew by the second winter which of the people looking up was him" (the balcony). Present: Sophie at the window; the boy on the balcony unaware. [manuscript/book-3-silence/14-the-boy.md:71]
+- One summer (unnamed, from the sheet's reading summer 1999): the girl "came up the water", already at his side when Sophie sees her; Sophie watches "for three years". [manuscript/book-3-silence/14-the-boy.md:91]
+- Springs (each year), open water, light off: she watches him from the porch. [manuscript/book-3-silence/14-the-boy.md:81-83]
+- Four years (1998-2002): "a long cold clear day"; not afraid for four years. [manuscript/book-3-silence/14-the-boy.md:111-113]
+- Summer 2002 onward: "boards begin again on this water in the summer", "what had been happening on this water since the summer". [manuscript/book-3-silence/14-the-boy.md:121, 125]
+- Sat Nov 30 2002 (the last evening of November; date implied by "the next morning was the first of December"), dusk, the fortress porch above the Park: she watches the boy's boat sit unlit on open water, then its light comes on and it comes in; she sees the balcony empty, goes in, shuts the door in the rock, does not sleep for a long time. Present: Sophie; the boy seen at distance. [manuscript/book-3-silence/14-the-boy.md:117-129] (weekday not in the prose; Nov 30 2002 was a Saturday)
+- Sun Dec 1 2002: "the next morning was the first of December". [manuscript/book-3-silence/14-the-boy.md:129]
+- December 2002 (undated), the porch: she tells the boy she would have stood in it the rest of her life; he said nothing. [manuscript/book-3-silence/14-the-boy.md:111]
+- December 2002 (undated), "a room": Hark tells Clay she let him talk (told after to Sophie). [manuscript/book-3-silence/14-the-boy.md:49]
+- Spring 2003, first light, the porch: the chapter written, one sitting. [manuscript/book-3-silence/14-the-boy.md:5, 131; per sheet and the line-1 comment, not in the prose body] (prose establishes only "First light", "he knows now what he is")
+- Retro points in Sophie's life: told what he was "at eight, at a table, by a woman with both her hands still" (manuscript/book-3-silence/14-the-boy.md:125); "a morning under a table in your house" (14-the-boy.md:113); "every morning of seven years" with her hand on the wall in the other city (14-the-boy.md:25); the wall in fog "at about eleven" (14-the-boy.md:33).
+
+#### Book 3 ch 15, *The Howl*
+
+- Written spring 2003 (inferred from Sophie's chain; the prose gives no year, the header comment says "spring 2003"), the aunt's table on the hill, an afternoon of rain, lamp unlit, aunt out on the water. Present: Sophie. [manuscript/book-3-silence/15-the-howl.md:1, :5, :105]
+- Spring 2000 ("the second spring after I came", fifteen "by the paper"; year in header comment only), the women's room, place withheld ("I will not tell you where"): the oldest woman says her first name and gives her "the other one"; Sophie sits at the back; flower from under glass in a bowl; money said "quietly, once". Present: Sophie, Eve, the old women, the oldest woman. [manuscript/book-3-silence/15-the-howl.md:21, :23, :25-35, :69]
+- Spring 2000, after the room, on the water in rain: Eve rows; tells her "There is a walk" and "You will do it when you are a senior". Present: Sophie, Eve. [manuscript/book-3-silence/15-the-howl.md:41-47]
+- "Some weeks later" (2000): the name first used to her. Present: a woman of the room, Sophie. [manuscript/book-3-silence/15-the-howl.md:35]
+- Spring 2000 ("that spring" / "the next year", 2001): Sophie hears the money named; understands the following year. [manuscript/book-3-silence/15-the-howl.md:69]
+- First winter after arrival (c. winter 1998-99, by "I had been on this water a year and a half" at spring 2000 :21; the winter itself is not dated in this chapter), the aunt's table on the hill: the aunt tells her what the boy was; Sophie spends her once on where Eve learned to stop in a door (ch 12:109-113 per sheet). Present: Sophie, Eve. [manuscript/book-3-silence/15-the-howl.md:21, :69]
+- Three Decembers after spring 2000 ("three Decembers to wait"): Sophie does the walk in white at seventeen. Present: Sophie, the women, one person who finds it strange. [manuscript/book-3-silence/15-the-howl.md:49; Dec 7 2002 by Book 1 p1/27:83-93; the chapter gives no date]
+- A December (Dec 5 2002 by Book 1), the porch: Clay asks what the old women think; Sophie says "they". Present: Sophie, Clay. [manuscript/book-3-silence/15-the-howl.md:91; p1/20:138-158]
+- A December (Dec 21 2002 by Book 1), a porch: Sophie tells Clay what the Machine was; "he kept it". Deferred: "I will give you that in its place". Present: Sophie, Clay. [manuscript/book-3-silence/15-the-howl.md:93; p3/27:283-288]
+- "Four years I have been on it" (arrival 1998 by the sheet's arithmetic; the prose says four years, :79 and :93, and "a year and a half" by spring 2000, :21). Present: Sophie. [manuscript/book-3-silence/15-the-howl.md:21, :79, :93]
+- Some December in the past, "once in my life" argued with the man and won (undated; Book 1 p1/21:195-202 "a Thursday" not cited in prose). Present: Sophie, the man. [manuscript/book-3-silence/15-the-howl.md:73]
+
+#### Book 3 ch 16, *The Girl Who Was Sent*
+
+- Autumn (year not in prose; 1998 per other chapters), Park: Sophie finds the boy, puts her hand on his wall and takes it off. Present: Sophie. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:13]
+- Winter and spring after, school: Sophie sits at the back of his rooms. Present: Sophie. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:13]
+- Summer, dusk, Sophie's porch: Clay's boat comes in with two in it; fair-haired second out first and waits on dock; they go up to the house. Present: Clay, the girl, Sophie watching. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:15-17]
+- That summer, undated: Sophie did not see her arrive; "already there" beside him. Present: Sophie. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:21]
+- By the autumn: the water has a story for the girl; she came "at fourteen" alone in a boat. Present: no one. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:23]
+- First day of school (autumn), school room: the girl at Clay's side; Sophie reads her at the door; sits at back by the window. Present: Sophie, Clay, the girl, boys. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:29-37]
+- First autumn the girl was here, Eve's table: Sophie tells Eve "There is a girl at his side who is looking for me"; Eve: "I know." Present: Sophie, Eve. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:53]
+- Three school years and a half (autumn to Dec 2002), school halls: the girl passes Sophie daily unseeing; hall window once. Present: Sophie, the girl. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:51, 63]
+- Many evenings, the hill and the Brun dock: Sophie sees the two on the dock, her head on his shoulder; the dock lamp comes on; she lights hers. Present: Sophie, Clay, the girl. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:65]
+- Most nights of those years: two lights in the Brun house where there had been one. Present: Sophie from the hill. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:67]
+- December 2002, a room: the girl looks at Sophie, once; deferred, ch 19's. Present: Sophie, the girl. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:91]
+- December 2002, undated, before the look: a week in which Sophie does not see the girl. Present: Sophie. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:105]
+- After the middle of December, the Brun house, "when his house had had me in it some days": Hark tells Sophie three things standing. Present: Sophie, Hark. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:97-103]
+- Spring 2003, the porch at dusk, lamp lit: Sophie writes. Present: Sophie. [manuscript/book-3-silence/16-the-girl-who-was-sent.md:1, 5]
+
