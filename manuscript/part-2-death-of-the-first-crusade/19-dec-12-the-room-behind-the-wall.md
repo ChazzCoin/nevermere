@@ -6,7 +6,7 @@
 
 I had not been in my father's office since the ninth of May.
 
-That is the fact the afternoon stands on. A boy who counts rooms had
+The afternoon stands on that fact. A boy who counts rooms had
 a room in his own house he would not count. It is at the back of the
 ground floor on the lake side, through the door under the stairs,
 and I had walked past that door four times a day for seven months
@@ -27,7 +27,7 @@ My father's drafting table under the lake window, tilted, with a
 sheet still on it under the clips. His stool. The wall of flat
 drawers where the house's drawings live, every plan he ever drew of
 this house and the dock and the balcony and the boathouse, in his
-capitals, because he drew the house the way other men keep a diary.
+capitals, because the drawings of the house were his diary.
 My mother's desk against the inside wall, smaller, with the drawer
 she kept the Board's envelopes in. Two chairs. The smell.
 
@@ -61,8 +61,8 @@ I moved my mother's desk.
 It was not heavy. It had never been heavy; she moved it to sweep. It
 came away from the wall on its own feet and behind it the wall was
 plaster, painted the green she used for the trim, and I put my hands
-flat on it the way the old woman put hers on the table and the way I
-had not put them on the door, and I pushed.
+flat on it, the old woman's hands on the table, the hands I
+had not put on the door, and I pushed.
 
 Nothing.
 
@@ -89,7 +89,7 @@ am, Joel. Weigh what I found against who found it.
 
 The room.
 
-Narrow. The width of the wall it lived in, which is to say two feet
+Narrow. The width of the wall it lived in: two feet
 less a hand, and as long as the office, and lit when I found the
 switch by one bulb my father had wired himself, and lined on both
 long sides, floor to ceiling, with shelves, and the shelves were
@@ -196,8 +196,8 @@ ROYAL.
 What that word was to me before Thursday: a joke. *The royals of the
 Park*, a thing people said about the Bruns, the first house in Laurel
 Park, *the royal family*, with the laugh left in, and my father had
-let them say it and never once said it himself, and I had thought
-that was modesty.
+let them say it and never once said it himself, and I had thought that
+was modesty.
 
 I took the box down. Inside it, no family. Papers in a hand I did not
 know, old, and a sheet on top in my mother's hand, newer, with a list
@@ -221,8 +221,8 @@ as a shape, and I had asked a second question about a girl on a
 porch on a Thursday and had got the form of an answer and not the
 answer, and I stood in a two-foot room with a box that said ROYAL in
 my dead father's hand and the sentence *sworn to the girl* in my dead
-mother's, and the name came up in me the way the voice comes, early,
-and I did not write it down. I am not writing it down here either.
+mother's, and the name came up in me as the voice comes, early,
+and I left it unwritten. I am not writing it down here either.
 Not because I do not have it. Because I do not know what kind of
 page this is, and until I do, she is a girl I have known for four
 years who lets the rest of us talk, and I am going to keep her that.
@@ -261,7 +261,7 @@ Pete's legend at my fire on the first, a man who built this water and
 could not leave it; a stranger on a deck saying the name to the water
 four times; and my father's sheet about a man who did not exist on
 paper and let himself be seen. I put the legend and the sheet side by
-side. That was the first thing. The second thing I thought, and wrote,
+side, and that was the first thing. The second thing I thought, and wrote,
 and believed on the twelfth and for some days after, was that a man
 who does not exist on paper and has been on this water longer than the
 records is the man that *them* answers to. That he was the one. That

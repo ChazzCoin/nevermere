@@ -12,9 +12,9 @@ I woke at six with a hand not on my wrist.
 
 I had woken once before that, at grey, with the hand still closed on
 me, and gone back under, and I am not proud of the second sleep
-either. That is how the twelfth begins, in that order, because for a
-breath, before I had my eyes open the second time, I thought the hand
-that was not there was hers, and I had the Monday feeling, the Suite
+either. So the twelfth begins, in that order, because for a
+breath, before I had my eyes open the second time, I thought the
+hand that was not there was hers, and I had the Monday feeling, the Suite
 feeling, and then I remembered whose hand it had been, and that it
 was gone too.
 
@@ -36,7 +36,7 @@ I saw it, and having a thing from Page on a dock is not the same as
 seeing it. The landing at the top of my stairs, grey, six in the
 morning, and Rachel Snyder standing in the middle of it in her
 clothes and her socks, perfectly still, with her arms at her sides
-and not crossed, which is the first thing I had ever seen her do with
+and not crossed, the first thing I had ever seen her do with
 her arms, and her face turned right. Down the short hall. Toward the
 one door with the painted sign on it.
 
@@ -49,7 +49,7 @@ she will answer you if you speak to her. She did not answer me. I
 said her name again, and she walked.
 
 Not toward me. Right. Down the short hall, in her socks, without a
-sound, the way nobody walks who is awake, and she put her hand flat
+sound, as nobody awake walks, and she put her hand flat
 on the door of the Artare Suite and pushed it, and it went, and she
 went in.
 
@@ -89,8 +89,8 @@ one word.
 
 I said her name a third time, Rachel's, and she woke.
 
-I have seen a person wake standing up now and I do not want to see
-it again. She came back into her face all at once, the way the
+I have seen a person wake standing up now, and once was
+enough. She came back into her face all at once, the way the
 lights came up in the boathouse, and she looked at the wardrobe and
 at the envelope and at me in the door and her arms came up and
 crossed, and she said, "Where —" and then, "Oh," and then, because
@@ -182,13 +182,13 @@ Avenge them.*
 
 ---
 
-That is the letter.
+The letter ends there.
 
-What I did, in order, because the order is the only thing about it I
-am sure of.
+What I did, in order, because the order is all I
+am sure of about it.
 
 I read it once. I read it again with my thumb over the last five
-lines. Then I turned it over, the way you do, and there was nothing
+lines. Then I turned it over, as anyone does, and there was nothing
 on the back, and I looked at the one word under her name.
 
 *Saturday.*
@@ -219,8 +219,8 @@ street had said *them* and I had put it beside the sentence, and
 they were things men had *said*. This was a page. In her hand. With
 a day on it. It did not go in the back pocket of a bag. I sat at
 the writing table in the room they made her with the page in both
-hands and I did the only thing I knew how to do with it, which was
-to add the day to the column.
+hands and I did what I knew how to do with it, and nothing else:
+I added the day to the column.
 
 *Saturday. Wrote this.*
 

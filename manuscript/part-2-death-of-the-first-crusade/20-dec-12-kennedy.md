@@ -8,7 +8,7 @@ Kennedy came at dusk, alone, in the Votolatos' small boat, the
 outboard that lives behind their launch, with one arm, and tied up
 at my dock with her teeth.
 
-That is the whole of her. Eleven stitches and the sleeve pinned, a
+The whole of her is in that. Eleven stitches and the sleeve pinned, a
 boat her father did not know she had taken, up the Limerock past a
 Pinkerton at every Board dock on the one day the Board had asked the
 lake to be home before dark, and the line made fast with her left
@@ -116,7 +116,7 @@ me that week who meant it. "And the second thing."
 
 ---
 
-The scout mission had the shape of nothing happening, which is the
+The scout mission had the shape of nothing happening, the
 shape the whole week had in the places I was looking.
 
 The Fon Brun, low, with the running light on because the Board had
@@ -129,7 +129,7 @@ asked, not refused.
 The Votolato dock at six. The launch in its slip, and the small
 boat's place behind it empty, because the small boat was at my dock
 with a knot in its line made by teeth; the kitchen lit; the Pinkerton
-at the foot of the dock standing the way a post stands.
+at the foot of the dock standing as a post stands.
 We tied up in the dark on the far side of the canal under a willow
 and sat.
 
@@ -204,13 +204,13 @@ and I have had two nights to find a better one.
 Because the room had a box with her name on it. VOTOLATO, in my
 father's capitals, years deep, between TAYLOR and WITTLE, and I had
 stood in front of it at three in the afternoon and not taken it
-down, and I could not tell a girl with eleven stitches that my
+down, and I could not tell a girl, eleven stitches in her arm, that my
 parents had kept a file on her family for longer than she had been
-alive without her asking me what was in it, and I did not know, and
+alive without her asking me what was in it, and I had no answer, and
 I was not ready for a Votolato to be the first person on this water
 I opened that room to.
 
-That is the reason. It is a coward's reason and I am giving it to
+There is my reason: a coward's, and I am giving it to
 you as one. I will open the box tomorrow. I am writing that so that
 you can hold me to it.
 
@@ -232,8 +232,8 @@ when I asked her if *she* did.
 
 And a sheet in my father's hand about a man who did not exist on
 paper and had been seen, and had let himself be seen, and had been
-looked for for years by a man who had every boat on the lake in a
-ledger and could not find one man.
+looked for for years by my father, every boat on the lake in his
+ledger and not one man.
 
 I am not saying they are the same. I did not think so on Thursday
 night and I am not telling you tonight. I had spent a week putting
@@ -251,7 +251,7 @@ fifth. I turned it face up.
 
 ---
 
-That is Thursday.
+Thursday, then.
 
 A girl asleep on her feet at a fork. A letter pinned where nothing
 of hers had ever been, with a day at the bottom. A train in the

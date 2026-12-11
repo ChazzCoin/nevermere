@@ -59,8 +59,8 @@ names, and sit with Fake and say the thing I had not said the night
 before, and somebody whose name Page did not have had done it for me
 in the night, and a Board vice president had done it again at eight
 o'clock while I was reading a letter in a wardrobe, and in my head
-he was still in the dinner jacket he had worn on Saturday, because
-that is the last way I had seen him and I had not been to a place
+he was still in the dinner jacket he had worn on Saturday, because that
+is the last way I had seen him and I had not been to a place
 since where a man wears a coat, and he had done it right, Page said,
 he had sat an hour, and Fake had asked him where his keys were.
 
@@ -142,8 +142,8 @@ Mrs. Zanaty put her hand over the cloth on the seat beside her.
 The Board's dock did not move. Fisher stood. Mr. Votolato stood with
 his hands behind him. I looked at Mr. Votolato while his president's
 name was read and his face did nothing, and I looked at Kennedy
-looking at the dock, and I did not know then what I was looking at
-in either of them, and I am not going to tell you I did.
+looking at the dock, and what I was looking at in either of them
+was beyond me then, and I am not going to tell you otherwise.
 
 "Samuel Lovato."
 
@@ -203,7 +203,7 @@ I am putting down.
 ---
 
 The boats went home. Three hundred boats untying from each other in
-daylight with their lights on, slowly, the way the forty went home
+daylight with their lights on, slowly, as the forty went home
 from the Bend, without a close.
 
 Rachel said, in the bow, not turning: "I'm going home tonight."
