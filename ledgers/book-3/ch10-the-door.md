@@ -186,3 +186,47 @@ Five-gram rerun vs p3/27, p3/29, p3/10, p1/08: the two "went in at two" survivor
   (ch 9:20).
 - Five-gram rerun vs p3/27, p3/29, p3/10, p1/08: the two "went in at two" survivors only (quoted Book 1 line, glossed). Prose
   words 3,165.
+
+## Shape pass (2026-12-10, shape-reviser, #152)
+
+Shapes only. The third fragment in italics, the spoken Since you were two, the CANON? comment, and the pointed lines 10:19 (Ready. That is the word I have turned over, kept whole), 10:31, 10:51, 10:66-70, 10:95 (the glass of water: the way I was taught to tell it, filled, and handed over, kept), 10:109, 10:121 are unchanged in content. No wrong-thing device in this chapter to keep. the way 12 to 1 (10:95). That-is openers 5 to 1 (10:19). the thing 3 to 1 (I am the thing with the letter and the number, 10:17). and I did not 5 to 1 (and I did not lose it, 10:85). which is/was 6 to 1 (which is not to stop a door shutting, 10:113). the only 3 to 1 (the only one of the three of us, 10:121). I think 5 to 0 (My guess is; the reason, as near as I can get it; he knows, I would say). the kind of 2 to 0 (not asking is what he is; a thing like that is what I am). I know now 1 to 0 (Now I know). a woman who 1 to 0 (by one who said each thing once). 10:85 And the thing on the chain is now And the chain, and what was on it. As-substitutes 6 to 10. Prose words 3,165 to 3,153 (minus 0.4 percent).
+
+Before:
+```
+== /tmp/before-b3ch10.md  (3,165 prose words)
+  OVER the way                                12   3.79/1k  (cap 0.6)
+  OVER That is / That was opener               5   1.58/1k  (cap 0.5)
+  OVER the thing                               3   0.95/1k  (cap 0.4)
+  OVER and I did/do not                        5   1.58/1k  (cap 0.5)
+  OVER which is/was                            6   1.90/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  OVER a man/woman who|with                    1   0.32/1k  (cap 0.3)
+  OVER the only                                3   0.95/1k  (cap 0.4)
+  OVER I know now/that                         1   0.32/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  OVER I think                                 5   1.58/1k  (cap 0.3)
+  OVER the kind of                             2   0.63/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+After:
+```
+== manuscript/book-3-silence/10-the-door.md  (3,150 prose words)
+  ok   the way                                 1   0.32/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.32/1k  (cap 0.5)
+  ok   the thing                               1   0.32/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.32/1k  (cap 0.5)
+  ok   which is/was                            1   0.32/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.32/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: none.
