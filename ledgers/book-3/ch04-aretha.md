@@ -140,3 +140,44 @@ Survivors: none. The added passages were run as part of the final pass (0).
 
 ## Post-review fix (2026-12-10, silence-drafter-2, lead's note with reopen #93)
 04:49 "I am in the fourth year of breaking it now" -> "fifth year" (spring 2003 after autumn 1998). Five-gram rerun against p3/27, p3/10: 0. Prose words 3,512.
+
+## Shape pass (2026-12-10, shape-reviser, #149)
+Under `voice/sentence-shapes.md`. No fact, date, count, name or told line changed: Aretha's six rules keep their words ("Find the thing that is wrong", "One bag", "This one is his ... the only one that is a game", the glass of water, "You are not from a year. You are from us", "Asleep"); the one-wrong-thing device kept once, at its source (4:37, the door rule); "the way you would read a line you did not trust" kept at 4:37 and its echo at 4:157 (Sophie's first door), every other "the way" cut; "That is all I have of being carried" (4:129) kept as the chapter's one opener. 4:107 "and I did not" was "the children had them and I did not", not a refusal; now "I had none". 4:9's promise about the name untouched. Prose words 3,512 → 3444.
+
+Before:
+```
+== manuscript/book-3-silence/04-aretha.md (HEAD)  (3,512 prose words)
+  OVER the way                                15   4.27/1k  (cap 0.6)
+  OVER That is / That was opener               7   1.99/1k  (cap 0.5)
+  OVER the thing                               3   0.85/1k  (cap 0.4)
+  OVER and I did/do not                        7   1.99/1k  (cap 0.5)
+  OVER which is/was                            8   2.28/1k  (cap 0.4)
+  OVER the one thing/wrong                     2   0.57/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  OVER the only                                2   0.57/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  OVER as if                                   2   0.57/1k  (cap 0.3)
+  ok   I think                                 1   0.28/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-3-silence/04-aretha.md  (3,444 prose words)
+  ok   the way                                 2   0.58/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.29/1k  (cap 0.5)
+  ok   the thing                               1   0.29/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.29/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  OVER the one thing/wrong                     1   0.29/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.29/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.29/1k  (cap 0.3)
+  ok   I think                                 1   0.29/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: "the one thing/wrong" 1 (0.29/1k): Sophie's device, once a chapter per the rule, here where Aretha teaches it.
