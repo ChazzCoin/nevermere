@@ -9,7 +9,7 @@ from a written copy, the six fragments verbatim; P-18 the sender unsaid; M2-2 no
 we failed" second to last; M2-5 no static; M2-9 (a) the hole unplaced), 100 (nameless women), 91 (no compass bearings), 80
 (Nevermere's Board not "the table": "the people who decide things on this water, who have a name I will give you in its
 place"), 76 (the hum in the dark with no man present; none in the aunt's hearing), 74 (thirteen), 72/72a, 97 (§ D below).
-Prose words (headers and HTML comments stripped): **4,955** (target 4,000-5,000). Whole file by `wc -w`: 5,711.
+Prose words (headers and HTML comments stripped): **4,993** (target 4,000-5,000). Whole file by `wc -w`: 5,749 (after the reopen below).
 
 ## What it holds
 Frame: fog on the lake, the porch, "the first thing I ever saw of this water was fog, from above, and I am above it now"; the
@@ -163,3 +163,17 @@ run 9, third 2 ("X did not say anything", "X am not going to"), fourth 0. Every 
   wants ch 11 wholly innocent of it, cut the clause.
 - **The thing's one touch** in 1998 and "not again for four years": p3/29:85-88 has her palm on it Dec 21; held consistent.
 - Length at the top of the range (4,955 of 4,000-5,000) after trims from 5,453.
+
+## Reopen 2026-12-10 (lead note on #108 from story-editor-2's #109; ruling 112)
+1. The coat: she left Melancholia in her own coat (ch 9:77, 10:31); 11:55 "in my coat and a dress ... not right for a mountainside
+   in frost"; 11:65 "In my coat, shaking"; 11:91 the aunt's coat "over my own".
+2. 11:161 "A track into the woods that nobody rode" (as told in 1998; the December train is Book 1's; where it goes unsaid).
+3. 11:133 the law came for the one death itself, for a few months (p1/17:225-230): "a few years after" cut; the Q/A "For the
+   one death" stands.
+4. 11:53 "The first thing I touched outside was frost" (the thing and the rock wall came first).
+5. 11:65 the trees-and-birds clause cut (P-7, rule 3).
+Ruling 112: she knows, writing in 2003, that the house years were on this lake before there was a city here; "this water" in
+her mouth is the city as she came to it; the book says it once, here, where she first sees the fog: "the water under that fog
+was the water I had been a child beside, in the small house, before there was a city on it, and I did not know that then, and
+there was nothing of the house left on it to know it by". 11:5 "the first thing I saw of the city was fog". Notes: 11:195 "never
+gone out by that hole again"; 11:143 kept; 11:171/197 unchanged. Five-gram rerun vs p3/27, p3/29, p1/17, p3/10: 0 hits (after one more rewording). Prose words 4,993 (wc 5,749)..
