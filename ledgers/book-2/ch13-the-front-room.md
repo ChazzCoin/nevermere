@@ -137,3 +137,78 @@ Survivors: her own spoken lines (p2/23:128-140), unaltered as the spine requires
 - The injection site (inside the left forearm, through the sleeve): hers; Book 1 shows no mark and does not look. Cut to "where I had been shown" if the lead wants no site.
 - His father's good coat on the hall hook since May: texture; cut if Book 1 places the coat elsewhere (p1/25:176-179 has Clay wearing his father's dinner jacket on Dec 7, a different coat).
 - "four minutes and some seconds" against Hark's "a little under five": consistent; the seconds kept.
+
+## Reopen #82 (story-editor's list, lead; 2026-12-10)
+
+- (1) 13:39: the word reached Clay "a minute before I did", not an hour; Hark's "an hour" (ch 12:111) let stand as the one thing she has known him to be wrong about, "on the right side".
+- (2) 13:145: "Everything after the dam that was us was mine ... and that part of it was for nobody else" (ruling 70 and ch 2 stand: the Mondays and May 9 were for them).
+- (3) 13:29: his father's good coat on the hook cut (her letter, p2/17:153-156); "the hooks on the wall".
+- (4) 13:73: the voice heard "from the edge of a quilt on the Monday night, over a clasp" (p2/08:137-145), not the landing; "A finished thing, from the one who had finished it" cut.
+- (5) Bent lifts (ruling 97): the room's reactions reordered to her own order (Page, Kennedy, Huron, Rachel, Clay) and reworded (the hand already inside the coat and still there; a hand up to clear her mouth of hair; stopped talking when the hall floor spoke; already standing; a face with nothing on it yet); 13:41 the couch girl cut to "under a blanket, still"; 13:49 "her face kept whatever it had", "for the space of one breath"; 13:27 the fire "which I could smell before I saw it", "In three years my hand had not been on that door". Count after: 2 (the pin's sound; the place past his shoulder), as before.
+- (6) Fix in place: "a day read"; "I know nothing of what Rachel made"; the cove man and the couch girl cut from 13:77 ("from a letter and from whoever else would tell you"); 13:83 "the morning of it from the letter, which gives the morning and not my part in it".
+- Also: ch 12:149 "the last minute in this book that I will give you the length of" → "the last minute I stood still for" (the countdown here is hers); ch 12:111 "what I had come to say" → "my piece" (three five-grams against p2/14). Logged in ch 12's sheet.
+- Generic five-grams reworded in the same pass (eyes met; eyes on the fire; it stayed unfinished; the voice I keep; beyond anything else; the thing he had promised; door ahead of me; before your eyes).
+- Prose words after: 4056. Rerun (p2/08 added) below.
+
+```
+manuscript/part-2-death-of-the-first-crusade/23-dec-13-the-front-room.md 51
+   X X could not have
+   X am what they are
+   X arcadia X saw X
+   X can't live with X
+   X can't live with it
+   X could not have X
+   X go into house come
+   X have been theirs since
+   X killed X arcadia X
+   X knowing it now X
+   X saw X go into
+   X was going to tell
+   X was not sent for
+   X was sent here X
+   am what they are X
+   arcadia X saw X go
+   are X have been theirs
+   been theirs since before dam
+   before dam X was sent
+   can't live with X knowing
+   come out of it X
+   could not have X told
+   dam X was sent here
+   go into house come out
+   going to tell X X
+   have X told by X
+   have been theirs since before
+   here X was not sent
+   house come out of it
+   into house come out of
+   it X was going to
+   it now X know it
+   killed X arcadia X saw
+   knowing it now X know
+   live with X knowing it
+   not have X told by
+   now X know it so
+   of it X was going
+   out of it X was
+   saw X go into house
+   sent here X was not
+   since before dam X was
+   tell X X could not
+   theirs since before dam X
+   they are X have been
+   to tell X X could
+   was going to tell X
+   was not sent for X
+   was sent here X was
+   what they are X have
+   with X knowing it now
+manuscript/part-2-death-of-the-first-crusade/27-dec-14-the-midnight-ball.md 0
+manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 0
+manuscript/part-2-death-of-the-first-crusade/24-dec-13-the-telling.md 0
+manuscript/part-2-death-of-the-first-crusade/21-dec-13-panorama-cove.md 0
+manuscript/part-2-death-of-the-first-crusade/08-dec-09-the-artare-suite.md 1
+   going to tell X X
+```
+
+Survivors: her own spoken confession, unaltered.

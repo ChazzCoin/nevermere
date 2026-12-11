@@ -148,3 +148,8 @@ manuscript/part-2-death-of-the-first-crusade/14-dec-11-the-basement-table.md 3
    what X had come to
 manuscript/part-2-death-of-the-first-crusade/11-dec-10-the-hospital.md 0
 ```
+
+## Amended with ch 13's reopen (#82)
+
+- 12:149 "and it is the last minute in this book that I will give you the length of" → "and it was the last minute I stood still for" (ch 13 counts the dose down).
+- 12:111 "said what I had come to say" → "said my piece" (three five-grams against p2/14 removed; run 0 0 3 0 0 0 0 0, the three the letter's phrases).
