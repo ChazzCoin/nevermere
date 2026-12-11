@@ -175,3 +175,44 @@ Result: 4496 words; the surviving hits are the quoted Dec 13 sentence only (p2/2
 - 08:31: 'slept there one night ... the Thursday' → 'sat there a day and a night ... the Wednesday night and the Thursday' (ch 4:113-119, 4:151).
 - Ruling 102: header and 08:87, 08:89 'the Board's grey coats' → 'the long grey coats' (the Pinkers, p1/26:28-29); 'the Board had never once followed me' → 'they had never once followed me'. The two greys are not conflated.
 - Sheet lines on the dress corrected to the prose (in her boat all day; brought up at five).
+
+## Shape pass (2026-12-10, shape-reviser, #151)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or told line changed: "I killed him on the Saturday.", the orders as the man said them (no; stay; the Mondays finished; the Brun boy, alone and alive, before the Park Walk), the word not said, Arcadia's words in hers, the body as it fell (p1/28 kept exactly), forty minutes, a quarter to eleven, a little under five hours, before five, "One light. Yours." Pointed lines kept in fact: 8:17 (the engine had a face by the Friday; now "I will add what I did not say in that chapter: the engine ..."), 8:55 (how far they had come since May, a man on my dock), 8:57 (the exit, the word no; "not yet" cost a week; "I said I understood, and that was true, and said nothing else, and that was the training"), 8:127 (the hour on the hands; "the whole of what had been done to me ... a room I will come to"). Every exit (8:27, 8:57, 8:73, 8:129) stays. "That is" openers kept as the bookends, 8:9 "That is the chapter." and 8:149 "That is the Saturday."; "That is the part that is mine" cut (the next two sentences say it). "the way" kept at 8:35 (a floor giving) and 8:83 (a thing off the stern). "the thing" kept at 8:127 ("the thing they were made for"). "and I did not" kept at 8:73 and 8:113. "A boy who tells a woman on her own dock ..." kept once; the three "is a boy who / is a woman who" doublings undone. "the only" kept at 8:79. Prose words 4,499 → 4416.
+
+Before:
+```
+== manuscript/book-2-entropy/08-the-saturday.md (HEAD)  (4,499 prose words)
+  OVER the way                                 8   1.78/1k  (cap 0.6)
+  OVER That is / That was opener               7   1.56/1k  (cap 0.5)
+  OVER the thing                               6   1.33/1k  (cap 0.4)
+  OVER and I did/do not                        5   1.11/1k  (cap 0.5)
+  OVER which is/was                            8   1.78/1k  (cap 0.4)
+  OVER the one thing/wrong                     4   0.89/1k  (cap 0.2)
+  OVER a man/woman who|with                    6   1.33/1k  (cap 0.3)
+  OVER the only                                2   0.44/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/08-the-saturday.md  (4,416 prose words)
+  ok   the way                                 2   0.45/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.45/1k  (cap 0.5)
+  ok   the thing                               1   0.23/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.45/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.23/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
