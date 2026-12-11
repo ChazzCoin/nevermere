@@ -1,6 +1,6 @@
 # Book 2 ch 21 — Wait — continuity sheet
 
-File: `manuscript/book-2-entropy/21-wait.md`. Prose words: 4871. CANON? flags: 6 on the page (Q3 as recommended; 21-A a; 21-D a; Q4 as recommended; ruling 63 / M3-2 b; the header's 21-C a is header only). Forward pointers: 0 (last chapter; ruling 105). Signs nothing. "Joel" nowhere. No numeral in prose.
+File: `manuscript/book-2-entropy/21-wait.md`. Prose words: 4801 (4871 before the #144 reopen). CANON? flags: 6 on the page (Q3 as recommended; 21-A a; 21-D a; Q4 as recommended; ruling 63 / M3-2 b; the header's 21-C a is header only). Forward pointers: 0 (last chapter; ruling 105). Signs nothing. "Joel" nowhere. No numeral in prose.
 
 ## Confession (one line)
 
@@ -88,9 +88,9 @@ Before (first draft, 4,860 words): OVER the way 3 (0.62), That-is opener 5 (1.03
 After (`python3 tools/shapes.py manuscript/book-2-entropy/21-wait.md`):
 
 ```
-== manuscript/book-2-entropy/21-wait.md  (4,871 prose words)
-  ok   the way                                 2   0.41/1k  (cap 0.6)
-  ok   That is / That was opener               2   0.41/1k  (cap 0.5)
+== manuscript/book-2-entropy/21-wait.md  (4,801 prose words)
+  ok   the way                                 2   0.42/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.42/1k  (cap 0.5)
   ok   the thing                               0   0.00/1k  (cap 0.4)
   ok   and I did/do not                        1   0.21/1k  (cap 0.5)
   ok   which is/was                            0   0.00/1k  (cap 0.4)
@@ -163,3 +163,50 @@ Survivors: p2/17 10 grams = her own letter, quoted ("I was wrong to tell you to 
 - Q4: "the people who had been there" is as near as she comes to Hark's directive; the archive's name and the other volumes stay unknown to her (ruling 105).
 - Whether "Nothing else in this book went unplanned" over-claims (the staged death, the May order, the Mondays were planned; the bread, the dam, the neck were not): she means the arranged life against the one unarranged thing; a reader may push on the needle "coming round" as Hark's plan. Her answer is on the page ("He found it there and he used what he found"). Flag for the story-editor.
 - The chapter does not name an exit in six of its ten movements, which are argument and address rather than scene. If the rule is read as one exit per `---` section, the years and the account movements can each take one line.
+
+
+## Reopen #144 (story-editor #145, lead's note; rulings 119, 122)
+
+1. **The count of his comings (21:41)**, one count across ch 14:105, 15:49-53 and here: he came up the road once (ch 15), came for her on the Friday while she was under (ch 14:105, "I was under and saw nothing") and on the Sunday before light. Now: "He has come for me three times, and twice I saw him come, once up a road and once into the lamplight of a room with the shutters closed, before light on the Sunday, and the second is the one with a face in it, and this is what it did."
+2. **Fix in place.** 21:101 "on a hill with the last of the sun going" (p1/11:245, the sun behind her; was "in the dark"). 21:117 "on the Sunday morning, with my own pages" (the Suite, Dec 8: ch 9 header, 10:7, 12:39, 20:143; was "the Saturday"; the two other Saturdays in the chapter are Dec 14, the table and the report, ch 14:95-99, and stand). 21:49 (now 21:55) cites ch 15:91 by its matter, "the chapter about the floor in the war" (done in b39b206; ch 5 is The Girl).
+3. **Ruling 122.** "I" openers 85 of 213 sentences (40%) → 30 (14%), by fronting the object or place ("Who asked: Hark.", "The question was there.", "Of a great many places I have been from, this is not one"), fragments where she is listing counts she lacks ("Whether you know I am alive."), and "you have had from me" for callbacks. Kept on purpose: "I wrote this.", "I took the hand.", "I did not plan you.", "I am a woman who was told to wait", "I am waiting." Short closes 13 (21%), filters 1.9/1k, hedges 1.2/1k. No fact, teller, count, exit, CANON? or quoted line changed; the last line stands.
+4. Ruled by the lead and left as written: 21:91 (the dam number as the sum with the room left out agrees with 16:93, ruling 63); 21:121 ("Nothing else in this book went unplanned") stands as earned.
+
+### Shapes run after the reopen (pasted)
+
+```
+== manuscript/book-2-entropy/21-wait.md  (4,801 prose words)
+  ok   the way                                 2   0.42/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.42/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.21/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.21/1k  (cap 0.3)
+  ok   the only                                1   0.21/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.21/1k  (cap 0.3)
+  ok   I think                                 1   0.21/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+### prose-stats run after the reopen (pasted)
+
+```
+== manuscript/book-2-entropy/21-wait.md  (4,801 prose words, 60 paragraphs, 213 sentences)
+  sentence length: mean 22.5  median 11  sd 24.3   <=5 words 59 (27%)   >=35 words 53
+  sentence openers (top 5): I 30, He 27, The 22, Not 18, It 12   [guide: no opener above ~25% of sentences]
+  dialogue share: 0% of characters
+  paragraphs ending on a sentence of <=6 words: 13 (21%)   [guide: under 25%; past that the aphoristic close is a tic]
+  -ly adverbs: 1.9/1k   filter verbs (I saw/felt/knew...): 1.9/1k   [guides: adverbs under 4; filters under 3]
+  "not X but Y" frames: 1   triads (a, b and c): 4   rhetorical questions in narration: 0
+  hedges (a little, almost, something like, a kind of, somehow, perhaps, rather): 1.0/1k   [guide: under 2]
+  italics: 0   em dashes: 0   semicolons: 0   exclamation marks: 0
+  uncommon words used 4+ times: nothing 16, because 11, window 10, number 9, chapter 8, letter 8, things 8, before 8, cannot 7, person 6, sentence 6, everything 6, spring 6, rather 5, people 5
+```
+
+### Ruling 72a rerun after the reopen (`.claude/scratch/ch21-72rerun6.txt`)
+
+p3/31 0, p3/30 0, p3/01 0, p2/17 10 (her letter, quoted), p1/04 0, p1/11 8 (her hill line, quoted), p2/24 0, p3/27 0, p3/09 0, p2/23 0, p1/10 0. Unchanged from the first commit.
