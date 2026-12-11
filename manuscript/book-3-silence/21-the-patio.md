@@ -60,7 +60,7 @@ The man in the white suit. I said his name, which I had never said aloud either,
 
 ---
 
-He asked a good deal that morning, and the last two things he asked were the right two.
+He asked a good deal that morning, and two of the last things he asked were the right two.
 
 Why that day. Because the man had said not before the second time, and the first time had been at a door and he had not known it, and the second on the hill of cut grass and he had, and I had kept a foot off him four years, buttoned to the chin, and would have gone on keeping it the rest of my life. It is in the part before this one. On the porch it was said aloud, to him, and he did not argue with it.
 
@@ -114,7 +114,7 @@ The warmth came up to meet us as it had come up to meet me once, on my face firs
 
 What I came out of.
 
-At thirteen, in the dark, I climbed out of something, and have said almost nothing else about it, and am saying almost nothing else now. It stood there warm as a hand, with nothing lit on it and nothing moving, and he walked its length with his lantern up and kept his hand off it, and I laid mine on it. Palm flat, eyes shut, as I touch stone, and it was not stone, and here is why. The last time that metal had been under my hand I was thirteen years old and climbing out of it into a warm dark with a bag on my shoulder and two women behind me under a city, and in four years and a half on the hill above it I had never once put my hand back, and I wanted to know whether it was still the same warm. It was. Then I said, not to him, that this was mine, the one I had climbed out of, and he put the sentence with the others and did not make it bigger than it was.
+At thirteen, in the dark, I climbed out of something, and have said almost nothing else about it, and am saying almost nothing else now. It stood there warm as a hand, with nothing lit on it and nothing moving, and he walked its length with his lantern up and kept his hand off it, and I laid mine on it. Palm flat, eyes shut, as I touch stone, and it was not stone, and here is why. The last time that metal had been under my hand I was thirteen years old and climbing out of it into a warm dark with a bag on my shoulder and two women behind me under a city, and in four years and a half on the hill above it I had never once put my hand back, and I wanted to know whether it was still the same warm. It was. Then I said, not to him, that I had come out of this one. The sentence went in with his others, and he did not make it bigger than it was.
 
 ---
 
@@ -134,17 +134,17 @@ Then he came and stood by me, a shoulder's inch between us, and neither of us to
 
 The ring moved against me, once, under the coat, and my hand went up to the chain and lay on it, and I knew from where his eyes were that his had moved too. Then a sound, deeper than the first door had made, and not from the floor at all. It went through me, and the side of me nearest him had it first. Then the door was not a wall any more, and there was a lit room where there had been none.
 
-I am giving you less of that room than there was. Shelves in the rock. Bound things. Glass. A long table under glass, and my eyes stayed off it, because the city I knew would not be under it. And the air, with none of this water in it.
+I am giving you less of that room than there was. Shelves in the rock. Bound things. Glass. A long table under glass, and my eyes stayed off it, because the city I knew would not be under it.
 
 Two things in that room were mine, and you will have those.
 
-The doorframe behind us was cut with marks, going round it as a vine goes round a post, and among them, over and over, the one the boy once called a bird's foot. Yours. I told him whose, and that I had learned it off you as I had learned the humming, and that fright put it on my wall, and what it means, as near as it can be got in a tongue you did not write in. I have told you in this book which mark on my wall was yours. That night I stood under a door you had drawn before this city had a stone to it and saw your mark a hundred times in your own hand, and it was the nearest I have come, on this water, to a thing I do not do.
+The doorframe behind us was cut with marks, going round it as a vine goes round a post, and among them, over and over, the one the boy once called a bird's foot. Yours. I told him whose, and that I had learned it off you as I had learned the humming, and that fright put it on my wall, and what it means, as near as it can be got in a tongue you did not write in. I have told you in this book which mark on my wall was yours. That night I stood under a door you had drawn before this city had a stone to it and saw your mark in your own hand.
 
-A shelf, low, by the door, with a plate on it, and one word on the plate, in letters that were not his and were not mine. It was the word I had said on the porch that morning. I went to it and laid my hand on the stone beside the plate, with my eyes shut, and he turned his back on me and on it and kept it turned until I had finished, and I have thanked him for that in the one way I thank anyone, by not saying so. The word is not going down here. It is on the plate. It has somewhere to be.
+A shelf, low, by the door, with a plate on it, and one word on the plate, in a hand that was neither of ours. It was the word I had said on the porch that morning. I went to it and laid my hand on the stone beside the plate, with my eyes shut, and he turned his back on me and on it and kept it turned until I had finished, and I have thanked him for that in the one way I thank anyone, by not saying so. The word is not going down here. It is on the plate. It has somewhere to be.
 
 ---
 
-We left the door open. Out past what I had come out of, and up the quarter mile with the floor changing back under our boots, and through the hall and the front door, and the far shore lit and empty, and the Park a mile of small lights across the water, the wall carrying its column of them, and the cold on the slip with iron in it, and I was glad of the iron, because it meant this water. I was humming. He has told me so. I did not know it. He said the settled word, and I gave it back.
+We left the door open. Out past what I had come out of, and up the quarter mile with the floor changing back under our boots, and through the hall and the front door, and the far shore lit and empty, and the Park a mile of small lights across the water, the wall carrying its column of them, and the cold on the slip, this water's cold, and welcome. I was humming. He has told me so. I did not know it. He said the settled word, and I gave it back.
 
 ---
 
@@ -154,7 +154,7 @@ Sunday, the dock, in one paragraph, because the dock is his to end and not mine.
 
 Spring.
 
-The lake is up and the Park is at its morning and the lamp is lit behind me, and when this is done it goes to a shelf, low, by a door, in a room under the far shore where none of this water's smell reaches. He does not know yet what that shelf is for. I do. I have known since I was small enough to sit under a table and hear two women not say a thing.
+The lake is up and the Park is at its morning and the lamp is lit behind me, and when this is done it goes to a shelf, low, by a door, in a room under the far shore where none of this water reaches. He does not know yet what that shelf is for. I do. I have known since I was small enough to sit under a table and hear two women not say a thing.
 
 I said at the start that three walls in my life were built to the sentence you said to the man, and that I had touched all three, and that two still stand. One is behind me, with a lamp in its window. One is two miles off across the water, grey, with the lights off it now and the Park inside it at its morning, and I have stopped giving it the glance. The third is in the ground, with the two women and the people who knew where it stood, and where that is I do not know, and I have stopped asking the lake.
 

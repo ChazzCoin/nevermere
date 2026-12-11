@@ -16,7 +16,7 @@ here", "The word is not going down here"; the card's 3,500-4,500 governs the len
 me" is literal), 72/72a, 97 (§ D below), 80 (no Board: "the people who decide things"), the ch 1 frame (nothing of his book claimed:
 "He has it, in his order"; "He has given you less of that room than he saw, and said why" is his telling to her and to the dock,
 not his pages: see Open).
-Prose words (headers and HTML comments stripped): **3,988** (card target 3,500-4,500; first draft 4,126). Whole file by `wc -w`: 5315.
+Prose words (headers and HTML comments stripped): **3,941** (card target 3,500-4,500; first draft 4,126). Whole file by `wc -w`: 5268.
 
 ## What it holds
 Frame: spring morning on the porch, hand on the low wall, the lamp lit two nights (ch 1:11), the last part written where it
@@ -288,3 +288,70 @@ Shapes 0 OVER (the recast's two "which is" and a second "the one thing" reworded
   italics: 0   em dashes: 0   semicolons: 2   exclamation marks: 0
   uncommon words used 4+ times: because 26, nothing 16, before 12, morning 10, things 9, nobody 8, sentence 7, second 7, people 6, knowing 6, looked 6, happened 5, another 5, everything 5, keeping 5
 ```
+
+## Third reopen (story-editor-2's re-check of 7b9e24d, #167 PASS with four fix-in-place and one note; lead's note on #130; ruling 133; 2026-12-10)
+
+Every fix made in place; no scene, count, hour or kept thing changed. Lines are the chapter's after the edit.
+
+1. **21:63** "the last two things he asked were the right two" → "two of the last things he asked were the right two". His name
+   comes after (21:85; p3/27:373 "What's my name."), so the two that pulled were not the last two.
+2. **Ruling 133 (smelling is Clay's).** Three of my smell beats cut: 21:147 "with iron in it, and I was glad of the iron, because
+   it meant this water" → "this water's cold, and welcome"; 21:137 "And the air, with none of this water in it." cut, the paragraph
+   now ends on the table; 21:157 "where none of this water's smell reaches" → "where none of this water reaches". Kept under the
+   ruling's own exception: 21:161 "it smells of nothing" (the stone; the ruling names it as hers). Kept: 21:109, where the smell is
+   reported as his act ("he stopped once and breathed the rock ... he had the smell and the smell was enough"), not as hers.
+3. **21:117** "that this was mine, the one I had climbed out of" → "that I had come out of this one" (p3/29:85 "I came out of this
+   one."). First recast "this one, and he put the sentence" five-grammed on p3/29 (`out of this one X`); now "this one. The sentence
+   went in with his others, and he did not make it bigger than it was."
+4. **21:141** "a hundred times" dropped (Book 1 has "over and over", already in the sentence before); the sentence ends at "your
+   own hand". The cut crying does not come back by indirection: "and it was the nearest I have come, on this water, to a thing I do
+   not do" is gone.
+5. **21:143** "in letters that were not his and were not mine" → "in a hand that was neither of ours".
+
+Five-gram: the first pass at (2) "and I was glad of it. I was humming" hit p3/29 twice (`X was glad of it`, `was glad of it X`);
+"and welcome" instead. 3,988 → 3,941 words.
+
+### Ruling 119 run (after)
+
+```
+== manuscript/book-3-silence/21-the-patio.md  (3,941 prose words)
+  ok   the way                                 2   0.51/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.25/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        0   0.00/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.25/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+0 OVER.
+
+### Ruling 122 run (after)
+
+```
+== manuscript/book-3-silence/21-the-patio.md  (3,941 prose words, 63 paragraphs, 178 sentences)
+  sentence length: mean 22.1  median 16  sd 19.1   <=5 words 37 (20%)   >=35 words 40
+  sentence openers (top 5): I 33, The 32, He 21, It 16, Then 9   [guide: no opener above ~25% of sentences]
+  dialogue share: 0% of characters
+  paragraphs ending on a sentence of <=6 words: 9 (14%)   [guide: under 25%; past that the aphoristic close is a tic]
+  -ly adverbs: 1.0/1k   filter verbs (I saw/felt/knew...): 2.3/1k   [guides: adverbs under 3; filters under 3]
+  "not X but Y" frames: 0   triads (a, b and c): 7   rhetorical questions in narration: 0
+  hedges (a little, almost, something like, a kind of, somehow, perhaps, rather): 1.3/1k   [guide: under 2]
+  italics: 0   em dashes: 0   semicolons: 2   exclamation marks: 0
+```
+
+I openers 33 of 178 (18.5%), under the quarter without workarounds. The two semicolons: one in the HTML header comment, one in the
+lead's own keeper wording at 21:93 (second reopen), left as ruled.
+
+### Ruling 72 run (after)
+
+Against p3/27, p3/28, p3/29, p3/30, p3/31: 0, 0, 0, 0, 0. **TOTAL hits: 0**, 3,941 prose words.
