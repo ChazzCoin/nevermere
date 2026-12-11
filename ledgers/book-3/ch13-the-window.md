@@ -177,3 +177,47 @@ Survivors: none.
   "and looked at them"; 13:113 the teller dropped ("I know now, and the word for it is not an English word").
 - **Ruling 72 rerun** (p1/19, p1/20, p3/10, p3/29, p3/27): two new grams from the first pass ("there was seam in rock", "our
   letters most of them", both p1/19) reworded; TOTAL hits 0; prose words 3,915.
+
+## Shape pass (2026-12-10, shape-reviser, #152)
+
+Shapes only. The spoken Take your shoes off, the CANON? comment, and the pointed lines 13:15, 13:65, 13:67, 13:69 (the rock took the red as the stone of the other wall took the fog, by not taking it), 13:79, 13:85, 13:89 (the hand I was taught in the other city, which is small and goes straight up and does not lean, kept whole), 13:111, 13:113, 13:123, 13:131, 13:141 (the seam: It is where I came in; the room's one secret), 13:143, 13:151 are unchanged in content. Every object the boy saw Dec 5 stands as drafted. The one counted device hit is the sill, the one thing in the room I did not expect (13:53), kept; found nothing wrong at 13:151 runs uncounted. the way 10 to 2 (I watch it the way the woman in the door looked at a room, 13:101; I learned it the way I learned the tune, 13:113). That-is openers 3 to 1 (That was the first thing on the wall, 13:93). the thing 3 to 1 (inside the thing itself, 13:25). and I did not 8 to 1 (and I did not find him from the window, 13:161). which is/was 7 to 1 (13:89). the one thing 3 to 1 (13:53). the only 2 to 1 (the only wooden sill I ever had, ch 5:111). I know now 2 to 0 (known to me now and not then; Now I know). As-substitutes 3 to 8. Prose words 3,915 to 3,877 (minus 1.0 percent).
+
+Before:
+```
+== /tmp/before-b3ch13.md  (3,915 prose words)
+  OVER the way                                10   2.55/1k  (cap 0.6)
+  OVER That is / That was opener               3   0.77/1k  (cap 0.5)
+  OVER the thing                               3   0.77/1k  (cap 0.4)
+  OVER and I did/do not                        8   2.04/1k  (cap 0.5)
+  OVER which is/was                            7   1.79/1k  (cap 0.4)
+  OVER the one thing/wrong                     3   0.77/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  OVER the only                                2   0.51/1k  (cap 0.4)
+  OVER I know now/that                         2   0.51/1k  (cap 0.15)
+  ok   as if                                   1   0.26/1k  (cap 0.3)
+  ok   I think                                 1   0.26/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+After:
+```
+== manuscript/book-3-silence/13-the-window.md  (3,877 prose words)
+  ok   the way                                 2   0.52/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.26/1k  (cap 0.5)
+  ok   the thing                               1   0.26/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.26/1k  (cap 0.5)
+  ok   which is/was                            1   0.26/1k  (cap 0.4)
+  OVER the one thing/wrong                     1   0.26/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.26/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.26/1k  (cap 0.3)
+  ok   I think                                 1   0.26/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: the one thing/wrong 1 (the sill is the one thing in the room I did not expect, 13:53, the device).
