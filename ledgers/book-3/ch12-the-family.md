@@ -8,12 +8,12 @@ boy, 1998; M2-15 (a) the rule given with the boy in 1998; M2-2 no year; Q5 said 
 this is not telling the boy; "aunt" true), 100 (the two women nameless), 80 (Nevermere's Board named once as this water's,
 never "the table" of the other city), 77 (the chair is his by way of her; hand on stone only the frame's habit), 11 (Clay's
 class: school and year unsaid), 99 (no scene with the boy; he is left out by name and by sight), 72/72a, 97 (§ D below).
-Prose words (headers and HTML comments stripped): **4,131** (target 3,500-4,500). Whole file by `wc -w`: 4,778.
+Prose words (headers and HTML comments stripped): **4,096** after the reopen below (4,131 at 208944b; target 3,500-4,500).
 
 ## What it holds
 Frame: wind on the lake, the porch, the coat from the top of the path still worn ("nobody on this water has ever asked me
 where I got it"); the aunt's secret promised last. **The name:** her first name kept ("it came out of three places with me");
-the other name given at a table in the aunt's house at the water, papers with a seal, "That is who you are here. Say it";
+the other name given at the table on the hill in the first week, papers with a seal, "That is who you are here. Say it";
 answered to for four years and a half, never hers, "put over me, the way the coat was"; *Eve* once ("as I said the other two
 once"); "the only family that name has ever had on this water is the two of us". **The birthday:** asked, none; the women's
 "not from a year" told; the aunt says a day, "That one. It is a good day. Nobody will ask you about it"; the date withheld;
@@ -21,7 +21,7 @@ once"); "the only family that name has ever had on this water is the two of us".
 her people; she was taught it and said it twice to children; not repeated ("it is not true, and I have put nothing in this book
 that is not true"); its shape only (dead people, no city, no wall, "exactly the right amount" of sadness), made long before she
 came. **How we came onto the water:** the boat from the cove in lifting fog, past the docks at first light, seen; "The aunt,
-and the girl who came with her, by boat"; the aunt did not row as the woman with the lamp did; the hill bought, a paper in
+and the girl who came with her, by boat"; the hill bought, a paper in
 order, "Everything about her was in order ... the same thing" as the path. **The school:** the first morning; the aunt stops at
 the bottom of the steps; Sophie stops in the door alone (the second school door of her life), finds the wrong thing ("it was
 me"), goes in differently, the back by the window ever since; being the chair "for good"; the colour of her eyes; "put on this
@@ -30,8 +30,8 @@ part"). **The sentence (M2-11, M2-15):** in his room, the first weeks, another d
 this water. You are to find him. When you have found him you are to stay near him and not tell him what he is until he has
 felt it twice."; which boy not asked (her once spent on the track, and his ordering of the two "a kindness ... also a way of
 making sure"); what the boy was not asked (told at eight); "Felt what." / "You will know it when he does."; kept four years;
-understood "on a porch, in December, with the sun coming over the mountain". **The aunt:** the house at the water then the hill;
-she comes up most evenings and talks ("she tells me everything ... it started then"); the Board named once; her questions she
+understood "on a porch, in December, with the sun coming over the mountain". **The aunt:** the house on the hill is hers, the room Sophie's (ruling 114);
+she sits at the table in the evenings and talks ("she tells me everything ... it started then"); the Board named once; her questions she
 knows the answers to; her door-look, smaller than the woman who carried me's, "Nobody here stops in a door to look"; "where did
 you learn that". **The first winter:** the table on the hill, the lamp lit; "Where did you learn to stop in a door" as her once
 with the aunt; the look from the inside; the one sentence: "In the same house you did, from the same woman, a long time ago,
@@ -65,11 +65,11 @@ the room itself held for ch 13.
 | Ch 3:9-13, 43: he tells things standing, in order, once, "the way to the next street" | `03-the-rubble.md` | "This was one sentence and it was in that voice" |
 | Ch 4:49, 107-113, § the chair | `04-aretha.md` | The birthday given and not hers; "not from a year, I was from them" retold to the aunt; the chair's lineage; the colour of her eyes |
 | Ch 5:67: the woman with the lamp stopping in the school door for her | `05-the-other-wall.md` | "the second time in my life I was taken to a school door and the first time I stood in it alone" |
-| Ch 9: the woman with the lamp's rowing; "so the house can be found from the water" | `09-two-women.md` | The aunt rows otherwise; the aunt's "keep the lamp lit, so that the house could be found from the water" as the last tell |
+| Ch 9: the woman with the lamp's rowing; "so the house can be found from the water" | `09-two-women.md` | The rowing comparison cut in the reopen (no new tell); the aunt's "keep the lamp lit, so that the house could be found from the water" as the last tell |
 | Ch 11: "I know now how she knew. It is the next part, and it is hers"; "There was nothing wrong in her"; her once with him on the track; the coat | `11-through.md` | Paid: the one sentence; the "nothing wrong" explained; the once spent before the sentence; the coat worn still |
 
 ## New assertions (CANON? or texture)
-- **P-23 (ruled):** the aunt alone is the family; the surname hers, given with papers at a table in her house at the water; a
+- **P-23 (ruled):** the aunt alone is the family; the surname hers, given with papers at the table on the hill in the first week; a
   birthday chosen ("It is a good day. Nobody will ask you about it"), date unsaid; the water's story not repeated, its shape
   given (dead people, no city, no wall); the arrival by boat seen from the docks; the hill bought, "a paper ... in order".
 - **P-22 (ruled):** the aunt's one sentence at the table on the hill in the first winter, in answer to Sophie's once with her
@@ -79,8 +79,8 @@ the room itself held for ch 13.
   unknown and never asked.
 - **M2-11 (a):** his sentence in his room in the first weeks, no name; **M2-15 (a):** the rule inside the same sentence; "Felt
   what." / "You will know it when he does." CANON? for the wording.
-- The aunt's manner: questions she knows the answers to; a small door-look, "less time than it takes to say a name"; up the path
-  most evenings with something hot; "Everything about her was in order". Texture.
+- The aunt's manner: questions she knows the answers to; a small door-look, "less time than it takes to say a name"; at the table
+  in the evenings with something hot; "Everything about her was in order". Texture.
 - The aunt's last tell: "keep the lamp lit, so that the house could be found from the water" in Sophie's first week on the hill.
   Texture, load-bearing for the reader, unremarked by Sophie beyond the face turned to the rock.
 - The aunt's first house "at the water", lived in "for a short time before the hill". Texture (P-24: the hill from the first
@@ -154,8 +154,25 @@ X", "it X am going to"), third 0. Every "I am not going to" reworded. Survivors:
 - **"In the same house you did, from the same woman, a long time ago, because I was you."** The one sentence; the spine asked
   "once, plainly". If the lead prefers Sophie's own words for the fact rather than the aunt's, the sentence after ("she is on
   this water in two bodies") already carries it and the quoted line can go.
-- **The aunt's first house "at the water"** and "a short time before the hill" are new; P-24 has her on the hill in the first
-  weeks. Consistent; reversible to the hill from the first night.
+- ~~The aunt's first house "at the water"~~ cut under ruling 114 (reopen below): the aunt lives on the hill from the first
+  night; no second house.
 - **"at a table with eleven old women"** reaches forward to the Ball (p1/26) in one clause; Movement III's chapter owns the
   scene. Cut to "at tables" if the lead wants no forward touch.
-- Length mid-range (4,131 of 3,500-4,500).
+- Length mid-range (4,096 of 3,500-4,500).
+
+## Reopen (lead note on #110, after story-editor-2's #111 review; ruling 114)
+- **(1) 12:125** the door-look's house: "I was looked at in it for seven years ... one child in that house" → "I knew the houses that
+  look came from, because I had watched it from under a table in one and from the floor of the other for three years, and there had
+  been one child in those houses" (ch 1:55, 4:37, 4:77: Laurel's house and the small house, the house years).
+- **(2) 12:97** "the table she sat at" → "the table she sits at now"; the seat's date unsaid (ruling 114).
+- **(3) Ruling 114:** the aunt lives on the hill. 12:17 the papers given "at the table on the hill, the first week" (was the house at
+  the water); 12:97 "The house on the hill was hers and the room in it was mine, and in the evenings, that first autumn, she sat at
+  the table" (was "her house at the water for a short time ... came up to the hill most evenings ... by the path"); 12:107 the hot
+  dish "that she had made" (was "brought up the path"); 12:143 the close "she will be in from the water in an hour with something
+  for the table" (was "up the path"). Ch 13's matching lines (13:79, 123, 141, 151) wait on their own reopen.
+- **(4) 12:23** "as I said the other two once" → "as the two women said each other's once, across a table" (ruling 100: only ch 9
+  has the names, in the women's mouths).
+- **Notes ruled:** 12:55 the rowing paragraph cut; 12:85 "the way the water comes up in spring ... telling me it was spring" → "the
+  way the first frost comes, on a morning nobody chose ... telling me it was the morning" (ruling 106 adjacency); 12:143 the lamp
+  line stands; 12:67 stays.
+- **Ruling 72 rerun** (same five files): TOTAL hits 0; prose words 4,096.
