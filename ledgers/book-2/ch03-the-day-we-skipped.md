@@ -137,3 +137,28 @@ After:
   ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
 ```
 Kept over cap: "the only" 3 (0.52/1k): all three are Book 1 dialogue in indirect speech, "the only one we had" (p1/09:122 "It's the only one we've got"), "the wrong person to ask and the only one who could tell you" (p1/11:255), "the only thing that ever has" (p1/11:268); every other "the only" (seven) is gone.
+
+## Reopen (2026-12-10, shape-reviser, #150 after the #154 spot check)
+
+3:181 restored to the identity sense: 'I was not someone who had broken a rule' (the pass's 'I had not broken a rule' asserted as fact what ch 2:9 and ch 18:93 contradict). The eight 'the one <noun>' hits recast as plain statements, no swap: 3:15 'it held one lie'; 3:55 'the day we were skipping'; 3:101 'In three years on this water I slipped once, there, and I slipped to you'; 3:103 'you, of everyone I have ever known, could wait for a dam'; 3:111 'where, alone on this lake, I had not been sent'; 3:115 (Sophie's device) 'what in three years on this water I had chosen for myself'; 3:121 'on the day I had decided'; 3:129 'the dark is where, in this book, I can say it straight'. 5,725 to 5,705 words. Run under the fixed tools/shapes.py (case-insensitive, swap patterns counted):
+```
+== manuscript/book-2-entropy/03-the-day-we-skipped.md  (5,708 prose words)
+  ok   the way                                 3   0.53/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.35/1k  (cap 0.5)
+  ok   the thing                               2   0.35/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.35/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.18/1k  (cap 0.3)
+  OVER the only                                3   0.53/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    0   0.00/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              2   0.35/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: the only 3 (3:55, 3:177, 3:183: Book 1 Ep 3 lines, p1/09:104, p1/11:247, p1/11:265, indirect).
