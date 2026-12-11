@@ -4729,3 +4729,649 @@ On-page reality of the new volumes, folded by the keeper from the chapters and t
 | Character | Knows? | Learned | Believes | Notes |
 |---|---|---|---|---|
 | Sophie | Yes | Told by Aretha at the table, late, Alicia gone up, lamp left lit (manuscript/book-3-silence/05-the-other-wall.md:41) | | Words given in ch 3, not repeated here (manuscript/book-3-silence/05-the-other-wall.md:41) |
+
+---
+
+### Book 2 chapters 11-16 and Book 3 chapters 6-10 (Lamar, Sophie)
+
+Folded by the keeper from the chapters and their sheets (`ledgers/book-2/`, `ledgers/book-3/`), same shape as the block above. Cites are full paths.
+
+#### Book 2 ch 11, *A Quarter to Five*
+
+##### Secret: the engine and the boy at the window (Dec 10, 7:10 a.m.)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Knows the engine is Matt Smith's, driven wrong; does NOT know what he came to say | Dec 10, ~7:10 a.m., by ear, awake on Clay's chest in the east room (manuscript/book-2-entropy/11-a-quarter-to-five.md:15-19) | none; "a boat with a dead person somewhere behind it" is her inference from the way it is driven (manuscript/book-2-entropy/11-a-quarter-to-five.md:17); "no hull had come for me in the night" (manuscript/book-2-entropy/11-a-quarter-to-five.md:19) | Says "It's Matt." at the window without turning (manuscript/book-2-entropy/11-a-quarter-to-five.md:23-25); Book 1 doubles p2/09:34-38 |
+| Clay | Learns Mrs. Smith is dead from Matt | Dec 10, on the dock then the kitchen (manuscript/book-2-entropy/11-a-quarter-to-five.md:29-41; Book 1 p2/09:75) | n/a | Lamar gets Matt's account only second-hand: five in the morning, the kitchen, his father, the Board and the family there (manuscript/book-2-entropy/11-a-quarter-to-five.md:41) |
+
+##### Secret: who was in the Smith kitchen at five / any tie to Mrs. Smith
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | No | Never told; "I have not been told" (manuscript/book-2-entropy/11-a-quarter-to-five.md:43) | none | Says she wrote the Smith household into her Monday reports, as every house on the Limerock, and does not know what was done with any report (manuscript/book-2-entropy/11-a-quarter-to-five.md:43) |
+
+##### Secret: the shooter's boat
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | No | Dec 10, ~4:45 p.m., heard it from the north, no light; "this was none of them, or one of them in a hand I had never heard on it"; no name given "then or since" (manuscript/book-2-entropy/11-a-quarter-to-five.md:71-73) | none | Page placed the engine a breath before Lamar did (manuscript/book-2-entropy/11-a-quarter-to-five.md:73) |
+
+##### Secret: Pete Mart missing
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Knows he is missing; not where | Counted eight at the Smith house by ten a.m. Dec 10 and noticed the ninth absent; said nothing (manuscript/book-2-entropy/11-a-quarter-to-five.md:61); "nobody had ever spoken his name to me as anything but a boy with a stick on a dock" (manuscript/book-2-entropy/11-a-quarter-to-five.md:61) | none | Withholds the noticing from Clay all day: "the second thing in this chapter I will not ask you to forgive" (manuscript/book-2-entropy/11-a-quarter-to-five.md:61); reaffirmed at ten p.m. (manuscript/book-2-entropy/11-a-quarter-to-five.md:157) |
+| Rachel | Knows he is missing | Dec 10, ten p.m., hospital corridor; says "Where's Pete" twice (manuscript/book-2-entropy/11-a-quarter-to-five.md:151-153; Book 1 p2/11:219, 226) | n/a | Lamar: she "said the name nobody else had spoken" (manuscript/book-2-entropy/11-a-quarter-to-five.md:157) |
+| Ron | Says he last saw Pete the Friday | Dec 10, ten p.m., earphones out, fist closed (manuscript/book-2-entropy/11-a-quarter-to-five.md:155; Book 1 p2/12:27-38) | n/a | Lamar adds no inference (manuscript/book-2-entropy/11-a-quarter-to-five.md:155) |
+
+##### Secret: Ron counts ("Eleven")
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Notes only that he counts too | Dec 10, ~5:00 p.m., on the dock, Ron says "Eleven" to nobody; "so he counts too. I put it away." (manuscript/book-2-entropy/11-a-quarter-to-five.md:105) | none stated | Nothing more; deferred to "the next chapter" (manuscript/book-2-entropy/11-a-quarter-to-five.md:125) |
+
+##### Secret: Mr. Votolato not asking
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Sees "a father who did not ask"; unnamed | Dec 10, ~6:45 p.m., corridor (manuscript/book-2-entropy/11-a-quarter-to-five.md:125) | none | "What I learned later about two of the people in that corridor" is withheld to the next chapter (manuscript/book-2-entropy/11-a-quarter-to-five.md:125) |
+
+##### Secret: Mr. Wittle's look
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Reads recognition, "a man looking at a piece of work when he knows the trade it was done in"; "What he was, that night, I had no notion" (manuscript/book-2-entropy/11-a-quarter-to-five.md:131) | Dec 10, ~7:20 p.m., corridor (manuscript/book-2-entropy/11-a-quarter-to-five.md:127-131) | none | Clay's porch and Sophie's word not on her page |
+| Mr. Wittle | Looks at Lamar after Clay says she showed him where (manuscript/book-2-entropy/11-a-quarter-to-five.md:127-129) | same | n/a | Words "Go home" are Clay's; Lamar says "You have what he said" (manuscript/book-2-entropy/11-a-quarter-to-five.md:127) |
+| Lamar | Was "told on the Saturday to bring you alone and alive" | Sat Dec 7 (manuscript/book-2-entropy/11-a-quarter-to-five.md:145), from an unnamed source | none | Reveals to Clay now; unnamed |
+
+##### Secret: the whereabouts and purpose of her two days
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Knows she will be gone before light for two days | By ~7-10 p.m. Dec 10 on the bench (manuscript/book-2-entropy/11-a-quarter-to-five.md:141-143) | none | Withheld from Clay; "the next chapter's" (manuscript/book-2-entropy/11-a-quarter-to-five.md:143) |
+| Clay | Does not know | Dec 10 night; wakes after she has gone (Book 1 p2/13:16-17) | n/a | Lamar built "one day with none [holes]" for him (manuscript/book-2-entropy/11-a-quarter-to-five.md:7, manuscript/book-2-entropy/11-a-quarter-to-five.md:143) |
+
+##### Secret: the field care
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Knows how | "a long way from this water, in a war" (manuscript/book-2-entropy/11-a-quarter-to-five.md:31); "in every century I have been on it" (manuscript/book-2-entropy/11-a-quarter-to-five.md:119); has been "the one with the red hands, once" (manuscript/book-2-entropy/11-a-quarter-to-five.md:119) | none | "the fifteenth chapter's" (manuscript/book-2-entropy/11-a-quarter-to-five.md:31); "Somebody taught me. You were right about that." (manuscript/book-2-entropy/11-a-quarter-to-five.md:33) |
+
+#### Book 2 ch 12, *Two Days*
+
+##### Secret: Whitney, Mr. Wittle and Lovato are dead (Dec 11)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | yes, three names, no how | Wed Dec 11 night, from Hark, at the table in the room (manuscript/book-2-entropy/12-two-days.md:47-51) | none | she asked for no how; "Mr. Wittle, the same day, found in the afternoon, and a man I had never heard of named Lovato" (manuscript/book-2-entropy/12-two-days.md:51). Compare Book 1 "found at four", p2/14:62-63 (grep-verified) |
+| Lamar | withholds from the page: whether her reports carried Whitney's name | she did not ask Hark (manuscript/book-2-entropy/12-two-days.md:53-55) | n/a | "I am not saying my reports did it. I am saying I did not ask." (manuscript/book-2-entropy/12-two-days.md:55). Sentence at manuscript/book-2-entropy/12-two-days.md:55 breaks off unfinished ("I will not make it look") |
+| Hark | yes | told her (manuscript/book-2-entropy/12-two-days.md:49-51) | none | source of his knowledge unsaid |
+
+##### Secret: Votolato and Zanaty are agents (Hark names them)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | yes, the two names; not their status before | Wed Dec 11 night, Hark: "the man Votolato", "the Zanaty boy" (manuscript/book-2-entropy/12-two-days.md:65-67) | had taken Votolato for "a father" and Ron for "a boy with nothing in his ears" (manuscript/book-2-entropy/12-two-days.md:69) | she sat the Dec 10 hospital night beside both, "known neither" (manuscript/book-2-entropy/12-two-days.md:69); "Nobody is told of anybody" (manuscript/book-2-entropy/12-two-days.md:69). How Hark had the names: not asked, not said (manuscript/book-2-entropy/12-two-days.md:71) |
+| Hark | yes | unsaid (manuscript/book-2-entropy/12-two-days.md:71) | none | |
+
+##### Secret: the ring (Is he wearing it?)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Hark | asked; learns yes | Wed Dec 11 night, from Lamar (manuscript/book-2-entropy/12-two-days.md:75-79) | none | his face "settled" (manuscript/book-2-entropy/12-two-days.md:81) |
+| Lamar | tells him: on a chain under Clay's shirt since the Monday, slept in it two nights, hand goes to it on waking (manuscript/book-2-entropy/12-two-days.md:79) | observed | none | she was told once, in the autumn, it was "a key and not to what" (manuscript/book-2-entropy/12-two-days.md:81); what it is for stays unsaid (manuscript/book-2-entropy/12-two-days.md:81, manuscript/book-2-entropy/12-two-days.md:83) |
+
+##### Secret: the letter was found
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | yes | Thu Dec 12 morning, from Hark in the room (manuscript/book-2-entropy/12-two-days.md:87-89) | none | found "about six" by Rachel walking asleep to the wardrobe, Clay behind her, Clay read it (manuscript/book-2-entropy/12-two-days.md:89). She asked how he had it "by nine in the morning" and did not ask (manuscript/book-2-entropy/12-two-days.md:93). Withholds: what Clay did (manuscript/book-2-entropy/12-two-days.md:89) |
+| Clay | (on the page only as told) | | | Book 1 p2/17:62-73 is his side (grep: wardrobe at p2/17:62, 71) |
+
+##### Secret: the needle's effect and how it must be staged
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | yes, effect, duration and staging | Thu Dec 12 night at the table; "In the Suite he had told me what it would do and when" (manuscript/book-2-entropy/12-two-days.md:97-99) | none | stops a body "the way a hand stops a clock"; pulse/breath unfindable; eyes open; warm for hours; no mark or blood; survives only if "held, afterward, by hands that know" (manuscript/book-2-entropy/12-two-days.md:103). It must fall from her hand, open, before the room (manuscript/book-2-entropy/12-two-days.md:105) |
+| Lamar | knows what the drug is; had met it "long before this water, under another man's hand" (manuscript/book-2-entropy/12-two-days.md:101) | earlier (unplaced) | none | name withheld to ch 16 (manuscript/book-2-entropy/12-two-days.md:101); no "needle" in the prose except as "the thing" |
+| Hark | told her who would come up the path and how many (manuscript/book-2-entropy/12-two-days.md:103) | | | |
+
+##### Secret: three rooms must believe one death
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | yes | Thu night, Hark (manuscript/book-2-entropy/12-two-days.md:105) | none | (1) the order she wrote for: burned agent, orders die; (2) the Board: "the girl they could not place had placed herself"; (3) Clay: so he does what the letter says (manuscript/book-2-entropy/12-two-days.md:105). She "kept the order" |
+| the ETA / the Board / Clay | the false version is what they are meant to take | Dec 13 front room (staged) | the staged death | |
+
+##### Secret: the Pinkers' word on the water Fri morning
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | yes, in advance | Thu night, Hark (manuscript/book-2-entropy/12-two-days.md:111) | none | so the room hears "a woman confessing" not "a girl breaking" (manuscript/book-2-entropy/12-two-days.md:111); lines: "they will say you killed the boy and that they saw it. By the time you come up the path it will have been in your house an hour" (manuscript/book-2-entropy/12-two-days.md:111) |
+| Lamar | knows Rachel will have had it "an hour"; Hark: yes (manuscript/book-2-entropy/12-two-days.md:115-117) | | | |
+| Hark's people | the Pinkers, unnamed ("the family that holds the Park ... his longer than it had been anyone's") (manuscript/book-2-entropy/12-two-days.md:111) | | | |
+
+##### Secret: the hour
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | she names the hour: "a few minutes before four" (manuscript/book-2-entropy/12-two-days.md:121) | Thu night | | Hark: "He had the hour already" (manuscript/book-2-entropy/12-two-days.md:121) |
+
+##### Secret: where she was held
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | no (deliberately) | never asked where, who, how (manuscript/book-2-entropy/12-two-days.md:19) | | window shutters never opened; "I did not want the water out there to have a name" (manuscript/book-2-entropy/12-two-days.md:31). She does not give where she was put ashore Dec 13 (manuscript/book-2-entropy/12-two-days.md:139) |
+
+#### Book 2 ch 13, *The Front Room*
+
+##### Secret: the dose went in on the pine path, before the door, timed
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes | Dec 13 about 3:55 p.m., does it herself on the path, into the inside of the left arm above the wrist, through the cloth, "where I had been shown" (manuscript/book-2-entropy/13-the-front-room.md:15) | | Carries the needle in her closed right hand to be seen and to fall (manuscript/book-2-entropy/13-the-front-room.md:15, :115). CANON? 13-A (a) (:17) |
+| Clay and the room | No | | That she dosed in the room / that the closed hand held a gift or proof; Clay "thought she had something for me" (p2/23:126-133) | Her side only; Book 1 shows no mark (:17) |
+| Hark | Told her the duration ("a little under five minutes", the last felt) | Before Dec 13, in the Suite (manuscript/book-2-entropy/13-the-front-room.md:19, :85, :135) | | "He had it right" (:135) |
+
+##### Secret: the count, a little under five minutes
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes, to the half minute | Told by Hark (manuscript/book-2-entropy/13-the-front-room.md:19); measured by her: "four minutes and some seconds", the seconds withheld from Joel (:135) | | Words walked in "the room with the shutters" to fit inside four, they fit inside three; she spends the spare minute on the path (:19). Marks the count aloud: "Four minutes" (:31), "Three minutes" (:57), "Two minutes" (:79), "One minute" (:99) |
+
+##### Secret: what she said and what she left out
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Knows what is true and what is arranged | Decided "in the room with the shutters" (manuscript/book-2-entropy/13-the-front-room.md:73, :77) | | Four sentences all true, arranged to carry the lie that she would die (:7, :77). Withheld: the parents ("I left out your parents", the ninth of May, :7, :83), the man in the Suite, what the needle was, that she would wake (:85). Left out where/when/how of Arcadia on purpose (:73) |
+| Clay | Only the words | In the room, Dec 13 (manuscript/book-2-entropy/13-the-front-room.md:67-97) | That she dies of having said it | "so did everyone in the room" (:7) |
+| The room (Page, Kennedy, Huron, Rachel, the girl) | Same words | Same | Same | Page is "theirs and had been told" what was coming up the path (:39) |
+
+##### Secret: Arcadia, "the smaller truth"
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes, she killed him | Her act (Dec 7, per Book 1 ruling; here "the Saturday morning", manuscript/book-2-entropy/13-the-front-room.md:73) | | "The house I lease"; going in and coming out was the Saturday morning; the telling was "the thing he had promised, standing on my dock" (:73). Long form is "its own chapter" (:73) |
+| Clay, the room | Told: killed, Arcadia, saw her go in and out, going to tell | Dec 13 (p2/23:116-120) | | No where, when, how given (:73) |
+
+##### Secret: the Huron word and the hour
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Knew what Huron would say | "I had been told it would be on the water by then" (manuscript/book-2-entropy/13-the-front-room.md:39); had not sent him ("I had sent him nowhere") | | Hark had said "an hour"; it came "a few minutes ahead" instead: "the one thing I have known him to be wrong about ... on the right side" (:39). Contradicts nothing at :135 ("everything right that I have been able to check"): the word's timing vs the dose's |
+| Clay | Had the word "a minute before I did" (manuscript/book-2-entropy/13-the-front-room.md:39) | Via Huron | | |
+
+##### Secret: why she looked at Sophie first (CANON? at :47)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Sophie is the one her page (a drawer, a roll, "a page of mine with that girl on it") started the killing for | Winter before, a records room (manuscript/book-2-entropy/13-the-front-room.md:41, :49) | | Had "never once looked at her" before this; does not know the story of the marks on her wrists (:49); withholds what she saw: "what she is is not mine to write" (:49). Sophie never named |
+| Sophie | Not given | | | "she held it longer than I did" (manuscript/book-2-entropy/13-the-front-room.md:49) |
+
+##### Secret: Lamar's look at Rachel
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Gave Rachel "my face" with nothing in it, no sorry | Decided "on the Sunday" (Dec 8) never to say sorry to anyone on that water (manuscript/book-2-entropy/13-the-front-room.md:53) | | Owed it because "I had taken her brother" (:53) |
+| Rachel | Not on this page | | | "I know nothing of what Rachel made of my face that day" (manuscript/book-2-entropy/13-the-front-room.md:53); Book 1 p2/27:184-192 not known to her |
+
+##### Secret: Rachel has read the letter; the room's pieces
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes | Knows who holds what (manuscript/book-2-entropy/13-the-front-room.md:43) | | Huron "the word from the dock"; Rachel "the letter, a day read"; Kennedy a cord from Lamar's hood that had been round her arm; Page orders; Clay "a Saturday at the foot of a page and a girl gone before light"; the girl "whatever" (:43) |
+
+##### Secret: the nothing after the fall
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes, to the fall | Hark had told her there would be a nothing, "longer than I would believe when I woke", uncountable (manuscript/book-2-entropy/13-the-front-room.md:137) | | Sees nothing after the second "Lamar"; knows Clay "had come across the floor" only by his voice above her (:143). CANON? 13-C (a) (:131) |
+
+#### Book 2 ch 14, *Carried Out*
+
+##### Secret: Lamar's lost hours (about eight, from a little before four to near midnight, Dec 13)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes, as a story only | Dec 13 night, on waking, from Hark, when she asked "How long" (manuscript/book-2-entropy/14-carried-out.md:31-33) | none | She counted none of it; holds it "as a story", not hers; withholds the exact number from the reader (:33) |
+| Hark | Yes | Present at the bedside; answers flatly (:23, :33) | none | Sat in the second chair since before she came up; how long before not known to her (:23) |
+
+##### Secret: Clay alive and in his own house
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes | Dec 13 night, Hark's "Yes. He is alive, and he is in his house, and the house is his" to her unfinished "Is he" (manuscript/book-2-entropy/14-carried-out.md:37-39) | none | She inferred from his voice that Clay crossed the floor to her (:39) |
+
+##### Secret: what Clay did after she fell
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | No, by choice | Never asked: not at the waking (:39, :43), not since (:39) | none | "the one hole in this book I have made on purpose" (:39); the exit not taken is the third question (:43) |
+| Hark | Yes (implied by the sentence she declines) | Not stated in this chapter | none | Hark would have answered "flatly, in order" (:43) |
+
+##### Secret: how she was carried out (four men, the pine path, the unlatched door, Page in the hall doorway, front and path not dock, hull, the needle taken)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Second-hand | Dec 13 night, from Hark, in the chair, when she asked (manuscript/book-2-entropy/14-carried-out.md:49) | none | Given "in his order"; she "was not there, in the sense that matters" and knows nothing of what others in the room did (:49). Book 1 side: p2/23:163-166, p2/23:179-182, p2/23:205-207, p2/23:212-213 |
+| Hark | Yes | Source of the account (:49) | none | Not stated how he knows |
+| Clay | Partly (Book 1) | Saw four men in no coats, Page not stopping them, the path through the pine, the empty floor, the needle "not anywhere" (p2/23:163-166, 205-213) | none | Clay does not know the needle was taken up, or by whom |
+| Lamar | Yes, that one man was among the four and "was the one who bent" | Via Hark's telling (manuscript/book-2-entropy/14-carried-out.md:49) | none | Unnamed; "the fifteenth chapter's" (:49); he is the man who came for her the second time (:105) |
+
+##### Secret: the needle did not stay on the boards
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes, as told | Hark, Dec 13 night (manuscript/book-2-entropy/14-carried-out.md:49) | none | "one of them bent for it and took it with him, so that there would be nothing to find" (:49) |
+| Clay | Knows only the needle was gone | p2/23:212-213 | none | Answered from the tellers' side |
+
+##### Secret: the water given up (Hark's first ask, the report)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Hark | Yes, all of it | Sat Dec 14 morning he asks; she writes it at the table, nine hours twenty minutes; he reads it all (manuscript/book-2-entropy/14-carried-out.md:57-59, :87, :93) | none | Corrected not a line (:93); laid his palm on the pages once (:93) |
+| Lamar | Gives it; keeps nothing of the water | :89 | none | Keeps "your hours", "a minute on a stair", "the end of a sentence from a floor" (:89), which she says are not the water |
+
+##### Secret: the handler (name and face)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Never given a name; not described | Mondays on the water (manuscript/book-2-entropy/14-carried-out.md:73) | none | Described to Hark only by stance and "two fingers" taking a page across a gunwale (:73); same man told her Board's list had her name (:77) |
+| Hark | Knows his stance and mark | Report, Dec 14 (:73) | none | Face withheld from Hark too (:73) |
+
+##### Secret: where the reports went
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | No | Never learned; wrote "I did not know" on the report (manuscript/book-2-entropy/14-carried-out.md:73) | none | "the first time a thing unknown to me had gone onto a report" (:73) |
+
+##### Secret: the ETA does not know Clay is the boy
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Believes they lack the word for what Clay is | Dec 7 orders (manuscript/book-2-entropy/14-carried-out.md:81) | She writes it as belief, unproven (:81) | Orders in her words: "Stay. The Mondays are finished. Before the Walk, bring the Brun boy, alone and alive" (:81); nobody said why or the word (:81) |
+| ETA | Not stated | Not stated | none | Reports never "named a boy as anything but a boy" (:73) |
+
+##### Secret: who gathered her cover paper
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | No | She never asked (manuscript/book-2-entropy/14-carried-out.md:83) | none | Stamp (place withheld), boat registered in a June, house leased in that June to a nameless name, Park account, board seat later (:83) |
+
+##### Secret: her own name on the Board's list
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes | A Monday on the water, from the handler "because it was a thing I needed not to be surprised by" (manuscript/book-2-entropy/14-carried-out.md:77) | none | Date of that Monday not given |
+
+##### Secret: the wait
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes, partly | Sat Dec 14, at the table, Hark: "Now you wait" (manuscript/book-2-entropy/14-carried-out.md:95) | none | To be kept and moved, the moving starts the next day by a man she would know; years of nothing; "the nothing had a use", withheld "because I would build on it" (:97) |
+| Hark | Yes | Withholds the use (:97) | none | Gives no duration (:97) |
+
+##### Secret: what her death bought
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Only in Hark's words | Dec 14 (manuscript/book-2-entropy/14-carried-out.md:97, :109) | none | "the people I had written for would be a while reading my death, and while they read it the house was clean"; no number (:97) |
+
+##### Secret: the Park's Sunday (funeral, closed box, stone)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | No, by choice | Not told; never asked (manuscript/book-2-entropy/14-carried-out.md:105, :109) | none | Says plainly it is "not known to me" (:105, :109); Book 1 side p3/01:113 (the box was closed) |
+| Clay | Yes (Book 1) | p3/01:113-117 | none | Reader and Clay know; she does not |
+
+##### Secret: Dec 15 pickup
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes | Sun Dec 15 before light, a man came in a hull with no lamp; she knew him on sight (manuscript/book-2-entropy/14-carried-out.md:105) | none | Name and face withheld, "both have their own pages later" (:105); route "not shown" (:105) |
+
+##### Secret: the palm gesture
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes, her own | Had it "from a woman at a lintel a long time ago" (manuscript/book-2-entropy/14-carried-out.md:93) | none | Wonders whether Hark knew where she had it (:93); Hark's source for the gesture not stated |
+
+#### Book 2 ch 15, *Sylvie*
+
+##### Secret: Lamar's birth name is Sylvie Shaman
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | yes | Born with it, about 1767 (header manuscript/book-2-entropy/15-sylvie.md:1) | n/a | Gave it up on the road at the finding; "I do not use it" (manuscript/book-2-entropy/15-sylvie.md:13-15) |
+| Clay | yes, from now | Told once, in this letter (manuscript/book-2-entropy/15-sylvie.md:13-15) | before: Lamar/Mar only | "I have never said it to anyone on your water" (manuscript/book-2-entropy/15-sylvie.md:5); the reader is Clay ("you") |
+| Andrew | yes | Asked her name on the fourth day, said it back once, never again (manuscript/book-2-entropy/15-sylvie.md:87) | n/a | |
+
+##### Secret: the day she was born / the year / the war
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Lamar | no (day); yes (year, war) but withholds | Day: nobody alive to tell her, "never let anyone give me one" (manuscript/book-2-entropy/15-sylvie.md:17) | n/a | "The year I will not give you, nor the war" (manuscript/book-2-entropy/15-sylvie.md:17); "twelve that year, or near it" (manuscript/book-2-entropy/15-sylvie.md:17); year only in header comment (manuscript/book-2-entropy/15-sylvie.md:1) |
+| Clay | no | Withheld (manuscript/book-2-entropy/15-sylvie.md:17) | n/a | |
+
+##### Secret: how her family died
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Lamar | yes, witnessed | Father left with soldiers in spring, did not return (manuscript/book-2-entropy/15-sylvie.md:19); mother ill by first frost, baby a week after (manuscript/book-2-entropy/15-sylvie.md:19); mother four days, baby two (manuscript/book-2-entropy/15-sylvie.md:21); buried them in a day, father's coat over the place (manuscript/book-2-entropy/15-sylvie.md:27) | n/a | She did not catch the sickness, "no answer for it" (manuscript/book-2-entropy/15-sylvie.md:19) |
+| Clay | yes, from now | Told in this chapter | n/a | Side of the soldiers withheld (manuscript/book-2-entropy/15-sylvie.md:19) |
+
+##### Secret: the lintel woman is the lower-farm woman who taught the field care
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Lamar | yes | Lived it (manuscript/book-2-entropy/15-sylvie.md:31-37) | Does not blame her (manuscript/book-2-entropy/15-sylvie.md:35) | Name kept back: "She had a name and I am keeping it" (manuscript/book-2-entropy/15-sylvie.md:31); links ch 10 palm-on-frame (manuscript/book-2-entropy/10-the-last-real-day.md:63) |
+| Clay | yes, from now | This chapter | n/a | Taught the leg-tie "at eleven, on a man who lived and on a man who did not" (manuscript/book-2-entropy/15-sylvie.md:31); Dec 10 dock hands trace to her (manuscript/book-2-entropy/15-sylvie.md:31) |
+
+##### Secret: Andrew found her alone; his hands, voice, name; the one who bent
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Lamar | yes | Lived it (manuscript/book-2-entropy/15-sylvie.md:49-65) | n/a | Alone, on foot, nobody with him four days (manuscript/book-2-entropy/15-sylvie.md:49) |
+| Clay | name: yes, from now; face: no | Name given once here, "once on the last page" (manuscript/book-2-entropy/15-sylvie.md:89-91); face withheld, "its own page and the page is the last one" (manuscript/book-2-entropy/15-sylvie.md:55) | n/a | Andrew is "the one who bent, on your mother's boards"; told, not seen: "I was told that one of the four had bent, and I did not need the name" (manuscript/book-2-entropy/15-sylvie.md:55) |
+
+##### Secret: the gift is her sense of time
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Lamar | yes, since small | Always known, "I had thought everyone did"; learned otherwise when Andrew asked (manuscript/book-2-entropy/15-sylvie.md:45) | n/a | Never counted, "knew" (manuscript/book-2-entropy/15-sylvie.md:45) |
+| Andrew | yes | Four days of questions with a pocket watch; quarter of an hour on the third day (manuscript/book-2-entropy/15-sylvie.md:69-75) | n/a | He never said right or wrong (manuscript/book-2-entropy/15-sylvie.md:71); the watch checked her at the first hands-held count (manuscript/book-2-entropy/15-sylvie.md:65) |
+| Clay | yes, from now | "I have never told you that it is the reason I exist in the shape I do" (manuscript/book-2-entropy/15-sylvie.md:79) | n/a | Lamar used it on him "not always" kindly (manuscript/book-2-entropy/15-sylvie.md:79) |
+
+##### Secret: the word "Wait"
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Lamar | yes | Third night, Andrew named what she was doing and asked her to say it back (manuscript/book-2-entropy/15-sylvie.md:101-127) | n/a | Given as a name, not an order; reconciles manuscript/book-2-entropy/14-carried-out.md:99 ("Nobody had ever told me to") with manuscript/book-2-entropy/01-the-toast.md:131 (manuscript/book-2-entropy/15-sylvie.md:121) |
+| Clay | yes | Heard it Dec 1 in his bed (p1/04:117-118; manuscript/book-2-entropy/15-sylvie.md:131); source now told | before: odd phrase | |
+
+##### Secret: the company, Born Curious
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Lamar | yes | Andrew named it on the fourth day, "as if it were a joke he had been told a long time ago and still liked" (manuscript/book-2-entropy/15-sylvie.md:93) | n/a | Only the name; how she was taken out of that year withheld, "you would not believe it" (manuscript/book-2-entropy/15-sylvie.md:93); what it did, the arm, the name Lamar are ch 16's (manuscript/book-2-entropy/15-sylvie.md:93) |
+| Clay | name only | Also from Hark (p2/24:76) | n/a | |
+
+#### Book 2 ch 16, *The Dose*
+
+##### Secret: the first needle (who gave it, what Lamar was told)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes | Unplaced, at the company's testing; Andrew sat on a stool, showed her the needle, told her what it was for (manuscript/book-2-entropy/16-the-dose.md:19, manuscript/book-2-entropy/16-the-dose.md:21) | | "a small room. A chair with arms" (manuscript/book-2-entropy/16-the-dose.md:19); she "watched it go in" (manuscript/book-2-entropy/16-the-dose.md:21). Body "of about thirteen" (manuscript/book-2-entropy/16-the-dose.md:25). CANON? 16-E light (manuscript/book-2-entropy/16-the-dose.md:23) |
+| Andrew | Gave it himself | Took the needle "from him" (the man who bared her arm) and said "I will do this" (manuscript/book-2-entropy/16-the-dose.md:19) | | Not named by role beyond "Andrew"; "the man who found me" (manuscript/book-2-entropy/16-the-dose.md:15, manuscript/book-2-entropy/16-the-dose.md:57) |
+| Hark | Not present at the first dose | | | Hark enters "not from the first" (manuscript/book-2-entropy/16-the-dose.md:57); renews "most often" later (manuscript/book-2-entropy/16-the-dose.md:83) |
+| Clay | Not told; has had "the last dose" scene only (ch 12) | Reader-side: "You have had the last dose from me already, in the chapter with the shutters" (manuscript/book-2-entropy/16-the-dose.md:93) | | Told here for the first time of Andrew's hand and the explanation (manuscript/book-2-entropy/16-the-dose.md:17) |
+
+##### Secret: what the drug is and does (told to a child; from inside)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes | Andrew's explanation (manuscript/book-2-entropy/16-the-dose.md:21); then years of living it (manuscript/book-2-entropy/16-the-dose.md:29) | | Slows the body, "not in the head"; a traveler "come out of it the same age she went in, or near enough"; "it did not hold", renewed "at intervals" (manuscript/book-2-entropy/16-the-dose.md:21); cold hands and feet (manuscript/book-2-entropy/16-the-dose.md:21, manuscript/book-2-entropy/16-the-dose.md:29); hunger and sleep late, a cut "a day longer" (manuscript/book-2-entropy/16-the-dose.md:29); "the years go over you and do not land" (manuscript/book-2-entropy/16-the-dose.md:29). Named once: "It was called M83" (manuscript/book-2-entropy/16-the-dose.md:7) |
+| Clay | Held her cold hands, never knew why | "you knew that and held them anyway and I never once told you why" (manuscript/book-2-entropy/16-the-dose.md:29) | | Learns the why in this chapter, as Joel/reader |
+
+##### Secret: the name (Lamar Artare) was the company's
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Not who chose it | "I asked once and was told it was mine now" (manuscript/book-2-entropy/16-the-dose.md:37) | | CANON? 16-G light (manuscript/book-2-entropy/16-the-dose.md:39). She had "let the other go on a road" (manuscript/book-2-entropy/16-the-dose.md:37) |
+
+##### Secret: Hark as teacher; what she knows of him
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Knows his method, hands, that he keeps a language back, the rules | Taught by him after "the first years" (manuscript/book-2-entropy/16-the-dose.md:57-67) | | "it was not known to me then that there were any he kept back, and I have since met one" (manuscript/book-2-entropy/16-the-dose.md:61); rules his and Andrew's, withheld from Clay (manuscript/book-2-entropy/16-the-dose.md:61); "He does not forget anything. I have never known what he knew" (manuscript/book-2-entropy/16-the-dose.md:63); hands "had done more than Andrew's", "work" (manuscript/book-2-entropy/16-the-dose.md:65). Taught "to call him the enemy" earlier, "before that he was this" (manuscript/book-2-entropy/16-the-dose.md:59). She loved him "once, flatly" (manuscript/book-2-entropy/16-the-dose.md:67) |
+| Hark | Does not know she had the word "wait" | | | "he never knew I had it" (manuscript/book-2-entropy/16-the-dose.md:63); she wonders "whether he knew" (manuscript/book-2-entropy/16-the-dose.md:63) |
+| Clay | Learns this as reader | | | Told Hark's hands, teaching, her love (manuscript/book-2-entropy/16-the-dose.md:61-67) |
+
+##### Secret: the drug stopped (summer 1999, header) and the body started
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes | "on the Monday after I was put in that house, by the man in the boat" (manuscript/book-2-entropy/16-the-dose.md:87); said yes (manuscript/book-2-entropy/16-the-dose.md:87) | | Reason given: "to age with the class I had been put into", "a girl who stayed fourteen for four years in a town that small would be seen" (manuscript/book-2-entropy/16-the-dose.md:87). "The people who held it by then let me come off it" (manuscript/book-2-entropy/16-the-dose.md:87). Prose gives no year; "summer 1999" is header only (manuscript/book-2-entropy/16-the-dose.md:1) |
+| The man in the boat | Told her | | | Unnamed (manuscript/book-2-entropy/16-the-dose.md:87) |
+| Clay's mother | Saw the cut, asked; not told what the birthdays were | The thumb cut on her bread knife (manuscript/book-2-entropy/16-the-dose.md:91); the cake (manuscript/book-2-entropy/16-the-dose.md:91) | | "I never told her what they were, and she is the one person I would have told" (manuscript/book-2-entropy/16-the-dose.md:91) |
+| Clay | Did not know | | | "you had the next three years of it without knowing what you were looking at" (manuscript/book-2-entropy/16-the-dose.md:87) |
+
+##### Secret: the age
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Body about thirteen at first dose; fifteen at first cake in Clay's house | manuscript/book-2-entropy/16-the-dose.md:25, manuscript/book-2-entropy/16-the-dose.md:91 | | "a body of fourteen that had taken longer than you have been alive to get there from thirteen" (manuscript/book-2-entropy/16-the-dose.md:25); cake "the number on it was fifteen" (manuscript/book-2-entropy/16-the-dose.md:91); the "eighteen" slip was "a body that had felt three birthdays" (manuscript/book-2-entropy/16-the-dose.md:93). Real count withheld "at the end of this book" (manuscript/book-2-entropy/16-the-dose.md:9) |
+| Clay | Does not have the count | | Believes fourteen at the dam (p1/10:189) | |
+
+##### Secret: the last dose (Dec 13) already told
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Recognised it | "when he laid it on the table I knew it for the thing that had been in my arm all my life and never in my hand" (manuscript/book-2-entropy/16-the-dose.md:93) | | "my body knew it before I did, and ... is why I could pick it up" (manuscript/book-2-entropy/16-the-dose.md:93). Pays ch 12:101 (grep-verified: "under another man's hand"; file manuscript/book-2-entropy/12-*.md) |
+
+##### Secret: the last good journey (Hark's look)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Lamar | Yes | Unplaced and undated (manuscript/book-2-entropy/16-the-dose.md:99) | | A man's arm open elbow to wrist, Hark at the table "not getting up" (manuscript/book-2-entropy/16-the-dose.md:99, manuscript/book-2-entropy/16-the-dose.md:101); Hark said "it was right" (manuscript/book-2-entropy/16-the-dose.md:107); "a little under a minute" (manuscript/book-2-entropy/16-the-dose.md:107); "the last one I have of him looking at me as his" (manuscript/book-2-entropy/16-the-dose.md:109); "It was not known to me that it was the last" (manuscript/book-2-entropy/16-the-dose.md:111) |
+| Hark | Watched; said it was right | | | Look "perhaps six times in all the years", "right" "perhaps a dozen" times (manuscript/book-2-entropy/16-the-dose.md:105, manuscript/book-2-entropy/16-the-dose.md:107) |
+| The woman and the man of the house | Present | | | Woman addressed "in her own tongue" (manuscript/book-2-entropy/16-the-dose.md:101); man "went white and did not die" (manuscript/book-2-entropy/16-the-dose.md:101) |
+| Clay | Reader only | | | |
+
+#### Book 3 ch 6, *Poinsettias*
+
+##### Secret: Hark has made a society of girls in the new city, in Laurel's name, named for a flower
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie (child, about eleven) | Partly: society, girls, her name on it; not the flower | 1888, same evening, told at the table by the woman who carried me [manuscript/book-3-silence/06-poinsettias.md:17-21] | Pictures school girls in a shut room, cannot see what they are for [manuscript/book-3-silence/06-poinsettias.md:25] | Hears the flower's name said, does not know it [manuscript/book-3-silence/06-poinsettias.md:23]; the word is the Poinsettias' name, withheld from the page, "you know" [manuscript/book-3-silence/06-poinsettias.md:23] |
+| Woman who carried me (Aretha, unnamed) | Yes | Same day, from what was said over the line the cities spoke on, carried home by her [manuscript/book-3-silence/06-poinsettias.md:31] | none | Says "Word has come from the new city" [manuscript/book-3-silence/06-poinsettias.md:17] |
+| Woman with the lamp (Alicia, unnamed) | Yes, on being told | Same evening, from the other woman [manuscript/book-3-silence/06-poinsettias.md:19-21] | none | Did not laugh [manuscript/book-3-silence/06-poinsettias.md:37]; face tries to picture "a thing made for a city by someone standing outside it" [manuscript/book-3-silence/06-poinsettias.md:87] |
+| Laurel (addressed "you") | Yes (the flower; "you know") | Not on this page | none | "In her name" [manuscript/book-3-silence/06-poinsettias.md:21]; "the way you had" [manuscript/book-3-silence/06-poinsettias.md:57] |
+| Sophie, 2003 | Knows the flower and what it means now | Told ahead of the page; withholds it "for the length of this page, after its title" [manuscript/book-3-silence/06-poinsettias.md:23] | none | "a voice that means a dress", heard on this water [manuscript/book-3-silence/06-poinsettias.md:113] |
+
+##### Secret: how the word came (a way the two cities spoke)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | No mechanism | Never shown, never taken to where it was [manuscript/book-3-silence/06-poinsettias.md:31] | none | Will not describe what she did not see [manuscript/book-3-silence/06-poinsettias.md:31]; ruling 80 per sheet |
+| Woman who carried me | Yes | Went where it was "most days", came back with what had been said [manuscript/book-3-silence/06-poinsettias.md:31] | none | Ties to her days out [manuscript/book-3-silence/06-poinsettias.md:31]; "If I knew more I would not tell you ... but I do not know more" is Sophie's [manuscript/book-3-silence/06-poinsettias.md:31] |
+
+##### Secret: what "Royal" meant (people given something to keep, the something was Sophie)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie, by eleven | Yes, the meaning; not what was agreed | Over the years since the word at about seven [manuscript/book-3-silence/06-poinsettias.md:53], by how others looked at her in the street [manuscript/book-3-silence/06-poinsettias.md:57] | Had thought it might be a crown; looked for them in school books [manuscript/book-3-silence/06-poinsettias.md:57] | Others: a man with a boat, a woman who kept a shop, perhaps one of the table; no number, no names [manuscript/book-3-silence/06-poinsettias.md:57]. "I did not know what they had agreed" [manuscript/book-3-silence/06-poinsettias.md:59] |
+| Man with the boat | Knows who she is, knows she knows | Ferried her once, said her whole name at the step [manuscript/book-3-silence/06-poinsettias.md:57] | none | Neither said [manuscript/book-3-silence/06-poinsettias.md:57] |
+| Sophie, 2003 | Yes | Now: "if the city went, I was the thing to be got out of it" [manuscript/book-3-silence/06-poinsettias.md:65] | none | Said once, then left [manuscript/book-3-silence/06-poinsettias.md:65] |
+
+##### Secret: the arrangement is older than both women
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Yes | Alicia said she came into it and did not make it [manuscript/book-3-silence/06-poinsettias.md:59]; the other woman said so at the table that night in answer to "what the other hand was" [manuscript/book-3-silence/06-poinsettias.md:59-61] | none | "the ones before us, back further than you need" [manuscript/book-3-silence/06-poinsettias.md:61] |
+
+##### Secret: the other hand is sworn to a boy, far off
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie (eleven) | As told only: one thing, two hands; the other sworn to a boy, far, not to be seen or asked after | Same evening, told by the woman who carried me [manuscript/book-3-silence/06-poinsettias.md:61] | Decides to be glad of a boy with a woman in his door [manuscript/book-3-silence/06-poinsettias.md:63] | She had been told there was a boy and he would keep her; not told he had people [manuscript/book-3-silence/06-poinsettias.md:63] |
+| Woman with the lamp | Yes | Same evening she asks "And nothing for the other hand" [manuscript/book-3-silence/06-poinsettias.md:43] | none | Reply: "That is his to do, and he has not done it" [manuscript/book-3-silence/06-poinsettias.md:45] |
+
+##### Secret: "It is sooner than I was told"
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Woman with the lamp | Knows what was sooner and who told her | Not given | none | Answers when "it was not time", for the first time [manuscript/book-3-silence/06-poinsettias.md:75-77]; she said it to the table [manuscript/book-3-silence/06-poinsettias.md:79] |
+| Sophie (eleven) | No | Did not ask, did not understand [manuscript/book-3-silence/06-poinsettias.md:79] | none | "I understand it now"; withheld [manuscript/book-3-silence/06-poinsettias.md:79] |
+| Sophie, 2003 | Yes | Later, not said | none | "because she did not put it there" [manuscript/book-3-silence/06-poinsettias.md:79] |
+
+##### Secret: Melancholia had no society of its own; Hark is not there
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | That nothing held the city but the women, the few, the table | Lived there [manuscript/book-3-silence/06-poinsettias.md:85] | none | What it is for a city to have one and not the other: "The next part says it" [manuscript/book-3-silence/06-poinsettias.md:85] |
+| Woman with the lamp | Asks whether they are to have one; told no | Later at the table [manuscript/book-3-silence/06-poinsettias.md:89] | none | Answer "Because he is not here" [manuscript/book-3-silence/06-poinsettias.md:89] |
+| Sophie | Hears where "he" was not | Same [manuscript/book-3-silence/06-poinsettias.md:89] | none | "the only time I heard either of them say where he was not" [manuscript/book-3-silence/06-poinsettias.md:89] |
+
+##### Secret: the night at the window (Sophie watched from the stairs)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | Saw it | Left her bed, went to the stairs, stood "being the chair" [manuscript/book-3-silence/06-poinsettias.md:101] | none | Told no one before; the only time she broke a house rule [manuscript/book-3-silence/06-poinsettias.md:101] |
+| Woman who carried me | Probably guesses | Stood in the door longer than ever [manuscript/book-3-silence/06-poinsettias.md:107] | Sophie thinks she "was not fooled" [manuscript/book-3-silence/06-poinsettias.md:107] | Sophie kept her eyes shut; nothing said [manuscript/book-3-silence/06-poinsettias.md:107] |
+| Woman with the lamp | Not shown to know | none | none | Hand on her arm, above the elbow [manuscript/book-3-silence/06-poinsettias.md:103] |
+
+#### Book 3 ch 7, *One Board at a Time*
+
+##### Secret: the three wrong things / the first board (old families die as "accidents")
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie (child, 11) | Not at the time; yes in retrospect | Autumn 1888, saw empty two-man boat at the landing, "I forgot it" (manuscript/book-3-silence/07-one-board-at-a-time.md:19-25) | Thought "somebody has lost a boat" (manuscript/book-3-silence/07-one-board-at-a-time.md:19) | "the one time in my life I saw the first wrong thing in a room and did not know it was wrong" (manuscript/book-3-silence/07-one-board-at-a-time.md:25) |
+| Sophie (child, 11) | Knows something is wrong, not what | At the landing from the bread woman's look; at home told the woman with the lamp, who said "Did she" (manuscript/book-3-silence/07-one-board-at-a-time.md:29-31) | -- | Two wrong things "in a morning" (manuscript/book-3-silence/07-one-board-at-a-time.md:33) |
+| The table / the city | Say it was an accident | Public statement (manuscript/book-3-silence/07-one-board-at-a-time.md:21, 29) | Accident (false per narrator's implication, not stated) | Narrator does not say what really happened (manuscript/book-3-silence/07-one-board-at-a-time.md:21-23) |
+| The bread woman | Knows something (unstated) | Looks at the child, gives her the loaf (manuscript/book-3-silence/07-one-board-at-a-time.md:29) | -- | Content of her knowledge not given |
+| The woman with the lamp | Knows (unstated) | Answers "Did she" without turning round (manuscript/book-3-silence/07-one-board-at-a-time.md:31) | -- | |
+
+##### Secret: protected (the table's word)
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie (child) | Reads it; asks its meaning | Paper on the door of their house (manuscript/book-3-silence/07-one-board-at-a-time.md:41-43) | -- | The woman with the lamp: "It means they have said so" (manuscript/book-3-silence/07-one-board-at-a-time.md:43) |
+| Sophie (narrator, 2003) | Has heard the word since, "on this water, in the same voice" | manuscript/book-3-silence/07-one-board-at-a-time.md:45 | -- | "the only word of that city I will give you" (manuscript/book-3-silence/07-one-board-at-a-time.md:45) |
+| The table | Does not name the two dead on the paper | manuscript/book-3-silence/07-one-board-at-a-time.md:47 | -- | manuscript/book-3-silence/07-one-board-at-a-time.md:41, 47 |
+
+##### Secret: the dance and the dresses
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie (11) | Knows it is wrong, "not what"; sees it is "one thing and not three" | Watching lit boats go to the house of the woman who fell a month before (manuscript/book-3-silence/07-one-board-at-a-time.md:53-57) | -- | Sat on the step, hands flat on stone; nobody called her (manuscript/book-3-silence/07-one-board-at-a-time.md:57) |
+| The woman who carried me | Names it | "That is what they do when they are frightened. They put the dresses on" (manuscript/book-3-silence/07-one-board-at-a-time.md:59) | -- | Says it "to the water" (manuscript/book-3-silence/07-one-board-at-a-time.md:59) |
+| Boy (Clay, unnamed) | Hears Sophie say it | Dec 2002 night, "about a night in December", "in nearly her words, to a boy who did not know where I had got it" (manuscript/book-3-silence/07-one-board-at-a-time.md:61) | -- | Matches p1/20:193-204 (Ball line); no scene claimed |
+
+##### Secret: the water men go; the men from outside come
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie (12) | Finds it first: landing unswept | Cold part of 1889, comes down the street with the basket (manuscript/book-3-silence/07-one-board-at-a-time.md:77-79) | -- | Says "The landing is not swept" (manuscript/book-3-silence/07-one-board-at-a-time.md:79) |
+| The woman who carried me | Knows what it means | Goes down, looks at each thing, says to the other "It has started on the water" (manuscript/book-3-silence/07-one-board-at-a-time.md:81) | -- | Sophie does not know what started (manuscript/book-3-silence/07-one-board-at-a-time.md:83) |
+| Sophie | Did not see the outside men come | They came in the dark by water; seen only the morning after (manuscript/book-3-silence/07-one-board-at-a-time.md:91) | -- | Does not know what they were for; "the women did not tell me" (manuscript/book-3-silence/07-one-board-at-a-time.md:93) |
+| Sophie (2003) | Has seen "a man standing at a door with nothing to do" since | "in a week in December" (manuscript/book-3-silence/07-one-board-at-a-time.md:95) | -- | "I knew him before I knew his face" (manuscript/book-3-silence/07-one-board-at-a-time.md:95) |
+
+##### Secret: the door and its keepers
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie (12) | Learns late, from the side, who kept the door: the few others (man with the boat, shop woman, one from the table) | Nobody told her (manuscript/book-3-silence/07-one-board-at-a-time.md:103-105) | -- | "they were the ones who had it" (manuscript/book-3-silence/07-one-board-at-a-time.md:105) |
+| Sophie | Finds the man with the boat gone, says it at home | manuscript/book-3-silence/07-one-board-at-a-time.md:109-111 | -- | The woman with the lamp puts a hand on the table; the other looks at the floor (manuscript/book-3-silence/07-one-board-at-a-time.md:111) |
+| The woman who carried me | Says "She has found it" | After Sophie looks at the floor where she looks (manuscript/book-3-silence/07-one-board-at-a-time.md:113-115) | -- | Sophie "had not found anything" (manuscript/book-3-silence/07-one-board-at-a-time.md:117) |
+| Sophie | Knows from the street that something is wrong at home | After the girl's death (manuscript/book-3-silence/07-one-board-at-a-time.md:129) | -- | manuscript/book-3-silence/07-one-board-at-a-time.md:129 |
+
+##### Secret: the girl's death
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie (12) | Yes | Spring 1889, the teacher says it at the end of the morning, "straight, with nothing in it" (manuscript/book-3-silence/07-one-board-at-a-time.md:125) | -- | Sophie infers the teacher "had been told how to say it" (manuscript/book-3-silence/07-one-board-at-a-time.md:125) |
+| The table | Said nothing, no paper | manuscript/book-3-silence/07-one-board-at-a-time.md:127 | -- | "the first time the table had not held itself straight" (manuscript/book-3-silence/07-one-board-at-a-time.md:127) |
+| Sophie (2003) | Withholds what the table later said | "I will come to what it said" (manuscript/book-3-silence/07-one-board-at-a-time.md:127) | -- | Forward pointer, once |
+
+##### Secret: the two women looking at the floor
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Both women | Know what is under the floor (door) | Not stated as speech; shown by shared look (manuscript/book-3-silence/07-one-board-at-a-time.md:135-137) | -- | |
+| Sophie (12) | Knows "what was under it, without knowing anything" | At the kitchen door at dusk (manuscript/book-3-silence/07-one-board-at-a-time.md:137-139) | -- | Chapter ends there (manuscript/book-3-silence/07-one-board-at-a-time.md:141-143) |
+| Laurel (addressee, "you") | Told the method and the word protected | manuscript/book-3-silence/07-one-board-at-a-time.md:13, 45 | -- | Addressed as "you" (manuscript/book-3-silence/07-one-board-at-a-time.md:13, 45, 91) |
+
+#### Book 3 ch 8, *The Fragments*
+
+##### Secret: the six fragments / the record (only two quoted here)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie (as writer, spring 2003) | Yes | Read the words "years later, in a room on this water, written down" (manuscript/book-3-silence/08-the-fragments.md:7); read them again as the room's words (manuscript/book-3-silence/08-the-fragments.md:85) | n/a | Never heard them sent (manuscript/book-3-silence/08-the-fragments.md:7). Sender not said. Reading deferred "when I come to the room" (manuscript/book-3-silence/08-the-fragments.md:7). Words not rewritten: "I am not changing them to sound like me" (manuscript/book-3-silence/08-the-fragments.md:9). Only two given: 13, 81 |
+| Sophie (1889, age 12) | No | Saw the thing each was about "without knowing that anyone was saying anything" (manuscript/book-3-silence/08-the-fragments.md:7) | n/a | Sending was by "the way the cities spoke, which I never saw" (manuscript/book-3-silence/08-the-fragments.md:7) |
+| Laurel (addressee "you") | Told only the method | Told in this chapter | n/a | "you" used rarely: manuscript/book-3-silence/08-the-fragments.md:19, 41, 139 |
+
+##### Secret: what "Archive seal failure" meant
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie (writer) | No | "What an archive is in a city like that, or what sealed it, or what failing meant, I do not know ... I have not asked" (manuscript/book-3-silence/08-the-fragments.md:85) | n/a | Refuses to "make a thing to stand under them" (manuscript/book-3-silence/08-the-fragments.md:85) |
+| Sophie (1889) | Partial | Read it off two faces: "I knew the whole of it from the two faces, and I could not have told you one thing that I knew" (manuscript/book-3-silence/08-the-fragments.md:97) | Infers the two women "had kept one thing in the city that was theirs" and it was gone (manuscript/book-3-silence/08-the-fragments.md:95) | Inference only; "I know what the words were now. I knew the faces then" (manuscript/book-3-silence/08-the-fragments.md:99) |
+| The woman who carried me (Aretha, unnamed) | Yes | Went out in the morning "to where the way was", back before noon; "It is gone." (manuscript/book-3-silence/08-the-fragments.md:89, 93) | n/a | First day she ever stood in a door and looked at nothing (manuscript/book-3-silence/08-the-fragments.md:89) |
+| The woman with the lamp (Alicia, unnamed) | Yes | Asks "Is it gone." (manuscript/book-3-silence/08-the-fragments.md:91) | n/a | Both women look at each other, "which they did not do" (manuscript/book-3-silence/08-the-fragments.md:97) |
+
+##### Secret: how the first wall came down
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie (1889) | No | Heard it in the night, saw the gap at morning (manuscript/book-3-silence/08-the-fragments.md:17, 29) | Men did it: "I knew then that men had, because there were men, in boats, at the gap ... doing nothing" (manuscript/book-3-silence/08-the-fragments.md:31) | "I do not know how men bring down a wall like that" (manuscript/book-3-silence/08-the-fragments.md:31). Inference from men present, not from seeing it done |
+| The woman who carried me | Knew at once | "It is down. Go to sleep." (manuscript/book-3-silence/08-the-fragments.md:21) | n/a | Source of her knowledge not shown; she and the lamp woman were up and at the window and door before Sophie rose (manuscript/book-3-silence/08-the-fragments.md:21) |
+| Sophie (writer) | Withholds the origin of the stone | "the stone is not mine to explain. It was the same stone as this" (manuscript/book-3-silence/08-the-fragments.md:31) | n/a | Same stone as the Laurel Park wall (stated, no more) |
+
+##### Secret: the table's word (unnamed, ruling 101)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie (1889) | Yes (the word, not heard before) | Read it on a paper on the door, from the step, after the wall (manuscript/book-3-silence/08-the-fragments.md:67, 71) | Did not read it as a lie: "the first true thing the table said and the last", the city saying "that there was no city" (manuscript/book-3-silence/08-the-fragments.md:73) | Had earlier known "protected" was a lie "from the leaves on the landing" (manuscript/book-3-silence/08-the-fragments.md:73) |
+| Sophie (writer) | Withholds the word | "I will not put it down here. I have given you the one word of that city I said I would give, and this is not it" (manuscript/book-3-silence/08-the-fragments.md:71) | n/a | Points at ch 7's promise (manuscript/book-3-silence/07-one-board-at-a-time.md:45). Reason given: the city that says it "is already gone, and the word is how you know" |
+| Sophie (Dec 2002) | Heard it again | "I heard it again in the first week of December, from the same kind of people about the same kind of thing, and I knew it before they had finished saying it" (manuscript/book-3-silence/08-the-fragments.md:71) | n/a | Year of that December not written; lines up with Book 1 p1/20:193-204 only by the Dec 5 forecast, no scene claimed |
+| The woman with the lamp / the woman who carried me | Yes | Each read the paper (the lamp woman first, from the step) and "did not say what it said" (manuscript/book-3-silence/08-the-fragments.md:67) | n/a | Aretha: "Come in now." (manuscript/book-3-silence/08-the-fragments.md:75) |
+
+##### Secret: the third asker of the tune
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| The man with the boat | No: "he had never heard it" | Sophie hummed it for him "in the winter before all this, at that landing, with my hand on the wall beside me" (manuscript/book-3-silence/08-the-fragments.md:41) | n/a | He is the one who "had said my name once, the whole of it, on our step" (manuscript/book-3-silence/08-the-fragments.md:41; matches the sheet cite manuscript/book-3-silence/06-poinsettias.md:57, verified: that line carries the man saying her name). After the wall "he was not anywhere I could see" (manuscript/book-3-silence/08-the-fragments.md:41) |
+| Sophie (1889) | Learns none of the three knew | After him "I stopped asking" (manuscript/book-3-silence/08-the-fragments.md:41) | n/a | Pays manuscript/book-3-silence/05-the-other-wall.md:157 ("I will say who the third was") |
+
+##### Secret: the lamp's reason
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie (age 7) | Was told | "So the house can be found from the water"; red "because the glass was red" (manuscript/book-3-silence/08-the-fragments.md:111) | n/a | Matches manuscript/book-3-silence/05-the-other-wall.md:29 (glass "is" there, "was" here: tense only) |
+| Sophie (age 12) | Was told the same words | Asked again "at twelve, with the city going" (manuscript/book-3-silence/08-the-fragments.md:111) | Did not understand "it was a different answer" then (manuscript/book-3-silence/08-the-fragments.md:113) | Meaning held "until I come to the night it meant it" (manuscript/book-3-silence/08-the-fragments.md:113) |
+| The woman with the lamp | Knows | Gave "the look she had given me the first night, about as long as it takes to say a name" (manuscript/book-3-silence/08-the-fragments.md:111) | n/a | Inference by Sophie: "The men saw it. They must have" (manuscript/book-3-silence/08-the-fragments.md:109) |
+
+##### Secret: the bag and the coming departure
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie (1889) | Understands without being told | Bag moved from door to foot of stairs, opened, fuller (manuscript/book-3-silence/08-the-fragments.md:119, 121) | "the answer to the question I had asked at eight" (manuscript/book-3-silence/08-the-fragments.md:121) | Asked once about the door, told "under" (manuscript/book-3-silence/08-the-fragments.md:121); asks nothing now |
+| The woman who carried me | Decided | "Tomorrow." said to the lamp woman (manuscript/book-3-silence/08-the-fragments.md:133) | n/a | Sophie sees "she had decided something ... a long time before" (manuscript/book-3-silence/08-the-fragments.md:131) |
+| The woman with the lamp | Knows | "Then I will light it tomorrow too." (manuscript/book-3-silence/08-the-fragments.md:135) | n/a | Present at the window with the match box |
+
+##### Secret: names
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Reader / Laurel | Told names come next | "the next part has her name in it, and the other's, and after that I do not use them again" (manuscript/book-3-silence/08-the-fragments.md:141) | n/a | Aretha and Alicia not named anywhere in ch 8 (grep: 0). Ch 9 to carry them |
+
+#### Book 3 ch 9, *Two Women*
+
+##### Secret: the two women's names (Alicia, Aretha)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes | Always; hears each said by the other, once, across the breakfast table, the last morning (manuscript/book-3-silence/09-two-women.md:29-35) | | "I had never heard either of them say the other's name" in seven years (manuscript/book-3-silence/09-two-women.md:35); she puts each down "where it was said", "the third time, and the last" (manuscript/book-3-silence/09-two-women.md:7, 37, 171) |
+| Aretha (woman who carried me) | yes | | | Says "Alicia" "the way you would set a thing down" (manuscript/book-3-silence/09-two-women.md:29-31) |
+| Alicia (woman with the lamp) | yes | | | Says "Aretha" back (manuscript/book-3-silence/09-two-women.md:33) |
+| Reader/Laurel (addressee) | yes | Told in this chapter | | Names appear only in the women's mouths; the header and narration are nameless (manuscript/book-3-silence/09-two-women.md:3, 29-33) |
+
+##### Secret: the lamp's purpose ("So the house can be found from the water")
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes, fully only now | Told the answer at seven and at twelve (ch 8:111); understands it "all at once" on the step the afternoon of the last day (manuscript/book-3-silence/09-two-women.md:75) | Had "taken it for an answer about a lamp" (manuscript/book-3-silence/09-two-women.md:75) | Gives the mechanism: a man in a boat goes to the light and "is not going anywhere else" (manuscript/book-3-silence/09-two-women.md:75) |
+| Alicia | yes | "since before I came to that city" (manuscript/book-3-silence/09-two-women.md:75) | | Lights it at dusk and stays at the window (manuscript/book-3-silence/09-two-women.md:77-81) |
+| Aretha | not stated | | | Stands by the bag in her coat while it is lit (manuscript/book-3-silence/09-two-women.md:77); no line says she is told |
+
+##### Secret: the deaths
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes, "both died that day" | Not seen: she saw one stay at a window, one stand in a door (manuscript/book-3-silence/09-two-women.md:167); how she knows is "a room on this water with a paper in it", deferred (manuscript/book-3-silence/09-two-women.md:169) | | "I was not there for it" (manuscript/book-3-silence/09-two-women.md:123); did not see the boat reach the house (manuscript/book-3-silence/09-two-women.md:121) |
+| Sophie, at the time | not stated (what she knew that dusk is not given) | | | Does not say she knew they would die; says only the thing wrong in the room was "I was in the door and she was not coming" (manuscript/book-3-silence/09-two-women.md:91) |
+
+##### Secret: the ring/chain
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | yes (what hangs on it unnamed here) | Worn since her first winter in the city, "put by the two of them one evening at the table without a word" (manuscript/book-3-silence/09-two-women.md:139) | | Told at the last door: "the one thing you do not lose. Everything else you can put down" (manuscript/book-3-silence/09-two-women.md:137); "I will say what it is in its place" (manuscript/book-3-silence/09-two-women.md:139) |
+| Aretha | yes | Lifts the chain with two fingers (manuscript/book-3-silence/09-two-women.md:137) | | "She had never touched it before" (manuscript/book-3-silence/09-two-women.md:139) |
+| Alicia | implied (helped put it on) | manuscript/book-3-silence/09-two-women.md:139 | | Same cite |
+
+##### Secret: the tune
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Alicia | no what it is | Asked at about nine; "she had not known, and had said it was mine" (manuscript/book-3-silence/09-two-women.md:43; ch 5:149-155) | | Asks "Hum it", says "There" to the pot (manuscript/book-3-silence/09-two-women.md:41-45) |
+| Sophie | no what it means | | | "I did not know what it meant and I asked nothing" (manuscript/book-3-silence/09-two-women.md:47) |
+
+##### Secret: where the last door is / who kept it
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | knows which door only on arrival | "I knew which door it was before she stopped at it": the one shut door (manuscript/book-3-silence/09-two-women.md:131); had passed it "a hundred times" and never seen it open (manuscript/book-3-silence/09-two-women.md:129) | | The keepers: "I did not see them and I will not guess" (manuscript/book-3-silence/09-two-women.md:133) |
+| Aretha | yes | | | Opens it, unlocked (manuscript/book-3-silence/09-two-women.md:133) |
+
+##### Secret: Aretha's morning errand
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | no | | Infers "I think she went to look at the way we were going to go" and "I think she found the thing that was wrong in it" (manuscript/book-3-silence/09-two-women.md:51) | "Where she went I do not know" (manuscript/book-3-silence/09-two-women.md:51) |
+
+##### Secret: the men in the boat
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie | no who/how many | Heard oars, saw shapes, "more than two", no lamp, "I did not count them" (manuscript/book-3-silence/09-two-women.md:119) | | Boat goes "toward the only red light in that city" (manuscript/book-3-silence/09-two-women.md:119) |
+
+#### Book 3 ch 10, *The Door*
+
+##### Secret: S-01 / "Subject S-01 ready for passage." (the third fragment)
+| Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
+|---|---|---|---|---|
+| Sophie (child, 12) | No | On the steps she did not know it was sent (manuscript/book-3-silence/10-the-door.md:15) | -- | "I knew nothing of the way the cities spoke except that they did" (manuscript/book-3-silence/10-the-door.md:15) |
+| Sophie (narrator, spring 2003) | Yes | "I read it years later on this water and knew the hour it was sent by what I was doing in it" (manuscript/book-3-silence/10-the-door.md:15) | -- | Quoted verbatim as the record (manuscript/book-3-silence/10-the-door.md:11) |
+| Sophie (narrator) | Takes S-01 as herself, nothing else | Nobody told her: "Nobody has told me so. There was one girl on those steps, and I was her" (manuscript/book-3-silence/10-the-door.md:17) | Guess only: "I think they did not want to write my name on the way the cities spoke" (manuscript/book-3-silence/10-the-door.md:17) | "Why they called me that I do not know, and I have not asked" (manuscript/book-3-silence/10-the-door.md:17); letter and number unexplained |
+| Sophie (narrator) | Reads "Ready" as about the door, not her | Her own reading (manuscript/book-3-silence/10-the-door.md:19) | -- | "the door was ready, and the city said so in the only way it had left, and then it said more, which is the next part's" (manuscript/book-3-silence/10-the-door.md:19) |
+
+##### Secret: the one rule (what the Fall was / what the walls were for)
+| Character | Knows? | Learned (when, how) | Believes | Notes |
+|---|---|---|---|---|
+| Sophie (narrator) | Yes (implied), withheld | Not stated how; "a person who did not keep the rule would say what the door had been made to be a way out of, and what the wall had been built against, and what the city had been for from the first stone. I will not." (manuscript/book-3-silence/10-the-door.md:47-49) | -- | Rule kept once by going round it; "I have kept it once here and I will not need to again" (manuscript/book-3-silence/10-the-door.md:53) |
+| Sophie (child, 12) | Knew "without knowing anything" that the men were not the whole of it | In the dark at the bottom of the steps (manuscript/book-3-silence/10-the-door.md:51) | -- | "the men were how the city came down ... the men were only the shape the later took when it came" (manuscript/book-3-silence/10-the-door.md:51) |
+| Sophie (narrator) | Door "had been there before the men were born, waiting for a girl to be on the steps above it" | Stated as fact by narrator (manuscript/book-3-silence/10-the-door.md:51) | -- | Source not given |
+
+##### Secret: the door (what it is, what it is made of, how it shut)
+| Character | Knows? | Learned (when, how) | Believes | Notes |
+|---|---|---|---|---|
+| Sophie (child) | Door open, a door | By the cold coming from in front and by the floor at the bottom (manuscript/book-3-silence/10-the-door.md:61, 63) | -- | "I did not see it ... It was dark. I had no light" (manuscript/book-3-silence/10-the-door.md:63) |
+| Sophie | Does not know its material | Did not touch it (manuscript/book-3-silence/10-the-door.md:65) | -- | "What it was made of I cannot tell you" (manuscript/book-3-silence/10-the-door.md:65) |
+| Sophie | Door shut behind her | Turned and put out her hand: "a thing that was shut" (manuscript/book-3-silence/10-the-door.md:107-109) | -- | Did not see or hear it shut; mechanism withheld (manuscript/book-3-silence/10-the-door.md:111) |
+| An unnamed asker | Told she did not see it | "I have been asked since, once, what it was like, and I said I did not see it, and was not believed" (manuscript/book-3-silence/10-the-door.md:63) | Did not believe her | Asker unnamed, when unstated |
+| The city's children | Told of a door under the city, "not for us" | Told in childhood (manuscript/book-3-silence/10-the-door.md:65; manuscript/book-3-silence/05-the-other-wall.md:129-133) | -- | Sophie keeps it "at the door, with nobody left to see me keep it" (manuscript/book-3-silence/10-the-door.md:65) |
+
+##### Secret: the ring
+| Character | Knows? | Learned (when, how) | Believes | Notes |
+|---|---|---|---|---|
+| Sophie (child, 12) | What it is: a ring; not what it is for | Put on her "since my first winter in that city ... the two of them put it on me one evening at the table without a word about why" (manuscript/book-3-silence/10-the-door.md:85) | Took "the silence it was put on me with for the answer" (manuscript/book-3-silence/10-the-door.md:85) | Told "not to lose" it by "a woman who said each thing once" (manuscript/book-3-silence/10-the-door.md:85) |
+| Sophie (narrator) | Knows its use now, withholds | "I know now. I will not say here what I know ... not this water's part of the story yet" (manuscript/book-3-silence/10-the-door.md:85) | -- | |
+| The two women | Know its use | Put it on her (manuscript/book-3-silence/10-the-door.md:85) | -- | Wordless |
+| Clay ("the boy") | Told of the bag, not the ring | Sophie: "I have told the boy that I came out with a bag. I did not tell him about the ring." (manuscript/book-3-silence/10-the-door.md:87) | -- | "He has never asked, and I think he knows" (manuscript/book-3-silence/10-the-door.md:87); this is Sophie's guess about his state, not stated by him |
+
+##### Secret: "I went in at two" (the gloss)
+| Character | Knows? | Learned (when, how) | Believes | Notes |
+|---|---|---|---|---|
+| Clay | Was told "two" on the porch | Dec 21, Sophie: "I went in at two" (manuscript/part-3-forever-in-time/27-dec-21-the-porch.md:340; quoted P:91) | That she went in at two | Sophie "told him the truth the way I was taught to tell it, filled, and handed over, and my hand taken off" (manuscript/book-3-silence/10-the-door.md:95) |
+| Sophie | Her body's count differs from the women's | Narrator now: "I have said in this book that I was older than two when I came to that city, asleep, in a boat" (manuscript/book-3-silence/10-the-door.md:93) | -- | "I have one count for my body ... I have their count for the city ... They do not agree and they are both right" (manuscript/book-3-silence/10-the-door.md:97) |
+| The women | Count her as the city's from the day Laurel took her at two | "the woman who carried me said: Since you were two" (manuscript/book-3-silence/10-the-door.md:95) | -- | Laurel is "you": "I was the city's from the day you took me. You took a child of two from a man's hands" (manuscript/book-3-silence/10-the-door.md:95) |
+| Laurel (addressed as "you") | Took the child at two from a man's hands | Addressed in the narration (manuscript/book-3-silence/10-the-door.md:95) | -- | "a city that had not been built, that was going to be" (manuscript/book-3-silence/10-the-door.md:95); Laurel not stated to have drawn it here |
+
+##### Secret: the door-at-her-back habit
+| Character | Knows? | Learned (when, how) | Believes | Notes |
+|---|---|---|---|---|
+| Sophie (narrator) | Does not know whether it began here | "I will not tell you whether it came from here or was only shown to be right here, because I do not know" (manuscript/book-3-silence/10-the-door.md:73) | -- | Habit predates: "as a small girl in that city" (manuscript/book-3-silence/10-the-door.md:73; manuscript/book-3-silence/03-the-rubble.md:87 per ch 3 line 87 text) |
+| Sophie | What the habit is for | "to see it, so that you know afterward that it is shut and do not have to put your hand out in the dark to find out" (manuscript/book-3-silence/10-the-door.md:113) | -- | "I have not let a door shut behind me since without watching it" (manuscript/book-3-silence/10-the-door.md:113) |
+
+##### Secret: where the two women are at the end
+| Character | Knows? | Learned | Believes | Notes |
+|---|---|---|---|---|
+| Sophie (narrator) | Placed them from ch 9, not seen from the door | "I did not know that then. I knew it was shut." (manuscript/book-3-silence/10-the-door.md:123) | -- | Woman who carried her in "another door with her back to me"; woman with the lamp "at a window with a red lamp beside her and her back to the room" (manuscript/book-3-silence/10-the-door.md:121) |
+| Sophie (child) | Could not see the top of the steps or the woman | (manuscript/book-3-silence/10-the-door.md:75) | -- | |
+
