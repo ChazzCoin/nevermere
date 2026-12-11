@@ -22,7 +22,7 @@ Ready. That is the word I have turned over. I was not ready. I was twelve, on so
 
 The steps.
 
-I will give you them as they were under my feet, because that is how I had them. I could not see them. The grey from the street went in a few steps and then there was nothing, not dark like a room with the lamp out, where your eyes come to it, but dark with nothing in it to come to. I had my left hand on the wall and my right arm round the bag and I went down with my feet, one, and the next, and the next, finding each one with the front of my foot before I put my weight on it, and I never counted them, and I will not give you a number now that I did not take then.
+I will give you them as they were under my feet, because that is how I had them. I could not see them. The grey from the street went in a few steps and then there was nothing, not the dark of a room with the lamp out, where your eyes come to it, but dark with nothing in it to come to. I had my left hand on the wall and my right arm round the bag and I went down with my feet, one, and the next, and the next, finding each one with the front of my foot before I put my weight on it, and I never counted them, and I will not give you a number now that I did not take then.
 
 The stone of the wall under my hand was cold and wet in places and dry in others, and it was cut, I could feel the edges where the pieces met, and I will say nothing else about it, because I did not see it and cannot say what it was, and I have told you I do not know where the stone of that city came from, and I will not start knowing now in the dark.
 
@@ -34,7 +34,7 @@ The water was with me for a while. The sound of the street water, coming down be
 
 I was humming.
 
-I found it like the first time, at a wooden sill in a winter I have told you about, by hearing a sound in the dark and looking round to see who it was, and there was no round to look, and it was me. It had come out on the steps without my asking it. Low. Going along, and up at the end, and not coming down.
+The finding was the first finding over again: a wooden sill in a winter I have told you about, a sound in the dark, and looking round to see who it was, and there was no round to look, and it was me. It had come out on the steps without my asking it. Low. Going along, and up at the end, and not coming down.
 
 I did not stop it. I had learned by then what it was for, two things, and I was doing both of them, working something out and being afraid, and I let it go on, and I went down inside it, and the dark had a sound in it that was mine, and that was better than the dark having none.
 
@@ -50,7 +50,7 @@ I will not. I am going round it.
 
 I will say this much, because it is not what I am keeping and it is mine: the men were how the city came down. The door at the bottom of the steps had been there before the men were born, waiting for a girl to be on the steps above it, and the men were only the shape the later took when it came, and I knew that at twelve in the dark without knowing anything, and I know it now, and that is as near as I will go.
 
-There is the rule kept. I have kept it once here and I will not need to again. The canal goes round the Park and comes back to the lake, and I am back.
+The rule is kept. I have kept it once here and I will not need to again. The canal goes round the Park and comes back to the lake, and I am back.
 
 ---
 
@@ -58,7 +58,7 @@ The door.
 
 I am going to tell you almost nothing about it, and I want you to know that is not the rule. It is that I never looked at it.
 
-I came to the bottom of the steps. I knew it was the bottom because my foot went forward for the next one and found floor, level, and I stood with both feet on it for the first time in longer than I could have said, and the stone under them was dry. In front of me there was a cold. Not the cold of the steps. A cold coming toward me, from in front, low, like cold off open water at night onto your face, and I understood that the door was open, and that the cold was from the other side of it, and that it was in front of me.
+I came to the bottom of the steps. I knew it was the bottom because my foot went forward for the next one and found floor, level, and I stood with both feet on it for the first time in longer than I could have said, and the stone under them was dry. In front of me there was a cold. Not the cold of the steps. A cold coming toward me, from in front, low, the cold that comes off open water at night onto your face, and I understood that the door was open, and that the cold was from the other side of it, and that it was in front of me.
 
 I did not see it. I want to be exact about that, because I have been asked since, once, what it was like, and I said I did not see it, and was not believed, and it is true. It was dark. I had no light. I knew it was there by the cold through it and by where I was, and I knew it was open, and I knew it was a door, because what else is a thing at the bottom of some steps with a cold coming through it, and that is the whole of what I knew of it with my eyes.
 
@@ -82,7 +82,7 @@ What I carried.
 
 The bag. I have told you about the bag for six parts and I will not tell you about it again except to say that it went through, against my chest, with my right arm round it, and that it is by the bed now, and that it is the same bag, and that I have never once in four years unpacked it.
 
-And the chain, and what was on it. I said in the last part I would say what it was in its place, and this is its place, and I am going to say it and no more. It was a ring. It was on a chain round my neck under my dress, where it had been since my first winter in that city, when the two of them put it on me one evening at the table without a word about why, and where it was that night with her two fingers' touch still on it from the door above. A ring. What it was for I did not know. I had never been told, and I had not asked, and I had taken the silence it was put on me with for the answer. Now I know. I will not say here what I know, because that is not this water's part of the story yet, and because what it is for is not what it was that night, when it was a thing on a chain that I had been told not to lose, by one who said each thing once, and I did not lose it.
+And the chain, and what was on it. I said in the last part I would say what it was in its place, and this is its place, and I am going to say it and no more. It was a ring. It was on a chain round my neck under my dress, where it had been since my first winter in that city, when the two of them put it on me one evening at the table without a word about why, and where it was that night with her two fingers' touch still on it from the door above. A ring. What it was for I did not know. I had never been told, and I had not asked, and I had taken the silence it was put on me with for the answer. The answer came later. I will not say here what I know, because that is not this water's part of the story yet, and because what it is for is not what it was that night, when it was a thing on a chain that I had been told not to lose, by one who said each thing once, and I did not lose it.
 
 It is all I carried. A bag and a ring. I have told the boy that I came out with a bag. I did not tell him about the ring. He has never asked, and he knows, I would say, and not asking is what he is.
 

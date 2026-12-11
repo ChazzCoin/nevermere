@@ -230,3 +230,26 @@ After:
 ```
 
 Kept over cap: none.
+
+## Reopen (2026-12-10, shape-reviser, #152 after the #154 spot check)
+
+Fixed tool: Now I know 1 (10:85), There is the 1 (10:53) over, both first-pass swaps of 'I know now' / 'That is'. 10:53 'There is the rule kept' to 'The rule is kept' (begins on the noun); 10:85 'Now I know.' to 'The answer came later.' (hindsight in the tense). Like-swaps undone: 10:25 'not dark like a room with the lamp out' to 'not the dark of a room with the lamp out'; 10:37 'I found it like the first time' to 'The finding was the first finding over again:'; 10:61 'like cold off open water' to 'the cold that comes off open water'. 3,150 to 3,151 words.
+```
+== manuscript/book-3-silence/10-the-door.md  (3,151 prose words)
+  ok   the way                                 1   0.32/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.32/1k  (cap 0.5)
+  ok   the thing                               1   0.32/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.32/1k  (cap 0.5)
+  ok   which is/was                            1   0.32/1k  (cap 0.4)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.32/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    0   0.00/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              2   0.63/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
