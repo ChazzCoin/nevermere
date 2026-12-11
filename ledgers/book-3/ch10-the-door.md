@@ -7,7 +7,7 @@ nobody with her; M2-7 (a) the one gloss of "I went in at two"; M2-8 (a) almost n
 fragment verbatim as the record), 108 (the passage out is ch 11's and is not touched here: nothing of the other side), 100
 (nameless), 86, 76 (the hum with no man present), 74 (ages: "I was twelve"), 72/72a, 97 (§ D below). Spine options taken as
 recommended: M2-7 (a); M2-8 (a). Overview Q8: the one rule said once, here, by going round it.
-Prose words (headers and HTML comments stripped): **3,184** (target 2,500-3,500). Whole file by `wc -w`: 3,636 (after the stair-water fix below).
+Prose words (headers and HTML comments stripped): **3146** (target 2,500-3,500). Whole file by `wc -w`: 3599 (after the reopen below).
 
 ## What it holds
 Frame: one sitting, indoors at night, the lamp lit and nothing else on; "I put the glass down once in the last part. I will
@@ -79,8 +79,8 @@ twelve going on thirteen ("I was twelve"); the year unwritten. Ends on the far s
 - **M2-7 (a):** the gloss; the woman who carried me's "Since you were two" as the women's count. CANON? (the line is new; the
   count is p3/27:216-218's).
 - **The one rule's one sentence beside it:** "the men were not it ... Nobody builds a wall a hundred feet through against men."
-  Says what the catastrophe was not (men), not what it was. CANON?; reversible to "the men were only the shape the later took"
-  if the lead reads it as narrowing rule 1.
+  Cut in the reopen (ruling 111): Book 3 never says what the walls were built against, not even by exclusion; "the men
+  were how the city came down ... the shape the later took" stands.
 - **The door shut with nobody on either side**, not seen or heard shutting, "a wall" to her hand from the far side. CANON?
   texture (no mechanism given; the spine's suggested close).
 - She was "asked since, once, what it was like" and not believed. Texture, the asker unnamed (not Hark by name; fence kept).
@@ -165,3 +165,13 @@ quoted on purpose as the thing being glossed (M2-7 a). Quoted line, allowed unde
 10 § the steps: "through the stone, on my right ... the way I had heard it from the top of the steps" put water beside or under
 the stair (the lead's reading of 9:133 against P-20). Now the street's water heard behind her through the door above, small,
 then gone. Five-gram rerun vs p3/27, p3/29, p3/10, p1/08: the two "went in at two" survivors only.
+
+## Reopen 2026-12-10 (lead note on #106 from story-editor-2's #107; ruling 111)
+1. 10:19 "one more thing" → "it said more, which is the next part's" (three fragments follow S-01, M2-4 a).
+2. 10:51 "They were not what it had been built against. Nobody builds a wall a hundred feet through against men." cut, with
+   "the men were not it" (ruling 111: never by exclusion; the sentence also bent p1/01:91, which she cannot know). Kept: "the
+   men were how the city came down ... the shape the later took when it came ... as near as I will go".
+3. 10:31 the sound made the subject: "The sound of the street water, coming down behind me through the open door, small" (ruling
+   106: no water runs down the stair).
+4. Header: "she did not see it shut" to match 10:109. The asker stays unnamed hereafter.
+Five-gram rerun vs p3/27, p3/29, p3/10, p1/08: the two "went in at two" survivors only. Prose words 3146.
