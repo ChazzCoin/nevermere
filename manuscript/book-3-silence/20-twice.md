@@ -10,7 +10,7 @@ This part is the week I was taken from my own house, and from his, and given bac
 
 Monday I was still in his house.
 
-He went out in the morning to a meeting of his boys, and by noon he was not at it and nobody could raise him, and the one who guards doors made the call, in his kitchen, standing. She was not leaving me in the house the whole water knew held me, she said, and no argument came from me. The oldest of the long grey coats took me up the water and up the hill, and before I went I gave her one thing to tell him: that he would know where to find me. Not come. Where. She carried it as I gave it.
+He went out in the morning to the place his boys meet, which they call the Walk, and by noon he was not at it and nobody could raise him, and the one who guards doors made the call, in his kitchen, standing. She was not leaving me in the house the whole water knew held me, she said, and no argument came from me. The oldest of the long grey coats took me up the water and up the hill, and before I went I gave her one thing to tell him: that he would know where to find me. Not come. Where. She carried it as I gave it.
 
 So they had him, and I was on the hill. That night the wall came down. A bucket from the shelf, water from the cold tap, the cloth, and all of it, floor to the overhang, four years and a half, every day without a year, every mark the aunt had taught me and every one she had not, the bird's foot set down a hundred times, the first space and the spaces after it, the walk with your name on it. By lamplight, barefoot, until the black ran and the streaks went down it and the cloth hung over the bucket's lip. If they had him they would have where I was by morning, and four years of what a girl had seen stood on that wall in her own letters for anyone with the patience to learn the hand. None of it was needed. It was in me. Then the bag, and the bed, dressed, boots on, lamp lit, and no sleep, not a thing I do, and done.
 
@@ -42,7 +42,7 @@ Three o'clock, down once to the kitchen door, to ask where his boat was, and whe
 
 ---
 
-Half past four, the light going, an engine where no engine should have been, and the house heard it. Then dark, and what happened on his water and in his front room is his, every minute, and came to me through a floor. The landing is mine.
+A quarter past four, with the light on its way out, an engine where no engine should have been, and the house heard it. Then dark, and what happened on his water and in his front room is his, every minute, and came to me through a floor. The landing is mine.
 
 They came in from his side of the house, through the door he climbs in by, and were on the landing before the three of us were out of our room. The one who guards doors went out first with the hand out of the coat at last and used what was in it, and four men were more than it was good for, and two of them put her on the floor, and she went down fighting and silent. The girl who walks went out behind her at a run and a man's arm lifted her clear of the boards, and she made a sound.
 

@@ -288,3 +288,8 @@ fact and she gives the underside.
 Files: **p3/09 (added)**, p3/10, p3/11, p3/13, p3/19, p3/20, p3/21, p3/22, p3/23, p3/24, p3/26, p3/27. The recast fired 35 (the
 kitchen with her hand in her coat, "the one house on this water", "where X could find X", "hung it on one chair", "half past four
 with light going"), then 2, then 1 ("it was not fear X"), then 0. **TOTAL hits: 0**, 3,492 prose words.
+
+## Fix in place (lead's re-check note, 2026-12-10)
+20:13 the Monday meeting he missed is the Walk (p3/09:63, p3/10:130): "to the place his boys meet, which they call the Walk". 20:45 the
+engine at "A quarter past four, with the light on its way out" (p3/11:268), not half past. 20:84 "and he knew as much" stands as her
+inference. Shapes 0 OVER, five-gram 0, 3502 prose words.
