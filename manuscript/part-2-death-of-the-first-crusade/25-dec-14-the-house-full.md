@@ -11,7 +11,7 @@ Joel.
 The first morning after.
 
 It came quietly. The voice that arrives early did not come on
-Saturday; I waited for it the way I had waited for an engine on
+Saturday; I waited for it as I had waited for an engine on
 Wednesday and it did not come, and I am not sorry.
 
 ---
@@ -93,7 +93,7 @@ Pinkerton at the dock and nobody in it. He's going to go there."
 
 "Then he'll find nobody in it, and he'll come here, and he'll find
 you here with Rachel, which is where you said you were." I heard
-myself say it and I did not like how easily it came. "You're not
+myself say it, and it came too easily for my liking. "You're not
 going home today. Neko's not going to follow you home today because
 you're not going to be anywhere he has to follow you to. That's not
 a thing I'm asking either."
@@ -152,8 +152,8 @@ another.
 
 I stood there a while.
 
-"I'm going to tell them you're done," I said to a boy who could not
-hear me. "I don't know who they are yet. When I do."
+"I'm going to tell them you're done," I said to a boy past
+hearing me. "I don't know who they are yet. When I do."
 
 Then I went home.
 

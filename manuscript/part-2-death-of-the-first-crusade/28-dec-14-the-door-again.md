@@ -34,7 +34,7 @@ down since nine."
 The walk, the third time.
 
 Cut block, rougher block, the mountain. Cold, then warm at the same
-place, and I did not mark it, because I had stopped marking it, and
+place, and I let it pass unmarked, because I had stopped marking it, and
 because Rachel's heels on the stone behind me were the sound there was,
 and I was listening to them. Six of us, with lanterns, one in a dress.
 
@@ -45,14 +45,14 @@ should, which I knew from the Tech Room and from a boat battery I had
 once shorted on my own dock and had not told my father about.
 
 I let it through my nose once, walking, and I knew before the corridor
-turned what the twins had done, and I did not want to know it.
+turned what the twins had done, and knowing it was the last thing I wanted.
 
 ---
 
 It was open.
 
 Not the sound. There had been no sound that came back, Evan said; the
-twins had been at it an hour with the thing they had brought down and
+twins had been at it an hour with what they had brought down and
 the door had not made the sound. It had gone *in*, a hand's width, the
 way it had on Wednesday, and had broken along the grey lines into the
 man-sized pieces, and the pieces had gone back into the mountain, but
@@ -86,11 +86,11 @@ The ring did not move. On Wednesday a sound had come up through the
 floor into it and it had turned against me once like a compass needle
 with a knife near. On Saturday night the door stood open on a boat
 battery and the ring lay on my chest under a dead girl's letter and
-did nothing, warm, the way it had been warm all week, and I
+did nothing, warm as it had been all week, and I
 understood something standing there: that a door can be opened two
 ways, and that only one of them is the door opening, and that the
 other is the door being made to, and that the door knew the
-difference, and so did I, and so, I think, did the thing on my chest.
+difference, and so did I, and so, I think, did the ring on my chest.
 
 *It did not move.* One thing under *Alignment*, which I had said would
 stay by itself. One, and I stopped there.
@@ -101,22 +101,22 @@ I went in.
 
 Rachel came with me. Evan came. The twins did not; they had opened it
 and they sat on the floor by their battery with their black faces and
-let the Machine go into the thing they had opened, which I have
+let the Machine go into what they had opened, which I have
 thought about since, and which I think is the whole of what the Abyss
 is.
 
-The room, as on Wednesday. The size of a church, the one thing filling
+The room, as on Wednesday. The size of a church, one thing filling
 it as water fills a cup, dark, hand-warm, the pipes as thick as
 my body going into the floor and the walls and up into the dark, the
 vent high in the far wall with the air moving in it.
 
 Here is what was different. We were inside.
 
-Our lanterns went up the curve of the thing and did not find the top
-of it. The warmth came off it onto the side of my face the way a
-stove's does. The floor under us was stone and then, ten paces in,
+Our lanterns went up the curve of it and did not find the top
+of it. The warmth came off it onto the side of my face, a
+stove's warmth. The floor under us was stone and then, ten paces in,
 was not stone, was the same dark metal as the door, and it rang under
-Rachel's heels, once, the way the needle had rung, and she stopped,
+Rachel's heels, once, the needle's ring, and she stopped,
 and took her shoes off, and carried them, and went on in her
 stockings on the warm metal floor of a room under a mountain in her
 mother's dress.
@@ -125,7 +125,7 @@ I do not know what kind of thing that is. It goes where *Rachel's
 hand on my wrist* went.
 
 We walked round it. It had sides and we walked along them with
-our hands not touching it, the way you walk along a sleeping animal,
+our hands not touching it, as you walk along a sleeping animal,
 and it did not do anything, and we came round to where the pipes went
 into the far wall under the vent, and past the pipes, past where the
 lanterns reached, there was dark.
@@ -139,9 +139,9 @@ Evan behind us, and I let the dark keep what it was.
 
 Because I was not meant to. Not that night. The voice that arrives
 early, the one I do not trust, did not arrive on Saturday night in the
-dark past the machine, and something else did, which was the opposite
-of a voice: a *not yet*, plain, in no words, the way the door had said
-*not you* to a battery and *yes* to a boy with his hands in his
+dark past the machine, and something else did, the opposite
+of a voice: a *not yet*, plain, in no words, the door's own voice, that
+had said *not you* to a battery and *yes* to a boy, hands in his
 pockets. I stood at the edge of the light and the dark said *not yet*,
 and I did what I had done at the door on Wednesday and had been
 ashamed of, and have stopped being ashamed of.
@@ -155,7 +155,7 @@ twins. The freshmen went to the bunk rooms, where Shin had their beds
 made. The air got cold at the same place and I did not mark it.
 
 Rachel put her shoes on in the boathouse, sitting on the step, one
-hand on my shoulder, the way Mar had put hers on in a boat at the
+hand on my shoulder, Mar's hand in a boat at the
 Club dock a week before, and stood up in them, and said, "Home," and
 I took her home. Not to South Cove. To mine. She did not argue.
 
@@ -169,7 +169,7 @@ The house, dark. The front room with the fire gone to coals.
 Sophie was awake.
 
 On the couch, under the blanket, with her hair back and her eyes open
-in the coal-light, the way she had been awake on a sill above a slough
+in the coal-light, awake as she had been on a sill above a slough
 in the dark when I climbed to her, and she looked at me coming into
 the room in my father's jacket at three in the morning, and I did
 not have to tell her where I had been.

@@ -51,7 +51,7 @@ told me first that she was one of the people who have been killing us
 since November and that she killed Arcadia Snyder, and then she died,
 and I don't know where they took her." Nobody moved. In the kitchen
 door Rachel's hand went to the frame and closed on it, and that was
-all, and I did not look at her again until I had finished. "I'm telling you
+all, and I kept my eyes off her until I had finished. "I'm telling you
 because you'd hear it by tonight anyway and I'd rather you heard it
 from the chair. I'm telling you the rest because I need you to do
 something with it."
@@ -69,7 +69,7 @@ them that my parents had kept a room.
 I did not give them Sophie. I did not say *the girl*. I did not say
 *sworn to*. She sat on the couch under the blanket six feet from me
 while I told the Machine everything I knew about the people who were
-killing us except the one thing they were killing us *for*, and she
+killing us except what they were killing us *for*, and she
 did not look up, and I did not look at her, and that was the first
 thing I ever kept for her, and it was not the last.
 
@@ -100,7 +100,7 @@ boys to the Abyss.
 *Graham.* Bridgewater, and the Board. What the Board says to itself
 when the Machine is not in the room. He had been right about the
 Board since the second of December and I said so in front of the
-table, and he did not say anything, and his face did the thing a face
+table, and he did not say anything, and his face did what a face
 does when it has been waiting a long time to be told a thing and has
 decided not to enjoy it.
 
@@ -165,7 +165,7 @@ until dawn and I had not known that the Board had called a ball.
 hosting, the old families, all seven suburbs. Fisher announced it at
 the Mourning, after you'd gone, to the boats that stayed. Midnight, in
 the clothes, with the Pinkertons at the doors. They're calling it
-closing ranks." He said *closing ranks* the way you hold a thing at
+closing ranks." He said *closing ranks* holding it at
 arm's length to read the label. "Every family with a chair is to be in
 the room. Yours has a chair."
 
@@ -208,7 +208,7 @@ on Friday was the Pinkers' word about her, and I'm not sorry you
 brought it, and I want him found. That's the whole of
 the Abyss's work until he is. Not her. Not the man on the sheet. Pete."
 
-Huron said, "Yes sir," the way he says it.
+Huron said, "Yes sir," as he says it.
 
 ---
 

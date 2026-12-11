@@ -21,8 +21,8 @@ and nobody talked going in, which was not.
 Pinkertons at the doors. Two to a door, in the long coats, where a
 week before the Pinkers had stood in theirs. The Pinkers were on the
 water. I counted five launches off the point with no lights and I
-knew which family they belonged to and I did not see one Pinker in
-the building all night. The Pinkers outside, the Pinkertons at the
+knew which family they belonged to and there was not one Pinker in
+the building all night that I saw. The Pinkers outside, the Pinkertons at the
 doors: two lines again, the second night of it.
 
 And midnight. The Poinsettia Ball begins in the evening, when the
@@ -40,12 +40,12 @@ known when you are.
 Rachel in black.
 
 Once, because she would not thank me for more. Her mother's dress,
-she said, and did not say more about her mother, and I did not ask.
+she said, and did not say more about her mother, and I let it be.
 Her father's coat over it, which she did not take off at the door
 when the Pinkerton looked at it, and he did not make her. Her hair
 down. Her arms, for once, not crossed, because one of them was
 through mine. It was the first time Rachel Snyder had ever taken my
-arm, and she took it the way you take a line on a boat that is
+arm, and she took it, a line taken on a boat that is
 moving.
 
 "Don't let go," she said on the dock.
@@ -79,7 +79,7 @@ black, with one hand at her collar. Mr. Votolato at the right-hand
 end of the room with his hands behind him, where he stands, and his
 wife beside him, and I looked for Kennedy's face in his
 and did not find it, and I knew where Kennedy was and he did not,
-and I held that the way you hold a card. Mr. Bruce. The Stones, with
+and I held that, a card held close. Mr. Bruce. The Stones, with
 Audrey Stone in a black that had been made for her and a man beside
 her I did not know and who was not young. Mrs. Zanaty, alone, with no
 bread. Whitney's parents, who had come, which I did not understand
@@ -131,7 +131,7 @@ not one of them looked away either.
 
 And here it is. They *looked*. Not as the boathouse had
 looked at the floor a week before, four hundred faces turned back
-toward a thing on the planks. The way you look at a chair that has
+toward a thing on the planks. The look you give a chair that has
 been pulled out from a table and left. Two hundred old people in
 black dancing slowly in a room and every one of them, coming round
 the floor, looking once at the boy at the window in his father's
@@ -141,7 +141,7 @@ partner again, and saying something, and going on.
 Fisher came, once. He stood in front of me in the dinner jacket and
 said, "Mr. Brun," and I said, "Sir," and he said, "The Board is glad
 you came," and I said, "The chair came," and he looked at me a long
-moment, the way he had looked at the water from the school dock on
+moment, with the look he had given the water from the school dock on
 Thursday before he said *it is done*, and he said, "Yes. I see that it did," and went back to
 the far end, and that was the Board's whole conversation with the
 Machine on the fourteenth of December.
@@ -150,7 +150,7 @@ Eve Laswell did not come. She looked at me across the room once,
 with her hand at her collar, and I thought of a girl on a couch in my
 front room with the same long look, and I thought *she knows where
 her niece is*, and then I thought *of course she does, the old man
-said so*, and I did not go to her, and she did not come to me. Two
+said so*, and I kept where I was, and she did not come to me. Two
 people in a ballroom who both knew where Sophie Laswell was sleeping
 did not cross a floor to say so, and that too was how it was going to
 be.
@@ -241,7 +241,7 @@ check us and down the dock between the lanterns to the Fon Brun, and
 the old families of Nevermere went on dancing behind us in their
 black at one in the morning on the fourteenth of December, slowly,
 to be seen, with the lights on against the dark. I have not been back
-to the Club since, and I do not think I am going to be asked.
+to the Club since, and I doubt I am going to be asked.
 
 ---
 
