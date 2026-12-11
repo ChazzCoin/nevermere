@@ -10,11 +10,11 @@ Joel.
 
 I slept maybe two hours.
 
-When I opened my eyes the room was the color a room gets when the light has come off snow and then off water and then through blinds: white, then gold, then striped. Her side of the bed was cool. Not cold. Cool, the way a stone is cool an hour after the fire goes out of it.
+When I opened my eyes the room was the color a room gets when the light has come off snow and then off water and then through blinds: white, then gold, then striped. Her side of the bed was cool. Not cold. Cool, as a stone is cool an hour after the fire goes out of it.
 
 The balcony door was open a hand's width. I could hear engines.
 
-My room has a balcony. My great-grandfather put it on in 1908, the same year as the dock, and my father said it was the only vain thing the old man ever built, a stone shelf for standing on to look at your own canal. Iron rail, always colder than the air. From it you can see the whole mouth of our water, and past the mouth the Limerock, which is the main channel through Laurel Park, and past the Limerock the first grey shoulder of the wall.
+My room has a balcony. My great-grandfather put it on in 1908, the same year as the dock, and my father said it was the one vain thing the old man ever built, a stone shelf for standing on to look at your own canal. Iron rail, always colder than the air. From it you can see the whole mouth of our water, and past the mouth the Limerock, the main channel through Laurel Park, and past the Limerock the first grey shoulder of the wall.
 
 She was out there in my fleece with her bare feet on the stone and a mug in each hand.
 
@@ -26,7 +26,7 @@ Monday morning, December, a quarter to eight, and the whole of Laurel Park was g
 
 The snow from the night before was still on the willows and the docks, and the canal under it had gone back to glass. Every boat dragged a long V through the glass that healed behind it before the next boat came. From the balcony it looked like the water was being written on and erasing itself, over and over, the same line, the same healing. I do not know what I mean by that. I am leaving it.
 
-She handed me the second mug. Black coffee, the way my father drank it and the way I started drinking it the week after. I held it under my nose a second before I drank. Chicory. She had found the tin my mother kept behind the flour.
+She handed me the second mug. Black coffee, how my father drank it and how I started drinking it the week after. I held it under my nose a second before I drank. Chicory. She had found the tin my mother kept behind the flour.
 
 "It was behind the flour," she said. "Everything in your mother's kitchen is behind the flour."
 
@@ -60,9 +60,9 @@ I finished my coffee and went in.
 
 ---
 
-I had my shirt half on when I heard the second boat. Not an outboard. A launch, inboard, twin screws, the kind of engine note that costs somebody a great deal of money to make that quiet. The Board owns three. A grey one had put its nose against my dock, and a boy was stepping off it with a satchel, and the launch was already backing away before his second foot was down. I looked at my watch. Seven fifty-two. The Board is not early people, and this was the morning after a curfew.
+I had my shirt half on when I heard the second boat. Not an outboard. A launch, inboard, twin screws, an engine note that costs somebody a great deal of money to make that quiet. The Board owns three. A grey one had put its nose against my dock, and a boy was stepping off it with a satchel, and the launch was already backing away before his second foot was down. I looked at my watch. Seven fifty-two. The Board is not early people, and this was the morning after a curfew.
 
-His name was Vance. I have changed my mind about him twice since, and I do not want to put either of those later minds onto the boy who stood on my dock that morning.
+His name was Vance. I have changed my mind about him twice since, and neither of those later minds belongs on the boy who stood on my dock that morning.
 
 Fourteen, small for it, in a good wool coat bought for him to grow into, a boy dressed by a committee, both hands on the strap of his satchel. He had not been one of my seven the day before. I had never seen him in my life.
 
@@ -74,7 +74,7 @@ Nobody calls me that. My father was Mr. Brun.
 
 "Clay," I said.
 
-"Yes sir. Vance. The Board asked me to --" He stopped and started again, the way you do when you have been given a sentence and decided on the dock not to use it. "They asked me to come see how you were doing. After. And to ride in with you if that was all right. They said I'm your liaison now. I don't completely know what that means yet. I'm sorry about your parents."
+"Yes sir. Vance. The Board asked me to --" He stopped and started again, as you do when you have been given a sentence and decided on the dock not to use it. "They asked me to come see how you were doing. After. And to ride in with you if that was all right. They said I'm your liaison now. I don't completely know what that means yet. I'm sorry about your parents."
 
 He said that last, and plainly, and looked at me when he said it. Grown men had not been able to get through it without looking at their shoes. This boy looked at me. I liked him for it.
 
@@ -110,7 +110,7 @@ He had the list in his head. He did not open the satchel.
 
 "Her father isn't. He's been off the water three nights that nobody can put him anywhere. The Board watches the fuel docks. They don't have him anywhere." Then, more carefully: "She's always talking about getting home before they notice. People hear that and wonder what there is to notice."
 
-I thought about the fire the night before, and the way she had said *before my parents notice*, and here was the Board saying it back to me in daylight like a line in a ledger.
+I thought about the fire the night before, and how she had said *before my parents notice*, and here was the Board saying it back to me in daylight like a line in a ledger.
 
 "Who else."
 
@@ -164,7 +164,7 @@ He thought about that. "I think they wanted to see if you'd ask."
 
 "I'm asking."
 
-He looked at the water, not at me, the way you look at it when you are about to say a thing you will not be able to take back.
+He looked at the water, not at me, as you look at it when you are about to say a thing you will not be able to take back.
 
 "Lamar Artare."
 
@@ -174,7 +174,7 @@ I did not take my hands off the wheel. I had heard the shape of the list before 
 
 "Why," I said.
 
-"Her hours." He said it fast, the way you take off a bandage. "Where she is when she isn't with you. There's a lot of it. The Board has her leaving the Park three times in November after midnight and coming back before light and nobody can say where. She had a meeting this morning that isn't on the Junior Board's calendar, and the Junior Board puts everything on the calendar, that's what it's for." A breath. "And she's not from here. She came onto the water when she was fourteen and nobody knows from where and the Board has never been able to find the before."
+"Her hours." He said it fast, like taking off a bandage. "Where she is when she isn't with you. There's a lot of it. The Board has her leaving the Park three times in November after midnight and coming back before light and nobody can say where. She had a meeting this morning that isn't on the Junior Board's calendar, and the Junior Board puts everything on the calendar, that's what it's for." A breath. "And she's not from here. She came onto the water when she was fourteen and nobody knows from where and the Board has never been able to find the before."
 
 The senior dock was coming up, the slot with my name on it that my father paid for the year I was born.
 
@@ -186,7 +186,7 @@ The senior dock was coming up, the slot with my name on it that my father paid f
 
 "Yes sir."
 
-Here is what I owe you, Joel. I set it aside. I did not argue and I did not defend her. I did not ask who saw her, which nights, what the before meant. I did not believe him and I did not disbelieve him. I took the last name and put it on a shelf in myself where I keep the things I am not yet willing to carry, and I closed the shelf, and I brought the Fon Brun into the senior dock and tied her off in my own slot. The third thing, neither believing nor disbelieving, is what I have spent eleven months trying to understand about myself.
+Here is what I owe you, Joel. I set it aside. I did not argue and I did not defend her. I did not ask who saw her, which nights, what the before meant. I neither believed him nor disbelieved him. I took the last name and put it on a shelf in myself where I keep the things I am not yet willing to carry, and I closed the shelf, and I brought the Fon Brun into the senior dock and tied her off in my own slot. The third thing, neither believing nor disbelieving, is what I have spent eleven months trying to understand about myself.
 
 ---
 
@@ -204,7 +204,7 @@ He said thank you to the boards of the dock.
 
 I believed him. I still do.
 
-Then we walked in, and the morning went the way the morning went.
+Then we walked in, and the morning went how the morning went.
 
 ---
 

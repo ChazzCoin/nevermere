@@ -22,9 +22,9 @@ The Board does not change the furniture for one death. Either they thought the s
 
 Inside, the noise. Eight hundred kids who had all heard it the night before, each from somebody else's dock. The word *Pinkerton* went down the hall like a dropped tray. The Pinkers are the Board's own enforcers, a family of them. I heard it nine times before the stairs.
 
-Nobody said *who*. They said *did you hear*. They said *my dad says*. The question nobody in Nevermere asks out loud is the only one, and we have been trained out of it so well we do not notice.
+Nobody said *who*. They said *did you hear*. They said *my dad says*. The question nobody in Nevermere asks out loud is the one question there is, and we have been trained out of it so well we do not notice.
 
-Ron Zanaty went by me on the stairs with his earphones in and both hands in his pockets, nodding to something. There was no music in them. There never is. He has worn dead earphones since the eighth grade so people will say things near him they would not say near a boy who can hear. I have never told him I know. He lifted his chin and I lifted mine. I thought of his mother on the Board's list from the boat, and I was ashamed of the Board for it, and a little ashamed of myself for letting her name go by without a word.
+Ron Zanaty went by me on the stairs with his earphones in and both hands in his pockets, nodding to something. There was no music in them. There never is. He has worn dead earphones since the eighth grade so people will say things near him they would not say near somebody who can hear. I have never told him I know. He lifted his chin and I lifted mine. I thought of his mother on the Board's list from the boat, and I was ashamed of the Board for it, and a little ashamed of myself for letting her name go by without a word.
 
 ---
 
@@ -70,15 +70,15 @@ Who finds a man dead eleven hours before his house does? I did not have the answ
 
 "Yes sir."
 
-He was gone, and the door did not hit the wall on the way out. That is Huron.
+He was gone, and the door did not hit the wall going out. That is Huron.
 
-I said to the teacher, who was standing with her hand flat on her desk the way you stand when the floor has moved, "Excuse me, ma'am," and I walked out of first-period chemistry with every eye in the room on my back. I did not run. I wanted to.
+I said to the teacher, who was standing with her hand flat on her desk as you stand when the floor has moved, "Excuse me, ma'am," and I walked out of first-period chemistry with every eye in the room on my back. I did not run. I wanted to.
 
 ---
 
 Every Machine order has a back room. Ours is behind the auditorium, up a half flight of stairs nobody uses, through a door marked PROJECTION that has not had a projector behind it since my father's time. Film cans still on the shelves. I put my nose to the door before I opened it and got old celluloid and dust and, under both, the particular cold of a room the heat has never been run to.
 
-They were already there. Nobody had called anybody; that is what the thing is for. Billy, who had been on the Step with me the day before, with his arms folded like a man twice his age. Neko, from the Walk, quiet, already at the little window that looks down on the auditorium so nobody could come up behind us. Dash, who talks. And Vance in the doorway, satchel on. He had followed me, or he had known where to go. I did not ask which.
+They were already there. Nobody had called anybody; that is what the Machine is for. Billy, who had been on the Step with me the day before, with his arms folded like a man twice his age. Neko, from the Walk, quiet, already at the little window that looks down on the auditorium so nobody could come up behind us. Dash, who talks. And Vance in the doorway, satchel on. He had followed me, or he had known where to go. I did not ask which.
 
 Dash started before I had the door shut. "Is it true. Was it the same as the others. Do we know who found him. Because if it's the same as the others then it's five and five is the number everybody's been saying and --"
 
@@ -114,7 +114,7 @@ Pete was up on the wall with his boots hanging over, hollering at the field crew
 
 It was not there. It is never there. He borrowed mine and I have not seen it since.
 
-Up on the gate behind us, not with us but near us, with her back to the wall and her eyes on the tunnel, stood Page Pinker, the Pinkers' only girl. She does not sit. She stands where she can see the way in, and if you ask why she says *habit*. She lifted two fingers at me. I lifted two back.
+Up on the gate behind us, not with us but near us, with her back to the wall and her eyes on the tunnel, stood Page Pinker, the Pinkers' only girl. She does not sit. She stands where she can see who comes in, and if you ask why she says *habit*. She lifted two fingers at me. I lifted two back.
 
 Friday was the talk.
 
@@ -128,21 +128,21 @@ Fake, four inches from Billy now, said, "If he's got a knee we run at him all ni
 
 Billy said, "If he's got a knee *they* know he's got a knee and they protect it."
 
-Neko, from the wall, the only sentence I remember him saying that afternoon: "They don't know. Their coach is his uncle. Nobody tells the uncle."
+Neko, from the wall, the one sentence I remember him saying that afternoon: "They don't know. Their coach is his uncle. Nobody tells the uncle."
 
 Everybody looked at Neko. Neko shrugged.
 
-That is how the Machine rigs a football game. A quiet boy from Plantation Walk knows whose uncle coaches whom, and that a seventeen-year-old would rather tear a ligament than tell his mother's brother he is hurt. We did nothing to the Dawson kid. We knew.
+There is how the Machine rigs a football game. A quiet boy from Plantation Walk knows whose uncle coaches whom, and that a seventeen-year-old would rather tear a ligament than tell his mother's brother he is hurt. We did nothing to the Dawson kid. We knew.
 
 Beside the list from the boat, it said something I had not let myself think before: the Board knows the way we know. They stand at the doors and listen and put people on lists. The Board is the Machine with grey coats and no sense of humor.
 
 ---
 
-Vance stood at the edge with his satchel and missed nothing. Twice I caught Page looking at him, the way you look at a new boat in a cove you have known your whole life. *Whose is that.*
+Vance stood at the edge with his satchel and missed nothing. Twice I caught Page looking at him, as you look at a new boat in a cove you have known your whole life. *Whose is that.*
 
 Nobody said McWaters, not once in forty minutes. Eight hundred children had said his name all morning, and by three the eight of us who ran that school had put him somewhere and closed the door.
 
-I did it too, Joel. I stood in the last of the sun with my coat open and talked about Bridgewater while a man who had shaken my hand at my parents' funeral lay in a house across the water, and I did it well, because I had told three boys in a projection booth that morning to do exactly that, and the President goes first. I am not proud of it. I am also not sure what else there was.
+I did it too, Joel. I stood in the last of the sun with my coat open and talked about Bridgewater while the man who had shaken my hand at my parents' funeral lay in a house across the water, and I did it well, because I had told three boys in a projection booth that morning to do exactly that, and the President goes first. I am not proud of it. I am also not sure what else there was.
 
 ---
 
