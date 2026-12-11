@@ -1,6 +1,6 @@
 # Book 2 ch 20 — The Room — continuity sheet
 
-File: `manuscript/book-2-entropy/20-the-room.md`. Prose words: 5735 (6076 before #142). CANON? flags: 10 on the page (20-J; 20-B a with 20-I a; 20-C a; 20-D a; 20-F a; ruling 16 with 20-I a; 18-E a / 20-E a / M3-6 with 20-G a; the October telling with ch 1:37 and ch 6:89; 20-H a). Ruling 72 (five-gram, normalised) against p2/17, p1/04, p2/19, p2/09, p1/01, p3/04, p2/24, p3/06, p2/08, p2/23: first run 87 22 21 10 3 14 21 12 21 17 (228); after three passes 75 20 0 0 0 0 0 0 0 0 . Every survivor is either a sentence of her own letter (p2/17:140-157, laid on the table and given its floor, ruling 16) or Clay's spoken words of Dec 1 (p1/04:82-92, heard by her). Nothing of Clay's narration survives (§ Ruling 72a).
+File: `manuscript/book-2-entropy/20-the-room.md`. Prose words: 5746 (6076 before #142). CANON? flags: 10 on the page (20-J; 20-B a with 20-I a; 20-C a; 20-D a; 20-F a; ruling 16 with 20-I a; 18-E a / 20-E a / M3-6 with 20-G a; the October telling with ch 1:37 and ch 6:89; 20-H a). Ruling 72 (five-gram, normalised) against p2/17, p1/04, p2/19, p2/09, p1/01, p3/04, p2/24, p3/06, p2/08, p2/23: first run 87 22 21 10 3 14 21 12 21 17 (228); after three passes 75 20 0 0 0 0 0 0 0 0 . Every survivor is either a sentence of her own letter (p2/17:140-157, laid on the table and given its floor, ruling 16) or Clay's spoken words of Dec 1 (p1/04:82-92, heard by her). Nothing of Clay's narration survives (§ Ruling 72a).
 
 ## Confession (one line)
 
@@ -13,7 +13,7 @@ On the ninth of May the room had her in it, one of four, and she says we: she li
 - **2002-05-08**, evening: supper at the Brun table (20-A a); her part (the way in not a door, when the house slept, which floor); the latch of the office's lake window lifted on her way out (20-J, CANON?); the ring from the door, ch 6:65-69 kept and not re-told, "They were this one's. I had just come from lifting a latch."; the exit under the knock: the latch, eleven seconds, counted and not taken.
 - **2002-05-08 to 09**, the night: a hull at the foot of the bank by the pine, three men unnamed; she went first, up the window, held it; the room as p2/19 gives it, in her words (20-B a); Clay asleep on the second floor, not on the order (20-I a); **what she keeps** (20-C a): where they were, how they came to the room, what was done, by which hands, in what order, how long, "I know the lengths. I have never once in this book refused you a count and I am refusing you these"; the exit, the stair ("That is the moment the word is for"); the paper in the open into the bag, the sheet under the clips not read, the wall not found; her one turn from the door: the half sheet on the mother's desk in the block-capital hand of the yellow square, a language she had not been taught, taken before the man at the desk looked down (20-D a); out by the window, the latch left as it fell (20-F a), down the bank by the pine, before light, by water; the leased house a little after four; the paper in the drawer below the yellow square's, "I did not want them together."
 - **2002-05-09**, six: the letter's paragraph (p2/17:140-157) sentence by sentence, each given its floor (ruling 16): at the dock because she always was ("the always was the whole of the plan"); the house wrong "because I had made it wrong"; the kitchen light hers to explain, the hall light kept; sat and knew and did not come up, why (she could not go up into a house she had left by its window four hours before; she waited for him to find it, timed it, the count kept); ten past, he did not run, down the bank his father's way ("something had been handed to you in the night that was heavier than a ring"); her name once in the ordinary voice, "I got out of it because you said my name"; the chair pushed back, kept; the coat, kept, "the last thing I am keeping". "Not one word of it was false."
-- **2002 summer**, one paragraph: his bed most nights (after #142; the east room is the Suite, p2/17:66, p2/24:183), the eggs, the exams, the room under the stairs not entered by him; the house written on Mondays "with one fewer paragraph under it and then two"; the men on the water; August; the paper in the drawer untouched, the leased house visited weekly for clothes.
+- **2002 summer**, one paragraph: his bed most nights (after #142; the east room is the Suite, p2/17:66, p2/24:183), no deaths in summer (ruling 123: the quiet at tables, a name off the Club, a family off the water; the dying began about a month before December, p1/01:31), the eggs, the exams, the room under the stairs not entered by him; the house written on Mondays "with one fewer paragraph under it and then two"; the men on the water; August; the paper in the drawer untouched, the leased house visited weekly for clothes.
 - **2002-10** (20-G a, header only), night: down the stair out of his bed, with him asleep behind her (after #142); the door under the stairs opened from inside the house for the first time since May; Hark in the second chair, "the shape of the waiting", the face "had not changed. Not since a kitchen with a basin in it. Not by a day", the how not asked; his order of things: her name as the first time; "You have something of mine" (the hand his, the square and the half sheet one hand, 18-E a, M3-6); the paper given back unread (20-E a); "You were in this room in May" / "yes", the only time said aloud; the ring (ch 6:89-91 owns it, not re-told); he told her what Clay was (ch 1:37; his words withheld: "a mouth that had more right to tell you than mine"); what else he said: "the house, the people I wrote for, what would come", his to give; nothing of her Mondays and the Bruns (ch 9's, Dec 8), her guess that he knew and let her go; the exit (report him) not taken (20-H a), the third thing kept, the Monday after with the house in paragraphs and "not one word of him" and not what the boy was; out by the door, past his door, down the back way to the leased house, the floor, back before light, the eggs, the bag packed in the week after (ch 1:23).
 
 ## Book 1 pages doubled, and the fact each keeps
@@ -272,3 +272,50 @@ Before: 6076 words, 61 paragraphs, 257 sentences; shapes OVER on 11 of 14 (the w
 - manuscript/part-2-death-of-the-first-crusade/23-dec-13-the-front-room.md 0
 
 p2/17 72 (was 75): the letter's own sentences (p2/17:140-157), unchanged. p1/04 1 (was 20): "it was just a Wednesday", his three words, kept on purpose. All other pages 0. No new gram.
+
+
+## Reopen #142, second round (continuity-keeper's cross-check files/xcheck-b2c20-vs-b3c17.md; ruling 123)
+
+1. **No August deaths (20:107).** Ruling 123: the killing begins about a month before Dec 1 (p1/01:31; p3/27:156); the summer and autumn are composure, a name leaving the Club, a family gone off the water, the water men thinning. Now: "through the summer what had come onto the lake in March did not yet kill, it went quiet at tables and took a name off the Club and a family off the water, and the dying began about a month before December, and you have those dead from your side and I had them from mine". Was: "in August ... began to do on other docks what it had done on yours, and you have the autumn's dead".
+2. **The pointer with no referent (20:47).** "and one more, which I will come to" is now "and one paper, which has its own place below": the third thing her hands did is the half sheet taken at 20:67-69 (20-D a).
+3. **The goodnight order (20:35, 20:39).** She no longer says goodnight to the mother from the hall before coming back to say it to Clay; 20:35 ends "and came out, and shut the door behind me", and 20:39 reads "Coming back along the hall to say goodnight, the goodnight went unsaid" (ch 6:65: no knock, she went away; nobody was told goodnight).
+4. Shapes 14/14 ok, prose-stats unchanged in kind ("I" 25 openers, short closes 20%, filters 2.6/1k), five-gram unchanged (p2/17 the letter, p1/04 "just a Wednesday", rest 0). 5735 → 5746 words.
+
+### Shapes run (pasted)
+
+```
+== manuscript/book-2-entropy/20-the-room.md  (5,746 prose words)
+  ok   the way                                 2   0.35/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.35/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.35/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.17/1k  (cap 0.3)
+  ok   I think                                 1   0.17/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+### prose-stats run (pasted)
+
+```
+== manuscript/book-2-entropy/20-the-room.md  (5,746 prose words, 59 paragraphs, 248 sentences)
+  sentence length: mean 23.2  median 11  sd 28.3   <=5 words 75 (30%)   >=35 words 56
+  sentence openers (top 5): The 38, I 25, You 21, It 19, He 14   [guide: no opener above ~25% of sentences]
+  dialogue share: 0% of characters
+  paragraphs ending on a sentence of <=6 words: 12 (20%)   [guide: under 25%; past that the aphoristic close is a tic]
+  -ly adverbs: 1.7/1k   filter verbs (I saw/felt/knew...): 2.6/1k   [guides: adverbs under 4; filters under 3]
+  "not X but Y" frames: 0   triads (a, b and c): 4   rhetorical questions in narration: 0
+  hedges (a little, almost, something like, a kind of, somehow, perhaps, rather): 0.7/1k   [guide: under 2]
+  italics: 0   em dashes: 0   semicolons: 0   exclamation marks: 0
+  uncommon words used 4+ times: chapter 23, before 20, because 14, keeping 11, window 11, nobody 10, mother's 10, drawer 10, behind 9, stayed 9, kitchen 8, always 8, inside 7, letter 7, without 7
+```
+
+### Ruling 72a rerun (`.claude/scratch/ch20-72rerun5.txt`)
+
+72 1 0 0 0 0 0 0 0 0  (p2/17, p1/04, p2/19, p2/09, p1/01, p3/04, p2/24, p3/06, p2/08, p2/23). Unchanged.
