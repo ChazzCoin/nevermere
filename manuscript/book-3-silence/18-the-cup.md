@@ -32,7 +32,7 @@ The aunt came in at midday from the table where she sits, which had met in the m
 
 Then I went down to the man.
 
-In the middle of a Thursday I went to him and argued with him, a thing I had never done, standing, for some time, and I won. The boy has asked for the argument and has not had it, and it is all I keep in this book that is not a city's or a woman's or the man's. It is mine. The arguing done and won, I came back up the hill and sat at this table, and at a quarter to three the grey letters went down to the boy and told him which window, and which tree, and which boat not to bring.
+In the middle of a Thursday I went to him and argued with him, a thing I had never done, standing, for some time, and I won. It is all I keep in this book that is not a city's or a woman's or the man's. It is mine. The arguing done and won, I came back up the hill and sat at this table, and at a quarter to three the grey letters went down to the boy and told him which window, and which tree, and which boat not to bring.
 
 Then there was dark to wait for. The lamp lit. A fire laid on the shelf, so that my hands would have something to do while he asked me things. The bed against the mountain, in a sweater that was not my size, because it had not been bought for me, with the small set on at the foot of the bed and the sound nearly down, and the water in the window, watched for a light coming across it that was not the big boat.
 
@@ -106,7 +106,7 @@ The doors first. We came in by the dock, the aunt and I, in the launch, with eve
 
 The top table. The aunt's right hand. Among the women, none of whom looked at me, every one of whom knew where I was. White, the chain under the white, my hair loose, and my eyes on the room as they are on any room, for what was wrong in it, and nothing wrong in it yet, and so I went on looking, because the night was young and the show was known to me.
 
-Our eyes met at about the same moment. No smile from me. My chin came up, a little, and his came up, and that was all that passed between us at the Ball, and he read it as my having come, and it was more than that. In four years of rooms it was the first time my eyes had gone looking for him.
+Our eyes met at about the same moment. No smile from me. My chin came up, a little, and his came up, and that was all that passed between us at the Ball, and it was more than that. In four years of rooms it was the first time my eyes had gone looking for him.
 
 Then the girls walked, and they are his and theirs. Then I walked.
 

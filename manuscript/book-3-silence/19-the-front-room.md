@@ -36,7 +36,7 @@ He cut the rope with a knife out of his boat's cabin, the blade turned from my s
 
 Then I looked at his face.
 
-He looked back a long while, and what he found in my face is his to say. What was in it, from inside, was this. A girl who had been told the boy would come, looking at the boy, arrived.
+He looked back a long while, and what he found in my face is his to say. What was in it, from inside, was this. One who had been told the boy would come, looking at the boy, arrived.
 
 He had come, and I told him so. He had been expected, and I told him that too. Who had expected him he asked, and got the silence that question gets from me, and then the words from the porch, and did not ask again. The first time, and it had taken him a week.
 
@@ -58,7 +58,7 @@ The girl.
 
 Into the room, and her eyes came to me first.
 
-That was the wrong thing. At the start of this book I told you I found it, in that room, with his friends round me and a girl about to die on the floor, and here is what it was, and then it is told. A girl who has come into a room to end herself in front of the boy she loves looks at the boy first. A face goes to the one it is for. Hers came through the door and went to the couch, to the girl under the blanket, before it went to him. Briefly. Long enough. She looked at the one she had been sent for before the one she loved, and I met it and gave her nothing, because nothing of mine could have been given her in front of that room without making it worse, and because she had found me at last, in his house, on his couch, on the last day, and my face moving would have taken that from her.
+That was the wrong thing. At the start of this book I told you I found it, in that room, with his friends round me and a girl about to die on the floor, and here is what it was, and then it is told. Someone who has come into a room to end herself in front of the boy she loves looks at the boy first. A face goes to the one it is for. Hers came through the door and went to the couch, to the girl under the blanket, before it went to him. Briefly. Long enough. She looked at the one she had been sent for before the one she loved, and I met it and gave her nothing, because nothing of mine could have been given her in front of that room without making it worse, and because she had found me at last, in his house, on his couch, on the last day, and my face moving would have taken that from her.
 
 Then her eyes left me and went to him, where they belonged.
 
@@ -86,7 +86,7 @@ The man who tells me things once, in the chair that had been the boy's father's,
 
 The eighth was said to me. He rose to say it, and said it to me and not to the boy, and it was that this house was where I stayed now. I held his eyes and gave him no word, and that was the answer, and he had it, and he went out by the front door, and the other man went with him.
 
-Later, the room emptied, the boy stood in the doorway and offered me a room upstairs, and left out whose. No need to say. Four years of that house from a hill had taught me which window burned late after the two who kept him were killed, and I would not sleep in that room. Two words he got. That I knew whose, he understood, and that the why was not coming, and he asked nothing more, and went to the chair.
+Later, the room emptied, the boy stood in the doorway and offered me a room upstairs, and left out whose. No need to say. The girl whose name was on its door had died on the floor below it that afternoon, and her bed was not one I would sleep in with her not yet in the ground. Two words he got. That I knew whose, he understood, and that the why was not coming, and he asked nothing more, and went to the chair.
 
 Sleep came to me and not to him. He sat in the chair watching, and I slept regardless, and here is how, from inside. I have slept the night after worse. Seven years under a roof a hand's width from my face, with the city coming apart under it at the end of them, and the first night against this mountain, and sleep after a thing comes to me as the lake goes flat after a boat. Lightly. The fire settled and he did not move, and I was gone.
 

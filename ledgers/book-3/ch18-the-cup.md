@@ -260,3 +260,7 @@ with the handle toward yourself".
 
 ### Ruling 72 run (after)
 Same file set as above (p1/07, p1/17, p1/19, p1/20, p1/21, p1/26, p1/27, p1/28, p3/27). **TOTAL hits: 0**, 3,336 prose words.
+
+## Residuals (lead's note on #128, 2026-12-10)
+18:35 "The boy has asked for the argument and has not had it" cut (ruling 99: Book 1 has him ask only "Answered what"). 18:109 "and
+he read it as my having come" cut (p1/26:150). Shapes 0 OVER, five-gram 0, 3,315 prose words.

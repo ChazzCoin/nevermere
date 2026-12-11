@@ -285,3 +285,9 @@ window with a book she was not reading, the father's chair, "X looked at X did n
 - Dec 15 night: "told me that a man was gone" names nobody (p3/04:269 "He's gone"; the man is Kennedy's father by p3/04:181); her
   "yes" given as a fact.
 - The coat on the Sunday (p3/02 has her coat buttoned; she had none on the Friday): "a coat done up to the throat", unowned.
+
+## Ruling 127 (folded into #128's commit, 2026-12-10)
+19:103 called the room upstairs the parents' room by the late window. The east room is the dead girl's room (p2/24:183;
+p3/11:56-62): now "The girl whose name was on its door had died on the floor below it that afternoon, and her bed was not one I
+would sleep in with her not yet in the ground." Also, under the case-insensitive tool: "A girl who" twice → "Someone who" / "One
+who". Shapes 0 OVER, five-gram 0, 3,276 prose words.

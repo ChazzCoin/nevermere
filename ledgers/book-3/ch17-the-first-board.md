@@ -256,3 +256,9 @@ reworded. **TOTAL hits: 0**, 3,117 prose words.
   (ruling 125).
 - 17:13 the aunt's knowing within the hour stays open on purpose (ruling 126); unchanged.
 Shapes 0 OVER, five-gram 0, 3,127 prose words after.
+
+## Ruling 125 residuals (lead's note on #128, 2026-12-10)
+Ten "had me / by me / known to me" workarounds let back to plain I: "I watched from the porch"; "I lay awake in the bed against the
+mountain"; "I had done nothing except stand a foot off a boy"; "I did a thing I had never once done on this water"; "I sat on the
+porch knowing"; "I was on the porch"; "I knew the whole of what came next"; "I was nowhere near the burying"; "I know its place"; "I
+had my back against the back wall". Shapes 0 OVER, five-gram 0, 3,118 prose words.

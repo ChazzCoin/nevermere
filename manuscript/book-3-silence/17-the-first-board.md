@@ -28,11 +28,11 @@ The house from here, in the days after, since every dusk had it and it is the on
 
 ---
 
-The burying had me nowhere near it.
+I was nowhere near the burying.
 
 Where my looking would be seen, I do not go. The boy would be there, and the whole Park would be there looking at him, and a girl at the back of a crowd looking at a boy has been seen looking, and seen was what I was not to be. The hill kept me. The lamp was lit at dusk. Where they were put I learned in December, standing behind him on the same slope, and that is in its own part.
 
-That night the chalk wall got a thing it had not had before. The day, and beside it nothing. Not for want of a thing seen. What had been seen was not going on a wall in my own letters where the aunt could read it, and so the day stands there with a space after it, the first space on the wall, and it went in December with the rest, and its place is known to me.
+That night the chalk wall got a thing it had not had before. The day, and beside it nothing. Not for want of a thing seen. What had been seen was not going on a wall in my own letters where the aunt could read it, and so the day stands there with a space after it, the first space on the wall, and it went in December with the rest, and I know its place.
 
 Once after, from the back of a room, the week he came back, the boy. He will not be described here. He has done it, or he will, and it is his face. The water had a car and his face had something else, and nothing was asked, and the back of the room kept me, and he talked, as he does, and was let.
 
@@ -42,9 +42,9 @@ The summer.
 
 Nothing. The word can sit there by itself, because it was the board.
 
-The school let out. The water went about its summer. The boats went out and came in, and the boy went out in his and sat on the open lake with the light off, as you have been told, and the porch had me watching. Nobody died. Nobody spoke of the two who had. The story of the car went round the docks until everyone had told it to everyone and it had become the true that nobody checks. And the people who decide things on this water held themselves straight, and said nothing, and sent nobody, and kept the schools and the Club and the water open, and the summer was a summer.
+The school let out. The water went about its summer. The boats went out and came in, and the boy went out in his and sat on the open lake with the light off, as you have been told, and I watched from the porch. Nobody died. Nobody spoke of the two who had. The story of the car went round the docks until everyone had told it to everyone and it had become the true that nobody checks. And the people who decide things on this water held themselves straight, and said nothing, and sent nobody, and kept the schools and the Club and the water open, and the summer was a summer.
 
-The women met, that summer, in a room, and the back wall had me against it, and the two who had died were spoken of once, early, in the business, by the oldest of them, with her head down. She said the word car. She said it with nothing in her voice, to the table, and the women let it pass, and the business went on, and it came to me, sitting there, that composure is a thing women do with their hands still, and that the women in that room were doing it on purpose, and that some of them knew exactly what they were being composed about, and that which of them would never be told me.
+The women met, that summer, in a room, and I had my back against the back wall, and the two who had died were spoken of once, early, in the business, by the oldest of them, with her head down. She said the word car. She said it with nothing in her voice, to the table, and the women let it pass, and the business went on, and it came to me, sitting there, that composure is a thing women do with their hands still, and that the women in that room were doing it on purpose, and that some of them knew exactly what they were being composed about, and that which of them would never be told me.
 
 A city had done that in my sight. A quiet where there should be a sound is a board gone out of a boat, and the boat does not sink at once, and everyone on it says how well it is floating. The first board of this city was a quiet, and the quiet lasted a summer, and my hands were on the stone of this porch through all of it, knowing what it was and able to do nothing with the knowing.
 
@@ -70,7 +70,7 @@ Every one of those boards was known before it went, not by name, by kind. First 
 
 The dying came later too. About a month before December, people began to die on this water, and the boy will have counted them, and the number is his. They are not counted here, as the dead of the other city were not, and they are not the boards. They are what comes through where the boards were.
 
-The aunt told me, in the evenings, what was said where she sits. It will not be given as she gave it, because it is theirs, and because it was the same thing each time in different clothes. It would be handled. It had been handled before. The water had seen worse. Her flat voice brought it up the hill with her hands on the table, believing none of it, knowing that I knew she did not, and the two of us sat with it in the red light, and she went to her part of the house, and the bed against the mountain had me awake for some time, most nights, that autumn.
+The aunt told me, in the evenings, what was said where she sits. It will not be given as she gave it, because it is theirs, and because it was the same thing each time in different clothes. It would be handled. It had been handled before. The water had seen worse. Her flat voice brought it up the hill with her hands on the table, believing none of it, knowing that I knew she did not, and the two of us sat with it in the red light, and she went to her part of the house, and I lay awake in the bed against the mountain for some time, most nights, that autumn.
 
 The boy, from the back of his rooms. His face had gone closed in May and it stayed closed, and he talked more, not less, and what that was had a name to me, because a person taking a thing apart out loud so as not to have to hold it still is a thing I have seen done. The boys round him talked about the games and the boats and the thing they had under a house, and he ran it, and ran it well, and the water was coming apart under all of them, and he was the one of them who could feel it and did not yet know that he could. He felt it, in my sight, all autumn. Telling him what he was feeling was not allowed me.
 
@@ -88,15 +88,15 @@ Nothing was asked. No once was left with him, and none would have been spent on 
 
 He said more. The more is the next part's, because it was about the boy, and the boy's week is a part by itself.
 
-One thing belongs to this part and not to that one. For three years and a half nothing had been done by me except being a foot off a boy and quiet, and all that summer and autumn nothing had been done by me except saying wait back to two people who said it to me, and in the last week of November, with the man's sentence in me, a thing was done that had never once been done by me on this water, and that was to ask for something. What was asked for is the next part's too. Only this, marked here: the first thing I ever asked for on this water was asked for in the week the boards reached the door, and which week it was I knew when I asked.
+One thing belongs to this part and not to that one. For three years and a half I had done nothing except stand a foot off a boy and keep quiet, and all that summer and autumn I had done nothing except say wait back to two people who said it to me, and in the last week of November, with the man's sentence in me, I did a thing I had never once done on this water, and that was to ask for something. What was asked for is the next part's too. Only this, marked here: the first thing I ever asked for on this water was asked for in the week the boards reached the door, and which week it was I knew when I asked.
 
-The last evening of November is already yours, from this porch, with his boat on the dark water and no light on it. It will not be given twice. Only that the porch had me on it knowing what the next day was, and that he did not, and that it showed in how he sat in the boat, and that a great deal would have been given to be in the boat and not on the porch, and the porch was where I was.
+The last evening of November is already yours, from this porch, with his boat on the dark water and no light on it. It will not be given twice. Only that I sat on the porch knowing what the next day was, and that he did not, and that it showed in how he sat in the boat, and that a great deal would have been given to be in the boat and not on the porch, and the porch was where I was.
 
 ---
 
 The first of December.
 
-A Sunday. Cold, still, a thin fog on the Cup across the water and none on the lake, one of the afternoons this water gets at the start of winter when the light goes a long way and nothing moves on it. The porch had me. There was no school because it was Sunday, and from the next morning there would be no school for me because I had been told, and my hands were on the stone and the Park went about its Sunday below, boats out, docks with people on them, nothing wrong anywhere that eyes which had not seen the show would have found.
+A Sunday. Cold, still, a thin fog on the Cup across the water and none on the lake, one of the afternoons this water gets at the start of winter when the light goes a long way and nothing moves on it. I was on the porch. There was no school because it was Sunday, and from the next morning there would be no school for me because I had been told, and my hands were on the stone and the Park went about its Sunday below, boats out, docks with people on them, nothing wrong anywhere that eyes which had not seen the show would have found.
 
 Before dark, the grey boats went out.
 
@@ -104,7 +104,7 @@ The people who decide things on this water have boats. Long, grey, low, with no 
 
 The docks while the boats went by them. People looked up. Someone with a line in the water looked up and looked down again. Two children on a dock end stopped and watched the grey go past and were called in. Nobody on any dock knew what they were looking at, and every one of them looked, and went back to the Sunday, and it was plain from the hill that the water was being told something it did not yet have the words for, and that by dark it would have them.
 
-What the boats were for was plain to me before anyone on a dock had been told there was anything to be for. That is all there was to see. Grey boats on a bright lake, tying up nowhere, on an afternoon when nothing had been said. Anyone who had not seen the show would have seen boats. The people who decide had sent their composure out onto the water before they sent the news, because the composure was the point and the news was going to be bad, and a table in another city had done that in my sight while a girl my age lay in a street, and here they were doing it again on this one, in the clean light, and the whole of what came next was known to me, and the end of it, and the end of it I had come out of once already through a hole in a mountain.
+What the boats were for was plain to me before anyone on a dock had been told there was anything to be for. That is all there was to see. Grey boats on a bright lake, tying up nowhere, on an afternoon when nothing had been said. Anyone who had not seen the show would have seen boats. The people who decide had sent their composure out onto the water before they sent the news, because the composure was the point and the news was going to be bad, and a table in another city had done that in my sight while a girl my age lay in a street, and here they were doing it again on this one, in the clean light, and I knew the whole of what came next, and the end of it, and the end of it I had come out of once already through a hole in a mountain.
 
 The news reached the Park after dark. The boy had it at a fire, the aunt told me afterward, from a boy in a coat, and it is his to give and he has given it. The aunt brought it up the hill late, to this table, and it was not needed by then, because the boats had already given it to me.
 
