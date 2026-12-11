@@ -4,13 +4,13 @@
 
 I knew the day.
 
-Not the date on the paper. The other one. I had been told on the Sunday morning, in the room that bears my name, what the thing in my hand would do and when, and I had closed my hand on it, and from that minute I was a woman with a number of mornings left on this water that I could count without taking my hand off the table. I will not put the day here. It has its own chapter and I have promised it to that one.
+Not the date on the paper. The other one. I had been told on the Sunday morning, in the room that bears my name, what the thing in my hand would do and when, and I had closed my hand on it, and from that minute I had a number of mornings left on this water that I could count without taking my hand off the table. I will not put the day here. It has its own chapter and I have promised it to that one.
 
 So here is what the Monday was, in one sentence, and then I will give you the day in the order you had it.
 
 I took you to every place on the water that I loved, in one day, so that I could leave each one with you standing in it.
 
-That is all the Monday was. I said nine places, in the dark, and it was nine places. I had the list a week, which is what I told you and was true. What I had in my head a week before was a day on the lake with you, because the lake had begun talking about me and I wanted one day of it before the talk reached your door. What I had on the Monday was the same day with a different use. The places did not change. The reason under them did. I kept the change from you, and that is the first of the things in this chapter I will not ask you to forgive.
+The Monday was that and no more. I said nine places, in the dark, and it was nine places. I had the list a week, as I told you, and it was true. What I had in my head a week before was a day on the lake with you, because the lake had begun talking about me and I wanted one day of it before the talk reached your door. What I had on the Monday was the same day with a different use. The places did not change. The reason under them did. I kept the change from you, and that is the first of the things in this chapter I will not ask you to forgive.
 
 ---
 
@@ -22,7 +22,7 @@ On the Monday I said the same three words in the full dark and I was paying.
 
 Half past four.
 
-I had been up since a little after three. I want that exact, because from your side of the bed the shape of it is a girl who slept beside you and woke you, and I did, and I had also been downstairs for an hour and a quarter first, barefoot, with your mother's pantry open and a cloth over the table on the balcony and two mugs poured and the key of the Fon Brun in the pocket of a coat I had not yet put on. I did not take his chart down. I want that known. I carried the whole water in my head, every reach of it, and had for three years, because knowing the water was my work, and I did not need his paper, and I would not have taken it down if I had. I was not taking anything down in that house. Not that week.
+I had been up since a little after three. I want that exact, because from your side of the bed the shape of it is a girl sleeping beside you and waking you, and I did, and I had also been downstairs for an hour and a quarter first, barefoot, with your mother's pantry open and a cloth over the table on the balcony and two mugs poured and the key of the Fon Brun in the pocket of a coat I had not yet put on. I did not take his chart down. I want that known. I carried the whole water in my head, every reach of it, and had for three years, because knowing the water was my work, and had no need of his paper, and I would not have taken it down if I had. I was not taking anything down in that house. Not that week.
 
 Then I came back up the stairs and lay down beside you with my clothes on, on top of the quilt, and laid my palm on your chest, and waited for you to come up out of it.
 
@@ -38,7 +38,7 @@ Then you said you should be there, and I said: Where.
 
 I knew you had no answer to that. I had spent three years learning the places where you have no answer, and I will not pretend that is a thing a girl learns. It is a thing my training taught me to find in a man, and I found it in you, and then I used it to get you out of a bed on a Monday so that I could have you to myself on the water. That is the use I put my training to, in the end. Three years of it. A day on the lake.
 
-I could have let you go. That was the door in that room. You would have dressed and gone up the Limerock with the school boats and sat in a building that was in no danger and the nine places would have stayed on my list, where they were safe. Nothing in the week would have gone differently, I think, for anyone, except that I would have had one less day. I did not let you go. I said: Get up. I have never been sorry for a sentence less.
+I could have let you go, and there was the door in that room. You would have dressed and gone up the Limerock with the school boats and sat in a building that was in no danger and the nine places would have stayed on my list, where they were safe. Nothing in the week would have gone differently, I think, for anyone, except that I would have had one less day. I did not let you go. I said: Get up. I have never been sorry for a sentence less.
 
 You said nine places was not a day, it was a chart.
 
@@ -50,7 +50,7 @@ Your father's boat, in the dark, with the lake under a curfew and the whole of i
 
 You drove. I had the cabin doorway and a mug, because that is where I stand, and I will tell you why, since you have never asked and I have never said. From there I can see your hands on the wheel and the water ahead of them at the same time, and in three years I never once needed to see the water. I stood there to watch your hands.
 
-I did not time the run. I know that will surprise you more than anything else in this chapter, and I have no defence for it. I had timed everything on that water since the summer I came to it, I knew to the minute how long it took from your dock to any dock on the lake at any speed in any weather, and on the Monday before light I leaned in your cabin doorway with a mug going cold in my hands and did not count. I looked. The willows going over us on both banks with nothing on them. The mouth. The whole black length of the lake in front of us with the sky beginning to come apart from it at the far end. Your hands. I have the run in me still and not one number on it, and I did not know I was doing it, and I would not have stopped if I had.
+I did not time the run. I know it will surprise you more than anything else in this chapter, and I have no defence for it. I had timed everything on that water since the summer I came to it, I knew to the minute how long it took from your dock to any dock on the lake at any speed in any weather, and on the Monday before light I leaned in your cabin doorway with a mug going cold in my hands and did not count. I looked. The willows going over us on both banks with nothing on them. The mouth. The whole black length of the lake in front of us with the sky beginning to come apart from it at the far end. Your hands. I have the run in me still and not one number on it, and I was not aware of doing it, and I would not have stopped if I had.
 
 There was no one on the water. Not a hull. I looked for one, I will admit that much, out of habit, because a hull that did not belong had meant one thing to me for three years, and there was none, and I let the habit go for the morning and put my eyes back on your hands. I could have taken the mug below and sat down out of the cold. I stood.
 
@@ -78,15 +78,15 @@ Not on the light coming. On what it was coming to.
 
 I let the morning do what it does from that dock without watching it do it. My eyes were on the far side. On the wall, which from there is a grey thread with the Park laid out behind it. On Five Points, where the night's lamps were going out as the day took their work from them. On Bridgewater, low and pale on the west. On the black trees of Tuxedo behind us, standing in the water. I went round the whole of it once with my eyes, slowly, as one looks at a house from the gate with the bag already on your shoulder, when you have locked the door behind you and the key is in your pocket and you are not going back in for anything, and you look anyway, every window, because you will not see it again and you want to be able to say that you looked.
 
-I had three years of that water. I had reported on the houses along it. I had put the people in those houses into sentences on a Monday and handed the sentences across a gunwale to a man whose face I will not describe because it does not deserve the ink, and I had never once, in three years, sat down and looked at the whole of it as a thing I loved. That is also true. I will not choose between them for you. They stand.
+I had three years of that water. I had reported on the houses along it. I had put the people in those houses into sentences on a Monday and handed the sentences across a gunwale to a man whose face I will not describe because it does not deserve the ink, and I had never once, in three years, sat down and looked at the whole of it as a thing I loved. It is also true. I will not choose between them for you. They stand.
 
 You asked me to say the nine.
 
-I said them. I had said them to myself the day before, alone in my boat with the engine off and a thing in my coat, and I said them to you the same way. Here. Five Points, on foot, before anyone was up. Home, for breakfast, which was done. The Rock, for coffee. Real coffee, Clay, not this. The Walk, down the Cobble Way to the Gardens. Five Points again, a stick boat, lunch in the village. Bridgewater for the sun going down. Tuxedo for the picture. Home.
+I said them. I had said them to myself the day before, alone in my boat with the engine off and a thing in my coat, and I said them to you the same way. Here. Five Points, on foot, before anyone was up. Home, for breakfast, done already. The Rock, for coffee. Real coffee, Clay, not this. The Walk, down the Cobble Way to the Gardens. Five Points again, a stick boat, lunch in the village. Bridgewater for the sun going down. Tuxedo for the picture. Home.
 
 You said that was a lot of lake.
 
-I said it was all the lake, and that that was the point, and that I had never once seen the whole of it at once in three years, and that I wanted to, with you, and all of that was the truth, and the man who gave me the thing in my coat would have been proud of how I said it, and so would the man who made me. I said it like a girl who wanted a day. I was a woman who wanted a last one. The words were the same words.
+I said it was all the lake, and that that was the point, and that I had never once seen the whole of it at once in three years, and that I wanted to, with you, and all of that was the truth, and the man who had given me what was in my coat would have been proud of how I said it, and so would the man who made me. I said it like a girl wanting a day. I was a woman who wanted a last one. The words were the same words.
 
 You said nobody had.
 
@@ -108,7 +108,7 @@ I stopped you at a door. A ring of iron hung by it, and I laid my palm on the ri
 
 Home at nine. The balcony.
 
-It was done, as I had said on the dock, and had been done since before four, under a cloth, on the stone table on the lake side, laid in the dark and uncovered with the sun on it. Nothing hot. Bread, the ham, and the fig preserve your mother had put up, from the back of the pantry, behind the flour, where she kept the things she was saving, and I knew where she kept the things she was saving because I had lived in her kitchen for three years with my eyes open, which was my work and became my life and I cannot now tell you where one stopped.
+It was done, as I had said on the dock, and had been done since before four, under a cloth, on the stone table on the lake side, laid in the dark and uncovered with the sun on it. Nothing hot. Bread, the ham, and the fig preserve your mother had put up, from the back of the pantry, behind the flour, where she kept the things she was saving, and I knew where she kept the things she was saving because I had lived in her kitchen for three years with my eyes open. It was my work and became my life, and I cannot now tell you where one stopped.
 
 I said: Sit.
 
@@ -126,25 +126,25 @@ Four is mine. I am keeping it. Hot water, and the Rock an hour later than I had 
 
 The Rock, at eleven.
 
-The man who keeps it said my name. Miss Artare. He said nothing to you, and I saw you take that and turn it over, and I am going to tell you what it was, which is a man knowing a woman who had sat alone at his corner table more mornings than you knew of, with her back to the one wall on this water that nobody built and nobody could come through. That was what the Rock was to me for three years. A room with the mountain at my back. He knew my name because I had given it to him, the first winter, and the table was a kindness I never repaid in any way that had to do with coffee.
+The man who keeps it said my name. Miss Artare. He said nothing to you, and I saw you take that and turn it over, and I am going to tell you what it was. He knew me. I had sat alone at his corner table more mornings than you knew of, with my back to the one wall on this water that nobody built and nobody could come through. The Rock was that to me for three years. A room with the mountain at my back. He knew my name because I had given it to him, the first winter, and the table was a kindness I never repaid in any way that had to do with coffee.
 
 I laid my palm on the rock.
 
-It was warm. It is always warm. I said so and you said it was always warm and I said I knew, and that I liked that about it, and then I said the thing about the dock and the wall and your house, that somebody decided and then there it was, and that this was here first, and they came and sat down next to it. I was facing the wall when I said it and not you, and I will tell you why I could not face you. Everything on that water, somebody put there. The wall. The dock. Your house. The suburbs in their order. The woman at your table with her hand on the stone. I had been decided on and placed and there I was, three years, and it was the one thing in Nevermere that nobody had carried in, and my palm was on it, and it was warm from underneath. You said that was what you had been thinking. It was not what I was thinking. I said I knew, and that you had the face.
+It was warm. It is always warm. I said so and you said it was always warm and I said I knew, and that I liked that about it, and then I said my piece about the dock and the wall and your house, that somebody decided and then there it was, and that this was here first, and they came and sat down next to it. I was facing the wall when I said it and not you, and I will tell you why I could not face you. Everything on that water, somebody put there. The wall. The dock. Your house. The suburbs in their order. The woman at your table with her hand on the stone. I had been decided on and placed and there I was, three years, and it was the one thing in Nevermere that nobody had carried in, and my palm was on it, and it was warm from underneath. You said that was what you had been thinking. It was not what I was thinking. I said I knew, and that you had the face.
 
 Then I said the other thing. When you come here without me, sit on this side. The wall is warmer.
 
-You laughed. You took it for a thing about mornings, I think, and I let you have that meaning because it was a true one and it was the size of a cup of coffee. The other meaning was the size of the rest of your life and I handed it to you across a corner table with my hand still warm from the stone and you took it at the size I gave it, and that was right. That was exactly right. I had spent three years making sure you would take things from me at the size I handed them. It was the last time I used it. I used it to tell you where to sit.
+You laughed. You took it for a thing about mornings, and I let you have that meaning because it was a true one and it was the size of a cup of coffee. The other meaning was the size of the rest of your life and I handed it to you across a corner table with my hand still warm from the stone and you took it at the size I gave it, and that was right. Exactly right. I had spent three years making sure you would take things from me at the size I handed them. It was the last time I used it. I used it to tell you where to sit.
 
-I paid. I paid everywhere that day and you let me, and I thank you for that, and at the Rock I left more under the cup than the morning had cost, by a good deal, and you saw it, and I said he had been there a long time, and went out into the Lane. Here is why. I was not coming back to that table. I had no way to tell him so that would not have been a lie or a danger to him, and money is a way of saying a thing to a man who has let you sit, and it was the only way I had, and I took it. The door at that table was a note under the cup instead. Four words would have done it. I have no gift for notes that are not letters, and I left the money.
+I paid. I paid everywhere that day and you let me, and I thank you for that, and at the Rock I left more under the cup than the morning had cost, by a good deal, and you saw it, and I said he had been there a long time, and went out into the Lane. Here is why. I was not coming back to that table. I had no way to tell him so that would not have been a lie or a danger to him, and money is a way of saying a thing to the man who has let you sit, and it was the only way I had, and I took it. The door at that table was a note under the cup instead. Four words would have done it. I have no gift for notes that are not letters, and I left the money.
 
 ---
 
 The Walk.
 
-Down from the dock between the old houses on their grey stone to the Gardens, and the Gardens in December with nothing in them to look at but the shape of what would be there in May. I took you through the whole of it slowly, and I know how the pace looked, and here is what it was: I was memorising it, which is a thing I was trained to do to a room before I left it, and I had never done it to a garden, and I found that it took an hour.
+Down from the dock between the old houses on their grey stone to the Gardens, and the Gardens in December with nothing in them to look at but the shape of what would be there in May. I took you through the whole of it slowly, and I know how the pace looked, and here is what it was: I was memorising it, a thing I was trained to do to a room before I left it, and I had never done it to a garden, and I found that it took an hour.
 
-At the far end there is a glasshouse, and I laid my palm on the glass of its door and left it there. The glass was cold. I could feel the warm on the other side of it through the cold, the way you can with a glasshouse in winter, and I stood with my palm on the one and my knowledge of the other and did not go in. That was the door in the Gardens, and it was a real door, and I did not open it. There is nothing to add.
+At the far end there is a glasshouse, and I laid my palm on the glass of its door and left it there. The glass was cold. I could feel the warm on the other side of it through the cold, the way you can with a glasshouse in winter, and I stood with my palm on the one and my knowledge of the other and did not go in. The door in the Gardens was that one, and it was a real door, and I did not open it. There is nothing to add.
 
 ---
 
@@ -180,7 +180,7 @@ Then the lamps.
 
 They come on along the Park shore at that hour one house at a time, and I had known all afternoon which window I was waiting for. You had left a lamp lit in the house, and I knew which, and from the time the sun touched the water I had been watching the dark shape across the lake for that one point to come up in it first, and it did, and you said that was us, and I said I knew. I said I was waiting for it.
 
-It was home. I was looking at a house I had been let live in for three years with one light on in it, from the one shore that could see the whole of it, with the boy the house belonged to warm against my back, and I was leaving it, and I was leaving it so that he could stay in it, and I had made that choice two nights before in the room that bears my name and I did not regret it on the sand and do not now, and I sat there and looked at the one light until the lake had gone black around it and then for some time after that, because it was the last time I would see it from outside with you in reach of my hand, and I knew it, and I wanted to be able to say that I had looked, and I am saying it, I looked, Clay, I looked at it until
+It was home. I was looking at a house I had been let live in for three years with one light on in it, from the one shore that could see the whole of it, with the boy the house belonged to warm against my back, and I was leaving it, and I was leaving it so that he could stay in it, and I had made that choice two nights before in the room that bears my name and regretted it neither on the sand nor now, and I sat there and looked at the one light until the lake had gone black around it and then for some time after that, because it was the last time I would see it from outside with you in reach of my hand, and I knew it, and I wanted to be able to say that I had looked, and I am saying it, I looked, Clay, I looked at it until
 
 I am going to leave that where it stopped.
 
@@ -214,6 +214,6 @@ I stood up. I took your coat up off the sand and beat it out and put it on you, 
 
 I said: Nine. One more. Then home.
 
-Every sentence finished. The day had been the best I have had, and I know how that reads from a woman with what I had in my coat, and I will not soften it for you or for anyone. It was the best day I have had. I had chosen the places and the order and the hour of every one of them, I had timed the breakfast to the school boats and the beach to the sun, I had touched the frame of every door, and I had you in every one of them, and I have them all now, where I am, in the palm and not the eye, and no one can take a single one of them out of my hand.
+Every sentence finished. The day had been the best I have had, and I know how that reads, coming from me with what I had in my coat, and I will not soften it for you or for anyone. It was the best day I have had. I had chosen the places and the order and the hour of every one of them, I had timed the breakfast to the school boats and the beach to the sun, I had touched the frame of every door, and I had you in every one of them, and I have them all now, where I am, in the palm and not the eye, and no one can take a single one of them out of my hand.
 
 I did not take one of them from you. I want that clear. You had the same day I did. Every place, every hour, every word of it was yours as much as mine, and I watched you have it, and the only thing I had that you did not was the knowing. That may be the whole of it. I say it is one thing, and the day was nine.

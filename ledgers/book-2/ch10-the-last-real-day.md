@@ -268,3 +268,44 @@ manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 1
 ```
 
 Survivors: her nine as spoken; "Then we'd better start before light"; "Nine. We've done one."; "Four is mine. I am keeping it." (echo one); "then we would be the first. I finished every sentence" (echo two); the Rock lines ("somebody decided and then there it was", "they came and sat down next to it", "sit on this side", "I said I knew, and that you had the face"); the house lines; "I said I was waiting for it"; "never once... in three years" (her dialogue); Clay's "nothing was going to happen to the house" and "that was what you had been thinking", heard. Nothing else.
+
+## Shape pass (2026-12-10, shape-reviser, #151)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or quoted line changed: the nine as she said them, "Where.", "Get up.", "Sit.", "Nine. We've done one.", "Don't sell the house", "sit on this side. The wall is warmer", "Nine. One more. Then home.", half past four, a little after three, an hour and a quarter, forty minutes, the hour that is hers (four). Pointed lines kept word for word: 10:63 (the woman at the lintel, ruling 109) and 10:89 ("and so would the man who made me"; the first clause now "the man who had given me what was in my coat"). Every door not taken (10:41, 10:97, 10:105, 10:117, 10:141, 10:147, 10:155, 10:175) stays; the unfinished "I looked at it until" (10:183) untouched. "That is" openers kept at 10:39 ("That is the use I put my training to") and 10:173 ("That is all that was"). "the thing" kept at 10:7 (in my hand) and 10:171 (a house with the thing in it). "a woman who wanted a last one" kept once (10:89). "I think" kept once (10:41). "the way" was under cap and untouched. Prose words 5,502 → 5482.
+
+Before:
+```
+== manuscript/book-2-entropy/10-the-last-real-day.md (HEAD)  (5,502 prose words)
+  ok   the way                                 2   0.36/1k  (cap 0.6)
+  OVER That is / That was opener               8   1.45/1k  (cap 0.5)
+  OVER the thing                               4   0.73/1k  (cap 0.4)
+  OVER and I did/do not                        4   0.73/1k  (cap 0.5)
+  OVER which is/was                            5   0.91/1k  (cap 0.4)
+  ok   the one thing/wrong                     1   0.18/1k  (cap 0.2)
+  OVER a man/woman who|with                    7   1.27/1k  (cap 0.3)
+  ok   the only                                2   0.36/1k  (cap 0.4)
+  OVER I know now/that                         1   0.18/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  OVER I think                                 2   0.36/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/10-the-last-real-day.md  (5,482 prose words)
+  ok   the way                                 2   0.36/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.36/1k  (cap 0.5)
+  ok   the thing                               2   0.36/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.18/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     1   0.18/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.18/1k  (cap 0.3)
+  ok   the only                                2   0.36/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.18/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
