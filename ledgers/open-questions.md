@@ -2899,7 +2899,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Surfaced:** 2026-12-10, continuity-keeper-2 Ep 11 fold (sheet open question 12)
 - **Why it matters:** Lines in Ep 11 bind what Ep 12 onward may write:
   1. **Dec 12 opens** with Clay asleep and then waking to grey with Rachel's hand still closed on his wrist (`p2/16:207-208`); Lamar still gone (second morning); the column unfinished: "I am going to go and look at what the column says in daylight" (`p2/16:234`). Rachel's sleepwalk is Dec 12's (ruling 59).
-  2. **The Day of Mourning** is promised: "Thursday has the dead in it. All of them, in a row, the way the Park does it" (`p2/16:231-232`): Mrs. Smith, Whitney, Mr. Wittle, Sam Lovato (Q12.3).
+  2. **The Day of Mourning** is promised: "Thursday has the dead in it. All of them, in a row, the way the Park does it" (`p2/16:231`): Mrs. Smith, Whitney, Mr. Wittle, Sam Lovato (Q12.3).
   3. **Lamar:** gone; a small unlit boat at 4:45; the Pinkers did not follow; "She always comes back to the house" is Clay's belief (`p2/15:294-297`); her boat is gone from inside the dinghy. The letter (written Dec 7, ruling 31) is still unfound in the house.
   4. **Whitney dead; Ron** in the hospital, "through the side", turned; his earphones are in Clay's coat, then in the desk (Nov 2003); his words are unread and unshared (Q155).
   5. **Fake** is untold at nine and told that night, off the page (ruling 43; ruling 59); Dec 12 finds him knowing.
