@@ -10,13 +10,21 @@ bank materials, the bend.
 
 ## Main prompt (from a boat, December afternoon)
 
+Visual register: American Gilded Age, 1880s to 1890s, layered with the Roaring Twenties. Architecture of the founding
+decades: Richardsonian Romanesque granite and brownstone, Queen Anne and Shingle-style lake houses with turrets, deep
+porches and copper gutters gone green, cast-iron railings, carriage lamps converted to electric, mahogany and brass
+everywhere. Over it, the 1920s: Art Deco bronze doors and lettering, a jazz-age boathouse or two, long varnished
+mahogany runabouts and launches with chrome and burgundy leather, dinner-jacket formality. No glass towers, no
+mid-century, no 1970s to 1990s construction anywhere; the only modern things are the few people and what they carry,
+period-correct to 2002. Old money that has not rebuilt anything since 1929.
+
 Photorealistic photograph taken from a small boat at water level, looking down a long canal in a mountain lake city
 where there are no roads or cars, only boats. Early December, late afternoon, overcast, a thin snow on everything. The
-canal is the width of a wide street, straight for a long way then bending, lined on both banks with old-money Southern
-lake houses set back above stone retaining walls: weathered private docks on stone pilings, wooden boathouses with
-their doors to the water, a covered slip under one house, iron mooring rings in the stone. Bare willows lean over the
+canal is the width of a wide street, straight for a long way then bending, lined on both banks with Gilded Age lake houses
+above granite retaining walls: shingle and brownstone, turrets and porches, boathouses with Art Deco bronze lettering
+over their water doors, a covered slip under one house, iron mooring rings, converted gas lamps on iron posts. Bare willows lean over the
 banks with snow on their branches; where the willows give out, brown cattails and a side slough. Boats on the water: a
-varnished 1950s wooden cabin cruiser, a few small aluminium outboards driven by teenagers in winter coats, and one long
+long mahogany runabout with chrome and burgundy leather, a varnished 1950s wooden cabin cruiser, a few small aluminium outboards driven by teenagers in winter coats, and one long
 dark launch with twin inboards moving slowly with no running lights. Each boat drags a long V wake across water that is
 otherwise still as glass, reflecting the grey sky and the white banks. Woodsmoke from chimneys hanging low. Far down
 the canal, closing the view, the grey shoulder of an ancient stone wall a hundred feet thick, half in fog, with

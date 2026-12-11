@@ -9,9 +9,17 @@ materials (white clapboard over stone is a guess; Chazz to rule).
 
 ## Main prompt (exterior, from the water)
 
+Visual register: American Gilded Age, 1880s to 1890s, layered with the Roaring Twenties. Architecture of the founding
+decades: Richardsonian Romanesque granite and brownstone, Queen Anne and Shingle-style lake houses with turrets, deep
+porches and copper gutters gone green, cast-iron railings, carriage lamps converted to electric, mahogany and brass
+everywhere. Over it, the 1920s: Art Deco bronze doors and lettering, a jazz-age boathouse or two, long varnished
+mahogany runabouts and launches with chrome and burgundy leather, dinner-jacket formality. No glass towers, no
+mid-century, no 1970s to 1990s construction anywhere; the only modern things are the few people and what they carry,
+period-correct to 2002. Old money that has not rebuilt anything since 1929.
+
 Photorealistic photograph, early December morning, overcast. An old-money Southern lake house on its own small inlet
 in a mountain lake city with no cars and no roads, only water. The house sits above a stone bank: two storeys,
-white-painted clapboard over a dark stone foundation, deep porch facing the water with wide wooden steps down toward
+two and a half storeys of dark cedar shingle over a rough granite foundation (Shingle style, 1880s), a round corner turret, copper gutters gone green, deep porch facing the water with wide wooden steps down toward
 the dock, a stone balcony with a thin iron rail on the upper floor outside one bedroom window. A long private dock
 built into the bank in 1908, weathered grey planks on stone pilings, with a small fire pit and a bench at the house
 end. Two boats tied up: a varnished wooden cabin cruiser from the 1950s and a small dinghy. Bare willows along the

@@ -9,13 +9,22 @@ stadiums old and elaborate, 10,000-20,000; the Friday Dec 6 game vs Zirconia), b
 
 ## Main prompt
 
+Visual register: American Gilded Age, 1880s to 1890s, layered with the Roaring Twenties. Architecture of the founding
+decades: Richardsonian Romanesque granite and brownstone, Queen Anne and Shingle-style lake houses with turrets, deep
+porches and copper gutters gone green, cast-iron railings, carriage lamps converted to electric, mahogany and brass
+everywhere. Over it, the 1920s: Art Deco bronze doors and lettering, a jazz-age boathouse or two, long varnished
+mahogany runabouts and launches with chrome and burgundy leather, dinner-jacket formality. No glass towers, no
+mid-century, no 1970s to 1990s construction anywhere; the only modern things are the few people and what they carry,
+period-correct to 2002. Old money that has not rebuilt anything since 1929.
+
 Photorealistic photograph, early December morning, low winter sun so hard on fresh snow it hurts to look at the banks.
-In a mountain lake city with no cars, a four-storey granite high school built in 1914 stands directly at the head of a
-long wooden dock: tall arched windows, a slate roof, flags on poles above the main doors, broad stone steps coming down
-to the water. The dock is divided into named boat slots, each with a brass or painted nameplate, and a stream of small
-boats is arriving: aluminium outboards, varnished wooden runabouts, a 1950s cabin cruiser, teenagers in winter coats and
+In a mountain lake city with no cars, a four-storey Richardsonian Romanesque high school of 1914 in rough-cut granite stands at the head of a
+long wooden dock: round arches over the entrance, a square clock tower, a slate roof, flags on poles above bronze Art Deco
+doors added in the 1920s, broad stone steps coming down
+to the water. The dock is divided into named boat slots, each with a brass nameplate, and a stream of
+boats is arriving: long mahogany runabouts, aluminium outboards, a 1950s cabin cruiser, teenagers in winter coats and
 letter jackets stepping off with bags, breath and exhaust hanging in the cold. One long dark launch tied at the end,
-out of place among the students' boats. To one side, an old elaborate football stadium with stone bleachers and a low
+out of place among the students' boats. To one side, an old elaborate granite stadium with tiered stone seating and a low
 stone wall a boy could sit on with his boots hanging over, a field crew on the snow-dusted turf. Bare willows, the canal
 behind, and far off the grey shoulder of an enormous stone wall in the fog. No cars, buses, parking lots, roads, power
 lines, modern signage or plastic. Cold clear light, long shadows. Medium format film look, 35mm, natural light. Period

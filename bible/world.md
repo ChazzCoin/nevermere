@@ -206,3 +206,19 @@ Murder pattern leading in: a month before the story, the first public murder.
 A week later, two murders. A week later, three. Each week worse. By Week 5
 (the story's start), readers are bracing for five — but only two land that
 week, because that's the week the most clues drop.
+
+## Visual register (Chazz, 2026-12-10: canon)
+
+*"Everything should feel very 1880-1890s Gilded Age with a mix of Roaring Twenties."* The built world is Gilded Age
+bone with a Jazz Age skin; 2002 is only the surface life inside it. This fits the founding dates: Nevermere 1888, the
+Machine 1895, the Brun dock and balcony 1908, the school 1914. Old money that has not rebuilt anything since 1929.
+
+- **1880s-1890s bones:** Richardsonian Romanesque granite and brownstone for public buildings (the school, the Club);
+  Queen Anne and Shingle-style lake houses with turrets, deep porches and copper gutters gone green; cast-iron railings;
+  carriage lamps converted to electric; mahogany and brass. Melancholia Village is older than all of it (its stone is
+  the wall's stone); the Gilded Age only furnished it (lamps, numerals, signs).
+- **1920s skin:** Art Deco bronze doors and lettering, jazz-age boathouses, long varnished mahogany runabouts and
+  launches with chrome and burgundy leather, dinner-jacket formality at the Ball, the Poinsettias' rooms.
+- **Never:** glass towers, mid-century, anything built 1930-2002 except boats and what people carry. Period-correct
+  2002 detail (Walkmans, letter jackets, outboards) sits inside the older frame and never dominates a frame.
+- Image prompts in `notes/image-prompts/` carry this as a shared style block (`STYLE.md`).
