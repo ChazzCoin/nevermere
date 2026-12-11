@@ -501,8 +501,9 @@ Aunt-niece is the public framing.)
 - Hark places **Clay** in **1990s Nevermere** with the **Brun family**.
 - Clay grows up unaware. Mr. and Mrs. Brun are **Godricks**, sworn to
   protect him. They are murdered inside their own home on **May 9th,
-  2002** by Lamar and other ETA agents. Clay tells everyone they died
-  in a car accident — only he knows the truth.
+  2002** by Lamar and other ETA agents. The water's story is that they
+  died in a car (Book 3 ch 17:19-21; ruling 126); only Clay knows the
+  truth. *(Was "Clay tells everyone they died in a car accident.")*
 - **Sophie** has been nearby since her 1998 arrival, embedded as the
   quiet senior at Laurel Park.
 - About a **month before Dec 1, 2002**, the killing on the water begins:
