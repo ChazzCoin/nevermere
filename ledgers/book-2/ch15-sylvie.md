@@ -4,7 +4,7 @@ File: `manuscript/book-2-entropy/15-sylvie.md`. Prose words: 4946. CANON? flags:
 
 ## Confession (one line)
 
-She had a name before Lamar, Sylvie Shaman, and gave it up gladly on a road the day a man named Andrew found her alone in a war; the one thing of that girl she kept is the word he gave her, which was not an order but the name of what she was already doing, and she said it back to show she had it.
+She had a name before Lamar, Sylvie Shaman, and gave it up gladly across a fire on the third night after a man named Andrew found her alone in a war; the one thing of that girl she kept is the word he gave her, which was not an order but the name of what she was already doing, and she said it back to show she had it.
 
 ## Dates touched
 
@@ -103,3 +103,13 @@ Survivors, all exempt as her own spoken Book 1 lines: "supposed to wait for you"
 - Who gave the name Lamar Artare and when: deferred to ch 16 as the company's. CANON? light there.
 - Andrew "wrote down what I said" during the test: one clause, implies a notebook; smallest version of "Tested."
 - The unspoken count ("how long it had been since anyone had touched me"): withheld on the page by her; no number exists for it anywhere and none is needed.
+
+## Reopen #132 (lead, 2026-12-10, from story-editor review #133)
+
+- (1) **One figure for the days alone**: "Thirteen days, and a third of a fourteenth" (15:43); he came "a third of the way into the fourteenth day" (15:49, was "a little after the middle of the thirteenth"); she answers "thirteen days, and a third of the fourteenth" (15:61). The fire scene's "the thirteen days" stands as his round number.
+- (2) **When the name was given up**: 15:5 now "across a fire, on the third night after a man found me", agreeing with 15:87 (he asked the name on the fourth day) and 15:133 (the exit at the fire, name for word). § Confession above corrected accordingly.
+- (3) **The Tuesday's hands separated**: 15:31 the pressing on "the Smith dock on the Tuesday, at dusk" (ch 11:69-87; p2/10:146), the woman's, "That is where the dressing came from"; 15:55 the holding "in the morning, on your own dock, on a boy's two hands, held and not pressed", Andrew's (ch 11:21-31, Matt). One source each.
+- Fix in place: the 15-B CANON? comment closes on its own line; the "I have wondered since" paragraph follows it.
+- Fix in place: 15:115 "the words and not the man, since for a long time I had the words without knowing whose mouth they had come out of", so that it agrees with 15:131 and ch 1:131 (she did not know for three years whose the word was).
+- 15:117 kept as it was.
+- Prose words after: 5085. Five-gram rerun (`.claude/scratch/ch15-72rerun3.txt`): 1 4 0 0 0 0 0 0 0 0 ; survivors unchanged, her own spoken lines ("supposed to wait for you"; "I have some experience with things feeling over").
