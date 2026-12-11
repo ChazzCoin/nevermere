@@ -128,7 +128,7 @@ from the shore on stilts, not entirely trusting it.
 Nobody from the Park goes to Tuxedo unless they are going to the
 drive-in or going to the train, and there had not been a train in
 anybody's lifetime until, if the Zirconia boy was right, that week.
-The only suburb the track reaches is the one nobody goes to. I did
+Of the seven, the track reaches the one suburb nobody goes to. I did
 not do anything with that on Monday morning. I had a day to get
 through.
 

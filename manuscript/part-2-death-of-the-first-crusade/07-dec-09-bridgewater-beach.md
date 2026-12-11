@@ -142,8 +142,8 @@ Stay in the house."
 and she finished all of them that day. "You should be in that
 house. It's yours. It was always going to be yours. Stay in it."
 
-I said all right. I said it the way you say all right to a thing
-that does not need saying. I had no intention of ever living
+I said all right. I said it as you say all right to a thing
+that does not need the saying. I had no intention of ever living
 anywhere else and she knew that and she said it anyway, to the
 water, with the light going. It went under *why this house*, where
 the column had been waiting for a line in her voice, and now it had

@@ -18,7 +18,7 @@ name.
 Nine boats in the lagoon, nine more than I expected. We tied in the
 back row, low. The picture was the one about the man who stops
 believing and the shapes cut in the field and the water in the
-glasses, the only one Tuxedo had, and she watched it with the thermos lid in both hands and her
+glasses, the one set Tuxedo had, and she watched it with the thermos lid in both hands and her
 shoulder against mine, and I watched her, and of the end of the picture
 I remember nothing at all.
 
@@ -73,7 +73,7 @@ seat in church, hers by use and by everybody knowing,
 and not by anything left in it.
 
 The lamp was on the other side of the table from where it had always
-been. I noticed it the way you notice furniture. I moved it back.
+been. I noticed it with the notice you give furniture. I moved it back.
 
 ---
 
@@ -177,8 +177,8 @@ until the light.
 I am going to stop here.
 
 I know what the next entry has in it. You do not. I am going to let
-you have one more night of not knowing, the way I had one. It is
-the only thing I have left to give you from Monday that is still
+you have one more night of not knowing, just as I had one. It is
+all that I have left to give you from Monday that is still
 whole.
 
 Goodnight, brother. Sleep in the east room with us. It is warm.
