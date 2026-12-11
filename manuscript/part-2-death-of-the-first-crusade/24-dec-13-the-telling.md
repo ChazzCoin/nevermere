@@ -41,7 +41,7 @@ and I do not know when.
 
 "Your parents were Godricks."
 
-He said it as if I would know the word. I did not. He saw that I did
+He said it expecting me to know the word. I did not. He saw that I did
 not and he did not explain it, and I am giving you the line as he
 gave it, because the not-explaining was the point.
 
@@ -54,7 +54,7 @@ it, and it is more than your father ever had from me, and he earned
 more than you have."
 
 Royals and Godricks: the word in my father's box and the word my
-father was, side by side the way he taught me, and for once I let
+father was, side by side, his teaching, and for once I let
 them sit.
 
 *Three.*
@@ -92,11 +92,11 @@ it."
 
 "I have lived about five thousand years."
 
-He said it the way Rachel had said *through* in a corridor on Tuesday.
+He said it in Rachel's voice for *through* in a corridor on Tuesday.
 A fact about a body. Nobody in my front room laughed, and Kennedy,
 who is a sophomore and a force, took her hair out of her mouth and
 said, "Okay," the Snyder word, and the old man looked at her for the
-first time and something in his face did the thing it had done when
+first time and something in his face did what it had done when
 I said *Hark*.
 
 "I am telling you so that you stop counting," he said to me. "You
@@ -155,7 +155,7 @@ since before their grandmothers were born. She stays here."
 
 ---
 
-That is the eight.
+The eight, then.
 
 He went by the front door. The men in no coats had gone by it; he
 went by it; the path through the pine, not the water. The second man
@@ -185,13 +185,13 @@ eleven and said, "There's a room upstairs," and did not say whose,
 and Sophie Laswell looked at me from the couch the long look and
 said, "No. Here," and I understood that she knew whose, and that she
 was not going to sleep in it, and that she was not going to say why,
-and I did not ask her something else.
+and I asked her nothing else.
 
 I sat in my father's chair where the old man had sat and I watched
 her go to sleep.
 
-She went to sleep the way Lamar did not. Not heavy on the exhale,
-gone somewhere. Lightly. The way a person sleeps who has slept in
+She went to sleep as Lamar did not. Not heavy on the exhale,
+gone somewhere. Lightly. The sleep of a person who has slept in
 rooms where things happened before and expects to again. I had the
 two of them side by side in my head, the two ways of sleeping, and I
 did not do anything with it.
@@ -205,21 +205,21 @@ there, in the chair, on the worst night of my life, and I neither
 understood it nor tried to, and it was the only warm thing
 in the room besides the fire. The chair, with *wanted* and *right*.
 Three now. I am not drawing anything between them, and it is a
-different kind of not-drawing from the other kind, and I do not know
+different kind of not-drawing from the other kind, and I cannot say
 how.
 
 ---
 
 The last thing.
 
-My coat had gone down the Limerock on Thursday night on a girl with
-one arm and come back up it at first light, and I had worn it on
+My coat had gone down the Limerock on Thursday night on a girl, one
+arm, and come back up it at first light, and I had worn it on
 Friday over everything, and at one in the morning with Sophie asleep I
 took it off and the shoulder of it came past my face.
 
 I let it through my nose once.
 
-Woodsmoke. Old paper. And under them the thing I did not have on
+Woodsmoke. Old paper. And under them what I did not have on
 Friday morning in a room full of books at the head of Panorama Cove
 and had told you I would give you tonight: the cold mineral
 smell the stone gives off in December, that I have never smelled
@@ -258,7 +258,7 @@ going to be how it was with her.
 
 ---
 
-That is Friday. The middle of the book.
+Friday is told. The middle of the book.
 
 A question I will not write down, answered in a door. Five Pinkers
 laughing on a stone. *They call him Hark.* A phone ringing out. A grey
@@ -271,7 +271,7 @@ in a room where a girl died. And a line, the first one, drawn in the
 dark with a coat in my hands.
 
 I have been writing toward the clasp and the line this whole book and
-I have given you both now and I did not think they would be in the
+I have given you both now and I never thought they would be in the
 same week.
 
 I am not going to say goodnight. I did not sleep, and I am not going

@@ -15,7 +15,7 @@ stopped doing it.
 Kennedy was in my kitchen.
 
 With her arm, with Neko on the dock behind her looking at the water
-as if he had happened to be passing, which is what Neko is for. She
+a boy happening to pass, which is what Neko is for. She
 had seen the Fon Brun go up Panorama Cove behind a Pinker launch at
 nine and she had put her coat on and told her father she was going to
 Rachel's and come, and the question of how long she had been
@@ -34,7 +34,7 @@ he had said *he'll come*, and I had not asked when.
 
 Four of us and a girl I had carried, in my front room, with the lake
 in the window going grey toward dark, and nobody saying anything,
-because the thing to say was *who were they* and the one person who
+because what there was to say was *who were they* and the person who
 knew was looking at the fire.
 
 We had it like that for about forty minutes.
@@ -71,7 +71,7 @@ not drawn the line under it. Three times in three days I had set a
 thing down, and here it was a fourth time in my own front room from
 the mouth of a boy I had sent after someone else, and I learned then,
 standing, with my hands at my sides, what setting a thing down costs.
-You can set a thing down. You cannot keep it there. That is the
+You can set a thing down. You cannot keep it there, and there is the
 fucking cost of it. It gets up, and it walks in.
 
 ---
@@ -127,9 +127,9 @@ Her right hand was closed.
 
 I saw it, and did not know what I was seeing, as I had not known
 what I was seeing at the fork on Thursday morning. Her right hand,
-closed, at her side, the way she holds a thing she is about to give
+closed, at her side, her hold on a thing she is about to give
 you. I thought she had something for me. I want that on the page,
-Joel. I thought she had brought me something, the way she brought
+Joel. I thought she had brought me something, as she brought
 bread.
 
 "Don't —" she said.
@@ -137,7 +137,7 @@ bread.
 Her hand opened.
 
 Something fell out of it onto my mother's floor, small, bright, and
-rang once on the boards, the way a pin rings. A needle. Not a sewing
+rang once on the boards, a pin's ring. A needle. Not a sewing
 needle. The other kind.
 
 And she went down.
@@ -163,13 +163,13 @@ And I remember hands under my arms.
 The front door, which nobody uses, had men in it. Not Pinkers. Not
 Pinkertons. Men in no coats I knew, four of them, who had come up the
 path through the pine and not the water, and who came into my front
-room as if they had been sent for and knew the house, and Page did
+room with the ease of men sent for who knew the house, and Page did
 not stop them and her hand came out of her coat empty.
 
 Juztin was behind me. I had not heard him come either. He had me
 under the arms.
 
-"Let them," he said. In my ear. The thing Lamar had said to me on
+"Let them," he said. In my ear. Lamar's words to me on
 the Smith dock with my hand on Fake's chest when the launch came.
 *Let them.* "Clay. Let them. Come away."
 
@@ -228,7 +228,7 @@ I did not count. I did not reach for the sentence, or the other
 sentence, or the column. I did not do the arithmetic and I did not
 refuse the arithmetic.
 
-I sat on the stair with my hands open on my knees, the way hers had
+I sat on the stair with my hands open on my knees, as hers had
 been open on the floor, and I looked at the front door, and Rachel
 held my wrist, and Sophie stood in the door of the front room with
 her back to where it had happened and did not come to me and did not

@@ -11,8 +11,8 @@ Joel.
 This is the middle of the book.
 
 I have counted the pages on both sides of this one. Everything before
-it I have given you as a boy who did not know. Everything after it I
-am going to have to give you as a boy who did.
+it I have given you as the boy who did not know. Everything after it I
+am going to have to give you as the boy who did.
 
 Here is Friday.
 
@@ -36,7 +36,7 @@ asked to:
 
 "I want to see Mr. Panorama. Tell Juztin."
 
-Page looked at me the way she looks at a way in.
+Page gave me her look for a way in.
 
 "He knows," she said. "He's been waiting since Wednesday."
 
@@ -44,8 +44,8 @@ Page looked at me the way she looks at a way in.
 
 Juztin came at nine in the launch with no light, alone, and did not
 tie up. He held the launch against my dock with one hand and said,
-"Bring your own boat. You'll want it after," and I did not ask what
-after was, and I got into the Fon Brun, and Rachel got in beside me
+"Bring your own boat. You'll want it after," and I left what
+after was unasked, and I got into the Fon Brun, and Rachel got in beside me
 without being asked, and Juztin looked at her and did not say no,
 and we went.
 
@@ -91,7 +91,7 @@ tied to it, and I tied to it.
 They were on the slab.
 
 All of them. I had thought *the Pinkers* for seventeen years and I
-had meant a family the way you mean a weather, and here was the
+had meant a family as you mean a weather, and here was the
 weather standing on a stone in a row: Juztin, and three men I knew
 by shape and had never had a name for, who I am going to call by the
 names Page gave me afterward, Willason and Roytoy and Tinanthony,
@@ -105,8 +105,8 @@ And in the door of the house, an old man.
 
 Once; I have tried for three nights and this is the best I have.
 
-Old the way the stone was old. Not frail. A man who had been tall and
-had decided at some point to be less so. White hair cut short. A face
+Old with the stone's age. Not frail. Tall once, and at some point
+decided to be less so. White hair cut short. A face
 that had been in weather for a very long time and had stopped
 remarking on it. Grey clothes, good, plain, of no year. Hands folded.
 He stood in his door, still as the Pinkers on his slab, as if the
@@ -114,7 +114,7 @@ morning had been arranged and he was waiting for it to arrive, and
 when I came up the stone from the ring he did not come forward to
 meet me, and he did not need to.
 
-He looked at me the way the old woman at Mondamin had looked at the
+He gave me the look the old woman at Mondamin had given the
 water.
 
 "Clay Brun," he said.
@@ -125,7 +125,7 @@ water.
 mine, the second time he saw me. He thought it was a question. It
 was not. It was a thing he had been taught to say to a man he was
 not sure of, and he said it well." The voice was careful. Patient. A
-little tired, the way a thing is tired that has been going a long
+little tired, the tiredness of a thing that has been going a long
 time and has further to go. "I am going to say it to you now, and you
 are going to answer it, and then we will know where we are."
 
@@ -149,7 +149,7 @@ I answered him.
 And the Pinkers laughed.
 
 Five of them, on a stone, in a row, with their coats open, laughing.
-Not at me. I knew that even then. The way men laugh at a thing they
+Not at me. I knew that even then. Men laughing at a thing they
 have bet on and won. Juztin put his head back. Page put her hand
 over her mouth. And the old man in the
 door did not laugh, and did not smile, and said, over it:
@@ -197,7 +197,7 @@ a man who is troubled by a thing looks after it. He looked after you."
 I had put them side by side on a stool at eleven o'clock the night
 before and had not drawn the line, and the line drew itself in a
 room full of books before I had my coat off. I did not feel clever. I
-felt the way you feel when a stair is not where your foot thought it
+felt a stair that was not where my foot thought it
 was.
 
 "There's a name," I said. "In a legend. Pete tells it at fires."

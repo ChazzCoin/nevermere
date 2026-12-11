@@ -94,7 +94,7 @@ boat ahead made them.
 
 *Left. Right. Left here.*
 
-He knew the way. Of course he knew the way; it is his water before it
+He knew the route. Of course he knew it; it is his water before it
 is anyone's.
 
 ---
@@ -105,7 +105,7 @@ I did not decide to. The canal came out of the granite into a wider
 reach with the open ground of the Fairway going up on the right,
 brown grass and the sky, and the grey boat had to come round a
 moored barge, and the Fon Brun did not have to, and I put her bow
-across its bow the way you put a hand across a door, and the grey
+across its bow, a hand across a door, and the grey
 boat hit us.
 
 Not hard. The sound a boat makes against a boat. Rachel went down in
@@ -149,7 +149,7 @@ He looked at me for the length of a breath.
 
 Then he reached down into the bottom of the boat with both hands and
 lifted the shape that was not a man and held it out to me across the
-gap between the boats, the way you hand a thing across water, and
+gap between the boats, as you hand a thing across water, and
 said:
 
 "Take her. Go home. Don't stop."
@@ -177,11 +177,11 @@ him off it. I am coming back to him tonight.
 I cut her hands free.
 
 My father's knife, the one that lives in the Fon Brun's cabin for
-line. The cord was good cord, boat cord, and I cut it the way you cut
+line. The cord was good cord, boat cord, and I cut it as you cut
 a line under load, away from the hands, and her hands came apart and
-she brought them up and took the tape off her own mouth, slowly, the
-way she does everything, as if the tape had been put there for her
-and she was taking it off because the time for it was over.
+she brought them up and took the tape off her own mouth, slowly, as
+she does everything, the tape a thing put there for her
+and taken off because the time for it was over.
 
 She looked at me.
 
@@ -192,7 +192,7 @@ canal with a dead man in the next boat.
 
 Not fear. Not relief.
 
-That is what was in it. A girl who had just been cut loose in a boat
+In it was this: a girl just cut loose in a boat
 with a dead man beside it, looking at the boy who had cut her loose,
 with neither of the two things in her face that should have been
 there, and I could not read what was there instead, and I am not
@@ -214,8 +214,8 @@ between us, as she had not answered before.
 I did not. For the first time, I did not. I sat in the stern of the
 Fon Brun with her and I looked at her hands, which were in her lap,
 with the cord-marks going red on the wrists, and I asked her
-nothing, and it is the one thing on the thirteenth I did right, and
-I did not know it then.
+nothing, and it is all I did right on the thirteenth, and
+it was lost on me then.
 
 Rachel, beside her, uncrossed her arms and put her coat over Sophie's
 shoulders.
@@ -233,8 +233,8 @@ and I had never carried Sophie Laswell anywhere, in four years, had
 never once had my hands on her except to take a thing she passed me
 without looking, and I had her whole weight for the length of a
 breath, and I have been trying for three nights to write what it was
-and the only thing I have is that it was *right*, the way a word is
-right, the way a line is right when the stone sits true, and that I
+and all I have is that it was *right*, a word's
+rightness, a line's when the stone sits true, and that I
 have no business writing that about a girl on the day I am about to
 give you, and I have written it, and I am leaving it. *Right*, beside
 *wanted* from the corridor. I do not know what kind of thing that is.
