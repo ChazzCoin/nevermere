@@ -85,3 +85,44 @@ house?", three things given back) → the three November nights (the calls; the 
 2. 02:113 the November calls are a running count ("the week the count came to two ... came to three"), agreeing with p1/08:41 "a week apiece".
 3. Thanksgiving at the Brun table now carries a CANON? comment on the page (CANON? count 2 → 3).
 Notes weighed: "no Junior Board anything" logged as echo two (above); "Rachel does not sleep" → "Rachel is awake at hours nobody is" (characters/rachel-snyder.md:14, sleepwalking); the Board-has-her-nights line now points at ch 4's third thing by name instead of asserting Vance's talk.
+
+## Shape pass (2026-12-10, shape-reviser, #150)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or quoted line changed: "And the house?" / "Quiet.", the *Brun. The dock of 1908 ...* report line, *quiet*, *I told you*, *Monday, project meeting*, a quarter to eight, twelve minutes, a hundred and seventy-some, seven minutes, three in November, all as they were. Pointed lines kept in sense and fact: 2:9 (two mugs, the balcony), 2:67 (the last page at the table, the Sunday the only page left), 2:125 (canal and names), 2:149 (the day in the boat and the leased house). The exits not taken (2:43, 2:117, 2:135) and every duration stay. "the way" kept at 2:133 ("I wrote it the way I had been taught to write a house") and 2:161 (the real sleep). "That is" openers kept at 2:77 ("That is the confession") and 2:101 ("That is the cost"); 2:29 "That is how it was done" and 2:61 "That is the whole of it" cut as glosses. "and I did not" kept at 2:53 (made into a person who did not ask) and 2:161. Clay's parents: "a man who ... and his wife, who". "which is to say" cut. Prose words 4,538 → 4478.
+
+Before:
+```
+== manuscript/book-2-entropy/02-junior-board.md (HEAD)  (4,538 prose words)
+  OVER the way                                12   2.64/1k  (cap 0.6)
+  OVER That is / That was opener               9   1.98/1k  (cap 0.5)
+  OVER the thing                               3   0.66/1k  (cap 0.4)
+  OVER and I did/do not                        4   0.88/1k  (cap 0.5)
+  OVER which is/was                            3   0.66/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  OVER a man/woman who|with                    2   0.44/1k  (cap 0.3)
+  ok   the only                                1   0.22/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  OVER which is to say                         1   0.22/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/02-junior-board.md  (4,478 prose words)
+  ok   the way                                 2   0.45/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.45/1k  (cap 0.5)
+  ok   the thing                               1   0.22/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.45/1k  (cap 0.5)
+  ok   which is/was                            1   0.22/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.22/1k  (cap 0.3)
+  ok   the only                                1   0.22/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
