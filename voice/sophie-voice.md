@@ -111,3 +111,13 @@ ever saying where it was. Her lines to Clay on Dec 21 (p3/27) are quoted exactly
 anachronism; her earlier centuries carry their own period.
 
 > Sentence level: `voice/sentence-shapes.md` binds every narrator (Chazz, 2026-12-10): no recurring construction becomes the cadence; caps per 1,000 words checked by `tools/shapes.py`.
+
+## The frame, as a hard rule (added 2026-12-10 after Book 3 ch 18-21 each broke it in a new wording)
+
+Sophie writes in spring 2003. Clay has not begun his journal (November 2003) and she has never read it. So, on every
+page, three forms are forbidden: (1) **his pages** ("he has written it down", "it is in his pages", "he has given you",
+"he will say"); (2) **his later telling as a source for his interior** ("he has said since what he felt", "he has asked
+me since"; the one licensed exception is being told she hummed); (3) **his narration in her mouth** (his images, his
+reasons, his private counts, his unspoken words). What she has is what she saw, what she heard said aloud in her
+presence, and what a named teller told her (the aunt; the man; the boy, aloud, on a Book 1 page). Where the two accounts
+touch, Book 1's direction holds (ruling 130). The reviewer reopens on any of the three.
