@@ -1869,9 +1869,27 @@ edited. Also `characters/sophie-laswell.md:47` "daughter" softened (ruling 103, 
 
 **Binds:** Book 3 ch 11 and 13; amends the Movement II entry above (P-21, M2-12).
 
+### Book 3 Movement III: Sophie on the water ruled into bible/; the Bruns are Godricks (2026-12-10)
+
+**Resolved 2026-12-10 (crew voice-pass-and-entropy, R1 ruling 110; canon-editor; CANON? for Chazz):** P-29 to P-46 are
+written into `bible/melancholia.md` § Sophie on the water, each CANON? (Chazz), with a cross-reference line in
+`characters/sophie-laswell.md`. **M3-15:** the Bruns are Godricks (`bible/factions.md:221-225`, p2/24:48-53, "the other
+hand kept this house"); `bible/mythology.md:501-505` "Mr. and Mrs. Brun are **Royals**" was stale and now reads
+**Godricks**. Book 3 ch 17 names neither. M3-1 to M3-10, M3-12, M3-13/14 (ruling 108) and M3-16 change no further canon file.
+
+**Binds:** Book 3 ch 15-21; Book 2 Movement III (she does not know Lamar lives).
+
 ---
 
 ## Open
+
+### The Poinsettias' meeting place: one central location or none (opened 2026-12-10)
+
+`bible/factions.md:100-103` says the Poinsettias "have **only one central location**". `bible/factions.md:307-308` says
+they have "**no permanent HQ**; they meet at locations chosen by *The Howl* and the era". Neither is plainly the stale
+one (the first may mean the one Nevermere house, the second the order's history), so neither is fixed. **OPEN (R1 ruling
+110, M3-11).** Until Chazz rules, Book 3 drafters may use neither: ch 15 shows no meeting place for the Poinsettias.
+
 
 ### Corrupted Royals "descended from" the aligned girl vs Sophie at seventeen (opened 2026-12-10)
 

@@ -499,7 +499,7 @@ Aunt-niece is the public framing.)
 ## The 1990s–2002 setup
 
 - Hark places **Clay** in **1990s Nevermere** with the **Brun family**.
-- Clay grows up unaware. Mr. and Mrs. Brun are **Royals**, sworn to
+- Clay grows up unaware. Mr. and Mrs. Brun are **Godricks**, sworn to
   protect him. They are murdered inside their own home on **May 9th,
   2002** by Lamar and other ETA agents. Clay tells everyone they died
   in a car accident — only he knows the truth.

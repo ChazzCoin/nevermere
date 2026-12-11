@@ -23,6 +23,9 @@ name, and stops. The shortness is a discipline, not a lack. The only
 volume that can speak to Howl from inside love (see below). (See
 `bible/book-of-alignment.md`.)
 
+> *On the water (the title, Lamar, May 9, Dec 1-22): `bible/melancholia.md` § Sophie on the water (ruled 2026-12-10, CANON?
+> for Chazz; R1 ruling 110).*
+
 > *Early life (time chain, the small house, Aretha, Alicia, the red lamp): `bible/melancholia.md` § Sophie's early life
 > (ruled 2026-12-10, CANON? for Chazz; R1 rulings 74-86).*
 

@@ -215,6 +215,44 @@ page may say; no year of the Fall is written for 1998 (ruling 103, M2-2).
   ch 8, after the first wall. Ch 7's third board is a girl her age dying and the table saying nothing. *Protected* stays
   the table's word (ruling 86). No route fact for Melancholia ("no other way to come by" cut).
 
+## Sophie on the water (ruled 2026-12-10, CANON? for Chazz)
+
+Written from R1 ruling 110 (Book 3 Movement III, `plot/book-3-silence/movement-3-spine.md` § Proposed canon, P-29 to P-46,
+ruled as the spine recommends). Every line below is CANON? (Chazz). Her Book 1 lines are not re-quoted in Book 3 chapters
+18-20 (M3-8), and Bishop's words never appear in Book 3 (P-42, P-43).
+
+- **The title (P-29, M3-2).** Given in 2000, when she was about fifteen, by the old women of the Poinsettias, in a room,
+  Eve present; no rite, no election. The wrong-way walk at the Ball (p1/27:83-93) is the Howl's walk.
+- **What she did with it (P-30).** Kept the outer principles; knew the Machine's money; gave almost no orders, none a
+  Book 1 reader could trace. She is the hidden hand behind nothing Book 1 gives to Hark, the Board or the Machine.
+- **Lamar (P-32, P-41).** Seen from summer 1999 on, at his side; never contact; no Book 2 interior and no dated 2002
+  sighting. She learned of the letter and its week from Hark after Dec 13. As of spring 2003 she does not know Lamar
+  lives (Hark's plan for the needle never reaches her).
+- **May 9 (P-33, M3-12).** Eve told her the next morning at the table on the hill: the house, the canal, the story of a
+  car. She did not go to the burial. Nothing of who.
+- **The summer boards (P-34).** From August: the old families first, the Board's composure. She said so to Hark and Eve
+  and was told to wait. She did not act alone.
+- **The requests and the argument (P-35).** Late November Hark asked her out of school from Dec 1; she asked the boy to
+  Mondamin herself; Hark then asked her not to meet him; she cancelled, argued with Hark on Thu Dec 5 and won. What the
+  argument was she does not say.
+- **Dec 1 (P-36, M3-5).** The Board's launches out on a Sunday afternoon before any dock knew of McWaters.
+- **The lamp and the cup (P-37).** After Dec 5 she put the lamp out and lit it again after he went down so he would see
+  it from the water (p1/20:270-273); Dec 6 she turned her cup's handle toward him on purpose (p1/21:254-255). One
+  sentence each, never explained further.
+- **The word (P-38, M3-6).** Dec 7 night, at the table on the hill, Eve came in from the island and said Fisher's
+  sentence word for word (p1/28:226); Sophie knew the word before Eve finished. Ch 8's "heard it on this water" stands.
+- **Dec 13 (P-39, P-40).** Three men she did not know took her from the step under her window; she did not fight; they
+  were the ETA's (the man's), unnamed, not staged. The look: the girl looked at Sophie first, and the one wrong thing in
+  the room was where she was looking; Sophie's reading, given as hers; Book 2 accounts for the girl.
+- **Dec 16 to 19 (P-42, P-43).** One paragraph of Dec 16 night (the wall washed by lamplight). Dec 17-19: she did not
+  fight because the men did not know her face; two nights held in his house, given in a few sentences.
+- **The lamp's two nights (P-44).** Dec 20 and Dec 21, lit so the house could be found from the water, for him; dark
+  from Dec 22 because she wintered in his house (CANON?, reversible). Book 3 follows p3/27:25-45 (the wall washed), never
+  p3/26's chalk (M3-16).
+- **Dec 21 and Dec 22 (P-45, P-46).** Inside the day: one sentence each for what it cost, what she kept, why that day
+  (the machine, her hand last on it at thirteen; the second door). Dec 22 is one paragraph of the dock; then the 2003
+  porch, hand on stone, and stop.
+
 ## The "one death" lie
 
 Public Nevermere remembers **one death** about a hundred years ago —
