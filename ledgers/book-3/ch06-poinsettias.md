@@ -135,3 +135,8 @@ plain verb); none was a quoted line. Survivors: none.
 
 ## Reopen #95 (2026-12-10, silence-drafter-2, lead's ruling 100)
 The names: Q7 stands (freely in ch 4, 5, 9; not after 9) and ch 4:9's promise ("this part and the next and once more after that") is the narrator's word, so this chapter goes nameless: every Aretha and Alicia in prose replaced by "the woman who carried me" / "the woman in the door" / "the one who carried me", "the woman with the lamp", "the other", "she", "the two of them" (21 + 15 occurrences; the recalled ch 5 sentence "I am a Royal. So is Aretha ..." is now reported without the names). Sheet miscount fixed. Notes ruled: 06:23 the flower sentence now "for the length of this page, after its title" (H1 kept); 06:47 "I knew it had been said" -> "I knew the word had been said". Five-gram rerun against p3/27, p2/24, p1/19: 0 / 0 / 0. Prose words after: 2,678.
+
+## Trim 2026-12-10 (lead note with the ch 9 reopen; Movement III spine M3-3)
+06:79 "and have understood it since, and I will not put the understanding here, because it is the next part, and because she
+did not put it there" → "I understand it now, and I will not put the understanding here, because she did not put it there."
+The "next part" pointer was unpaid by ch 7-8; the understanding stays hers and unwritten. Five-gram rerun vs p3/27, p2/24: 0.

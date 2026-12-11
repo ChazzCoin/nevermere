@@ -76,7 +76,7 @@ The woman with the lamp looked at the woman who carried me. She looked at the ta
 
 She said: It is sooner than I was told.
 
-That was all. She did not say what was sooner, or who had told her, or what it was sooner than, and I did not ask, and did not understand it then, and have understood it since, and I will not put the understanding here, because it is the next part, and because she did not put it there. She said it to the table. Then she got up and lit the lamp herself, which was the other's to do and had never once been anyone else's, and the woman with the lamp let her, and that was the second wrong thing in the room, and I had never found two before.
+That was all. She did not say what was sooner, or who had told her, or what it was sooner than, and I did not ask, and did not understand it then. I understand it now, and I will not put the understanding here, because she did not put it there. She said it to the table. Then she got up and lit the lamp herself, which was the other's to do and had never once been anyone else's, and the woman with the lamp let her, and that was the second wrong thing in the room, and I had never found two before.
 
 ---
 

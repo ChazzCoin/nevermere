@@ -40,7 +40,7 @@ I have put them where they were said. That is the third time, and the last. I wi
 
 Then the woman with the lamp got up and went to the stove, and stood with her back to us, and said, to the pot: Hum it.
 
-I had hummed it for her once, at that table, when I was perhaps seven, when she had asked me what it was and I had not known and she had not known. I did it then. I sat at the table with the light coming off the water onto the ceiling and I let it come, which is the only way it comes, and it went along low and went up at the end and did not come down, and I let it not.
+I had hummed it for her once, at that table, when I was perhaps nine, when I had asked her what it was and she had not known, and had said it was mine. I did it then. I sat at the table with the light coming off the water onto the ceiling and I let it come, which is the only way it comes, and it went along low and went up at the end and did not come down, and I let it not.
 
 She said: There.
 
@@ -66,13 +66,13 @@ The woman with the lamp came out once and stood above me in the door with her ar
 
 I said nothing. She went in.
 
-It was the last time I heard it said by anyone who had known me as a child. I have had it said a great many times since on this water, by people who meant it, and it has been the same name and it has not once been that.
+It was the last time I heard it said by either of the two who raised me. I have had it said a great many times since on this water, by people who meant it, and it has been the same name and it has not once been that.
 
 ---
 
 Dusk.
 
-I knew what the lamp was for before she lit it. I want to say when I knew, because I had been given the answer at seven and again at twelve and had not had it, and I had it on the step that afternoon with the water below me, all at once, the way you find the wrong thing in a room. So the house can be found from the water. A man in a boat in the dark, in a street of dark houses, goes to the light. While he is going to the light he is not going anywhere else. She had known that since before I came to that city, and she had twice told me the truth of it, and I had taken it for an answer about glass.
+I knew what the lamp was for before she lit it. I want to say when I knew, because I had been given the answer at seven and again at twelve and had not had it, and I had it on the step that afternoon with the water below me, all at once, the way you find the wrong thing in a room. So the house can be found from the water. A man in a boat in the dark, in a street of dark houses, goes to the light. While he is going to the light he is not going anywhere else. She had known that since before I came to that city, and she had twice told me the truth of it, and I had taken it for an answer about a lamp.
 
 She lit it. She took the match from the box on the sill as she had every dusk of my life and struck it and put it to the wick and the red came up on the glass, and on the table, and on the woman who carried me, who was standing by the bag with her coat on, and on me, in my coat, and on the water outside the window.
 
@@ -126,11 +126,11 @@ That is the last I saw of the house. A red light low on the water, and a boat go
 
 The door.
 
-It was a house at the water, in a street I knew, where the wall came down to the water as it did at ours and the street went down between two houses and stopped. I had passed its door a hundred times on the way to the landing with the basket. It was a door like every door in that city, which was the point of it, and I had never once seen it open, and I had never once wondered, because a child does not wonder about a shut door in a city of shut doors.
+It was a house at the water, in a street I knew, where the wall ran down into the water, as ours had before it went, and the street went down between two houses and stopped. I had passed its door a hundred times on the way to the landing with the basket. It was a door like every door in that city, which was the point of it, and I had never once seen it open, and I had never once wondered, because a child does not wonder about a shut door in a city of shut doors.
 
 I knew which door it was before she stopped at it. In a city where every door had been left standing open, one door was shut. That was how. You find the one thing in the room that is wrong, and I had been looking for it for seven years in rooms with nothing wrong in them, and the first time I found it in a street it was a shut door.
 
-She opened it. It was not locked. Whatever had been done to it had been done before we came, by whoever it was that kept it, and I did not see them and I will not guess. Inside there was not a room. There were steps, stone, going down, into a dark that was colder than the street, and from the bottom of the dark, a long way down, the sound of water, not the water of the street, slower, the way water sounds under something.
+She opened it. It was not locked. Whatever had been done to it had been done before we came, by whoever it was that kept it, and I did not see them and I will not guess. Inside there was not a room. There were steps, stone, going down, into a dark that was colder than the street, and nothing else that I could tell.
 
 She put the bag into my hands. One bag. She did not say it. Her hand rested on it a moment, as it had on the bag by the door of the small house when I was small, and then she took her hand off.
 

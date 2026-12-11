@@ -28,7 +28,7 @@ The stone of the wall under my hand was cold and wet in places and dry in others
 
 I had been told not to stop. I did not stop. I want to say that I kept it because she said it, and that is true, but it is not the whole of it. The whole of it is that I did not stop because I knew that if I stopped I would turn, and if I turned I would go up, and she would be in the door with her back to me, and I would have made her turn round. So I kept my eyes on the dark in front of me where there was nothing to see and I went down.
 
-The water was with me for a while. The sound of it, through the stone, on my right, slow, the way I had heard it from the top of the steps, and I went down beside it, and it was the last thing of that city I had that was not the woman in the door, and I listened to it the way I had listened to it every night of my life from the bed under the roof. Then it was not there. I do not know on which step. The sound of the water went, and there was only my feet, and my breathing, and the bag against my coat, and the sound I did not know I was making.
+The water was with me for a while. The sound of it, the water of the street, coming down the steps behind me through the door I had come in at, small, the way it had come up the street to our steps every night of my life, and it was the last thing of that city I had that was not the woman in the door, and I listened to it going. Then it was not there. I do not know on which step. The sound of the water went, and there was only my feet, and my breathing, and the bag against my coat, and the sound I did not know I was making.
 
 ---
 

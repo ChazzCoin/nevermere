@@ -7,7 +7,7 @@ nobody with her; M2-7 (a) the one gloss of "I went in at two"; M2-8 (a) almost n
 fragment verbatim as the record), 108 (the passage out is ch 11's and is not touched here: nothing of the other side), 100
 (nameless), 86, 76 (the hum with no man present), 74 (ages: "I was twelve"), 72/72a, 97 (§ D below). Spine options taken as
 recommended: M2-7 (a); M2-8 (a). Overview Q8: the one rule said once, here, by going round it.
-Prose words (headers and HTML comments stripped): **3,190** (target 2,500-3,500). Whole file by `wc -w`: 3,642.
+Prose words (headers and HTML comments stripped): **3,184** (target 2,500-3,500). Whole file by `wc -w`: 3,636 (after the stair-water fix below).
 
 ## What it holds
 Frame: one sitting, indoors at night, the lamp lit and nothing else on; "I put the glass down once in the last part. I will
@@ -84,8 +84,8 @@ twelve going on thirteen ("I was twelve"); the year unwritten. Ends on the far s
 - **The door shut with nobody on either side**, not seen or heard shutting, "a wall" to her hand from the far side. CANON?
   texture (no mechanism given; the spine's suggested close).
 - She was "asked since, once, what it was like" and not believed. Texture, the asker unnamed (not Hark by name; fence kept).
-- The water's sound through the stone on her right for part of the descent, then gone. Texture (no direction beyond her own
-  right hand; no route).
+- The street's water heard behind her through the door she came in at for part of the descent, then gone. Texture (no
+  water below or beside the stair: P-20, with the ch 9 reopen; no route).
 - "I did not tell him about the ring. He has never asked, and I think he knows." Texture, from her side of p3/29:139-141.
 - The stair's stone "cut, I could feel the edges where the pieces met": a built stair, material unsaid. Texture.
 
@@ -160,3 +160,8 @@ quoted on purpose as the thing being glossed (M2-7 a). Quoted line, allowed unde
 - **The door shutting itself** is the spine's suggested close; no mechanism is given, but a door that shuts with nobody at it
   is a fact the lead may want softened ("I do not know whether it shut or whether I had lost it in the dark"). Logged.
 - Length mid-range (3,190 of 2,500-3,500).
+
+## Fix with the ch 9 reopen (2026-12-10)
+10 § the steps: "through the stone, on my right ... the way I had heard it from the top of the steps" put water beside or under
+the stair (the lead's reading of 9:133 against P-20). Now the street's water heard behind her through the door above, small,
+then gone. Five-gram rerun vs p3/27, p3/29, p3/10, p1/08: the two "went in at two" survivors only.

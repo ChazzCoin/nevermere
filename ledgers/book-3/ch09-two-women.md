@@ -8,7 +8,7 @@ door as the one thing not to lose; M2-2 no year; M2-6 (a) no death on the page),
 4:9 promised, "once more after that"; the rest of the chapter nameless as ch 6-8), 79 (the lamp lit by the woman with the
 lamp, no reason for the colour), 77 (hand on stone Laurel's: not used here; no counting as tic), 74 (ages), 72/72a, 97 (§ D
 below). Item target 3,500-4,500 words (the spine's 2,000-2,500 superseded by the card).
-Prose words (headers and HTML comments stripped): **4,420**. Whole file by `wc -w`: 4,957 (after the ruling 106 pass and the ring-line fix below).
+Prose words (headers and HTML comments stripped): **4,401**. Whole file by `wc -w`: 4,937 (after the ruling 106 pass, the ring-line fix and the reopen below).
 
 ## What it holds
 Frame: the porch before light, "I will have to sit through a whole day to reach" the dusk; "This is the part their names were
@@ -170,3 +170,15 @@ wall. Five-gram rerun vs p3/27, p3/10, p1/19, p1/20: 0. Prose words 4,425. Em da
 09 ring paragraph: "a thing you asked once, and I had spent my once on the door" read as one question allowed in the house,
 against ch 3/4/5 (each thing asked once); now "a thing done in that house without a word was a thing you did not ask about".
 Ch 10 carries the matching line. Five-gram rerun 0.
+
+## Reopen 2026-12-10 (lead note on #104, story-editor-2's remaining three)
+1. 9:43: at perhaps nine SHE asked the woman with the lamp, who did not know and said it was hers (ch 5:149-155); "seven"
+   and "she had asked me" corrected.
+2. 9:69: "the last time I heard it said by anyone who had known me as a child" → "by either of the two who raised me" (the
+   man of the house years is on this water, ch 2:71-73).
+3. 9:133: the sound of water under the city cut; the steps go "into a dark that was colder than the street, and nothing
+   else that I could tell" (P-20: dark, no sound). Ch 10's stair water made the street's water behind her through the door
+   she came in at, then gone (same reading), logged in the ch 10 sheet.
+Ruled notes: 9:75 "an answer about a lamp" (ch 8:111 as fixed); 9:129 "where the wall ran down into the water, as ours had
+before it went"; 9:119 rechecked after 106: the boat on the water past the foot of the street, along the water to the lamp, no
+rising, no "down". Ch 6:79 trimmed in the same commit (M3-3). Five-gram rerun vs p3/27, p3/10, p1/19, p1/20: 0.
