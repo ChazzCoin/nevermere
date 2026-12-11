@@ -613,7 +613,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
       at the close, "I have thought about that nod more than I would like".
     - **POV note:** a forward hint from Nov 2003; Dec 2002 Clay draws no line.
       CANON?-flagged for the roster only (`17:170 [cut in voice pass; device only]`; Q6, ruling 6).
-  - Ep 10, the hospital doors, `p2/11:89-124` — medium
+  - Ep 10, the hospital doors, `p2/11:89-123` — medium
     - **Content:** Kennedy's parents "had noticed, and ... it had taken a bullet"; Mr. Votolato "stopped a yard short", gives "the nod he had given me across the Board's table on Thursday. A father's nod", "did not ask what had happened. He did not ask who." Flag: *he did not ask who*, filed under *the Board*: "I do not like how heavy that column is getting. I am putting it there anyway."
     - **POV note:** a Nov-2003 hint; Dec-2002 Clay files it and draws no line. ECHO `p2/11:117` holds against `17:297-299`. Ruling 74: the VOTOLATO box stays as a plant for Dec 17.
   - Ep 12, the Mourning, the dock and the scout, `p2/18:98-108`; `p2/18:142-146`; `p2/19:140-272`; `p2/20:33-197` — medium
@@ -925,11 +925,11 @@ as "(Flag: …)" in the prose; most chains below start at one.
     - `p2/09:188-191` — *"Mr. Smith does not look ... I had it under the Board on Thursday. I am moving it. I do not know where to."* Mr. Smith's not-looking is re-filed; no payoff planned. Orphan.
     - `p2/10:185-189` — *Matt looks at the water "like his father. I am putting that down. I am not doing anything with it."* Orphan; Matt's cold tolerance and his father (`characters/matt-smith.md:13-16`).
     - `p2/11:57-58` — *"eleven. Under where did she learn it. The two of them are the same flag and I know it."* (FS-53).
-    - `p2/11:123-124` — *"he did not ask who ... under the Board. I do not like how heavy that column is getting."* (FS-06; ruling 74's VOTOLATO box). The Board column (Mr. Smith not looking, Votolato not asking, *protected*) is now three deep.
+    - `p2/11:123` — *"he did not ask who ... under the Board. I do not like how heavy that column is getting."* (FS-06; ruling 74's VOTOLATO box). The Board column (Mr. Smith not looking, Votolato not asking, *protected*) is now three deep.
     - `p2/11:237-238 [cut in voice pass; device only]` — *"You know what I do with sentences like that. I am not going to do it tonight."* (FS-53).
     - `p2/12:195-205` — the column of her small sentences adds *it's Matt* (FS-01; FS-53).
     - `p2/12:245-253` — the line, "Everything below the line, I could not" (FS-51).
-    - Orphan flags: Mr. Smith not looking (`p2/09:188-191`), Matt "like his father" (`p2/10:185-189`), the Board column (`p2/11:123-124`), Page's round (`p2/10:92-94`; FS-54), "I think I dropped —" (`p2/10:116-120`; FS-55).
+    - Orphan flags: Mr. Smith not looking (`p2/09:188-191`), Matt "like his father" (`p2/10:185-189`), the Board column (`p2/11:123`), Page's round (`p2/10:92-94`; FS-54), "I think I dropped —" (`p2/10:116-120`; FS-55).
   - Ep 11 additions (paths `manuscript/part-2-death-of-the-first-crusade/`, cited `p2/NN:lines`):
     - `p2/13:51` — *"the eleventh. Gone before I woke. Beside the eighth. I am not writing anything under them."* (FS-57; FS-01).
     - `p2/13:262-264` — *"they went up the passage ... the Park had Night of the Red Hills by Thursday morning; I did not choose it. We never got there."* Orphan; the title's name (Q11.2 a), no payoff planned.
@@ -1679,7 +1679,7 @@ as "(Flag: …)" in the prose; most chains below start at one.
   - Ep 12, the school water and the room, `p2/18:27-38`; `p2/18:191-199`; `p2/19:218-230`; `p2/20:229-231` — medium
     - **Content:** the prediction "complete"; he does not flag *The old way is the only one anybody remembers how to do* (`20:158`); "I wanted her in the stern of the Fon Brun with the blanket around her so badly that I turned round to look ... I am recording that I turned round" (one Nov-2003 touch, ruling 46); in the ROYAL box he draws a box round *the girl* and does not write the name (rulings 37, 70); "A girl on a porch had said that to me a week ago and had looked at the lake when I asked her if *she* did" (the Mr. Panorama card).
     - **POV note:** Clay records oddness as oddness; the box is the shape that points at her. Sophie is never named in Ep 12. Against Ep 5: "reads no names" and "the schools stay open" (`20:196-197`) vs the closed school and the roll-call (Q180 item 10).
-  - Ep 13, the long look and "He said you would", `p2/22:186-218`; `p2/24:250-255` — medium (ruling 46)
+  - Ep 13, the long look and "He said you would", `p2/22:186-217`; `p2/24:250-255` — medium (ruling 46)
     - **Content:** "Not fear. Not relief ... neither of the two things in her face that should have been there, and I could not read what was there instead, and I am not going to pretend on this page that I could." / "You came." / "He said you would." / "Who." / "Ask me something else." (reopen #40). And at one a.m.: "she had known the line before I drew it, and ... she had let me draw it myself."
     - **POV note:** the oddness read as oddness (ruling 46); the one Nov-2003 undertow per scene; Hark's "she has known it every day of her life" (`p2/21:234`) carries the foreknowledge, not Clay.
   - Ep 14, the porch line recalled, "Go" and "Good", `p2/26:172-184`; `p2/26:239-249`; `p2/28:177-191` — heavy (ruling 46; ruling 89 (4))
