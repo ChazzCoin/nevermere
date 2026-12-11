@@ -7,8 +7,8 @@
 I ran the dinghy to Flat Rock with Whitney's blood on my coat and
 Ron's earphones in the pocket of it, alone, after dark, on the
 second night in a row I had been told by a Board president's mouth
-not to be on the water after dark, and I did not think about his
-word once, and by nine o'clock I would know why I had not needed to.
+not to be on the water after dark, and his word did not cross my
+mind once, and by nine o'clock I would know why I had not needed to.
 
 It was Wednesday. The table is Wednesday. I had not missed a
 Wednesday since I took the chair and I was not going to miss one
@@ -38,8 +38,8 @@ from one end to the other, as the news that I was in the
 room went along it.
 
 Six chairs. Evan at my right. Graham, Ben, Shin, Matt Aurthur. Ben
-Lee had his hands flat on the oak in front of him, the way the old
-woman had put hers, and did not know he was doing it.
+Lee had his hands flat on the oak in front of him, the old
+woman's hands at Mondamin, and did not know he was doing it.
 
 The Seat Member's chair at the far end was empty.
 

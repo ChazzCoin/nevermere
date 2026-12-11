@@ -95,8 +95,8 @@ in my pockets and nine boys and a girl behind me, was a sound that
 gone in and not come out. On the eleventh a sound came out that
 nobody had put in. Low. Not loud. The sound of a very large thing
 deciding, and it went through the floor and up my legs and into the
-ring on my chest, and the ring — what I felt, not what I think —
-moved. Once. Against me. The way a compass needle moves when you
+ring on my chest, and the ring — felt, not thought —
+moved. Once. Against me. A compass needle's move when you
 bring the knife near.
 
 Then the seams.
@@ -128,14 +128,14 @@ nobody has named it to me and I have not gone back.
 
 A room the size of a church cut out of the mountain, the tool marks
 going up the walls out of lantern reach. And full. Not full of
-things; full of *a* thing, filling the room the way water fills a
+things; full of *a* thing, filling the room as water fills a
 cup, so that you did not see it so much as see the room's shape
 around it. Metal, dark, the color of the door. Curved where you
 expected flat. Pipes, if they were pipes, as thick as my body, going
 from it into the floor and the walls and up into the dark. Nothing
 moving. Nothing lit. Not a sound now that the door's sound had
 stopped. And hand-warm, the whole of it; I could feel it on my face
-from the threshold the way you feel a stove across a kitchen.
+from the threshold like a stove across a kitchen.
 
 And on the far side, high, where the wall met what I could not see
 of the ceiling, a hole in the rock the size of a door, round, going
@@ -187,7 +187,7 @@ chest and my hand not on it, on purpose, and I am not saying it now.
 I had a ring my parents handed me the night before they died, that I
 had worn two days, and a door that had not opened for six boys with
 their shoulders in it and opened for one boy with his hands in his
-pockets, and I am putting those two things side by side the way I
+pockets, and I am putting those two things side by side as I
 put the eighth beside the eleventh, and looking at where they are.
 
 Dev said, from the back, her one sentence under the mountain:
@@ -209,7 +209,7 @@ with a gun under his coat.
 Juztin Pinker. The oldest of them. I knew him by his stance,
 Page's stance, where he can see every way in. He
 looked past me into the room once, the length of a breath, and his
-face did not do anything, and that is the thing I remember best
+face did not do anything, and that is what I remember best
 about the whole night, and then he looked at me.
 
 "Clay. We need to talk."
@@ -219,7 +219,7 @@ The freshmen looked at me. Evan looked at me. I was the chair.
 "Say it."
 
 He did not say *not here*. He said it in front of nine boys and a
-girl at the open door, on purpose, I think now, so the Machine would
+girl at the open door, on purpose, I have since decided, so the Machine would
 hear it and not only me.
 
 "I really don't know how to tell you," he said, "that your
@@ -259,17 +259,17 @@ and her going away."
 
 What I did with a man telling me, in front of the Machine, that the
 girl whose boat was not at my dock that morning had killed Rachel
-Snyder's brother: I heard it. I heard it the way I heard Vance on
+Snyder's brother: I heard it. I heard it as I heard Vance on
 the second of December say *Lamar* at the bottom of a list on my
-boat with the sun not up, the way I had carried a folder with her
+boat with the sun not up, as I had carried a folder with her
 name on the tab in the back pocket of my father's bag for a week and
-not opened it, the way I had heard, five hours before, with my hand
+not opened it, as I had heard, five hours before, with my hand
 inside him, Ron Zanaty tell me he had been with *them* since the
 summer. A boy I had known since the first grade and a girl I had
 known since the dam, and in one night two men had told me what they
 were, and I did the same thing with both. I set them down. Not
-beside each other, not in a column; the way you set down a thing too
-hot to hold, fast, on the nearest flat place, without looking at
+beside each other, not in a column; a thing too hot to hold set
+down fast, on the nearest flat place, without looking at
 where they landed. And I turned to the man and said, in the voice
 that arrives early, the one I do not trust and the Machine does:
 
@@ -297,7 +297,7 @@ She'll come back to the house. She always comes back to the house."
 I believed that when I said it.
 
 Juztin Pinker looked at me, and at the room behind me, and at me,
-and said, "Yes sir," the way Huron says it, and I understood that
+and said, "Yes sir," in Huron's voice, and I understood that
 the Pinkers had just taken an order from a boy, and I did not ask
 why.
 

@@ -151,7 +151,7 @@ time, what I had not done to Lamar Artare in three years.
 I did the flags.
 
 Not the happy arithmetic. Not the column of her small sentences,
-which I had kept the way you keep a girl's letters. The other
+which I had kept as you keep a girl's letters. The other
 thing. What I do to rooms and tables and dead men. I lay there
 and I laid her out on the page in my head as I had laid out
 the Step and the Cup and the door. Here are the first lines of it.
@@ -174,7 +174,7 @@ mountain saying* murdered.
 I had it in a column. For the first time. Her, in a column, with the
 other things, in the hand I use for everything else. And I lay there
 and looked at it with my eyes shut and I hated it. I felt like a boy
-who had just done to the one person on the water he had never
+fresh from doing to the one person on the water he had never
 counted what he does to everyone, and had found that he was
 good at it, and had found that he could not stop once he had
 started, and had found that the column did not say anything he did
@@ -225,11 +225,11 @@ reached.
 A quilt turned back. A low thing with no words coming up a street.
 Three men who stood wrong. A boy in a gutter saying *them*. An empty
 chair, and a girl at the bottom of the stairs in a coat too big for
-her. A door that opened for a boy with his hands in his pockets. A
+her. A door that opened for a boy, hands in his pockets. A
 sentence, set down. A hand on my wrist that was not hers. Sleep.
 
-Thursday has the dead in it. All of them, in a row, the way the
-Park does it.
+Thursday has the dead in it. All of them, in a row, in the
+Park's fashion.
 
 I am going to go and look at what the column says in daylight.
 

@@ -56,7 +56,7 @@ them side by side and looked at where they were.
 The morning had nothing in it; the nothing is what there is to tell. I waited
 for an engine until nine. I went to the hospital and stood outside
 Fake's door twenty minutes and did not go in, because he was asleep
-and I did not know what my face was doing. I came home and waited
+and I could not tell what my face was doing. I came home and waited
 for an engine until two. So the afternoon started: with a boy eight
 hours into waiting for a sound.
 
@@ -77,8 +77,8 @@ Nobody called it. Matt would not be in the Smith house with the
 Board's men in the kitchen and his father in the chair by the window,
 so Matt was at the Bend, and where Matt was, we were, and by three
 o'clock forty of us were, in coats, with thermoses and nothing to
-say, because there is nothing to say to a boy whose mother was under
-a sheet the day before, and the Park's young know that better than
+say, because there is nothing to say to any boy the day after his mother
+has gone under a sheet, and the Park's young know that better than
 the Park's old.
 
 The five of us, because the five of us are the day.
@@ -146,7 +146,7 @@ fingers by the handles and said, to the five of us:
 there. The whole thing at once. I don't want to do it alone and I
 don't want to go home yet, and neither does he."
 
-Matt looked at her the way he had looked at the water from the
+Matt gave her the look he had given the water from the
 Smith bank, and got up off the wall.
 
 I did not want to go.
@@ -208,7 +208,7 @@ They were in it.
 I did not see them come. I have gone back and I cannot make myself
 see them come. They were not there and then they were there, three,
 in coats, with the dark behind them, and they were not Park. I knew
-it the way you know a boat is not from your water by its sound
+it as you know a boat is not from your water by its sound
 before you see it. They stood wrong.
 
 Whitney stopped singing. Not because she saw them. Because Matt had
@@ -216,13 +216,13 @@ stopped walking, and her arm was through his.
 
 Nobody said anything. The three men did not say *stop*. Whitney did
 not say *who are you*. There was a sound, flat, that went into the
-stone the way the freshman's knock went into the door, and did not
+stone, the freshman's knock into the door over again, and did not
 come out.
 
 Whitney went down.
 
 Not as Fake went down, backward, with his hand up. She went
-down the way a coat slides off a chair.
+down, a coat sliding off a chair.
 
 Matt was still holding her arm. He went down with it.
 
