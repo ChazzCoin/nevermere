@@ -235,3 +235,28 @@ After:
   ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
 ```
 Kept over cap: "the thing" 2 (0.50/1k): both in one sentence, 6:117, "the thing I had been sent among and the thing I loved", the chapter's parallel; the other ten are gone.
+
+## Reopen (2026-12-10, shape-reviser, #150 after the #154 spot check)
+
+Three 'the one <noun>' hits recast: 6:13 'once that day'; 6:81 'the piece of it that did not need the boat'; 6:107 'Where on this water what he wanted kept safe could not be lifted off a hook was under your shirt'. 4,027 to 4,021 words. Run under the fixed tools/shapes.py (case-insensitive, swap patterns counted):
+```
+== manuscript/book-2-entropy/06-the-ring.md  (4,021 prose words)
+  ok   the way                                 2   0.50/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.50/1k  (cap 0.5)
+  OVER the thing                               2   0.50/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.50/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.25/1k  (cap 0.3)
+  ok   the only                                1   0.25/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    0   0.00/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              1   0.25/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.25/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: the thing 2 (6:45, 'the thing I had been sent among and the thing I loved', as before).
