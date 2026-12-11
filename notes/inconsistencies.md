@@ -1879,6 +1879,17 @@ hand kept this house"); `bible/mythology.md:501-505` "Mr. and Mrs. Brun are **Ro
 
 **Binds:** Book 3 ch 15-21; Book 2 Movement III (she does not know Lamar lives).
 
+### The killing starts a month before Dec 1, not in August (2026-12-10)
+
+**Resolved 2026-12-10 (R1 ruling 123; canon-editor; CANON? for Chazz):** Book 1 has the killing on the water begin about a
+month before Dec 1 (p1/01:31; p3/27:156). `bible/mythology.md` § The 1990s-2002 setup said "By August 2002, the murders
+begin ... By October, multiple deaths"; now the Book 1 calendar. `bible/melancholia.md` P-34 (ruling 110) "The summer boards
+... From August" now reads the summer and autumn boards were not killings (composure, a name leaving the Club, a family
+gone off the water, the water men thinning); the dying began about a month before December, uncounted by her. The
+`bible/world.md` four-versus-escalation entry under Open (Ep 1 `01:209`) is a separate count question and is not touched.
+
+**Binds:** Book 2 and Book 3 pages follow Book 1's calendar.
+
 ---
 
 ## Open

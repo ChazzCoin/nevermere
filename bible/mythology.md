@@ -505,8 +505,10 @@ Aunt-niece is the public framing.)
   in a car accident — only he knows the truth.
 - **Sophie** has been nearby since her 1998 arrival, embedded as the
   quiet senior at Laurel Park.
-- By **August 2002**, the murders begin: prominent people across the
-  lake. By October, multiple deaths.
+- About a **month before Dec 1, 2002**, the killing on the water begins:
+  one, then two, three, four in successive weeks (p1/01:31; ruling 123).
+  The summer and autumn before it are composure, not deaths. *(Was
+  "By August 2002, the murders begin ... By October, multiple deaths.")*
 - **December 2002** is when Clay finally catches a break. Where the
   story begins.
 

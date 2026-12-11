@@ -230,8 +230,10 @@ ruled as the spine recommends). Every line below is CANON? (Chazz). Her Book 1 l
   lives (Hark's plan for the needle never reaches her).
 - **May 9 (P-33, M3-12).** Eve told her the next morning at the table on the hill: the house, the canal, the story of a
   car. She did not go to the burial. Nothing of who.
-- **The summer boards (P-34).** From August: the old families first, the Board's composure. She said so to Hark and Eve
-  and was told to wait. She did not act alone.
+- **The summer and autumn boards (P-34, amended by ruling 123).** Not killings: the old families first, the Board's
+  composure, a name leaving the Club, a family gone off the water, the water men thinning. The dying began about a month
+  before December and she did not count it. She said what she read to Hark and Eve and was told to wait. She did not act
+  alone.
 - **The requests and the argument (P-35).** Late November Hark asked her out of school from Dec 1; she asked the boy to
   Mondamin herself; Hark then asked her not to meet him; she cancelled, argued with Hark on Thu Dec 5 and won. What the
   argument was she does not say.
