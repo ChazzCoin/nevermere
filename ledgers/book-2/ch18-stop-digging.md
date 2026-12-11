@@ -96,3 +96,10 @@ Survivors: none.
 - The Monday report's records line ("the name by the spring"): light; E-1. Ch 5:81-87 (the February report) is unaffected.
 - The fourteen-word sentence is never given. Fine as is; flag if the lead wants it.
 - "A man kept, and said nothing" (October) and "another paper ... from a room I am coming to" (May) are one clause each; ch 20 owns both.
+
+## Reopen #138 (lead, 2026-12-10, from story-editor review #139; ruling 118)
+
+- (1) **Ruling 118 (a)**: she reported nothing of the record or the paper in the third autumn. 18:75 recast: the school's line "nothing under it that was not the Walk"; the question in its new form, "when", and "not yet" as every Monday; the man gave back nothing; the following paragraph now names both things unreported (the drawer and the paper), and says the record went in with its name in the winter (ch 5:81-87) and "That autumn it did not go in. Nothing did." Ch 5:35-45 stands untouched; no ETA fact before E-5's February. The exit on the Monday is now "the sentences" (the record's and the paper's); § Why's first side and the series paragraph say "a paper and a drawer"; "two things" kept from them for the first time. § Dates "The Monday" and § Assertions "the Monday report's contents" above are superseded by this section; § Open's "the Monday report's records line" is closed by the ruling.
+- (2) **Free-period arithmetic**, one count: forty-two minutes; her own record leaves "twenty-three minutes of the period left" (18:29, was seven); the boy's record nine minutes (18:39, kept) leaves fourteen; the tampered record and the paper take twelve, "I had two minutes of the period left, which means I had stood at that drawer twelve, and I know it, and it did not feel like one" (18:61).
+- Fix in place: 18:43 the broken clause now "where I saw it again is the twentieth chapter's" (same target as 18:51); 18:69 the fleece "you had lent me my first winter" (ch 5:33), not "that autumn".
+- Prose words after: 4223. Five-gram rerun (`.claude/scratch/ch18-72rerun2.txt`): 0 0 0 0 0 0 0 0 0 0 .
