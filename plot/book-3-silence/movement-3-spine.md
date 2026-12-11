@@ -377,8 +377,9 @@ and pities at once.
   117). Ch 19 drafts it so, and Sophie does not say he missed it.
 - p2/24:16, 50-51, 147-149, 183-195: back on the couch; "One hand is sworn to her" (he did not look at her); "She stays
   here." said to Sophie; "No. Here," (186) and Clay "understood that she knew whose" room upstairs it was; slept "Lightly.
-  The way a person sleeps who has slept in rooms where things happened before". **Keeps:** all; she knew it was the
-  parents' room.
+  The way a person sleeps who has slept in rooms where things happened before". **Keeps:** all; the room upstairs he offered was the east room, the
+  Artare Suite, the dead girl's room (p2/24:183, "I offered her the east room"; p3/11:56-62), and she knew it was hers
+  (ruling 127). Not the parents' room.
 - p2/25:24-104, p2/26:30-31, 239-242, p2/28:169-202 (Dec 14): coffee in his mother's pot; "You didn't sleep," / "I did."
   ... "I always do, after."; on the couch through the thirteen-person table; "Go." to Rachel; 3 a.m., "Yes." "Yes."
   "Good."; her hand on the top of his head, once. **Keeps:** all (if M3-1 (a)).
@@ -390,7 +391,7 @@ and pities at once.
 
 **What she asserts that no other volume gives.** Who the three men were and what she did in the launch (P-39). That
 she knew the grey man (P-39). What she saw in the girl's look (P-40). That she did not know the death was staged (P-41).
-Why she would not sleep upstairs (sourced in Book 1: she knew whose room).
+Why she would not sleep upstairs (sourced in Book 1: she knew whose room, the girl's who had died at four).
 
 **What she holds back.** The house on Dec 17 (ch 20). What the old man told her alone, if anything (recommend nothing).
 
@@ -405,7 +406,9 @@ contents. The old man's telling to Clay is Book 1's; she gives only the line he 
 
 ### Ch 20 — *Twice*
 
-**What it holds.** Dec 16 to Dec 20: Page's word that he had not come back; the wall washed in the night; the morning he
+**What it holds.** Dec 16 to Dec 20: the morning in his house; noon, Page's call when he was not on the Walk and could
+not be raised, and Juztin taking her up the hill; her message out, where she would be (never "come"); Page's word that
+night that he had not come back; the wall washed in the night; the morning he
 came himself; the hand on the rock; the lamp off; the path; "I've done this before"; his house; the east room; the
 bottom step and "At all costs"; three in the afternoon; the door of the room with the girl's name on it; not fighting;
 the hood; two nights held in his house; the man in his mother's chair looking at her first; the bottom step again; the
@@ -418,6 +421,11 @@ his mother's bench, the Fairway, the chain under her hand, "Tomorrow"; the room,
 the eleventh ... the Fairway"): the chapter ends on the second time.
 
 **Book 1 pages it must agree with, and the fact each keeps.**
+- p3/09:62-74 (Dec 16, Page to Clay): "They moved her ... Noon. When you weren't on the Walk and Huron couldn't raise
+  you. Juztin took her up the hill." / "Whose call." / "Mine ... I wasn't keeping her in the one house on this water
+  everybody knows she's in. She didn't argue ... She said to tell you she'd be where you could find her." **Keeps:** she
+  was in Clay's house until noon Monday; the call was Page's; Juztin took her up; she did not argue; her message was
+  where she would be (ruling 127).
 - p3/10:79-213: dressed, dark coat to the chin, hair up, boots, small bag by the bed; "You came yourself." / "I told Page
   to tell you where I'd be. I didn't tell her to tell you to come." / "I know." / "I know, Clay. The bag's packed." /
   "Last night." (buttoning a done button) "When Page said you hadn't come back from the Walk." / "Because if they took
@@ -588,8 +596,11 @@ not know where (p3/27:340-342); "the ones who knew are in the ground" (the train
   (by the boy, Ch1:47-49's line already), or she leaves it.
 - **P-41. She does not know Lamar lives** (as of spring 2003). Keeps p3/27:255-256 ("That's all I know about her") and
   Ch1:55 ("a girl dying on the floor") true. **Rules out:** Sophie in Hark's plan for the needle.
-- **P-42. Dec 16 night.** Page came up and told her he had not come back from the Walk; she washed the wall with a bucket
-  by lamplight, every mark, and did not sleep. One paragraph.
+- **P-42. Dec 16** (ruling 127; p3/09:62-74, p3/10:89-90, 129-130). In Clay's house until noon; Page made the call when
+  he was not on the Walk and Huron could not raise him; Juztin took her up the hill; she did not argue; her message out
+  was where she would be, never "come" ("I told Page to tell you where I'd be. I didn't tell her to tell you to come.").
+  That night Page's word that he had not come back from the Walk; she washed the wall with a bucket by lamplight, every
+  mark, and did not sleep. One paragraph for the night.
 - **P-43. Dec 17-19.** She did not fight because three girls fighting is three girls hurt and the men did not know her
   face (p3/13:178-184); she let them take the room. Held two nights in his house; what she saw she gives in a few
   sentences (dark, the step, the chair); what she heard the man say she keeps ("Not today" became never). **Rules out:**
