@@ -182,3 +182,47 @@ Ch 10 carries the matching line. Five-gram rerun 0.
 Ruled notes: 9:75 "an answer about a lamp" (ch 8:111 as fixed); 9:129 "where the wall ran down into the water, as ours had
 before it went"; 9:119 rechecked after 106: the boat on the water past the foot of the street, along the water to the lamp, no
 rising, no "down". Ch 6:79 trimmed in the same commit (M3-3). Five-gram rerun vs p3/27, p3/10, p1/19, p1/20: 0.
+
+## Shape pass (2026-12-10, shape-reviser, #152)
+
+Shapes only. Every spoken line (Alicia / Aretha / Hum it / There / Go up and look at your room / That is the one thing you do not lose. Everything else you can put down. / Go down. Do not stop on the steps.), the lamp answer (So the house can be found from the water), the pointed images at 9:10-12 and 9:20 (the lamp woman at the window, one hand on the sill, her back to the room; the woman who carried me in the door facing the street) and 9:77 (her own coat) are unchanged in content. The one-wrong-thing device stays at the shut door (You find the wrong thing in the room, 9:135, no longer counted) and at 9:73 (as you find the wrong thing in a room); the only counted hit left is Aretha spoken at 9:143, kept. the way 14 to 1 (She stood in it the way she had stood in every door of my life, 9:153, the last door). That-is openers 9 to 2 (She stayed. That is the word for it. / That was how.). which is/was 13 to 1 (which was to be the chair). the thing 4 to 1 (for the thing that was wrong, 9:155). and I did not 4 to 2 (I knew the stones of it, and I did not know the street; and I did not look back). the only 3 to 1 (the only thing I have ever been able to do for her, the close). I think 3 to 1 (the close). as if 2 to 1. The three said-nothing / and-stopped closers to 0 (I did not answer; and ended; and said no more). It is the one thing I own to It is all I own (ch 4:57 sense). As-substitutes thinned after the first pass: 17 to 12 (four of those are as long as it takes to say a name, the device). Prose words 4,401 to 4,345 (minus 1.3 percent).
+
+Before:
+```
+== /tmp/before-b3ch9.md  (4,401 prose words)
+  OVER the way                                14   3.18/1k  (cap 0.6)
+  OVER That is / That was opener               9   2.04/1k  (cap 0.5)
+  OVER the thing                               4   0.91/1k  (cap 0.4)
+  OVER and I did/do not                        4   0.91/1k  (cap 0.5)
+  OVER which is/was                           13   2.95/1k  (cap 0.4)
+  OVER the one thing/wrong                     3   0.68/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.23/1k  (cap 0.3)
+  OVER the only                                3   0.68/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  OVER as if                                   2   0.45/1k  (cap 0.3)
+  OVER I think                                 3   0.68/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  OVER and stopped/stayed/said nothing.        3   0.68/1k  (cap 0.1)
+```
+
+After:
+```
+== manuscript/book-3-silence/09-two-women.md  (4,345 prose words)
+  ok   the way                                 1   0.23/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.46/1k  (cap 0.5)
+  ok   the thing                               1   0.23/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.46/1k  (cap 0.5)
+  ok   which is/was                            1   0.23/1k  (cap 0.4)
+  OVER the one thing/wrong                     1   0.23/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.23/1k  (cap 0.3)
+  ok   the only                                1   0.23/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.23/1k  (cap 0.3)
+  ok   I think                                 1   0.23/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: the one thing/wrong 1 (That is the one thing you do not lose, Aretha spoken, 9:143).
