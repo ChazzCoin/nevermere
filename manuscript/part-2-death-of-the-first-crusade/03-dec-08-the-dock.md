@@ -11,7 +11,7 @@ the stairs and turned left, with my eyes off the right-hand hall, and I changed
 out of the coat I had slept in, and the bag was on the chair where
 I drop it, with the papers in it that had been in it since Wednesday
 and that I had not opened,
-and I looked at the bag the way you look at a bag, and I went back
+and I gave the bag the look you give a bag, and I went back
 downstairs.
 
 ---
@@ -29,7 +29,7 @@ with the snow on, and I laid the fire.
 
 Sunday is the dock. Nobody decided it. Nobody ever has to.
 
-I laid it the way Pete taught me when we were thirteen, badly
+I laid it by Pete's teaching from when we were thirteen, badly
 and knowing exactly how, and I sat on the low
 bench with my back to the house and the fire between me and the
 canal and waited for whoever was coming.
@@ -286,7 +286,7 @@ hand out for mine, and she said:
 
 Not permission. Just the weather.
 
-I banked the fire the way Pete does it, which took longer
+I banked the fire as Pete does it, which took longer
 than it should have because my hands were cold, and I followed her
 up the bank toward the one light I had left on.
 
