@@ -99,3 +99,44 @@ can put it"); Ch:107 "a door at the end of it" → "a door at the end of April" 
 **Ruling 61 (the lead's six-gram check) against p1/26, p1/27, p1/17, p1/25, p1/28, p3/06, p3/07:** before 37 hits (1 + 25 + 2 + 0 + 2 + 4
 + 3); after 7, all in p1/27 and all either the two named echoes above or the drunk's own line "Sophie Laswell. The one up the hill"
 (p1/27:186, quoted dialogue, 5-B (a)). Prose words after: 4044.
+
+## Shape pass (2026-12-10, shape-reviser, #150)
+Under `voice/sentence-shapes.md`. No fact, date, count, name or quoted line changed: the four facts (5:23, "Four facts and a lake", sense and order kept), the record "*female student*" (5:45), the roll and the aunt (5:51), fifty minutes (5:55), the week and the Monday (5:65-71), why (5:77-81, "Duty is the word"), what was on the page (5:87, "I did not give them a face"), "Sophie Laswell. The one up the hill." (5:113), *that one's new* / *somebody's cousin* / *probably*, "dance with me". Pointed lines 5:23, 33, 35, 37, 43, 45, 47, 55, 81-87, 95, 107 kept in fact; 5:69 "by a man who was good at it" kept word for word as the chapter's one "a man who"; 5:43 "the paper told me to stop and I did not" kept. "the way" kept at 5:7 (a struck thing) and 5:123 ("I moved us both, the way I always had", p1/26:229). "That is" openers kept at 5:31 ("That was the point of me") and 5:117 ("That is what was in the glass, Clay"). "the thing" kept at 5:105 ("the thing I had been made"). "the only" kept at 5:63 (the one week she is proud of). Prose words 4,044 → 4000.
+
+Before:
+```
+== manuscript/book-2-entropy/05-the-girl.md (HEAD)  (4,044 prose words)
+  OVER the way                                 4   0.99/1k  (cap 0.6)
+  OVER That is / That was opener               8   1.98/1k  (cap 0.5)
+  OVER the thing                               5   1.24/1k  (cap 0.4)
+  OVER and I did/do not                        7   1.73/1k  (cap 0.5)
+  OVER which is/was                            2   0.49/1k  (cap 0.4)
+  OVER the one thing/wrong                     3   0.74/1k  (cap 0.2)
+  OVER a man/woman who|with                    5   1.24/1k  (cap 0.3)
+  OVER the only                                3   0.74/1k  (cap 0.4)
+  OVER I know now/that                         1   0.25/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.25/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/05-the-girl.md  (4,000 prose words)
+  ok   the way                                 2   0.50/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.50/1k  (cap 0.5)
+  ok   the thing                               1   0.25/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.50/1k  (cap 0.5)
+  ok   which is/was                            1   0.25/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.25/1k  (cap 0.3)
+  ok   the only                                1   0.25/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.25/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
