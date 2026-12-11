@@ -226,3 +226,26 @@ After:
 ```
 
 Kept over cap: the one thing/wrong 1 (That is the one thing you do not lose, Aretha spoken, 9:143).
+
+## Reopen (2026-12-10, shape-reviser, #152 after the #154 spot check)
+
+Fixed tool: the thing 2 (0.46/1k) over. 9:91 'The thing that was wrong in that room' to 'What was wrong in that room'; 9:151 'for the thing that was wrong' kept (the device, once). Like-swap undone: 9:31 'She said it like you would set a thing down on a table' to 'She said it and the saying set it down, a thing carried a long way and put on a table' (the verb carries it). 4,345 to 4,342 words.
+```
+== manuscript/book-3-silence/09-two-women.md  (4,342 prose words)
+  ok   the way                                 1   0.23/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.46/1k  (cap 0.5)
+  ok   the thing                               1   0.23/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.46/1k  (cap 0.5)
+  ok   which is/was                            1   0.23/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.23/1k  (cap 0.3)
+  ok   the only                                1   0.23/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.23/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   1   0.23/1k  (cap 0.3)
+  ok   I think                                 1   0.23/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```

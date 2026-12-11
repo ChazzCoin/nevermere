@@ -28,7 +28,7 @@ The woman who carried me sat at her end nearest the door with her hands still on
 
 When we had finished the woman who carried me looked across the table at the other. She looked at her as she looked at a room, slowly, as if there were a thing in her she had not found yet and was going to find now, and then she said: Alicia.
 
-Only the name. Not as a question and not to bring her, as she said mine. She said it like you would set a thing down on a table that you had been carrying a long way.
+Only the name. Not as a question and not to bring her, as she said mine. She said it and the saying set it down, a thing carried a long way and put on a table.
 
 And the woman with the lamp looked back at her and said: Aretha.
 
@@ -88,7 +88,7 @@ She said nothing to the woman at the window and the woman at the window said not
 
 And I stopped in it.
 
-I did not decide to. I had my hand on the frame at the height I could reach now, where hers had been, and I looked at the room as I had on the first night from the same door, when I had not known what I was there to find. I found it now. The table. The stove. The lamp, red, lit, which would be lit all night, and in the morning, with nobody to put it out. The woman at the window, with the red on the side of her face, not moving. The thing that was wrong in that room was that I was in the door and she was not coming, and I had found it, and I knew what you did with a wrong thing in the room: you went in anyway, differently. I did not go in. I went out, differently, and that was the last room of that city I stood in the door of, and I have said what was in it.
+I did not decide to. I had my hand on the frame at the height I could reach now, where hers had been, and I looked at the room as I had on the first night from the same door, when I had not known what I was there to find. I found it now. The table. The stove. The lamp, red, lit, which would be lit all night, and in the morning, with nobody to put it out. The woman at the window, with the red on the side of her face, not moving. What was wrong in that room was that I was in the door and she was not coming, and I had found it, and I knew what you did with a wrong thing in the room: you went in anyway, differently. I did not go in. I went out, differently, and that was the last room of that city I stood in the door of, and I have said what was in it.
 
 ---
 
