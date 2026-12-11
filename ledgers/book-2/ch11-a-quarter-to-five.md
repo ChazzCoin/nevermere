@@ -286,3 +286,26 @@ After:
   ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
 ```
 Kept over cap: none.
+
+## Reopen (2026-12-10, shape-reviser, #151 after the #154 spot check)
+
+Fixed tool: the one <noun> 2 (0.35/1k) over. 11:143 'the one thing I made that week that I would make again' to 'of all I made that week it is what I would make again' (same claim, plain statement); 11:17 'the one part of it I was proud of' kept. No swaps. 5,766 to 5,765 words.
+```
+== manuscript/book-2-entropy/11-a-quarter-to-five.md  (5,765 prose words)
+  ok   the way                                 3   0.52/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.35/1k  (cap 0.5)
+  ok   the thing                               1   0.17/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.35/1k  (cap 0.5)
+  ok   which is/was                            1   0.17/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.17/1k  (cap 0.3)
+  ok   the only                                2   0.35/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.17/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   1   0.17/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
