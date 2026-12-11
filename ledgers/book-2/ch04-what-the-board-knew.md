@@ -126,3 +126,28 @@ After:
   ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
 ```
 Kept over cap: none.
+
+## Reopen (2026-12-10, shape-reviser, #150 after the #154 spot check)
+
+Two 'the one <noun>' hits recast: 4:57 'on no other day on this water was I not looking for you in a hall'; 4:63 'Nobody stops there, in all that building'. 4,065 to 4,060 words. Run under the fixed tools/shapes.py (case-insensitive, swap patterns counted):
+```
+== manuscript/book-2-entropy/04-what-the-board-knew.md  (4,060 prose words)
+  ok   the way                                 2   0.49/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.49/1k  (cap 0.5)
+  ok   the thing                               1   0.25/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.49/1k  (cap 0.5)
+  ok   which is/was                            1   0.25/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.25/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               1   0.25/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    0   0.00/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              1   0.25/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.25/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: none.
