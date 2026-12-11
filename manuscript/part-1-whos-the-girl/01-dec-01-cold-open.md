@@ -24,17 +24,17 @@ From above, in summer, the Cup looks like an eye: warm blue at the iris, dark an
 
 ---
 
-I had walked up alone, the long way, through the cut my mother called the Reader's Path because the trees grow close enough on either side that you can pretend you are inside a sentence. Every president since 1895 walks it alone his first time on the Jump. Nobody wrote that down. You simply do, as a priest does not write down where he stands during a homily.
+I had walked up alone, the long way, through the cut my mother called the Reader's Path because the trees grow close enough on either side that you can pretend you are inside a sentence. Every president since 1895 walks it alone his first time on the Jump. Nobody wrote that down. You simply do. A priest does not write down where he stands during a homily.
 
 I wanted the walk. There are two reasons, and I will give you both, because the second one is the one I got wrong.
 
-The first was arithmetic. A month before, a man had been killed on the water. The week after that, two. The week after that, three. The week after that, four. I had been keeping the count as you keep a count you are praying will break its own pattern, and I was still short the number for that week. I would have it before the night was out, at my own fire pit, from a boy in his sister's coat. But I will get there in order.
+The first was arithmetic. A month before, a man had been killed on the water. The week after that, two. The week after that, three. The week after that, four. I had been keeping the count, a count you are praying will break its own pattern, and I was still short the number for that week. I would have it before the night was out, at my own fire pit, from a boy in his sister's coat. But I will get there in order.
 
 What I should have read was not the count. It was the silence around it. The Board runs this town. It is the old families' men, drawn from all seven suburbs, sitting in a mansion next to the high school, and it has run Nevermere for as long as there has been a Nevermere, and it has never in my lifetime gone quiet about a death. One drowning and there is a statement, a name read out at the Club, a boat sent. Four dead in a month and nothing. No statement. No names. I noticed it. I did not draw the line through it. It is the first thing I am ashamed of in this notebook and it will not be the last.
 
 The second reason was Lamar.
 
-She had pressed her forehead against the side of my neck for fifteen minutes that morning, on the porch, with the toast going cold beside us, and not said a word. She is the one person I have ever known who can be silent as water is silent, present in every direction at once, going somewhere even when she looks still. I know it is not investigation. It is what comes out of me when I write her name in the dark. Let it stand once.
+She had pressed her forehead against the side of my neck for fifteen minutes that morning, on the porch, with the toast going cold beside us, and not said a word. She is the only person I have ever known whose silence is water's: present in every direction at once, going somewhere even when she looks still. I know it is not investigation. It is what comes out of me when I write her name in the dark. Let it stand once.
 
 She had been doing it more that week. Three or four times in seven days, each time longer than the last. I noticed the third. I noticed the fourth. I did not think there was a line to draw. I took it for a kind of charm, when it was a kind of inventory. I am writing that word without softening it, because if I do not write it down I will not be able to look at it again.
 
@@ -44,7 +44,7 @@ The Step was empty when I came over the lip of the cut. Then it was not.
 
 Billy Pond had gotten them there ahead of me, lined up six inches between their heels, eyes forward at nothing, because there was nothing yet to look at but fog. Snow had started. The light was the silver on pewter this place only gives you in the first hour after dusk in December, the light under which the lake looks like an old photograph of itself.
 
-I stood behind them a moment with snow on the fur of my collar, and I did what I always do on the Step. I let the air in through my nose, once, slowly, as my mother taught me to check a thing before I named it. Steam off the Cup. Thermal water carries iron, and iron under cold air smells almost like blood. They chose this rock, whoever they were, and I doubt they chose it for the view or for the fall. They chose it for the smell, I would bet, and there is a reason, and the reason is older than the Step. I did not know that then. I only smelled it.
+I stood behind them a moment with snow on the fur of my collar, and I did what I always do on the Step. I let the air in through my nose, once, slowly. My mother taught me to check a thing before I named it, and this is the check. Steam off the Cup. Thermal water carries iron, and iron under cold air smells almost of blood. They chose this rock, whoever they were, and I doubt they chose it for the view or for the fall. They chose it for the smell, I would bet, and there is a reason, and the reason is older than the Step. I did not know that then. I only smelled it.
 
 I cleared my throat. They turned together, all seven, no light between the motions.
 
@@ -58,7 +58,7 @@ I will not give you the whole speech. You did not open this notebook to be lectu
 
 I had said it so many times the shape of it sat in my mouth before I sent it. I knew which boy would nod first: the small one, third from the left, with a chipped front tooth bent in a little hook. He nodded before I finished. Brave kid. He became someone else's problem by March, and he is not the chain, but he sits next to a part of it.
 
-Here is the one place I will stop on that line. Suppose Rule Number One is not the rule. Suppose it is the door to the rule, and the rule itself is a thing my father learned from his father and passed down like a coat. I have a candidate for what the rule behind the rule is. I am not going to write it yet. Yes, I am a coward about it, and I know it.
+Here is the one place I will stop on that line. Suppose Rule Number One is not the rule. Suppose it is the door to the rule, and the rule itself is a coat: a thing my father learned from his father and passed down. I have a candidate for what the rule behind the rule is. I am not going to write it yet. Yes, I am a coward about it, and I know it.
 
 *We live in bubbles.* Family, friends, school, neighborhood, each of us inside several at once. *Nevermere is one great elaborate ornament of a bubble, gentlemen.* I have always loved that line, and I had never asked the obvious question about it. A bubble formed by the people inside it is a community. A bubble formed against the people outside it is a fortification. They look the same from the outside. They do not look the same from the inside, if you have learned how to look. I have a guess which one we are. I will not make you read it until I have better evidence.
 
@@ -66,7 +66,7 @@ Here is the one place I will stop on that line. Suppose Rule Number One is not t
 
 *Don't wait until you're ready. You may never be ready, and you'll be waiting for the rest of your life.* The chipped-tooth boy turned around on that one, and I could not tell you whether he was the bravest of the seven or only the most tired of being afraid. I am not sure those are different things.
 
-*Show me action, and I will show you the life you have always dreamt.* One of them mouthed *dreamt* back at me with my own Southern flick on it, as a man tastes a coin. The chipped-tooth boy was already turning.
+*Show me action, and I will show you the life you have always dreamt.* One of them mouthed *dreamt* back at me with my own Southern flick on it, biting the coin. The chipped-tooth boy was already turning.
 
 I want it on the page once. In four years on the Jump I have never pushed a body, and I have never walked a freshman back down the path who refused. The brave ones go first because they are afraid the longest. I am beginning to suspect that about more than freshmen.
 

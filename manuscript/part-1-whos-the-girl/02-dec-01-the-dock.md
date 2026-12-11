@@ -80,8 +80,8 @@ stick.
 
 "Of course you did."
 
-He said *of course you did* like Pete says everything — with no
-weight on the front and the smile on the back. Pete is the one
+He said *of course you did*, and Pete says everything the same — with no
+weight on the front and the smile on the back. Pete is the only
 person in my life who has ever made the phrase *of course you
 did* into a small kindness.
 
@@ -212,8 +212,8 @@ Arcadia came in then.
 
 You could hear his outboard a quarter mile out. Arcadia Snyder is
 Rachel's kid brother, a sophomore. He ran a tuned little Mercury he
-had built himself out of two donor engines sophomore year, and he
-was the one person on our water who could make a 90-horse sound
+had built himself out of two donor engines sophomore year, and nobody
+else on our water could make a 90-horse sound
 like a small, well-fed cat. The cat noise got closer. The cat noise tied
 off. The cat noise stepped out onto the dock in his older sister's
 coat and walked straight to the fire, and the first thing he did

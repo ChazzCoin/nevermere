@@ -8,7 +8,7 @@ The room at the top of the stairs. The night of December the first
 running out into the dawn of the second, and the hour I have gone
 back to more than any other since.
 
-The house was dark as that house is dark now — not empty,
+The house was dark with the dark that house has now — not empty,
 held. You come up the stairs and you feel it holding its breath
 around you, and you cannot decide whether it is waiting for them
 to come home or whether it already knows the answer and is being
@@ -19,7 +19,7 @@ kind enough not to say. I came up without the lights.
 Lamar was in my bed with her back to me, pretending to sleep.
 
 Pretending is the correct word. Three years — you learn a person's
-real sleep as you learn a tide. Her real sleep is heavier on
+real sleep, a tide you learn by watching it. Her real sleep is heavier on
 the exhale; she goes somewhere on the exhale and does not come back
 until she needs the next breath. This was the other thing. Her
 shoulder was too still. A sleeping person is never that composed;
@@ -38,16 +38,16 @@ day.*
 
 The ring hung on the corner of the dresser mirror where it had
 hung on its chain since they went in the ground, seven months of me
-routing my eyes around it as you route yourself past a grave
-in a churchyard. That night my eyes landed there. There was
+routing my eyes around it, giving it the room you give a grave
+in a churchyard. That night my eyes landed there, on
 the stripe of moon the canal throws through the blinds
 when the water is glass, and it found the ring and left it
-out for me, as the house leaves out everything I am not ready
+out for me. The house leaves out everything I am not ready
 for and then waits.
 
-I picked it up. It was cold as only metal gets cold, colder
-than the air around it. I put it to my nose once, as my
-mother taught me to verify a thing before I named it, and under
+I picked it up. It had the cold only metal gets, colder
+than the air around it. I put it to my nose once, my
+mother's check, and under
 the iron of it there was still, I swear to you, the drawer in her
 dressing table where it had lived my whole childhood. Cedar and
 her hands. I do not expect you to believe a ring can hold that. I
@@ -66,7 +66,7 @@ before, on the Step, in the snow, and said out loud, in the voice
 the rock pulls out of me, that it was the key to it all — and then
 asked them, as though I already knew the answer and
 was only being generous with the question, *what is it all.* I had
-said it well. I say most things well. That is the whole fucking
+said it well. I say most things well, and that is the whole fucking
 trouble with me. And I did not know, until she asked me the small
 version of it in the dark with her back still turned, that I had
 never once heard my own sentence. Same object. One I performed. One
@@ -126,11 +126,11 @@ me to wait.
 ---
 
 Then she got up. She crossed to the window and closed the blinds
-against the sun that was coming up off the water, like closing
-a book on someone else so they can sleep. Coming back she
+against the sun that was coming up off the water, a book closed
+on someone else so they can sleep. Coming back she
 stopped at the dresser. I saw her hand go still above the ring.
-Just above it. Not on it — an inch off the metal, fingers open, as
-you hold your palm over a fire to test the heat without
+Just above it. Not on it — an inch off the metal, fingers open, a palm
+held over a fire to test the heat without
 committing to it. A held breath of a moment. Then she drew the hand
 back and squared the sheets instead, corner by corner, some order
 she carries that the rest of us do not have.
@@ -167,7 +167,7 @@ she had closed for me.
 The ring stayed on the mirror. I stayed in the middle of the
 sentence. For one more night, nobody had handed me the last thing.
 
-There is the whole of the first of December: the jump, the dock, the
+The whole of the first of December: the jump, the dock, the
 channel, the room. The sun is up now on the day I am writing from,
 too — a year on, and a different sun over a colder water.
 

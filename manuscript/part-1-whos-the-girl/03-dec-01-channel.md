@@ -22,8 +22,8 @@ were six of us and the cold had teeth by then. So we crept.
 ---
 
 Panorama Cove first. Kennedy and Matt. Matt's boat was tied where
-he had left it, and he went over the rail and onto it as Matt
-does everything, like the water owes him the courtesy of being
+he had left it, and he went over the rail and onto it, Matt in
+everything he does, like the water owes him the courtesy of being
 solid. Kennedy stood on my deck a second longer than she needed
 to. She had the front of her hair in her mouth again, and she was
 looking at the dark up the cove toward her house, toward whatever
@@ -61,7 +61,7 @@ allowed to keep.
 
 The Limerock in December, under snow, at idle. The willows come down
 over the water from both banks and meet in the middle, so that you
-go under them as under a roof, except the roof is alive
+go under them into a roof, except the roof is alive
 and bare and holding the snow, and the canal underneath had gone to
 black glass, and the cabin light laid a long yellow room out ahead
 of us on the water that we kept driving into and never reached.
@@ -89,7 +89,7 @@ they would hold snow over her head on the first of December in
 2002. The canal had gone to glass so the lamp could lay a road out
 ahead of her. The cold was there so that I would know, by the one
 patch of it that was not cold, where she was. I knew that was not
-true. I knew that as surely as I know the lake is not really holding
+true. I knew that in the place where I know the lake is not really holding
 the lights for you. I let it be true for the length of the channel
 anyway, and I am letting it be true on this page, and I am not
 going to put it plainer, because plainer is not more honest. It is
@@ -103,7 +103,7 @@ shoulder and did not ask me how I was.
 Anyone else would have asked. Anyone else would have made me say
 McWaters, made me say curfew, made me hold the dead man up to the
 light and turn him over. She did not. She put her arms around me
-under my coat, and she was warm like the cabin was warm, from
+under my coat, and she was warm with the cabin's warm, from
 somewhere kept, and she said one thing.
 
 "Not tonight."
@@ -146,7 +146,7 @@ Then I went up.
 
 ---
 
-There is the channel. We pick up in the room.
+The channel is told. We pick up in the room.
 
 ---
 
