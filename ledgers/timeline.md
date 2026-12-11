@@ -1932,27 +1932,27 @@ Not Book 1 days: what the new chapters fix. Book 2 chapters 8-10 give Lamar's De
 
 *Cites: lines of `manuscript/book-2-entropy/10-the-last-real-day.md` unless a Book 1 file is named (p1/p2/p3).*
 
-- Sun Dec 8, in the room that bears my name: told what the thing would do and when; closed her hand on it. Present: Lamar, the man who gave her the thing (unnamed). [manuscript/book-2-entropy/10-the-last-real-day.md:7, manuscript/book-2-entropy/10-the-last-real-day.md:181]
-- Sat Dec 7 (the Saturday): the man on land; the Mondays end; orders to bring Clay "alone and alive" before the Park Walk. Present: Lamar, the orderers. [manuscript/book-2-entropy/10-the-last-real-day.md:33, manuscript/book-2-entropy/10-the-last-real-day.md:189]
-- Dec 7 night ("two nights before" the Monday): letter written at a table under a window. Present: Lamar. [manuscript/book-2-entropy/10-the-last-real-day.md:171]
-- Dec 8 (the Sunday), on the water: decided to finish every sentence on the Monday and tell no lies. Present: Lamar. [manuscript/book-2-entropy/10-the-last-real-day.md:93, manuscript/book-2-entropy/10-the-last-real-day.md:153]
-- Tue Dec 3 ("the Tuesday before"): left sentences hanging; "Six days before" in the same bed, sun up, "we're not going". Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:17, manuscript/book-2-entropy/10-the-last-real-day.md:93]
+- Sun Dec 8, in the room that bears my name: told what the thing would do and when; closed her hand on it. Present: Lamar, the man who gave her the thing (unnamed). [manuscript/book-2-entropy/10-the-last-real-day.md:7, manuscript/book-2-entropy/10-the-last-real-day.md:183]
+- Sat Dec 7 (the Saturday): the man on land; the Mondays end; orders to bring Clay "alone and alive" before the Park Walk. Present: Lamar, the orderers. [manuscript/book-2-entropy/10-the-last-real-day.md:33, manuscript/book-2-entropy/10-the-last-real-day.md:191]
+- Dec 7 night ("two nights before" the Monday): letter written at a table under a window. Present: Lamar. [manuscript/book-2-entropy/10-the-last-real-day.md:173]
+- Dec 8 (the Sunday), on the water: decided to finish every sentence on the Monday and tell no lies. Present: Lamar. [manuscript/book-2-entropy/10-the-last-real-day.md:95, manuscript/book-2-entropy/10-the-last-real-day.md:155]
+- Tue Dec 3 ("the Tuesday before"): left sentences hanging; "Six days before" in the same bed, sun up, "we're not going". Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:17, manuscript/book-2-entropy/10-the-last-real-day.md:95]
 - Mon Dec 9, a little after 3:00 a.m. to 4:30, the Brun house: up an hour and a quarter before waking him; barefoot; pantry open; cloth over balcony table; two mugs poured; Fon Brun key in coat pocket; his father's chart left up. Present: Lamar. [manuscript/book-2-entropy/10-the-last-real-day.md:25]
 - Mon Dec 9, 4:30 a.m., Clay's bed: lay on the quilt clothed, palm on his chest; "Monday" / "I knew what day it was"; "Where."; "Get up."; "start before light". Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:23-45]
 - Mon Dec 9, before light, the Fon Brun down the lake under curfew: Clay drove; she stood in the cabin door with a mug watching his hands; run untimed; no hull on the water. Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:49-55]
-- Mon Dec 9, 5:00 a.m., Rabbit Island: she tied; palm on the iron ring; man said "Brun", put down two cups; coffee only; dock end, legs over water; she looked at the whole lake; said the nine; "then we would be the first"; the pot; "Nine. We've done one." Present: Lamar, Clay, the island man. [manuscript/book-2-entropy/10-the-last-real-day.md:59-95]
-- Mon Dec 9, 7:00 a.m., Five Points on foot: empty, chairs stacked; door with iron ring, palm on it; forty minutes dock to dock. Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:99-103]
-- Mon Dec 9, 9:00 a.m., the Brun balcony: bread, ham, fig preserve; "Sit."; laid for nine so the school boats were an hour gone up the Limerock. Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:107-115]
-- Mon Dec 9, 10:00-11:00 a.m. (the four, kept): "Hot water, and the Rock an hour later than I had meant". Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:119-121]
-- Mon Dec 9, 11:00 a.m., the Rock: "Miss Artare"; palm on the rock; "This was here first"; "sit on this side"; money under the cup; out into the Lane. Present: Lamar, Clay, the owner. [manuscript/book-2-entropy/10-the-last-real-day.md:125-137]
-- Mon Dec 9, after the Rock, the Walk, Cobble Way and the Gardens: an hour; palm on glasshouse glass. Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:141-145]
-- Mon Dec 9, midday to afternoon, Five Points by stick boat (an hour) and lunch late on a deck over the main cut. Present: Lamar, Clay, the boatman. [manuscript/book-2-entropy/10-the-last-real-day.md:149-153]
-- Mon Dec 9, a little after 4:00 p.m., Bridgewater's sand: hood up, his coat under them, her back against him; "Don't sell the house." Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:157-173]
-- Mon Dec 9, dusk, Bridgewater sand: the lamps; the first is the Brun house; "I was waiting for it"; "I looked at it until" (control break). Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:177-183]
-- Mon Dec 9, after dark, Tuxedo lagoon: the picture (marks in the corn); nine boats; thermos lid in both hands, shoulder on his; home across the black lake, none on it. Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:199-203]
-- Mon Dec 9, 11:00 p.m. (per header and "manuscript/book-2-entropy/10-the-last-real-day.md:93" "a door at eleven at night"), the landing: "I went right"; one unfinished sentence at the Suite door; told in ch 6. Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:93, manuscript/book-2-entropy/10-the-last-real-day.md:205]
-- Close, Bridgewater sand (told last, out of order): she shook the sand from his coat, put it on him; "Nine. One more. Then home." [manuscript/book-2-entropy/10-the-last-real-day.md:209-213]
-- Undated (narrating present, "where I am"): she holds the day "in the palm and not the eye". [manuscript/book-2-entropy/10-the-last-real-day.md:215]
+- Mon Dec 9, 5:00 a.m., Rabbit Island: she tied; palm on the iron ring; man said "Brun", put down two cups; coffee only; dock end, legs over water; she looked at the whole lake; said the nine; "then we would be the first"; the pot; "Nine. We've done one." Present: Lamar, Clay, the island man. [manuscript/book-2-entropy/10-the-last-real-day.md:59-97]
+- Mon Dec 9, 7:00 a.m., Five Points on foot: empty, chairs stacked; door with iron ring, palm on it; forty minutes dock to dock. Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:101-105]
+- Mon Dec 9, 9:00 a.m., the Brun balcony: bread, ham, fig preserve; "Sit."; laid for nine so the school boats were an hour gone up the Limerock. Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:109-117]
+- Mon Dec 9, 10:00-11:00 a.m. (the four, kept): "Hot water, and the Rock an hour later than I had meant". Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:121-123]
+- Mon Dec 9, 11:00 a.m., the Rock: "Miss Artare"; palm on the rock; "This was here first"; "sit on this side"; money under the cup; out into the Lane. Present: Lamar, Clay, the owner. [manuscript/book-2-entropy/10-the-last-real-day.md:127-139]
+- Mon Dec 9, after the Rock, the Walk, Cobble Way and the Gardens: an hour; palm on glasshouse glass. Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:143-147]
+- Mon Dec 9, midday to afternoon, Five Points by stick boat (an hour) and lunch late on a deck over the main cut. Present: Lamar, Clay, the boatman. [manuscript/book-2-entropy/10-the-last-real-day.md:152-155]
+- Mon Dec 9, a little after 4:00 p.m., Bridgewater's sand: hood up, his coat under them, her back against him; "Don't sell the house." Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:159-175]
+- Mon Dec 9, dusk, Bridgewater sand: the lamps; the first is the Brun house; "I was waiting for it"; "I looked at it until" (control break). Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:180-185]
+- Mon Dec 9, after dark, Tuxedo lagoon: the picture (marks in the corn); nine boats; thermos lid in both hands, shoulder on his; home across the black lake, none on it. Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:201-205]
+- Mon Dec 9, 11:00 p.m. (per header and "manuscript/book-2-entropy/10-the-last-real-day.md:95" "a door at eleven at night"), the landing: "I went right"; one unfinished sentence at the Suite door; told in ch 6. Present: Lamar, Clay. [manuscript/book-2-entropy/10-the-last-real-day.md:95, manuscript/book-2-entropy/10-the-last-real-day.md:207]
+- Close, Bridgewater sand (told last, out of order): she shook the sand from his coat, put it on him; "Nine. One more. Then home." [manuscript/book-2-entropy/10-the-last-real-day.md:211-215]
+- Undated (narrating present, "where I am"): she holds the day "in the palm and not the eye". [manuscript/book-2-entropy/10-the-last-real-day.md:217]
 
 #### Book 3 ch 1, *Two Walls*
 
@@ -2132,12 +2132,12 @@ Book 3: none in this chapter.
 - Then thirteen days and the better part of a fourteenth alone, "about a third", on what was in the cellar. [manuscript/book-2-entropy/15-sylvie.md:43-47, manuscript/book-2-entropy/15-sylvie.md:61]
 - A little after the middle of the thirteenth day, the house: Andrew arrives, alone, on foot; holds her hands a little under a quarter of an hour; the watch. Present: Andrew, Sylvie. [manuscript/book-2-entropy/15-sylvie.md:49-65]
 - Days 1-4 of his stay: the test; the quarter of an hour on day three. [manuscript/book-2-entropy/15-sylvie.md:69-73]
-- Third night (the night after the quarter of an hour): the fire, "Waiting", "Wait", said back. [manuscript/book-2-entropy/15-sylvie.md:99-127]
-- Fourth day: he asks her name, tells his; they leave; she lays her palm on the lintel. Born Curious named. [manuscript/book-2-entropy/15-sylvie.md:85-95]
-- Later: "three years" on Clay's water (Nov 2002 context), "I did not know for three years whose it was" [manuscript/book-2-entropy/15-sylvie.md:45, manuscript/book-2-entropy/15-sylvie.md:131]; Sun Dec 1 2002, Clay's bed, in the dark: "some things you are supposed to wait for". [manuscript/book-2-entropy/15-sylvie.md:7, manuscript/book-2-entropy/15-sylvie.md:131; p1/04:117-118]
+- Third night (the night after the quarter of an hour): the fire, "Waiting", "Wait", said back. [manuscript/book-2-entropy/15-sylvie.md:101-129]
+- Fourth day: he asks her name, tells his; they leave; she lays her palm on the lintel. Born Curious named. [manuscript/book-2-entropy/15-sylvie.md:87-97]
+- Later: "three years" on Clay's water (Nov 2002 context), "I did not know for three years whose it was" [manuscript/book-2-entropy/15-sylvie.md:45, manuscript/book-2-entropy/15-sylvie.md:133]; Sun Dec 1 2002, Clay's bed, in the dark: "some things you are supposed to wait for". [manuscript/book-2-entropy/15-sylvie.md:7, manuscript/book-2-entropy/15-sylvie.md:133; p1/04:117-118]
 - Tue Dec 3 2002, the rock: "I have some experience with things feeling over". [manuscript/book-2-entropy/15-sylvie.md:23; p1/11:161-163]
 - Tue Dec 10 2002, the dock: Matt's two hands, "when I pressed and told you harder". [manuscript/book-2-entropy/15-sylvie.md:31, manuscript/book-2-entropy/15-sylvie.md:55; p2/10:146]
-- Fri Dec 13 2002, the Brun boards: "the four minutes and some seconds on your mother's boards" [manuscript/book-2-entropy/15-sylvie.md:79]. "The Saturday" (the table, the report under a man's hand) is cited without a date [manuscript/book-2-entropy/15-sylvie.md:121].
+- Fri Dec 13 2002, the Brun boards: "the four minutes and some seconds on your mother's boards" [manuscript/book-2-entropy/15-sylvie.md:81]. "The Saturday" (the table, the report under a man's hand) is cited without a date [manuscript/book-2-entropy/15-sylvie.md:123].
 - Book 3 stages (1889, 1998): not touched.
 
 #### Book 2 ch 16, *The Dose*
