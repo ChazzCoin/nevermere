@@ -258,3 +258,26 @@ Kept over cap: none.
 ## Ruling 121 (2026-12-10, entropy-drafter, lead's note after #151)
 
 - 13:77 now carries the ruled line verbatim: "and you had been told by then by other mouths, and I let the other mouths carry it, and I have been told since what you were told." What Clay was told after her death she has from Hark; she claims nothing of his book or his interior (§ D unchanged). The same line stands at ch 20:141 (b39b206). Shapes rerun: no OVER; no new Book 1 gram (the clause is hers).
+
+## Reopen (2026-12-10, shape-reviser, #151 after the #154 spot check)
+
+Fixed tool: the way 4 (0.99/1k), a man/woman who 2 (0.50/1k), the one <noun> 4 (0.99/1k) over. Six recasts: 13:21 'a man who does not argue' to 'Hark, who does not argue' (the name; Hark is already named in the chapter); 13:39 'the one time I have known him to be wrong' to 'I have not known him to be wrong at any other time'; 13:53 'She was the one person in that room' to 'Of everyone in that room, she was the person'; 13:101 'the way sleep comes in a warm room' to 'and it was sleep in a warm room' (plain metaphor); 13:115 'the one piece of staging' to 'all the staging'; 13:127 'the plain way, the way that means' to 'the plain way, meaning'. Kept: 13:37 'the one piece of that room that is mine' (once); 13:59 'A woman who is about to go down' (her own aphorism); the way 2, the paired 'The way you say it' / 'The way I had never heard you say it' at 13:127 and 13:129, the chapter's hinge. No swaps; no subject or claim changed. 4,025 to 4,023 words.
+```
+== manuscript/book-2-entropy/13-the-front-room.md  (4,023 prose words)
+  ok   the way                                 2   0.50/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.50/1k  (cap 0.5)
+  ok   the thing                               1   0.25/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.50/1k  (cap 0.5)
+  ok   which is/was                            1   0.25/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.25/1k  (cap 0.3)
+  ok   the only                                1   0.25/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.25/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```

@@ -18,7 +18,7 @@ I have given you the minute I stood there with your door ahead of me, and I have
 
 He had told me what it would give me. A little under five minutes, from the needle to the floor, and the last of them I would feel coming, as one feels sleep come in a warm room, and I was to have said everything I meant to say before that minute, because in it I would not be able to trust my mouth. I had walked the words in the room with the shutters until they fit inside four. They fit inside three. I had a minute over, and I spent it on the path, standing, with my hand closed, letting the first of it go by so that I would come through your door with less of it in front of me and not more. I did not want to stand in that room with time to spare. Time to spare is when a woman says what she did not plan to.
 
-The exit on the path was to come in with my hand empty. To open your door with nothing in it, and stand in front of you, and say what I was and what I had done and let the room do what it would, and live, and be taken by whoever came first for the woman who had said that aloud in the Park. I could have. The words were the same words. I would have been believed the same. And the order would have stayed alive in your house, in a hand I could not see, and you would have been brought to a place and an hour by someone else before the Walk, and I had been through all of that in the Suite with a man who does not argue, and I was not going through it again on the path. I had decided. I have told you that I had decided. I opened my hand and I closed it, and I had under five minutes, and I went to your door.
+The exit on the path was to come in with my hand empty. To open your door with nothing in it, and stand in front of you, and say what I was and what I had done and let the room do what it would, and live, and be taken by whoever came first for the woman who had said that aloud in the Park. I could have. The words were the same words. I would have been believed the same. And the order would have stayed alive in your house, in a hand I could not see, and you would have been brought to a place and an hour by someone else before the Walk, and I had been through all of that in the Suite with Hark, who does not argue, and I was not going through it again on the path. I had decided. I have told you that I had decided. I opened my hand and I closed it, and I had under five minutes, and I went to your door.
 
 ---
 
@@ -36,7 +36,7 @@ The room.
 
 I will give you the faces in the order I took them, not the order you would have given them, and I know it, and it is the one piece of that room that is mine.
 
-The tall girl in the hall doorway first, Page, because she was the one I had been told about, and because her right hand was already inside her coat when I came level with her and was still there when I looked away, and I knew what it rested on and I knew it would rest there and no more, because the family that holds the Park had been told what was coming up the path behind me and the girl in the doorway was theirs and had been told, and her eyes met mine for less than one breath and neither of us gave the other anything. Then Kennedy, in the chair that had been your father's, her arm bound, one hand going up to clear her mouth of hair, and I was glad, in a small corner of the four minutes, that she had her arm to bind. Then a boy, his breath still going from the bank, who had stopped talking when the hall floor spoke. Huron. I had sent him nowhere and he had come from somewhere at a run to say a thing about me, and I knew what thing, because I had been told it would be on the water by then, and here it was, a few minutes ahead of me instead of the hour a man had given it, the one time I have known him to be wrong, and he was wrong on the right side. Then Rachel, already standing, and I will come to Rachel. Then you, as you stand, arms hanging, your face with nothing on it yet, because the word had reached you a minute before I did and you had set it down where you set things and here was the thing itself in the door.
+The tall girl in the hall doorway first, Page, because she was the one I had been told about, and because her right hand was already inside her coat when I came level with her and was still there when I looked away, and I knew what it rested on and I knew it would rest there and no more, because the family that holds the Park had been told what was coming up the path behind me and the girl in the doorway was theirs and had been told, and her eyes met mine for less than one breath and neither of us gave the other anything. Then Kennedy, in the chair that had been your father's, her arm bound, one hand going up to clear her mouth of hair, and I was glad, in a small corner of the four minutes, that she had her arm to bind. Then a boy, his breath still going from the bank, who had stopped talking when the hall floor spoke. Huron. I had sent him nowhere and he had come from somewhere at a run to say a thing about me, and I knew what thing, because I had been told it would be on the water by then, and here it was, a few minutes ahead of me instead of the hour a man had given it, and I have not known him to be wrong at any other time, and he was wrong on the right side. Then Rachel, already standing, and I will come to Rachel. Then you, as you stand, arms hanging, your face with nothing on it yet, because the word had reached you a minute before I did and you had set it down where you set things and here was the thing itself in the door.
 
 And on the couch, under a blanket, still, a girl I had walked past in a hallway for two years and a half without seeing, and seen once, in a drawer, in a records room, on a roll with no record behind it.
 
@@ -50,7 +50,7 @@ I want to account for that, since it is mine to account for and nobody else in t
 
 Then Rachel.
 
-I know nothing of what Rachel made of my face that day and I will not guess at it. The look, from my side, was this. I had taken her brother. She was the one person in that room I had taken something from that could be named, and she was on her feet, and I owed her my face for the length of a breath before I gave it to you, and I gave it to her, and I had nothing in it for her, no sorry, because sorry was a word I had decided on the Sunday I would not use to anyone on that water again, and she had my face and nothing in it, and that is what I had for Rachel Snyder, and it was not enough, and it was what I had.
+I know nothing of what Rachel made of my face that day and I will not guess at it. The look, from my side, was this. I had taken her brother. Of everyone in that room, she was the person I had taken something from that could be named, and she was on her feet, and I owed her my face for the length of a breath before I gave it to you, and I gave it to her, and I had nothing in it for her, no sorry, because sorry was a word I had decided on the Sunday I would not use to anyone on that water again, and she had my face and nothing in it, and that is what I had for Rachel Snyder, and it was not enough, and it was what I had.
 
 Then you.
 
@@ -98,7 +98,7 @@ I said: I can't live with you knowing it, and now you know it, and so.
 
 One minute, and I felt it.
 
-He had promised I would, and I did, in the last minute, the way sleep comes in a warm room, a weight starting at the back of the knees and coming up, and my mouth going slow a half second behind what I meant, and the room beginning to be a little further away than it was. I had said everything I had planned to say. I had a sentence left that I had not planned, and it came up with the weight, and it was true, and I began it.
+He had promised I would, and I did, in the last minute, and it was sleep in a warm room, a weight starting at the back of the knees and coming up, and my mouth going slow a half second behind what I meant, and the room beginning to be a little further away than it was. I had said everything I had planned to say. I had a sentence left that I had not planned, and it came up with the weight, and it was true, and I began it.
 
 I said: Don't
 
@@ -112,7 +112,7 @@ I will not finish it here either. I have thought about whether to, since this is
 
 My hand opened.
 
-I did not open it. I want that exact. The weight came up through my arm and my fingers went, as fingers go in sleep, and what I had carried from the path fell out of them, and I heard it. A small sound on your mother's boards, once, bright, the sound a pin makes when it finds a floor, and I have heard a great many sounds in a long life and I will hear that one when I have forgotten most of the rest, because it was the sound of the proof arriving where it had to arrive, in front of the room, out of my own hand, open. It had fallen as he said it must. The room had seen it. I had done the one piece of staging I had been given to do with my body and not my mouth, and I had done it by failing to hold on, the one way it could be done, and I knew that as I heard it ring, and I was glad, and I went down.
+I did not open it. I want that exact. The weight came up through my arm and my fingers went, as fingers go in sleep, and what I had carried from the path fell out of them, and I heard it. A small sound on your mother's boards, once, bright, the sound a pin makes when it finds a floor, and I have heard a great many sounds in a long life and I will hear that one when I have forgotten most of the rest, because it was the sound of the proof arriving where it had to arrive, in front of the room, out of my own hand, open. It had fallen as he said it must. The room had seen it. I had done all the staging I had been given to do with my body and not my mouth, and I had done it by failing to hold on, the one way it could be done, and I knew that as I heard it ring, and I was glad, and I went down.
 
 ---
 
@@ -124,7 +124,7 @@ I was warm. I knew I would be and I was, and I knew that you would feel it and t
 
 I heard you say my name.
 
-The way you say it on the dock when I am tying up and you have come down the bank and are not yet close enough to touch, the plain way, the way that means only that I am there and you have seen me. That voice. Once.
+The way you say it on the dock when I am tying up and you have come down the bank and are not yet close enough to touch, the plain way, meaning only that I am there and you have seen me. That voice. Once.
 
 And then the other way. The way I had never heard you say it, and had known I would hear once, and had known I would hear it from the floor, and had come up the path to hear.
 
