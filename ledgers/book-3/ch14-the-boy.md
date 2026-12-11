@@ -216,3 +216,26 @@ After:
 ```
 
 Kept over cap: the one thing/wrong 3 (14:7 and 14:103 the ring, setup and payoff; 14:99 Aretha reported).
+
+## Reopen (2026-12-10, shape-reviser, #152 after the #154 spot check)
+
+Fixed tool: the way 3 (0.79/1k), Now I know 1 (14:113), the one <noun> 6 (1.57/1k) over. Lead's list: 14:35 parallel restored without the shape, 'Your hand to the sill. Mine to a step and to a wall and, that first night, to the rock'; 14:23 'the way a child's hand goes along a thing' to 'a child's hand along a thing it is passing'; 14:25 'I knew it the way the woman who carried me knew a room' kept. The one thing ring: 14:99 (the chain, reported) and 14:103 (the payoff, 'It was the one thing of mine that was always between us') kept as the lead allowed; 14:7 to 'what of mine was always between us'; 14:25 'the one part of this I am sure of' to 'of all of this it is what I am sure of'; 14:41 'the one piece that is only mine' to 'all that is only mine'; 14:63 'the one habit of his that is a thing I do' to 'no other habit of his is a thing I do'. 14:113 'now I know why I was not afraid:' to 'I was not afraid because' (tense carries it). Like-swaps undone: 14:45 'like everyone' to 'and so does everyone'; 14:45 'like the aunt said mine' restored to the original 'the way the aunt said mine' (under cap now); 14:121 'found like your own front door' to 'found without looking for it, your own front door'. Kept over cap: the one <noun> 2 (14:99, 14:103), per the lead. 3,821 to 3,804 words.
+```
+== manuscript/book-3-silence/14-the-boy.md  (3,804 prose words)
+  ok   the way                                 2   0.53/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.26/1k  (cap 0.5)
+  ok   the thing                               1   0.26/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.26/1k  (cap 0.5)
+  ok   which is/was                            1   0.26/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.26/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  OVER the one <noun> (piece/part/habit/person/place...)    2   0.53/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   1   0.26/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```

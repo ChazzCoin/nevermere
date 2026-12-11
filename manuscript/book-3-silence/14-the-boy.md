@@ -4,7 +4,7 @@
 
 First light. The Park is going out to its boats under me, one dock and then the next, a school morning's going out, and I have come out to the porch early because this is the part with him in it and I wanted to see the water he is on while I did it, and not the lamp, and not the wall.
 
-I will say at the start what this part is not. It is not the boy. He has written himself, or he will, and I have stood near enough to him for four years to know that whatever he writes will take him apart on a table and put him back and be right, and I will not do it for him or instead of him. This is what I saw of him, from a foot off, from the back of rooms, from a window and a porch, for four years, and what I did with my hand the day I found him, and the one thing of mine that was always between us and that he has never seen.
+I will say at the start what this part is not. It is not the boy. He has written himself, or he will, and I have stood near enough to him for four years to know that whatever he writes will take him apart on a table and put him back and be right, and I will not do it for him or instead of him. This is what I saw of him, from a foot off, from the back of rooms, from a window and a porch, for four years, and what I did with my hand the day I found him, and what of mine was always between us and that he has never seen.
 
 It is also not the three weeks. Those are their own parts and they are short and they are later. This stops at the end of November, on this porch, the night before the first of December, with him somewhere below me in a boat with the light off, and I will stop there because that is where the four years stopped.
 
@@ -20,9 +20,9 @@ There was a boy ahead of me on the path. Not far. A boy my size, in the clothes 
 
 He put his hand on the stone.
 
-Not flat. Not your way, or mine. Let run. He put his hand on the wall as he came to it and let it run along the stone as he went, the fingers trailing, the way a child's hand goes along a thing it is passing, and he did not look at his hand, and he did not look at the wall, and he went along it like that for the length of the path where it runs by the stone, and then the path left the wall and his hand came off it, and he went on down to the docks, and I stood at the top of the last of the path with my bag on my shoulder and did not move.
+Not flat. Not your way, or mine. Let run. He put his hand on the wall as he came to it and let it run along the stone as he went, the fingers trailing, a child's hand along a thing it is passing, and he did not look at his hand, and he did not look at the wall, and he went along it like that for the length of the path where it runs by the stone, and then the path left the wall and his hand came off it, and he went on down to the docks, and I stood at the top of the last of the path with my bag on my shoulder and did not move.
 
-I knew him. I want to be exact about how, because it is the one part of this I am sure of. I had no face for him yet. I had no name. I knew him by the hand. I had gone down a street every morning of seven years with my hand on a wall of that stone, let run, not looking, and I had never once seen anyone else do it, not in that city and not in this one, and here was a boy doing it my way, on the same stone, going down to the water, and I knew it the way the woman who carried me knew a room. I had been told to find a boy. I had not been told how I would know him. Nobody had needed to tell me. He had his hand on the wall.
+I knew him. I want to be exact about how, because of all of this it is what I am sure of. I had no face for him yet. I had no name. I knew him by the hand. I had gone down a street every morning of seven years with my hand on a wall of that stone, let run, not looking, and I had never once seen anyone else do it, not in that city and not in this one, and here was a boy doing it my way, on the same stone, going down to the water, and I knew it the way the woman who carried me knew a room. I had been told to find a boy. I had not been told how I would know him. Nobody had needed to tell me. He had his hand on the wall.
 
 I did not go after him. I did not call anything. I stayed where I stood until he was a shape among other shapes at the docks and then I went down the path to where the wall was, and I did the third thing.
 
@@ -32,17 +32,17 @@ The third wall.
 
 I have told you about the first two. The step of the small house, with nobody watching. The wall at the bottom of our street, in the fog, at about eleven, for no reason I had then. I have told you that the third was before me and I was not ready for it. I had been on this water some weeks and I had looked at that wall every morning from the porch and walked beside it every afternoon and had not touched it, and I had not known why, and I knew why now. I had been waiting to see whose it was.
 
-I went down to the place where the path meets the stone and I stopped, and I turned to it, and I laid my hand on it. Flat. The fingers apart. The way you did to the sill, and I had done to a step and to a wall and, that first night, to the rock at the back of a room on a hill. It was cold. It was the same stone, and after this I will not say so again.
+I went down to the place where the path meets the stone and I stopped, and I turned to it, and I laid my hand on it. Flat. The fingers apart. Your hand to the sill. Mine to a step and to a wall and, that first night, to the rock at the back of a room on a hill. It was cold. It was the same stone, and after this I will not say so again.
 
 I kept it there until my hand was cold, which I have told you is how long a child thinks a thing like that should take, and I was not a child any more and I did it anyway. I was not finding out whether it would last. I knew it would last. I was putting my hand where his had been, on a thing we had both been given, and I was telling it what I had to tell, that I had found him, and that I would do what I had been told.
 
 Then I took my hand off and went down to the aunt at the dock, and she looked at me once, as long as it takes to say a name, and did not ask, and I said nothing, and we went across.
 
-The first sight, whole: a boy's back and a boy's hand on a wall, from a path, in the first autumn, and no word said. I have put it down as it was. I know he has nothing of it. He did not turn round. He does not know there was anyone on the path. I have never told him, and I will not, because of the four years it is the one piece that is only mine, and I have given it to you instead.
+The first sight, whole: a boy's back and a boy's hand on a wall, from a path, in the first autumn, and no word said. I have put it down as it was. I know he has nothing of it. He did not turn round. He does not know there was anyone on the path. I have never told him, and I will not, because of the four years it is all that is only mine, and I have given it to you instead.
 
 ---
 
-His name I learned by hearing it said, like everyone. I cannot give you the day, because I do not have it, and because it was not a day. It was a room, and someone said it, and I had it. I have said it since more times than I have said any name but yours, and I have never once said it to him like the aunt said mine at the top of the path, and I never will, because that is not what I am for.
+His name I learned by hearing it said, and so does everyone. I cannot give you the day, because I do not have it, and because it was not a day. It was a room, and someone said it, and I had it. I have said it since more times than I have said any name but yours, and I have never once said it to him the way the aunt said mine at the top of the path, and I never will, because that is not what I am for.
 
 We were friends by the spring. I will say that and almost nothing else about how, because he has it, and his is the one that counts, and because it was nothing. It was a seat near his. It was a thing said at a desk and a thing said back. It was how a girl at the back of a room becomes a girl a boy nods to and then a girl a boy talks to and then a girl a boy has always talked to and cannot remember not, and he cannot remember, and I can, and I will not put it here, because it is his to remember wrong.
 
@@ -60,7 +60,7 @@ The autumns.
 
 School. The back of rooms. A boy at a desk with a thing in front of him that he was not supposed to be looking at, looking at it. He writes things down. In books, small, in a hand I have never read, and he keeps them, and he thinks nobody sees him do it, and I have seen him do it a thousand times from the back of a room and have never once read a word, because it is not what the looking is for.
 
-He smells things. I am going to give you that because it is the one habit of his that is a thing I do, and nobody else has noticed, or everybody has and nobody says. He puts his face an inch off a thing and lets it in through his nose. A book. A glass. The stone of a wall. A room, when he comes into it, once, before he has decided anything about it. He does not know he does it. I know, because I stop in doors, and he smells rooms, and they are the same thing from two different animals, and I knew that the first time I saw him do it, and it is one of the reasons he is the boy.
+He smells things. I am going to give you that because no other habit of his is a thing I do, and nobody else has noticed, or everybody has and nobody says. He puts his face an inch off a thing and lets it in through his nose. A book. A glass. The stone of a wall. A room, when he comes into it, once, before he has decided anything about it. He does not know he does it. I know, because I stop in doors, and he smells rooms, and they are the same thing from two different animals, and I knew that the first time I saw him do it, and it is one of the reasons he is the boy.
 
 He goes down to the water with his hand on the wall. Every day, for four years. I have watched him do it from the path behind him more times than I can tell you and I have never once walked beside him when he did it, for fear he would stop.
 
@@ -110,7 +110,7 @@ I should say what the four years were like, as weather, since that is how I keep
 
 They were a long cold clear day. The kind this water gets in the winter, when the light is thin and goes a long way and nothing moves on the lake and you can see every dock from the hill and you are not warm and you are not cold and you could stand in it for a very long time without noticing that you were standing. It was like that, four years near him. Not warm. Not cold. Clear. I could see everything. I was not allowed to touch any of it. I stood in it buttoned to the throat, and I would have stood in it the rest of my life, and I have told the boy that, on this porch, in December, and he said nothing, and kept it.
 
-I will not tell you I was happy. I have told you what I was: for a thing, and a thing that is for something does not ask itself that. I will tell you that I was not afraid, for four years, which I had not been since a morning under a table in your house, and that now I know why I was not afraid: he was on the water and I could see him and nothing had happened to him yet, and that the not-afraid ended on an evening in November, on this porch, and I am going to give you that evening and stop.
+I will not tell you I was happy. I have told you what I was: for a thing, and a thing that is for something does not ask itself that. I will tell you that I was not afraid, for four years, which I had not been since a morning under a table in your house, and that I was not afraid because he was on the water and I could see him and nothing had happened to him yet, and that the not-afraid ended on an evening in November, on this porch, and I am going to give you that evening and stop.
 
 ---
 
@@ -118,7 +118,7 @@ The last evening of November.
 
 It was cold. I had the lamp lit. I had come out to the porch with a coat on and stood at the low wall with my hands on the stone of it, which is not the wall's stone and is not the rock's and is only the stone of a wall somebody built so that a person could stand at the edge of a shelf and not fall, and I looked down.
 
-The Park. The wall round it, grey, the shape of it, with the last of the light on the far side of it. The docks with their lamps coming on one by one. His dock, with its light, found like your own front door, without looking for it. And out past the docks, on the open water, a long way from anything, a small boat sitting still with no light on it, where it had no business being at that hour in that month with what had been happening on this water since the summer.
+The Park. The wall round it, grey, the shape of it, with the last of the light on the far side of it. The docks with their lamps coming on one by one. His dock, with its light, found without looking for it, your own front door. And out past the docks, on the open water, a long way from anything, a small boat sitting still with no light on it, where it had no business being at that hour in that month with what had been happening on this water since the summer.
 
 I knew the boat. I have told you I could see him from here when he thought the dark was his.
 
