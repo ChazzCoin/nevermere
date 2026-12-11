@@ -141,8 +141,8 @@ women none of whom was looking at her and all of whom, I would
 swear to you, knew to the inch where she was. She was in white like
 the walking girls, with the chain at her throat going down into the
 dress, and her hair down, as it had been on the hill, and she was not
-looking at anyone. She was looking at the room the way she had
-looked at her own chalk wall — like a thing she had stopped seeing
+looking at anyone. She was looking at the room with the look she had
+given her own chalk wall — like a thing she had stopped seeing
 and could not stop watching.
 
 She found me about when I found her. She did not smile; she has

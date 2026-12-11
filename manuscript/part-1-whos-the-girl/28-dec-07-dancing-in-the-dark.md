@@ -119,7 +119,7 @@ to help you turn it.
 
 He was cold.
 
-Not cool. Cold, the way the ring on my mirror was cold — colder than
+Not cool. Cold, the cold of the ring on my mirror — colder than
 the air round it, a cold that has been in a thing for hours and is
 not going anywhere. I had my hand on his neck under the jaw where
 you put a hand, and there was nothing
