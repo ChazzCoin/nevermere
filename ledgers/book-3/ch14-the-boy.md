@@ -172,3 +172,47 @@ going to". Every "I am not going to" reworded. Survivors: none.
 ## Note (lead note on #120, 2026-12-10)
 - **14:17** one tense: "where the wall ran down to the water the way the other one did at the bottom of our street, and turned, and
   the path turned with it and ran along it to the docks" (was "turns ... turns ... runs"). Five-gram rerun 0.
+
+## Shape pass (2026-12-10, shape-reviser, #152)
+
+Shapes only. No spoken line in this chapter; the CANON? comment and the pointed lines 14:7 (the one thing of mine that was always between us, kept), 14:17, 14:33, 14:35 (The way you did to the sill, kept, uncounted), 14:49, 14:81, 14:91 (He turned to her as a boat turns to the light), 14:103 (It was the one thing of mine that was always between us, kept), 14:111 are unchanged in content. The one-thing hits 7 to 3, all kept: the ring at 14:7 and 14:103 (the setup and its payoff, the same phrase on purpose) and Aretha reported at 14:99 (said it was the one thing I was not to lose, ch 9:143); the four others cut (the one part of this I am sure of; what I had to tell; the one piece that is only mine; the one habit of his). the way 15 to 2 (the way a child's hand goes along a thing it is passing, 14:23; the way the woman who carried me knew a room, 14:25). That-is openers 6 to 1 (That is the four years, 14:131; the first sight now opens The first sight, whole:). and I did not 3 to 1 (and I did not, 14:91). which is/was 4 to 1 (14:119, the porch wall's stone). a boy who 3 to 1 (a boy who takes things apart does not stand still for nothing, 14:73). I know now/that 3 to 0. As-substitutes 4 to 7. Prose words 3,868 to 3,824 (minus 1.1 percent).
+
+Before:
+```
+== /tmp/before-b3ch14.md  (3,868 prose words)
+  OVER the way                                15   3.88/1k  (cap 0.6)
+  OVER That is / That was opener               6   1.55/1k  (cap 0.5)
+  ok   the thing                               1   0.26/1k  (cap 0.4)
+  OVER and I did/do not                        3   0.78/1k  (cap 0.5)
+  OVER which is/was                            4   1.03/1k  (cap 0.4)
+  OVER the one thing/wrong                     7   1.81/1k  (cap 0.2)
+  OVER a man/woman who|with                    3   0.78/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  OVER I know now/that                         3   0.78/1k  (cap 0.15)
+  ok   as if                                   1   0.26/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+After:
+```
+== manuscript/book-3-silence/14-the-boy.md  (3,821 prose words)
+  ok   the way                                 2   0.52/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.26/1k  (cap 0.5)
+  ok   the thing                               1   0.26/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.26/1k  (cap 0.5)
+  ok   which is/was                            1   0.26/1k  (cap 0.4)
+  OVER the one thing/wrong                     3   0.79/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.26/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.26/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: the one thing/wrong 3 (14:7 and 14:103 the ring, setup and payoff; 14:99 Aretha reported).
