@@ -212,3 +212,44 @@ manuscript/part-2-death-of-the-first-crusade/08-dec-09-the-artare-suite.md 1
 ```
 
 Survivors: her own spoken confession, unaltered.
+
+## Shape pass (2026-12-10, shape-reviser, #151)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or spoken word changed: every line of the confession as Book 1 has it ("Clay." / "Lamar." / "I killed him. Arcadia. ..." / "I am what they are. I have been theirs since before the dam. I was sent here. I was not sent for you." / "I can't live with it." / "I can't live with you knowing it, and now you know it, and so." / "Don't"), the count (a little under five minutes; four, three, two, one; four minutes and some seconds), the six faces in her order, the look at the girl first, then Rachel, then him. Pointed line 13:77 (the four sentences and their uses; "and I did not say what they are", kept) untouched in fact. Both exits (13:21, 13:89) stay. "That is" openers kept at 13:7 ("That is the chapter.", the book's refrain with ch 8) and 13:73 ("That was the smaller truth."); 13:141 now "The last of you I have." "the way" kept at 13:101 ("the way sleep comes in a warm room", paying 13:19's promise, now "as one feels sleep come") and in the closing device at 13:127-129 ("the plain way, the way that means ... And then the other way. The way I had never heard you say it"), which the tool counts once and which is kept whole as the chapter's close. "the thing" kept at 13:39 ("here was the thing itself in the door"); the needle is "the point" at 13:15 and "what I carried" elsewhere. "a man who does not argue" (13:21) and "A woman who is about to go down" (13:59) kept, the latter capitalised and uncounted. "which was a place past your shoulder" (13:123) kept. Prose words 4,056 → 4015.
+
+Before:
+```
+== manuscript/book-2-entropy/13-the-front-room.md (HEAD)  (4,056 prose words)
+  OVER the way                                 5   1.23/1k  (cap 0.6)
+  OVER That is / That was opener               5   1.23/1k  (cap 0.5)
+  OVER the thing                               7   1.73/1k  (cap 0.4)
+  OVER and I did/do not                        4   0.99/1k  (cap 0.5)
+  OVER which is/was                            7   1.73/1k  (cap 0.4)
+  OVER the one thing/wrong                     2   0.49/1k  (cap 0.2)
+  OVER a man/woman who|with                    6   1.48/1k  (cap 0.3)
+  ok   the only                                1   0.25/1k  (cap 0.4)
+  OVER I know now/that                         1   0.25/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  OVER the kind of                             1   0.25/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/13-the-front-room.md  (4,015 prose words)
+  ok   the way                                 2   0.50/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.50/1k  (cap 0.5)
+  ok   the thing                               1   0.25/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.50/1k  (cap 0.5)
+  ok   which is/was                            1   0.25/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.25/1k  (cap 0.3)
+  ok   the only                                1   0.25/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
