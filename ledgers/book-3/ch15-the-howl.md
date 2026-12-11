@@ -11,7 +11,7 @@ walls were against; "which of the two was the better kept" cut in revision), 80 
 decide things on this water", ch 11's phrase; the Board's name spent in ch 12), 72/72a, 97 (§ D below), 114 (the aunt's house
 is the hill: the frame is "the table, which is the aunt's", on the hill). Year budget: no year in words; 2000 in the header
 comment only.
-Prose words (headers and HTML comments stripped): **3,991** (target 3,000-4,000). Whole file by `wc -w`: 4,770.
+Prose words (headers and HTML comments stripped): **3,892** after the reopen below (3,991 at aec7e7c; target 3,000-4,000).
 
 ## What it holds
 Frame: spring rain, straight down, the lake the colour of the sky; the aunt's table on the hill, the door in the rock shut, the
@@ -168,3 +168,43 @@ and cleared it. Survivors: none.
   (Clay's image, p2/16:185); the header's "he put it where he puts things is ch 14's phrase" clause is now historical (ch 14:111
   also varied). Five-gram rerun unchanged (0).
 - Length at the ceiling (3,991 of 3,000-4,000); trimmed from 4,522.
+
+## Reopen (lead note on #118, after story-editor-2's #119 review; rulings 119 and 120)
+- **(1) Ruling 119:** every OVER reworded (hand counts at aec7e7c: the way 7, the thing 8, which is/was 8, the only 5, and I did
+  not 5, I think 4, as if 3; the tool at aec7e7c also had That is/was 4, the one thing 3, a man/woman who 2, I know that 1, said
+  nothing. 1). Method: the noun named ("what the water saw deciding", "the original"), new sentences for trailing "which", the
+  comparison carried by a verb or an image from the chapter's furniture ("I felt it on my back like a stove"), the refusal left
+  in what is absent ("I asked nothing"; "said nothing,"), "the one wrong thing" cut to the plain "what is wrong" / "the wrong
+  thing" (her device kept once by sense, not by the phrase), "the only" to "all", "Nobody else does". Run after:
+```
+== manuscript/book-3-silence/15-the-howl.md  (3,892 prose words)
+  ok   the way                                 0   0.00/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.26/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        0   0.00/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.26/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+- **(2) 15:21** her once on the aunt: "at this table, in the first winter, on where she had learned to stop in a door" (ch 12:109-
+  113); the path and the sleeve cut.
+- **(3) Ruling 120 (M3-11):** "a room" throughout, nothing permanent or built; the founding the women's: 15:35 "the women were in
+  your name and had been since before any of them was born"; 15:57 "since the women began"; 15:101 "learned it from women who had
+  been girls among them before the girl came, and the women were gathered by a man whose wife was dead, and women gathered like
+  that tell one another about the dead ... for as long as there have been women to tell"; 15:111 "a room kept in that woman's
+  memory, by women a man had gathered, long before the girl came" (no hundred-years arithmetic against her body).
+- **(4) 15:91** the girls'-copy line kept as what the boy thinks, nothing said by him: "He asked me once, on this porch, in
+  December, what they thought" (p1/20:138); "They all do. The boys say it that way." cut.
+- **(5) 15:91** "I have never once sat at the table in that room, only at the back" (the Ball's top table and ch 12:21 stand).
+- **(6) 15:69** "The man who tells me things once made it, long after the women ... and the women paid for it" (p3/27:285-287
+  governs factions.md:302); "He did not know that I knew" cut (the boy learns the money late).
+- **Notes ruled:** 15:93 the drawer image varied a third way ("and he kept it"); 15:13 "on the bench by the stove" (ch 2:31, 41).
+- **Ruling 72 rerun** (same six files): TOTAL hits 0; prose words 3,892. Committed with the prose at afc124d (sheet in the
+  follow-up commit).
