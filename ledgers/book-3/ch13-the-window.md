@@ -221,3 +221,26 @@ After:
 ```
 
 Kept over cap: the one thing/wrong 1 (the sill is the one thing in the room I did not expect, 13:53, the device).
+
+## Reopen (2026-12-10, shape-reviser, #152 after the #154 spot check)
+
+Fixed tool: the way 3 (0.77/1k), the thing 2, Now I know 1 (13:113) over. 13:113 'I learned it the way I learned the tune' to 'and the learning was the tune's:' and 'Now I know, and the word for it' to 'I did not know then, and do now, and the word for it'; 13:101 'I watch it the way the woman in the door looked at a room' and 13:139 'The way down.' (literal, the hinge line) kept, 2 = 0.52. 13:25 'inside the thing itself' to 'inside the stone itself'; 13:89 'The thing I had seen.' kept (the chalk line, unnamed on purpose). Like-swaps undone: 13:37 'Warm as the floor ... like a hand, not a stove' to 'Warm, the warmth of the floor of what I had come out of, a hand's and not a stove's'; 13:45 'I knew it like a face:' to 'I knew it at once:' (comparison dropped). 3,877 to 3,874 words.
+```
+== manuscript/book-3-silence/13-the-window.md  (3,874 prose words)
+  ok   the way                                 2   0.52/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.26/1k  (cap 0.5)
+  ok   the thing                               1   0.26/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.26/1k  (cap 0.5)
+  ok   which is/was                            1   0.26/1k  (cap 0.4)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.26/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.26/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              1   0.26/1k  (cap 1.5)
+  ok   as if                                   1   0.26/1k  (cap 0.3)
+  ok   I think                                 1   0.26/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```

@@ -22,7 +22,7 @@ I had done it in every room of my life and I did it in this one, with my hand on
 
 The rock.
 
-The back wall was not a wall. It was the mountain. Grey, dry, going up into the low ceiling and coming down to the floor without a line where a wall would have met it, because there was no wall, there was the hill, and the room had been cut into it, and I had never in my life seen a room that was inside a stone. I had lived behind a wall of stone for seven years and against a slope of roof and I had never been inside the thing itself.
+The back wall was not a wall. It was the mountain. Grey, dry, going up into the low ceiling and coming down to the floor without a line where a wall would have met it, because there was no wall, there was the hill, and the room had been cut into it, and I had never in my life seen a room that was inside a stone. I had lived behind a wall of stone for seven years and against a slope of roof and I had never been inside the stone itself.
 
 My hand went on it. From the door, before I went in, and that was not the order of anything. Flat. The fingers apart. I do it before I leave a room. Here I did it before I had gone into one, and I understand that now: I was finding out whether the room was going to last, and it was.
 
@@ -34,7 +34,7 @@ The floor.
 
 I had the bag in one hand and my shoes on, and the aunt said, from behind me in the door: Take your shoes off.
 
-I did. Stone. And warm. Warm as the floor of what I had come out of had been warm, like a hand, not a stove, from somewhere under it, and I stood on it in my stockings on a night in late autumn with the cold of the mountain under my hand and the warm of the floor under my feet and had no idea what to do with a room that was both, and it has been both every night since, and I have never asked why the floor is warm. I have an idea and I will not put it here, because the man who could tell me has not, and I have let that be his.
+I did. Stone. And warm. Warm, the warmth of the floor of what I had come out of, a hand's and not a stove's, from somewhere under it, and I stood on it in my stockings on a night in late autumn with the cold of the mountain under my hand and the warm of the floor under my feet and had no idea what to do with a room that was both, and it has been both every night since, and I have never asked why the floor is warm. I have an idea and I will not put it here, because the man who could tell me has not, and I have let that be his.
 
 ---
 
@@ -42,7 +42,7 @@ The bed.
 
 Low, against the rock. Not against the plaster, the colour of the inside of a shell on the three walls that were walls, the ordinary place. Against the stone, so that a person in it would have the mountain at her back and the room in front of her and the window to one side.
 
-I knew what that was. I had slept for seven years in a bed under the slope of a roof with the roof a hand's width from my face, and I had gone to sleep every night of those years with a thing over me and a thing at my back, and here was a bed put where I would have put it, by someone who had never asked me where I slept. I knew it like a face: whoever had put that bed there had known me, from outside, in a way the aunt did not, and I knew who, and he had put a bed against a stone for me.
+I knew what that was. I had slept for seven years in a bed under the slope of a roof with the roof a hand's width from my face, and I had gone to sleep every night of those years with a thing over me and a thing at my back, and here was a bed put where I would have put it, by someone who had never asked me where I slept. I knew it at once: whoever had put that bed there had known me, from outside, in a way the aunt did not, and I knew who, and he had put a bed against a stone for me.
 
 ---
 
@@ -110,7 +110,7 @@ The marks.
 
 The boy saw marks on the wall that were not letters, and looked at them, and I told him not to try to read them. I am going to tell you what one of them is, because it is yours, and I will not tell you what the others are, because they are mine.
 
-Yours is the one the boy called a bird's foot. Three lines out of one point. You know it. You made it on the edge of your paper at the long table while you drew, with the pen that sounded like something walking, over and over, in the margin, where it did not belong to the drawing, and I was under the table and could see the edge of the paper and your hand and not what you drew, and I learned it the way I learned the tune, by being near it for long enough that it got into me without my asking. What it was I did not know then. Now I know, and the word for it is not an English word, and I will not put the English near it, because the English is not right. It is something like being still here. It is what you put at the edge of a thing to say that you have not gone.
+Yours is the one the boy called a bird's foot. Three lines out of one point. You know it. You made it on the edge of your paper at the long table while you drew, with the pen that sounded like something walking, over and over, in the margin, where it did not belong to the drawing, and I was under the table and could see the edge of the paper and your hand and not what you drew, and I learned it, and the learning was the tune's: being near it for long enough that it got into me without my asking. What it was I did not know then, and do now, and the word for it is not an English word, and I will not put the English near it, because the English is not right. It is something like being still here. It is what you put at the edge of a thing to say that you have not gone.
 
 It goes on the wall when I am frightened. I did not decide that. The first time I found it there, in chalk, in my hand, at the end of a line, I stood and looked at it and knew whose it was, and I have not stopped. There were a great many of them on that wall before December. I have told the boy what it means, in a room, with the mark cut into something older than chalk.
 
