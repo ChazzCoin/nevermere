@@ -162,3 +162,47 @@ Every "I am not going to ..." in the chapter became "I will not ..." or a plain 
    08:139 "coming up a street that had never had water in it" → "loud in a street that had never heard it". The landing under
    water (08:29, 08:41) is the first morning's state, not a rise, and stands.
 Five-gram rerun vs p3/27, p1/20, p1/15, p3/10: 0. Prose words 3,085. Em dashes 0, numerals 0.
+
+## Shape pass (2026-12-10, shape-reviser, #152)
+
+Shapes only. The two record fragments in italics, every spoken line (It is down. Go to sleep. / Let her / Is it gone. / It is gone. / Come in now. / Tomorrow. / Then I will light it tomorrow too.) and the pointed lines 08:21, 08:29, 08:41 (on our step), 08:71, 08:87, 08:107, 08:111, 08:137 (which she did not often do, the ch 3:63 echo, kept), 08:139 are unchanged in content. The one-wrong-thing device appears once at 08:89 as a bare clause (The wrong thing.) and is no longer counted; the lowercase hit at 08:21 is gone with the That-was opener. That-is openers 7 to 1 (That was the last paper, 08:77). the way 5 to 1 (to where the way was, a literal path, 08:131). the thing 5 to 1 (Every night ... what she needed to find, the chair; the pointed what-the-room-did-not-have clause stands in sense). and I did not 5 to 1 (and I did not move, 08:139). which is/was 6 to 0. the only 2 to 1 (the only words that city said about itself). I know that, as if, the said-nothing closer to 0 (the table had nothing to say). No new as-if or like pile: one like at 08:45, one at 08:139. Prose words 3,085 to 3,053 (minus 1.0 percent).
+
+Before:
+```
+== /tmp/before-b3ch8.md  (3,085 prose words)
+  OVER the way                                 5   1.62/1k  (cap 0.6)
+  OVER That is / That was opener               7   2.27/1k  (cap 0.5)
+  OVER the thing                               5   1.62/1k  (cap 0.4)
+  OVER and I did/do not                        5   1.62/1k  (cap 0.5)
+  OVER which is/was                            6   1.94/1k  (cap 0.4)
+  OVER the one thing/wrong                     1   0.32/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  OVER the only                                2   0.65/1k  (cap 0.4)
+  OVER I know now/that                         1   0.32/1k  (cap 0.15)
+  OVER as if                                   1   0.32/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  OVER and stopped/stayed/said nothing.        1   0.32/1k  (cap 0.1)
+```
+
+After:
+```
+== manuscript/book-3-silence/08-the-fragments.md  (3,053 prose words)
+  ok   the way                                 1   0.33/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.33/1k  (cap 0.5)
+  ok   the thing                               1   0.33/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.33/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.33/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: none.
