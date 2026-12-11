@@ -144,3 +144,26 @@ After:
   ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
 ```
 Kept over cap: none.
+
+## Reopen (2026-12-10, shape-reviser, #151 after the #154 spot check)
+
+Fixed tool: the one <noun> 2 (0.45/1k) over. 14:73 'the one part of a man that cannot be changed on the water' to 'because how a man stands cannot be changed on the water'; 14:109 'The one thing Hark told me the death would buy' kept. No swaps. 4,452 to 4,450 words.
+```
+== manuscript/book-2-entropy/14-carried-out.md  (4,450 prose words)
+  ok   the way                                 2   0.45/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.45/1k  (cap 0.5)
+  ok   the thing                               1   0.22/1k  (cap 0.4)
+  ok   and I did/do not                        0   0.00/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.22/1k  (cap 0.3)
+  ok   the only                                1   0.22/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.22/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   1   0.22/1k  (cap 0.3)
+  ok   I think                                 1   0.22/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
