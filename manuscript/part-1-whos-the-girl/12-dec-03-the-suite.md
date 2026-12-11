@@ -8,7 +8,7 @@ The last hour of Tuesday, and the door.
 
 ---
 
-We came up the stairs in the dark the way we always came up them,
+We came up the stairs in the dark as we always came up them,
 her one at a time and me two, so that I caught her at the landing.
 You are going to need this room before the month is out, and I
 would rather you walked into it with me on a good night.
@@ -28,7 +28,7 @@ girlfriend's name on it.
 The first winter. Three years ago this month, near enough. She had
 been on the water since summer and in my life since the dam and she
 had started staying — not *staying*, I was fourteen and my
-mother was alive — staying *late*, the way you do at that age, so
+mother was alive — staying *late*, as you do at that age, so
 that somebody has to run you home at one in the morning through
 the Limerock in the cold, and the somebody was my father, and he
 did it four nights out of seven without once complaining and
@@ -43,15 +43,15 @@ was in the kitchen behind the flour, and she said, without turning
 around, "Your friend can stop making your father drive the canal at
 one in the morning. She can have the east room when it's late."
 
-*Your friend.* My mother was not a woman who said *girlfriend*
+*Your friend.* My mother did not say *girlfriend*
 about a fourteen-year-old. She had other ways.
 
 My father put the card on the door that weekend. An index card,
 thumb-tacked, in his draftsman's capitals: THE ARTARE SUITE. It was
-a joke. It was the kind of joke he made, dry, with the laugh left
+a joke. It was a joke of his kind, dry, with the laugh left
 out for you to supply. Lamar saw it, and did not laugh, and did
-not take it down. She stood in front of it a long time, the way she
-stands in front of things, and then she said, "Thank you, Mr.
+not take it down. She stood in front of it a long time, her way
+with things, and then she said, "Thank you, Mr.
 Brun," very formally, and my father said, "It's a guest room,
 Lamar," and she said, "No sir. It has my name on it," and went in
 and shut the door.
@@ -66,7 +66,7 @@ My parents met her when she was fourteen and had been on this water
 for one summer, and inside five weeks they had given her a room in
 the first house in Laurel Park. My father, who looked at *me* like
 a question he had been asked too early, never once looked at her
-that way. Not once in three years. He looked at her the way he
+that way. Not once in three years. He looked at her as he
 looked at a well-cut stone.
 
 I did not think that was strange. I thought it was love. I have
@@ -100,7 +100,7 @@ has a name now. I have not written the name on it.
 My room. Not the suite. The suite has her name on it and the house
 would have liked us there, and we did not go.
 
-She did the thing with the sheets, corner by corner, some order she
+She squared the sheets, corner by corner, some order she
 carries that the rest of us do not have. She left the blinds up.
 She did not turn on the little set at the foot of the bed; she did
 not want the light of anything but the canal. We got out of our
@@ -112,16 +112,16 @@ and have — and she said one thing before she went.
 
 "Thank you for the day."
 
-I said something back. I do not remember what. I think I said
-*there'll be more*, which is the kind of thing a boy says who has
+I said something back. I do not remember what. Something like
+*there'll be more*, and that is a thing a boy says who has
 never had to count them.
 
 She fell asleep first. The real one. I lay awake a long time, and
 not from anything wrong. From the opposite. I lay there with
 the canal coming grey through the blinds she had left up, and her
 breathing going heavy on the exhale against my chest, and I did the
-arithmetic a happy man does, which is to count what he has, and I
-counted, and I did not run out before I slept.
+arithmetic a happy man does, counting what he has, and I
+counted, and had not run out before I slept.
 
 What I counted. Her hand back for mine on the
 quarry steps. Bread torn without asking. *Not today. Today we
@@ -132,7 +132,7 @@ list twice. I am running it now.
 
 ---
 
-That is Tuesday. I have left out one hour in the morning that is
+Tuesday, then. I have left out one hour in the morning that is
 hers, and left in a dam, a quarry, a hill, a question and a door,
 and I have not improved any of it. It did not need improving. That
 is the whole trouble with writing it down: there is almost nothing

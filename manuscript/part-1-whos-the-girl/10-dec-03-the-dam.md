@@ -25,19 +25,19 @@ a thing you are not going to see again. I thought it was the light.
 ---
 
 Melancholia Village at noon, for food, because she was hungry and
-because the alleys were on the way.
+because the alleys were between us and the dam.
 
 We tied the Fon Brun at the slough stair, where I had tied the
-dinghy at a quarter to five on Monday, and I did not look at the
-Mondamin deck and I did not tell her why. Tuesday was the first time I kept a thing from her on
-purpose, and the thing was an old woman and a word, and I kept it
+dinghy at a quarter to five on Monday, and I kept my eyes off the
+Mondamin deck and did not tell her why. Tuesday was the first time I kept a thing from her on
+purpose, an old woman and a word, and I kept it
 because I had promised her a day where nothing was happening and I
 was not going to be the one who broke it.
 
 We ate standing up at the window of the bakery on the corner of
 the second alley. Hot bread and cold ham and the stone going blue
 over us where the roofs met. She tore the bread and fed me half of
-it without asking whether I wanted it, the way she had been doing
+it without asking whether I wanted it, as she had been doing
 for three years, and I remembered — standing there — the first time
 she had done it, at the dam, when I was fourteen, and how I had not
 known what to do with my hands.
@@ -107,16 +107,16 @@ alternative. I have said that. I will say now what I did not have
 on the Step: a people who hold water up on a shelf before they
 build the wall have *decided where to stand*. You do not hold water
 up for the view. You hold it up because you need it high, or you
-need it still, or you need it *here*, and I do not know which, and
-I think the answer to which is the answer to the wall, and I think
-the answer to the wall is the answer to everything else, and I am
+need it still, or you need it *here*, and which I do not know, and
+the answer to which, I suspect, is the answer to the wall, and
+the answer to the wall the answer to everything else, and I am
 standing on the oldest thing in Laurel Park holding hands with a
 girl and I cannot say any of this to her because I have promised
 her a day where nothing is happening.
 
 So I said nothing.
 
-I let the smell of the dam through my nose once, the way I do —
+I let the smell of the dam through my nose once, as I do —
 wet granite and cold and the iron under it, the same iron, the
 Step and the Cup and the door and now the dam — and I said nothing.
 
@@ -137,7 +137,7 @@ to a boy that age and which I did not yet understand had been *done
 to* me rather than *for* me. I had a secret I could not tell anyone
 and a father who had just looked at me across the dinner table like
 I was a question he had been asked too early. So I went to the dam
-at night, because the dam was the only place in the Park where the
+at night, because the dam was the one place in the Park where the
 sound was louder than my head.
 
 I sat on the lip with my legs over the drop. Thirty feet of dark
@@ -168,7 +168,7 @@ and she listened.
 We sat there for I do not know how long. The water went
 over. She did not ask me my name. I did not ask hers. At some point
 she took a piece of bread out of her coat — she had been eating in
-the boat, I think, or she carried it the way some people carry
+the boat, maybe, or she carried it like some people carry
 cigarettes — and she tore it and gave me half without asking, and I
 did not know what to do with my hands.
 
@@ -181,7 +181,7 @@ And she turned and looked at me for the first time, really looked,
 with the light going on the water under us, and said, "Then we'd
 better stay until it tells us."
 
-That is how it started. That is all of it. A girl in a bad boat
+It started there. All of it. A girl in a bad boat
 who did not ask my name and did not think I was strange for
 listening to a dam.
 
@@ -195,7 +195,7 @@ who had learned not to hurry food. And her eyes on the water, on the
 water the whole time she talked, as if the dam were the one
 she was talking to and I was the one who happened to be sitting
 there — and I did not mind being the one who happened to be sitting
-there. I have not minded it since. That is the whole secret of the
+there. I have not minded it since. There is the whole secret of the
 three years, if you want it in a sentence: I never once minded
 being the one who happened to be there.
 
@@ -243,7 +243,7 @@ and what I felt was not investigation.
 I felt that I had been handed a thing to carry and that I could
 carry it.
 
-That is all. I did not know what the thing was. I knew I could
+Only that. I did not know what it was. I knew I could
 carry it. I have not felt that since, and I am writing this page in
 part to find out whether I can feel it again by remembering it, and
 the answer is: a little. Not enough. Some.
@@ -286,8 +286,8 @@ to the mouth.
 "One day," she said. "If I could keep one day of all of them, I'd
 keep this one, and I'd keep it here."
 
-I said something. I do not remember what. I think I said *you can
-keep them all*, which is the kind of thing a boy says who has never
+I said something. I do not remember what. Probably *you can
+keep them all*, and that is a thing a boy says who has never
 had to choose.
 
 She came up the steps to me and put her cold feet on top of my
@@ -297,7 +297,7 @@ hundred feet in every direction and the sky a grey coin at the top.
 
 ---
 
-That is the dam, and the stone, and the first night, and the bowl
+So: the dam, and the stone, and the first night, and the bowl
 in the ground. We pick up in the alleys at sundown.
 
 ---

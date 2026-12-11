@@ -10,7 +10,7 @@ Joel.
 
 I have put this day off. I have had this page open for most of a
 week with nothing on it but the date. Not because the day was hard.
-It was the easiest day I have had in my life, and I do not know how
+It was the easiest day I have had in my life, and I have no idea how
 to write an easy day for someone who is reading to find out what
 went wrong.
 
@@ -23,7 +23,7 @@ channel. Tuesday is the whole case for the defense.
 She woke me.
 
 How is hers, and she is not here to say which part, so I am keeping
-all of it. I came up out of the only real sleep I had had since
+all of it. I came up out of the one real sleep I had had since
 Saturday with her mouth at my ear, and the first full sentence I
 heard on the third of December was:
 
@@ -73,9 +73,9 @@ coming through them from behind so that each one was lit at the
 edges, and she stood at the window in nothing with her arms folded
 and looked at it as though she were reading it.
 
-The light came off the water in that room the way it comes off
+The light came off the water in that room like it comes off
 nothing else — not down, *up*, off the glass, so that it lit her
-from underneath the way the footlights light a singer, the long
+from underneath as footlights light a singer, the long
 line of her back and the shoulders squared and the arms folded, and
 the rotten snow out on the canal burning at its edges behind her,
 and the whole of it moving a little, because glass water is never
@@ -105,14 +105,14 @@ Breakfast was eggs, and the last of the chicory, and the kitchen
 with the sun in it. She ate standing up. She always ate standing
 up; she said sitting down to eat was for people with nowhere to be,
 and I said that was exactly who we were today, and she said *that's
-different* and did not explain how, and I did not ask.
+different* and did not explain how, and I let it go.
 
 She had my father's lake chart out on the table before I was done.
 The old one, linen-backed, with his pencil on it in a hundred
 places. I had not seen it off the wall since June.
 
 "Here," she said, and put her finger down, and down again, and
-again — seven times, quick, the way you count docks going by.
+again — seven times, quick, as you count docks going by.
 "That one if there's light. And this one last."
 
 I looked at where her finger had been.
@@ -121,7 +121,7 @@ I looked at where her finger had been.
 
 "It's the only one we've got."
 
-The boy at the table thought it meant *the only day we're
+The boy at the table thought it meant *the one day we're
 skipping*, and he was reasonable to think so, and he kissed her
 over the chart.
 
@@ -143,7 +143,7 @@ from the water.
 
 Hillside Manor.
 
-That is its name. There is a brass plate on the gatepost at the top
+Its name. There is a brass plate on the gatepost at the top
 of the bank with the two words on it, and under the words it says
 *Laurel Park Historical Trust*, and under that there is a space
 where a date would go, and there is no date.
@@ -164,7 +164,7 @@ the word they used, both of them, the whole of my childhood. Ten years of my
 father on his knees in the cellar with a trowel, my mother in the
 Park archive with cotton gloves on, the two of them arguing in
 the kitchen about whether a lintel was original. They made it a
-monument. That is a legal word. It means the Trust owns the
+monument, a legal word. It means the Trust owns the
 outside and we owned the inside, and that a stranger can stand at
 the gate and read a brass plate about the house I learned to walk
 in.
@@ -187,7 +187,7 @@ She saw me looking back at it from the wheel.
 
 "It might."
 
-She came and stood against my back the way she had in the channel,
+She came and stood against my back as she had in the channel,
 and put her chin on my shoulder, and looked at Hillside Manor with
 me as we came out through the mouth of our water. The sun was full
 on it. The stone was the color of a biscuit. Every window had the
@@ -205,7 +205,7 @@ back.
 
 ---
 
-That is the morning. The dam is next, and I have been afraid of the
+End of the morning. The dam is next, and I have been afraid of the
 dam for a week.
 
 ---

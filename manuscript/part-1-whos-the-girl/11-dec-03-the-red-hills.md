@@ -28,7 +28,7 @@ smell of other people's suppers coming out of the mountain —
 onions, woodsmoke, somebody's bacon — and under it the cold mineral
 smell the rock gives off in December that I have never smelled
 anywhere else and would know blind. Her boots and mine on the
-stone, not quite in step, the way we have never once been in step
+stone, not quite in step, as we have never once been in step
 walking and have never once minded.
 
 ---
@@ -92,7 +92,7 @@ the water at the bottom of the quarry — and above the green the
 dark coming down with one star in it already. The wall went grey,
 then blue, then was not a color at all but a line. The lake took
 every one of them in order and held them a half minute after the
-sky had let go, the way it does, the way Mondamin's slough does, as
+sky had let go, the lake's habit and the slough's at Mondamin, as
 though the water had been told to keep them for someone.
 
 And she stood up on the clay in front of all of it with her hood
@@ -103,7 +103,7 @@ the blue — so that I watched the sunset twice, once over her
 shoulder and once on her, and the second was the one I kept. I have
 never seen anything more beautiful than Lamar Artare with the Red
 Hills going out behind her on the third of December. I know what
-the method would say about a boy who writes that. I am letting it
+the method would say about a boy writing that. I am letting it
 say it, and I am not taking the sentence back.
 
 We sat on the clay. It was cold through my coat. Mar pulled my arm
@@ -178,7 +178,7 @@ stopped.
 
 ---
 
-Then it turned, the way our talks turned, from me to the thing
+Then it turned, as our talks turned, from me to the matter
 itself.
 
 "Why does it feel like this," I said.
@@ -229,7 +229,7 @@ in December. I am underlining them now.
 "The one you're not saying. You've got a question behind the
 question. You always do. Say it."
 
-I did not want to. The question was about her and it was the only question I
+I did not want to. The question was about her and it was the one question I
 had ever been afraid to ask her, and I had been afraid of it for
 three years, and I asked it on a hill in the cold with the sun
 nearly gone because she had asked me to and because I have never
@@ -250,7 +250,7 @@ said it to me a few inches off.
 
 "Yes."
 
-That is all. *Yes.*
+Just that. *Yes.*
 
 And then: "I'm the wrong person to ask, and I'm the only person
 who can tell you. Yes. It changes what you are. I didn't believe
@@ -288,11 +288,11 @@ her hand back for mine on the steps. We walked English Lane with
 the kitchen doors lit in the mountain. We ran the Fon Brun home
 under the curfew with nobody on the water, and the willows black,
 and the cabin warm, and she stood in the doorway of the light where
-she always stood, and I did not look at Hillside Manor coming up
+she always stood, and I kept my eyes off Hillside Manor coming up
 the bank, because I had promised, and the promise still had an hour
 left in it.
 
-That is the hill. One more hour of Tuesday, a short one, with a
+The hill, done. One more hour of Tuesday, a short one, with a
 door in it.
 
 ---
