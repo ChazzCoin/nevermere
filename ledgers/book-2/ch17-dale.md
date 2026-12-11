@@ -105,3 +105,47 @@ Survivors: none.
 - Ruling 70 constraint noted for ch 20: 17:81 ("I had eaten at your mother's table that evening ... nobody made my hands do what they did on that night but me") stands as long as ch 20 keeps her hands to the way in and the paper (E-16: how the Bruns died is not on her page).
 - Keeper's item, same commit: ch 15:19 "The baby had it a week after her" vs 15:21 (the mother four days, the baby two, both in the one bed for the last day and night) → "two days after her". Logged in the ch 15 sheet.
 - Prose words after: 4409. Five-gram rerun (`.claude/scratch/ch17-72rerun3.txt`): 0 0 0 0 0 0 0 0 0 0 .
+
+## Shape pass (2026-12-10, shape-reviser, #153)
+
+Shapes only. Dale Plackers once, the spoken Now go and find her, the closing Wait, all four CANON? comments, every count, and the pointed lines 17:11-14, 17:19 (the exit at the door), 17:31, 17:35, 17:53, 17:62-89, 17:66, 17:73 (Now the thing I will not let you think, kept whole), 17:79, 17:81 (He made a woman who would. I was a woman who did. / all the way, kept whole), 17:82, 17:95 are unchanged in content. The four exits stand (the door 17:19, the room 17:55, the sending 17:67). the way 9 to 2 (I knew these things the way you know your own name, 17:39; all the way, 17:81). That-is openers 6 to 2 (That is the chapter, 17:7; That is where the woman came from, 17:35). the thing 7 to 1 (17:73). and I did not 4 to 2 (17:53, 17:65). which is/was 10 to 1 (which is worth what it is worth, 17:65). the one thing 2 to 0 (what about them I will not let you think; the one piece of the whole of what followed). a man/woman who 16 to 3, kept: He made a woman who would. I was a woman who did. (17:81) and I was a woman who did things (17:83), the thesis; the thirteen others cut (a man good at it; a girl newly named; the one who; by one who; by someone who; a girl out of questions; the man who believes; and you build; a man under his own name; a reader). the only 3 to 1 (He was the only face the room had, 17:53). as if 2 to 1. I think 2 to 1. the kind of 1 to 0. As-substitutes 9 to 11. Prose words 4,409 to 4,345 (minus 1.5 percent).
+
+Before:
+```
+== /tmp/before-b2ch17.md  (4,409 prose words)
+  OVER the way                                 9   2.04/1k  (cap 0.6)
+  OVER That is / That was opener               6   1.36/1k  (cap 0.5)
+  OVER the thing                               7   1.59/1k  (cap 0.4)
+  OVER and I did/do not                        4   0.91/1k  (cap 0.5)
+  OVER which is/was                           10   2.27/1k  (cap 0.4)
+  OVER the one thing/wrong                     2   0.45/1k  (cap 0.2)
+  OVER a man/woman who|with                   16   3.63/1k  (cap 0.3)
+  OVER the only                                3   0.68/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  OVER as if                                   2   0.45/1k  (cap 0.3)
+  OVER I think                                 2   0.45/1k  (cap 0.3)
+  OVER the kind of                             1   0.23/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+After:
+```
+== manuscript/book-2-entropy/17-dale.md  (4,345 prose words)
+  ok   the way                                 2   0.46/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.46/1k  (cap 0.5)
+  ok   the thing                               1   0.23/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.46/1k  (cap 0.5)
+  ok   which is/was                            1   0.23/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  OVER a man/woman who|with                    3   0.69/1k  (cap 0.3)
+  ok   the only                                1   0.23/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.23/1k  (cap 0.3)
+  ok   I think                                 1   0.23/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: a man/woman who 3 (17:81 twice, 17:83, the thesis lines).
