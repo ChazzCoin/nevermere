@@ -21,8 +21,8 @@ And the old man, in my father's chair, with his hands folded.
 
 And a second man, behind him, by the window where the light was not,
 whom I am not going to describe, because I could not then and I
-cannot now. He did not sit. He did not speak. He was there the way
-the dark side of the room is there. I have asked since who he was and
+cannot now. He did not sit. He did not speak. He was there, the
+dark side of the room. I have asked since who he was and
 I have been told *a partner*, in the voice that does not take a
 second question, and I have not asked twice.
 
@@ -159,8 +159,8 @@ That is the eight.
 
 He went by the front door. The men in no coats had gone by it; he
 went by it; the path through the pine, not the water. The second man
-went with him and I did not see him go, which is the only thing I
-can tell you about him with confidence.
+went with him, and I missed his going, and that alone I can tell you
+about him with confidence.
 
 Juztin stayed. Page stayed. The Pinkers' launch sat off my dock with
 no light and two more came and sat with it, and that is how it has
@@ -201,8 +201,8 @@ down, a girl I had carried across water that afternoon, with the
 cord-marks on her wrists gone dark, and what I felt watching her is a
 thing I have written down twice this week already and called *wanted*
 and *right*, and I am not going to call it anything tonight. It was
-there, in the chair, on the worst night of my life, and I did not
-understand it, and I did not try to, and it was the only warm thing
+there, in the chair, on the worst night of my life, and I neither
+understood it nor tried to, and it was the only warm thing
 in the room besides the fire. The chair, with *wanted* and *right*.
 Three now. I am not drawing anything between them, and it is a
 different kind of not-drawing from the other kind, and I do not know
@@ -221,7 +221,7 @@ I let it through my nose once.
 
 Woodsmoke. Old paper. And under them the thing I did not have on
 Friday morning in a room full of books at the head of Panorama Cove
-and had told you I would give you tonight, which is the cold mineral
+and had told you I would give you tonight: the cold mineral
 smell the stone gives off in December, that I have never smelled
 anywhere but English Rock and the Step and the Cup and the door and
 the dam, and that was on the right shoulder of my coat where a grey
@@ -230,7 +230,7 @@ man's hand had gripped it as he passed a girl across water.
 Woodsmoke and old paper and the stone. The old man's room. The grey
 man's hand. The same.
 
-I stood in my front room with my coat in my hands and I did the thing
+I stood in my front room with my coat in my hands and I did what
 I have not done in this book, Joel, not once, not for the Step or the
 Cup or the door or the dam or the eighth beside the eleventh. I did
 not put two things side by side.

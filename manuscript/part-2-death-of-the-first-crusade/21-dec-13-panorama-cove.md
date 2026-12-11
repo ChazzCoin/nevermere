@@ -24,7 +24,7 @@ and put the kettle on in my kitchen without asking, and said, "Well?"
 "I'm going to ask the Pinkers where Mr. Panorama is."
 
 She did not laugh. Any other week of our lives Rachel Snyder would
-have laughed at a boy who said that sentence in a kitchen, and on
+have laughed at me for saying that sentence in a kitchen, and on
 Friday she poured the water and said, "Page's on the dock," and that
 was all.
 
@@ -75,7 +75,7 @@ was on my dock by three. She had seen where we went.
 
 The house.
 
-Once, and badly, the way I do the things I cannot do.
+Once, and badly, as I do the things I cannot do.
 
 Stone. Not our stone; older, darker, the grey-black of the Step and
 the Cup, set without mortar that I could see, two storeys with a roof
@@ -109,7 +109,7 @@ Old the way the stone was old. Not frail. A man who had been tall and
 had decided at some point to be less so. White hair cut short. A face
 that had been in weather for a very long time and had stopped
 remarking on it. Grey clothes, good, plain, of no year. Hands folded.
-He stood in his door the way the Pinkers stood on his slab, as if the
+He stood in his door, still as the Pinkers on his slab, as if the
 morning had been arranged and he was waiting for it to arrive, and
 when I came up the stone from the ring he did not come forward to
 meet me, and he did not need to.
@@ -135,7 +135,7 @@ I am not going to write it here, Joel.
 
 I have broken my own rule on every other page of this book and I am
 keeping it on this one. It is my parents'. My mother taught it to me
-in the kitchen when I was seven, the way you teach a child what to
+in the kitchen when I was seven, as you teach a child what to
 say to a stranger at the door, and my father made me say it back to
 him on the dock until I had it, and they never once told me what it
 was for, and on Friday morning an old man in a door at the head of
@@ -181,7 +181,7 @@ I had left it.
 
 "Because I let your father see me three times, and your mother once,
 and he wrote it down each time, and he was a man who wrote things
-down." He said it the way you say a thing about weather. "He looked
+down." He said it in the voice for weather. "He looked
 for me for years, Clay. He had every boat on this lake in a book and
 he could not find one man, and it troubled him, and I let it, because
 a man who is troubled by a thing looks after it. He looked after you."
@@ -208,7 +208,7 @@ was.
 
 The old man looked at me a long moment, and for the first time
 something moved in the face that had stopped remarking on weather,
-and it was not a smile, and I did not have a word for it on Friday,
+and it was not a smile, and on Friday I had no word for it,
 and I think now that it was a man hearing a boy say a word the boy's
 father had never once said to his face.
 
@@ -220,7 +220,7 @@ Pete's legend since without hearing it in this voice.
 
 ---
 
-Then the thing he had been waiting since Wednesday to say.
+Then what he had been waiting since Wednesday to say.
 
 "Your father's room has a box in it," he said. "I know it does,
 because I know what he was. The box says Royal. You have read it.
@@ -248,7 +248,7 @@ said *ask me something else*, and I did.
 
 I did not say anything for a while. He let me.
 
-Then I said the only thing I had, which was: "She didn't tell me."
+Then I said all I had: "She didn't tell me."
 
 "No," said the old man. "She will. Not today."
 

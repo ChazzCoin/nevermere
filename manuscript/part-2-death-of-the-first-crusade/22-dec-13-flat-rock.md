@@ -9,8 +9,8 @@ ahead with three in it. Page behind in hers.
 
 Out of Panorama Cove. South along the inside of the wall. Fast. The
 Fon Brun does not go fast inside the Park; it is a thing my father
-built to be quiet, and I ran it on Friday the way you run a thing you
-have decided to use up, and the wall went by on my left like a wall
+built to be quiet, and I ran it on Friday like a thing I had
+decided to use up, and the wall went by on my left like a wall
 going by.
 
 Juztin did not tell me where. He did not need to. There is one hill
@@ -51,8 +51,8 @@ so that it sits down in the water and does not pound, and it can turn
 inside its own length at speed, and none of that is what it was built
 for. It was built so that a boy could get home quiet. I used it to
 run a grey boat down, and my father's quiet boat caught a boat built
-to run inside four minutes, and I do not know what that says about my
-father, and I have put it in the column.
+to run inside four minutes, and whatever that says about my
+father, I have put it in the column.
 
 Out of South Cove. The grey boat ahead, the Pinkers' launch beside me
 and then behind me, because the launch could not do what the Fon Brun
@@ -112,7 +112,7 @@ Not hard. The sound a boat makes against a boat. Rachel went down in
 the stern and came up. Juztin was already over the side.
 
 I am going to give you the next twenty seconds in the order I had
-them, which is not the order they happened in.
+them, not the order they happened in.
 
 A man in the water, off the far side of the grey boat, not swimming.
 
@@ -168,8 +168,8 @@ Rachel, and when I looked up the grey man was not in the grey boat.
 He was not in the water that I could see. He was not on the barge.
 Juztin was in the grey boat with the man with his hands up and the
 man in the bottom and did not look round for him, and I understood
-that Juztin was not going to look round for him, and I did not ask
-why. The fourth man: nobody counted him onto the boat and nobody saw
+that Juztin was not going to look round for him, and I left the why
+alone. The fourth man: nobody counted him onto the boat and nobody saw
 him off it. I am coming back to him tonight.
 
 ---
@@ -207,14 +207,14 @@ going to pretend on this page that I could.
 "Who."
 
 She did not answer, in a boat, with the cord still on the deck
-between us, the way she had not answered before.
+between us, as she had not answered before.
 
 "Ask me something else," she said.
 
 I did not. For the first time, I did not. I sat in the stern of the
 Fon Brun with her and I looked at her hands, which were in her lap,
-with the cord-marks going red on the wrists, and I did not ask her
-anything, and it is the one thing on the thirteenth I did right, and
+with the cord-marks going red on the wrists, and I asked her
+nothing, and it is the one thing on the thirteenth I did right, and
 I did not know it then.
 
 Rachel, beside her, uncrossed her arms and put her coat over Sophie's

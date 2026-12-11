@@ -18,8 +18,8 @@ With her arm, with Neko on the dock behind her looking at the water
 as if he had happened to be passing, which is what Neko is for. She
 had seen the Fon Brun go up Panorama Cove behind a Pinker launch at
 nine and she had put her coat on and told her father she was going to
-Rachel's and come, and I did not ask her how long she had been
-sitting in my kitchen, and she did not say.
+Rachel's and come, and the question of how long she had been
+sitting in my kitchen went unasked, and she did not say.
 
 So: the front room. The fire I had not lit in a week, lit. Sophie on
 my mother's couch with Rachel's coat still on her and a blanket over
@@ -47,7 +47,7 @@ He came up the bank running. I heard him on the dock, I heard Page
 say his name, I heard the front door, and he was in the room with his
 coat open and his breath going and he looked at me and did not see
 Sophie and did not see anyone, and he said what he had run up the
-bank to say, the way he had run into a chemistry class on the second
+bank to say, as he had run into a chemistry class on the second
 of December to say *McWaters*.
 
 "Lamar's in danger."
@@ -57,8 +57,8 @@ I stood.
 "She's — Clay, I've been looking for Pete for three days and I came
 in past the school dock this morning and the Pinkers were saying it.
 Out loud. On the dock, to anybody with a boat. They're saying she's
-—" He stopped. He got his breath. He looked at me, and he is a boy
-who says the thing, and he said it. "She killed Arcadia. They say
+—" He stopped. He got his breath. He looked at me, and Huron says
+what there is to say, and he said it. "She killed Arcadia. They say
 they saw it. I'm sorry. She killed him, and they're saying so where
 the whole school can hear, and they're —"
 
@@ -105,7 +105,7 @@ Then Lamar looked at me.
 
 ---
 
-Here is what she said. All of it. I have it the way I have *there*
+Here is what she said. All of it. I have it as I have *there*
 and *before* and *not tonight*, and it is the last of the column.
 After this there are no more of her sentences.
 
@@ -125,7 +125,7 @@ knowing it, and now you know it, and so."
 
 Her right hand was closed.
 
-I saw it, and did not know what I was seeing, the way I did not know
+I saw it, and did not know what I was seeing, as I had not known
 what I was seeing at the fork on Thursday morning. Her right hand,
 closed, at her side, the way she holds a thing she is about to give
 you. I thought she had something for me. I want that on the page,
@@ -220,7 +220,7 @@ time it was my floor.
 
 I sat on the bottom stair.
 
-What I did is the thing I did not do on English Lane and did not do
+What I did is what I did not do on English Lane and did not do
 at the door and did not do on the boathouse floor, and I did it on
 the bottom stair of my own house with four people watching.
 
