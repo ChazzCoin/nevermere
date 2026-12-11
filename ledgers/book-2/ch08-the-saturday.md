@@ -216,3 +216,26 @@ After:
   ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
 ```
 Kept over cap: none.
+
+## Reopen (2026-12-10, shape-reviser, #151 after the #154 spot check)
+
+Fixed tools/shapes.py (case-insensitive, swaps counted): and I did not 3 (0.68/1k) over. One recast, 8:111 'and I did not run' to 'walking' (the verb carries it; the refusal at 8:73 and 'And I did not stop them' at 8:109 stand, the exit not taken). No swaps. 4,416 to 4,412 words.
+```
+== manuscript/book-2-entropy/08-the-saturday.md  (4,412 prose words)
+  ok   the way                                 2   0.45/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.45/1k  (cap 0.5)
+  ok   the thing                               1   0.23/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.45/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.23/1k  (cap 0.3)
+  ok   the only                                1   0.23/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.23/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              1   0.23/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
