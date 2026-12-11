@@ -5,7 +5,7 @@
 ---
 
 The boathouse. I have put it off for four scenes and a month. The
-room first, because the room is the only part of it I can do slowly.
+room first, because the room is all of it I can do slowly.
 
 ---
 
@@ -23,7 +23,7 @@ stern of a boat tied outside the doors, and four hundred people who
 have spent four hours in candlelight being looked at go down the
 stone stair into the dark and dance where nobody can see them.
 
-That is the whole of it. That is why it is called what it is called.
+The whole of it is that, and it is why it is called what it is called.
 There is no light in there but what the lake gives through the open
 doors, which in December with no moon is the color of the inside of
 a shell gone grey, and you can see the shape of a person a foot off
@@ -48,7 +48,7 @@ her in the dark at the foot of it, against me, with the lake grey
 in the doors behind her and the planks under us and the music
 coming off the water a half beat late, and four hundred people
 round us I could hear and not see, and she put her face against my
-neck the way she does when she is going somewhere on the exhale,
+neck, which she does when she is going somewhere on the exhale,
 and we danced like that, not moving much, for what I would have
 told you was a long time.
 
@@ -68,10 +68,10 @@ Ron does not say my name.
 
 Ron Zanaty has stood at the edge of every room I have been in
 since the eighth grade, and in all that time I can count on one hand the times he has said my name without
-being spoken to first. He watches. He was the only one of us in
-that boathouse to *see*, because he had not come down the stair to
+being spoken to first. He watches. He was, of all of us in
+that boathouse, the one to *see*, because he had not come down the stair to
 be in the dark; he had come down to watch four hundred people be in
-it, and he had gone, the way he goes, to the back — the last slip on the left, where the
+it, and he had gone where he always goes, to the back — the last slip on the left, where the
 planks meet the stone and the lake door does not reach — and he had
 stood there with his earphones in, and then he had taken them out.
 Both. I know because I heard the cord.
@@ -81,7 +81,7 @@ Both. I know because I heard the cord.
 Not loud. The music was going on the boat outside and four hundred
 people were breathing on the planks and he said my name at the
 volume you say a name across a table, and I heard it from thirty
-feet, the way you hear your own name in a room.
+feet, your own name carrying in a room.
 
 "*Clay.*"
 
@@ -133,7 +133,7 @@ I had put him off until Sunday for a tank of fuel.
 
 Say it, Clay. Put it on the page where you put everything. I had a
 free Saturday and a boat and twelve minutes of water between me and
-a boy who had looked at me on my own dock twice like he had a thing
+Arcadia, who had looked at me on my own dock twice like he had a thing
 to tell me, and I had spent the day on my father's sleeves, and I
 had told myself Sunday, and he had been lying on these planks going
 cold through the walk and the names and the first dance and the
@@ -175,13 +175,13 @@ through the still people, in white, and I saw her face change
 across sixty feet of planks in the time it takes to say a name — I
 saw her understand it from the far end of the room, before she
 could have seen him, from nothing but a boy on his knees and
-where he was kneeling, the way you understand a thing from the
+where he was kneeling — from the
 small ones — and she came down the room through four hundred people
-who moved for her the way the lantern path moves, without deciding
+who parted for her, a lantern path, without deciding
 to, and I got up off my knees to meet her because somebody had to
 be standing, and she hit me.
 
-Not a blow. Her whole weight, all at once, the way a dock takes a
+Not a blow. Her whole weight, all at once, a dock taking a
 boat that has come in too fast — the hull, then the slack, then the
 whole mass of it against you and nothing you can do but hold the
 line. I held the line. I had her against me with her face in my
@@ -229,8 +229,8 @@ I heard it on the floor with Rachel's face in my jacket, and
 something in me that had been going for a week stopped.
 
 *They'll say unprecedented. And it won't be that either.* A girl on
-a mountain with a blanket round her, on Thursday, flat, the way you
-say a thing you have watched happen. I had kept a count of her
+a mountain with a blanket round her, on Thursday, flat, a thing
+she had watched happen. I had kept a count of her
 sentences for two days as though it were a game, and the last one
 had just been said over a dead boy by the Vice President of the
 Board, in a dinner jacket, breathing through his mouth, and it was
@@ -242,8 +242,8 @@ set it down and I am sitting beside it.
 
 They took him out through the lake doors.
 
-Four of the long coats, one at each corner of him, the way you
-carry a boat, and out the open doors onto the dock and down to a
+Four of the long coats, one at each corner of him, a boat
+being carried, and out the open doors onto the dock and down to a
 grey launch with no name on it that was already there, that had
 been there, I think now, since before anyone turned on the lights.
 I said — I was on the floor and I said it up at the nearest grey
@@ -264,7 +264,7 @@ send people home.
 That is where I am going to leave it, Joel. On the floor.
 
 The next hours are arithmetic: who went in what boat, and when, and
-who did not. That is the second week's arithmetic. It belongs to the
+who did not. It is the second week's arithmetic. It belongs to the
 entry after this one, and that entry is going to be a different kind
 of entry, written by a different kind of boy.
 

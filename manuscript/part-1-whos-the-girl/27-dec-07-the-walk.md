@@ -12,7 +12,7 @@ speech, there has never been a speech — and the first girl comes
 through the doors at the far end in white with a woman of her
 family one step behind her, and walks the length of the floor to
 the top table, and stops, and the old women look at her, and she
-turns, and walks back. That is all. Fifty times. The band plays
+turns, and walks back. Nothing more. Fifty times. The band plays
 one thing, slow, under all of it, and the room does not speak.
 
 I have watched it every year since I was six. I have never, until I
@@ -66,7 +66,7 @@ the floor to the top table.
 Nobody behind her.
 
 Two girls in one night. I am not going to tell you about the
-second the same way, because the second was mine and the room did not do the thing it had done for
+second the same way, because the second was mine and the room did not do for her what it had done for
 Rachel. It did not know to. Whatever that room knew about the
 Snyders, it had known for years, and it did not need telling.
 Lamar's — I did not know what stood behind Lamar, or did not. I
@@ -75,8 +75,8 @@ had a girl in my bed for three years whose family was a name on a
 boat and a suite in my house, and I had never once asked her who
 would stand behind her at the Ball, and she walked the floor alone
 with her chin exactly where Rachel's had been, and the old women
-looked at her, and Lamar turned, and walked back, and did not look at me on the way. I had only ever thought about one
-of them. That is on me. They are all on me tonight.
+looked at her, and Lamar turned, and walked back, and did not look at me as she passed. I had only ever thought about one
+of them. It is on me. They are all on me tonight.
 
 ---
 
@@ -134,14 +134,14 @@ who were not read, and the rule is that I write what I noticed.
 ---
 
 Then the Ball went back to being a Ball, and I went to the back of
-the room, because that is where the boys go after the walk, and
-that is where it happened.
+the room, because that is where the boys go after the walk, and that
+is where it happened.
 
 The back of the Club ballroom is where the windows stop and the
-bar begins, and it is dark the way the top of the room is light,
+bar begins, and it is as dark as the top of the room is light,
 and the senior boys stand there in their fathers' jackets and drink
 what the Club gives them and what they have brought, and talk the
-way boys talk at the back of a room, which is to say loudly about
+back-of-the-room talk of boys: loudly about
 nothing and quietly about girls. Fake was there, closer to me than
 the bar required, with a glass he had already lost once. Matt had
 brought Kennedy back and she stood in the dark with her hair out of
@@ -187,7 +187,7 @@ off.
 
 ---
 
-I caught it the way you catch a glass that has gone off a table —
+I caught it, a glass gone off a table —
 without deciding to, with the hand that was nearest, and then
 standing there holding it and not knowing why your hand moved.
 
@@ -208,12 +208,12 @@ said it about the girl who had sat across a brazier from me
 thirty hours before, near enough, and told me I could stop keeping
 score.
 
-That is what I caught. The shape of my own sentence in somebody
+What I caught was the shape of my own sentence in somebody
 else's mouth, pointed at somebody else.
 
 I did not do anything with it. I stood at the back of the Ball with
-a glass in my hand and the shape in my chest and I did not turn it
-over, because I did not know yet that it was a thing you could turn
+a glass in my hand and the shape in my chest and left it
+unturned, because I did not know yet that it was a thing you could turn
 over. It did not go on the shelf I had built for Lamar's name. It
 is not hers. It went somewhere I had not built yet, and I have been
 building it since. The question it left in me was not *who is she*;
@@ -228,7 +228,7 @@ The top table was empty at the center. Eve Laswell's chair and the
 one at her right hand, both pushed in, both neat, while the ten
 old women round them had not moved. I had not seen them go. The
 walk had been twenty minutes before. They had been there for the
-names and they were not there for the story. I looked. That is all.
+names and they were not there for the story. I looked, and that was all.
 
 The two boys were laughing. The boy was laughing. Nobody at the
 back of the room had heard anything but a drunk boy in love.
@@ -240,7 +240,7 @@ not, and the glass was at the height of her collarbone and stayed
 there, and she did not look at the boy and she did not look at me.
 I do not know what she heard. This one is on me too: I had a girl against my side who
 had stopped moving at a name, and I had a shape in my chest from
-the same name, and I did not put the two together, because I was
+the same name, and I failed to put the two together, because I was
 seventeen and happy and the band was playing and she said, into my
 shoulder, a second later, "Dance with me," and I did.
 
@@ -251,7 +251,7 @@ first one, and the first one is the one I keep.
 
 The band played until midnight. At midnight the chord came a third
 time, held, and the room stopped, and the oldest woman stood at the
-top table and sat down again, which is how the Ball ends, and the
+top table and sat down again, and so the Ball ends, and the
 old women got up and went out through the doors at the far end in
 their black and their dark green and did not look back, and the
 room let out its breath, and somebody at the back said the thing

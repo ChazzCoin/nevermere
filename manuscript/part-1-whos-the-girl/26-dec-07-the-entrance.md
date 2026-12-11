@@ -30,8 +30,8 @@ They were exactly what they had been at the stadium: two to a door, the
 long grey coats, beside the Board's men in the shorter grey, taking
 nothing, reading faces. A launch off the point with its light going
 bow to stern down the line of boats coming in. I did not count the
-men. I was not going to spend the Ball counting the furniture. It
-is the only night I made that choice.
+men. I was not going to spend the Ball counting the furniture. I
+made that choice on no other night.
 
 ---
 
@@ -45,7 +45,7 @@ We went up the dock between the lanterns.
 
 ---
 
-She walked the way the water comes up a stone stair.
+Her walk was water coming up a stone stair.
 
 I have tried for eleven months to find a better sentence and
 cannot. The dress went
@@ -60,13 +60,13 @@ handed the same girl eleven times and finding her new eleven times,
 and I have not, in a year of trying, been able to make that sound
 like less than it was.
 
-The whole Park was on that dock and I did not see one of them. I
+The whole Park was on that dock and I saw none of them. I
 know they were there because I have been told
 since who was there, and I believe it, but in the memory I have
 there is a dock and a girl and lanterns, and the lake lying black
 behind her with every light in Nevermere laid on it like something
 spilled, and the long white face of the Club coming down to meet
-her, and that is all. That is the frame. There is nobody else in
+her, and that is all, the whole frame, and there is nobody else in
 it.
 
 She was not from here. I had made a flag out of it and put it on a
@@ -78,18 +78,18 @@ walk. She had tied up at my dam at fourteen in an aluminum boat
 with a thing in her chest she would not name and in three years had
 made herself more of this Park than any of us — had learned the
 Limerock and the chicory and my father's stance with a seven-iron
-and the way the willows take the top off a song — and she went up
+and what the willows do to the top of a song — and she went up
 that dock in white like she had built it, and I was on her arm, and
-the Park made room for her the way the lantern path makes room for
+the Park made room for her, the room the lantern path makes for
 Pete, without looking to see who it was making room for.
 
 At the top of the dock, where the stair goes up to the doors, she
 stopped, and I thought it was the shoes. It was not the shoes. She
 turned round, with her back to the Club and the lit doors and the
-whole night in front of her, and looked back down the dock the way
-we had come — at the boats, the water, the lanterns going down to
+whole night in front of her, and looked back down the dock we had
+come up — at the boats, the water, the lanterns going down to
 the Fon Brun at the end — and she breathed in once, through her
-nose, slow, the way you take in a thing you mean to keep, and she
+nose, slow, taking in a thing she meant to keep, and she
 said, "Alright," to herself, not to me, and turned, and we went in.
 
 I was the luckiest man on the water. I knew it going up those
@@ -134,7 +134,7 @@ And beside her, in white, Sophie.
 ---
 
 I had seen Sophie on a hill and Sophie in a cafe, and both times she
-was alone. This was the first time I had seen her placed. Not seated — placed, the way you put a thing where
+was alone. This was the first time I had seen her placed. Not seated — placed, a thing put where
 it goes. At her aunt's right hand, at the center of the top table,
 under the biggest square of gilt in the ceiling, among eleven old
 women none of whom was looking at her and all of whom, I would
@@ -170,8 +170,8 @@ begun. I have heard that chord every December of my life. I had
 never once wondered what it was.
 
 Whitney, across the room with her mother, heard it and her mouth
-moved. Not singing. Her mouth went to the shape of it, the way
-your hand goes to a rail. I saw it. I thought: *she always lands
+moved. Not singing. Her mouth went to the shape of it, a hand
+going to a rail. I saw it. I thought: *she always lands
 there.* When Whitney sings coming up the canal, with no words in
 it, that is the note she comes to rest on, and I had known that
 for ten years without knowing I knew it until a piano in a
@@ -186,21 +186,21 @@ for the girls. We danced.
 She put her hand on my shoulder where my mother's hem showed and
 her other hand in mine and we went out onto the pale wood under the
 gilt, with the candles going on the glass and the lake black behind
-the glass, and she danced the way she had come up the dock — inside
+the glass, and her dancing was her walk up the dock — inside
 the dress, straight, as though the cloth were water and she were
-the thing the water went down — and I am not a dancer, I am a boy
+what the water went down — and I am not a dancer, I am a boy
 who holds on, and I held on, and she moved us. She always moved
 us. I have never once led her anywhere and I have told myself for
 three years I did.
 
-The room went round. That is a thing they say and it is a thing
+The room went round. People say that, and it is also a thing
 that happens: three hundred candles on pale wood and glass and
 gilt, and you turn, and the room goes round you in a slow gold
 wheel with the dark lake in every other spoke, and her face in the
 center of it not going anywhere, lit from below by the tables, the
-hair up off the long neck, the eyes on me — on me, not past me, the
-way they had been for three years and the way I had never, until
-that floor, had the sense to be afraid of losing.
+hair up off the long neck, the eyes on me — on me, not past me, where
+they had been for three years, and I had never, until
+that floor, had the sense to be afraid of losing that.
 
 I looked up once. The gilt square directly over the center of the
 floor is bigger than the others and the figure in it is a star —
@@ -222,7 +222,7 @@ I have had that face in front of me every night since. It is the
 one I keep. It is not the one from the rock or the one from the
 channel; it is this one, lit from under, with nothing in it but me.
 
-That is the dance. I am not taking it back. I was happy. I loved
+The dance is given. I am not taking it back. I was happy. I loved
 her. On the seventh of December in a candlelit room with a
 star over my head I was the luckiest man on the water and I knew
 it, and I am leaving that sentence exactly where it fell, because
