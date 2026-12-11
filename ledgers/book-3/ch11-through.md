@@ -9,7 +9,7 @@ from a written copy, the six fragments verbatim; P-18 the sender unsaid; M2-2 no
 we failed" second to last; M2-5 no static; M2-9 (a) the hole unplaced), 100 (nameless women), 91 (no compass bearings), 80
 (Nevermere's Board not "the table": "the people who decide things on this water, who have a name I will give you in its
 place"), 76 (the hum in the dark with no man present; none in the aunt's hearing), 74 (thirteen), 72/72a, 97 (§ D below).
-Prose words (headers and HTML comments stripped): **4955** (target 4,000-5,000). Whole file by `wc -w`: 5711.
+Prose words (headers and HTML comments stripped): **4,955** (target 4,000-5,000). Whole file by `wc -w`: 5,711.
 
 ## What it holds
 Frame: fog on the lake, the porch, "the first thing I ever saw of this water was fog, from above, and I am above it now"; the
@@ -136,7 +136,7 @@ cleared only when every occurrence is reworded). Run against the Book 1 files th
 p3/10. Not run against Book 3 ch 1-10 (same narrator).
 
 ```
-before (first draft, 5,453 prose words):             after (three passes, 56 rewordings and trims, 4955 words):
+before (first draft, 5,453 prose words):             after (three passes, 56 rewordings and trims, 4,955 words):
   p3/27  27-dec-21-the-porch.md          7 hits         0
   p3/29  29-dec-21-the-door.md           6 hits         0
   p1/17  17-dec-05-vestavia.md          10 hits         0
@@ -162,4 +162,4 @@ run 9, third 2 ("X did not say anything", "X am not going to"), fourth 0. Every 
 - **The aunt "had stood at the top of that path once before"** is stated as known now, unexplained; ch 12 pays it. If the lead
   wants ch 11 wholly innocent of it, cut the clause.
 - **The thing's one touch** in 1998 and "not again for four years": p3/29:85-88 has her palm on it Dec 21; held consistent.
-- Length at the top of the range (4955 of 4,000-5,000) after trims from 5,453.
+- Length at the top of the range (4,955 of 4,000-5,000) after trims from 5,453.
