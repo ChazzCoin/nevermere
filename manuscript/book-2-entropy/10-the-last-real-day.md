@@ -64,7 +64,7 @@ Here is what it is. In every house I have left, in a life that has had more hous
 
 <!-- CANON? The woman at the lintel: a memory from Sylvie Shaman's childhood, before Andrew found her (ruling 62: born about 1767, found as a child in the Revolutionary War). No name, no place, no year; the first of her pre-Nevermere memories to reach the page. Not texture: new backstory. Movement III may place it or strike it. -->
 
-The one window on that island was lit, as it always is at that hour. I had come to it alone more times than you know of, on mornings when I needed something warm on top of a night, and the man behind the counter had never asked me where I had been, and I had never told him my name, and when we came in he said yours, the one word of it, and set down two cups, and I liked him for the one word as much as I have liked anyone for anything.
+The one window on that island was lit, as it always is at that hour. I had come to it alone more times than you know of, on mornings when I needed something warm on top of a night, and the man behind the counter had never asked me where I had been, and I had never told him my name, and when we came in he said yours, your first name and nothing after it, and set down two cups, and I liked him for that word as much as I have liked anyone for anything.
 
 We ate nothing there. Breakfast was done and under a cloth at the other end of the lake and I would not spoil it with his bacon, though I will say for the record that his bacon is good.
 
