@@ -14,8 +14,8 @@ last of, and the knowing sits on the pen, and I have had to learn,
 this week, how to write a day as the boy who lived it and not as
 the man who knows what it cost.
 
-Here is the one slip I will allow myself, once, at the top, so that
-it is out of the way.
+Here is a slip. I will allow myself one, at the top of the page, so
+that it is said and done with.
 
 It was the last good day.
 
@@ -25,7 +25,7 @@ There. Now let me give it to you as if I did not know that.
 
 She woke me at half past four.
 
-Not the way she had on Tuesday. It was different, and quieter, and
+Not the waking she had given me on Tuesday. It was different, and quieter, and
 the first thing I knew was her hand flat on my chest in the dark
 and her voice very close.
 
@@ -97,7 +97,7 @@ have stopped trying to make them one thing.
 The Fon Brun, before light, under a curfew, with the lake black.
 
 I took her down in her hull, a foot off the water with the running
-light only, the way I had the Wednesday before with seven people
+light only, the run I had made the Wednesday before with seven people
 aboard and a folder between my boots. I used it Monday with one.
 The Board had asked the whole lake to stay off the water after
 dark, and I knew it, and she knew I knew it, and I took her out
@@ -124,7 +124,7 @@ It is the smallest of the seven. It is the one they added last and
 liked least. The lake goes shallow and brown at that end and the
 pines give out and the cypress start, standing in the water with
 their knees up, and the houses are fewer and lower and sit back
-from the shore on stilts as if they do not entirely trust it.
+from the shore on stilts, not entirely trusting it.
 Nobody from the Park goes to Tuxedo unless they are going to the
 drive-in or going to the train, and there had not been a train in
 anybody's lifetime until, if the Zirconia boy was right, that week.
@@ -140,7 +140,7 @@ to anyone on this water and they know you mean the coffee.
 
 The light was on.
 
-That is the thing about Rabbit Island. It is on at five. It has
+Rabbit Island comes down to that one light. It is on at five. It has
 been on at five every morning I have ever come to it, in any
 season, and it was on at five on the ninth of December with a
 curfew on the water and nobody on the lake, one yellow window on a
@@ -150,7 +150,7 @@ black island, for whoever came.
 
 We tied at the one dock. She tied; she wanted to. She put the line
 around the iron ring and then she put her hand flat on the ring a
-moment, the way she does with things, and then she went up the
+moment, her habit with things, and then she went up the
 dock ahead of me into the light.
 
 Inside: a room the size of my kitchen, a stove, a counter, six
@@ -161,8 +161,8 @@ in under the door and, under all of it, woodsmoke that had been
 going into those boards for longer than I have been alive — and
 the man said, "Brun," and put two cups down without being asked.
 
-He had never once called me *Mr.* He is the only adult on the water
-who never did, before or after. I have thought about that man more
+He had never once called me *Mr.*, and no other adult on the water
+has ever left it off, before or after. I have thought about that man more
 than he would believe.
 
 We did not eat. She had said coffee, and she meant it; she had
@@ -204,8 +204,8 @@ I thought she was happy. I am writing down that I thought that.
 
 "Say the nine," I said.
 
-She did not look away from the water. She said them the way you
-say a thing you have said to yourself many times.
+She did not look away from the water. She said them in the voice
+of a thing said to yourself many times.
 
 "Here. Five Points, the canals, on foot, before anybody's up. Home,
 for breakfast, which is done. English Rock, for coffee at the
@@ -241,7 +241,7 @@ years.
 The man came down the dock with the pot and filled us without
 asking and went back up. The sun was off the water and onto the
 island. It was going to be a clear day, cold, the thaw gone for
-good, the kind of December day this lake throws two or three of and
+good, one of the two or three December days this lake throws in a winter and
 then takes back.
 
 She stood up. She put her hand down for mine.

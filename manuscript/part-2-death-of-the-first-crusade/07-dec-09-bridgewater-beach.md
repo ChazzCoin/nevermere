@@ -49,33 +49,33 @@ and nothing else. No houses on it. No dock on it.
 Every shore in Nevermere is stone. Seven suburbs, and every one of
 them goes down to the water in cut granite, or in the mountain
 itself, or in a wall somebody laid. Pete's legend says the whole
-place is man-made, and I did not laugh. Here is a thing I did not
+place is man-made, and I was not laughing. Here is a thing I did not
 have on the dock on the first of the month and had on the sand on
 the ninth: if you build a lake, you build its edges. You decide
 where the water stops and you put stone there to make it stop. And
-the one shore on this water that is not stone, that is sand the way
-a lake makes sand on its own, over a longer time than anyone has
+the one shore on this water that is not stone, that is sand a lake
+has made on its own, over a longer time than anyone has
 been counting, is the one shore that is not ours. Bridgewater is
 the edge nobody built. I do not know what it means. I know that a
 boy from across the water told me his people had been watching mine
-for a hundred years from the only natural shore on the lake, and
+for a hundred years from the natural shore of the lake, there being no other, and
 that I sat down on it with my girl to watch the sun go down on the
 thing my people built, and that I did not think of Graham Canova
 once until I was writing this page.
 
 The beach lies on the west shore of the lake, facing east across
 the whole of the water toward the Park and the wall, so that you
-sit on Bridgewater's sand and the thing you are looking at, across
+sit on Bridgewater's sand and what you are looking at, across
 four miles of lake, is *home*, small and grey with the sun going
 down behind you onto it.
 
-That is why she brought me there for the sun. I did not understand
+It is why she brought me there for the sun. I did not understand
 it until I was sitting on the sand. You cannot watch the sun set
 from the Park. The mountains are behind you. From the Red Hills on
 Tuesday we had watched it go down onto the far ridge and the lake
 go silver under it, and that was the best the Park can do. From
 Bridgewater you watch the sun go down *onto the Park*. You watch
-the light leave the thing you live in. You sit across the water
+the light leave the place you live in. You sit across the water
 from your own life and watch the day go out of it, window by
 window, and the wall go from grey to gold to grey again, and then
 the first lamps come on in Five Points and on the docks along the
@@ -91,12 +91,13 @@ where a boy I did not know looked at the Fon Brun and then at me
 and then went back inside, and we walked down over the dunes on the
 boards with the wind coming off the water cold enough to make her
 put her hood up, and we sat on the sand above the waterline with my
-coat under us and Mar against my chest, the way we sit, and we
+coat under us and Mar against my chest, where she sits, and we
 watched.
 
-The colors the sky goes here are the one thing I have given up on.
-The water is the thing I can still see when I close my eyes, and it
-is the thing she was looking at.
+The colors the sky goes here are what I have given up on giving you, and
+nothing else.
+The water I can still see when I close my eyes, and the water
+is what she was looking at.
 
 ---
 
@@ -115,7 +116,7 @@ at the far side of it dark already, and she was lit along one edge
 by the water and not the sky, from below, so that the light on her
 face was coming up off the lake like the lake knew her.
 
-That is not the beach. That is what the beach does to the sentence
+None of that is the beach. It is what the beach does to the sentence
 when she is on it. The water held the light longer than the sky
 did. She watched the water. I watched her watch it.
 
@@ -138,7 +139,7 @@ Stay in the house."
 "Nothing is going to happen to the house, Lamar."
 
 "I know. I'm just saying it." A beat, and she finished the sentence,
-the way she finished all of them that day. "You should be in that
+and she finished all of them that day. "You should be in that
 house. It's yours. It was always going to be yours. Stay in it."
 
 I said all right. I said it the way you say all right to a thing
@@ -169,7 +170,7 @@ at.
 
 And what I saw was a girl having the best day of her life.
 
-That is all I saw. I am not going to tell you it was there and I
+It is all I saw. I am not going to tell you it was there and I
 missed it, because I do not know that; I have had eleven months to
 go back through every hour of that day with the lantern and the
 notebook, and I cannot find the place where she showed me anything
@@ -181,7 +182,7 @@ that. It has taken most of a year.
 ---
 
 The lamps came on along the Park shore, one and then another, far
-off across the water, the way they do, and the first one was ours.
+off across the water, in their nightly order, and the first one was ours.
 I knew it by where it was. I had left it on.
 
 "That's us," I said.

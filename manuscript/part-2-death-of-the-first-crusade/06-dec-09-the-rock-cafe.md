@@ -14,7 +14,7 @@ why. Forty minutes, and I could draw you every bridge.
 
 *Three. Home, for breakfast.*
 
-It was done. That is what she had meant on the dock. She had been
+It was done, and that was what she had meant on the dock. She had been
 up before four and laid it on the balcony table under a cloth, cold
 things, bread and ham and a jar of my mother's fig preserve I did not know
 was there, and she took the cloth off at nine with the sun full on the stone and said, "Sit."
@@ -49,8 +49,8 @@ and been through twice, and she opened it and we went in.
 
 The back wall of the Rock Cafe is the mountain.
 
-Not stone. Not *built of* stone, the way the dock is, the way the
-wall is, cut and carried and laid. The *mountain*. You go in the
+Not stone. Not *built of* stone, as the dock and the wall are
+built, cut and carried and laid. The *mountain*. You go in the
 door off English Lane and you are in a room the width of a
 boathouse, with tables and a counter and lamps, and the floor is
 boards and the ceiling is boards and the two side walls are
@@ -86,8 +86,8 @@ There is a pipe in the back wall at the height of a man's waist,
 iron, old, going into the rock, and the man who runs the place
 fills the pot from it, and the water that comes out of it is *warm*.
 Not hot. Warm. The temperature of a hand. I put my fingers under it
-once when I was twelve, when my father brought me, and I did not
-understand what I was feeling, and I understood on Monday standing
+once when I was twelve, when my father brought me, and what I was
+feeling I could not have told you, and I understood on Monday standing
 at that counter with her beside me, because I had put my palm flat
 on a door under Flat Rock a week before and it had been the same
 temperature, and I had stood on the Step the day before that with
@@ -116,16 +116,16 @@ back wall.
 
 We had the corner table. The man who runs it knew her; he said
 "Miss Artare" and nothing to me, which I have thought about, and
-which I am going to let be a man knowing a regular customer, because
-that is what it was on the day.
+which I am going to let be a man knowing a regular customer, because that
+is what it was on the day.
 
 She put her hand flat on the rock.
 
 The dam, the pin, the ring at Five Points, the ring on Rabbit
 Island. She reached out from the corner table and laid her palm on
 the mountain where it came down behind her chair and left it there
-while she drank, and did not look at what she was doing, the way
-you rest a hand on a dog.
+while she drank, and did not look at what she was doing, a hand
+resting on a dog's back.
 
 "It's warm," she said.
 
@@ -139,7 +139,7 @@ was here first. They came and sat down next to it."
 "That's what I was thinking."
 
 "I know what you were thinking. You had the face." She could read
-me the way I read a wall, and faster, and I never once minded it.
+me with the reading I give a wall, and faster, and I never once minded it.
 She took the hand back. "When you come here without me, sit on this
 side. The wall's warmer."
 
@@ -166,10 +166,10 @@ did not say anything, and I have since.
 ---
 
 Before I go, the back wall once more, because I did a thing at it
-on the way out that I have not told anyone.
+going out that I have not told anyone.
 
 She was ahead of me in the door. I stopped at the rock. I put my
-hand where hers had been, and it was warm, the way she had said,
+hand where hers had been, and it was warm, and she had said it would be,
 and I looked at the tool marks.
 
 They are the dam's.
@@ -177,8 +177,8 @@ They are the dam's.
 I have made enough of tool marks in this notebook to build a second
 dam out of them, so one sentence: whoever cut the dam cut the back
 of the Rock Cafe, and the corridor under Flat Rock, and I had now
-put my hand on all three inside of eight days, and I did not tell
-her, because she was in the door
+put my hand on all three inside of eight days, and I said nothing of it
+to her, because she was in the door
 with the light behind her waiting for me, and I went.
 
 That is the fucking pattern. I am not going to pretend I do not see

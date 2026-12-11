@@ -7,7 +7,7 @@
 *Nine. The Tuxedo drive-in.*
 
 We call it the drive-in. Nobody has ever driven to it. There has
-never been a car on this water, and the thing is a screen on tall
+never been a car on this water, and the drive-in is a screen on tall
 posts at the back of a shallow lagoon, and you bring your boat in
 and tie to one of forty mooring buoys, and cut your engine, and sit in the dark with the sound coming out of
 a horn on the post in front of you. We kept the name and never once
@@ -19,8 +19,8 @@ Nine boats in the lagoon, nine more than I expected. We tied in the
 back row, low. The picture was the one about the man who stops
 believing and the shapes cut in the field and the water in the
 glasses, the only one Tuxedo had, and she watched it with the thermos lid in both hands and her
-shoulder against mine, and I watched her, and I do not remember
-the end of the picture at all.
+shoulder against mine, and I watched her, and of the end of the picture
+I remember nothing at all.
 
 Nine. Then home, across the black lake, low, with nobody on it.
 
@@ -31,12 +31,12 @@ The stairs. Her one at a time. Me two. The landing.
 She went right.
 
 Twice on these pages she had come up to that landing and gone left,
-and the one time her head turned right I had written it down and
+and when her head turned right, once, I had written it down and
 not filled it. On Monday she did not turn her head. She did not
 stop at the fork. She came up the last stair and went right, down
 the short hall toward the one door with the painted sign on it,
-with my hand in hers, as if right were the way we had always gone,
-and I went with her.
+with my hand in hers, turning right as plainly as she had ever
+turned left, and I went with her.
 
 "Here," she said, at the door. "Tonight."
 
@@ -45,8 +45,8 @@ and I went with her.
 "It has my name on it." She said it in the voice she had used to my
 father, three years before, standing in front of an index card.
 Formal. Then not: "I want to sleep in the room they made me, Clay.
-One night. Before —" and she stopped, and that is the one time all
-day she did, and she did not finish it, and she opened the door.
+One night. Before —" and she stopped, which she had not done once all
+day, and she did not finish it, and she opened the door.
 
 *Before.* The same word she had stopped on Tuesday morning. The
 first unfinished sentence in eighteen hours, and it was the same
@@ -68,8 +68,8 @@ the blue one. A writing table under the window with a lamp on it.
 A chair. A wardrobe with nothing of hers in it. It is strange, and
 I did not think it was strange on Monday. Three years with her name
 on the door and not one thing of hers in the wardrobe. She kept
-nothing there. She had never kept anything there. The room was hers
-the way a seat in church is yours, by use and by everybody knowing,
+nothing there. She had never kept anything there. The room was hers, a
+seat in church, hers by use and by everybody knowing,
 and not by anything left in it.
 
 The lamp was on the other side of the table from where it had always
@@ -82,7 +82,7 @@ She left the blinds up, because there was the whole lake out there
 and the stars on it, and she sat on the edge of the bed with her
 boots off and looked at me, and I was standing in the door.
 
-Here is the thing I have been writing toward all week, and I do not
+Here is what I have been writing toward all week, and even now I do not
 fully know how it happened.
 
 I went back across the landing to my room.
@@ -104,9 +104,9 @@ have never seen attached to a wrist. One I had never been able to
 put on. One I had never been able to open. I stood between them in
 the dark for I do not know how long, and I am not going to tell you
 I weighed them, because I did not; I did not do the arithmetic on
-Monday and I did not do it then. My hand went to the mirror.
+Monday, and that night I did not do it either. My hand went to the mirror.
 
-The ring was cold the way only metal gets cold. The chain ran
+The ring had the cold only metal gets. The chain ran
 through my fingers. I did not put it to my nose. I did not look at
 it. I crossed the landing with it in my hand and I came back into
 the east room where she was sitting on the edge of the bed with the
@@ -118,7 +118,7 @@ I did it without thinking.
 I had got it halfway once, in June, and could not do the clasp,
 because my mother had done that clasp for him every morning for
 twenty years and now nobody did. On Monday night in the east room I did it with my hands behind my neck
-in the dark the way you do a thing you have watched done ten
+in the dark, with the hands of someone who has watched it done ten
 thousand times, and it caught, and the ring came down against my
 chest under my shirt, and it was cold, and then it was not.
 
@@ -138,13 +138,13 @@ She did not move. She sat on the edge of my mother's quilt with her
 hands in her lap and watched a boy she had known for three years
 put on a thing he had not been able to put on for seven months, and
 her face did not do anything. No arranging me a soft
-version. No surprise. She watched me the way she had watched the
+version. No surprise. She watched me with the watching she had given the
 water from Rabbit Island that morning, all of it, slowly, and when
 the clasp caught and my hands came down she said:
 
 "There."
 
-That is all. *There.*
+The whole of it. *There.*
 
 The way my mother said it over a finished seam. The way my father
 said it when a stone sat true. A word for a thing done, said by the
