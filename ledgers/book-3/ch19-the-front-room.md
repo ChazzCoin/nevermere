@@ -18,7 +18,7 @@ he did not miss it"; no hour for the taking), 99 (no new words between them: eve
 Book 2's to account for; here Sophie's side only), P-43 (Bishop's name and words absent: the eight things "are the boy's"), ch 1
 frame (nothing of his book claimed: "He has said so to me since", "he told me later", no page or writing of his named), 72/72a, 97
 (§ D below).
-Prose words (headers and HTML comments stripped): **3,275** (reopen target about 3,000; first draft 3,876). Whole file by `wc -w`: 4586.
+Prose words (headers and HTML comments stripped): **3,297** (reopen target about 3,000; first draft 3,876). Whole file by `wc -w`: 4608.
 
 ## What it holds
 Frame: afternoon at the table facing the water, the shelf door open, the lake grey; "this part has a room in it that is not mine".
@@ -291,3 +291,35 @@ window with a book she was not reading, the father's chair, "X looked at X did n
 p3/11:56-62): now "The girl whose name was on its door had died on the floor below it that afternoon, and her bed was not one I
 would sleep in with her not yet in the ground." Also, under the case-insensitive tool: "A girl who" twice → "Someone who" / "One
 who". Shapes 0 OVER, five-gram 0, 3,276 prose words.
+
+## Ruling 131 (continuity-keeper's cross-check files/xcheck-b3c19-21-vs-b2.md, folded into #130's second reopen; 2026-12-10)
+- 19:75 the girl's eyes are Sophie's reading, never a fact: "her eyes went there, and I took it that they stayed on me, and that this is
+  where they were when they stopped being hers. It is my reading, and I have no other ... In the last, if I read it right, she had what I
+  had"; 19:73 "To me, as I read it." (Lamar's own account, B2 13:123, and Clay's, p2/23:149-151: nothing and no face.)
+- 19:53 her foreknowledge is Hark's "they will come for you" only: "I waited, as I wait in any room I have been carried into, and the
+  girl came in by the front door" ("what I knew the day still had in it" cut).
+- One door: the front door (p2/23:85-91; B2 13:27, 14:49); "land door" gone from 19:53 and 19:77.
+- The doorway: Sophie is up and standing inside the room, not in the doorway (Page holds the hall doorway, B2 13:39): "I was on my feet
+  inside that room"; "Beyond his shoulder, on her feet, was the girl she had been sent for"; "where I stood I turned"; "The doorway was
+  mine" cut.
+- 19:61 "found me at last" → "seen me at last" (B2 13:49, 14:79: she had found her on a roll a year before).
+Shapes 0 OVER, five-gram 0, 3,297 prose words.
+```
+== manuscript/book-3-silence/19-the-front-room.md  (3,297 prose words)
+  ok   the way                                 0   0.00/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.30/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        0   0.00/1k  (cap 0.5)
+  ok   which is/was                            1   0.30/1k  (cap 0.4)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.30/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    0   0.00/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```

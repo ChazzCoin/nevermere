@@ -50,7 +50,7 @@ A couch that had been his mother's. A fire, lit for me. Her coat on me and a bla
 
 I had never been inside his house. Four years of watching it from the hill, and now the inside, from a couch, and I kept my eyes off it and on the fire. A room you have watched from outside for four years is not a thing to look at when at last you are in it. It is a thing to be in.
 
-He stood. The whole of that time he stood, and did not once sit, and the girl who walks sat on the couch's arm with hers crossed, and the small girl who chews her hair had his father's chair, and the fire went, and the window greyed, and I waited for what I knew the day still had in it, and it came in by the land door.
+He stood. The whole of that time he stood, and did not once sit, and the girl who walks sat on the couch's arm with hers crossed, and the small girl who chews her hair had his father's chair, and the fire went, and the window greyed, and I waited, as I wait in any room I have been carried into, and the girl came in by the front door.
 
 ---
 
@@ -58,7 +58,7 @@ The girl.
 
 Into the room, and her eyes came to me first.
 
-That was the wrong thing. At the start of this book I told you I found it, in that room, with his friends round me and a girl about to die on the floor, and here is what it was, and then it is told. Someone who has come into a room to end herself in front of the boy she loves looks at the boy first. A face goes to the one it is for. Hers came through the door and went to the couch, to the girl under the blanket, before it went to him. Briefly. Long enough. She looked at the one she had been sent for before the one she loved, and I met it and gave her nothing, because nothing of mine could have been given her in front of that room without making it worse, and because she had found me at last, in his house, on his couch, on the last day, and my face moving would have taken that from her.
+That was the wrong thing. At the start of this book I told you I found it, in that room, with his friends round me and a girl about to die on the floor, and here is what it was, and then it is told. Someone who has come into a room to end herself in front of the boy she loves looks at the boy first. A face goes to the one it is for. Hers came through the door and went to the couch, to the girl under the blanket, before it went to him. Briefly. Long enough. She looked at the one she had been sent for before the one she loved, and I met it and gave her nothing, because nothing of mine could have been given her in front of that room without making it worse, and because she had seen me at last, in his house, on his couch, on the last day, and my face moving would have taken that from her.
 
 Then her eyes left me and went to him, where they belonged.
 
@@ -68,13 +68,13 @@ Her hand was shut, and a shut hand of hers meant a thing about to be given, whic
 
 The hand opened. Something small fell from it and rang once on the boards. And she went to the floor.
 
-I was up, standing, with no decision that I remember. The blanket was on the floor and I was in the doorway of that room, in the borrowed coat, and he was down on the boards with her head in his hands, saying her name in his voice for her name and then in another voice, and one of his boys stood over them with his mouth open, and the girl's eyes were open.
+I was up, standing, with no decision that I remember. The blanket was on the floor and I was on my feet inside that room, in the borrowed coat, and he was down on the boards with her head in his hands, saying her name in his voice for her name and then in another voice, and one of his boys stood over them with his mouth open, and the girl's eyes were open.
 
-Past him. Over his shoulder, to the doorway. To me.
+Past him. Over his shoulder. To me, as I read it.
 
-Where they went he could not have seen, with his face a hand's width from hers. Beyond his shoulder there was a doorway, and in the doorway the girl she had been sent for, and her eyes went there, and stayed, and that is where they were when they stopped being hers. In the first look she had nothing from me. In the last she had what I had, and it was not nothing, and it is between two people, and one of them is dead.
+Where they went he could not have seen, with his face a hand's width from hers. Beyond his shoulder, on her feet, was the girl she had been sent for, and her eyes went there, and I took it that they stayed on me, and that this is where they were when they stopped being hers. It is my reading, and I have no other. In the first look she had nothing from me. In the last, if I read it right, she had what I had, and it was not nothing, and it is between two people, and one of them is dead.
 
-Then men. Through the land door, in coats that meant nothing to me, into the room as people come who know the house and have been expected, and I made no count of them. They closed round the place on the floor. The oldest of the long grey coats took the boy from behind under the arms, with his hands still out toward her, and walked him out backward into the hall, and the girl who walks went after, and in the doorway I turned.
+Then men. Through the front door, in coats that meant nothing to me, into the room as people come who know the house and have been expected, and I made no count of them. They closed round the place on the floor. The oldest of the long grey coats took the boy from behind under the arms, with his hands still out toward her, and walked him out backward into the hall, and the girl who walks went after, and where I stood I turned.
 
 Back to the room. Face to him. The floor had had enough of my eyes, and I put my back to it. I turned my face to him so that one face in that house would be a face and not the floor, and he could look at it if he needed to, and neither of us crossed the room to the other, and I kept my eyes on his. Behind me the window lost the lake.
 

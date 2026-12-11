@@ -16,7 +16,7 @@ here", "The word is not going down here"; the card's 3,500-4,500 governs the len
 me" is literal), 72/72a, 97 (§ D below), 80 (no Board: "the people who decide things"), the ch 1 frame (nothing of his book claimed:
 "He has it, in his order"; "He has given you less of that room than he saw, and said why" is his telling to her and to the dock,
 not his pages: see Open).
-Prose words (headers and HTML comments stripped): **3,945** (card target 3,500-4,500; first draft 4,126). Whole file by `wc -w`: 5272.
+Prose words (headers and HTML comments stripped): **3,988** (card target 3,500-4,500; first draft 4,126). Whole file by `wc -w`: 5315.
 
 ## What it holds
 Frame: spring morning on the porch, hand on the low wall, the lamp lit two nights (ch 1:11), the last part written where it
@@ -245,3 +245,46 @@ Every cited page (p3/27, p3/28, p3/29, p3/30, p3/22, ch 1:1, ch 11) re-read for 
 ### Ruling 72 run (after)
 Files p3/27, p3/28, p3/29, p3/30, p3/31. The recast fired 7 (the table under glass, the yes, "it came through X"); reworded.
 **TOTAL hits: 0**, 3,945 prose words.
+
+## Second reopen (continuity-keeper's cross-check files/xcheck-b3c21-vs-p3-27-31.md, lead's note on #130; 2026-12-10)
+1. **21:93 the kept things (HIGH):** now "What I did not give ... what the aunt is, the single thing I keep that is not mine to keep;
+   what ended, the rule, mine as it is everyone's who knows; and the word on the shelf under the far shore, his since that morning and
+   off this page only. Three things, one of them not mine." Agrees with 21:35 and p3/27:188-191; the man in the chair's words dropped
+   from the list (she told the boy of them, p3/27:303-305).
+2. **21:63:** "the last two things he asked were the right two" (Book 1 has many questions and two pulls).
+3. **21:127:** the first door was shut to her until he came (p3/27:326-327; p3/29:56-65): "I never tried it, and could not have,
+   because the first door was shut to me until he came, and I was glad of the shut door ... So I never asked the door, and never asked
+   anyone to open the way to it."
+4. **21:151:** "They told stories, as they do on that dock, most of them, and I told none" (Kennedy told none, p3/30:143-147).
+Shapes 0 OVER (the recast's two "which is" and a second "the one thing" reworded), five-gram 0 vs p3/27-31, 3,988 prose words.
+```
+== manuscript/book-3-silence/21-the-patio.md  (3,988 prose words)
+  ok   the way                                 2   0.50/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.25/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        0   0.00/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.25/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+```
+== manuscript/book-3-silence/21-the-patio.md  (3,988 prose words, 63 paragraphs, 178 sentences)
+  sentence length: mean 22.4  median 16  sd 19.5   <=5 words 37 (20%)   >=35 words 42
+  sentence openers (top 5): I 33, The 31, He 21, It 16, Then 9   [guide: no opener above ~25% of sentences]
+  dialogue share: 0% of characters
+  paragraphs ending on a sentence of <=6 words: 9 (14%)   [guide: under 25%; past that the aphoristic close is a tic]
+  -ly adverbs: 1.0/1k   filter verbs (I saw/felt/knew...): 2.3/1k   [guides: adverbs under 4; filters under 3]
+  "not X but Y" frames: 0   triads (a, b and c): 7   rhetorical questions in narration: 0
+  hedges (a little, almost, something like, a kind of, somehow, perhaps, rather): 1.3/1k   [guide: under 2]
+  italics: 0   em dashes: 0   semicolons: 2   exclamation marks: 0
+  uncommon words used 4+ times: because 26, nothing 16, before 12, morning 10, things 9, nobody 8, sentence 7, second 7, people 6, knowing 6, looked 6, happened 5, another 5, everything 5, keeping 5
+```

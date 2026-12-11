@@ -60,7 +60,7 @@ The man in the white suit. I said his name, which I had never said aloud either,
 
 ---
 
-He asked two things, and they were the right two.
+He asked a good deal that morning, and the last two things he asked were the right two.
 
 Why that day. Because the man had said not before the second time, and the first time had been at a door and he had not known it, and the second on the hill of cut grass and he had, and I had kept a foot off him four years, buttoned to the chin, and would have gone on keeping it the rest of my life. It is in the part before this one. On the porch it was said aloud, to him, and he did not argue with it.
 
@@ -90,7 +90,7 @@ He got it from me, both halves, and who had given it and that it had stuck and t
 
 What it cost, in one line, because you will want the sum: the name of the city, the two women's names, and four words about the boy. The rest was only true.
 
-What I kept, in one line, because the man asked each of us for everything and you should know what everything was not: what the aunt is, and the rule, and the word on the shelf under the far shore, his since that morning and kept from this page only, and what the man in the chair said about the two of us. Four things, and not one of them mine.
+What I did not give, in one line, because the man asked each of us for everything and you should know where everything stopped: what the aunt is, the single thing I keep that is not mine to keep; what ended, the rule, mine as it is everyone's who knows; and the word on the shelf under the far shore, his since that morning and off this page only. Three things, one of them not mine.
 
 ---
 
@@ -124,7 +124,7 @@ He tried it alone first. Not for want of trust in me. Because he is who he is, a
 
 Then he said it was my turn, and I told him it would not open, that I had never tried, and that the not knowing had been my choice.
 
-Here is the sentence under that one, and it is the one sentence in this part I would rather not write. In four years and a half above that door I had never once gone down to it alone, because if I had faced it alone and nothing had happened, I would have had to carry back up the hill the question of whether it was waiting for two of us or whether there would never be two of us, and I had no wish to learn which. So I never asked the door. I walked this lake every day for four years with a question I would not put to a wall. The waiting cost that. Not the years. The not asking.
+Here is the sentence under that one, and it is the one sentence in this part I would rather not write. In four years and a half above that door I never tried it, and could not have, because the first door was shut to me until he came, and I was glad of the shut door, because if I had faced the second one alone and nothing had happened, I would have had to carry back up the hill the question of whether it was waiting for two of us or whether there would never be two of us, and I had no wish to learn which. So I never asked the door, and never asked anyone to open the way to it. I walked this lake every day for four years with a question I would not put to a wall. The waiting cost that. Not the years. The not asking.
 
 Alone, lantern in hand, I took his place in front of it, and nothing happened, and I stood a breath longer than the nothing needed, so that he would see that it was nothing, and see that I meant him to.
 
@@ -148,7 +148,7 @@ We left the door open. Out past what I had come out of, and up the quarter mile 
 
 ---
 
-Sunday, the dock, in one paragraph, because the dock is his to end and not mine. The bench at the fire, next to him, with the others, where I had sat the Sunday before. They told stories, each of them, as they do on that dock, and I told none. Mine had gone to one person on a mountain the day before, and once was the number, and nobody asked, because nobody on that dock knew I had one. I sat and listened to each of theirs as though it were the first story ever told me, and that was not done for them. That is what I am. When the club came round I went to the end and held my hand out for it and took it in both hands, and set a ball down, and looked a long way up the water, past the bend and the willows to the grey, with the dead lights on the wall in the daylight, humming, he told me afterwards, with no knowledge of it in me, and I hit the ball where the others had gone and watched the rings go out until there were none, and gave the club back, and sat down, and did up a button at my throat that needed no doing up.
+Sunday, the dock, in one paragraph, because the dock is his to end and not mine. The bench at the fire, next to him, with the others, where I had sat the Sunday before. They told stories, as they do on that dock, most of them, and I told none. Mine had gone to one person on a mountain the day before, and once was the number, and nobody asked, because nobody on that dock knew I had one. I sat and listened to each of theirs as though it were the first story ever told me, and that was not done for them. That is what I am. When the club came round I went to the end and held my hand out for it and took it in both hands, and set a ball down, and looked a long way up the water, past the bend and the willows to the grey, with the dead lights on the wall in the daylight, humming, he told me afterwards, with no knowledge of it in me, and I hit the ball where the others had gone and watched the rings go out until there were none, and gave the club back, and sat down, and did up a button at my throat that needed no doing up.
 
 ---
 
