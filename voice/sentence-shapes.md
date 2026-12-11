@@ -39,3 +39,9 @@ aphoristic close); vary where the comparison sits (open, middle, end, absent); v
   exit not taken, Sophie's one wrong thing in a room. Those are devices, used on purpose, and still under the caps.
 - `voice/narration-rules.md` (LOCKED), `voice/lamar-voice.md`, `voice/sophie-voice.md` point here; this file does not
   change what they say, it governs the sentence level under them.
+
+## Also measured (tools/prose-stats.py; voice/literary-review.md § Pass 3)
+
+- No single sentence opener above a quarter of a chapter's sentences ("I" runs 35-40% in first drafts).
+- Paragraphs ending on a sentence of six words or fewer: under a quarter (first drafts run ~30%).
+- Filter verbs ("I saw / felt / knew") under 3 per 1,000; hedges under 2; -ly adverbs under 4.
