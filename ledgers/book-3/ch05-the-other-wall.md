@@ -151,3 +151,44 @@ quoted line. Survivors: none.
 
 ## Fix with reopen #97 (2026-12-10, silence-drafter-2, lead's note)
 05:157 "I have said who the third was and that he did not know either" pointed at a passage no chapter has (ch 2:87: she never asked Hark); now "I will say who the third was, and that after him I stopped asking" (the third asker is Movement III's). Five-gram rerun against p3/27, p1/19, p3/10: 0. Prose words after: 4,501.
+
+## Shape pass (2026-12-10, shape-reviser, #149)
+Under `voice/sentence-shapes.md`. No fact, date, count, name or told line changed: "So the house can be found from the water" / "Because the glass is red" (ch 8 points at 5:29), the school door-look (5:67, ch 9), the name from the door (5:17, ch 9), "I am a Royal. So is Aretha. So are you, in a way that is not ours.", "Then it is yours", "Let it come", "There we are" all untouched; the one-picture difference (5:81, "That was the difference between them") kept as one of the two openers, "That was the city" (5:169) the other; "the only wooden sill" (5:113) kept, literal and pointed at by ch 13; "the way" kept at 5:123 ("I left it the way I left it") and 5:167 ("She read the way she rowed"); 5:81 "facing the way she was going" was literal direction, now "facing where she was going"; Alicia's rowing sentence now "look at what you were going towards" (same sense, ruling 99's added sentence). 5:131 the floor is still the wrong thing in the room, said without the phrase. 5:111's loft callback kept with "as I had heard you and Aretha". Prose words 4,501 → 4389.
+
+Before:
+```
+== manuscript/book-3-silence/05-the-other-wall.md (HEAD)  (4,501 prose words)
+  OVER the way                                14   3.11/1k  (cap 0.6)
+  OVER That is / That was opener               6   1.33/1k  (cap 0.5)
+  OVER the thing                               4   0.89/1k  (cap 0.4)
+  OVER and I did/do not                        8   1.78/1k  (cap 0.5)
+  OVER which is/was                           14   3.11/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  OVER a man/woman who|with                    4   0.89/1k  (cap 0.3)
+  OVER the only                                2   0.44/1k  (cap 0.4)
+  OVER I know now/that                         2   0.44/1k  (cap 0.15)
+  OVER as if                                   5   1.11/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-3-silence/05-the-other-wall.md  (4,389 prose words)
+  ok   the way                                 2   0.46/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.46/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.46/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.23/1k  (cap 0.3)
+  ok   the only                                1   0.23/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.23/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
