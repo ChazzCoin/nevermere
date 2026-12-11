@@ -8,7 +8,7 @@ The room at the top of the stairs. The night of December the first
 running out into the dawn of the second, and the hour I have gone
 back to more than any other since.
 
-The house was dark the way that house is dark now — not empty,
+The house was dark as that house is dark now — not empty,
 held. You come up the stairs and you feel it holding its breath
 around you, and you cannot decide whether it is waiting for them
 to come home or whether it already knows the answer and is being
@@ -19,7 +19,7 @@ kind enough not to say. I came up without the lights.
 Lamar was in my bed with her back to me, pretending to sleep.
 
 Pretending is the correct word. Three years — you learn a person's
-real sleep the way you learn a tide. Her real sleep is heavier on
+real sleep as you learn a tide. Her real sleep is heavier on
 the exhale; she goes somewhere on the exhale and does not come back
 until she needs the next breath. This was the other thing. Her
 shoulder was too still. A sleeping person is never that composed;
@@ -28,7 +28,7 @@ performs for me when she wants me to come to bed without being
 asked to — even, patient, a half-beat too regular. A metronome
 doing an impression of a river.
 
-I did not call her on it. That was part of the language too. She
+I did not call her on it. It was part of the language too. She
 pretended, and I let her pretend, and the letting was its own kind
 of hello. It meant *you are late and I waited up and you do not
 have to be the President of anything for one more minute of the
@@ -38,15 +38,15 @@ day.*
 
 The ring hung on the corner of the dresser mirror where it had
 hung on its chain since they went in the ground, seven months of me
-routing my eyes around it the way you route yourself past a grave
+routing my eyes around it as you route yourself past a grave
 in a churchyard. That night my eyes landed there. There was
-a stripe of moon coming off the canal through the blinds, the way
-it does when the water is glass, and it found the ring and left it
-out for me, the way the house leaves out everything I am not ready
+the stripe of moon the canal throws through the blinds
+when the water is glass, and it found the ring and left it
+out for me, as the house leaves out everything I am not ready
 for and then waits.
 
-I picked it up. It was cold the way only metal gets cold, colder
-than the air around it. I put it to my nose once, the way my
+I picked it up. It was cold as only metal gets cold, colder
+than the air around it. I put it to my nose once, as my
 mother taught me to verify a thing before I named it, and under
 the iron of it there was still, I swear to you, the drawer in her
 dressing table where it had lived my whole childhood. Cedar and
@@ -64,7 +64,7 @@ on a table she trusted to be there.
 I had held that same ring up to seven freshmen not thirteen hours
 before, on the Step, in the snow, and said out loud, in the voice
 the rock pulls out of me, that it was the key to it all — and then
-asked them, as though I were a man who already knew the answer and
+asked them, as though I already knew the answer and
 was only being generous with the question, *what is it all.* I had
 said it well. I say most things well. That is the whole fucking
 trouble with me. And I did not know, until she asked me the small
@@ -89,7 +89,7 @@ it. You don't get told which one is the last one. That's the whole
 cruelty of it. You spend the ordinary ones like they'll always be
 coming."
 
-The room did the thing rooms do when you have finally said a true
+The room did what rooms do when you have finally said a true
 thing in them. It got very still and very large.
 
 "And if I put it on," I said, "then it's the last thing. Then it's
@@ -126,16 +126,16 @@ me to wait.
 ---
 
 Then she got up. She crossed to the window and closed the blinds
-against the sun that was coming up off the water, the way you close
-a book on someone else so they can sleep. On the way back she
+against the sun that was coming up off the water, like closing
+a book on someone else so they can sleep. Coming back she
 stopped at the dresser. I saw her hand go still above the ring.
-Just above it. Not on it — an inch off the metal, fingers open, the
-way you hold your palm over a fire to test the heat without
+Just above it. Not on it — an inch off the metal, fingers open, as
+you hold your palm over a fire to test the heat without
 committing to it. A held breath of a moment. Then she drew the hand
 back and squared the sheets instead, corner by corner, some order
 she carries that the rest of us do not have.
 
-That is all I saw. A hand near a thing and then not. I thought
+It is all I saw. A hand near a thing and then not. I thought
 nothing of it that night; a hand goes where a hand goes. I have
 thought about it since, more than I have told anyone, and I have
 not gotten anywhere with it.
@@ -167,7 +167,7 @@ she had closed for me.
 The ring stayed on the mirror. I stayed in the middle of the
 sentence. For one more night, nobody had handed me the last thing.
 
-That is the whole of the first of December: the jump, the dock, the
+There is the whole of the first of December: the jump, the dock, the
 channel, the room. The sun is up now on the day I am writing from,
 too — a year on, and a different sun over a colder water.
 

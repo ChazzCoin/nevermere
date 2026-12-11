@@ -14,7 +14,7 @@ courses you can read like rings on a tree. There is a fire pit at
 the seaward end of it, an iron basket with three feet of clearance
 under for the wind. There is a low bench around it. There is no
 roof. There has never been a roof. My grandfather told my father
-that a man who needs a roof on his own dock has lost the argument.
+that a man needing a roof on his own dock has lost the argument.
 
 It is the most beautiful place I have ever stood. I am not taking it
 back. The dock at night
@@ -28,11 +28,11 @@ down, I knew what I had.
 I came in on the dinghy.
 
 I cut the engine fifty feet out and let her drift the last of it,
-the way Pete taught me when we were thirteen. The water at our
-canal that night was glass — the kind of black-glass surface a
+as Pete taught me when we were thirteen. The water at our
+canal that night was glass — the black-glass surface a
 canal gets in December under a windless sky, where the fire on
-the dock leaves a yellow streak on the water all the way out to
-my hull. You hit a stretch of glass like that on the way in to your
+the dock leaves a yellow streak on the water clear out to
+my hull. You hit a stretch of glass like that coming in to your
 own house and the boat stops feeling like a boat. It feels like a
 sentence somebody else is finishing.
 
@@ -46,7 +46,7 @@ for three years that December, which at seventeen is most of the
 life you can remember choosing. Pete standing closest to the fire
 with a stick he had been throwing back into it and pulling out and
 throwing back in. Pete Mart is my best friend. He is the Captain of
-Laurel Park, which is not a title anybody gave him: the way this
+Laurel Park, and that is not a title anybody gave him: as this
 town uses it, he is the boy the other boys stand near without being
 asked to. He is Rachel's. Rachel on her feet, walking the perimeter of the
 bench, because Rachel cannot sit still and has not been able to
@@ -57,7 +57,7 @@ not be talked over. Matt in *shorts* — in a fleece *and* shorts,
 his bald head bare to the snow, looking warmer than any of the rest
 of us. Matt Smith is Kennedy's. The cold has never once, in my
 knowledge, reached him; put that beside the head and you have the
-one strange thing about a boy who is otherwise the most finished-
+one strange thing about a boy otherwise the most finished-
 looking of us. Kennedy with the front piece of her own hair in her
 mouth, chewing it slow, gone somewhere behind her eyes. Kennedy
 Votolato is a sophomore, two years under the rest of us, and
@@ -68,7 +68,7 @@ Lamar saw me first. She always saw me first.
 
 "There he is," she said.
 
-That is all. *There he is.* Two words I have heard her say a
+Nothing more. *There he is.* Two words I have heard her say a
 hundred times.
 
 I came up off the boat and onto the dock, and Pete handed me the
@@ -80,8 +80,8 @@ stick.
 
 "Of course you did."
 
-He said *of course you did* the way Pete says everything — with no
-weight on the front and the smile on the back. Pete is the only
+He said *of course you did* like Pete says everything — with no
+weight on the front and the smile on the back. Pete is the one
 person in my life who has ever made the phrase *of course you
 did* into a small kindness.
 
@@ -208,12 +208,12 @@ quiet. She had not taken her hood off. I had not noticed yet.
 
 ---
 
-That is when Arcadia came in.
+Arcadia came in then.
 
 You could hear his outboard a quarter mile out. Arcadia Snyder is
 Rachel's kid brother, a sophomore. He ran a tuned little Mercury he
 had built himself out of two donor engines sophomore year, and he
-was the only person on our water who could make a 90-horse sound
+was the one person on our water who could make a 90-horse sound
 like a small, well-fed cat. The cat noise got closer. The cat noise tied
 off. The cat noise stepped out onto the dock in his older sister's
 coat and walked straight to the fire, and the first thing he did
@@ -233,7 +233,7 @@ The fire kept doing what fires do.
 Pete's stick stopped moving.
 
 Rachel was the first one to speak after him, and she spoke to her
-brother the way you speak to a person you are about to ask whether
+brother in the voice you use on a person you are about to ask whether
 they are joking and you already know the answer.
 
 "Arcadia."
@@ -255,10 +255,10 @@ arrive in Tuxedo within three to five days."
 
 Nevermere has no police. It never has; the town was built without
 them, and the Board does what a police force would do, by its own
-hands. Pinkerton Law is the thing past that: the outside force the
+hands. Pinkerton Law is the step past that: the outside force the
 Board sends for when a thing is bigger than the water can manage.
 They come by train, into Tuxedo, the smallest of the seven suburbs
-and the only one the track reaches, and no train had come in my
+and the one the track reaches, and no train had come in my
 lifetime. A town built without police had just been told its police
 were coming.
 
@@ -286,7 +286,7 @@ I am writing this down in November and I do not know what to do
 with it. The look was not surprise. I am willing to swear to you,
 Joel, on this notebook and on whatever is left of my mother's
 house, that the look on Lamar's face when Arcadia delivered the
-news was not the face of a girl who had just heard new news.
+news was not the face of somebody who had just heard new news.
 
 It was the face of a woman watching her boyfriend hear it.
 
@@ -296,8 +296,8 @@ Kennedy was the one who said it.
 
 "I have to be home before my parents notice I am gone."
 
-She said it the way she had said it every Sunday I had ever known
-her on the dock, which is to say the way a sophomore says a thing
+She said it as she had said it every Sunday I had ever known
+her on the dock: a sophomore saying a thing
 she does not want a senior boyfriend to think is a big deal. The
 difference is that on every previous Sunday, the sentence had been
 about her parents not knowing she was *out*, and on this Sunday
@@ -313,12 +313,12 @@ Matt did not look at her.
 We did not stay long after that.
 
 Pete put the fire down to a low working bed of coals — Pete is
-the kind of friend who cannot leave a fire badly tended — and we
-divided up the way we always divided up. Kennedy and Matt to be
+a friend who cannot leave a fire badly tended — and we
+divided up as we always did. Kennedy and Matt to be
 dropped at her place at Panorama Cove, where Matt's boat was
 waiting. Pete and Rachel to be dropped at hers in South Cove. Me
 and Lamar back to my parents' house through the Limerock Channel,
-which was the long way, and which I had taken her down a hundred
+the long way, and I had taken her down it a hundred
 times for no other reason than that the willows over the canal in
 December are the closest thing I have on this water to a cathedral.
 
@@ -329,11 +329,11 @@ because the long way home with her was the part of my life I had
 been most willing to defend up until that night. I still am.
 
 We left the dinghy tied at my dock and loaded the Fon Brun. The
-Fon Brun is the boat my parents had made me: a FonFon, which is the
+Fon Brun is the boat my parents had made me: a FonFon, the
 best boat this water builds, each one custom to the hand that owns
 it, with a cabin you could live in and a hull that will take half
 of itself under the lake if you ask. I do not like to take her out.
-She is the kind of boat people look at. But I run the little boat
+She is a boat people look at. But I run the little boat
 alone, and a night with all of us in it has always been a Fon Brun
 night. The fire went down. Arcadia stayed at the dock alone, hands
 over what was left of the heat, holding the look he had been
