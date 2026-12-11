@@ -109,3 +109,5 @@ the other side and are already true: nothing contradicts a page of either. The r
 known, the stone's origin never confirmed, the train never ridden. She can describe Melancholia from inside without
 ever saying where it was. Her lines to Clay on Dec 21 (p3/27) are quoted exactly or not at all. December 2002, no
 anachronism; her earlier centuries carry their own period.
+
+> Sentence level: `voice/sentence-shapes.md` binds every narrator (Chazz, 2026-12-10): no recurring construction becomes the cadence; caps per 1,000 words checked by `tools/shapes.py`.

@@ -45,3 +45,5 @@ Per episode, in order: (a) cut or convert Joel references to the target; (b) col
 pause per moment; (c) insert first-appearance breakdowns where the ledgers mark the first appearance, and remove
 later re-explanations; (d) strip narrating-the-narration lines. Prose counts may fall; the floor is 7,000 words an
 episode. Nothing in `bible/` or `characters/` changes.
+
+> Sentence level: `voice/sentence-shapes.md` binds every narrator (Chazz, 2026-12-10): no recurring construction becomes the cadence; caps per 1,000 words checked by `tools/shapes.py`.

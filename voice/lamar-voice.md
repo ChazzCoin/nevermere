@@ -119,3 +119,5 @@ must assert something Book 1 left open (what she actually did on a given absence
 ruled option or gets a `<!-- CANON? -->` and a line in the open-questions file. December 2002, no
 anachronisms, and nothing that contradicts a Book 1 page: Book 1 is the surface and is already true. Book 2
 cannot change what Clay saw. It can only say what it meant.
+
+> Sentence level: `voice/sentence-shapes.md` binds every narrator (Chazz, 2026-12-10): no recurring construction becomes the cadence; caps per 1,000 words checked by `tools/shapes.py`.
