@@ -22,7 +22,7 @@ In a mountain lake city with no cars, a four-storey Richardsonian Romanesque hig
 long wooden dock: round arches over the entrance, a square clock tower, a slate roof, flags on poles above bronze Art Deco
 doors added in the 1920s, broad stone steps coming down
 to the water. The dock is divided into named boat slots, each with a brass nameplate, and a stream of
-boats is arriving: long mahogany runabouts, aluminium outboards, a 1950s cabin cruiser, teenagers in winter coats and
+boats is arriving: long mahogany runabouts, aluminium outboards, a long mahogany-and-brass custom launch, teenagers in winter coats and
 letter jackets stepping off with bags, breath and exhaust hanging in the cold. One long dark launch tied at the end,
 out of place among the students' boats. To one side, an old elaborate granite stadium with tiered stone seating and a low
 stone wall a boy could sit on with his boots hanging over, a field crew on the snow-dusted turf. Bare willows, the canal

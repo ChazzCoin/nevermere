@@ -1,4 +1,4 @@
-# Image prompt: Clay's home (the Brun house, Laurel Park)
+# Image prompt: Hillside Manor, Clay's home (the Brun house, Laurel Park)
 
 Written 2026-12-10 for Chazz. Canon sources: p1/01 (the porch, the toast), p1/02-03 (the dock built into the bank in
 1908; the willows; the mouth of "our water" onto the Limerock), p1/05:17 (the stone balcony with its iron rail, 1908,

@@ -24,7 +24,7 @@ canal is the width of a wide street, straight for a long way then bending, lined
 above granite retaining walls: shingle and brownstone, turrets and porches, boathouses with Art Deco bronze lettering
 over their water doors, a covered slip under one house, iron mooring rings, converted gas lamps on iron posts. Bare willows lean over the
 banks with snow on their branches; where the willows give out, brown cattails and a side slough. Boats on the water: a
-long mahogany runabout with chrome and burgundy leather, a varnished 1950s wooden cabin cruiser, a few small aluminium outboards driven by teenagers in winter coats, and one long
+long mahogany runabout with chrome and burgundy leather, a long mahogany-and-brass custom launch with a low cabin, a few small aluminium outboards driven by teenagers in winter coats, and one long
 dark launch with twin inboards moving slowly with no running lights. Each boat drags a long V wake across water that is
 otherwise still as glass, reflecting the grey sky and the white banks. Woodsmoke from chimneys hanging low. Far down
 the canal, closing the view, the grey shoulder of an ancient stone wall a hundred feet thick, half in fog, with
@@ -40,4 +40,4 @@ tourists, Venice gondolas.
    black glass, a few house windows lit, one red-shaded window high on a hill beyond the rooftops (Sophie's lamp), the
    wall a darker dark at the end.
 2. School morning: low winter sun hard on the snow, a stream of small boats and launches heading one way toward a
-   school dock, breath and exhaust hanging in the cold, the Fon Brun among them.
+   school dock, breath and exhaust hanging in the cold, the Fon Brun among them (a FonFon: mahogany and brass above the water, a low cabin, nothing of its modernity showing).

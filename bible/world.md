@@ -221,4 +221,5 @@ Machine 1895, the Brun dock and balcony 1908, the school 1914. Old money that ha
   launches with chrome and burgundy leather, dinner-jacket formality at the Ball, the Poinsettias' rooms.
 - **Never:** glass towers, mid-century, anything built 1930-2002 except boats and what people carry. Period-correct
   2002 detail (Walkmans, letter jackets, outboards) sits inside the older frame and never dominates a frame.
-- Image prompts in `notes/image-prompts/` carry this as a shared style block (`STYLE.md`).
+- The full visual bible is `visual/` (register, place sheets, characters' looks, boats, costume, prompts). Boats are the one
+  non-period thing (world.md:83): advanced under the waterline, mahogany and brass above it (visual/boats.md).
