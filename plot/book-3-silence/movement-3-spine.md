@@ -218,27 +218,36 @@ retold.
 ### Ch 17 — *The First Board*
 
 **What it holds.** "The summer the boards started again here" (Ch1:93). May 9, 2002, as she learned it: the Bruns,
-the house on the canal, the story of a car. The deaths from August, prominent people across the lake. The Board's
-composure over private alarm. That it was the same shape, board by board, and what she did with knowing (told the two
+the house on the canal, the story of a car. The summer and autumn boards, which are not killings (ruling 123): the
+Board's composure over private alarm, a name leaving the Club, a family gone off the water, the water men thinning.
+Then, about a month before Dec 1, the killing on the water begins (p1/01:31), and she does not count it. That it was
+the same shape, board by board, and what she did with knowing (told the two
 who could act, and was told to wait). Hark's request in late November: out of school from the first of December, and
 keep away from the boy for now. The first of December from the porch, before dark: the one wrong thing.
 
 **When.** May 9, 2002 to Dec 1, 2002. Body seventeen.
 
 **Order, and why.** May (the news, the next morning) → the summer (nothing; the quiet is the first wrong thing) →
-August to November (the boards, each a sentence) → late November (Hark's request) → Dec 1, before dark (the one wrong
+the autumn (the boards, each a sentence, none a death) → about a month before Dec 1 (the killing begins; one sentence,
+no count) → late November (Hark's request) → Dec 1, before dark (the one wrong
 thing) → the porch, the lamp. Forward; the chapter is the shape coming back, and the shape is a sequence.
 
 **Book 1 pages it must agree with, and the fact each keeps.**
 - mythology.md:501-509: the Bruns murdered in their home May 9, 2002, by Lamar and other ETA agents; Clay tells
-  everyone a car accident; murders from August, prominent people; multiple deaths by October. **Keeps:** the date, the
-  story told, the season of the spree. **Sophie does not know Lamar's part on May 9** in 2002 (she learns of the
+  everyone a car accident. **Keeps:** the date and the story told. mythology.md:507's "By August 2002, the murders
+  begin" is amended by ruling 123: Book 1's calendar governs. **Sophie does not know Lamar's part on May 9** in 2002 (she learns of the
   girl's role, if at all, on Dec 13: B2 is Lamar's confession, Book 1 p2/23); ch 17 says nothing of who did it.
 - p3/27:220-221 ("a house on a canal with a dock a great-grandfather had built in 1908"). **Keeps:** the Bruns' house
   and dock; nothing of the Bruns' nature beyond p2/24:48-53 ("the other hand kept this house").
+- p1/01:31-33 (Dec 1, Clay): "A month before, a man had been killed on the water. The week after that, two. The week
+  after that, three. The week after that, four"; "Four dead in a month and nothing. No statement. No names." **Keeps:**
+  the killing starts about a month before Dec 1; the Board's silence about it is the board she reads. Ruling 123.
+- p3/27:155-157: "I watched him start on this one on the first of December. I knew every board before he pulled it."
+  **Keeps:** to her, the man starts on this city on Dec 1; what comes before is the shape being set, read as boards
+  that are not deaths. The November killings are the edge of it, given without a count.
 - p1/17:226-236 (Dec 5, Clay: "In 2002 the Board let four people die on the water in a month, every name a grown man or
   a grown woman, and brought outside law in on the fifth"). **Keeps:** the count is Clay's; Sophie gives no count
-  (Ch8:51's rule extends: she does not count the dead here either).
+  (Ch8:51's rule extends: she does not count the November dead; ruling 123).
 - p1/20:56-77 (Dec 5): "I was asked not to be" / "By someone I trust more than the Board" / "Everyone on this lake is in
   danger. I'm just the one who was told." p1/21:195-199 (Dec 6): "And then I was asked not to. By the same person I
   told you about. I don't argue with him on a Monday. I argued with him on a Thursday." R1 §47: out of school since the
@@ -547,7 +556,9 @@ not know where (p3/27:340-342); "the ones who knew are in the ground" (the train
   2002 sighting.
 - **P-33. May 9.** Eve told her the next morning, at the table on the hill; the house, the canal, the story of a car.
   She did not go to the burial (or stood at the back, unseen: M3-12). Nothing of who.
-- **P-34. The summer boards.** From August: the old families first; the Board's composure; she said so to the two who
+- **P-34. The summer and autumn boards** (ruling 123). Not killings: the Board's composure, a name leaving the Club, a
+  family gone off the water, the water men thinning; the old families first. The killing on the water begins about a
+  month before Dec 1 (p1/01:31; p3/27:156) and she does not count the November dead; she said so to the two who
   could act (Hark, Eve) and was told to wait. **Rules out:** Sophie acting alone.
 - **P-35. The requests.** Late November: Hark asked her out of school from Dec 1. She asked the boy to Mondamin herself
   (a first, p1/07:21). Then Hark asked her not to meet him; she cancelled by text (p1/07:59), argued with Hark on Thursday
