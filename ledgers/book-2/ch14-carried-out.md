@@ -103,3 +103,44 @@ manuscript/part-3-forever-in-time/03-dec-15-the-brook.md 0
 - Fix in place: 14:75 split, "And, on its own line, that I had sat a night in a corridor beside another of what I was" (ruling 70: Ron not among the March men); 14:117 "the few I am keeping, which are yours and mine, and Rachel's are Rachel's" (ch 7:149-157); 14:99 no pre-water wait-teller: "Nobody had ever told me to. I had been told to go, and to find, and to write, and to bring ... and not once in all of it to wait"; the CANON? comment on a wait-teller removed (CANON? count 6).
 - Pointers after: three (the fifteenth chapter; "their own pages later"; "the end of this book") and the turn.
 - § D bent-lift count: 1, unchanged. Five-gram rerun: 0 0 0 0 0 0 (p2/23, 24, 17, 21, p3/01, 03).
+
+## Shape pass (2026-12-10, shape-reviser, #151)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or told line changed: "How long" / "Is he" / "Yes. He is alive, and he is in his house, and the house is his.", the four men as Hark told it, "Everything they have on that lake, they have through you. Give it to me. All of it. And then you do not go back.", the report's contents in order (E-1 to E-17 as ruled), nine hours and twenty minutes, "Now you wait" / "for a long time", the Sunday in three sentences. Pointed lines kept in fact: 14:38-39 (the hole kept on purpose), 14:49 (the one who bent), 14:87-93 (the winter, the orders, the paper), 14:95-99 (the day; "before the man with his own name took me apart"; nothing of the water kept), 14:105 ("the man who would move me was one I would know"), 14:117 ("and a man who bent down", the chapter's one "a man who"; "the kind of woman who" now "the woman who"). Every exit (14:43, 14:97, 14:111) stays. "That is" openers kept at 14:87 ("That is the difference") and 14:117 ("That is the whole of what I did on your water in December"). "the way" kept at 14:15 (lamplight) and 14:61 (a hand not one's own). "as if" kept once (14:23). "I think" kept once (14:61). The refrain "the man who does not argue" (14:7) and Dale as "the man who corrected each line" (14:93) made definite. Both "which is to say" cut. Prose words 4,514 → 4452.
+
+Before:
+```
+== manuscript/book-2-entropy/14-carried-out.md (HEAD)  (4,514 prose words)
+  OVER the way                                 6   1.33/1k  (cap 0.6)
+  OVER That is / That was opener               4   0.89/1k  (cap 0.5)
+  ok   the thing                               1   0.22/1k  (cap 0.4)
+  OVER and I did/do not                        5   1.11/1k  (cap 0.5)
+  OVER which is/was                            9   1.99/1k  (cap 0.4)
+  OVER the one thing/wrong                     2   0.44/1k  (cap 0.2)
+  OVER a man/woman who|with                    8   1.77/1k  (cap 0.3)
+  ok   the only                                1   0.22/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  OVER as if                                   2   0.44/1k  (cap 0.3)
+  OVER I think                                 2   0.44/1k  (cap 0.3)
+  OVER the kind of                             1   0.22/1k  (cap 0.1)
+  OVER which is to say                         2   0.44/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/14-carried-out.md  (4,452 prose words)
+  ok   the way                                 2   0.45/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.45/1k  (cap 0.5)
+  ok   the thing                               1   0.22/1k  (cap 0.4)
+  ok   and I did/do not                        0   0.00/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.22/1k  (cap 0.3)
+  ok   the only                                1   0.22/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.22/1k  (cap 0.3)
+  ok   I think                                 1   0.22/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
