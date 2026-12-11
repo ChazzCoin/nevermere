@@ -42,14 +42,14 @@ I had her by voice, in the dark, for the whole of that hour, and I
 did not see her face until the end, and the end is not the place to
 meet someone.
 
-My age, or a year on it, with the kind of voice that has decided to be
+My age, or a year on it, with a voice that has decided to be
 older than it is and has nearly managed. The vowels were ours and the
-speed was not. She talked the way the twins work a wrench, quick and
+speed was not. Her talk was the twins at a wrench, quick and
 sure and a little pleased with herself, tied up in a cell under the
 ground with the people who had hit me on the other side of an iron
 door, and she was *not afraid*. I have thought about that. Lamar was
 never afraid either and I have learned what that was made of. This was
-a different thing. This was a girl who had done the arithmetic on
+a different thing. This girl had done the arithmetic on
 being afraid and found it did not pay.
 
 "Simone," she said. "Westgrey. You can say mine; they already have
@@ -70,7 +70,7 @@ She did not answer that right away. Then:
 ---
 
 On Sunday a man in a chair had asked me where she was and I had said
-nothing and he had said *good*. On Monday a man with no face had
+nothing and he had said *good*. On Monday a man whose face I cannot give you had
 asked me where the old man was for two hours with his hands and I had
 said nothing and bled. And in the dark, an hour later, a girl I had
 never met said *the old man* in the voice you use for a teacher you
@@ -145,7 +145,7 @@ I did not say anything. The word she had not said had been said to me
 on Friday by the old man himself, among a great many other things, and
 I had carried it since like a stone in a pocket, and here it was again
 in the mouth of a girl in a cell, who called it *the one word* and did
-not say it, the way I wrote it on the thirteenth and am not going to
+not say it, as I wrote it on the thirteenth and am not going to
 again.
 
 "That's a long time to be angry," I said.
@@ -192,7 +192,7 @@ The sixth.
 "Are you scared," I said. I do not know why I asked it. I was.
 
 "Of them? No. Of him being disappointed in me? Yes. Of not getting
-you out?" She thought about it, honestly, in the dark, the way Sophie
+you out?" She thought about it, honestly, in the dark, as Sophie
 thinks about a question, with her eyes on something past you. "I was,
 this morning. I'm not now. Somebody's coming. I don't know who. He
 wouldn't send just me; he never sends just one of anything. So
@@ -212,14 +212,14 @@ comes in the next entry, because I want one entry in this notebook
 where Simone Westgrey is alive at the end of it and talking in the
 dark about a man who never sends just one of anything.
 
-We sat a while longer. She hummed. Not a tune. The way you hum to
+We sat a while longer. She hummed. Not a tune. A hum to
 tell the dark you are still in it.
 
 Then footsteps. Not heels. Not the men in dark clothes, who walked
 like men who did not care who heard them. These were careful, and
-several, and coming *down*, and under them a sound I knew the way you
-know a voice in another room and could not believe I knew, a big man
-trying to be quiet on stone and failing, the way he had failed on my
+several, and coming *down*, and under them a sound I knew, a voice
+from another room, and could not believe I knew, a big man
+trying to be quiet on stone and failing, his failure on my
 dock every Sunday of my life.
 
 Simone, in the dark, very low: "There. Told you."
@@ -228,7 +228,7 @@ The lock.
 
 ---
 
-That is the cell. The door is next, and what came through it.
+The cell, then. The door is next, and what came through it.
 
 ---
 

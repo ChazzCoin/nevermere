@@ -5,7 +5,7 @@
 ---
 
 The last of the sixteenth. Only two boys in a kitchen, after the hard
-part, and that is the only reason I can write it at all.
+part, and I can write it at all for that reason and no other.
 
 ---
 
@@ -26,13 +26,13 @@ Pete at the tiller for a long time, and said, "Captain."
 
 "Page."
 
-That is all they said. I have thought about it. It was enough.
+They said no more. I have thought about it. It was enough.
 
 ---
 
 They took Simone. The Pinkers and Mr. Taylor. I am not going to say
 where. Mr. Taylor put his hand on the top of her head once before
-they lifted her, the way you put your hand on a child's head going
+they lifted her, a hand put on a child's head going
 past, and I thought about Whitney under the clay since yesterday and
 could not look at him, and he did not need me to.
 
@@ -42,7 +42,7 @@ The house.
 
 Rachel in the kitchen door with her arms crossed and her face doing
 nothing, which is how Rachel's face does everything, and then Pete
-came up the dock behind me into the light. That is theirs. She did
+came up the dock behind me into the light. It is theirs. She did
 not run. He did not say *of course you
 did*. They stood a yard apart for the length of a breath and then
 there was no yard, and I went past them into my own kitchen and left
@@ -51,7 +51,7 @@ them the dark.
 Kennedy at the table in Rachel's sweater with her hair out of her
 mouth, who looked at my face and said, "Jesus, Clay," and got up and
 got a cloth and wet it and did not hand it to me, did it herself,
-the way the woman had with her thumb, and I let her, and did not
+as the woman had with her thumb, and I let her, and did not
 think about the woman. I am thinking about her now.
 
 And then I looked for the one I was looking for, and she was not
@@ -95,7 +95,7 @@ Pete.
 
 He came in from the dock after a while without Rachel and sat down at
 my mother's table across from me in the coat he had come back in,
-which was not a coat I knew, and Kennedy put coffee in front of him
+not a coat I knew, and Kennedy put coffee in front of him
 without asking, and he put both his hands around it and did not
 drink, and we looked at each other across my mother's table for the
 first time since the sixth of December.
@@ -103,11 +103,11 @@ first time since the sixth of December.
 Not the hour. The lines. But what was *different* comes first,
 because the lines are not the chain. The difference is.
 
-He did not tell it the way Pete tells things. He sat with the coffee
+The telling was not Pete's. He sat with the coffee
 and told it looking at the coffee, in pieces, with the smile left off
 the back of every one, and he stopped in places and did not start
 again until he had decided to, and I had never once seen Pete Mart
-decide whether to say a thing. That was Pete.
+decide whether to say a thing. Pete had become that.
 
 ---
 
@@ -140,8 +140,8 @@ Step."
 Not *I can't*. Not *later*. *No.* Pete Mart said no to me across my
 mother's table, and he had never said it to me about anything, not a
 boat, not a girl, not a dare off the rock at fourteen, and he said it
-about this the way Simone had said it in the dark, the way Oasii had
-said *above the chair*. Everyone this week has had a thing they would
+about this in Simone's voice from the dark, in Oasii's for
+*above the chair*. Everyone this week has had a thing they would
 not give me and every one of them has said so to my face.
 
 "Then what."
@@ -179,7 +179,7 @@ Pete looked at me.
 
 Joel.
 
-What I did with that, I am giving you the way the boy did it. See
+What I did with that, I am giving you as the boy did it. See
 what he did not.
 
 I heard it as a job.
@@ -187,14 +187,14 @@ I heard it as a job.
 On Friday the old man had told me *protect her at all costs*, and I
 had taken it as an *order*. The Pinkers had it. Page had it. And here
 was Pete with the same order from a different man and my own name on
-the front of it, and I heard my name the way you hear your name on a
+the front of it, and I heard my name as a name on a
 guard roster. Protect the girl, and the boy whose house she is in. Of
 course my name was on it. It was my house.
 
 And the woman.
 
-I had been asked that afternoon, against a pole, by a woman with grey
-hair, about a boy Lamar had been looking for. I had had nothing. She
+I had been asked that afternoon, against a pole, by the woman with
+the thumb, about a boy Lamar had been looking for. I had had nothing. She
 had said *possibly Pete*. And twelve hours later Pete walked into my
 kitchen having been taken by a man in a white suit who taught him
 things and sent him back, and I sat across my mother's table from him
@@ -246,9 +246,9 @@ night, and I am thinking about it now.
 My hands are not steady.
 
 That is the sixteenth. A run, a room, a cell, a shore, a
-kitchen. A woman who asked me about a boy, and a boy who came back
-knowing something I do not, and a girl who hit me off my feet and did
-not get up. And the one I had kept my mouth shut for all day, up a
+kitchen. A woman asking me about a boy, and a boy come back
+knowing something I do not, and a girl hitting me off my feet and
+not getting up. And the one I had kept my mouth shut for all day, up a
 hill, where I could find her.
 
 Tomorrow I went and found her. I should have left her there.

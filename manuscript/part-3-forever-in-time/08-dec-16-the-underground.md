@@ -20,10 +20,10 @@ I am not going to tell you what I did. I will tell you what I saw.
 Pete Mart in the door of a
 cell under the ground with a flashlight in one hand and something in
 the other hand that was not a stick, bigger than I remembered him,
-which is not possible, thinner in the face, which is, with ten days
+an impossibility, thinner in the face, a possibility, with ten days
 of beard on him and his eyes doing a thing Pete's eyes had never done
-in the whole time I had known him, which was *check the corners*. He
-checked the corners. Then he looked at me. Then he said the thing he
+in the whole time I had known him: *check the corners*. He
+checked the corners. Then he looked at me. Then he said what he
 had said on my dock on the first of December with a stick in his
 hand, and his voice did not have the smile on the back of it.
 
@@ -38,11 +38,11 @@ hand, and his voice did not have the smile on the back of it.
 Behind him, in the corridor, in the shaking light: Mr. Taylor, with
 a shotgun, in the coat he had worn on the slope the morning before to
 bury his daughter. I am not going to say anything about that,
-because he did not. He nodded to me. That was
-all. Mr. Bruce, the superintendent of our schools, the man who signs
-the thing that says you have graduated, with a ring of keys in one
-hand and a pistol in the other held the way a man holds a thing he
-knows how to hold, and his face was the face he wears at assemblies.
+because he did not. He nodded to me, and no
+more. Mr. Bruce, the superintendent of our schools, the man who signs
+the paper that says you have graduated, with a ring of keys in one
+hand and a pistol in the other, held by hands that knew
+how, and his face was the face he wears at assemblies.
 And two Pinkers, Juztin and the young one, Tinanthony, with their
 coats open and the shapes out of the coats and in their hands.
 
@@ -65,12 +65,12 @@ girl's in the Park. A long face, plain and quick, with a mouth that
 had been laughing at something in the dark for an hour and was still
 nearly doing it. A bruise on the cheekbone, older than mine. Boots:
 she had kept her boots. She looked at the five of them in the
-corridor the way Page looks at a new boat in a cove, and then at me,
+corridor with Page's look for a new boat in a cove, and then at me,
 and said:
 
 "Told you. Never just one."
 
-Then to Pete, as if she had known him for years: "Which way out."
+Then to Pete, in the voice for someone known for years: "Which way out."
 
 "Up and left and then the water. We've got a boat."
 
@@ -80,32 +80,32 @@ Then to Pete, as if she had known him for years: "Which way out."
 
 Up.
 
-The corridor went up the way the one under Flat Rock goes down, and I
+The corridor went up as the one under Flat Rock goes down, and I
 am not going to think about that on this page. Wet stone, then dry,
 then cut stone with marks in it I did not stop to read. Mr. Bruce in
 front with the keys. Pete with the light down on the floor. Me in my
-socks, with Simone's hand flat between my shoulders pushing, the way
-you push a boat off a dock. Mr. Taylor. The Pinkers, walking backward
+socks, with Simone's hand flat between my shoulders pushing, a boat
+pushed off a dock. Mr. Taylor. The Pinkers, walking backward
 half the time.
 
 Nobody spoke. I counted the steps because I count things. I lost the
 count at ninety when the air changed.
 
-Cold. Wet. *Outside.* Lake water in December, which is the smell of
+Cold. Wet. *Outside.* Lake water in December, the smell of
 my whole life, coming down a stone throat toward seven people climbing
 up it, and I nearly wept at the smell of the lake. You did not come
 here for the brave version.
 
 ---
 
-The mouth of it was a door in a bank. That is all of it you get.
+The mouth of it was a door in a bank, and you get no more of it.
 Stone, and a door, and past the door a strip of shore in the dark
 with the water black beyond it and a boat on the water with its
-engine running and nobody in it, which is a thing the Pinkers know
-how to leave.
+engine running and nobody in it, left as only Pinkers know
+how.
 
 Mr. Bruce went out first. Then Pete, with the light off, who turned
-and put his hand back for me the way Lamar used to on the passage
+and put his hand back for me as Lamar used to on the passage
 steps, and I took it and came out into the air, and Simone behind me
 with her hand still on my back, and Mr. Taylor, and the Pinkers, and
 we were seven people on a shore in the dark forty feet from a boat.
@@ -134,7 +134,7 @@ what I saw.
 
 Pete, down on one knee with the thing in his hand up and his face
 doing something I did not know he had. The Pinkers, apart, moving,
-not down, the way men move who have done this before and who were
+not down, men who have done this before and were
 taught by the same person. Mr. Bruce at the water with the boat's
 line in his fist, hauling it in, not looking back, because that was
 his job and he did it. The light to the left going out, all at once,
@@ -181,7 +181,7 @@ One minute. It is all I have that I trust.
 I got her over onto her back on the stones with my arm under her
 head. Her eyes were open. Her face was the face from the corridor,
 the quick plain face that had been nearly laughing, and it was still
-nearly laughing, and that is the thing I cannot write past, that the
+nearly laughing, and that is what I cannot write past, that the
 face did not know yet. There was blood. I am not going to tell you
 where. Enough that I knew, the way you know a dam has gone before
 you see the water, by the sound the ground makes.
@@ -230,14 +230,14 @@ He looked down at me once. "She the one who got you down?"
 
 "Yes."
 
-He looked back at the water. "Then she did her job," he said, and
-that is a sentence Pete Mart would not have known how to say on the
+He looked back at the water. "Then she did her job," he said, and that
+is a sentence Pete Mart would not have known how to say on the
 first of December, and I have thought about where he learned it, and
 I am going to let him tell it himself.
 
 ---
 
-That is the door and the shore. Pete is next, and the night. I have
+There you have the door and the shore. Pete is next, and the night. I have
 to stop. My hand.
 
 ---

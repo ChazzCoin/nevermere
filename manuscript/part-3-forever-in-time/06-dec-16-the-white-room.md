@@ -19,8 +19,8 @@ had died and that this was what they had not told us about it. Walls
 white. Floor white, a hard white, painted stone or something like
 it. Ceiling white with lights in it that were not lamps and were not
 the tubes they put in the school ceilings in the sixties; they were
-*panels*, flat, the whole ceiling giving light the way the sky
-gives light, from everywhere, so that nothing in the room had a
+*panels*, flat, the whole ceiling giving light as the sky
+gives it, from everywhere, so that nothing in the room had a
 shadow. I had never seen a room with no shadows. I did not know a
 room could be built that way. I have thought since about what kind of
 people build a room with no shadows and I have one answer and I am
@@ -41,15 +41,15 @@ feet instead of the door.
 My head hurt where it had been hit. My lap was still wet from the
 channel. I was cold in a room with no cold in it.
 
-That is the room. There was nothing else in it. That was the point.
+That is the room. There was nothing else in it. The nothing was the point.
 
 ---
 
 The first man did not have a face.
 
 I mean that he had one, and I looked at it for two hours, and I
-cannot give it to you. Forty. Fifty. A jaw. The kind of face you are
-built not to remember, the way Sophie has the kind you are built to
+cannot give it to you. Forty. Fifty. A jaw. A face you are
+built not to remember, as Sophie's is one you are built to
 look past, and I have wondered since whether that was the same trick
 worn two ways.
 
@@ -60,7 +60,7 @@ hours were the questions.
 
 "Where is the girl."
 
-That was all. *The old man. The girl.* No names. He did not need
+No more than that. *The old man. The girl.* No names. He did not need
 names; we both knew which old man and which girl, and the not-naming
 was its own kind of blow, because it said *we are past the part where
 anyone pretends*.
@@ -72,15 +72,15 @@ and an old man in his door. I am not going to give it to you and I
 did not give it to him. I say things well; in that room I said
 nothing well. I said nothing at all. I had decided it on the water
 with the hood coming down: whatever they asked, there was one answer,
-and the answer was my face doing the thing it does. The furniture
+and the answer was my face doing what it does. The furniture
 face. The one I had taught three boys in a projection booth to wear.
 
 I wore it.
 
 He hit me for it. He hit me with his open hand, across the face, the
 way you hit a boy, and then again, and then with the other hand, and
-after a while not with his hand. He did not enjoy it. That was the
-worst of him. A man who enjoys it you can hate. He did it the way Mr.
+after a while not with his hand. He did not enjoy it. The worst of
+him was that. A man who enjoys it you can hate. He did it as Mr.
 Fisher read names on a slope: a thing that had to be got through, in
 order.
 
@@ -93,7 +93,7 @@ Nothing.
 Nothing.
 
 It hurt. My mouth was
-bleeding by the second hour the way Oasii's had been, and I thought
+bleeding by the second hour as Oasii's had been, and I thought
 about Oasii, in his chair, with his palms up, and I understood for
 the first time what he had meant by *good*, and I would have given a
 great deal to be able to tell him so.
@@ -118,7 +118,7 @@ heard an enemy tell him the shape of the war and went out the next
 morning as if the war were somewhere else.
 
 I was so fucking *sure* of myself. The fastest thing on the
-water. Thirty seconds of it. That is what it cost.
+water. Thirty seconds of it, and the room was the cost.
 
 ---
 
@@ -140,20 +140,20 @@ no man in dark clothes makes, and I turned my head as far as the
 pole would let me and could not see her, and she let me not see her
 for a while. Then she came round.
 
-I can give you her. That is the strange thing. The man I cannot and
+I can give you her. Strange, that. The man I cannot and
 the woman I can, and I have thought about why, and the answer is that
 she *wanted* to be seen, and he did not, and that tells you which of
 the two of them was in charge.
 
 Fifty, or past it. Grey hair worn long and pinned up hard, like a
 woman who has decided about her hair. A dark coat, buttoned. A face
-that had been handsome and had let it go without regret. And eyes that
-did the thing Rachel's do, that *take* the second instead of giving
+that had been handsome and had let it go without regret. And eyes with
+Rachel's trick, that *take* the second instead of giving
 it.
 
 She did not sit. There was nothing to sit on. She stood in front of
-me with her hands in her coat and looked at my face for a long time
-the way you look at a chart of water you have run before.
+me with her hands in her coat and looked at my face for a long time,
+a chart of water she had run before.
 
 "He hit you," she said. Not a question. Not sorry.
 
@@ -178,8 +178,8 @@ Nothing.
 "I'm not asking. I know you were. I knew her longer than you did."
 She let that sit. I let it sit. I had had Oasii say *she was ours*
 on Sunday and I had thought that was the worst sentence about Lamar
-I would ever hear from a stranger, and here was a woman with grey
-hair saying *I knew her longer than you did* in a voice with nothing
+I would ever hear from a stranger, and here was grey hair pinned
+up hard saying *I knew her longer than you did* in a voice with nothing
 in it, and I understood that Sunday had been the easy one.
 
 "She was looking for something. The whole time she was on this
@@ -237,8 +237,8 @@ She looked at me a long time.
 
 She did not sound pleased. Oasii's *good* had sounded pleased. The
 woman's *you don't* was the voice of a person who has checked a thing
-off a list and did not want it checked off, as if my not knowing was
-a problem for her and not a relief.
+off a list and did not want it checked off, my not knowing a
+problem for her and not a relief.
 
 "Your friend," she said. "The big one. The captain. The one who went
 missing at the island and nobody noticed for three days."
@@ -249,8 +249,8 @@ Pete.
 
 I did not understand the question and then I did and I felt
 something go through me that I am not going to name, because the boy
-did not name it, and because it was the first thing in that room
-that was not about me and that made it the first thing in that room
+did not name it, and because it was the first thing in that room that
+was not about me and that made it the first thing in that room
 I was afraid of.
 
 "Pete," I said.
@@ -271,16 +271,16 @@ not open them in that room.
 ---
 
 I had stood on the Step and asked seven boys *what is it all*, as
-though I were a man who already knew. I had stood in front of a wall
+though I already knew. I had stood in front of a wall
 and called it a thesis. I have been so sure, for so many pages, of
 what I did not know, and so pleased with the shape of my not knowing
 it.
 
-And on the sixteenth a woman with grey hair asked me about a boy, and
+And on the sixteenth the woman in the white room asked me about a boy, and
 about Pete, and I had *nothing*. Not the form of an answer. Not a
 silhouette in the fog. She knew more about what the girl I had slept
-beside for three years had been looking at than I did, and the thing
-was somewhere on this water and I could not see it. This notebook
+beside for three years had been looking at than I did, and whatever it was
+lay somewhere on this water and I could not see it. This notebook
 has been a long walk downhill, and that room is where the ground was.
 I did not know what was in my own life.
 
@@ -291,7 +291,7 @@ door opened that was iron and not white, and they put me through it
 and shut it, and I was in the dark for the first time since the
 channel, and I have never been so glad of anything.
 
-That is the room. The cell is next. There was somebody in it.
+So much for the room. The cell is next. There was somebody in it.
 
 ---
 

@@ -17,7 +17,7 @@ I did not sleep.
 The folder went back in the bag after one and I lay with the blinds
 up and a man's voice saying *good* and a girl's saying *yes*. Around
 six I stopped pretending and went down and made the coffee, plain,
-and drank it standing up, the way Mar used to.
+and drank it standing up, Mar's habit.
 
 I noticed that. I put the cup down.
 
@@ -31,7 +31,7 @@ from the Brook's boat, through Huron.
 A man had stood at the end of our tunnel with his hands on our door.
 The house has never been breached by a coat not ours; a Pinker walked
 it on the eleventh and that is a different thing. Every
-boy who has ever sat at that table has been told it, the way you are
+boy who has ever sat at that table has been told it, as you are
 told a house is dry: nobody checks, because nobody has ever been wet.
 And on Sunday morning a man in a Board coat had walked down a quarter
 mile of our corridor and put his palms on the one thing under this
@@ -58,8 +58,8 @@ and Evan's hull and Matt's hull and the Brook's. She had sat at the
 inside of the Fon Brun with three Pinkers on the bank above her for
 the whole of Sunday, and I went down to her at half past eight on
 Monday with my father's bag over my shoulder and the folder in it and
-the ring on its chain, and she started on the first pull the way she
-always does, and I put my nose down to the cowling once out of habit,
+the ring on its chain, and she started on the first pull, as always,
+ and I put my nose down to the cowling once out of habit,
 hot oil and cold water and nothing else, and I went out the mouth of
 my water into the Limerock at the speed the Limerock allows.
 
@@ -77,8 +77,8 @@ and it lasted as far as the bend.
 
 The boat was behind me at the bend.
 
-I did not see it. I *heard* it, the way
-Rachel hears boats, which I had never done before Sunday and have
+I did not see it. I *heard* it, Rachel's
+trick with boats, which I had never done before Sunday and have
 not stopped doing since. An engine behind me at idle, matching
 mine. Not a school boat; there were no school boats. Not a Board
 launch; I know that note. Something middling. Something that could
@@ -95,7 +95,7 @@ it opened a quarter behind me. A boat that matches you is not lost.
 
 I did what you do. I went to Five Points.
 
-Five Points is the only place on the lake where a small boat can
+Nowhere on the lake but Five Points can a small boat
 lose a bigger one, and the dinghy was built for exactly that, and
 whatever was behind me was not. I ran straight
 across the open water with the throttle full open and the spray
@@ -121,7 +121,7 @@ channel on the far side of the Points, with the Walk a mile ahead
 of me across flat grey water and nothing behind me at all.
 
 The last clean thing in the day: I felt *good*. I had lost a boat in
-Five Points at seventeen in a dinghy my parents built me, the way I
+Five Points at seventeen in a dinghy my parents built me, as I
 had lost Board launches and Zirconia boys and once, at fifteen, Pete,
 and I came out into the open channel with the Walk ahead and the sun
 trying to come through over the Hill, and I opened her up, and she
@@ -165,12 +165,12 @@ end of it.
 
 Then I heard them.
 
-Not one engine. Three. From three directions, the way Vance had said
+Not one engine. Three. From three directions, Vance's words for how
 the Board had the name Van Buuren, and I had thought that was a
 figure of speech. Three boats coming across the grey from the Points
 behind me and the Walk ahead and the open lake to the south, not
 fast, not needing to be fast, closing on a wooden boat with its
-cowling up the way you close on a thing that has already stopped.
+cowling up, a thing that has already stopped.
 
 I put the cowling down. I do not know why. You put the cowling down.
 
@@ -183,14 +183,14 @@ minutes, maybe three, before your hands stop. I thought about it. I am
 not ashamed of thinking about it.
 
 I did not go in. I sat in my boat with my hands on the gunwales and I
-watched them come, and I made my face do the thing it does, and I
+watched them come, and I made my face do what it does, and I
 thought: *the bag*.
 
 I took the folder out of the bag and I put it under the floorboards
 at the stern, in the place my father cut for the spare line, flat,
 with the band on. I put the chemistry book back. I buckled the bag.
-I do not know why I did that either. It is the only thing in the
-whole day I did that I am sure was right.
+I do not know why I did that either. In the whole day I am sure of
+that and of nothing else I did.
 
 ---
 
@@ -198,15 +198,15 @@ They were not Board boats. Dark boats, a kind I did not know, low,
 three men in the first and two in each of the others, in dark clothes
 with nothing on them, no letters, no name, which I noticed even then,
 with the first boat's bow coming up alongside and a man standing in
-it with his legs apart the way a man stands who has done this
+it with his legs apart, a stance he had used
 before.
 
-Nobody said anything. That was the thing. On this water everybody
+Nobody said anything. Hear that. On this water everybody
 *says* something: *you good, Clay*, *walk boat, one man*, *Mr.
 President*. Seven men on three boats came up around a boy in a
 dinghy and not one of them opened his mouth, and the first one
 stepped across the gap onto my gunwale without asking the boat's
-permission, which you do not do, which is the first thing a child
+permission, which you do not do, the first thing a child
 on this lake is taught not to do, and the dinghy rolled under him
 and he did not care, and his hand came down on my shoulder.
 
@@ -217,10 +217,10 @@ I tried to shake it off. I got halfway up with
 my fist going and a second man had my other arm from the second
 boat and something came over my head that smelled of oil and
 somebody else's sweat and the inside of a boat, and the light went,
-and I was hit, once, on the side of the head, not hard, the way you
-hit a thing to let it know it has been hit.
+and I was hit, once, on the side of the head, not hard, a tap to let a
+thing know it has been hit.
 
-That is the run. The Limerock, the Points, thirty seconds of being
+Call that the run. The Limerock, the Points, thirty seconds of being
 the fastest thing on the water, and a hand. The white room is next.
 
 ---
