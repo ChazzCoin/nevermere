@@ -46,7 +46,7 @@ He was in a white suit. I give you that as what I saw and nothing else, since I 
 
 Andrew.
 
-I said in the chapter about the girl that I would say the name once there and once on the last page and nowhere between, and this is the last page, or near enough, and this is the once. I have not said it aloud to him in all the years. There was no need. He said mine once, in a house, to be sure he had heard it, and never again, and I have not missed it.
+I said in the chapter about the floor in the war that I would say the name once there and once on the last page and nowhere between, and this is the last page, or near enough, and this is the once. I have not said it aloud to him in all the years. There was no need. He said mine once, in a house, to be sure he had heard it, and never again, and I have not missed it.
 
 <!-- CANON? 21-A (a): Andrew's face given as what it did, never as features ("a face is not its features"); the look of a man who has waited a long time and never doubted; the white suit and green tie once, as what she saw on Dec 15 (p3/09:120-121 is reader-side; she cannot know Pete's page). No likeness to Clay written (ruling 29). His name once, as ch 15 promised. -->
 

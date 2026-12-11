@@ -153,6 +153,10 @@ Survivors: p2/17 10 grams = her own letter, quoted ("I was wrong to tell you to 
 - "Mar"/"Marmar" not used in this chapter (nothing turns on it).
 - Fact pass against Book 2: ch 9:103 (years, many, new road: Suite, Dec 7); ch 14:39 (yes, alive, in his house, the house his); ch 14:95-99 (Saturday, table, report under his hand, first time told to wait, good at it); ch 14:105 (face and name later); ch 15:49 (he came up the road), 15:89 (name said once back to her in the house, never again), 15:93 (name once here and on the last page), 15:101-123 (the word on the floor, across the fire, the third night, a name not an order); ch 16:9; ch 17:31 (count gone, a month or a year); ch 17:79 (the one break of "I do not argue"); ch 3:101 (the dam number); ch 3:185 (one argument, made on the hill, proof the rest). Earlier draft errors fixed before commit: "He has never once said mine" (15:89 says once); "since the chapter about the Suite" (14:105); "left me a paper" (18-C a: the hand unknown to her; now "had my Mondays for three years", E-10); "you did the clasp… in the Suite" (p2/17:160 says he had not worn it; now unknown to her); "this began as a letter I could not leave you" (ch 1 says no such thing; cut); "the eyes they gave me" (no canon; cut); "who you buried" (ruling 28; cut).
 
+## One clause under #142
+
+- 21:55 "the chapter about the girl" (meaning ch 15) is now "the chapter about the floor in the war": ch 5 is titled The Girl and ch 20:27 names it "the chapter about the girl" by the lead's instruction, so ch 21 needed a different handle for ch 15. Shapes and five-gram unchanged in kind (no new shape, no Book 1 gram).
+
 ## Open
 
 - Q2: the writing is "before November 2003" in the header only; the page has "the spring" for Hark's and Andrew's visits and "a year" for how long she has had the finished sentence. If the lead wants the writing placed later or earlier than "a year" after Dec 2002 allows, "I have had that sentence for a year" is the one clause to move.

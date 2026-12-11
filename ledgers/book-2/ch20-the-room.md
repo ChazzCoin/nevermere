@@ -1,6 +1,6 @@
 # Book 2 ch 20 — The Room — continuity sheet
 
-File: `manuscript/book-2-entropy/20-the-room.md`. Prose words: 6076. CANON? flags: 10 on the page (20-J; 20-B a with 20-I a; 20-C a; 20-D a; 20-F a; ruling 16 with 20-I a; 18-E a / 20-E a / M3-6 with 20-G a; the October telling with ch 1:37 and ch 6:89; 20-H a). Ruling 72 (five-gram, normalised) against p2/17, p1/04, p2/19, p2/09, p1/01, p3/04, p2/24, p3/06, p2/08, p2/23: first run 87 22 21 10 3 14 21 12 21 17 (228); after three passes 75 20 0 0 0 0 0 0 0 0 . Every survivor is either a sentence of her own letter (p2/17:140-157, laid on the table and given its floor, ruling 16) or Clay's spoken words of Dec 1 (p1/04:82-92, heard by her). Nothing of Clay's narration survives (§ Ruling 72a).
+File: `manuscript/book-2-entropy/20-the-room.md`. Prose words: 5735 (6076 before #142). CANON? flags: 10 on the page (20-J; 20-B a with 20-I a; 20-C a; 20-D a; 20-F a; ruling 16 with 20-I a; 18-E a / 20-E a / M3-6 with 20-G a; the October telling with ch 1:37 and ch 6:89; 20-H a). Ruling 72 (five-gram, normalised) against p2/17, p1/04, p2/19, p2/09, p1/01, p3/04, p2/24, p3/06, p2/08, p2/23: first run 87 22 21 10 3 14 21 12 21 17 (228); after three passes 75 20 0 0 0 0 0 0 0 0 . Every survivor is either a sentence of her own letter (p2/17:140-157, laid on the table and given its floor, ruling 16) or Clay's spoken words of Dec 1 (p1/04:82-92, heard by her). Nothing of Clay's narration survives (§ Ruling 72a).
 
 ## Confession (one line)
 
@@ -8,19 +8,19 @@ On the ninth of May the room had her in it, one of four, and she says we: she li
 
 ## Dates touched
 
-- **2002-12-01**, before dawn: his telling of the ring night (p1/04:82-92, his words quoted: "just a Wednesday", the ring off the neck, "did not make it a big thing", "neither of them knew"); why the chapter opens there; the close: her hand an inch above the ring (p1/04:129-135), "what the hand knew", one paragraph; "It was not. The room had me in it."
+- **2002-12-01**, before dawn: his telling of the ring night (p1/04:82-92; after #142 only "just a Wednesday" is taken, the rest reported as "the night they handed you the ring", ch 1:111 kept); why the chapter opens there; the close: her hand an inch above the ring (p1/04:129-135), "what the hand knew", one paragraph; "It was not. The room had me in it."
 - **2002-05-06**, the Monday contact (E-16, ruling 70): the house, the two of them, its paper, the night of the Wednesday; no why; the men known by a hull; "I was the one who knew the house"; the son not on the order, "a fact and not a defence"; the exit (the word no, ch 8:57 named) not taken.
 - **2002-05-08**, evening: supper at the Brun table (20-A a); her part (the way in not a door, when the house slept, which floor); the latch of the office's lake window lifted on her way out (20-J, CANON?); the ring from the door, ch 6:65-69 kept and not re-told, "They were this one's. I had just come from lifting a latch."; the exit under the knock: the latch, eleven seconds, counted and not taken.
 - **2002-05-08 to 09**, the night: a hull at the foot of the bank by the pine, three men unnamed; she went first, up the window, held it; the room as p2/19 gives it, in her words (20-B a); Clay asleep on the second floor, not on the order (20-I a); **what she keeps** (20-C a): where they were, how they came to the room, what was done, by which hands, in what order, how long, "I know the lengths. I have never once in this book refused you a count and I am refusing you these"; the exit, the stair ("That is the moment the word is for"); the paper in the open into the bag, the sheet under the clips not read, the wall not found; her one turn from the door: the half sheet on the mother's desk in the block-capital hand of the yellow square, a language she had not been taught, taken before the man at the desk looked down (20-D a); out by the window, the latch left as it fell (20-F a), down the bank by the pine, before light, by water; the leased house a little after four; the paper in the drawer below the yellow square's, "I did not want them together."
 - **2002-05-09**, six: the letter's paragraph (p2/17:140-157) sentence by sentence, each given its floor (ruling 16): at the dock because she always was ("the always was the whole of the plan"); the house wrong "because I had made it wrong"; the kitchen light hers to explain, the hall light kept; sat and knew and did not come up, why (she could not go up into a house she had left by its window four hours before; she waited for him to find it, timed it, the count kept); ten past, he did not run, down the bank his father's way ("something had been handed to you in the night that was heavier than a ring"); her name once in the ordinary voice, "I got out of it because you said my name"; the chair pushed back, kept; the coat, kept, "the last thing I am keeping". "Not one word of it was false."
-- **2002 summer**, one paragraph: the east room most nights, the eggs, the exams, the room under the stairs not entered by him; the house written on Mondays "with one fewer paragraph under it and then two"; the men on the water; August; the paper in the drawer untouched, the leased house visited weekly for clothes.
-- **2002-10** (20-G a, header only), night: down the stair from the east room past his door; the door under the stairs opened from inside the house for the first time since May; Hark in the second chair, "the shape of the waiting", the face "had not changed. Not since a kitchen with a basin in it. Not by a day", the how not asked; his order of things: her name as the first time; "You have something of mine" (the hand his, the square and the half sheet one hand, 18-E a, M3-6); the paper given back unread (20-E a); "You were in this room in May" / "yes", the only time said aloud; the ring (ch 6:89-91 owns it, not re-told); he told her what Clay was (ch 1:37; his words withheld: "a mouth that had more right to tell you than mine"); what else he said: "the house, the people I wrote for, what would come", his to give; nothing of her Mondays and the Bruns (ch 9's, Dec 8), her guess that he knew and let her go; the exit (report him) not taken (20-H a), the third thing kept, the Monday after with the house in paragraphs and "not one word of him" and not what the boy was; out by the door, past his door, down the back way to the leased house, the floor, back before light, the eggs, the bag packed in the week after (ch 1:23).
+- **2002 summer**, one paragraph: his bed most nights (after #142; the east room is the Suite, p2/17:66, p2/24:183), the eggs, the exams, the room under the stairs not entered by him; the house written on Mondays "with one fewer paragraph under it and then two"; the men on the water; August; the paper in the drawer untouched, the leased house visited weekly for clothes.
+- **2002-10** (20-G a, header only), night: down the stair out of his bed, with him asleep behind her (after #142); the door under the stairs opened from inside the house for the first time since May; Hark in the second chair, "the shape of the waiting", the face "had not changed. Not since a kitchen with a basin in it. Not by a day", the how not asked; his order of things: her name as the first time; "You have something of mine" (the hand his, the square and the half sheet one hand, 18-E a, M3-6); the paper given back unread (20-E a); "You were in this room in May" / "yes", the only time said aloud; the ring (ch 6:89-91 owns it, not re-told); he told her what Clay was (ch 1:37; his words withheld: "a mouth that had more right to tell you than mine"); what else he said: "the house, the people I wrote for, what would come", his to give; nothing of her Mondays and the Bruns (ch 9's, Dec 8), her guess that he knew and let her go; the exit (report him) not taken (20-H a), the third thing kept, the Monday after with the house in paragraphs and "not one word of him" and not what the boy was; out by the door, past his door, down the back way to the leased house, the floor, back before light, the eggs, the bag packed in the week after (ch 1:23).
 
 ## Book 1 pages doubled, and the fact each keeps
 
 | Book 1 | How this chapter handles it |
 |---|---|
-| p1/04:82-92 (his telling, Dec 1) | His spoken words quoted in indirect speech ("they handed you the ring the night before ... took it off your father's neck and closed your fingers over it and did not make it a big thing ... neither of them knew ... just a Wednesday"); his "June ... the clasp" not used (ch 6's). Nothing of his narration. |
+| p1/04:82-92 (his telling, Dec 1) | After #142: three words taken ("just a Wednesday"), the rest reported, ch 1:111's promise kept. Before: his spoken words quoted in indirect speech ("they handed you the ring the night before ... took it off your father's neck and closed your fingers over it and did not make it a big thing ... neither of them knew ... just a Wednesday"); his "June ... the clasp" not used (ch 6's). Nothing of his narration. |
 | p1/04:129-135 (the hand above the ring) | One paragraph at the close: what the hand knew; the hand did not come down; she squared the sheets (her own act, ch 6 owns the meaning per ruling 43). His "the way you hold your palm over a fire" not used. |
 | p1/04:56-62 ("You never wear it") | Not touched (ch 1, ch 6). |
 | **p2/17:140-157 (the letter's May 9)** | Every sentence kept as written and given its floor; none made false; none added (ruling 16). The surviving five-grams are these sentences. "I have never told you that I sat there" → "I wrote in the letter that you had never been told I sat there". |
@@ -30,7 +30,7 @@ On the ninth of May the room had her in it, one of four, and she says we: she li
 | p2/19:5-60 (the office on Dec 12) | The room as Book 1 fixes it, in her words after the check (the door under the stairs, the drawing table beneath the window with a sheet clipped to it, the flat drawers, the mother's small desk along the hall wall, two chairs); the sheet not read; the inside wall not noticed; she cannot know Clay went in (§ D) and does not say so ("a room nobody had opened since the ninth of May" is her belief, consistent with p2/19:7-12). Clay's phrases ("on the lake side, through the door under the stairs", "against the inside wall", "a sheet still on it under the clips") caught by the check and reworded. |
 | p2/09:184-185 (the smell, "in May, in my own house") | Not touched; the dead are not described (20-C a). |
 | p2/19:238-248 (the father's sheet on a man) | Not touched; nothing of a sheet's contents. |
-| p1/01:11 ("the morning I found them") | Her side of six only; what he found in the hall she does not describe ("I knew what you would find in the hall"). |
+| p1/01:11 ("the morning I found them") | Her side of six only; what he found she does not describe; after #142 the clause is "the hall light on and the door under the stairs shut, and what was behind that door was mine already" (ruling 70; p2/19:36). |
 | p3/06:186-213 (the ETA still guessing in December) | Kept: nothing in the bag told of a boy; the son not on the order (ruling 45); "if they had, a girl is not what they would have sent me for" is ch 17's; here "nobody who gave the order knew what you were". |
 | p2/24 (Hark's Dec 13 telling) | Not known to her (§ D): "they are his to give you and not mine"; first-draft "you have had from him since" **cut**. |
 
@@ -48,8 +48,8 @@ On the ninth of May the room had her in it, one of four, and she says we: she li
 - **Out by the window before light, by water**; the latch left as it fell (20-F a, CANON? on the page); the leased house "a little after four"; the paper kept in the drawer below the yellow square's, not with it.
 - **Six, as arranged** (20-I a): "the always was the whole of the plan"; she timed his coming out and keeps the count; she got out of the boat because he said her name.
 - **The kitchen light** hers to explain (the mother's habit), **the hall light, the chair, the coat kept** (20-C a: the dead's room is theirs).
-- **The summer**: the east room most nights from the ninth, at his asking (light; no Book 1 page contradicts: ch 1, ch 5:95 "I slept in your bed"); the paper untouched; the leased house weekly for clothes.
-- **October** (20-G a, header): the way in from inside the house, down the stair from the east room; the office door opened by her, from inside, for the first time since May (p2/19:7-12 says only that Clay had not opened it). CANON? folded into the October comment.
+- **The summer**: his bed most nights from the ninth, at his asking (after #142; ch 5:95 "I slept in your bed"; the east room is the Suite and she never slept there before Dec 9, p2/08:33-47, p2/17:73-75, 208); the paper untouched; the leased house weekly for clothes.
+- **October** (20-G a, header): the way in from inside the house, down the stair out of his bed; the office door opened by her, from inside, for the first time since May (p2/19:7-12 says only that Clay had not opened it). CANON? folded into the October comment.
 - **Hark in the second chair**; his face unchanged since the kitchen (ch 16), the how not asked (fenced). He is not named in this chapter ("a man", "he"; ch 6 and ch 12 have named him; here as ch 6 kept him, "the man I had been taught to hate").
 - **The hand is his** (18-E a, M3-6, ruling 67, CANON? on the page): the yellow square and the May paper one hand; he asked for it back and she gave it (20-E a); what it said: never.
 - **"You were in this room in May" / "yes"**: the only time said aloud. Light; her page.
@@ -61,8 +61,8 @@ On the ninth of May the room had her in it, one of four, and she says we: she li
 ## Section D check
 
 - Nothing after Dec 13: p2/19's Dec 12 entry, p2/24's telling, p2/27-28's "a dead girl's letter on his chest" (first draft "the letter is on your chest" **cut**), p3/06, Dec 21: none known or used. "A mouth that had more right to tell you than mine" assumes only that he has been told what he is (index § D: she knows Sophie spoke to him, not what was said).
-- No Clay narration after the pass: p2/19's room phrases and p1/04's hand simile reworded or not used; the survivors are the letter and his spoken words.
-- Clay's spoken lines quoted: p1/04:82-92 (heard). Hers: the letter's sentences (hers, written); "I said yes".
+- No Clay narration after the pass: p2/19's room phrases and p1/04's hand simile reworded or not used; the survivors are the letter and, after #142, his three words "just a Wednesday".
+- Clay's spoken lines quoted: p1/04:82-92 (heard; three words after #142). Hers: the letter's sentences (hers, written); "I said yes".
 - Section E (ruling 105): one letter; "this book" is the letter; nothing of other books.
 - Fences: Sophie, Andrew, Dale, Bishop, Godrick, Royal, Melancholia, the lineage, Hark's survival: absent or refused ("How that could be I will not tell you, since it is not known to me").
 
@@ -196,7 +196,7 @@ Survivors: p2/17, her own letter's sentences for May 9 (p2/17:140-157), laid on 
 
 ## Checks
 
-- Words: 6076 (target 5,000-7,000). Breaks: 9 `---`. H1 in her register. Header with dates and doubles.
+- Words: 5735 after #142 (6076 before; target 5,000-7,000). Breaks: 9 `---`. H1 in her register. Header with dates and doubles.
 - Spine ch 20 order kept (Dec 1 → May 6 → May 8 → the night → six → the summer → October → home → Dec 1). Closing image as the spine: the hand an inch above the ring, now explained.
 - Two-peaks design: the center; the letter not out-sung (ruling 16); the door shut in ch 1, 3, 5, 6 opened once here.
 - Promises paid: ch 1:37 (the room, the man, "told me"); ch 1:23 (the bag "since October"); ch 3:129 (the first sentence "since October"); ch 5:107 ("the door at the end of April"); ch 6:13, 65-69, 87-97 (the door; the autumn room; "the reasons are not this chapter's"); ch 12:39 (the two men in her head not meeting in the office); ch 17:81 (her hands kept to the way in and the paper, per the lead's ruling 70 note); ch 18 (the hand, the second paper, the series); ch 19's "a room I have not yet given you".
@@ -205,6 +205,70 @@ Survivors: p2/17, her own letter's sentences for May 9 (p2/17:140-157), laid on 
 
 - **20-J**: the lake window's latch, lifted at supper. If the lead wants another way in that is not a door, the latch sentences change in three places (the eighth, the night, the hand's list); nothing else does.
 - **The hall light, the chair, the coat**: kept by her on the page (20-C a). If the lead wants any one explained, it is one sentence each at six; the chapter argues against it.
-- **The east room "most nights from the ninth on, since you asked me to"**: light; Book 1 has her in the Suite in December and ch 5:95 in his bed in spring; nothing fixes the summer. Flag if the lead wants her at the leased house that summer.
+- ~~The east room~~ Closed by #142: his bed, not the east room (the east room is the Suite).
 - **The office door opened by her in October from inside**: p2/19:7-12 says Clay did not open it; it does not say nobody did. Flag for the keeper.
 - **Hark unnamed here**: by choice, as ch 6 kept him in the autumn room; ch 12 and 14 have named him. If the lead wants the name once in this chapter, "He was in the second chair" takes it.
+
+
+## Reopen #142 (story-editor #143 review, lead's four, rulings 121 and 122)
+
+Before: 6076 words, 61 paragraphs, 257 sentences; shapes OVER on 11 of 14 (the way 8, That-is openers 9, the thing 10, and I did/do not 5, which is/was 6, the one thing 2, a man/woman who 5, the only 3, I think 4, the kind of 2, said-nothing closer 1); "I" openers 99 (38%); short closes 19 (31%); filters 4.6/1k. After: 5735 words, 59 paragraphs, 248 sentences; every shape under cap; "I" openers 25 (10%); short closes 12 (20%); filters 2.6/1k.
+
+1. **Where she slept (Book 1 contradiction).** The east room is the Artare Suite (p2/17:53, 66; p2/24:183); she slept in his room over the canal (p2/24:173) and went right for the first time on Dec 9 (p2/08:33-47; wardrobe empty p2/17:73-75; Rachel's "Twice" p2/17:208). Fixed at the four places: 20:35 "as the girl in your bed who came down to breakfast"; 20:111 "I slept in your bed most nights from the ninth on"; 20:119 "Down the stair at night in October, out of your bed, in the dark, with you asleep behind me"; 20:151 "Up the stair and into your room, where you had not woken, and I did not lie down beside you." The Suite stays the room that bore her name (the door, the bag in its wardrobe in the week after, ch 1:23, ruling 42).
+2. **Shapes (ruling 119)** reworded line by line, no fact, hour, count, quoted line or exit changed; 20:95's "the way your father came down it" kept (the letter's own sentence, p2/17:152) and "On the way back" kept (literal); "A girl who is always at the dock at six is at the dock at six" kept (the one a-girl-who); "That is the moment the word is for." and "That is the chapter." kept (the two That-is openers). "I said nothing." (20:147) is now "I had found it, and it went nowhere."
+3. **The paper's logistics (20:131).** Now: "the paper was in my coat, since that afternoon I had gone to the leased house and taken it from the drawer for the first time in five months, to bring it to the room where I had found it". The summer paragraph's "Not once did I take it out" is now "Not once that summer did I take it out."
+4. **His words (20:15 against ch 1:111).** Trimmed to the three words, with the promise named: "The first chapter of this book says I will not copy your words, and I am keeping to that, and I am taking three of them here, since this chapter turns on them: just a Wednesday." The ring off the neck, "did not make it a big thing", "neither of them knew" no longer copied. p1/04 five-gram 20 → 1 ("it was just a Wednesday").
+5. **Fix in place.** 20:27 now "the chapter about the girl" (ch 5). 20:93 now "would find the kitchen light off and the hall light on and the door under the stairs shut, and what was behind that door was mine already" (the office, not the hall; ruling 70, p2/19:36). 20:7 "at the end" cut ("I will tell you why that is not a kindness to myself"; paid at the keeping paragraph).
+6. **Ruling 121** applied at 20:141: "I have been told since what you were told, and by whom, and that mouth had more right to tell you than mine, and I will not stand between you and it." The ch 13:77 clause is not done here: ch 13 and its sheet are held by shape-reviser for #151 (noted to the lead); to be applied when the file is released, or by the holder.
+7. **Ruling 122.** "I" openers 99 → 25 by fronting the object or the place ("Down the Limerock without a light.", "The line went unwritten.", "Which floor you slept on, I knew."), by "you have had from me" in place of "I have told you" where the sentence was a callback, and by merging. Short closes 19 → 12: "Then the door." and "The night." folded into their paragraphs; 20:25 and 20:77 closes lengthened. Filters 4.6 → 2.6 /1k.
+8. Kept: the office inventory at 20:53 (p2/19:26-32 item by item, "Two chairs."; the one bent lift the story-editor placed under the line), lightly reworded at the door clause only.
+
+### Shapes run after #142 (pasted)
+
+```
+== manuscript/book-2-entropy/20-the-room.md  (5,735 prose words)
+  ok   the way                                 2   0.35/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.35/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.35/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.17/1k  (cap 0.3)
+  ok   I think                                 1   0.17/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+### prose-stats run after #142 (pasted)
+
+```
+== manuscript/book-2-entropy/20-the-room.md  (5,735 prose words, 59 paragraphs, 248 sentences)
+  sentence length: mean 23.1  median 11  sd 28.0   <=5 words 75 (30%)   >=35 words 56
+  sentence openers (top 5): The 38, I 25, You 21, It 19, He 14   [guide: no opener above ~25% of sentences]
+  dialogue share: 0% of characters
+  paragraphs ending on a sentence of <=6 words: 12 (20%)   [guide: under 25%; past that the aphoristic close is a tic]
+  -ly adverbs: 1.6/1k   filter verbs (I saw/felt/knew...): 2.6/1k   [guides: adverbs under 4; filters under 3]
+  "not X but Y" frames: 0   triads (a, b and c): 4   rhetorical questions in narration: 0
+  hedges (a little, almost, something like, a kind of, somehow, perhaps, rather): 0.7/1k   [guide: under 2]
+  italics: 0   em dashes: 0   semicolons: 0   exclamation marks: 0
+  uncommon words used 4+ times: chapter 23, before 19, because 14, keeping 11, window 11, nobody 10, mother's 10, drawer 10, stayed 9, kitchen 8, always 8, behind 8, inside 7, letter 7, without 7
+```
+
+### Ruling 72a rerun after #142 (`.claude/scratch/ch20-72rerun4.txt`)
+
+- manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 72
+- manuscript/part-1-whos-the-girl/04-dec-01-bedroom.md 1
+- manuscript/part-2-death-of-the-first-crusade/19-dec-12-the-room-behind-the-wall.md 0
+- manuscript/part-2-death-of-the-first-crusade/09-dec-10-the-smith-house.md 0
+- manuscript/part-1-whos-the-girl/01-dec-01-cold-open.md 0
+- manuscript/part-3-forever-in-time/04-dec-15-flat-rock-village.md 0
+- manuscript/part-2-death-of-the-first-crusade/24-dec-13-the-telling.md 0
+- manuscript/part-3-forever-in-time/06-dec-16-the-white-room.md 0
+- manuscript/part-2-death-of-the-first-crusade/08-dec-09-the-artare-suite.md 0
+- manuscript/part-2-death-of-the-first-crusade/23-dec-13-the-front-room.md 0
+
+p2/17 72 (was 75): the letter's own sentences (p2/17:140-157), unchanged. p1/04 1 (was 20): "it was just a Wednesday", his three words, kept on purpose. All other pages 0. No new gram.
