@@ -108,3 +108,31 @@ Survivors, all exempt: the ten grams of "I was not in a place in my life where I
 - **The Monday line's exact words** ("A boy on the dam above the Park. At night. Alone."): 19-C a as recommended; E-1 texture.
 - **The coat**: left alone as 19-D (a); "not mine, and nothing more".
 - The likeness paragraph is the chapter's fence edge (ruling 29, index § E-6): a way of sitting, no face, no "he is". Reviewer to confirm.
+
+## Reopen #140 (lead, 2026-12-10, from story-editor review #141; ruling 119)
+
+- (1) **Who asked.** p1/10:153-160: she asked "What are you doing?" and Clay answered "Listening". 19:39-45, the header and the CANON? comment now have it so: she put her light under her own chin "so that the shape could see what had come in under its dam, a girl and not a hull", then asked; his one word came "down the height of the dam in the dark"; "Neither of us laughed." His "Listening" is now the first sign of the waiting at 19:53 ("You had said listening, and that was the first sign").
+- (2) **Bent lifts counted honestly: six in the first draft**, all of p1/10:151-180 pronoun-swapped, which the sheet above wrongly counted as 0 after the five-gram pass (the gate catches words, not frames). Named: (a) "I brought the boat in beneath the spillway. Too near ... I killed the engine ... and I looked up" (p1/10:150-154); (b) "I had mine under my chin" (p1/10:154); (c) "I made a line fast to the iron pin ... I went up it ... I came out on the lip ... I sat down beside you, a stranger, my legs over the drop, and listened" (p1/10:162-166); (d) "You asked no name of me ... Yours went unasked" (p1/10:168-169); (e) "I took it out and tore it and put half in your hand, asking nothing first" (p1/10:170-173); (f) "I turned my head. You will have it as the first time I looked at you" (p1/10:179). Each re-seen from her side with the page closed: the pull learned through the tiller and the engine shut down because it would have fought the pull; the light under her own chin as a choice made before deciding; the knot from a kitchen, the wet steps counted (the fourth, the ninth), the sound changing above the fall, the place chosen an arm's length off, "I let the water have my ears"; "No name went between us, either way"; the bread broken over her knee without looking, the larger piece held out sideways into the dark, his hand finding it; her eyes taken off the water for the first time since the tiller. **Bent lifts after: 0** beyond the kept spoken lines. The two named echoes not used.
+- (3) 19:19 "the one of the four I have left to finish" was Clay's private count (p2/05:229-231, § D). Now "one I have left to finish".
+- **Ruling 119 (sentence shapes)**: first run OVER on nine shapes (the way 8, That is/was 7, the thing 6, and I did not 5, which is/was 7, a man/woman who 5, the only 2, as if 3, I think 3, which is to say 1). Every OVER reworded; run after:
+
+```
+== manuscript/book-2-entropy/19-the-dam.md  (4,681 prose words)
+  ok   the way                                 0   0.00/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.21/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        0   0.00/1k  (cap 0.5)
+  ok   which is/was                            1   0.21/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+- "Thirty feet" (introduced in the rewrite) removed again (ch 3 sheet: not restated).
+- Prose words after: 4681. Five-gram rerun (`.claude/scratch/ch19-72rerun3.txt`): 10 0 0 0 0 0 0 1 0 0 ; survivors her own Dec 3 spoken line only.
