@@ -42,7 +42,7 @@ I told you I asked three people what the tune was and none of them knew, and I h
 
 ---
 
-The city came down after that like a thing with its first piece out. I will not give you every day of it. I do not have every day of it. I have what I saw from the step and the window and the street between them, the whole of the city I was let into by then, and I am going to give you that in the order I have it, and it is not the order of days.
+After that the city was a thing with its first piece out, and it came down. I will not give you every day of it. I do not have every day of it. I have what I saw from the step and the window and the street between them, the whole of the city I was let into by then, and I am going to give you that in the order I have it, and it is not the order of days.
 
 The table's houses went dark. The big houses on the water, where the dance had been, where the lit boats had gone in: no lamps in them at dusk, one night, and then every night. I do not know where the families went. Some of them went out onto the water in the boats with two men to row them and did not come back, and where they went I do not know, and nobody does, and I will not put a place on it to make it easier.
 
@@ -68,7 +68,7 @@ It said it now. After the wall. On a paper, on the doors of the big houses that 
 
 One word, under the old words. The city was protected, it still said, and under that it said the other.
 
-I had not heard the word before. I heard it again in the first week of December, from the same kind of people about the same kind of thing, and I knew it before they had finished saying it. I will not put it down here. I have given you the one word of that city I said I would give, and this is not it, and there is a better reason: the city that says it is already gone, and the word is how you know.
+I had not heard the word before. I heard it again in the first week of December, from the same kind of people about the same kind of thing, and I knew it before they had finished saying it. I will not put it down here. I have given you the word of that city I said I would give, and this is not it, and there is a better reason: the city that says it is already gone, and the word is how you know.
 
 I did not read it as a lie. I want to say that about it, and then I will leave the word where it was. The table had told the city it was protected, twice, and that had been a lie both times, and I had known it was a lie from the leaves on the landing. This was not a lie. It was the first true thing the table said and the last thing it said, and it was the city saying, in the one voice it had, that there was no city. I stood on the step and read it and understood that the people who had decided things for the whole of my life in that place had nothing left to decide, and had said so, in one word, too late for it to be anything but what it was.
 
@@ -136,6 +136,6 @@ The woman with the lamp was at the window with the match box in her hand. She di
 
 The woman who carried me said nothing to that. She put her hand on the back of my chair, empty, as she went past it, which she did not often do, and went up.
 
-I sat on the stairs with the lamp red below me. The water was loud outside. It had been loud for weeks, since the wall, and I had got used to it, and that night I heard it again like the first time: water with nothing to turn it, loud in a street that had never heard it, to a house with a lamp in the window so that it could be found.
+I sat on the stairs with the lamp red below me. The water was loud outside. It had been loud for weeks, since the wall, and I had got used to it, and that night I heard it again and it was the first night's sound: water with nothing to turn it, loud in a street that had never heard it, to a house with a lamp in the window so that it could be found.
 
 The woman with the lamp stood at the window and looked out at the dark where the water was, with the lamp beside her, red on her face, and did not move, and I did not move, and that is where I am leaving the two of us tonight, because the next part has her name in it, and the other's, and after that I do not use them again, and I would like one more night before I do.

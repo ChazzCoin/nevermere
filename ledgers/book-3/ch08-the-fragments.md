@@ -206,3 +206,26 @@ After:
 ```
 
 Kept over cap: none.
+
+## Reopen (2026-12-10, shape-reviser, #152 after the #154 spot check)
+
+Fixed tools/shapes.py (case-insensitive, swaps counted): the one <noun> 1 (0.33/1k) over. 8:71 'the one word of that city I said I would give' to 'the word of that city I said I would give' (the promise was one word; claim kept). Like-swaps from the first pass undone: 8:45 'came down like a thing with its first piece out' to 'the city was a thing with its first piece out, and it came down' (plain metaphor); 8:139 'heard it again like the first time' to 'heard it again and it was the first night's sound'. No swaps; subjects and claims kept. 3,053 to 3,057 words.
+```
+== manuscript/book-3-silence/08-the-fragments.md  (3,057 prose words)
+  ok   the way                                 1   0.33/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.33/1k  (cap 0.5)
+  ok   the thing                               1   0.33/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.33/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.33/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    0   0.00/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
