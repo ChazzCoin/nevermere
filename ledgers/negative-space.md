@@ -1290,24 +1290,24 @@ Existing rows in ledgers/negative-space.md this chapter settles (grep): line 389
 Existing tentative rows in ledgers/negative-space.md and what this chapter settles:
 - Line 497 "Lamar, Sun night to 4:30 a.m. | Not placed; in Clay's bed when he sleeps": settles the hours (up "a little after three", manuscript/book-2-entropy/10-the-last-real-day.md:25; downstairs an hour and a quarter; lay clothed on the quilt, manuscript/book-2-entropy/10-the-last-real-day.md:27). Her side "not warm" fits.
 - Line 498 "Lamar's boat | Not mentioned Dec 9": not touched (she rides the Fon Brun, manuscript/book-2-entropy/10-the-last-real-day.md:49-55); stays tentative.
-- Line 500 "Lamar, the Monday "project meeting"": settles that no Monday contact took place (10-A, manuscript/book-2-entropy/10-the-last-real-day.md:195, CANON?) and why: the Mondays ended Saturday (manuscript/book-2-entropy/10-the-last-real-day.md:33). Stays tentative until ruled.
-- Line 509 "The Board's launches and the Pinkers | "Somewhere"; not seen at five": chapter says no hull on the water at the run (manuscript/book-2-entropy/10-the-last-real-day.md:55); and "no one else on the water as far as I could see" at the dock (manuscript/book-2-entropy/10-the-last-real-day.md:95).
-- Line 511 "The drive-in's other eight boats": chapter confirms nine boats "that were not ours" (manuscript/book-2-entropy/10-the-last-real-day.md:199); who still unstated.
-- Line 521 "The Rabbit Island man; the Rock Cafe man": settles "knew her": she gave her name the first winter (manuscript/book-2-entropy/10-the-last-real-day.md:127); Rabbit Island man never knew her name (manuscript/book-2-entropy/10-the-last-real-day.md:65). Status "confirmed (Book 2, ch10)".
+- Line 500 "Lamar, the Monday "project meeting"": settles that no Monday contact took place (10-A, manuscript/book-2-entropy/10-the-last-real-day.md:197, CANON?) and why: the Mondays ended Saturday (manuscript/book-2-entropy/10-the-last-real-day.md:33). Stays tentative until ruled.
+- Line 509 "The Board's launches and the Pinkers | "Somewhere"; not seen at five": chapter says no hull on the water at the run (manuscript/book-2-entropy/10-the-last-real-day.md:55); and "no one else on the water as far as I could see" at the dock (manuscript/book-2-entropy/10-the-last-real-day.md:97).
+- Line 511 "The drive-in's other eight boats": chapter confirms nine boats "that were not ours" (manuscript/book-2-entropy/10-the-last-real-day.md:201); who still unstated.
+- Line 521 "The Rabbit Island man; the Rock Cafe man": settles "knew her": she gave her name the first winter (manuscript/book-2-entropy/10-the-last-real-day.md:129); Rabbit Island man never knew her name (manuscript/book-2-entropy/10-the-last-real-day.md:67). Status "confirmed (Book 2, ch10)".
 
 | Character | Location | Activity | With | Hint / payoff link | Status |
 |---|---|---|---|---|---|
 | Lamar | p2/05:69-78 (not in bed, mugs, key) | Up from a little after three; barefoot downstairs an hour and a quarter; balcony laid, mugs poured, key in coat (manuscript/book-2-entropy/10-the-last-real-day.md:25) | Alone | line 497 | confirmed (Book 2, ch10) |
 | Lamar | p2/05:26-35 | Lay clothed on the quilt, palm on his chest, waited (manuscript/book-2-entropy/10-the-last-real-day.md:27) | Clay | | confirmed (Book 2, ch10) |
 | Lamar | p2/05:97-107 | Stood in cabin door with mug to watch his hands; did not time the run (manuscript/book-2-entropy/10-the-last-real-day.md:51-53) | Clay | | confirmed (Book 2, ch10) |
-| Lamar | p2/05:151-166 (the man, "Brun") | Gave the island man no name; came alone on earlier mornings (manuscript/book-2-entropy/10-the-last-real-day.md:65) | Rabbit Island man | line 521 | confirmed (Book 2, ch10) |
-| Lamar | p2/06:116-119 ("Miss Artare") | Sat alone at the Rock's corner table on earlier mornings; gave her name the first winter (manuscript/book-2-entropy/10-the-last-real-day.md:127) | Rock owner | line 521 | confirmed (Book 2, ch10) |
-| Lamar | p2/06:156-164 (money under cup) | Left more than the morning cost because she was not coming back and had no other way to say it (manuscript/book-2-entropy/10-the-last-real-day.md:137) | Rock owner | | confirmed (Book 2, ch10) |
-| Lamar | p2/07:60-85 (Bridgewater) | Sat on Bridgewater sand alone once "in my first month on this water, before the dam", watched lights, picked out one light on one dock, did not know whose (manuscript/book-2-entropy/10-the-last-real-day.md:161) | Alone | dam summer 1999 (p1/10:170-187 per sheet) | confirmed (Book 2, ch10) |
-| Lamar | p2/07:183-199 (lamp) | Knew which window all afternoon and waited for the first light (manuscript/book-2-entropy/10-the-last-real-day.md:179) | Clay | | confirmed (Book 2, ch10) |
-| Lamar | p2/07:126-142 | "Don't sell the house" was the letter's line, written two nights before (manuscript/book-2-entropy/10-the-last-real-day.md:171) | Clay | p2/17:131-135 | confirmed (Book 2, ch10) |
-| Lamar | p2/08:28-49 | Landing: one line, "I went right" (manuscript/book-2-entropy/10-the-last-real-day.md:205) | Clay | ch 6 | confirmed (Book 2, ch10) |
-| ETA / the orderers | Not on the page Dec 9 | Gave orders on Sat Dec 7; did not know of her Sunday; treat her as working (manuscript/book-2-entropy/10-the-last-real-day.md:189) | Lamar | bible/eta.md E-7, E-8 (per manuscript/book-2-entropy/10-the-last-real-day.md:195) | tentative; who watched and from where is not on the page |
+| Lamar | p2/05:151-166 (the man, "Brun") | Gave the island man no name; came alone on earlier mornings (manuscript/book-2-entropy/10-the-last-real-day.md:67) | Rabbit Island man | line 521 | confirmed (Book 2, ch10) |
+| Lamar | p2/06:116-119 ("Miss Artare") | Sat alone at the Rock's corner table on earlier mornings; gave her name the first winter (manuscript/book-2-entropy/10-the-last-real-day.md:129) | Rock owner | line 521 | confirmed (Book 2, ch10) |
+| Lamar | p2/06:156-164 (money under cup) | Left more than the morning cost because she was not coming back and had no other way to say it (manuscript/book-2-entropy/10-the-last-real-day.md:139) | Rock owner | | confirmed (Book 2, ch10) |
+| Lamar | p2/07:60-85 (Bridgewater) | Sat on Bridgewater sand alone once "in my first month on this water, before the dam", watched lights, picked out one light on one dock, did not know whose (manuscript/book-2-entropy/10-the-last-real-day.md:163) | Alone | dam summer 1999 (p1/10:170-187 per sheet) | confirmed (Book 2, ch10) |
+| Lamar | p2/07:183-199 (lamp) | Knew which window all afternoon and waited for the first light (manuscript/book-2-entropy/10-the-last-real-day.md:181) | Clay | | confirmed (Book 2, ch10) |
+| Lamar | p2/07:126-142 | "Don't sell the house" was the letter's line, written two nights before (manuscript/book-2-entropy/10-the-last-real-day.md:173) | Clay | p2/17:131-135 | confirmed (Book 2, ch10) |
+| Lamar | p2/08:28-49 | Landing: one line, "I went right" (manuscript/book-2-entropy/10-the-last-real-day.md:207) | Clay | ch 6 | confirmed (Book 2, ch10) |
+| ETA / the orderers | Not on the page Dec 9 | Gave orders on Sat Dec 7; did not know of her Sunday; treat her as working (manuscript/book-2-entropy/10-the-last-real-day.md:191) | Lamar | bible/eta.md E-7, E-8 (per manuscript/book-2-entropy/10-the-last-real-day.md:197) | tentative; who watched and from where is not on the page |
 
 #### Book 3 ch 1, *Two Walls*
 
@@ -1441,7 +1441,7 @@ No existing tentative row in ledgers/negative-space.md for Sylvie/Lamar's past (
 | Character | Location | Activity | With | Hint / payoff link | Status |
 |---|---|---|---|---|---|
 | Lamar (as Sylvie) | The valley house, lower farm, about 1779 | Orphaned, buries family, thirteen days alone: manuscript/book-2-entropy/15-sylvie.md:17-47 | Mother, baby, lower-farm woman | On the page: p1/04:117-118 ("Some things you're supposed to wait for"); p1/11:161-163 ("I have some experience with things feeling over") | confirmed (Book 2, ch15) |
-| Lamar | The house, four days | Tested with a watch by Andrew; named the word "Wait": manuscript/book-2-entropy/15-sylvie.md:49-127 | Andrew (alone) | p1/04:118 | confirmed (Book 2, ch15) |
+| Lamar | The house, four days | Tested with a watch by Andrew; named the word "Wait": manuscript/book-2-entropy/15-sylvie.md:49-129 | Andrew (alone) | p1/04:118 | confirmed (Book 2, ch15) |
 | Lamar | The river valley, summer age eleven | Field care learned from the lower-farm woman: manuscript/book-2-entropy/15-sylvie.md:31 | The woman | p2/10:146 (the dock, "harder than that") | confirmed (Book 2, ch15) |
 
 #### Book 2 ch 16, *The Dose*
@@ -1569,9 +1569,9 @@ Facts the Book 2 chapters 1-4 state that Book 1, the bible and the rulings do no
 
 #### Book 2 ch 10, *The Last Real Day*
 
-- manuscript/book-2-entropy/10-the-last-real-day.md:191 `CANON? 10-B (a)`: the open day was also cover. An ETA agent seen all day with the boy she was ordered to deliver reads as working her order; no one moves on him while she has him. Admitted once, flatly. New canon: the order to deliver Clay "alone and alive" to "a place and an hour, before the Park Walk", given Saturday (manuscript/book-2-entropy/10-the-last-real-day.md:189); the ETA did not know of Hark's Sunday (comment cites ruling 45, bible/eta.md E-7, E-8).
-- manuscript/book-2-entropy/10-the-last-real-day.md:195 `CANON? 10-A (a)`: no Monday contact on Dec 9; the Dec 7 orders ended the Mondays; next contact is the delivery; no new hour or meeting.
-- Other new canon-level statements without a flag (per sheet "No flag"): the woman at the lintel in a kitchen "a long time ago" (manuscript/book-2-entropy/10-the-last-real-day.md:63); Lamar alone on Bridgewater sand in her first month, before the dam (manuscript/book-2-entropy/10-the-last-real-day.md:161); owner learned her name the first winter (manuscript/book-2-entropy/10-the-last-real-day.md:127); "the man who made me" distinct from "the man who gave me the thing in my coat" (manuscript/book-2-entropy/10-the-last-real-day.md:87); "more houses than I will tell you yet" (manuscript/book-2-entropy/10-the-last-real-day.md:63).
+- manuscript/book-2-entropy/10-the-last-real-day.md:193 `CANON? 10-B (a)`: the open day was also cover. An ETA agent seen all day with the boy she was ordered to deliver reads as working her order; no one moves on him while she has him. Admitted once, flatly. New canon: the order to deliver Clay "alone and alive" to "a place and an hour, before the Park Walk", given Saturday (manuscript/book-2-entropy/10-the-last-real-day.md:191); the ETA did not know of Hark's Sunday (comment cites ruling 45, bible/eta.md E-7, E-8).
+- manuscript/book-2-entropy/10-the-last-real-day.md:197 `CANON? 10-A (a)`: no Monday contact on Dec 9; the Dec 7 orders ended the Mondays; next contact is the delivery; no new hour or meeting.
+- Other new canon-level statements without a flag (per sheet "No flag"): the woman at the lintel in a kitchen "a long time ago" (manuscript/book-2-entropy/10-the-last-real-day.md:63); Lamar alone on Bridgewater sand in her first month, before the dam (manuscript/book-2-entropy/10-the-last-real-day.md:163); owner learned her name the first winter (manuscript/book-2-entropy/10-the-last-real-day.md:129); "the man who made me" distinct from "the man who gave me the thing in my coat" (manuscript/book-2-entropy/10-the-last-real-day.md:89); "more houses than I will tell you yet" (manuscript/book-2-entropy/10-the-last-real-day.md:63).
 
 #### Book 3 ch 1, *Two Walls*
 
@@ -1728,8 +1728,8 @@ Unflagged new canon-level facts:
 
 - manuscript/book-2-entropy/15-sylvie.md:33 CANON? 15-D: lintel woman of ch 10:63 is the lower-farm woman, unnamed, who taught the leg-tie and left over the ridge ahead of the second army; 15-E (light): father with soldiers in spring (side unsaid), mother and baby of the sickness, she buried them.
 - manuscript/book-2-entropy/15-sylvie.md:1 header CANON? M3-1 (ruling 62): born about 1767, found about twelve, about 1779.
-- manuscript/book-2-entropy/15-sylvie.md:77 CANON? 15-B (a): her gift is her sense of time, durations to the minute, tested by Andrew with a pocket watch over four days; 15-A (a): Andrew alone.
-- Unflagged canon-level: birth name Sylvie Shaman (manuscript/book-2-entropy/15-sylvie.md:13); Andrew came "a little after the middle of the thirteenth day" (manuscript/book-2-entropy/15-sylvie.md:49); he wrote down what she said (manuscript/book-2-entropy/15-sylvie.md:45); Andrew is the one who bent on Dec 13 (manuscript/book-2-entropy/15-sylvie.md:55); the company is called Born Curious, told by Andrew (manuscript/book-2-entropy/15-sylvie.md:93); the company gave her the name Lamar (manuscript/book-2-entropy/15-sylvie.md:93, "the one you knew"); "Wait" given as a name, not an order (manuscript/book-2-entropy/15-sylvie.md:121); she does not know her birthday (manuscript/book-2-entropy/15-sylvie.md:17).
+- manuscript/book-2-entropy/15-sylvie.md:79 CANON? 15-B (a): her gift is her sense of time, durations to the minute, tested by Andrew with a pocket watch over four days; 15-A (a): Andrew alone.
+- Unflagged canon-level: birth name Sylvie Shaman (manuscript/book-2-entropy/15-sylvie.md:13); Andrew came "a little after the middle of the thirteenth day" (manuscript/book-2-entropy/15-sylvie.md:49); he wrote down what she said (manuscript/book-2-entropy/15-sylvie.md:45); Andrew is the one who bent on Dec 13 (manuscript/book-2-entropy/15-sylvie.md:55); the company is called Born Curious, told by Andrew (manuscript/book-2-entropy/15-sylvie.md:95); the company gave her the name Lamar (manuscript/book-2-entropy/15-sylvie.md:95, "the one you knew"); "Wait" given as a name, not an order (manuscript/book-2-entropy/15-sylvie.md:123); she does not know her birthday (manuscript/book-2-entropy/15-sylvie.md:17).
 
 #### Book 2 ch 16, *The Dose*
 
