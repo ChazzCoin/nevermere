@@ -159,3 +159,26 @@ After:
 ```
 
 Kept over cap: none.
+
+## Reopen (2026-12-10, shape-reviser, #153 after the #154 spot check)
+
+Fixed tool: a girl/woman who|with 3 (0.66/1k), the one <noun> 4 (0.88/1k) over. 16:51 'A girl who answers wrong on purpose for a year is sent' to 'Answer wrong on purpose for a year and you are sent'; 16:61 'a man who would not' to 'the man who never did'; 16:113 'A woman with her hands in a basin' kept (the closing tableau). 16:9 'the one part of it I cannot give you' to 'the years, of all of it, are what I cannot give you'; 16:47 'the one person in a town' to 'in any town, the person'; 16:91 'the one person I would have told' to 'who I would have told, and nobody else'; 16:75 'I found the one person in that town ... and he was you' kept (the payoff). Like-swaps from the first pass undone: 16:43 'made for it like a boat for water' to 'made for it, a boat for water'; 16:61 'read a face like a page' to 'read a face with the reading he gave a page'. No swaps; claims kept. 4,536 to 4,538 words.
+```
+== manuscript/book-2-entropy/16-the-dose.md  (4,538 prose words)
+  ok   the way                                 2   0.44/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.44/1k  (cap 0.5)
+  ok   the thing                               1   0.22/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.44/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.22/1k  (cap 0.3)
+  ok   the only                                1   0.22/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               1   0.22/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.22/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              2   0.44/1k  (cap 1.5)
+  ok   as if                                   1   0.22/1k  (cap 0.3)
+  ok   I think                                 1   0.22/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
