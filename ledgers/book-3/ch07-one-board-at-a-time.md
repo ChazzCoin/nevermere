@@ -143,3 +143,44 @@ replaced by "Here is ..." or a plain verb); none was a quoted line. Survivors: n
 
 ## Reopen #97 (2026-12-10, silence-drafter-2, lead's rulings 100-101)
 (1) Names: nameless as ch 6 (ruling 100): the 7 Aretha and 8 Alicia in prose replaced by "the woman who carried me", "the woman with the lamp", "the other", "the one". (2) Ruling 101 amends 82: the table's word is not said while the city stands (p3/27:155-156 literal); the third board is now the girl's death and the table saying nothing at all, "the third wrong thing ... the first time the table had not held itself straight"; the paper on the doors with the word and the sentence "the people on this water who said it in December said it in the same voice" are cut; one forward pointer ("I will come to what it said, when it was too late to say anything"); *protected* stays as the table's word (ruling 86). (3) 07:91 "the city had no other way to come by" cut; "They came by water" alone. Five-gram rerun against p3/27, p1/20, p1/19, p2/24: 0 / 0 / 0 / 0. Prose words after: 3,541.
+
+## Shape pass (2026-12-10, shape-reviser, #149)
+Under `voice/sentence-shapes.md`. No fact, date, count, name or told line changed: "It means they have said so", "That is what they do when they are frightened. They put the dresses on." (Aretha's, the chapter's one "That is" opener), "It has started on the water", "She has found it", "The landing is not swept", "The man with the boat is not at the landing" all untouched; 7:45's promise of the one word (ch 8 points at it) kept with "the only word of that city I will give you", the second "the only" in that sentence now "no other came across with me". The one-wrong-thing phrase kept once, at the floor (7:139); 7:11 now quotes ch 1 as revised ("the wrong thing in a room is how it starts") and 7:117 says "the wrong thing in a room by myself". "the way" kept at 7:107 (a person who has stopped looking at you) and 7:137 (something you are going to have to pick up). "the thing" kept once, 7:113 "she was the thing in the room I knew". "and I did not" kept once, 7:101, the callback to ch 5:131. Both "said nothing." closers reworded (7:59 "She stood.", 7:127 "From the table, nothing."). Prose words 3,541 → 3473.
+
+Before:
+```
+== manuscript/book-3-silence/07-one-board-at-a-time.md (HEAD)  (3,541 prose words)
+  OVER the way                                14   3.95/1k  (cap 0.6)
+  OVER That is / That was opener               7   1.98/1k  (cap 0.5)
+  OVER the thing                               9   2.54/1k  (cap 0.4)
+  OVER and I did/do not                        4   1.13/1k  (cap 0.5)
+  OVER which is/was                            4   1.13/1k  (cap 0.4)
+  OVER the one thing/wrong                     2   0.56/1k  (cap 0.2)
+  OVER a man/woman who|with                    2   0.56/1k  (cap 0.3)
+  OVER the only                                3   0.85/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  OVER and stopped/stayed/said nothing.        2   0.56/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-3-silence/07-one-board-at-a-time.md  (3,473 prose words)
+  ok   the way                                 2   0.58/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.29/1k  (cap 0.5)
+  ok   the thing                               1   0.29/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.29/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.29/1k  (cap 0.3)
+  ok   the only                                1   0.29/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none by the tool; "The one wrong thing in that room" at 7:139 is the device, once.
