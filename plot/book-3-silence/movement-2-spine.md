@@ -686,6 +686,8 @@ years and the next morning is the first of December. CANON? texture. Movement II
 
 > **Lead ruling 108 (2026-12-10) amends P-21 and M2-12:** she comes out of the thing in the Captive Mind chamber under Flat Rock (p3/29:85-88; objects.md:134-137), unknown to her and undescribed, and leaves by the vent through the rock wall, Clay's "hole in a mountain"; the metal door is not hers. The chalk mark is Laurel's bird's-foot, "something like *still here*" (p3/29:217-220); ch 13 agrees with that page. Rulings in the crew folder `files/R1-rulings.md`.
 
+> **Lead ruling 112:** "this water" in her mouth is the city of 1998; she knows the house years were on this lake before the city, and ch 11 says it once at the fog. Drafters of ch 12-21 do not remark it again.
+
 ## Proposed canon (CANON? for the lead; the canon-editor writes what is ruled into `bible/`)
 
 Numbering continues from Movement I. Each is the smallest reversible choice.
