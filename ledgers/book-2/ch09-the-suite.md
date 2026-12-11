@@ -178,3 +178,44 @@ manuscript/part-2-death-of-the-first-crusade/17-dec-12-the-letter.md 3
    safest place on this water
    wrong about one thing X
 ```
+
+## Shape pass (2026-12-10, shape-reviser, #151)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or told line changed: the four lines at five (in indirect speech as before), "Hark.", "what will the next one say?", Hark's terms as he said them ("He said the only way to take the order out of the house was for the agent holding it to be dead where it could be seen", kept, the chapter's one "the only"), the wink, the letter signed Saturday, one pin, something after two, eleven minutes, "How is she" / "Good". Pointed lines kept in fact: 9:15 (the hem, the thumb), 9:57 (the line about the house, the pen on the full stop), 9:79-93 (the reports and the file; "How he had them he did not say. I asked nothing."; the question), 9:103 (the older face, the fifteenth chapter's), 9:105 (the thing put in her hand, "told me what it would do and when, and I closed my hand on it"). "the way" kept at 9:45 ("the way my hands do things") and 9:131 ("the way a person goes who means the bed to be all right about it"). "That is" openers kept at 9:53 ("That was the whole of the plan") and 9:155 ("That is all of it. A woman who has chosen can sleep.", also the one "a woman who"). "the thing" kept at 9:137 (what she had been waiting for). "and I did not" kept at 9:129 and 9:155 ("and I did not dream"). Prose words 4,678 → 4613.
+
+Before:
+```
+== manuscript/book-2-entropy/09-the-suite.md (HEAD)  (4,678 prose words)
+  OVER the way                                12   2.57/1k  (cap 0.6)
+  OVER That is / That was opener               5   1.07/1k  (cap 0.5)
+  OVER the thing                               4   0.86/1k  (cap 0.4)
+  OVER and I did/do not                        8   1.71/1k  (cap 0.5)
+  OVER which is/was                            6   1.28/1k  (cap 0.4)
+  OVER the one thing/wrong                     3   0.64/1k  (cap 0.2)
+  OVER a man/woman who|with                    5   1.07/1k  (cap 0.3)
+  OVER the only                                4   0.86/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/09-the-suite.md  (4,613 prose words)
+  ok   the way                                 2   0.43/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.43/1k  (cap 0.5)
+  ok   the thing                               1   0.22/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.43/1k  (cap 0.5)
+  ok   which is/was                            1   0.22/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.22/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
