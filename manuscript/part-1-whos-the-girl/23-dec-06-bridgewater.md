@@ -4,7 +4,7 @@
 
 ---
 
-The game. I do not keep football the way I keep rooms.
+The game. I keep rooms. I do not keep football.
 
 ---
 
@@ -12,10 +12,10 @@ The lake first, because you cross it.
 
 Out of our canal mouth the water opens, and in December at six
 o'clock it is black and absolutely flat, and the stadium on its
-hill is the only lit thing on the far shore, four towers of white
+hill is lit and nothing else on the far shore is, four towers of white
 light standing up out of the dark with the granite bowl between
 them going gold at the rim. Every boat in the Park was on the
-water — game night is the one night the Board lets its own curfew
+water — on game night, and on no other, the Board lets its own curfew
 go, by its own say-so, lit and escorted, with the grey launches in
 among us to see that we went where we had been let go to — and
 every boat had its running lights on, and the lake from
@@ -50,7 +50,7 @@ useless. They are doing a different job.
 
 The school's game dock is wood.
 
-It is not the senior dock, which is stone. The game dock is the old one, older than
+It is not the stone senior dock. The game dock is the old one, older than
 the apron, a run of black timber piers on the stadium side of the
 hill that the school keeps for game nights and nothing else, and on
 a game night there are so many boats on it that the last hundred
@@ -63,8 +63,8 @@ Then the path.
 
 Lanterns on posts, up the hill through the pines, and the lights
 got brighter as you climbed, and the band got louder, and the
-crowd got louder, in that order, every time, and it is the one
-place in the Park where the louder it gets the less afraid I am. Pete was ahead of us. Pete is always ahead of us on that path.
+crowd got louder, in that order, every time, and nowhere
+else in the Park do I get less afraid the louder it gets. Pete was ahead of us. Pete is always ahead of us on that path.
 People made room for him without looking to see who it was they
 were making room for, and then looked, and said his name, and he
 said theirs back, every one, the whole way up. Captain of Laurel
@@ -120,8 +120,8 @@ numbers on houses on a street he has been given an address on.
 
 I went past them with my face. Lamar went past with hers. Pete
 went past with his arms up, already shouting to someone inside,
-and the men in the long coats read him the way they read the rest
-of us, for a second, and let him go.
+and the men in the long coats gave him the second they gave the rest
+of us, and let him go.
 
 I took it, Friday, as men off a train learning a town.
 
@@ -131,7 +131,7 @@ The stadium.
 
 You know it, or you know ones like it, if you are who I think you
 are. The old men who built our schools built the stadiums first,
-the way the Romans did, and ours is cut down into the hill behind
+the Roman order, and ours is cut down into the hill behind
 the school in a bowl of granite that holds ten thousand on a
 cold night with the whole Park in it and a third of Bridgewater, the
 eighth town on the lake and not one of the seven, across the field in
@@ -147,7 +147,7 @@ and you cannot tell your breath from theirs once it is up in the
 light.
 
 We sat where we sit, down the student side, eleven rows up, with
-Pete on the rail below us running the section the way he runs a
+Pete on the rail below us running the section, and a section to Pete is a
 dock. Fake beside me, closer than the step required. Ron on the
 end with one earphone out, which I had never seen him do at a game
 and took for the cold. Kennedy under Matt's arm with her hair in
@@ -161,9 +161,9 @@ Canova.
 He was standing where I would stand, if I were him — at the rail of
 his own section, in a coat too light for the night, looking across
 the field at ours. He found me about when I found him. He did not
-wave. He touched two fingers to his temple, the way you would
-touch a hat you were not wearing, and I did the same back, and
-that was the Board's three sentences delivered to Bridgewater, and
+wave. He touched two fingers to his temple, to a hat
+he was not wearing, and I did the same back, and that
+was the Board's three sentences delivered to Bridgewater, and
 it is the only exchange I have ever had with Graham that I did not
 walk away from feeling he had told me something I would understand
 later.
@@ -180,7 +180,7 @@ We were down at the half. I did not keep the plays. I will tell you that Bridgew
 who ran like a thing being chased, and that our line could not
 find him for two quarters, and that Pete, on the rail, kept the
 section on its feet the entire first half by sheer refusal to let
-it sit, and that I stood when Pete stood, which is a thing I have
+it sit, and that I stood when Pete stood, a thing I have
 done since I was thirteen without once deciding to.
 
 I will tell you about the third quarter, because it is the only
@@ -200,8 +200,8 @@ people.
 
 Fifteen thousand people knew a thing a half second before it was
 true. I have been in that bowl a hundred nights and had never
-noticed it before, and I noticed it Friday, and I do not know why
-Friday.
+noticed it before, and I noticed it Friday, and why Friday I cannot
+say.
 
 We won by a touchdown. The clock went to nothing with Bridgewater
 on our twelve and the ball on the ground and one of ours on top of
@@ -216,8 +216,8 @@ was shouting for him.
 
 ---
 
-Then the word went down the bowl the way *Pinkerton* had gone down
-the hall on Monday, mouth to mouth, every one of us telling the
+Then the word went down the bowl, and it was *Pinkerton* going down
+the hall on Monday again, mouth to mouth, every one of us telling the
 next as though it were news:
 
 *Honey and the Pot.*

@@ -17,8 +17,8 @@ I woke in my clothes with the blinds up and the canal the color of
 a knife.
 
 Nobody had come in. The other side of the bed was the made side.
-I lay there a minute and did the thing I had been doing for two
-mornings, which was to not go downstairs and look for a mug on the
+I lay there a minute and did what I had been doing for two
+mornings: not going downstairs to look for a mug on the
 drainboard, and then I went downstairs and looked, and there was my
 mug from Thursday where I had left it, and nothing beside it.
 
@@ -57,7 +57,7 @@ seventeen and a girl had told me the night before what the morning
 would look like, and the morning looked like it. I did not feel
 wonder. I felt the small cold thing you feel when somebody finishes
 your sentence for you. I started a count of her sentences that
-morning, the way I keep a count of monitors. It is a strange thing
+morning, beside my count of monitors. It is a strange thing
 to be counting.
 
 ---
@@ -76,7 +76,7 @@ across a field.
 
 I had been handed three sentences by the Board and I had carried
 them to the Machine without changing a word, a day after telling
-the Board, in that room, in front of the only amused person at the
+the Board, in that room, in front of the Treasurer, the amused one at the
 table, that the Machine thinks what the Board tells it to think. I
 had meant it as a thing to say. On Friday morning it was a thing I
 had done. I noticed, and I did not stop. That is the truest
@@ -86,8 +86,8 @@ would like you to hold it against me.
 ---
 
 The last two periods on a game Friday are a formality in our
-school, and the President is the one person the formality cannot
-be bothered to notice leaving. I was in the dinghy at ten past two
+school, and the formality cannot be bothered to notice the President
+leaving. I was in the dinghy at ten past two
 with the light still high and white over the Park and the snow on
 the roofs of Melancholia Village meeting over the alleys.
 
@@ -121,12 +121,12 @@ going down into the sweater, and she came through the door of
 Mondamin and onto the upper deck and the old people at the brazier
 looked up.
 
-They did not look at her the
-way our school looks at her, which is to say by not looking. They
+They did not look at her with
+our school's not-looking. They
 looked at her the way the old people of the Park look at one of
 their own. A man with a cane lifted his cup an inch. A woman I have
 known by sight my whole life and never spoken to said, "Sophie,"
-with no question in it, the way you say a name to a person who
+with no question in it, a name said to a person who
 belongs where she is standing.
 
 Six old people at a brazier at half past two on a Friday knew her
@@ -154,7 +154,7 @@ She did not take her coat off. She drank the pale thing and looked
 at the slough and did not perform anything, and I understood, about
 five minutes in, that she was not going to speak until I did,
 because she did not need to, and that this was going to be the
-shape of every hour I ever spent with her, and I did not mind it.
+shape of every hour I ever spent with her, and it suited me.
 
 "They came," I said. "The men. On the water this morning. At the
 school doors."
@@ -176,7 +176,7 @@ a kindness I did not have a name for at the time.
 
 ---
 
-Then I asked her the thing I had come to ask, which was not about
+Then I asked her what I had come to ask, and it was not about
 the Board.
 
 "Monday," I said. "You asked me here. You've never asked me
@@ -186,9 +186,9 @@ anywhere in four years. Then you cancelled."
 
 "Why'd you ask?"
 
-She considered the question in the way she considers things, with
-her eyes on something past you — in this case a coot, which was
-diving, and which she watched go under and come up before she
+She gave the question her considering, with
+her eyes on something past you — in this case a coot,
+diving, and she watched it go under and come up before she
 answered.
 
 "Because you'd looked at my window for four years and never come,"
@@ -213,7 +213,7 @@ with. I do not know what that narrows. I know it narrows something.
 
 ---
 
-Coffee, mine. Steam off hers, which was sweet and something like
+Coffee, mine. Steam off hers, sweet and something like
 hay. The brazier, pine. The slough, mud. And on the sleeve of the
 grey sweater where it came out of her coat, when she lifted the
 cup — I put the air of it to my nose, once, and did not pretend I

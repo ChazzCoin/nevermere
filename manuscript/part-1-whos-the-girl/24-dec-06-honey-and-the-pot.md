@@ -7,7 +7,7 @@
 Joel.
 
 The island. I have sat with the pen over this page longer than I
-sat over the Captive Mind, which is strange, because it was a
+sat over the Captive Mind, and that is strange, because it was a
 party. I am going to give you Friday night as a party, because that
 is what the boy on the rock saw.
 
@@ -39,7 +39,7 @@ down on the water and walked away from.
 
 We came in on the pontoon through the rafted boats and Matt put us
 against a Five Points launch and we walked across it and onto the
-stone, and I want to give you what hit me first, which was not
+stone, and I want to give you what hit me first, and it was not
 sight.
 
 Smoke, pine and something sweeter that was not pine. Beer. Lake.
@@ -56,8 +56,8 @@ launch, and then I let it be a party.
 Pete had the big fire.
 
 The big fire is the one in the center ring, and whoever holds it
-holds the island, and Pete held it the way he held the rail at the
-stadium, the way he held my dock, which is to say without once
+holds the island, and Pete held it with the hold he had on the rail at the
+stadium and on my dock, without once
 appearing to want to. He had a pallet somebody had brought across
 from a boat and he was breaking it with his boot and feeding the
 fire by the slat, and the fire was taller than he was and he was
@@ -70,15 +70,15 @@ third quarter. I saw you."
 
 "You stood up. I stood up."
 
-"Course you did." He had his hand on the back of my neck, the way
-he does, warm from the fire. "Drink that. Don't ask what's in it."
+"Course you did." He had his hand on the back of my neck, where
+it goes, warm from the fire. "Drink that. Don't ask what's in it."
 
 I did not ask. I drank it. It was honey and something that burned
 and I will leave the pot out of it.
 
 Rachel came round the fire and took his other arm and he turned to
 her and said something into her hair that made her stop walking,
-which is the only thing I have ever seen do that, and I went up
+and nothing else I have ever seen does that, and I went up
 the beach with my cup.
 
 ---
@@ -86,8 +86,8 @@ the beach with my cup.
 Fake found me and stood too close and told me he had found his
 lighter, and showed me, and it was not my lighter, and he had no
 idea whose it was. Ron sat on the stern of the Lees' boat with
-both earphones in and the lake behind him and watched the fire
-the way you watch a television you cannot hear, and when I sat
+both earphones in and the lake behind him and watched the fire,
+a television he could not hear, and when I sat
 down by him he took one out and said, "Good night for it," and
 put it back in. Matt stood in the lake to his knees in his shorts
 because somebody had said he would not, and Kennedy stood on the
@@ -110,8 +110,8 @@ wall of chalk on a hill I could not read and a boy at the end of my
 dock I had not gone back to, and I had a cup of honey and fire in
 my hand on a rock in the lake with every friend I had, and I was
 happy, and I was a fucking fool, and I do not think, eleven months
-on, that the second cancels the first. I think they were both
-true. I think that is what Friday was for.
+on, that the second cancels the first. Both were true, I
+think, and that is what Friday was for.
 
 ---
 
@@ -148,7 +148,7 @@ I have it. I keep it where I keep the channel.
 She went back into the lanterns about midnight, because the girls'
 boat was going — the fitting at eight — and she stood up off the
 rock in her bare feet with her shoes in her hand and put the hand
-without the shoes on my chest, flat, the way she had at the game
+without the shoes on my chest, flat, where she had put it at the game
 dock, and said, "Go to bed, Mr. President," and went up the stone
 into the light, and I watched her until the light took her.
 
@@ -156,8 +156,8 @@ I did not see her again that night.
 
 ---
 
-Then the island did the thing an island does at midnight on a win,
-which is come apart.
+Then the island did what an island does at midnight on a win:
+it came apart.
 
 I do not mean anything happened. I mean what always happens: the
 pallet fire got away from whoever had it and went up twenty feet
@@ -169,9 +169,9 @@ in again on purpose; a Pinker launch came round the island, slow,
 twice, with the light going across the beach and the boats and
 the faces, bow to stern, and the music went down while it passed
 and came back up when it had gone, and nobody said what we were
-all thinking, which was that men who are counting a football game
+all thinking: that men who are counting a football game
 had come out to count a party; and the boats began to go. Not all
-at once. The way boats go. One engine, then three, then the raft
+at once, boats never do. One engine, then three, then the raft
 coming apart from the outside in, and the island getting smaller
 again toward noon.
 

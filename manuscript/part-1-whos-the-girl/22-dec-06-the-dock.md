@@ -8,8 +8,8 @@ The dock, then. Friday, going on four, the light amber and the
 snow on the bench gone to glass where the sun had been on it.
 
 I lit it. I lit it early, before anyone could have been
-expected, because the house was dark behind me and I did not want
-to be in it, and because a fire on that dock is the one thing in
+expected, because the house was dark behind me and I wanted
+out of it, and because a fire on that dock is the one thing in
 Laurel Park I have never once had to ask permission for.
 
 Pine out of the boathouse, split last winter by my father, still
@@ -31,10 +31,10 @@ hood up and her hands in the sleeves.
 
 "Where else."
 
-That was the whole exchange. I did not ask where she had been
+The exchange ended there. I did not ask where she had been
 Thursday, or Thursday night, or where she had come in from while I
 was in the slough with a girl she had no opinion of. I had decided
-on Wednesday, on the way down from the Captive Mind with a folder in
+on Wednesday, coming down from the Captive Mind with a folder in
 my bag, that I was going to be a person who did not ask her
 things, and I was still being him. He had been easy to be for two
 days. He got harder to be about now.
@@ -43,11 +43,11 @@ She had the hood up. I noticed this time, and put it beside Sunday.
 
 ---
 
-They came the way they always come, one engine at a time out of
-the cold.
+They came one engine at a time out of the cold, as
+always.
 
 Whitney first, and you heard Whitney before you saw her — she sings
-coming up a canal the way other people run a light, not for anyone,
+coming up a canal, and the singing is her running light, not for anyone,
 just because the water is there and it carries. Something low with
 no words in it. The willows took the top off it and the rest came
 round the bend ahead of the bow of the Zanaty runabout, with Ron at
@@ -64,8 +64,8 @@ gave him permission.
 Fake, standing on the bow before the boat had stopped, so that the
 boat stopped and he did not, and he caught himself on the iron
 basket's post and said, "Mr. President," and put his arms around
-me and held on a second longer than a man holds on, the way he
-does. Then he patted his coat, both sides, twice.
+me and held on a second longer than a man holds on, his
+habit. Then he patted his coat, both sides, twice.
 
 "Lost your lighter," he said.
 
@@ -73,8 +73,8 @@ does. Then he patted his coat, both sides, twice.
 
 "I know it was Monday. I'm telling you I've lost it." He hugged
 Lamar. He hugged Whitney, who he has known since she was six. He
-stood close enough to Ron that Ron took one earphone out, which is
-the only sign Ron gives that another person exists.
+stood close enough to Ron that Ron took one earphone out, and Ron
+gives no other sign that another person exists.
 
 ---
 
@@ -85,7 +85,7 @@ and this time there was a second shape in the boat under the
 sister's coat, and it was Dev. Dev Lavoie, Arcadia's girl. The
 superintendent's daughter, which in our Park means
 something and in this entry means she stood where Arcadia stood
-and said less than he did, which is a thing I had not known was
+and said less than he did, a thing I had not known was
 possible.
 
 He tied off at the landward end — the house end, forty feet from
@@ -94,7 +94,7 @@ with his hands in his pockets, and Dev stood by him, and he looked
 down the length of my dock at the people on it.
 
 I took it as me. I was the President, and he had been at my fire alone on Sunday with the
-news, and I had not gone back to him the way I said I would, and I
+news, and I had said I would go back to him, and had not, and I
 read a boy at the end of my dock looking at me as a boy at the end
 of my dock looking at me. I raised a hand. He raised one back. It
 was the hand you raise to a car.
@@ -126,7 +126,7 @@ He did not wait for Matt to tie. He came off the pontoon's side
 onto the granite while it was still a foot out and the whole thing
 rocked and Matt said "*Pete*" the way you say a dog's name, and
 Pete came up my dock with the bucket on his hip and Rachel behind
-him, already walking the way she walks, already not sitting down.
+him, already walking her walk, already not sitting down.
 
 "You're early, Mr. President," Pete said.
 
@@ -135,8 +135,8 @@ him, already walking the way she walks, already not sitting down.
 "Of course you did."
 
 He set the bucket down by the fire. It was the bucket. First he put his hands over the
-basket and warmed them, the way everyone does, and he looked round
-the ring of us the way a man looks round a room he has decided is
+basket and warmed them, which everyone does, and he looked round
+the ring of us, a man looking round a room he has decided is
 his, and he said, "Alright. Who's hit the school?"
 
 Nobody had hit the school. Nobody ever has.
@@ -156,12 +156,12 @@ fourteen, Pete has brought his father's seven-iron to my dock in a
 bucket of somebody else's golf balls and made every one of us hit
 one at the school.
 
-You cannot hit the school. That is the point of it. From the
+You cannot hit the school, and that is the point of it. From the
 seaward end of my dock you look down the last hundred yards of our
 canal to where it opens on the lake, and across a mile and a
 quarter of open black water, on its hill, the stadium — and on a
 game night the stadium is lit, four towers of it, so that the
-school is the only thing out there you can aim at. A ball off that
+school is all there is out there to aim at. A ball off that
 dock carries two hundred yards on a good night and goes into the
 canal and that is the end of the ball. Pete knows it. He knew it
 at fourteen.
@@ -210,12 +210,12 @@ took it, and she said, quiet, to nobody, "Water," before Pete
 could.
 
 A girl hitting a golf ball off her boyfriend's dock in his father's
-stance, and calling the water before anyone else could, the way she
-called everything, a half second ahead of the rest of us, so that
+stance, and calling the water before anyone else could, her call
+on everything, a half second ahead of the rest of us, so that
 you never once caught Mar guessing. I loved that about her.
 
 Then Pete, who goes last so he can say *we're still here*, who hit
-his the way he does everything, with no weight on the front and
+his the same as he does everything, with no weight on the front and
 the smile on the back, and said, when the splash did not come,
 "Still here. Alright. Load up."
 
@@ -223,7 +223,7 @@ Then me.
 
 I do not hit until Pete has called load up. That is my part of it.
 I hit mine after everybody has turned toward the boat, so nobody
-watches, and I do not watch either, and I have never once in four
+watches, and neither do I, and I have never once in four
 years heard the splash. I did not hear it Friday.
 
 ---
@@ -233,9 +233,9 @@ Before we loaded, two things.
 Pete put the fire down. He always does. He broke the bed with the back of the
 seven-iron and raked the coals in to the center and set two
 splits across them for the morning, and I stood beside him while
-he did it, and he said, not looking up, "You alright, Clay," which
-is the sentence Pete has said to me more than any other sentence
-since we were thirteen, and I said, "Yeah," which is the sentence I
+he did it, and he said, not looking up, "You alright, Clay," the
+sentence Pete has said to me more than any other sentence
+since we were thirteen, and I said, "Yeah," the sentence I
 have said back. He nodded at the coals. He was satisfied with the
 fire.
 
@@ -252,7 +252,7 @@ Lamar, from inside the hood: "Here and there."
 
 "Your here or your there?"
 
-I said, "Rach," the way you say it, and Rachel looked at me, not
+I said, "Rach," in the voice for it, and Rachel looked at me, not
 at Lamar, with the look she has had since the seventh grade for
 anyone who gets between her and a thing she is walking toward,
 and said, "I'm asking her, Clay," and Whitney, from the bench,
@@ -270,8 +270,8 @@ difference and it is not to my credit.
 
 We loaded. Nine on the pontoon: me, Lamar, Pete, Rachel, Matt at
 the wheel, Kennedy, Fake, Ron, Whitney. Arcadia would follow in
-the cat with Dev; he said so, from the house end, which was the
-only thing he said on my dock that night. I counted us as we went
+the cat with Dev; he said so, from the house end, and it was all
+he said on my dock that night. I counted us as we went
 aboard. Nine.
 
 Lamar stood at the rail beside me with her hand in my coat pocket,
