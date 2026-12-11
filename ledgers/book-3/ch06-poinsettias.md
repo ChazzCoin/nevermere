@@ -140,3 +140,44 @@ The names: Q7 stands (freely in ch 4, 5, 9; not after 9) and ch 4:9's promise ("
 06:79 "and have understood it since, and I will not put the understanding here, because it is the next part, and because she
 did not put it there" → "I understand it now, and I will not put the understanding here, because she did not put it there."
 The "next part" pointer was unpaid by ch 7-8; the understanding stays hers and unwritten. Five-gram rerun vs p3/27, p2/24: 0.
+
+## Shape pass (2026-12-10, shape-reviser, #149)
+Under `voice/sentence-shapes.md`. No fact, date, count, name or told line changed: "Word has come from the new city. He has made a thing there.", "A society. Of girls. In her name.", "And nothing for the other hand." / "That is his to do, and he has not done it." (the chapter's one "That is" opener, Aretha's), the two-hands sentence, "It is sooner than I was told", "Because he is not here" all untouched; the man with the boat still says her name on our step (ch 8 points at 6:57). The one-wrong-thing device kept once (6:37, Alicia not laughing); the second wrong thing (6:79) already said without the phrase. "the way" kept once, the closing "in the way I have them, they are standing there still" (6:115). 6:5 opener varied from ch 1 and ch 3's "doing what it does in the [time of day]" frame. 6:105 "the only time I saw them touch" now "I never saw them touch, before or after that"; 6:89 "the one time I heard either of them say where he was not". Prose words 2,670 → 2600.
+
+Before:
+```
+== manuscript/book-3-silence/06-poinsettias.md (HEAD)  (2,670 prose words)
+  OVER the way                                10   3.75/1k  (cap 0.6)
+  OVER That is / That was opener               6   2.25/1k  (cap 0.5)
+  OVER the thing                               4   1.50/1k  (cap 0.4)
+  OVER and I did/do not                        8   3.00/1k  (cap 0.5)
+  OVER which is/was                            3   1.12/1k  (cap 0.4)
+  OVER the one thing/wrong                     1   0.37/1k  (cap 0.2)
+  OVER a man/woman who|with                    2   0.75/1k  (cap 0.3)
+  OVER the only                                2   0.75/1k  (cap 0.4)
+  OVER I know now/that                         1   0.37/1k  (cap 0.15)
+  OVER as if                                   1   0.37/1k  (cap 0.3)
+  OVER I think                                 1   0.37/1k  (cap 0.3)
+  OVER the kind of                             1   0.37/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-3-silence/06-poinsettias.md  (2,600 prose words)
+  ok   the way                                 1   0.38/1k  (cap 0.6)
+  ok   That is / That was opener               0   0.00/1k  (cap 0.5)
+  ok   the thing                               1   0.38/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.38/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  OVER the one thing/wrong                     1   0.38/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: "the one thing/wrong" 1 (0.38/1k): Sophie's device, once a chapter per the rule.
