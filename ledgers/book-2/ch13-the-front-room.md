@@ -253,3 +253,8 @@ After:
   ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
 ```
 Kept over cap: none.
+
+
+## Ruling 121 (2026-12-10, entropy-drafter, lead's note after #151)
+
+- 13:77 now carries the ruled line verbatim: "and you had been told by then by other mouths, and I let the other mouths carry it, and I have been told since what you were told." What Clay was told after her death she has from Hark; she claims nothing of his book or his interior (§ D unchanged). The same line stands at ch 20:141 (b39b206). Shapes rerun: no OVER; no new Book 1 gram (the clause is hers).
