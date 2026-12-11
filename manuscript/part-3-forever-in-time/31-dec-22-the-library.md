@@ -26,8 +26,8 @@ The volume's spine, in plain stone-cut lettering, when it is closed:
 
 The student sets it down on the stone beside them. Looks up.
 
-The shelves. Other volumes. The spines pass, one after another, the
-way docks pass from a boat at a walking pace:
+The shelves. Other volumes. The spines pass, one after another,
+docks passing from a boat at a walking pace:
 
 ***The Book of Entropy*** — Artare.
 
@@ -41,7 +41,7 @@ Others, further along, in hands harder to read. Some with no name.
 Some with a name half worn off by other hands. The shelves go on
 past them in every direction, up, and back, and round the frame of a
 door that stands open to a warm dark room beyond, and has stood open,
-and around the frame of the door, cut into the metal the way a vine
+and around the frame of the door, cut into the metal as a vine
 goes round a post, a mark like a bird's foot, three lines from a
 point, over and over.
 

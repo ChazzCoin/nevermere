@@ -7,7 +7,7 @@
 I have been walking downhill toward this for three weeks on these
 pages and four years before them, and the Machine for a hundred and
 seven, and on the night of the twenty-first I got there. Once, badly,
-with my hand flat on it, the way I wrote the wall on the first of
+with my hand flat on it, as I wrote the wall on the first of
 December.
 
 ---
@@ -19,8 +19,8 @@ went round to the front steps with my key in my hand. The president
 has one. I have never used it, because the house is never shut, and on
 the twenty-first it was shut, and I opened a hundred and seven years
 of a thing an old man built to keep me, and she came in behind me, and
-the air in the Machine's own front hall did the thing, which it had
-never done there, because she had never been in it.
+the air in the Machine's own front hall did what it does, never once
+done there before, because she had never been in it.
 
 Two girls had come into that house in one month, by the boathouse
 steps. This one came in by the front door, in a
@@ -53,15 +53,15 @@ not think about why. On the twenty-first I did not have to.
 
 The first door was open.
 
-The twins had left it the way they had made it open on the fourteenth,
+The twins had left it in the state they had made it on the fourteenth,
 a boat battery across the one cold square: the face of it gone back
 into the mountain in its pieces, and the room beyond, and the warmth
 coming out of the room onto my face like a stove across a kitchen.
 
-I stopped at the threshold, the way I had on the eleventh, with the
+I stopped at the threshold, the eleventh's stop, with the
 same boots on the same stone a yard
 from the same warm dark. I had gone in on the fourteenth, with Rachel
-barefoot and Evan behind me, and walked the thing round, and stood at
+barefoot and Evan behind me, and walked the machine round, and stood at
 the edge of the light where the dark said *not yet*, and come out.
 
 She put her hand in mine. Where it goes.
@@ -72,12 +72,12 @@ to on the fourteenth, and both times I had been right.
 
 ---
 
-The room, and only the thing in it, hand-warm, nothing lit, nothing
+The room, and only the sleeping animal in it, hand-warm, nothing lit, nothing
 moving. I walked
 along it with my lantern up and my hand six inches off it the whole
 way and never touched it.
 
-She touched it. Flat. The way she had touched Whitney's stone and
+She touched it. Flat. Her touch for Whitney's stone and
 the living rock her bed is against and my chain through my coat.
 Palm on the warm metal, eyes shut, the length of a breath, and then,
 not to me:
@@ -132,15 +132,15 @@ understood she was giving me the nothing on purpose, so that I would
 have it in a column. I have it.
 
 Then I walked up and stood beside her. The preposition. Her shoulder
-an inch off mine the way it had been at the front of a grave on
-Friday, and neither of us touched the door, and we stood there with
+an inch off mine, Friday's inch at the front of a grave, and
+neither of us touched the door, and we stood there with
 our hands at our sides.
 
 ---
 
 The ring moved.
 
-Against my chest, the way it had on the eleventh, the needle and the
+Against my chest, as on the eleventh, the needle and the
 knife, once, and her hand came up to her own chain through her coat
 and stopped there, flat, and I knew hers had moved too, and I have
 never once asked her about the ring she wears and I am never going to
@@ -160,8 +160,8 @@ thing you have. It is a thing two people are, standing a yard off a
 wall, and the wall knows.
 
 The seams went grey, the lake at six in the morning, and the face of
-it went in and broke along the lines and folded back into the mountain
-the way the first one had on the eleventh, and there was a room on
+it went in and broke along the lines and folded back into the mountain,
+the first one's fold on the eleventh, and there was a room on
 the other side, and it was lit.
 
 <!-- CANON? The second threshold (bible/objects.md:168-180; alignment.md:66-74): rendered as a seamless face of the door's metal between the machine's pipes at the back of the chamber, answering neither of them alone and both together, with the ring's movement and the first door's sound and seams. No file gives its look. -->
@@ -176,7 +176,7 @@ me to and she is right.
 
 I am not going to give you the room. Not the promise; nobody told me
 anything in that room. I am not giving it to you because I stood in
-it for an hour and could not *see* it, the way you cannot see the
+it for an hour and could not *see* it, any more than you can see the
 lake from the middle of it, and anything I gave you would be a list,
 and it is the opposite of a list.
 
@@ -187,8 +187,8 @@ the door was treasure, or a weapon, or the Board's, and it is none
 of those. Shelves. Cut into the rock, going up past where the light
 reached, and the light was the room's own, the grey of the seams,
 from nowhere I could find. Bound things on the shelves, some of
-them, old, with the backs gone soft the way the grip on Pete's
-father's seven-iron has gone soft. Glass over some of it. A long
+them, old, with the backs gone soft, the softness of the grip on Pete's
+father's seven-iron. Glass over some of it. A long
 table with maps under the glass that I did not look at. On any other
 night of my life I would have had my nose on that glass in a second,
 and I stood a yard off and did not, because I knew what city would
@@ -206,7 +206,7 @@ it does.
 Two things, and then the thesis.
 
 The first. On the frame of the door we had come through, cut into
-the metal and going round it the way a vine goes round a post, there
+the metal and going round it as a vine goes round a post, there
 were marks. Not letters. And among them, over and over, a thing like
 a bird's foot, three lines from a point, that I had seen in chalk on
 a black wall in a room cut into a mountain on the fifth of December
@@ -271,7 +271,7 @@ and I was glad of it. I came up out of the one room in the world
 that did not smell of this water and I was glad to have the smell
 back.
 
-She was humming. Low. The thing a dead woman hummed on a loveseat on
+She was humming. Low. The tune a dead woman hummed on a loveseat on
 a mountain.
 
 "Okay," I said.

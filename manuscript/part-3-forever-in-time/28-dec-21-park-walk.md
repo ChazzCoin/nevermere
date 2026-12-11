@@ -6,8 +6,8 @@
 
 The Walk as a list a boy carried, because that is how I carried it. I
 had been told at eight in the morning what I was and at noon I had a
-boy to fetch from a hospital, and the thing about being told what you
-are is that it does not fetch anyone. You still have to get in the
+boy to fetch from a hospital, and being told what you are fetches
+nobody. You still have to get in the
 boat.
 
 In order.
@@ -21,8 +21,8 @@ behind me as far as the hospital, and ahead of me down the corridor,
 and I let the corridor through my nose at the side door and did not
 stop for it.
 
-He was dressed. A boy with a hole in his right side, in a shirt
-somebody had buttoned for him over the shape under it, in a chair
+He was dressed. A hole in his right side and a shirt
+somebody had buttoned for him over the shape under it, a chair
 with wheels the woman in white had found from somewhere and was not
 going to tell anyone she had found, and his coat over his knees and
 his face the color of the sheet, grinning.
@@ -46,20 +46,20 @@ door with her face, and went up the Limerock with Fake in the cabin
 door where everyone stands, in a chair, at the pace you take a boat
 when there is a boy in it who cannot swim. He lost the blanket again
 at the mouth of my water. Into the canal. He watched it go under and
-said, "Well," and I did not go back for it.
+said, "Well," and nobody went back for it.
 
 ---
 
 The Park.
 
 I had never once looked at Park Walk. Seventeen of them and I had been
-inside every one the way you are inside a house. On the twenty-first I
+inside every one, a boy inside a house. On the twenty-first I
 came up my own canal with a boy in a chair in the cabin door and the
 Park was *out*.
 
 Both banks of the Limerock, every dock, every path between the docks,
 the lawns going up to the houses with their doors open, and people on
-all of it, in coats, walking. That is the whole of the Walk. The Park
+all of it, in coats, walking. There is the whole of the Walk: the Park
 walks. From the water gate to the school water and back, past every
 dock, and the docks have their lanterns on the posts and their boats
 wiped and their doors open, and you look at every one of them, and the
@@ -76,11 +76,11 @@ on the bank in a line that did not move while everything else did. Mr.
 Bruce on his own dock with his hat on. Mr. Taylor without his shotgun
 for the second day. Eve Laswell on the Board's dock below the mansion
 with her hands in her coat, who gave the Fon Brun a nod coming up the
-water, small, the way you nod at a hull you know. I tied up at the
+water, small, the nod for a hull you know. I tied up at the
 Board's dock under the mansion and we walked from there.
 
-I did not look for the old man at the gate. I knew where he was,
-which was everywhere a thousand people had agreed not to see, and I
+I did not look for the old man at the gate. I knew where he was:
+everywhere a thousand people had agreed not to see, and I
 had stopped needing to be the one who did.
 
 ---
@@ -137,7 +137,7 @@ past the small girl in the buttoned coat at his shoulder as if she
 were a post, and I knew what the trick was called and who had taught
 it to her and in what city. Once, at the Snyder dock, she looked up
 at me looking at them not look at her. The short one. She knew I
-knew. That was the whole of the conversation we had on the Walk.
+knew. The whole of our conversation on the Walk.
 
 ---
 
@@ -173,9 +173,9 @@ half-beat is gone, and she does not need it in front of me now.
 
 Sunset Arrival.
 
-The thing I had seen seventeen times and never understood I was
+What I had seen seventeen times and never understood I was
 seeing. Once, plainly. What it is for, nobody on this water will
-say, and I know now, and it is not mine to say.
+say, and I have it now, and it is not mine to say.
 
 The shortest day. The sun goes behind the west shore at a quarter
 past five and the light does not go down, it goes *out*, and at the
@@ -186,7 +186,7 @@ water gate, and I heard it with my hand on the wall and felt it come
 through the stone into my palm before it got to my ears. Not a peal.
 Counted. Five. A silence. Eight. A silence. Thirteen. And again. I
 counted it because I count, and I had the numbers, and I am leaving
-them on the page the way the bell left them on the water.
+them on the page as the bell left them on the water.
 
 On the thirteenth stroke the boats came in.
 

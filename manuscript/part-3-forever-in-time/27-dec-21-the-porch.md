@@ -26,8 +26,8 @@ The wall. Not that one. Hers. A page to correct first.
 
 On the twentieth I wrote that I sat on the edge of her bed and looked
 at a wall of chalk I could have read in ten minutes and did not read,
-and that it was the last night I did not. I was wrong the way I am
-always wrong about her: I wrote down the thing I expected to see.
+and that it was the last night I did not. I was wrong, my standing error
+about her: I wrote down what I expected to see.
 
 There was no chalk on that wall. She washed it on the sixteenth, the
 night Page told her I had not come back, and I stood in that room on
@@ -44,8 +44,8 @@ with the marks of water going down it. Four years of her, in a hand
 I could not read, wiped off so that nobody who came for me would
 have it.
 
-She gave me the wall out loud instead. That is what the twenty-first
-is.
+She gave me the wall out loud instead, and the twenty-first is
+that.
 
 ---
 
@@ -60,7 +60,7 @@ said, not turning:
 "I know. I watched you read it anyway."
 
 I let the room through my nose once. Slate, still. Wool from the
-coat on the chair. Her hair, which is the thing from the fifth I
+coat on the chair. Her hair, the smell from the fifth I
 have never had a word for and have stopped reaching for. And the
 burnt-sweet, faint, coming in under the door with the grey.
 
@@ -79,9 +79,9 @@ waiting for dark, and the wall. The shape of it. Grey on grey. Not a
 circle. I have still not drawn it.
 
 She had laid the fire before I woke. She sat on the loveseat with the
-blanket over her knees and lit the thing she lights and held it out
+blanket over her knees and lit what she lights and held it out
 to me without looking, and I took it, and I sat down beside her, and
-the air did the thing.
+the air did what it does.
 
 I have stopped reading the air. I know what it is.
 
@@ -128,7 +128,7 @@ not the wall and I heard it for the first time.
 
 "The village is named for it. So is the stone. Everything here with
 the name is named for the place, the way you'd name a street for a
-town somebody came from." She turned the thing in her fingers. "It
+town somebody came from." She turned what she had lit in her fingers. "It
 was a city. Like this one. Built by the same hands at the same time
 for the same reason, with a wall like that one round it and water in
 it and a door under it. There were two. This one and that one. That
@@ -183,14 +183,14 @@ was my aunt."
 
 "Your aunt."
 
-"Eve is my aunt." Flat, to the lake, the way she had said *they'll
-bring the train in*. "She's a great many things. That one is true,
+"Eve is my aunt." Flat, to the lake, her *they'll
+bring the train in* voice. "She's a great many things. That one is true,
 and the rest is hers to tell you, and I'm not going to." The short
 look. "I'm telling you everything of mine this morning. I'm keeping
 one thing and it isn't mine to keep. You can put that in your
 column."
 
-I have. It is the only line in the column with a reason on it.
+I have. No other line in the column has a reason on it.
 
 ---
 
@@ -231,7 +231,7 @@ built in 1908 so that there would be a dock when the boy got there."
 The fire went. The lake lay there.
 
 What I did was look at my hands. I had them on my knees. I looked at
-them the way you look at a thing somebody has just told you is not
+them as you look at a thing somebody has just told you is not
 yours, and they were the backs of my hands with the cold on them and
 a scar on the left from a cleat when I was nine, and I put them back
 on my knees.
@@ -259,7 +259,7 @@ I let it stand. I said what I have to say about Lamar Artare with
 the voice I had on the twentieth, and I am not using it on the
 twenty-first. On the twenty-first I had been told that the girl who
 slept against my chest for three years had come up my water to hunt
-the small girl beside me and had found the thing in the bed instead,
+the small girl beside me and had found the boy in the bed instead,
 and had not known it, and it did not make me angry. I had been angry
 for a week. On the twenty-first it was a fact about a room I had
 been in, and I put it beside the other room, and there they are.
@@ -354,17 +354,17 @@ it. There is no space under it.
 
 ---
 
-She put the thing out on the granite. She folded the blanket and put
+She put out what she had lit on the granite. She folded the blanket and put
 it on the back of the loveseat where it lives, and she stood up, a
 small girl in a buttoned coat on a rock at eight in the morning with
 a city under her feet that had been built to hold the boy sitting
-behind her, and I looked at her the way I had looked at my hands, to
+behind her, and I gave her the look I had given my hands, to
 see if she looked different, and she did not. She had known a woman
 who died in 1807 and watched a paradise go down and waited for me
 since before I was born, and she looked like Sophie Laswell, who
 hums, and buttons buttons that are done. I am leaving the sentence
-there and not calling it anything, because I know now what it is and
-the knowing has not made me want the word.
+there and not calling it anything, because I have known since that
+morning what it is, and the knowing has not made me want the word.
 
 "Sophie."
 

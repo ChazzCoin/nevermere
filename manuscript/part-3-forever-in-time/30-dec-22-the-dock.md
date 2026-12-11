@@ -19,12 +19,12 @@ not in the box. They were in my coat on a chair on a mountain, and
 they are in the drawer of this desk, and I have said all I am going to
 say about them. I was wrong by one on the twentieth, and here is the
 one I owe you: I looked at that cloth on Friday and put her under it,
-and it was him. On the twenty-second I was not wrong by anything, and
-that is Ron, and the Park went down to the boats, and so did we.
+and it was him. On the twenty-second I was not wrong by anything, and that
+is Ron, and the Park went down to the boats, and so did we.
 
 ---
 
-The dock, again, the way I wrote it on the first of December, to see
+The dock, again, as I wrote it on the first of December, to see
 whether it is the same dock.
 
 A stone shelf at the south end of my parents' property that my
@@ -104,8 +104,8 @@ time on these pages I did not do anything with them.
 
 The stories.
 
-Nobody said *let's tell stories*. Rachel started it, walking, the way
-she starts everything, with the one nobody else would have.
+Nobody said *let's tell stories*. Rachel started it, walking, and Rachel
+starts everything, with the one nobody else would have.
 
 "Arcadia built that engine out of two dead ones. Sophomore year. In
 our boathouse with the door shut, because he didn't want anyone to
@@ -133,7 +133,7 @@ touch her, and that was a Pinker's story.
 
 Fake said, from the chair, "He asked the nurse was Clay in the
 building. Every day. I could hear it down the corridor." He did not
-reach. It is the only time I have ever seen Fake Wittle not reach.
+reach. I have not seen Fake Wittle not reach before or since.
 "I'm not telling it to make you feel anything. It's the one I've got."
 
 "I know."
@@ -148,8 +148,8 @@ Limerock toward Panorama Cove once all afternoon, and I counted.
 
 Sophie did not tell one. She had told me hers on a mountain the day
 before and said she would not say them again, and nobody asked her,
-because nobody on my dock knew she had any. The only person on that
-water who had buried a city sat and let the rest of us tell her about
+because nobody on my dock knew she had any. Alone on that
+water in having buried a city, she sat and let the rest of us tell her about
 ours, and listened to every one as if it were the first, and that is
 what she is.
 
@@ -164,7 +164,7 @@ for it and I am not reaching for another.
 "On the sixth. With the hood up. She'd learned it watching him. And
 she called the water before Pete could."
 
-"Water," Pete said. Quiet. The way she had.
+"Water," Pete said. Quiet. As she had.
 
 "I loved her." The fire did what fires do. "I'm not taking it back
 and I'm not adding to it. It's a true thing about this dock in 2002
@@ -188,8 +188,8 @@ Pete went into the boathouse and came back with the bucket, the
 green one from the Fairway, with its sixty-odd scuffed balls hit by
 other people first, and across the top of it, like a spoon on a
 bowl, his father's seven-iron with the wooden shaft and the grip gone
-black with hands. He warmed his hands over the fire the way everyone
-does. He looked round the ring of us the way a man looks round a
+black with hands. He warmed his hands over the fire, everyone's first act
+at it. He looked round the ring of us, a man looking round a
 room he has decided is his.
 
 "Alright. Who's hit the school?"
@@ -227,7 +227,7 @@ way it had on the sixth, the ring going round the dock in the
 cold like a struck bell, and nobody said anything for a second, and
 then everybody said something, and Fake sat with the club across his
 knees and the towel gone off them into the canal and his face doing
-the thing it had done in the hospital, getting out of the way of what
+what it had done in the hospital, standing aside for what
 was behind it.
 
 ---
@@ -235,15 +235,15 @@ was behind it.
 Sophie.
 
 She came to the end in her buttoned coat and held out her hand for
-the club, and held it the way she holds a cup. She put a ball down.
+the club, and held it in the grip she has for a cup. She put a ball down.
 She looked up the Limerock a long time, at the bend and the willows
 and the grey of the wall past them with the lanterns dead on it in
 the daylight, and she was humming. Low. I know what it is now. I know
 whose it was. She did not know she was doing it.
 
 Then she hit it, and it went where the others went, and the ring,
-and she watched the ring go all the way out until the water was
-glass, the way she had on the fifteenth, and I know now what she is
+and she watched the ring go out to the last of it until the water was
+glass, as she had on the fifteenth, and I know now what she is
 watching. I am not writing it. It is in the twenty-two days or it is
 not.
 
@@ -268,12 +268,12 @@ splash.
 On the twenty-second nobody turned toward the boats. There were no
 boats to turn toward; everyone was staying. So I stood at the seaward
 end of my great-grandfather's dock with a dead man's club in my hands
-and eight people behind me, and I set my feet the way my father set
-his, which I have never once done, and I hit it.
+and eight people behind me, and I set my feet in my father's stance,
+which I have never once done, and I hit it.
 
 I watched it. Low and straight and even, down the last hundred yards
 of our canal and out over the grey water toward a school nobody has
-ever hit, until the distance took it. And then I did the thing I have
+ever hit, until the distance took it. And then I did what I have
 not done in four years of this. I listened.
 
 I heard it. Small, a long way out, the sound a thing makes going into
@@ -295,7 +295,7 @@ I do not know.
 Joel.
 
 That is the twenty-second, and that is the twenty-two days, and this
-is the last page of them, and I want to say the end plainly, the way
+is the last page of them, and I want to say the end plainly, as
 she would.
 
 I was asked to put all of this down, in my own hand, in order, and I
