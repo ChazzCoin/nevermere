@@ -147,3 +147,26 @@ After:
 ```
 
 Kept over cap: and said nothing. 3 (18:93, the refrain).
+
+## Reopen (2026-12-10, shape-reviser, #153 after the #154 spot check)
+
+Fixed tool: Now I know 1 (18:51), the one <noun> 4 (0.95/1k), said nothing 3 (kept, agreed: the 18:93 refrain). Lead's list: 18:7 subject restored, 'and I did not know it was either' (and I did not then 3, so 18:59 'and I did not' to 'and at the time I did not'); 18:89 'it would be taken off ... it had been made' to 'a thing like that would be taken off ... the thing had been made' (the thing 2 = 0.47, kept over cap as the lead allowed, her self-name); 18:29 'a girl moved from somewhere' to 'the record of a girl whose family had moved'; 18:91 'That a woman, never once having kept a thing back' to 'That a woman, in two years and a season, had never once kept a thing back, and then found'. 18:51 'Now I know' to 'It is known to me now' (her idiom) and 'the one place in this book' to 'where in this book'; 18:15 'the one place a girl carrying my paper' to 'of all places on that water it was where'; 18:29 'the one part of this' to 'of all of this it is what'; 18:67 'the one place I had not looked' kept. First-pass dodges of 'the only' undone as plain statements: 18:53 'in the one form' to 'as much of it as I could have known'; 18:69 'the one paper in that room that said somebody knew' to 'nothing else in that room said somebody knew'; 18:97 'the one other person on that water' to 'apart from me, everyone on that water'. Kept over cap: the thing 2, said nothing 3. 4,202 to 4,222 words.
+```
+== manuscript/book-2-entropy/18-stop-digging.md  (4,222 prose words)
+  ok   the way                                 2   0.47/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.47/1k  (cap 0.5)
+  OVER the thing                               2   0.47/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.47/1k  (cap 0.5)
+  ok   which is/was                            1   0.24/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.24/1k  (cap 0.3)
+  ok   the only                                1   0.24/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.24/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              3   0.71/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.24/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  OVER and stopped/stayed/said nothing.        3   0.71/1k  (cap 0.1)
+```
