@@ -16,7 +16,7 @@ here", "The word is not going down here"; the card's 3,500-4,500 governs the len
 me" is literal), 72/72a, 97 (§ D below), 80 (no Board: "the people who decide things"), the ch 1 frame (nothing of his book claimed:
 "He has it, in his order"; "He has given you less of that room than he saw, and said why" is his telling to her and to the dock,
 not his pages: see Open).
-Prose words (headers and HTML comments stripped): **4,126** (card target 3,500-4,500). Whole file by `wc -w`: 5384.
+Prose words (headers and HTML comments stripped): **3,945** (card target 3,500-4,500; first draft 4,126). Whole file by `wc -w`: 5272.
 
 ## What it holds
 Frame: spring morning on the porch, hand on the low wall, the lamp lit two nights (ch 1:11), the last part written where it
@@ -176,3 +176,72 @@ more passes 122 and 11; the last seven sentences reworded. Survivors: none.
 - **Length 4,126** inside the card's 3,500-4,500; ruling 124's "short" is for the December chapters and this is the finale by the card.
 - **The last line** is the drafter's (spine: CANON? the close); reversible.
 - **"nobody else living heard you"** repeats ch 1's claim in other words, as the text says.
+
+## Reopen (story-editor-2's #131 review, lead's note on #130, ruling 130; 2026-12-10)
+Every cited page (p3/27, p3/28, p3/29, p3/30, p3/22, ch 1:1, ch 11) re-read for facts after the fix. 4,126 → 3,945 prose words.
+1. **The frame (ch 1:1, p3/27:11-13):** every claim of his book or his telling cut. 21:25 → "You know what I told him, because this
+   book has told you, piece by piece"; 21:137 → "I am giving you less of that room than there was"; 21:151 → "because the dock is his to
+   end and not mine"; 21:157 → the shelf is for her book alone ("when this is done it goes to a shelf ... He does not know yet what that
+   shelf is for. I do."). The Open item on 21:137 is withdrawn: "you" is Laurel, so only his pages could have given her anything.
+2. **P-41:** the girl writing hers cut from the shelf paragraph.
+3. **His narration out of her mouth, sixteen places, recast to her side:** 21:17 the lanterns "not yet lit", "the same grey as the
+   sky"; 21:21 "The whole look, held"; 21:29 the eggs cut; 21:47 the hands ("What he found in them is his"); 21:77 ("that was no refusal
+   of mine. It is the same not knowing for me, and I have lived inside it since I was thirteen"); 21:83 the buttons-and-hums sentence
+   cut; 21:87 his guess at why he asked his name cut; 21:101 ("I looked at it for as long as I wanted, which I had never once done in
+   four years with anyone near ... The glance had been for the days when nobody was to see me look"); 21:103 ("At the foot of it he
+   turned round to me"); 21:109 the corridor as hers (below); 21:111 "as he had stopped there before" cut (she was not there on the
+   eleventh or fourteenth); 21:129 ("so that he would see that it was nothing, and see that I meant him to"); 21:135 the sound and the
+   door ("It went through me, and the side of me nearest him had it first. Then the door was not a wall any more"); 21:137 the room (her
+   eyes off the table; the air without his breathing of it); 21:147 the iron ("I was glad of the iron, because it meant this water").
+4. **Ruling 108 / ch 11:** "I had been under that stone once before, at thirteen, with a bag"; the corridor walked the other way is gone.
+5. **Fix in place:** 21:93 the shelf word "his since that morning and kept from this page only"; 21:151 "The bench at the fire, next to
+   him, with the others, where I had sat the Sunday before" (p3/30:93); 21:31 "dead by then" (p3/22:32-34); 21:11 the wake order per
+   p3/27:56-60 ("I told him he had read it, and he said there was nothing on it, and I said I knew, and that I had watched him read it
+   all the same").
+6. **Ruling 130:** 21:99 "I knew that he knew it" (p3/28:139-140); "the one thing" stays once; "the train" stands once as the thing he
+   did not ask (p3/27:344) and nowhere else in Book 3; 21:141 the crying cut ("it was the nearest I have come, on this water, to a thing
+   I do not do").
+
+### § D after the reopen
+1. "the way a hand goes to a knot" (her own). 2. "the air between us did what it had done on the hill of cut grass" (p3/27:72 bent).
+3. "warm as a hand" (p3/29:76 bent). 4. "the word for the hour, and the hour was then" (p3/28:245 "Now" as fact). **Count: 3 bends**
+(2, 3, 4); the sixteen lifts listed by the reviewer are recast or cut.
+
+### Ruling 119 run (after)
+```
+== manuscript/book-3-silence/21-the-patio.md  (3,945 prose words)
+  ok   the way                                 1   0.25/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.25/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        0   0.00/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.25/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              0   0.00/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+### Ruling 122 run (after)
+```
+== manuscript/book-3-silence/21-the-patio.md  (3,945 prose words, 63 paragraphs, 178 sentences)
+  sentence length: mean 22.2  median 16  sd 19.1   <=5 words 37 (20%)   >=35 words 42
+  sentence openers (top 5): I 33, The 31, He 21, It 16, Then 9   [guide: no opener above ~25% of sentences]
+  dialogue share: 0% of characters
+  paragraphs ending on a sentence of <=6 words: 9 (14%)   [guide: under 25%; past that the aphoristic close is a tic]
+  -ly adverbs: 1.0/1k   filter verbs (I saw/felt/knew...): 2.3/1k   [guides: adverbs under 4; filters under 3]
+  "not X but Y" frames: 0   triads (a, b and c): 7   rhetorical questions in narration: 0
+  hedges (a little, almost, something like, a kind of, somehow, perhaps, rather): 1.3/1k   [guide: under 2]
+  italics: 0   em dashes: 0   semicolons: 0   exclamation marks: 0
+  uncommon words used 4+ times: because 25, nothing 16, before 12, morning 9, things 9, nobody 8, sentence 7, people 6, second 6, knowing 6, looked 6, happened 5, another 5, everything 5, keeping 5
+```
+
+### Ruling 72 run (after)
+Files p3/27, p3/28, p3/29, p3/30, p3/31. The recast fired 7 (the table under glass, the yes, "it came through X"); reworded.
+**TOTAL hits: 0**, 3,945 prose words.
