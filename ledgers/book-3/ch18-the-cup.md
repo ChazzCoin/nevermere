@@ -12,7 +12,7 @@ the two texts' words not quoted), 100, 102 (long grey the Pinkers, short grey th
 "part of the house"), 119 (run below, 0 OVER), 120 ("rooms I will not place"), 122 (prose-stats below: "I" openers under a
 quarter, short closes under a quarter), 80 (the Board "the table where she sits", "the people who decide"), 83 (the man's "Not
 yet with him": his "not yet", unexplained), 72/72a, 97 (§ D below). The word of ch 8:71 is not written (ch 8's rule).
-Prose words (headers and HTML comments stripped): **4,009** (target 4,000-5,000). Whole file by `wc -w`: 5063.
+Prose words (headers and HTML comments stripped): **3,336** (ruling 124: near 3,200; first draft 4,012). Whole file by `wc -w`: 4390.
 
 ## What it holds
 Frame: night on the shelf, the fire pit lit "for this part", the two chairs nobody uses, one empty across the fire; "the week I was
@@ -196,3 +196,67 @@ Each was re-seen from her side with the page closed. Survivors: none.
 - **"Somebody our age was dead"**: Arcadia (p1/28); unnamed; Sophie "knew none of them" (his people). If Book 1 has Sophie knowing
   the Snyders, soften to "none of them mine".
 - Length at the floor (4,009 of 4,000-5,000).
+
+## Reopen (lead note on #124, 2026-12-10): his pages, the Tuesday, Fisher's three words, the chalk, ruling 124
+Whole body rewritten; 4,012 → 3,336 prose words. Kept as asked: 18:15 the asking's reason ("A test of the hand"), 18:47 the latch
+("A window a person has come in by is a door"), 18:103 the cup set down with the handle toward him and "a cup explained is a cup
+with the handle toward yourself".
+1. **Claims of his pages, all cut.** 18:7 now "He heard every word of them and so did I. What was said is his. What was under it is
+   mine, one small thing a day, because nobody watches the small ones, and somebody did" (her own line, no "he has told you"). 18:37
+   "The boy has asked for the argument and has not had it" (asked of her, not in his book). 18:63 "to him it was a thing about
+   television" (what she saw in him, not what he wrote). 18:83 "He took it for foresight, and it was not" (his reading at the fire).
+   18:91 "the boy will have it from the man himself in his own time, and I believe he has" (no reading). 18:113 "it is his to give
+   and the one who died has people" (no "he has given it"). 18:119 the chin: "he read it as my having come, and it was more than
+   that. In four years of rooms it was the first time my eyes had gone looking for him" (ruled: "You came", not "little").
+2. **18:27 the Tuesday paragraph cut.** The men had not come by Thursday ("Soon. Days."). Now "Two days followed that were not mine.
+   The lamp was lit at dusk on both, and the days went on the wall."
+3. **18:135 Fisher's sentence three words long** ("three words long, and the last of them was in me before she reached it"); the word
+   itself not written (ch 8:71 rule).
+4. **18:49 the smell list → chalk only:** "what he got was chalk, which I had lived in four years and a half and lost the smell of".
+5. **Ruling 124, the withholding refrain 17 → 2:** "it will not be explained further than that, here or anywhere" (the cup) and
+   "Who, you will not get from me" (the dead). Cut or recast: "you will not get" at 7, 15, 21 (now "No reason. I give none."), 23,
+   37, 49, 59, 61, 65, 83, 101, 113, 115, 137, 139; 18:27 and 18:65 cut whole. The Dec 5 speech walk thinned to three items with
+   whose words they were ("Men at doors checking nothing, and the old families putting the dresses on because they are frightened,
+   and then somebody our age ... The words for the dresses were not mine. A woman said them to the water from a step"). One lamp line
+   only in the close ("the lamp red on the wall with the day written on it"); the aunt's "keep the lamp lit" cut (ch 12:143 keeps
+   it).
+6. Ruling 80: no "the Board"; the men at the Ball doors "in a shorter grey, from the big house beside the school". Ruling 120: no
+   room of the women named here. Names in prose 0 (grep: Board, Clay, Lamar, Hark, Eve, Sophie, Laurel, Rachel, Kennedy, Whitney,
+   Shin, Fisher, Bishop, Machine, Poinsettia, unprecedented). Semicolons 0, numerals 0, em dashes 0.
+
+### Ruling 119 run (after)
+```
+== manuscript/book-3-silence/18-the-cup.md  (3,336 prose words)
+  ok   the way                                 0   0.00/1k  (cap 0.6)
+  ok   That is / That was opener               0   0.00/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        0   0.00/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+### Ruling 122 run (after)
+```
+== manuscript/book-3-silence/18-the-cup.md  (3,336 prose words, 55 paragraphs, 160 sentences)
+  sentence length: mean 20.9  median 13  sd 19.9   <=5 words 41 (25%)   >=35 words 35
+  sentence openers (top 5): The 38, He 17, I 14, A 9, Then 9   [guide: no opener above ~25% of sentences]
+  dialogue share: 0% of characters
+  paragraphs ending on a sentence of <=6 words: 13 (23%)   [guide: under 25%; past that the aphoristic close is a tic]
+  -ly adverbs: 0.9/1k   filter verbs (I saw/felt/knew...): 2.4/1k   [guides: adverbs under 4; filters under 3]
+  "not X but Y" frames: 0   triads (a, b and c): 3   rhetorical questions in narration: 0
+  hedges (a little, almost, something like, a kind of, somehow, perhaps, rather): 0.3/1k   [guide: under 2]
+  italics: 0   em dashes: 0   semicolons: 0   exclamation marks: 0
+  uncommon words used 4+ times: because 20, looked 11, window 10, before 9, thursday 8, island 8, behind 7, monday 6, looking 6, nobody 5, reason 5, coming 5, school 5, watched 5, things 5
+```
+"I" openers 14 of 162 (9%); short closes 23%; filters 2.4/1k; adverbs 0.9/1k.
+
+### Ruling 72 run (after)
+Same file set as above (p1/07, p1/17, p1/19, p1/20, p1/21, p1/26, p1/27, p1/28, p3/27). **TOTAL hits: 0**, 3,336 prose words.
