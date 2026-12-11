@@ -94,3 +94,12 @@ manuscript/part-2-death-of-the-first-crusade/21-dec-13-panorama-cove.md 0
 manuscript/part-3-forever-in-time/01-dec-15-the-burying-ground.md 0
 manuscript/part-3-forever-in-time/03-dec-15-the-brook.md 0
 ```
+
+## Reopen #84 (story-editor's list, lead ruling 109; 2026-12-10)
+
+- (1) 14:39 "by a man you had not yet met that night" → "by a man you did not know" (Hark was at Clay's fire that evening, p2/24:7-38, 160, 183; she does not know it).
+- (2) 14:105 "the second time in my life he had come for me" → "the second time I had seen him come for me, since on the Friday I was under and saw nothing" (14:49 keeps him among the four, the one who bent).
+- (3) Ruling 109: the palm is the lintel woman's; 14:93 → "I had it from a woman at a lintel a long time ago, and I have wondered since whether he knew where I had it from." Hark recognised the gesture; he did not give it.
+- Fix in place: 14:75 split, "And, on its own line, that I had sat a night in a corridor beside another of what I was" (ruling 70: Ron not among the March men); 14:117 "the few I am keeping, which are yours and mine, and Rachel's are Rachel's" (ch 7:149-157); 14:99 no pre-water wait-teller: "Nobody had ever told me to. I had been told to go, and to find, and to write, and to bring ... and not once in all of it to wait"; the CANON? comment on a wait-teller removed (CANON? count 6).
+- Pointers after: three (the fifteenth chapter; "their own pages later"; "the end of this book") and the turn.
+- § D bent-lift count: 1, unchanged. Five-gram rerun: 0 0 0 0 0 0 (p2/23, 24, 17, 21, p3/01, 03).
