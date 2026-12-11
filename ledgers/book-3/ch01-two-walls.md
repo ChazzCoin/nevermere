@@ -47,3 +47,44 @@ the hand on the living rock.
 ## Revision (2026-12-10, lead, per story-editor review #61)
 Reopen-grade fixed: (1) the lamp: off Dec 17, lit for two nights at the end of that week (p3/26:254, Dec 20), dark through the winter, relit spring 2003; "three months" gone. (2) Frame: she writes spring 2003 before Clay's November; every reference to his book or his word "half-beat" removed; what she knows of his way of seeing is from watching him talk. "That is how they are to be said" (his narration) rephrased. (3) Aretha no longer counts windows (Lamar's tic); she stands in a door and looks at each thing until she finds the one that is wrong, which is the one-wrong-thing method Sophie inherits; the Dec 13 line now reads where Lamar was looking. (4) Header CANON? list now carries the ages, the glass-of-water rule and the relit lamp.
 Notes taken: narrating-the-narration cut to the glass of water and the plan; the brief's mechanism shortened to the weather sentence; the address is Laurel throughout, the wall given as "You know the wall. You drew it."; the archive-reader slip in the plan removed; lamp date corrected to Dec 17. Words after: 2346.
+
+## Shape pass (2026-12-10, shape-reviser, #149)
+Under `voice/sentence-shapes.md`. No fact, date, count, name or quoted line changed; the one-wrong-thing device kept once (1:55, the Dec 13 front room) and cut at 1:81 (twice, now "what is wrong in a room" / "I saw it on this water"); the glass-of-water "the way" (1:29) kept as the chapter's one. 1:49 "the only time in my life that was true" is now "That has not been true of me since" (ch 2:107 restated to match). 1:73 and 1:83 closers no longer gloss ("There it is, somewhere." / "The first of December is near the end."). Prose words 2,346 → 2,281 (−2.8%).
+
+Before:
+```
+== manuscript/book-3-silence/01-two-walls.md (HEAD)  (2,346 prose words)
+  OVER the way                                11   4.69/1k  (cap 0.6)
+  OVER That is / That was opener               6   2.56/1k  (cap 0.5)
+  OVER the thing                               2   0.85/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.43/1k  (cap 0.5)
+  OVER which is/was                            6   2.56/1k  (cap 0.4)
+  OVER the one thing/wrong                     4   1.71/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  OVER the only                                4   1.71/1k  (cap 0.4)
+  OVER I know now/that                         1   0.43/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  OVER I think                                 2   0.85/1k  (cap 0.3)
+  OVER the kind of                             1   0.43/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-3-silence/01-two-walls.md  (2,281 prose words)
+  ok   the way                                 1   0.44/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.44/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.44/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  OVER the one thing/wrong                     1   0.44/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: "the one thing/wrong" 1 (0.44/1k): Sophie's device, once a chapter per the rule.
