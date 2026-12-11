@@ -245,3 +245,44 @@ manuscript/part-2-death-of-the-first-crusade/13-dec-11-english-lane.md 0
 manuscript/part-2-death-of-the-first-crusade/15-dec-11-the-door.md 0
 manuscript/part-2-death-of-the-first-crusade/16-dec-11-the-room-over-the-canal.md 0
 ```
+
+## Shape pass (2026-12-10, shape-reviser, #151)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or quoted line changed: "It's Matt", the orders to the brothers, "Keep it there. Harder than that. Don't let him move his hand.", "It went through ... You're going to be fine", "Let them.", "Where's Pete", seventeen hours, ten past seven, a quarter to five, eleven minutes, eleven things, twenty past six, a quarter to seven, seven, midnight, a little after four. Pointed lines kept in fact: 11:21-31 (the window, "with my back to you" for "and I did not turn"; Matt's hands; "I took both his hands and kept them, and said nothing to him"; "in a war, and that is the fifteenth chapter's"), 11:69-87 (the dock, every step in order, untouched). Every exit (11:25, 11:63, 11:91, 11:137, 11:187) stays. "That is" openers kept at 11:9 ("That is the Tuesday and the hour after it") and 11:61 ("That is the second thing in this chapter I will not ask you to forgive", pairing 11:13's first). "the way" kept at 11:29 (dressing a child), 11:155 (literal, "on the way home") and 11:181 (a house that has not settled). "a man who looked at nothing" (11:55) kept once. "the one thing I made that week that I would make again" (11:143) kept, under cap. "and I did not" kept at 11:49 and 11:131. "as if" kept once (11:137). Prose words 5,795 → 5766.
+
+Before:
+```
+== manuscript/book-2-entropy/11-a-quarter-to-five.md (HEAD)  (5,795 prose words)
+  OVER the way                                 6   1.04/1k  (cap 0.6)
+  OVER That is / That was opener               9   1.55/1k  (cap 0.5)
+  ok   the thing                               1   0.17/1k  (cap 0.4)
+  OVER and I did/do not                        5   0.86/1k  (cap 0.5)
+  ok   which is/was                            1   0.17/1k  (cap 0.4)
+  OVER the one thing/wrong                     2   0.35/1k  (cap 0.2)
+  OVER a man/woman who|with                    7   1.21/1k  (cap 0.3)
+  ok   the only                                2   0.35/1k  (cap 0.4)
+  OVER I know now/that                         1   0.17/1k  (cap 0.15)
+  OVER as if                                   2   0.35/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  OVER and stopped/stayed/said nothing.        1   0.17/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/11-a-quarter-to-five.md  (5,766 prose words)
+  ok   the way                                 3   0.52/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.35/1k  (cap 0.5)
+  ok   the thing                               1   0.17/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.35/1k  (cap 0.5)
+  ok   which is/was                            1   0.17/1k  (cap 0.4)
+  ok   the one thing/wrong                     1   0.17/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.17/1k  (cap 0.3)
+  ok   the only                                2   0.35/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.17/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
