@@ -96,3 +96,44 @@ Already fixed in ab4430e: 39 (snow), 61 (dinghy), 65 (sun on the stone), 113 (gr
 ## Ruling 98 / reopen #76 (2026-12-10)
 
 - 03:193 'it is the only one I have no number for' → 'I have no number for it' (ruling 98). Commit with ch 10.
+
+## Shape pass (2026-12-10, shape-reviser, #150)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or quoted line changed: "We're not going", *before it gets cold*, *that's different*, *this one last*, *I was* / *I have* / *I am* (the four stops), eighteen, *okay* twice, *your room*, the ladder, the needle. Pointed lines kept word for word or in sense: 3:83 (the bread, half without asking), 3:89 (the dam, its own chapter), 3:91 (the pin; "the first thing on this water I had ever made fast to"), 3:101-103 (the slip, now "the one slip I made in three years", "the one person I have ever known who could wait for a dam"), 3:129 ("as I have had it since October"), 3:155 ("I still do not", its own sentence), 3:181 (made to face them, with care, by someone who was good at it; "the way a needle faces north" kept), 3:193 (no count on the hill: "on the hill I had no count"). "the way" kept at 3:127 (the ground moving), 3:137 (skies / clocks), 3:181 (the needle). "That is" openers kept at 3:15 ("That is the whole confession of this chapter", the book's refrain with ch 1:29) and 3:131 ("That was the exit"). "and I did not" kept at 3:115 and 3:177 (her hill words). "a boy who had been President" kept once. Prose words 5,775 → 5725.
+
+Before:
+```
+== manuscript/book-2-entropy/03-the-day-we-skipped.md (HEAD)  (5,775 prose words)
+  OVER the way                                16   2.77/1k  (cap 0.6)
+  OVER That is / That was opener               7   1.21/1k  (cap 0.5)
+  OVER the thing                               8   1.39/1k  (cap 0.4)
+  OVER and I did/do not                        5   0.87/1k  (cap 0.5)
+  OVER which is/was                            4   0.69/1k  (cap 0.4)
+  ok   the one thing/wrong                     1   0.17/1k  (cap 0.2)
+  OVER a man/woman who|with                    4   0.69/1k  (cap 0.3)
+  OVER the only                               10   1.73/1k  (cap 0.4)
+  OVER I know now/that                         1   0.17/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  OVER the kind of                             1   0.17/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/03-the-day-we-skipped.md  (5,725 prose words)
+  ok   the way                                 3   0.52/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.35/1k  (cap 0.5)
+  ok   the thing                               2   0.35/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.35/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     1   0.17/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.17/1k  (cap 0.3)
+  OVER the only                                3   0.52/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: "the only" 3 (0.52/1k): all three are Book 1 dialogue in indirect speech, "the only one we had" (p1/09:122 "It's the only one we've got"), "the wrong person to ask and the only one who could tell you" (p1/11:255), "the only thing that ever has" (p1/11:268); every other "the only" (seven) is gone.
