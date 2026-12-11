@@ -4436,8 +4436,8 @@ On-page reality of the new volumes, folded by the keeper from the chapters and t
 ##### Secret: Lamar knows the day of her death (Sunday Dec 8 morning onward)
 | Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
 |---|---|---|---|---|
-| Lamar | Yes: "the day", and what the thing in her hand does and when | Sun Dec 8 morning, told "in the room that bears my name" (manuscript/book-2-entropy/10-the-last-real-day.md:7); closed her hand on it (manuscript/book-2-entropy/10-the-last-real-day.md:7) | | Day itself withheld "for its own chapter" (manuscript/book-2-entropy/10-the-last-real-day.md:7); "I will not put the day here." Not "the date on the paper" (manuscript/book-2-entropy/10-the-last-real-day.md:7). She can count her mornings "without taking my hand off the table" (manuscript/book-2-entropy/10-the-last-real-day.md:7). Choice to leave so he can stay made "two nights before in the room that bears my name" (manuscript/book-2-entropy/10-the-last-real-day.md:181) |
-| Clay | No | | Takes the Monday as a girl wanting a day on the lake; "You heard a girl being short with you" (manuscript/book-2-entropy/10-the-last-real-day.md:33) | He sees the face, not the reason (manuscript/book-2-entropy/10-the-last-real-day.md:61, manuscript/book-2-entropy/10-the-last-real-day.md:131, manuscript/book-2-entropy/10-the-last-real-day.md:159) |
+| Lamar | Yes: "the day", and what the thing in her hand does and when | Sun Dec 8 morning, told "in the room that bears my name" (manuscript/book-2-entropy/10-the-last-real-day.md:7); closed her hand on it (manuscript/book-2-entropy/10-the-last-real-day.md:7) | | Day itself withheld "for its own chapter" (manuscript/book-2-entropy/10-the-last-real-day.md:7); "I will not put the day here." Not "the date on the paper" (manuscript/book-2-entropy/10-the-last-real-day.md:7). She can count her mornings "without taking my hand off the table" (manuscript/book-2-entropy/10-the-last-real-day.md:7). Choice to leave so he can stay made "two nights before in the room that bears my name" (manuscript/book-2-entropy/10-the-last-real-day.md:183) |
+| Clay | No | | Takes the Monday as a girl wanting a day on the lake; "You heard a girl being short with you" (manuscript/book-2-entropy/10-the-last-real-day.md:33) | He sees the face, not the reason (manuscript/book-2-entropy/10-the-last-real-day.md:61, manuscript/book-2-entropy/10-the-last-real-day.md:133, manuscript/book-2-entropy/10-the-last-real-day.md:159 [cut in shape pass]) |
 
 ##### Secret: why the nine places (Dec 9)
 | Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
@@ -4454,15 +4454,15 @@ On-page reality of the new volumes, folded by the keeper from the chapters and t
 ##### Secret: Dec 9 was also cover (10-B)
 | Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
 |---|---|---|---|---|
-| Lamar | Yes, at 4:30 in the bed (manuscript/book-2-entropy/10-the-last-real-day.md:189) | Own reasoning | | Order from Saturday: bring Clay "alone and alive" to "a place and an hour, before the Park Walk" (manuscript/book-2-entropy/10-the-last-real-day.md:189). Admitted to Joel/Clay once, late (manuscript/book-2-entropy/10-the-last-real-day.md:187-193). "Nobody moves on a boy while the woman who is to deliver him has him by the hand" (manuscript/book-2-entropy/10-the-last-real-day.md:189) |
-| The ETA / her orderers | Do not know of her Sunday | | Think she is "theirs, and working" (manuscript/book-2-entropy/10-the-last-real-day.md:189) | "did not know I had sat in a room on the Sunday morning and taken a thing from a different hand" (manuscript/book-2-entropy/10-the-last-real-day.md:189) |
-| Clay | No | | | Safer Monday "because of what I was" (manuscript/book-2-entropy/10-the-last-real-day.md:193) |
+| Lamar | Yes, at 4:30 in the bed (manuscript/book-2-entropy/10-the-last-real-day.md:191) | Own reasoning | | Order from Saturday: bring Clay "alone and alive" to "a place and an hour, before the Park Walk" (manuscript/book-2-entropy/10-the-last-real-day.md:191). Admitted to Joel/Clay once, late (manuscript/book-2-entropy/10-the-last-real-day.md:189-195). "Nobody moves on a boy while the woman who is to deliver him has him by the hand" (manuscript/book-2-entropy/10-the-last-real-day.md:191) |
+| The ETA / her orderers | Do not know of her Sunday | | Think she is "theirs, and working" (manuscript/book-2-entropy/10-the-last-real-day.md:191) | "did not know I had sat in a room on the Sunday morning and taken a thing from a different hand" (manuscript/book-2-entropy/10-the-last-real-day.md:191) |
+| Clay | No | | | Safer Monday "because of what I was" (manuscript/book-2-entropy/10-the-last-real-day.md:195) |
 
 ##### Secret: Lamar withholds / lies on Dec 9
 | Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
 |---|---|---|---|---|
-| Lamar | Withheld: the day, the thing in her coat, who she is, the pantry, the door's meaning, "Stay in the house, because I am going to die in it" | | | "I did not lie to you once on the ninth of December. I left things out." (manuscript/book-2-entropy/10-the-last-real-day.md:153). Decided on the Sunday on the water (manuscript/book-2-entropy/10-the-last-real-day.md:93, manuscript/book-2-entropy/10-the-last-real-day.md:153). "The door ... was to say it" at the dock (manuscript/book-2-entropy/10-the-last-real-day.md:95), Five Points (manuscript/book-2-entropy/10-the-last-real-day.md:103), balcony pantry (manuscript/book-2-entropy/10-the-last-real-day.md:115), Rock note (manuscript/book-2-entropy/10-the-last-real-day.md:137), glasshouse (manuscript/book-2-entropy/10-the-last-real-day.md:145), deck (manuscript/book-2-entropy/10-the-last-real-day.md:153), sand (manuscript/book-2-entropy/10-the-last-real-day.md:173). Dock admission: "I could have told you who had been sitting beside you for three years and what she had in her coat and what day it was. You would have believed me." (manuscript/book-2-entropy/10-the-last-real-day.md:95) |
-| Clay | Learns nothing of it on Dec 9 | | | Takes "Don't sell the house" as small (manuscript/book-2-entropy/10-the-last-real-day.md:171, manuscript/book-2-entropy/10-the-last-real-day.md:173) |
+| Lamar | Withheld: the day, the thing in her coat, who she is, the pantry, the door's meaning, "Stay in the house, because I am going to die in it" | | | "I did not lie to you once on the ninth of December. I left things out." (manuscript/book-2-entropy/10-the-last-real-day.md:155). Decided on the Sunday on the water (manuscript/book-2-entropy/10-the-last-real-day.md:95, manuscript/book-2-entropy/10-the-last-real-day.md:155). "The door ... was to say it" at the dock (manuscript/book-2-entropy/10-the-last-real-day.md:97), Five Points (manuscript/book-2-entropy/10-the-last-real-day.md:105), balcony pantry (manuscript/book-2-entropy/10-the-last-real-day.md:117), Rock note (manuscript/book-2-entropy/10-the-last-real-day.md:139), glasshouse (manuscript/book-2-entropy/10-the-last-real-day.md:147), deck (manuscript/book-2-entropy/10-the-last-real-day.md:155), sand (manuscript/book-2-entropy/10-the-last-real-day.md:175). Dock admission: "I could have told you who had been sitting beside you for three years and what she had in her coat and what day it was. You would have believed me." (manuscript/book-2-entropy/10-the-last-real-day.md:97) |
+| Clay | Learns nothing of it on Dec 9 | | | Takes "Don't sell the house" as small (manuscript/book-2-entropy/10-the-last-real-day.md:173, manuscript/book-2-entropy/10-the-last-real-day.md:175) |
 
 ##### Secret: Mondays ended Saturday (Dec 7)
 | Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
@@ -4472,20 +4472,20 @@ On-page reality of the new volumes, folded by the keeper from the chapters and t
 ##### Secret: the letter (written Dec 7 night, "two nights before" Dec 9)
 | Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
 |---|---|---|---|---|
-| Lamar | Wrote it | "at a table under a window", pinned "where you would find it when it was time" (manuscript/book-2-entropy/10-the-last-real-day.md:171) | | Contains "You should be in that house... Stay in it"; "would say why, as far as I could say why"; "the letter would be a dead woman's" (manuscript/book-2-entropy/10-the-last-real-day.md:171). Said aloud once from a live woman on the sand (manuscript/book-2-entropy/10-the-last-real-day.md:167-171) |
+| Lamar | Wrote it | "at a table under a window", pinned "where you would find it when it was time" (manuscript/book-2-entropy/10-the-last-real-day.md:173) | | Contains "You should be in that house... Stay in it"; "would say why, as far as I could say why"; "the letter would be a dead woman's" (manuscript/book-2-entropy/10-the-last-real-day.md:173). Said aloud once from a live woman on the sand (manuscript/book-2-entropy/10-the-last-real-day.md:169-173) |
 | Clay | Not yet | | | Finds it later (not in chapter) |
 
 ##### Secret: the Rock owner and Rabbit Island man know her
 | Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
 |---|---|---|---|---|
-| Rock owner | Knows "Miss Artare" | She gave her name "the first winter" (manuscript/book-2-entropy/10-the-last-real-day.md:127) | | Said it, nothing to Clay (manuscript/book-2-entropy/10-the-last-real-day.md:127) |
-| Rabbit Island man | Knows Clay's name (the one word "Brun") (manuscript/book-2-entropy/10-the-last-real-day.md:65); not hers | She "never once told my name" (manuscript/book-2-entropy/10-the-last-real-day.md:65) | | Never asked where she had been (manuscript/book-2-entropy/10-the-last-real-day.md:65); light on at five always (manuscript/book-2-entropy/10-the-last-real-day.md:65) |
+| Rock owner | Knows "Miss Artare" | She gave her name "the first winter" (manuscript/book-2-entropy/10-the-last-real-day.md:129) | | Said it, nothing to Clay (manuscript/book-2-entropy/10-the-last-real-day.md:129) |
+| Rabbit Island man | Knows Clay's name (the one word "Brun") (manuscript/book-2-entropy/10-the-last-real-day.md:67); not hers | She "never once told my name" (manuscript/book-2-entropy/10-the-last-real-day.md:67) | | Never asked where she had been (manuscript/book-2-entropy/10-the-last-real-day.md:67); light on at five always (manuscript/book-2-entropy/10-the-last-real-day.md:67) |
 
 ##### Secret: the lamp
 | Character | Knows? | Learned (when, how) | Believes (if false version) | Notes |
 |---|---|---|---|---|
-| Lamar | Knew which window all afternoon (manuscript/book-2-entropy/10-the-last-real-day.md:179) | | | "waiting since the sun touched the water" (manuscript/book-2-entropy/10-the-last-real-day.md:179). Page does not say she saw Clay leave it on |
-| Clay | Said "that was us" (manuscript/book-2-entropy/10-the-last-real-day.md:179) | | | Right "for a reason you did not have" (manuscript/book-2-entropy/10-the-last-real-day.md:181) |
+| Lamar | Knew which window all afternoon (manuscript/book-2-entropy/10-the-last-real-day.md:181) | | | "waiting since the sun touched the water" (manuscript/book-2-entropy/10-the-last-real-day.md:181). Page does not say she saw Clay leave it on |
+| Clay | Said "that was us" (manuscript/book-2-entropy/10-the-last-real-day.md:181) | | | Right "for a reason you did not have" (manuscript/book-2-entropy/10-the-last-real-day.md:183) |
 
 #### Book 3 ch 1, *Two Walls*
 
@@ -5001,7 +5001,7 @@ Folded by the keeper from the chapters and their sheets (`ledgers/book-2/`, `led
 |---|---|---|---|---|
 | Lamar | yes | Born with it, about 1767 (header manuscript/book-2-entropy/15-sylvie.md:1) | n/a | Gave it up on the road at the finding; "I do not use it" (manuscript/book-2-entropy/15-sylvie.md:13-15) |
 | Clay | yes, from now | Told once, in this letter (manuscript/book-2-entropy/15-sylvie.md:13-15) | before: Lamar/Mar only | "I have never said it to anyone on your water" (manuscript/book-2-entropy/15-sylvie.md:5); the reader is Clay ("you") |
-| Andrew | yes | Asked her name on the fourth day, said it back once, never again (manuscript/book-2-entropy/15-sylvie.md:87) | n/a | |
+| Andrew | yes | Asked her name on the fourth day, said it back once, never again (manuscript/book-2-entropy/15-sylvie.md:89) | n/a | |
 
 ##### Secret: the day she was born / the year / the war
 | Character | Knows? | Learned | Believes | Notes |
@@ -5025,25 +5025,25 @@ Folded by the keeper from the chapters and their sheets (`ledgers/book-2/`, `led
 | Character | Knows? | Learned | Believes | Notes |
 |---|---|---|---|---|
 | Lamar | yes | Lived it (manuscript/book-2-entropy/15-sylvie.md:49-65) | n/a | Alone, on foot, nobody with him four days (manuscript/book-2-entropy/15-sylvie.md:49) |
-| Clay | name: yes, from now; face: no | Name given once here, "once on the last page" (manuscript/book-2-entropy/15-sylvie.md:89-91); face withheld, "its own page and the page is the last one" (manuscript/book-2-entropy/15-sylvie.md:55) | n/a | Andrew is "the one who bent, on your mother's boards"; told, not seen: "I was told that one of the four had bent, and I did not need the name" (manuscript/book-2-entropy/15-sylvie.md:55) |
+| Clay | name: yes, from now; face: no | Name given once here, "once on the last page" (manuscript/book-2-entropy/15-sylvie.md:91-93); face withheld, "its own page and the page is the last one" (manuscript/book-2-entropy/15-sylvie.md:55) | n/a | Andrew is "the one who bent, on your mother's boards"; told, not seen: "I was told that one of the four had bent, and I did not need the name" (manuscript/book-2-entropy/15-sylvie.md:55) |
 
 ##### Secret: the gift is her sense of time
 | Character | Knows? | Learned | Believes | Notes |
 |---|---|---|---|---|
 | Lamar | yes, since small | Always known, "I had thought everyone did"; learned otherwise when Andrew asked (manuscript/book-2-entropy/15-sylvie.md:45) | n/a | Never counted, "knew" (manuscript/book-2-entropy/15-sylvie.md:45) |
 | Andrew | yes | Four days of questions with a pocket watch; quarter of an hour on the third day (manuscript/book-2-entropy/15-sylvie.md:69-75) | n/a | He never said right or wrong (manuscript/book-2-entropy/15-sylvie.md:71); the watch checked her at the first hands-held count (manuscript/book-2-entropy/15-sylvie.md:65) |
-| Clay | yes, from now | "I have never told you that it is the reason I exist in the shape I do" (manuscript/book-2-entropy/15-sylvie.md:79) | n/a | Lamar used it on him "not always" kindly (manuscript/book-2-entropy/15-sylvie.md:79) |
+| Clay | yes, from now | "I have never told you that it is the reason I exist in the shape I do" (manuscript/book-2-entropy/15-sylvie.md:81) | n/a | Lamar used it on him "not always" kindly (manuscript/book-2-entropy/15-sylvie.md:81) |
 
 ##### Secret: the word "Wait"
 | Character | Knows? | Learned | Believes | Notes |
 |---|---|---|---|---|
-| Lamar | yes | Third night, Andrew named what she was doing and asked her to say it back (manuscript/book-2-entropy/15-sylvie.md:101-127) | n/a | Given as a name, not an order; reconciles manuscript/book-2-entropy/14-carried-out.md:99 ("Nobody had ever told me to") with manuscript/book-2-entropy/01-the-toast.md:131 (manuscript/book-2-entropy/15-sylvie.md:121) |
-| Clay | yes | Heard it Dec 1 in his bed (p1/04:117-118; manuscript/book-2-entropy/15-sylvie.md:131); source now told | before: odd phrase | |
+| Lamar | yes | Third night, Andrew named what she was doing and asked her to say it back (manuscript/book-2-entropy/15-sylvie.md:103-129) | n/a | Given as a name, not an order; reconciles manuscript/book-2-entropy/14-carried-out.md:99 ("Nobody had ever told me to") with manuscript/book-2-entropy/01-the-toast.md:131 (manuscript/book-2-entropy/15-sylvie.md:123) |
+| Clay | yes | Heard it Dec 1 in his bed (p1/04:117-118; manuscript/book-2-entropy/15-sylvie.md:133); source now told | before: odd phrase | |
 
 ##### Secret: the company, Born Curious
 | Character | Knows? | Learned | Believes | Notes |
 |---|---|---|---|---|
-| Lamar | yes | Andrew named it on the fourth day, "as if it were a joke he had been told a long time ago and still liked" (manuscript/book-2-entropy/15-sylvie.md:93) | n/a | Only the name; how she was taken out of that year withheld, "you would not believe it" (manuscript/book-2-entropy/15-sylvie.md:93); what it did, the arm, the name Lamar are ch 16's (manuscript/book-2-entropy/15-sylvie.md:93) |
+| Lamar | yes | Andrew named it on the fourth day, "as if it were a joke he had been told a long time ago and still liked" (manuscript/book-2-entropy/15-sylvie.md:95) | n/a | Only the name; how she was taken out of that year withheld, "you would not believe it" (manuscript/book-2-entropy/15-sylvie.md:95); what it did, the arm, the name Lamar are ch 16's (manuscript/book-2-entropy/15-sylvie.md:95) |
 | Clay | name only | Also from Hark (p2/24:76) | n/a | |
 
 #### Book 2 ch 16, *The Dose*
