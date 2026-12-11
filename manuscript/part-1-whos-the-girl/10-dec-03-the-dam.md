@@ -108,7 +108,7 @@ on the Step: a people who hold water up on a shelf before they
 build the wall have *decided where to stand*. You do not hold water
 up for the view. You hold it up because you need it high, or you
 need it still, or you need it *here*, and which I do not know, and
-the answer to which, I suspect, is the answer to the wall, and
+the answer to which may be the answer to the wall, and
 the answer to the wall the answer to everything else, and I am
 standing on the oldest thing in Laurel Park holding hands with a
 girl and I cannot say any of this to her because I have promised
@@ -137,8 +137,8 @@ to a boy that age and which I did not yet understand had been *done
 to* me rather than *for* me. I had a secret I could not tell anyone
 and a father who had just looked at me across the dinner table like
 I was a question he had been asked too early. So I went to the dam
-at night, because the dam was the one place in the Park where the
-sound was louder than my head.
+at night, because nowhere else in the Park was the
+sound louder than my head.
 
 I sat on the lip with my legs over the drop. Thirty feet of dark
 and the spillway going.
@@ -168,7 +168,7 @@ and she listened.
 We sat there for I do not know how long. The water went
 over. She did not ask me my name. I did not ask hers. At some point
 she took a piece of bread out of her coat — she had been eating in
-the boat, maybe, or she carried it like some people carry
+the boat, maybe, or bread was what she carried where some people carry
 cigarettes — and she tore it and gave me half without asking, and I
 did not know what to do with my hands.
 
@@ -195,7 +195,7 @@ who had learned not to hurry food. And her eyes on the water, on the
 water the whole time she talked, as if the dam were the one
 she was talking to and I was the one who happened to be sitting
 there — and I did not mind being the one who happened to be sitting
-there. I have not minded it since. There is the whole secret of the
+there. I have not minded it since. That is the whole secret of the
 three years, if you want it in a sentence: I never once minded
 being the one who happened to be there.
 
@@ -286,7 +286,7 @@ to the mouth.
 "One day," she said. "If I could keep one day of all of them, I'd
 keep this one, and I'd keep it here."
 
-I said something. I do not remember what. Probably *you can
+I said something. I do not remember what. Something near *you can
 keep them all*, and that is a thing a boy says who has never
 had to choose.
 

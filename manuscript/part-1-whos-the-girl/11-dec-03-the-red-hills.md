@@ -229,8 +229,8 @@ in December. I am underlining them now.
 "The one you're not saying. You've got a question behind the
 question. You always do. Say it."
 
-I did not want to. The question was about her and it was the one question I
-had ever been afraid to ask her, and I had been afraid of it for
+I did not want to. The question was about her and in three years it was the question I
+had been afraid to ask her, and no other, and I had been afraid of it for
 three years, and I asked it on a hill in the cold with the sun
 nearly gone because she had asked me to and because I have never
 in my life been able to refuse her a true thing.

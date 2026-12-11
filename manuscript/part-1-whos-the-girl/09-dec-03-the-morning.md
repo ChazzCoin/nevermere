@@ -73,9 +73,9 @@ coming through them from behind so that each one was lit at the
 edges, and she stood at the window in nothing with her arms folded
 and looked at it as though she were reading it.
 
-The light came off the water in that room like it comes off
-nothing else — not down, *up*, off the glass, so that it lit her
-from underneath as footlights light a singer, the long
+The light came off the water in that room and off
+nothing else I know — not down, *up*, off the glass, so that it lit her
+from underneath, footlights on a singer, the long
 line of her back and the shoulders squared and the arms folded, and
 the rotten snow out on the canal burning at its edges behind her,
 and the whole of it moving a little, because glass water is never
@@ -112,7 +112,7 @@ The old one, linen-backed, with his pencil on it in a hundred
 places. I had not seen it off the wall since June.
 
 "Here," she said, and put her finger down, and down again, and
-again — seven times, quick, as you count docks going by.
+again — seven times, quick, docks counted going by.
 "That one if there's light. And this one last."
 
 I looked at where her finger had been.
@@ -121,7 +121,7 @@ I looked at where her finger had been.
 
 "It's the only one we've got."
 
-The boy at the table thought it meant *the one day we're
+The boy at the table thought it meant *the only day we're
 skipping*, and he was reasonable to think so, and he kissed her
 over the chart.
 
