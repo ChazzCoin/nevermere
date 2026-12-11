@@ -20,11 +20,11 @@ chest and did not know what day it was.
 Friday. The twentieth. A week to the day.
 
 I counted it, lying on a stranger's floor, before I counted anything
-else, and I did not like that I had, and I got up.
+else, and the counting sat wrong with me, and I got up.
 
 ---
 
-The Board buries on Sundays. That was the fifteenth's lesson.
+The Board buries on Sundays. The fifteenth's lesson.
 Friday's, on the same slope: the Board buries on Sundays unless it
 has a reason, and then it buries when it likes.
 
@@ -32,10 +32,10 @@ It buried on a Friday.
 
 Three on a Friday, with the Walk on Saturday, so that the Park
 could stand on a cold hill in the morning and hang its lanterns by
-dark. Nobody said so. Nobody had to. I did the arithmetic the way I
-do, and the arithmetic was: *they wanted them down before the Walk*.
-Not out of cruelty. Out of the thing the Board has instead of
-cruelty, which is a calendar. Two of the Board's rules now that had
+dark. Nobody said so. Nobody had to. I did the arithmetic, my habit,
+and the arithmetic was: *they wanted them down before the Walk*.
+Not out of cruelty. Out of what the Board has instead of
+cruelty: a calendar. Two of the Board's rules now that had
 turned out to be the Board's habits.
 
 ---
@@ -59,7 +59,7 @@ Not the long look. A short one. *I know you saw that.* And then she
 looked at the water.
 
 It is the first time she has ever let me see her see me. Into the
-column, which is a page and a half.
+column, a page and a half now.
 
 ---
 
@@ -75,7 +75,7 @@ The difference is the whole of the morning.
 
 On Sunday there was a fourth cut open at the end of the new row,
 with its cloth on, *for nobody yet*. I wrote that down and I
-underlined *yet* and I did not like my own hand doing it.
+underlined *yet*, and my own hand doing it was hard to watch.
 
 On Friday the fourth cut had a name. And there were two more beside
 it, cut Thursday by men I did not see while I was in my mother's
@@ -89,7 +89,7 @@ when I get to it.
 
 ---
 
-Three boxes. The order the Board said them, which was not the order
+Three boxes. The order the Board said them, not the order
 they died.
 
 Simone Westgrey. Monday night, on a shore, in my arms.
@@ -121,8 +121,8 @@ than I had ever seen in one place, in a line from the third cut
 halfway to the gate, and the Park had left a yard of grass between
 itself and that line on both sides without anyone deciding to. Page
 at the front of it with her right hand in a sling now, a proper one,
-and Billy Pond one step behind her and not touching her, the way
-Matt had stood one step behind Kennedy on my stairs. I have put
+and Billy Pond one step behind her and not touching her, Matt's
+station one step behind Kennedy on my stairs. I have put
 those two beside each other. They go.
 
 ---
@@ -133,7 +133,7 @@ I had it on Sunday too, and on Sunday I was on the other side of it.
 
 A box at the front of a crescent of a thousand people, and the
 square of grass in front of it *empty*. No mother. No father. No
-one from away. A girl with Park vowels who had been dead four days
+one from away. A girl of Park vowels who had been dead four days
 and had been in my notebook for one hour of her life, and not one
 grown person on that slope had the right to stand at the front of
 her grave, and I looked at the empty grass, and I knew the shape of
@@ -192,10 +192,10 @@ The old man was at the wall.
 Not the wall. The ground's wall, the low one, the one that is older
 than it has any right to be. Up at the top of the slope where the
 grass stops and the stone starts, an old man in grey, with his hands
-folded, standing the way the Pinkers stand on his slab, as if the
+folded, standing with the Pinkers' stance on his slab, as if the
 morning had been arranged and he was waiting for the rest of it.
 
-Nobody looked at him. That is the sentence this water is made of. A
+Nobody looked at him. This water is made of that sentence. A
 thousand people on a slope, and the one man every one of them had
 heard of all their lives and none of them had seen, standing in plain
 sight at the top of it with the wall at his back, and not one head
@@ -214,7 +214,7 @@ down to the boats in the long slow way a crowd goes. Sophie did not
 come. She looked at the top of the slope and then at me and stayed
 where she was, with Rachel, and I understood that she was not
 going to walk up to that man with a thousand people going past, and
-that it was not fear, and I did not ask her what it was.
+that it was not fear, and I left it unasked.
 
 Four lines.
 
@@ -225,10 +225,10 @@ grass.
 
 "She was new at this."
 
-He said it to the slope, not to me. The way she had said it in the
+He said it to the slope, not to me. Her own saying of it in the
 dark, *I'm new at this*, as a fact about herself that she expected
 to be held against her and was not going to apologize for. He had
-her voice in his mouth the way he had had Pete's on the thirteenth,
+her voice in his mouth as he had had Pete's on the thirteenth,
 word for word, and I understood, coming up the last of the grass,
 that he does that. That he has everyone's.
 
@@ -242,16 +242,16 @@ The second.
 
 His face first, because I had read it wrong on the thirteenth.
 
-In his door at the head of Panorama Cove I had seen a man who had
-stopped remarking on weather, and I had read the stillness as a man
-who knew the shape of the morning before it came. On Friday, at the
+In his door at the head of Panorama Cove I had seen a man past
+remarking on weather, and I had read the stillness as knowing the
+shape of the morning before it came. On Friday, at the
 top of a burying ground with a girl of his going into the clay a
 hundred feet below him, he had the same stillness, exactly, and I
 read it again, and it was not the same thing.
 
-It was a man who had stood at a great many of these. That is all.
-Not a man who did not mind. A man who had learned how to stand, the
-way you learn to stand in a boat, and had been standing that way
+It was a man long used to standing at these, and no more than that.
+Not one who did not mind. One who had learned how to stand, as
+you learn to stand in a boat, and had been standing so
 for so long that he had forgotten it was a thing he was doing, and
 on Friday I watched him remember.
 
@@ -265,8 +265,8 @@ I have stopped reaching for the shelf when it is bare.
 
 The third.
 
-He turned his head and looked at me, the way he had in his door,
-the only time on Friday.
+He turned his head and looked at me, his look from the door, once
+on Friday and not again.
 
 "You will have to put all of this down one day. All of it. Her, and
 the boy on the Lane, and what the man in your mother's chair said to
@@ -294,7 +294,7 @@ the gate where nobody was.
 
 "Good."
 
-That was all. He went along the wall with his hands behind his back
+Nothing after that. He went along the wall with his hands behind his back
 like a man walking a garden, and nobody on the slope watched him go,
 and I did, and at the gate he was not there.
 
@@ -313,8 +313,8 @@ Four years, Joel, and that is the first question she has ever asked
 me about him.
 
 "That she was new at it. That you were beside me." I did not give
-her the third. I am not sure why. I think I wanted one thing of his
-that was mine first. "He said *good*."
+her the third. I am not sure why. I think I wanted one thing of his that
+was mine first. "He said *good*."
 
 She nodded, once, and we went down to the boats, and the Park went
 down ahead of us to hang its lanterns, and the fourth cut at the end

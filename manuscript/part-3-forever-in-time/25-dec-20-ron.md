@@ -16,8 +16,8 @@ door, the one I went through on the morning of the eleventh to stand
 outside Fake's room for twenty minutes and not go in. I went through
 it on Friday with Matt ahead of me, and I let the corridor through my
 nose once at the door, and it was the same corridor, sharp over
-something and iron under both, and I did not turn my face from it this
-time. It is the only piece of investigation in this entry and it is
+something and iron under both, and this time I kept my face in it.
+It is the only piece of investigation in this entry and it is
 not one.
 
 Six days.
@@ -50,14 +50,14 @@ The door was open. Hospital doors are. I stood in it.
 
 ---
 
-The room after. That is what I have. Not the killing: I was a mile
+The room after is what I have. Not the killing: I was a mile
 away on my own dock with my hand in my coat when it was done, and
-nobody I have asked saw anyone, and I have asked. The one thing I was
-told, and then I stop asking on this page: a woman in white went in
+nobody I have asked saw anyone, and I have asked. What I was
+told, all of it, and then I stop asking on this page: a woman in white went in
 with a tray at four, the nurse said, and came out without it, and
 nobody knew her, and nobody knows her now.
 
-That is the whole of it. A tray. I have a column for the things
+The whole of it: a tray. I have a column for the things
 nobody on this water saw, and it is longer than the column for the
 things they did, and I put the tray at the bottom of it and I am not
 going to read it for you, because there is nothing under it to read.
@@ -80,7 +80,7 @@ else and I am not going to pretend that I looked and am withholding
 it. I did not look. I had put my hand on Fake's chest
 because I was told where, and on Ron's stomach because Kennedy told
 me where, and nobody told me on Friday, and I stood in the door with
-my hands at my sides the way I had stood on English Lane, and I have
+my hands at my sides, my English Lane stance, and I have
 stopped being surprised by where my hands go.
 
 I went and stood by the bed.
@@ -92,8 +92,8 @@ already know. I stood by Ron Zanaty's bed with the Park's lanterns
 coming on in the window behind him and looked at his face for I do
 not know how long, and I could not tell you one thing about it that I
 did not already know, and I had known him since the first grade, and
-I understood what she meant. There is nothing in a face. The thing
-was never in the face. It was in the corner, listening, and the
+I understood what she meant. There is nothing in a face. Ron
+was never in the face. He was in the corner, listening, and the
 corner was empty.
 
 His mother had been and gone, or had not come. I was not told and I
@@ -107,11 +107,11 @@ I took the earphones out of my coat.
 
 I had picked them up off the stone of English Lane on the eleventh
 with the cord between them and put them in my pocket, and moved them
-from that coat to the next and the next for nine days the way you
-move a key, and I had come across the water on Friday to hand them
-back to him, with a sentence, and I did not have the sentence, and I
+from that coat to the next and the next for nine days, a key going
+pocket to pocket, and I had come across the water on Friday to hand them
+back to him, with a sentence, and I had no sentence, and I
 had them. I stood by his bed with them in my hand with the cord
-hanging down the way it had hung down out of his fist at the last
+hanging down, the cord that had hung down out of his fist at the last
 slip on the left on the seventh when he said my name across a dark
 boathouse at the volume you say a name across a table.
 
@@ -120,9 +120,9 @@ before he told me, and he told me on the stone anyway, with his hand
 on my wrist: *I had them in the whole time. I heard everything
 anybody said. All of you. For years.*
 
-He was listening to us. That is what was in them. Years of a boy at
+He was listening to us, and that is what was in them. Years of a boy at
 the edge of every room I have been in since the eighth grade with a
-dead cord in his ears so that we would talk the way you talk when a
+dead cord in his ears so that we would talk as you talk when a
 person cannot hear, and he heard, and he was going to tell me what he
 heard, and he said so with the breath he had, and then he had nine
 days in a bed with nothing in his ears and I stood in his door once
@@ -148,12 +148,12 @@ line.
 He was awake. Propped, grey, thinner, with a shape under the sheet
 on the right side that was not the shape of him, and he saw me in
 the door past Matt's shoulder and his hand came off the sheet and
-reached, across six feet of hospital air, the way Fake reaches,
+reached, across six feet of hospital air, Fake's reach,
 too close from a bed, and I went and let him have my wrist.
 
-"Where's my —" he said, and stopped, because it was the thing he
+"Where's my —" he said, and stopped, because it was what he
 says and he heard it, and his face did a thing I have never seen it
-do, which was get out of the way of what was behind it.
+do: it stood aside for what was behind it.
 
 "He asked for you," Fake said. "Every day. I could hear him down the
 corridor, the doors open. He'd ask the nurse was Clay in the building.
@@ -171,7 +171,7 @@ I'm not missing the Walk for a hole."
 
 "You're not walking anywhere, Fake."
 
-"Then carry me." Which is Fake. Which is the whole of Fake, in a bed,
+"Then carry me." Fake, to the life. The whole of Fake, in a bed,
 ten days from a bullet, with his father in the ground and his best
 friend dead down a corridor, planning to be carried to a party so he
 would not be left out of it. I said yes to a thing I had no idea how
@@ -182,13 +182,13 @@ end of.
 
 That is Ron.
 
-I am going to put him down here the way the Board would not, since
-the Board buries on Sundays, or when it likes, and will not get to
-him until the twenty-second, which is a day I am not going to think
-about tonight.
+I am going to put him down here, and put him down right, since
+the Board would not: the Board buries on Sundays, or when it likes,
+and will not get to him until the twenty-second, a day I am not going
+to think about tonight.
 
 Ron Zanaty. The kind one. Soft in a group that was not. The one you
-went to when you needed to be heard, which was the joke of him, and
+went to when you needed to be heard, and that was the joke of him, and
 I did not understand the joke until the eleventh: he was not the one
 who listened to you. He was the one who heard you. There is a
 difference and he knew it and he had a cord in his ears to mark it.
@@ -196,7 +196,7 @@ He loved a girl from a corner for four years and went past me up the
 middle of a street at three men with nothing in his hands when they
 shot her, and told them he was done, through me, and they heard him.
 
-They always hear. That is the thing about them. I have no earphones
+They always hear, and there is the whole of them. I have no earphones
 to explain it with.
 
 There is one more, and it is the one I have been trying not to want

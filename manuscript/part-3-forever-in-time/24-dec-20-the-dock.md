@@ -45,7 +45,7 @@ fall two stories into the canal and said *Project meeting. Junior
 Board. We're doing the Park Walk theme*, and that on the fourth she
 said *Park Walk is due tomorrow and we have nothing* with her boat
 key in her teeth, and kissed me, and went, and that I nodded both
-times the way I nodded at everything she said that was not about me.
+times, my nod for everything she said that was not about me.
 
 I did not know what the theme was. I do not know now. It is going up
 on every dock in the Park and I am going to walk under it tomorrow
@@ -61,7 +61,7 @@ had.
 
 It is harder on the twentieth than it was on the nineteenth, because
 on the nineteenth I was tired and on the twentieth I was not, and
-because the thing going up on the docks was hers and the thing in the
+because what was going up on the docks was hers and what was in the
 first box was Simone's and I had stood for one and not the other, and
 the arithmetic of that is not going to come out for me no matter how
 many times I run it.
@@ -86,8 +86,8 @@ I tied the Fon Brun at my own dock and got out
 and did not walk up my own bank to my own house, because there was a
 man in my mother's front room carrying her chairs out under a sheet
 and I had said on Thursday that I was going to burn every one of
-them, and he was doing it for me, and I did not want to watch a
-stranger do the one thing I had promised myself, and I did not want
+them, and he was doing it for me, and I could not watch a
+stranger do what I had promised myself, and I did not want
 to stop him either. I stood on my dock with my back to my house. I
 have not been in the front room since the nineteenth. I said I never
 would again and I have kept it, and I am not proud of how it was
@@ -106,7 +106,7 @@ Pete, on the bench, where his stick had been for two weeks and was
 not now; he had it in his hand and did not seem to know he had picked
 it up. Rachel beside him, not sitting, because she does not, walking
 the length of the dock and back with two fingers on his shoulder
-every pass the way she had touched the stick when he was gone.
+every pass, the touch she had given the stick when he was gone.
 Kennedy on the end, on the boards, with her boots over the water and
 her hands between her knees, and nobody within a yard of her, by
 arrangement. Page at the top of the dock with her sling and her
@@ -125,7 +125,7 @@ Matt was not there. I am going to come back to Matt.
 
 ---
 
-We decided to go. How, because it was not the way the Park tells it,
+We decided to go. How, because the Park's telling is not what happened,
 and the Park has told it three ways since.
 
 Nobody said *it's what they would have wanted*. It is the sentence
@@ -151,16 +151,16 @@ and then did not.
 Kennedy did not say anything. Her hand came up toward her hair and I
 watched it and it did not stop halfway this time; it got there, and
 took a piece, and put it in her mouth, and she sat on the end of my
-dock with her boots over the water chewing her hair the way she does
+dock with her boots over the water chewing her hair, her habit for
 when she is somewhere else, looking at Panorama Cove, and I have put
-that beside the hand stopping halfway, and I do not know which of
+that beside the hand stopping halfway, and I cannot say which of
 the two is worse, and I was glad of it anyway.
 
 Page said, "We'll walk the bank." Which is a Pinker's yes.
 
 Sophie said nothing and did not need to, because she had sat down
 on my mother's bench, and I understood that that was her yes to
-more than the Walk, and I did not ask her to what.
+more than the Walk, and I let it stand unasked.
 
 ---
 
@@ -176,8 +176,8 @@ and a half hours while the lanterns went up on the far bank, and I
 did not get in a boat.
 
 I did not go because I had a thing to hand him and I was not ready
-to hand it. That is the whole reason. I am a boy who needs something
-in his hands to go through a door, and I had the thing in my coat,
+to hand it. There is the whole reason. I am a boy who needs something
+in his hands to go through a door, and I had it in my coat,
 and had had it there nine days, and I was going to go tomorrow,
 after the Walk, when I had a sentence to go with it.
 
@@ -192,9 +192,9 @@ being tried.
 
 I knew the engine. Everyone on the dock knew the engine; it is the
 most ordinary boat on this water. Matt's grey runabout coming up the
-Limerock not fast, which is the thing I had, because Matt comes up
-the Limerock fast or not at all, and he came up it on Friday the way
-Kennedy came down my stairs, at the pace you come to breakfast, and
+Limerock not fast, and the not fast was what I had, because Matt comes up
+the Limerock fast or not at all, and he came up it on Friday at
+Kennedy's pace down my stairs, the pace you come to breakfast, and
 Kennedy stood up on the end of the dock with her hair falling out of
 her mouth before the boat had made the turn into my water.
 
@@ -213,7 +213,7 @@ nothing on it for the rest of us to carry.
 
 ---
 
-Here is the sentence, the way he gave it to me, all at once and in
+Here is the sentence, his, all at once and in
 the order he had it.
 
 "Ron's dead. Somebody went into his room. I was in Fake's."
@@ -223,7 +223,7 @@ with our hands at our sides when the sound went into the stone, and
 on the twentieth one of us had been down a corridor from it with a
 door shut, and had come up a canal to tell the other one, and that
 is the whole of what I know about how the ETA finished Ron Zanaty,
-and I was told it on my dock by a boy with nothing on his face.
+and I was told it on my dock by a boy, nothing on his face.
 
 I did not say anything. I put my hand in my coat.
 
