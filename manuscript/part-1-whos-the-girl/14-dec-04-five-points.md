@@ -38,12 +38,12 @@ of people in coats under the heaters, and the stick boats are
 supposed to be queued three deep at the bridges, and you are
 supposed to have to idle for ten minutes behind somebody's
 grandmother to get down the main cut. I came down the main cut at
-a quarter to six and I did not have to slow down once. The decks
+a quarter to six and never once had to slow down. The decks
 had their chairs stacked. Half the windows above them were dark.
 The stick boats were tied up along the wall by the fish market in a
 row, poles racked, nobody standing in any of them.
 
-Three days of curfew, and the only city on the lake had put its
+Three days of curfew, and the city on the lake had put its
 chairs up. I had heard the fear for three days. I had not seen it.
 Fear is a thing you can see, it turns out. It looks like a
 restaurant deck at a quarter to six with the chairs stacked.
@@ -52,7 +52,7 @@ restaurant deck at a quarter to six with the chairs stacked.
 
 The back room is at Aurthur's.
 
-That is not a Machine name. It is the name over the door — Matt
+It is not a Machine name. It is the name over the door — Matt
 Aurthur's family has had the restaurant on the corner of the main
 cut and the third canal since before his grandfather, and the back
 room has been the back room since before mine. Low ceiling. One
@@ -71,7 +71,7 @@ stranger in them. Fake, who got up when I came in and crossed the
 whole room to hug me and then stood four inches off while I took my
 coat off, so that I had to take it off around him. Ron, in the
 corner, earphones in, a Coke in front of him, watching all of us
-the way he does, and letting Fake hang on him when Fake came back.
+as he does, and letting Fake hang on him when Fake came back.
 
 And Whitney.
 
@@ -86,26 +86,26 @@ They are the people you drink with.
 In a group of people who are each, in our way, difficult — Pete too
 loud, Rachel too sharp, Matt too polished, Fake too close, Ron too
 quiet, me too whatever I am — Whitney is the one who remembers what
-you said last week, brings the thing you forgot, lends you her coat
+you said last week, brings what you forgot, lends you her coat
 and does not ask for it back. And when she decides to sing *out*,
-at a party, on a dock, the room stops. It is the only thing I have
-ever seen stop a Laurel Park party that was not a death.
+at a party, on a dock, the room stops. Nothing else I have
+ever seen has stopped a Laurel Park party that was not a death.
 
 I have been told, by Pete, by Rachel, by Lamar once in a voice I
 could not read, that Whitney Taylor is in love with me. I did not
-know what to do with it then and I did not do anything with it. I
+know what to do with it then and did nothing with it. I
 had Mar. There was nothing else to have. And Ron was in love with
 Whitney, and everybody knew it but Whitney, and Ron sat in his
 corner with his dead earphones and watched her, and said nothing,
-for years. That is the kindest person I know, loving the kindest
+for years. The kindest person I know, loving the kindest
 person I know, in silence, from a corner. The room saw the three of
 us as a triangle. I saw two friends.
 
 ---
 
-Doyle put a bourbon in front of me without being asked. It is the
-only bar on the lake where I do not have to be the President of
-anything to be served, and I love it for that.
+Doyle put a bourbon in front of me without being asked. No other
+bar on the lake serves me without my being the President of
+something, and I love it for that.
 
 "So," Pete said. "Captain's report. Nobody's dead since Sunday."
 
@@ -128,7 +128,7 @@ The room did a thing. Rachel said *Arcadia has been out every night
 this week*, in a back room in Five Points, on the fourth day, and
 every one of us heard it and none of us said anything, and I had
 his name on a list in my head from Monday morning, first on the
-list, and I did not say that either. I drank my bourbon. Fake found
+list, and I said nothing of that either. I drank my bourbon. Fake found
 something to say about the Dawson kid. The room moved on. It went in
 his column, under Vance's name for him. I had not wanted to be
 building him one.
@@ -150,7 +150,7 @@ on the dock with a light until I came."
 
 Nobody said anything.
 
-Then Ron, from the corner, which was the only sentence I remember
+Then Ron, from the corner, and it is all I remember
 him saying in that room:
 
 "Mine too."
@@ -178,7 +178,7 @@ That's your comfort?"
 
 "Your parents had chairs, Clay."
 
-The room did the thing again, harder.
+The room did it again, harder.
 
 Rachel does not say things to be cruel, and it was not cruel. I
 stood there with my coat half on and let it land.
@@ -216,7 +216,7 @@ so Ron would not hear it, though Ron hears everything:
 
 Whitney looked at me a second longer than the sentence needed. She
 has a way of doing that. Then she said, "Okay," and "Don't fall in,"
-which is what everybody says to me on a Wednesday, and went back
+and that is what everybody says to me on a Wednesday, and went back
 in.
 
 I went down the iron steps to the dinghy and sat in it a moment in
@@ -228,7 +228,7 @@ And then I thought: *that is not a pattern. That is two people.*
 
 I started the engine. I went to Flat Rock.
 
-The table is next, and the thing I have been not telling you about,
+The table is next, and what I have been not telling you about,
 and a folder.
 
 ---

@@ -4,8 +4,8 @@
 
 ---
 
-The boat, and the end of Wednesday. The only thing in it that
-matters is who was not there.
+The boat, and the end of Wednesday. What matters in it is who
+was not there.
 
 ---
 
@@ -30,9 +30,9 @@ the drainboard from the morning, and I did not turn on a light.
 
 I thought: *she said late.*
 
-That is all. *She said late.* I had a folder with her name on it
+The whole of it. *She said late.* I had a folder with her name on it
 against my back and a dark house and the thought I had was the one
-a boy has, which is that she had told me she would be late, and it
+a boy has: she had told me she would be late, and it
 was late, and that was the whole of the arithmetic.
 
 I got the key. I went down. I warmed the big boat for seven people
@@ -49,7 +49,7 @@ straight to the bow and stood there with her arms crossed and
 stayed there for most of the night.
 
 Panorama Cove. Matt and Kennedy. Kennedy came down the dock fast
-with her coat over her head, the way she does when she has gone out
+with her coat over her head, as she does when she has gone out
 a window she was not supposed to go out of, and the first thing
 she said on my deck was, "I have to be back by one. One, Clay. Not
 one-fifteen." She had the front of her hair in her mouth before she
@@ -62,7 +62,7 @@ could not read, and when he came over the rail he said, "She's
 asleep. I waited till she was asleep," and I understood that Mrs.
 Zanaty had stood on that dock with a light the night before and
 that Ron had put her to bed before he came out to break her
-curfew, and I did not say anything, because what do you say.
+curfew, and I said nothing to that, because what do you say.
 
 Then Whitney, from the Taylor dock at the end of the long cut, who
 came aboard with a guitar case and no coat and took Rachel's spare
@@ -82,22 +82,22 @@ the rail and looked at the cabin door and saw it was dark and
 looked at me and did not say it. Seven people who had never once in
 three years come onto that boat on a Wednesday without her in the
 cabin doorway with a blanket, and who, on the fourth of December,
-each separately decided not to ask. I think they had been asking
-each other, on the docks, before I came. I think they had agreed on
+each separately decided not to ask. They must have been asking
+each other on the docks, before I came, and agreed on
 something. I did not know it then.
 
 ---
 
 The run.
 
-The Fon Brun does the thing my parents had built into her, the
-thing the whole lake knows about anyway. She can
+The Fon Brun does what my parents had built into her, what
+the whole lake knows about anyway. She can
 take water into her lower hull and sit down in it, so that her
 deck is a foot off the surface and her cabin roof is lower than a
 dock lamp, and from any distance at all in the dark she is not a
 boat. She is a low thing on the water that could be a log or a
 raft or nothing. My parents built it in for the open lake, for
-weather, for the kind of night you want the wind to go over you
+weather, for nights you want the wind to go over you
 instead of through you. I use it for curfews. They would have
 laughed. They would not have been surprised.
 
@@ -110,7 +110,7 @@ Nobody on the water. I have run that lake
 at night a hundred times and there is *always* somebody — a Zirconia
 boat with its music going, a fisherman from the Hill, a Board launch
 grey and silent going somewhere. Wednesday there was nothing. The
-lake was black glass to the mountains and we were the only thing on
+lake was black glass to the mountains and we were alone on
 it, sat down in our own hull under one small running light, eight kids
 on a raft that cost more than a house, and the whole of Nevermere
 dark around us with its chairs stacked.
@@ -205,8 +205,8 @@ Then it was me, and the Fon Brun, and the bag.
 I brought her up out of the water — it takes a while; the pumps
 are slow by design, so the sound stays under the engine — and I
 ran home through the Limerock with the willows black and nothing
-on the water, and I did not take the long way. It was the first time
-that week I had not.
+on the water, and I skipped the long way. It was the first time
+that week I had.
 
 ---
 
@@ -215,13 +215,13 @@ The house was dark.
 Not the dark I had left it in. The same dark. No light had been
 turned on and turned off. The mug was on the drainboard. The chart
 was on its nail. The kitchen was the kitchen I had stood in at a
-quarter past nine, exactly, and it was half past one, and the only
-thing that had changed in it was me.
+quarter past nine, exactly, and it was half past one, and all
+that had changed in it was me.
 
-I went up. The bed was made, the way she had made it Tuesday
+I went up. The bed was made, as she had made it Tuesday
 night, corner by corner. Nobody in it.
 
-I stood and looked at it. She makes a bed the way the dam was built, as if someone would be
+I stood and looked at it. She makes a bed and it is the dam: built for someone
 checking in a hundred years. The sheet pulled so the fold runs true
 the whole edge. The blanket squared at the foot. The pillow set,
 not thrown. My mother made a bed like that and nobody else I have
@@ -229,17 +229,17 @@ ever known did, until a girl in a bad boat came up my stairs at
 fourteen and started doing it without being asked, and I have slept
 in that work for three years and never once said thank you for it,
 and I am saying it here, to a made bed with nobody in it, at half
-past one in the morning, in the only place I have left to say
+past one in the morning, in the last place I have left to say
 things.
 
 I put the bag on the chair by the door. I did not take the folder
 out. I undressed in the dark with the canal coming grey through the
 blinds she had left up and I got into a made bed alone for the
 first time that week, and I lay there, and I did the arithmetic a
-boy does, which is: *she said late.*
+boy does: *she said late.*
 
 I slept. Not well, and not soon, but I slept, with the bag on the chair six
-feet away and her name in it, and I did not dream about any of it.
+feet away and her name in it, and none of it came into my sleep.
 I dreamed about the dam.
 
 ---

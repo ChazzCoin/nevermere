@@ -5,7 +5,7 @@
 ---
 
 The table, and then the folder. I have been putting off the folder
-since the first page of this notebook, and I did not know I was
+since the first page of this notebook, and had not known I was
 doing it until I sat down tonight and found I had written the date
 and nothing else for an hour.
 
@@ -13,8 +13,8 @@ and nothing else for an hour.
 
 The boathouse door was open. The lamps were lit on the water under
 the house. I put the dinghy in the slip with no suburb on it and
-went up, and lost a hallway I was sure of on the way to the
-Basement Table, the way I have every time since I was fourteen in
+went up, and lost a hallway I was sure of going to the
+Basement Table, my habit every time since I was fourteen in
 that house. I used to think
 I was bad at the house. I have begun to think the house is good at
 me.
@@ -25,8 +25,8 @@ since I had taken the President's chair, the room was
 *full* — not the chairs, the *room*. Boys along the walls. The
 Avatars, the scouts, the ones who are not Machine and want to be
 and do the watching for us. Twenty of them. Twenty-five. They had
-come without being called, the way they came to the projection
-booth on Monday, and they stood along the old stone with their
+come without being called, the projection
+booth on Monday over again, and they stood along the old stone with their
 hands in their coats and waited to be told something.
 
 Fear fills a room. I had read that. I had not seen it.
@@ -44,13 +44,13 @@ fund. Shin Fisher, as host, on the state of the house — the Radio
 Room had been picking up something on the band the older members
 tell us to listen to, three nights running, at the same hour. Not a
 voice. Not weather. The boy on shift had done what he is told to do,
-which is write down what he hears, and what he had written down was
+write down what he hears, and what he had written down was
 a description, because there were no words in it to write: *a
 carrier, then a pattern in the static, then nothing*. Shin read the
 description out. It was static. It had a shape. We filed it, the
 way the Machine has filed shaped static since there was a Radio
 Room, and I am not going to describe the shape for you, because I
-could not then and I do not want you hearing a word in a thing that
+could not then and would not have you hearing a word in a thing that
 had none. The Machine has been filing static since there was a
 Machine, and nobody has ever asked who we are listening for. I have
 started to.
@@ -59,12 +59,12 @@ Then the thing.
 
 ---
 
-Ben Lee started it, from Valley Hill, which is farms and long dark
+Ben Lee started it, from Valley Hill, farms and long dark
 docks and the most water between neighbors on the lake.
 
 "My people want to arm."
 
-He said it flat, the way Valley Hill says everything. Nobody at the
+He said it flat, Valley Hill's one register. Nobody at the
 table laughed.
 
 "With what," Evan said.
@@ -144,16 +144,16 @@ I have thought about what it cost them to let me have it.
 We closed the table at half past eight. The boys along the wall
 went up to the lounge and the kitchen and the sound of the house
 changed, got younger. Evan stayed a moment and said, "You did well,"
-the way I had said it to Vance on Monday, and I heard how it
+as I had said it to Vance on Monday, and I heard how it
 sounded from the other side, and did not like it.
 
 I went to the Tech Room.
 
 ---
 
-Now the thing I have not told you. On Monday I said I had built
+Now what I have not told you. On Monday I said I had built
 something and was not ready to put it in the notebook. The folder
-makes no sense without it, and the folder is the thing this week
+makes no sense without it, and the folder is what this week
 was actually about, under the football and the eggs.
 
 After my parents died, I built a thing I call the Abyss.
@@ -162,12 +162,12 @@ I do not know why I called it that. I reached for a name and that
 was the name that was there, as though it had been left out for me,
 and I have wondered since where I got it.
 
-It is five people. It is the only thing in my life I have ever kept
+It is five people. It is all I have ever kept
 from Lamar, and I kept it from her the way you keep a weapon from a
 child: not because she would use it, because she would ask what it
 was for, and I did not want to say the words *my parents* and
 *whoever* in the same sentence to her. The five of them find things
-out. That is the whole description. They do not go to school with
+out. The whole of the description. They do not go to school with
 me, most of them. They do not come to the dock. They are paid out
 of the Machine's money by a route I made that the Machine does not
 see, and they report to me and to no one else, and I have never
@@ -196,15 +196,15 @@ Kango and Kongo's room, when they are here — twins from the Hill,
 engineers, loud — but they were not here on Wednesday, and the room
 was lamps and benches and a half-built radio with its guts out and
 the smell of solder and machine oil. At the back there is a bench
-under the window that is nobody's. Things get left on it. That is
+under the window that is nobody's. Things get left on it, and that is
 the arrangement. I did not design it; it grew.
 
 There was a boy at the bench. I am not going to name him. He runs
 for me still and the Board has already got one name it should not
 have. Fifteen. Plantation Walk. He had come down the canal in the
 dark under a curfew with a thing in his coat, and he stood by the
-bench with his hands at his sides the way the boys along the wall
-had stood, waiting to be told something.
+bench with his hands at his sides, a boy along the wall again,
+waiting to be told something.
 
 "From Van Buuren," he said. "On the Artare girl and her family. He
 said give it to you and not leave it on the bench. He said in your
@@ -218,7 +218,7 @@ A folder.
 
 Manila. The ordinary kind, the kind with the tab, the kind you buy
 at the stationer's in Five Points in a pack of fifty. Soft at the
-edges, the way manila gets when it has been carried in a coat
+edges, manila that has been carried in a coat
 against a body in the cold. Maybe half an inch of paper in it.
 Maybe less. A rubber band around it the long way, doubled, the
 rubber gone grey.
@@ -251,7 +251,7 @@ bench with a hundred folders, and my thumb *stopped*.
 It stopped under the band.
 
 I held it there. I looked at the one word on the tab. I lifted the
-folder and put my nose to the edge of it, once, where the paper showed, the way I
+folder and put my nose to the edge of it, once, where the paper showed, as I
 do, and it smelled of nothing. Manila and cold and the boy's coat.
 No cedar. No her. Nothing in it that had ever been in a room with
 her — not the fleece, not the chicory, not the clean of her I would
@@ -272,7 +272,7 @@ Here is what I did not do, in order.
 I did not open it. I did not ask the boy what was in it. I did not
 ask Huron, the next day or any day that week, what Van Buuren had
 been doing on Lamar Artare and why, and who had told him to, and
-what *and her family* meant when the only family of hers I had ever
+what *and her family* meant when all the family of hers I had ever
 heard of was a name on a boat. I did not take it out on the dock
 that night. I did not take it out at home. I did not take it out
 Thursday, when she was gone all day and I had the house and the
@@ -283,12 +283,12 @@ with a grey rubber band on, in a bag I opened six times a day for
 other things.
 
 On Monday a boy from the Board put her on a list and I set it on a
-shelf. On Wednesday my own people — the thing I built, with money I
+shelf. On Wednesday my own people — what I built, with money I
 hid, to find out who killed my parents — put her in a folder and
 handed it to me *in my hand*, and I put it in a bag.
 
 I have had eleven months to find a word for the man who does that
-and the only one I have found is the one Rule Number One does not
+and all I have found is the one Rule Number One does not
 let me use, so I will use the other one. I was *fucking afraid*,
 Joel. Not of what was in it. Of the morning after I knew what was
 in it, whatever it was, and had to go downstairs to a kitchen and
@@ -299,11 +299,11 @@ ready. I knew it with my thumb under the band. So I waited.
 
 ---
 
-That is the table and the folder.
+The table and the folder, then.
 
 I went up through the house and out through the boathouse and sat
 in the dinghy in the slip with the lamps going on the water and the
-bag on the thwart in front of me, buckled, and I did not open it
+bag on the thwart in front of me, buckled, and did not open it
 there either.
 
 Then I ran home to get the Fon Brun, because it was Wednesday, and

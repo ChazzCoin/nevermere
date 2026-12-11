@@ -21,13 +21,13 @@ If somebody made me choose one hour of the three years to keep, it
 would not be the hill. It would be this.
 
 Seven in the morning. Grey off the canal. The radio on the sill
-turned down to nothing, the way my mother kept it, so that the
+turned down to nothing, my mother's setting, so that the
 weather came through as a man's voice without words. Mar at the
-stove in my shirt with her hair up in a pencil, doing eggs the way
-she does eggs, which is badly and with total confidence. Two mugs
+stove in my shirt with her hair up in a pencil, doing eggs, which
+she does badly and with total confidence. Two mugs
 out. The chicory gone, so coffee, plain. My father's chart back on
 its nail where she had hung it the night before without being
-asked, square, the way he hung it.
+asked, square, his way.
 
 "You have the Machine at seven," she said, without turning around.
 "Eat something before Five Points. You never eat before Five
@@ -44,8 +44,8 @@ into something."
 boat." She put the eggs down in front of me. "Eat."
 
 I know what this looks like on the page. It looks like nothing.
-Three years, and the thing that had grown up between us without either of us
-building it was *this*: a girl who knew my Wednesday better than I
+Three years, and what had grown up between us without either of us
+building it was *this*: a girl knowing my Wednesday better than I
 did, standing in my dead mother's kitchen telling me to eat, and
 me eating. Nobody our age had that. Pete and Rachel fought in
 boats. Matt and Kennedy were a weather system. We were — I did not
@@ -54,7 +54,7 @@ and the nearest I have come is that we were *already*. We had
 skipped the part where you find out. We were on the far side of
 it, at seventeen, in a kitchen.
 
-I thought that was luck. I think it still. I would take that
+I thought that was luck. I still do. I would take that
 kitchen over the hill, over the channel, over every lit room I have
 given you and every one I have not, and I would take it knowing
 everything.
@@ -78,8 +78,8 @@ Wednesday after a Machine meeting. You have taken the boat out
 after every Wednesday meeting since you were fifteen. I'm not
 asking. I'm telling you not to fall in."
 
-And she went down the bank to her boat, one step at a time the way
-she comes up and not the way she goes down, which I noticed, and
+And she went down the bank to her boat, one step at a time, her
+coming-up pace and not her going-down one, which I noticed, and
 thought was the cold, and have thought about since.
 
 I had Tuesday in me all day. Whatever I was doing — the school, the
@@ -90,7 +90,7 @@ and her hands on my face. It was the floor I was standing on.
 
 The daylight part.
 
-School. The dinghy to my slot, alone, the way the rule says. The
+School. The dinghy to my slot, alone, by the rule. The
 same fourteen men at the same seven doors. The hall quieter than
 Monday; a dead man is news for one day and furniture by the third.
 The word going down the stairs was not *McWaters* anymore. It was
@@ -116,7 +116,7 @@ looks in a trophy case.
 The wall at three. The usual. Pete up on it hollering at the field
 crew, who had re-chalked the hashes Monday and were being told to
 do it again. Matt in shorts. Fake with his arms around whoever was
-nearest, which was Ron, who allowed it, because Ron allows
+nearest, Ron, who allowed it, because Ron allows
 everything. Whitney Taylor, a Taylor of the Taylors in Pete's
 legend, the one of us everybody likes: the friendly one, the one
 who lends a hand, kind in the old sense, who sings as a condition
@@ -124,27 +124,27 @@ of being in a room and whom people listen to when she sings out.
 Sitting on the wall with her boots crossed, singing something under
 her breath that nobody but Ron was listening to, and Ron listening with his earphones in and
 nothing in them, his eyes on the field and his whole head turned a
-quarter toward her the way a plant turns.
+quarter toward her, a plant turning.
 
 Bridgewater talk. The Dawson kid's knee had become, in two days,
 the most discussed joint in Laurel Park.
 
 Nobody said *curfew*. Nobody said *five*. Nobody said *Board*. Page
-Pinker was not on the gate, and I noticed that, and I did not know
+Pinker was not on the gate, and I noticed that, and had no idea
 what to do with it.
 
 ---
 
-We split at the senior dock the way we always did on a Wednesday —
+We split at the senior dock as we always did on a Wednesday —
 *Five Points, six o'clock, the back room* — and they went to their
 boats and I went to mine, alone, and I sat in the dinghy a minute
-before I started her, with my hands on the tiller, and I did the
-thing I had told myself I would not do, which was to think about
+before I started her, with my hands on the tiller, and I did what
+I had told myself I would not do: I thought about
 Tuesday on purpose.
 
 It held. I sat in a small boat in the
-cold and put my weight on the day before and it held, the way the
-dam holds, and I started the engine and went to Five Points.
+cold and put my weight on the day before and it held, a
+dam, and I started the engine and went to Five Points.
 
 The back room is next, and then the table, and then the boat.
 
