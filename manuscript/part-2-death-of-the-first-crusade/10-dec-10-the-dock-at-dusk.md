@@ -48,7 +48,7 @@ Page Pinker came off her piling.
 
 I remember that. I remember Page coming off the piling with her
 coat open before I had understood the engine was wrong, because
-Page understands engines the way Rachel does, and this one was
+Page has Rachel's ear for engines, and this one was
 wrong, and she knew it two seconds before I did.
 
 The boat did not slow.
@@ -196,7 +196,7 @@ earphones in and his hands at his sides and when the launch came up
 the Limerock with its light turning he said, "Eleven," to nobody,
 and Whitney, who had been on her knees on Fake's other side the
 whole time holding his free hand in both of hers and talking to him
-low, the way she sings, so that he kept his eyes on her and not on
+low, in her singing voice, so that he kept his eyes on her and not on
 his chest, looked up and said, "Good," and went back to talking.
 
 Two men in white came up the dock with a board.

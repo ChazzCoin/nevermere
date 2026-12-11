@@ -77,7 +77,7 @@ I didn't know where else to go."
 Then Lamar was on the dock behind us with his boat's line in her
 hand, because somebody had to tie it off properly and cut the
 engine, and she had done both, and she had my coat over her arm,
-and she put the coat on me the way you put a coat on a child, and
+and she put the coat on me as you put a coat on a child, and
 then she took Matt's two hands in hers and held them, and did not
 say anything, and he looked at her and his face did the thing it
 had not done for me.
@@ -156,7 +156,7 @@ on the bend before the Fisher boathouse. A big square stone house
 with a dock that holds six, and that morning it held the Board's
 grey launch, two Pinker boats, and a medical launch with its light
 off, and Page Pinker on the end piling with her back to the house,
-the way she had stood on the Snyder dock two days before, and two
+her stance from the Snyder dock two days before, and two
 of her brothers at the top of the bank with their coats open.
 
 The second dead house I had come to in three days, and the
@@ -219,7 +219,7 @@ with Page Pinker, not talking, with his earphones in and nothing in
 them, and looked at the water, which is what Ron does.
 
 Rachel, last, at ten, in Matt's own boat, which somebody had run
-back for her from my dock, and I did not ask who. She came up the
+back for her from my dock, and I asked nobody who. She came up the
 bank with her arms crossed and her father's canvas coat on and she
 did not look at me and she did not look at Lamar, and she went to
 Matt, and held him, and said something into his shoulder that made

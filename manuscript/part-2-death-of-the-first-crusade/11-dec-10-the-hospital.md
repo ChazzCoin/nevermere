@@ -44,7 +44,7 @@ come out of and how long Fake would be behind his, roughly, and she
 had a chair for Whitney and a cup of water for Matt before either of
 them knew they wanted one, and she sat me at the sink and ran the
 water warm and put my hands under it, and Mar washed Fake off me
-herself, finger by finger, the way my mother washed clay off me when
+herself, finger by finger, as my mother washed clay off me when
 I was small, and did not say anything, and I watched her do it.
 
 I counted.
@@ -80,8 +80,8 @@ say until his father came.
 
 Whitney put her face in her hands. Ron put his hand on the back of
 her neck, which I had never once seen him do, and left it there.
-Matt did not move. Lamar looked at me, and nodded, once, the way
-you nod at a thing you had already arranged in your head and are
+Matt did not move. Lamar looked at me, and nodded, once, the nod
+for a thing you had already arranged in your head and are
 glad to see arrive.
 
 ---
@@ -121,7 +121,7 @@ other, and she looked back at us once from the doors with her hair
 nowhere near her mouth, and then she was gone, home, before
 midnight, for once in her life with her parents knowing exactly
 where she had been. *He did not ask who* went under *the Board*,
-and I did not like how heavy that column was getting.
+and the weight of that column was starting to trouble me.
 
 ---
 
@@ -209,10 +209,10 @@ It is the last day I can say that about.
 
 Rachel came and stood in front of the bench at ten.
 
-She had been walking. She had walked that corridor for three hours
-the way she walks a bench, end to end, arms crossed, in her
+She had been walking. She had walked that corridor for three hours,
+her bench walk, end to end, arms crossed, in her
 father's coat, and she had been looking at us every time she came
-past, all of us, the way she had looked around her kitchen on
+past, all of us, with the look she had given her kitchen on
 Sunday, counting, and she stopped in front of me and Lamar and Matt
 and Whitney and Ron and she said:
 

@@ -106,7 +106,7 @@ I am the President of the Machine. I count things. I had counted
 boats on a dock and bricks on a path and the strokes of an engine I
 would not let myself hear, and I had not counted my best friend.
 
-That is the fucking arithmetic. That is the whole of it. I am not
+That is the fucking arithmetic. The whole of it. I am not
 going to dress it.
 
 ---
@@ -141,7 +141,7 @@ Back.
 She stopped in front of me on that one.
 
 I did not say anything. I had nothing to say that was not worse
-than nothing. She looked at me the way she had looked at me on the
+than nothing. She gave me the look from the
 last brick, waiting for the word I was allowed, and I did not have
 it then either, and she said, very quietly, "Okay," the way she had
 said it on the last brick, and walked.
@@ -169,7 +169,7 @@ hung up. What Huron did with those four words I did not see, and
 what the Abyss does with four words is not tonight's.
 
 I told Page. Page told the Board, I suppose. There is no one else to
-tell. There are no police in Nevermere. That is a fact about where
+tell. There are no police in Nevermere. A fact about where
 we live, and here is what it costs: when a boy goes missing in this
 town, the people who go looking for him are the people who did not
 notice he was gone.
