@@ -12,7 +12,7 @@ I have promised you this room three times in this book and put it off three time
 
 The first night.
 
-The aunt brought me up. From the cove, up a path I will give you in its place, in the dark, with the bag, and the lamp not yet lit, because nobody had lit it, because the room had been standing with nobody in it for longer than I knew. She went first and I came after with my hand on the rock beside the path where the path was steep, and the rock was the same rock as the room, I know that now, and I did not then. At the top there was a door in the rock, and she opened it, and stood aside, and did not go in first, which I noticed, and I went in.
+The aunt brought me up. From the cove, up a path I will give you in its place, in the dark, with the bag, and the lamp not yet lit, because nobody had lit it, because the room had been standing with nobody in it for longer than I knew. She went first and I came after with my hand on the rock beside the path where the path was steep, and the rock was the same rock as the room, I know that now, and I did not then. At the top she opened a seam in the rock, and stood aside, and did not go in first, which I noticed, and I went in.
 
 And I stopped in the door.
 
@@ -62,9 +62,9 @@ The lamp.
 
 It stood beside the window. A tall one, standing on the floor, with a shade on it, and the shade was red.
 
-I knew the colour. I had lived under that colour for seven years, in a window at the bottom of a street in another city, lit at dusk by a woman who said it was so the house could be found from the water, and here was that colour on a shade in a room on a hill, standing dark beside a window on a water I had never seen, in a house a man had built before I needed it.
+I knew the colour. I had lived under that colour for seven years, in a window at the bottom of a street in another city, lit at dusk by a woman, for a reason I have given you, and here was that colour on a shade in a room on a hill, standing dark beside a window, in a house a man had built before I needed it.
 
-Who had chosen it I never asked. I have told you that. I have not asked in four years and a half and I will not, because there are two answers and I do not want either of them. One is that he knew. The other is that it is a colour.
+Who had chosen it I never asked. I have told you that. I have not asked in four years and a half and I will not, because there are two answers and I do not want either of them.
 
 I lit it. That first night, with the aunt still in the door. I went to it in my stockings and lit it, and the red came up on the shade and on the stone sill and on the plaster and on the rock at the back, which took the red the way the stone of the other wall took the fog, by not taking it, and the window went red from inside, and I stood beside it and understood that somewhere under the fog there was a water with people on it, and that from tonight the house could be found from it.
 
@@ -76,17 +76,17 @@ The wall.
 
 The fourth wall, the one the bed looks at, was black. Painted, the flat black of a school board, the whole of it, with nothing on it, and a box of chalk on the floor under it, new, with the paper still on the sticks.
 
-I did not understand it the first night. I thought it was a wall painted black, and that someone had left chalk, and I looked at it from the bed with the lamp red on it and did not know what it was for, and I did not ask the aunt, and she offered nothing, and went down the path, and I lay in the bed against the rock with the lamp lit and the wall black in front of me, and I slept, and I do not remember the dark of that night, and I think that is because the lamp was lit.
+I did not understand it the first night. I thought it was a wall painted black, and that someone had left chalk, and I looked at it from the bed with the lamp red on it and did not know what it was for, and I did not ask the aunt, and she offered nothing, and went, and I lay in the bed against the rock with the lamp lit and the wall black in front of me, and I slept, and I do not remember the dark of that night, and I think that is because the lamp was lit.
 
 I understood the wall in the first winter.
 
 ---
 
-It was a day in the first winter. I had come up the path at dusk and lit the lamp and sat down on the bed, and I found that I had a thing in me that had nowhere to go.
+It was a day in the first winter. I had come in at dusk and lit the lamp and sat down on the bed, and I found that I had a thing in me that had nowhere to go.
 
 Not a feeling. A fact. A thing I had seen that day, in a room at the school, a small thing, somebody's hand on a desk a moment before it should have been, and I knew what it meant and there was nobody to say it to, because the people I would have said it to were a woman at a window and a woman in a door, and there was a wall in front of me that was black.
 
-I got up and took the paper off a stick of chalk and wrote it on the wall. The thing I had seen. In the hand I was taught in the other city, which is small and goes straight up and does not lean, in the letters they use here, which I had learned by then, and some of the words were theirs and some were not, because there were things I had seen that had no word here, and I used the word I had, and I put the day beside it.
+I got up and took the paper off a stick of chalk and wrote it on the wall. The thing I had seen. In the hand I was taught in the other city, which is small and goes straight up and does not lean, in letters that were ours, for the most part, and I put the day beside it.
 
 Not the year. I want that given, because the boy saw it and did not know what he was seeing. A column of days, going down the wall for four years, and no year on any of them. I have told you what the woman who carried me said when I asked her when my birthday was. I was not from a year. I did not put the days in years on that wall because I had been taught that I was not in one, and the two years in this book are the only two I have ever written, and they are for you.
 
@@ -108,9 +108,9 @@ Some of what is on it is not about the show. I will come to whom.
 
 The marks.
 
-The boy saw marks on the wall that were not letters, and said so, and I told him not to try to read them. I am going to tell you what one of them is, because it is yours, and I will not tell you what the others are, because they are mine.
+The boy saw marks on the wall that were not letters, and looked at them, and I told him not to try to read them. I am going to tell you what one of them is, because it is yours, and I will not tell you what the others are, because they are mine.
 
-Yours is the one the boy called a bird's foot. Three lines out of one point. You know it. You made it on the edge of your paper at the long table while you drew, with the pen that sounded like something walking, over and over, in the margin, where it did not belong to the drawing, and I was under the table and could see the edge of the paper and your hand and not what you drew, and I learned it the way I learned the tune, by being near it for long enough that it got into me without my asking. What it was I did not know. I know now, because I have been told, and the word I was given for it is not an English word, and I will not put the English near it, because the English is not right. It is something like being still here. It is what you put at the edge of a thing to say that you have not gone.
+Yours is the one the boy called a bird's foot. Three lines out of one point. You know it. You made it on the edge of your paper at the long table while you drew, with the pen that sounded like something walking, over and over, in the margin, where it did not belong to the drawing, and I was under the table and could see the edge of the paper and your hand and not what you drew, and I learned it the way I learned the tune, by being near it for long enough that it got into me without my asking. What it was I did not know then. I know now, and the word for it is not an English word, and I will not put the English near it, because the English is not right. It is something like being still here. It is what you put at the edge of a thing to say that you have not gone.
 
 It goes on the wall when I am frightened. I did not decide that. The first time I found it there, in chalk, in my hand, at the end of a line, I stood and looked at it and knew whose it was, and I have not stopped. There were a great many of them on that wall before December. I have told the boy what it means, in a room, with the mark cut into something older than chalk.
 
@@ -120,7 +120,7 @@ The others I will not give you. They are not a language. They are a girl's marks
 
 The music.
 
-I have told you why. I will tell you when. It was the first winter, after the paper in his room, and I came up the path and lit the lamp and lay down in the bed against the rock, and the room was quiet, and I heard what was under the sixth line again, and I got up and turned the small set on, the sound down to nearly nothing, so that the room would have a sound in it, and in the morning I asked the aunt for a thing that would make a sound in the night that was not people talking, and she brought one up the path the next evening without asking why, and I have had it on every night since.
+I have told you why. I will tell you when. It was the first winter, after the paper in his room, and I came in and lit the lamp and lay down in the bed against the rock, and the room was quiet, and I heard what was under the sixth line again, and I got up and turned the small set on, the sound down to nearly nothing, so that the room would have a sound in it, and in the morning I asked the aunt for a thing that would make a sound in the night that was not people talking, and she brought one the next evening without asking why, and I have had it on every night since.
 
 I will not tell you what I play. It would tell you the year. It is a sound in the room.
 
@@ -128,7 +128,7 @@ I will not tell you what I play. It would tell you the year. It is a sound in th
 
 The porch.
 
-The door in the rock that I came in at opens the other way onto a shelf of the mountain, with a low wall along its edge, built by a hand I do not know, and a pit for a fire ringed with the grey-and-black stone of this water, and a seat, and two chairs that nobody uses, and past the wall the whole of this water. I went out on it the first morning, when the fog had lifted, and saw what the window looked at.
+The door in the rock, which I did not come in by and which the aunt showed me the first morning, opens the other way onto a shelf of the mountain, with a low wall along its edge, built by a hand I do not know, and a pit for a fire ringed with the grey-and-black stone of this water, and a seat, and two chairs that nobody uses, and past the wall the whole of this water. I went out on it the first morning, when the fog had lifted, and saw what the window looked at.
 
 All of it. I will not draw it for you. You drew it. The seven towns on their water, and the Park under me, and the wall going round the Park, the whole ring of it, grey, so that from this shelf you see not a piece of the wall but its shape, which is a thing nobody on this water has seen, because they live inside it. Both my hands went on the low wall, and I looked at the shape of a thing that was still standing, and the fog went off the lake under me, and the Park came up out of it with its docks and its boats, and I was above it, and it did not know I was there.
 
@@ -138,9 +138,9 @@ I have sat on that shelf most evenings since. I have lit a fire in the pit on th
 
 The way down.
 
-There is a seam in the rock at the back of this room, beside the bed, that opens. The aunt showed it to me the first morning, and I will not show you, because it is the one thing in the room that is a secret and not merely private. I have told you I do not like a door shutting behind me. This is the door I meant. It opens onto the path we came up by. Steep. The rock under your hand the whole way down, cold, and then a pine that leans, and steps, and the cove, where a boat can be tied to a ring. Nobody comes up it who has not been shown it. The aunt comes up it. He has come up it. Nobody else did, for four years.
+There is a seam in the rock at the back of this room, beside the bed, that opens. It is the way I came in, and nobody had to show it to me, and I will not show you, because it is the one thing in the room that is a secret and not merely private. I have told you I do not like a door shutting behind me. This is the door I meant. It opens onto the path we came up by. Steep. The rock under your hand the whole way down, cold, and then a pine that leans, and steps, and the cove, where a boat can be tied to a ring. Nobody comes up it who has not been shown it. He has come up it. Nobody else did, for four years.
 
-There is another way to the window and it is not a way. It is a pine, outside, that a person could climb if a person were told which pine, and I have told four people about that pine in four years, and I will not say who, and none of them came. It was a thing I did to find out, and I found out, and the fourth time I found out something else.
+There is another way to the window and it is not a way. It is a pine, outside, that a person could climb if a person were told which pine, and I have told four people about that pine in four years, and I will not say who, and three of them did not come. It was a thing I did to find out, and I found out, and the fourth time I found out something else.
 
 ---
 
@@ -148,7 +148,7 @@ The four years.
 
 I am going to give you them short, as habits, because that is what they were.
 
-I came up the path at dusk and lit the lamp. I stood in the door of the room and looked at it, and found nothing wrong, and went in. I took my shoes off. I wrote on the wall what I had seen that day, if I had seen anything, with the day beside it, and sometimes I put your mark at the end of it, and sometimes I did not know I had. I sat on the bed with my back against the rock and the small set at my feet and watched the show if it was the night for it. The aunt came up the path most evenings and stopped in the door and came in and sat down and told me what the water had done that day, and heard from me what I had seen, and asked me things she knew the answers to, and went down. I put the music on. I lay down against the mountain. In the morning I went out on the shelf and looked at the wall across the water with the light on it, and then I went down the path to a boat, and across, and up from a dock, and along, to a door, and stopped in it, and went in, and sat at the back by the window, and was a chair.
+I came in at dusk and lit the lamp. I stood in the door of the room and looked at it, and found nothing wrong, and went in. I took my shoes off. I wrote on the wall what I had seen that day, if I had seen anything, with the day beside it, and sometimes I put your mark at the end of it, and sometimes I did not know I had. I sat on the bed with my back against the rock and the small set at my feet and watched the show if it was the night for it. The aunt came to the door most evenings and stopped in it and came in and sat down and told me what the water had done that day, and heard from me what I had seen, and asked me things she knew the answers to, and went. I put the music on. I lay down against the mountain. In the morning I went out on the shelf and looked at the wall across the water with the light on it, and then I went down to the boat, and across, and up from a dock, and along, to a door, and stopped in it, and went in, and sat at the back by the window, and was a chair.
 
 Four years. The Park looked up at a red window on a hill and did not climb to it. I looked down at the Park and knew every dock on it by its lamp. I grew. The room did not. The rock did not. The sill did not. I put my hand on the rock every time I left this room and it was cold every time and it was there every time, and that was the whole of what I asked of it, and it gave it.
 

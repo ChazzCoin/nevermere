@@ -92,7 +92,7 @@ I told him I went in at two.
 
 I should say that here, because this is the door I went in at, and because I have said in this book that I was older than two when I came to that city, asleep, in a boat, and both are true, and I would not have you think I lied to him on the porch.
 
-That was how the women counted it. I was the city's from the day you took me. You took a child of two from a man's hands and you put her in a city that had not been built, that was going to be, and from that morning I was its, and the women had me as its, and when I asked once how long I had been in it the woman who carried me said: Since you were two. The wall came later. The streets came later. I came later, asleep. But I was in it from two, by their count, and I have kept their count, and when the boy asked me on the porch where it was, and I told him I did not know, and said two, I was telling him the truth the way I was taught to tell it, filled, and handed over, and my hand taken off.
+That was how the women counted it. I was the city's from the day I was given to you. He took a child of two out of a man's hands and gave her to you, and you put her in a city that had not been built, that was going to be, and from that morning I was its, and the women had me as its, and when I asked once how long I had been in it the woman who carried me said: Since you were two. The wall came later. The streets came later. I came later, asleep. But I was in it from two, by their count, and I have kept their count, and when the boy asked me on the porch where it was, and I told him I did not know, and said two, I was telling him the truth the way I was taught to tell it, filled, and handed over, and my hand taken off.
 
 I have one count for my body and I have told you it. I have their count for the city and I have just told you that. They do not agree and they are both right, and that is the kind of thing I am.
 
@@ -118,7 +118,7 @@ I stood there.
 
 I am going to end with that, because it is where the city ends, and the next part is the dark and what was on the other side of it, and that is not the city's.
 
-I stood in a cold with a bag against my chest and a ring on a chain under my dress and my hand just taken back from a shut door, and behind the door, up the steps, in the street, a woman was standing in another door with her back to me, and down the street and along the water a woman was standing at a window with a red lamp beside her and her back to the room, and between the three of us there was now a door that was shut, and a great deal of stone, and the whole of a city that had been coming down for weeks and was going to finish tonight, and I was the only one of the three of us facing the way I was going.
+I stood in a cold with a bag against my chest and a ring on a chain under my dress and my hand just taken back from a shut door, and behind the door, up the steps, in the street, a woman was standing in another door, facing out into the street, with her back to me, and down the street and along the water a woman was standing at a window with a red lamp beside her and one hand on the sill and her back to the room, and between the three of us there was now a door that was shut, and a great deal of stone, and the whole of a city that had been coming down for weeks and was going to finish tonight, and I was the only one of the three of us facing the way I was going.
 
 I did not know that then. I knew it was shut.
 

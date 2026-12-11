@@ -9,7 +9,7 @@ habit), 11 (his class unsaid), 12 (the girl from summer 1999; Sophie not at the 
 wall), 110 (P-32: the girl seen from summer 1999, never contact, nothing of her inside; P-34 the summer boards seen, said to Hark
 and Eve: here one clause, "I had seen the boards begin again on this water in the summer"), 72/72a, 97 (§ D below). The
 card: "a foot off you for four years with my coat buttoned" quoted exactly or not at all: not quoted (ch 1 has it); lived.
-Prose words (headers and HTML comments stripped): **3,933** (target 3,500-4,500). Whole file by `wc -w`: 4,576.
+Prose words (headers and HTML comments stripped): **3,868** after the reopen below (3,933 at cd51c1d; target 3,500-4,500).
 
 ## What it holds
 Frame: first light on the porch, the Park going out to its boats; what the part is not (not the boy, who writes himself; not
@@ -147,3 +147,24 @@ going to". Every "I am not going to" reworded. Survivors: none.
 - **"I had seen the boards begin again on this water in the summer"** reaches to ch 17 in one clause; cut if the lead wants
   Movement III to carry it alone.
 - Length mid-range (3,933 of 3,500-4,500).
+
+## Reopen (lead note on #114, after story-editor-2's #115 review and the keeper's items)
+- **(1) 14:49** the let-you-talk line is Hark's to Clay (p2/21:231-234): "he was told so, in a room, in December, by someone who
+  was right, and I had it from the one who told him, after" (she has it from Hark after Dec 13; nothing of what the boy said).
+  § D item 2 above now reads as the fact told to her, not as the boy's own saying.
+- **(2) 14:81** the spring-water sentence cut (ruling 106; it pointed at ch 12's cut simile); the paragraph opens "Every spring on
+  this water I watched a boy go out".
+- **(3) 14:91** "in the place at his side that I had never once stood in" (was "a foot off him", which she had stood in for four
+  years, p3/27:318).
+- **(4) 14:103** past tense: "in all four years he never knew that I knew what was on his, or that I knew before he had it. That was
+  the one thing" (p3/29:141-147, p3/27:326-330: he knows now).
+- **(5)** ch 11:111 "I did not go near it for some weeks" holds with 14:17 and 14:33; no change.
+- **Notes ruled:** 14:35 the count cut ("It was the same stone, and after this I will not say so again"); 14:17 "where the wall ran
+  down to the water"; 14:111 "and he said nothing, and kept it" (was "put it where he puts things", Clay's image, p2/16:185); the
+  14:7 hedge kept.
+- **Keeper's items in the same commit:** ch 10:121 the closing figures made to match ch 9 (the door woman "facing out into the
+  street, with her back to me"; the lamp woman "one hand on the sill and her back to the room", ch 9:20, 9:10-12); ch 10:95 "He took
+  a child of two out of a man's hands and gave her to you" (ch 3:29, 3:55; p3/27:216-218), "from the day I was given to you"; the
+  ch 7 sheet's "said twice in the year" is held by shape-reviser under #149 and was not touched (noted to the lead).
+- **Ruling 72 rerun** (p3/27, p1/07, p1/19, p2/21, p1/01): one new gram from the first pass ("years X did not know", "X did not
+  know that") reworded; TOTAL hits 0; prose words 3,868.

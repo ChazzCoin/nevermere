@@ -164,4 +164,7 @@ and cleared it. Survivors: none.
   (center of the top table) and p1/26:129 (the Board's mahogany table). Stated once; no date.
 - **The closing clause** ("she has a room with the same wrong thing in it") leans on ch 12's reveal; cut to "because she stops in
   doors too" if the lead wants the chapter to end on Sophie alone.
+- 15:91 "He put it where he puts things" varied to "he took it the way he takes things" before review, on the lead's #114 note
+  (Clay's image, p2/16:185); the header's "he put it where he puts things is ch 14's phrase" clause is now historical (ch 14:111
+  also varied). Five-gram rerun unchanged (0).
 - Length at the ceiling (3,991 of 3,000-4,000); trimmed from 4,522.

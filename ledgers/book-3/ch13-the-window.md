@@ -8,7 +8,7 @@ first dusk and every night until Dec 17 2002; the chalk wall begun the first win
 for the lamp's colour; M2-12 as amended: the loops and bars unexplained, the bird's foot Laurel's; M2-2 no year), 79 (the red
 recognised, who chose it unasked), 77 (the hand flat on stone is Laurel's gesture: the rock, the sill), 99 (no scene with the
 boy; the closing line no longer has her pass him), 72/72a, 97 (§ D below). The show unnamed as in ch 1.
-Prose words (headers and HTML comments stripped): **3,986** (target 3,000-4,000). Whole file by `wc -w`: 4,769.
+Prose words (headers and HTML comments stripped): **3,915** after the reopen below (3,986 at 1e8bfe2; target 3,000-4,000).
 
 ## What it holds
 Frame: written in the room, on the bed, back to the rock, the chalk wall in front of her begun again since December, Laurel's
@@ -156,3 +156,24 @@ Survivors: none.
 - **The bird's foot at the edge of Laurel's paper**: ch 2 gave the pen and the drawing but not the mark; this is the first
   placing of it in the first house. Consistent with p3/29 ("The woman who drew this"); CANON? texture.
 - Length mid-range (3,986 of 3,000-4,000) after trims from 4,620.
+
+## Reopen (lead note on #112, after story-editor-2's #113 review; ruling 114)
+- **(1) Ruling 114**, the aunt lives on the hill: 13:79 "went down the path" → "went"; 13:85 "come up the path at dusk" → "come in
+  at dusk"; 13:123 "came up the path and lit the lamp" → "came in and lit the lamp", "brought one up the path the next evening" →
+  "brought one the next evening"; 13:141 "The aunt comes up it" cut (he has come up it; nobody else, four years); 13:151 "came up
+  the path at dusk" → "came in at dusk", "The aunt came up the path most evenings ... and went down" → "came to the door most
+  evenings ... and went", "went down the path to a boat" → "went down to the boat". The cove path is now named only at 13:15 (the
+  arrival) and 13:141 (the seam opens onto it).
+- **(2) One arrival:** 13:15 "At the top she opened a seam in the rock, and stood aside" (was a door in the rock); 13:131 "The door
+  in the rock, which I did not come in by and which the aunt showed me the first morning, opens the other way onto a shelf"; 13:141
+  the seam "is the way I came in, and nobody had to show it to me". Agrees with p3/10:167-190 (cove path ends at the seam) and
+  p1/20:5 (the door in the rock onto the shelf).
+- **(3) 13:143** "none of them came" → "three of them did not come" (the boy is the fourth, p1/19:39-40).
+- **(4) 13:89** the clause giving the other city its own letters and words cut (P-7): "in letters that were ours, for the most
+  part" (the lead's "our letters, most of them" is p1/19's five-gram and was reworded).
+- **(5) 13:65** "on a water I had never seen" cut (ruling 112): "standing dark beside a window, in a house a man had built".
+- **Notes ruled:** 13:65 "found from the water" cut ("lit at dusk by a woman, for a reason I have given you"); 13:69 keeps the one
+  "found from it"; 13:67 both answers cut ("because there are two answers and I do not want either of them."), ruling 79; 13:111
+  "and looked at them"; 13:113 the teller dropped ("I know now, and the word for it is not an English word").
+- **Ruling 72 rerun** (p1/19, p1/20, p3/10, p3/29, p3/27): two new grams from the first pass ("there was seam in rock", "our
+  letters most of them", both p1/19) reworded; TOTAL hits 0; prose words 3,915.

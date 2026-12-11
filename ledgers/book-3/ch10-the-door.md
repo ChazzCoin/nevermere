@@ -7,7 +7,7 @@ nobody with her; M2-7 (a) the one gloss of "I went in at two"; M2-8 (a) almost n
 fragment verbatim as the record), 108 (the passage out is ch 11's and is not touched here: nothing of the other side), 100
 (nameless), 86, 76 (the hum with no man present), 74 (ages: "I was twelve"), 72/72a, 97 (§ D below). Spine options taken as
 recommended: M2-7 (a); M2-8 (a). Overview Q8: the one rule said once, here, by going round it.
-Prose words (headers and HTML comments stripped): **3146** (target 2,500-3,500). Whole file by `wc -w`: 3599 (after the reopen below).
+Prose words (headers and HTML comments stripped): **3,165** after the keeper's items below (3,146 after the first reopen; target 2,500-3,500).
 
 ## What it holds
 Frame: one sitting, indoors at night, the lamp lit and nothing else on; "I put the glass down once in the last part. I will
@@ -175,3 +175,14 @@ then gone. Five-gram rerun vs p3/27, p3/29, p3/10, p1/08: the two "went in at tw
    106: no water runs down the stair).
 4. Header: "she did not see it shut" to match 10:109. The asker stays unnamed hereafter.
 Five-gram rerun vs p3/27, p3/29, p3/10, p1/08: the two "went in at two" survivors only. Prose words 3146.
+
+## Keeper's items 2026-12-10 (lead note on #114, same commit as the ch 14 reopen)
+- **10:95** the handing: "I was the city's from the day I was given to you. He took a child of two out of a man's hands and gave her
+  to you, and you put her in a city that had not been built" (was "from the day you took me. You took a child of two from a man's
+  hands"). Agrees with ch 3:29 (the man who told me took the two children out of the other man's hands), ch 3:55 ("He gave you to
+  a woman first"), p3/27:216-218 (Hark hid them apart; gave the girl to Howl).
+- **10:121** the closing figures match ch 9's last sight of each woman: the door woman "facing out into the street, with her back to
+  me" (ch 9:10-12, 9:20); the lamp woman "at a window with a red lamp beside her and one hand on the sill and her back to the room"
+  (ch 9:20).
+- Five-gram rerun vs p3/27, p3/29, p3/10, p1/08: the two "went in at two" survivors only (quoted Book 1 line, glossed). Prose
+  words 3,165.
