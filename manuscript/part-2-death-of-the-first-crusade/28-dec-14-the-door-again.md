@@ -35,8 +35,8 @@ The walk, the third time.
 
 Cut block, rougher block, the mountain. Cold, then warm at the same
 place, and I did not mark it, because I had stopped marking it, and
-because Rachel's heels on the stone behind me were the only sound and
-I was listening to them. Six of us, with lanterns, one in a dress.
+because Rachel's heels on the stone behind me were the sound there was,
+and I was listening to them. Six of us, with lanterns, one in a dress.
 
 And the smell, which had changed a third time. Iron, as always. Oil
 under it, as on Wednesday. And over both of them, new, sharp, the
@@ -106,7 +106,7 @@ thought about since, and which I think is the whole of what the Abyss
 is.
 
 The room, as on Wednesday. The size of a church, the one thing filling
-it the way water fills a cup, dark, hand-warm, the pipes as thick as
+it as water fills a cup, dark, hand-warm, the pipes as thick as
 my body going into the floor and the walls and up into the dark, the
 vent high in the far wall with the air moving in it.
 
@@ -124,7 +124,7 @@ mother's dress.
 I do not know what kind of thing that is. It goes where *Rachel's
 hand on my wrist* went.
 
-We walked round it. The thing had sides and we walked along them with
+We walked round it. It had sides and we walked along them with
 our hands not touching it, the way you walk along a sleeping animal,
 and it did not do anything, and we came round to where the pipes went
 into the far wall under the vent, and past the pipes, past where the
@@ -135,7 +135,7 @@ you want me to have seen and I did not see it. Dark. The room went on
 past the thing into the mountain further than six lanterns could
 follow, and the air moving in the vent came from somewhere in it, and
 I stood at the edge of the light with Rachel barefoot beside me and
-Evan behind us and I did not go to see what the dark was.
+Evan behind us, and I let the dark keep what it was.
 
 Because I was not meant to. Not that night. The voice that arrives
 early, the one I do not trust, did not arrive on Saturday night in the
@@ -204,7 +204,7 @@ giving it a fourth. It was there. I am leaving it there.
 
 That is Saturday, Joel. That is the second week.
 
-I am going to close it the way I closed the first, with the count,
+I am going to close it as I closed the first, with the count,
 and then I am going to draw the line that is not a column but the
 other kind, the kind at the bottom of a part.
 
@@ -225,7 +225,7 @@ since the first.
 Everything below it, I am going to have to give you as a boy who did
 things. I did not know that on the fourteenth. I knew it by the next
 Saturday, and I am telling you now so that when you turn the page you
-turn it with what I have, which is a letter against a ring, a word on
+turn it with what I have: a letter against a ring, a word on
 the back of a hand, a line drawn once in the dark, and a girl asleep
 on my mother's couch who said *good* to a thing I did not do.
 

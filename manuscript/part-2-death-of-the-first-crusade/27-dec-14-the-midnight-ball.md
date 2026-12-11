@@ -66,7 +66,7 @@ Inside.
 The ballroom. The long room on the lake side with the floor my
 grandfather's generation laid and the windows full of black water.
 Four hundred people in it a week before in white and black. Perhaps
-two hundred on Saturday, all in black, and all old. That is the word.
+two hundred on Saturday, all in black, and all old. No other word for it.
 Not the girls who had walked; a dozen of them, at the edges, with
 their mothers. The *families*. The chairs. Every man and woman in
 Nevermere with a seat at any table that mattered, in one room, at
@@ -125,11 +125,11 @@ I had known they would not and Rachel had said they would not and
 they did not. We stood at the lake-side windows with the black water
 behind us and the room in front of us and the music coming in off the
 boat, and the old families of Nevermere went round the floor in their
-black in twos, slowly, the way you dance when the point of the dance
-is to be seen dancing, and not one of them came to the window, and
+black in twos, slowly, the dance of people dancing to be seen,
+and not one of them came to the window, and
 not one of them looked away either.
 
-That was the thing. They *looked*. Not the way the boathouse had
+And here it is. They *looked*. Not as the boathouse had
 looked at the floor a week before, four hundred faces turned back
 toward a thing on the planks. The way you look at a chair that has
 been pulled out from a table and left. Two hundred old people in
@@ -160,8 +160,8 @@ be.
 Rachel, at the window, at one in the morning, with her arm still
 through mine because I had not let go.
 
-She said it to the black water and not to me, and I think that is the
-only way she could have.
+She said it to the black water and not to me, and no other way
+would have let her say it.
 
 "She looked at me."
 

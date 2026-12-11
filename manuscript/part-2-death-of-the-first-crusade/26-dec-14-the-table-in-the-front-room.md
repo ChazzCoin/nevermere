@@ -10,8 +10,8 @@ folded on the arm of the couch where Kennedy had put it and the fire
 going and the Pinkers on the dock and the lake grey in the window.
 
 The room as a count, because that is what I did, standing in the door
-of it while they came up the bank, and because the count is the thing
-that changed.
+of it while they came up the bank, and because the count is what
+changed.
 
 Evan Stone. Graham Canova. Ben Lee. Shin Fisher with a ring of keys
 on his belt I had never seen him wear. Matt Aurthur. Five chairs,
@@ -19,7 +19,7 @@ and the sixth was mine. Six, as on Wednesday. The table had not got
 smaller. It had moved.
 
 Huron, standing, by the window where the old man's partner had stood
-the night before, and I did not like that and did not move him.
+the night before, and that sat wrong with me, and I left him there.
 
 And two boys I had met once, in the Tech Room at the Captive Mind,
 across a bench covered in wire: Kango and Kongo, Valley Hill, twins,
@@ -41,8 +41,8 @@ I was small, and I had been sent upstairs.
 I did not do the agenda.
 
 The Machine lives or dies by doing the agenda when the room is
-frightened, and I did not do it, and the Machine did not die. I stood
-in front of the fire where the old man had sat and I said the thing I
+frightened, and I skipped it, and the Machine did not die. I stood
+in front of the fire where the old man had sat and I said what I
 had decided to say on the bottom stair the night before with my hands
 open on my knees, and I said it in the ordinary voice, and here it is.
 
@@ -108,8 +108,8 @@ decided not to enjoy it.
 
 "It shut," Evan said.
 
-I had not asked. He gave it to me the way the old man had given me the
-sheet: as a thing he knew I would want before I knew to want it.
+I had not asked. He gave it to me as the old man had given me the
+sheet: a thing he knew I would want before I knew to want it.
 
 "Twenty minutes after you went up on Wednesday. We were standing at
 it, Shin and me and two of the freshmen, with the lantern, and it made

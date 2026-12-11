@@ -28,7 +28,7 @@ with her hair back and the cord-marks on her wrists gone the color of
 a bruise, and she had the coffee on already, in my mother's pot, and
 two mugs out, and she did not look up when I came in. She poured. She
 pushed a mug across the table to the place where I sit, without
-looking, the way she had passed me a thing on a porch without
+looking, as she had passed me a thing on a porch without
 looking, and I sat down in front of it.
 
 "You didn't sleep," she said.
@@ -42,9 +42,9 @@ looking, and I sat down in front of it.
 I put my face over the mug and let it through my nose once, the
 coffee, the chicory from the tin behind the flour, in my mother's pot,
 made by a girl I had carried across water the day before in a kitchen
-where Mar had made it for three years, and it smelled like coffee,
-that is the whole of it, it smelled like the last ordinary thing in
-the house, and I breathed it like a boy who did not know whether he
+where Mar had made it for three years, and it smelled like coffee, that
+is the whole of it, it smelled like the last ordinary thing in
+the house, and I breathed it like a boy unsure whether he
 would be allowed another one.
 
 *She had the coffee on.* Not with the other three, *wanted* and
@@ -172,7 +172,7 @@ through a door nobody uses and then by four men in no coats whom I
 knew by face and could not have stopped, and I had stopped believing
 *safest*. There was no safe building. There were two girls under a
 blanket and a coat in my front room, one of whom I had been told to
-protect at all costs by a man who was five thousand years old and had
+protect at all costs by a man five thousand years old, and had
 been handed to me across a canal by the same man in a different coat,
 and I was not going to put them in a boat.
 
@@ -191,7 +191,7 @@ stayed at an open door under a mountain because somebody had to,
 heard the President of the Machine order the Abyss's engineers to a
 living room in Laurel Park and said *all right* and hung up. The
 Machine stopped being one kind of thing and started being another on
-that telephone call, and I did not notice at the time.
+that telephone call, and at the time I noticed nothing.
 
 ---
 
