@@ -18,7 +18,7 @@ he did not miss it"; no hour for the taking), 99 (no new words between them: eve
 Book 2's to account for; here Sophie's side only), P-43 (Bishop's name and words absent: the eight things "are the boy's"), ch 1
 frame (nothing of his book claimed: "He has said so to me since", "he told me later", no page or writing of his named), 72/72a, 97
 (§ D below).
-Prose words (headers and HTML comments stripped): **3,876** (target 3,500-4,500). Whole file by `wc -w`: 4959.
+Prose words (headers and HTML comments stripped): **3,275** (reopen target about 3,000; first draft 3,876). Whole file by `wc -w`: 4586.
 
 ## What it holds
 Frame: afternoon at the table facing the water, the shelf door open, the lake grey; "this part has a room in it that is not mine".
@@ -199,3 +199,89 @@ lap", "X told X X had", "because X was there for"). Survivors: none.
 - **"a street in another city had shown me what fighting does"**: the Fall's men (ruling 106) in one clause; cut if the lead wants no
   reason for the stillness.
 - Length 3,876 of 3,500-4,500 (the card); ruling 124's "short" holds against the spine's 2,500-3,000 only by the card's range.
+
+## Reopen (story-editor-2's #127 review, lead's note on #126, rulings 125-126; 2026-12-10)
+Whole body recast with every cited page re-read for facts after drafting (the step skipped the first time; ruling 125's last
+sentence). 3,876 → 3,275 prose words.
+1. **Dec 15 night (p3/04:267-274; p3/02:207-215).** The dock now ends on a boat in too fast, "I told him to go, and that I had them,
+   and he went in it, and I had them"; then the chair by his front window, a book on her knee for the look of it, the lamp off, he
+   came in late and told her a man was gone, she said yes, he climbed the stairs alone and turned left. The couch-and-chair night
+   and "nothing in it mine but a hand and a word and a stone and a ball" are gone; the close counts "a handful of words, and a hand
+   twice, and a chair by a window at the end".
+2. **19:119 three answers (p2/28:177-187):** "He said three things ... The first two got the same word from me. The third got the
+   right one."
+3. **19:113 the sleep line (p2/25:34-38):** "No sleep had come to him, and I said so. He said no. Mine had, I said, and that it
+   always does, after a thing."
+4. **19:63 he stood (p2/23:6-40):** "He stood. The whole of that time he stood, and did not once sit"; the girl who walks on the
+   arm, the small girl in his father's chair, the one who guards doors at her doors; "He went out" gone; the Hark telling not
+   placed.
+5. **His interior and since-he-said, all cut:** 19:49 (the face: "what he found in my face is his to say"; from inside only); 19:77
+   ("His thought exactly" → "I have been wrong about her hands once, and that was the once"); 19:87 ("To him they were on nothing. He
+   has said so" → "Where they went he could not have seen, with his face a hand's width from hers"); 19:115 (the quarter hour: "the
+   why of the quiet is mine"); 19:127 (the start at "round the graves": "and he started, and I let it be"); 19:129 ("a thing he
+   wanted from me" → "what I would have given him there I kept, because the earth was still open"). The hum told later stays
+   (ch 1:47-49).
+6. **19:125 P-41:** "the only one on that slope who knew who she had been and for whom she had been sent"; the ground gone.
+7. **Clay's images out:** coat off a chair → "as a full sack goes down when the hand lets go of it"; rooms where things have
+   happened → "I have slept the night after worse"; a hand on a thing → "and that was all the hand wanted"; a thousand dark coats →
+   "the whole Park in black"; a cup held → "took it in both hands, with the whole of me on the far end of it".
+8. **19:21 the sweater (p2/22:162):** "in a grey sweater, with no coat"; "The girl who walks put her coat round my shoulders, because
+   I had none"; "in the borrowed coat" at the doorway; the Sunday coat unowned ("a coat done up to the throat").
+9. **19:35 the man's face (ch 2:73):** "the face I have searched four years and a half for a change in, and I kept my eyes off it
+   then".
+10. **Fix in place:** the eighth said standing and "he went out by the front door, and the other man went with him" (p2/24:147-160);
+    "in a day" (p2/26:244); "Some of them did it. He did it." (p3/02:114); filters 3.6 → 1.8/1k.
+11. **Ruling 125:** "had me" 6 → 0, "by me" 4 → 0, "(un)known to me" 5 → 0, body-part subjects and inversions recast as plain
+    sentences; "I" openers 15 of 176 (9%); section-label one-liners 8 → 2 ("The front room." / "The girl.").
+12. **Ruling 126:** the third man a sound and a weight, not dead; "its not coming had been his doing" cut ("and the fear had not come
+    at the step either", unexplained); "One of them could, as it turned out" cut; "a boy I did not know" → "one of his boys"; "while
+    the city under it came apart" → "with the city coming apart under it at the end of them"; the upstairs window (B2 ch 20:49, 59),
+    not "low in the house", here and in ch 17.
+13. **Refrain (ruling 124) 5 → 2:** the hour; the second man. "What that was I will not say", "stays with me", "you have had her in
+    her own part" cut.
+14. **Header comment** carries the reopen summary; the sheet's § What it holds above is superseded where it differs (the Dec 15
+    night, the second meeting of the two reasons, the slope).
+
+### Ruling 119 run (after)
+```
+== manuscript/book-3-silence/19-the-front-room.md  (3,275 prose words)
+  ok   the way                                 0   0.00/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.31/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        0   0.00/1k  (cap 0.5)
+  ok   which is/was                            1   0.31/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.31/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+### Ruling 122 run (after)
+```
+== manuscript/book-3-silence/19-the-front-room.md  (3,275 prose words, 53 paragraphs, 174 sentences)
+  sentence length: mean 18.8  median 13  sd 16.2   <=5 words 34 (19%)   >=35 words 29
+  sentence openers (top 5): The 30, He 16, I 15, A 12, Then 9   [guide: no opener above ~25% of sentences]
+  dialogue share: 0% of characters
+  paragraphs ending on a sentence of <=6 words: 6 (11%)   [guide: under 25%; past that the aphoristic close is a tic]
+  -ly adverbs: 0.9/1k   filter verbs (I saw/felt/knew...): 1.8/1k   [guides: adverbs under 4; filters under 3]
+  "not X but Y" frames: 0   triads (a, b and c): 10   rhetorical questions in narration: 0
+  hedges (a little, almost, something like, a kind of, somehow, perhaps, rather): 0.3/1k   [guide: under 2]
+  italics: 0   em dashes: 0   semicolons: 0   exclamation marks: 0
+  uncommon words used 4+ times: because 15, nothing 15, window 9, looked 8, doorway 7, behind 7, people 6, blanket 6, before 5, nobody 5, inside 5, things 5, turned 5, wanted 4, standing 4
+```
+
+### Ruling 72 run (after)
+Files: p2/22, p2/23, p2/24, p2/25, p2/26, p2/28, p3/01, p3/02, **p3/04 (added)**, p3/27. The recast fired 54 (the chair by the
+window with a book she was not reading, the father's chair, "X looked at X did not look away", "X was not going to sleep in it",
+"on couch under folded blanket", "X stood up out of"), then 2, then 0. **TOTAL hits: 0**, 3,275 prose words.
+
+### Open after the reopen
+- "It is hers, and she has nobody left to keep it" (Whitney's stone) stands; check against characters/ if wanted.
+- Dec 15 night: "told me that a man was gone" names nobody (p3/04:269 "He's gone"; the man is Kennedy's father by p3/04:181); her
+  "yes" given as a fact.
+- The coat on the Sunday (p3/02 has her coat buttoned; she had none on the Friday): "a coat done up to the throat", unowned.

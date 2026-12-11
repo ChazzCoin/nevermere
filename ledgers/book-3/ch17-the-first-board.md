@@ -248,3 +248,11 @@ reworded.
 Same file set as above (p3/27, p1/20, p1/21, p1/07, p1/01, p1/02, p1/15, p1/17). The rewrite fired 6 ("X did not know that",
 "know that not knowing was", "old families first then people", "families first then people who", "it was thing X had"); all
 reworded. **TOTAL hits: 0**, 3,117 prose words.
+
+## Keeper's items (folded into the ch 19 reopen #126, 2026-12-10)
+- 17:33 "Where they put them I do not know" → "Where they were put I learned in December, standing behind him on the same slope,
+  and that is in its own part" (p3/01:125-131, 276-306; ruling 126).
+- 17:27 the boy's lit window is upstairs, not "low in the house" (B2 ch 20:49, 59); "the porch had me on it" → "I sat on the porch"
+  (ruling 125).
+- 17:13 the aunt's knowing within the hour stays open on purpose (ruling 126); unchanged.
+Shapes 0 OVER, five-gram 0, 3,127 prose words after.

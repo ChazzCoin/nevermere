@@ -197,3 +197,13 @@ not turn to", "X father's boots on X", "X watched X do it", "X did not turn roun
 - **The slope reason** (where her looking would be seen) is ch 17's rule applied; Book 1 leaves it unasked.
 - Length 3,936 against the spine's 3,000 and the card's 3,500-4,500: the card governs; the spine calls it the longest December
   chapter.
+
+## Ruling 125 pass (lead's note on #128, 2026-12-10; folded into #126's commit)
+Body-part subjects and inversions recast as plain sentences: "my eyes went up the cove" → "I looked up the cove"; "my eyes did not
+go to its owner" → "I looked past its owner"; "my mouth stayed shut on his name" → "his name stayed unsaid"; "my eyes stayed on the
+door" → "I kept my eyes on the door"; "no turn of my head went to learn" → "I let it go unchecked whether he had"; "Packed, I said,
+of the bag" → "I said the bag was packed"; "Fear, he has said, it was not" → "He has said that fear was not what it was, and he was
+not wrong"; "Where had been in his message. Coming had not" → "His message had where in it and not come"; "The asking he did not
+understand" → "He did not understand the asking"; "What I said first was" → "I spoke first of"; "Two fingers went to it" → "I put two
+fingers to it". "had me / by me / known to me" 0 before and after. Facts re-read against p3/10, 11, 13, 19-24, 26, 27 after
+drafting: no change needed. After: shapes 0 OVER; "I" openers 12 of 196; short closes 18%; filters 1.5/1k; five-gram 0; 3,926 words.

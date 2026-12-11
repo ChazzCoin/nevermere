@@ -24,13 +24,13 @@ Known at the table. Not at the house, never seen. Not at the burying, never gone
 
 The aunt looked at me across the table for as long as it takes to say a name. My face gave her nothing back. What the other had seen, each of us knew. Neither said it. Then the boat.
 
-The house from here, in the days after, since every dusk had it and it is the only part of that house I have. The dock with nobody on it. His boat tied to it and not moving, three evenings, four. The balcony dark. The windows dark, and then one window lit, low in the house, every night, late, and which window it was its place told me, and who was in it, and the porch had me on it with my lamp lit and his one window lit and the whole dark house between the two, and neither of us could have said to the other what the light was for.
+The house from here, in the days after, since every dusk had it and it is the only part of that house I have. The dock with nobody on it. His boat tied to it and not moving, three evenings, four. The balcony dark. The windows dark, and then one window lit, upstairs, every night, late, and which window it was its place told me, and who was in it, and I sat on the porch with my lamp lit and his one window lit and the whole dark house between the two, and neither of us could have said to the other what the light was for.
 
 ---
 
 The burying had me nowhere near it.
 
-Where my looking would be seen, I do not go. The boy would be there, and the whole Park would be there looking at him, and a girl at the back of a crowd looking at a boy has been seen looking, and seen was what I was not to be. The hill kept me. The lamp was lit at dusk. Where they put them I do not know.
+Where my looking would be seen, I do not go. The boy would be there, and the whole Park would be there looking at him, and a girl at the back of a crowd looking at a boy has been seen looking, and seen was what I was not to be. The hill kept me. The lamp was lit at dusk. Where they were put I learned in December, standing behind him on the same slope, and that is in its own part.
 
 That night the chalk wall got a thing it had not had before. The day, and beside it nothing. Not for want of a thing seen. What had been seen was not going on a wall in my own letters where the aunt could read it, and so the day stands there with a space after it, the first space on the wall, and it went in December with the rest, and its place is known to me.
 

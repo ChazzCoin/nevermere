@@ -12,7 +12,7 @@ Monday night, late, boots on the cut stair.
 
 Not the pine but the stair with the iron rail, told to three people in four years and climbed at night by none of them, and these boots came up it the way a person climbs a path she has been told and never walked, stopping where the rail turns, and at the top there was a pause, and a knock on the rock beside the seam, because the girl did not know where a door was.
 
-The guard girl. The one of the Park's boys' company who stands at doors, with a hand in her coat and something in the hand. He had sent her, that morning, before a meeting, with two things to tell me if he was not back from it: where he had gone, and that he was not back from it. She said both, standing in the seam, and nothing else, and went down. Where had been in his message. Coming had not, and she did not add it, and I have thought well of her since for the not adding.
+The guard girl. The one of the Park's boys' company who stands at doors, with a hand in her coat and something in the hand. He had sent her, that morning, before a meeting, with two things to tell me if he was not back from it: where he had gone, and that he was not back from it. She said both, standing in the seam, and nothing else, and went down. His message had where in it and not come, and she did not add it, and I have thought well of her since for the not adding.
 
 So they had him. That night the wall came down. A bucket from the shelf, water from the cold tap, the cloth, and all of it, floor to the overhang, four years and a half, every day without a year, every mark the aunt had taught me and every one she had not, the bird's foot set down a hundred times, the first space and the spaces after it, the week just gone, the walk with your name on it. By lamplight, barefoot, until the black ran and the streaks went down it and the cloth hung over the bucket's lip. If they had him they would have where I was by morning, and they would climb the stair the guard girl had climbed, and four years of what a girl had seen stood on that wall in her own letters for anyone with the patience to learn the hand. The aunt could read it. Nobody else was going to be given the chance. None of it was needed. It was in me. Then the bag, and the bed, dressed, boots on, lamp lit, and no sleep, not a thing I do, and done.
 
@@ -20,9 +20,9 @@ So they had him. That night the wall came down. A bucket from the shelf, water f
 
 He came himself.
 
-Tuesday, first light, the pine. I was at the window before the branch had stopped moving, dressed, the coat done up to the chin, hair up, the bag shut beside the bed. He came over the sill with needles on him and a face gone the colours a face goes after a night among men. The corner of his mouth was cut. Two fingers went to it, light, to find out whether it was still wet, because wet tells you how long ago, and it told me, and the fingers came away and no question went with them. In four years he has not had one question from me about his face. A face is a report. You read a report. You do not ask it to read itself.
+Tuesday, first light, the pine. I was at the window before the branch had stopped moving, dressed, the coat done up to the chin, hair up, the bag shut beside the bed. He came over the sill with needles on him and a face gone the colours a face goes after a night among men. The corner of his mouth was cut. I put two fingers to it, light, to find out whether it was still wet, because wet tells you how long ago, and it told me, and I took them away and asked nothing. In four years he has not had one question from me about his face. A face is a report. You read a report. You do not ask it to read itself.
 
-He said I had to come to his house, now. Packed, I said, of the bag, and his eyes went past me to the wall.
+He said I had to come to his house, now. I said the bag was packed, and his eyes went past me to the wall.
 
 What he saw there he has said, or will. He knew it for what it was without being told, and asked when, and asked why, and was given a true reason and under it a second one, said in the voice I use about the show, and he took both and let the second lie. He has learned that about me. He learned it in a week, and nobody else on this water learned it in four years.
 
@@ -32,7 +32,7 @@ Two things before the seam. My palm flat on the living rock, the one the bed sta
 
 Down, with me in front, because the path is mine. On the steep part my hand went back and he took it, and a thing crossed his face that I did not read. The Park's wall against my left palm all down the steep, and my eyes down on the path, not once on the stone, and he noticed, because noticing is what he is, and the reason is this: a girl leaving one house does not pause for another one's.
 
-The pine. The steps. His boat, and the guard girl in it, who said good morning as if the two of us were passing on a school dock, and had it back from me in the same voice. He untied. From the cabin door my eyes went up the cove to the hill, to the place in the rock where the red had been, briefly, and then forward at his water, and said one true sentence to the open cove about having done this before. It was not said to him. He kept it anyway, because keeping is what he does.
+The pine. The steps. His boat, and the guard girl in it, who said good morning as if the two of us were passing on a school dock, and had it back from me in the same voice. He untied. From the cabin door I looked up the cove to the hill, to the place in the rock where the red had been, briefly, and then forward at his water, and said one true sentence to the open cove about having done this before. It was not said to him. He kept it anyway, because keeping is what he does.
 
 ---
 
@@ -44,7 +44,7 @@ Noon, the bottom step, the whole room turned so as to watch the door and not wat
 
 Checking, he has called that, and it was. A promise of that shape had been made over my head once before, in a kitchen, in another city, by a woman to a woman, and had been kept, and the keeping had cost what it cost, and here was a boy making the same shape of promise without knowing the price of the last one. What I was checking was whether he meant the whole of it or the sound of it. He meant the whole of it. The nod was for that and for nothing else.
 
-Three o'clock, down once to the kitchen door, to ask where his boat was, and when he said the one at the dock, to ask about the other, and to be told where that one lay and that it was dead. Then up again. The asking he did not understand, and has said so. A house with one boat is a house with one door, and I do not sleep in a house with one door without knowing it. He can have that now, for whatever it is worth to him.
+Three o'clock, down once to the kitchen door, to ask where his boat was, and when he said the one at the dock, to ask about the other, and to be told where that one lay and that it was dead. Then up again. He did not understand the asking, and has said so. A house with one boat is a house with one door, and I do not sleep in a house with one door without knowing it. He can have that now, for whatever it is worth to him.
 
 ---
 
@@ -56,7 +56,7 @@ They came in from his side of the house, through the door he climbs in by, and w
 
 I stood in the doorway under the name. Coat buttoned, hands at my sides, and no fight in me.
 
-Here is why, and the room read it wrong. Three girls fighting four men on a landing is three girls hurt, and two were hurt already, and my face was unknown to the men. One girl was what they had come for and three was what they had found, and in a dark hall with a hood in every hand they could not tell which, and the girl who fights is the girl who picks herself out of three. So I let them take the room. A hand closed on my arm and my eyes did not go to its owner. They went past the fork at the top of the stairs and down four steps to the boy, who had got that far with empty hands and a grip on his coat from below holding him where he was, and my mouth stayed shut on his name, because a name said on a landing is a face, and the breath went into looking at him instead.
+Here is why, and the room read it wrong. Three girls fighting four men on a landing is three girls hurt, and two were hurt already, and my face was unknown to the men. One girl was what they had come for and three was what they had found, and in a dark hall with a hood in every hand they could not tell which, and the girl who fights is the girl who picks herself out of three. So I let them take the room. A hand closed on my arm, and I looked past its owner, past the fork at the top of the stairs and down four steps to the boy, who had got that far with empty hands and a grip on his coat from below holding him where he was, and his name stayed unsaid, because a name said on a landing is a face, and I spent the breath on looking at him instead.
 
 What my face did, he has said. From inside it was this. He was seeing it for the first time, and I was not, and had not been for years. Then the hood came down over all of it.
 
@@ -72,7 +72,7 @@ The man in the chair talked, about the boy and about me, as one subject. Every w
 
 Then the small girl who chews her hair, on the third step above the chair, with a weight in her two hands, and a sound I had heard once in my life in a street and had hoped never to hear under a roof. The man went onto the boards at the foot of the stairs. The boy went onto them too, flat, with his eyes on the step, and from my end of it I watched him lie there with his hands empty and felt no surprise at all, because a boat on the Friday before had told me that whatever this boy carried into a room, it would never be a weapon, and he had carried an empty pair of hands and a cut mouth into this one and was breathing on the floor, and so was I.
 
-He cut me loose himself. His cheek was by mine for the length of the knife's work, and my hands came free and he took them, both in both, and kept them longer than cutting a line needs, and I let him keep them. What I said first was the guard girl's hand, because her hand was all that was left in that room to mend that day, and he went to it after. Before he went I said, low, for him alone, that I had heard the man. He knew. I said I would not speak of it that day. He knew that too, and does.
+He cut me loose himself. His cheek was by mine for the length of the knife's work, and my hands came free and he took them, both in both, and kept them longer than cutting a line needs, and I let him keep them. I spoke first of the guard girl's hand, because her hand was all that was left in that room to mend that day, and he went to it after. Before he went I said, low, for him alone, that I had heard the man. He knew. I said I would not speak of it that day. He knew that too, and does.
 
 From his boat I looked at his house once, briefly, with its windows gone, and then at the water.
 
@@ -82,13 +82,13 @@ A house in a wood that belonged to neither of us, with every lamp in it burning,
 
 Then the hall. He was on the floor against a wall, and I sat down on the same wall, not facing him, with a foot of boards between us. My coat was open. It had been done up since first light on the Tuesday, through the step and the landing and the hood and two nights, and in that hall the buttons came undone, because a buttoned coat is a shut door, and nothing in that house needed a door shut against it. A girl of the valley had wrapped my wrists in something clean. My hair was down.
 
-We sat. The house went about itself around us. Then my left hand went into his right, on the boards between us, set down as I set a cup down, where it would stay, and my eyes stayed on the door while it was done, and his did too, and that is where the Thursday ended: two people on a floor who had agreed to something without either of them saying what.
+We sat. The house went about itself around us. Then my left hand went into his right, on the boards between us, set down as I set a cup down, where it would stay, and I kept my eyes on the door while I did it, and so did he, and that is where the Thursday ended: two people on a floor who had agreed to something without either of them saying what.
 
 ---
 
 Friday. The slope, which had taken boxes all week, and this one a girl I never spoke to, with vowels from somewhere else. He walked across the grass to the front of her box with a thousand people watching and I walked at his side, my shoulder a hand's width from his, not a step behind, because behind was the dead girl's place and I had stood in it long enough. Why he had the right he will say. Why I had it is that he did.
 
-When the earth was in he went up the slope to the man who tells me things once. I stayed. Where my looking would be seen, I do not go, and a thousand people filing down to their boats would have seen a girl go up to that man, and four years of not being seen do not end on a slope because a boy has begun to climb it. Fear, he has said, it was not. He was right about that.
+When the earth was in he went up the slope to the man who tells me things once. I stayed. Where my looking would be seen, I do not go, and a thousand people filing down to their boats would have seen a girl go up to that man, and four years of not being seen do not end on a slope because a boy has begun to climb it. He has said that fear was not what it was, and he was not wrong.
 
 The dock. The bench that was his mother's, beside the boathouse, where nobody sits, and I sat on it, coat done up, knees together, and said nothing, because the bench was saying it. The next day was his walk through the Park with the whole water out to watch, and I meant to walk it at his side, and a girl on a boy's dead mother's bench the day before has said as much with her mouth shut. He read more into it than that. It was that, and the more could wait a day.
 
@@ -108,7 +108,7 @@ Then down again to his dock by seven, because the night was not finished, and I 
 
 The Fairway.
 
-Across in his boat with all of them, boys and girls, because none of us could bear a house or a hull, and up a brown rise of cut grass on the far shore in the frost, to where the ground stands high enough to show the Park. I had never seen it from outside. Four years inside it looking down, and there it lay across a mile of black water, lanterns along both banks, the school lit on its hill, and the wall standing behind all of it with small lights along its foot. My eyes went to the wall and came back, and he saw them go from a yard off in the dark, and whether he had, no turn of my head went to learn. He had, and that was enough.
+Across in his boat with all of them, boys and girls, because none of us could bear a house or a hull, and up a brown rise of cut grass on the far shore in the frost, to where the ground stands high enough to show the Park. I had never seen it from outside. Four years inside it looking down, and there it lay across a mile of black water, lanterns along both banks, the school lit on its hill, and the wall standing behind all of it with small lights along its foot. My eyes went to the wall and came back, and he saw them go from a yard off in the dark, and I let it go unchecked whether he had. He had, and that was enough.
 
 The man who tells me things once had told me a thing in the autumn, standing where I find him. He said: Not until he has felt it twice. He did not say what, because I knew what, and when went unasked, because when was not his to know. Later he told me the boy had felt it once already, in the second week of the month, at a door, and had not known what he was feeling. One. Nine days I had been waiting for the other.
 
