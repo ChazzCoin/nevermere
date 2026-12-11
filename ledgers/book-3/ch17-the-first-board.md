@@ -13,7 +13,7 @@ street", one clause), 108 ("through a hole in a mountain"), 111, 112, 114 (the a
 the house"), 119 (run below, all under cap), 120 (the women's "room", nothing permanent), 80 (the Board "the people who decide
 things on this water", never "the table"; "the big house beside the school where the people who decide sit" from p1/01:34), 72/72a,
 97 (§ D below). Ch8:51's rule: no count of the dead, no names, no months ("Late in the summer", "the first weeks of school").
-Prose words (headers and HTML comments stripped): **3,141** (target 3,000-4,000). Whole file by `wc -w`: 3940.
+Prose words (headers and HTML comments stripped): **3,117** (target 2,500-3,500; first draft 3,141). Whole file by `wc -w`: 3908.
 
 ## What it holds
 Frame: noon at the window, the lamp out, the lake flat after rain, the Park at a school day; "I did not miss this one ... It was
@@ -181,3 +181,70 @@ said X did not", "X will not give X"; second draft: "was for X did not" (across 
   act"); vary the man's to "Not yet." if the lead prefers (ruling 83 keeps "Not yet" unexplained; it would be his here).
 - **The one low window lit late** in the boy's house after May: his room by p1/12:25 is a guest room; which window is not said.
 - Length at the lower third (3,141 of 3,000-4,000).
+
+## Reopen (lead note on #122, 2026-12-10): ruling 123, ruling 122, the teller, ruling 120
+Whole body rewritten from the first draft; every spoken line kept (the aunt's "Two people are dead in a house on a canal", "The
+water will say it was a car", "I know. Wait." twice; the man's "From the first of December you are not at school"; "It has
+started here").
+1. **Ruling 123 (17:61-67).** The summer and autumn boards are no longer killings. Summer: the quiet, the car story becoming "the
+   true that nobody checks", the women's room where the oldest says the word car "with nothing in her voice" and composure is read
+   as a thing done on purpose. Autumn, one sentence each, no names, no months, marked "They are not deaths. Nobody died of them":
+   a far-shore dock gone dark and the family not seen again; a name not read at the Club in the first weeks of school; the men
+   whose work is the water grown fewer, going out nearer the docks. Then: "The dying came later too. About a month before
+   December, people began to die on this water, and the boy will have counted them, and the number is his. They are not counted
+   here ... They are what comes through where the boards were." No count of the November dead. The sheet's earlier "late in the
+   summer, prominent people" line is superseded by this section.
+2. **Ruling 122.** "I" openers 56 of 150 (37%) → off the top five (The 46, A 8, She 7, What 6, It 6; 154 sentences); filter verbs
+   7.0/1k → 1.0/1k (the worst paragraphs, 17:23-27, 17:69-75, 17:105, recast on the object: "Known at the table.", "The house from
+   here", "The boards go down here in sentences"); short closes 16%; adverbs 1.6/1k. Not-X-but-Y kept once at the May table
+   ("Known at the table. Not at the house ... Not at the burying"). 17:111 kept as the one aphoristic close ("and nor did I");
+   17:7, 49, 69, 107 closes made plain. The grey boats' shape varied: "went the length of the Park's shore at a walking pace, and
+   turned at the point, and came back along it, and tied up nowhere" (Shin's "up and down" not used).
+3. **17:107 the teller:** named, "The boy had it at a fire, the aunt told me afterward, from a boy in a coat"; "I have been told"
+   cut.
+4. **17:47 ruling 120:** "The women met, that summer, in a room"; no permanence.
+5. **17:59:** "the boy will have counted them, and the number is his"; "It is in his pages, if he has written them" cut. No
+   other claim about his book remains ("he has said it himself, in his own time"; "He has done it, or he will"; "it is his to
+   give and he has given it" are about his telling, not pages).
+6. Also kept: the Bruns' dock with the three-and-a-half-years count; the window lit low in the house (ch 19 leans on it); the first
+   space on the wall; the asking in the last week of November, deferred to ch 18.
+
+### Ruling 119 run (after)
+```
+== manuscript/book-3-silence/17-the-first-board.md  (3,117 prose words)
+  ok   the way                                 0   0.00/1k  (cap 0.6)
+  ok   That is / That was opener               1   0.32/1k  (cap 0.5)
+  ok   the thing                               1   0.32/1k  (cap 0.4)
+  ok   and I did/do not                        0   0.00/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.32/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+The rewrite was OVER on "which is/was" 2 and "the one thing/wrong" 1 ("the one thing I was not to be" → "what I was not to be");
+reworded.
+
+### Ruling 122 run (after)
+```
+== manuscript/book-3-silence/17-the-first-board.md  (3,117 prose words, 49 paragraphs, 154 sentences)
+  sentence length: mean 20.2  median 12  sd 21.6   <=5 words 39 (25%)   >=35 words 33
+  sentence openers (top 5): The 46, A 8, She 7, What 6, It 6   [guide: no opener above ~25% of sentences]
+  dialogue share: 0% of characters
+  paragraphs ending on a sentence of <=6 words: 8 (16%)   [guide: under 25%; past that the aphoristic close is a tic]
+  -ly adverbs: 1.6/1k   filter verbs (I saw/felt/knew...): 1.0/1k   [guides: adverbs under 4; filters under 3]
+  "not X but Y" frames: 0   triads (a, b and c): 5   rhetorical questions in narration: 0
+  hedges (a little, almost, something like, a kind of, somehow, perhaps, rather): 0.0/1k   [guide: under 2]
+  italics: 0   em dashes: 0   semicolons: 0   exclamation marks: 0
+  uncommon words used 4+ times: nothing 26, because 21, before 14, people 14, summer 9, nobody 8, decide 8, school 7, boards 7, december 6, autumn 6, window 5, sentence 5, morning 5, looked 5
+```
+
+### Ruling 72 run (after)
+Same file set as above (p3/27, p1/20, p1/21, p1/07, p1/01, p1/02, p1/15, p1/17). The rewrite fired 6 ("X did not know that",
+"know that not knowing was", "old families first then people", "families first then people who", "it was thing X had"); all
+reworded. **TOTAL hits: 0**, 3,117 prose words.
