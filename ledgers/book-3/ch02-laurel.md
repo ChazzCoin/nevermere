@@ -116,3 +116,44 @@ Not run against Book 3 ch 1 (same narrator, per the item).
 
 ## Post-review fix 2 (2026-12-10, silence-drafter-2, lead's note with reopen #93)
 02:73 "these four years" -> "these four years and a half" (spring 2003 after autumn 1998). Five-gram rerun against p3/27, p3/10, p2/21, p1/19: 0.
+
+## Shape pass (2026-12-10, shape-reviser, #149)
+Under `voice/sentence-shapes.md`. No fact, date, count, name or quoted line changed ("Stone lasts" untouched). The one-wrong-thing device kept once (2:133, Laurel down in the morning; "That is the one wrong thing, and I did not see it" kept whole, so one "That is" opener and one "and I did not" are that sentence's); the second instance (2:53, the grey edge of her hand) now "The rest of you was always clean, and I liked the grey". "the way" kept at 2:137 (flat, as on the sill) and 2:151 (the door-look at the house from outside). 2:107 restated to match ch 1:49's new wording ("and that it has not been true since"). 2:75 "I knew which was which" reworded so the echo lands once, at 2:149. Prose words 4,113 → 4,018 (−2.3%).
+
+Before:
+```
+== manuscript/book-3-silence/02-laurel.md (HEAD)  (4,113 prose words)
+  OVER the way                                15   3.65/1k  (cap 0.6)
+  OVER That is / That was opener               7   1.70/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  OVER and I did/do not                        5   1.22/1k  (cap 0.5)
+  OVER which is/was                            9   2.19/1k  (cap 0.4)
+  OVER the one thing/wrong                     2   0.49/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.24/1k  (cap 0.3)
+  OVER the only                                3   0.73/1k  (cap 0.4)
+  OVER I know now/that                         2   0.49/1k  (cap 0.15)
+  OVER as if                                   2   0.49/1k  (cap 0.3)
+  OVER I think                                 5   1.22/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-3-silence/02-laurel.md  (4,018 prose words)
+  ok   the way                                 2   0.50/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.50/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.25/1k  (cap 0.5)
+  ok   which is/was                            1   0.25/1k  (cap 0.4)
+  OVER the one thing/wrong                     1   0.25/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.25/1k  (cap 0.3)
+  ok   the only                                1   0.25/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.25/1k  (cap 0.3)
+  ok   I think                                 1   0.25/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: "the one thing/wrong" 1 (0.25/1k): Sophie's device, once a chapter per the rule.
