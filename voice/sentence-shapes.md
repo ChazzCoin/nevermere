@@ -45,3 +45,11 @@ aphoristic close); vary where the comparison sits (open, middle, end, absent); v
 - No single sentence opener above a quarter of a chapter's sentences ("I" runs 35-40% in first drafts).
 - Paragraphs ending on a sentence of six words or fewer: under a quarter (first drafts run ~30%).
 - Filter verbs ("I saw / felt / knew") under 3 per 1,000; hedges under 2; -ly adverbs under 4.
+
+## Revisers: a swap is not a fix (2026-12-10, after the first spot check)
+
+Replacing "the way" with "as" or "like", "That is" with "There is", "the only" with "the one", "I know now" with "Now I
+know", or "the one thing" with "the one piece / part / habit" keeps the shape under a new word. The lint now counts those
+swaps and matches case-insensitively (a sentence-initial "The way" was escaping it). The fix is a verb that carries the
+likeness, the object's name, or no comparison. Every change must keep the sentence's subject, its claim, and any
+callback the ledgers point at.
