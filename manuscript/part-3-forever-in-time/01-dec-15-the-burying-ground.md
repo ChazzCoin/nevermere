@@ -11,7 +11,7 @@ Joel.
 The third week.
 
 I read the third day again last night before I sat down to this.
-The dam. The hill. You are going to hear it in the way I write her
+The dam. The hill. You are going to hear it when I write her
 name this week, and I would rather you knew where the sound was
 coming from. I am not taking any of it back. But I am not the boy
 who wrote it, and I am done pretending I can get back into his coat.
@@ -22,12 +22,12 @@ Sunday. The Board buries on Sundays. Or when it likes: three of that
 week's dead had gone in on a day it did not announce. The rule is
 Sunday.
 
-I did not know that. Seventeen years inside the wall and I did not
-know what day of the week the Park put its dead in the ground, or
+I did not know that. Seventeen years inside the wall and I had never
+learned what day of the week the Park put its dead in the ground, or
 what ground. I had my parents in May and I remember a boat, and a
 man's hand on my shoulder that I did not shake off, and the rest is
-a white room in my head with the furniture taken out. That is the
-whole of May. I could not have told you in November where the boat
+a white room in my head with the furniture taken out. The
+whole of May is that room. I could not have told you in November where the boat
 went. The field came on Sunday morning, seven months late, from Page
 Pinker at my kitchen table, who thought I knew.
 
@@ -66,7 +66,7 @@ coat and did not read anything and did not need to.
 
 Mr. Smith buried his wife with Matt beside him, and Matt did not
 look at me once, or at Kennedy, and stood in a dark suit with his
-bald head bare to the cold and was the only man on the slope not
+bald head bare to the cold and was alone on the slope in not
 shivering.
 
 Ron was in a bed in a hospital with a hole in him, and Whitney Taylor
@@ -91,7 +91,7 @@ The third.
 
 Nobody stood for her.
 
-Hear that the way I heard it. Two boxes, and for each one a family
+Hear that as I heard it. Two boxes, and for each one a family
 in the front with their coats buttoned and their faces doing the
 thing, and the Park behind them in a crescent. And then the third
 box, and the front was *empty*. A square of trampled grass with
@@ -119,8 +119,8 @@ with her in it, and the lid was down, and nobody said why, and I did
 not ask.
 
 It was not grief, the not asking. I stood there with the lid going
-past and I thought, in words, *I am not going to ask*, the way you
-decide not to open a door you have been told is unlocked. I had
+past and I thought, in words, *I am not going to ask*, a boy
+deciding not to open a door he has been told is unlocked. I had
 opened every door in my parents' house since June. I did not open
 that one. I am recording the decision. I am not reading it.
 
@@ -139,8 +139,8 @@ She stayed where she was. So I did.
 Twice during the two hours I lost her. She was a step behind me the
 whole time; I mean that twice I turned my head a quarter inch to
 check she was there and my eye went *past* her, a small girl in a
-dark coat in a thousand dark coats, and found her on the way back,
-the way you find a word on a page you have already read. She had not
+dark coat in a thousand dark coats, and found her coming back,
+a word found on a page you have already read. She had not
 moved. She had done something I do not have the mechanism to
 describe, and then undone it.
 
@@ -169,7 +169,7 @@ Two dates under it.
 I am not going to write the second one. You know it.
 
 I am not going to write the first one either. A week ago I would
-have put it down and underlined it, the way I underline dates, and
+have put it down and underlined it, as I underline dates, and
 started a column. On Sunday I read it four times and did not believe
 it. I do not *know* that it is a lie. I know that I do not know that
 it is true. On the first of December those were the same sentence to
@@ -218,7 +218,7 @@ I turned around.
 
 The row.
 
-Whitney's stone was next to hers, which is the order they died in
+Whitney's stone was next to hers, the order they died in
 and nobody's cruelty, and I stood in front of it and could not think
 of a single thing I had ever done for Whitney Taylor that she had
 not done for me first. She had asked me where Lamar was on a
@@ -226,9 +226,9 @@ Wednesday at a door, the back-room door at Five Points, on the
 fourth, with her hand on the frame beside my head. *Junior Board,*
 I told her. I had told her the lie I had been told.
 
-Sophie put her hand on the top of Whitney's stone. Flat. The way you
-put your hand on a thing to feel whether it is warm. She did not say
-anything and I did not ask her why that stone and not the others.
+Sophie put her hand on the top of Whitney's stone. Flat. A hand
+put on a thing to feel whether it is warm. She did not say
+anything and I left unasked why that stone and not the others.
 
 Mrs. Smith, with the green cloth already off the earth beside her and
 the earth going back in, two men with shovels working slow because the
@@ -261,7 +261,7 @@ The wall was over us the whole time. You can see it from the ground.
 You can see it from everywhere. I did not look at it; I have looked
 at it enough for one notebook. She did. Once. A half-beat, going
 past Arcadia's stone, her head turning toward it and stopping and
-coming back, the way a boat checks on a line. Then she had her eyes
+coming back, a boat checking on a line. Then she had her eyes
 on the grass again. I am not putting a word on that. It is another
 space I have left for her in this notebook instead of a word, and I
 am going to need a page for them.
@@ -282,17 +282,17 @@ I stood there.
 
 Sophie stopped a step behind me and a half step to my left, where
 she had stood for the third box, and she did not come forward, and
-she did not say anything, and the air did the thing it does when it
+she did not say anything, and the air did what it does when it
 is the two of us and nobody else. Quieter. Not silent — the Limerock
 was going behind us and a man was still shoveling — but *quieter*,
-the way a room is quieter when somebody has turned off a thing you
+a room gone quieter because somebody has turned off a thing you
 did not know was running.
 
 I did not say anything to them. I stood at my parents' graves with
 the ring they handed me on a chain against my chest, the first time
-I had ever stood there wearing it, and I did not say one word to
-them, out loud or in my head. Not *I found the room*. Not the thing
-I have most wanted to say to them since Friday, which is *what did
+I had ever stood there wearing it, and I said not one word to
+them, out loud or in my head. Not *I found the room*. Not what
+I have most wanted to say to them since Friday: *what did
 you know, and when were you going to tell me*. I was empty of all of
 it. There was nothing on the shelf. The shelf was gone.
 
@@ -318,7 +318,7 @@ We went down to the boats.
 
 ---
 
-That is the ground. The dock is next, and a boat coming in too fast.
+The ground, then. The dock is next, and a boat coming in too fast.
 
 ---
 

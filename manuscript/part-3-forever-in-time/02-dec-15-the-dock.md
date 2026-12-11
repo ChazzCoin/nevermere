@@ -11,7 +11,7 @@ had not argued, and my own two hulls were at the dock where they had
 sat since Saturday, and the fire was already going on my dock, and I
 had not laid it. The Pinkers had. They had been in my house a week and
 had learned that Sunday is the fire, and one of the brothers had gone
-down at noon and done it, badly, the way everyone but Pete does it,
+down at noon and done it, badly, since nobody but Pete does it well,
 and that is Nevermere. The ritual goes on without the priest.
 
 ---
@@ -45,16 +45,16 @@ crossed, and every time she came past the canal side she looked up
 the Limerock, and she was not listening for a boat this time. She
 was looking at the water the way you look at a road somebody has
 gone down. She had buried nobody that morning and stood for two,
-without the boy who should have been holding her up, and the thing
-about Rachel Snyder I would carry out of a fire is this: she has
+without the boy who should have been holding her up, and what I
+would carry out of a fire about Rachel Snyder is this: she has
 never once said *I told you*. Not on the Bricks. Not
 on the fifteenth, with me at the fire and the girl she had been
-right about in the ground. She walked. That was all.
+right about in the ground. She walked, and nothing more.
 
 Matt had gone home from the slope and come back in shorts. I am not
 going to make a joke of it. He stood at the end of the dock with his
-bare legs and the cold coming off the water and he was the only one
-of us it was not touching, and I have begun to think that is not a
+bare legs and the cold coming off the water and he alone of us
+it was not touching, and I have begun to think that is not a
 thing about his skin.
 
 Kennedy sat with the front of her hair in her mouth and did not
@@ -79,17 +79,17 @@ A quarter past one by my watch.
 
 "We'll be there," I said.
 
-That is all that was decided about Mr. Votolato on my dock. Four
-o'clock, and *we'll be there*. That is how small it was.
+Nothing more was decided about Mr. Votolato on my dock. Four
+o'clock, and *we'll be there*. It was that small.
 
 ---
 
 The clubs.
 
 Pete's father's seven-iron had been in my boathouse since the sixth,
-laid across the green range bucket from the Fairway the way he
-leaves it, because he had carried it to my dock on game night the
-way he has every game night since we were fourteen, and had not come
+laid across the green range bucket from the Fairway where he
+leaves it, because he had carried it to my dock on game night as
+he has every game night since we were fourteen, and had not come
 back for it. You stand at the seaward end. You take a dead man's
 club. You hit a ball down the last hundred yards of our canal and out
 across a mile and a quarter of black water at the school on its hill,
@@ -101,7 +101,7 @@ not, and the next one goes.
 It was not a game night. There was no rule that said we had to. Pete
 was not there to say *who's up*.
 
-Nobody has ever come near the school. That is the ritual.
+Nobody has ever come near the school. The ritual is the miss.
 
 Matt hit first. He did not want to. He stood at the end with a club
 in his hands like a man holding somebody else's child and hit it
@@ -117,8 +117,8 @@ I hit two. I am not going to tell you where they went.
 
 And then Sophie stood up off the bench and came to the end of the
 dock in her buttoned coat and held her hand out for the club, and I
-had never seen her hold anything like that. She held it the way she
-holds a cup, carefully, with the whole of her attention on the end
+had never seen her hold anything like that. She held it like a
+cup, carefully, with the whole of her attention on the end
 of it. She put a ball down. She looked up the Limerock a long time,
 at the bend and the willows and the grey of the wall past them, and
 she was humming. Very low. Something I did not know. She did
@@ -126,12 +126,12 @@ not know she was doing it. Then she stopped, and she hit it.
 
 It went where the others went. A hundred yards. The ring.
 
-She watched the ring go all the way out until the water was glass
+She watched the ring go out until the water was glass
 again, and then she handed the club back and sat down and buttoned
 the top button of her coat that had come undone, and that was all.
 
 Nobody watches the ring. You watch the splash. She watched the water
-heal, the way the Limerock had healed behind the school boats under
+heal, as the Limerock had healed behind the school boats under
 my balcony on the second of December.
 
 ---
@@ -139,7 +139,7 @@ my balcony on the second of December.
 I sat on the bench beside her after and our coats touched at the
 shoulder, and that was all, and it was the warmest I had been since
 Friday. I had buried Lamar three hours before. A coat touched mine
-and I felt it in my chest like a hand, and I do not know what that
+and I felt it in my chest like a hand, and I have no name for what that
 is, and I have stopped pretending on this page that I do not notice
 it.
 
@@ -151,7 +151,7 @@ Nobody said his name at the fire. We have not since the tenth. But
 the stick he used to throw in the coals and pull out and throw back
 in was still on the bench where he left it on the first — nobody has
 moved it; nobody will — and Rachel touched it going past, every
-circuit, with two fingers, without looking, the way you touch a
+circuit, with two fingers, without looking, a hand on a
 doorframe in a house you grew up in.
 
 I had him back before the next midnight. The boy on the bench watching
@@ -164,7 +164,7 @@ An engine.
 Not the one I had learned to listen for. That one is in the ground.
 This was bigger, and open, and coming down the Limerock far too fast
 for the Limerock, and the Pinker brothers on the bank stood up
-together the way the seven had turned together on the Step, and
+together as the seven had turned together on the Step, and
 their coats came open.
 
 Page did not move. She said, not loud, with her hand inside her
@@ -196,7 +196,7 @@ The dock did not understand him. I did.
 "The Brook. The twins had him this morning. At the *door*, Clay. He
 had his hands on it." He looked past me at the fire, at the girls
 on the bench, at Page with her hand in her coat, and lowered his
-voice, which is the most Evan thing he did all day. "He put his
+voice, the most Evan thing he did all day. "He put his
 hands up. Two farm boys with a lantern and he put his hands up and
 said *take me to your president*. He's asking for you by name."
 

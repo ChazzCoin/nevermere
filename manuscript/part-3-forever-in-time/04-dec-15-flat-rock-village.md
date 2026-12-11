@@ -6,7 +6,7 @@
 
 Huron ran me back in the Brook's own boat, which I am not describing
 either, and put me on my dock at a quarter to four with the light
-already going out of the sky the way it goes in the third week of
+already going out of the sky as it goes in the third week of
 December, early and all at once, as though somebody had decided.
 
 They were waiting. Kennedy on the end of the dock with her coat
@@ -58,19 +58,19 @@ on Sundays. He never needs it."
 Flat Rock Village.
 
 Melancholia Village is stone and blue at noon. Five Points is a city
-with its chairs up. Flat Rock Village is neither. It is the one place
-on this water that looks like somewhere else: a street, an actual
+with its chairs up. Flat Rock Village is neither. Alone on this water,
+it looks like somewhere else: a street, an actual
 paved street, a quarter mile of it running up from the Village
 landing between shops with glass fronts, as though a town from
 the other side of the mountains had been set down on the Flat Rock
 shore and told to behave. On the third Sunday of December with
 Christmas ten days off every window on it was lit and the street had
-people on it with their collars up, the only crowd I had seen on this
+people on it with their collars up, the first crowd I had seen on this
 water since the chairs went up in Five Points that was not standing on
 a slope.
 
 We tied at the bottom of it among forty other boats and walked up it
-the way everyone else was walking up it, four kids with their
+with everyone else, four kids with their
 collars up, and nobody looked at us, and that was the point.
 
 ---
@@ -106,11 +106,11 @@ Clay."
 I had a man in a chair across the water who had said *we've been on
 this water longer than your friend's legend*, and a Board member in a
 window holding a cup he did not want, and his daughter beside me
-asking the only question, and I did the thing I do, which was
-nothing with my face, and said, "Wait."
+asking the question, and I did what I do, nothing with my face,
+and said, "Wait."
 
 You can always tell from the small ones. Somebody had told me that
-on a mountain, and I did not hear it until a girl said it to me in a
+on a mountain, and it went past me until a girl said it to me in a
 doorway.
 
 ---
@@ -124,7 +124,7 @@ A man came up the street from the landing. Long coat. Hat. Nothing
 else I can give you with my hand on this notebook: not his height,
 because the street slopes and he was below us; not his face, because
 the hat and the collar and the lamp behind him took it; not his age,
-because he walked like a man who had decided how to walk. He went
+because the walk had been decided on, and he walked it. He went
 past our doorway without looking at it. He went into the cafe. He
 did not go to the counter. He went to the table by the window and
 stood beside it, and did not sit down, and Mr. Votolato did not
@@ -134,13 +134,13 @@ Four minutes. Matt had his watch out.
 
 I could not hear a word. Glass and a street and a radio. I watched a
 man in a hat stand beside a man in a window and speak for four
-minutes with neither of them looking at the other, the way two men
-talk who have done it before and do not need the faces, and then the
+minutes with neither of them looking at the other, two men who
+have done it before and do not need the faces, and then the
 man in the hat put one hand flat on the table beside the cup — flat,
-the way the old woman put hers on the deck at Mondamin, the way I
-put mine on the door — and lifted it, and went out, and up the
+the old woman's hand on the deck at Mondamin, my hand on the
+door — and lifted it, and went out, and up the
 street past the top of it where the shops stop and the dark starts,
-and I did not send anyone after him, because I had three people and
+and I sent nobody after him, because I had three people and
 one of them was the daughter, and I would make that choice again.
 
 Page said, very low, behind me, "I know the walk."
@@ -165,11 +165,11 @@ had not bought, and under it nothing. No coffee.
 
 He went four doors down. A clothier's. Men's. The kind with one good
 coat in the window on a form with no head and a brass rail inside
-and a man who measures you with his mouth full of pins. Lit. A wreath
+and a tailor with his mouth full of pins. Lit. A wreath
 on the door. He opened the door and the bell on it went and he
 stepped in and the door shut behind him and the bell went again.
 
-That was six minutes past five. Matt had the watch.
+Six minutes past five. Matt had the watch.
 
 ---
 
@@ -213,7 +213,7 @@ and said, "Nothing. No light. No back I can see from the front."
 
 There was an alley. Page and I went down it. Trash cans, a bicycle
 with no front wheel, a door with no handle on the outside, and I put
-my hand flat on it and it was cold, cold the way everything in this
+my hand flat on it and it was cold, cold as everything in this
 town is cold except the things that should not be, and I put my nose
 to the crack of it once and got nothing. Cold wood. Wet brick.
 No pipe tobacco. No wool.
@@ -262,7 +262,7 @@ The house.
 
 Lit. The Pinker brothers on the bank, three shapes with their coats
 open. Rachel in the kitchen with the radio on the sill turned down
-to nothing, the way my mother kept it, and she looked at Kennedy's
+to nothing, my mother's setting, and she looked at Kennedy's
 face when we came in and did not ask one question, and took her
 upstairs. Sophie in the chair by the window in the front room with a
 book she was not reading and the lamp off, and when I came through
@@ -290,14 +290,14 @@ put my thumb under the band and this time it came off.
 
 Here is what I knew that I had not known on the fourth, and it is
 the whole of why I could. The folder had come to me from the fifth
-man in the thing I built, the one who asked through Huron not to be
+man in what I built, the one who asked through Huron not to be
 met, the one whose name a boy from the Board had said on my boat on
 the second with no face to put to it. On Friday, in the old man's
 stone house at the head of Panorama Cove, I had been given the face. It was old, and it was
 the face of a man a legend on my dock says cannot leave this water,
 and he had sent me a folder about my girlfriend on the fourth, in my
 hand, and I had carried it unopened for eleven days. I knew whose it
-was. That is why I could open it.
+was, and so I could open it.
 
 ---
 
@@ -329,12 +329,12 @@ THERE IS NO BEFORE.
 
 ---
 
-That is what Vance had said on my boat on the second. *The Board has
+Vance had said as much on my boat on the second. *The Board has
 never been able to find the before.* I had put it on a shelf, and on
 the fourth my own people put it in my hand and I put it in a bag, and
-on the fifteenth I read it off a half sheet in the hand of a man who
-turned out to be five thousand years old. I did not burn it. I
-thought about it a long time, and I did not, because Rule Number One
+on the fifteenth I read it off a half sheet in the hand of a man five
+thousand years old, as it turned out. I did not burn it. I
+thought about it a long time, and left it whole, because Rule Number One
 does not permit a man to burn the part of the study he does not
 like. The band went back around the folder and the folder went back
 in the bag. Not this week.

@@ -13,7 +13,7 @@ believe a book can be read by someone it was not written for, and
 the Brook is still used. So: forty minutes in Evan's boat at a speed
 Evan had never run a boat at in his life, and the cold off the open
 lake so hard my face stopped being mine, and a shore, and a door.
-That is all the chart you get.
+There is your chart, all of it.
 
 <!-- CANON? Q15.2 (a): the Brook is unplaced; Clay gives the boat time only and withholds the suburb on purpose (notes/open-questions.md:69-73). Restored under ruling 97 (f). -->
 
@@ -24,7 +24,7 @@ that has mostly meant paper. On the fifteenth it meant a man.
 
 ---
 
-Evan talked on the way, because Evan talks when he is frightened,
+Evan talked the whole run over, because Evan talks when he is frightened,
 in short sentences, like a man reading a list.
 
 The twins had gone down at seven that morning. Kango and Kongo, from
@@ -36,8 +36,8 @@ the lanterns and a wrench the size of a leg.
 And at the end of the corridor, at the door, with the door open the
 way they had left it and the dark of the room beyond, a man. Not in
 the room. At the threshold. Standing in the warm place at the bottom
-of the mountain with both his hands flat on the metal, the way I had
-put mine on it on the second of the month.
+of the mountain with both his hands flat on the metal, in the place I had
+put mine on the second of the month.
 
 "He didn't run," Evan said. "Kongo said he looked round at them like
 they were late. And he took his hands off it and put them up and
@@ -61,7 +61,7 @@ then.
 
 The room has a chair.
 
-That is the thing to know about the Brook, and I would say it the
+It is what to know about the Brook, and I would say it the
 same way about the Interrogation Room at the Captive Mind, which I
 have been in four times in three years and hated all four: it is a
 room built around a chair, and you cannot stand in it without being
@@ -71,7 +71,7 @@ whole weapon, and I know what I am when I pick it up.
 
 Huron was there. Of course he was. Evan. The twins against the wall,
 Kango with the wrench still, Kongo with his arms folded and a look on
-him I had not seen on a farm boy before, which was *shame*. And one of
+him I had not seen on a farm boy before: *shame*. And one of
 the Pinker brothers by the door, the one who does not talk, with his
 coat open.
 
@@ -83,19 +83,19 @@ Fifty, or near it. A good coat, dark, the kind the Board wears, with
 the collar turned down neat as though he had dressed for the chair.
 Grey in his hair at the sides and none on top. A face that had been
 out of doors. His hands were tied to the arms of the chair with
-dock line, which is what we had, and he sat with them open on the
-wood, palms up, the way you show a man you have nothing in them.
+dock line, all we had, and he sat with them open on the
+wood, palms up, showing a man you have nothing in them.
 
 Somebody had hit him. Before I got there. His mouth was cut at the
 corner and there was blood on his collar that had dried and he had
-not asked anyone to wipe it. He looked at me when I came in the way
-you look at a boat you have been waiting on.
+not asked anyone to wipe it. He looked at me when I came in like a
+man at a boat he has been waiting on.
 
 "Mr. Brun," he said.
 
 Nobody calls me that. My father was Mr. Brun. Vance had said it on
 my dock on the second and I had corrected him. I did not correct
-this man. I understood from the way he said it that he had known
+this man. The saying of it told me that he had known
 there was a Mr. Brun before me, and that he was not going to tell me
 how.
 
@@ -121,14 +121,14 @@ I had him in that chair the better part of an hour, and most of it
 was a boy asking the same question four ways and a man declining it
 four ways with the same patience. Not the transcript. Seven lines
 have come back to me since, in the order they began to recur, and
-what I did with each one, which was mostly nothing.
+what I did with each one, mostly nothing.
 
 ---
 
 The first.
 
 I asked him what he was. He looked at me for a while, at my face and
-not my eyes, the way you read a chart.
+not my eyes, reading a chart.
 
 "You know what we're called," he said. "I can see it on you.
 Somebody's said the letters to you, and not long ago. You've still
@@ -173,21 +173,21 @@ the back of a chair.
 
 The third.
 
-He asked *me* a question, and it was the only one he asked.
+He asked *me* a question, and he asked no other.
 
 "Where is she?"
 
 Not *the girl*. Not a name. *She*, as if there were only one on the
-whole water and we both knew it, and I stood there and did the thing
-I have been good at too long, which is nothing with my face, and he
+whole water and we both knew it, and I stood there and did what
+I have been good at too long, nothing with my face, and he
 watched me do it, and nodded, slowly, as though I had answered.
 
 "No," he said. "I didn't think so. Good."
 
 *Good.* I have turned that word over for a week. A man tied to a
 chair asks me where the girl is that his people have been killing a
-city to find, and I do not tell him, and he says *good*, the way my
-father said it when I tied a knot right. I boxed it. I did not know
+city to find, and I give him nothing, and he says *good*, in my
+father's voice for a knot tied right. I boxed it. I did not know
 what box it went in.
 
 ---
@@ -275,7 +275,7 @@ The seventh.
 
 Near the end. I had stopped asking. I was standing at the wall with
 the twins and he was looking at the floor between his boots, and he
-said it to the floor, not to me, the way the old woman at Mondamin
+said it to the floor, not to me, as the old woman at Mondamin
 had said a name to the water.
 
 "She was ours."
@@ -311,7 +311,7 @@ the outside of the Brook with my eyes shut until my face was mine
 again.
 
 Huron came out after a minute and stood beside me and did not say
-anything. That is Huron.
+anything, Huron all over.
 
 "Who was at the fire on the first," I said, with my eyes shut.
 
@@ -324,8 +324,8 @@ anything. That is Huron.
 He was still saying it when I went back through the room to the
 boat. Not out loud. He was sitting with his hands open on the arms
 of the chair and his eyes on the floor and his mouth not moving, and
-I could hear it anyway, the way you hear a thing that has been said
-in a room after the room is quiet.
+I could hear it anyway, a thing said in a room still there
+after the room is quiet.
 
 *I'm sorry about the girl.*
 
