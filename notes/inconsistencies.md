@@ -1893,8 +1893,8 @@ gone off the water, the water men thinning); the dying began about a month befor
 ### The car story: the water said it, not Clay (2026-12-10)
 
 **Resolved 2026-12-10 (R1 ruling 126; canon-editor; CANON? for Chazz):** `bible/mythology.md` § The 1990s-2002 setup said
-"Clay tells everyone they died in a car accident." No Book 1 page has Clay say it (grep of `manuscript/part-*/` for
-car/accident finds no such line; the ruling says Book 1 has the water say it, and I found no Book 1 page that does). The
+"Clay tells everyone they died in a car accident." No Book 1 page has Clay or the water say it (grep of `manuscript/part-*/` finds none; ruling 128 corrects ruling 126:
+the car story is Book 3 ch 17's assertion alone, CANON? for Chazz). The
 car story is the water's, in Book 3 ch 17:19-21 ("The water will say it was a car."). The bible line now says so, with the
 old wording kept as a note.
 
@@ -1906,8 +1906,8 @@ old wording kept as a note.
 
 ### How the aunt knew May 9 within the hour (opened 2026-12-10)
 
-Book 3 ch 17:13 has the aunt (Eve) know of the Bruns' deaths the morning after, and the spine's ch 17 note has her knowing
-within the hour. How she knew is not on any page. **OPEN, left open by ruling 126.** Book 3 does not say; nobody drafts an
+Book 3 ch 17:13 has the aunt (Eve) tell Sophie of the Bruns' deaths in the morning, having come in late the night
+before. How she knew is not on any page. **OPEN, left open by ruling 126.** Book 3 does not say; nobody drafts an
 answer until Chazz rules.
 
 
