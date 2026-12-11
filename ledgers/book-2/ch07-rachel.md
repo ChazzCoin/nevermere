@@ -160,3 +160,44 @@ Every surviving hit is the kept echo two ("You did not see me again that night",
 ## Ruling 98 / reopen #76 (2026-12-10)
 
 - 07:115 'the one thing in this book I did not time' → 'a thing I did not time' (ruling 98). 07:133, 07:135: the cove's side dropped against p2/01:84 (lead's ch 10 reopen note). Commit with ch 10.
+
+## Shape pass (2026-12-10, shape-reviser, #150)
+Under `voice/sentence-shapes.md`. No fact, hour, count, name or quoted line changed: a quarter past six, "Here and there", "Save me the rock", "You were good. You were always good.", "Go to bed, Mr. President", "Thank you.", "You're cold", "Come in. It's cold." (all in indirect speech as before), the island at eleven, seven. Pointed lines kept in fact: 7:115 ("And then I did a thing I did not time", the rock uncounted, untouched), 7:149-157 (the words withheld; "I will not give them to you"; "it is the one part of this chapter I am keeping for myself" was "the one thing"). Every exit (7:43, 7:67, 7:93, 7:125, 7:139) stays. "the way" kept at 7:55 ("I stood the way your father stood") and 7:147 ("the way she let here and there stand on the Friday"). "That is" openers kept at 7:67 ("That was the exit") and 7:167 ("That is Rachel's chapter"). "a girl who has somewhere to be" (7:139) kept once. "the only" kept at 7:123 ("the only thing I said to you that month that I did not have to go round"). "as if" kept once (7:99). "I think" kept once (7:39). Six "which is" to 0. Prose words 4,781 → 4742.
+
+Before:
+```
+== manuscript/book-2-entropy/07-rachel.md (HEAD)  (4,781 prose words)
+  OVER the way                                 9   1.88/1k  (cap 0.6)
+  OVER That is / That was opener               5   1.05/1k  (cap 0.5)
+  ok   the thing                               1   0.21/1k  (cap 0.4)
+  OVER and I did/do not                        3   0.63/1k  (cap 0.5)
+  OVER which is/was                            6   1.25/1k  (cap 0.4)
+  OVER the one thing/wrong                     3   0.63/1k  (cap 0.2)
+  OVER a man/woman who|with                    6   1.25/1k  (cap 0.3)
+  OVER the only                                4   0.84/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  OVER as if                                   2   0.42/1k  (cap 0.3)
+  OVER I think                                 4   0.84/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+After:
+```
+== manuscript/book-2-entropy/07-rachel.md  (4,742 prose words)
+  ok   the way                                 2   0.42/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.42/1k  (cap 0.5)
+  ok   the thing                               1   0.21/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.42/1k  (cap 0.5)
+  ok   which is/was                            0   0.00/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    1   0.21/1k  (cap 0.3)
+  ok   the only                                1   0.21/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.21/1k  (cap 0.3)
+  ok   I think                                 1   0.21/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+Kept over cap: none.
