@@ -177,3 +177,7 @@ her mouth is the city as she came to it; the book says it once, here, where she 
 was the water I had been a child beside, in the small house, before there was a city on it, and I did not know that then, and
 there was nothing of the house left on it to know it by". 11:5 "the first thing I saw of the city was fog". Notes: 11:195 "never
 gone out by that hole again"; 11:143 kept; 11:171/197 unchanged. Five-gram rerun vs p3/27, p3/29, p1/17, p3/10: 0 hits (after one more rewording). Prose words 4,993 (wc 5,749)..
+
+## Note (lead note on #120, 2026-12-10)
+- **11:111** "I did not touch it for some weeks" (was "did not go near it": ch 14:17, 33 have her walking beside the wall every
+  afternoon of those weeks). Five-gram rerun (p3/27, p3/29, p1/17, p3/10) 0.

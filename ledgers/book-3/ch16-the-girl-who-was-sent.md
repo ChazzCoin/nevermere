@@ -11,7 +11,7 @@ clause), 108 ("a hole in a mountain"), 112 ("this water" the city), 114 (the aun
 below, all under cap), 12 (summer 1999, Clay fourteen: "a boy on a dam", "at fourteen"), 31 (the letter's week: known, unsaid),
 72/72a, 97 (§ D below). Fence kept: no ETA, no February, no report, no "Mar", no letter contents, no Book 2 scene retold, no
 Ball (p1/27:170-186, 236-237 not touched), nothing of the ring in the girl's knowledge.
-Prose words (headers and HTML comments stripped): **3,032** (target 3,000-4,000). Whole file by `wc -w`: 3706.
+Prose words (headers and HTML comments stripped): **3,026** after the reopen below (3,032 at bc008dc; target 3,000-4,000).
 
 ## What it holds
 Frame: dusk on the porch, the lamp just lit by her own hand, the Park's docks coming on; "the outside of a person", seen for
@@ -165,3 +165,34 @@ third pass: "X did not know X". Survivors: none.
 - **"three school years and a half"** (autumn 1999 to Dec 2002) beside Book 2's "two years and a half" (Lamar's count to Feb
   2002): different spans, both true.
 - Length at the floor (3,032 of 3,000-4,000).
+
+## Reopen (lead note on #120, after story-editor-2's #121 review)
+- **(1) 16:21** no teller beyond p3/27:251-256: "I did not see her come up the water. I saw her after." (the boy's telling of the
+  dam cut); 16:51 "found a boy" (no dam).
+- **(2) 16:23** "with nothing behind them" (was "with no before", Book 2's wording, B2 ch 5:23, 45).
+- **Ruled:** 16:67 the girl alone on his balcony looking at the hill cut (it dated the knowing; P-32). In its place, to hold the
+  length, two lights in his house most nights where there had been one, "I knew which was hers without being told. I did not watch
+  it", and the lake between with nothing on it; and one sentence at the hall window ("she was looking for a door the whole of those
+  years ... and she did not know a door when she was looking through it"). Neither dates anything.
+- **Same commit, under my claims:** ch 11:111 "I did not touch it for some weeks" (14:17, 33 have her beside the wall every
+  afternoon); ch 14:17 one tense ("and turned, and the path turned with it and ran along it to the docks").
+- **Ruling 119 rerun** (all under cap):
+```
+== manuscript/book-3-silence/16-the-girl-who-was-sent.md  (3,026 prose words)
+  ok   the way                                 1   0.33/1k  (cap 0.6)
+  ok   That is / That was opener               0   0.00/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        1   0.33/1k  (cap 0.5)
+  ok   which is/was                            1   0.33/1k  (cap 0.4)
+  ok   the one thing/wrong                     0   0.00/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                0   0.00/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+- **Ruling 72 rerun** (p3/27, p1/01, p1/10, p1/27, p1/20): TOTAL hits 0; prose words 3,026. Ch 11 rerun (p3/27, p3/29, p1/17,
+  p3/10): 0. Ch 14 rerun (p3/27, p1/07, p1/19, p2/21, p1/01): 0.

@@ -168,3 +168,7 @@ going to". Every "I am not going to" reworded. Survivors: none.
   ch 7 sheet's "said twice in the year" is held by shape-reviser under #149 and was not touched (noted to the lead).
 - **Ruling 72 rerun** (p3/27, p1/07, p1/19, p2/21, p1/01): one new gram from the first pass ("years X did not know", "X did not
   know that") reworded; TOTAL hits 0; prose words 3,868.
+
+## Note (lead note on #120, 2026-12-10)
+- **14:17** one tense: "where the wall ran down to the water the way the other one did at the bottom of our street, and turned, and
+  the path turned with it and ran along it to the docks" (was "turns ... turns ... runs"). Five-gram rerun 0.

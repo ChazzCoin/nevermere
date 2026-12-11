@@ -108,7 +108,7 @@ I said nothing. The woman said nothing. We stood at the top of the path and look
 
 I will say what it was like, because it is the thing in this part that was mine. It was like being carried asleep out of a house and waking in a boat and having the bag under my head smell of the small house. It was the one thing in the whole of the morning that was from before, and I had not known there would be anything from before, and I stood and looked at it until the woman said, quietly, that there was a boat, and we went down the other side.
 
-I did not touch it that day. I did not go near it for some weeks. When I did, that is its own part, and I will come to it.
+I did not touch it that day. I did not touch it for some weeks. When I did, that is its own part, and I will come to it.
 
 ---
 
