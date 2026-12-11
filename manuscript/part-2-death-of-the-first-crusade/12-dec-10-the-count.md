@@ -42,7 +42,7 @@ Bricks*. It stopped.
 
 ---
 
-The count, the way we made it on the bench, because the count is
+The count, as we made it on the bench, because the count is
 the chain.
 
 *Friday.* The sixth. The game, and the island after. Honey and the
@@ -67,14 +67,14 @@ going and thought *he's been and gone, he's fixing a boat, he'll be
 back by noon with grease to the elbow and a reason*. I had thought
 that. I had put it on the page. And on the Bricks, on the flat, she
 had said *Pete's giving me room, he does that*, and I had nodded,
-which is not allowed, and I had thought *he'll be at the dock
+and nodding is not allowed, and I had thought *he'll be at the dock
 tonight*. He was not at the dock. Four of us, and then five, and I
 did not count the sixth, because I had decided where he was and a
 thing you have decided you do not count.
 
 *Monday.* The ninth. I was on the water from half past four in the
 morning until eleven at night with the whole lake in front of me
-and I did not think of Pete Mart once. Not once, Joel. I have gone
+and I thought of Pete Mart not once. Not once, Joel. I have gone
 back through Monday with the lantern and I cannot find him in it.
 Nine places and he is not in one of them.
 
@@ -85,7 +85,7 @@ Four days.
 
 ---
 
-Here is the thing under the count.
+Here is what is under the count.
 
 Pete has nobody at his house.
 
@@ -98,7 +98,7 @@ boat not in the slip. There was us. We were the ones who were
 supposed to notice, because we were the only ones there were.
 
 And we each decided he was with somebody else, and the somebody
-else decided he was with us, and a boy with no one at home went
+else decided he was with us, and a boy, no one at home, went
 four days without a single person on this water saying his name
 as a question.
 
@@ -178,7 +178,7 @@ Matt said, from the bench, to nobody: "He'd have been at my house.
 Today. If he was anywhere. He'd have been the first one up the
 bank."
 
-He had been. That was the thing. Every one of us had been waiting
+He had been. There it was. Every one of us had been waiting
 all day for Pete to come up the Smith bank, and none of us had said
 so, and none of us had wondered why he did not.
 
@@ -196,8 +196,8 @@ docks. None of them stopped us.
 She drove. She had driven all day. I sat in the stern with the ring
 under my shirt and Fake's blood still in the creases of my knuckles
 where the sink had not got it and I watched the back of her head in
-the cabin light and I did not have the sentence and I did not reach
-for it.
+the cabin light, and the sentence did not come, and I let it not
+come.
 
 I had a number instead. I had eleven, and I had four, and I had a
 column of her small sentences with one more line in it from that
@@ -219,7 +219,7 @@ got under it in our clothes. She put her face in my neck over the
 ring and I felt her go heavy on the exhale, the real one, almost at
 once, as if the day had cost her something too, and I lay in the
 room they made her with my eyes open and the lake black in the
-window and I did not sleep, and I did not count, because I had
+window, not sleeping, not counting, because I had
 counted enough for one night and the numbers had not helped
 anybody.
 
@@ -227,7 +227,7 @@ That is the tenth.
 
 A boy in shorts at my dock saying *my mother*. A woman under a sheet
 I did not look at. Two shots across grey water and Fake stepping
-once, the way you step to block a draft. Kennedy walking onto a
+once, to block a draft. Kennedy walking onto a
 launch. A corridor the color of milk and a man saying
 *unprecedented* in a girl's word. Rachel asking the question none of
 us had, and the four days under it, and a dark house with Friday's

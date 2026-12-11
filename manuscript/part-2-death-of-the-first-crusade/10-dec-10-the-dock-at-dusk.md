@@ -13,9 +13,9 @@ Limerock lay flat and pale between the banks like a thing waiting.
 
 We were leaving.
 
-That is all that was happening. Eight people who had sat in a
+Nothing more than that was happening. Eight people who had sat in a
 front room for seven hours were going down a dock to their boats
-in the last of the light, the way you do, in a loose line, with the
+in the last of the light, as people do, in a loose line, with the
 Pinkers at the top of the bank and Page on her piling and the Board
 launch gone and the medical launch gone and the sheet gone with it.
 
@@ -81,7 +81,7 @@ anything, it is only itself, twice, flat, across water.
 
 Fake went down.
 
-Kennedy went down behind him, and I did not know yet whether she
+Kennedy went down behind him, and for a moment there was no telling whether she
 went down because she was hit or because he had taken her with him.
 
 ---
@@ -178,8 +178,8 @@ Matt had come down the bank.
 
 He stood over us in his shorts in the dusk and looked at Fake on the
 boards and at Kennedy with Lamar's strip around her arm and at me
-with my hand red, and I watched a boy who had found out his mother
-was dead at five in the morning find out at a quarter to five in the
+with my hand red, and I watched Matt Smith, with his mother
+dead since five in the morning, find out at a quarter to five in the
 evening that the day was not finished with him, and he did not say
 anything. He got down on the boards beside Kennedy and put his arm
 around her and she put her face in his shoulder and he looked at

@@ -10,7 +10,7 @@ Joel.
 
 An engine.
 
-Not hers. I knew that in my sleep. Hers I know the way I know a
+Not hers. I knew that in my sleep. Hers I know as I know a
 voice; this one I knew the way you know a neighbor's dog. Inboard,
 run hard, no care in it, coming down the Limerock too fast for the
 Limerock and turning in at the mouth of our water without slowing,
@@ -27,7 +27,7 @@ The ring.
 
 I had forgotten. For about the length of a breath I had forgotten I
 had put it on, and then I had my hand flat on it through my shirt
-and I remembered the whole of Monday at once, the way you remember
+and I remembered the whole of Monday at once, with the grip you get on
 a dream in the second before it goes, and the boat was at my dock,
 and she was already up.
 
@@ -57,13 +57,13 @@ He looked up.
 
 ---
 
-That is all he said for a while.
+For a while he said no more than that.
 
 I went down. I did not stop for a coat. I came down the bank to him
-and he did not move and I did not know what to do with my hands, so
+and he did not move, and I stood there not knowing what to do with my hands, so
 I did what Fake would have done, and I have never once done it to
 Matt Smith in my life, and I put my arms around him. He was warm.
-That is the thing. In shorts, in the frost, at seven in the
+I keep coming back to that. In shorts, in the frost, at seven in the
 morning with his mother dead, Matt Smith was as warm as a stove,
 and he stood in my arms and did not shake, and said into my
 shoulder in a perfectly level voice:
@@ -87,9 +87,9 @@ I am going to leave his face alone.
 ---
 
 I started, just now, to give you her on the dock with his hands in
-hers. I had the sentence. It was the kind of sentence I gave you
+hers. I had the sentence. It was sister to the sentence I gave you
 for her on the porch with the toast and in the channel under the
-willows and on the clay at sundown, the kind that comes out of me
+willows and on the clay at sundown, the sentence that comes out of me
 when I write her down, about how she was the still thing the whole
 cold morning had arranged itself around, how she knew which thing
 Matt needed let out of before he did —
@@ -97,9 +97,9 @@ Matt needed let out of before he did —
 And it did not hold.
 
 It is the same sentence. It is the same girl, with a boy's hands in
-hers, doing the thing she had done for me a hundred times and done
-perfectly, and I cannot make the sentence stand up, and I do not
-know why. What came instead, standing on my own dock on the tenth
+hers, doing what she had done for me a hundred times and done
+perfectly, and I cannot make the sentence stand up, and I have no
+answer for why. What came instead, standing on my own dock on the tenth
 of December with Matt's mother dead and the ring cold on my chest,
 was a question I had not asked in three years: where did she learn
 to do that? I had thought it was her. I had thought it was a thing
@@ -159,7 +159,7 @@ off, and Page Pinker on the end piling with her back to the house,
 the way she had stood on the Snyder dock two days before, and two
 of her brothers at the top of the bank with their coats open.
 
-That is the second dead house I had come to in three days, and the
+The second dead house I had come to in three days, and the
 Pinkers were at both.
 
 The Board had told me, across a table, that the Pinkers held the
@@ -168,9 +168,9 @@ Park from Thursday night. Docks. Gates. The wall walk. The school.
 porch had told me the same night that they would say *protected* and
 mean it and it would not be. I had both of those sentences in me
 walking up the Smith bank between two armed Pinkers who had not
-been able to keep a woman alive in her own kitchen, and I did not
-know which sentence I was walking inside of, and I think now I was
-walking inside of both.
+been able to keep a woman alive in her own kitchen, and I could not
+have said which sentence I was walking inside of; from here it looks
+like both.
 
 ---
 
@@ -182,7 +182,7 @@ table that I did not look at and am not going to make you look at.
 Everybody else was in the front room with the lake in the windows,
 and the smell in the house was coffee and cold and under it the
 thing I will not name that I had smelled once before, in May, in
-my own house, and I did not let it through my nose on purpose. I
+my own house, and I kept it out of my nose on purpose. I
 breathed through my mouth like a boy and I am not ashamed of it.
 
 Mr. Smith was in a chair by the window with his back to the room.
@@ -197,7 +197,7 @@ a sheet in the next room, and he looked at the lake.
 
 ---
 
-They came through the morning the way the Park comes, one boat at a
+They came through the morning as the Park comes to anything, one boat at a
 time, and I counted them.
 
 Kennedy, first, at eight, alone in a boat I did not know, with her
@@ -235,8 +235,8 @@ to put down about her today is harder.
 Eight of us, then, by ten in the morning, in a dead woman's front
 room with the lake in the windows and her husband looking at it.
 
-I have just written *eight of us*. I wrote it the way the boy in
-the room would have, who was looking at the people in front of him
+I have just written *eight of us*. I wrote it with the hand of the boy in
+the room, who was looking at the people in front of him
 and counting them because he counts things. Eight. Clay, Lamar,
 Matt, Kennedy, Fake, Whitney, Ron, Rachel. I have just read it back
 and it is correct. There were eight of us in that room.

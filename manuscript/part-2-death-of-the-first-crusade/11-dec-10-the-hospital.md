@@ -54,7 +54,7 @@ me twice in one day and I was done reaching for it. I sat with my
 hands in warm water and I *counted* the things she had done since
 ten past seven that morning that none of the rest of us would have
 known how to do, and I got to eleven before she turned the water
-off, and I did not know what the number meant, and I put it in the
+off, and the number meant nothing I could name yet, and I put it in the
 column under *where did she learn it*.
 
 ---
@@ -127,12 +127,12 @@ and I did not like how heavy that column was getting.
 
 Mr. Wittle came at seven.
 
-By the Board's launch; I heard it in the slip. I had known him all my life the
-way you know your friend's father, from doorways and the far ends of
+By the Board's launch; I heard it in the slip. I had known him all my life as
+you know your friend's father, from doorways and the far ends of
 rooms at Fake's house, and five days before I had sat across from
 him at a table with a wall inlaid in it, and in all of it I had not
 once seen him stand up for anything.
-He came down the corridor the way he had sat, still and exact, a
+He came down the corridor as he had sat, still and exact, a
 tall man in a dark coat who had never lost a key, and he went past
 the five of us as though we were the furniture, and through Fake's
 door, and the door closed.
@@ -162,7 +162,7 @@ I had heard that word twice before he said it. On Saturday night,
 from Mr. Fisher in a dinner jacket over Arcadia on the boathouse
 floor, word for word, with Rachel's face in my jacket. And before
 that, five nights earlier, on a rock porch over the whole of
-Nevermere, from a girl with a blanket around her, who had told me the Board would
+Nevermere, from a girl, a blanket around her, who had told me the Board would
 bring the train in in the dark and stand men at doors who checked
 nothing and hold the Ball as a point and then, when somebody our age
 died, say *unprecedented*, and that it would not be that either.
@@ -174,8 +174,8 @@ face, what I felt was not vindication
 and not fear. It was that I wanted her there. Sophie. On the spot,
 with the blanket. More than I wanted anyone else in that building,
 for about the length of a breath, I wanted the girl from the porch
-beside me so that she could hear him say it, and I do not know why
-I have written *wanted*, and I am looking at it, and it is a strange
+beside me so that she could hear him say it, and I cannot account for
+why I have written *wanted*, and I am looking at it, and it is a strange
 word to have come out of me in a hospital corridor, and I am
 leaving it.
 
