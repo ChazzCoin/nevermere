@@ -219,3 +219,26 @@ After:
   ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
 ```
 Kept over cap: none.
+
+## Reopen (2026-12-10, shape-reviser, #151 after the #154 spot check)
+
+Fixed tool: 0 OVER before and after. Lead's reopen note: 9:37 callback restored, 'let myself in as I had on the Wednesday and the Friday' (ch 4:93, ch 7), cut in the first pass by mistake; the way stays 2 (0.43/1k). 4,613 to 4,622 words.
+```
+== manuscript/book-2-entropy/09-the-suite.md  (4,622 prose words)
+  ok   the way                                 2   0.43/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.43/1k  (cap 0.5)
+  ok   the thing                               1   0.22/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.43/1k  (cap 0.5)
+  ok   which is/was                            1   0.22/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.22/1k  (cap 0.3)
+  ok   the only                                1   0.22/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    1   0.22/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              2   0.43/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 0   0.00/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
