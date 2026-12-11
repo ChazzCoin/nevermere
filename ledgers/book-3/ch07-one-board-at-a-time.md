@@ -64,7 +64,7 @@ thirteen" is the Fall's, Movement II). The year said once in words. No month nam
   outside came in the dark by water, uncounted, stood at doors checking nothing; (3) the few others who kept the door
   stopped being in the streets (shop shut, boat gone); the women looked at the place where the door was; a girl her age died
   and the table used the word. All CANON? in particular, sourced in shape (p3/27:149-157; coherence.md:156-222).
-- **Ruling 86:** *protected*: the table's word for the city on a paper on the doors; said twice in the year; "It means they
+- **Ruling 86:** *protected*: the table's word for the city on a paper on the doors; put up for two of the old names and twice for the water men, never for a girl her age (07:127); "It means they
   have said so" (Alicia); "the only word of that city I will give you ... the only one that came across with me and kept its
   meaning". Logged here as M1-5 asks. Book 2 and Movement II may not reuse it in Lamar's or the ETA's mouth about Sophie.
 - The word *unprecedented* withheld from the page by her choice (so that ruling 86's "one word" holds): "I will not put the
