@@ -19,12 +19,12 @@ did not ask one question, and the house looked dead from the outside
 and was not, and somebody had lit every lamp in it.
 
 Eve Laswell was at the end of the long table, where she had been,
-with her glasses on, and Sophie went to her, and I did not follow.
+with her glasses on, and Sophie went to her, and I stayed where I was.
 
 Wax. Polish. The right smoke. I let it through my nose once at the
-door, the way I had let my own house through an iron seam at dawn,
+door, as I had let my own house through an iron seam at dawn,
 and it was a house somebody had been keeping for a day like this one,
-and I did not ask whose, and I am not asking now.
+and I asked nobody whose, and I am not asking now.
 
 ---
 
@@ -33,8 +33,8 @@ Three girls back. Two dead on a coat and a
 door, going somewhere I was not told, that the Board will stand on a
 slope for tomorrow, and I will be on the slope. Two dead in my
 mother's front room whom I did not ask about and will not. None of
-ours. I am underlining that, the only line I have underlined in this
-week's entries: *none of ours*. I had stopped expecting that
+ours. I am underlining that, and nothing else in this
+week's entries is underlined: *none of ours*. I had stopped expecting that
 sentence on the first of December and I had it on the nineteenth and
 I do not know what it cost or who paid.
 
@@ -59,15 +59,15 @@ them had said anything for as long as I stood in it.
 
 I did not go in. I stood in a pantry door for the length of a breath
 and looked at a sophomore on a stair who had done two things that
-morning that I will not do in my life, and I did not have one word to
-give her that was worth the breath, and I have thought since of
+morning that I will not do in my life, and not one word I had to
+give her was worth the breath, and I have thought since of
 several, and they are all mine and none of them are hers.
 
 Her hand came up to her hair. Stopped halfway. Came down.
 
-She saw me. She looked at me from the stair the way she had looked at
-me across a lit street with her father in a dark shop, and she said
-the only thing she said to me that night, flat, in the voice from
+She saw me. She looked at me from the stair with the look from across
+a lit street with her father in a dark shop, and she said
+all she said to me that night, flat, in the voice from
 the kitchen window:
 
 "Don't."
@@ -88,8 +88,8 @@ floor did without a page to read.
 
 He went over the dam. In his head, on a floor in Valley Hill with his
 back to a wall, the lip and the pin and *it sounds like it knows
-something* and a girl with her hand flat on the granite, the way you
-go over a letter from someone you have buried, and he was not angry.
+something* and a girl's hand flat on the granite, a letter from
+someone you have buried gone over again, and he was not angry.
 For the first time since Sunday. He sat there with the day she
 let him write and he was *tired*, and the tiredness was worse, because
 anger is a thing you can stand on and this was not.
@@ -111,18 +111,18 @@ clean that Laila had found, and her hair down.
 
 We did not say anything for a long time. The house went on round us,
 lamps and low voices and a kettle and the Pinkers walking the porch
-the way they walk a bank, and the two of us sat on the floor of a
+as they walk a bank, and the two of us sat on the floor of a
 stranger's hall and the air did the thing it does, and I had stopped
-pretending I did not know what to call the quiet, and I did not call
-it anything.
+pretending I did not know what to call the quiet, and I called
+it nothing.
 
 Then she put her hand in mine.
 
-Not the way you take a hand. The way you put a thing down where it
+Not a hand taken. A thing put down where it
 goes. Her left in my right on the floor between us, cold still, the
 ring on its chain under my shirt and hers under her coat, and she
-did not look at me when she did it, she looked at the door, the way
-Matt had, and I looked at the door, and we sat there with our hands
+did not look at me when she did it, she looked at the door, where
+Matt had looked, and I looked at the door, and we sat there with our hands
 on a floor in Valley Hill like two people who had agreed about
 something without being told what.
 
@@ -133,8 +133,8 @@ know what it was and did not need to, and I am seventeen, and I have
 stopped saying *I don't know what this is* as though the not knowing
 were the point.
 
-I don't know what this is. I am writing it down anyway. That is the
-whole of the discipline I have left.
+I don't know what this is. I am writing it down anyway. It comes to
+that, the whole of the discipline I have left.
 
 ---
 

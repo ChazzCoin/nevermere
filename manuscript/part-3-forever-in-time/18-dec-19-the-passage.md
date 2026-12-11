@@ -9,7 +9,7 @@
 Joel.
 
 The passage, walked the other way. I have dreaded this day more than
-the white room and less than the seventeenth, and I do not understand
+the white room and less than the seventeenth, and I have never understood
 the order of that, and I have stopped needing to.
 
 ---
@@ -20,7 +20,7 @@ room on the Hill was not a waking. It was a change of position.
 Four. The hour Pete gave. The house behind us with one lamp in it and
 Eve Laswell not on the porch, which I noticed and did not ask about.
 Down through the black wood behind the Hill girls' lantern, an hour,
-forty boys and three Pinkers and a man with his hands tied and nobody
+forty boys and three Pinkers and a man, hands tied, and nobody
 talking, and the creek at the bottom of it with the farm boats
 waiting, and twenty minutes of brown water at a walking pace to where
 the creek gives out onto the lake.
@@ -32,10 +32,10 @@ railroad ties, in four words, and he had said *asked*, and that was
 all, and at the mouth of the creek in the dark there were boats on
 the grey water that had not been on it on Wednesday, low and dark and
 even, the kind you do not hear until they are beside you, and men in
-them in long coats with the coats open, and I did not count them. I
+them in long coats with the coats open, and I let them go uncounted. I
 count things, and I stood in the bow of a farm boat at five in the
 morning and did not, and I knew I was not, and I let it go. The
-Pinkers had answered. That is the sentence. Behind them Evan's walk
+Pinkers had answered, and that is the sentence. Behind them Evan's walk
 boat, Bridgewater's two, and Dash's six from the Park with nineteen
 boys in them.
 
@@ -63,8 +63,8 @@ knows how they stand in a room."
 "No." Pete put the tiller over. "I believe the old man does. That's
 not the same and I know it isn't."
 
-His hands were not tied. Somebody had untied them and I did not ask
-who.
+His hands were not tied. Somebody had untied them, and the who of it I
+left alone.
 
 ---
 
@@ -74,7 +74,7 @@ Across the lake in the dark, the long way, round the north end
 where the Hill's farms come down to the shore. No wall. For an hour
 of black water there was no wall on either hand, and I had never
 once crossed this lake without it somewhere in the corner of my eye,
-and I did not know until it was gone that I had been using it to
+and it was gone before I knew that I had been using it to
 tell which way was home.
 
 Then the Park came up out of the dark. Not the dock. Not my water. The
@@ -108,7 +108,7 @@ at nine and asked my father what it was, and he had said *a drain,
 Clay*, and gone on walking, and I had believed him, because he was
 my father and what did I know about drains.
 
-That is the door. On the seventeenth, in the dark, with twelve people
+The drain is the door. On the seventeenth, in the dark, with twelve people
 and nothing to say, I did not see it, and I have said where we spent
 that night as far as I am going to. On the nineteenth I stood
 over it, with the water black in the bottom of the cut and the steps
@@ -123,10 +123,10 @@ Who went in.
 Pete first, because Pete goes first now. Juztin and Tinanthony,
 with their coats open and the shapes out of them. Oasii, with his
 hands loose and his collar down, who stopped at the iron door and
-looked at it the way he had looked at the other door with his palms
+looked at it as he had looked at the other door, with his palms
 flat on the metal, and did not touch this one. Then me.
 
-Five. The others went the other way, and I did not see them go.
+Five. The others went the other way, out of my sight.
 Kennedy was in the second boat with Matt and Roytoy and Mr. Taylor's
 shotgun, and when I looked for her face across the dark water she was
 looking at the Park, and her hand went up to her hair and stopped
@@ -134,7 +134,7 @@ halfway and came down, and that is all I have of Kennedy Votolato
 before the house.
 
 Pete had tried once more. At the landing, in the pines, with a thing
-held out to me butt first the way you hand a man a tool.
+held out to me butt first, handed over like a tool.
 
 "No."
 
@@ -156,7 +156,7 @@ I had walked it blind on Tuesday. On Thursday I had a lantern, going
 the wrong way.
 
 Cut stone. Not laid, *cut*, out of the hill itself, the tool marks
-still in it the way they are in the dam, a slot through the living
+still in it, as in the dam, a slot through the living
 rock the height of a man and the width of two, straight as a rule
 from my quarry to my cellar. Dry, then wet, then dry again where it
 went up. No turns. No rooms off it. No sign. Whoever cut it had one
@@ -175,14 +175,14 @@ What I thought about for the quarter mile was not Bishop and not the
 girls. It was her hand on the passage steps.
 
 Not this passage. The one up English Rock, going up, in the first
-week, when I was still a boy who wrote *I am going to remember this
+week, when I still wrote *I am going to remember this
 one* and underlined it. Her hand coming back for mine on the steep
 part, cold, sure, and the thought I had in my father's passage with
 the lantern going ahead of me was: *she knew the steps*. She had
 never been shown them and she knew them, and I wrote that down in
 the first week as a thing to love about her, and I have that page
 open beside this one, and the boy who wrote it thought he was
-recording a girl who was good at stairs.
+recording a girl good at stairs.
 
 Lamar fucking knew every step on this water. She knew the Snyder
 bank. I said on Tuesday I would not say the name I was not thinking,
@@ -190,7 +190,7 @@ and I have had two more days, and here it is in my own hand: I
 believe they came up the bank because she had told them she could. I
 have no paper. I have stopped needing paper for her.
 
-That is the quarter mile. I am done being sorry on this page for
+There ends the quarter mile. I am done being sorry on this page for
 things I felt in the right order.
 
 ---
@@ -205,15 +205,15 @@ that I understood standing in front of it why a man would spend ten
 years of Saturdays on his knees with a trowel in a cellar that did
 not need him. He was not restoring joints. He was keeping a hinge.
 
-Pete put his hand flat on it, the way everyone has been putting their
-hands on things, and listened. Then he stepped back and looked at me
+Pete put his hand flat on it, everyone's gesture this month, and
+listened. Then he stepped back and looked at me
 and did not say *ring*, because he did not have to.
 
 I got it out from under my shirt on its chain. It was warm. It is
 always warm now.
 
-Before I put it to the iron, I did the thing I do. It is the only
-piece of investigation in this entry and it saved nobody.
+Before I put it to the iron, I did what I do. It is all the
+investigation in this entry and it saved nobody.
 
 I put my face to the seam of the door and I breathed in.
 
@@ -244,11 +244,11 @@ boat:
 
 "I know what's in the room," I said. "I don't know what else."
 
-He was quiet. Then: "No. You don't." Not unkind. The way my father
-said a thing was going to hurt before it did.
+He was quiet. Then: "No. You don't." Not unkind. My father's voice for
+a thing that was going to hurt before it did.
 
 I put the ring to the iron. I am not going to say where. It
-went in with no sound, the way it had on Tuesday, and the cold came
+went in with no sound, as it had on Tuesday, and the cold came
 through, and the dark of my own cellar was in front of me with a
 grey smear at the top of the stair where the kitchen was starting to
 be morning.

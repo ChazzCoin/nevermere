@@ -16,7 +16,7 @@ The only vain thing the old man ever built was the way in. I wrote
 that on Tuesday with the house coming down the stairs behind me, and
 on Thursday it was the way in again, and this time it was ours.
 
-They had gone up the Snyder bank the way the others had, in the dark,
+They had gone up the Snyder bank, the others' route, in the dark,
 under the willows. Kennedy and Matt and Roytoy and Billy Pond and Mr.
 Taylor with the shotgun, and the twins, and boys from Bridgewater and
 the Walk and the Park whose faces I did not see until after. Up the
@@ -43,26 +43,26 @@ What I had was a slice of a room an inch off the boards between the
 post of my own stairs and Pete's elbow.
 
 The men against the walls turning. All of them. Toward the stairs,
-toward the sound over their heads, the way the whole dock turns when
-an engine comes round the willows, and in the turning the one thing
+toward the sound over their heads, the whole dock turning when
+an engine comes round the willows, and in the turning what
 I had not seen until then, because he had been standing where a man
 stands who belongs to the step.
 
 Mr. Votolato. At the foot of my stairs. Beside the girls. With his
 hat off and the letters on his chest and his hand up, flat, palm out,
-*holding them off*, the way he had held the boats off on Tuesday,
+*holding them off*, Tuesday's hand over the boats,
 except that what he was holding off now was his own men from his own
 daughter's friends on a step, and I understood lying on my mother's
 floor that he had been the one keeping them.
-For two days. That is a thing I know and I am not going to read it.
+For two days. I have that much and I am not going to read it.
 
 Oasii moved.
 
 Not toward the door. Toward the *stairs*. Across the front of the
 room, fast, a man of fifty moving like a man of thirty, and the one
 nearest the foot of the stairs with a thing coming up in his hands
-toward the landing went *down*, under Oasii, the way Page had
-gone under two, and did not get up, and Oasii had the thing out of
+toward the landing went *down*, under Oasii, as Page had
+gone under two, and did not get up, and Oasii had it out of
 his hands before I had understood whose hands it had been in.
 
 So the stairs were clear. He had crossed my mother's room to stand
@@ -83,8 +83,8 @@ was a girl coming down a staircase at
 the pace you come down to breakfast. The fifth step. The fourth. The
 one that gives. Then I had her, from the floor, from the knees down
 and then the whole of her: Kennedy Votolato, fifteen, in Rachel's
-sweater still, with the thing Pete had given her on Tuesday in both
-hands the way he had shown her, coming down the stairs of my house
+sweater still, with what Pete had given her on Tuesday in both
+hands, Pete's teaching in the hold, coming down the stairs of my house
 into a room of twenty men with her hair out of her mouth, and Matt
 one step behind her with his bald head bare and no coat and the cold
 off the balcony coming down over him and him not shivering, and his
@@ -103,19 +103,19 @@ He said her name.
 
 "Kennedy."
 
-That was all he said. It is the only word of his I ever heard and it
+He said no more. I never heard another word of his, and that one
 is hers now. Not *stop*. Not
 *don't*. Not the word a man says to men behind him. He said her
 name, once, in the voice you use at a kitchen door when the child
 has come in late, and his hand came down off the air it had been
 holding, and it was *open*. The hand
 that had held boats off my dock and men off a step came down open at
-his side, and I do not know what for and I will not guess.
+his side, and I have no idea what for and I will not guess.
 
 She did not say anything.
 
 She had said it on Tuesday. At my kitchen window. To the glass.
-*Okay.* The word everyone on this water says when the thing is
+*Okay.* The word everyone on this water says once it is
 decided, and it had been decided, and she had taken the hair out of
 her mouth and had not put it back, and on Thursday morning on the
 third step of my stairs there was nothing left to say and she did
@@ -131,7 +131,7 @@ I am giving what I saw and nothing I did not, and what I saw was his
 hat on the floor, because it was on the floor already, and
 it moved, when he did, and then he was on my mother's floor at the
 foot of my stairs with his face toward the cove, and his daughter was
-standing on the third step above him with the thing still up and her
+standing on the third step above him with the gun still up and her
 face doing nothing, the furniture face, the one I taught three
 boys to wear in a projection booth, and she had not needed teaching.
 
@@ -139,17 +139,17 @@ Then she turned.
 
 ---
 
-Not fast. I keep saying that about her and it is the thing I cannot
-get past. She turned on the step the way you turn to see who has
+Not fast. I keep saying that about her and it is what I cannot
+get past. She turned on the step, a turn to see who has
 come in, and she looked across my mother's front room, over twenty
-men who had not yet moved because the thing had happened too plainly
+men who had not yet moved because it had happened too plainly
 to be believed, at the man in the chair.
 
 He was looking at her.
 
 He was not surprised. That goes beside Sophie on the landing: two
-people in two days in my house who were not surprised by the thing
-that was happening to them. He sat in my mother's chair with his hands
+people in two days in my house who were not surprised by what
+was happening to them. He sat in my mother's chair with his hands
 on his knees and looked at a sophomore with a gun across thirty feet
 of my mother's floor and his face was the face from the whole quarter
 hour, calm, the man at the end of the table, and he did not lift his
@@ -188,10 +188,10 @@ through that, and I am leaving it there.
 
 When it stopped, she was still standing.
 
-Kennedy. On the third step. With the thing down at her side now and
+Kennedy. On the third step. With the gun down at her side now and
 her father at her feet and the other one in the chair, and the room
 full of her friends getting up off the floor and the Pinkers walking
-the walls the way they walk a bank, and nobody went to her.
+the walls with their bank walk, and nobody went to her.
 
 For the length of a breath,
 in a room full of people who loved her, nobody went to Kennedy
@@ -204,8 +204,8 @@ She stood.
 Then her hand came up to her hair, and stopped halfway, and came
 down.
 
-And Matt put his hand on her back. Flat. The way he had on a lit
-street in Flat Rock with her hands on a dark window. And she did not
+And Matt put his hand on her back. Flat. Flat Rock over again, a lit
+street, her hands on a dark window. And she did not
 turn round, and she did not make a sound, and she let him.
 
 That is Kennedy's, Joel. The acts. The rest is in a
@@ -213,7 +213,7 @@ room I have not been in and am not going in, and if you are who I
 think you are, you have been, and you can tell her for me what I
 could not say to her on the step.
 
-The way out of the house is next, and the word.
+Out of the house is next, and the word.
 
 ---
 
