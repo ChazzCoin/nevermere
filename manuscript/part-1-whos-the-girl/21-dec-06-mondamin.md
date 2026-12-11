@@ -69,7 +69,7 @@ asked me to speak to the reps before Friday's game and I spoke to
 them, from the telephone in the office they let the President use,
 with a monitor outside the glass. Three sentences, the Board's, not
 mine. I said them to Evan Stone and I said them to Shin and I said
-them to Ben Lee, and all three said yes the way you say yes to the
+them to Ben Lee, and all three said yes, the yes you give the
 weather. Matt Aurthur I could not raise. Graham Canova I did not
 call. Bridgewater was coming to us at seven; I would see Graham
 across a field.
@@ -220,8 +220,8 @@ cup — I put the air of it to my nose, once, and did not pretend I
 was doing anything else — chalk.
 
 She saw me do it. She did not say anything about it. She pushed
-the sleeve back down over her wrist with two fingers, the way you
-would cover a bruise you were not ashamed of but did not care to
+the sleeve back down over her wrist with two fingers, covering a
+bruise you were not ashamed of but did not care to
 discuss, and that was all.
 
 ---
@@ -272,7 +272,7 @@ look she has that is mostly patience. "Go win your game."
 
 The old people at the brazier watched her go down the alley into
 the blue. The woman who had said her name said it again, under her
-breath, the way you say a name you are keeping track of. Then they
+breath, a name being kept track of. Then they
 went back to their cups, and I sat with mine, and the girl came and
 took the two old coins and looked at them in her palm for a half
 second longer than coins need, and went in.

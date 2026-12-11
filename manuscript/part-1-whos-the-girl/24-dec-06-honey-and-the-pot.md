@@ -219,7 +219,7 @@ it. The house was dark. I went up through it
 without the lights. The bed was made and nobody was in it, and I
 got in with my clothes off this time and lay there with the blinds
 up and the canal grey and the smoke of two fires in my hair, and I
-slept the way I had not slept since the fall.
+slept as I had not slept since the fall.
 
 ---
 

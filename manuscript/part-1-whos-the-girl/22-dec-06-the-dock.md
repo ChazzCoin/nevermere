@@ -111,8 +111,8 @@ boat so much as a porch somebody has pushed into the water, and
 the Smiths' is twenty-four feet of porch with a roof on it and a
 bar under the roof and two hundred horses behind that no porch has
 ever needed. Matt drove it. Matt, in shorts, in December, with his
-bald head bare to the dark and his hand on the throttle the way
-you would rest it on a dog.
+bald head bare to the dark and his hand resting on the throttle as
+on a dog.
 
 Kennedy beside him in a coat to her ankles with the front piece of
 her hair already in her mouth. And in the stern, standing, with
@@ -124,7 +124,7 @@ Pete, from the stern, both arms up, bucket and all.
 
 He did not wait for Matt to tie. He came off the pontoon's side
 onto the granite while it was still a foot out and the whole thing
-rocked and Matt said "*Pete*" the way you say a dog's name, and
+rocked and Matt said "*Pete*" in the voice for a dog's name, and
 Pete came up my dock with the bucket on his hip and Rachel behind
 him, already walking her walk, already not sitting down.
 
