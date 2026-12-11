@@ -146,7 +146,7 @@ Not for me. I have never in my life wanted a thing for me. I was going to take i
 
 And I thought: he cannot do the clasp.
 
-No more than that. The whole reason. A boy who could not do the clasp because his mother had done it for twenty years was not a boy I could take the ring from in the dark, whatever it was and whatever it opened and whoever wanted it. So I drew my hand back and I squared the sheets instead, corner by corner, because when I cannot do what I came to do I put a room in order. You noticed that about me too. You thought it was tidiness.
+No more than that. The whole reason. The boy who could not do the clasp because his mother had done it for twenty years was not a boy I could take the ring from in the dark, whatever it was and whatever it opened and whoever wanted it. So I drew my hand back and I squared the sheets instead, corner by corner, because when I cannot do what I came to do I put a room in order. You noticed that about me too. You thought it was tidiness.
 
 <!-- CANON? Lamar was asked (by Hark, in the autumn room meeting) to learn whether Clay knew what the ring was and, if not, to bring it to him for safekeeping; she chose not to take it (the spine's writer-side reading of K-1201-06, made text here; who asked is withheld on the page and ruled for the Movement I spine). -->
 

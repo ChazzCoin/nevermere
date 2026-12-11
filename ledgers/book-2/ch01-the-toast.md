@@ -97,3 +97,28 @@ After:
   ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
 ```
 Kept over cap: none.
+
+## Reopen (2026-12-10, shape-reviser, #150 after the #154 spot check)
+
+Lightest hand. One recast: 1:149 'A boy who could not do the clasp' to 'The boy who could not do the clasp' (the category to the boy himself); 1:27 'like a man who has decided the step is his' kept, the one likeness of its kind. 4,128 words unchanged. Run under the fixed tools/shapes.py (case-insensitive, swap patterns counted):
+```
+== manuscript/book-2-entropy/01-the-toast.md  (4,128 prose words)
+  ok   the way                                 2   0.48/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.48/1k  (cap 0.5)
+  ok   the thing                               0   0.00/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.48/1k  (cap 0.5)
+  ok   which is/was                            1   0.24/1k  (cap 0.4)
+  ok   a man/woman who|with                    1   0.24/1k  (cap 0.3)
+  ok   the only                                1   0.24/1k  (cap 0.4)
+  ok   I know now/that | Now I know            0   0.00/1k  (cap 0.15)
+  ok   There is/was the (opener)               0   0.00/1k  (cap 0.3)
+  ok   the one <noun> (piece/part/habit/person/place...)    0   0.00/1k  (cap 0.3)
+  ok   like a/an ... (comparison)              5   1.21/1k  (cap 1.5)
+  ok   as if                                   0   0.00/1k  (cap 0.3)
+  ok   I think                                 1   0.24/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: none.
