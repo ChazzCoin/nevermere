@@ -20,19 +20,19 @@ She said: That is who you are here. Say it.
 
 I said it. It was a strange word in my mouth and it is not strange now, and I have answered to it for four years and a half on docks and in rooms and at a table with eleven old women, and it has never once felt like mine, and I have not minded, because it was never meant to be mine. It was meant to be hers, and put over me, the way the coat was.
 
-Her name was Eve. I will say it once, as the two women said each other's once, across a table, and leave it where it is. That, and the other name after, which is now the name after mine, and the only family that name has ever had on this water is the two of us.
+Her name was Eve. I will say it once, as the two women said each other's once, across a table, and leave it where it is. That, and the other name after, now the name after mine, and the only family that name has ever had on this water is the two of us.
 
 ---
 
 The birthday.
 
-She asked me, the same week, when it was. I said I had not got one. I told her what the woman who carried me had said when I asked, at a table in the other city, which was that I was not from a year, I was from them, and the aunt listened to that with her hands still, and then she looked at the papers, and then she said a day.
+She asked me, the same week, when it was. I said I had not got one. I told her what the woman who carried me had said when I asked, at a table in the other city: that I was not from a year, I was from them, and the aunt listened to that with her hands still, and then she looked at the papers, and then she said a day.
 
 Not a question. The voice of a thing already decided. She said a day in a month and said: That one. It is a good day. Nobody will ask you about it.
 
 I have kept it. I have told you that already, in the part about the woman who taught me the glass of water, that the family that took me in gave me a birthday and that it is not mine and I have not minded. The family was one woman at a table with papers. I am saying that here so that you have it right. There was no one else. There has never been anyone else with that name on this water who was not one of the two of us, and the water has never asked, because the water had been given a story, and the story was good, and I am coming to that.
 
-I will not tell you the day. It is the one thing about me that is written down in a place I did not choose, and I have let it be that, and I would rather not have it be that here too.
+I will not tell you the day. It is all that is written down about me in a place I did not choose, and I have let it be that, and I would rather not have it be that here too.
 
 ---
 
@@ -40,9 +40,9 @@ The story.
 
 The water was told something. About where I had come from and why I had come to live with an aunt and what had become of the people I came from. I know what the story was. I was told it so that I would know it if I was asked, and I was asked, by children at the school, twice, and I said it, and it was believed, and nobody asked again.
 
-I will not repeat it here. Not because it is a secret. Because it is not true, and I have put nothing in this book that is not true, and I will not start with a thing a woman made up at a table so that a girl could go to school. It did what it was for. It gave the water a reason not to look, and the water took the reason, because the water would rather not look, and I have found that to be the one thing about this water I could count on.
+I will not repeat it here. Not because it is a secret. Because it is not true, and I have put nothing in this book that is not true, and I will not start with a thing a woman made up at a table so that a girl could go to school. It did what it was for. It gave the water a reason not to look, and the water took the reason, because the water would rather not look, and I have found that to be what I can count on from this water.
 
-I will say this much, so that you know its shape without having it. It had people in it who were dead. It did not have a city. It did not have a wall. It had the kind of sadness that makes people on a dock lower their voices and change the subject, which is exactly the right amount, and she knew that, and she had made it to that measure, and I understood when I heard it that she had made it a long time before I came up the path.
+I will say this much, so that you know its shape without having it. It had people in it who were dead. It did not have a city. It did not have a wall. It had in it a sadness of the size that makes people on a dock lower their voices and change the subject, and that is exactly the right amount, and she knew that, and she had made it to that measure, and I understood when I heard it that she had made it a long time before I came up the path.
 
 ---
 
@@ -50,9 +50,9 @@ How we came onto the water.
 
 I want to give you this because the water has it one way and I have it another, and both are true, and the water's is the one everyone knows.
 
-We came by boat. That is what was seen. From the top of the path we went down the other side, through trees, to water, and there was a boat at the edge of it, tied, which she untied, and I got into the back with the bag, and she rowed, and we came out of a cove onto the open lake in the fog, which was lifting, and we went along the water inside the wall, past the docks, in the first light, a woman and a girl in a boat with a bag, and people on the docks saw us, and that is the arrival. The aunt, and the girl who came with her, by boat. That is how it is said here, and it is what they saw, and I have never once corrected it.
+We came by boat. The water saw that much. From the top of the path we went down the other side, through trees, to water, and there was a boat at the edge of it, tied, which she untied, and I got into the back with the bag, and she rowed, and we came out of a cove onto the open lake in the fog, lifting, and we went along the water inside the wall, past the docks, in the first light, a woman and a girl in a boat with a bag, and people on the docks saw us, and that is the arrival. The aunt, and the girl who came with her, by boat. So it is said here, and it is what they saw, and I have never once corrected it.
 
-Then the hill. The water says she bought it when we came. I know what the water says and I know what I know, and I am going to give you the water's, because the rest is a room on a hill and that room has its own part. She bought the hill. There is a paper that says so, and a man who holds such papers on this water holds that one, and I have seen it, and it is in order. Everything about her was in order. It was the first thing I noticed about her, after the thing I noticed on the path, and the two were the same thing, which I had not yet understood.
+Then the hill. The water says she bought it when we came. I know what the water says and I know what I know, and I am going to give you the water's, because the rest is a room on a hill and that room has its own part. She bought the hill. There is a paper that says so, and the man on this water who holds such papers holds that one, and I have seen it, and it is in order. Everything about her was in order. It was the first thing I noticed about her, after what I noticed on the path, and the two were one thing, and I had not yet understood that.
 
 ---
 
@@ -62,45 +62,45 @@ She took me the first morning. We went in a boat, as everyone does, to a dock, a
 
 And I stopped in it.
 
-I want this one given plainly, because it is the second time in my life I was taken to a school door and the first time I stood in it alone. The woman with the lamp had stopped in the school door of the other city with me behind her, which was not her way, so that I would see it done. Nobody stopped in this one for me. I stopped in it myself, with my hand on the frame at the height it is now, and I looked at the room. A great many children. Desks. Windows on one side with water in them and the wall in the water. A woman at the front who had been told I was coming and had a face ready for it. I looked at each thing in turn, slowly, the way I had been taught, for the thing that was wrong, and I found it, and it was me, and I went in anyway, differently, and sat at the back, by the window, and I have sat at the back by the window of every room on this water since, and nobody has ever asked me to move.
+I want this one given plainly, because it is the second time in my life I was taken to a school door and the first time I stood in it alone. The woman with the lamp had stopped in the school door of the other city with me behind her, which was not her way, so that I would see it done. Nobody stopped in this one for me. I stopped in it myself, with my hand on the frame at the height it is now, and I looked at the room. A great many children. Desks. Windows on one side with water in them and the wall in the water. A woman at the front who had been told I was coming and had a face ready for it. I looked at each thing in turn, slowly, as I had been taught, for what was wrong, and I found it, and it was me, and I went in anyway, differently, and sat at the back, by the window, and I have sat at the back by the window of every room on this water since, and nobody has ever asked me to move.
 
 That was the morning I started being the chair for good.
 
 I have told you about the chair. I have told you whose it is and who gave it to me and how I practised it in a small house with a shawl. I had used it in the other city as a thing I could do. On this water I used it as a thing I was. I sat in the back of rooms for four years so that a person coming in saw a chair by a window and not a girl, and the people in those rooms have been in them with me a hundred times, and I have said already that most of them could not tell you the colour of my eyes, and that is not a complaint. It was what I was for. I had been put on this water to be near a boy and not be seen being near him, and had not yet found which boy, and so I was near all of them and seen by none, and that was the first autumn.
 
-I am leaving the boy out of this part. He was in those rooms. He has his own part, and it is not this one, and I would like to give you the family first, as I was given it, before the thing the family was for.
+I am leaving the boy out of this part. He was in those rooms. He has his own part, and it is not this one, and I would like to give you the family first, as I was given it, before what the family was for.
 
 ---
 
 The sentence.
 
-He said it to me in his room, in the first weeks, on another day than the paper. I have told you he told me things standing, in order, once, in a voice you would use to give someone the way to the next street. This was one sentence and it was in that voice.
+He said it to me in his room, in the first weeks, on another day than the paper. I have told you he told me things standing, in order, once, in a voice you would use to tell someone how to get to the next street. This was one sentence and it was in that voice.
 
 He said: There is a boy on this water. You are to find him. When you have found him you are to stay near him and not tell him what he is until he has felt it twice.
 
-I did not ask which boy. I had spent my once with him on the track, and he knew I had, and I think he had given me the track first so that I would have spent it before he came to this, and I think that was a kindness and I think it was also a way of making sure, and with him the two are not different things.
+I did not ask which boy. I had spent my once with him on the track, and he knew I had, and I think he had given me the track first so that I would have spent it before he came to this, a kindness, and also a way of making sure, and with him the two are not different things.
 
-What the boy was I did not need to ask. I had been told at a table in the other city, at eight, with both of a woman's hands still, and I had carried it as a thing that was going to happen the way the first frost comes, on a morning nobody chose, and here was the man who had carried me out of a village telling me it was the morning.
+What the boy was I did not need to ask. I had been told at a table in the other city, at eight, with both of a woman's hands still, and I had carried it as a thing that was going to happen like the first frost, on a morning nobody chose, and here was the man who had carried me out of a village telling me it was the morning.
 
 I did ask one thing, and it was not a question, so it did not count. I said: Felt what.
 
 He said: You will know it when he does.
 
-That was the rule. I have kept it. I have kept it four years, standing near and saying nothing, and I have told you in the first part of this that the day I was allowed to stop keeping it has been and gone. I want it in this part because it was given to me here, in the first weeks, with the family and the name and the story, as one more thing I was being given to carry, and because I did not understand then what it would cost, and I would not want you to think I was told and understood. I was told. I understood four years later, on a porch, in December, with the sun coming over the mountain.
+It was the rule. I have kept it. I have kept it four years, standing near and saying nothing, and I have told you in the first part of this that the day I was allowed to stop keeping it has been and gone. I want it in this part because it was given to me here, in the first weeks, with the family and the name and the story, as one more thing I was being given to carry, and because I did not understand then what it would cost, and I would not want you to think I was told and understood. I was told. I understood four years later, on a porch, in December, with the sun coming over the mountain.
 
 ---
 
 The aunt.
 
-I have come to it. I will do it the way I was taught, filled, and handed over, and my hand taken off, and then I am going to say one thing about who I have handed it to, and then I will not say it again in this book.
+I have come to it. I will do it as I was taught, filled, and handed over, and my hand taken off, and then I am going to say one thing about who I have handed it to, and then I will not say it again in this book.
 
-The house on the hill was hers and the room in it was mine, and in the evenings, that first autumn, she sat at the table, and we talked. I have told the boy that she tells me everything, and she does, and it started then, at that table: what the water was, who decided things on it and how. What the old families were and what they had been. What was said at the table she sits at now, which I will name once, because it is this water's and not the other's: the Board. She told me what was said there and what was not, and I listened the way the woman who carried me listened, with one hand busy and the rest of me still, and I never asked her why she was telling a girl of thirteen the business of the people who decide things on a water she had been on for a few weeks, because I had been taught to ask once and I was saving it.
+The house on the hill was hers and the room in it was mine, and in the evenings, that first autumn, she sat at the table, and we talked. I have told the boy that she tells me everything, and she does, and it started then, at that table: what the water was, who decided things on it and how. What the old families were and what they had been. What was said at the table she sits at now, which I will name once, because it is this water's and not the other's: the Board. She told me what was said there and what was not, and I listened like the woman who carried me, with one hand busy and the rest of me still, and I never asked her why she was telling a girl of thirteen the business of the people who decide things on a water she had been on for a few weeks, because I had been taught to ask once and I was saving it.
 
-She asked me questions. That was her way, and it is still, and I have watched her do it to other people since, across tables, and seen them not notice. She asked me things she knew the answers to. Not to catch me. The opposite. As you ask a child a thing you already know the child's answer to, to see whether the child will give it, and I saw that, in the first week, and did not know what to make of a woman who asked questions that way, and I made nothing of it, and kept it.
+She asked me questions. It was her way, and it is still, and I have watched her do it to other people since, across tables, and seen them not notice. She asked me things she knew the answers to. Not to catch me. The opposite. As you ask a child a thing you already know the child's answer to, to see whether the child will give it, and I saw that, in the first week, and did not know what to make of a woman asking questions that way, and I made nothing of it, and kept it.
 
-And I watched her in doors. I want that down, because it is the thing.
+And I watched her in doors. I want that down, because it is the whole of it.
 
-She stopped in them. Not every door, and not the way the woman who carried me had, with her hand on the frame and the whole room gone over. Smaller than that. A woman coming into a room who paused in the door for less time than it takes to say a name, and looked, once, at the room, and then came in. Nobody on this water does that. Nobody here stops in a door to look. I had looked for it on docks and in the school and at the house at the water, in every grown person I had been near, because it was the thing I knew to look for, and nobody did it, and she did. In the door of my room on the hill, in the first weeks, with the lamp lit, before she came in to sit down. Once each evening. I lay in the bed and watched her do it with my eyes nearly shut and my breathing slow, and I did not think she was fooled, and I thought: where did you learn that.
+She stopped in them. Not every door, and not the long stop the woman who carried me made, with her hand on the frame and the whole room gone over. Smaller than that. A woman coming into a room who paused in the door for less time than it takes to say a name, and looked, once, at the room, and then came in. Nobody on this water does that. Nobody here stops in a door to look. I had looked for it on docks and in the school and at the house at the water, in every grown person I had been near, because it was what I knew to look for, and nobody did it, and she did. In the door of my room on the hill, in the first weeks, with the lamp lit, before she came in to sit down. Once each evening. I lay in the bed and watched her do it with my eyes nearly shut and my breathing slow, and I did not think she was fooled, and I thought: where did you learn that.
 
 ---
 
@@ -108,7 +108,7 @@ It was the first winter. At the table on the hill, with the lamp lit and the win
 
 I asked her: Where did you learn to stop in a door.
 
-I had not spent my once with her. That was it.
+I had not spent my once with her. This was it.
 
 She did not answer at once. She looked at me across the table as the woman who carried me looked at me the night she told me about the boy, slowly, at each thing in me in turn, as if there were something in me she had not found yet and was going to find now, and I understood, in the middle of being looked at, that I knew the look from the inside, because I had given it. Then she said it.
 
@@ -118,17 +118,17 @@ She said: In the same house you did, from the same woman, a long time ago, becau
 
 ---
 
-That is the thing I have kept. I am keeping it from the boy still. I told him on the porch in December that she is my aunt and that what else she is belongs to her to tell, and that is true, and I am telling it here, to you, once, because you are not him and you are the one person in all of this who has a right to know what became of the child you hummed to, and what became of her is that she is on this water in two bodies, and one of them is writing this on a hill, and the other is at a long table in a big house pretending to be amused.
+This is what I have kept. I am keeping it from the boy still. I told him on the porch in December that she is my aunt and that what else she is belongs to her to tell, and that is true, and I am telling it here, to you, once, because you are not him and you are the one person in all of this who has a right to know what became of the child you hummed to, and what became of her is that she is on this water in two bodies, and one of them is writing this on a hill, and the other is at a long table in a big house pretending to be amused.
 
-How, I cannot say. I have been in the room with the thing I came out of and I have sat across a table from her a thousand evenings and I cannot say how it was done, and she has not told me, and I have not asked, and it is the one thing in all of this I have never spent an asking on, because I know what the answer would cost her to give, because I know what everything costs her, because she is me.
+How, I cannot say. I have been in the room with the thing I came out of and I have sat across a table from her a thousand evenings and I cannot say how it was done, and she has not told me, and I have not asked, and it is the one asking in all of this I have never spent, because I know what the answer would cost her to give, because I know what everything costs her, because she is me.
 
-I want to say what I knew it by, so that it is not a thing I took on her word. It was not the tune. I have never hummed it for her and she has never asked me to and I have never asked her whether she knows it, and I never will, because if she said yes I would have to know that she had stood at the top of that path for a long time with it in her, waiting for a girl to come up with it in her, and I do not want to carry that for her. It was the door. Nobody on this water stops in a door to look. One woman did, smaller than the woman who taught it, the way a thing gets smaller when you have done it for a very long time and have had to hide it, and I knew the houses that look came from, because I had watched it from under a table in one and from the floor of the other for three years, and there had been one child in those houses, and it was me.
+I want to say what I knew it by, so that it is not a thing I took on her word. It was not the tune. I have never hummed it for her and she has never asked me to and I have never asked her whether she knows it, and I never will, because if she said yes I would have to know that she had stood at the top of that path for a long time with it in her, waiting for a girl to come up with it in her, and I do not want to carry that for her. It was the door. Nobody on this water stops in a door to look. One woman did, smaller than the woman who taught it, the smallness of a thing done for a very long time and hidden, and I knew the houses that look came from, because I had watched it from under a table in one and from the floor of the other for three years, and there had been one child in those houses, and it was me.
 
-And it was the other thing, the one I told you from the path. There was nothing wrong in her. I had looked at every person I had ever met for the thing that was wrong and found it, in everyone, small or large. I looked at her from the bottom of a path and found nothing. I know now why. You cannot find the thing that is wrong in a room when the thing in the room is you. It is the one room the method does not work in. I have thought since that that was the first thing she gave me, before the coat: a person I could not read. I had never had one. I needed one. She knew I would, because she had.
+And it was the other thing, the one I told you from the path. There was nothing wrong in her. I had looked at every person I had ever met for what was wrong and found it, in everyone, small or large. I looked at her from the bottom of a path and found nothing. Now I know why. You cannot find what is wrong in a room when it is you. It is the one room the method does not work in. I have thought since that that was the first thing she gave me, before the coat: a person I could not read. I had never had one. I needed one. She knew I would, because she had.
 
 ---
 
-She is my aunt. I want that said again, after the other, so that you do not think the one puts out the other. On this water she is my aunt and that is true, in every paper and at every table, and in the way that matters, which is that she is the older woman of my blood who took me in and keeps me, and there is no closer blood than this, and nobody has ever asked me which side of the family she is on, and if they did I would say mine.
+She is my aunt. I want that said again, after the other, so that you do not think the one puts out the other. On this water she is my aunt and that is true, in every paper and at every table, and in the one sense that matters: she is the older woman of my blood who took me in and keeps me, and there is no closer blood than this, and nobody has ever asked me which side of the family she is on, and if they did I would say mine.
 
 I did not tell the boy. I will say that once more and then stop. He asked, on the porch, and I gave him the aunt and kept the rest, and said I was keeping it, and he put it where he puts things and did not ask again, and that is one of the reasons he is the boy, and I have said that already too. What she is is hers to give him. It is not mine, and it is not this book's. I have given it to you because you are you. He will have it from her, or he will not, and either way it will not be from a page.
 
@@ -138,6 +138,6 @@ I am going to end on the door, because it is where it started and because it is 
 
 The first week on the hill, before any of this, before the table and the question and the sentence. Night. I was in the bed against the rock, in the room I have not yet given you and will, and the lamp was lit in the window because I had lit it, and I heard her on the path, and then on the step, and then in the door of the room.
 
-She stopped in it. Her hand not on the frame, her hands at her sides, the way they are. And she looked at the room, at each thing in it, the chair, the window with the lamp, the bed with a girl in it being the chair, the rock at the back, the bag by the bed, closed, for a little less time than it takes to say a name. And she found nothing wrong. I felt it, the way I had always felt it through a leg or a hip, except that I felt it from across the room with nothing touching me, and I have thought since that I felt it because it was mine. Then she came in, and sat down, and said that it was cold, and that I should keep the lamp lit, so that the house could be found from the water, and I turned my face to the rock so that she would not see what it did.
+She stopped in it. Her hand not on the frame, her hands at her sides, where they always are. And she looked at the room, at each thing in it, the chair, the window with the lamp, the bed with a girl in it being the chair, the rock at the back, the bag by the bed, closed, for a little less time than it takes to say a name. And she found nothing wrong. I felt it, the same feeling I had always had through a leg or a hip, except that I felt it from across the room with nothing touching me, and I have thought since that I felt it because it was mine. Then she came in, and sat down, and said that it was cold, and that I should keep the lamp lit, so that the house could be found from the water, and I turned my face to the rock so that she would not see what it did.
 
 That was the family. One woman in a door, who had learned the door where I had, and had come a long way round to stand in it. I have given her to you. I am taking my hand off, and I am going in, because the wind has got up and she will be in from the water in an hour with something for the table, and she will stop in the door, and I will be at the table, and neither of us will say anything about it, the way we have not for four years and a half, and the lamp will be lit.

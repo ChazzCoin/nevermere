@@ -176,3 +176,47 @@ X", "it X am going to"), third 0. Every "I am not going to" reworded. Survivors:
   way the first frost comes, on a morning nobody chose ... telling me it was the morning" (ruling 106 adjacency); 12:143 the lamp
   line stands; 12:67 stays.
 - **Ruling 72 rerun** (same five files): TOTAL hits 0; prose words 4,096.
+
+## Shape pass (2026-12-10, shape-reviser, #152)
+
+Shapes only. Every spoken line (That is who you are here. Say it. / That one. It is a good day. Nobody will ask you about it. / the sentence about the boy and the rule / Felt what. / You will know it when he does. / Where did you learn to stop in a door. / In the same house you did, from the same woman, a long time ago, because I was you.), Eve once, the Board once, and the pointed lines 12:17, 12:21 (the way the coat was, kept), 12:23, 12:25, 12:55, 12:67 (That was the morning I started being the chair for good, kept whole), 12:85, 12:97, 12:107, 12:109-117, 12:125, 12:143 (That was the family, kept whole) are unchanged in content. The one counted device hit left is 12:7 (the one thing in here that is not mine), kept; the wrong-thing device otherwise runs uncounted (There was nothing wrong in her; found nothing wrong). the way 12 to 2 (the coat, 12:21; the close, 12:143). That-is openers 8 to 2 (12:67, 12:143); the secret line is now This is what I have kept. the thing 10 to 1 (the thing I came out of, 12:123). which is/was 6 to 1 (which was not her way, 12:65, the ch 5:67 echo). the one thing 4 to 1 (12:35 to all that is written down about me; 12:45 to what I can count on from this water; 12:123 to the one asking I have never spent). a man/woman who 2 to 0. I think 3 to 1. I know now 1 to 0 (Now I know why). the kind of 1 to 0 (a sadness of the size that). As-substitutes 8 to 10. Prose words 4,096 to 4,048 (minus 1.2 percent).
+
+Before:
+```
+== /tmp/before-b3ch12.md  (4,096 prose words)
+  OVER the way                                12   2.93/1k  (cap 0.6)
+  OVER That is / That was opener               8   1.95/1k  (cap 0.5)
+  OVER the thing                              10   2.44/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.49/1k  (cap 0.5)
+  OVER which is/was                            6   1.46/1k  (cap 0.4)
+  OVER the one thing/wrong                     4   0.98/1k  (cap 0.2)
+  OVER a man/woman who|with                    2   0.49/1k  (cap 0.3)
+  ok   the only                                1   0.24/1k  (cap 0.4)
+  OVER I know now/that                         1   0.24/1k  (cap 0.15)
+  ok   as if                                   1   0.24/1k  (cap 0.3)
+  OVER I think                                 3   0.73/1k  (cap 0.3)
+  OVER the kind of                             1   0.24/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+After:
+```
+== manuscript/book-3-silence/12-the-family.md  (4,048 prose words)
+  ok   the way                                 2   0.49/1k  (cap 0.6)
+  ok   That is / That was opener               2   0.49/1k  (cap 0.5)
+  ok   the thing                               1   0.25/1k  (cap 0.4)
+  ok   and I did/do not                        2   0.49/1k  (cap 0.5)
+  ok   which is/was                            1   0.25/1k  (cap 0.4)
+  OVER the one thing/wrong                     1   0.25/1k  (cap 0.2)
+  ok   a man/woman who|with                    0   0.00/1k  (cap 0.3)
+  ok   the only                                1   0.25/1k  (cap 0.4)
+  ok   I know now/that                         0   0.00/1k  (cap 0.15)
+  ok   as if                                   1   0.25/1k  (cap 0.3)
+  ok   I think                                 1   0.25/1k  (cap 0.3)
+  ok   the kind of                             0   0.00/1k  (cap 0.1)
+  ok   which is to say                         0   0.00/1k  (cap 0.05)
+  ok   and stopped/stayed/said nothing.        0   0.00/1k  (cap 0.1)
+```
+
+Kept over cap: the one thing/wrong 1 (the one thing in here that is not mine, 12:7, the device).
