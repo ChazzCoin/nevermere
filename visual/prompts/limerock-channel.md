@@ -32,7 +32,7 @@ mountain ridges faint above it. No cars, roads, bridges for cars, power lines, s
 Muted palette, cold light, slight haze. Medium format film look, 35mm lens, natural light. Period accurate to 2002.
 
 Avoid: cars, roads, bridges with traffic, power lines, neon, modern marinas, jet skis, palm trees, bright sun,
-tourists, Venice gondolas.
+tourists, Venice gondolas. No legible lettering anywhere. The great wall, where it shows, is a plain unbroken wall of grey ashlar, flat-topped, with no towers, battlements, gates, windows or ornament of any kind; it rises and runs out of frame into fog.
 
 ## Alternate framings
 

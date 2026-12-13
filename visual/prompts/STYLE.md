@@ -10,3 +10,16 @@ period-correct to 2002. Old money that has not rebuilt anything since 1929.
 
 Avoid (all prompts): cars, roads, parking, power lines, neon, modern glass or concrete, anything built after 1929
 except boats, palm trees, bright sun, tourists, phones.
+
+## Learned from the first renders (gpt-image-2.6, 2026-12-13)
+- **Lettering:** the model invents names on any sign it is allowed to draw ("Lakeview High School", "Walden Boathouse",
+  "Sloughside Cafe"). Every prompt now either gives the exact text (LAUREL PARK HIGH SCHOOL 1914; CAFE MONDAMIN) or
+  says *no legible lettering anywhere*.
+- **The wall:** asked for "an enormous ancient stone wall" the model draws a castle: towers, battlements, a gate. Add to
+  every prompt that shows it: *a plain unbroken wall of grey ashlar, flat-topped, no towers, no battlements, no gate,
+  no windows, no ornament of any kind; it simply rises and runs out of frame into fog.*
+- **Boats:** the mahogany-and-brass styling lands well; the dinghy comes out right when called "a plain, worn, flat
+  wooden rowboat with a small outboard".
+- Pipeline: `files/render-image.py <prompt.md> <out.png>` in the crew folder (model gpt-image-2.6-sunburst, 1536x1024,
+  quality high, ~1,400 image tokens a picture); key from `galt vault env OPENAI_API_KEY`.
+

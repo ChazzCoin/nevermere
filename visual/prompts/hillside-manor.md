@@ -25,11 +25,11 @@ built into the bank in 1908, weathered grey planks on granite pilings, a small f
 bank with a dusting of snow on the branches and on the dock boards. The inlet opens onto a wider canal, and beyond it,
 in the distance, the grey shoulder of an enormous ancient stone wall, a hundred feet thick, half lost in fog. The water
 is still as glass, reflecting the house. Mountain ridges faint behind the fog. No people, no cars, no power lines, no
-modern plastic. Muted palette: grey water, white house, dark pilings, pale snow. Shot on medium format film, 50mm,
+modern plastic. Muted palette: grey water, dark shingle, green copper, dark pilings, pale snow. Shot on medium format film, 50mm,
 natural light, slight haze. Period accurate to 2002.
 
 Avoid: cars, roads, driveways, power lines, modern docks, jet skis, bright colours, sunshine, tropical or palm-tree
-Southern, plantation columns, people.
+Southern, plantation columns, people. No legible lettering anywhere. The great wall, where it shows, is a plain unbroken wall of grey ashlar, flat-topped, with no towers, battlements, gates, windows or ornament of any kind; it rises and runs out of frame into fog.
 
 ## Alternate framings
 
