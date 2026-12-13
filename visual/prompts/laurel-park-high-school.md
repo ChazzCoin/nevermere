@@ -28,7 +28,7 @@ out of place among the students' boats. To one side, an old elaborate granite st
 stone wall a boy could sit on with his boots hanging over, a field crew on the snow-dusted turf. Bare willows, the canal
 behind, and far off the grey shoulder of an enormous stone wall in the fog. No cars, buses, parking lots, roads, power
 lines, modern signage or plastic. Cold clear light, long shadows. Medium format film look, 35mm, natural light. Period
-accurate to 2002.
+accurate to 2002. The only legible lettering is LAUREL PARK HIGH SCHOOL 1914 carved over the doors; brass nameplates on the slots are too small to read. The great wall, where it shows, is a plain unbroken wall of grey ashlar, flat-topped, with no towers, battlements, gates, windows or ornament of any kind; it rises and runs out of frame into fog.
 
 Avoid: school buses, parking lots, cars, roads, modern glass architecture, floodlights on, phones, bright team colours.
 

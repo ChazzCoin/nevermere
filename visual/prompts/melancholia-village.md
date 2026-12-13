@@ -26,7 +26,7 @@ dark winter coats at a table. Bare willows at the slough's mouth giving way to b
 woodsmoke and pine smoke. Cast-iron carriage lamps, brass numerals and a painted wooden cafe sign in Victorian lettering, added in the 1880s; lamplight in a few deep-set windows. Behind the rooftops, close, the grey face of an ancient
 stone wall a hundred feet thick rises above the village and vanishes into fog. No cars, roads, signs, power lines,
 modern lights or plastic. Muted palette: pewter water, blue-grey stone, one red fire. Medium format film look, 35mm,
-natural light. Period accurate to 2002.
+natural light. Period accurate to 2002. The only legible lettering is CAFE MONDAMIN on a painted wooden sign. The great wall, where it shows, is a plain unbroken wall of grey ashlar, flat-topped, with no towers, battlements, gates, windows or ornament of any kind; it rises and runs out of frame into fog.
 
 Avoid: cars, streets, shopfronts with signage, neon, string lights, tourists, Venice or Alpine pastiche, bright sun,
 modern railings.
