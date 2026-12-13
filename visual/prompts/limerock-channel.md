@@ -8,31 +8,13 @@ willows give out and the cattails start; cold mud and other people's chimneys), 
 snow; a running light off; sun on the snow so hard it hurt to look at the banks). **Not canon:** the canal's width, the
 bank materials, the bend.
 
-## Main prompt (from a boat, December afternoon)
+## Main prompt (rebuilt 2026-12-13 on the gaslit-stone-wood rulings)
 
-Visual register: American Gilded Age, 1880s to 1890s, layered with the Roaring Twenties. Architecture of the founding
-decades: Richardsonian Romanesque granite and brownstone, Queen Anne and Shingle-style lake houses with turrets, deep
-porches and copper gutters gone green, cast-iron railings, carriage lamps converted to electric, mahogany and brass
-everywhere. Over it, the 1920s: Art Deco bronze doors and lettering, a jazz-age boathouse or two, long varnished
-mahogany runabouts and launches with chrome and burgundy leather, dinner-jacket formality. No glass towers, no
-mid-century, no 1970s to 1990s construction anywhere; the only modern things are the few people and what they carry,
-period-correct to 2002. Old money that has not rebuilt anything since 1929.
+Visual register: American Gilded Age, the 1880s, gaslit. Every structure is old stone: rough-cut granite, brownstone, ashlar and fieldstone, slate roofs, stone quays and stone docks on granite pilings, iron mooring rings; Richardsonian Romanesque arches and towers; no wood siding, no shingle, no brick walls, no glass, no concrete, nothing that looks built after 1890. All light is fire: gas street lamps and carriage lamps with a visible live flame, oil lanterns on docks and at the bows of boats, candle and gaslight glowing in windows, braziers and open fire pits. No electric light anywhere, no bulbs, no running lights, no neon. Every boat is classic wood: rustic brown varnished or weathered timber, lapstrake skiffs and rowboats, long covered wooden launches with a lantern at the bow, or Venetian craft, gondola-like sandoli and covered water taxis; no chrome, no fibreglass, no white hulls, no visible modern motors. The people are December 2002, muted: wool coats, scarves, boots, a letter jacket, nothing bright. Palette: grey stone, dark wood, snow, fog, black water, and the warm orange of flame as the only colour. Photorealistic, medium-format film, natural and fire light only, slight haze, overcast or dusk or night.
 
-Photorealistic photograph taken from a small boat at water level, looking down a long canal in a mountain lake city
-where there are no roads or cars, only boats. Early December, late afternoon, overcast, a thin snow on everything. The
-canal is the width of a wide street, straight for a long way then bending, lined on both banks with Gilded Age lake houses
-above granite retaining walls: shingle and brownstone, turrets and porches, boathouses with Art Deco bronze lettering
-over their water doors, a covered slip under one house, iron mooring rings, converted gas lamps on iron posts. Bare willows lean over the
-banks with snow on their branches; where the willows give out, brown cattails and a side slough. Boats on the water: a
-long mahogany runabout with chrome and burgundy leather, a long mahogany-and-brass custom launch with a low cabin, a few small aluminium outboards driven by teenagers in winter coats, and one long
-dark launch with twin inboards moving slowly with no running lights. Each boat drags a long V wake across water that is
-otherwise still as glass, reflecting the grey sky and the white banks. Woodsmoke from chimneys hanging low. Far down
-the canal, closing the view, the grey shoulder of an ancient stone wall a hundred feet thick, half in fog, with
-mountain ridges faint above it. No cars, roads, bridges for cars, power lines, streetlights, signage or modern plastic.
-Muted palette, cold light, slight haze. Medium format film look, 35mm lens, natural light. Period accurate to 2002.
+Photorealistic photograph, December, a quarter to five in the afternoon, the light going. The main canal through the heart of an old walled mountain lake city with no roads, seen from low on the water from the bow of a wooden boat. The canal is as wide as a broad street, its banks walled in old grey granite with iron mooring rings and stone steps down to the water. Both banks are lined with weeping willows, bare, snow on the hanging branches. Behind the willows, Gilded Age stone houses of the 1880s: rough granite and brownstone, round towers with conical slate roofs, deep arched stone porches, stone boathouses with heavy timber water doors standing open on dark slips. Gas lamps on iron posts along the quays, just lit, live flames behind the glass; candlelight in windows. Boat traffic of classic wood: a long covered launch of dark brown timber with an oil lantern at the bow leaving a V wake, a lapstrake skiff with two students in wool coats and a letter jacket, a punted sandolo near the far bank. Far ahead the canal runs toward the grey shoulder of an enormous ancient stone wall fading into fog. The great wall, where it shows, is a plain unbroken wall of grey ashlar, flat-topped, with no towers, battlements, gates, windows or ornament of any kind; it rises and runs out of frame into fog. Pewter water, grey sky, warm flame the only colour. No legible lettering anywhere. Shot on medium format film, 35mm, natural and gas light.
 
-Avoid: cars, roads, bridges with traffic, power lines, neon, modern marinas, jet skis, palm trees, bright sun,
-tourists, Venice gondolas. No legible lettering anywhere. The great wall, where it shows, is a plain unbroken wall of grey ashlar, flat-topped, with no towers, battlements, gates, windows or ornament of any kind; it rises and runs out of frame into fog.
+Avoid (all prompts): electric light, light bulbs, neon, chrome, fibreglass, white boats, modern outboards, wood siding, shingle, brick walls, glass, concrete, cars, roads, parking, power lines, palm trees, bright sun, tourists, phones, legible lettering unless the prompt gives the exact words. The great wall, where it shows, is a plain unbroken wall of grey ashlar, flat-topped, with no towers, battlements, gates, windows or ornament; it rises and runs out of frame into fog.
 
 ## Alternate framings
 

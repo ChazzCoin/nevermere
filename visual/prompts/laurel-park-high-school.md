@@ -7,30 +7,10 @@ the field crew, the hash marks), bible/world.md:186-195 (the stadium next to the
 stadiums old and elaborate, 10,000-20,000; the Friday Dec 6 game vs Zirconia), bible/factions.md:32 (built 1914).
 **Not canon:** arched windows, slate roof, stone bleachers, team colours and mascot (left out).
 
-## Main prompt
+## Main prompt (rebuilt 2026-12-13 on the gaslit-stone-wood rulings)
 
-Visual register: American Gilded Age, 1880s to 1890s, layered with the Roaring Twenties. Architecture of the founding
-decades: Richardsonian Romanesque granite and brownstone, Queen Anne and Shingle-style lake houses with turrets, deep
-porches and copper gutters gone green, cast-iron railings, carriage lamps converted to electric, mahogany and brass
-everywhere. Over it, the 1920s: Art Deco bronze doors and lettering, a jazz-age boathouse or two, long varnished
-mahogany runabouts and launches with chrome and burgundy leather, dinner-jacket formality. No glass towers, no
-mid-century, no 1970s to 1990s construction anywhere; the only modern things are the few people and what they carry,
-period-correct to 2002. Old money that has not rebuilt anything since 1929.
+Visual register: American Gilded Age, the 1880s, gaslit. Every structure is old stone: rough-cut granite, brownstone, ashlar and fieldstone, slate roofs, stone quays and stone docks on granite pilings, iron mooring rings; Richardsonian Romanesque arches and towers; no wood siding, no shingle, no brick walls, no glass, no concrete, nothing that looks built after 1890. All light is fire: gas street lamps and carriage lamps with a visible live flame, oil lanterns on docks and at the bows of boats, candle and gaslight glowing in windows, braziers and open fire pits. No electric light anywhere, no bulbs, no running lights, no neon. Every boat is classic wood: rustic brown varnished or weathered timber, lapstrake skiffs and rowboats, long covered wooden launches with a lantern at the bow, or Venetian craft, gondola-like sandoli and covered water taxis; no chrome, no fibreglass, no white hulls, no visible modern motors. The people are December 2002, muted: wool coats, scarves, boots, a letter jacket, nothing bright. Palette: grey stone, dark wood, snow, fog, black water, and the warm orange of flame as the only colour. Photorealistic, medium-format film, natural and fire light only, slight haze, overcast or dusk or night.
 
-Photorealistic photograph, early December morning, low winter sun so hard on fresh snow it hurts to look at the banks.
-In a mountain lake city with no cars, a four-storey Richardsonian Romanesque high school of 1914 in rough-cut granite stands at the head of a
-long wooden dock: round arches over the entrance, a square clock tower, a slate roof, flags on poles above bronze Art Deco
-doors added in the 1920s, broad stone steps coming down
-to the water. The dock is divided into named boat slots, each with a brass nameplate, and a stream of
-boats is arriving: long mahogany runabouts, aluminium outboards, a long mahogany-and-brass custom launch, teenagers in winter coats and
-letter jackets stepping off with bags, breath and exhaust hanging in the cold. One long dark launch tied at the end,
-out of place among the students' boats. To one side, an old elaborate granite stadium with tiered stone seating and a low
-stone wall a boy could sit on with his boots hanging over, a field crew on the snow-dusted turf. Bare willows, the canal
-behind, and far off the grey shoulder of an enormous stone wall in the fog. No cars, buses, parking lots, roads, power
-lines, modern signage or plastic. Cold clear light, long shadows. Medium format film look, 35mm, natural light. Period
-accurate to 2002. The only legible lettering is LAUREL PARK HIGH SCHOOL 1914 carved over the doors; brass nameplates on the slots are too small to read. The great wall, where it shows, is a plain unbroken wall of grey ashlar, flat-topped, with no towers, battlements, gates, windows or ornament of any kind; it rises and runs out of frame into fog.
+Photorealistic photograph, a December school morning, overcast with fog lifting. A four-storey Richardsonian Romanesque school of rough-cut grey granite, built in 1914 and looking older: round arches over the doors, a square stone clock tower, slate roofs, snow on the ledges. The only legible lettering is LAUREL PARK HIGH SCHOOL 1914 cut into the stone over the doors. Flags on poles. In front of it the senior dock: a long stone quay with iron rings and timber finger-docks, gas lamps on iron posts still burning in the grey light, live flames behind the glass. Students in wool coats, scarves, boots and a few letter jackets tie up classic wooden boats and walk up the stone steps: lapstrake skiffs, a plain rowboat, a long covered launch of rustic dark brown wood with an oil lantern at the bow, a Venetian-style covered water taxi. No chrome, no white hulls, no visible motors. Beside the school a vast old stadium of the same granite, tiered stone seating rising like a Roman arena, empty. Next to it a dark Romanesque stone mansion with few windows lit. Behind, the grey shoulder of the enormous ancient wall fading into fog. The great wall, where it shows, is a plain unbroken wall of grey ashlar, flat-topped, with no towers, battlements, gates, windows or ornament of any kind; it rises and runs out of frame into fog. Grey water, grey stone, snow, warm flame. Shot on medium format film, 35mm, natural and gas light.
 
-Avoid: school buses, parking lots, cars, roads, modern glass architecture, floodlights on, phones, bright team colours.
-
-Alternate: Friday night, the stadium lit for a game, the stands full, boats packed three deep along the dock below,
-the lights on the snow, the wall dark behind.
+Avoid (all prompts): electric light, light bulbs, neon, chrome, fibreglass, white boats, modern outboards, wood siding, shingle, brick walls, glass, concrete, cars, roads, parking, power lines, palm trees, bright sun, tourists, phones, legible lettering unless the prompt gives the exact words. The great wall, where it shows, is a plain unbroken wall of grey ashlar, flat-topped, with no towers, battlements, gates, windows or ornament; it rises and runs out of frame into fog.

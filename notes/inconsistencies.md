@@ -2167,3 +2167,10 @@ when it lands.
   *forever, in time*?
 - **The waterfall.** Whole city ends at one. Appears in Book 1 or
   saved?
+
+## Visual canon vs. prose: electric light (2026-12-13)
+Chazz ruled all lighting in the pictured world is gas and fire (bible/world.md § Visual register). The prose has a few
+electric things indoors: Sophie's maroon floor lamp (p1/19), the small TV on a chair (p1/19), satellite TV on the Fon
+Brun (bible/objects.md), "running lights" on boats (several Book 1 pages), "the lamps come on at a quarter to five"
+(gas works). CANON? for Chazz: are these the city's few electric things (old money, private power) or should the
+prose turn the lamp to oil and drop running lights? Until ruled, the prose stands and the pictures show fire only.

@@ -15,3 +15,11 @@
 
 Rule: no prompt or prose gives a face, hair or eye colour that is not in this table until Chazz rules it; then it goes
 into the character file and here.
+
+## Portrait Choices (2026-12-13, rendered in visual/prompts/characters/; for Chazz to confirm or overturn)
+| person | chosen look (not canon until confirmed) |
+|---|---|
+| Clay | dark brown hair a little too long, pushed back; grey-green eyes; long narrow face, sharp nose; lean; chin lifted as if catching a scent |
+| Lamar | long straight pale blonde hair down (canon: blonde, skinny, gorgeous); pale blue-grey eyes; fine features, high forehead; a stillness older than seventeen |
+| Rachel | dark auburn hair pulled back and coming loose, a strand at her mouth; dark brown eyes; strong brows; freckles; an athlete's shoulders |
+| Pete | big, broad-shouldered; light brown hair cut short; hazel eyes; a wide grin that reaches the eyes; letter jacket |

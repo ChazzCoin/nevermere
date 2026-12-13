@@ -1,4 +1,8 @@
-# The visual register (canon, Chazz 2026-12-10)
+# The visual register (canon, Chazz 2026-12-10, amended 2026-12-13)
+
+**Amendment 2026-12-13 (Chazz, on the first renders): all light is gas and fire; all structures are old stone; all boats
+are classic rustic brown wood or Venetian. `bible/world.md § Visual register` is the ruling text and overrides the
+architecture table, the materials line and the boats section below where they say shingle, electric or chrome.**
 
 **One sentence:** Gilded Age bone, Jazz Age skin, 2002 only in the people and what they carry. Old money that stopped
 building in 1929.

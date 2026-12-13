@@ -1,0 +1,9 @@
+# Portrait prompt: Clay Brun, 17 (narrator of Book 1)
+
+Written 2026-12-13 for Chazz ("Can we create profile images of Clay, Lamar, Rachel and Pete"). Canon: seventeen; a Laurel Park 'royal', charming, intellectual, rebellious, often lost and searching; orphaned a year; sniffs everything; the coat with a collar that ends under the ear (Book 2 ch 1); a head taller than Lamar (p1/25:162). No canon hair, eyes or build. **Choices (reversible, for Chazz):** dark brown hair, a little too long, pushed back; grey-green eyes; a long narrow face with a sharp nose; lean; a faint habit of lifting the chin as if to catch a smell.
+
+## Main prompt
+
+Photorealistic portrait photograph, head and shoulders, December 2002 in an 1880s gaslit stone city. Lit by a single gas lamp or oil lantern just out of frame, warm flame light on one side of the face, cold grey dusk on the other; behind, out of focus, old grey granite and black still water with a point or two of fire. Medium format film, 85mm, shallow depth of field, natural skin, no retouching, no studio look. Clothes muted and period-correct to 2002: wool, scarf, a letter jacket at most. No legible lettering. No jewellery unless named. The sitter looks just past the camera, not posed, caught. A seventeen-year-old boy from the old American South, lean, with dark brown hair a little too long and pushed back off his forehead, grey-green eyes, a long narrow intelligent face and a sharp nose, the chin lifted a fraction as if he has just caught a scent on the air. Expression: searching, a little wry, a boy who is thinking about three things and will tell you one. A dark wool coat with a high collar that ends just under the ear, a grey scarf. The warm flame light catches the side of his face and the collar.
+
+Avoid: studio backdrop, ring light, electric light, modern haircuts, logos, lettering, jewellery not named, smiling for the camera, HDR, retouching.

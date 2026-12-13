@@ -1,0 +1,9 @@
+# Portrait prompt: Rachel Snyder, 17
+
+Written 2026-12-13 for Chazz ("Can we create profile images of Clay, Lamar, Rachel and Pete"). Canon: fiery, stands up for herself, won't be talked over; athlete; wealthy Laurel Park family; sister of Arcadia; dating Pete; sleepwalks; cannot sit still; chews her hair (p2/24 'her hair, for once, nowhere near her mouth'). No canon hair colour, eyes or build. **Choices:** dark auburn hair pulled back and coming loose, a strand near her mouth; dark brown eyes; strong brows; freckles across the nose; an athlete's shoulders.
+
+## Main prompt
+
+Photorealistic portrait photograph, head and shoulders, December 2002 in an 1880s gaslit stone city. Lit by a single gas lamp or oil lantern just out of frame, warm flame light on one side of the face, cold grey dusk on the other; behind, out of focus, old grey granite and black still water with a point or two of fire. Medium format film, 85mm, shallow depth of field, natural skin, no retouching, no studio look. Clothes muted and period-correct to 2002: wool, scarf, a letter jacket at most. No legible lettering. No jewellery unless named. The sitter looks just past the camera, not posed, caught. A seventeen-year-old girl from the old American South, an athlete's shoulders under a wool coat, dark auburn hair pulled back and already coming loose, one strand caught at the corner of her mouth as if she had just been chewing it, dark brown eyes under strong brows, freckles across the nose and cheekbones. Expression: direct, fierce, impatient, someone who is about to say something and will not be talked over; the restlessness shows even in a still photograph, the shoulders turned a little as if she were already leaving. The flame light is hard on her cheekbone.
+
+Avoid: studio backdrop, ring light, electric light, modern haircuts, logos, lettering, jewellery not named, smiling for the camera, HDR, retouching.

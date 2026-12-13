@@ -207,19 +207,30 @@ A week later, two murders. A week later, three. Each week worse. By Week 5
 (the story's start), readers are bracing for five — but only two land that
 week, because that's the week the most clues drop.
 
-## Visual register (Chazz, 2026-12-10: canon)
+## Visual register (Chazz, 2026-12-10 and 2026-12-13: canon)
 
-*"Everything should feel very 1880-1890s Gilded Age with a mix of Roaring Twenties."* The built world is Gilded Age
-bone with a Jazz Age skin; 2002 is only the surface life inside it. This fits the founding dates: Nevermere 1888, the
-Machine 1895, the Brun dock and balcony 1908, the school 1914. Old money that has not rebuilt anything since 1929.
+*"Everything should feel very 1880-1890s Gilded Age with a mix of Roaring Twenties."* Then, on seeing the first
+renders (2026-12-13): *"a more 1880s feel with gas lamps and all fire based lighting. 1. All lights gas fire. 2. All
+structures are old looking stone. 3. All boats are classic looking with the rustic brown wood or a Venice style."*
+The built world is the 1880s, gaslit and stone; the 1920s survives only in dress and manners. 2002 is the surface life
+inside it and never dominates a frame.
 
-- **1880s-1890s bones:** Richardsonian Romanesque granite and brownstone for public buildings (the school, the Club);
-  Queen Anne and Shingle-style lake houses with turrets, deep porches and copper gutters gone green; cast-iron railings;
-  carriage lamps converted to electric; mahogany and brass. Melancholia Village is older than all of it (its stone is
-  the wall's stone); the Gilded Age only furnished it (lamps, numerals, signs).
-- **1920s skin:** Art Deco bronze doors and lettering, jazz-age boathouses, long varnished mahogany runabouts and
-  launches with chrome and burgundy leather, dinner-jacket formality at the Ball, the Poinsettias' rooms.
-- **Never:** glass towers, mid-century, anything built 1930-2002 except boats and what people carry. Period-correct
-  2002 detail (Walkmans, letter jackets, outboards) sits inside the older frame and never dominates a frame.
-- The full visual bible is `visual/` (register, place sheets, characters' looks, boats, costume, prompts). Boats are the one
-  non-period thing (world.md:83): advanced under the waterline, mahogany and brass above it (visual/boats.md).
+- **Light is fire.** Gas street lamps and carriage lamps with a live flame, oil lanterns on docks and at the bows of
+  boats, candle and gaslight in windows, braziers and fire pits, the fire on the Brun dock, the brazier at Mondamin.
+  No electric light shows anywhere outdoors or in any public room. (What the prose already has indoors, Sophie's
+  floor lamp and the TVs, stands as written; whether those are the city's few electric things is a CANON? for Chazz,
+  logged in notes/inconsistencies.md.)
+- **Structures are old stone.** Rough-cut granite, brownstone, ashlar and fieldstone; slate roofs; stone quays, stone
+  docks on granite pilings, iron rings; Richardsonian Romanesque for the public buildings; the lake houses are stone
+  too, towers and deep stone porches, not shingle or clapboard. Melancholia Village is the oldest stone (the wall's).
+  The Red Bricks path is the one brick thing. No wood siding, no shingle walls, no brick storefronts, no glass or
+  concrete, nothing built after the 1890s.
+- **Boats are classic wood.** Rustic brown wood, varnished or weathered, lapstrake skiffs, rowboats, long covered
+  launches with a lantern at the bow, or Venetian: gondola-like sandoli, covered water-taxi launches, punts in Five
+  Points. No chrome, no fibreglass, no white hulls, no visible modern outboard. World.md:83 still holds under the
+  waterline: the FonFons and the Board launches are advanced craft, but nothing of it shows; a motor, where it must
+  show, is small, black and old-looking.
+- **The 1920s** is people: dinner jackets and the Ball's dresses, a bob, the Poinsettias' manners. Not buildings.
+- **Never:** electric bulbs, running lights, neon, chrome, glass towers, mid-century, anything built after the 1890s,
+  cars, roads, power lines. Period-correct 2002 detail (Walkmans, letter jackets) sits inside the older frame, muted.
+- The full visual bible is `visual/` (register, place sheets, characters' looks, boats, costume, prompts).
