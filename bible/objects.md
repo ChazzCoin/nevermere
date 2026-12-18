@@ -212,6 +212,35 @@ Naming convention going forward: **the Fon Brun** when referring to the
 specific boat. **a FonFon** when referring to the brand. **the dinghy**
 for the small one.
 
+### What a FonFon is (Chazz, 2026-12-17: canon)
+
+The boats carry all the technology Nevermere allows itself (`bible/world.md` § Technology: the unspoken power).
+A FonFon is the top of that: custom-built, one to an owner, and it looks like a long covered launch of the 1880s,
+dark varnished wood, brass fittings, an oil lantern at the bow that is a real flame. What it does is not 1880s:
+
+- **It settles.** On command the hull takes on water and sinks to its gunwales, so the cabin rides below the
+  waterline with its ports looking out into the lake, lit from inside. It rises again as quietly. This is what
+  "submerge half its body" means on the water.
+- **It is quiet.** No engine note at idle; under way, a low hum felt more than heard. The water goes flat around it
+  before it moves. There is no propeller or rudder anyone has seen.
+- **It holds.** It will keep a position in current or wind with nobody at the wheel.
+- **Inside** it is a small apartment: cabin, bathroom, kitchenette, satellite television, heat. Below the
+  waterline the hull is black glass; above it, wood.
+- **Tells, when it shows:** a thin brass seam along the gunwale that is not decoration; a dial on the helm with no
+  numbers; the lantern flame that streams straight back at speed and never goes out.
+
+The other tiers, same rule (wood outside, the rest unspoken):
+
+- **Board launches:** long, grey, inboard, twin screws, "an engine note that costs somebody a great deal of money to
+  make that quiet" (p1/05:63). Two men in grey. They can match any boat on the water.
+- **Clay's dinghy:** eight feet of weathered wood with a tiller outboard that looks fifty years old and is not;
+  near 100 mph; the wake hits both walls of a small canal before the boat is out of it (p2). Built to go unnoticed.
+- **Students' boats:** skiffs and small outboards, some of them more than they look; Matt's engine known by ear.
+- **Five Points water taxis and sandoli:** punted by habit, powered underneath; the punter is for show and for
+  tradition.
+- **What nobody has:** anything that looks modern. Chrome, fibreglass, white hulls and running lights do not exist
+  on this water (the prose's "running lights" are lanterns).
+
 ## Files in Clay's parents' secret room
 
 Discovered Thursday Dec 12. (Note: the room is in Clay's parents' office.) A hidden room behind a passage in the parents'

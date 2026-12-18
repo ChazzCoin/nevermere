@@ -2173,4 +2173,4 @@ Chazz ruled all lighting in the pictured world is gas and fire (bible/world.md ย
 electric things indoors: Sophie's maroon floor lamp (p1/19), the small TV on a chair (p1/19), satellite TV on the Fon
 Brun (bible/objects.md), "running lights" on boats (several Book 1 pages), "the lamps come on at a quarter to five"
 (gas works). CANON? for Chazz: are these the city's few electric things (old money, private power) or should the
-prose turn the lamp to oil and drop running lights? Until ruled, the prose stands and the pictures show fire only.
+prose turn the lamp to oil and drop running lights? **Resolved 2026-12-17 (Chazz):** the city has unlimited power it never speaks of; public light is fire by custom, private houses do as they like, and the technology shows in the boats. The prose stands; "running lights" are read as lanterns. See bible/world.md ยง Technology: the unspoken power.

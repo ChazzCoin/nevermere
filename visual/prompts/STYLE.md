@@ -7,7 +7,7 @@ built after 1890. All light is fire: gas street lamps and carriage lamps with a 
 docks and at the bows of boats, candle and gaslight glowing in windows, braziers and open fire pits. No electric
 light anywhere, no bulbs, no running lights, no neon. Every boat is classic wood: rustic brown varnished or weathered
 timber, lapstrake skiffs and rowboats, long covered wooden launches with a lantern at the bow, or Venetian craft,
-gondola-like sandoli and covered water taxis; no chrome, no fibreglass, no white hulls, no visible modern motors. The
+gondola-like sandoli and covered water taxis; no chrome, no fibreglass, no white hulls, no visible modern motors. The boats are where the city hides its technology: they settle into the water with lit cabins below the surface, run silent, leave the water flat; below the waterline the hull is black glass; a thin brass seam runs the gunwale; nothing modern ever shows. The
 people are December 2002, muted: wool coats, scarves, boots, a letter jacket, nothing bright. Palette: grey stone,
 dark wood, snow, fog, black water, and the warm orange of flame as the only colour. Photorealistic, medium-format
 film, natural and fire light only, slight haze, overcast or dusk or night.

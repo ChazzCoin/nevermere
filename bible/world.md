@@ -98,6 +98,30 @@ but strange. Ritualistic. Beautiful enough to envy.
   texture (high school, football, parties, Walkmans, smoking) layered over
   technology that is, in places, far ahead of our 2002.
 
+## Technology: the unspoken power (Chazz, 2026-12-17: canon)
+
+*"The lifestyle of the setting has a mismatch of technology. Hiding the fact that they have unlimited power they
+never speak about. All the technological advancements exist around boat travel. Like the FonFon."*
+
+- **The mismatch is the point.** Gas lamps and fire in every street and public room; candles at the Ball; a brazier
+  at Mondamin; a train that runs into the woods. And under the same roofs, satellite television in a boat's cabin,
+  a lamp that never needs filling, engines that cost a great deal to be that quiet. Nobody in Nevermere finds this
+  strange, and nobody explains it. The old families have power without limit and have had it since the founding,
+  and it is simply never spoken of, the way old money does not discuss money.
+- **Where it shows: the boats.** Every advance the city permits itself is in water travel. A FonFon half-submerges;
+  the Board's launches run near-silent on twin screws; a worthless-looking eight-foot dinghy does ninety through a
+  canal the width of a hall; the Five Points water taxis are punted by habit and powered underneath. The hulls are
+  wood and the fittings are brass because that is how a boat is supposed to look here; what is under the waterline is
+  not discussed, not even by the people who build it.
+- **Where it does not show.** Nothing on land advertises it. The gas lamps are gas. The public lighting is fire by
+  custom, not by lack. What a private house does behind its doors is its own business (so Sophie's lamp and the
+  small television stand as written: resolved, 2026-12-17, see notes/inconsistencies.md).
+- **Prose rule.** Clay, Lamar and Sophie notice *results*, never mechanisms: the quiet, the speed, the way the Fon
+  Brun settles, the water going flat around a Board launch. No one says "power", "fuel", "battery", "reactor" or asks
+  where it comes from. A reader who wonders is meant to keep wondering; the source of the power is Book-of-Alignment
+  negative space and is not to be explained in any book without Chazz's ruling.
+- Visual rules for the boats: `visual/boats.md`.
+
 ## The seven suburbs
 
 The first three are the historical wealthy core. Four more were added as the
@@ -217,19 +241,20 @@ inside it and never dominates a frame.
 
 - **Light is fire.** Gas street lamps and carriage lamps with a live flame, oil lanterns on docks and at the bows of
   boats, candle and gaslight in windows, braziers and fire pits, the fire on the Brun dock, the brazier at Mondamin.
-  No electric light shows anywhere outdoors or in any public room. (What the prose already has indoors, Sophie's
-  floor lamp and the TVs, stands as written; whether those are the city's few electric things is a CANON? for Chazz,
-  logged in notes/inconsistencies.md.)
+  No electric light shows anywhere outdoors or in any public room: fire by custom, not by lack (see § Technology:
+  the unspoken power). What a house does behind its doors is its own business; Sophie's lamp and the TVs stand.
 - **Structures are old stone.** Rough-cut granite, brownstone, ashlar and fieldstone; slate roofs; stone quays, stone
   docks on granite pilings, iron rings; Richardsonian Romanesque for the public buildings; the lake houses are stone
   too, towers and deep stone porches, not shingle or clapboard. Melancholia Village is the oldest stone (the wall's).
   The Red Bricks path is the one brick thing. No wood siding, no shingle walls, no brick storefronts, no glass or
   concrete, nothing built after the 1890s.
-- **Boats are classic wood.** Rustic brown wood, varnished or weathered, lapstrake skiffs, rowboats, long covered
-  launches with a lantern at the bow, or Venetian: gondola-like sandoli, covered water-taxi launches, punts in Five
-  Points. No chrome, no fibreglass, no white hulls, no visible modern outboard. World.md:83 still holds under the
-  waterline: the FonFons and the Board launches are advanced craft, but nothing of it shows; a motor, where it must
-  show, is small, black and old-looking.
+- **Boats are classic wood, and the technology is in them.** Rustic brown wood, varnished or weathered, lapstrake
+  skiffs, rowboats, long covered launches with a lantern at the bow, or Venetian: sandoli, covered water taxis, punts
+  in Five Points. No chrome, no fibreglass, no white hulls, no visible modern motor. And yet (Chazz 2026-12-17) every
+  advance the city has is in these boats: a FonFon half-submerges with its cabin lit below the waterline; launches
+  run silent and leave the water flat; a worthless dinghy does ninety. The upgrade shows in behaviour and in a few
+  tells (black glass below the waterline, a brass seam at the gunwale, ports in the hull, no propeller to be seen,
+  a low hum), never in chrome or plastic. Rules and tells: `visual/boats.md`.
 - **The 1920s** is people: dinner jackets and the Ball's dresses, a bob, the Poinsettias' manners. Not buildings.
 - **Never:** electric bulbs, running lights, neon, chrome, glass towers, mid-century, anything built after the 1890s,
   cars, roads, power lines. Period-correct 2002 detail (Walkmans, letter jackets) sits inside the older frame, muted.
