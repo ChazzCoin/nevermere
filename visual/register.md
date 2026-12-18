@@ -50,6 +50,9 @@ Victorian painted wood and gold leaf on glass for the old places (Cafe Mondamin)
 layer (boathouses, the school doors); brass nameplates on the senior dock. No plastic, no neon, no backlit signs.
 
 ## Interiors on the page
+- **Every major-suburb house (Chazz 2026-12-18):** a private canal runs in under an arched water door into the
+  basement; the slip with the boat on its lift and the basement living room are one stone space, hearth and rugs
+  beside black water. See bible/world.md § The house and the water.
 - **Hillside Manor (the Brun house):** front room with the father's chair and a fire; the hall; the kitchen ("everything
   behind the flour"); the east room = the Artare Suite with her name on the door; Clay's room at the top of the stairs
   with the 1908 stone balcony and iron rail (p1/04-05; p2/17; p2/24).

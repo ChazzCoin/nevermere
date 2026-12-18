@@ -6,7 +6,7 @@ balcony in 1908, "a stone shelf for standing on to look at your own canal", iron
 whole mouth of "our water", then the Limerock, then the first grey shoulder of the wall (p1/05:17). The porch faces the
 water; the top step; toast and coffee (p1/01; Book 2 ch 1). The dock: the fire lit early, a bench, the house end
 (Book 2 ch 2-3; p1/02). Boats: the Fon Brun and the dinghy; Lamar's outboard at the foot of the bank (p1/05:57). The
-bank with willows (p1/02-03). Inside: see register.md § Interiors.
+bank with willows (p1/02-03). Inside: see register.md § Interiors. **The basement (canon 2026-12-18):** the Bruns' private canal runs in under an arched water door below the porch into a granite basement where the Fon Brun sits on her lift beside the family's basement living room, one space; the outer dock keeps the dinghy, the fire and the bench.
 
 **Look.** The oldest house in the Park, so the oldest bones: a Shingle-style house of the 1880s restored, not
 modernised; dark cedar shingle over granite; a round corner turret; copper gutters gone green; a deep porch; the 1908

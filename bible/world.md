@@ -85,8 +85,10 @@ but strange. Ritualistic. Beautiful enough to envy.
 - **No police.** Nevermere is a police-less community by design. Disputes are
   handled by the society itself, by the secret organizations, or by **The
   Board**.
-- **Homes on water.** All homes have docks. Wealthier homes have private
-  canals or covered slips beneath the house itself.
+- **Homes on water.** All homes have docks. In the major suburbs (Laurel Park, Plantation Walk, Flat Rock)
+  nearly every home has what a driveway and garage would be elsewhere: **a private canal that runs straight in
+  under the house into the basement**, where the boat is kept on its lift and the basement living rooms are built
+  around the water, one space (Chazz, 2026-12-18; § The house and the water).
 - **Teenagers travel dock to dock.** Groups gather in floating commons.
   This is how social life moves.
 - **A train track** runs into Tuxedo and **disappears into the
@@ -154,6 +156,27 @@ is Melancholia Village, and it is the pattern:**
 - **Open (CANON?):** whether the cove has a name of its own besides Melancholia Village; how many centre docks;
   whether any house (not shop) is below the water; how the sunken shops are lit (working: fire, like everything).
 - Visual rules: `visual/places/melancholia-village.md`.
+
+## The house and the water (Chazz, 2026-12-18: canon)
+
+*"Pretty much every home in a major suburb like Laurel Park, Plantation Walk and Flat Rock: instead of driveways
+with garages, canals that come straight into the basement of the home, where they park, and their basement living
+areas are built into one."*
+
+- **The water door.** Each house has its own short canal off the public one, ending in an arched stone opening
+  under the house with a heavy timber door ("a boathouse door like every other," p1/08). The canal keeps going
+  inside (p2: "Inside the boathouse the canal keeps going").
+- **The basement.** Behind the door the canal becomes a slip cut into the house's granite foundation, with a lift
+  for the family boat, and on the same level, open to the slip with no wall between, the basement living rooms: a
+  hearth, chairs, rugs, a long table, lanterns, the water lapping a step below the floor. Coats hang by the slip.
+  You come home by boat, step out onto your own floor, and you are in the house.
+- **What this means on the page.** The Machine's Basement Table at Flat Rock is such a room; the Brun house keeps
+  the Fon Brun on her lift inside and the dinghy at the outer dock; a boat "in the slip" or "not in the slip" means
+  inside the house. The outer dock (fire, bench, willows) is for sitting and for small boats; the house proper is
+  entered from the water, below.
+- **Part of the unspoken technology:** a canal cut into a basement that never floods, in a lake city, is the same
+  stone-within-water work as the villages, and is spoken of as little.
+- Visual: `visual/register.md § Interiors` and `visual/prompts/house-basement-slip.md`, `house-water-door.md`.
 
 ## The seven suburbs
 
