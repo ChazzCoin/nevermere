@@ -82,7 +82,7 @@ _pn=[0]
 def plate_html(items, front=False):
     out=[]
     for img,cap in items:
-        jp=F/'plates'/f'{img}.jpg'
+        jp=F/os.environ.get('NEVERMERE_PLATES','plates')/f'{img}.jpg'
         if not jp.exists(): continue
         if front: label='Frontispiece'; tilt=-0.5
         else: _pn[0]+=1; label=f'Plate {_pn[0]}'; tilt=(-0.7,0.6,-0.4,0.8,-0.9,0.5)[_pn[0]%6]
@@ -122,7 +122,7 @@ else:
         toc.append(('ch',WORDS[i],ct))
         if i in PLATES[N]: chapters.append(plate_html(PLATES[N][i]))
         chapters.append(chapter(f'<p class="chnum">{WORDS[i]}</p><h2>{html.escape(ct)}</h2>',finish(body_md(t))))
-cover=(F/'covers'/f'book{N}.jpg'); subprocess.run(['sips','-s','format','jpeg','-s','formatOptions','82',str(F/'covers'/f'book{N}.png'),'--out',str(cover)],capture_output=True)
+cover=(F/'covers'/f'book{N}.jpg'); subprocess.run(['sips','-s','format','jpeg','-s','formatOptions',os.environ.get('NEVERMERE_COVER_Q','82'),str(F/'covers'/f'book{N}.png'),'--out',str(cover)],capture_output=True)
 toc_html=''.join((f'<p class="tpart">{html.escape(a)}{(": "+html.escape(b)) if b else ""}</p>' if k=='part' else f'<p class="tch"><span>{html.escape(a)}</span> {html.escape(b)}</p>') for k,a,b in toc)
 front=f'''<section class="cover"><img src="{cover}"></section>
 <section class="half"><p class="series">Nevermere</p></section>
