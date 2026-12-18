@@ -15,8 +15,8 @@
 | South Cove, Panorama Cove, the Smith house, the Snyder house | to write | |
 | Five Points | to write | `../prompts/five-points.md` |
 | Tuxedo (the train, the drive-in), Rabbit Island, the island of Honey and the Pot | to write | |
-| Plantation Walk (the Walk, Cobble Way, Ozark Gardens) | `plantation-walk.md` (proposed) | `../prompts/plantation-walk-the-walk.md`, `plantation-walk-ozark-gardens.md` |
-| Flat Rock Village and the Fairway | `flat-rock-village.md` (proposed) | `../prompts/flat-rock-village.md`, `flat-rock-the-fairway.md` |
+| Plantation Walk (the Walk, Cobble Way, Ozark Gardens) | `plantation-walk.md` (canon 2026-12-18) | `../prompts/plantation-walk-the-walk.md`, `plantation-walk-ozark-gardens.md` |
+| Flat Rock Village and the Fairway | `flat-rock-village.md` (canon 2026-12-18) | `../prompts/flat-rock-village.md`, `flat-rock-the-fairway.md` |
 | Valley Hill mansion, Zirconia, Bridgewater | to write | |
 | The Dam | to write (p1/10:146-187) | |
 | The Lay Estate / Laurel's house (Book 3 ch 2) and Melancholia itself (Book 3 ch 5-9: never a map) | to write; the cadence rules bind: no place, no climate | |

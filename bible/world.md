@@ -211,11 +211,21 @@ population grew in the late 1800s.
    gravity for most of the story. The Machine and the Poinsettias both have
    their roots here.
 2. **Plantation Walk** — second oldest, second most wealthy. Cobble Way,
-   Ozark Gardens. Second Machine meeting location.
+   Ozark Gardens. Second Machine meeting location. **Look (Chazz, 2026-12-18: canon):** long open canals lined
+   with old Southern plantation houses of the classic design, columned porticos, wide galleries, symmetrical
+   fronts, **built in stone instead of wood**; larger yards and land, lawns running down to the water; the most
+   open and brightest-feeling of the suburbs, wide sky over the canals, pale winter light. Every house keeps its
+   private canal into the basement.
 3. **Flat Rock** — third oldest, third most wealthy. Where the Machine's
    actual meeting house is hidden — an old dark home buried in a
    neighborhood, with the tunnel system underneath. Also: Flat Rock Village,
-   the Fairway.
+   the Fairway. **Look (Chazz, 2026-12-18: canon):** far more enclosed than the other two; the trees close over
+   you. Everything is darker. One giant neighbourhood of canals, threaded through by **weeping willows, Southern
+   live oaks hung with moss, and great flowing trees with a Japanese twist**, sculptural sweeping branches,
+   layered canopies, moss on the stone, the canals running under them like tunnels of green and grey. The
+   neighbourhood is knit together by **little centralised villages**: small clusters at canal junctions, a few
+   docks and sunken shops and a brazier, each serving its own reach of canals, rather than one great village.
+   Flat Rock Village is the largest of them. The Fairway is the one open slope.
 
 Added late 1800s:
 
