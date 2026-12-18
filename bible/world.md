@@ -163,6 +163,15 @@ is Melancholia Village, and it is the pattern:**
   places, are held water (§ Technology: held water), so you walk between two sheets of standing lake with fish in
   them; one or two rooms have the lake itself for a ceiling. From a boat you see the stair disappear under the
   water and the shop's light coming up through it.
+- **The mouth (Chazz, 2026-12-18).** The ring is broken once, for traffic: a wide main canal enters the cove from
+  the Limerock side through a tall stone gap in the ring, the shops carried over it on an arch so the ring reads
+  unbroken from the water. Inbound keeps right, outbound left, by custom; launches, water taxis and the Village's
+  own boats come and go through it all day, and at night its two gas lamps are the way home.
+- **The little canals (Chazz, 2026-12-18).** On the mountain side, behind the rim, the old village is threaded with
+  a small Venice: narrow canals coming down between the stone houses from the mountain to the cove, alongside the
+  shoulder-wide alleys, crossed by stone footbridges, with steps and iron rings at every door and sandoli and
+  skiffs tied in them. Water-alleys and stone alleys cross and recross; a boat can get to most doors, and a walker
+  to all of them. Where a canal meets the cove it passes under the rim walkway through a low arch.
 - **How it reads.** Nobody explains it. The stone is the wall's stone. The stairs are worn. The water stops at the
   threshold as if it had agreed to. This is the same silence as the boats (§ Technology: the unspoken power): the
   Gilded Age put lamps and signs on it; it did not build it.
