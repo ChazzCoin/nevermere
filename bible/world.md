@@ -113,6 +113,11 @@ never speak about. All the technological advancements exist around boat travel. 
   canal the width of a hall; the Five Points water taxis are punted by habit and powered underneath. The hulls are
   wood and the fittings are brass because that is how a boat is supposed to look here; what is under the waterline is
   not discussed, not even by the people who build it.
+- **Where it also shows: stone within water (Chazz, 2026-12-18).** The second technology is building. Each suburb's
+  main village is built *in* the water, not beside it: shops sunk below the surface with staircases that rise out
+  of the lake onto stone docks standing on the water, the docks joined by stone walkways. Laurel Park's village is
+  the pattern (§ The villages). Nobody says how stone stands in a lake or how a shop stays dry below it; it is old
+  work, older than the Gilded Age that furnished it, and the city treats it as weather.
 - **Where it does not show.** Nothing on land advertises it. The gas lamps are gas. The public lighting is fire by
   custom, not by lack. What a private house does behind its doors is its own business (so Sophie's lamp and the
   small television stand as written: resolved, 2026-12-17, see notes/inconsistencies.md).
@@ -121,6 +126,34 @@ never speak about. All the technological advancements exist around boat travel. 
   where it comes from. A reader who wonders is meant to keep wondering; the source of the power is Book-of-Alignment
   negative space and is not to be explained in any book without Chazz's ruling.
 - Visual rules for the boats: `visual/boats.md`.
+
+## The villages: stone within water (Chazz, 2026-12-18: canon)
+
+*"The other technological part is their architectural design and building with stone within water. The main
+villages of each suburb: Laurel Park's is a giant circular cove, surrounded around the edge with wall/mountain and
+shops and a walkway, while the centre water area does a combination of underwater shops that have staircases that
+emerge from the water onto stone docks on top of the water, all connected by walkways."*
+
+Every suburb has a main village, and every village is built in the water in the same unspoken way. **Laurel Park's
+is Melancholia Village, and it is the pattern:**
+
+- **The rim.** A great circle of still water closed by the wall on one side and the mountain on the other. Against
+  them, cut into and built out of the same grey stone, the old village: the shoulder-wide alleys where the roofs
+  nearly meet (p1/07), shops with deep-set windows, a continuous stone walkway at the water's edge with iron rings
+  and steps down to boats, gas lamps on brackets. Cafe Mondamin's slough opens off the rim.
+- **The centre.** Out on the water, stone docks stand on the lake like islands, each a few yards across, joined to
+  each other and to the rim by narrow stone walkways a step above the surface, with no rails or low ones. From the
+  middle of each dock a stone staircase goes down into the water and keeps going: below the surface is a shop,
+  dry, lit by fire, its windows looking out into the lake. From a boat you see the stair disappear under the
+  water and the shop's light coming up through it.
+- **How it reads.** Nobody explains it. The stone is the wall's stone. The stairs are worn. The water stops at the
+  threshold as if it had agreed to. This is the same silence as the boats (§ Technology: the unspoken power): the
+  Gilded Age put lamps and signs on it; it did not build it.
+- **The other villages** follow the pattern at their own scale: Flat Rock Village, the village at Five Points (the
+  whole downtown is water streets), and the rest. Their particular shapes are open (CANON? for Chazz).
+- **Open (CANON?):** whether the cove has a name of its own besides Melancholia Village; how many centre docks;
+  whether any house (not shop) is below the water; how the sunken shops are lit (working: fire, like everything).
+- Visual rules: `visual/places/melancholia-village.md`.
 
 ## The seven suburbs
 
@@ -163,10 +196,12 @@ node is consistent with that.
 
 ## Other named places
 
-- **Melancholia Village** — inside Laurel Park. Stone alleys. The
-  village's **Cafe Mondamin** sits on the water in a secluded slough; a
-  stairwell from the canal lets boaters dock and climb to a deck just
-  above the surface. *(Not the same as The Rock Cafe in English Rock.)*
+- **Melancholia Village** — inside Laurel Park; the suburb's main village, built as a **giant circular cove**
+  (Chazz, 2026-12-18; § The villages). Around the rim, against the wall and the mountain, the stone alleys and
+  shops and a walkway; in the centre water, sunken shops whose staircases rise out of the lake onto stone docks,
+  all joined by walkways. The village's **Cafe Mondamin** sits on the water in a secluded slough off the rim; a
+  stairwell from the canal lets boaters dock and climb to a deck just above the surface. *(Not the same as The Rock
+  Cafe in English Rock.)*
 - **English Rock / English Lane** — inside Laurel Park. Coffee at **The
   Rock Cafe** ("the best coffee on the water"), built into the rock side.
 - **Cherokee Bend** — within Laurel Park; a gathering spot.

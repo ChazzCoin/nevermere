@@ -1,13 +1,22 @@
-# Melancholia Village and Cafe Mondamin
+# Melancholia Village: the circular cove, and Cafe Mondamin
 
-**Canon.** Inside Laurel Park, the oldest corner; stone alleys where the houses lean so close the snow on the roofs
-meets in the middle and the alley goes blue at noon; Cafe Mondamin on the water in a secluded slough, a stairwell from
-the canal to a deck a yard above the surface; a brazier in winter, pine, church to the old people; an iron ring; the
-slough a pewter tongue at a quarter to five (bible/world.md:142-145; p1/07). The Village and the wall share the stone
-(bible/objects.md:83).
+**Canon (Chazz, 2026-12-18; bible/world.md § The villages).** Laurel Park's main village is a giant circular cove.
+The rim, against the wall and the mountain: the old stone village, shoulder-wide alleys where the snow on facing
+roofs nearly meets (p1/07), shops with deep-set windows, a continuous stone walkway at the water's edge, steps and
+iron rings, gas lamps on brackets; Cafe Mondamin's slough opens off the rim (deck a yard above the water, brazier,
+iron ring). The centre water: stone docks standing on the lake, joined by narrow stone walkways a step above the
+surface; from each dock a stone staircase goes down into the water to a dry, fire-lit shop below, its windows
+looking out into the lake. The stone is the wall's stone (objects.md:83).
 
-**Look.** Pre-Gilded stone furnished in the 1880s: carriage lamps, brass numerals, a painted wooden sign in Victorian
-lettering. No signage otherwise. The wall rises close behind the roofs.
+**Look.** From above: a ring of lamplit stone under the wall, a black disc of water, and across it a lace of pale
+walkways and small square docks, each with a warm glow under the water beside it. From a boat: the stair going
+down under the surface and the light coming up through the water; people descending with their coats on. Below:
+a vaulted stone room, lanterns and candles, a shopkeeper, a window of thick glass with the dark lake outside it
+and the keel of a boat passing over. Winter: snow on the walkways, the water black, every shop a submerged lamp.
 
-**Choices.** The sign; lamplight in deep-set windows. **Open.** Nothing the cadence rules touch: the Village is
-Nevermere's, not Melancholia's.
+**Choices (reversible).** Docks a few yards square; walkways without rails; shop windows of thick greenish glass;
+roughly a dozen centre docks; the cove perhaps four hundred yards across. **Open.** Its own name; whether anything
+but shops is below the water; the other suburbs' villages.
+
+**Prompts.** `../prompts/melancholia-village.md` (the slough and Mondamin), `../prompts/village-cove-from-above.md`,
+`../prompts/village-cove-stair.md`, `../prompts/village-cove-underwater-shop.md`.
