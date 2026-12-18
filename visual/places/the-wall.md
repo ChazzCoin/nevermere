@@ -10,5 +10,8 @@ Sophie: the same stone went round the other place, the same hundred feet; it sme
 **Look.** Grey, dry, unornamented, older than every style in the register; nothing attached to it; the Gilded Age
 built up to it and stopped. In every picture it closes the view and vanishes into fog at the top or the end.
 
-**Choices.** None allowed: the wall takes no decoration, no glyphs on the page, no gate ornament. **Open.** The passage
+**At the Village cove (Chazz 2026-12-18):** the ring of shops runs along the foot of the wall too, built against and
+partly into it, the wall rising plain above their roofs; this is the one place anything stands against the wall.
+
+**Choices.** None allowed otherwise: the wall takes no decoration, no glyphs on the page, no gate ornament. **Open.** The passage
 and the landing (CANON? in Book 1).

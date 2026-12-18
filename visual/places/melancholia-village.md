@@ -8,6 +8,10 @@ iron ring). The centre water: stone docks standing on the lake, joined by narrow
 surface; from each dock a stone staircase goes down into the water to a dry, fire-lit shop below, its windows
 looking out into the lake. The stone is the wall's stone (objects.md:83).
 
+**Amended 2026-12-18:** shops wrap the full ring including the wall side (built into the wall's foot); the centre is
+dense, dozens of docks, a central square-dock with well-head and bell, stalls, moored boats, music; held water forms
+walls between sunken shops and, in a room or two, the ceiling.
+
 **Look.** From above: a ring of lamplit stone under the wall, a black disc of water, and across it a lace of pale
 walkways and small square docks, each with a warm glow under the water beside it. From a boat: the stair going
 down under the surface and the light coming up through the water; people descending with their coats on. Below:

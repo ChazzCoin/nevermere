@@ -120,6 +120,14 @@ never speak about. All the technological advancements exist around boat travel. 
   of the lake onto stone docks standing on the water, the docks joined by stone walkways. Laurel Park's village is
   the pattern (§ The villages). Nobody says how stone stands in a lake or how a shop stays dry below it; it is old
   work, older than the Gilded Age that furnished it, and the city treats it as weather.
+- **Held water (Chazz, 2026-12-18).** The water itself defies physics at times, and this is the deepest layer of the
+  unspoken work. In specific places, and only there, water stands where it is told: a **wall of water** closing a
+  passage like a curtain you can see through and step through dry; a **ceiling of water**, the underside of the lake
+  held flat and still above a room, with boats passing over it; a **threshold** where a staircase goes down through
+  the surface and the surface does not follow. These are built into particular spaces and transitions (a shop's
+  door, the join between two sunken rooms, a slip's mouth) and never wander. Nobody controls them in view of
+  anyone; they are simply there, old, and not discussed. The prose rule holds: narrators notice that the water
+  stood, never how.
 - **Where it does not show.** Nothing on land advertises it. The gas lamps are gas. The public lighting is fire by
   custom, not by lack. What a private house does behind its doors is its own business (so Sophie's lamp and the
   small television stand as written: resolved, 2026-12-17, see notes/inconsistencies.md).
@@ -139,14 +147,21 @@ emerge from the water onto stone docks on top of the water, all connected by wal
 Every suburb has a main village, and every village is built in the water in the same unspoken way. **Laurel Park's
 is Melancholia Village, and it is the pattern:**
 
-- **The rim.** A great circle of still water closed by the wall on one side and the mountain on the other. Against
-  them, cut into and built out of the same grey stone, the old village: the shoulder-wide alleys where the roofs
-  nearly meet (p1/07), shops with deep-set windows, a continuous stone walkway at the water's edge with iron rings
-  and steps down to boats, gas lamps on brackets. Cafe Mondamin's slough opens off the rim.
-- **The centre.** Out on the water, stone docks stand on the lake like islands, each a few yards across, joined to
-  each other and to the rim by narrow stone walkways a step above the surface, with no rails or low ones. From the
-  middle of each dock a stone staircase goes down into the water and keeps going: below the surface is a shop,
-  dry, lit by fire, its windows looking out into the lake. From a boat you see the stair disappear under the
+- **The rim.** A great circle of still water closed by the wall on one side and the mountain on the other. The
+  shops **wrap the whole ring without a break** (Chazz, 2026-12-18), including the wall side: there they are built
+  against and partly into the foot of the wall, two and three storeys of the same grey stone, the wall rising plain
+  above their roofs. Behind them on the mountain side, the shoulder-wide alleys where the roofs nearly meet
+  (p1/07). A continuous stone walkway runs the full circle at the water's edge with iron rings, steps down to boats,
+  gas lamps on brackets, braziers. Cafe Mondamin's slough opens off the rim.
+- **The centre.** Out on the water, stone docks stand on the lake like islands, joined to each other and to the rim
+  by stone walkways a step above the surface. It is busy (Chazz, 2026-12-18: "more going on"): dozens of docks of
+  different sizes, a larger central one that is the village square with a well-head, braziers and a bell; market
+  stalls under canvas on the walkways; boats moored two deep at the dock edges; music from somewhere; children on
+  the walkways; shopkeepers calling across the water. From the middle of each dock a stone staircase goes down into
+  the water and keeps going: below the surface is a shop, dry, lit by fire, its windows looking out into the lake.
+  Some docks carry a shop above as well as below. Between neighbouring sunken shops run passages whose walls, in
+  places, are held water (§ Technology: held water), so you walk between two sheets of standing lake with fish in
+  them; one or two rooms have the lake itself for a ceiling. From a boat you see the stair disappear under the
   water and the shop's light coming up through it.
 - **How it reads.** Nobody explains it. The stone is the wall's stone. The stairs are worn. The water stops at the
   threshold as if it had agreed to. This is the same silence as the boats (§ Technology: the unspoken power): the
