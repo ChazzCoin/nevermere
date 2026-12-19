@@ -41,6 +41,17 @@ there's some changes I want to make." This file is the working list; decisions g
 5. **Melancholia Village** in the prose is slough, stair, deck, bakery alley: all on the rim of the new cove; nothing in Book 1 contradicts the cove, but no scene yet sees the centre docks. A natural place to add one is Dec 2 or Dec 6 at Mondamin (look out across the cove) if Chazz wants the cove on the page in Book 1.
 6. **The house's year**: no verified build year in the prose; world.md says Hillside Manor is the first home built in Laurel Park (founded 1888). Rule a year or keep it blank on the Trust plate on purpose.
 
+## Change 1 (Chazz, 2026-12-19): establishing shots; Episode 1 as the foundation
+Done in draft (commit of 2026-12-19): the cold open now places the reader (the lake, the city of stone lit by fire,
+the Step at the north end where the wall meets the mountain, the Park seen from it); a new section **The Way Home**
+runs the dinghy from the Reader's Path landing along the wall's foot, past the first gas lamp, the stone houses and
+their water doors, a silent launch, the mouth of the Village cove, down the Limerock past the school and Vestavia, to
+his own water and the house; the dock scene adds the Park's Sunday-night dock life and the house seen from the water.
+Two CANON? placements for Chazz: the Step/Cup at the north end inside the wall with a landing below the Path; the
+Village cove's mouth off the Limerock between the north end and school water. Rule written as narration-rules § 5-7.
+Ledger rank 1 ("hold the full exterior until Dec 3") is overridden by Chazz's instruction for a house description at
+the dock; Dec 3 keeps the daylight whole-house view.
+
 ## What I need from Chazz
 The ledger proposes; it does not decide. Chazz said he has changes to make. Pending his list, nothing in the
 manuscript has been edited. When he gives the changes, each becomes a ruling (R1-rulings continues at 135) and a

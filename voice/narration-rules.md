@@ -47,3 +47,25 @@ later re-explanations; (d) strip narrating-the-narration lines. Prose counts may
 episode. Nothing in `bible/` or `characters/` changes.
 
 > Sentence level: `voice/sentence-shapes.md` binds every narrator (Chazz, 2026-12-10): no recurring construction becomes the cadence; caps per 1,000 words checked by `tools/shapes.py`.
+
+## Establishing shots (Chazz, 2026-12-19: canon for every book)
+
+> "Adding a more descriptive visual understanding of major locations and establishing shots. Think about how *The
+> Great Gatsby* describes a new place, giving the reader a sensory understanding of what Clay is doing. We need to
+> find ways to give a visual, audio, feeling, smell, colors, all from quick lines that embody multiple senses at
+> once that readers just get."
+
+5. **Every major location gets an establishing shot the first time the narrator arrives at it.** Not an
+   inventory: a few quick lines that carry two or three senses at once (the lamp's flame and the snow falling
+   through its light and the coal-gas smell under it), placed where the narrator is doing something (tying up,
+   slowing the boat, coming over a lip), so the place arrives with the action. One paragraph, at most two; then the
+   scene moves. The ledger (`notes/location-ledger-digest.md`) says which places and when.
+6. **Episode 1 is the foundation.** The cold open places the reader (where the Step is, what Laurel Park looks like
+   from it); the run home is the tour (the wall, the first lamp, the stone houses and their water doors, the Village
+   cove, the Limerock, the school and Vestavia, his own water); the dock gives the house and the social life of the
+   Park. Every later episode and book builds on that picture and does not repeat it; a return to a place gets one
+   recognisable detail, not the shot again.
+7. **Sense lines, not sense lists.** Clay's nose is the natural lead (he sniffs), but a line should fuse senses
+   rather than tick them: *the plash of a punt pole in a side canal*, *the cold itself has a smell in this town,
+   iron and pine*. Colour is rare and so means something (the orange of fire on grey stone; the one red window).
+   The visual register (`bible/world.md § Visual register`) supplies the materials; the line supplies the moment.

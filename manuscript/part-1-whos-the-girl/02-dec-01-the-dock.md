@@ -23,12 +23,31 @@ boats coming in one after another out of the cold — that is the
 Nevermere I would die for. Whatever else this notebook has to put
 down, I knew what I had.
 
+You should understand that a dock here is not where you keep a boat.
+The boat lives under the house. The dock is where you live. Laurel
+Park has no streets to stand on, so on a Sunday night the docks are
+the town's front porches and its bars and its church steps all at
+once, and from ours you could hear the others: a fire snapping on
+the Snyders' side of the cove, somebody's radio turned low, a girl
+laughing two docks up and a boy telling her to keep it down, a guitar
+somewhere toward the Taylors' that was not in tune and was not
+trying to be. Boats go dock to dock all night. You hear a lantern
+coming before you see it, the knock of a hull against stone, boots
+on granite, a name called across the water and answered. Laurel
+Park on a Sunday, then: Fire and stone and water and voices, and
+the cold holding all of it still enough to carry.
+
 ---
 
 I came in on the dinghy.
 
 I cut the engine fifty feet out and let her drift the last of it,
-as Pete taught me when we were thirteen. The water at our
+as Pete taught me when we were thirteen. From the water the house
+is above you and the fire is level with you, and that is the right
+order: the tower and the lit balcony up the bank behind, the open
+water door with its slice of lamplight under the porch, and the fire
+on the dock throwing the faces of my friends up orange against all
+that stone. The water at our
 canal that night was glass — the black-glass surface a
 canal gets in December under a windless sky, where the fire on
 the dock leaves a yellow streak on the water clear out to
