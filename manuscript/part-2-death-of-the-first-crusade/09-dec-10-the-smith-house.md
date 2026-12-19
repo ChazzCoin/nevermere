@@ -220,7 +220,7 @@ them, and looked at the water, which is what Ron does.
 
 Rachel, last, at ten, in Matt's own boat, which somebody had run
 back for her from my dock, and I asked nobody who. She came up the
-bank with her arms crossed and her father's canvas coat on and she
+bank with her arms crossed and her father's brown wool coat on and she
 did not look at me and she did not look at Lamar, and she went to
 Matt, and held him, and said something into his shoulder that made
 him nod.

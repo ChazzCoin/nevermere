@@ -24,7 +24,7 @@ It was Rachel.
 
 ---
 
-Rachel Snyder, at my mother's table, in her father's canvas coat,
+Rachel Snyder, at my mother's table, in her father's brown wool coat,
 with both hands around a cup of coffee she had made in my kitchen
 and had not drunk, and Page Pinker's shape outside the window on the
 dock behind her where she had put herself to see the way in.

@@ -287,7 +287,7 @@ brace for her to arrive before she has. The kitchen heard it too.
 Mrs. Zanaty's spoon stopped.
 
 She came in dressed. Not in what she had slept in, if she had
-slept; dressed to go out. Boots. Her father's old canvas coat that
+slept; dressed to go out. Boots. Her father's old brown wool coat that
 she has worn to every cold thing since she was fifteen. Her hair
 pulled back wet. Her face was the color a face goes when it has
 been crying for six hours and has finished, and her eyes were dry,

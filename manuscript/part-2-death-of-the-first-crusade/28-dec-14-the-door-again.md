@@ -12,7 +12,7 @@ going to close something.
 Rachel would not stay in the boat. I tied the Fon Brun at the Captive
 Mind's slip under the house at two in the morning with a Pinker launch
 behind us and said, "Wait here," and Rachel Snyder got out of my boat
-in her mother's black dress and her father's canvas coat and said,
+in her mother's black dress and her father's brown wool coat and said,
 "No," and went up the boathouse steps ahead of me, and the house did
 not take a hallway from her, though it takes one from me every time.
 
