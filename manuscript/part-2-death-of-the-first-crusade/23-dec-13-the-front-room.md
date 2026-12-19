@@ -39,6 +39,31 @@ knew was looking at the fire.
 
 We had it like that for about forty minutes.
 
+Once, in the forty, she spoke. Not to the room. To me, without
+turning from the fire.
+
+"Have you read it."
+
+I knew what she meant. How she knew, I could not have told you,
+and I let that go unasked as well. A folder with a name on the tab, in the back
+pocket of my father's bag, nine days unopened.
+
+"No."
+
+"You should. Before —" and she stopped, because of my face, I
+think, which had done what I am good at and then had not.
+
+"Don't," I said.
+
+She looked back at the fire. She did not say *before what*. She
+did not say anything else for the rest of the forty minutes, and I
+have thought since that she had carried something up my bank that
+afternoon besides herself, and set it down at that fire, and did not
+pick it up again. I did not know that then. I knew that a girl I had
+carried had said *read it* and I had said *don't* in my mother's
+front room, and that Rachel had heard me, and had not uncrossed her
+arms.
+
 ---
 
 Huron.

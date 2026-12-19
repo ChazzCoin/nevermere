@@ -125,8 +125,9 @@ and the stone was not the mountain. It was cut. It was *the* wall,
 and I had come at it from inside, in the dark, through the trees,
 and hit it with my palm like a blind man hitting a door.
 
-I stood there with my hand on it. At the Step, where it runs close
-to the Cup, the wall smells of iron. Here it smelled of nothing.
+I stood there with my hand on it. At the Step the iron off the Cup
+gets into everything and you would swear it was the wall. Here it
+smelled of nothing.
 Cold stone and pine. I put my nose to it anyway, once, in the dark,
 because you verify a thing or you are only guessing, and it was
 nothing. The iron is not the stone's, I think. The iron is

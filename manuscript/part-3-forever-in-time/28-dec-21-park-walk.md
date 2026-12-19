@@ -137,7 +137,11 @@ past the small girl in the buttoned coat at his shoulder as if she
 were a post, and I knew what the trick was called and who had taught
 it to her and in what city. Once, at the Snyder dock, she looked up
 at me looking at them not look at her. The short one. She knew I
-knew. The whole of our conversation on the Walk.
+knew. The whole of our conversation on the Walk, because the other
+conversation, the one from the porch, was still open, and she was
+letting it be, a mile under lanterns at my shoulder with the inch
+still in it, and did not once look at me to see which way I was
+going to close it.
 
 ---
 
@@ -240,11 +244,15 @@ Fake had hold of Billy Pond's wrist and Billy was letting him.
 
 The light went. Not the lanterns. The last of it off the top of the
 wall, so that the column of small lights was all there was of the
-stone, and I turned round, and she was already looking at me.
+stone, and I turned round, and she was already looking at me, and not
+asking.
 
-"Now," she said.
+"Now," I said.
 
-Not *tomorrow*. Not *tonight*. Now.
+Not *tomorrow*. Not *tonight*. Not hers. Mine. I had had the fact
+since the morning and the mile to carry it, and the inch closed on
+that word, and I watched her hear that it was mine and not hers, and
+she said nothing at all, the most I have ever seen her say.
 
 I did not say anything to the others. Pete looked at the two of us
 and said, "Boats," to nobody, which is what he says, and the Fon

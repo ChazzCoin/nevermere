@@ -190,8 +190,17 @@ She saw me looking back at it from the wheel.
 She came and stood against my back as she had in the channel,
 and put her chin on my shoulder, and looked at Hillside Manor with
 me as we came out through the mouth of our water. The sun was full
-on it. The stone was the color of a biscuit. Every window had the
-canal in it.
+on it. The stone was the color of a biscuit, two and a half stories
+of it up the bank with the snow going off the slate in the sun, the
+round tower on the corner with its cone white, the arched porch deep
+enough to keep a boat dry, the balcony outside my room with its thin
+iron rail and the glass behind it throwing the lake back, and under
+all of it, at the water, the arch and the timber door standing open
+on the dark of the slip we had just come out of, with the lamp still
+burning in there in the daytime because nobody had thought to put it
+out. Smoke straight up off two chimneys. The dock running out from
+the foot of it, forty feet of granite with the basket cold at the
+end. Every window had the canal in it.
 
 "It's just a house, Clay," she said. "Today it's just a house. Let
 it be a house for one day."

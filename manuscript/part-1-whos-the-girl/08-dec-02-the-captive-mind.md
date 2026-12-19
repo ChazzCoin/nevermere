@@ -14,7 +14,7 @@ Under the roofline is a boathouse door that looks like every other boathouse doo
 
 Inside the boathouse the canal keeps going. The water runs under the house, a stone channel forty feet long, lit by lamps in iron cages, with slips cut into either wall and a brass plate over each slip with a suburb on it. At the end, under the lowest lamp, is the one with no suburb. Mine. My father tied up in it. His father tied up in it before the plates were brass.
 
-I brought the dinghy in at idle. The engine echoed off the stone, an engine in a church, so I shut it off early and let her drift the rest. The water was so still the drift took a full minute. Then I went up.
+I brought the dinghy in at idle. The engine echoed off the stone, an engine in a church, so I shut it off early and let her drift the rest, Pete's trick, which works in a church. The water was so still the drift took a full minute. Then I went up.
 
 ---
 

@@ -67,8 +67,8 @@ Laurel Park keeps a shelf of water above itself. The canals, the coves, my own w
 Limerock all sit at the lake's level, the same as the other six
 suburbs; you can run a boat from my dock to Flat Rock without ever
 climbing a foot. But at the south end of the Park, where the ground
-comes up toward the wall, there is a high pool — fed by the Cup's
-outflow and the quarry streams, held thirty feet above the canals —
+comes up toward the wall, there is a high pool — fed by the quarry
+streams and the warm springs under that ground, held thirty feet above the canals —
 and the pool is held by the dam: a long curve of cut granite, maybe
 three hundred feet across. On the pool side it is quiet water with
 a stone lip you can sit on. On the other side it is a drop of thirty

@@ -131,7 +131,9 @@ and she stood there a breath longer than she had to, and I
 understood she was giving me the nothing on purpose, so that I would
 have it in a column. I have it.
 
-Then I walked up and stood beside her. The preposition. Her shoulder
+Then I walked up and stood beside her, with the morning's fact in my
+pocket where my hands were, having had the whole day to not. The
+preposition. Her shoulder
 an inch off mine, Friday's inch at the front of a grave, and
 neither of us touched the door, and we stood there with
 our hands at our sides.
@@ -157,7 +159,8 @@ my hand.
 
 Once, and then put away. The door opened on Alignment. It is not a
 thing you have. It is a thing two people are, standing a yard off a
-wall, and the wall knows.
+wall with the worst of each other told and walked up anyway; the
+wall does not decide it. The wall reads it.
 
 The seams went grey, the lake at six in the morning, and the face of
 it went in and broke along the lines and folded back into the mountain,

@@ -252,7 +252,12 @@ coat across my knees and the line drawn, and I looked at the girl
 asleep on my mother's couch who had said *he said you would* and had
 not said who, and I understood that she had known the line before I
 drew it, and that she had let me draw it myself, and that this was
-going to be how it was with her.
+going to be how it was with her. It had not always been going to be; I
+understand that now. She had tried the other way once, that afternoon, three
+words to the fire, and watched what they did to my face, and she had
+put that way down, as she puts things down, for good. I drew the line
+because she had stopped drawing it for me. I did not thank her for
+either.
 
 <!-- CANON? The Van Buuren realization (beat-out: "that night Clay realizes Hark and Van Buuren are the same man"; supporting.md:46-49) rendered through Clay's nose, as the spine offers (Hark's gift memory, Clay's smell): the stone smell from Mr. Panorama's room on the coat where the grey man gripped it. The name Van Buuren is not on the page; Clay knows the face and the man, not the Abyss alias. -->
 

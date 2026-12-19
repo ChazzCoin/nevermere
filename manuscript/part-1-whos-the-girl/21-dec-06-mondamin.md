@@ -244,6 +244,19 @@ speaking to any of us this week."
 "Hm," Sophie said, and drank, and that was the whole of her
 opinion on Lamar Artare, then and for a long time after.
 
+"Count them home," she said.
+
+"Count them."
+
+"You count everything else. Not the men. They're the show. Count
+your people, and count them when you get back to your dock
+tonight, not when they come. Anybody can count a dock at six."
+
+"They're protected," I said. "The Board said so. Three
+sentences."
+
+"Then it won't cost you anything," Sophie said.
+
 ---
 
 "The Ball's tomorrow," I said.

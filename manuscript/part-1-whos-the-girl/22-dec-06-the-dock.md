@@ -97,7 +97,7 @@ I took it as me. I was the President, and he had been at my fire alone on Sunday
 news, and I had said I would go back to him, and had not, and I
 read a boy at the end of my dock looking at me as a boy at the end
 of my dock looking at me. I raised a hand. He raised one back. It
-was the hand you raise to a car.
+was the hand you raise to a boat you do not know.
 
 Lamar had her back to him the whole time he was on that dock. I
 saw nothing in it. A girl stands where the fire is warm.
@@ -272,7 +272,9 @@ We loaded. Nine on the pontoon: me, Lamar, Pete, Rachel, Matt at
 the wheel, Kennedy, Fake, Ron, Whitney. Arcadia would follow in
 the cat with Dev; he said so, from the house end, and it was all
 he said on my dock that night. I counted us as we went
-aboard. Nine.
+aboard, because a girl had told me that afternoon to count us
+home and I meant to have the first number ready for the second.
+Nine.
 
 Lamar stood at the rail beside me with her hand in my coat pocket,
 which she had not done since the alleys on Tuesday, and the pontoon

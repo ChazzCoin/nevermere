@@ -82,8 +82,8 @@ mouth.
 In the pause, Juztin came up the dock backward dragging a man by the
 collar, one of theirs, who had come over the gunwale of the lead boat
 onto my stone when the light was on it and had been met there. He
-dragged him up the bank to the boathouse door and left him on the
-gravel face down, and Huron turned him over with his boot, and I had
+dragged him up the bank and left him on the gravel below the side
+door face down, and Huron turned him over with his boot, and I had
 come out the side door to the top of the bank, and I looked down.
 
 Dark clothes. The same dark as Monday's boats. But across the chest

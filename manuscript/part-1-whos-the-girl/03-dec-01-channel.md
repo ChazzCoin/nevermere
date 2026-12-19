@@ -13,8 +13,7 @@ back. Then the willows took him.
 
 ---
 
-The Fon Brun is a stupid boat to run three hundred yards of canal
-in. My father would have said so. She is built for the open lake and the
+The Fon Brun is a stupid boat to creep a canal in. My father would have said so. She is built for the open lake and the
 deep water and a night you want a cabin and a place to be
 warm on; she is not built for creeping the Limerock at idle. But there
 were six of us and the cold had teeth by then. So we crept.
@@ -59,12 +58,11 @@ allowed to keep.
 
 ---
 
-The Limerock in December, under snow, at idle. The willows come down
-over the water from both banks and meet in the middle, so that you
-go under them into a roof, except the roof is alive
-and bare and holding the snow, and the canal underneath had gone to
-black glass, and the cabin light laid a long yellow room out ahead
-of us on the water that we kept driving into and never reached.
+The Limerock in December, under snow, at idle. I gave you the
+willows coming home. Going out under them in the Fon Brun you get
+one thing more: the cabin light lays a long yellow room out ahead of
+you on the black glass of the canal, and you drive into it and never
+reach it.
 
 Lamar had come up from the cabin with a blanket off my father's
 chair around her shoulders. She stood in the doorway of the light
@@ -130,9 +128,8 @@ the most beautiful water God ever put in a mountain.
 ---
 
 We came up on the last of it too soon. You always do. The willows
-thin where the Limerock opens back into my family's water, and the
-house stood up the bank with the one light I had left on myself,
-and leaving the willows was the last thing I wanted. I have wanted to leave a
+thinned, our water, the house, the one light, and leaving the willows
+was the last thing I wanted. I have wanted to leave a
 great many places in my life. This was not one of them.
 
 She kissed the side of my jaw and went in ahead of me. She does
@@ -140,7 +137,10 @@ not like to watch me tie up — she says I make a ceremony of it, and
 she is right, I do. So she went up the bank toward the house and
 the one light, and I stayed out on the water a minute longer with
 the engine off and the willows behind me full of snow, and I let
-the cold have me for as long as I could stand it.
+the cold have me for as long as I could stand it. Then I took her in
+under the house at idle, through the arch, and put her on her lift in
+the lamplight, and made the ceremony of the lines with nobody
+watching.
 
 Then I went up.
 

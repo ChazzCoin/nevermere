@@ -255,6 +255,32 @@ she knew. I don't know when. I know she wrote you a letter and I
 know what week. That's all I know about her and it's all I'm going
 to say."
 
+She said one thing more, and I had not pulled for it, and I want
+that on the page: she gave it.
+
+"I knew what she was the first day she walked into a room. Not who.
+What. She looked at the room and not at anyone in it. I'd
+seen it before, in the other city, on people who were sent. I was
+fourteen and I knew, and I sat at the back and said nothing, and I
+said nothing for three years and a half while she slept against you,
+because the old man said you had to come to it yourself and because
+I was afraid of what would happen to the plan if you didn't, and I
+chose the plan. I'm telling you because you would never ask it, and
+because you should have it before tonight, and because if you get up
+off this loveseat and go down to your boat I will understand that
+better than you think."
+
+I got up. Not to the boat. To the rail, with my back to her, and I
+stood there with the sun on the lake and the knife gone off it and
+the fact she had handed me in both hands, saying nothing for a time
+I did not count. Three years and a half. The back of
+every room. I had trusted her silence more than anything
+on this water, and it had cost me Lamar Artare, and it had also
+kept me alive when nothing else would have, and both
+of those were true on the rail at once and neither one cancelled the
+other. I did not forgive her there. I did not leave. I sat back down,
+not as close, and she saw the inch and did not close it.
+
 I let it stand. I said what I have to say about Lamar Artare with
 the voice I had on the twentieth, and I am not using it on the
 twenty-first. On the twenty-first I had been told that the girl who
@@ -325,9 +351,16 @@ for the second time, and I'd have waited the rest of it."
 "I don't know. I was told the word for it and I've never seen it.
 Nobody has. The first one opens for you. The second one opens for
 *us*, and there's never been an us, so it's never opened." The
-choosing pause. "Tonight. After the Walk. They built the first one so
-you'd know you were real. They built the second one for both of us,
-so we'd know *why*."
+choosing pause. "They built the first one so you'd know you were
+real. They built the second one for both of us, so we'd know *why*.
+I'm not asking you to it, Clay. Not after what I just gave you. If
+you come, come after the Walk. If you don't, it stays a wall, and I
+will have told you the truth and kept a wall, and I can live in that
+city. I've lived in worse."
+
+She did not say *tonight*. She had said it the day before, on the
+Fairway, when I did not have the fact. She would not say it now that
+I did.
 
 ---
 

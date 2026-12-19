@@ -226,9 +226,10 @@ slept as I had not slept since the fall.
 That is Friday, Joel. The cafe in daylight. The dock. The game.
 The island.
 
-We won. I was happy. A girl in a cafe told me to stop keeping
-score and I did not. A girl on a rock told me I was good and I
-believed her.
+We won. I was happy. A girl in a cafe told me to count us home
+and I counted us out, and I have not forgiven myself the
+difference. A girl on a rock told me I was good and I believed
+her.
 
 Saturday is the Ball.
 
