@@ -30,7 +30,7 @@ Everything cited in the table above is canon; everything here is a Choice the re
 | Clay | dark brown hair a little too long, uncombed; grey-green eyes; lean; face kept blank, eyes counting; leaning in to smell, not chin up |
 | Lamar | pale blonde hair up in a pencil; pale blue-grey eyes; Clay's grey fleece under a man's coat; nothing at the throat |
 | Sophie | CONFIRMED (Chazz 2026-12-19): v3b, the sill. A young woman of seventeen going on eighteen, fine features, quiet understated beauty; dark hair down; eye colour unreadable; grey sweater and chain. See characters/sophie-laswell.md § Look |
-| Rachel | dark auburn hair pulled back; dark brown eyes; strong brows; athlete's shoulders; her father's canvas coat; no freckles, no hair at mouth |
+| Rachel | v3 (2026-12-19, after Chazz: v2 lost her, v1/poster face is right): dark auburn hair pulled back and coming loose; dark brown eyes; strong brows; freckles; athlete's shoulders; direct fierce look held still; her father's canvas coat, arms crossed; no hair at the mouth. Two framings, 03a close and 03b dock |
 | Pete | six-three (canon); light brown hair cut short; hazel eyes; warmth in the eyes not a grin; worn wool coat, boots, the green range bucket |
 | Matt | bald (canon); brows kept; dark eyes; square jaw; charcoal fleece and shorts in snow |
 | Ron | dark brown hair short at the sides; brown eyes; long lean build; navy wool coat; wired earphones |
