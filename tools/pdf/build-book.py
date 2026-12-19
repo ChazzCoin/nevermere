@@ -136,11 +136,20 @@ else:
         toc.append(('ch',WORDS[i],ct))
         if i in PLATES[N]: chapters.append(plate_html(PLATES[N][i]))
         chapters.append(chapter(f'<p class="chnum">{WORDS[i]}</p><h2>{html.escape(ct)}</h2>',finish(body_md(t))))
+def _version(n):
+    v=os.environ.get('NEVERMERE_VERSION')
+    if v: return v
+    r=subprocess.run(['git','-C',str(WT),'describe','--tags','--match',f'book{n}-draft-*'],capture_output=True,text=True).stdout.strip()
+    if not r: return 'untagged'
+    m=re.match(rf'book{n}-draft-(\S+?)(?:-(\d+)-g[0-9a-f]+)?$',r)
+    if not m: return r
+    return f'Draft {m.group(1)}'+(f' +{m.group(2)}' if m.group(2) else '')
+import datetime; version=_version(N); built=datetime.date.today().strftime('%B %Y')
 cover_src=pathlib.Path(os.environ.get('NEVERMERE_COVER', str(F/'covers'/f'book{N}.png'))); cover=(F/'covers'/f'book{N}-used.jpg'); subprocess.run(['sips','-s','format','jpeg','-s','formatOptions',os.environ.get('NEVERMERE_COVER_Q','82'),str(cover_src),'--out',str(cover)],capture_output=True)
 toc_html=''.join((f'<p class="tpart">{html.escape(a)}{(": "+html.escape(b)) if b else ""}</p>' if k=='part' else f'<p class="tch"><span>{html.escape(a)}</span> {html.escape(b)}</p>') for k,a,b in toc)
 front=f'''<section class="cover"><img src="{cover}"></section>
 <section class="half"><p class="series">Nevermere</p></section>
-{plate_html(PLATES[N].get(0,[]), front=True)}<section class="title"><p class="series">Nevermere</p><p class="booknum">{book}</p><h1>{html.escape(title)}</h1><p class="rule">❦</p><p class="sub">{html.escape(sub)}</p><p class="imprint">Official rough draft · December 2026</p></section>
+{plate_html(PLATES[N].get(0,[]), front=True)}<section class="title"><p class="series">Nevermere</p><p class="booknum">{book}</p><h1>{html.escape(title)}</h1><p class="rule">❦</p><p class="sub">{html.escape(sub)}</p><p class="imprint">Official rough draft · {version} · {built}</p></section>
 <section class="notice"><p>This is a working draft of <i>{html.escape(title)}</i>, {book.lower()} of <i>Nevermere</i>. The story runs from Sunday, December 1, to Sunday, December 22, 2002, in the canal city of Nevermere. Open canon questions are kept in the project's notes and do not appear in this reading copy.</p><p>Set in Hoefler Text and Didot. Cover: the register of the city, 1888.</p></section>
 <section class="toc"><p class="chnum">Contents</p>{toc_html}</section>
 '''

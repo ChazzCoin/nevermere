@@ -1,0 +1,44 @@
+# Rough draft versioning (Chazz, 2026-12-19)
+
+Every rough draft Chazz reads gets a git tag, and the PDF carries the tag on its title page and in its filename, so a
+note he writes against a draft can always be matched to the text it was written against.
+
+## Scheme
+
+`book<N>-draft-<major>.<minor>` as an annotated tag on the commit the PDF was built from.
+
+- **major** = a rough-draft pass. Draft 1 was the first full rough; Draft 2 began 2026-12-19 (new opener, Sophie
+  through-line, cover on the Manor master). A new major starts when the plan file for the pass is opened
+  (`notes/book-one-draft-2-plan.md` and its successors).
+- **minor** = a delivered revision inside the pass: each time a PDF goes to Chazz after changes, bump it. `.0` is the
+  first PDF of the pass.
+- The tag message lists what changed since the previous tag, in a few lines, so `git tag -n9` is the release history.
+- Books 2 and 3 use the same shape (`book2-draft-1.0` ...). The whole-series tag `rough-draft-v1` (2026-12-10) and
+  `book1-draft-1` (the Draft 1 freeze, 2026-12-19) are kept as they are; `book1-draft-1` is Draft 1.0 in this scheme.
+
+## How the PDF knows its version
+
+`tools/pdf/build-book.py` reads `NEVERMERE_VERSION` if set, else `git describe --tags --match 'book<N>-draft-*'`.
+An exact tag prints as `Draft 2.1`; a build past the tag prints as `Draft 2.1 +3` (three commits after it), so an
+untagged interim PDF is visibly interim. The imprint reads `Official rough draft · Draft 2.1 · December 2026`, and
+the recommended filename is `Nevermere-Book-1-Stone-of-Melancholia-draft-2.1.pdf`.
+
+## Cutting a version
+
+```
+git tag -a book1-draft-2.1 -m "Book 1 Draft 2.1: <what changed>"
+git push origin book1-draft-2.1
+NEVERMERE_MANIFEST=tools/pdf/assets-book1.py NEVERMERE_COVER=visual/covers/book1-v5a-dock-master.png \
+NEVERMERE_PLATE_PX=720 NEVERMERE_PLATE_Q=56 NEVERMERE_COVER_Q=58 \
+python3 tools/pdf/build-book.py 1 <outbox>/Nevermere-Book-1-Stone-of-Melancholia-draft-2.1.pdf
+```
+
+Tag after the last commit of the revision, before the build, so the imprint is exact.
+
+## History
+
+| tag | date | commit | what |
+|---|---|---|---|
+| rough-draft-v1 | 2026-12-10 | 8bba032 | whole-series first rough |
+| book1-draft-1 | 2026-12-19 | 4b37f6e | Book 1 Draft 1 freeze before Draft 2 began |
+| book1-draft-2.0 | 2026-12-19 | f8a8360 | new Ep 1 opener, Sophie Tracks A/B, five establishing shots, Official corpus plates, cover v5a on the Manor master |
