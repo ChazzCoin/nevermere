@@ -174,6 +174,30 @@ watching Melancholia haunt her in plain sight the entire time.
 She is the prophecy-girl. Without her, the unchosen one (Bishop)
 destroys time.
 
+## Look (canon, Chazz 2026-12-19; portrait `visual/renders/portraits/portrait-sophie-laswell-03b.png`)
+
+- Small (p1/19:22). Reads as a young woman of seventeen going on
+  eighteen, not a girl: fine, well-made features, high cheekbones
+  softened by youth, a straight nose, a small composed mouth, a clear
+  brow. Quietly beautiful without glamour; still "the cutest, not the
+  hottest", wholesome, pure.
+- Dark hair worn down and not done, straight and fine, past the
+  shoulders; a strand across the eye or temple (p1/19:23, B3 ch20).
+  Up, with boots, only from the morning of Dec 17 (p3/10:79).
+- No makeup (p1/19:24).
+- Eye colour is never named and stays unreadable on the page: people
+  "could not tell you the colour of my eyes" (B3 ch4:75-79). Dark in
+  any light. Do not give it a colour in prose or in prompts.
+- The smile lives in the eyes and goes almost before it arrives, kept
+  for about three people (p1/19:32, p1/20:110). Her eyes rest on
+  something past you (p1/20:253).
+- At home: a grey wool sweater several sizes too big, bare feet on the
+  stone floor (p1/19:22). Out: a dark coat buttoned to the chin
+  (p3/19:76, p3/27:318). A thin gold chain at the throat going under
+  the sweater; the ring on it does not show (p1/19:27, p1/26:138-142).
+- At the sill: one hand flat on the stone with the fingers spread,
+  face to the glass, humming (B3 ch2:83, 115).
+
 ## Surface presentation
 
 - Quiet. Doesn't smile often — only when around Clay.
