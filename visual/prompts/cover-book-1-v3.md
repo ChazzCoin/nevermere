@@ -1,0 +1,9 @@
+# cover-book-1-v3 (2026-12-19)
+
+New Book One cover for the official rough draft, after the Dec 19 canon: the new opener (the Reader's Path landing, the wall as the whole view, "Then the first lamp"), Sophie's confirmed face (v3b) and Rachel's (v4a); Clay still a Choice (v2). Lettering as v2.
+
+## Main prompt
+
+Book cover art, vertical, painterly photorealism, medium format film feel, heavy atmosphere, December 2002 in an 1880s gaslit stone city. Lettering: at the top in elegant Didot-style serif capitals STONE OF MELANCHOLIA, and beneath it in small spaced capitals NEVERMERE · BOOK ONE. No other words anywhere. Subject: night, snow falling, fog. Seen from low on black water, a small grey wooden dinghy with a kerosene lantern in its bow runs along the foot of an enormous ancient wall of plain grey ashlar that fills the whole left half and top of the picture and rises out of frame into fog, flat-topped, no towers, battlements, gates, windows or ornament. In the dinghy, from behind and a little to one side, a lean seventeen-year-old boy in a dark wool coat with a fur collar, snow on the fur, dark brown hair too long, one hand on the tiller, looking ahead. Ahead of him, small and far down the water, the first gas lamp: a single live flame on an iron post at the corner of a stone quay with the snow falling through its light, and beyond it, faint, the first stone houses with candles in their windows, a round tower, a water door open with firelight inside. High on the dark mountain above the wall, one tiny deep red window. The lantern, the lamp and the red window are the only colour; everything else is grey stone, black water, snow and fog. Nothing modern. No electric light, no bulbs, no white hulls, no chrome.
+
+Avoid: a castle wall, towers, battlements, gates, extra words, credits, logos, bright colour, cars, roads, bridges, modern clothes, a face shown clearly.

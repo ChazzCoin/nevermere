@@ -78,12 +78,26 @@ PLATES={
    21:[('flat-rock-the-fairway-01','The Fairway, where it ended and started.')]},
 }
 PLATES[3].pop(4)
+_man=os.environ.get('NEVERMERE_MANIFEST')
+if _man:
+    _ns={}; exec(pathlib.Path(_man).read_text(), _ns); PLATES[N]=_ns['PLATES']
 _pn=[0]
 def plate_html(items, front=False):
     out=[]
     for img,cap in items:
-        jp=F/os.environ.get('NEVERMERE_PLATES','plates')/f'{img}.jpg'
-        if not jp.exists(): continue
+        if os.path.isabs(img):
+            src=pathlib.Path(img)
+            if not src.exists(): print('MISSING PLATE', img, file=sys.stderr); continue
+            import hashlib
+            from PIL import Image, ImageOps
+            cache=F/'plates-cache'; cache.mkdir(exist_ok=True)
+            W=int(os.environ.get('NEVERMERE_PLATE_PX','760')); Q=int(os.environ.get('NEVERMERE_PLATE_Q','60'))
+            jp=cache/(hashlib.md5(f'{img}|{W}|{Q}'.encode()).hexdigest()+'.jpg')
+            if not jp.exists():
+                im=ImageOps.exif_transpose(Image.open(src)).convert('RGB'); im.thumbnail((W,W)); im.save(jp,quality=Q,optimize=True)
+        else:
+            jp=F/os.environ.get('NEVERMERE_PLATES','plates')/f'{img}.jpg'
+            if not jp.exists(): continue
         if front: label='Frontispiece'; tilt=-0.5
         else: _pn[0]+=1; label=f'Plate {_pn[0]}'; tilt=(-0.7,0.6,-0.4,0.8,-0.9,0.5)[_pn[0]%6]
         out.append(f'<section class="plate"><div class="print" style="transform:rotate({tilt}deg)"><img src="{jp}"></div><p class="platecap"><span class="platenum">{label}</span>{html.escape(cap)}</p></section>\n')
@@ -122,11 +136,11 @@ else:
         toc.append(('ch',WORDS[i],ct))
         if i in PLATES[N]: chapters.append(plate_html(PLATES[N][i]))
         chapters.append(chapter(f'<p class="chnum">{WORDS[i]}</p><h2>{html.escape(ct)}</h2>',finish(body_md(t))))
-cover=(F/'covers'/f'book{N}.jpg'); subprocess.run(['sips','-s','format','jpeg','-s','formatOptions',os.environ.get('NEVERMERE_COVER_Q','82'),str(F/'covers'/f'book{N}.png'),'--out',str(cover)],capture_output=True)
+cover_src=pathlib.Path(os.environ.get('NEVERMERE_COVER', str(F/'covers'/f'book{N}.png'))); cover=(F/'covers'/f'book{N}-used.jpg'); subprocess.run(['sips','-s','format','jpeg','-s','formatOptions',os.environ.get('NEVERMERE_COVER_Q','82'),str(cover_src),'--out',str(cover)],capture_output=True)
 toc_html=''.join((f'<p class="tpart">{html.escape(a)}{(": "+html.escape(b)) if b else ""}</p>' if k=='part' else f'<p class="tch"><span>{html.escape(a)}</span> {html.escape(b)}</p>') for k,a,b in toc)
 front=f'''<section class="cover"><img src="{cover}"></section>
 <section class="half"><p class="series">Nevermere</p></section>
-{plate_html(PLATES[N].get(0,[]), front=True)}<section class="title"><p class="series">Nevermere</p><p class="booknum">{book}</p><h1>{html.escape(title)}</h1><p class="rule">❦</p><p class="sub">{html.escape(sub)}</p><p class="imprint">Rough draft · December 2026</p></section>
+{plate_html(PLATES[N].get(0,[]), front=True)}<section class="title"><p class="series">Nevermere</p><p class="booknum">{book}</p><h1>{html.escape(title)}</h1><p class="rule">❦</p><p class="sub">{html.escape(sub)}</p><p class="imprint">Official rough draft · December 2026</p></section>
 <section class="notice"><p>This is a working draft of <i>{html.escape(title)}</i>, {book.lower()} of <i>Nevermere</i>. The story runs from Sunday, December 1, to Sunday, December 22, 2002, in the canal city of Nevermere. Open canon questions are kept in the project's notes and do not appear in this reading copy.</p><p>Set in Hoefler Text and Didot. Cover: the register of the city, 1888.</p></section>
 <section class="toc"><p class="chnum">Contents</p>{toc_html}</section>
 '''
