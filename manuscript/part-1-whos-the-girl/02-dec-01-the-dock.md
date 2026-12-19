@@ -39,13 +39,13 @@ the cold holding all of it still enough to carry.
 
 ---
 
-I came in on the dinghy.
-
 I cut the engine fifty feet out and let her drift the last of it,
-as Pete taught me when we were thirteen. From the water the house
+as Pete taught me when we were thirteen. I had been home a thousand
+nights. This is the one I remember arriving.
+
+From the water the house
 is above you and the fire is level with you, and that is the right
-order: the tower and the lit balcony up the bank behind, the open
-water door with its slice of lamplight under the porch, and the fire
+order: the tower and the lit balcony up the bank behind, then the fire
 on the dock throwing the faces of my friends up orange against all
 that stone. The water at our
 canal that night was glass — the black-glass surface a
@@ -83,7 +83,9 @@ Votolato is a sophomore, two years under the rest of us, and
 Matt's, and she keeps up with the lot of us without appearing to
 try. Six of us, no Arcadia yet.
 
-Lamar saw me first. She always saw me first.
+Lamar saw me first, while the dinghy was still twenty feet out and I
+was nothing to them but a lantern on the water. She always saw me
+first.
 
 "There he is," she said.
 
