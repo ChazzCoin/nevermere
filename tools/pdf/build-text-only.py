@@ -11,7 +11,7 @@ WORDS=['Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Te
 body=ParagraphStyle('b',fontName='Times-Roman',fontSize=11,leading=14.5,alignment=TA_JUSTIFY,spaceAfter=5)
 head=ParagraphStyle('h',fontName='Times-Roman',fontSize=14,leading=18,spaceAfter=14,spaceBefore=6)
 doc=SimpleDocTemplate(OUT,pagesize=(6*inch,9*inch),leftMargin=.65*inch,rightMargin=.65*inch,topMargin=.7*inch,bottomMargin=.7*inch,title=TITLE,author=AUTHOR,pageCompression=1)
-story=[]; ep=EP0-1; last=None
+story=[]; ep=0 if CH else EP0-1; last=None
 for f in sorted(glob.glob(D+'/*.md')):
     if f.endswith('README.md'): continue
     t=re.sub(r'<!--.*?-->','',pathlib.Path(f).read_text(),flags=re.S)
