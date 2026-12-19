@@ -29,7 +29,7 @@ Everything cited in the table above is canon; everything here is a Choice the re
 |---|---|
 | Clay | dark brown hair a little too long, uncombed; grey-green eyes; lean; face kept blank, eyes counting; leaning in to smell, not chin up |
 | Lamar | pale blonde hair up in a pencil; pale blue-grey eyes; Clay's grey fleece under a man's coat; nothing at the throat |
-| Sophie | eye colour kept dark and unreadable; straight fine hair; the grey sweater; v2 replaces v1's doe eyes |
+| Sophie | eye colour kept dark and unreadable; straight fine dark hair down; the grey sweater and chain; v3 (2026-12-19, after Chazz: v2 too young) reads as a young woman of seventeen going on eighteen with finer features and a quiet understated beauty, still 'the cutest, not the hottest'; two framings, 03a floor and 03b sill |
 | Rachel | dark auburn hair pulled back; dark brown eyes; strong brows; athlete's shoulders; her father's canvas coat; no freckles, no hair at mouth |
 | Pete | six-three (canon); light brown hair cut short; hazel eyes; warmth in the eyes not a grin; worn wool coat, boots, the green range bucket |
 | Matt | bald (canon); brows kept; dark eyes; square jaw; charcoal fleece and shorts in snow |
