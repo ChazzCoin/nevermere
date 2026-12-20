@@ -121,3 +121,30 @@ anachronisms, and nothing that contradicts a Book 1 page: Book 1 is the surface 
 cannot change what Clay saw. It can only say what it meant.
 
 > Sentence level: `voice/sentence-shapes.md` binds every narrator (Chazz, 2026-12-10): no recurring construction becomes the cadence; caps per 1,000 words checked by `tools/shapes.py`.
+
+## Checkable rules (Book 2 Draft 2, 2026-12-19; from notes/audits/2026-12-19-book-2-review.md)
+
+Draft 1 was written against Book 1 Draft 1 and inherited Clay's connective machinery. These rules are checked per
+chapter by `tools/voice-stats.py <chapter> --targets` before commit. A miss marked `!` is recast, never swapped.
+
+| # | rule | target per chapter |
+|---|---|---|
+| 1 | No filing. No "put X beside Y", "lay it over", "column", "put it away". She keeps clocks, not ledgers: where Clay would file, she gives a duration or an hour. | 0 |
+| 2 | No smelling as knowledge. Where Clay would smell a thing, she says how long ago. | 0 |
+| 3 | No "I want that said / exact / placed / plain", no "I want you to know / understand / have". The fact is placed; it is not announced. | at most 1 |
+| 4 | Telling about the telling rationed: "I will / am going to give / tell you", "I am giving / telling you", "I have told you". | at most 2 each |
+| 5 | Clay's refusal retired: "I will not" / "I am not going to" at most 3; "dress it" as a metaphor never. Her refusal sits in what she leaves out. | 3; 0 |
+| 6 | Shorter sentences than Clay's. Mean 13 to 15 words. At most 2 sentences of 60 or more words, and when a sentence runs long it is because the control failed; at least one such sentence a chapter does not finish. | mean ≤ 15; 60+ ≤ 2 |
+| 7 | "And" chains broken with full stops: ", and" at most 15 per 1,000 words. | ≤ 15 |
+| 8 | "I" opens at most a quarter of sentences and never three in a row. The fix is to open on a time, a place, or the other person, not on an inversion ("Nothing asked."). | ≤ 25%; 0 runs |
+| 9 | "That is the chapter." retired. "That is / was ..." and "Here is ..." openers at most one each. | 0; 1; 1 |
+| 10 | At least half the sections open on a time or a place ("The path. A few minutes before four."). Sections close on an act or a time; at most one closing judgment a chapter. | ≥ half |
+| 11 | No quotation marks. Speech is "I said:" with the words after the colon, or reported, or italic for a line of his she keeps. "You" is always Clay; no generic "you cannot see the Park from the Park". | 0 |
+| 12 | The older cadence rises on a plan, not a switch: "since" for "because" at most 8 a chapter, "not known to me" at most once. One specific, unexplained object or practice from before 1900 a chapter, no year unless ruling 63 allows. | 8; 1; 1 |
+| 13 | Her own markers rationed so they stay hers: "You thought it was X. It was Y." at most once; the exit named flatly, at most twice, never pointed at ("I will name it once"); the durations and "the Saturday" free. | 1; 2 |
+| 14 | "I have thought / decided since" at most once; "never once" at most twice; "the way you / a ..." comparison at most two. | 1; 2; 2 |
+
+What stays, verbatim, through any pass: every Book 1 line she quotes; every `<!-- CANON? -->` comment and the
+header; the four real breaks (ch 08:105, 10:183, 12:55, 13:103 in Draft 1); the durations; the exits themselves;
+the "You thought it was" corrections; the Marmar paragraph as corrected; the last line of every chapter unless it is
+a "That is the chapter" close.
