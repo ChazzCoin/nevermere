@@ -6,9 +6,10 @@ event, "Before the event"). Given by Chazz 2026-12-20; proposals marked.
 ## Identity
 
 - **Canonical spelling:** Hannah. Surnames: her Melancholia name unsaid on the water; married name proposed **Brun**.
-- **Role:** POV subject of *The Fairway* (the narrator is proposed to be her cousin); off-page in Books 1-4 until named.
-- **Age:** sixteen in the mid-1880s.
-- **Faction(s):** none she will admit to. Of Melancholia.
+- **Role:** narrator of *The Fairway*, writing late in life to nobody, for the shelf in the library (Chazz, 2026-12-20).
+  Never written or spoken of in Books 1-4: Hark's most secret operative.
+- **Age:** presents as sixteen in the mid-1880s. She is not sixteen. She dies by the sixteen-year-old's life.
+- **Faction(s):** Hark's, chosen by him; of Melancholia; the Brun line by the man sent to her.
 
 ## What Chazz gave
 
@@ -24,13 +25,20 @@ Then, from his direction: things are uneasy in Melancholia; the rumours start an
 in her city when it falls in 1889. She becomes a silent secret survivor of the collapse out of pure luck, hides in
 Nevermere until her death, and is someone important to the 2002 story that nobody knew about.
 
+## Canon (Chazz, 2026-12-20)
+
+Chosen by Hark. His most secret operative, never written or spoken about. Came to blend in with life early and lay the
+foundation for her children to raise the boy. A man is sent to her and they become the Bruns. She and Fairway fall in
+love and stay friends for life; she must pretend she no longer loves him. Fairway keeps the door and Hark cannot tell
+him who she is; the love is an accident that has to be set right before the timeline breaks. She never speaks of the
+prophecy she dies for. The book says none of this directly (`plot/the-fairway/overview.md` § The hint ledger).
+
 ## Proposed (CANON? for Chazz)
 
 Why she came: sent over the mountain by a family that could feel it coming and would not say so; the thing she will not
-tell Fairway. Her importance: she married Clay's great-grandfather (the dock and balcony of 1908); the Bruns' place as
-Hark's Godricks descends from her; Hark placed the aligned boy in her house because it had kept a secret for a
-century; she kept the receiving end of the line and wrote down her city's last transmissions, the record Hark lets
-Sophie read in 1998. Clay grew up in the only other Melancholian's house and never knew.
+tell Fairway. The man sent to her is the great-grandfather of the 1908 dock; she kept the receiving end of the line
+and wrote down her city's last transmissions, the record Hark lets Sophie read in 1998. What she is (one of the 22, a
+Godrick dosed, aligned); the year she died; the word on her plate.
 
 ## Voice quirks
 

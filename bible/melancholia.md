@@ -339,8 +339,10 @@ from 1880s nevermere when they arrived."*
   in or out; Melancholia still stood, and word from it was only that things were uneasy. That decade is the setting
   of the spin-off *The Fairway* (`plot/the-fairway/overview.md`), in which a girl of Melancholia, **Hannah**, comes
   over on the train and is not in her city when it falls: the one Melancholian alive on the water after 1889 who did
-  not go forward, hidden until her death, known to nobody (`characters/hannah.md`). The two survivors of the collapse
-  itself remain Hark and Sophie.
+  not go forward, hidden until her death, known to nobody (`characters/hannah.md`): Hark's most secret operative,
+  never written or spoken of in the four books, who became the Bruns' line so that the boy would have a house. The
+  keeper of the door in Flat Rock, Mr. Fairway, loved her and was never told what she was. The two survivors of the
+  collapse itself remain Hark and Sophie.
 - **What this changes on the page.** Books 1 and 2: nothing. Book 3 (next draft, 2.2): ch 9-11 gain Hark at the last
   door and the middle of the crossing, said as she says everything, without mechanics; ch 13 and 17 already have him
   as her partner from the first winter. Logged in `notes/book-three-draft-2-plan.md`.

@@ -17,6 +17,55 @@ teenagers there, and is pulled out of the woods by the one man in Flat Rock nobo
 on that water, whose whole family died over the years in ways nobody explains, and whose parties fill grounds so large
 that not seeing the host is nothing to remark on. It ends the way its model ends, before the event it sits in front of.
 
+## The frame (Chazz, 2026-12-20; canon)
+
+Chazz: *"hannah be the narrator of this story, not writing to anyone, she just wanted to write down the story of what
+happen for the underground library to hold ... she was chosen by hark and hannah becomes his most secret operative who
+is never written or spoken about. She must completely blend in with life early, setup the foundation for her kids to
+raise Clay. Shes not really 16, but she has to die by it for the prophecy she never speaks about. The entire story
+should be encoded with all of this but she never directly says it ... She just simply tells the story of first coming
+over and how her life began here and her love for this man she knew she could never be with. Even though she and
+fairway do fall in love and stay life long friends, she has to pretend she doesnt anymore as she knows a man will be
+sent to her and they will become the Brun's family. even though fairway is the door keeper, hark can not tell him who
+she is and this all becomes a accident that had to be set right before the timeline breaks."*
+
+- **Hannah narrates.** First person, written late in her life, to nobody: for the shelf. Every volume of Nevermere is
+  an account written for a reason and kept on the low shelf by the door in the room under the far shore (B3 21:181,
+  21:195: Sophie's goes there when it is done). Hannah's is the first book on that shelf, written a century before the
+  others, with one word on its plate. <!-- CANON? the word -->
+- **What she tells.** Coming over on the train; how her life began here; the man she loved and knew she could not be
+  with; the years, briefly; the friend across the water. That is the whole surface.
+- **What she never says, and the book is made of.** She is not sixteen. She was chosen by Hark, and is his most secret
+  operative, never written or spoken of anywhere else in the series. She came to blend in early and lay the foundation
+  for her children to raise the boy. A man will be sent to her; they will be the Bruns. She and Fairway fall in love and
+  stay friends for life, and she must pretend she does not love him, because of what she is for. Fairway is the keeper
+  of the door and Hark cannot tell him who she is; their love is an accident that has to be set right before the
+  timeline breaks. She has to die by the sixteen-year-old's life, for a prophecy she never names. None of this is
+  stated on any page. All of it is encoded; see § The hint ledger.
+- **Gatsby, kept.** Fitzgerald's narrator tells you everything except what he feels. Hannah tells you everything except
+  what she is. The season-shape stays (arrival, the parties, the host who is a rumour, a love that cannot be, a death
+  the water explains away, the last train, a widening last page); the outsider's distance becomes the insider's
+  withholding. The cousin of the earlier scaffold is no longer the narrator; he is the cousin.
+
+## The hint ledger (what the book carries without saying)
+
+Each item is a fact the reader of Books 1-4 can assemble and the reader of this book alone cannot. The rule for every
+page: the hint is a thing she does or notices, never a thing she explains.
+
+| the fact | how it shows |
+|---|---|
+| She is older than sixteen | She knows things a girl could not: the names of old boats, a song nobody her age knows, how to read a room before entering it. She is never surprised by weather. She says "when I was a girl" once and corrects it to "last year" |
+| Chosen by Hark; his operative | An old man across the water, James Panorama, whom she has "never met", and whose boat she can pick out of forty. One errand a month she does not describe. She is never asked why she came, except by Fairway, and she does not answer him |
+| The Bruns are the foundation for the boy | The house on the Limerock she looks at from the train the first day and says nothing about; a man "sent over for the dam works" who comes to call in the last chapter; the dock not yet built. The name Brun said once, as a stranger's |
+| She must pretend she no longer loves Fairway | The last meeting is written as the first was, with one verb changed. She calls him "my friend" for the rest of the book and the word does more work each time |
+| Hark cannot tell Fairway who she is | Fairway asks Panorama about her once in her hearing and is told "a girl from over the mountain." Fairway believes it. She watches him believe it |
+| The accident, set right | A chapter in which Panorama comes to the Fairway grounds in daylight for the first time anyone remembers; she is not told what was said; after it, the letters stop coming to the school and start coming to the house, and are about nothing |
+| The train, the line, the door | She hears the train at night when it does not run. Fairway's grounds are busiest on nights with no party. The one room in his house she is never shown |
+| Melancholia uneasy; the event coming | A letter from home that answers nothing she asked; the train late, then on time; a cousin's friend who came over and will not go back; a new word for the wall she hears said in Flat Rock and does not repeat |
+| She will be the only one left | She writes "we" of her city twice and "I" after; the change is not remarked |
+| The prophecy | Never named. Once, a sentence of Panorama's reported without comment: that a house can be built for someone not yet born |
+| Her death by the sixteen-year-old's life | The last page: an old woman on a dock, the lamp paid for, the friend across the water, writing for a shelf nobody has told her exists. "I was sixteen when I came" is the last sentence, and by then the reader knows it is the one lie in the book |
+
 ## Where it sits in canon
 
 - **Place.** The Fairway of 2002 is "the one open slope, grass down to the water between the trees" in Flat Rock
@@ -34,9 +83,9 @@ that not seeing the host is nothing to remark on. It ends the way its model ends
 - **Hark.** He plays a part. **Proposed:** Mr. Fairway is Hark's man in Flat Rock, the keeper of the house over the
   door, and the parties are what keep the grounds full enough that nobody counts who comes and goes by water at night;
   his family "died in mysterious ways over the years" because the ETA's scouts were already on the water
-  (`bible/melancholia.md` § The "one death" lie: "the war was still bleeding into present-time Nevermere through ETA
-  scouts"). Hark appears as the old man of the Lay Estate across the water, James Panorama, whom Fairway answers to
-  and Hannah meets without knowing what she is meeting. <!-- CANON? -->
+  (`bible/melancholia.md` § The "one death" lie). **Fairway as the keeper of the door is canon (Chazz, 2026-12-20).**
+  Hark appears as the old man of the Lay Estate across the water, James Panorama, whom Fairway answers to and whom
+  Hannah knows and must seem not to. Hark cannot tell Fairway who she is.
 - **Hannah's importance to the 2002 story.** She must be someone we never knew about. **Proposed:** she married a
   Brun. Clay's great-grandfather, who built the dock and the balcony in 1908 (p1/02:8, p1/05:17), married the quiet
   girl from over the mountain; the Bruns' standing as Hark's Godricks on the water (`characters/supporting.md` § Mr.
@@ -44,7 +93,8 @@ that not seeing the host is nothing to remark on. It ends the way its model ends
   that had kept one secret for a century could keep another. In the same house she kept, until her death, the
   receiving end of the line and the written record of her city's last transmissions, "as received and kept here",
   the record Hark lets Sophie read in 1998 (`bible/melancholia.md` § The Fall and the arrival, P-17). Clay grew up in
-  the house of the only other Melancholian and never knew. <!-- CANON? Chazz to confirm or choose another line -->
+  the house of the only other Melancholian and never knew. **The Brun line is canon (Chazz, 2026-12-20: "a man will be
+  sent to her and they will become the Brun's family").** The record-keeping stays a proposal. <!-- CANON? -->
 
 ## Structure: the Gatsby frame, nine chapters
 
@@ -60,11 +110,12 @@ season, leaving after the funeral. Fitzgerald's nine chapters, mapped:
 | 5 | The tea; Gatsby and Daisy reunited | The letter in the school locker; the meeting after school; what they have in common: both are from somewhere they do not say |
 | 6 | Gatsby's real past; Daisy at the party | The one party Hannah goes to as a guest; Panorama across the water; the first word from Melancholia that is wrong |
 | 7 | The hotel room; the heat; Myrtle killed | The train late; a letter unanswered; the cousins' quarrel over her; the boys again; the night something is done on the water that the Board will handle |
-| 8 | Gatsby's last day; the pool | Fairway's last day, told by the narrator who was not there for all of it |
-| 9 | The funeral nobody comes to; Nick leaves | The funeral nobody comes to; the grounds shut; the narrator leaves on the train; Hannah stays. A last page: she stayed until her death, and nobody on the water ever knew where she was from |
+| 8 | Gatsby's last day; the pool | The day Panorama comes to the grounds in daylight; what she is not told; the last meeting written as the first; the man sent over for the dam works comes to call |
+| 9 | The funeral nobody comes to; Nick leaves | The autumn the trains stop. The grounds go dark and stay dark; the host becomes what the water always said he was, unseen. The one death the Board gives the water. The last train she did not take. Then the years in a page: the house, the children, the friend across the water, the dock. The last sentence |
 
-The model's rules carried over: a narrator who watches and is half in love with everyone; the host who is a rumour; a
-single season; a death the water explains away; a last page that widens. The register is Nevermere's (grey stone, fire
+The model's rules carried over: a narrator who tells everything but the one thing; the host who is a rumour; a
+single season; a death the water explains away (here the one death of 1889, which is not Fairway's: he lives, and
+they are friends for life); a last page that widens. The register is Nevermere's (grey stone, fire
 light, dark boats, the FonFon already on the water as the finest launch of its day).
 
 ## Register notes on the beats
@@ -80,14 +131,18 @@ his refusal.
 Given by Chazz: **Hannah** (`characters/hannah.md`), **Mr. Fairway** (`characters/mr-fairway.md`), **Sir Page** the
 butler (`characters/sir-page.md`). Required by him: **Hark** (James Panorama). Required by the frame, proposed: **the
 narrator**, Hannah's cousin, a Flat Rock boy or girl of her age; **the cousins' household**; **the boys of English
-Lane**; the party people. Sir Page's surname is Page: proposed as the first of the Pinkers' line on the water, the
-house's guard before the family became the Board's enforcers (`bible/factions.md` § The Pinkers). <!-- CANON? -->
+Lane**; the party people; **the man sent to her** (a Brun, "over for the dam works"; the great-grandfather of the
+1908 dock). Sir Page's surname is Page: proposed as the first of the Pinkers' line on the water, the house's guard
+before the family became the Board's enforcers (`bible/factions.md` § The Pinkers). <!-- CANON? -->
 
 ## Open (CANON? for Chazz)
 
-- The narrator: the cousin (recommended), Sir Page, or Hannah herself in old age.
 - The expansion of "LRC" (his document's name for the train). Suggested: the Lay Rock & Connection; or keep the
   letters unexplained, as Nevermere keeps most things.
 - Hannah's surname in Melancholia (never said on the water) and her married name (Brun, if the proposal stands).
 - How Mr. Fairway dies, and whether the Board's handling of it is the first rehearsal of the one-death method.
-- The year of Hannah's death.
+- The year of Hannah's death, and the arithmetic of "her kids raise Clay": she arrives in the mid-1880s and Clay is
+  born in 1985; the Bruns who raised him are already canon as travelers on Hark's side (`characters/supporting.md`),
+  so her children can be long-lived without the book saying so. Whether it is children or grandchildren is his call.
+- What she is: one of the 22, a Godrick given the dose, or of the aligned line. The book never says; canon should.
+- The one word on her plate on the shelf.

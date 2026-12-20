@@ -18,12 +18,17 @@ boys in the woods and is called an old man. Carries the girl home, has the maids
 with the choice of breakfast or home. Breakfast on the main patio over English Rock; takes her home in his FonFon;
 refuses to see her again: too old, she too young, people would not see it right. Later writes her a letter at school.
 
+## Canon (Chazz, 2026-12-20)
+
+The keeper of the door: Hark's man in Flat Rock, the house over the door under Flat Rock. He and Hannah fall in love
+and stay friends for life; she pretends she no longer loves him; Hark cannot tell him who she is. He does not die in
+the book. The grounds go dark after 1889 and he becomes what the water always said: unseen.
+
 ## Proposed (CANON? for Chazz)
 
-Hark's man in Flat Rock: the keeper of the house over the door under Flat Rock; the parties keep the grounds full so
-that nobody counts the boats at night. His family died because the ETA's scouts were already on the water before 1889.
-He answers to the old man of the Lay Estate, James Panorama. He dies before the book ends, as the model requires, and
-the Board handles it: the first rehearsal of the method it will use on a whole war.
+The parties keep the grounds full so that nobody counts the boats at night. His family died because the ETA's scouts
+were already on the water before 1889. He answers to James Panorama across the water. The Machine house of 2002 is his
+house.
 
 ## Voice quirks
 
