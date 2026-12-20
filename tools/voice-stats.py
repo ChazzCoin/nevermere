@@ -49,7 +49,7 @@ for name,fn,ok in R:
         elif name.startswith('sections opening'):
             secs=[s.strip() for s in re.split(r'\n---\n',t) if s.strip()]
             first=[re.sub(r'\s+',' ',s).split('.')[0] for s in secs]
-            n=sum(bool(re.search(r'\b(morning|evening|night|noon|midnight|dawn|dusk|o\'clock|past|minutes?|hour|a little (before|after)|quarter|half|[0-9]|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|the (Saturday|Sunday|Monday|Tuesday|Wednesday|Thursday|Friday))\b',x,re.I)) for x in first)
+            n=sum(bool(re.search(r'\b(morning|evening|night|noon|midnight|dawn|dusk|o\'clock|past|minutes?|hour|a little (before|after)|quarter|half|late|early|first grey|first light|after|before|[0-9]|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|the (Saturday|Sunday|Monday|Tuesday|Wednesday|Thursday|Friday))\b',x,re.I)) for x in first)
             v=f'{n}/{len(secs)}'
         else: v=fn(t,S)
         mark='' if (not T or ok is None or isinstance(v,str) or ok(v)) else ' !'
