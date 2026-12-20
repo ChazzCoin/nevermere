@@ -83,7 +83,7 @@ near side, alone, pulled out.
 
 I knew which one was mine.
 
-I let the room through my nose once before I sat, because my mother
+I let the room through my nose before I sat, because my mother
 taught me, and it was cigar and floor wax and the cold-ash smell of
 a fireplace laid and not yet lit, and under that, faintly,
 something I did not place for an hour and then did. Lavender. One of
@@ -104,7 +104,9 @@ through his mouth and watches you while he does it.
 
 To Wittle's left, a woman I knew by sight and had never been
 introduced to.
-Gray hair cut short. No jewelry. Reading glasses pushed up. She alone
+Gray hair cut short. Forty-five by the hair and younger by the rest
+of her, sitting as straight as the chair.
+No jewelry. Reading glasses pushed up. She alone
 at the table looked *amused*, in the way a
 person is amused who has read the last page. Treasurer, the card at
 her place said. *E. Laswell.*

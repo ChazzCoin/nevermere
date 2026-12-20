@@ -175,7 +175,7 @@ It was a different street from the Tuesday's.
 
 The stone worn to a shine in the middle. House-fronts on one side
 and the mountain on the other, with its doors and the lights behind
-the doors, every light a kitchen. I let it through my nose once,
+the doors, every light a kitchen. I let it through my nose,
 walking, because it was the Tuesday's smell, onions and woodsmoke
 and somebody's bacon and under it the cold mineral smell the stone
 gives off in December, and I wanted to know whether it was the same

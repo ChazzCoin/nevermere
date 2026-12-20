@@ -136,8 +136,8 @@ I am going to give it to you, because I saw it, and because it is the
 only time, and because by the end of this entry you are going to need
 it.
 
-A man of no age. Grey, like the boat; grey coat, grey hair under a
-grey cap pulled down, a face that could have been fifty and could
+A man of no age. Grey, like the boat; grey coat, a grey cap pulled
+down with white hair cut short under it, a face that could have been fifty and could
 have been seventy and had been arranged, I thought even then, to be
 neither. Not tall. Nothing you would see twice. A face you would
 forget on a dock and I have not forgotten it, I have it, every line,

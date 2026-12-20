@@ -86,9 +86,9 @@ and then the whole of her: Kennedy Votolato, fifteen, in Rachel's
 sweater still, with what Pete had given her on Tuesday in both
 hands, Pete's teaching in the hold, coming down the stairs of my house
 into a room of twenty men with her hair out of her mouth, and Matt
-one step behind her with his bald head bare and no coat and the cold
-off the balcony coming down over him and him not shivering, and his
-hand *not* on her.
+one step behind her, no coat, the cold off the balcony coming down
+over him and finding nothing to take hold of, and his hand *not* on
+her.
 
 Her father turned round.
 

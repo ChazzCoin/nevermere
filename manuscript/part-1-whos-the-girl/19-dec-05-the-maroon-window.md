@@ -131,6 +131,7 @@ was.
 
 She got back into her bed — under the covers, against the rock
 wall, where she had been — and turned the sound up one notch,
+humming under it, two notes and a third, not the show's music,
 and pointed me at the chair by the window, there being no other, and I
 sat in it with my coat still on, and we watched a scene.
 

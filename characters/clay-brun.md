@@ -126,3 +126,7 @@ Rock Cafe (Dec 9, "You're allowed. It's a wall."), he turns it on her at Bridgew
 - Part III: kidnapped, tortured, freed; loses Simone Westgrey, who dies
   saving him. Sees Bishop. Watches Kennedy kill her own father and Bishop.
   Falls for Sophie. Survives.
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+Dark brown hair, a little too long and uncombed ("gone past the length the Board likes", p1/02); long and thin; a head taller than Lamar; the fur-collared coat; grey-green eyes (portrait only, not yet in prose). Face kept blank; eyes counting. Portrait: visual/characters/_index.md.

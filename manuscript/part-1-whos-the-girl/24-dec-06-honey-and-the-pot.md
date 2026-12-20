@@ -48,7 +48,7 @@ somewhere, and then out of another a half-second behind it, and
 then a third, the Eminem one from the movie that had come out that
 fall, so that the island was singing it to itself in a round.
 
-I put the whole thing to my nose, once, standing on the Five Points
+I put the whole thing to my nose, standing on the Five Points
 launch, and then I let it be a party.
 
 ---
@@ -176,8 +176,7 @@ coming apart from the outside in, and the island getting smaller
 again toward noon.
 
 Rachel went with her brother. I saw that. She came across the
-beach with her own coat round her, the sister's coat, the one her
-brother had been wearing all week, and said, "Clay. Tell him I
+beach with her father's coat round her, the brown one, and said, "Clay. Tell him I
 went with Arc," and I said I would, and she went out across the
 raft to the cat and did not look back at the fire. She never did
 tell me who *him* was. I knew who. Pete stays. Pete has stayed on
@@ -187,6 +186,11 @@ cannot leave a fire badly tended, and everyone who has ever been
 to Honey and the Pot knows that you do not wait for Pete. You go
 home. He comes in on somebody's boat at dawn, or he sleeps on the
 rock. So nobody waited for Pete. Nobody ever does.
+
+There was somebody on the back path when we went down to the boats.
+A pale coat at the edge of the pine, standing as a man stands who is
+waiting for a boat, and I took him for one of the Smiths' people and
+did not look twice. I have looked twice since.
 
 ---
 

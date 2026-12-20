@@ -137,3 +137,9 @@ weight.
   times. Spoke to Andrew as if she were a time-traveler herself.
   Delivered the prophecy of the chosen one, the unchosen one, and the
   girl who unlocks everything. (See `bible/mythology.md`.)
+
+## Looks confirmed by ruling 138 (Chazz 2026-12-19)
+
+- **Page Pinker** — tall as her brothers and built for it, hair tied back hard (p1/06:117); lean strong frame; long dark coat; right hand inside the coat; two fingers lifted.
+- **Arcadia Snyder** — the Snyder red cut short, and Rachel's chin (p1/02:238); wears his older sister's old coat all week, which goes to Dev on Dec 6 (Rachel wears her father's brown wool coat).
+- **Dev Lavoie** — small, dark hair cut to the jaw (p1/22:85). Absent from Part 3 (open).

@@ -52,7 +52,8 @@ just because the water is there and it carries. Something low with
 no words in it. The willows took the top off it and the rest came
 round the bend ahead of the bow of the Zanaty runabout, with Ron at
 the wheel and Whitney standing in front of him with one hand on the
-windscreen. She came up the dock and kissed Lamar on the cheek and
+windscreen and the chestnut hair down her back, no hat, no coat, the
+singing doing the coat's work. She came up the dock and kissed Lamar on the cheek and
 me on the other one, and I said, "Your parents send their love,"
 because I had been told to, and she said, "They would," and took
 the bench nearest the fire and did not sing again for a while.
@@ -82,7 +83,8 @@ Arcadia came in the cat.
 
 Same tuned Mercury, same small well-fed sound a quarter mile out,
 and this time there was a second shape in the boat under the
-sister's coat, and it was Dev. Dev Lavoie, Arcadia's girl. The
+sister's coat, and it was Dev, a small girl with dark hair cut to the jaw. Dev
+Lavoie, Arcadia's girl. The
 superintendent's daughter, which in our Park means
 something and in this entry means she stood where Arcadia stood
 and said less than he did, a thing I had not known was

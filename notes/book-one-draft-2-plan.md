@@ -97,3 +97,4 @@ pack). Book 3: Sophie never calls the look; if she ever reads the pack, it is a 
 (one line per landed change: date, file:line, first read, second read)
 - 2026-12-19 A0-A9 landed (see Track A); B1 p1/21, 22, 24; B2 p2/23; B3 p2/24; B4 p3/27, 28, 29. All shape counts at or under the draft-1 tag per file.
 - 2026-12-19 Track D landed (Draft 2.1): J0-J7 running joke, C1-C9 cigarette; 15 files; shape counts at or under the draft-2.0 tag per file (p1/10 "all the way down" recast).
+- 2026-12-19 Track E (character description audit, Chazz approved all): Tier 1 eight text fixes; Tier 2 twelve first-beat body clauses (ruling 138); Tier 3 Matt's line (p1/14), Ron's kind sentence (p2/01), Sophie's three notes (p1/19, p1/20), Rachel's sleepwalk shown (p2/16), Marmar once (p1/03), the pale coat on the back path (p1/24). 33 files. Shape counts at or under the 2.1 tag per file.

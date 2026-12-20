@@ -39,3 +39,7 @@ loyalty land harder when it lands.
   survives.
 - **Sun Dec 22** — present on the closing dock, healed enough to be
   there.
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+Near Clay's height ("the whole length of him, near my own", p1/06:109); sandy fair hair that stands up off his head in any weather; light eyes (portrait only); knit cap; brown wool coat with many pockets he pats down. Portrait: visual/characters/_index.md.

@@ -62,12 +62,14 @@ They were already there.
 Lamar in my old fleece, three sizes too big on her, hood up, a
 thermos in both hands. Lamar Artare is my girlfriend, and had been
 for three years that December, which at seventeen is most of the
-life you can remember choosing. Pete standing closest to the fire
+life you can remember choosing. Pete, six-three of him, light brown hair cut short enough for his
+mother, standing closest to the fire
 with a stick he had been throwing back into it and pulling out and
 throwing back in. Pete Mart is my best friend. He is the Captain of
 Laurel Park, and that is not a title anybody gave him: as this
 town uses it, he is the boy the other boys stand near without being
-asked to. He is Rachel's. Rachel on her feet, walking the perimeter of the
+asked to. He is Rachel's. Rachel on her feet, the fire in the copper of her hair where it
+was coming down out of its knot, walking the perimeter of the
 bench, because Rachel cannot sit still and has not been able to
 sit still since the seventh grade. Rachel Snyder is Pete's girl and
 a Snyder, which in Laurel Park is a name with money behind it and a
@@ -77,7 +79,8 @@ his bald head bare to the snow, looking warmer than any of the rest
 of us. Matt Smith is Kennedy's. The cold has never once, in my
 knowledge, reached him; put that beside the head and you have the
 one strange thing about a boy otherwise the most finished-
-looking of us. Kennedy with the front piece of her own hair in her
+looking of us. Kennedy, small and square-built, with the front piece of her own
+light brown hair in her
 mouth, chewing it slow, gone somewhere behind her eyes. Kennedy
 Votolato is a sophomore, two years under the rest of us, and
 Matt's, and she keeps up with the lot of us without appearing to
@@ -92,7 +95,9 @@ first.
 Nothing more. *There he is.* Two words I have heard her say a
 hundred times.
 
-I came up off the boat and onto the dock, and Pete handed me the
+I came up off the boat and onto the dock, a long thin boy in a long
+coat with his mother's dark hair gone past the length the Board
+likes and snow in the fur of his collar, and Pete handed me the
 stick.
 
 "You're late, Mr. President," he said.
@@ -237,7 +242,8 @@ had built himself out of two donor engines sophomore year, and nobody
 else on our water could make a 90-horse sound
 like a small, well-fed cat. The cat noise got closer. The cat noise tied
 off. The cat noise stepped out onto the dock in his older sister's
-coat and walked straight to the fire, and the first thing he did
+coat, the Snyder red cut short and his sister's chin, and walked
+straight to the fire, and the first thing he did
 was put both his hands over the flames. He did not say hello. He
 did not look at Rachel. He warmed his fingers.
 

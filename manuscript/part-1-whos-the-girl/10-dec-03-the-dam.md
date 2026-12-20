@@ -116,7 +116,7 @@ her a day where nothing is happening.
 
 So I said nothing.
 
-I let the smell of the dam through my nose once, as I do —
+I let the smell of the dam through my nose —
 wet granite and cold and the iron under it, the same iron, the
 Step and the Cup and the door and now the dam — and I said nothing.
 

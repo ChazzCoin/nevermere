@@ -122,7 +122,8 @@ I set it down.
 
 For the length of the Limerock I was not the president of anything,
 and not the son of anybody dead, and not a boy a train was coming for.
-I was seventeen, with my girl, my Mar, under a roof of willows, on
+I was seventeen, with my girl, my Mar, Marmar when nobody could
+hear it, under a roof of willows, on
 the most beautiful water God ever put in a mountain.
 
 ---

@@ -148,7 +148,8 @@ What I had. What I did with it.
 "You're here," I said, because it was the sentence we had.
 
 She turned then. Her face did what it does: it arrived
-all at once, already arranged, so that you never see her choose
+all at once, already arranged, the pale blue-grey eyes last, so that
+you never see her choose
 what to show you.
 
 "Where else." She looked at me in the door with my coat on and the

@@ -148,8 +148,10 @@ people are in it, and I am not.
 ---
 
 She was smaller than I had let myself remember from Thursday —
-sitting down she was a head under me, and in daylight the grey of
-her eyes had some green in it that the maroon lamp had not shown.
+sitting down she was a head under me, and in daylight her eyes had
+a colour in them the maroon lamp had not shown. I have tried three
+times on this page to name it and crossed it out three times. Let it
+stay what it was.
 She did not take her coat off. She drank the pale thing and looked
 at the slough and did not perform anything, and I understood, about
 five minutes in, that she was not going to speak until I did,
@@ -216,7 +218,7 @@ with. I do not know what that narrows. I know it narrows something.
 Coffee, mine. Steam off hers, sweet and something like
 hay. The brazier, pine. The slough, mud. And on the sleeve of the
 grey sweater where it came out of her coat, when she lifted the
-cup — I put the air of it to my nose, once, and did not pretend I
+cup — I put the air of it to my nose and did not pretend I
 was doing anything else — chalk.
 
 She saw me do it. She did not say anything about it. She pushed

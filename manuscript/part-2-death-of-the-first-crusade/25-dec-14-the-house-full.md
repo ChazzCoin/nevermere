@@ -39,7 +39,7 @@ looking, and I sat down in front of it.
 
 *After.* I did not ask after what. I was learning.
 
-I put my face over the mug and let it through my nose once, the
+I put my face over the mug and let it through my nose, the
 coffee, the chicory from the tin behind the flour, in my mother's pot,
 made by a girl I had carried across water the day before in a kitchen
 where Mar had made it for three years, and it smelled like coffee, that

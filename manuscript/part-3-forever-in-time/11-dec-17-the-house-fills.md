@@ -83,8 +83,7 @@ willows. He is sixteen.
 *The kitchen.* Kennedy, in Rachel's sweater still, making coffee for
 people who had not asked, Whitney's job, and I saw her
 know it was Whitney's job while she did it. Matt beside her in long
-pants, not touching her, with his bald head bare and his eyes on the
-cove window.
+pants, not touching her, his eyes on the cove window.
 
 *The front room.* Pete. He had moved the furniture. I came in from
 the dock and the front room my mother had
@@ -144,10 +143,10 @@ assume you had a reason."
 "The old man said to."
 
 "Then you have a reason." She took the glasses out of her hair and
-folded them. "Sit down. You look like a boy who hasn't slept in three
-days and is about to make a speech."
+folded them. "Say it short. You look like a boy who hasn't slept in
+three days and is about to make a speech."
 
-I sat down. I was. She was right about both. I have stopped being
+I sat down anyway. I was. She was right about both. I have stopped being
 surprised when the Laswell women are right. I did not ask what
 Sophie's aunt was doing in my dining room with five people I had a
 word for. I had a word for her too and did not use it.

@@ -348,6 +348,12 @@ She went past me and out the cove door without her gloves, and I
 heard her on the dock, fast, already going, and I put Whitney's cup
 down beside Dev's hands and went after her.
 
+Ron was coming up the dock from the far end, earphones in. He stepped
+aside for her without a word, and said to me as I went by, not
+stopping me, "She walked last night. I'll sit up tonight." That is
+the kindest voice in the Park, and that is what it says when it says
+anything.
+
 Fake said, "Clay —" and I did not turn around.
 
 Behind me I heard Mrs. Zanaty start the spoon.

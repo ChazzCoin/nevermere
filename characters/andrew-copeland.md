@@ -65,3 +65,7 @@ like philosophy to him — it feels like weather.
 
 White suit, bright green tie. Use it as the recognition cue every time
 he is on-screen.
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+White three-piece suit and a bright green tie, never anything else; about forty; dark hair greying at the temples; dark eyes; no likeness to Clay. Every narrator withholds his face (canon); Book 1 shows him only as a pale coat on the back path at Honey and the Pot (p1/24) and in Pete's report (p3/09). Portrait: visual/characters/_index.md.

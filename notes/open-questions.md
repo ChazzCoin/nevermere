@@ -128,3 +128,7 @@ Closed 2026-05-04:
   `plot/part-3-forever-in-time.md`.
 - **The waterfall.** The whole city ends at one. Does it appear in this
   book or is it being saved?
+
+## From the character audit (2026-12-19)
+- p3/29:276 has Sophie humming "the tune a dead woman hummed on a loveseat on a mountain". No dead woman hums on the loveseat anywhere in Book 1; the only loveseat hum is now Sophie's own three notes (p1/20, added 2026-12-19). Who is the dead woman? Settle in Track C when ch 20/21 are re-pointed.
+- Dev Lavoie is absent from all of Part 3, including the burying ground. Intended?

@@ -63,9 +63,8 @@ side in front of him and the blanket off it now so you could see what
 it was for, and Roytoy and Tinanthony at the kitchen corner, and
 Matt, Matt Smith who had buried his mother on Sunday, on one knee in
 my kitchen with a thing Pete had given him, held with an afternoon's
-teaching from Pete, with his bald head bare and no coat and the cold
-coming in through the broken cove window across him like water, not
-shivering.
+teaching from Pete, no coat, the cold coming in through the broken
+cove window across him like water and none of it reaching him.
 
 They pulled back. Both sides. The boats went out of the light and
 sat on the dark water with their engines idling where we could hear
@@ -177,8 +176,7 @@ Kennedy.
 The pause after the second wave. The boats back out on the dark water
 idling. Kennedy at the kitchen window on the cove side, where Matt
 had put her because the kitchen was the far room, with her coffee
-nobody drank gone cold on the sill beside my mother's radio and the
-front of her hair in her mouth.
+nobody drank gone cold on the sill beside my mother's radio.
 
 I was in the kitchen door. I had come back from the dining room with
 Mr. Fisher on the floor behind me and I was looking for Pete and I
@@ -218,8 +216,6 @@ I have nothing to put beside that. There was never going to be
 anything.
 
 ---
-
-Kennedy took the hair out of her mouth.
 
 Here is what she did. She took the front piece of her
 hair out of her mouth with two fingers, slowly, a thing taken out

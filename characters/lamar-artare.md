@@ -265,3 +265,7 @@ prose should not explain it for him. The unknown is the asset.
   to the floor. Her last word on the page is "Don't —" (p2/23:151). The
   letter closes "Fight back with everything. Kill them all. Avenge
   them." (p2/17:184-186).
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+Blonde ("the blonde hair up in a pencil", p1/13:26); pale blue-grey eyes (p1/25); skinny; a head under Clay, nearly his height in shoes; hair up nearly always, down only for bed. Clay's grey fleece three sizes too big on her. Portrait: visual/characters/_index.md.

@@ -52,3 +52,7 @@ the answer to a question she lets others ask.
   scenes) is a craft decision; her presence in Season 1 is
   pressure-under-the-floorboards material per the macro escalation
   curve.
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+Grey hair cut short (p1/17:107, canon; the earlier portrait Choice of dark hair greying and up is overturned by the text); looks forty-five by the hair and younger by the rest of her; sits as straight as the chair; no jewelry; wire reading glasses pushed up; the only amused person at a table; lavender. Portrait: visual/characters/_index.md.

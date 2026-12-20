@@ -15,7 +15,7 @@ slips, two of them with launches in and their lights off. The side
 door, the one I went through on the morning of the eleventh to stand
 outside Fake's room for twenty minutes and not go in. I went through
 it on Friday with Matt ahead of me, and I let the corridor through my
-nose once at the door, and it was the same corridor, sharp over
+nose at the door, and it was the same corridor, sharp over
 something and iron under both, and this time I kept my face in it.
 It is the only piece of investigation in this entry and it is
 not one.

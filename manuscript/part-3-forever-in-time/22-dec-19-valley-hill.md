@@ -21,7 +21,7 @@ and was not, and somebody had lit every lamp in it.
 Eve Laswell was at the end of the long table, where she had been,
 with her glasses on, and Sophie went to her, and I stayed where I was.
 
-Wax. Polish. The right smoke. I let it through my nose once at the
+Wax. Polish. The right smoke. I took the air at the
 door, as I had let my own house through an iron seam at dawn,
 and it was a house somebody had been keeping for a day like this one,
 and I asked nobody whose, and I am not asking now.

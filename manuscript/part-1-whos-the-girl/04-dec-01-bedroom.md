@@ -46,7 +46,7 @@ out for me. The house leaves out everything I am not ready
 for and then waits.
 
 I picked it up. It had the cold only metal gets, colder
-than the air around it. I put it to my nose once, my
+than the air around it. I put it to my nose, my
 mother's check, and under
 the iron of it there was still, I swear to you, the drawer in her
 dressing table where it had lived my whole childhood. Cedar and

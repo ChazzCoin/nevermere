@@ -44,7 +44,7 @@ smell a wire gives off when it has been made to carry more than it
 should, which I knew from the Tech Room and from a boat battery I had
 once shorted on my own dock and had not told my father about.
 
-I let it through my nose once, walking, and I knew before the corridor
+I took it in walking, and I knew before the corridor
 turned what the twins had done, and knowing it was the last thing I wanted.
 
 ---

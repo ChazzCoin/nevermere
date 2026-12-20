@@ -115,7 +115,7 @@ room goes the color of the inside of a shell.
 Gardenias. In December. The Club brings them in from somewhere
 under glass and there are bowls of them on every table, and the
 smell of them in a candlelit room with four hundred people in wool
-and silk is a thing I put to my nose, once, going through the door,
+and silk is a thing I put to my nose going through the door,
 and have not smelled since without stopping where I stand.
 
 And at the far end, on the low dais under the biggest of the gilt

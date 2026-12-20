@@ -115,6 +115,9 @@ something, and I love it for that.
 the longest since —" He counted on his fingers. "Since before
 McWaters. That's good. That means something."
 
+"It means three," Matt said, from the corner, not looking up.
+"Three's a number. Four's a pattern."
+
 "It means it's Wednesday," Rachel said.
 
 "Rach."

@@ -13,7 +13,7 @@ We came up my own water a little after ten with no light on the boat.
 I knew it was my water by the smell before I saw the house: willow
 and cold mud and the woodsmoke off my own chimney, which somebody had
 lit, which meant somebody was in my house keeping it warm for a boy
-who might not come back to it, and I let that through my nose once in
+who might not come back to it, and I let that through my nose in
 the bottom of the boat with my hand still on her face and I was
 nearly undone by it, and I was not, because there was a dock coming.
 

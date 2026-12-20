@@ -50,7 +50,7 @@ dock since noon by my order, who met us at the Flat Rock fuel dock
 with the rod over his shoulder and said, to me and not to Kennedy,
 "He bought gas. He's in the Village. He's walking."
 
-Kennedy took the hair out of her mouth to say, "He always buys gas
+Kennedy said, "He always buys gas
 on Sundays. He never needs it."
 
 ---
@@ -176,7 +176,7 @@ Six minutes past five. Matt had the watch.
 We waited.
 
 Four kids in a doorway across a lit street in December watching a
-shop. Kennedy with the hair in her mouth and her eyes on the door,
+shop. Kennedy with her eyes on the door,
 not chewing, not moving, a sophomore in a coat buttoned wrong
 watching the door her father had gone through. Matt beside her not
 touching her and not looking anywhere else. Page behind us with her

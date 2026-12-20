@@ -24,7 +24,7 @@ Inside, the noise. Eight hundred kids who had all heard it the night before, eac
 
 Nobody said *who*. They said *did you hear*. They said *my dad says*. The question nobody in Nevermere asks out loud is the only one, and we have been trained out of it so well we do not notice.
 
-Ron Zanaty went by me on the stairs with his earphones in and both hands in his pockets, nodding to something. There was no music in them. There never is. He has worn dead earphones since the eighth grade so people will say things near him they would not say near somebody who can hear. I have never told him I know. He lifted his chin and I lifted mine. I thought of his mother on the Board's list from the boat, and I was ashamed of the Board for it, and a little ashamed of myself for letting her name go by without a word.
+Ron Zanaty went by me on the stairs, long and loose in a navy coat, dark head down, with his earphones in and both hands in his pockets, nodding to something. There was no music in them. There never is. He has worn dead earphones since the eighth grade so people will say things near him they would not say near somebody who can hear. I have never told him I know. He lifted his chin and I lifted mine. I thought of his mother on the Board's list from the boat, and I was ashamed of the Board for it, and a little ashamed of myself for letting her name go by without a word.
 
 ---
 
@@ -106,7 +106,7 @@ I sat through second period to sixth with my Friday face on and learned nothing 
 
 At three the stadium was only where we went: the south end, the low wall above the home tunnel where the sun hits last. Everybody who was anybody in the Park stood there in December with their coats open and pretended it was October.
 
-Pete was up on the wall with his boots hanging over, hollering at the field crew about the hash marks. Matt beside him in a fleece and shorts, his bald head pink with cold he did not feel. Fake hugged me the second I was through the gate, the whole length of him, and stood about four inches from my face telling me something about a boat and patting his own coat down with both hands.
+Pete was up on the wall with his boots hanging over, hollering at the field crew about the hash marks. Matt beside him in a fleece and shorts, his bald head pink with cold he did not feel. Fake hugged me the second I was through the gate, the whole length of him, near my own, sandy hair standing up off his head in any weather, and stood about four inches from my face telling me something about a boat and patting his own coat down with both hands.
 
 "What'd you lose."
 
@@ -114,7 +114,7 @@ Pete was up on the wall with his boots hanging over, hollering at the field crew
 
 It was not there. It is never there. He borrowed mine and I have not seen it since.
 
-Up on the gate behind us, not with us but near us, with her back to the wall and her eyes on the tunnel, stood Page Pinker, the Pinkers' only girl. She does not sit. She stands where she can see who comes in, and if you ask why she says *habit*. She lifted two fingers at me. I lifted two back.
+Up on the gate behind us, not with us but near us, with her back to the wall and her eyes on the tunnel, stood Page Pinker, the Pinkers' only girl, tall as her brothers and built for it, hair tied back hard. She does not sit. She stands where she can see who comes in, and if you ask why she says *habit*. She lifted two fingers at me. I lifted two back.
 
 Friday was the talk.
 

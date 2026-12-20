@@ -23,7 +23,7 @@ would not be the hill. It would be this.
 Seven in the morning. Grey off the canal. The radio on the sill
 turned down to nothing, my mother's setting, so that the
 weather came through as a man's voice without words. Mar at the
-stove in my shirt with her hair up in a pencil, doing eggs, which
+stove in my shirt with the blonde hair up in a pencil, doing eggs, which
 she does badly and with total confidence. Two mugs
 out. The chicory gone, so coffee, plain. My father's chart back on
 its nail where she had hung it the night before without being

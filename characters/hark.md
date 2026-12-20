@@ -209,3 +209,7 @@ viewing.
 
 > *Hark and the child Sophie in the house years (he works the stone outside; he never heard the tune; he never visits
 > Melancholia): `bible/melancholia.md` § Sophie's early life (ruled 2026-12-10, CANON? for Chazz; R1 rulings 75-76, 80).*
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+White hair cut short (p2/21:109 and now p2/22:139, under a grey cap); tall once and decided to be less so, so "not tall" now; clean-shaven; pale weathered eyes (portrait only); grey clothes of no year; hands folded; stone dust on the knuckles. Portrait: visual/characters/_index.md.

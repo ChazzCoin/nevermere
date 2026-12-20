@@ -39,3 +39,7 @@ of his murder — is the right note for the day.
 - The romance with Whitney is a slow-burn texture in Part I.
 - The ETA reveal (his own affiliation) lands when she dies.
 - His turn against the ETA, and the price of it, closes his arc.
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+Long and loose, dark hair short at the sides, navy wool coat (p1/06:27); brown eyes (portrait only); dead wired earphones, cord into the coat; at the edge of every room, back to the stone, on his heels. Portrait: visual/characters/_index.md.

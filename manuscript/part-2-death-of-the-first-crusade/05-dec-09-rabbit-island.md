@@ -156,7 +156,7 @@ dock ahead of me into the light.
 Inside: a room the size of my kitchen, a stove, a counter, six
 stools, a man I have known the face of since I was eight and never
 once the name of, and the smell. I stood on the mat and let it
-through my nose once — coffee and bacon fat and cold lake coming
+through my nose — coffee and bacon fat and cold lake coming
 in under the door and, under all of it, woodsmoke that had been
 going into those boards for longer than I have been alive — and
 the man said, "Brun," and put two cups down without being asked.

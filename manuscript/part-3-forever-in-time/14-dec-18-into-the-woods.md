@@ -62,7 +62,7 @@ Illene. Ben said you'd be more than this."
 
 She looked at me a second. Then she looked at Pete, and at Kennedy
 behind him with the thing in her hand and the hair out of her mouth,
-and at Mr. Taylor with the shotgun, and at an old woman in a good
+and at Mr. Taylor with the shotgun, and at a grey-haired woman in a good
 coat with her glasses folded in her hand, and I watched her add it
 up, Rachel's arithmetic on a room, and not say the sum.
 

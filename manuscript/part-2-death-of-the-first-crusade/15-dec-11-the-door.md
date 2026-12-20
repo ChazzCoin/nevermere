@@ -60,7 +60,7 @@ and heard nothing. The freshman with the stethoscope put it to the
 metal and said, "It's quieter," and I could see Evan not believing
 him and wanting to.
 
-I let it through my nose once. Iron. The Cup in December, the Step,
+I breathed it in. Iron. The Cup in December, the Step,
 the door on the second. And under the iron, this time, which I had
 not had on the second, something that was not iron and was not the
 stone and was not the eleven of us. Old oil, and something warm. The

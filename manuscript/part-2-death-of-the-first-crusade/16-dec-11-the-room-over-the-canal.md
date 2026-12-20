@@ -204,8 +204,13 @@ would not go out on the water and find Lamar, I did not go out on
 the water and find Lamar. I did not lie awake until the light the
 way I had lain awake in the Suite on Monday because I could not
 bear to lose a minute of her. I shut my eyes in the room over the
-canal and the next thing I knew it was grey, and Rachel was asleep
-with her hand still closed on me, and I had slept six hours on the
+canal. Once in the night I came up out of it and she was standing at
+the window over the canal with her eyes open and her other hand on
+the bedframe where my wrist had been, and I said her name, and she
+said, "The cat's not in," to the glass, and got back under the
+blanket, and in the morning she did not know she had been up. Then
+it was grey, and Rachel was asleep
+with her hand closed on me again, and I had slept six hours on the
 night a man told me she was a murderer.
 
 That is the fucking truth of the eleventh. Not the door. Not the

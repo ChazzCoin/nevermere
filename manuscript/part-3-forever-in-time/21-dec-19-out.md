@@ -229,7 +229,7 @@ brother, with her good hand on his coat. Kennedy and Matt in Evan's
 boat, the one that could be anybody's, Kennedy in the bow with the
 thing gone out of her hands at last, I did not see where, and Matt
 beside her with his hand flat on her back the whole way out of my
-water, and his bald head bare, and not shivering. Mr. Taylor off the
+water, bareheaded in it. Mr. Taylor off the
 balcony last of the grown men, to the wheel of the Board's launch,
 past the door with the coat over it, and he put his hand on the coat
 once, going by, with the hand for a child's head. Oasii in
