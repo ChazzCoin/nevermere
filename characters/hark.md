@@ -88,7 +88,7 @@ past survival from 3,000 BC forward, plus his pre-Oust travel time).
   Nevermere; the war of 1889 that the Board later calls "one death"; at its end goes forward with her from the warm
   room under Flat Rock. Not on the water between 1889 and 1998. (`bible/melancholia.md` § The 1889 event.)
 - **1998 AD** — arrives in the modern era with her, autumn; back on the water as **Mr. Panorama**; the room on the hill
-  built before he left. <!-- CANON? Chazz wrote 2002; Books 1-3 need 1998 -->
+  built before he left. (Autumn 1998 confirmed by Chazz 2026-12-20.)
 - **2002 AD** — present day. Sophie four years in the fortress; December.
 
 ## Book 4, *The Book of the Eternal* (Chazz, 2026-12-20)

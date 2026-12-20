@@ -397,7 +397,7 @@ working back to the present.
   together from the warm room under Flat Rock.
 - **1998 AD** — they arrive in the modern era, autumn; Sophie up the path to Eve, thirteen; Hark back on the water as
   **Mr. Panorama**, the room on the hill already built. (Formerly "1992: arrives the long way" and "watched Clay grow
-  up": the watching was Eve's and the Godricks'.) <!-- CANON? Chazz wrote 2002; Books 1-3 need 1998 -->
+  up": the watching was Eve's and the Godricks'.) Autumn 1998 confirmed by Chazz 2026-12-20.
 - **2002 AD** — Hark in Laurel Park as Mr. Panorama; Sophie in the fortress four years; December.
 
 > Hark has been alive ~3,500+ years from his 1453 birth, ~5,000 years

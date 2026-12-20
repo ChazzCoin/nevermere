@@ -317,9 +317,7 @@ from 1880s nevermere when they arrived."*
   Eve at the top (§ The Fall and the arrival, P-21). Book 3's sentence stands word for word: *a door, a dark, a warm room,
   a path, and on the far side of them a hundred and nine years* (B3 10:99). What Book 3 leaves out, Book 4 tells:
   what stood between the dark and the warm room.
-  <!-- CANON? Chazz wrote "to 2002 nevermere". Books 1-3 as locked have her on the water from autumn 1998, four
-  years a foot off the boy, Lamar's 1999 report, the hand on the wall at thirteen; a literal 2002 arrival breaks all
-  three. Read here as "the Nevermere of the show", arrival autumn 1998 (1889 + 109). His call. -->
+  Arrival autumn 1998 (1889 + 109): confirmed by Chazz 2026-12-20 ("autumn 1998 is right").
 - **The teens of 1889.** The people added to canon on 2026-12-20 from his character sheet are the people of this event:
   either the teens of 1889 Nevermere who fought it, or the people of Melancholia who died in the collapse
   (`characters/supporting.md` § The people of 1889). The first Poinsettias (1888) and the first Machine are these
