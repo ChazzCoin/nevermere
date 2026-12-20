@@ -25,7 +25,9 @@ weight.
   master tradesman, all energy; Kongo the engineer-designer who helps
   him build. On the page: p1/15, p2/26, p2/28, p3/03, p3/17 (one
   moves his mouth with the other's words). **Van Buuren** (Flat Rock) —
-  the brains, never seen (see Antagonists: he is Hark).
+  the brains, never seen (see Antagonists: he is Hark). The names Calvin,
+  Kango and Kongo are seats, held in 1889 by the people in § The people
+  of 1889 and in 2002 by their line.
 - **Vance** — freshman. Machine/Board liaison checking in with Clay.
   Rides with Clay to school Mon Dec 2; gives him the working suspect
   list (Arcadia, Kennedy + her father, Mrs. Zanaty, Van Buuren, Lamar).
@@ -33,7 +35,8 @@ weight.
   Vestavians): Senior, Junior and Sophomore Reps (PDF). Clay's inner
   circle of school-side loyalists. With Clay in the school back room Mon
   Dec 2 after McWaters' death. Billy is the one people look to second
-  when Clay cannot be found; dating Page Pinker.
+  when Clay cannot be found; dating Page Pinker. Bird and Wilco are names
+  from 1889 (§ The people of 1889); these two carry them.
 - **Page Pinker** — named Pinker. At Clay's house Tue Dec 17 to defend
   Sophie. Closing dock crew Sun Dec 22.
 - **Billy Pond** — present on the closing dock Sun Dec 22.
@@ -42,7 +45,10 @@ weight.
   white room Mon Dec 16.
 - **Illene & Laila** — two Valley Hill girls. Lead the surviving group
   to the haunted-looking mansion on Wed Dec 18. Both Poinsettias; together
-  they run Valley Hill and are known water-wide (THE CHARACTERS PDF).
+  they run Valley Hill and are known water-wide (THE CHARACTERS PDF). Their
+  names are 1889 names: Ilene Stork the traveller and the first Laila
+  Merges are in § The people of 1889; the sheet's "+ Ilene Marcie" marks
+  the 2002 girl as the line, not the person.
   - **Ilene Marcie Stork** (PDF spelling; the manuscript and this file
     spell her *Illene*: p3/14; spelling open) — 5'4, long brown hair,
     brown eyes, white skin, a scar on her right cheek. Cross country;
@@ -109,19 +115,6 @@ weight.
   Dating a parent (revealed later); both turn out to be **guardians**
   and Audrey isn't as young as she appears. Traveler-line: **Emily
   Stoner (1112 AD), codename Hummingbird.**
-- **Emily Ozark** — the girl on drugs (PDF): never not on something; the
-  one to go to for any drug on the water. Mrs. Ozark's daughter. Not
-  yet on any page.
-- **Julie Kaiser** — always taking pictures; wants to be the best
-  photographer in the world. Owns a studio and art gallery in English
-  Rock that is an ETA front with a tunnel in the back. Catches pictures
-  of the tunnels, ETA agents and possibly a murder, and brings them to
-  Clay (PDF). Not yet on any page. Surname line: Utan Kaiser, Wolf
-  (22-travelers #18), not stated in the PDF.
-- **Nicole Kearney** — a junior at Laurel Park; among the most beautiful
-  on the water; sweet, fun (PDF). Line: Jooie Kearney, Nova (#20).
-- **Katie Pootnam** — named in the PDF with no description. Line: Fon
-  Pootnam, Katians (#21).
 - **Mrs. Smith** — Matt's mother. Killed Tue Dec 10.
 - **Mr. Wittle** — Fake's father; former Machine president; Board
   president. Killed Wed Dec 11.
@@ -148,6 +141,46 @@ weight.
 - **Mr. Taylor & Mrs. Taylor** — Whitney's parents.
 - **Mrs. Ozark** — Emily Ozark's mother.
 - **Mrs. Zanaty** — Ron's mother.
+
+## The people of 1889 (Chazz, 2026-12-20; canon; Book 4's cast)
+
+Chazz: the characters added from his sheet on 2026-12-20 "become characters of that era's major event. They were the
+teens of that event. Or they can be characters from the city of melancholia and died in the event." The event:
+`bible/melancholia.md` § The 1889 event in Nevermere. Two groups. Where a name is also on a 2002 page (the twins, the
+Valley Hill girls, Bird, Wilco), the 1889 person is the one who held the name first and the 2002 one is the line;
+where a name is on no 2002 page, the person is of 1889 only. Looks and ages here are the sheet's, moved to 1889, and
+are Choices until he confirms.
+
+**The teens of 1889 Nevermere** (the first Poinsettias and the first Machine; they fought the autumn the ETA came
+through the line):
+
+- **Julie Kaiser** — the photographer. Her plates are the register of the city, 1888 (the cover note of every
+  volume), and the only pictures of the war; her studio in English Rock stood over the tunnel the ETA came up by.
+  She brought what she had caught on glass to the boy who led the Machine that year. Line of Utan Kaiser, Wolf (#18).
+- **Emily Ozark** — of the Ozark family of Plantation Walk (Ozark Gardens). The one who was never not on something;
+  the first of the teens the decay took, in the manner of Bishop's playbook (`bible/coherence.md` § The 1889
+  playbook). Mrs. Ozark of 2002 is the line.
+- **Neko Bird** and **Dash Wilco** — the Laurel Park Machine's junior and sophomore reps of 1889, the first to hold
+  those seats. The 2002 boys carry their names.
+- **Kango and Kongo** (the first) — the Valley Hill twins who built what the Machine fought with in 1889 and, when the
+  Board sealed the tunnels, did the sealing. The 2002 twins are their line and have their trades.
+- **Laila Merges** (the first) — of Valley Hill; the sheet's Laila, moved: blunt, a dreamer, a Poinsettia.
+- **Ilene Stork** — not a teen: the traveller (#22, DragonFly, found by Andrew), a Godrick of Hark's on the water in
+  1889, the adult the teens answered to. Ilene Marcie Stork of 2002 is her line (the sheet's "+ Ilene Marcie").
+
+**The people of Melancholia who died in the collapse** (Sophie's city; she was twelve going on thirteen):
+
+- **Calvin** — Hark's man inside Melancholia, the spy of the Abyss seat; the sheet's Calvin is also the codename of
+  Rodney Taylor (#14, Whitney's line). He is the one who sent the city's last transmissions over the line
+  (`bible/melancholia.md` § Possible final-transmission fragments; Book 3 never says who sent them; Book 4 may).
+  Died at the sending. <!-- CANON? that Calvin is Rodney Taylor and that he sent the fragments -->
+- **Nicole Kearney** — a girl of Melancholia's school on the water, the beautiful one, sweet; of Sophie's city and a
+  few years older. Died in the Fall. Line of Jooie Kearney, Nova (#20).
+- **Katie Pootnam** — of Melancholia; the sheet gives no description. Died in the Fall. Line of Fon Pootnam, Katians
+  (#21).
+
+Not of 1889: Aretha and Alicia (already canon, died at the Fall), Hark and Sophie (the two survivors), Eve (came up
+the path herself in another year).
 
 ## Adults of weight
 

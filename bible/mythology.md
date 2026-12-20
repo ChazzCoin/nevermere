@@ -387,19 +387,18 @@ working back to the present.
   the Lay Estate land.
 - **1880s–1890s** — Laurel Park takes hold and grows into a full city,
   named for **Laurel Lay**.
-- **1888 AD** — Hark founds the **Poinsettias** in Howl's memory.
-- **1895 AD** — Hark founds the **Machine** off the Poinsettias'
-  template (see `bible/factions.md`).
-- **1951 AD** — Hark moves to Russia to hunt the second ETA assassin.
-- **1989 AD** — Kills the second man in Russia. Before killing him,
-  spends years extracting everything the man knows. From him, Hark
-  finally pieces together that **Clay/Andrew had nothing to do with the
-  betrayal — the Oust did.** All these centuries of belief: wrong.
-- **1992 AD** — Hark has effectively survived **5,000 years** from his
-  3,000 BC starting point and arrives in the modern era.
-- **2002 AD** — Hark is back in Laurel Park as **Mr. Panorama**,
-  embedded long enough to have built Sophie's hilltop fortress in
-  waiting and watched Clay grow up.
+- **1888 AD** — Hark founds the **Poinsettias** in Howl's memory, and the **Machine** beside them (moved from
+  1895; Chazz 2026-12-20, `bible/melancholia.md` § The 1889 event). Their first members are the teens of 1889.
+- **before 1889** — the hunt for the second ETA assassin (formerly 1951-1989 in Russia) ends; from him Hark pieces
+  together that **Clay/Andrew had nothing to do with the betrayal — the Oust did.** He comes home knowing it.
+  <!-- CANON? the year the second man dies: 1888 proposed -->
+- **1889 AD** — Melancholia falls. Hark goes to it as it falls and comes out with Sophie: the only two survivors. They
+  come through to **1889 Nevermere**; the ETA follows; the war of 1889 (the "one death"). At its end the two go forward
+  together from the warm room under Flat Rock.
+- **1998 AD** — they arrive in the modern era, autumn; Sophie up the path to Eve, thirteen; Hark back on the water as
+  **Mr. Panorama**, the room on the hill already built. (Formerly "1992: arrives the long way" and "watched Clay grow
+  up": the watching was Eve's and the Godricks'.) <!-- CANON? Chazz wrote 2002; Books 1-3 need 1998 -->
+- **2002 AD** — Hark in Laurel Park as Mr. Panorama; Sophie in the fortress four years; December.
 
 > Hark has been alive ~3,500+ years from his 1453 birth, ~5,000 years
 > from his 3,000 BC arrival in deep past, ~4,000+ years total

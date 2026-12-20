@@ -130,7 +130,8 @@ them and is hidden in the mountains somewhere else."*
   what the train was for, as she was told it in Melancholia. She never rode it, never saw its far end, and does not know
   the route; Clay's book never confirms it (rule 4 amended below).
 - **Hark in Melancholia.** He built it; he was not there in her years (ruling 80 stands for the page: no visit during
-  1881-1889). What she knows of his building it she was told, by the women and later by him.
+  1881-1889) until the last day: he came as it fell and came out with her (§ The 1889 event in Nevermere; Chazz,
+  2026-12-20). What she knows of his building it she was told, by the women and later by him.
 
 Amendments to the reveal-cadence rules (Chazz, 2026-12-20), applying to Book 3 only:
 
@@ -290,6 +291,55 @@ ruled as the spine recommends). Every line below is CANON? (Chazz). Her Book 1 l
 - **Dec 21 and Dec 22 (P-45, P-46).** Inside the day: one sentence each for what it cost, what she kept, why that day
   (the machine, her hand last on it at thirteen; the second door). Dec 22 is one paragraph of the dock; then the 2003
   porch, hand on stone, and stop.
+
+## The 1889 event in Nevermere (Chazz, 2026-12-20; canon)
+
+Chazz's words: *"i want harks story to talk about the 1880s event and all characters weve just added become characters
+of that era's major event that took place. They were the teens of that event. Or they can be characters from the city
+of melancholia and died in the event. Hark and Sophie are the only two people who survived that collapse which was
+happening during the 1880s event and the reason that event happen. Sophie and Hark time travelled to 2002 nevermere
+from 1880s nevermere when they arrived."*
+
+- **The event has a name in Book 4 and none on the water.** What public Nevermere calls "one death about a hundred
+  years ago" (§ The "one death" lie, below) was the war of 1889: the ETA came through the hidden line behind the two
+  survivors of Melancholia, and Nevermere fought it in its own streets and tunnels for one autumn. It is the major event
+  of the 1880s and the centre of Hark's book, *The Book of the Eternal*.
+- **Its cause was the collapse.** Melancholia fell to Bishop in 1889 (§ Pinned canon). The redundancy worked exactly as
+  designed and at a cost: the second ark held because the first drew the fire, and when the first went down the door
+  under it, the line, and the two who came through it brought the hunt to the twin. Nothing happened to Nevermere in
+  1889 that was not a consequence of Melancholia falling.
+- **Two survivors, and only two.** Hark and Sophie. Hark went to Melancholia as it fell (he had not been there in her
+  years; ruling 80 stands for Book 3's pages up to the last day) and came out with her. Aretha and Alicia did not come
+  through. Nobody else of Melancholia lived; no count of the dead is ever given (rule 1).
+- **The crossing had a middle.** Door under Melancholia, the dark, and then **Nevermere in 1889**: the twin door under
+  the twin city. They arrived in the 1880s Nevermere first. The event followed them in. At its end they went forward
+  together from the warm room under Flat Rock to the modern era, and Sophie came out of the vent onto the path with
+  Eve at the top (§ The Fall and the arrival, P-21). Book 3's sentence stands word for word: *a door, a dark, a warm room,
+  a path, and on the far side of them a hundred and nine years* (B3 10:99). What Book 3 leaves out, Book 4 tells:
+  what stood between the dark and the warm room.
+  <!-- CANON? Chazz wrote "to 2002 nevermere". Books 1-3 as locked have her on the water from autumn 1998, four
+  years a foot off the boy, Lamar's 1999 report, the hand on the wall at thirteen; a literal 2002 arrival breaks all
+  three. Read here as "the Nevermere of the show", arrival autumn 1998 (1889 + 109). His call. -->
+- **The teens of 1889.** The people added to canon on 2026-12-20 from his character sheet are the people of this event:
+  either the teens of 1889 Nevermere who fought it, or the people of Melancholia who died in the collapse
+  (`characters/supporting.md` § The people of 1889). The first Poinsettias (1888) and the first Machine are these
+  teens; the youth societies of 2002 are what the Board let survive of them.
+- **The Board's erasure.** When it was over the Board sealed the tunnels, stopped the train, erased the records,
+  rewrote the families, called in outside police once more in 1913 when the ETA's scouts came back, and gave the water
+  one death to remember. Which death is the one the Board admits is a Book 4 question.
+  <!-- CANON? proposal: the one death is James Panorama's, 1889: the name Hark left the water under when he went
+  forward with the girl. The Park buried a name. It explains why Mr. Panorama of 2002 is a man the Park does not see. -->
+- **Hark's century.** Having gone forward with her, Hark was not on the water between 1889 and 1998. What canon placed
+  in those years moves or goes: the Machine's founding to 1888 beside the Poinsettias (the teens of the event were its
+  first members); the Russian hunt for the second assassin and the 1989 realisation about Andrew to **before 1889**,
+  so that he comes home knowing the truth and goes to Melancholia as it falls; "watched Clay grow up" to Eve and the
+  Godricks. The room on the hill he built before 1889, for a need he could see coming. `bible/mythology.md` § The
+  5,000 years and `characters/hark.md` are amended to match.
+  <!-- CANON? the moved dates (the second assassin killed 1888; the Machine 1888). Nothing in Books 1-3 pins Hark to
+  the water between 1889 and 1998; p1/09:150's "1895" is the house's, not his. -->
+- **What this changes on the page.** Books 1 and 2: nothing. Book 3 (next draft, 2.2): ch 9-11 gain Hark at the last
+  door and the middle of the crossing, said as she says everything, without mechanics; ch 13 and 17 already have him
+  as her partner from the first winter. Logged in `notes/book-three-draft-2-plan.md`.
 
 ## The "one death" lie
 

@@ -80,15 +80,21 @@ past survival from 3,000 BC forward, plus his pre-Oust travel time).
   home; takes the public name **James Panorama**.
 - **1829 AD** — kills the first ETA assassin.
 - **1865 AD** — formally develops the **Laurel Park** suburb.
-- **1888 AD** — founds the **Poinsettias** in Howl's memory.
-- **1895 AD** — founds the **Machine** off the Poinsettias' template.
-- **1951 AD** — moves to Russia to hunt the second assassin.
-- **1989 AD** — kills the second man. Through years of getting close
-  to him, finally learns Andrew/Clay never betrayed him. The Oust did.
-- **1992 AD** — effectively arrives in the modern era, embedded as
-  Mr. Panorama in Laurel Park.
-- **2002 AD** — present day. Building Sophie's fortress, watching
-  Clay grow up, waiting.
+- **1888 AD** — founds the **Poinsettias** in Howl's memory, and the **Machine** beside them (moved from 1895;
+  Chazz 2026-12-20). Their first members are the teens of 1889.
+- **before 1889** — kills the second assassin (formerly 1951-1989, Russia) and from him learns Andrew/Clay never
+  betrayed him; the Oust did. <!-- CANON? 1888 proposed -->
+- **1889 AD** — goes to Melancholia as it falls; comes out with Sophie, the only two survivors; through to 1889
+  Nevermere; the war of 1889 that the Board later calls "one death"; at its end goes forward with her from the warm
+  room under Flat Rock. Not on the water between 1889 and 1998. (`bible/melancholia.md` § The 1889 event.)
+- **1998 AD** — arrives in the modern era with her, autumn; back on the water as **Mr. Panorama**; the room on the hill
+  built before he left. <!-- CANON? Chazz wrote 2002; Books 1-3 need 1998 -->
+- **2002 AD** — present day. Sophie four years in the fortress; December.
+
+## Book 4, *The Book of the Eternal* (Chazz, 2026-12-20)
+
+Hark's own volume talks about the 1880s: the collapse of Melancholia, the crossing, the war of 1889 in Nevermere and
+its teens, and the going-forward. Cast and premise: `plot/book-4-eternal/overview.md`.
 
 ## What he is waiting for
 
