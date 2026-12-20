@@ -83,7 +83,7 @@ past survival from 3,000 BC forward, plus his pre-Oust travel time).
 - **1888 AD** — founds the **Poinsettias** in Howl's memory, and the **Machine** beside them (moved from 1895;
   Chazz 2026-12-20). Their first members are the teens of 1889.
 - **before 1889** — kills the second assassin (formerly 1951-1989, Russia) and from him learns Andrew/Clay never
-  betrayed him; the Oust did. <!-- CANON? 1888 proposed -->
+  betrayed him; the Oust did. 1888 (locked, Chazz 2026-12-20).
 - **1889 AD** — goes to Melancholia as it falls; comes out with Sophie, the only two survivors; through to 1889
   Nevermere; the war of 1889 that the Board later calls "one death"; at its end goes forward with her from the warm
   room under Flat Rock. Not on the water between 1889 and 1998. (`bible/melancholia.md` § The 1889 event.)

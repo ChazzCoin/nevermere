@@ -25,13 +25,13 @@ ridden, the quarry can be named if Chazz wants it named, and time travel can be 
 Travellers' Handbook (`bible/mythology.md`) is his law and his confession where he broke it. Rule 1 of the Handbook is
 why the book is signed Hark and not Francis Chap.
 
-## Settled
+## Settled (Chazz, 2026-12-20, "lets lock everything in")
 
-- Arrival in the modern era: autumn 1998 (Chazz, 2026-12-20).
+- Arrival in the modern era: autumn 1998.
+- The one death the Board admitted: James Panorama's, 1889.
+- The second assassin died in 1888; the hunt sits before 1889.
+- Calvin is Rodney Taylor and sent Melancholia's last transmissions.
 
 ## Open (CANON? for Chazz)
 
-- Which death the Board admitted as the one (proposal: James Panorama's).
-- The year the second assassin died, and whether the Russian hunt moves before 1889 or goes.
-- Calvin as Rodney Taylor and as the sender of the fragments.
 - How the Book 3 crossing is amended on the page (ch 9-11) in Draft 2.2.

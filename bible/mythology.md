@@ -391,7 +391,7 @@ working back to the present.
   1895; Chazz 2026-12-20, `bible/melancholia.md` § The 1889 event). Their first members are the teens of 1889.
 - **before 1889** — the hunt for the second ETA assassin (formerly 1951-1989 in Russia) ends; from him Hark pieces
   together that **Clay/Andrew had nothing to do with the betrayal — the Oust did.** He comes home knowing it.
-  <!-- CANON? the year the second man dies: 1888 proposed -->
+  The second man died in 1888 (locked, Chazz 2026-12-20).
 - **1889 AD** — Melancholia falls. Hark goes to it as it falls and comes out with Sophie: the only two survivors. They
   come through to **1889 Nevermere**; the ETA follows; the war of 1889 (the "one death"). At its end the two go forward
   together from the warm room under Flat Rock.

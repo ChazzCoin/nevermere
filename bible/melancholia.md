@@ -324,17 +324,23 @@ from 1880s nevermere when they arrived."*
   teens; the youth societies of 2002 are what the Board let survive of them.
 - **The Board's erasure.** When it was over the Board sealed the tunnels, stopped the train, erased the records,
   rewrote the families, called in outside police once more in 1913 when the ETA's scouts came back, and gave the water
-  one death to remember. Which death is the one the Board admits is a Book 4 question.
-  <!-- CANON? proposal: the one death is James Panorama's, 1889: the name Hark left the water under when he went
-  forward with the girl. The Park buried a name. It explains why Mr. Panorama of 2002 is a man the Park does not see. -->
+  one death to remember. **The one death the Board admits is James Panorama's, 1889** (locked, Chazz 2026-12-20):
+  the name Hark left the water under when he went forward with the girl. The Park buried a name. It is why Mr.
+  Panorama of 2002 is a man the Park does not see.
 - **Hark's century.** Having gone forward with her, Hark was not on the water between 1889 and 1998. What canon placed
   in those years moves or goes: the Machine's founding to 1888 beside the Poinsettias (the teens of the event were its
   first members); the Russian hunt for the second assassin and the 1989 realisation about Andrew to **before 1889**,
   so that he comes home knowing the truth and goes to Melancholia as it falls; "watched Clay grow up" to Eve and the
   Godricks. The room on the hill he built before 1889, for a need he could see coming. `bible/mythology.md` § The
-  5,000 years and `characters/hark.md` are amended to match.
-  <!-- CANON? the moved dates (the second assassin killed 1888; the Machine 1888). Nothing in Books 1-3 pins Hark to
-  the water between 1889 and 1998; p1/09:150's "1895" is the house's, not his. -->
+  5,000 years and `characters/hark.md` are amended to match. The second assassin died in 1888 and the Machine was
+  founded in 1888 (locked, Chazz 2026-12-20). Nothing in Books 1-3 pins Hark to the water between 1889 and 1998;
+  p1/09:150's "1895" is the house's, not his.
+- **Before the event: the mid-1880s.** The train ran regularly between the two cities then, to Tuxedo, the only way
+  in or out; Melancholia still stood, and word from it was only that things were uneasy. That decade is the setting
+  of the spin-off *The Fairway* (`plot/the-fairway/overview.md`), in which a girl of Melancholia, **Hannah**, comes
+  over on the train and is not in her city when it falls: the one Melancholian alive on the water after 1889 who did
+  not go forward, hidden until her death, known to nobody (`characters/hannah.md`). The two survivors of the collapse
+  itself remain Hark and Sophie.
 - **What this changes on the page.** Books 1 and 2: nothing. Book 3 (next draft, 2.2): ch 9-11 gain Hark at the last
   door and the middle of the crossing, said as she says everything, without mechanics; ch 13 and 17 already have him
   as her partner from the first winter. Logged in `notes/book-three-draft-2-plan.md`.

@@ -173,7 +173,7 @@ through the line):
 - **Calvin** — Hark's man inside Melancholia, the spy of the Abyss seat; the sheet's Calvin is also the codename of
   Rodney Taylor (#14, Whitney's line). He is the one who sent the city's last transmissions over the line
   (`bible/melancholia.md` § Possible final-transmission fragments; Book 3 never says who sent them; Book 4 may).
-  Died at the sending. <!-- CANON? that Calvin is Rodney Taylor and that he sent the fragments -->
+  Died at the sending. (Calvin is Rodney Taylor and sent the fragments: locked, Chazz 2026-12-20.)
 - **Nicole Kearney** — a girl of Melancholia's school on the water, the beautiful one, sweet; of Sophie's city and a
   few years older. Died in the Fall. Line of Jooie Kearney, Nova (#20).
 - **Katie Pootnam** — of Melancholia; the sheet gives no description. Died in the Fall. Line of Fon Pootnam, Katians
