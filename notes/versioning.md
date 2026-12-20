@@ -25,7 +25,7 @@ note he writes against a draft can always be matched to the text it was written 
    <outbox>` writes `Nevermere-Book-1-draft-2.2-wip.md`, the full text of only the scenes changed since the lock,
    comments stripped, each changed paragraph marked `§ changed`, with the commit list in the header (`--excerpt` for only the changed paragraphs with a paragraph of context either side, the tiny form; `--split` for one
    file per scene). No designed PDF, no plates, no cover during work.
-2. **Official.** When Chazz says the words, cut the tag (`git tag -a book1-draft-2.2 -m "..."`), build the designed
+2. **Official.** When Chazz says the words, cut the tag. He may ask for a **lightweight** render instead of the designed one: `tools/pdf/build-text-only.py` over a merged copy of the three Part folders (see 2.2), filename `...-draft-N.N-light.pdf`. Either kind locks the tag (`git tag -a book1-draft-2.2 -m "..."`), build the designed
    PDF with plates and cover, deliver it as `Nevermere-Book-1-Stone-of-Melancholia-draft-2.2.pdf`.
 3. **Lock.** A tagged official version is never rebuilt, re-tagged or moved. Notes Chazz writes against it cite it by
    tag. Mark it locked in § History.
@@ -58,4 +58,5 @@ Tag after the last commit of the revision, before the build, so the imprint is e
 | rough-draft-v1 | 2026-12-10 | 8bba032 | whole-series first rough |
 | book1-draft-1 | 2026-12-19 | 4b37f6e | Book 1 Draft 1 freeze before Draft 2 began |
 | book1-draft-2.0 | 2026-12-19 | f8a8360 | new Ep 1 opener, Sophie Tracks A/B, five establishing shots, Official corpus plates, cover v5a on the Manor master. Superseded the same day by 2.1 |
-| book1-draft-2.1 | 2026-12-19 | ba76da8 | **LOCKED.** Clay/Lamar running joke (8 moves); the cigarette as Clay's arithmetic tell (9 beats); versioning scheme. Official PDF delivered. Work continues as Draft 2.2 working |
+| book1-draft-2.1 | 2026-12-19 | ba76da8 | **LOCKED.** Clay/Lamar running joke (8 moves); the cigarette as Clay's arithmetic tell (9 beats); versioning scheme. Official PDF delivered. Superseded by 2.2 |
+| book1-draft-2.2 | 2026-12-19 | 72b86c2 | **LOCKED.** Character audit applied in full (ruling 138); Chazz's review of 2.1 applied. Delivered as a lightweight text-only PDF at his request (no plates or cover). Work continues as Draft 2.3 working |
