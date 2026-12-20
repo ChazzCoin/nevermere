@@ -69,3 +69,4 @@ README.md`: farther or above), plate manifest, designed PDF.
 
 - 2026-12-20 `book3-draft-1` tagged. Review written. Canon from Chazz's points (ruling 141). Voice rules and the
   Sophie target set in `tools/voice-stats.py`. Book 1 p1/20 "from earlier"; Book 2 caption fixed.
+- 2026-12-20 ch 01 re-drafted by the lead as benchmark; ch 02-21 by five appliers (A 02-05, B 06-09, C 10-13, D 14-17, E 21, 19, 18, 20); lead reviewed and committed by exact path. Covers v3a/b/c rendered; B canon (ruling 142). `book3-draft-2.0` tagged and rendered; record in notes/audits/2026-12-20-book-3-draft-2-pass.md.

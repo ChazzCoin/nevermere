@@ -6,7 +6,7 @@ The three covers are one picture seen from three distances, and the distance is 
 |---|---|---|---|
 | One, *Stone of Melancholia* | `book1-v5a-dock-master.png` (ruling 137) | close: the dock, the fire, the six friends, seen from low on the water a few yards off | Clay's. He is in it, on the dock, at the fire. |
 | Two, *The Book of Entropy* | `book2-v3b-the-seventh.png` (ruling 139, confirmed by Chazz) | far: the same dock, fire and six figures small across black water; Lamar in the stern of a settled launch in the foreground, outside the light, looking back | Lamar's. "A zoomed out pov from afar, watching from the distance." She was never at the fire; she watched it. |
-| Three, *The Book of Silence* | open | farther still, or above: the proposal for the v3 round is the same fire and dock as a point of light seen from the porch on the hill or from the wall, with the whole ring of the lake in frame | Sophie's. She watched the Park for three years from above it and was not in it until the end. |
+| Three, *The Book of Silence* | `book3-v3b-the-red-window.png` (ruling 142, lead's pick; A the porch and C the two walls kept) | above: the camera stands where the red window is; the lamp and her hand flat on the sill, the bird's foot on the wall, the whole ring of the lake below and the one fire on the one dock | Sophie's. She watched the Park for four years from above it and was not in it until the end. |
 
 Rules that follow from it:
 
