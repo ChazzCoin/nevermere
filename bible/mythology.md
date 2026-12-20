@@ -4,7 +4,8 @@ The arc the murder spree is the surface of. Most of this is not
 revealed until Season 3. Hold it close.
 
 > **Authoritative sources:** *THE CHARACTERS* PDF + *Plot Overview*
-> PDF + the user's ark/Alignment direction. The 22 Original Travelers
+> PDF + the user's ark/Alignment direction; *The Back Story of Laymeer* and *Story of Potent Bishop* (the oldest
+> documents; read 2026-12-20, `notes/audits/2026-12-20-backstory-documents-fit.md`) where they do not conflict. The 22 Original Travelers
 > list lives in `bible/22-travelers.md`. Alignment is defined in
 > `bible/alignment.md`. The ark mythology is in `bible/melancholia.md`.
 
@@ -527,6 +528,31 @@ Aunt-niece is the public framing.)
   "By August 2002, the murders begin ... By October, multiple deaths.")*
 - **December 2002** is when Clay finally catches a break. Where the
   story begins.
+
+## The Travellers' Handbook (*Story of Potent Bishop*; canon 2026-12-20)
+
+The rules Andrew and Francis wrote over their centuries together, as the document gives them. Seven numbered; the
+seventh is blank in the source and stays blank until Chazz fills it.
+
+1. One shall never speak of one's real name, birthday or birthplace, nor one's family.
+2. One shall never speak of where one goes, where one has been, nor what one does on arrival.
+3. One shall not tamper with the line: never disrupt the natural flow of what has happened and is to happen.
+4. One must never travel to the same exact place and time twice.
+5. One shall never speak about the future.
+6. One shall never kill.
+7. (blank in the source)
+
+Use: these are the rules Sophie means by "the one rule all of us keep" (B3 ch 1) and the rules Lamar was trained
+under before the Oust; Bishop's ETA breaks 3, 5 and 6 as policy. Rule 1 is why every traveller has a travel name.
+
+## Bishop's plan needs both (*Story of Potent Bishop*; canon 2026-12-20)
+
+Hark split the babies on purpose: the girl to Howl, the boy to two Royals, the Bruns, so that Bishop would hunt
+longer than if they were together. Both Hark and Bishop understood that a child of the two would be beyond either of
+them alone; Bishop's plan has always needed both, not one. For a thousand years Hark let Bishop find traces of him to
+keep the hunt on himself; the break came when an agent found the girl on the lake in the late 1990s, and Lamar was
+sent. Hark, steps ahead, had been drawing Bishop to the lake where the ground for his death was laid. Sits under
+`bible/alignment.md` (the deeper threshold opens to both, present, in resonance).
 
 ## Bishop's ideology
 

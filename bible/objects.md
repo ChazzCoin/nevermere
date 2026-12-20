@@ -181,6 +181,10 @@ finale's mythic climax.
 
 ## The "Other" Time Machines
 
+Why a second machine exists at all (*Story of Potent Bishop*; 2026-12-20): Bishop took the only machine ever built
+so that Hark could not travel; with Andrew's help a second was built under the waters of the lake, and that is what
+keeps the Godricks travelling alongside the ETA. It is the chamber under Flat Rock above.
+
 Bishop holds a time machine of his own — but it was conceptually
 invented by Andrew, which is what makes Andrew's continued existence
 load-bearing for Bishop's. Only time machines that exist independently

@@ -167,7 +167,8 @@ people went underground — they become the present-day **Royals** and
 
 ## The ETA
 
-What BC became after Bishop's takeover. Same name retained for
+**Estimated Time of Aberration** (the expansion, from *The Back Story of Laymeer*; canon 2026-12-20; the
+name Bishop's followers gave themselves). What BC became after Bishop's takeover. Same name retained for
 operational continuity; goals flipped. Find the aligned boy and
 girl (Clay and Sophie) and kill them both before the prophecy fulfills.
 

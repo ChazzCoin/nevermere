@@ -135,3 +135,6 @@ death is a *traveler-kin* event, not just a romantic one.
   draft drift, collapsed back into Dale Plackers. Drop on sight;
   replace with **Dale Plackers** wherever it appears in narrative
   context describing the brainwasher specifically.
+- **Older roster** (*Story of Potent Bishop*, read 2026-12-20): #2 "Duston Plackers" (so "Dunston" was only Bishop's
+  older first name, never a separate handler), #5 Kaitlin Kee "Toad", #7 Erin Bon, #15 Emily Stone with Matt and
+  Audrey. The Characters sheet's roster above is the later one and stands.
