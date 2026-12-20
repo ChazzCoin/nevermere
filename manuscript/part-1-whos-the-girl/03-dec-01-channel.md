@@ -148,8 +148,8 @@ been looking at it since the willows thinned.
 
 She had never said it before. She said it again, and again after
 that, and I said *what* every time, and she told me every time, and
-the telling was the point. You will hear it again. I am putting the
-first one down where it happened.
+the telling was the point. I am putting the first one down where it
+happened.
 
 She kissed the side of my jaw and went in ahead of me. She does
 not like to watch me tie up — she says I make a ceremony of it, and

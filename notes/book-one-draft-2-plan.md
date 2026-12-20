@@ -62,6 +62,12 @@ Book 3 chapters that must now carry the Book 1 changes from Sophie's side:
 - Header cites to re-point: ch 20 (p3/28:236), ch 21 (p3/27:262-330, 28:130-170, 29:134-160).
 - Then the brief's Book 3 asks: Melancholia's protections failing while people insist; Aretha, Alicia and home; the red lamp's two states; the porch's one verified observation.
 
+## Track C additions from Chazz's review notes (2026-12-19; see notes/briefs/2026-12-19-review-notes-draft-2-1.md)
+- Cafe: the count-home instruction from her side and what she hoped would change; keep the cup.
+- Front room: the folder question and the decision behind it; preserve what Rachel and Clay do on their own.
+- Patio and Walk: admit recognising Lamar as sent, own the silence; leave the choice open; Clay says "Now"; revisit which disclosure cost most.
+- The return count's meaning for her (unswept landing in Melancholia, optional) without foreknowledge of Pete; what "Before" meant.
+
 ## Track D: banter and the cigarette (Chazz, 2026-12-19; landed as Draft 2.1)
 
 Chazz: "a little more banter between Clay and Lamar ... like her calling him out for looking at things like it owes
@@ -98,3 +104,4 @@ pack). Book 3: Sophie never calls the look; if she ever reads the pack, it is a 
 - 2026-12-19 A0-A9 landed (see Track A); B1 p1/21, 22, 24; B2 p2/23; B3 p2/24; B4 p3/27, 28, 29. All shape counts at or under the draft-1 tag per file.
 - 2026-12-19 Track D landed (Draft 2.1): J0-J7 running joke, C1-C9 cigarette; 15 files; shape counts at or under the draft-2.0 tag per file (p1/10 "all the way down" recast).
 - 2026-12-19 Track E (character description audit, Chazz approved all): Tier 1 eight text fixes; Tier 2 twelve first-beat body clauses (ruling 138); Tier 3 Matt's line (p1/14), Ron's kind sentence (p2/01), Sophie's three notes (p1/19, p1/20), Rachel's sleepwalk shown (p2/16), Marmar once (p1/03), the pale coat on the back path (p1/24). 33 files. Shape counts at or under the 2.1 tag per file.
+- 2026-12-19 Review trims (Chazz's notes on 2.1): p1/01 cigarette explanation cut to two sentences; p1/03 'You will hear it again' cut; p1/16 new pack; p2/01 and p2/12 reminders cut; p2/06 half-echo; p3/30 last dock behavioural; p2/24 'for good' softened; p3/27 'cost me Lamar' made his, not a verdict.

@@ -142,8 +142,7 @@ was here first. They came and sat down next to it."
 
 "Which face."
 
-"The house one. You're allowed," she said, before I could say it.
-"It's a wall." She could read
+"You're allowed," she said, before I could say it. "It's a wall." She could read
 me with the reading I give a wall, and faster, and I never once minded it.
 She took the hand back. "When you come here without me, sit on this
 side. The wall's warmer."

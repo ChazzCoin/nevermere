@@ -41,10 +41,7 @@ twenty-two days and a room under a mountain to take it back in. It is
 the same dock and I am not the same boy, and the dock does not mind.
 
 I looked at it a long time from the Fon Brun before I came in, with
-the pack out of my pocket from habit, and I put the pack back. You
-know the look by now and you know what the pack means. Nobody called
-the look. There was nothing left to add. It does not owe me
-anything, and I have stopped asking it to.
+the pack out of my pocket from habit, and I put the pack back.
 
 The house behind it with its windows boarded and no men on it,
 because it was Sunday. I did not go up.

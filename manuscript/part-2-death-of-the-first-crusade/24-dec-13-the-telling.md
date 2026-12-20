@@ -255,7 +255,8 @@ drew it, and that she had let me draw it myself, and that this was
 going to be how it was with her. It had not always been going to be; I
 understand that now. She had tried the other way once, that afternoon, three
 words to the fire, and watched what they did to my face, and she had
-put that way down, as she puts things down, for good. I drew the line
+put that way down, as she puts things down. How long for, I did not
+know. I drew the line
 because she had stopped drawing it for me. I did not thank her for
 either.
 

@@ -234,8 +234,8 @@ past one in the morning, in the last place I have left to say
 things.
 
 I put the bag on the chair by the door. I did not take the folder
-out. The cigarettes were in the coat on the same chair, and stayed
-there. I undressed in the dark with the canal coming grey through the
+out. A new pack, from the Village that morning, was in the coat on the
+same chair, and stayed there. I undressed in the dark with the canal coming grey through the
 blinds she had left up and I got into a made bed alone for the
 first time that week, and I lay there, and I did the arithmetic a
 boy does: *she said late.*

@@ -275,7 +275,8 @@ stood there with the sun on the lake and the knife gone off it and
 the fact she had handed me in both hands, saying nothing for a time
 I did not count. Three years and a half. The back of
 every room. I had trusted her silence more than anything
-on this water, and it had cost me Lamar Artare, and it had also
+on this water, and that night on the rail I laid Lamar Artare at the
+door of it, unjustly, with nothing else to hand, and it had also
 kept me alive when nothing else would have, and both
 of those were true on the rail at once and neither one cancelled the
 other. I did not forgive her there. I did not leave. I sat back down,

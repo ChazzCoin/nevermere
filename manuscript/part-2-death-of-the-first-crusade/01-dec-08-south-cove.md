@@ -22,8 +22,7 @@ cannot carry it twice.
 
 What I will put down is the arithmetic of the hours after it,
 because the arithmetic is the chain and the grief is not. I smoked
-through all of it, one off the end of the last. You know by now what
-that means.
+through all of it, one off the end of the last.
 
 I got Rachel to South Cove a little after three. Dev was with us,
 in the stern, not speaking. I tied the Fon Brun at the Snyder dock
