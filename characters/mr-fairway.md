@@ -6,7 +6,7 @@ Spin-off *The Fairway* (`plot/the-fairway/overview.md`). Given by Chazz 2026-12-
 
 - **Canonical spelling:** Mr. Fairway; "Fairway" to the water. First name unsaid.
 - **Role:** the Gatsby figure: the host who is a rumour.
-- **Age:** twenty-nine in the mid-1880s.
+- **Age:** twenty-nine in autumn 1886; thirty-two when he takes the last train in 1889.
 - **Place:** the richest man in Flat Rock; the house above the open slope that keeps his name in 2002 (`bible/world.md`
   § The Fairway; proposed: the Machine house of 2002 is his house).
 
