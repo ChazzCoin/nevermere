@@ -253,7 +253,9 @@ asset.
   time.
 - **Eve Laswell** — her adult self come back to support her. (Public
   framing: aunt.)
-- **The Poinsettias** — she leads. Ball is December 7.
+- **The Poinsettias** — she leads. Ball is December 7. The first to hold the title was Hannah, Mrs. Brun, who
+  founded them in 1888 (ruling 151); the girl Sophie knew briefly at the school on the water in Melancholia, and the
+  dead mother of the boy on the hill below her. Sophie never learns this on any page of Books 1-3.
 
 ## Across the show
 

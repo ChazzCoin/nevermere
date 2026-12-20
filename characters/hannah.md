@@ -44,6 +44,13 @@ for three years: the weekly reports on the Brun household are how the ETA found 
 as the quiet woman of the house on the Limerock, for a prophecy she never named. (Supersedes ruling 147's "her
 children raise Clay": she raises him herself.)
 
+**Founder and first leader of the Poinsettias, 1888** (ruling 151). She believed, alongside Laurel's ideas as Hark
+carried them, that the women and the men needed secret societies: a tighter-knit social life and underground networks
+for better communication. Her response to the fall of Melancholia as she watched it begin from Flat Rock, on what she
+had witnessed in her own city; the start of preparing Nevermere for the war she knew was coming. Hark named it for a
+flower in Howl's memory and took the credit; her name is on nothing. She held the leader's title first; Sophie holds it
+in 2002; neither knew. (`bible/factions.md` § The Poinsettias.)
+
 **Not sixteen, not a hundred and thirty-two either.** How her body kept its count is not written; the Bruns were already
 canon as long-lived guardians on Hark's side. The book never says. <!-- CANON? what she is: one of the 22, a dosed
 Godrick, or of the aligned line -->

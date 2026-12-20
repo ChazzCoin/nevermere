@@ -137,8 +137,8 @@ to meet new attacks. Hark composes the response.
 | Building Panorama Island / the Lay Estate | 1754 | Geometric centering of the city |
 | Building Howl's mansion | 1758 | Architect's seat — the design's home |
 | Developing Laurel Park | 1865 | Stone perimeter + suburb geometry |
-| Founding the Poinsettias | 1888 | Group-coherence engine #1 — *anticipatory*, pre-Fall |
-| Founding the Machine | 1895 | Group-coherence engine #2 — *post-Fall hardening* |
+| The Poinsettias founded (by Hannah; Hark names and is credited) | 1888 | Group-coherence engine #1 — *anticipatory*, as the other ark began to fail (ruling 151) |
+| The Machine founded | 1888 | Group-coherence engine #2 — the men's counterpart, same belief (moved from 1895, ruling 144) |
 | Recruiting Whitney as Godrick | pre-2002 | Eyes/ears node placement |
 | Building Sophie's fortress | pre-1998 | Tuning chamber for the inheritor |
 | The Captive Mind tunnels and vault path | continuous | Coherence center under the city |

@@ -90,12 +90,19 @@ keepers of Howl's design** for Nevermere (see
 
 ### History
 
-Started in **1888** by **Hark**, drawing on ideas from **Howl** (his
-wife — by then publicly remembered as **Laurel Lay**, killed by ETA
-assassins in 1807). Founded in her memory. The Poinsettias are the
-keeper-class for the **outer principles** of Howl's design — they
-guard the city's matriarchal architecture even though the journal
-itself stays with Hark.
+**Founded in 1888 by Hannah, Mrs. Brun, who was its first leader** (Chazz, 2026-12-20, ruling 151;
+`characters/hannah.md`). She believed, alongside Laurel's ideas as Hark carried them, that the women and the men needed
+secret societies: a tighter-knit social life between people on the water, and underground networks set up for better
+communication. It was her response to the fall of Melancholia as she watched it begin from Flat Rock, on what she had
+witnessed in her own city, and the start of preparing Nevermere for the war she knew was coming. **Hark named it**, for a
+flower, in Howl's memory (publicly Laurel Lay, killed 1807), and the water credits the founding to him; Hannah's name is
+on nothing, as with everything she did (B3 6:21, "He has named it for a flower", stands: he named it). The Machine, the
+men's society, was founded the same year on the same belief, with Hark's name on it.
+
+The Poinsettias are the keeper-class for the **outer principles** of Howl's design: they guard the city's
+matriarchal architecture even though the journal itself stays with Hark. The title the leader holds (The Howl; earlier
+drafts *The Joel*) was Hannah's first and is Sophie's in 2002: the first and the last leaders were the two girls of
+Melancholia, and neither knew the other for what she was (`bible/melancholia.md` § Hidden in each city).
 
 Unlike the Machine, the Poinsettias have **only one central location**.
 You can be a member for life — **age does not matter.** It is not slotted

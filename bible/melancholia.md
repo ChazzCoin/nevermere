@@ -320,7 +320,7 @@ from 1880s nevermere when they arrived."*
   Arrival autumn 1998 (1889 + 109): confirmed by Chazz 2026-12-20 ("autumn 1998 is right").
 - **The teens of 1889.** The people added to canon on 2026-12-20 from his character sheet are the people of this event:
   either the teens of 1889 Nevermere who fought it, or the people of Melancholia who died in the collapse
-  (`characters/supporting.md` § The people of 1889). The first Poinsettias (1888) and the first Machine are these
+  (`characters/supporting.md` § The people of 1889). The first Poinsettias (1888, founded and led by Hannah, ruling 151) and the first Machine are these
   teens; the youth societies of 2002 are what the Board let survive of them.
 - **The Board's erasure.** When it was over the Board sealed the tunnels, stopped the train, erased the records,
   rewrote the families, called in outside police once more in 1913 when the ETA's scouts came back, and gave the water
@@ -341,7 +341,8 @@ from 1880s nevermere when they arrived."*
   over on the train and is not in her city when it falls: the one Melancholian alive on the water after 1889 who did
   not go forward, hidden until her death, known to nobody (`characters/hannah.md`): Hark's most secret operative,
   never written or spoken of in the four books, who became **Mrs. Brun, Clay's guardian mother**, killed by the ETA on
-  May 9, 2002, found only because Lamar fell in love with the boy and wrote the house for three years (ruling 150). The
+  May 9, 2002, found only because Lamar fell in love with the boy and wrote the house for three years (ruling 150), and
+  who founded the Poinsettias in 1888 as the first preparation for the war (ruling 151). The
   keeper of the door in Flat Rock, Mr. Fairway, loved her, was never told what she was, went back to Melancholia on
   the last train that ever ran to help in the events leading to its fall, and died there. The two survivors of the
   collapse itself remain Hark and Sophie. The last train ran from Tuxedo toward Melancholia and did not come back;

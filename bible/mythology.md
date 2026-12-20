@@ -249,7 +249,8 @@ and has been building from it ever since.
 
 **Sophie is closest to it next** — the natural inheritor, when she
 is ready. She does not yet hold it in 2002. The Poinsettias —
-founded by Hark in 1888 *in Howl's memory, drawing on her ideas* —
+founded in 1888 by Hannah, Mrs. Brun, on Howl's ideas as Hark carried them, named by Hark in Howl's memory and
+credited to him on the water (ruling 151) —
 are the standing keepers of the design's outer principles, even
 though they do not possess the journal itself.
 
@@ -260,10 +261,9 @@ Every milestone in Hark's history that follows Howl's death is
 not building a city; he is building **her**.
 
 - **1865** — develops Laurel Park (her plan).
-- **1888** — founds the Poinsettias (her ideas, named in her memory).
-- **1895** — founds the Machine (post-Fall extension of her
-  defensive layer).
-- **1992 →** — embedded as Mr. Panorama, watching the design hold.
+- **1888** — the Poinsettias founded by Hannah on Howl's ideas; Hark names them in her memory and takes the credit
+  so that Hannah's name stays on nothing; the Machine the same year (ruling 151; Machine moved from 1895, ruling 144).
+- **1998 →** — back on the water as Mr. Panorama, watching the design hold.
 
 Hark is the man who knows exactly how to build every aspect of his
 dead wife's dream. The brilliance everyone attributes to him is real
@@ -274,7 +274,8 @@ genius is hers.
 
 Founded in 1888 "in Howl's memory drawing on her ideas" now reads
 literally: founded as **standing keepers of the architect's
-outline.** Sophie's title — **The Howl** (see below; was previously
+outline**, by the one woman on the water who had watched the other
+ark begin to fail (Hannah; ruling 151). Sophie's title — **The Howl** (see below; was previously
 *The Joel*) — is the keeper-of-the-design title, named directly for
 the woman whose design the city is. The Poinsettias are matriarchal
 because the design is matriarchal. *(See `bible/factions.md`.)*
@@ -387,8 +388,9 @@ working back to the present.
   the Lay Estate land.
 - **1880s–1890s** — Laurel Park takes hold and grows into a full city,
   named for **Laurel Lay**.
-- **1888 AD** — Hark founds the **Poinsettias** in Howl's memory, and the **Machine** beside them (moved from
-  1895; Chazz 2026-12-20, `bible/melancholia.md` § The 1889 event). Their first members are the teens of 1889.
+- **1888 AD** — **Hannah founds the Poinsettias** and leads them (ruling 151); Hark names them for a flower in Howl's
+  memory and the water credits him; the **Machine** the same year (moved from 1895, ruling 144). Their first members
+  are the teens of 1889.
 - **before 1889** — the hunt for the second ETA assassin (formerly 1951-1989 in Russia) ends; from him Hark pieces
   together that **Clay/Andrew had nothing to do with the betrayal — the Oust did.** He comes home knowing it.
   The second man died in 1888 (locked, Chazz 2026-12-20).
