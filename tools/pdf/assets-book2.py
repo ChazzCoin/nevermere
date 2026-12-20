@@ -13,7 +13,7 @@ PLATES={
     (O(LP,'Laurel Park-Limerock.png'),'The Limerock, the long way home. Sixty-one willows from the mouth to the bend.')],
  2:[(R('places','place-school-water-dec-02.png'),'The school from the water, eight in the morning. The meeting was not at the school.')],
  3:[(R('places','place-the-quarry-dec-03.png'),'The quarry, a mile up the back cut. You wanted to walk. We walked.')],
- 5:[(O(LP,'Sophies Perch.png'),'Her porch. Three years of watching it before I told anyone.')],
+ 5:[(O(LP,'Sophies Perch.png'),'The house up the hill. I never went to it.')],
  7:[(O(PW,'Nevermere-plantation-walk-the-walk.png'),"Plantation Walk. Rachel's water, before.")],
  8:[(R('places','place-the-club-ball-night.png'),'The Club on Ball night. I came in white, with my shoes in my hand.')],
  9:[(O(LP,'Nevermere-house-water-door.png'),'The water door. I knew that house by the sound of the door.')],

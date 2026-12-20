@@ -39,7 +39,7 @@ you and the line will not come out right.
 ---
 
 She sat on the loveseat with the blanket over her knees, humming the
-three notes from the night before, low, and lit
+three notes from earlier, low, and lit
 something, and the burnt-sweet smell from the room was explained,
 and she held it out to me without looking, as Mar holds out
 bread, and I took it, and we smoked. It was 2002. We were seventeen. It was a
