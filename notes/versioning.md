@@ -16,11 +16,27 @@ note he writes against a draft can always be matched to the text it was written 
 - Books 2 and 3 use the same shape (`book2-draft-1.0` ...). The whole-series tag `rough-draft-v1` (2026-12-10) and
   `book1-draft-1` (the Draft 1 freeze, 2026-12-19) are kept as they are; `book1-draft-1` is Draft 1.0 in this scheme.
 
+## The loop (Chazz, 2026-12-19)
+
+"We work on things with tiny files, then official it, lock that tagged version, bump and start over."
+
+1. **Work.** Edits land on the branch. The working version is the locked minor plus one (after `book1-draft-2.1` is
+   locked, work is `Draft 2.2 working`). Every delivery during work is **plain text, small**: `tools/wip-text.py 1
+   <outbox>` writes `Nevermere-Book-1-draft-2.2-wip.md`, the full text of only the scenes changed since the lock,
+   comments stripped, each changed paragraph marked `§ changed`, with the commit list in the header (`--excerpt` for only the changed paragraphs with a paragraph of context either side, the tiny form; `--split` for one
+   file per scene). No designed PDF, no plates, no cover during work.
+2. **Official.** When Chazz says the words, cut the tag (`git tag -a book1-draft-2.2 -m "..."`), build the designed
+   PDF with plates and cover, deliver it as `Nevermere-Book-1-Stone-of-Melancholia-draft-2.2.pdf`.
+3. **Lock.** A tagged official version is never rebuilt, re-tagged or moved. Notes Chazz writes against it cite it by
+   tag. Mark it locked in § History.
+4. **Bump and start over.** The next edit is `Draft 2.3 working`; back to step 1. A new major opens with a new plan
+   file (a new rough-draft pass).
+
 ## How the PDF knows its version
 
 `tools/pdf/build-book.py` reads `NEVERMERE_VERSION` if set, else `git describe --tags --match 'book<N>-draft-*'`.
-An exact tag prints as `Draft 2.1`; a build past the tag prints as `Draft 2.1 +3` (three commits after it), so an
-untagged interim PDF is visibly interim. The imprint reads `Official rough draft · Draft 2.1 · December 2026`, and
+An exact tag prints as `Draft 2.1`; a build past the tag prints as `Draft 2.2 working (3 commits past 2.1)`, so an
+untagged interim PDF is visibly interim (interim deliveries are normally the wip text, not a PDF). The imprint reads `Official rough draft · Draft 2.1 · December 2026`, and
 the recommended filename is `Nevermere-Book-1-Stone-of-Melancholia-draft-2.1.pdf`.
 
 ## Cutting a version
@@ -41,4 +57,5 @@ Tag after the last commit of the revision, before the build, so the imprint is e
 |---|---|---|---|
 | rough-draft-v1 | 2026-12-10 | 8bba032 | whole-series first rough |
 | book1-draft-1 | 2026-12-19 | 4b37f6e | Book 1 Draft 1 freeze before Draft 2 began |
-| book1-draft-2.0 | 2026-12-19 | f8a8360 | new Ep 1 opener, Sophie Tracks A/B, five establishing shots, Official corpus plates, cover v5a on the Manor master |
+| book1-draft-2.0 | 2026-12-19 | f8a8360 | new Ep 1 opener, Sophie Tracks A/B, five establishing shots, Official corpus plates, cover v5a on the Manor master. Superseded the same day by 2.1 |
+| book1-draft-2.1 | 2026-12-19 | ba76da8 | **LOCKED.** Clay/Lamar running joke (8 moves); the cigarette as Clay's arithmetic tell (9 beats); versioning scheme. Official PDF delivered. Work continues as Draft 2.2 working |

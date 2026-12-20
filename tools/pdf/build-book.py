@@ -143,7 +143,9 @@ def _version(n):
     if not r: return 'untagged'
     m=re.match(rf'book{n}-draft-(\S+?)(?:-(\d+)-g[0-9a-f]+)?$',r)
     if not m: return r
-    return f'Draft {m.group(1)}'+(f' +{m.group(2)}' if m.group(2) else '')
+    if not m.group(2): return f'Draft {m.group(1)}'
+    mm=re.match(r'(\d+)\.(\d+)$',m.group(1)); nxt=f'{mm.group(1)}.{int(mm.group(2))+1}' if mm else m.group(1)+'+'
+    return f'Draft {nxt} working ({m.group(2)} commits past {m.group(1)})'
 import datetime; version=_version(N); built=datetime.date.today().strftime('%B %Y')
 cover_src=pathlib.Path(os.environ.get('NEVERMERE_COVER', str(F/'covers'/f'book{N}.png'))); cover=(F/'covers'/f'book{N}-used.jpg'); subprocess.run(['sips','-s','format','jpeg','-s','formatOptions',os.environ.get('NEVERMERE_COVER_Q','82'),str(cover_src),'--out',str(cover)],capture_output=True)
 toc_html=''.join((f'<p class="tpart">{html.escape(a)}{(": "+html.escape(b)) if b else ""}</p>' if k=='part' else f'<p class="tch"><span>{html.escape(a)}</span> {html.escape(b)}</p>') for k,a,b in toc)
