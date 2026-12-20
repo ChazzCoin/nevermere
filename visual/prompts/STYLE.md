@@ -33,3 +33,5 @@ out of frame into fog.
 - **Second ruling (2026-12-13), after the first four:** Chazz: more 1880s, all light gas and fire, all structures old
   stone, all boats rustic wood or Venetian. The first renders had electric-looking lamps, a shingle house, chrome
   runabouts. The style block above is the corrected one; the four prompts were rebuilt on it.
+
+- **Prompt file format (2026-12-19):** `tools/media/render-image.py` reads the text after the first blank line that follows `## Main prompt`. A prompt file with no blank line under that heading sends only the next paragraph (the Avoid list). Always leave a blank line under `## Main prompt`.
