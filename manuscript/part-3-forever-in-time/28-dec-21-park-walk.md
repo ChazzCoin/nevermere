@@ -100,8 +100,7 @@ Rachel told me. Walking, two fingers on Pete's shoulder, going past:
 
 "I'm telling you anyway." And she did not. She went on past with her
 two fingers on his shoulder and kept whatever the four words were,
-which for Rachel Snyder is a gift, and I am keeping the page where I
-said I would not know. It was hers. A girl
+which for Rachel Snyder is a gift. It was hers. A girl
 who had come up my water to hunt sat at a table at seven in the
 morning on the second of December and did her job, and the Park walked
 through it on the twenty-first and it was beautiful, and I did not
@@ -209,13 +208,6 @@ on its docks in the cold and watched itself arrive.
 
 <!-- CANON? Sunset Arrival (bible/world.md:196 "a public ceremony tied to Park Walk"; motifs-visual.md:237 the Pinkers' bell; manifestations-in-nevermere.md:383 the bell, :392 paced 5/8/13): rendered as the lake's boats coming in through the water gate at sunset on the bell with a lantern at every bow, the docks lighting as they pass. The smallest ceremony that fits the name. -->
 
-That is Sunset Arrival. The whole lake coming home to the Park on the
-shortest day with a light in every boat. I had watched it from my own
-dock since I could stand and thought it was a thing the Board put on,
-and it is not a thing anyone puts on. It is older than the Board. I
-think it is older than the wall. I had it from the bell at a quarter
-past five with my hand on the stone, and I did not need to be told.
-
 ---
 
 Nobody said it was over. A thousand people stood on their docks with
@@ -259,10 +251,6 @@ and said, "Boats," to nobody, which is what he says, and the Fon
 Brun was at the Board's dock where I had left her with a grey blanket
 gone out of her, and we went down to her through a thousand people,
 and not one of them saw the girl go, and every one of them saw me.
-
-The door is next. I have been walking toward it
-since the second of December with my hands in my pockets, and on the
-twenty-first I took them out.
 
 ---
 

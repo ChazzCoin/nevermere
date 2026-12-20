@@ -49,9 +49,7 @@ word and came to tell me so: eleven below since Tuesday night, every
 member under sixteen, with the twins' lamps and a week of food, and
 the door shut on them, and he gave it to me, a host reporting a
 house, and did not say a word about the other Fisher, the one under
-my window, and I said none to him, and I am not going to tell
-you whether that was because there was nothing to say or because
-there was too much.
+my window, and I said none to him.
 
 Graham Canova, Bridgewater. Two hours of open water each way for a
 Monday meeting in the Captive Mind had been a thing I noticed on the
@@ -91,9 +89,7 @@ face do nothing, carefully, as a man's face does nothing when he
 is making sure it does nothing, and then Evan took him in. He knew
 what the house was. Or he knew what a house like it is. Or he was a
 man looking at a lit house in the dark and I was reading him because
-I read everyone. I put it beside Eve at the end of the table, and I
-noticed that the two of them did not look at each other once all
-night, and I noticed that I noticed.
+I read everyone. I noticed that he and Eve did not look at each other once all night.
 
 ---
 
@@ -132,11 +128,6 @@ I went in. I sat down at the head. The room did what a room does.
 ---
 
 I did not make a speech.
-
-I had made one on Tuesday, and I had sat on a porch two hours before
-with a sophomore who had taught me what I think I am going to spend
-the rest of my life learning, which is when the saying of a thing is
-the harm.
 
 I said: "You know what happened at my house."
 
@@ -185,8 +176,6 @@ And the room did not move, which from that room was the oath.
 
 ---
 
-What we needed we got from Oasii, and how he gave it matters.
-
 The twins had the paper out and Kongo had drawn my house on it. On
 Tuesday I had stood on my dock and
 understood that somebody had drawn my house on a piece of paper and
@@ -234,9 +223,7 @@ No more. He turned his hands back over. Palms up. Nothing in
 them. And he did not say another word for the rest of the night, and
 he did not ask where he was, or where the Brook was, or where the
 girl was being kept beyond what he had told us, or what we would do
-with him, and I have put that beside the hands up at the door at the
-bottom of the mountain, and I have put the two of them beside *I am
-the one who sits nearest*, and I have not opened any of it. *He has
+with him. *He has
 wanted to see her for a very long time.* Not Bishop's face. I do not
 have Bishop's face. Nobody in that room had Bishop's face, and the
 one man who might have was tied to a chair telling us where our girls
@@ -254,8 +241,6 @@ tomorrow who were not these three, and did not ask how many.
 Kennedy did not come to the table. She stayed on the stairs with Matt
 below her, and when Kongo's pencil went to the second way she watched
 it go, and that is all I am going to say about where the pencil went.
-
-One more thing about the room, and then the hour.
 
 I had held the chair at the end of the table at the Captive Mind for
 a year and a half. It is for nobody saying anything when you are

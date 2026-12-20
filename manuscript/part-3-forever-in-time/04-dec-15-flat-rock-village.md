@@ -20,16 +20,12 @@ My brothers have the house. I'm coming."
 
 "Four of you is a boat. Three of you is three kids. I'm coming."
 
-She was right. She usually is.
-
 Sophie was in the house. I did not go up.
 
 I had been gone two hours with a man's voice in my head saying
 *where is she* and *good*, and I stood on my own dock and did not go
 up the bank to look at her, because if I went up I would not have
-come down, and Kennedy had her father at four. I am not going to
-explain the first half of that sentence. I am going to keep writing
-it down until it explains itself.
+come down, and Kennedy had her father at four.
 
 ---
 
@@ -148,10 +144,7 @@ Page said, very low, behind me, "I know the walk."
 "Whose."
 
 "I don't know whose. I know the walk." She did not say more and I
-did not ask. A Pinker's eye is a Pinker's eye.
-
-Four hands flat on something now. Mondamin. The door. Sophie on
-Whitney's stone. A man in a hat.
+did not ask.
 
 ---
 
@@ -221,8 +214,6 @@ No pipe tobacco. No wool.
 We went back round to the street. Kennedy had not moved.
 
 ---
-
-What she did next is hers, and I will not stay on it.
 
 She went across the street to the window of the clothier's, where
 Page had been, and she put both her hands flat on the glass, not
@@ -353,9 +344,6 @@ I do not know what to do with that. I am seventeen and I am angry
 and the only person who could tell me what the water said to her is
 in the ground up the Limerock under a stone I would not read, and
 there is no before.
-
-Tomorrow there is a meeting across the water, and I am going to it.
-I should not have gone alone.
 
 Goodnight.
 

@@ -13,8 +13,7 @@ Sunday. The fourth cut at the end of the row had its cloth off at ten
 in the morning and Ron Zanaty went into it with the nine of us at the
 front of it and the Park behind us, and Mr. Bruce read the one name,
 and Fake sat in his chair at the edge of the grass with the arm that
-works over his eyes, and Pete and Matt and I carried, and Kennedy, her sling off for it, who
-was the fourth corner, said nothing then or after. The earphones were
+works over his eyes, and Pete and Matt and I carried, and Kennedy, stitched arm and all, who was the fourth corner, said nothing then or after. The earphones were
 not in the box. They were in my coat on a chair on a mountain, and
 they are in the drawer of this desk, and I have said all I am going to
 say about them. I was wrong by one on the twentieth, and here is the
@@ -153,8 +152,7 @@ Sophie did not tell one. She had told me hers on a mountain the day
 before and said she would not say them again, and nobody asked her,
 because nobody on my dock knew she had any. Alone on that
 water in having buried a city, she sat and let the rest of us tell her about
-ours, and listened to every one as if it were the first, and that is
-what she is.
+ours, and listened to every one as if it were the first.
 
 ---
 
@@ -213,8 +211,7 @@ to Matt. Matt, clean and bored, and did not watch it go.
 
 Kennedy would not. "Absolutely not." The same two words, in the same
 voice, the first thing she had said in a week that sounded like the
-sixth of December, and it should not have been light, and it was
-not, and every one of us heard it and nobody looked at her, and it
+sixth of December, and every one of us heard it and nobody looked at her, and it
 was the kindest thing nine people have ever done.
 
 Page took the club in her left hand. One-handed, with the sling,

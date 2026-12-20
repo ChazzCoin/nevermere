@@ -16,8 +16,7 @@ shut. The smell of it after the white room came at me like weather:
 old water, rust, cold rock, and under it, faint, the iron that is
 under everything here, the Step and the Cup and the door, and I stood
 in the dark with my mouth bleeding and let that smell through my nose
-once, slowly, and was *comforted* by it. By rust. That is what the
-white room does to a person.
+once, slowly, and was *comforted* by it. By rust.
 
 The hood was off. They had not bothered to put it back. There was
 nothing to see.
@@ -120,10 +119,6 @@ the old man's doing, and it's the only reason she's alive." A pause.
 said you matter. That's the whole of what he said and I've stopped
 asking him for more."
 
-*He said you matter.* I boxed it with the others. Three boxes now
-from three mouths in two days, and the boy in the dark could have
-opened them and did not, and I am not opening them here either.
-
 The third. *Bishop.*
 
 I asked. She was quiet a while.
@@ -225,10 +220,6 @@ dock every Sunday of my life.
 Simone, in the dark, very low: "There. Told you."
 
 The lock.
-
----
-
-The cell, then. The door is next, and what came through it.
 
 ---
 

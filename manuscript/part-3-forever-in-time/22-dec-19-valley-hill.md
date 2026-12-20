@@ -43,8 +43,6 @@ tenth and Ron with a hole in him from the eleventh, and I thought, in
 the lit hall of a stranger's house with the door shut on the woods,
 *they are the safe ones*.
 
-Hold that sentence, Joel. I am going to need you to have held it.
-
 ---
 
 Kennedy.
@@ -77,9 +75,7 @@ the kitchen window:
 "I know. Don't anyway."
 
 I did not. I went out. Matt did not look up, and his head stayed
-against her boot, and I have put that beside Rachel through a door
-and Page's good hand on her brother's coat and I have not made
-anything of it, because it does not need anything made.
+against her boot.
 
 ---
 
@@ -96,8 +92,7 @@ anger is a thing you can stand on and this was not.
 
 I am going to be angry again tomorrow; I can feel the shape of it
 waiting, in November as on the nineteenth. That night he did not have
-it, the first night since the fifteenth, and I know what that means
-and I am not writing it yet.
+it, the first night since the fifteenth.
 
 ---
 
@@ -126,26 +121,10 @@ Matt had looked, and I looked at the door, and we sat there with our hands
 on a floor in Valley Hill like two people who had agreed about
 something without being told what.
 
-I had wanted this at my parents' feet on Sunday. On the nineteenth of
-December, with a man's voice in my head saying *the two of you* in a
-church register, I sat on a floor and held a girl's hand and did not
-know what it was and did not need to, and I am seventeen, and I have
-stopped saying *I don't know what this is* as though the not knowing
-were the point.
-
 I don't know what this is. I am writing it down anyway. It comes to
 that, the whole of the discipline I have left.
 
 ---
-
-That is the nineteenth.
-
-A quarter mile of my father's stone walked the wrong way. My mother's
-chairs put back. A man in one of them telling me, kindly, what I was
-and what my parents were and what the two of us could not be, and me
-in the door with nothing in my hands, listening. A boot on iron. A
-girl on a stair, twice. A word said on my dock like the name of a
-boat. Three pairs of raw wrists. A heron in December.
 
 And the first quiet in a week, on a floor, with a hand in mine that
 I did not take and was given.

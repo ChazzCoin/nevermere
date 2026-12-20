@@ -39,9 +39,6 @@ He went back to looking at the mouth of the water.
 
 <!-- CANON? Willason Pinker rendered as the brother "who looks the most like their father," with the weather face; seen once before, unnamed, on the slab at Panorama Cove Dec 13 (Ep 13 21:98-106), named by Page afterward; characters/supporting.md:55-56 gives his name and his death today and nothing else. -->
 
-Hold Willason on the bank, with the weather face. I am going to need
-him there.
-
 ---
 
 Sophie came off the Fon Brun with her bag and went up the dock
@@ -56,8 +53,7 @@ still, stood still. She took the bag off Sophie's shoulder without
 asking and put it on her own and said, "You're in the east room.
 With me," and Sophie said, "All right," and that was how it was
 decided that Sophie Laswell would sleep in the room with Lamar's name
-painted on the door, and I said nothing then, and I am saying it
-now.
+painted on the door.
 
 The Artare Suite. On the seventeenth of December I stood on my own
 dock and watched Rachel
@@ -146,8 +142,7 @@ assume you had a reason."
 folded them. "Say it short. You look like a boy who hasn't slept in
 three days and is about to make a speech."
 
-I sat down anyway. I was. She was right about both. I have stopped being
-surprised when the Laswell women are right. I did not ask what
+I sat down anyway. I was. I did not ask what
 Sophie's aunt was doing in my dining room with five people I had a
 word for. I had a word for her too and did not use it.
 
@@ -221,9 +216,7 @@ with her coat buttoned to the chin and I said it to her.
 She looked back at me. The long look. And she nodded, once, the way
 you nod at a thing you have heard before and were waiting to hear
 again, and that is what I have thought about more than the speech:
-not that she agreed. That she was *checking*. It went beside the
-washed wall. The column had three things in it now and I had not
-named it.
+not that she agreed. That she was *checking*.
 
 ---
 
@@ -233,7 +226,7 @@ the fourth, and the Pinkers along the wall did not move, which from
 Pinkers is the oath, and Eve Laswell looked at me from my mother's
 chair with the glasses folded in her hand and said nothing at all, and
 her face did a thing: it was *proud*. Not of me. I do not know of
-whom. I have put it in the column.
+whom.
 
 Then we went to our places, because Pete had given everyone a place,
 and I understood that my best friend had come back from ten days
@@ -259,8 +252,7 @@ Sophie came down once. Three o'clock. She stood in the kitchen door
 and looked at the room and at me and said, "Clay. Where's your
 boat," and I said the Fon Brun was in the slip, and she said, "The
 other one," and I told her, the open channel, dead, Monday, and she
-nodded, and went back up, and I understood nothing of the question, and
-I understand it now, and I am not telling you.
+nodded, and went back up.
 
 ---
 
@@ -283,8 +275,6 @@ I had heard that engine before. Behind me. At the bend. Matching.
 "That one shouldn't be on the water," Page said beside me, with her
 hand in her coat, and that was the last quiet sentence anyone said
 in my house.
-
-Hold Willason on the bank.
 
 ---
 

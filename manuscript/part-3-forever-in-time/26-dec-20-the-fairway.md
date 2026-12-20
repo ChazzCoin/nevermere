@@ -6,14 +6,9 @@
 
 Joel.
 
-I have been writing toward this one for a week and pretending I was
-not. I am going to stop pretending in the first line, so that the
-rest of the entry does not have to carry it.
-
 I kissed her. On a golf course. In the dark, in December, above
 the place where I caught a grey boat a week before to the day
-with her in the bottom of it. The fact first, so that I do not have
-to sneak up on it.
+with her in the bottom of it.
 
 Now the evening, in order.
 
@@ -91,7 +86,6 @@ I had.
 
 They left us.
 
-I am not going to say they arranged to, because I do not know that.
 Rachel walked; Rachel always walks; and Pete went with her, with the
 stick, along the top of the rise toward the pines. Kennedy sat down
 on the frost with her boots out in front of her and Matt sat down a
@@ -125,11 +119,6 @@ is what I understood on the Fairway and did not know how to say. She
 had been looking at me for four years with the look for a thing
 you have crossed water for, and I had been standing in it and
 calling it quiet.
-
-I am sorry, Joel. There is no investigation in that.
-
-I am not going to try again. The trying again was the cowardice. I
-have had eleven months and it is still the best I have.
 
 ---
 
@@ -175,14 +164,7 @@ look, the third of the day, and said, "Okay."
 
 "Okay."
 
-This is not a space. I said on the fifteenth that I had left the
-last one for her in this notebook, and I had. This is a thing that
-happened and I am writing it down.
-
 ---
-
-The kiss is not the entry. The kiss is what the boy did. This is what
-he knew.
 
 I had thought I knew what she was.
 
@@ -218,13 +200,7 @@ on the Fairway that was not my name or *okay*.
 
 "Tomorrow."
 
-I did not ask tomorrow what. You ask Sophie once, and I had not asked
-her anything, and I was not going to spend it on a hill.
-
 "Okay," I said.
-
-*Tomorrow.* Under *not today*. The column has a heading now. It is
-the first one of hers I have been given and not taken.
 
 ---
 
@@ -279,16 +255,6 @@ rooms. One of them I had been in and one of them I was in.
 I went back to sleep.
 
 ---
-
-That is the twentieth.
-
-A Friday funeral. A fourth cut with its cloth on, and I was wrong by
-one. Four lines from an old man at a wall. A canal of lanterns going
-up. A sentence coming up my water at the pace of breakfast. A pair of
-earphones put down and picked up. Eleven boys coming up a stair. A
-hill in Flat Rock with the wall lit across the water, and a girl on it
-smelling like coming back to a place, and a word I am not going to
-write.
 
 Tomorrow she told me. I am going to need a day to write it, and you
 are going to need one to read it, and I am asking you to take it,

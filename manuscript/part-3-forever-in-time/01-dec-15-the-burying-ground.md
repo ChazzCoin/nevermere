@@ -43,7 +43,7 @@ stone wall around it that is not *the* wall and is older than it has
 any right to be. I had passed it a thousand times in a boat and called
 it a field.
 
-That is the whole of Nevermere. You pass the answer a thousand times
+You pass the answer a thousand times
 and call it a field.
 
 ---
@@ -122,7 +122,7 @@ It was not grief, the not asking. I stood there with the lid going
 past and I thought, in words, *I am not going to ask*, a boy
 deciding not to open a door he has been told is unlocked. I had
 opened every door in my parents' house since June. I did not open
-that one. I am recording the decision. I am not reading it.
+that one.
 
 ---
 
@@ -174,8 +174,7 @@ started a column. On Sunday I read it four times and did not believe
 it. I do not *know* that it is a lie. I know that I do not know that
 it is true. On the first of December those were the same sentence to
 me. On the fifteenth they were not, and the distance between them is
-what she did. Whatever the stone says, I am not carving it into this
-notebook too.
+what she did.
 
 ---
 
@@ -265,9 +264,7 @@ You can see it from everywhere. I did not look at it; I have looked
 at it enough for one notebook. She did. Once. A half-beat, going
 past Arcadia's stone, her head turning toward it and stopping and
 coming back, a boat checking on a line. Then she had her eyes
-on the grass again. I am not putting a word on that. It is another
-space I have left for her in this notebook instead of a word, and I
-am going to need a page for them.
+on the grass again.
 
 ---
 
@@ -318,10 +315,6 @@ I am not going to make it better than it was or worse.
 "Okay," I said.
 
 We went down to the boats.
-
----
-
-The ground, then. The dock is next, and a boat coming in too fast.
 
 ---
 

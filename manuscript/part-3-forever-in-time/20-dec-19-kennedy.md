@@ -4,9 +4,7 @@
 
 ---
 
-Short. The acts and not the rest, because the rest is hers, and
-because if I slow this one down I start to see things in it that
-nobody should have to.
+Short. The acts and not the rest, because the rest is hers.
 
 ---
 
@@ -54,7 +52,7 @@ hat off and the letters on his chest and his hand up, flat, palm out,
 except that what he was holding off now was his own men from his own
 daughter's friends on a step, and I understood lying on my mother's
 floor that he had been the one keeping them.
-For two days. I have that much and I am not going to read it.
+For two days.
 
 Oasii moved.
 
@@ -67,10 +65,7 @@ his hands before I had understood whose hands it had been in.
 
 So the stairs were clear. He had crossed my mother's room to stand
 at the right hand of the man in her chair, and when the boot came
-down on the iron he cleared the stairs. I have put those two things
-side by side for eleven months and they do not sit. The cleared
-stairs, boxed with his hands untied. The box has a name now and I am
-going to let somebody else say it.
+down on the iron he cleared the stairs. They do not sit.
 
 ---
 
@@ -114,12 +109,7 @@ his side, and I have no idea what for and I will not guess.
 
 She did not say anything.
 
-She had said it on Tuesday. At my kitchen window. To the glass.
-*Okay.* The word everyone on this water says once it is
-decided, and it had been decided, and she had taken the hair out of
-her mouth and had not put it back, and on Thursday morning on the
-third step of my stairs there was nothing left to say and she did
-not say it.
+On Thursday morning on the third step of my stairs there was nothing left to say and she did not say it.
 
 ---
 
@@ -147,9 +137,7 @@ to be believed, at the man in the chair.
 
 He was looking at her.
 
-He was not surprised. That goes beside Sophie on the landing: two
-people in two days in my house who were not surprised by what
-was happening to them. He sat in my mother's chair with his hands
+He was not surprised. He sat in my mother's chair with his hands
 on his knees and looked at a sophomore with a gun across thirty feet
 of my mother's floor and his face was the face from the whole quarter
 hour, calm, the man at the end of the table, and he did not lift his
@@ -204,16 +192,13 @@ She stood.
 Then her hand came up to her hair, and stopped halfway, and came
 down.
 
-And Matt put his hand on her back. Flat. Flat Rock over again, a lit
-street, her hands on a dark window. And she did not
+And Matt put his hand on her back. Flat. And she did not
 turn round, and she did not make a sound, and she let him.
 
 That is Kennedy's, Joel. The acts. The rest is in a
 room I have not been in and am not going in, and if you are who I
 think you are, you have been, and you can tell her for me what I
 could not say to her on the step.
-
-Out of the house is next, and the word.
 
 ---
 

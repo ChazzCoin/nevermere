@@ -74,7 +74,7 @@ said in two days in my company.
 I did not ask him what he meant. You ask once, and I had not asked
 him anything. *Your father'd have done the same.* Same as what.
 Opening the wall. Leaving the house. Saying *the Hill*. Standing
-there. I do not know. I have stopped boxing.
+there. I do not know.
 
 ---
 
@@ -106,9 +106,6 @@ not sad. It was *gone*.
 It was the face of a man come back for a thing he had put down somewhere
 ten days ago and found the place empty, and who was not
 going to pick anything up again until he had it in his hands.
-
-I did not say her name because I did not want to see what the face
-did.
 
 ---
 
@@ -179,9 +176,7 @@ not told me they could read.
 My house. The bank. The balcony.
 
 They came up the Snyder bank through the pines where nobody comes,
-and they went up the balcony rail into my room, and I wrote on
-Tuesday that somebody had told them you could and that I was not
-going to say the name I was not thinking. I have had a night in the
+and they went up the balcony rail into my room, and I wrote on Tuesday that somebody had told them you could. I have had a night in the
 dark and a morning in a stranger's hall, and here it is.
 
 Lamar knew the bank.
@@ -204,9 +199,6 @@ to drag her out of it and make her tell me which of those nights she
 was counting the boards.
 
 She slept in my house. She fucking *slept* in it.
-
-That is the cuss, and it is for her, and I am not sorry for it, and I
-am done.
 
 ---
 
@@ -266,13 +258,10 @@ knew it, and that they were leaving it to me. So I said it the second
 time, to the room, as I had said *at all costs* to her, and Eve
 Laswell at the end of the long table with her hands folded on the
 wood did not say it either, and did not look at me, and her face did
-what it had done on Tuesday in my mother's chair, and I am not
-going to name it. I have had eleven months and I still have not.
+what it had done on Tuesday in my mother's chair.
 
 "That's all of them," I said. "Eat. Sleep if you can. The reps come
 at dark."
-
-I have said them. I am not saying them again until it is done.
 
 ---
 

@@ -2182,3 +2182,10 @@ prose turn the lamp to oil and drop running lights? **Resolved 2026-12-17 (Chazz
 - Eve called "an old woman" (p3/14:65) against p1/27:103 and Book 3 ch15:25.
 - Eve's Portrait Choice says dark hair greying, up; the text says grey hair cut short (p1/17:107). Text wins.
 - Eve (p3/11:147) and Bishop (p3/19:167) open with the same move: "Mr. Brun ... Sit down. You [diagnosis]."
+
+## Found by the continuity pass (2026-12-19; see notes/audits/2026-12-19-continuity-and-restraint-pass.md). All fixed the same day except as noted.
+- Ep 1 murder count read as ten dead (fixed: a second, a third, a fourth).
+- p3/23 "two Sundays" on a Friday; p3/24 stick "two weeks"; p2/26 "a week before" (nine days); p3/01 "seven months old on Sunday".
+- Kennedy's shot arm vanished in Part 3 while Page's sling was tracked (three phrases added).
+- Lamar "dark" hair p1/23; Lamar "nearly my height" p1/26; "I never did go down that hall" p2/01; Fon Brun "first pull" p3/21 and "at my dock" x4; "Fake having my lighter" p1/22.
+- p3/06:243 "three days" (dialogue) vs four: left as the speaker's error.

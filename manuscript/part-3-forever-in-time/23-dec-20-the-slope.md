@@ -58,8 +58,7 @@ turned round and looked at me watching her do it.
 Not the long look. A short one. *I know you saw that.* And then she
 looked at the water.
 
-It is the first time she has ever let me see her see me. Into the
-column, a page and a half now.
+It is the first time she has ever let me see her see me.
 
 ---
 
@@ -82,10 +81,6 @@ it, cut Thursday by men I did not see while I was in my mother's
 front room with a man in her chair, so that the row the Board
 started in November had three new holes at the end of it and a
 fourth, beyond those, with its cloth on.
-
-I am not going to tell you what I thought when I saw the cloth. You
-know what I thought. I was wrong by one and I will give you the one
-when I get to it.
 
 ---
 
@@ -122,8 +117,7 @@ halfway to the gate, and the Park had left a yard of grass between
 itself and that line on both sides without anyone deciding to. Page
 at the front of it with her right hand in a sling now, a proper one,
 and Billy Pond one step behind her and not touching her, Matt's
-station one step behind Kennedy on my stairs. I have put
-those two beside each other. They go.
+station one step behind Kennedy on my stairs.
 
 ---
 
@@ -168,8 +162,7 @@ would have counted it.
 
 I carried.
 
-Set that beside Sunday, where I let six boys I command carry a girl I
-had loved to a hole and did not help. On Friday I took a corner. Pete
+On Friday I took a corner. Pete
 took the one across from me, and Mr. Taylor the one behind him, who
 had taken her shoulders on a shore in the dark, and Juztin the fourth,
 who had not known her, and did it because it was a thing to do with
@@ -177,8 +170,7 @@ his hands on a morning when his brother was in the next box.
 
 She did not weigh anything. I carried her forty feet on Monday and I
 carried her forty feet on Friday and the second forty was lighter
-than the first, and I have thought about that for eleven months and
-I have nothing to tell you about it.
+than the first.
 
 The green cloth came off the earth. The earth went in. I did not
 look away. I had looked away on Sunday from the lid and I did not
@@ -204,8 +196,7 @@ arranged, over a hundred years, not to. I have watched what Sophie
 can do in a crowd. I watched a thousand people do it to him instead.
 
 I looked. I had been in his door. I had the right. The Park does not
-see Mr. Panorama. That goes beside *my eye went past her. Twice.* I
-am not drawing the line. It is drawn.
+see Mr. Panorama.
 
 ---
 
@@ -320,8 +311,6 @@ She nodded, once, and we went down to the boats, and the Park went
 down ahead of us to hang its lanterns, and the fourth cut at the end
 of the row had its cloth on in the wind, and I did not look at it
 going past, and I was wrong by one.
-
-The dock is next, and a sentence I had to wait for.
 
 ---
 

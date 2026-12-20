@@ -74,9 +74,7 @@ long look, and what she said was:
 
 "Then see to Page's hand."
 
-That is Sophie. She sat in my house for two days as what a man
-had come to the end of the world to kill and when a boy cut her loose
-the first words out of her were about a Pinker's fingers. I did not
+I did not
 let go yet. She let me not let go. Then she said, very low, so that it
 was only mine:
 
@@ -92,8 +90,6 @@ She nodded, once, Tuesday's nod on this step at noon
 when I said *at all costs*, and I understood that she was
 checking again, and that this time I had passed, and I have never
 learned what the test was. I let go of her hands. I went and saw to Page's.
-*Not today* went into the column. It is a page long now and I have
-stopped pretending I am going to name it before she does.
 
 ---
 
@@ -122,8 +118,7 @@ it up, and I have not, and there it was.
 
 Willason came out of the boathouse.
 
-I had held him on the bank for you with the weather face. This is
-where I put him down. His brothers carried him out of the
+His brothers carried him out of the
 slip where they had laid him on Tuesday, two days on a boathouse
 floor in December while the men who had killed him slept over his
 head, and they carried him down my dock, Arcadia's carry out of a
@@ -153,7 +148,7 @@ not want to. He came down my dock and stood beside me and we looked
 at the mouth of the water together, two men who have had a
 morning.
 
-I said it. I am not going to pretend I did not. I said it low and I
+I said it. I said it low and I
 said it to the water and I meant every word of it.
 
 "You walked across my mother's room to stand beside him."
@@ -181,10 +176,6 @@ you'd tell me. You're the president. Tell me."
 man who never sends just one of anything. You've met some of the
 others. I'm the one who sits nearest, and I have sat there a long
 time, and this morning I got up."
-
-*I'm the one who sits nearest.* In the chair, about Bishop. On my
-dock, about the old man. Same sentence. I have put the two on one
-line.
 
 ---
 
@@ -256,11 +247,7 @@ shallows looking at the house, and nobody said anything in any of
 the boats, and the wall came up on the left, grey and wet, going
 with us, its habit.
 
-I had her back. I am writing that sentence and I am not going to add
-anything to it, because everything I have added to a sentence like it
-in this notebook has turned out to cost something.
-
-One more, short and quiet.
+I had her back.
 
 ---
 

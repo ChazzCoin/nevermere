@@ -44,9 +44,6 @@ with the marks of water going down it. Four years of her, in a hand
 I could not read, wiped off so that nobody who came for me would
 have it.
 
-She gave me the wall out loud instead, and the twenty-first is
-that.
-
 ---
 
 She was awake. When I turned my head she was looking at the same
@@ -99,9 +96,7 @@ was not the shelf being bare. It was that I had understood by the
 third sentence that if I spoke she would stop to answer me, and
 every stop was a thing she would have to start again, and I have
 watched her start things. So I pulled when I had to and otherwise I
-let her go. Close to her words, in her order, and not numbered. I
-numbered his because he was a man I had to hold at arm's length to
-hear. She was a foot away with a blanket over her knees.
+let her go.
 
 "The same stone," she said. "The same hundred feet of it through. I
 used to put my hand on it when I was small the way you put yours on
@@ -190,8 +185,6 @@ look. "I'm telling you everything of mine this morning. I'm keeping
 one thing and it isn't mine to keep. You can put that in your
 column."
 
-I have. No other line in the column has a reason on it.
-
 ---
 
 Then she told me what I am.
@@ -239,8 +232,7 @@ on my knees.
 What went through me was a woman with grey hair against a pole
 saying *a boy*, and me with my mouth bleeding and nothing. And then
 Pete at my mother's table with a cup, and me thinking *so that's the
-boy*, and putting it on the shelf, and asking you to look at it
-longer than I did. You looked. I did not. The woman had asked me
+boy*, and putting it on the shelf. The woman had asked me
 *where is the boy* and I had told her the truth, I did not know, and
 the boy she was asking about was the one against the pole with his
 mouth open.
@@ -396,9 +388,7 @@ behind her, and I gave her the look I had given my hands, to
 see if she looked different, and she did not. She had known a woman
 who died in 1807 and watched a paradise go down and waited for me
 since before I was born, and she looked like Sophie Laswell, who
-hums, and buttons buttons that are done. I am leaving the sentence
-there and not calling it anything, because I have known since that
-morning what it is, and the knowing has not made me want the word.
+hums, and buttons buttons that are done.
 
 "Sophie."
 
@@ -413,10 +403,6 @@ The eye smile, the one that is gone before it comes.
 "Clay Brun," she said. "That's your name. He gave it to you and it
 stuck and it's the only one you've got. The rest is where you've
 been."
-
-The Walk is next. I am going to walk under her
-theme with a girl beside me and not look up, and carry a boy with a
-hole in him to a party because I said I would.
 
 ---
 

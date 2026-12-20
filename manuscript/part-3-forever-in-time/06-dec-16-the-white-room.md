@@ -22,9 +22,7 @@ the tubes they put in the school ceilings in the sixties; they were
 *panels*, flat, the whole ceiling giving light as the sky
 gives it, from everywhere, so that nothing in the room had a
 shadow. I had never seen a room with no shadows. I did not know a
-room could be built that way. I have thought since about what kind of
-people build a room with no shadows and I have one answer and I am
-not writing it.
+room could be built that way.
 
 No window. No door that I could see from the chair, which meant the
 door was behind me, which meant the pole was in front of it.
@@ -41,7 +39,7 @@ feet instead of the door.
 My head hurt where it had been hit. My lap was still wet from the
 channel. I was cold in a room with no cold in it.
 
-That is the room. There was nothing else in it. The nothing was the point.
+That is the room. There was nothing else in it.
 
 ---
 
@@ -113,10 +111,6 @@ water in force and had been for longer than the legend. He told me.
 I went anyway. Alone. In a boat that had sat for two days where
 anyone could get at her.
 
-I am not going to blame the rule. I am going to blame the boy who
-heard an enemy tell him the shape of the war and went out the next
-morning as if the war were somewhere else.
-
 I was so fucking *sure* of myself. The fastest thing on the
 water. Thirty seconds of it, and the room was the cost.
 
@@ -140,10 +134,7 @@ no man in dark clothes makes, and I turned my head as far as the
 pole would let me and could not see her, and she let me not see her
 for a while. Then she came round.
 
-I can give you her. Strange, that. The man I cannot and
-the woman I can, and I have thought about why, and the answer is that
-she *wanted* to be seen, and he did not, and that tells you which of
-the two of them was in charge.
+I can give you her. She *wanted* to be seen, and he did not.
 
 Fifty, or past it. Grey hair worn long and pinned up hard, like a
 woman who has decided about her hair. A dark coat, buttoned. A face
@@ -202,10 +193,7 @@ find out.
 
 *A boy.*
 
-I did not know what she meant. I want that absolutely plain, with no
-later me laid over it: the later me is sitting here with the pen and
-is not allowed to put what he has in the mouth of the boy against the
-pole. The boy against the pole heard
+I did not know what she meant. The boy against the pole heard
 *a boy* and had nothing. Not a shelf. Not a column. Nothing. An old
 man, yes: I had met him. A girl, yes: she was in my house, or I
 thought she was. A *boy* — Lamar had been looking for a boy, for
@@ -264,9 +252,7 @@ door do its thing, and she was gone, and I never saw her again, not
 that day and not any day, and I do not know her name and I am
 not going to give her one.
 
-*A boy. Possibly Pete. You don't know that either.* I boxed it beside
-*good*, and I am not opening either box in this entry, because I did
-not open them in that room.
+*A boy. Possibly Pete. You don't know that either.* I boxed it beside *good*.
 
 ---
 
@@ -280,9 +266,7 @@ And on the sixteenth the woman in the white room asked me about a boy, and
 about Pete, and I had *nothing*. Not the form of an answer. Not a
 silhouette in the fog. She knew more about what the girl I had slept
 beside for three years had been looking at than I did, and whatever it was
-lay somewhere on this water and I could not see it. This notebook
-has been a long walk downhill, and that room is where the ground was.
-I did not know what was in my own life.
+lay somewhere on this water and I could not see it.
 
 They came for me after that. Two men. They cut the line off the pole
 and put the hood back on and walked me in my socks down a corridor
@@ -290,8 +274,6 @@ that went down, and down, and the air got cold and then wet, and a
 door opened that was iron and not white, and they put me through it
 and shut it, and I was in the dark for the first time since the
 channel, and I have never been so glad of anything.
-
-So much for the room. The cell is next. There was somebody in it.
 
 ---
 

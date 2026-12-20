@@ -17,9 +17,7 @@ nothing on this water has ever been, low and dark and even, six of
 them, and more behind on the cove side where the Snyder water opens,
 so that they came at the house from both the ways a boat can come at
 it, and I understood standing on my own dock that somebody had drawn
-my house on a piece of paper and that this was the drawing. I am not
-drawing the line to who drew it. Nobody has told me, and I am not
-going to guess at it on this page.
+my house on a piece of paper and that this was the drawing.
 
 ---
 
@@ -55,8 +53,7 @@ the line broke, because two men flat on a dock and one in a chair on
 a balcony and two more at the corners of the house made the mouth of
 my water a place a boat did not want to be, and the lead boat turned
 off, and the second, and I saw a man go over the side of the third
-into my canal and not come up, and I did not feel anything about
-that, and I am recording that I did not.
+into my canal and not come up, and I did not feel anything about that.
 
 The cove side held too. Pete at the cove door with the table on its
 side in front of him and the blanket off it now so you could see what
@@ -141,9 +138,6 @@ back out to the bank, and her hand went into her coat, and she did not
 say one word, and she has not said his name to me since, and I have
 not asked her to.
 
-I had held him on the bank for you, Joel. With the weather face. That
-is where he went.
-
 ---
 
 Mr. Fisher was in the dining room.
@@ -164,8 +158,7 @@ beside him not doing anything, because there was nothing.
 Eve Laswell was standing. At the end of my mother's table. With her
 glasses folded in her hand and her other hand flat on the wood, and
 her face doing nothing, and she looked at me in the door and said,
-"He read the names on Sunday," which was not a sentence that meant
-anything and was the only sentence that did.
+"He read the names on Sunday."
 
 Two. In the house I brought her to.
 
@@ -212,17 +205,11 @@ on Sunday and hold something off the same way.
 
 Mr. Votolato.
 
-I have nothing to put beside that. There was never going to be
-anything.
-
 ---
 
 Here is what she did. She took the front piece of her
 hair out of her mouth with two fingers, slowly, a thing taken out
-that you have finished with, and she did not put it back,
-and she did not put it back for three days, not once, and when it went
-back on my dock on the twentieth I was glad of it, and the truth of
-that came to me only as I wrote the sentence.
+that you have finished with, and she did not put it back.
 
 She did not make a sound. Matt was beside her and he did not touch
 her, because he had learned what I had learned about the one thing,
@@ -239,11 +226,6 @@ Rock street when she said she was not going home:
 
 "Okay."
 
-The word everyone on this water says once it is decided. Rachel
-on the Bricks. Sophie at my parents' feet. Kennedy Votolato at my
-kitchen window with her father in a boat, and the hair out of her
-mouth for good.
-
 Then she turned round and looked at Matt and said, "Give me one," and
 held out her hand, and Matt looked at Pete across the kitchen, and
 Pete, who had come up behind me in the door and had seen the whole of
@@ -251,15 +233,6 @@ it, who had come back from ten days somewhere knowing things, looked
 at a sophomore with her hand out and did not say no.
 
 He gave her one.
-
-I have had eleven months to decide what I think of that, and I think
-several things and they are not the same thing, and she is on the
-dock at the end of this with the rest of us.
-
----
-
-The onslaught, whole: two waves and a pause and a man in a bow with
-his head bare. The passage is next, and the word I have not written.
 
 ---
 

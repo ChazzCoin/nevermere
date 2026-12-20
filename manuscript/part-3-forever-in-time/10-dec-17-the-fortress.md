@@ -147,10 +147,7 @@ ask Sophie once. I had no column for the washed wall. I started one.
 She did one more thing and then we went.
 
 She went to the rock wall, the living one, the one the bed is
-against, and she put her hand flat on it. Her hand on Whitney's stone
-over again. Everyone this month has been putting
-their hands flat on things, so that I have begun to think it is the
-one gesture this water teaches everybody and nobody. She stood with
+against, and she put her hand flat on it. She stood with
 her hand on the mountain for the length of a breath with her eyes
 shut, and then she took it off and turned round and her face was the
 face, the one that gives you nothing, and she said, "All right."
@@ -175,15 +172,13 @@ She went first. She knows the path blind. I do not. Her hand came
 back for mine on the steep part the way Lamar's used to in the
 passage, and I took it, and I noticed whose hand I was thinking of
 while I held it, and I made myself stop, and the stopping was not
-hard. That is the honest sentence and I am leaving it.
+hard.
 
 The wall under her left hand going down, under my right. Fifty yards.
 It smelled of nothing and she did not look at it once, which I
 noticed, because she looks at it, the half-beat I saw on Sunday. She
 went down fifty yards of it with her hand on it and her eyes on her
-boots and did not give it the half-beat once, and what that means
-is beyond me, and I am putting it beside the washed wall in the new
-column.
+boots and did not give it the half-beat once.
 
 The leaning pine. The steps. Page in the Fon Brun with her hand in
 her coat, who looked at Sophie and said, "Morning," and Sophie said,
@@ -212,8 +207,6 @@ cove and not to me:
 
 "I've done this before."
 
-I did not ask. You ask Sophie once.
-
 I felt that I had her.
 That she was in my boat and in my keeping and nobody was going to
 take her out of either, and that the whole of the week since Friday
@@ -225,11 +218,6 @@ and I knew exactly which night I was thinking of while I was glad,
 and I did not make myself stop that time.
 
 I had her for twelve hours.
-
----
-
-The hill is told. The house is next, and the people in it, and the
-words I said in my living room.
 
 ---
 

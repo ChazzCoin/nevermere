@@ -32,10 +32,7 @@ railroad ties, in four words, and he had said *asked*, and that was
 all, and at the mouth of the creek in the dark there were boats on
 the grey water that had not been on it on Wednesday, low and dark and
 even, the kind you do not hear until they are beside you, and men in
-them in long coats with the coats open, and I let them go uncounted. I
-count things, and I stood in the bow of a farm boat at five in the
-morning and did not, and I knew I was not, and I let it go. The
-Pinkers had answered, and that is the sentence. Behind them Evan's walk
+them in long coats with the coats open, and I let them go uncounted. The Pinkers had answered. Behind them Evan's walk
 boat, Bridgewater's two, and Dash's six from the Park with nineteen
 boys in them.
 
@@ -145,8 +142,7 @@ father's quarry on Thursday. No."
 
 He looked at me a while in the slit of the lantern. Then he put it
 away, and said, "Then you stay behind me, and when I say down you
-are down before I finish the word," and I said yes, and I have held
-that *yes* beside Simone's since.
+are down before I finish the word," and I said yes.
 
 ---
 
@@ -185,13 +181,7 @@ open beside this one, and the boy who wrote it thought he was
 recording a girl good at stairs.
 
 Lamar fucking knew every step on this water. She knew the Snyder
-bank. I said on Tuesday I would not say the name I was not thinking,
-and I have had two more days, and here it is in my own hand: I
-believe they came up the bank because she had told them she could. I
-have no paper. I have stopped needing paper for her.
-
-There ends the quarter mile. I am done being sorry on this page for
-things I felt in the right order.
+bank.
 
 ---
 
@@ -205,8 +195,7 @@ that I understood standing in front of it why a man would spend ten
 years of Saturdays on his knees with a trowel in a cellar that did
 not need him. He was not restoring joints. He was keeping a hinge.
 
-Pete put his hand flat on it, everyone's gesture this month, and
-listened. Then he stepped back and looked at me
+Pete put his hand flat on it and listened. Then he stepped back and looked at me
 and did not say *ring*, because he did not have to.
 
 I got it out from under my shirt on its chain. It was warm. It is
@@ -247,7 +236,7 @@ boat:
 He was quiet. Then: "No. You don't." Not unkind. My father's voice for
 a thing that was going to hurt before it did.
 
-I put the ring to the iron. I am not going to say where. It
+I put the ring to the iron. It
 went in with no sound, as it had on Tuesday, and the cold came
 through, and the dark of my own cellar was in front of me with a
 grey smear at the top of the stair where the kitchen was starting to
@@ -255,8 +244,7 @@ be morning.
 
 Pete went through. I went through behind him into my father's
 cellar with nothing in my hands and the smell of broken peaches
-coming up off the stone. The front room is next. I did not know yet
-that the girls were on the step.
+coming up off the stone.
 
 ---
 

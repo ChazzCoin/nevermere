@@ -17,8 +17,6 @@ outside Fake's room for twenty minutes and not go in. I went through
 it on Friday with Matt ahead of me, and I let the corridor through my
 nose at the door, and it was the same corridor, sharp over
 something and iron under both, and this time I kept my face in it.
-It is the only piece of investigation in this entry and it is
-not one.
 
 Six days.
 
@@ -57,11 +55,7 @@ told, all of it, and then I stop asking on this page: a woman in white went in
 with a tray at four, the nurse said, and came out without it, and
 nobody knew her, and nobody knows her now.
 
-The whole of it: a tray. I have a column for the things
-nobody on this water saw, and it is longer than the column for the
-things they did, and I put the tray at the bottom of it and I am not
-going to read it for you, because there is nothing under it to read.
-They came for him because of what he told me on a street with my
+The whole of it: a tray. They came for him because of what he told me on a street with my
 hand inside him, and they came quietly, the way they do, and that is
 what the ETA is, and I have known what it is since a gutter on
 the eleventh and I knew it again in a door on the twentieth, and
@@ -75,9 +69,7 @@ A sheet to his chin, which somebody had done, and his face above
 it, turned a little toward the window, which gave onto the lake and
 the lights coming on across it on the Park side, one and then three,
 being tried. His eyes shut. His hair wrong, combed by someone who had
-not known how he wore it. Nothing else. I did not look for anything
-else and I am not going to pretend that I looked and am withholding
-it. I did not look. I had put my hand on Fake's chest
+not known how he wore it. Nothing else. I did not look for anything else. I had put my hand on Fake's chest
 because I was told where, and on Ron's stomach because Kennedy told
 me where, and nobody told me on Friday, and I stood in the door with
 my hands at my sides, my English Lane stance, and I have
@@ -96,8 +88,7 @@ I understood what she meant. There is nothing in a face. Ron
 was never in the face. He was in the corner, listening, and the
 corner was empty.
 
-His mother had been and gone, or had not come. I was not told and I
-did not ask, and I am not going to invent a woman I did not see.
+His mother had been and gone, or had not come. I was not told. I did not ask.
 
 ---
 
@@ -171,12 +162,7 @@ I'm not missing the Walk for a hole."
 
 "You're not walking anywhere, Fake."
 
-"Then carry me." Fake, to the life. The whole of Fake, in a bed,
-ten days from a bullet, with his father in the ground and his best
-friend dead down a corridor, planning to be carried to a party so he
-would not be left out of it. I said yes to a thing I had no idea how
-to do, and it is one of the few promises in this notebook I know the
-end of.
+"Then carry me." I said yes to a thing I had no idea how to do.
 
 ---
 
@@ -198,9 +184,6 @@ shot her, and told them he was done, through me, and they heard him.
 
 They always hear, and there is the whole of them. I have no earphones
 to explain it with.
-
-There is one more, and it is the one I have been trying not to want
-for a week.
 
 ---
 

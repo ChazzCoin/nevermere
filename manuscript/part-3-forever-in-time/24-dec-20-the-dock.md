@@ -95,8 +95,7 @@ kept.
 
 The boathouse was open. The slip where Willason had lain two days
 was washed down, by somebody. Pete's father's seven-iron across the
-bucket where we had laid it back on the fifteenth. I did not touch it. We
-will get to it on Sunday.
+bucket where we had laid it back on the fifteenth. I did not touch it.
 
 ---
 
@@ -121,7 +120,7 @@ Six on the dock. None in the house. Nobody at the fire pit,
 because nobody had laid a fire, because the Pinker who laid it on
 Sunday had gone into the ground on the slope that morning.
 
-Matt was not there. I am going to come back to Matt.
+Matt was not there.
 
 ---
 
@@ -152,9 +151,7 @@ Kennedy did not say anything. Her hand came up toward her hair and I
 watched it and it did not stop halfway this time; it got there, and
 took a piece, and put it in her mouth, and she sat on the end of my
 dock with her boots over the water chewing her hair, her habit for
-when she is somewhere else, looking at Panorama Cove, and I have put
-that beside the hand stopping halfway, and I cannot say which of
-the two is worse, and I was glad of it anyway.
+when she is somewhere else, looking at Panorama Cove, and I was glad of it anyway.
 
 Page said, "We'll walk the bank." Which is a Pinker's yes.
 
@@ -176,7 +173,7 @@ and a half hours while the lanterns went up on the far bank, and I
 did not get in a boat.
 
 I did not go because I had a thing to hand him and I was not ready
-to hand it. There is the whole reason. I am a boy who needs something
+to hand it. I am a boy who needs something
 in his hands to go through a door, and I had it in my coat,
 and had had it there nine days, and I was going to go tomorrow,
 after the Walk, when I had a sentence to go with it.
@@ -213,9 +210,6 @@ nothing on it for the rest of us to carry.
 
 ---
 
-Here is the sentence, his, all at once and in
-the order he had it.
-
 "Ron's dead. Somebody went into his room. I was in Fake's."
 
 That is Matt's. The two of us who were standing on English Lane
@@ -236,8 +230,6 @@ I went. In Matt's boat, because he turned round and went back down
 the dock to it without being asked and I followed him, and because
 you take the Fon Brun when you are carrying anyone and I was not
 carrying anyone. I was being carried.
-
-The room is next, and it is short.
 
 ---
 

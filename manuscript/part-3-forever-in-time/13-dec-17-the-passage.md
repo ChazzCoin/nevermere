@@ -31,8 +31,7 @@ yards up the cove where nobody was looking and walked them along the
 bank under the willows, and the first we knew of it was Roytoy at the
 kitchen corner saying a word up the side of the house, and then the
 noise from a place the noise had not been. Nobody on the water comes
-at the house from the Snyder side. Somebody told them you could. I am
-not going to say the name I am not thinking.
+at the house from the Snyder side. Somebody told them you could.
 
 ---
 
@@ -76,9 +75,6 @@ right-hand hall and said one thing, quiet, to nobody:
 
 "Not yet."
 
-I have put that in the column. The column has a name now and I am
-not writing it.
-
 The front room. Pete, backing from the cove door toward the hall,
 giving ground as he gave it on a field, a yard at a time, the
 table on its side gone over, my mother's turned chairs going down one
@@ -120,9 +116,7 @@ They were on the landing before the girls were.
 I went up. Three steps, four, with
 nothing in my hands, because I had refused the thing Pete had tried to
 give me that morning, because I had never held one and did not want
-to begin in my mother's house. Hold that decision beside Kennedy's
-with her hand out.
-I went up four steps with nothing and Pete's hand came down on the
+to begin in my mother's house. I went up four steps with nothing and Pete's hand came down on the
 back of my coat from below and *held*, and I could not go further,
 and from the fourth step I saw the landing.
 
@@ -208,8 +202,7 @@ I did not understand him.
 
 "Clay. The *ring*. Your father's wall. He said you'd have the ring."
 
-*He said.* I did not ask who. Hold that one with both hands: my best
-friend, back from ten days somewhere, standing
+*He said.* I did not ask who. My best friend, back from ten days somewhere, standing
 in my cellar with twelve people behind him and the house coming down
 the stairs, knew that the wall my father spent a decade on his knees
 in front of would open, and knew what to, and knew I would have it on
@@ -261,12 +254,10 @@ side and he said, very low, so the others would not hear it:
 "You can't get her from the stairs, Clay. You get her from the other
 side. That's what this is for."
 
-*That's what this is for.* I have put it beside *he said you'd have
-the ring*, and I have not opened either.
+*That's what this is for.*
 
 I went through. The wall came to behind me with no sound, and the
-cold took us, and I put my hand flat on the inside of it, one more
-hand flat on a thing this month, and it was my
+cold took us, and I put my hand flat on the inside of it, and it was my
 father's stone, and it was shut.
 
 ---
@@ -283,18 +274,11 @@ great-grandfather built to look at his canal from. That is as far as
 I saw them go, and I am going to leave it there, because it is as far
 as the boy knew.
 
-Two men dead in the house I brought her to. One of them read the
-names on Sunday. One of them stood on my dock with his brother like
-the men in the legend.
-
 I had her for twelve hours. I brought her down a mountain and across
 a cove and up my own dock and gave a speech, and I was so fucking
 *proud* of the speech, Joel, and twelve hours later I was standing in
 a hole in my cellar with the ring my parents handed me warm in my
 fist and nothing else of theirs left standing.
-
-She did not call my name. I have not decided what that means. I have
-put it with the others, and I am not telling you which others.
 
 Tomorrow is where a passage goes when you walk it in the dark with
 twelve people and nothing to say.

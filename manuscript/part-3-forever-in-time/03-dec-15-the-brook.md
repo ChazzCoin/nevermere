@@ -108,9 +108,7 @@ was before you —"
 
 The Pinker looked at me a long time and then lifted his chin a
 quarter inch, which from a Pinker is a treaty. Nobody touched him
-again. I have hated that room since, and I did not let anyone hit
-him. It is
-not much. It is what I have.
+again.
 
 ---
 
@@ -142,7 +140,7 @@ read them off my face like a date off a stone.
 
 "Then we can skip the part where I spell it," he said.
 
-He had read it off my face. Who else had been reading my face? I
+Who else had been reading my face? I
 had been so proud of it.
 
 ---
@@ -245,8 +243,7 @@ dead by the week for seven weeks and they had been counting them by
 
 I did not understand what the list was *for*. He did not say, and I
 asked, and he looked at me with
-something on his face that I did not have a word for in that room
-and will not put one on now, and said:
+something on his face that I did not have a word for, and said:
 
 "That's above the chair I'm in."
 
@@ -266,8 +263,6 @@ arms of the chair, palms down, the first time he had moved them.
 for, and I do, and I'm not going to tell you, because you'd do
 something stupid with it, and you're going to need to not do
 anything stupid for a while yet."
-
-*For a while yet.* Hold that one. I am.
 
 ---
 
@@ -330,8 +325,6 @@ after the room is quiet.
 *I'm sorry about the girl.*
 
 I have heard it every night since. I am hearing it now.
-
-Flat Rock is next, and a man walking into a shop.
 
 ---
 

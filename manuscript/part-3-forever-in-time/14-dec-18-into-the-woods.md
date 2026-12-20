@@ -180,14 +180,9 @@ hall, at eight in the morning for people who had not been expected
 until five. Fires laid and burning in the two front rooms I could see
 into. Rugs. A table in the second room long enough for twenty with
 chairs around it, pulled out, and on it, under cloths, food, and I
-could smell what it was through the cloths and I am not going to list
-it, because listing it would be the boy, and the boy stood in that
-hall and did not eat for an hour.
+could smell what it was through the cloths. I did not eat for an hour.
 
-Beds made up, Laila said, upstairs, fourteen. Fourteen. Laila had said
-on the shore that Ben said we would be more than thirteen, and I had
-said *we were* and she had said sit low, and someone in this house
-had already made the fourteenth bed.
+Beds made up, Laila said, upstairs, fourteen. Fourteen. Someone in this house had already made the fourteenth bed.
 
 I turned round in the hall and looked at the thirteen coming in behind
 me, with the leaves on their boots, into the wax and the lamplight,
@@ -199,8 +194,7 @@ glasses out of her coat and put them on and looked down the hall at
 the lamps as you look down your own hall at your own lamps, and
 went past me, and went into the second room, and sat down at the end
 of the long table in the chair that was pulled out furthest, and
-folded her hands on the wood. She knew the house. Into the column; I
-am not going to count what is in it any more.
+folded her hands on the wood. She knew the house.
 
 ---
 

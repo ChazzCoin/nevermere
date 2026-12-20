@@ -37,8 +37,7 @@ hand, and his voice did not have the smile on the back of it.
 
 Behind him, in the corridor, in the shaking light: Mr. Taylor, with
 a shotgun, in the coat he had worn on the slope the morning before to
-bury his daughter. I am not going to say anything about that,
-because he did not. He nodded to me, and no
+bury his daughter. He nodded to me, and no
 more. Mr. Bruce, the superintendent of our schools, the man who signs
 the paper that says you have graduated, with a ring of keys in one
 hand and a pistol in the other, held by hands that knew
@@ -80,8 +79,7 @@ Then to Pete, in the voice for someone known for years: "Which way out."
 
 Up.
 
-The corridor went up as the one under Flat Rock goes down, and I
-am not going to think about that on this page. Wet stone, then dry,
+The corridor went up as the one under Flat Rock goes down. Wet stone, then dry,
 then cut stone with marks in it I did not stop to read. Mr. Bruce in
 front with the keys. Pete with the light down on the floor. Me in my
 socks, with Simone's hand flat between my shoulders pushing, a boat
@@ -114,8 +112,7 @@ Forty feet.
 
 ---
 
-It happened at a speed nothing in this notebook has happened at, and
-I have had eleven months to slow it down and I cannot.
+It happened at a speed nothing in this notebook has happened at.
 
 A light. From the left, up the shore, where the bank came down. White,
 hard, the kind from the ceiling of the room, in somebody's hand.
@@ -223,21 +220,17 @@ sat on my bench and told a legend with the smile on the back of every
 line, and on the sixteenth he brought a boat full of men and a dead
 girl off a shore in the dark with his hand steady on the tiller and
 his eyes on the water and nothing on his face at all, and I did not
-know him, Joel. I sat in the bottom of a boat with my hand on a dead
-girl's face and looked up at my best friend and did not know him.
+know him, Joel.
 
 He looked down at me once. "She the one who got you down?"
 
 "Yes."
 
-He looked back at the water. "Then she did her job," he said, and that
-is a sentence Pete Mart would not have known how to say on the
-first of December, and I have thought about where he learned it, and
-I am going to let him tell it himself.
+He looked back at the water. "Then she did her job," he said.
 
 ---
 
-There you have the door and the shore. Pete is next, and the night. I have
+I have
 to stop. My hand.
 
 ---

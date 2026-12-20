@@ -26,7 +26,7 @@ Pete at the tiller for a long time, and said, "Captain."
 
 "Page."
 
-They said no more. I have thought about it. It was enough.
+They said no more.
 
 ---
 
@@ -86,8 +86,7 @@ less often.
 
 "I know."
 
-*Where you could find her.* I am not boxing that one. I am leaving it
-out on the table.
+*Where you could find her.*
 
 ---
 
@@ -100,14 +99,11 @@ without asking, and he put both his hands around it and did not
 drink, and we looked at each other across my mother's table for the
 first time since the sixth of December.
 
-Not the hour. The lines. But what was *different* comes first,
-because the lines are not the chain. The difference is.
-
 The telling was not Pete's. He sat with the coffee
 and told it looking at the coffee, in pieces, with the smile left off
 the back of every one, and he stopped in places and did not start
 again until he had decided to, and I had never once seen Pete Mart
-decide whether to say a thing. Pete had become that.
+decide whether to say a thing.
 
 ---
 
@@ -179,9 +175,6 @@ Pete looked at me.
 
 Joel.
 
-What I did with that, I am giving you as the boy did it. See
-what he did not.
-
 I heard it as a job.
 
 On Friday the old man had told me *protect her at all costs*, and I
@@ -207,10 +200,7 @@ had come back with a tiller in his hand, and the question was
 closed.
 
 I closed it. I put it on the shelf I had written yesterday was gone,
-and did not notice. I am not boxing it. I am not underlining it. I
-am writing it exactly as big as the boy wrote it in his head, which
-was small, and closed, and certain, and I am asking you to look at it
-for longer than he did.
+and did not notice.
 
 ---
 
@@ -244,12 +234,6 @@ the widest water on the lake, and I did not think about it once that
 night, and I am thinking about it now.
 
 My hands are not steady.
-
-That is the sixteenth. A run, a room, a cell, a shore, a
-kitchen. A woman asking me about a boy, and a boy come back
-knowing something I do not, and a girl hitting me off my feet and
-not getting up. And the one I had kept my mouth shut for all day, up a
-hill, where I could find her.
 
 Tomorrow I went and found her. I should have left her there.
 

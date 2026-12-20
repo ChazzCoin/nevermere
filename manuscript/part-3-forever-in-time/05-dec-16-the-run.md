@@ -63,9 +63,6 @@ the ring on its chain, and she started on the first pull, as always,
 hot oil and cold water and nothing else, and I went out the mouth of
 my water into the Limerock at the speed the Limerock allows.
 
-I am going to leave that paragraph exactly where it is. You will see
-why.
-
 ---
 
 The Limerock was empty. Monday, half past eight, the morning after
@@ -201,7 +198,7 @@ with the first boat's bow coming up alongside and a man standing in
 it with his legs apart, a stance he had used
 before.
 
-Nobody said anything. Hear that. On this water everybody
+Nobody said anything. On this water everybody
 *says* something: *you good, Clay*, *walk boat, one man*, *Mr.
 President*. Seven men on three boats came up around a boy in a
 dinghy and not one of them opened his mouth, and the first one
@@ -219,9 +216,6 @@ boat and something came over my head that smelled of oil and
 somebody else's sweat and the inside of a boat, and the light went,
 and I was hit, once, on the side of the head, not hard, a tap to let a
 thing know it has been hit.
-
-Call that the run. The Limerock, the Points, thirty seconds of being
-the fastest thing on the water, and a hand. The white room is next.
 
 ---
 

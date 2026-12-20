@@ -11,8 +11,7 @@ had not argued, and my own two hulls were at the dock where they had
 sat since Saturday, and the fire was already going on my dock, and I
 had not laid it. The Pinkers had. They had been in my house a week and
 had learned that Sunday is the fire, and one of the brothers had gone
-down at noon and done it, badly, since nobody but Pete does it well,
-and that is Nevermere. The ritual goes on without the priest.
+down at noon and done it, badly, since nobody but Pete does it well.
 
 ---
 
@@ -51,8 +50,7 @@ never once said *I told you*. Not on the Bricks. Not
 on the fifteenth, with me at the fire and the girl she had been
 right about in the ground. She walked, and nothing more.
 
-Matt had gone home from the slope and come back in shorts. I am not
-going to make a joke of it. He stood at the end of the dock with his
+Matt had gone home from the slope and come back in shorts. He stood at the end of the dock with his
 bare legs and the cold coming off the water and he alone of us
 it was not touching, and I have begun to think that is not a
 thing about his skin.
@@ -78,9 +76,6 @@ yet. He always goes at four."
 A quarter past one by my watch.
 
 "We'll be there," I said.
-
-Nothing more was decided about Mr. Votolato on my dock. Four
-o'clock, and *we'll be there*. It was that small.
 
 ---
 
@@ -139,9 +134,7 @@ my balcony on the second of December.
 I sat on the bench beside her after and our coats touched at the
 shoulder, and that was all, and it was the warmest I had been since
 Friday. I had buried Lamar three hours before. A coat touched mine
-and I felt it in my chest like a hand, and I have no name for what that
-is, and I have stopped pretending on this page that I do not notice
-it.
+and I felt it in my chest like a hand.
 
 ---
 
@@ -220,8 +213,6 @@ day not my own, and the first since this notebook began that I had
 gone anywhere in by my own choice; the morning had been Page's call.
 The rule is the rule and I broke it, and Evan took us out the mouth
 of our water as fast as he had come in.
-
-The Brook is next. The man in the chair.
 
 ---
 

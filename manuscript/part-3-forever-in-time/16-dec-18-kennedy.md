@@ -40,8 +40,6 @@ whatever she has eaten most recently and of Matt's jacket.
 
 ---
 
-I did not say much. What I did on that porch was not talk.
-
 "He taught me to fish."
 
 The first thing, to the field.
@@ -96,9 +94,6 @@ She almost did something with her face, and did not.
 
 The hair.
 
-I said on Tuesday that she never put it back. This is how close it
-came.
-
 The sun went. The field went grey and the far swell went black
 against a sky that was still a little light, and Kennedy was looking
 at it with her face doing nothing, her look for when
@@ -116,11 +111,7 @@ way you look at a thing a stranger is doing, and put the piece of
 hair back down against her cheek, and put the hand back on the metal.
 
 She did not look at me. I do not think she knew I had seen it. I am
-not sure she knew she had done it. It was the whole of her, Joel, in
-one inch: the girl who daydreams, and the
-girl who is not going to be allowed to any more, and the second one
-taking the first one's hand away from her face, gently, the way you
-would with a child.
+not sure she knew she had done it.
 
 ---
 
@@ -164,17 +155,6 @@ I said: "All right."
 And she said, "Not like that," and I said, "No. Not like that. All
 right," and she heard the difference, and nodded, once, and turned
 back to the field.
-
-Because I had given a speech in my mother's front room on Tuesday with
-every word in the right place, and the girl I gave it for was in a hood
-by dark. Because Pete had put a thing in her hands at my kitchen window
-and had been right to, and I had refused one that morning and had gone
-up four steps with nothing and had been *held back by my coat*. Because
-I have spent this notebook being the boy who says things well, and I
-was sitting on a porch on the Hill with a girl past deciding
-something and not asking, and for once in my life I knew that
-saying it well would be the one unforgivable act available to
-me.
 
 So I let her have it. I am not proud of it and I am not ashamed of it.
 It is the only entirely honest thing I did on the eighteenth of

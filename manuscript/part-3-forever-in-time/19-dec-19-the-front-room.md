@@ -121,12 +121,10 @@ and his hands loose, walked past Pete on his knee and past me, across
 my mother's front room, between the men, to the dining room door, and
 stood beside it, where a man stands who belongs to the room, and
 turned round, and looked at me with the face from the chair, and I
-knew. The way you know a dam has gone. I had stopped a boy and his
+knew. I had stopped a boy and his
 wrench from hitting that man, and fed him, and brought him up my own
 passage, and he had crossed my mother's room to stand at the right
 hand of whoever was coming through that door.
-
-I am not going to tell you what I felt. You know.
 
 ---
 
@@ -187,12 +185,6 @@ not expecting to begin. Seven lines have come back
 to me since, in order. I had more and have let them go, because they
 were the same seven said again.
 
-I am not going to argue with him for you. I have had eleven months
-and I know where he was wrong, or I believe I do, and I am not
-putting the man with the pen in the room to win an argument the boy
-in the door lost. You are going to hear him as I heard him. If that is
-hard, it was.
-
 ---
 
 The first.
@@ -235,12 +227,9 @@ The fourth.
 read it, which is more than anyone on this water has troubled to
 do."
 
-I am leaving that one exactly as it came. I did not know what
+I did not know what
 verdict. I did not know on what. He said it in the voice a man uses
-in a church, and I heard the church in it and nothing else, and I
-have left the space under it empty for eleven months because I did
-not have what goes there, and I am not putting what I have now in a
-space the boy left empty.
+in a church, and I heard the church in it and nothing else.
 
 ---
 
@@ -288,14 +277,11 @@ I did not know what world and I did not know what crime. I heard *your
 parents* and *destroyed* in one sentence out of the mouth of the man
 whose men had slept two nights in my mother's chairs, and the rest was
 a riddle, the kind a man sets you before he kills you so that you die
-working it. A threat with a shape in it I could not read. I have read
-it since. I am not going to tell you what it says. The boy in the door
+working it. A threat with a shape in it I could not read. The boy in the door
 heard a man tell him his mother and father had done a thing so large
 he did not have the word for it, and did not believe him, and did not
 *not* believe him, and stood in his mother's hall with nothing in his
-hands and nothing on the shelf and was *shaken*, and I am using that
-word because it is the right one and because he was right to be. I am
-not boxing it. I do not have a box that size.
+hands and nothing on the shelf and was *shaken*.
 
 ---
 
@@ -317,8 +303,6 @@ has only ever come for the two of us, and I did not know what it was
 and I knew that he did, and that he had just spent a quarter of an
 hour telling me it was the end of the world, and I wanted her hand.
 
-That is the honest sentence. I am leaving it where it fell.
-
 ---
 
 Bishop sat back.
@@ -337,8 +321,6 @@ said, "No matter," and lifted one hand off his knee, and the men
 against the walls moved for the first time, and I heard, over my
 head, on the second floor of my own house, a boot on the iron of my
 great-grandfather's balcony.
-
-The next one is Kennedy's, and it is short.
 
 ---
 

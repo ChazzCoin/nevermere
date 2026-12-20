@@ -44,7 +44,7 @@ Nothing. The wall's smell. I had had it under my hand on the hill
 three times in two weeks, cold, smelling of nothing, and I had it in
 a corridor a quarter mile under Flat Rock, warm, smelling of nothing,
 and I looked at her, and she said, "Yes," and that was the whole of
-it. I am not drawing the line. There is one, and I did not need to.
+it.
 
 The air got warmer. It had on the second too, and I had said I would
 not think about why. On the twenty-first I did not have to.
@@ -77,9 +77,7 @@ moving. I walked
 along it with my lantern up and my hand six inches off it the whole
 way and never touched it.
 
-She touched it. Flat. Her touch for Whitney's stone and
-the living rock her bed is against and my chain through my coat.
-Palm on the warm metal, eyes shut, the length of a breath, and then,
+She touched it. Flat. Palm on the warm metal, eyes shut, the length of a breath, and then,
 not to me:
 
 "I came out of this one."
@@ -101,10 +99,7 @@ Between two of the pipes, where they go into the
 mountain a body's width apart, there is a face of the same dark metal
 the door is made of, the size of a house door, with no seam in it, and
 I would have walked past it with a lantern a hundred times and called
-it the back of the room. The Machine has been
-walking downhill for a hundred and seven years toward a door that
-was never going to look like one to anyone not already standing in
-front of it with the right person.
+it the back of the room.
 
 I went up to it alone first.
 
@@ -183,8 +178,6 @@ it for an hour and could not *see* it, any more than you can see the
 lake from the middle of it, and anything I gave you would be a list,
 and it is the opposite of a list.
 
-Here is what I can give you.
-
 Not treasure. The Machine has told itself for a hundred years that
 the door was treasure, or a weapon, or the Board's, and it is none
 of those. Shelves. Cut into the rock, going up past where the light
@@ -197,16 +190,13 @@ night of my life I would have had my nose on that glass in a second,
 and I stood a yard off and did not, because I knew what city would
 not be on them.
 
-And the air. Once, in the middle of the room, and it is the only
-piece of investigation in the entry: dry, and paper, and stone, and
+And the air. Once, in the middle of the room: dry, and paper, and stone, and
 under them the inside of a church, and no iron. Not a trace. The
 first room under this water I have ever stood in that did not smell
 of blood, and I breathed it, and I understood that everything above
 it does.
 
 ---
-
-Two things, and then the thesis.
 
 The first. On the frame of the door we had come through, cut into
 the metal and going round it as a vine goes round a post, there
