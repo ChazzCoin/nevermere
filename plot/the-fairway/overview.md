@@ -29,23 +29,39 @@ fairway do fall in love and stay life long friends, she has to pretend she doesn
 sent to her and they will become the Brun's family. even though fairway is the door keeper, hark can not tell him who
 she is and this all becomes a accident that had to be set right before the timeline breaks."*
 
-- **Hannah narrates.** First person, written late in her life, to nobody: for the shelf. Every volume of Nevermere is
+- **The ending (Chazz, 2026-12-20, superseding "life long friends").** Word comes over the mountain that things are
+  bad. Fairway goes back to Melancholia to help in the events leading to its fall. He takes the very last train out,
+  and Hannah watches him leave. He dies there and never comes home. She does not know this yet.
+- **When it is written.** In the days after the last train and before the city officially falls: while the events
+  are happening over the mountain, by a girl in Flat Rock waiting for a train. Not late in life. The last thing she
+  writes is that the train is late for the first time. That is the end of the book.
+- **Hannah narrates.** First person, in those days, to nobody: for the shelf. Every volume of Nevermere is
   an account written for a reason and kept on the low shelf by the door in the room under the far shore (B3 21:181,
   21:195: Sophie's goes there when it is done). Hannah's is the first book on that shelf, written a century before the
-  others, with one word on its plate. <!-- CANON? the word -->
+  others, with one word on its plate. She knows there is a room under the grounds that keeps things and never says
+  what it is. <!-- CANON? the word -->
 - **What she tells.** Coming over on the train; how her life began here; the man she loved and knew she could not be
-  with; the years, briefly; the friend across the water. That is the whole surface.
+  with; his leaving; the days since. That is the whole surface.
 - **What she never says, and the book is made of.** She is not sixteen. She was chosen by Hark, and is his most secret
   operative, never written or spoken of anywhere else in the series. She came to blend in early and lay the foundation
   for her children to raise the boy. A man will be sent to her; they will be the Bruns. She and Fairway fall in love and
   stay friends for life, and she must pretend she does not love him, because of what she is for. Fairway is the keeper
   of the door and Hark cannot tell him who she is; their love is an accident that has to be set right before the
-  timeline breaks. She has to die by the sixteen-year-old's life, for a prophecy she never names. None of this is
-  stated on any page. All of it is encoded; see § The hint ledger.
+  timeline breaks. She will die by the sixteen-year-old's life, for a prophecy she never names. Fairway is dead as
+  she writes and she does not know. None of this is stated on any page. All of it is encoded; see § The hint ledger.
+- **The dating.** Each entry is dated, the way Clay's will be a century later: the place and the day at the head,
+  the year once, at the top of the book. **Flat Rock, 1889.** A reader who knows Book 3 knows the year the other city
+  fell (B3 7:59, 21:43) and reads every date after the last train as a countdown she cannot see. Within the entries:
+  the second autumn after the word about the flower (B3 ch 6-7: the Poinsettias, 1888; the leaves; the year turning);
+  the first frost on the grass at the Tuxedo platform in the last entry, the frost Sophie comes out into a hundred and
+  nine years later (B3 11:53). The day of the month in the last entry is the day the city fell; canon has never
+  written that day, so this book is where it is first set. <!-- CANON? the day; proposal: the frost rhyme -->
 - **Gatsby, kept.** Fitzgerald's narrator tells you everything except what he feels. Hannah tells you everything except
   what she is. The season-shape stays (arrival, the parties, the host who is a rumour, a love that cannot be, a death
   the water explains away, the last train, a widening last page); the outsider's distance becomes the insider's
-  withholding. The cousin of the earlier scaffold is no longer the narrator; he is the cousin.
+  withholding. The cousin of the earlier scaffold is no longer the narrator; he is the cousin. Gatsby's funeral that
+  nobody comes to becomes a departure that nobody but her watches; Nick's leaving becomes the train that does not
+  come back.
 
 ## The hint ledger (what the book carries without saying)
 
@@ -62,9 +78,11 @@ page: the hint is a thing she does or notices, never a thing she explains.
 | The accident, set right | A chapter in which Panorama comes to the Fairway grounds in daylight for the first time anyone remembers; she is not told what was said; after it, the letters stop coming to the school and start coming to the house, and are about nothing |
 | The train, the line, the door | She hears the train at night when it does not run. Fairway's grounds are busiest on nights with no party. The one room in his house she is never shown |
 | Melancholia uneasy; the event coming | A letter from home that answers nothing she asked; the train late, then on time; a cousin's friend who came over and will not go back; a new word for the wall she hears said in Flat Rock and does not repeat |
-| She will be the only one left | She writes "we" of her city twice and "I" after; the change is not remarked |
+| She will be the only one left | She writes "we" of her city throughout; the reader of Book 3 knows there is no "we" by the last page |
+| Fairway is dead as she writes | She keeps his breakfast hour; she writes of him in the present tense to the last line; the grounds have been dark for days and she gives the darkness a reason each day |
 | The prophecy | Never named. Once, a sentence of Panorama's reported without comment: that a house can be built for someone not yet born |
-| Her death by the sixteen-year-old's life | The last page: an old woman on a dock, the lamp paid for, the friend across the water, writing for a shelf nobody has told her exists. "I was sixteen when I came" is the last sentence, and by then the reader knows it is the one lie in the book |
+| Her death by the sixteen-year-old's life | The first sentence of the book is "I was sixteen when I came," and by the last entry the reader knows it is the one lie in it. The man sent to her has called twice; she writes his name without comment; the reader of Book 1 knows the dock he will build and the boy his line will raise |
+| The last line | "The train is late. It has never been late." Nothing after it. The reader knows the train is not late |
 
 ## Where it sits in canon
 
@@ -110,12 +128,12 @@ season, leaving after the funeral. Fitzgerald's nine chapters, mapped:
 | 5 | The tea; Gatsby and Daisy reunited | The letter in the school locker; the meeting after school; what they have in common: both are from somewhere they do not say |
 | 6 | Gatsby's real past; Daisy at the party | The one party Hannah goes to as a guest; Panorama across the water; the first word from Melancholia that is wrong |
 | 7 | The hotel room; the heat; Myrtle killed | The train late; a letter unanswered; the cousins' quarrel over her; the boys again; the night something is done on the water that the Board will handle |
-| 8 | Gatsby's last day; the pool | The day Panorama comes to the grounds in daylight; what she is not told; the last meeting written as the first; the man sent over for the dam works comes to call |
-| 9 | The funeral nobody comes to; Nick leaves | The autumn the trains stop. The grounds go dark and stay dark; the host becomes what the water always said he was, unseen. The one death the Board gives the water. The last train she did not take. Then the years in a page: the house, the children, the friend across the water, the dock. The last sentence |
+| 8 | Gatsby's last day; the pool | The day Panorama comes to the grounds in daylight; what she is not told; the man sent over for the dam works comes to call; word over the mountain; Fairway decides to go. The last meeting written as the first was, with one verb changed |
+| 9 | The funeral nobody comes to; Nick leaves | The Tuxedo platform; the last train out; she watches him leave. Then the days, each dated, as they pass: the grounds dark, the Brun man's second call, the cousins, the water saying nothing, the first frost. "The train is late. It has never been late." End |
 
 The model's rules carried over: a narrator who tells everything but the one thing; the host who is a rumour; a
-single season; a death the water explains away (here the one death of 1889, which is not Fairway's: he lives, and
-they are friends for life); a last page that widens. The register is Nevermere's (grey stone, fire
+single season; the host's death, which here happens off the page, over the mountain, and has not reached the
+narrator when the book ends; a last page that widens, by what the reader knows and she does not. The register is Nevermere's (grey stone, fire
 light, dark boats, the FonFon already on the water as the finest launch of its day).
 
 ## Register notes on the beats
@@ -132,7 +150,7 @@ Given by Chazz: **Hannah** (`characters/hannah.md`), **Mr. Fairway** (`character
 butler (`characters/sir-page.md`). Required by him: **Hark** (James Panorama). Required by the frame, proposed: **the
 narrator**, Hannah's cousin, a Flat Rock boy or girl of her age; **the cousins' household**; **the boys of English
 Lane**; the party people; **the man sent to her** (a Brun, "over for the dam works"; the great-grandfather of the
-1908 dock). Sir Page's surname is Page: proposed as the first of the Pinkers' line on the water, the house's guard
+1908 dock), who has called twice by the last page. Sir Page's surname is Page: proposed as the first of the Pinkers' line on the water, the house's guard
 before the family became the Board's enforcers (`bible/factions.md` § The Pinkers). <!-- CANON? -->
 
 ## Open (CANON? for Chazz)
@@ -140,7 +158,9 @@ before the family became the Board's enforcers (`bible/factions.md` § The Pinke
 - The expansion of "LRC" (his document's name for the train). Suggested: the Lay Rock & Connection; or keep the
   letters unexplained, as Nevermere keeps most things.
 - Hannah's surname in Melancholia (never said on the water) and her married name (Brun, if the proposal stands).
-- How Mr. Fairway dies, and whether the Board's handling of it is the first rehearsal of the one-death method.
+- Why Fairway goes back: proposed, for her city, because he was told she was "a girl from over the mountain" and
+  nothing more; his going is what sets the accident right, at the cost of him. Whether Hark sent him or let him go.
+- The day of the month of the last entry, which becomes the day Melancholia fell.
 - The year of Hannah's death, and the arithmetic of "her kids raise Clay": she arrives in the mid-1880s and Clay is
   born in 1985; the Bruns who raised him are already canon as travelers on Hark's side (`characters/supporting.md`),
   so her children can be long-lived without the book saying so. Whether it is children or grandchildren is his call.

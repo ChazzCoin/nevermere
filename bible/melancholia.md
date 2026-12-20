@@ -341,8 +341,10 @@ from 1880s nevermere when they arrived."*
   over on the train and is not in her city when it falls: the one Melancholian alive on the water after 1889 who did
   not go forward, hidden until her death, known to nobody (`characters/hannah.md`): Hark's most secret operative,
   never written or spoken of in the four books, who became the Bruns' line so that the boy would have a house. The
-  keeper of the door in Flat Rock, Mr. Fairway, loved her and was never told what she was. The two survivors of the
-  collapse itself remain Hark and Sophie.
+  keeper of the door in Flat Rock, Mr. Fairway, loved her, was never told what she was, went back to Melancholia on
+  the last train that ever ran to help in the events leading to its fall, and died there. The two survivors of the
+  collapse itself remain Hark and Sophie. The last train ran from Tuxedo toward Melancholia and did not come back;
+  the Board's later "stopping" of the train was the sealing of a line already dead.
 - **What this changes on the page.** Books 1 and 2: nothing. Book 3 (next draft, 2.2): ch 9-11 gain Hark at the last
   door and the middle of the crossing, said as she says everything, without mechanics; ch 13 and 17 already have him
   as her partner from the first winter. Logged in `notes/book-three-draft-2-plan.md`.

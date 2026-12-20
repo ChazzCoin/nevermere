@@ -20,13 +20,15 @@ refuses to see her again: too old, she too young, people would not see it right.
 
 ## Canon (Chazz, 2026-12-20)
 
-The keeper of the door: Hark's man in Flat Rock, the house over the door under Flat Rock. He and Hannah fall in love
-and stay friends for life; she pretends she no longer loves him; Hark cannot tell him who she is. He does not die in
-the book. The grounds go dark after 1889 and he becomes what the water always said: unseen.
+The keeper of the door: Hark's man in Flat Rock, the house over the door under Flat Rock. He and Hannah fall in love;
+she pretends she no longer loves him; Hark cannot tell him who she is. He goes back to Melancholia to help in the
+events leading to its fall, on the very last train out, with Hannah watching from the Tuxedo platform; he dies there
+and never comes home. The book ends before she knows. (Supersedes "stay life long friends", same day.)
 
 ## Proposed (CANON? for Chazz)
 
-The parties keep the grounds full so that nobody counts the boats at night. His family died because the ETA's scouts
+Why he goes: for her city, knowing her only as "a girl from over the mountain"; his going is what sets the accident
+right, at the cost of him. The parties keep the grounds full so that nobody counts the boats at night. His family died because the ETA's scouts
 were already on the water before 1889. He answers to James Panorama across the water. The Machine house of 2002 is his
 house.
 
