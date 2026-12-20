@@ -136,7 +136,7 @@ Then I turned over and told you to wait.
 
 You caught that. You stood on a rock that afternoon and told seven boys never to wait, and I looked at you in your own bed and told you some things you are supposed to wait for. You caught the contradiction and underlined it, I would bet, because you underline everything. You did not know what you were underlining.
 
-*Wait* is the word I have said to myself every morning for longer than you have been alive. It was given to me when I was small, by the man who found me, in a kitchen with a bread oven set into the wall, and it is the word I kept when they took everything else out of me and put other things in. I did not know it was still in my own mouth until I heard myself say it to you. *Trust your heart. It'll tell you the morning it's ready and you'll do the clasp without thinking, and you won't cry, and that's the morning. Not before.* I thought I was comforting you. I was hearing my own voice say the one true thing left in it, in your bed, in the dark. I nearly came apart. I did not, because I do not.
+*Wait* is the word I have said to myself every morning for longer than you have been alive. It was given to me when I was small, by the man who found me, in a kitchen with a bread oven set into the wall, and it is the word I kept when they took everything else out of me and put other things in. I did not know it was still in my own mouth until I heard myself say it to you. *Trust your heart. It'll tell you the morning it's ready and you'll do the clasp without thinking, and you won't cry, and that's the morning. Not before.* Comfort, I thought, for you. What it was: my own voice saying the one true thing left in it, in your bed, in the dark. I nearly came apart. I did not, because I do not.
 
 Up, then, and the blinds closed against the sun coming up off the water. A kindness. Also, I could not have my face in that light.
 
@@ -162,7 +162,7 @@ No more than that. The whole reason. The boy who could not do the clasp because 
 
 The rest you have. The small set at the foot of the bed with the sound off. The girl with the long black hair coming toward the camera slow. I liked the light of them more than the fright of them. We got out of our clothes. My back against your chest. The sun came up grey behind the blinds I had closed.
 
-I gave you the other sleep then. Not the performed one. The one you knew as real, the long slow breath that goes somewhere and does not come back until it has to. That one I can do on purpose too. You never knew that. You felt it and believed it. I felt you believe it. I lay inside it with my eyes open to the light moving on the ceiling and let you think I had gone.
+I gave you the other sleep then. Not the performed one. The one you knew as real, the long slow breath that goes somewhere and does not come back until it has to. That one I can do on purpose too. You never knew that. You felt it and believed it. Your believing it I felt. I lay inside it with my eyes open to the light moving on the ceiling and let you think I had gone.
 
 Then you went. The real gone, yours, which I have never mistaken. On the way down you said *Marmar* into my hair.
 
