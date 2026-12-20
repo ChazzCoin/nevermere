@@ -23,3 +23,24 @@
 | The Lay Estate / Laurel's house (Book 3 ch 2) and Melancholia itself (Book 3 ch 5-9: never a map) | to write; the cadence rules bind: no place, no climate | |
 | The Step and the Cup (Ep 1 initiation) | to write (p1/01) | `../prompts/the-step-and-the-cup.md` |
 | Series poster, A Story of Alignment | | `../prompts/poster-story-of-alignment.md`; render in visual/renders/ |
+
+## Images added 2026-12-20 (the people-and-places set)
+Prompts in `visual/prompts/`, renders in `visual/renders/places/place-<slug>.png`, copies in Chazz's corpus (see `visual/people-and-places.md`).
+| image | prompt | sheet |
+|---|---|---|
+| The wall from the Park at dusk | `../prompts/the-wall-from-the-park.md` | `the-wall.md` |
+| The Artare Suite (the lamp moved) | `../prompts/artare-suite.md` | hillside-manor.md |
+| The Brun front room, empty | `../prompts/brun-front-room.md` | hillside-manor.md |
+| Cafe Mondamin, the cup with its handle turned | `../prompts/cafe-mondamin-the-cup.md` | melancholia-village.md |
+| The Rock Cafe at English Rock | `../prompts/rock-cafe-english-rock.md` | to write |
+| Bridgewater at sunset onto the Park | `../prompts/bridgewater-sunset.md` | to write |
+| The Snyder house (exterior is a Choice; only dock and kitchen are on the page) | `../prompts/snyder-house.md` | to write |
+| The Smith dock, a quarter to five, Dec 10 | `../prompts/smith-dock-quarter-to-five.md` | to write |
+| The train track into the Tuxedo woods (rails, ties, embankment are Choices; no train, no destination) | `../prompts/tuxedo-train-track.md` | to write |
+| The chamber under Flat Rock | `../prompts/flat-rock-chamber.md` | flat-rock.md |
+| The library shelf under Nevermere (plate text withheld, unreadable) | `../prompts/the-library-shelf.md` | to write |
+| Laurel's house on the Lay Estate, before 1807 (the one wooden interior; stone sill) | `../prompts/laurels-house-lay-estate.md` | to write |
+| Melancholia, street and water (stands for; no year, no region) | `../prompts/melancholia-street-and-water.md` | cadence rules bind |
+| Melancholia, the door under the city | `../prompts/melancholia-door-under-the-city.md` | cadence rules bind |
+| Melancholia, the unswept landing | `../prompts/melancholia-unswept-landing.md` | cadence rules bind |
+

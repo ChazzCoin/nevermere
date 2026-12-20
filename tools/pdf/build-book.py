@@ -78,9 +78,33 @@ PLATES={
    21:[('flat-rock-the-fairway-01','The Fairway, where it ended and started.')]},
 }
 PLATES[3].pop(4)
-_man=os.environ.get('NEVERMERE_MANIFEST')
+_man=os.environ.get('NEVERMERE_MANIFEST'); GALLERY=[]; GALLERY_TITLE='The People and the Places'
 if _man:
-    _ns={}; exec(pathlib.Path(_man).read_text(), _ns); PLATES[N]=_ns['PLATES']
+    _ns={}; exec(pathlib.Path(_man).read_text(), _ns); PLATES[N]=_ns['PLATES']; GALLERY=_ns.get('GALLERY',[]); GALLERY_TITLE=_ns.get('GALLERY_TITLE',GALLERY_TITLE)
+def _jpg(src,W,Q):
+    # cached jpeg thumbnail of an absolute-path image (shared by plates and the gallery)
+    import hashlib
+    from PIL import Image, ImageOps
+    src=pathlib.Path(src); cache=F/'plates-cache'; cache.mkdir(exist_ok=True)
+    jp=cache/(hashlib.md5(f'{src}|{W}|{Q}'.encode()).hexdigest()+'.jpg')
+    if not jp.exists():
+        im=ImageOps.exif_transpose(Image.open(src)).convert('RGB'); im.thumbnail((W,W)); im.save(jp,quality=Q,optimize=True)
+    return jp
+def gallery_html(gal):
+    # Back matter (Chazz 2026-12-20): the people and the places, as small prints. gal = [(heading, kind, [(abs path, name, caption)])];
+    # kind 'people' (4 a page, portrait crop) or 'places' (6 a page, landscape crop). Captions in the narrator's voice.
+    if not gal: return ''
+    W=int(os.environ.get('NEVERMERE_GALLERY_PX','480')); Q=int(os.environ.get('NEVERMERE_PLATE_Q','60'))
+    out=[f'<section class="part"><p class="partnum">{html.escape(GALLERY_TITLE)}</p></section>\n']
+    for heading,kind,items in gal:
+        per=4 if kind=='people' else 6
+        figs=[]
+        for src,name,cap in items:
+            if not os.path.exists(src): print('MISSING GALLERY IMAGE', src, file=sys.stderr); continue
+            figs.append(f'<figure><div class="print"><img src="{_jpg(src,W,Q)}"></div><figcaption><span class="gname">{html.escape(name)}</span>{html.escape(cap)}</figcaption></figure>')
+        for i in range(0,len(figs),per):
+            out.append(f'<section class="gallery {kind}"><p class="chnum">{html.escape(heading)}</p><div class="grid">{"".join(figs[i:i+per])}</div></section>\n')
+    return ''.join(out)
 _pn=[0]
 def plate_html(items, front=False):
     out=[]
@@ -136,6 +160,7 @@ else:
         toc.append(('ch',WORDS[i],ct))
         if i in PLATES[N]: chapters.append(plate_html(PLATES[N][i]))
         chapters.append(chapter(f'<p class="chnum">{WORDS[i]}</p><h2>{html.escape(ct)}</h2>',finish(body_md(t))))
+chapters.append(gallery_html(GALLERY))
 def _version(n):
     v=os.environ.get('NEVERMERE_VERSION')
     if v: return v

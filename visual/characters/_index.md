@@ -43,3 +43,22 @@ Everything cited in the table above is canon. Ruling 138 (2026-12-19) confirmed 
 | Andrew | CONFIRMED (ruling 138, 2026-12-19): about forty; dark hair greying at the temples; dark eyes; white three-piece suit, green tie; no likeness to Clay |
 | Laurel | about thirty; dark hair pinned loosely; long calm face in profile; 1805 dark high-waisted gown, shawl; ink on the right hand |
 | Page | CONFIRMED (ruling 138, 2026-12-19): hair tied back hard; lean strong frame; long dark coat; two fingers lifted; right hand inside the coat |
+
+## Portraits added 2026-12-20 (the people-and-places set; Choices open until Chazz rules)
+Prompts in `visual/prompts/characters/`; each file's `## Choices` lists what the text does not give. Nothing here is canon yet.
+| person | canon in the text | Choices in the render |
+|---|---|---|
+| Eve Laswell (v2) | grey hair cut short (p1/17:107); forty-five by the hair, younger by the rest; Sophie's features grown | silver-grey crop; face of late thirties; wire glasses pushed up; grey high-collared dress |
+| Arcadia Snyder | the Snyder red cut short, his sister's chin (p1/02:241-243); a sophomore; his older sister's coat | freckles and light eyes matched to Rachel v4a; 15 going on 16; at the Dec 1 fire |
+| Dev Lavoie | small, dark hair cut to the jaw (p1/22:85) | about 15; dark eyes; a kitchen table |
+| Huron | sixteen (p3/11:77); quiet; hands in pockets, coat open | dark hair, lean; the boathouse, Dec 17 |
+| Juztin Pinker | oldest, strongest Pinker; the quarter-inch chin lift; coat open | tall, dark, mid-twenties; a quay in fog |
+| Vance | fourteen; good wool coat; satchel; the morning dock (p1/05) | fair hair, light eyes; grey coat |
+| Simone Westgrey | dark hair cut short; long plain quick face; bruise on the cheekbone; boots (p3/08:62-66); about Clay's age | dark eyes; the corridor after her wrists were cut free |
+| Mr. Votolato | no face given; Clay looked for Kennedy's in it and did not find it (p2/27:79-80); hat in hand at the burying ground; pipe tobacco | about fifty; dark hair greying; dark coat |
+| Mr. Oasii | p3/03:82-87: age, hair, coat, hands, the cut mouth; "none on top" | grey-brown eyes; spare build; the Brook chair, Dec 15 |
+| Mr. Taylor | no face given; the balcony with the gun on his knees (p3) | about fifty-five; grey hair; brown eyes (not tied to Whitney's canon) |
+| Dale Plackers | no face given anywhere in Book 2 ch 16-17; a good patient voice | built to rhyme with Bishop, aged down to about fifty-five; plain dark coat of no year |
+| Aretha | does not age; the doorway look; the busy hand; "a face is something a person makes" (B3) | grey eyes; dark hair going grey; apparent 40-50; shawl |
+| Alicia | younger than Aretha; of Melancholia; the red lamp; a laugh that takes her whole face (B3) | early thirties; dark hair; an apron at a stove |
+
