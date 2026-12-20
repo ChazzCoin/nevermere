@@ -244,6 +244,11 @@ asset.
   First kiss at the Fairway in Flat Rock on Dec 20.
 - **Hark** — her guardian, hidden architect of her life. The fortress
   is his work. The skill of disappearing is his teaching.
+  **Chazz (2026-12-20):** from 1998 to 2002 they worked hand in hand: he
+  taught her to read the water, she read it for him; that is why she
+  seems to know what is coming before it comes. Book 3 carries much of
+  Hark through her eyes and sets up Book 4 (*The Book of the Eternal*).
+  See `bible/mythology.md` § Sophie and Hark, 1998 to 2002.
 - **Aretha** — her travel guardian. Has kept Sophie alive across
   time.
 - **Eve Laswell** — her adult self come back to support her. (Public

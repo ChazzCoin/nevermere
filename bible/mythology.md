@@ -482,6 +482,21 @@ Melancholia *was* until Season 3.
 > dropped. The escape from Melancholia **is** the escape into
 > Nevermere.*
 
+### Sophie and Hark, 1998 to 2002 (Chazz, 2026-12-20; canon)
+
+*"shes been kind of the one whos been through everything already and knows whats going on, she always seems to know whats
+coming before it comes. partly because she and hark worked hand and hand together after she escaped Melancholia."* From
+her arrival in autumn 1998 Sophie and Hark worked together: he taught her to embed and to read the water; she read it for
+him and told him what she saw; he told her what it was the second time of. That is why her account of December 2002 lands
+each turn a half-beat before Clay's. It does not make her the hand behind the Board, the Machine or the ETA (Movement III
+P-30 stands: she gave almost no orders); it makes her Hark's partner in watching, and the only one of the three narrators
+who knew, before December, what the shape of a fall looks like. **Book 3 is where the reader gets a great deal of Hark**,
+seen by someone who loves him, and it prepares the reader for Book 4, *The Book of the Eternal*, Hark's own volume.
+
+**Book 3 is the bridge** between Clay's December and Hark's deep story: it gives less of Clay's story and more of the
+build-up underneath it (how Nevermere came to be what it was in 2002), opens the story to time travel without mechanics,
+and has Sophie say plainly what Born Curious was doing and how she was involved in it. The prophecy is tapped, not given.
+
 ## Eve Laswell — Sophie's adult self
 
 **Eve Laswell** is Sophie's adult self come back through time to

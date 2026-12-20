@@ -119,6 +119,14 @@ the same time.
 She **knew Howl and Hark personally before Howl's death in 1807.**
 Her volume is the only one that can speak to Howl from inside love.
 
+**Chazz (2026-12-20), the Draft 2 weighting:** the bridge volume between Clay's timeline and Hark's. Less of Clay's
+story, more of the underlying build-up and backstory of how Nevermere got to 2002; Melancholia told so that it resembles
+Nevermere (mirror cities, `bible/melancholia.md` § Mirror cities); time travel opened plainly without mechanics; what
+Born Curious was doing and how she was involved; the prophecy touched, not given; a great deal of Hark, preparing the
+reader for *The Book of the Eternal* (Book 4). Her register: softer, quieter, calmer, been through more, knows too much,
+sweet, in search of peace. And the revision priority of Chazz's 2026-12-20 notes: show what she tried to change, where
+her judgment failed, and why she finally gave Clay enough truth to refuse her; Book 1 stays Clay's complete story.
+
 ### The Book of Return — *Pete Mart*
 
 The view from across the line. Pete was taken by Andrew Copeland on

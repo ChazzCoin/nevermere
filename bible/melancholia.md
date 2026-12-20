@@ -110,6 +110,42 @@ material was used at both arks; Melancholia's broadcast went silent
 when the city fell, Nevermere's still holds. Full spec in
 `bible/coherence.md`.
 
+## Mirror cities (Chazz, 2026-12-20; canon)
+
+Chazz's words: *"i really want the story of melancholia to resemble nevermere. because they were built at the same time by
+hark himself. mirror cities for redundancy. Like they had a wall called Stone of Nevermere. The train goes directly between
+them and is hidden in the mountains somewhere else."*
+
+- **Built at the same time, by Hark himself.** Nevermere and Melancholia are one design built twice, for redundancy: if one
+  ark fell the other would hold. The same lakes-and-canals plan, the same stone, the same door under the water, the same
+  kind of society on top. Sophie, who lived in one and lives in the other, is the only witness who can say so, and Book 3
+  is where she does: the inside of Melancholia should read to the reader as Nevermere with the names changed, and she
+  should let the reader feel it before she says it.
+- **The two walls name each other.** Melancholia's wall was the **Stone of Nevermere**; Nevermere's is the Stone of
+  Melancholia. Each city's wall was named for its twin, so that whoever walked past it was reminded daily that there was a
+  second place, and so that if one fell the name would be a monument in the other. This is the plain reason for the
+  Season 1 title that Sophie can give and Clay cannot. Cadence rule 5 still holds for the stone's quarry and origin.
+- **The train.** It was built to run directly between the two cities. Its line is hidden in the mountains, somewhere other
+  than where Nevermere looks for it; the track into the Tuxedo woods is the visible end of it. Sophie may say, in Book 3,
+  what the train was for, as she was told it in Melancholia. She never rode it, never saw its far end, and does not know
+  the route; Clay's book never confirms it (rule 4 amended below).
+- **Hark in Melancholia.** He built it; he was not there in her years (ruling 80 stands for the page: no visit during
+  1881-1889). What she knows of his building it she was told, by the women and later by him.
+
+Amendments to the reveal-cadence rules (Chazz, 2026-12-20), applying to Book 3 only:
+
+- **Rule 4 (the train):** Sophie may state its purpose as told to her (between the two cities), and that its line lies
+  hidden in mountains. It is still never ridden on the page, never located, never traced from the Nevermere end, and
+  Book 1's "the track vanishes into the woods" stays unconfirmed from Clay's side.
+- **Rule 5 (the stone):** Sophie may say the two walls were the same stone, built by the same hands at the same time, and
+  named each for the other. Where the stone was quarried or made stays unsaid.
+- **Rule 3 (where Melancholia was):** unchanged. "Hidden in the mountains somewhere else" is as near as any page comes.
+- **Time travel (new):** Book 3 opens the story to time travel plainly, without mechanics. Sophie says what Born Curious
+  was doing, that people were moved through time, that she was moved, that Hark and Aretha are travelers, and how she was
+  involved; she never explains how it works ("Hark's story will get more into that aspect"). The prophecy is touched, not
+  given. Ruling 74's "no machine, door, light or sound on the page" for her carrying-forward is relaxed to: the fact may be
+  named; the apparatus is not described.
+
 ## Sophie — the survivor of Melancholia
 
 Sophie is the **last living person from Melancholia.** When the ark

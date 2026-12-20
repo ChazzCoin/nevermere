@@ -183,7 +183,10 @@ viewing.
 - **Bishop** — once Hark's protégé and travel partner. The break is
   ideological: full Alignment as gift versus weapon.
 - **Sophie** — built her fortress, taught her to embed, has watched
-  over her since infancy in this timeline.
+  over her since infancy in this timeline. **Chazz (2026-12-20):** after she
+  came through in 1998 they worked hand in hand; she is the one narrator
+  who shows him from inside trust, and Book 3 is where the reader gets
+  him in quantity before his own volume.
 - **Clay** — described as "a protector of Clay's spirit." Has been
   for a very long time.
 - **The Pinkers** — appear with him at the Friday Dec 13 reveal.
