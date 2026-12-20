@@ -121,3 +121,39 @@ me since"; the one licensed exception is being told she hummed); (3) **his narra
 reasons, his private counts, his unspoken words). What she has is what she saw, what she heard said aloud in her
 presence, and what a named teller told her (the aunt; the man; the boy, aloud, on a Book 1 page). Where the two accounts
 touch, Book 1's direction holds (ruling 130). The reviewer reopens on any of the three.
+
+## Chazz's brief, restated (2026-12-20)
+
+*"shes softer, quieter, been through more, knows too much, calmer.. sweet and just in search of peace in life."* And:
+*"she always seems to know whats coming before it comes. partly because she and hark worked hand and hand together
+after she escaped Melancholia."* The knowing is weariness, never triumph. The softness is attention, never vagueness.
+Peace is what she is looking for, so her sentences settle; they do not grip.
+
+## Checkable rules (Book 3 Draft 2, 2026-12-20; from notes/audits/2026-12-20-book-3-review.md)
+
+Draft 1 inherited Clay's refusal and commentary (119 refusals, 49 "I have told you") in chapters 1-16 and slid into
+Lamar's day-names, clocks and operative reasoning in chapters 17-20. These rules are checked per chapter by
+`tools/voice-stats.py <chapter> --narrator sophie --targets`. A miss marked `!` is recast, never swapped.
+
+| # | rule | target per chapter |
+|---|---|---|
+| 1 | Clay's refusal retired. Her refusal is ownership ("It is hers.") or not inventing ("I am not going to make one."). | "I will not / I am not going to" ≤ 2, never two in one section |
+| 2 | No talking about the telling: "I have told you", "I am going to", "I will come to", "I want that / to be exact / it marked". | told-you ≤ 1; going-to and come-to together ≤ 2; want-that 0 |
+| 3 | "Here is" / "That is / was" openers; "here is why / how" never. | ≤ 1 combined; 0 |
+| 4 | No Clay nose; none of his narration or his interior in her mouth (frame rule 3). "Smelled of nothing" is spent after ch 1. | 0 |
+| 5 | No filing and no ledger paragraphs ("put it beside", "side by side", "where he puts things", the sum "in one line"). | 0 |
+| 6 | No Lamar day names ("the Thursday"). A day is named by its weather or light, or not at all. | ≤ 2 |
+| 7 | No clocks, no counts. "Four years and a half" once in the book. | clock times 0; durations with a number ≤ 2 |
+| 8 | No rule-as-justification ("A house with one boat is a house with one door") and no operative words (report, checking, arrange, the count came out). | ≤ 1, never as the reason for her own act |
+| 9 | No inversion or passive to dodge "I" ("Two words he got.", "will not be said"). "I" may open 18 to 30 percent of sentences. | passive dodges 0 |
+| 10 | Let it arrive. The recognition is "the second time of it", not "I knew"; no "I did not understand then; I do now"; no trailers ("I will come to how", "the word waits for the last line"). | "I knew" ≤ 5; then/now ≤ 1; trailers 0; in ch 17-21 at least one turn per chapter lands with no advance notice |
+| 11 | "You" is only ever Laurel, spoken to as the child spoke to her ("You used to come down.", "You were humming."). No auditor's "you" ("as you know", "you will want the sum"). No generic "you". | child-to-Laurel ≥ 1; auditor ≤ 1; generic 0 |
+| 12 | Her rhythm, unwound: the "and" chain is hers, one long breath a section, ending on a thing, not a verdict. Mean sentence 14 to 18 words; sentences of 60+ words at most 5. | ", and" ≤ 32 per 1,000; mean 14-18; 60+ ≤ 5 |
+| 13 | Sections open on weather, light, or a small domestic act (the lamp, coffee, a button, music, the aunt in the door). | at least half the sections |
+| 14 | Sentences and chapters end on a noun or an act. The stop is shown (lamp, hand on rock, music), not announced. At least one unremarked act of care a chapter. | stop formulas ≤ 1; care ≥ 1 (by hand) |
+| 15 | Mirror city (Chazz 2026-12-20): Melancholia is described so that it reads as Nevermere with the names changed, and she lets the reader feel it before she says it; the two walls named each for the other; the train as told. Rules 3-5 of `bible/melancholia.md` as amended. | by hand |
+| 16 | Hark on the page (Chazz 2026-12-20): seen from inside trust, never explained; what he does and says, not what he is; what the two of them did together 1998-2002 is shown as work, not as a plan. Time travel named plainly, never mechanised. | by hand |
+
+**Keep verbatim through any pass:** 01:35 (the rule, "like the canal round the Park"); 02:37, 02:169; 05:83; 08:55; 09:151
+(Aretha turning to face the street); 13:153; 14:131; 15:83; 17:7; 18:73 ("I was telling him what had."); 21:101; 21:163
+("You can stop listening now. I am done, and I am still here."). Draft 1 line numbers (tag `book3-draft-1`).

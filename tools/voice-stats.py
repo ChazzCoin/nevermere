@@ -4,6 +4,8 @@
 With --targets, marks rows that miss the Book 2 target with '!'."""
 import sys,re,pathlib,statistics
 files=[a for a in sys.argv[1:] if not a.startswith('--')]; T='--targets' in sys.argv
+NARR='sophie' if '--narrator' in sys.argv and sys.argv[sys.argv.index('--narrator')+1]=='sophie' else 'lamar'
+files=[f for f in files if f!='sophie' and f!='lamar']
 def narration(t):
     t=re.sub(r'<!--.*?-->','',t,flags=re.S); t=re.sub(r'^#.*$','',t,flags=re.M)
     return t
@@ -39,6 +41,26 @@ R=[
  ('durations (minutes/hours/seconds with a number)',lambda t,S:len(re.findall(r'\b(\w+(?:-\w+)?|\d+) (minutes?|hours?|seconds?)\b',t)),None),
  ('sections opening on a time',lambda t,S:None,None),
 ]
+
+SOPHIE_ROWS=[
+ ('"I knew"',lambda t,S:len(re.findall(r'\bI knew\b',t)),lambda v:v<=5),
+ ('then/now I understand',lambda t,S:len(re.findall(r'(did not understand|did not know) (it )?then|I understand (it )?now|now I do\b',t)),lambda v:v<=1),
+ ('trailers (I will come to / I am going to)',lambda t,S:len(re.findall(r'\bI (will|am going to) come to\b|\bI am going to\b',t)),lambda v:v<=2),
+ ('day names (the Weekday)',lambda t,S:len(re.findall(r'\bthe (Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b',t)),lambda v:v<=2),
+ ('clock times',lambda t,S:len(re.findall(r"\b(half|quarter) past\b|\bo'clock\b|\b(a little|just) (before|after) (one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|noon|midnight)\b",t)),lambda v:v==0),
+ ('operative words (report/checking/arrange)',lambda t,S:len(re.findall(r'\b(report|checking|arrange that|the count came out)\b',t)),lambda v:v<=1),
+ ('passive dodges (will not be said/told)',lambda t,S:len(re.findall(r'\bwill not be (said|told|given|written)\b|\b\w+ (he|she) got\.',t)),lambda v:v==0),
+ ('auditor you (as you know / you will want)',lambda t,S:len(re.findall(r'\bas you know\b|\byou will (want|have|not get)\b',t)),lambda v:v<=1),
+ ('Laurel addressed (You used to / You were)',lambda t,S:len(re.findall(r'\bYou (used to|were|drew|told him|know the)\b',t)),lambda v:v>=1),
+ ('"the boy"',lambda t,S:len(re.findall(r'\bthe boy\b',t)),None),
+ ('ownership refusal (is his/hers/theirs)',lambda t,S:len(re.findall(r'\bis (his|hers|theirs)\b',t)),lambda v:v<=3),
+]
+
+if NARR=='sophie':
+    R=[r for r in R if r[0] not in ('"You thought it was"','"The exit ... was"','"not known to me"')]+SOPHIE_ROWS
+    # Sophie targets differ on a few shared rows
+    SOPH_T={'mean sentence':lambda v:14<=v<=18,'sentences 60+ words':lambda v:v<=5,'"I" openers %':lambda v:18<=v<=30,'", and" per 1k':lambda v:v<=32,'refusal (I will not / I am not going to)':lambda v:v<=2,'"I have told you"':lambda v:v<=1,'"I want that/you to" meta':lambda v:v==0,'smell as knowledge':lambda v:v==0,'durations (minutes/hours/seconds with a number)':lambda v:v<=2}
+    R=[(n,f,SOPH_T.get(n,ok)) for n,f,ok in R]
 hdr=['measure']+[pathlib.Path(f).stem[:14] for f in files]
 rows=[]
 for name,fn,ok in R:
