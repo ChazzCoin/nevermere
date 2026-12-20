@@ -73,3 +73,5 @@ README.md`: farther or above), plate manifest, designed PDF.
 - 2026-12-20 Chazz: cover A, "the porch" (r142 overturned). Draft 2.1 LOCKED (tag book3-draft-2.1): text identical to 2.0; cover A; the people-and-places gallery as back matter in Sophie's voice; frontispiece caption fixed (the boy took it).
 
 - 2026-12-20 Chazz: the 1889 event (bible/melancholia.md § The 1889 event in Nevermere). Draft 2.2 to-do, text not touched (2.1 locked): ch 9 the last day gains Hark at the last door; ch 10 the crossing gains its middle (1889 Nevermere, the autumn, said without mechanics; the sentence at 10:99 stands); ch 11 the first weeks unchanged except that Hark came up the same way; ch 17 "the autumn Hark went somewhere" unchanged. Arrival autumn 1998 confirmed by Chazz.
+- 2026-12-20 ruling 150 (Hannah = Mrs. Brun): Draft 2.2 to-do: Sophie mentions once a girl she knew at the school on the water in Melancholia named Hannah, described as she describes people (a few things seen) and nothing more; ch 5 or ch 7. Nothing in Dec 2002 connects her to Clay's dead mother on the page.
+

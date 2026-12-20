@@ -340,11 +340,28 @@ from 1880s nevermere when they arrived."*
   of the spin-off *The Fairway* (`plot/the-fairway/overview.md`), in which a girl of Melancholia, **Hannah**, comes
   over on the train and is not in her city when it falls: the one Melancholian alive on the water after 1889 who did
   not go forward, hidden until her death, known to nobody (`characters/hannah.md`): Hark's most secret operative,
-  never written or spoken of in the four books, who became the Bruns' line so that the boy would have a house. The
+  never written or spoken of in the four books, who became **Mrs. Brun, Clay's guardian mother**, killed by the ETA on
+  May 9, 2002, found only because Lamar fell in love with the boy and wrote the house for three years (ruling 150). The
   keeper of the door in Flat Rock, Mr. Fairway, loved her, was never told what she was, went back to Melancholia on
   the last train that ever ran to help in the events leading to its fall, and died there. The two survivors of the
   collapse itself remain Hark and Sophie. The last train ran from Tuxedo toward Melancholia and did not come back;
   the Board's later "stopping" of the train was the sealing of a line already dead.
+- **Hidden in each city, in different times (Chazz, 2026-12-20).** Hark hid each of them in each city in a different
+  time, "which makes how each character interacts kind of odd": people who were in one city together meet in the other
+  a century on and do not know it. The design principle for every crossing of paths in the four books and the spin-off.
+
+  | who | Melancholia | Nevermere | knew, without knowing |
+  |---|---|---|---|
+  | Sophie | 1881-82 to 1889, six to twelve | Laurel's house about 1804-07 (the first memory); 1998 on, thirteen | Hannah, briefly, a girl at the school; the boy by his hand on the wall |
+  | Hannah | training and learning, to 1886 | 1886 to May 9, 2002, as Hannah then Mrs. Brun | Sophie as a small girl; Fairway; the boy she raised |
+  | Clay | never | 1985 on, from two | his mother, who was of the other city; Sophie, who was in it with her |
+  | Mr. Fairway | born there? open; went back 1889 and died | Flat Rock, the keeper of the door | Hannah, as "a girl from over the mountain" |
+  | Mr. Brun | open | sent by Hark; the dock 1908; to May 9, 2002 | |
+  | Lamar | never | 1999 to Dec 13, 2002 | the house she wrote for three years was Hannah's |
+  | Eve | never (she is Sophie, later) | came up the path in another year; the Board's treasurer | everything |
+  | Aretha, Alicia | to 1889, died | never | |
+  | Hark | built it; came as it fell | 1754 on, James Panorama; away 1889-1998; Mr. Panorama | all of it |
+
 - **What this changes on the page.** Books 1 and 2: nothing. Book 3 (next draft, 2.2): ch 9-11 gain Hark at the last
   door and the middle of the crossing, said as she says everything, without mechanics; ch 13 and 17 already have him
   as her partner from the first winter. Logged in `notes/book-three-draft-2-plan.md`.

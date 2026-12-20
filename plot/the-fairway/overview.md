@@ -79,9 +79,11 @@ page: the hint is a thing she does or notices, never a thing she explains.
 | The train, the line, the door | She hears the train at night when it does not run. Fairway's grounds are busiest on nights with no party. The one room in his house she is never shown |
 | Melancholia uneasy; the event coming | A letter from home that answers nothing she asked; the train late, then on time; a cousin's friend who came over and will not go back; a new word for the wall she hears said in Flat Rock and does not repeat |
 | She will be the only one left | She writes "we" of her city throughout; the reader of Book 3 knows there is no "we" by the last page |
+| She knew Sophie | A small girl at the school on the water she taught to tie a boat, who hummed, whose hand went to the wall going down to the water; one paragraph in the first chapter, no name, never again. The reader of Book 3 knows the hand (B3 ch 1, ch 14) |
+| She will raise the boy | She is good with the cousins' youngest and says she does not want children of her own; the house on the Limerock, looked at from the train, is "a house for a family" |
 | Fairway is dead as she writes | She keeps his breakfast hour; she writes of him in the present tense to the last line; the grounds have been dark for days and she gives the darkness a reason each day |
 | The prophecy | Never named. Once, a sentence of Panorama's reported without comment: that a house can be built for someone not yet born |
-| Her death by the sixteen-year-old's life | The first sentence of the book is "I was sixteen when I came," and by the last entry the reader knows it is the one lie in it. The man sent to her has called twice; she writes his name without comment; the reader of Book 1 knows the dock he will build and the boy his line will raise |
+| Her death by the sixteen-year-old's life | The first sentence of the book is "I was sixteen when I came," and by the last entry the reader knows it is the one lie in it. The man sent to her has called twice; she writes his name without comment; the reader of Book 1 knows the dock he will build and the boy they will raise, and the morning of May 9, 2002 |
 | The last line | "The train is late. It has never been late." Nothing after it. The reader knows the train is not late |
 
 ## Where it sits in canon
@@ -104,15 +106,14 @@ page: the hint is a thing she does or notices, never a thing she explains.
   (`bible/melancholia.md` § The "one death" lie). **Fairway as the keeper of the door is canon (Chazz, 2026-12-20).**
   Hark appears as the old man of the Lay Estate across the water, James Panorama, whom Fairway answers to and whom
   Hannah knows and must seem not to. Hark cannot tell Fairway who she is.
-- **Hannah's importance to the 2002 story.** She must be someone we never knew about. **Proposed:** she married a
-  Brun. Clay's great-grandfather, who built the dock and the balcony in 1908 (p1/02:8, p1/05:17), married the quiet
-  girl from over the mountain; the Bruns' standing as Hark's Godricks on the water (`characters/supporting.md` § Mr.
-  Brun & Mrs. Brun) descends from her, and it is why Hark placed the aligned boy in that house of all houses: a family
-  that had kept one secret for a century could keep another. In the same house she kept, until her death, the
-  receiving end of the line and the written record of her city's last transmissions, "as received and kept here",
-  the record Hark lets Sophie read in 1998 (`bible/melancholia.md` § The Fall and the arrival, P-17). Clay grew up in
-  the house of the only other Melancholian and never knew. **The Brun line is canon (Chazz, 2026-12-20: "a man will be
-  sent to her and they will become the Brun's family").** The record-keeping stays a proposal. <!-- CANON? -->
+- **Hannah's importance to the 2002 story (Chazz, 2026-12-20; canon, ruling 150).** She is Mrs. Brun: Clay's guardian
+  mother, killed by the ETA on May 9, 2002. The man sent to her is Mr. Brun, another guardian of Hark's. They kept an
+  extremely low profile for a century, hers mostly sadness for the man she truly loved. Hark gave her the aligned baby
+  about 1985; Clay grew up in her house knowing nothing. She was caught only because Lamar fell in love with Clay by
+  accident and wrote the house for three years (`bible/eta.md`). The reader of Book 1 has sat in her kitchen with the
+  radio turned low (p1/13:20) without knowing whose kitchen it was. **Proposed:** Mr. Brun built the 1908 dock himself
+  and the family tree Clay believes in is the Board's paper; the record of the last transmissions was kept in the
+  room behind the wall. <!-- CANON? -->
 
 ## Structure: the Gatsby frame, nine chapters over three years
 
@@ -165,8 +166,7 @@ before the family became the Board's enforcers (`bible/factions.md` § The Pinke
 - Why Fairway goes back: proposed, for her city, because he was told she was "a girl from over the mountain" and
   nothing more; his going is what sets the accident right, at the cost of him. Whether Hark sent him or let him go.
 - The day of the month of the last entry, which becomes the day Melancholia fell.
-- The year of Hannah's death, and the arithmetic of "her kids raise Clay": she arrives in the mid-1880s and Clay is
-  born in 1985; the Bruns who raised him are already canon as travelers on Hark's side (`characters/supporting.md`),
-  so her children can be long-lived without the book saying so. Whether it is children or grandchildren is his call.
-- What she is: one of the 22, a Godrick given the dose, or of the aligned line. The book never says; canon should.
+- What she is, and how her body kept its count from 1886 to 2002: one of the 22, a Godrick given the dose, or of the
+  aligned line. The book never says; canon should. (Her death is settled: May 9, 2002, by the ETA.)
+- Mr. Brun: his name, his origin, when he was sent; whether he is the man "over for the dam works" of chapter 8.
 - The one word on her plate on the shelf.

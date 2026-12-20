@@ -120,23 +120,23 @@ weight.
   president. Killed Wed Dec 11.
 - **Mr. Fisher** — Board vice president. Killed Tue Dec 17 in the ETA
   assault on Clay's house (R1 §25, §26).
-- **Mr. Brun & Mrs. Brun** — Clay's parents. **Godricks** (the
-  Clay-side wing of the Sacred Society) and **original travelers** on
-  Andrew's and Hark's side. **Assigned by Hark to protect Clay** —
-  they are Clay's structural mirror to Sophie's Royal guardians
-  (Aretha + the second). Both guardian-couples were placed by Hark to
-  raise the children inside their respective arks. Killed in their
-  home **May 9, 2002** by Lamar and other ETA agents.
+- **Mr. Brun & Mrs. Brun** — Clay's guardian parents, both sent by Hark. **Mrs. Brun is Hannah**
+  (`characters/hannah.md`; ruling 150): of Melancholia, over on the train in 1886, the narrator of *The Fairway*, Hark's
+  most secret operative, never named as such in Books 1-4. **Mr. Brun** is another guardian sent by Hark (who he is
+  and when he came: open; proposed, the man "over for the dam works" of the late 1880s who built the 1908 dock and
+  balcony himself). They kept an extremely low profile for a century; most of hers was sadness. Hark gave them the
+  aligned baby about 1985. Clay's structural mirror to Sophie's Royal guardians (Aretha + Alicia): both couples placed
+  by Hark to raise the children inside their arks. Killed in their home **May 9, 2002** by Lamar and three ETA men,
+  found because Lamar's three years of weekly reports on the house (`bible/eta.md`) gave Hannah away; which line, her
+  page never shows.
 
-  In life: raised Clay; restored Hillside Manor; built the Fon Brun;
-  named the Artare Suite. In structure: their death is the
-  Clay-side parallel to the Fall of Melancholia — Clay's guardians
-  fell on May 9; Sophie's guardians fell when Melancholia fell. Both
-  children lose their guardians; Hark engineers each handoff.
+  In life: raised Clay; restored Hillside Manor (his drawings, his capitals, p2/19:25-31); built the Fon Brun; named
+  the Artare Suite (her green). In structure: their death is the Clay-side parallel to the Fall of Melancholia:
+  Clay's guardians fell on May 9; Sophie's when Melancholia fell. Both children lose their guardians; Hark engineers
+  each handoff.
 
-  *(Open: their first names, their original traveler codenames,
-  which line of the 22 they belong to — see
-  `notes/open-questions.md`.)*
+  *(Open: Mr. Brun's name and origin; how their bodies kept their count; the family tree Clay believes in
+  (great-grandfather 1908, a grandmother) as the Board's paper: see `notes/inconsistencies.md`.)*
 - **Mr. Mart & Mrs. Mart** — Pete's parents. Both deceased pre-show.
 - **Mr. Taylor & Mrs. Taylor** — Whitney's parents.
 - **Mrs. Ozark** — Emily Ozark's mother.

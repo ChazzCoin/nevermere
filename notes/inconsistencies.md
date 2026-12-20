@@ -2219,3 +2219,16 @@ Where the two disagree, both are recorded here and neither is changed until he r
 - **The ring's giver.** PDF prose: grandfather; PDF quirk line: parents. Already settled for the parents (§ The ring).
 - **Lamar "as Andrew Copeland".** Bracketed in the PDF and marked "most not told here"; handled in § Lamar's "as
   Andrew Copeland" path (Andrew brings her in; Andrew is Clay's other self, Eve is Sophie's).
+
+## Hannah as Mrs. Brun (ruling 150, 2026-12-20): what Book 1 believes about the Bruns
+
+Clay's page has a great-grandfather who built the dock and the balcony in 1908 (p1/02:8, p1/05:17) and cut the cart
+road (p1/10:265), a grandmother who died (p1/10:15), "your people have been here a hundred years" (p1/08:61), and his
+mother's dark hair as his own (p1/02:95). Under ruling 150 Mrs. Brun came over in 1886 and Mr. Brun was sent by Hark;
+there were no generations between them and Clay. Reconciliation proposed, not yet ruled: the family tree is the Board's
+paper ("altered family histories", `bible/melancholia.md` § The "one death" lie), the 1908 builder is Mr. Brun himself,
+and Clay believes what he was raised to believe; no Book 1 sentence needs to change, because every one of them is his
+belief. The hair is a coincidence or a choice of Hark's. Also to weigh: "extremely low profile" (Chazz) against the
+Bruns' standing in Book 1 (the first home in Laurel Park, the Fon Brun, the Board's envelopes in her drawer): the house
+is prominent, the people were quiet. CANON? for Chazz.
+

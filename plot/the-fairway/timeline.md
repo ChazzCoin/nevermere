@@ -11,7 +11,7 @@ it. Columns: what happens in the book (Flat Rock, Nevermere), what is happening 
 | year | Nevermere | Melancholia | Hark |
 |---|---|---|---|
 | 1865 | Laurel Park formally developed on the Lay Estate land | | |
-| 1881-82 | | Sophie arrives, about six, by water at night, through a door (B3 ch 5) | |
+| 1881-82 | | Sophie arrives, about six, by water at night, through a door (B3 ch 5). **Hannah is already there, training and learning** (r150); she knows the small girl at the school on the water briefly, and not what she is | |
 | 1886 | **Hannah arrives (autumn)** | the city whole; the train runs regularly | James Panorama on the Lay Estate |
 | 1888 | the Poinsettias and the Machine founded (canon; Machine moved from 1895, r144) | the word about the flower comes over the line, one evening (B3 ch 6); in the autumn, the first Board comes in on the water; two of the old names dead in one autumn, called accidents; the leaves left on the landing (B3 7:19-71) | kills the second assassin; learns the Oust, not Andrew, betrayed him; comes home knowing (r145) |
 | 1889 | **the fall; the war of 1889; the one death (James Panorama)** | the year turns; Sophie twelve (B3 7:59); the first wall goes (B3 ch 8); the fragments sent; the last day (B3 ch 9) | goes to Melancholia as it falls; comes out with Sophie; through to 1889 Nevermere; forward with her at the end of the autumn (r144) |
@@ -61,11 +61,14 @@ autumn 1888 into 1889, and Sophie comes out into frost 109 years on. The day is 
 | when | what |
 |---|---|
 | autumn 1889 | the war of 1889 in Nevermere; the teens of 1889 (`characters/supporting.md` § The people of 1889); the Board seals the tunnels, stops a line already dead, erases the records; the one death it admits is James Panorama's (r145); Hark and Sophie go forward from the warm room under Flat Rock (r144) |
-| after 1889 | Hannah marries the Brun who was sent to her; the Bruns' line as Hark's Godricks begins with her (C). The Fairway grounds stay dark; the house becomes the Machine house of 2002 (P). She keeps the receiving end of the line and the written record (P) |
-| 1908 | her husband builds the dock and the balcony at Hillside Manor (B1 p1/02:8, p1/05:17) |
-| her death | year open (CANON?). She dies by the sixteen-year-old's life (r147). Her book goes to the low shelf by the door, the first on it |
-| 1998 | Hark lets Sophie read the record "as received and kept here" (canon P-17); first frost at the vent (B3 11:53) |
-| 2002 | Clay, raised by the Bruns, grows up in Hannah's house and never knows |
+| after 1889 | Hannah marries the Brun who was sent to her: **Mr. Brun, another guardian of Hark's** (C, r150). They keep an extremely low profile for a century; hers is mostly sadness for the man she truly loved, kept to herself since she learned he died and her city fell (C). The Fairway grounds stay dark; the house becomes the Machine house of 2002 (P). She keeps the receiving end of the line and the written record (P) |
+| 1908 | Mr. Brun builds the dock and the balcony at Hillside Manor (B1 p1/02:8, p1/05:17 give them to a "great-grandfather": the Board's paper, P) |
+| about 1985 | **Hark moves the aligned baby to Nevermere and gives him to Hannah** (C, r150). Clay grows up in her house knowing nothing |
+| 1998 | Hark lets Sophie read the record "as received and kept here" (canon P-17); first frost at the vent (B3 11:53). Sophie, thirteen, on the same water as the woman who tied her boat a century before; neither knows (r150, "odd") |
+| 1999 | Lamar placed on the water; meets Clay at the dam; in the Brun kitchen within the year; writes the house every Monday for three years (B2 ch 2; `bible/eta.md`) |
+| **May 9, 2002** | **Hannah and Mr. Brun killed in their home by Lamar and three ETA men** (canon E-16). Found only because Lamar fell in love with Clay by accident and wrote the house (C, r150); which line gave her away is never on Lamar's page. The ETA takes the paper in the open and never finds the room behind the wall (E-16) |
+| Dec 2002 | Clay's December (Book 1). Her kitchen, her radio, her nail, her green, all on his page without a name |
+| her book | written autumn 1889; on the low shelf by the door, the first on it; when it went there is open (CANON?) |
 | 2003 | Sophie's book joins hers on the shelf (B3 21:195) |
 
 ## Ages, for the page
@@ -73,6 +76,7 @@ autumn 1888 into 1889, and Sophie comes out into frost 109 years on. The day is 
 | | 1886 | 1887 | 1888 | 1889 |
 |---|---|---|---|---|
 | Hannah, as the water has it | 16 | 17 | 18 | 19 |
+| Hannah, as Mrs. Brun in 2002 | a woman of the house on the Limerock, a boy of seventeen; the water's count of her is the Board's paper |
 | Mr. Fairway | 29 | 30 | 31 | 32 |
 | Sophie, over the mountain (B3) | about 10 | about 11 | 11 going on 12 | 12 going on 13 |
 
@@ -82,4 +86,5 @@ autumn 1888 into 1889, and Sophie comes out into frost 109 years on. The day is 
 - The month of her arrival in 1886 (early autumn placed here so that the three years run autumn to autumn).
 - Whether the three years are three seasons of parties or one long season with two quiet years; the chapter map above
   gives each year three chapters.
+- How her body kept its count from 1886 to 2002 (what she is); Mr. Brun's name and origin.
 - Everything marked P above.
