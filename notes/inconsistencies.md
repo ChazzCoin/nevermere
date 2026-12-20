@@ -2189,3 +2189,33 @@ prose turn the lamp to oil and drop running lights? **Resolved 2026-12-17 (Chazz
 - Kennedy's shot arm vanished in Part 3 while Page's sling was tracked (three phrases added).
 - Lamar "dark" hair p1/23; Lamar "nearly my height" p1/26; "I never did go down that hall" p2/01; Fon Brun "first pull" p3/21 and "at my dock" x4; "Fake having my lighter" p1/22.
 - p3/06:243 "three days" (dialogue) vs four: left as the speaker's error.
+
+## THE CHARACTERS PDF re-check (2026-12-20; see notes/audits/2026-12-20-original-characters-audit.md)
+
+Chazz asked that every original character be in canon. The PDF is his original sheet; later rulings are also his.
+Where the two disagree, both are recorded here and neither is changed until he rules.
+
+- **Kennedy's look.** PDF: "tall prissy model with long flowing curly black hair." Canon § Look (ruling 138,
+  2026-12-19): small, square-built, light brown hair to the collarbone; the portrait and the gallery follow ruling 138.
+  Book 1 text gives only the hair-chewing and "her hair out of" its tie; no colour or height on the page. Open.
+- **Hark's birth.** PDF prose: "Born Francis Chappo in the year 3,107" and "his original time in 3,000 AD"; the PDF's
+  own 22 list: Francis Chap, 1453 AD, Rome. Canon took the list (hark.md, 22-travelers.md #1). Open only if Chazz
+  meant the prose.
+- **Whitney's death.** PDF: Dec 9, "Flat Rock English Lane." Canon: Wed Dec 11, English Lane (R1 timeline; the Book 1
+  text). Stands as canon unless he says otherwise.
+- **Mr. Votolato's death.** PDF: Dec 18. Canon: Thu Dec 19 (R1). Same.
+- **Arcadia.** PDF: in college, comes home; follows Mr. Votolato to the ETA house; Lamar kills him in the woods Dec 9;
+  Dev witnesses. Canon (R1 §14; Book 1 p1/02, p2/09): a sophomore at home; killed Sat Dec 7 and found at the Ball
+  after-party; Dev comes to Clay Dec 11. The drafted books follow R1.
+- **Ilene / Illene.** PDF: Ilene Marcie Stork (and 22-travelers #22 Ilene Stork). Manuscript p3/14 and supporting.md:
+  Illene. One spelling to choose; and p3/14 makes her the silent one, which the PDF does not say.
+- **Stephen Wittle: one man or two.** PDF: two Wittles. Mr. Wittle, the father, Board president, killed Dec 11;
+  Stephen, Fake's older brother, "UA Prez", Machine president before Clay, who comes home after the murder and lives.
+  The drafted Book 1 merged them: Eve calls Mr. Wittle "Stephen" at Vestavia (p1/17:248); the Dec 12 reading names
+  "Stephen Wittle" as the dead Board president who "had the President's chair before any of us" (p2/14:75-80,
+  p2/18:140-155); supporting.md:126 follows the text. The PDF's son is therefore not in the books. Options: keep one
+  man (the father keeps the name Stephen); or give the father another first name and bring the son in as a Book 1
+  Draft 3 addition. Not changed.
+- **The ring's giver.** PDF prose: grandfather; PDF quirk line: parents. Already settled for the parents (§ The ring).
+- **Lamar "as Andrew Copeland".** Bracketed in the PDF and marked "most not told here"; handled in § Lamar's "as
+  Andrew Copeland" path (Andrew brings her in; Andrew is Clay's other self, Eve is Sophie's).

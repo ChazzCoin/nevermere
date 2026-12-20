@@ -36,7 +36,7 @@ picture is canon until it is in a character or bible file; a Choice in a prompt 
 | Mr. Votolato | 1, 2 | portrait-mr-votolato-01 | Nevermere-people-mr-votolato | NEW; Choices open |
 | Mr. Oasii | 1 | portrait-mr-oasii-01 | Nevermere-people-mr-oasii | NEW; Choices open |
 | Mr. Taylor | 1, 2 | portrait-taylor-mr-01 | Nevermere-people-mr-taylor | NEW; Mr. Taylor (carries Part 3); Choices open |
-| Dale Plackers | 2 | portrait-dale-plackers-01 | Nevermere-people-dale-plackers | NEW; the text gives no face; built to rhyme with Bishop |
+| Dale Plackers (= Bishop, his birth name; one man) | 2 | portrait-bishop-01 (the Dale render dale-plackers-01 is withdrawn: two faces for one man) | Nevermere-people-bishop | corrected 2026-12-20 |
 | Laurel Lay / Howl | 3 | portrait-laurel-lay-01 | Nevermere-people-laurel-lay | Choices open (face unsaid by canon) |
 | Aretha | 3 | portrait-aretha-01 | Nevermere-people-aretha | NEW; face unsaid by canon ("a face is something a person makes") |
 | Alicia | 3 | portrait-alicia-01 | Nevermere-people-alicia | NEW; Choices open |

@@ -44,8 +44,7 @@ GALLERY=[
   (R('portraits','portrait-sophie-laswell-03b.png'),'Sophie Laswell','The girl on the hill. I watched the porch, not her.'),
   (R('portraits','portrait-hark-01.png'),'Hark','His hands were still and not warm.'),
   (R('portraits','portrait-andrew-copeland-02.png'),'Andrew Copeland','He sat on the floor with me and was in no hurry.'),
-  (R('portraits','portrait-bishop-01.png'),'Bishop','The suit, no coat, the dead fire.'),
-  (R('portraits','portrait-dale-plackers-01.png'),'Dale Plackers','He read my own account back to me in a good voice.'),
+  (R('portraits','portrait-bishop-01.png'),'Dale Plackers','His name was Dale Plackers. The people I wrote for called him by another name. He read my own account back to me in a good voice.'),
  ]),
  ('The Places','places',[
   (O(LP,'Hillside Maner Master Image.png'),'Hillside Manor','Your house. The porch where the toast was.'),
