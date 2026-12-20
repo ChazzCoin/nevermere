@@ -109,8 +109,7 @@ everybody* to me on the second, and I had not known then either.
 Seventeen years on this water without knowing where it put its
 dead, and I found out at my own fire on the eighth that Matt Smith
 did not know either, and that he had assumed the President of the
-Machine would. I have since found out. I am not giving it to you
-tonight.
+Machine would.
 
 ---
 
@@ -126,10 +125,7 @@ morning: listening to the water for a boat.
 
 I did not look at the mouth of the water.
 
-I had the mouth of our canal off my left shoulder and kept my
-head from turning toward it once, and did none of the things a
-boy does who has been handed a thing that morning and means to
-check it. I sat with my hands out to the fire and looked at the
+I sat with my hands out to the fire and looked at the
 coals.
 
 Kennedy said, "I have to be home before my parents notice I'm
@@ -158,10 +154,7 @@ night; the sound lays itself on the dock. I heard her come down the
 Limerock at idle, and clear the willows, and turn in at the mouth
 of our water, and in all of that I never once let myself count
 the strokes. I shut my ears to the third one with the hand that had shut the
-shelf on the Bricks. I had been handed a thing to listen for and I
-sat at my own fire and did not listen for it, and that is the
-truest thing I can tell you about who I was on the eighth of
-December.
+shelf on the Bricks.
 
 Rachel stopped walking.
 
@@ -196,10 +189,7 @@ Sunday night again and not the morning after, and I was going to
 tell you that is what she does to a place, that she is what a
 place has been waiting for, I had the sentence —
 
-I have just read that back. The dock did not do any of it. I did. I
-am leaving it so you can see how far I got before I noticed, which
-was further than I would get by the eleventh and not as far as I
-would have got on the first.
+I have just read that back. The dock did not do any of it. I did.
 
 Rachel —
 
@@ -233,9 +223,7 @@ it in my hands and said, "You're cold," and that was all.
 
 She was calm.
 
-I have tried other words for it in eleven months and they are all
-worse, because they all have something in them that the boy at the
-fire did not have. She sat against my side with her hood up and
+She sat against my side with her hood up and
 looked at the fire and at the people around it, each of them for a
 moment, her look, a beat too long, and she drank
 from the thermos lid and was warm and present and said almost

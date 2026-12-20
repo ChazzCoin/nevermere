@@ -70,8 +70,7 @@ I did not give them Sophie. I did not say *the girl*. I did not say
 *sworn to*. She sat on the couch under the blanket six feet from me
 while I told the Machine everything I knew about the people who were
 killing us except what they were killing us *for*, and she
-did not look up, and I did not look at her, and that was the first
-thing I ever kept for her, and it was not the last.
+did not look up, and I did not look at her.
 
 I did not give them Ron. His sentence is his. I said, "One of ours
 was theirs, and is done with them, and told me so himself, and that's
@@ -143,10 +142,6 @@ one, or the same one. "We think we can open it. Not the way you did.
 The other way. We've got a way in that doesn't need —" and he stopped,
 and looked at my chest, where my hand was not, and did not finish.
 
-The twins knew. Two boys from Valley Hill who had never stood at a
-table had looked at a door and a boy and had put the two side by side
-and had not said the word either, out of a courtesy I had not earned.
-
 "Tonight," I said. "After. I'll come down."
 
 "After what," Evan said.
@@ -173,15 +168,11 @@ the room. Yours has a chair."
 Ball, because the Ball is what the old families do when they're
 frightened. They put on the dresses.*
 
-She had said *Saturday* on a Thursday a week before and had meant the
+She had said *Saturday* on the Thursday of the week before and had meant the
 Poinsettia Ball, and the Board had held that one, and a boy had been
 found under its floor, and here was another Saturday and another ball and
 the dresses going on again, and I understood that a girl on a porch
-had not predicted a week. She had described a *habit*. The Board does
-this. It has always done this. You can always tell from the small
-ones.
-
-I had stopped counting her sentences on Thursday. The habit held.
+had not predicted a week. She had described a *habit*.
 
 "I'm going," I said.
 
@@ -242,8 +233,7 @@ It was the first thing she had said since *I always do, after*. One
 word. Rachel looked at her, and Sophie did not look back, and Rachel
 uncrossed her arms, and I understood that something had passed
 between the two of them in my front room in the last twenty-four
-hours that I had not seen and was not going to be told, and that
-this was going to be how it was with both of them.
+hours that I had not seen and was not going to be told.
 
 *Go.* Sophie's, with *ask me something else* and *she will, not
 today*. I had begun a column for her, and I had not decided to.

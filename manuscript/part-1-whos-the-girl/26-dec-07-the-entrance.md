@@ -30,16 +30,14 @@ They were exactly what they had been at the stadium: two to a door, the
 long grey coats, beside the Board's men in the shorter grey, taking
 nothing, reading faces. A launch off the point with its light going
 bow to stern down the line of boats coming in. I did not count the
-men. I was not going to spend the Ball counting the furniture. I
-made that choice on no other night.
+men. I was not going to spend the Ball counting the furniture.
 
 ---
 
 I tied the Fon Brun at the Club dock myself, not badly, and I came
 round to
 her side and she put her shoes on in the boat, sitting, one hand
-on my shoulder, and stood up in them, and was for the first time
-in three years nearly my height.
+on my shoulder, and stood up in them, and was for the first time in three years less than a head under me.
 
 We went up the dock between the lanterns.
 
@@ -47,8 +45,7 @@ We went up the dock between the lanterns.
 
 Her walk was water coming up a stone stair.
 
-I have tried for eleven months to find a better sentence and
-cannot. The dress went
+The dress went
 straight down from her shoulders and she went straight up the dock
 inside it and the lanterns took her one at a time, so that she was
 lit, then not, then lit, the whole length of the pilings, and each
@@ -92,13 +89,9 @@ the Fon Brun at the end — and she breathed in once, through her
 nose, slow, taking in a thing she meant to keep, and she
 said, "Alright," to herself, not to me, and turned, and we went in.
 
-I was the luckiest man on the water. I knew it going up those
-steps. I am writing it down on a cold morning a year on, knowing
-what I know, and I was not wrong about that. I was not wrong.
-
 ---
 
-Inside, the Ball. The room, because you are going to need it later.
+Inside, the Ball.
 
 The ballroom runs the length of the water face, with the columns
 outside and the windows between them, so that the whole lake side
@@ -150,11 +143,7 @@ the smile for three people and I was not getting it across a
 ballroom. She lifted her chin, a quarter inch. *You came.* I lifted
 mine. *You said every senior girl.* She looked away first, back to
 the room, and that was Sophie at the Ball, the whole of what passed
-between us all night. Six old people at a brazier knew her name.
-Eleven old women at the top of the Ball knew her place. Two rooms
-now in which the old of this Park knew the girl from the hill, and
-I did not know why, and I put them in the same drawer and closed
-it, because the band had started.
+between us all night.
 
 ---
 
@@ -175,8 +164,7 @@ going to a rail. I saw it. I thought: *she always lands
 there.* When Whitney sings coming up the canal, with no words in
 it, that is the note she comes to rest on, and I had known that
 for ten years without knowing I knew it until a piano in a
-candlelit room played it on purpose. It goes in the drawer with the
-bowl standing up early: things a room knows before it is told.
+candlelit room played it on purpose.
 
 ---
 
@@ -225,8 +213,7 @@ channel; it is this one, lit from under, with nothing in it but me.
 The dance is given. I am not taking it back. I was happy. I loved
 her. On the seventh of December in a candlelit room with a
 star over my head I was the luckiest man on the water and I knew
-it, and I am leaving that sentence exactly where it fell, because
-it is true, and because the next thing is not.
+it.
 
 ---
 
@@ -238,9 +225,7 @@ You look down when the music stops. Everyone does; it is what a
 stopped room does with its eyes. And the floor, with the dancers
 standing still on it instead of moving, had a pattern in it I had
 been dancing on my whole life and never seen, pale wood on paler,
-going out from the center under the star in a shape I am not going
-to try to draw for you tonight. I will draw it. Not tonight,
-because a woman at the top table had stood up, and the walk was
+going out from the center under the star in a shape I had never seen. A woman at the top table had stood up, and the walk was
 beginning.
 
 ---

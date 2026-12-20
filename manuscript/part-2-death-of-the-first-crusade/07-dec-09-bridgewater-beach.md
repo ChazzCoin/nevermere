@@ -116,13 +116,12 @@ at the far side of it dark already, and she was lit along one edge
 by the water and not the sky, from below, so that the light on her
 face was coming up off the lake like the lake knew her.
 
-None of that is the beach. It is what the beach does to the sentence
-when she is on it. The water held the light longer than the sky
+The water held the light longer than the sky
 did. She watched the water. I watched her watch it.
 
 ---
 
-She did not say much on the sand, and every word of it has grown.
+She did not say much on the sand.
 
 "Don't sell the house."
 
@@ -138,8 +137,7 @@ Stay in the house."
 
 "Nothing is going to happen to the house, Lamar."
 
-"I know. I'm just saying it." A beat, and she finished the sentence,
-and she finished all of them that day. "You should be in that
+"I know. I'm just saying it." A beat. "You should be in that
 house. It's yours. It was always going to be yours. Stay in it."
 
 I said all right. I said it as you say all right to a thing
@@ -158,9 +156,7 @@ she is going to be in your bed and you are not going to look either.*
 
 I looked.
 
-I want that on the record, because I know how the rest of this
-notebook is going to make me look and I want this one true thing
-set against it. I looked at Lamar Artare for twelve hours on
+I want that on the record. I looked at Lamar Artare for twelve hours on
 Monday the ninth of December. I looked at her on a dock before
 light and in a boat and at a counter and in a glasshouse door and
 in the bow of a stick boat and on a beach. I looked at her as hard
@@ -170,14 +166,7 @@ at.
 
 And what I saw was a girl having the best day of her life.
 
-It is all I saw. I am not going to tell you it was there and I
-missed it, because I do not know that; I have had eleven months to
-go back through every hour of that day with the lantern and the
-notebook, and I cannot find the place where she showed me anything
-but a girl on a beach with cold hands who did not want the sun to
-go down. If it was there, she put it where I could not reach it.
-She was better at that than I was at looking. I have had to accept
-that. It has taken most of a year.
+It is all I saw. If it was there, she put it where I could not reach it.
 
 ---
 
@@ -207,10 +196,6 @@ time after there was nothing left to see.
 I did not ask her what she was looking at. I knew what she was
 looking at. She was looking at home.
 
-I have thought since that that was the one time all day I was
-right about what she was looking at, and that I was right for the
-wrong reason, and I am leaving it there.
-
 ---
 
 She stood up at last and shook the sand off my coat and put it
@@ -218,8 +203,7 @@ around my shoulders instead of her own.
 
 "Nine," she said. "One more. Then home."
 
-The ninth place was Tuxedo. The tenth was not on her list, and it
-is the one I have been writing toward all week.
+The ninth place was Tuxedo. The tenth was not on her list.
 
 ---
 

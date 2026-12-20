@@ -102,9 +102,7 @@ same order they went over the lake — rust, copper, the thin green,
 the blue — so that I watched the sunset twice, once over her
 shoulder and once on her, and the second was the one I kept. I have
 never seen anything more beautiful than Lamar Artare with the Red
-Hills going out behind her on the third of December. I know what
-the method would say about a boy writing that. I am letting it
-say it, and I am not taking the sentence back.
+Hills going out behind her on the third of December.
 
 We sat on the clay. It was cold through my coat. Mar pulled my arm
 around her and leaned back into me and we watched it go.
@@ -217,9 +215,6 @@ I said: "Who made us."
 She laughed, low, the real one. "I don't know, Clay. Whoever makes
 things. Ask the dam."
 
-*Built. Engineering. Ask the dam.* I did not underline those words
-in December. I am underlining them now.
-
 ---
 
 "Say the other one," she said.
@@ -229,9 +224,7 @@ in December. I am underlining them now.
 "The one you're not saying. You've got a question behind the
 question. You always do. Say it."
 
-I did not want to. The question was about her and in three years it was the question I
-had been afraid to ask her, and no other, and I had been afraid of it for
-three years, and I asked it on a hill in the cold with the sun
+I did not want to. It was the one question I had been afraid to ask her in three years, and I asked it on a hill in the cold with the sun
 nearly gone because she had asked me to and because I have never
 in my life been able to refuse her a true thing.
 
@@ -291,9 +284,6 @@ and the cabin warm, and she stood in the doorway of the light where
 she always stood, and I kept my eyes off Hillside Manor coming up
 the bank, because I had promised, and the promise still had an hour
 left in it.
-
-The hill, done. One more hour of Tuesday, a short one, with a
-door in it.
 
 ---
 

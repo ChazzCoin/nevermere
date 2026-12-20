@@ -33,9 +33,7 @@ laughing two docks up and a boy telling her to keep it down, a guitar
 somewhere toward the Taylors' that was not in tune and was not
 trying to be. Boats go dock to dock all night. You hear a lantern
 coming before you see it, the knock of a hull against stone, boots
-on granite, a name called across the water and answered. Laurel
-Park on a Sunday, then: Fire and stone and water and voices, and
-the cold holding all of it still enough to carry.
+on granite, a name called across the water and answered.
 
 ---
 
@@ -229,8 +227,7 @@ Pete, to no one in particular: "We will."
 Lamar, in the small voice she uses when she is voting for the
 person she loves: "We will."
 
-Two *we wills* on top of each other, Pete's confident and Lamar's
-quiet. She had not taken her hood off. I had not noticed yet.
+She had not taken her hood off. I had not noticed yet.
 
 ---
 
@@ -288,10 +285,6 @@ They come by train, into Tuxedo, the smallest of the seven suburbs
 and the one the track reaches, and no train had come in my
 lifetime. A town built without police had just been told its police
 were coming.
-
-The half-second after he said it is the one I keep going back over,
-because the half-second contained information I did not understand
-at the time.
 
 Pete sat back on the bench. Sat *back*. Pete is six-three and Pete
 sitting back is a small act of weather. Rachel did not move. Matt
@@ -365,7 +358,7 @@ alone, and a night with all of us in it has always been a Fon Brun
 night. The fire went down. Arcadia stayed at the dock alone, hands
 over what was left of the heat, holding the look he had been
 holding since he hit the dock, watching us pull out of our own
-canal. I will come back to him.
+canal.
 
 We pick up in the channel.
 

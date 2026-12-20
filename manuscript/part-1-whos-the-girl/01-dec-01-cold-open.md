@@ -28,9 +28,7 @@ I had walked up alone, the long way, through the cut my mother called the Reader
 
 I wanted the walk. There are two reasons, and I will give you both, because the second one is the one I got wrong.
 
-I had a cigarette going before the second bend. I do not smoke for the taste; I never have. The walk up was a column.
-
-The first was arithmetic. A month before, a man had been killed on the water. The week after that, two. The week after that, three. The week after that, four. I had been keeping the count, a count you are praying will break its own pattern, and I was still short the number for that week. I would have it before the night was out, at my own fire pit, from a boy in his sister's coat. But I will get there in order.
+The first was arithmetic. I had a cigarette going before the second bend; I do not smoke for the taste, and the walk up was a column. A month before, a man had been killed on the water. The week after that, a second. The week after that, a third. The week after that, a fourth. I had been keeping the count, a count you are praying will break its own pattern, and I was still short the number for that week. I would have it before the night was out, at my own fire pit, from a boy in his sister's coat.
 
 What I should have read was not the count. It was the silence around it. The Board runs this town. It is the old families' men, drawn from all seven suburbs, sitting in a mansion next to the high school, and it has run Nevermere for as long as there has been a Nevermere, and it has never in my lifetime gone quiet about a death. One drowning and there is a statement, a name read out at the Club, a boat sent. Four dead in a month and nothing. No statement. No names. I noticed it. I did not draw the line through it. It is the first thing I am ashamed of in this notebook and it will not be the last.
 
@@ -38,7 +36,7 @@ The second reason was Lamar.
 
 She had pressed her forehead against the side of my neck for fifteen minutes that morning, on the porch, with the toast going cold beside us, and not said a word. She is the only person I have ever known whose silence is water's: present in every direction at once, going somewhere even when she looks still. I know it is not investigation. It is what comes out of me when I write her name in the dark. Let it stand once.
 
-She had been doing it more that week. Three or four times in seven days, each time longer than the last. I noticed the third. I noticed the fourth. I did not think there was a line to draw. I took it for a kind of charm, when it was a kind of inventory. I am writing that word without softening it, because if I do not write it down I will not be able to look at it again.
+She had been doing it more that week. Three or four times in seven days, each time longer than the last. I noticed the third. I noticed the fourth. I did not think there was a line to draw. I took it for a kind of charm, when it was a kind of inventory.
 
 I never lit one for her. Not that morning and not that week. There was a column in those fifteen minutes and the pack stayed in my pocket.
 
@@ -64,7 +62,7 @@ I had said it so many times the shape of it sat in my mouth before I sent it. I 
 
 Here is the one place I will stop on that line. Suppose Rule Number One is not the rule. Suppose it is the door to the rule, and the rule itself is a coat: a thing my father learned from his father and passed down. I have a candidate for what the rule behind the rule is. I am not going to write it yet. Yes, I am a coward about it, and I know it.
 
-*We live in bubbles.* Family, friends, school, neighborhood, each of us inside several at once. *Nevermere is one great elaborate ornament of a bubble, gentlemen.* I have always loved that line, and I had never asked the obvious question about it. A bubble formed by the people inside it is a community. A bubble formed against the people outside it is a fortification. They look the same from the outside. They do not look the same from the inside, if you have learned how to look. I have a guess which one we are. I will not make you read it until I have better evidence.
+*We live in bubbles.* Family, friends, school, neighborhood, each of us inside several at once. *Nevermere is one great elaborate ornament of a bubble, gentlemen.* I have always loved that line, and I had never asked the obvious question about it. A bubble formed by the people inside it is a community. A bubble formed against the people outside it is a fortification. They look the same from the outside. They do not look the same from the inside, if you have learned how to look.
 
 *Look beyond. See beyond the fog. If you change the way you look at the fog, the fog itself will change.* I told them it was the Buddha. The Buddha never said anything like it; I have looked. I thought I was talking about courage, narrowly about jumping. I was negotiating, I see now. Speak to the fog nicely enough and it might agree to stay a metaphor a little longer. It had been generous with me up to that night.
 
@@ -100,7 +98,7 @@ I had been raised inside it. Played behind it, swum beside it, traced its mortar
 
 I picked up the lantern Billy had left at the lip of the cut. Wrought iron, kerosene, my father's. The handle had the worn place his thumb had made over twenty winters of carrying it through these woods, and I held the worn place against my own thumb, a hand I could not reach, and I started back down the Reader's Path.
 
-The fog stayed where it was. I would like to tell you it watched me go. I am not going to, not yet. There are things this notebook will not let me say until I have done more of the work.
+The fog stayed where it was.
 
 ## The Way Home
 
@@ -114,9 +112,9 @@ Then the first lamp.
 
 Gas, on an iron post at the corner of a stone quay, a live flame behind glass with the snow coming down through its light. From there you can see the shape of the place for the first time, and I will give it to you as it came, because I had never once looked. The lamps go away from you along the water in a long slow curve, as far as the fog allows, with the dark of the canals opening between them; ahead and low, one warm smear where the Village is; past that the black of the lake; and over all of it, on the left, the wall, running round and out of sight. No roads. No cars. A boy here grows up in a boat; the first thing I learned to tie was a bowline, the second was a tie.
 
-The houses come at you one at a time. Stone, all of them, granite and brownstone gone dark with a hundred winters, round towers with slate hats, deep porches arched like the undersides of bridges, every one of them facing the water, and under each one, at the waterline, a wide stone arch with a timber door. Some of the doors were open that night. You go past an open water door and get a breath of woodsmoke and lamp oil and wet rope, a slice of firelight laid out on the black water, somebody's coats on their hooks and the dark shoulder of a boat behind them, and then it is gone and it is the lake again. Candles in the windows. Gaslight in the bigger rooms. Nobody who lives here would think that worth a sentence, and I am giving it one only because you were not raised on this water.
+The houses come at you one at a time. Stone, all of them, granite and brownstone gone dark with a hundred winters, round towers with slate hats, deep porches arched like the undersides of bridges, every one of them facing the water, and under each one, at the waterline, a wide stone arch with a timber door. Some of the doors were open that night. You go past an open water door and get a breath of woodsmoke and lamp oil and wet rope, a slice of firelight laid out on the black water, somebody's coats on their hooks and the dark shoulder of a boat behind them, and then it is gone and it is the lake again. Candles in the windows. Gaslight in the bigger rooms.
 
-A launch came up behind me there and went by, and I will tell you what that is like, because you will hear the launches all through this notebook and you should know the sound. There is no sound. A long covered boat of dark wood, an oil lantern burning at her bow, a brass line along her rail catching my own lamp as she passed, and the water lying flat around her in a ring as though she had asked it to. She was by me and gone before the dinghy felt her wake, and the wake was a fold, no more. Two men in her. They did not look at me. The Board's boats are grey and do not carry a light; this was somebody's family boat going home late from the Club. I remember that I checked, and I remember that I was not yet sure why I had.
+A launch came up behind me there and went by. There is no sound. A long covered boat of dark wood, an oil lantern burning at her bow, a brass line along her rail catching my own lamp as she passed, and the water lying flat around her in a ring as though she had asked it to. She was by me and gone before the dinghy felt her wake, and the wake was a fold, no more. Two men in her. They did not look at me. The Board's boats are grey and do not carry a light; this was somebody's family boat going home late from the Club. I remember that I checked, and I remember that I was not yet sure why I had.
 
 Then the Village.
 

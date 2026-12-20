@@ -79,8 +79,7 @@ only have to say *he walked the Bricks and then talked about it*,
 and the man would be finished. The Bricks enforce themselves. That
 is how you know how old they are.
 
-I am breaking the fourth one tonight. I have thought about it for
-eleven months. The Bricks were made for two people and this
+I am breaking the fourth one tonight. The Bricks were made for two people and this
 notebook is for one, and I have decided that you count as nobody,
 in the best sense I have of the word. If I am wrong about
 that, it is the least of what I am going to have to answer for.
@@ -120,9 +119,7 @@ It does not have a name.
 In a town that calls a cliff *the Step* and a kettle of thermal
 water *the Cup*, nobody has ever given the one way through the wall
 a soft name, or a hard one, or any name at all. You say *where it
-goes through* and people know. The one thing the Park could not
-afford to pretend was an accident of language, it declined to name
-at all. Put that beside *the Step*. A soft name for a hard thing
+goes through* and people know. Put that beside *the Step*. A soft name for a hard thing
 and no name for the hardest one are the same habit, read from
 either side.
 
@@ -186,8 +183,7 @@ said, *I'll look*, and he looked."
 
 The bricks under the pines were almost dry. Herringbone, laid
 tight, every one of them the same red, and I was counting them, by
-tens from the first one, and it was not because I cared
-how many bricks there were.
+tens from the first one.
 
 "Don't," she said. "I know what you're doing with your mouth. You
 count things. You've been counting the path since the hole. You
@@ -355,9 +351,7 @@ people go in at the hole and come back out changed. I had walked
 the Park's one confession from end to end with a girl laying hers
 down beside me, and when the custom turned to me at the end and
 said *now you*, I had nothing to confess. Not because I was clean.
-Because I had not opened the shelf. That is the fucking truth of
-the Bricks, and I learned it only standing on the last
-one: the path does not make you honest. It only makes you walk.
+Because I had not opened the shelf.
 
 ---
 

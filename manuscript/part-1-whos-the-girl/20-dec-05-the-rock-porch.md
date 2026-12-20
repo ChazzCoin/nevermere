@@ -123,12 +123,7 @@ if there is he's old, and nobody sees him."
 
 She looked at the lake.
 
-She did not answer. I want you to have that she did not answer,
-Joel, not that she said no. She looked at the lake for the length
-of a breath — the way Lamar looks at a thing she will not see
-again; no; I am putting the wrong girl on her; let me take that
-back — the way *Sophie* looks at the lake, which I did not yet have
-a way to describe, and then she said:
+She did not answer. She looked at the lake for the length of a breath, and then she said:
 
 "Ask me something else."
 
@@ -188,9 +183,6 @@ thought.
 
 She told me.
 
-Nearly every word of it was true by the following Thursday. I have
-decided twice what that means and changed my mind both times.
-
 "They'll bring the train in. Tuxedo, in the dark, so nobody counts
 the men. The Pinkers hold the Park and the Board says *protected*
 and reads no names. They'll stand men at the doors and the men
@@ -215,9 +207,6 @@ and forgotten.
 "I don't know it." She pulled the blanket up. "I've just seen how
 things end. You can always tell from the small ones."
 
-She had said that about a coffee cup two hours before. She said it
-about the Board in exactly the same voice.
-
 ---
 
 Four years, and I had not once asked myself a second question about
@@ -226,10 +215,7 @@ lit. Why, able to watch eleven seconds of a bad show and
 tell you the end of it, she sat in the back of every room in Laurel Park
 and let the rest of us talk. On the porch, with the thing burning
 down between us and the wall's shape on the water, I asked it. Not
-out loud. *Who is this.* I did not get an answer. I got the *form*
-of one, the silhouette of a building in fog, the same shape I had on
-the Step on Sunday night after the boys had gone, standing over the
-Cup with the lantern. The same shape. I am not drawing from it.
+out loud. *Who is this.*
 
 ---
 
@@ -290,11 +276,6 @@ thought about a cup with its handle turned, and I thought about a
 card with no chair, and I thought about a window that went out and
 came back, and I did not think about the thing I was not thinking
 about, and I slept.
-
-That is Thursday. A table and a hill. Two rooms with the
-wall in them, one inlaid in mahogany and one in chalk words and
-marks I could not read. Two women
-who knew my answer before I gave it. And nobody in my bed.
 
 Friday has a football game in it. I am going to try to let it.
 

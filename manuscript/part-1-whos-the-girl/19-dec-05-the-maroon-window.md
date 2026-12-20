@@ -41,8 +41,7 @@ said:
 came." She shut the window behind me and did the latch. "Take your
 boots off. The floor's warm."
 
-It was. Stone, and warm under my socks, from somewhere. Everything
-on that hill was warm that should not have been.
+It was. Stone, and warm under my socks, from somewhere.
 
 ---
 
@@ -62,8 +61,7 @@ almost off, a blue light going on the ceiling.
 A girl in her bed. A little set at the foot of it, low. The light
 of it on the ceiling.
 
-I had been in that room on Sunday. Not this room. The *shape* of
-it. What went through me was not a thought. It was the feeling you
+I had the feeling you
 get on the water when you have turned down a canal you know and the
 houses are on the wrong side. I did not go to the bed. I stood
 where I was.
@@ -73,8 +71,7 @@ and mineral and school-smelling, and under the chalk something
 burnt and sweet I would place in an hour on a porch, and under that,
 faint, the lavender I had smelled across a mahogany table at eleven
 that morning. The aunt had been in this room; of course she had, it
-was her house. I had smelled a Board member in a bedroom on a
-mountain, and I disliked how the two rooms rhymed.
+was her house.
 
 ---
 
@@ -95,9 +92,6 @@ go together in any order I could make a sentence of, and between
 the words there were marks that were not letters, loops and bars
 and a shape like a bird's foot that came back and back.
 
-The black wall with the marks, from the ledge. Writing, or light
-falling on chalk. It was both.
-
 "Don't," she said, behind me. Not sharp. "You'll try to read it and
 you'll get a headache and you'll think it's about you."
 
@@ -111,9 +105,7 @@ it's about the show."
 
 The show.
 
-*Enemies.* How she watches that show is the truest thing I
-learned about her on Thursday, and I learned it in the first ten
-minutes.
+*Enemies.*
 
 It is a television show, and no more than that. An hour, once a week,
 on one of the channels you only get if you have the dish, about —
@@ -183,8 +175,6 @@ She did not look away from the screen. "Because I've seen how
 things end. You can always tell from the small ones. Nobody ever
 watches the small ones."
 
-She was talking about television.
-
 ---
 
 We watched the rest of the episode. Nothing happened in it, exactly as Pete says, and Sophie
@@ -224,9 +214,6 @@ to a door and there was no door, and then there was — a seam in the
 rock I had not seen, and her hand on it, and it went in, and the
 cold came through, and the smell of a fire, and the whole of
 Nevermere below us in the dark.
-
-The room, then. The porch is next, and what I went up there
-to ask.
 
 ---
 

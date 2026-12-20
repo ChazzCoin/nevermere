@@ -34,7 +34,7 @@ Not here, and in a bed across the lake: Fake, who would have lost
 something by now. Ron, who I am not going to write about today.
 
 That is the list. Twelve breathing in a hall with me and three in my
-house and two on my floor, and I had said *at all costs* on Tuesday
+house and two at my water, and I had said *at all costs* on Tuesday
 and the costs had come in by Wednesday morning and here was the
 itemised bill.
 

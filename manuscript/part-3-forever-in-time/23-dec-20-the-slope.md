@@ -69,7 +69,7 @@ The Limerock past the school water, the last dock, the willows giving
 out, the grass going up on the right inside a wall that is not *the*
 wall. The same thousand people, or near enough, in the same dark
 coats on the same cold grass, five days later, so that I had the two
-Sundays in my head at once and could not keep them apart.
+burying days in my head at once and could not keep them apart.
 
 The difference is the whole of the morning.
 

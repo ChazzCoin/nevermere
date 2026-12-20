@@ -1,4 +1,4 @@
-# Episode 10 — *Mrs. Smith Dies, Fake and Kennedy Shot, Pete Taken*
+# Episode 10 — *Mrs. Smith Dies, Fake and Kennedy Shot, Pete Missing*
 
 ## Scene 4 — The Count
 
@@ -94,8 +94,7 @@ He lives in the Mart house alone, at seventeen, with the Captain's
 name on him and nobody at a kitchen table to look up
 when he does not come through the door. There was no mother to meet
 him at the dock with a light. There was no father to notice the
-boat not in the slip. There was us. We were the ones who were
-supposed to notice, because we were the only ones there were.
+boat not in the slip. There was us.
 
 And we each decided he was with somebody else, and the somebody
 else decided he was with us, and a boy, no one at home, went
@@ -106,9 +105,6 @@ I am the President of the Machine. I count things. I had counted
 boats on a dock and bricks on a path and the strokes of an engine I
 would not let myself hear, and I had not counted my best friend. I
 had not lit one for Pete.
-
-That is the fucking arithmetic. The whole of it. I am not
-going to dress it.
 
 ---
 
@@ -166,8 +162,7 @@ was still in the pot.
 I went to the telephone at the end of the corridor and I called
 Huron, at his house, at eleven at night, and I said four words to
 him, which were *Pete Mart. Since Friday*, and he said *yes sir* and
-hung up. What Huron did with those four words I did not see, and
-what the Abyss does with four words is not tonight's.
+hung up. What Huron did with those four words I did not see.
 
 I told Page. Page told the Board, I suppose. There is no one else to
 tell. There are no police in Nevermere. A fact about where
@@ -178,10 +173,6 @@ notice he was gone.
 Matt said, from the bench, to nobody: "He'd have been at my house.
 Today. If he was anywhere. He'd have been the first one up the
 bank."
-
-He had been. There it was. Every one of us had been waiting
-all day for Pete to come up the Smith bank, and none of us had said
-so, and none of us had wondered why he did not.
 
 ---
 
@@ -197,8 +188,7 @@ docks. None of them stopped us.
 She drove. She had driven all day. I sat in the stern with the ring
 under my shirt and Fake's blood still in the creases of my knuckles
 where the sink had not got it and I watched the back of her head in
-the cabin light, and the sentence did not come, and I let it not
-come.
+the cabin light.
 
 I had a number instead. I had eleven, and I had four, and I had a
 column of her small sentences with one more line in it from that
@@ -247,9 +237,7 @@ Everything above the line, I could still have told myself a story
 about. A principal. Adults with chairs, and a dead boy kept out of the count
 so the chairs would hold. Something from outside the water that the
 Pinkers would find. A girl who knew what to do. A
-boy who was giving his girl room. I had the story and it held, and I
-am not going to pretend to you it did not, because it did, right up
-until a corridor at ten o'clock on the tenth of December.
+boy who was giving his girl room. I had the story and it held, right up until a corridor at ten o'clock on the tenth of December.
 
 Everything below the line, I could not.
 

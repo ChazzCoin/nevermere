@@ -51,8 +51,7 @@ so that it sits down in the water and does not pound, and it can turn
 inside its own length at speed, and none of that is what it was built
 for. It was built so that a boy could get home quiet. I used it to
 run a grey boat down, and my father's quiet boat caught a boat built
-to run inside four minutes, and whatever that says about my
-father, I have put it in the column.
+to run inside four minutes.
 
 Out of South Cove. The grey boat ahead, the Pinkers' launch beside me
 and then behind me, because the launch could not do what the Fon Brun
@@ -132,10 +131,6 @@ chair, and the fourth man looked up at me.
 
 His face.
 
-I am going to give it to you, because I saw it, and because it is the
-only time, and because by the end of this entry you are going to need
-it.
-
 A man of no age. Grey, like the boat; grey coat, a grey cap pulled
 down with white hair cut short under it, a face that could have been fifty and could
 have been seventy and had been arranged, I thought even then, to be
@@ -170,7 +165,7 @@ Juztin was in the grey boat with the man with his hands up and the
 man in the bottom and did not look round for him, and I understood
 that Juztin was not going to look round for him, and I left the why
 alone. The fourth man: nobody counted him onto the boat and nobody saw
-him off it. I am coming back to him tonight.
+him off it.
 
 ---
 
@@ -195,8 +190,7 @@ Not fear. Not relief.
 In it was this: a girl just cut loose in a boat
 with a dead man beside it, looking at the boy who had cut her loose,
 with neither of the two things in her face that should have been
-there, and I could not read what was there instead, and I am not
-going to pretend on this page that I could.
+there, and I could not read what was there instead.
 
 "You came," Sophie said.
 
@@ -234,10 +228,8 @@ never once had my hands on her except to take a thing she passed me
 without looking, and I had her whole weight for the length of a
 breath, and I have been trying for three nights to write what it was
 and all I have is that it was *right*, a word's
-rightness, a line's when the stone sits true, and that I
-have no business writing that about a girl on the day I am about to
-give you, and I have written it, and I am leaving it. *Right*, beside
-*wanted* from the corridor. I do not know what kind of thing that is.
+rightness, a line's when the stone sits true. *Right*, beside
+*wanted* from the corridor.
 
 ---
 

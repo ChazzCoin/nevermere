@@ -82,8 +82,7 @@ and did not find it, and I knew where Kennedy was and he did not,
 and I held that, a card held close. Mr. Bruce. The Stones, with
 Audrey Stone in a black that had been made for her and a man beside
 her I did not know and who was not young. Mrs. Zanaty, alone, with no
-bread. Whitney's parents, who had come, which I did not understand
-and have since. The Fishers, the Canovas, the Lees, the Aurthurs; the
+bread. Whitney's parents, who had come. The Fishers, the Canovas, the Lees, the Aurthurs; the
 whole of the oak table's fathers in one room with the whole of the
 mahogany one.
 
@@ -99,10 +98,6 @@ families' chairs and it was three. Snyder. Taylor. Wittle. Stone was
 in the room, and Zanaty was in the room, Ron's mother, alone, and I
 looked at the two of them for longer than I should have, and what I
 was doing was arithmetic, and I am done with it.
-
-Here is what the count did to me.
-
-Nothing.
 
 I stood in the door of the room where I had danced a week before with
 a girl in white who had stopped her glass halfway to her mouth when a
@@ -129,7 +124,7 @@ black in twos, slowly, the dance of people dancing to be seen,
 and not one of them came to the window, and
 not one of them looked away either.
 
-And here it is. They *looked*. Not as the boathouse had
+They *looked*. Not as the boathouse had
 looked at the floor a week before, four hundred faces turned back
 toward a thing on the planks. The look you give a chair that has
 been pulled out from a table and left. Two hundred old people in
@@ -150,10 +145,7 @@ Eve Laswell did not come. She looked at me across the room once,
 with her hand at her collar, and I thought of a girl on a couch in my
 front room with the same long look, and I thought *she knows where
 her niece is*, and then I thought *of course she does, the old man
-said so*, and I kept where I was, and she did not come to me. Two
-people in a ballroom who both knew where Sophie Laswell was sleeping
-did not cross a floor to say so, and that too was how it was going to
-be.
+said so*, and I kept where I was, and she did not come to me.
 
 ---
 
@@ -186,8 +178,7 @@ blanket Kennedy folded."
 
 "You don't. You loved her. That's a different nothing." She turned
 her head, finally, from the water, and looked at me, and her eyes
-were dry, and I have thought since that this was the bravest thing I
-saw anyone do in December, dry eyes at a window. "Here's what the
+were dry. "Here's what the
 look was. I've worked it out. She was *sorry*. Not for him. She
 didn't say sorry for him and I don't think she was. She was sorry for
 *me*. That I had to be in the room for it. That's what the look was.
@@ -240,8 +231,7 @@ We went out through the lit doors past the long coats who did not
 check us and down the dock between the lanterns to the Fon Brun, and
 the old families of Nevermere went on dancing behind us in their
 black at one in the morning on the fourteenth of December, slowly,
-to be seen, with the lights on against the dark. I have not been back
-to the Club since, and I doubt I am going to be asked.
+to be seen, with the lights on against the dark.
 
 ---
 

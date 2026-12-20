@@ -19,8 +19,7 @@ with a rope swing over the canal and nobody in it.
 She did not say why. She said *there* and *slow down* and *look at
 the roofline* and I did, and I thought she was doing what I do with
 houses, and I was flattered. At each one she looked a long time.
-Longer than a favorite thing needs. She looked the way you look at
-a thing you are not going to see again. I thought it was the light.
+Longer than a favorite thing needs. I thought it was the light.
 
 ---
 
@@ -181,10 +180,6 @@ And she turned and looked at me for the first time, really looked,
 with the light going on the water under us, and said, "Then we'd
 better stay until it tells us."
 
-It started there. All of it. A girl in a bad boat
-who did not ask my name and did not think I was strange for
-listening to a dam.
-
 I will give you what she looked like, because I have never given it
 to anyone. Fourteen. Too thin for the coat, which was a man's and
 had been somebody else's. Hair pulled back wet off her face, and
@@ -195,9 +190,7 @@ who had learned not to hurry food. And her eyes on the water, on the
 water the whole time she talked, as if the dam were the one
 she was talking to and I was the one who happened to be sitting
 there — and I did not mind being the one who happened to be sitting
-there. I have not minded it since. That is the whole secret of the
-three years, if you want it in a sentence: I never once minded
-being the one who happened to be there.
+there. I have not minded it since.
 
 I have been with her since that night. Three years and some months.
 I have never once, until this entry, told anyone what she said.
@@ -300,18 +293,12 @@ to the mouth.
 keep this one, and I'd keep it here."
 
 I said something. I do not remember what. Something near *you can
-keep them all*, and that is a thing a boy says who has never
-had to choose.
+keep them all*.
 
 She came up the steps to me and put her cold feet on top of my
 boots and her face in my coat and we stood like that at the bottom
 of my family's quarry with the granite going up around us two
 hundred feet in every direction and the sky a grey coin at the top.
-
----
-
-So: the dam, and the stone, and the first night, and the bowl
-in the ground. We pick up in the alleys at sundown.
 
 ---
 

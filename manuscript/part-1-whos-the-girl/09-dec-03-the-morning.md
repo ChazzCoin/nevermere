@@ -54,8 +54,6 @@ instead, where her fingers had been, and said, "Before it gets
 cold," and I let her have the sentence, because the room was warm
 and she was in it.
 
-I did not hear the gap then. I hear it now.
-
 ---
 
 She did not stretch. Everybody stretches. She came out of sleep the
@@ -121,9 +119,7 @@ I looked at where her finger had been.
 
 "It's the only one we've got."
 
-The boy at the table thought it meant *the only day we're
-skipping*, and he was reasonable to think so, and he kissed her
-over the chart.
+I kissed her over the chart.
 
 ---
 
@@ -137,9 +133,7 @@ dog that knows it is not coming.
 
 ---
 
-Going out is the one place you see the house whole. It is hard to
-describe a thing you have never stood outside of, so here it is
-from the water.
+Going out is the one place you see the house whole.
 
 Hillside Manor.
 
@@ -208,14 +202,6 @@ it be a house for one day."
 I let it. I turned the Fon Brun up the
 Limerock with Hillside Manor behind me doing whatever it does when
 I am not looking at it, and I let it be a house, and I was happy.
-
-I have not often written that word in here. I am going to need it
-back.
-
----
-
-End of the morning. The dam is next, and I have been afraid of the
-dam for a week.
 
 ---
 

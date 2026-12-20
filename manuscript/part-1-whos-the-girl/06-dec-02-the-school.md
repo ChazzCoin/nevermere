@@ -60,7 +60,7 @@ He did not look at the teacher or the room. He found me, and he said it to me, a
 
 McWaters was our principal. The room did what rooms do. I did not. I had had him dead in my chest since nine the night before, and what went through me was not grief and not shock. It was arithmetic. Arcadia had told me at my fire pit before nine on Sunday night. The Board had a curfew signed before nine on Sunday night. And the man's own house did not find him until Monday morning.
 
-Who finds a man dead eleven hours before his house does? I did not have the answer then, and I will not put a later one in the mouth of the boy with the pen cap in his hand.
+Who finds a man dead eleven hours before his house does?
 
 "Donnie," I said to Huron.
 
@@ -94,7 +94,7 @@ Billy nodded. Neko did not turn from the window.
 
 "That's the whole plan."
 
-The day before I had stood on a rock and told seven boys *show me action*. Now my action was to be furniture. I have had eleven months to decide whether that was wisdom or the fourteen men in grey coats speaking through me, and I did not see the rhyme until I wrote this page.
+The day before I had stood on a rock and told seven boys *show me action*. Now my action was to be furniture.
 
 "Vance," I said. "You're with me at three. Stadium."
 
@@ -132,7 +132,7 @@ Neko, from the wall, the only sentence I remember him saying that afternoon: "Th
 
 Everybody looked at Neko. Neko shrugged.
 
-A football game, rigged by the Machine. A quiet boy from Plantation Walk knows whose uncle coaches whom, and that a seventeen-year-old would rather tear a ligament than tell his mother's brother he is hurt. We did nothing to the Dawson kid. We knew.
+We did nothing to the Dawson kid. We knew.
 
 Beside the list from the boat, it said something I had not let myself think before: the Board knows the way we know. They stand at the doors and listen and put people on lists. The Board is the Machine with grey coats and no sense of humor.
 

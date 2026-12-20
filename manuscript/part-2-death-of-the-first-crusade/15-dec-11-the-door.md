@@ -67,7 +67,7 @@ stone and was not the eleven of us. Old oil, and something warm. The
 smell a boat engine leaves in a closed boathouse an hour after it
 has been run.
 
-I smelled a machine before I saw one. I did not know it then. I knew
+I knew
 it was a smell that did not belong in a mountain. On the second,
 iron only. Something had been run.
 
@@ -148,7 +148,7 @@ I stood on the threshold with my hands in my pockets and nobody
 behind me went in either, eleven people and their lanterns at the
 open door of a room under Flat Rock that had been shut since before
 the Park had a wall, and the President of the Machine did not take
-one step, and I have one answer for why and it is not a good one.
+one step.
 
 I did not want to go in without her.
 
@@ -158,10 +158,6 @@ that matter most, had known for three years that the Machine walks
 downhill and had never once asked me what toward, and I had not
 told her about the door in nine days, and I noticed both a yard
 from the metal, and then the metal opened.
-
-I am not drawing the line. For the first time in this book I have
-had to say that I am not drawing it, instead of just not drawing it.
-That is the eleventh, whatever else happened on it.
 
 ---
 
@@ -187,8 +183,7 @@ chest and my hand not on it, on purpose, and I am not saying it now.
 I had a ring my parents handed me the night before they died, that I
 had worn two days, and a door that had not opened for six boys with
 their shoulders in it and opened for one boy with his hands in his
-pockets, and I am putting those two things side by side as I
-put the eighth beside the eleventh, and looking at where they are.
+pockets.
 
 Dev said, from the back, her one sentence under the mountain:
 

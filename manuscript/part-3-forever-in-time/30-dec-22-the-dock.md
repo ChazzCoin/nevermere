@@ -13,7 +13,7 @@ Sunday. The fourth cut at the end of the row had its cloth off at ten
 in the morning and Ron Zanaty went into it with the nine of us at the
 front of it and the Park behind us, and Mr. Bruce read the one name,
 and Fake sat in his chair at the edge of the grass with the arm that
-works over his eyes, and Pete and Matt and I carried, and Kennedy, who
+works over his eyes, and Pete and Matt and I carried, and Kennedy, her sling off for it, who
 was the fourth corner, said nothing then or after. The earphones were
 not in the box. They were in my coat on a chair on a mountain, and
 they are in the drawer of this desk, and I have said all I am going to

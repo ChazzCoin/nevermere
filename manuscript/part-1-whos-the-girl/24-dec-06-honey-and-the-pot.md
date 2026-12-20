@@ -22,10 +22,7 @@ about an acre across with a stone beach on the lee side, and some
 year before my grandfather was born the boys and girls of Laurel
 Park decided it was theirs, and nobody has ever argued. The party
 is called Honey and the Pot. I have asked four grown men why it is
-called that and been given four answers and I am not going to give
-you any of them, because I do not believe any of them, and Rule
-Number One does not permit me to pass on a thing I do not believe
-as though it were a thing I know.
+called that and been given four answers.
 
 Every Bridgewater win. That part everybody agrees on.
 
@@ -103,15 +100,12 @@ the boat with the engine off, the sister's coat over both of them,
 Arcadia's face turned toward the beach. I raised my cup. He did
 not see it, or did not raise his.
 
-I was happy. I want to say that here, with the whole of the rest
-of this notebook sitting on the other side of this page. I had a
+I was happy. I had a
 folder in a bag on a chair at home that I had not opened and a
 wall of chalk on a hill I could not read and a boy at the end of my
 dock I had not gone back to, and I had a cup of honey and fire in
 my hand on a rock in the lake with every friend I had, and I was
-happy, and I was a fucking fool, and I do not think, eleven months
-on, that the second cancels the first. Both were true, I
-think, and that is what Friday was for.
+happy, and I was a fucking fool.
 
 ---
 
@@ -168,9 +162,7 @@ was pulled out and was fine and shouted that he was fine and went
 in again on purpose; a Pinker launch came round the island, slow,
 twice, with the light going across the beach and the boats and
 the faces, bow to stern, and the music went down while it passed
-and came back up when it had gone, and nobody said what we were
-all thinking: that men who are counting a football game
-had come out to count a party; and the boats began to go. Not all
+and came back up when it had gone; and the boats began to go. Not all
 at once, boats never do. One engine, then three, then the raft
 coming apart from the outside in, and the island getting smaller
 again toward noon.
@@ -210,9 +202,7 @@ I sat at the rail where I had stood with her hand in my pocket six
 hours before and I looked at the stadium going by on its hill with
 the towers off now, dark granite against a darker sky, and I did
 not think about anything. I had drunk honey and fire and sat on a
-cold rock with a girl who had told me I was good, and I had, for
-the first time since my parents, a Friday in which I did not think
-about anything.
+cold rock with a girl who had told me I was good.
 
 Matt put me on my dock at twenty past one. Ron's runabout and
 Fake's boat were where they had tied them at four, and the two of

@@ -44,9 +44,7 @@ The stick boats were tied up along the wall by the fish market in a
 row, poles racked, nobody standing in any of them.
 
 Three days of curfew, and the city on the lake had put its
-chairs up. I had heard the fear for three days. I had not seen it.
-Fear is a thing you can see, it turns out. It looks like a
-restaurant deck at a quarter to six with the chairs stacked.
+chairs up.
 
 ---
 
@@ -127,14 +125,10 @@ and you are counting the days between like they're innings." She did not stop wa
 night this week. Did you know that? Every night. He comes in at
 four. He won't say where. He won't say to *me*."
 
-The room did a thing. Rachel said *Arcadia has been out every night
-this week*, in a back room in Five Points, on the fourth day, and
-every one of us heard it and none of us said anything, and I had
+The room did a thing. Every one of us heard it and none of us said anything, and I had
 his name on a list in my head from Monday morning, first on the
 list, and I said nothing of that either. I drank my bourbon. Fake found
-something to say about the Dawson kid. The room moved on. It went in
-his column, under Vance's name for him. I had not wanted to be
-building him one.
+something to say about the Dawson kid. The room moved on.
 
 ---
 
@@ -193,12 +187,6 @@ down the room to me, and put her hand flat on my chest for a second,
 over the coat, and said, "I'm sorry. I'm not sorry. Be careful,"
 and went back to the window.
 
-It was *accurate*, the first time in seven months anyone in that
-room had said it in front of me. I had been saying *no teenager*
-for three days as though the line I was drawing were between the
-safe and the dead, and Rachel Snyder had just drawn it where it
-belonged. Between the dead and the *next*.
-
 ---
 
 I left at half past six. Flat Rock is forty minutes in the dinghy
@@ -230,9 +218,6 @@ where she is this week.* A boy on a boat and a girl at a door.
 And then I thought: *that is not a pattern. That is two people.*
 
 I started the engine. I went to Flat Rock.
-
-The table is next, and what I have been not telling you about,
-and a folder.
 
 ---
 

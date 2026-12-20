@@ -48,9 +48,7 @@ Formal. Then not: "I want to sleep in the room they made me, Clay.
 One night. Before —" and she stopped, which she had not done once all
 day, and she did not finish it, and she opened the door.
 
-*Before.* The same word she had stopped on Tuesday morning. The
-first unfinished sentence in eighteen hours, and it was the same
-one. I put it beside the other, and I put the pen down.
+*Before.* The same word she had stopped on Tuesday morning.
 
 ---
 
@@ -67,8 +65,7 @@ and there is nothing to close against it. My mother's good quilt,
 the blue one. A writing table under the window with a lamp on it.
 A chair. A wardrobe with nothing of hers in it. It is strange, and
 I did not think it was strange on Monday. Three years with her name
-on the door and not one thing of hers in the wardrobe. She kept
-nothing there. She had never kept anything there. The room was hers, a
+on the door and not one thing of hers in the wardrobe. The room was hers, a
 seat in church, hers by use and by everybody knowing,
 and not by anything left in it.
 
@@ -82,9 +79,6 @@ She left the blinds up, because there was the whole lake out there
 and the stars on it, and she sat on the edge of the bed with her
 boots off and looked at me, and I was standing in the door.
 
-Here is what I have been writing toward all week, and even now I do not
-fully know how it happened.
-
 I went back across the landing to my room.
 
 I do not remember deciding to. I remember her on the edge of the
@@ -97,14 +91,10 @@ book, with her name on the tab, unopened since Wednesday.
 
 And the ring on the corner of the mirror.
 
-I have gone back into that room more than I have gone back into any
-room in this house but one. A dark room with two things in it that
-were about her. One from my parents. One from a hand I know and
+It was a dark room with two things in it that were about her. One from my parents. One from a hand I know and
 have never seen attached to a wrist. One I had never been able to
 put on. One I had never been able to open. I stood between them in
-the dark for I do not know how long, and I am not going to tell you
-I weighed them, because I did not; I did not do the arithmetic on
-Monday, and that night I did not do it either. My hand went to the mirror.
+the dark for I do not know how long. My hand went to the mirror.
 
 The ring had the cold only metal gets. The chain ran
 through my fingers. I did not put it to my nose. I did not look at
@@ -149,11 +139,7 @@ The whole of it. *There.*
 The way my mother said it over a finished seam. The way my father
 said it when a stone sat true. A word for a thing done, said by the
 person who has been waiting for it to be done. I heard that in it
-on Monday and I thought it was love, and I am not telling you it
-was not. I am telling you it was *there*, and that I have it in the
-column now with *there he is* and *not tonight* and *how is she*,
-and that the column of her small sentences has one more line in it
-than I can carry, and I am going to carry it anyway.
+on Monday and I thought it was love.
 
 ---
 

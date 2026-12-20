@@ -36,10 +36,9 @@ Thursday, or Thursday night, or where she had come in from while I
 was in the slough with a girl she had no opinion of. I had decided
 on Wednesday, coming down from the Captive Mind with a folder in
 my bag, that I was going to be a person who did not ask her
-things, and I was still being him. He had been easy to be for two
-days. He got harder to be about now.
+things, and I was still being him.
 
-She had the hood up. I noticed this time, and put it beside Sunday.
+She had the hood up.
 
 ---
 
@@ -145,7 +144,7 @@ Nobody had hit the school. Nobody ever has.
 
 ---
 
-Here is the bucket, Joel, and I am going to need you to keep it.
+The bucket.
 
 A green plastic range bucket, from the Fairway over in Flat Rock,
 stolen or bought, with sixty-odd scuffed balls in it that had been
@@ -261,7 +260,7 @@ and said, "I'm asking her, Clay," and Whitney, from the bench,
 began to sing — something low, with no words — and Rachel let it
 go, and went back to walking.
 
-I stepped between them. I want that recorded in my own hand. I was
+I stepped between them. I was
 asked a plain question by a friend about where my girlfriend had
 been, and I did not know the answer, and I stepped between them
 anyway. I did not do it for Lamar. I did it because I did not
@@ -273,8 +272,7 @@ difference and it is not to my credit.
 We loaded. Nine on the pontoon: me, Lamar, Pete, Rachel, Matt at
 the wheel, Kennedy, Fake, Ron, Whitney. Arcadia would follow in
 the cat with Dev; he said so, from the house end, and it was all
-he said on my dock that night. I lit one off the basket, Fake
-having my lighter, and held it in my teeth to keep both hands for
+he said on my dock that night. I lit one off the basket, Fake having lost my lighter, and held it in my teeth to keep both hands for
 the lines, and I counted us as we went
 aboard, because a girl had told me that afternoon to count us
 home and I meant to have the first number ready for the second.
@@ -286,8 +284,7 @@ came off my dock with the coals banked behind us and the house dark
 behind the coals and went down our canal toward the mouth, toward
 the lights, and the cold came over the bow and nobody minded it.
 
-Whitney sang. Properly this time, with the words in, and I am not
-going to tell you the song, because it was hers.
+Whitney sang. Properly this time, with the words in.
 
 Fake said, over it, "Did anybody see where I put my ticket."
 

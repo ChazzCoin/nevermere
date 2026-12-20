@@ -1,4 +1,4 @@
-# Episode 10 — *Mrs. Smith Dies, Fake and Kennedy Shot, Pete Taken*
+# Episode 10 — *Mrs. Smith Dies, Fake and Kennedy Shot, Pete Missing*
 
 ## Scene 3 — The Hospital
 
@@ -49,8 +49,7 @@ I was small, and did not say anything, and I watched her do it.
 
 I counted.
 
-I did not reach for the sentence this time. The sentence had failed
-me twice in one day and I was done reaching for it. I sat with my
+I sat with my
 hands in warm water and I *counted* the things she had done since
 ten past seven that morning that none of the rest of us would have
 known how to do, and I got to eleven before she turned the water
@@ -103,10 +102,8 @@ Kennedy Votolato had said, on my dock, on the first of the month and
 on the eighth and on every Sunday I had known her, that she had to
 be home before her parents noticed she was gone. And her parents
 came through the hospital doors at a quarter to seven on the tenth
-of December with their coats open and their faces undone, and I
-understood that they had noticed, and that it had taken a bullet,
-and that she had been right every single Sunday about what it would
-take.
+of December with their coats open and their faces undone, and she had been right
+every Sunday about what it would take.
 
 Her mother got to her first. Her father stopped a yard short and
 stood with his hands at his sides and looked at the sling, and then
@@ -149,8 +146,7 @@ When he came out he stopped in front of me. Not the others. Me.
 
 "Lamar told me where to put it."
 
-He looked at Lamar. It was a short look. I did not know then what
-was in it, and I have only guesses now.
+He looked at Lamar. It was a short look.
 
 "This is unprecedented," he said. To me. In the voice from the
 table. "On a dock, in the Park, under our hand. The Board will be
@@ -174,10 +170,7 @@ face, what I felt was not vindication
 and not fear. It was that I wanted her there. Sophie. On the spot,
 with the blanket. More than I wanted anyone else in that building,
 for about the length of a breath, I wanted the girl from the porch
-beside me so that she could hear him say it, and I cannot account for
-why I have written *wanted*, and I am looking at it, and it is a strange
-word to have come out of me in a hospital corridor, and I am
-leaving it.
+beside me so that she could hear him say it.
 
 "Yes sir," I said to Mr. Wittle.
 
@@ -197,11 +190,6 @@ she got up when something needed getting up for and she sat down
 again, and she was composed and useful and kind, and she was the
 one who always knew what to do, and I could account for every
 minute of her.
-
-I have gone back over the tenth of December more carefully than any
-day in this book. Hour by hour. I can put her somewhere in every
-one of them, from the window of the east room at seven to the bench
-at ten. There is no gap. There is no hour I cannot see her in.
 
 It is the last day I can say that about.
 

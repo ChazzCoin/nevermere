@@ -4,11 +4,6 @@
 
 ---
 
-The last hour of the second week, in the fewest lines, and then I am
-going to close something.
-
----
-
 Rachel would not stay in the boat. I tied the Fon Brun at the Captive
 Mind's slip under the house at two in the morning with a Pinker launch
 behind us and said, "Wait here," and Rachel Snyder got out of my boat
@@ -86,11 +81,7 @@ The ring did not move. On Wednesday a sound had come up through the
 floor into it and it had turned against me once like a compass needle
 with a knife near. On Saturday night the door stood open on a boat
 battery and the ring lay on my chest under a dead girl's letter and
-did nothing, warm as it had been all week, and I
-understood something standing there: that a door can be opened two
-ways, and that only one of them is the door opening, and that the
-other is the door being made to, and that the door knew the
-difference, and so did I, and so, I think, did the ring on my chest.
+did nothing, warm as it had been all week.
 
 *It did not move.* One thing under *Alignment*, which I had said would
 stay by itself. One, and I stopped there.
@@ -101,9 +92,7 @@ I went in.
 
 Rachel came with me. Evan came. The twins did not; they had opened it
 and they sat on the floor by their battery with their black faces and
-let the Machine go into what they had opened, which I have
-thought about since, and which I think is the whole of what the Abyss
-is.
+let the Machine go into what they had opened.
 
 The room, as on Wednesday. The size of a church, one thing filling
 it as water fills a cup, dark, hand-warm, the pipes as thick as
@@ -120,9 +109,6 @@ Rachel's heels, once, the needle's ring, and she stopped,
 and took her shoes off, and carried them, and went on in her
 stockings on the warm metal floor of a room under a mountain in her
 mother's dress.
-
-I do not know what kind of thing that is. It goes where *Rachel's
-hand on my wrist* went.
 
 We walked round it. It had sides and we walked along them with
 our hands not touching it, as you walk along a sleeping animal,
@@ -196,9 +182,7 @@ her mouth. I heard the door.
 I sat down on the floor by the couch with my back against it and my
 father's jacket still on, and Sophie Laswell put her hand on the top
 of my head, once, the way you put a hand on a thing to see that it is
-there, and took it off, and I am not going to write what that was. I
-have written it three times this week under three names and I am not
-giving it a fourth. It was there. I am leaving it there.
+there, and took it off.
 
 ---
 

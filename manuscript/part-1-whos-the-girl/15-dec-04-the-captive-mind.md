@@ -29,8 +29,6 @@ come without being called, the projection
 booth on Monday over again, and they stood along the old stone with their
 hands in their coats and waited to be told something.
 
-Fear fills a room. I had read that. I had not seen it.
-
 ---
 
 The agenda first, because we did it, and because a thing like the
@@ -49,10 +47,7 @@ a description, because there were no words in it to write: *a
 carrier, then a pattern in the static, then nothing*. Shin read the
 description out. It was static. It had a shape. We filed it, the
 way the Machine has filed shaped static since there was a Radio
-Room, and I am not going to describe the shape for you, because I
-could not then and would not have you hearing a word in a thing that
-had none. The Machine has been filing static since there was a
-Machine, and nobody has ever asked who we are listening for. I have
+Room. Nobody has ever asked who we are listening for. I have
 started to.
 
 Then the thing.
@@ -130,14 +125,6 @@ hands.
 
 Three of six.
 
-On Monday it was Graham alone,
-across the oak, saying a true sentence I could not answer. On
-Wednesday it was three reps out of six who did not believe the
-killer had come from outside, and none of them said so, because I
-was in the chair and I say things well, and they let me have the
-room.
-
-I have thought about what it cost them to let me have it.
 
 ---
 
@@ -171,9 +158,7 @@ out. The whole of the description. They do not go to school with
 me, most of them. They do not come to the dock. They are paid out
 of the Machine's money by a route I made that the Machine does not
 see, and they report to me and to no one else, and I have never
-met one of them.
-
-That last sentence is true and I know how it sounds. I have never
+met one of them. I have never
 met Van Buuren. I have seen four of the five. The fifth is a name
 on the end of a chain of hands, in Flat Rock, who plans what the
 other four do and sends it up to me on paper in a hand I would know
@@ -240,7 +225,7 @@ down canals in the dark and they want to know what it was for.
 
 I did not open it.
 
-The mechanics are the whole of it. The rubber band was doubled. My thumb went under
+The rubber band was doubled. My thumb went under
 it. I felt the band give — that small stretch, the give of a thing
 that is about to come off — and I felt the edge of the manila under
 the band, and the edge of the paper inside the manila, a quarter
@@ -282,11 +267,6 @@ I carried it. Half an inch of paper behind my chemistry book, flat,
 with a grey rubber band on, in a bag I opened six times a day for
 other things.
 
-On Monday a boy from the Board put her on a list and I set it on a
-shelf. On Wednesday my own people — what I built, with money I
-hid, to find out who killed my parents — put her in a folder and
-handed it to me *in my hand*, and I put it in a bag.
-
 I have had eleven months to find a word for the man who does that
 and all I have found is the one Rule Number One does not
 let me use, so I will use the other one. I was *fucking afraid*,
@@ -299,8 +279,6 @@ ready. I knew it with my thumb under the band. So I waited.
 
 ---
 
-The table and the folder, then.
-
 I went up through the house and out through the boathouse and sat
 in the dinghy in the slip with the lamps going on the water and the
 bag on the thwart in front of me, buckled, and did not open it
@@ -309,8 +287,6 @@ there either.
 Then I ran home to get the Fon Brun, because it was Wednesday, and
 there were seven people waiting on docks in the cold for me to sneak
 them out onto a lake under curfew, and that is what I was for.
-
-The boat is next.
 
 ---
 

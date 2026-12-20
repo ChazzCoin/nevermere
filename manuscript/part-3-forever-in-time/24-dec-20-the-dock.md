@@ -82,7 +82,7 @@ was the size and shape of a chair.
 
 I did not go up.
 
-I tied the Fon Brun at my own dock and got out
+I put the Fon Brun in the slip and got out
 and did not walk up my own bank to my own house, because there was a
 man in my mother's front room carrying her chairs out under a sheet
 and I had said on Thursday that I was going to burn every one of
@@ -95,14 +95,14 @@ kept.
 
 The boathouse was open. The slip where Willason had lain two days
 was washed down, by somebody. Pete's father's seven-iron across the
-bucket where it has been since the sixth. I did not touch it. We
+bucket where we had laid it back on the fifteenth. I did not touch it. We
 will get to it on Sunday.
 
 ---
 
 The count, Friday's.
 
-Pete, on the bench, where his stick had been for two weeks and was
+Pete, on the bench, where his stick had been for nearly three weeks and was
 not now; he had it in his hand and did not seem to know he had picked
 it up. Rachel beside him, not sitting, because she does not, walking
 the length of the dock and back with two fingers on his shoulder

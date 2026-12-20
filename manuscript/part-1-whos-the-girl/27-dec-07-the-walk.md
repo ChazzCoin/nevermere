@@ -5,7 +5,7 @@
 ---
 
 The walk, then. The girls. Nobody in Laurel Park has ever explained
-the walk to anybody, and I am not going to be the first. You stand at the sides of the room. The floor is cleared. A woman
+the walk to anybody. You stand at the sides of the room. The floor is cleared. A woman
 at the top table stands, and she is never the same woman two years
 running and she is never young, and she says nothing — there is no
 speech, there has never been a speech — and the first girl comes
@@ -65,8 +65,7 @@ the floor to the top table.
 
 Nobody behind her.
 
-Two girls in one night. I am not going to tell you about the
-second the same way, because the second was mine and the room did not do for her what it had done for
+The room did not do for her what it had done for
 Rachel. It did not know to. Whatever that room knew about the
 Snyders, it had known for years, and it did not need telling.
 Lamar's — I did not know what stood behind Lamar, or did not. I
@@ -89,8 +88,7 @@ behind her in her reading glasses and her lavender, and turned at
 the doors, and walked back up to the old women, and they looked at
 her. I noticed that she walked last and from the wrong end and that nobody in the room
 seemed to find that strange, and I noticed that I found it strange,
-and I noticed that the two facts did not fit, and I put them in the
-drawer with the brazier and the top table and I closed it again.
+and I noticed that the two facts did not fit.
 
 She passed within six feet of me going back. She did not look. She
 had told me on Friday not to look for her and I had taken it to
@@ -124,8 +122,6 @@ face of a girl who has been handed a note in class and told not to
 open it until she is home. She did not look at her mother. She
 looked at Ron, who was standing where he always stands, at the
 edge of things, with the earphones in, and Ron took one out.
-
-I do not know what drawer that goes in.
 
 The other three names I knew and am not going to give you; they
 have their own volumes. Not Rachel. Not Lamar. I noticed the two
@@ -191,9 +187,6 @@ I caught it, a glass gone off a table —
 without deciding to, with the hand that was nearest, and then
 standing there holding it and not knowing why your hand moved.
 
-What I caught, Joel, I have been inexact about since, and the
-inexactness has cost me.
-
 I did not catch a fact. I had had coffee with her on Friday. I knew the hill. I knew the back of the room; I had put
 her there myself, in this notebook, in the second entry — *the
 quiet one in the back of every room she has ever been in* — and
@@ -207,9 +200,6 @@ he said it with his glass going and his whole face soft, and he
 said it about the girl who had sat across a brazier from me
 thirty hours before, near enough, and told me I could stop keeping
 score.
-
-What I caught was the shape of my own sentence in somebody
-else's mouth, pointed at somebody else.
 
 I did not do anything with it. I stood at the back of the Ball with
 a glass in my hand and the shape in my chest and left it

@@ -32,8 +32,7 @@ The door to my room was open.
 She was standing at the fork.
 
 It was the second time that month she had walked and the first time
-I saw it, and having a thing from Page on a dock is not the same as
-seeing it. The landing at the top of my stairs, grey, six in the
+I saw it. The landing at the top of my stairs, grey, six in the
 morning, and Rachel Snyder standing in the middle of it in her
 clothes and her socks, perfectly still, with her arms at her sides
 and not crossed, the first thing I had ever seen her do with
@@ -70,9 +69,7 @@ not. The lamp on the wrong side of the table.
 
 Rachel went to the wardrobe and opened it.
 
-The wardrobe with nothing of hers in it. Three years with her name on
-the door and not one thing of Lamar's in it, and I had not thought
-it strange on Monday night, and I thought it strange now. The doors
+The wardrobe with nothing of hers in it. The doors
 were tall and dark and the inside of them was bare wood, and Rachel
 opened the left-hand door right back with her eyes open and
 not seeing, and stood there.
@@ -182,10 +179,7 @@ Avenge them.*
 
 ---
 
-The letter ends there.
-
-What I did, in order, because the order is all I
-am sure of about it.
+What I did, in order.
 
 I read it once. I read it again with my thumb over the last five
 lines. Then I turned it over, as anyone does, and there was nothing
@@ -213,10 +207,7 @@ I did not say anything.
 
 "I heard you."
 
-I did not set this down. I could not. A man in a mountain had said a
-sentence and I had put it where I keep the papers, and a boy on a
-street had said *them* and I had put it beside the sentence, and
-they were things men had *said*. This was a page. In her hand. With
+I did not set this down. I could not. This was a page. In her hand. With
 a day on it. It did not go in the back pocket of a bag. I sat at
 the writing table in the room they made her with the page in both
 hands and I did what I knew how to do with it, and nothing else:
@@ -236,16 +227,12 @@ And I looked at the column, Joel, with the Saturday at the top of it
 for the first time, and I understood that I had spent the best day
 of my life being driven round a lake by a girl, and she had already
 written me this, and I did not feel what you would think. I did not
-feel lied to. I want that on the record even though it is not to my
-credit. I felt *held*. As I had on Rabbit Island with the
+feel lied to. I felt *held*. As I had on Rabbit Island with the
 light climbing her. She had known on Saturday night that she was
 leaving, and she had given me Monday anyway, all of it, nine places,
 and I sat there and was grateful to her for it, with Rachel Snyder
 standing behind me whose brother had died the night this was
-written, and I knew what I was feeling was wrong, and I felt it. I
-was not drawing the line, for the second day running, and it was
-harder than the day before, and I knew what it meant that I had to
-keep saying so.
+written, and I knew what I was feeling was wrong, and I felt it.
 
 ---
 
@@ -262,12 +249,7 @@ get to the end.
 
 "Who's *them*, Clay."
 
-I did not answer her, and she watched me not answer, and I knew why
-I did not. A boy in a gutter had said the same word sixteen hours
-before with my hand inside him, and now a girl gone before
-light had written it as if it were a name, and I had been handed the
-word twice in a day and did not have the first idea what it was the
-name of.
+I did not answer her, and she watched me not answer.
 
 "I don't know," I said. "I don't know who *them* is."
 

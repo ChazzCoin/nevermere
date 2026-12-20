@@ -16,8 +16,7 @@ not reach. Let me have the morning. The morning is the last one.
 
 ---
 
-I woke well. It is the last time in this notebook I am going to be
-able to say that. I had slept, the second night running, a sleep I had not
+I woke well. I had slept, the second night running, a sleep I had not
 had since the fall, with two fires in my hair and honey still in
 my mouth, and the sun was up and off the canal and the blinds were
 up and I lay in a bright room and felt, for about a minute, like a
@@ -47,15 +46,12 @@ boathouse fuel and brought back, because you do not take a girl to
 the Ball in a boat with a quarter tank.
 
 Billy came by the dock at ten with the week's list — the Machine's
-Saturday list, dues and dock slots and two freshmen who had not
-come to the Monday table and would be spoken to — and I stood on my
+Saturday list, dues and dock slots and two freshmen who had not come to Monday's meeting and would be spoken to — and I stood on my
 own granite in the sun and did the President's business with a boy
 who had stood in a projection booth with me five days before and
 been told to be furniture. He said the reps had all called back and said the same thing: they
 had told their boys what the Board wanted told, and I said
 good, and he went.
-
-It was the Machine's last ordinary day, and I did not know it.
 
 ---
 
@@ -71,8 +67,7 @@ from my dock at idle.
 
 I did not go.
 
-I had reasons, and I am going to list them because the listing is
-the confession. The list from Billy. The fuel. The tank. The dinner
+I had reasons. The list from Billy. The fuel. The tank. The dinner
 jacket, my father's, with the sleeves to be looked at. A
 boy's Saturday. And under those, the real one: Arcadia
 Snyder had looked at me on Sunday as though he knew a thing
@@ -87,19 +82,13 @@ President about it.
 The whole of it is this: I had a day and I spent it on a tank of
 fuel and my father's sleeves, and I put a boy off until Sunday.
 
-I am not going to say the rest of that sentence. You are going to
-have it in a few pages, and I would rather you had it as I
-had it: all at once, in the dark.
-
 ---
 
 I went to Flat Rock at one, because the Board's three sentences had
 a fourth under them that Mr. Wittle had not said and Shin had
 heard anyway, at home, from Mr. Fisher himself: the Captive Mind's slips were to be
 counted and the house dark on the night of the Ball. I counted
-them. I locked the boathouse door. I did not go down the stair. A President with a bag he will not open and a door under a mountain he will not go back to, standing
-in a cold stone boathouse on a Saturday turning a lock, and calling
-it the President's business.
+them. I locked the boathouse door. I did not go down the stair.
 
 I was home at five. The light was going its amber on the canal,
 and I came up our water in the Fon Brun with a full tank
@@ -127,10 +116,6 @@ was looking at the window with the canal in it and the amber going
 out of the canal, and she did not turn when I came up the stairs,
 and she did not turn when I stood in the door.
 
-I had never in three years seen her sit still like that. She had
-sat a minute on a rock the night before, with me, and that was a
-different stillness.
-
 Lamar could sit. Lamar sat, and she did it completely, and she did
 everything completely, but there was always something going — a foot, a hand in her hair,
 the pencil, her eyes on a chart. This was a girl on the end of a
@@ -140,8 +125,6 @@ back of her neck, bare, with the hair up off it, and the light
 going off the canal onto the white of the dress, and I thought —
 this is the whole of what I thought — *she is nervous about the
 walk.*
-
-What I had. What I did with it.
 
 ---
 

@@ -19,9 +19,7 @@ on the dock. Me standing where I had stood.
 
 And the old man, in my father's chair, with his hands folded.
 
-And a second man, behind him, by the window where the light was not,
-whom I am not going to describe, because I could not then and I
-cannot now. He did not sit. He did not speak. He was there, the
+And a second man, behind him, by the window where the light was not. He did not sit. He did not speak. He was there, the
 dark side of the room. I have asked since who he was and
 I have been told *a partner*, in the voice that does not take a
 second question, and I have not asked twice.
@@ -42,8 +40,7 @@ and I do not know when.
 "Your parents were Godricks."
 
 He said it expecting me to know the word. I did not. He saw that I did
-not and he did not explain it, and I am giving you the line as he
-gave it, because the not-explaining was the point.
+not and he did not explain it.
 
 "The box in your father's room says Royal. That is one hand. The
 other hand is the one your parents were. Royals and Godricks. One
@@ -119,10 +116,6 @@ You have had a week in which it won six times in your sight. You are
 going to want to fight it. Everyone does. The ones who last are the
 ones who learn to stand where it is going to be."
 
-I have turned that over for eleven months and I have not got to the
-bottom of it and I have stopped trying to. It is the only thing
-anyone said to me in December that has got larger instead of smaller.
-
 *Seven.*
 
 "There is a word for what you felt at the door."
@@ -192,21 +185,11 @@ her go to sleep.
 
 She went to sleep as Lamar did not. Not heavy on the exhale,
 gone somewhere. Lightly. The sleep of a person who has slept in
-rooms where things happened before and expects to again. I had the
-two of them side by side in my head, the two ways of sleeping, and I
-did not do anything with it.
+rooms where things happened before and expects to again.
 
 I watched her for an hour, in my father's chair, with the fire going
 down, a girl I had carried across water that afternoon, with the
-cord-marks on her wrists gone dark, and what I felt watching her is a
-thing I have written down twice this week already and called *wanted*
-and *right*, and I am not going to call it anything tonight. It was
-there, in the chair, on the worst night of my life, and I neither
-understood it nor tried to, and it was the only warm thing
-in the room besides the fire. The chair, with *wanted* and *right*.
-Three now. I am not drawing anything between them, and it is a
-different kind of not-drawing from the other kind, and I cannot say
-how.
+cord-marks on her wrists gone dark. It was the only warm thing in the room besides the fire.
 
 ---
 
@@ -220,8 +203,7 @@ took it off and the shoulder of it came past my face.
 I let it through my nose once.
 
 Woodsmoke. Old paper. And under them what I did not have on
-Friday morning in a room full of books at the head of Panorama Cove
-and had told you I would give you tonight: the cold mineral
+Friday morning in a room full of books at the head of Panorama Cove: the cold mineral
 smell the stone gives off in December, that I have never smelled
 anywhere but English Rock and the Step and the Cup and the door and
 the dam, and that was on the right shoulder of my coat where a grey
@@ -275,10 +257,6 @@ door, which nobody uses. *Don't.* A needle that rang once. Hands
 under my arms. Eight things an old man said. A girl asleep on a couch
 in a room where a girl died. And a line, the first one, drawn in the
 dark with a coat in my hands.
-
-I have been writing toward the clasp and the line this whole book and
-I have given you both now and I never thought they would be in the
-same week.
 
 I am not going to say goodnight. I did not sleep, and I am not going
 to pretend on the page that the day closed, because it did not, and

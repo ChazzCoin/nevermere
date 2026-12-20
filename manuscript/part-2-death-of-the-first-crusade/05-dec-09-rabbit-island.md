@@ -8,8 +8,7 @@
 
 Joel.
 
-I have put Monday off. I know exactly how to write it. I have known
-for eleven months. I know what it was and I know what it was the
+I have put Monday off. I know what it was and I know what it was the
 last of, and the knowing sits on the pen, and I have had to learn,
 this week, how to write a day as the boy who lived it and not as
 the man who knows what it cost.
@@ -89,8 +88,7 @@ whole case down and I had given her nothing, and the next morning,
 in the dark, the girl the case was about said *we're not going* and
 I got up and went.
 
-I went, and I was glad to go, and both of those are true, and I
-have stopped trying to make them one thing.
+I went, and I was glad to go.
 
 ---
 
@@ -184,10 +182,9 @@ on Tuesday at the dam and on the first night of the month with her
 back against me, and I would have given it to you then without
 stopping for breath, the one about what the light found when it got
 to her face, and I started it here, on this page, twice, and it did
-not come. It stopped where the line of light stopped. I am leaving
-the stop in.
+not come. It stopped where the line of light stopped.
 
-Let me put it down plainer, since plainer is what I have. The sun
+The sun
 came up and she had her feet over the water and she was looking at
 it.
 
@@ -198,7 +195,7 @@ shore, to the black cypress of Tuxedo behind us, one after another,
 slowly, the way you look at a room before you turn off the light in
 it.
 
-I thought she was happy. I am writing down that I thought that.
+I thought she was happy.
 
 ---
 
@@ -231,10 +228,7 @@ places where she stopped short of the end of one. *Before.
 Eighteen. Some experience. I am.* I did not draw the line. On
 Monday, from half past four in the morning until she slept, she did
 not stop short once, not until the last door of the day. Every
-sentence she started she finished, and finished plainly, and I did
-not hear the difference on the day, and I hear it now, on the page,
-like a clock that has stopped ticking in a room you have sat in for
-years.
+sentence she started she finished, and finished plainly.
 
 ---
 

@@ -115,9 +115,7 @@ mountain. She drank hers with both hands around it, looking at the
 back wall.
 
 We had the corner table. The man who runs it knew her; he said
-"Miss Artare" and nothing to me, which I have thought about, and
-which I am going to let be a man knowing a regular customer, because that
-is what it was on the day.
+"Miss Artare" and nothing to me.
 
 She put her hand flat on the rock.
 
@@ -151,9 +149,6 @@ I laughed. I thought she meant *when you skip school alone*, which
 I did, sometimes, and she knew it, and it was a small thing to say
 over coffee and I took it as a small thing.
 
-I have had eleven months with that sentence, Joel. It has not
-gotten smaller.
-
 ---
 
 She paid.
@@ -169,8 +164,7 @@ did not say anything, and I have since.
 
 ---
 
-Before I go, the back wall once more, because I did a thing at it
-going out that I have not told anyone.
+Going out, I stopped at the back wall.
 
 She was ahead of me in the door. I stopped at the rock. I put my
 hand where hers had been, and it was warm, and she had said it would be,
@@ -178,15 +172,11 @@ and I looked at the tool marks.
 
 They are the dam's.
 
-I have made enough of tool marks in this notebook to build a second
-dam out of them, so one sentence: whoever cut the dam cut the back
+Whoever cut the dam cut the back
 of the Rock Cafe, and the corridor under Flat Rock, and I had now
 put my hand on all three inside of eight days, and I said nothing of it
 to her, because she was in the door
 with the light behind her waiting for me, and I went.
-
-That is the fucking pattern. I am not going to pretend I do not see
-it. I went.
 
 ---
 

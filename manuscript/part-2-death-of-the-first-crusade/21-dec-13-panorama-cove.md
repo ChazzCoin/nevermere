@@ -103,8 +103,6 @@ And in the door of the house, an old man.
 
 ---
 
-Once; I have tried for three nights and this is the best I have.
-
 Old with the stone's age. Not frail. Tall once, and at some point
 decided to be less so. White hair cut short. A face
 that had been in weather for a very long time and had stopped
@@ -163,8 +161,7 @@ meant. Come inside."
 
 The room, in one line. Books to the ceiling. A fire. Paper. The smell
 of a place where paper has been kept warm for a very long time:
-woodsmoke and old paper and under them something I did not have on
-Friday and have now, and will give you tonight, at the end.
+woodsmoke and old paper.
 
 He did not sit. I did not. Rachel stood in the door with her arms
 crossed and the Pinkers did not come in.
@@ -215,8 +212,7 @@ father had never once said to his face.
 "They do," he said. "We can have a beer sometime about why."
 
 Pete's line, word for word, in an old man's mouth, in a house nobody
-lands at, on the thirteenth of December. I have not been able to hear
-Pete's legend since without hearing it in this voice.
+lands at, on the thirteenth of December.
 
 ---
 
@@ -253,9 +249,7 @@ Then I said all I had: "She didn't tell me."
 "No," said the old man. "She will. Not today."
 
 *She will. Not today.* It went where I had put *before*, and *there*,
-and *ask me something else*. The column with no name on it had a name
-now, and it was not the name I thought it would be, and I was not
-writing it on the column that night either.
+and *ask me something else*.
 
 ---
 

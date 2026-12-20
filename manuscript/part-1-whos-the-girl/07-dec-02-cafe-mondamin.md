@@ -4,9 +4,9 @@
 
 ---
 
-I tied the Fon Brun at my dock and went up for the dinghy key, which hangs in the kitchen on my mother's nail. The house was empty. Not dark-and-held, its night self. Empty, in daylight, a house whose one other person is somewhere else and has not said where. Her mug from the morning was upside down on the drainboard. The chicory tin was back behind the flour.
+I put the Fon Brun in the slip and went up for the dinghy key, which hangs in the kitchen on my mother's nail. The house was empty. Not dark-and-held, its night self. Empty, in daylight, a house whose one other person is somewhere else and has not said where. Her mug from the morning was upside down on the drainboard. The chicory tin was back behind the flour.
 
-I did not go upstairs. I got the key and I went. I was in that house four minutes and I have thought about them since, but not on this page.
+I did not go upstairs. I got the key and I went.
 
 ---
 
@@ -62,8 +62,5 @@ No more than that. No reason. Sophie did not give reasons. I had known her long 
 
 I left the cold coffee next to the wet circle the old woman's cup had made on the wood, and I went down the nine steps to my boat.
 
-Twice that day somebody had handed me a name I had not asked for. In the morning a boy from the Board had handed me five, and the last one was hers, and I had put it on a shelf. In the evening an old woman I had never seen handed me one, to the water, and was carried away still handing it to me, and I had no shelf for that. It was not a suspect and it was not a legend and it was not a man. It was a sound somebody could not stop making.
-
 I untied from the iron ring and started the dinghy and went out of the slough into the Limerock and south toward open water and Flat Rock, the village going dark behind me and the brazier the last red thing in it. Alone in the boat I said the word once, out loud, to see if I still knew it.
 
-The Captive Mind was next, and the door.

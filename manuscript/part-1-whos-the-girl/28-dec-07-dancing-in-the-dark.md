@@ -23,7 +23,6 @@ stern of a boat tied outside the doors, and four hundred people who
 have spent four hours in candlelight being looked at go down the
 stone stair into the dark and dance where nobody can see them.
 
-The whole of it is that, and it is why it is called what it is called.
 There is no light in there but what the lake gives through the open
 doors, which in December with no moon is the color of the inside of
 a shell gone grey, and you can see the shape of a person a foot off
@@ -32,9 +31,6 @@ from the boat a half beat late, so that everything in the room is
 happening a half beat after it is heard. I have been going since I
 was fifteen. It is the only hour of the year in Laurel Park when
 nobody is reading anyone's face.
-
-I had never once asked myself why the Park needed an hour like
-that.
 
 ---
 
@@ -54,8 +50,7 @@ told you was a long time.
 
 Then I did not have her.
 
-I am going to say this once and in the plainest words I own. I do
-not know when. There is her against my neck in the dark, and then
+I do not know when. There is her against my neck in the dark, and then
 there is the next thing I have, and the next thing I have is not
 her, and between them there is nothing. Not a hand leaving a
 sleeve. Not a word. I have gone back into that dark every night for
@@ -131,8 +126,7 @@ He had been dead for hours.
 
 I had put him off until Sunday for a tank of fuel.
 
-Say it, Clay. Put it on the page where you put everything. I had a
-free Saturday and a boat and twelve minutes of water between me and
+I had a free Saturday and a boat and twelve minutes of water between me and
 Arcadia, who had looked at me on my own dock twice like he had a thing
 to tell me, and I had spent the day on my father's sleeves, and I
 had told myself Sunday, and he had been lying on these planks going
@@ -190,8 +184,7 @@ she was making was not a sound I am going to write down, and we
 went down. I did not decide to. My knees went and hers went and we
 were on the planks, on the oiled black wood, with Arcadia a yard
 off and the lights white and flat and four hundred people, and I
-held her on a floor, and I did not let go, and that is where I am
-going to leave us, in a minute, when I have given you the rest.
+held her on a floor, and I did not let go.
 
 Dev was standing over us. In his coat — the sister's coat, the one
 he had come onto my dock in on the first of the month, too big
@@ -230,13 +223,9 @@ something in me that had been going for a week stopped.
 
 *They'll say unprecedented. And it won't be that either.* A girl on
 a mountain with a blanket round her, on Thursday, flat, a thing
-she had watched happen. I had kept a count of her
-sentences for two days as though it were a game, and the last one
-had just been said over a dead boy by the Vice President of the
-Board, in a dinner jacket, breathing through his mouth, and it was
-word for word, and I was on a floor, and the count was finished.
-Her word. The last of them. I have nothing to put under it. I have
-set it down and I am sitting beside it.
+she had watched happen, and here it was, word for word, over a dead
+boy, from the Vice President of the Board in a dinner jacket. The
+count was finished.
 
 ---
 
@@ -249,8 +238,7 @@ been there, I think now, since before anyone turned on the lights.
 I said — I was on the floor and I said it up at the nearest grey
 coat — "Where are you taking him," and the coat did not stop and
 did not look down and did not answer, and nobody in that room knew,
-and nobody in that room asked again, and I have asked since. Where they take everybody: the second time I had
-not known. The first was a Monday, on a deck.
+and nobody in that room asked again.
 
 The launch went off the dock without a light on it. The stereo on
 the other boat had stopped at some point; I did not hear it stop.
@@ -276,17 +264,6 @@ Dev's hand on her hair, and Ron against the stone with the cord in his fist and
 nothing in his ears, and Fake with a lighter that was nobody's
 still burning in his hand because nobody had told him he could put
 it out.
-
-There is a name in me from the back of
-a room that I have written once tonight as a drunk boy said it and
-am not going to write again as my own. There is a girl who was
-against my neck and then was not. There is a boy on a floor who
-had a thing to tell me and told the planks instead.
-
-That is the first week.
-
-I was the luckiest man on the water. I am leaving that where it
-fell too.
 
 Goodnight.
 

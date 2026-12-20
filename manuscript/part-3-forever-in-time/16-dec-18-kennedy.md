@@ -28,7 +28,7 @@ with his whole body, how near to be and how far, and it is not
 going to leave him.
 
 She was sitting on the second step with her boots on the first and
-the thing Pete had given her across her knees, with both hands on it,
+the thing Pete had given her across her knees, with both hands on it, the stitched arm careful,
 not Pete's hold, the hold you give a
 cat that is not yours. The front of her hair was down by her mouth
 where it always is. It was not in her mouth.

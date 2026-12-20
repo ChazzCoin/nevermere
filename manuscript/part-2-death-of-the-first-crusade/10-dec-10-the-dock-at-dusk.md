@@ -1,4 +1,4 @@
-# Episode 10 — *Mrs. Smith Dies, Fake and Kennedy Shot, Pete Taken*
+# Episode 10 — *Mrs. Smith Dies, Fake and Kennedy Shot, Pete Missing*
 
 ## Scene 2 — The Dock at Dusk
 
@@ -58,9 +58,6 @@ I saw a shape stand up in it.
 ---
 
 Fake moved.
-
-I have gone back to this second more than any other second of the
-month. Here is only what I saw.
 
 Fake was four inches from Kennedy's shoulder, talking. The boat was
 sixty feet out and closing. The shape stood up. And Fake, who loses
@@ -162,15 +159,7 @@ Kennedy looked at her.
 
 Kennedy stopped saying *he stepped*.
 
-I do not know where Lamar learned any of that, Joel. I am asking the
-page again. I knelt on a dock with my hand on my friend's chest and
-his blood coming up warm between my fingers and watched the woman I
-loved do four things in forty seconds that none of the rest of us
-knew how to do, and the sentence I used to have for her did not
-come, and what came instead was a question, and the question was
-*where*.
-
-I did not ask it. I am asking it here.
+I did not ask her where she had learned it.
 
 ---
 
@@ -226,10 +215,6 @@ on the dock said it, and I have promised to give you him.
 I said, "Fake, you —"
 
 I did not finish it.
-
-I did not finish it on the dock and I am not going to finish it
-here. There are sentences you do not get to finish, and that is
-one, and I am leaving it the length it was.
 
 ---
 

@@ -35,7 +35,7 @@ he stood on his own dock with his hand flat on my gunwale a
 moment, like he was taking the boat's pulse. "Get some sleep, Mr.
 President," he said. Rachel did not say anything. Rachel had not
 said much since the fire. She went up her dock ahead of Pete with
-her arms crossed. I will get to Rachel. Not tonight.
+her arms crossed.
 
 ---
 
@@ -89,9 +89,7 @@ ahead of her. The cold was there so that I would know, by the one
 patch of it that was not cold, where she was. I knew that was not
 true. I knew that in the place where I know the lake is not really holding
 the lights for you. I let it be true for the length of the channel
-anyway, and I am letting it be true on this page, and I am not
-going to put it plainer, because plainer is not more honest. It is
-only smaller.
+anyway.
 
 ---
 
@@ -105,12 +103,6 @@ under my coat, and she was warm with the cabin's warm, from
 somewhere kept, and she said one thing.
 
 "Not tonight."
-
-Nothing more. She meant the water and the dead man and the train
-and all of it. She was telling me I was allowed not to carry it for
-the length of one canal. And I have thought since about how she
-always seemed to know exactly which thing I needed to be let out
-of, and exactly when — better than I knew myself.
 
 I put my nose to the top of her head once — cold, and woodsmoke off
 the fire, and under it the particular clean of her I would know in
@@ -146,11 +138,6 @@ been looking at it since the willows thinned.
 
 "That isn't how money works, Clay."
 
-She had never said it before. She said it again, and again after
-that, and I said *what* every time, and she told me every time, and
-the telling was the point. I am putting the first one down where it
-happened.
-
 She kissed the side of my jaw and went in ahead of me. She does
 not like to watch me tie up — she says I make a ceremony of it, and
 she is right, I do. So she went up the bank toward the house and
@@ -162,10 +149,6 @@ the lamplight, and made the ceremony of the lines with nobody
 watching.
 
 Then I went up.
-
----
-
-The channel is told. We pick up in the room.
 
 ---
 

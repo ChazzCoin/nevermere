@@ -8,7 +8,7 @@ I ran the dinghy to Flat Rock with Whitney's blood on my coat and
 Ron's earphones in the pocket of it, alone, after dark, on the
 second night in a row I had been told by a Board president's mouth
 not to be on the water after dark, and his word did not cross my
-mind once, and by nine o'clock I would know why I had not needed to.
+mind once.
 
 It was Wednesday. The table is Wednesday. I had not missed a
 Wednesday since I took the chair and I was not going to miss one
@@ -54,9 +54,7 @@ That.
 
 "Say it," I said.
 
-I had said it to Vance on the second with the sun not up. I would
-say it again before the night was out, under a mountain, to a man I
-did not know. It is the sentence I have for when what is coming is
+I had said it to Vance on the second with the sun not up. It is the sentence I have for when what is coming is
 bad and I would rather it came now.
 
 "Mr. Wittle," Evan said. "This afternoon. The Board's men found him
@@ -99,9 +97,7 @@ it, and his son is in a bed and does not know.
 gone. The Board said they'd send someone. I didn't think —" and he
 stopped. "I thought it should be you. And you were on English Lane."
 
-I did not go to the hospital that night. Where I went instead you
-will think the more important place, and you will be right, and it
-is still true that Fake Wittle lay in a bed with a hole through him
+I did not go to the hospital that night. Fake Wittle lay in a bed with a hole through him
 and nobody who loved him came to tell him his father was dead,
 because I was somewhere else being the chair.
 
@@ -220,9 +216,7 @@ She looked at me a long moment.
 
 "Okay," she said.
 
-Rachel's word. The Snyder word, I have begun to think; the one you
-say when you have decided to let a thing stand that you cannot
-carry. She said it, and she put her hands back in Arcadia's sister's
+Rachel's word. She said it, and she put her hands back in Arcadia's sister's
 coat, and I understood that she was not going to take it off for
 the Board or for anybody, and I let that pass
 too.

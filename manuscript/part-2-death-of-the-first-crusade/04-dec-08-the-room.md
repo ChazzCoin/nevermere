@@ -25,8 +25,7 @@ by the strap with the papers in it that I had not opened and set it
 on the floor against the wall under the window, and she laid her
 coat on the chair. My hands did it without my asking them to.
 
-It is a bag on a floor. From here I am going to record where things
-were, and it was there.
+It is a bag on a floor.
 
 ---
 
@@ -68,10 +67,7 @@ Every word of that was true.
 I did not tell her where. I did not say *the Bricks*. I had stood in
 a kitchen that morning and watched nine people go still at the word
 and I lay in my own bed that night with the one person on the water
-the word had been about and kept it from her, and I have asked
-myself for eleven months whether I was protecting Rachel or
-protecting her, and the honest answer, the Rule Number One answer,
-is that I was protecting the shelf. If I had said *the Bricks* she
+the word had been about and kept it from her. If I had said *the Bricks* she
 would have asked what Rachel said. And I would have had to open it.
 
 So I said *she walked*, and Lamar said *good*, and the shelf stayed
@@ -104,16 +100,12 @@ I had been given, by a boy on my boat and a girl on the Bricks, two
 columns of hours. I had a woman asleep against my neck whose boat
 had not been at the bank at dawn and had been at the bank at dusk
 and who had been in my mother's kitchen at some hour between to
-fill a thermos, and I knew all three of those things, Joel, I am
-not going to pretend I did not. I had counted boats on a dock that
+fill a thermos, and I knew all three of those things. I had counted boats on a dock that
 morning and bricks for two miles and I am a boy who counts. I lay
 there with the numbers in reach and I did not add them. I did not
 ask where she had been Saturday night, or Sunday morning, or any of
 the three-in-the-mornings since the fall. I let her breathe against
-my neck and I looked at the ceiling. A man who has just been handed
-two lists about the woman in his bed and does not do the arithmetic
-is either a fool or in love, and I have had eleven months and have
-not decided which.
+my neck and I looked at the ceiling.
 
 There was a third thing in me too, and I am going to name the shape
 of it and not the thing. A name. A drunk had said it Saturday, in
@@ -138,9 +130,7 @@ mirror in the dark with no moon to find it.
 
 And her, asleep, with her face in my neck, calm.
 
-Her breathing. My not-sleeping. I have gone back to that ceiling
-more than I have gone back to any room in this house but one, and I
-am not going to tell you which one yet.
+Her breathing. My not-sleeping.
 
 Goodnight, Joel.
 

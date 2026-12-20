@@ -53,8 +53,7 @@ thing that has not had anybody in it for hours. Her boat was not at
 the foot of the bank. I stood in my own doorway and knew those two
 facts and did not do anything with them. I did not go back down and
 look at the water. I did not go down the right-hand hall and try
-the door with her name on it. I never did go down that hall; it was
-hers.
+the door with her name on it. I did not go down that hall that night; it was hers.
 
 I lay down in my clothes. I slept maybe two hours.
 
@@ -94,8 +93,7 @@ for it going down the inside of the wall with Rachel's brother dead
 behind me, the sentence, the one from the dam and the first night of
 the month, and —
 
-It did not come. A wall does not weep. A wall drains. I am leaving
-where I reached so you can see it, and I am not standing behind it.
+It did not come. A wall does not weep. A wall drains.
 
 The cove opens on your right.
 The woods come down steep to the water on the far side, black pine
@@ -216,7 +214,7 @@ and away from the boats, on his heels with his hands in his pockets
 and his earphones in, with nothing in them. He was turned toward the fog where the Board
 launch had gone, and his head was very slightly moving, the way a
 man's head moves when he is following a sound none of the rest of
-us can hear. The kind one, out on a dock in a thaw, listening.
+us can hear.
 
 I did not go out to him. Ron does not want to be gone out to. He
 wants to be let listen.
@@ -266,9 +264,7 @@ tell the two apart in my chest.
 
 The Board does not go quiet for one death. Put it beside this.
 *Neither do we.* We go quiet for all of them. Somebody taught us,
-and it was not me; I only passed it on. Who taught the Park to go
-quiet is a question I did not have yet. It sits beside the Board
-now, and the two of them are starting to touch.
+and it was not me; I only passed it on.
 
 ---
 
@@ -322,9 +318,6 @@ the ridge and down to Flat Rock. It is where this water has always
 gone to lay a thing down: two people walk it, one of them says what
 has to be said, and the other has to hear it to the end. *You'll be
 red bricked*, people say here, and nobody has to ask what it means.
-You learn it early and from nobody: somebody
-says *the Bricks* in a certain voice and the whole room goes still
-and nobody has to explain to you why.
 
 I had never been taken to the Bricks.
 
@@ -337,9 +330,6 @@ My best friend's girl did it. In her dead brother's kitchen. In
 front of my whole water.
 
 "Okay," I said.
-
-There is nothing else you can say, and that is the whole point of the
-word.
 
 ---
 

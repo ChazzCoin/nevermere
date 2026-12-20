@@ -6,7 +6,7 @@
 
 I had not been in my father's office since the ninth of May.
 
-The afternoon stands on that fact. A boy counting rooms had
+A boy counting rooms had
 a room in his own house he would not count. It is at the back of the
 ground floor on the lake side, through the door under the stairs,
 and I had walked past that door four times a day for seven months
@@ -126,7 +126,7 @@ and then Whitney's own folder inside it, and Whitney's folder had
 one sheet in it, and the sheet had her name at the top in my
 father's capitals and no date and nothing under the name.
 
-I read that back. I have read it back for two nights. One sheet, for
+One sheet, for
 one girl, with nothing on it, in a room where every other person on
 this water had a page.
 
@@ -161,8 +161,6 @@ have had on a shelf in alphabetical order, it did not have, and that
 the copy I knew of had come to me from somebody else's hand.
 
 I did not go upstairs and get it. No ARTARE, beside the east room.
-The column with the name I have not written on it had two more lines
-that night, and I was still not writing the name.
 
 ---
 
@@ -180,9 +178,7 @@ bought in Flat Rock in the first week of May.
 My parents had the lake in a room. Every boat on it. Every family.
 They had been keeping it as the Machine keeps the tunnels, a
 little further each year, because somebody before them had, and
-nobody had written down why. It went under *why this house*. The
-column was long enough now that I could see the shape of it from
-across the room, and I am not going to describe the shape.
+nobody had written down why. It went under *why this house*.
 
 ---
 
@@ -227,8 +223,7 @@ Not because I do not have it. Because I do not know what kind of
 page this is, and until I do, she is a girl I have known for four
 years who lets the rest of us talk, and I am going to keep her that.
 I have drawn a box around those two words, *the girl*, and left the
-inside of it empty. You will know when I fill it. I will tell you the
-day.
+inside of it empty.
 
 ---
 
@@ -269,8 +264,7 @@ what Ron was with and what Lamar wrote of had a man at the
 top of it, and that my father had been looking for the man, and had
 not found him, and was dead.
 
-I am leaving it as I wrote it. I am not going to tell you tonight
-what I think of it now. You will see. The man on the sheet went
+I am leaving it as I wrote it. The man on the sheet went
 under *Hark*, where I had put nothing since the second.
 
 ---

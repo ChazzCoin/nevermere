@@ -22,7 +22,7 @@ Rachel's and come, and the question of how long she had been
 sitting in my kitchen went unasked, and she did not say.
 
 So: the front room. The fire I had not lit in a week, lit. Sophie on
-my mother's couch with Rachel's coat still on her and a blanket over
+my mother's couch with Rachel's coat, the brown one, still on her and a blanket over
 that, with her hands in her lap and the cord-marks going from red to
 dark, saying nothing, looking at the fire. Rachel on the arm of the
 couch with her arms crossed. Kennedy in my father's chair, which Page
@@ -56,10 +56,7 @@ think, which had done what I am good at and then had not.
 "Don't," I said.
 
 She looked back at the fire. She did not say *before what*. She
-did not say anything else for the rest of the forty minutes, and I
-have thought since that she had carried something up my bank that
-afternoon besides herself, and set it down at that fire, and did not
-pick it up again. I did not know that then. I knew that a girl I had
+did not say anything else for the rest of the forty minutes. I knew that a girl I had
 carried had said *read it* and I had said *don't* in my mother's
 front room, and that Rachel had heard me, and had not uncrossed her
 arms.
@@ -87,25 +84,11 @@ what there is to say, and he said it. "She killed Arcadia. They say
 they saw it. I'm sorry. She killed him, and they're saying so where
 the whole school can hear, and they're —"
 
-I had heard the sentence before. Forty-four hours before, near
-enough, under a mountain, from a man in boots, and I had put it where
-I keep the papers. I had heard a boy in a gutter say *them* and I had
-put it beside the sentence. I had read a letter with a Saturday at
-the bottom of it and had put the Saturday at the top of a column and
-not drawn the line under it. Three times in three days I had set a
-thing down, and here it was a fourth time in my own front room from
-the mouth of a boy I had sent after someone else, and I learned then,
-standing, with my hands at my sides, what setting a thing down costs.
-You can set a thing down. You cannot keep it there, and there is the
-fucking cost of it. It gets up, and it walks in.
+I had heard the sentence before. Forty-four hours before, under a mountain, from a man in boots, and I had set it down.
 
 ---
 
 She walked in.
-
-I am going to give you this in the fewest lines I can, and you are
-going to think I am keeping something from you, and I am. I am keeping
-it from me.
 
 The front door. Not the dock; she had not come by the water, or Page
 would have had her. The front door of my house, which nobody uses,
@@ -122,17 +105,13 @@ arm of the couch.
 Sophie did not move. Sophie Laswell sat on my mother's couch with a
 blanket over Rachel's coat and watched Lamar Artare come into the
 room, and her face did nothing, and Lamar looked at her once, the
-length of a breath, and I did not know then what passed and I know
-now that something did, and I am not going to tell you what I think
-it was.
+length of a breath.
 
 Then Lamar looked at me.
 
 ---
 
-Here is what she said. All of it. I have it as I have *there*
-and *before* and *not tonight*, and it is the last of the column.
-After this there are no more of her sentences.
+Here is what she said. All of it.
 
 "Clay."
 
@@ -153,8 +132,7 @@ Her right hand was closed.
 I saw it, and did not know what I was seeing, as I had not known
 what I was seeing at the fork on Thursday morning. Her right hand,
 closed, at her side, her hold on a thing she is about to give
-you. I thought she had something for me. I want that on the page,
-Joel. I thought she had brought me something, as she brought
+you. I thought she had something for me. I thought she had brought me something, as she brought
 bread.
 
 "Don't —" she said.
@@ -194,9 +172,7 @@ not stop them and her hand came out of her coat empty.
 Juztin was behind me. I had not heard him come either. He had me
 under the arms.
 
-"Let them," he said. In my ear. Lamar's words to me on
-the Smith dock with my hand on Fake's chest when the launch came.
-*Let them.* "Clay. Let them. Come away."
+"Let them," he said. In my ear. *Let them.* "Clay. Let them. Come away."
 
 I did not let them. I held on to her, and Juztin Pinker, who is the
 oldest of them and the strongest, lifted me off the floor of my own
@@ -259,7 +235,7 @@ been open on the floor, and I looked at the front door, and Rachel
 held my wrist, and Sophie stood in the door of the front room with
 her back to where it had happened and did not come to me and did not
 look away, and the lake went dark in the window, and nobody said
-anything, and I am not going to tell you how long.
+anything.
 
 Juztin said, from the door: "He's here."
 

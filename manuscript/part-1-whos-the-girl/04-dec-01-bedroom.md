@@ -69,9 +69,7 @@ was only being generous with the question, *what is it all.* I had
 said it well. I say most things well, and that is the whole fucking
 trouble with me. And I did not know, until she asked me the small
 version of it in the dark with her back still turned, that I had
-never once heard my own sentence. Same object. One I performed. One
-I finally meant. The crowd holds it up for you. You never have to
-carry it yourself. She made me carry it.
+never once heard my own sentence.  She made me carry it.
 
 ---
 
@@ -135,7 +133,7 @@ committing to it. A held breath of a moment. Then she drew the hand
 back and squared the sheets instead, corner by corner, some order
 she carries that the rest of us do not have.
 
-It is all I saw. A hand near a thing and then not. I thought
+I thought
 nothing of it that night; a hand goes where a hand goes. I have
 thought about it since, more than I have told anyone, and I have
 not gotten anywhere with it.
@@ -164,8 +162,7 @@ she had closed for me.
 
 ---
 
-The ring stayed on the mirror. I stayed in the middle of the
-sentence. For one more night, nobody had handed me the last thing.
+The ring stayed on the mirror.
 
 The whole of the first of December: the jump, the dock, the
 channel, the room. The sun is up now on the day I am writing from,

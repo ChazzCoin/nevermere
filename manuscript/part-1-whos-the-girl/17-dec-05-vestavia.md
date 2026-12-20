@@ -115,8 +115,7 @@ Sophie's aunt. I knew that. Everybody in the Park knows the Laswell
 aunt who came onto the water with the girl four years ago and bought
 the hill. I had never been in a room with her.
 
-The lavender was hers. I knew that later that morning, and I am
-allowing myself that much.
+The lavender was hers.
 
 Mr. Smith. Matt's father. Polished with Matt's polish, and
 cold with the cold Matt does not feel, and he did not look at me
@@ -144,16 +143,10 @@ the Board had on a list.
 
 Sitting at the Board's table.
 
-I did not let my face do anything. I am good at that. I have been
-good at it too long. I sat down in the one chair on my side of the
+I did not let my face do anything. I sat down in the one chair on my side of the
 map and I put my bag at my feet with a folder in it that said
 *ARTARE*, in a room with a man in it who was on the same list, and
 I folded my hands.
-
-On Monday the Board put a man on a list and on Thursday the Board
-sat him at its table. Both of those are true, and I was raised by
-people who taught me that when two true things do not fit, the
-shelf you put them on is the wrong shelf.
 
 ---
 
@@ -235,9 +228,7 @@ grown man or a grown woman, and brought outside law in on the
 fifth. Both of those cannot be the same Board. Either the Board of
 1913 was a different animal, frightened of one death, a town
 frightened before it has learned to count, or 1913 was not one
-death. Or this is not five. I did not know which on Thursday, and I
-am not putting a later knowing in the mouth of the boy in the one
-chair. I sat across a map of my own wall from seven of the most
+death. Or this is not five. I sat across a map of my own wall from seven of the most
 powerful people on the water and listened to the President of the
 Board offer me *we have done this before* as a comfort, and it was
 the least comforting sentence I had heard all week, and he did not
@@ -285,9 +276,7 @@ end, looked at his own hands.
 Eve Laswell held my eye a half second longer than the sentence
 needed — the Taylor way, the Whitney way, the giving-you-room way —
 and then she said, "Of course it does," and put her glasses back up,
-and that was the end of her part in it. She knew my answer and
-asked anyway, and I did not give it. I do not know which of those
-two matters. Both.
+and that was the end of her part in it.
 
 ---
 
@@ -333,8 +322,7 @@ the name at all, says it the old way, a man's title,
 title.
 
 But somebody had set a card for one. I meant to ask somebody about
-it, and I knew who, not yet knowing I would see her
-that night.
+it, and I knew who.
 
 ---
 
@@ -344,8 +332,6 @@ My phone went at a quarter to three, at the wall.
 the leaning pine, then straight up. dont bring the big boat. —S*
 
 That is the summons I obeyed, Joel. Not the Board's.
-
-South Cove is next, and the hill.
 
 ---
 

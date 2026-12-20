@@ -32,7 +32,7 @@ She handed me the second mug. Black coffee, how my father drank it and how I sta
 
 We stood and watched them come in. A dead man's name was somewhere in the house behind us like a coat on a chair, and she did not pick it up and she did not make me pick it up. She was barefoot on the stone in my fleece, the iron of the rail under her forearms and her not minding it, seventeen and ancient and mine. She leaned her shoulder into mine. She named the boats. *That's Fisher's little brother, he's going to hit the Pond dock, watch. No, he saved it.*
 
-I thought she was watching the way you watch rain. I am less sure now. What I knew on the balcony was that my girlfriend was warm against my arm and knew the name of every boat on the Limerock, and that I would have stood there until the canal froze. All of that was true, and I am leaving it true.
+I thought she was watching the way you watch rain. I am less sure now. What I knew on the balcony was that my girlfriend was warm against my arm and knew the name of every boat on the Limerock, and that I would have stood there until the canal froze.
 
 ---
 
@@ -110,8 +110,6 @@ He had the list in his head. He did not open the satchel.
 
 "Her father isn't. He's been off the water three nights that nobody can put him anywhere. The Board watches the fuel docks. They don't have him anywhere." Then, more carefully: "She's always talking about getting home before they notice. People hear that and wonder what there is to notice."
 
-I thought about the fire the night before, and how she had said *before my parents notice*, and here was the Board saying it back to me in daylight like a line in a ledger.
-
 "Who else."
 
 "Mrs. Zanaty."
@@ -170,7 +168,7 @@ He looked at the water, not at me, the look of a man about to say a thing he wil
 
 ---
 
-I did not take my hands off the wheel. I had heard the shape of the list before he finished it, four names and a hesitation.
+I did not take my hands off the wheel.
 
 "Why," I said.
 
@@ -186,7 +184,7 @@ The senior dock was coming up, the slot with my name on it that my father paid f
 
 "Yes sir."
 
-Here is what I owe you, Joel. I set it aside. I did not argue and I did not defend her. I did not ask who saw her, which nights, what the before meant. I neither believed him nor disbelieved him. I took the last name and put it on a shelf in myself where I keep the things I am not yet willing to carry, and I closed the shelf, and I brought the Fon Brun into the senior dock and tied her off in my own slot. The third thing, neither believing nor disbelieving, is what I have spent eleven months trying to understand about myself.
+I set it aside. I did not argue and I did not defend her. I did not ask who saw her, which nights, what the before meant. I neither believed him nor disbelieved him. I took the last name and put it on a shelf in myself where I keep the things I am not yet willing to carry, and I closed the shelf, and I brought the Fon Brun into the senior dock and tied her off in my own slot. The third thing, neither believing nor disbelieving, is what I have spent eleven months trying to understand about myself.
 
 ---
 

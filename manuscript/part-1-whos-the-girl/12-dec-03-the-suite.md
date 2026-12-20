@@ -10,8 +10,6 @@ The last hour of Tuesday, and the door.
 
 We came up the stairs in the dark as we always came up them,
 her one at a time and me two, so that I caught her at the landing.
-You are going to need this room before the month is out, and I
-would rather you walked into it with me on a good night.
 
 At the top of the stairs the landing goes two ways. Left is my
 room, at the end, over the canal. Right is a short hall with one
@@ -84,21 +82,14 @@ to hers — and she stood there in the dark with my hand in hers and
 I felt her weigh it.
 
 Her head turned right. A quarter turn. Toward the hall with the one
-door. It stayed there for the length of a breath, and I had the
-sense that she was not looking at a door. She was
-looking at a *time*. The way you look down a hall you know you are
-going to walk later and are not walking yet.
+door. It stayed there for the length of a breath.
 
 Then she turned left, and pulled me after her, and said, "Your
 room," and that was all.
 
-I thought nothing of it. A head goes where a head goes. The column
-has a name now. I have not written the name on it.
+I thought nothing of it. A head goes where a head goes.
 
 ---
-
-My room. Not the suite. The suite has her name on it and the house
-would have liked us there, and we did not go.
 
 She squared the sheets, corner by corner, some order she
 carries that the rest of us do not have. She left the blinds up.
@@ -131,12 +122,6 @@ caring. My cigarettes in her coat pocket, where they stayed. Her weight on the e
 list twice. I am running it now.
 
 ---
-
-Tuesday, then. I have left out one hour in the morning that is
-hers, and left in a dam, a quarry, a hill, a question and a door,
-and I have not improved any of it. It did not need improving. That
-is the whole trouble with writing it down: there is almost nothing
-in it for the investigation to hold.
 
 I have put each thing on the page where it fell. I am not drawing
 the line. I am looking at where the line would go, and I am putting

@@ -96,7 +96,7 @@ Her father turned round.
 
 Face to face. A man at the foot of a staircase with his
 hat off and his hand up, and his daughter on the third step above
-him with a gun in both hands, close enough that if either of them
+him with a gun in both hands, the right one stiff, close enough that if either of them
 had reached out they would have had the other by the coat.
 
 He said her name.

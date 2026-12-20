@@ -13,11 +13,6 @@ kitchen table and looked at it.
 
 Then I picked it back up and took it with me.
 
-I do not know why. I am telling you I did it. I carried a folder
-with her name on it up a mountain to another girl's window, and I
-did not open it there either, and if you can make that into a
-sentence that explains me, you are ahead of where I am.
-
 ---
 
 South Cove is Rachel's water. Pete ties up
@@ -128,8 +123,7 @@ and hit it with my palm like a blind man hitting a door.
 I stood there with my hand on it. At the Step the iron off the Cup
 gets into everything and you would swear it was the wall. Here it
 smelled of nothing.
-Cold stone and pine. I put my nose to it anyway, once, in the dark,
-because you verify a thing or you are only guessing, and it was
+Cold stone and pine. I put my nose to it anyway, once, in the dark, and it was
 nothing. The iron is not the stone's, I think. The iron is
 something the stone is *near*.
 
@@ -173,17 +167,11 @@ Limerock's lamps, the coves, my own house's one light that I had
 not left on, so that I could not find it, so that my water
 alone was dark — and I put my hand flat on the glass.
 
-It was warm, the second warm thing in a week that should
-have been cold. The door under Flat Rock was the temperature of a
-hand.
+It was warm.
 
 I knocked. Twice. A window's knock, not a door's.
 
 The curtain moved.
-
----
-
-The window is next.
 
 ---
 

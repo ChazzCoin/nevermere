@@ -47,11 +47,6 @@ is the whole of it, it smelled like the last ordinary thing in
 the house, and I breathed it like a boy unsure whether he
 would be allowed another one.
 
-*She had the coffee on.* Not with the other three, *wanted* and
-*right* and *the chair*. Beside *there*, because it is a thing done,
-and because I do not know whose column it goes in, and because I am
-tired of columns.
-
 ---
 
 The quietest quarter of an hour in this book.
@@ -69,9 +64,6 @@ kettle tick as it cools. You hear your own breath going into a mug.
 It is as if the room has been told that something is going to happen
 in it and is waiting, and she is the one who told it, and she is
 drinking her coffee.
-
-That is warmer than I meant it, and I am leaving it. I do not
-understand it, and I had a day in front of me.
 
 ---
 
@@ -103,14 +95,11 @@ not looked up, and at Rachel, who had, and she said, around the hair:
 
 "Fine."
 
-The second *fine* of the week that meant it.
-
 ---
 
 The hospital.
 
-I went. That goes on the page first, before anything else about the
-morning, because *I did not go* has been on it three days running.
+I went.
 
 Eight o'clock, in the dinghy, alone, with a Pinker launch behind me
 that I did not ask for and did not refuse, down the Limerock past the
@@ -186,12 +175,10 @@ Evan said, "The twins don't come to the table."
 
 "They do today."
 
-He did not argue. I have thought about that. Evan Stone, who had
+He did not argue. Evan Stone, who had
 stayed at an open door under a mountain because somebody had to,
 heard the President of the Machine order the Abyss's engineers to a
-living room in Laurel Park and said *all right* and hung up. The
-Machine stopped being one kind of thing and started being another on
-that telephone call, and at the time I noticed nothing.
+living room in Laurel Park and said *all right* and hung up.
 
 ---
 

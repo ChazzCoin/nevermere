@@ -275,7 +275,7 @@ My parents are at the far end, where the ground levels out and the
 old stones stop and there is room.
 
 Two stones. Our granite. BRUN on both, and their names, and the one
-date under each that is the same date. Seven months old on Sunday. I
+date under each that is the same date. Seven months old that week. I
 had not been to them since the day they went in. I had been through
 every drawer in their house and I had not known, until a Pinker said
 *up the Limerock* to me over coffee that morning, which field they

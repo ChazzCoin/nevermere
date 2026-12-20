@@ -43,9 +43,6 @@ still, and I looked at the launch going down the current of boats
 with its light going bow to stern, bow to stern, on each one, and I
 thought: *they are not checking anything. They are counting.*
 
-I did not say it. I am saying it now. Men who check nothing are not
-useless. They are doing a different job.
-
 ---
 
 The school's game dock is wood.
@@ -72,8 +69,7 @@ Park. It is a thing the path does.
 
 Lamar had the hood down.
 
-The lanterns were on her and she let them be on her. Hair down, the
-whole dark weight of it out of the hood and over the fleece collar,
+The lanterns were on her and she let them be on her. Hair down, the whole pale weight of it out of the hood and over the fleece collar,
 and her face up into the light with the cold on it, so that her
 breath went up white into each lantern as we passed under it and
 hung there a second after we had gone, a small cloud of her left on
@@ -88,16 +84,11 @@ path on the sixth of December she was *loud*, and happy, and lit every ten
 feet, and I walked up that hill beside her like a man carrying
 something full to the brim who has decided not to look down.
 
-She was exactly the girl I had tied up at the dam for. I have said
-that before in this notebook and I am going to say it once more and
-let it stand. The girl in the aluminum boat
+She was exactly the girl I had tied up at the dam for. The girl in the aluminum boat
 who tore the bread without asking. The girl on the clay with the
 colors on her face. The girl on the path with her breath on the
 lanterns. Same girl. I had her arm. I was the luckiest man on that
 hill and there were ten thousand people on it.
-
-I know what the rest of this notebook is. I am leaving the sentence
-anyway.
 
 ---
 
@@ -168,15 +159,11 @@ it is the only exchange I have ever had with Graham that I did not
 walk away from feeling he had told me something I would understand
 later.
 
-*Or it's always been here.* He said that on Monday. He touched two
-fingers to his head on Friday. I am keeping them in the same
-drawer.
-
 ---
 
 The game.
 
-We were down at the half. I did not keep the plays. I will tell you that Bridgewater had a boy at halfback
+We were down at the half. I will tell you that Bridgewater had a boy at halfback
 who ran like a thing being chased, and that our line could not
 find him for two quarters, and that Pete, on the rail, kept the
 section on its feet the entire first half by sheer refusal to let
@@ -197,11 +184,6 @@ second before there was anything to rise for, as though the bowl
 had seen it and we were just the bowl's way of standing up. He went
 eighty yards. I did not see the last forty. I was watching the
 people.
-
-Fifteen thousand people knew a thing a half second before it was
-true. I have been in that bowl a hundred nights and had never
-noticed it before, and I noticed it Friday, and why Friday I cannot
-say.
 
 We won by a touchdown. The clock went to nothing with Bridgewater
 on our twelve and the ball on the ground and one of ours on top of

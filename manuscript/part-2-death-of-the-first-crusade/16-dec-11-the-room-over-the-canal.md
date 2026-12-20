@@ -73,8 +73,7 @@ looked at me. "You've got your coat on. You never took it off."
 
 I did not answer.
 
-It was the second thing on the eleventh I did standing still, and it
-is the one that matters. I sat at my mother's table and went through
+I sat at my mother's table and went through
 the places I knew to look for Lamar Artare, and I had them in a row,
 as I have everything: the dam; the hill; the Step; Rabbit
 Island; the back booth at the Rock Cafe; the ninth place with no
@@ -191,8 +190,6 @@ I did not finish the column.
 
 ---
 
-The last thing on the eleventh is the opposite of the clasp.
-
 I fell asleep.
 
 With my girl's name in a column for the first time and a man's
@@ -212,15 +209,6 @@ blanket, and in the morning she did not know she had been up. Then
 it was grey, and Rachel was asleep
 with her hand closed on me again, and I had slept six hours on the
 night a man told me she was a murderer.
-
-That is the fucking truth of the eleventh. Not the door. Not the
-room under the mountain. Not Whitney on the stone, or Ron's *them*,
-or the empty chair. A boy was told the worst thing about the person
-he loved, and set it down, and slept. I have asked myself for eleven
-months what kind of boy does that. One kind did not believe it. The
-other did, somewhere under the column, and could not stand to be
-awake with it. I have stopped being sure they are two different
-boys.
 
 ---
 

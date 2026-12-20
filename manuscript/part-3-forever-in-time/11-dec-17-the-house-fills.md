@@ -257,7 +257,7 @@ and I am not going to tell you how many times I did not go up.
 
 Sophie came down once. Three o'clock. She stood in the kitchen door
 and looked at the room and at me and said, "Clay. Where's your
-boat," and I said the Fon Brun was at the dock, and she said, "The
+boat," and I said the Fon Brun was in the slip, and she said, "The
 other one," and I told her, the open channel, dead, Monday, and she
 nodded, and went back up, and I understood nothing of the question, and
 I understand it now, and I am not telling you.

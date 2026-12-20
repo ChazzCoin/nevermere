@@ -1,4 +1,4 @@
-# Episode 10 — *Mrs. Smith Dies, Fake and Kennedy Shot, Pete Taken*
+# Episode 10 — *Mrs. Smith Dies, Fake and Kennedy Shot, Pete Missing*
 
 ## Cold Open
 
@@ -104,8 +104,7 @@ of December with Matt's mother dead and the ring cold on my chest,
 was a question I had not asked in three years: where did she learn
 to do that? I had thought it was her. I had thought it was a thing
 you are. I watched her take his hands and I thought, for the first
-time, *that is a thing somebody taught her*, and I did not know who,
-and I did not ask, and I have not stopped asking since.
+time, *that is a thing somebody taught her*, and I did not know who.
 
 ---
 
@@ -132,11 +131,9 @@ theory held. My theory held *perfectly*, and I stood in my mother's
 kitchen doorway and hated it for holding, because a theory that
 keeps being right about who dies is not a theory, it is a list.
 
-You will have noticed who is not in that count. So have I, from
-here. A boy in a white shirt on a boathouse floor three nights
+You will have noticed who is not in that count. A boy in a white shirt on a boathouse floor three nights
 before, a sophomore, with no chair anywhere. I did not put him in it
-on Tuesday morning in my mother's kitchen, and I am not going to put
-him in now and tell you I did then. I left him out so the theory
+on Tuesday morning in my mother's kitchen. I left him out so the theory
 would hold. Why, I did not ask on the tenth.
 
 ---
@@ -169,8 +166,7 @@ porch had told me the same night that they would say *protected* and
 mean it and it would not be. I had both of those sentences in me
 walking up the Smith bank between two armed Pinkers who had not
 been able to keep a woman alive in her own kitchen, and I could not
-have said which sentence I was walking inside of; from here it looks
-like both.
+have said which sentence I was walking inside of.
 
 ---
 
@@ -227,8 +223,7 @@ him nod.
 
 She had buried nobody yet. Her brother was still wherever they take
 everybody. And she came to the Smith house on the tenth with her
-own dead three days old and held Matt Smith. The rest of what I have
-to put down about her today is harder.
+own dead three days old and held Matt Smith.
 
 ---
 

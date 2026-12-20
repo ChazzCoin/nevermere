@@ -238,8 +238,9 @@ his boot an inch so the man could sit.
 
 And Sophie, in mine.
 
-The Fon Brun had sat at my dock two days with men going past and not
-one of them had touched the boat, and she started on the first pull.
+The Fon Brun had sat in the slip two days with men going past the
+arch and not one of them had touched the boat, and she caught on the
+key, first turn.
 Sophie came down the dock with her coat buttoned to the chin and her
 wrists raw and got in, and stood in the cabin doorway where everyone
 stands, and looked back at the house.

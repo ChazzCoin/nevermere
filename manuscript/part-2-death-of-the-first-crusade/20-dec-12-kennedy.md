@@ -8,7 +8,7 @@ Kennedy came at dusk, alone, in the Votolatos' small boat, the
 outboard that lives behind their launch, with one arm, and tied up
 at my dock with her teeth.
 
-The whole of her is in that. Eleven stitches and the sleeve pinned, a
+Eleven stitches and the sleeve pinned, a
 boat her father did not know she had taken, up the Limerock past a
 Pinkerton at every Board dock on the day, of all days, the Board had asked the
 lake to be home before dark, and the line made fast with her left
@@ -116,9 +116,6 @@ me that week who meant it. "And the second thing."
 
 ---
 
-The scout mission had the shape of nothing happening, the
-shape the whole week had in the places I was looking.
-
 The Fon Brun, low, with the running light on because the Board had
 said *with lights* and because every Pinkerton on every dock would
 have stopped a dark boat. Kennedy in the stern under my coat with her
@@ -149,7 +146,7 @@ We followed. Low, a long way back, with Page further back than us.
 
 He went to Vestavia.
 
-That is the whole of the mission. Mr. Votolato ran up the Limerock
+Mr. Votolato ran up the Limerock
 to the Board's landing beside the school where I had sat across a
 mahogany table from him a week before, and he tied up, and he went in
 by the side door, and the lamps were lit in the room with the wall
@@ -192,10 +189,6 @@ it, and her father stood in the light of it, and looked past her at
 the Fon Brun on the water, and at me, and did not check anything, and
 shut the door.
 
-He looked at the boat, not at her. It went in the Votolato box in my
-head beside *he did not ask who*, and the box was getting heavy, and
-I had not taken the real one down off the shelf that afternoon.
-
 ---
 
 Why I did not tell Kennedy about the room. It is not a good reason,
@@ -210,8 +203,7 @@ alive without her asking me what was in it, and I had no answer, and
 I was not ready for a Votolato to be the first person on this water
 I opened that room to.
 
-There is my reason: a coward's, and I am giving it to
-you as one. I will open the box tomorrow. I am writing that so that
+I will open the box tomorrow. I am writing that so that
 you can hold me to it.
 
 ---
@@ -245,8 +237,7 @@ was a family with the Board's hand on them whose oldest had come
 down a quarter mile of corridor to tell me what they saw, and had
 said *Yes sir* to a boy. I was going to ask him where Mr. Panorama
 was. I did not have the question I would ask Mr. Panorama when I
-found him, and I have thought since that no other state would have
-been honest to go up there in. I had had his card on the page since the
+found him. I had had his card on the page since the
 fifth. I turned it face up.
 
 ---

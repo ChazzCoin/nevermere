@@ -10,15 +10,11 @@ Joel.
 
 Wednesday. After Tuesday, a Wednesday. There is nothing in it to
 defend. It is a working day. I am going to give it to you as one,
-and try not to make it mean more than it meant, and I am going to
-fail at that in one place, and you will see where.
+and try not to make it mean more than it meant.
 
 ---
 
 She was up before me again, but this time she was in the kitchen.
-
-If somebody made me choose one hour of the three years to keep, it
-would not be the hill. It would be this.
 
 Seven in the morning. Grey off the canal. The radio on the sill
 turned down to nothing, my mother's setting, so that the
@@ -43,7 +39,6 @@ into something."
 "It was Matt Aurthur, and you ate nothing, and you bought half a
 boat." She put the eggs down in front of me. "Eat."
 
-I know what this looks like on the page. It looks like nothing.
 Three years, and what had grown up between us without either of us
 building it was *this*: a girl knowing my Wednesday better than I
 did, standing in my dead mother's kitchen telling me to eat, and
@@ -110,8 +105,7 @@ the end of the long hall by the trophy cases, alone, standing
 still, looking at something in a case I could not see from where I
 was. She did not see me either time. I did not go to her. You do
 not, in that building, if you are who we were; the building
-watches. I noticed the second one and thought nothing of it. A girl
-looks in a trophy case.
+watches.
 
 The wall at three. The usual. Pete up on it hollering at the field
 crew, who had re-chalked the hashes Monday and were being told to
@@ -145,8 +139,6 @@ Tuesday on purpose.
 It held. I sat in a small boat in the
 cold and put my weight on the day before and it held, a
 dam, and I started the engine and went to Five Points.
-
-The back room is next, and then the table, and then the boat.
 
 ---
 

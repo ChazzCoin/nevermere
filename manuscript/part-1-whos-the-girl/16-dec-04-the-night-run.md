@@ -4,13 +4,11 @@
 
 ---
 
-The boat, and the end of Wednesday. What matters in it is who
-was not there.
+The boat, and the end of Wednesday.
 
 ---
 
-The house first. Four minutes again, and the four minutes matter
-again.
+The house first.
 
 I came up our water at a quarter past nine with the curfew on and
 nobody to enforce it — there is no one to enforce anything in
@@ -30,10 +28,7 @@ the drainboard from the morning, and I did not turn on a light.
 
 I thought: *she said late.*
 
-The whole of it. *She said late.* I had a folder with her name on it
-against my back and a dark house and the thought I had was the one
-a boy has: she had told me she would be late, and it
-was late, and that was the whole of the arithmetic. I did not light
+I had a folder with her name on it against my back and a dark house, and she had told me she would be late, and it was late. I did not light
 one for it. A boy's arithmetic does not need one.
 
 I got the key. I went down. I warmed the big boat for seven people
@@ -132,7 +127,7 @@ we were a low thing on the water and sound goes a mile on a lake
 at night. She sang the way she sings at the wall, under her
 breath, with the guitar barely touched, something old, something
 nobody our age should have known and that she knew all the words
-to. I am not going to tell you what it was. It was slow. It had water in it.
+to. It was slow. It had water in it.
 
 Ron did not look at her. Ron looked at the lake with his dead
 earphones in and his head turned a quarter toward her and his whole
@@ -180,11 +175,7 @@ She went back to the bow.
 
 Pete said, "Rach," to her back, soft, and she did not turn around.
 
-Three, Joel. A boy on a boat, a girl at a door, a girl on a bow. I
-said to you at Five Points, four and a half hours before, that two
-was not a pattern. I am not going to say what three is. I am going to let you
-say it, because you have the whole week in front of you and I only
-had Wednesday.
+Three, Joel. A boy on a boat, a girl at a door, a girl on a bow.
 
 ---
 
@@ -247,18 +238,6 @@ I dreamed about the dam.
 ---
 
 That is Wednesday, Joel.
-
-Eggs, and a trophy case, and chairs stacked in Five Points, and a
-girl at a door, and three of six, and a folder with one word on it
-that I carried home behind my chemistry book and did not open, and
-a boat full of people who did not ask, and one who did, and a made
-bed.
-
-A working day. I said I would try not to make it mean more than it
-meant.
-
-I have failed in one place. You know where. I am leaving the
-failure on the page.
 
 Thursday I am alone, and I go to a house I have never been in, and
 I will need to have slept. Goodnight.

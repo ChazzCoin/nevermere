@@ -38,7 +38,7 @@ Shin Fisher said it, because it was his house.
 
 "Five weeks."
 
-Nobody needed it explained. One, two, three, four, a week apiece, and now the fifth week, and the first name of it was McWaters. The whole lake had been bracing for five since Thanksgiving.
+Nobody needed it explained.  The whole lake had been bracing for five since Thanksgiving.
 
 "One so far," Evan said.
 
@@ -66,7 +66,7 @@ A boy from Bridgewater said a true sentence to me across the oak and I had none 
 
 There the meeting stood when the freshman came down the stairs.
 
-He did not knock, and you do not come down those stairs without knocking. He took them two at a time with a lantern swinging, so that the whole room went light-dark-light-dark, and stopped at the foot of the table breathing like he had run a long way down. One of Sunday's seven, second from the right on the Step. I know his name now and I am not going to give it to you yet.
+He did not knock, and you do not come down those stairs without knocking. He took them two at a time with a lantern swinging, so that the whole room went light-dark-light-dark, and stopped at the foot of the table breathing like he had run a long way down. One of Sunday's seven, second from the right on the Step.
 
 "Sir. Shin. Sir. We found it."
 
@@ -122,13 +122,9 @@ I ran the dinghy home through the dark, with the curfew on the water and nobody 
 
 The house was dark and held. I came up without the lights.
 
-She was in my bed, and this time she was sleeping. The real kind, heavy on the exhale, gone somewhere and not coming back until she needed the breath. I stood in the door and listened to it. I did not wake her, and I did not ask her where she had been since a quarter to eight that morning. I did not think to. I want that on the page. The boy in the doorway did not think of it.
+She was in my bed, and this time she was sleeping. The real kind, heavy on the exhale, gone somewhere and not coming back until she needed the breath. I stood in the door and listened to it. I did not wake her, and I did not ask her where she had been since a quarter to eight that morning. I did not think to.
 
-I got in beside her. She turned toward me in her sleep and put her face against my neck the way she had on the porch with the toast, and stayed there. None of Monday got past her, not a dead man, not a word said four times, not a door that would not open. She was that for me: all of the house the day could not get past.
-
-A dead man found eleven hours after he was dead. An old woman saying a name to the water until it was all that was left of her. A door at the bottom of the mountain that was the temperature of a hand. And her, asleep, with her face in my neck.
-
-I do not yet know what any of it is. I know it is not nothing.
+I got in beside her. She turned toward me in her sleep and put her face against my neck the way she had on the porch with the toast, and stayed there.
 
 Goodnight, Joel.
 

@@ -38,8 +38,7 @@ I went down and out onto the dock in my socks. The Fon Brun where
 she had put it at midnight. The dinghy in the slip. Her boat, the
 small one, tied inside the dinghy since Sunday night, not there.
 
-The first thing I did on the eleventh of December was the beginning
-of something. I looked at the water where her boat was not and I
+The first thing I did on the eleventh of December: I looked at the water where her boat was not and I
 thought: *the eighth, gone before I woke. The ninth, there all day.
 The tenth, there all day. The eleventh, gone before I woke.* I
 counted her. Not Monday's arithmetic, what a man has. The other
@@ -47,18 +46,13 @@ way. The way I count rooms.
 
 I did it in my socks. I had not decided to.
 
-I did not like it then and I like it no better now, and I have not
-stopped. The eleventh, gone before I woke, beside the eighth. I put
-them side by side and looked at where they were.
-
 ---
 
 The morning had nothing in it; the nothing is what there is to tell. I waited
 for an engine until nine. I went to the hospital and stood outside
 Fake's door twenty minutes and did not go in, because he was asleep
 and I could not tell what my face was doing. I came home and waited
-for an engine until two. So the afternoon started: with a boy eight
-hours into waiting for a sound.
+for an engine until two.
 
 ---
 
@@ -103,9 +97,6 @@ asked. On the eleventh, forty people who had all seen her drive the
 Fon Brun to a dead woman's house the day before did not ask me where
 she was, and I did not say, and I noticed that nobody asked, and I
 noticed that I was glad.
-
-I am putting *glad* on the page because it is true and because I
-had never once been glad not to be asked about her.
 
 ---
 
@@ -254,7 +245,7 @@ three men look at the five of us, and I watched them decide.
 
 They did not finish it.
 
-I do not know why. I have had eleven months. Doors were opening in
+I do not know why. Doors were opening in
 the mountain; lights coming into the street from the kitchens; a
 woman's voice from one of them. The three men looked at the lights
 and at us and went, not running, up the Lane toward the passage,
@@ -294,9 +285,7 @@ mine. The stone under him was going dark. He was looking at me.
 
 ---
 
-What Ron said, as near as I can. I did not understand it on English
-Lane; I understood it by the time I got to the door under Flat Rock
-that night. He said it in pieces, with the catch between the pieces,
+What Ron said, as near as I can. He said it in pieces, with the catch between the pieces,
 and his eyes going past me to where Matt was and coming back.
 
 "Clay."

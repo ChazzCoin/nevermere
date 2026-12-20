@@ -27,9 +27,7 @@ and did not open it and took it with me to school, because the
 other choice was to leave it in the house and I had stopped liking
 the house with things in it I had not read.
 
-The Fon Brun stayed on her lift. I took the dinghy. I have started
-to think that this is going to be a story in which the boats
-matter.
+The Fon Brun stayed on her lift. I took the dinghy.
 
 ---
 
@@ -52,13 +50,10 @@ They did not check anything. Not a bag. Not a face.
 
 A girl on a mountain had told me the night before: *they'll stand men at the
 doors and the men won't check anything.* And here were the men, and
-here were the doors, and they were checking nothing. I was
-seventeen and a girl had told me the night before what the morning
-would look like, and the morning looked like it. I did not feel
+here were the doors, and they were checking nothing. I did not feel
 wonder. I felt the small cold thing you feel when somebody finishes
 your sentence for you. I started a count of her sentences that
-morning, beside my count of monitors. It is a strange thing
-to be counting.
+morning, beside my count of monitors.
 
 ---
 
@@ -95,8 +90,7 @@ I came into the slough at idle, and at the bottom of the nine steps
 was the iron ring. Here is a thing about the ring on that step: it is worn
 to a bright on its underside, where a thousand lines have gone
 round it, and nowhere else. Somebody has tied to it every day since
-before my grandfather. I had never looked. I was looking at iron
-that week. I was looking at all of it.
+before my grandfather.
 
 Nine steps. The brazier was going on the upper deck and the old
 people were at it, six of them, in the chairs they have held since
@@ -141,9 +135,6 @@ her first name, and the girl went away.
 
 "Mornings." She put both hands around the cup. "Not this late.
 This is for you."
-
-She has a life in the Park that is not at the school, and the old
-people are in it, and I am not.
 
 ---
 
@@ -293,10 +284,6 @@ took the two old coins and looked at them in her palm for a half
 second longer than coins need, and went in.
 
 ---
-
-One hour, in daylight, in public, with a girl the whole Park had
-decided for four years not to see, and six old people who had seen
-her all along.
 
 I had the dinghy back up the slough by half past three. The light
 was going amber on the snow. I had a dock to light and a game to

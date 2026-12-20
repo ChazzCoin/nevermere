@@ -114,7 +114,7 @@ bread.
 
 Pete not anywhere. Lamar not anywhere. Fake and Ron in beds.
 
-Nobody asked. I have stopped noticing that nobody asks.
+Nobody asked.
 
 ---
 
@@ -143,11 +143,9 @@ The Board's dock did not move. Fisher stood. Mr. Votolato stood with
 his hands behind him. I looked at Mr. Votolato while his president's
 name was read and his face did nothing, and I looked at Kennedy
 looking at the dock, and what I was looking at in either of them
-was beyond me then, and I am not going to tell you otherwise.
+was beyond me then.
 
 "Samuel Lovato."
-
-That name is where the spine of the day is.
 
 I had heard it once, the night before, across an oak table from Evan
 Stone, *and Sam Lovato*, like we'd know, and nobody at the table had
@@ -186,19 +184,13 @@ had told me those men were *ours*, that they answered to the table
 he sat at; a week, and the man in his chair was telling three hundred
 boats they answered to no one here. I heard the change. I did not
 know then what had gone out of the Board's hands between the two
-sentences, and I am leaving it where I heard it.
+sentences.
 
 *The old way is the only one anybody remembers how to do.*
 
-I had stopped counting her porch sentences by Thursday noon. Every one but
-two of a girl on a porch had come true in a week and I sat in a boat
-and let the last of them go past me without putting a mark on the
-page, because there was nothing left to verify, and because for the
-length of a breath on the school water I wanted her in the stern of
+For the length of a breath on the school water I wanted her in the stern of
 the Fon Brun with the blanket around her so badly that I turned
-round to look, and the stern was empty, and I turned back. I am not
-going to tell you what I think that was. I turned round. That is all
-I am putting down.
+round to look, and the stern was empty, and I turned back.
 
 ---
 
