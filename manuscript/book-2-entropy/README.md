@@ -10,4 +10,4 @@ Each file opens with a header comment the ledgers read and the page never shows:
 
 Then the chapter title as an H1 in Lamar's register, no date line, no scene headers unless the chapter needs a
 break (use `---`). Voice: `voice/lamar-voice.md`. Structure and chapter list: `plot/book-2-entropy/overview.md`.
-Nothing here may contradict a Book 1 page (`rough-draft-v1`).
+Nothing here may contradict a Book 1 page at its latest locked tag (see `notes/versioning.md`). Voice rules with per-chapter targets: `voice/lamar-voice.md` § Checkable rules, checked by `tools/voice-stats.py`.
