@@ -2174,3 +2174,11 @@ electric things indoors: Sophie's maroon floor lamp (p1/19), the small TV on a c
 Brun (bible/objects.md), "running lights" on boats (several Book 1 pages), "the lamps come on at a quarter to five"
 (gas works). CANON? for Chazz: are these the city's few electric things (old money, private power) or should the
 prose turn the lamp to oil and drop running lights? **Resolved 2026-12-17 (Chazz):** the city has unlimited power it never speaks of; public light is fire by custom, private houses do as they like, and the technology shows in the boats. The prose stands; "running lights" are read as lanterns. See bible/world.md § Technology: the unspoken power.
+
+## Found by the character description audit (2026-12-19; see notes/audits/2026-12-19-character-description-audit.md)
+- p1/21:152 names Sophie's eye colour ("the grey of her eyes had some green in it"); ruling 135 keeps it unnamed.
+- Hark: white hair cut short, "tall once" (p2/21:108-109) vs grey hair under a grey cap, "not tall" (p2/22:139-142).
+- The sister's coat on Dec 6 night: Rachel wears it home from the beach (p1/24:178-181); Dev "had gone home in it" (p1/28:196-200).
+- Eve called "an old woman" (p3/14:65) against p1/27:103 and Book 3 ch15:25.
+- Eve's Portrait Choice says dark hair greying, up; the text says grey hair cut short (p1/17:107). Text wins.
+- Eve (p3/11:147) and Bishop (p3/19:167) open with the same move: "Mr. Brun ... Sit down. You [diagnosis]."
