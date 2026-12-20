@@ -189,6 +189,14 @@ I knew it by where it was. I had left it on.
 
 "I know," she said. "I was waiting for it."
 
+"You're doing it," I said. "You're looking at it like it owes you
+money."
+
+She did not laugh, and she did not stop looking. "No," she said.
+"The other way."
+
+I took it for a joke, the other way, and laughed for both of us.
+
 She did not move. The sun was gone and the water had given the last
 of it up and the lake was black between us and home with the lamps
 on it, and she sat against my chest with her hood up and her hands

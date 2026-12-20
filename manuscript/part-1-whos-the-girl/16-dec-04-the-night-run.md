@@ -33,7 +33,8 @@ I thought: *she said late.*
 The whole of it. *She said late.* I had a folder with her name on it
 against my back and a dark house and the thought I had was the one
 a boy has: she had told me she would be late, and it
-was late, and that was the whole of the arithmetic.
+was late, and that was the whole of the arithmetic. I did not light
+one for it. A boy's arithmetic does not need one.
 
 I got the key. I went down. I warmed the big boat for seven people
 and I left the house dark behind me so she would have a light to
@@ -233,7 +234,8 @@ past one in the morning, in the last place I have left to say
 things.
 
 I put the bag on the chair by the door. I did not take the folder
-out. I undressed in the dark with the canal coming grey through the
+out. The cigarettes were in the coat on the same chair, and stayed
+there. I undressed in the dark with the canal coming grey through the
 blinds she had left up and I got into a made bed alone for the
 first time that week, and I lay there, and I did the arithmetic a
 boy does: *she said late.*

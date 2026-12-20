@@ -271,7 +271,9 @@ difference and it is not to my credit.
 We loaded. Nine on the pontoon: me, Lamar, Pete, Rachel, Matt at
 the wheel, Kennedy, Fake, Ron, Whitney. Arcadia would follow in
 the cat with Dev; he said so, from the house end, and it was all
-he said on my dock that night. I counted us as we went
+he said on my dock that night. I lit one off the basket, Fake
+having my lighter, and held it in my teeth to keep both hands for
+the lines, and I counted us as we went
 aboard, because a girl had told me that afternoon to count us
 home and I meant to have the first number ready for the second.
 Nine.

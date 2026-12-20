@@ -104,7 +104,9 @@ as a question.
 
 I am the President of the Machine. I count things. I had counted
 boats on a dock and bricks on a path and the strokes of an engine I
-would not let myself hear, and I had not counted my best friend.
+would not let myself hear, and I had not counted my best friend. I
+had lit one for the boats and one for the bricks and one for the
+engine, and I had not lit one for Pete.
 
 That is the fucking arithmetic. The whole of it. I am not
 going to dress it.

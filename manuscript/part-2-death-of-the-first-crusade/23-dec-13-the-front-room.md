@@ -251,7 +251,8 @@ the bottom stair of my own house with four people watching.
 
 I did not count. I did not reach for the sentence, or the other
 sentence, or the column. I did not do the arithmetic and I did not
-refuse the arithmetic.
+refuse the arithmetic. My coat was on its hook by the door with the
+pack in it, and it stayed on the hook.
 
 I sat on the stair with my hands open on my knees, as hers had
 been open on the floor, and I looked at the front door, and Rachel

@@ -14,7 +14,7 @@ Under the flags, at every door, the Board's monitors.
 
 The Board is the old families' government, the men who run Nevermere from the mansion next door, and the monitors are the part of it a student sees: men in grey coats, two to a door, hands behind their backs. They check nothing and stop no one. They watch eight hundred children go in and come out. My father called them the furniture, and I had walked under them every school day of my life without asking what they were for.
 
-That morning I counted. Fourteen, seven doors, two to a door. The same as any Monday. After a water-wide curfew, with a principal dead and the Pinkertons on a train somewhere, the Board had put the same fourteen men on the same seven doors it put there in September.
+That morning I stood on the senior dock with one going and counted. Fourteen, seven doors, two to a door. The same as any Monday. After a water-wide curfew, with a principal dead and the Pinkertons on a train somewhere, the Board had put the same fourteen men on the same seven doors it put there in September.
 
 The Board does not change the furniture for one death. Either they thought the school was in no danger, or they already knew where the danger was and it was not at the doors.
 

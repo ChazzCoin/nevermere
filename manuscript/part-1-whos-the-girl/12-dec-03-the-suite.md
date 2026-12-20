@@ -127,7 +127,7 @@ What I counted. Her hand back for mine on the
 quarry steps. Bread torn without asking. *Not today. Today we
 walk.* A chart hung square on its nail without being told where it
 went. The clay off her boots on my mother's floor and my not
-caring. Her weight on the exhale against my chest, going. I ran the
+caring. My cigarettes in her coat pocket, where they stayed. Her weight on the exhale against my chest, going. I ran the
 list twice. I am running it now.
 
 ---

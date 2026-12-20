@@ -57,6 +57,28 @@ purpose.**
 sparingly but consistently — once or twice a chapter. Don't comment on it
 in the narration; just let him do it.
 
+### The cigarette (Chazz, 2026-12-19)
+
+Clay smokes, and the cigarette is never decoration: **he smokes when he is doing the arithmetic.** A lit one means a
+column is being added (the dead, the doors, the boats, the bricks). The pack staying in the pocket means he is
+refusing to count, or has nothing left to add. He states this once to Joel (Ep 1, the Reader's Path) and never again;
+after that the reader watches for it. Lamar read the tell before he knew he had one (she takes the pack off him at
+the dam, Dec 3, "You were about to count something. Not here." and keeps it). Beats in Book 1: Ep 1 walk up; Dec 2
+senior dock; Dec 3 dam (she takes the pack) and the counted list; Dec 4 "a boy's arithmetic does not need one"; Dec 6
+lit off the basket, counting nine aboard; Dec 8 "one off the end of the last"; Dec 10 "I had not lit one for Pete";
+Dec 13 the coat stays on its hook; Dec 22 the pack comes out from habit and goes back. He has no lighter after Monday
+Dec 2 (Fake borrowed it, p1/06); he lights off fires and matches. Write it inside the description, never as a label.
+
+### The running joke with Lamar (Chazz, 2026-12-19)
+
+"You look at it like it owes you money." Lamar's line about how Clay looks at a house, a wall, a dock. First said at
+the end of the channel on Dec 1 ("It's my house." / "That isn't how money works, Clay."); after that it is a ritual:
+she says "You're doing the thing," he says "What thing," she tells him. He turns it on himself at the bakery (Dec 3),
+she warns him off her with it (Dec 7, "I don't owe you anything, Clay. Stop it"), she steals his comeback at the
+Rock Cafe (Dec 9, "You're allowed. It's a wall."), he turns it on her at Bridgewater Beach (Dec 9) and she answers
+"No. The other way." After she dies he addresses it to her once (Dec 15) and looks at the dock with nobody to call it
+(Dec 22). New uses should extend the game (a new move), not repeat a move already made.
+
 ## Drives
 
 - Find out who killed his parents. (ETA — but he doesn't know that yet.)

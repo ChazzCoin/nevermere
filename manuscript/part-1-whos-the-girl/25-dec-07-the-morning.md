@@ -152,7 +152,9 @@ all at once, already arranged, so that you never see her choose
 what to show you.
 
 "Where else." She looked at me in the door with my coat on and the
-cold on me. "You smell like the boathouse."
+cold on me, and I was looking at her, I suppose, as I look at a
+house, because she said, "I don't owe you anything, Clay. Stop it,"
+and smiled, and then did not. "You smell like the boathouse."
 
 "I was at the boathouse."
 

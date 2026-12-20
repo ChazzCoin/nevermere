@@ -28,6 +28,8 @@ I had walked up alone, the long way, through the cut my mother called the Reader
 
 I wanted the walk. There are two reasons, and I will give you both, because the second one is the one I got wrong.
 
+I had a cigarette going before the second bend. I will tell you this once and then let you watch for it, because you are going to see it and I would rather you knew what you were seeing: I do not smoke for the taste. I smoke when there is a column to add. Mar knew that about me before I did. The walk up was a column.
+
 The first was arithmetic. A month before, a man had been killed on the water. The week after that, two. The week after that, three. The week after that, four. I had been keeping the count, a count you are praying will break its own pattern, and I was still short the number for that week. I would have it before the night was out, at my own fire pit, from a boy in his sister's coat. But I will get there in order.
 
 What I should have read was not the count. It was the silence around it. The Board runs this town. It is the old families' men, drawn from all seven suburbs, sitting in a mansion next to the high school, and it has run Nevermere for as long as there has been a Nevermere, and it has never in my lifetime gone quiet about a death. One drowning and there is a statement, a name read out at the Club, a boat sent. Four dead in a month and nothing. No statement. No names. I noticed it. I did not draw the line through it. It is the first thing I am ashamed of in this notebook and it will not be the last.
@@ -37,6 +39,8 @@ The second reason was Lamar.
 She had pressed her forehead against the side of my neck for fifteen minutes that morning, on the porch, with the toast going cold beside us, and not said a word. She is the only person I have ever known whose silence is water's: present in every direction at once, going somewhere even when she looks still. I know it is not investigation. It is what comes out of me when I write her name in the dark. Let it stand once.
 
 She had been doing it more that week. Three or four times in seven days, each time longer than the last. I noticed the third. I noticed the fourth. I did not think there was a line to draw. I took it for a kind of charm, when it was a kind of inventory. I am writing that word without softening it, because if I do not write it down I will not be able to look at it again.
+
+I never lit one for her. Not that morning and not that week. There was a column in those fifteen minutes and the pack stayed in my pocket, and you will know by the thirteenth what that cost.
 
 ---
 

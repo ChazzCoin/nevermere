@@ -215,6 +215,19 @@ Then we went up the stair in the dam's face, and she sat where she
 had sat, with her legs over, and I sat where I had sat, and the
 water went over the stone and down.
 
+I had the pack out before I was sitting. She took it out
+of my hand without looking and put it in her coat.
+
+"Not here."
+
+"I wasn't."
+
+"You were about to count something. Not here."
+
+She kept it. I did not ask for it back. There are things I would
+give a year of my life to have back and that pack is not one of
+them, and it is not far off.
+
 "It still sounds like it knows something," she said.
 
 "Has it told you yet?"

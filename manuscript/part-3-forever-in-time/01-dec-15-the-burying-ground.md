@@ -190,7 +190,10 @@ me it had told you you would sit there with me, and I wrote that
 down like it was a gift. You held my face on the hill with both your
 hands, which you had never done, and said *yes* to a question I had
 been afraid of for three years, and I went home and lay in the dark
-and counted what I had.
+and counted what I had. You stood against my back on the first of
+December and told me to stop looking at my own house like it owed
+me money, and I have not been able to look at it any other way
+since, and there is nobody on the dock to tell me to stop.
 
 You let me write the dam, Lamar. You fucking let me.
 

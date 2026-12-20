@@ -62,7 +62,38 @@ Book 3 chapters that must now carry the Book 1 changes from Sophie's side:
 - Header cites to re-point: ch 20 (p3/28:236), ch 21 (p3/27:262-330, 28:130-170, 29:134-160).
 - Then the brief's Book 3 asks: Melancholia's protections failing while people insist; Aretha, Alicia and home; the red lamp's two states; the porch's one verified observation.
 
+## Track D: banter and the cigarette (Chazz, 2026-12-19; landed as Draft 2.1)
+
+Chazz: "a little more banter between Clay and Lamar ... like her calling him out for looking at things like it owes
+him something, which they play back and forth. I love setting up things that we come back to use as part of the
+joke." And: "subtle moments of Clay smoking a cig ... when he smokes it's always a sign of him doing the math in his
+head." Both threads are written into existing scenes; no new scenes.
+
+| beat | file:line | move |
+|---|---|---|
+| J0 | p1/03 end of channel | first "like it owes you money" / "It's my house." / "That isn't how money works, Clay." |
+| J1 | p1/09:183 (existing) | "You're doing the thing" / "What thing" ritual |
+| J2 | p1/10:46 (existing) | Clay turns it on himself: the bakery |
+| J3 | p1/25 Dec 7 morning | she warns him off her: "I don't owe you anything, Clay. Stop it," smiled, then did not |
+| J4 | p2/06 Rock Cafe | she steals his comeback: "You're allowed. It's a wall." |
+| J5 | p2/07 Bridgewater Beach | he turns it on her; "No. The other way." (second read: she owes the house, and him) |
+| J6 | p3/01 burying ground | addressed to her once, nobody on the dock to say stop |
+| J7 | p3/30 the dock again | nobody called the look; "I have stopped asking it to" |
+| C1 | p1/01 Reader's Path | the tell stated once; "I never lit one for her" |
+| C2 | p1/06 senior dock | one going, counting the doors |
+| C3 | p1/10 dam; p1/12 list | she takes the pack and keeps it; "My cigarettes in her coat pocket, where they stayed" |
+| C4 | p1/16 x2 | "A boy's arithmetic does not need one"; the pack on the chair with the folder |
+| C5 | p1/22 | lit off the basket (Fake has the lighter), counting nine aboard |
+| C6 | p2/01 | one off the end of the last through the arithmetic of the hours |
+| C7 | p2/12 | one for the boats, the bricks, the engine; not one for Pete |
+| C8 | p2/23 bottom stair | the coat stays on its hook |
+| C9 | p3/30 | the pack out from habit and back; nothing left to add |
+
+Book 2 follow-ups (Lamar's volume): her side of J0 and C3 (why she named the look on day one; what she did with the
+pack). Book 3: Sophie never calls the look; if she ever reads the pack, it is a different reading.
+
 ## Change log
 
 (one line per landed change: date, file:line, first read, second read)
 - 2026-12-19 A0-A9 landed (see Track A); B1 p1/21, 22, 24; B2 p2/23; B3 p2/24; B4 p3/27, 28, 29. All shape counts at or under the draft-1 tag per file.
+- 2026-12-19 Track D landed (Draft 2.1): J0-J7 running joke, C1-C9 cigarette; 15 files; shape counts at or under the draft-2.0 tag per file (p1/10 "all the way down" recast).

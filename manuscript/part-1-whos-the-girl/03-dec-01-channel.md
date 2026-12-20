@@ -132,6 +132,24 @@ thinned, our water, the house, the one light, and leaving the willows
 was the last thing I wanted. I have wanted to leave a
 great many places in my life. This was not one of them.
 
+I had the house in front of me and I was looking at it. I had
+been looking at it since the willows thinned.
+
+"Stop that," she said, against my jaw.
+
+"Stop what."
+
+"Looking at it like it owes you money."
+
+"It's my house."
+
+"That isn't how money works, Clay."
+
+She had never said it before. She said it again, and again after
+that, and I said *what* every time, and she told me every time, and
+the telling was the point. You will hear it again. I am putting the
+first one down where it happened.
+
 She kissed the side of my jaw and went in ahead of me. She does
 not like to watch me tie up — she says I make a ceremony of it, and
 she is right, I do. So she went up the bank toward the house and

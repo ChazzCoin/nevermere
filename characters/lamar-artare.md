@@ -202,6 +202,17 @@ prose should not explain it for him. The unknown is the asset.
   only thing about her.
 - Quietly observant of time and people.
 
+### Two tells of Clay's that are hers (Chazz, 2026-12-19)
+
+- **"Like it owes you money."** Her name for the look Clay gives a house, a wall, a dock. First said Dec 1 at the end
+  of the channel; see `characters/clay-brun.md` § The running joke for every move. On Dec 9 at Bridgewater Beach he
+  turns it on her as she stares at Hillside Manor and she says "No. The other way." (she owes the house, and him).
+  Book 2 should carry her side: she named the look on day one because reading him was the job, and it became the
+  one joke that was only theirs.
+- **The pack.** She knows a lit cigarette means Clay is adding a column, before he knows it himself. At the dam on
+  Dec 3 she takes the pack out of his hand ("You were about to count something. Not here.") and keeps it in her coat.
+  Book 2: what she did with that pack is hers to tell.
+
 ## Drives
 
 - Underneath: **the journey** — what BC trained her to love. Time and
