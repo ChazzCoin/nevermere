@@ -11,3 +11,5 @@ Avoid: the girl's face shown clearly or turned to the camera, a lantern lit on h
 ## Result
 
 One draw. Lamar from behind in the stern, hair up in the pencil, man's coat over the grey fleece, hand on the tiller, the folder on the seat, the cabin ports glowing under the waterline; the Book 1 dock, fire and six figures small across the water, wall and red window above. Delivered 2026-12-19 as option B.
+
+Chazz, 2026-12-19: "im going with cover B -> it fits too well. The first cover is up close from clays pov while this one is a zoomed out pov from afar, watching from the distance." Canon (ruling 139 confirmed). The series logic is written up in `visual/covers/README.md`.
