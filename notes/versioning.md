@@ -100,3 +100,5 @@ manuscript files keep their headers for the drafters.
 
 | fairway-draft-4.3 | 2026-12-21 | (tag) | **One fix, Chazz's.** Ch 11: the last trip to the shelf opens "Fairway and I went up" so that, after the dam engineer's tea, the "we" cannot be misread for a beat. Chazz on 4.2: the Valley Hill letter "the best addition"; the stars cut kept; the train ending unchanged; "Then I'd put 4.2 in front of a reader who's never heard of Nevermere." No other change |
 
+| fairway-draft-4.4 | 2026-12-21 | (tag) | **The tightening pass.** Chazz: "tighten up little sentences that dont add any value, every sentence needs to move the story further." Three editors, one test per sentence (a fact used later, a turn, a gesture that works, a line of his, a beat of rhythm; else cut), set pieces protected, every cut logged verbatim with a reason (`notes/the-fairway-draft-4-4-log-{A,B,C}.md`); the lead restored two cuts (ch 5 "very nearly enough", ch 9 "A word is for the things..."). 38,582 to 36,098 words (-6.4%) |
+
