@@ -2240,3 +2240,11 @@ Book 1 sentence changes.
 `characters/hark.md:70` and `bible/mythology.md:372` have Hark finding Howl at the Check Point in Rome, 400 BC;
 `characters/laurel-lay.md:17` has her finding him in Rome, 243 BC. Both are canon files. Book 4 ch 6 needs one
 number. Neither locked Book 1-3 text gives the date (the only manuscript hits for either number are header-comment citations, not prose). For Chazz.
+
+## Fairway's house: Machine house or "Vestavia" (logged 2026-12-20)
+
+Chazz's Draft 2 direction for The Fairway says Fairway's home "later becomes the Machine's Vestavia headquarters."
+Canon has Vestavia as the Board's mansion beside the high school (`bible/world.md` § Society structure) and the
+Machine's meeting house as the old dark home in Flat Rock with the tunnels under it (§ Flat Rock), proposed on
+2026-12-20 as Fairway's house. Either the Machine's Flat Rock house is also called Vestavia, or the brief means the
+Board's. Off the page in The Fairway; for Chazz.
