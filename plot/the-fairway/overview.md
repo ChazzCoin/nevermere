@@ -168,3 +168,8 @@ before the family became the Board's enforcers (`bible/factions.md` § The Pinke
   aligned line. The book never says; canon should. (Her death is settled: May 9, 2002, by the ETA.)
 - Mr. Brun: his name, his origin, when he was sent; whether he is the man "over for the dam works" of chapter 8.
 - The one word on her plate on the shelf.
+
+## Treatment (2026-12-20)
+
+The prose treatment by part is `treatment.md`; the walls and blend points this book shares with Books 1-4 are in
+`plot/series-isolation.md`.

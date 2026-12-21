@@ -2234,3 +2234,9 @@ is prominent, the people were quiet. **Resolved (ruling 152, Chazz 2026-12-20):*
 that generations seem to have passed and people seem to have died who never were; the 1908 builder is Mr. Brun; no
 Book 1 sentence changes.
 
+
+## Rome check point: 400 BC vs 243 BC (logged 2026-12-20)
+
+`characters/hark.md:70` and `bible/mythology.md:372` have Hark finding Howl at the Check Point in Rome, 400 BC;
+`characters/laurel-lay.md:17` has her finding him in Rome, 243 BC. Both are canon files. Book 4 ch 6 needs one
+number. Neither locked Book 1-3 text gives the date (grep "243\|400 BC" in manuscript/ returns nothing). For Chazz.

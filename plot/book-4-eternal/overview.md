@@ -35,3 +35,8 @@ why the book is signed Hark and not Francis Chap.
 ## Open (CANON? for Chazz)
 
 - How the Book 3 crossing is amended on the page (ch 9-11) in Draft 2.2.
+
+## Treatment (2026-12-20)
+
+The chapter-by-chapter treatment and consolidated timeline are in `treatment.md`; the series walls and blend points
+in `plot/series-isolation.md`.
