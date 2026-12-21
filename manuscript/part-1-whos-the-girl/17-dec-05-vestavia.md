@@ -28,7 +28,7 @@ Vance had no idea what it was about. They don't tell the liaison office when it'
 
 The monitor came for me in third period, one of the fourteen, grey coat, hands behind his back, in the doorway, not speaking, until the teacher looked up and said, "Mr. Brun," without being asked anything, and I got my bag and went. I had walked that way a thousand times and had never once done it under escort.
 
-Vestavia is next door: out of the school's west door under the flags, across the stone apron, through a gate in a hedge, and a lawn goes up to the biggest house in Laurel Park, white, three storeys, columns again, which everybody calls Vestavia and nobody can tell you why. It looks down on the school, a parent over a crib. I had been through the gate a hundred times as a boy, for receptions, my father's hand on my shoulder steering me toward men I was supposed to shake hands with. I had never been through it alone with a man in a grey coat two steps behind me. 1914 for the school. Nobody has ever told me a year for the house.
+Vestavia is next door: out of the school's west door under the flags, across the stone apron, through a gate in a hedge, and a lawn goes up to the biggest house in Laurel Park, white, three stories, columns again, which everybody calls Vestavia and nobody can tell you why. It looks down on the school, a parent over a crib. I had been through the gate a hundred times as a boy, for receptions, my father's hand on my shoulder steering me toward men I was supposed to shake hands with. I had never been through it alone with a man in a grey coat two steps behind me. 1914 for the school. Nobody has ever told me a year for the house.
 
 ---
 
@@ -42,7 +42,7 @@ The table, left to right, as I read it before anyone spoke.
 
 Mr. Wittle, in the center. Fake's father. President of the Board, and before that President of the Machine, in the chair I sit in now. He is everything Fake is not: still, exact, never having lost a key in his life, with a single sheet of paper in front of him and his hands flat on either side of it.
 
-To Wittle's left, a woman I knew by sight and had never been introduced to. Gray hair cut short. Forty-five by the hair and younger by the rest of her, sitting as straight as the chair. Reading glasses pushed up. She alone at the table looked *amused*, as a person is amused who has read the last page. Treasurer, the card at her place said. *E. Laswell.*
+To Wittle's left, a woman I knew by sight and had never been introduced to. Grey hair cut short. Forty-five by the hair and younger by the rest of her, sitting as straight as the chair. Reading glasses pushed up. She alone at the table looked *amused*, as a person is amused who has read the last page. Treasurer, the card at her place said. *E. Laswell.*
 
 Sophie's aunt. I knew that. Everybody in the Park knows the Laswell
 aunt who came onto the water with the girl four years ago and bought

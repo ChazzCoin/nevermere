@@ -38,7 +38,7 @@ Shin Fisher said it, because it was his house.
 
 "Five weeks."
 
-Nobody needed it explained.  The whole lake had been bracing for five since Thanksgiving.
+Nobody needed it explained. The whole lake had been bracing for five since Thanksgiving.
 
 "One so far," Evan said.
 

@@ -72,7 +72,7 @@ Nobody calls me that. My father was Mr. Brun.
 
 "Clay," I said.
 
-"Yes sir. Vance. The Board asked me to --" He stopped and started again, having been given a sentence and decided on the dock not to use it. "They said I'm your liaison now. I'm sorry about your parents."
+"Yes sir. Vance. The Board asked me to—" He stopped and started again, having been given a sentence and decided on the dock not to use it. "They said I'm your liaison now. I'm sorry about your parents."
 
 He said that last plainly, and looked at me when he said it. Grown men had not been able to get through it without looking at their shoes. I liked him for it.
 
@@ -176,7 +176,7 @@ The senior dock was coming up, the slot with my name on it that my father paid f
 
 "That's all of it?"
 
-"That's what I have, sir. I don't have -- I don't believe it. I want to say that. I'm telling you what I have."
+"That's what I have, sir. I don't have—I don't believe it. I want to say that. I'm telling you what I have."
 
 "I know what you're doing."
 
@@ -190,7 +190,7 @@ I set it aside. I did not argue and I did not defend her. I did not ask who saw 
 
 He said thank you to the boards of the dock.
 
-"And the names stay on the boat. All of them. Especially the last one. If I hear the last one in that building --" I nodded at the school, the flags, the doors -- "I'll know where it walked in from."
+"And the names stay on the boat. All of them. Especially the last one. If I hear the last one in that building—" I nodded at the school, the flags, the doors—"I'll know where it walked in from."
 
 "They won't, sir. I don't talk."
 
@@ -218,13 +218,13 @@ The room did what rooms do. I did not. What went through me was not grief. It wa
 
 Every Machine order has a back room. Ours is behind the auditorium, through a door marked PROJECTION that has not had a projector behind it since my father's time. They were already there. Nobody had called anybody; that is what the Machine is for. Billy, arms folded like a man twice his age. Neko at the little window. Dash, who talks. And Vance in the doorway with his satchel on. I did not ask how he knew where to go.
 
-Dash started before I had the door shut. "Was it the same as the others. Because if it's the same as the others then it's five and five is the number everybody's been saying and --"
+Dash started before I had the door shut. "Was it the same as the others. Because if it's the same as the others then it's five and five is the number everybody's been saying and—"
 
 "*Dash.* Nothing changes," I said. "Everybody goes back to class. Everybody has the face they had on Friday. Nobody asks anybody anything in a hallway. *Nobody raises anything.*"
 
 The day before I had stood on a rock and told seven boys *show me action*. Now my action was to be furniture.
 
-At three the stadium was only where we went, the low wall above the home tunnel where the sun hits last. Pete was up on the wall with his boots hanging over. Matt beside him in a fleece and shorts, his bald head pink with cold he did not feel. Fake hugged me the second I was through the gate and stood four inches from my face patting his own coat down with both hands. "My lighter. It's here. It's -- hang on." It was not there. It is never there. Up on the gate behind us stood Page Pinker, the only girl of the Board's enforcing family, tall as her brothers, hair tied back hard. She does not sit. She stands where she can see who comes in, and if you ask why she says *habit*.
+At three the stadium was only where we went, the low wall above the home tunnel where the sun hits last. Pete was up on the wall with his boots hanging over. Matt beside him in a fleece and shorts, his bald head pink with cold he did not feel. Fake hugged me the second I was through the gate and stood four inches from my face patting his own coat down with both hands. "My lighter. It's here. It's—hang on." It was not there. It is never there. Up on the gate behind us stood Page Pinker, the only girl of the Board's enforcing family, tall as her brothers, hair tied back hard. She does not sit. She stands where she can see who comes in, and if you ask why she says *habit*.
 
 Nobody said McWaters, not once in forty minutes. Beside the list from the boat, that said something I had not let myself think before: the Board knows the way we know. They stand at the doors and listen and put people on lists. The Board is the Machine with grey coats and no sense of humor. I did it too, Joel. I talked about Bridgewater in the last of the sun while the man who had shaken my hand at my parents' funeral lay in a house across the water, and I did it well, because I had told three boys in a projection booth that morning to do exactly that.
 

@@ -49,7 +49,7 @@ This is for you."
 
 ---
 
-She was smaller than I had let myself remember from Thursday, and in daylight her eyes had a colour in them the maroon lamp had not shown. I have tried three times on this page to name it and crossed it out three times. She did not take her coat off. She was not going to speak until I did, because she did not need to.
+She was smaller than I had let myself remember from Thursday, and in daylight her eyes had a color in them the maroon lamp had not shown. I have tried three times on this page to name it and crossed it out three times. She did not take her coat off. She was not going to speak until I did, because she did not need to.
 
 "They came," I said. "The men. On the water this morning. At the
 school doors."

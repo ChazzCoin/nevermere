@@ -16,7 +16,7 @@ She woke me with her mouth at my ear. "We're not going."
 
 "Anywhere. School. We're not going." I started on the first of a hundred reasons to be in a granite building by eight with my Friday face on, and she put two fingers on my mouth.
 
-"Nobody is going to miss the President of anything for one day. The building stays up. One day with you where nothing is happening. I want it before --" She did not finish it. She kissed me where her fingers had been, and said, "Before it gets cold," and I let her have the sentence, because the room was warm and she was in it.
+"Nobody is going to miss the President of anything for one day. The building stays up. One day with you where nothing is happening. I want it before—" She did not finish it. She kissed me where her fingers had been, and said, "Before it gets cold," and I let her have the sentence, because the room was warm and she was in it.
 
 She was up and across the room before I had my eyes open, and put the blinds up, and the whole grey-gold weight of the canal came into the room. She stood at the window with her arms folded, reading the water, lit from underneath by the light coming up off the glass, and she did not know I was awake. If I could keep one picture of her it would be that one. I thought, in words, *I am going to remember this one.* I was right. I am not often right about which ones.
 

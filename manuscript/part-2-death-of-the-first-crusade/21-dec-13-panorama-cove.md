@@ -40,7 +40,7 @@ Panorama Cove. Kennedy lives on it. It is a long cove on the north side of the P
 
 ---
 
-The house: stone, not our stone; older, darker, the grey-black of the Step and the Cup, set without mortar that I could see, two storeys with a roof of slate gone green, standing back from the water in the pine. The dock in front of it was one stone slab with a ring in it, the same iron ring as the one under the leaning pine below her window, worn smooth. I had seen two of them now and I knew whose hand had set them before I had tied to it, and I tied to it.
+The house: stone, not our stone; older, darker, the grey-black of the Step and the Cup, set without mortar that I could see, two stories with a roof of slate gone green, standing back from the water in the pine. The dock in front of it was one stone slab with a ring in it, the same iron ring as the one under the leaning pine below her window, worn smooth. I had seen two of them now and I knew whose hand had set them before I had tied to it, and I tied to it.
 
 <!-- CANON? Mr. Panorama's house: dark unmortared stone, a slate roof, a slab dock with an iron ring like the dam's and the pine landing's. No file describes it. Smallest rendering in the world's medium. -->
 

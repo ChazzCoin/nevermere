@@ -52,7 +52,7 @@ saw nothing in it. A girl stands where the fire is warm.
 
 And the pontoon.
 
-You hear a pontoon before anything, because a pontoon is not a boat so much as a porch somebody has pushed into the water, and the Smiths' is twenty-four feet of porch with a roof on it and a bar under the roof. Matt drove it, in shorts, in December, with his hand resting on the throttle as on a dog. Kennedy beside him in a coat to her ankles with the front piece of her hair already in her mouth. And in the stern, standing, with one hand on the roof post and the other round a bucket --
+You hear a pontoon before anything, because a pontoon is not a boat so much as a porch somebody has pushed into the water, and the Smiths' is twenty-four feet of porch with a roof on it and a bar under the roof. Matt drove it, in shorts, in December, with his hand resting on the throttle as on a dog. Kennedy beside him in a coat to her ankles with the front piece of her hair already in her mouth. And in the stern, standing, with one hand on the roof post and the other round a bucket—
 
 "*Captain!*" Fake, from the fire, both arms up.
 
@@ -104,7 +104,7 @@ Lamar hit one.
 
 She took the club in both hands with the hood still up and set her feet as my father set his, which she could only have learned by watching him on that dock, and she hit the ball out straight and low and even, and she watched it until the dark took it, and she said, quiet, to nobody, "Water," before Pete could.
 
-Then Pete, who goes last so he can say *we're still here*, and said, when the splash did not come, "Still here. Alright. Load up."
+Then Pete, who goes last so he can say *we're still here*, said, when the splash did not come, "Still here. Alright. Load up."
 
 Then me.
 
