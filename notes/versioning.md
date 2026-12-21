@@ -106,3 +106,5 @@ manuscript files keep their headers for the drafters.
 
 | fairway-draft-4.6 | 2026-12-21 | (tag) | **Voice-integrity and grammar passes** (Chazz: "make sure the voice of hannah stays consistent throughout... then a grammar pass to make sure nothing is malformed"). Three voice readers against voice/hannah-voice.md, 75 fixes (4.4 seams, leftover announcing, inverted I-opener dodges, four continuity slips; `notes/the-fairway-draft-4-6-voice-log.md`); then three grammar readers, 19 fixes (`notes/the-fairway-draft-4-6-grammar-log.md`). "my friend" rule aligned to ch 6:37. 35,849 words. |
 
+| fairway-draft-4.7 | 2026-12-21 | (tag) | Chazz's read of 4.6: restored ch 9 "He kept his word to himself, and to me." and the contraction in the last line ("it's never been late"). No other change. |
+

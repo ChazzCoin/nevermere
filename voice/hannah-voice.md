@@ -181,3 +181,5 @@ shall have the rules", "What was said I will give", "I give it in pieces"); (c) 
 one light in ch 9; the master's book before the school). Left by choice: the one-sentence paragraphs (Chazz's pacing
 call) and the reported-speech "That..." fragments, which are her device when the verb is clear.
 
+**Exception (Chazz, 2026-12-21, 4.7):** the last line of the book keeps its contraction, "it's never been late", as the one place she is realising rather than composing. Do not regularise it.
+

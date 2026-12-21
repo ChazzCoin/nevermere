@@ -166,3 +166,8 @@ Three readers (ch 1-4, 5-8, 9-11) against `voice/hannah-voice.md`; each finding 
 - The train is late, and it's never been late.
   → The train is late, and it has never been late.
 
+## Restored in 4.7 (Chazz, 2026-12-21)
+
+- ch 9 "He kept his word to himself, and to me.": with it, "Nothing happened" is a choice he made; without it the paragraph jumps to how easy it would have been.
+- ch 11 last line keeps "it's never been late": Hannah realising it on the bench, not composing a final sentence. The one contraction in the book, by design.
+
