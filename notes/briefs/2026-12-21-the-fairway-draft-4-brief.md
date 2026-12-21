@@ -30,3 +30,10 @@ he keeps hannah at an emotional distance. He knows that staying buys him more ti
 eventually, but by leaving, he can save her and everyone. -> Fairway is like a mini hark, hes playing 4D chess. So
 that last summer, fairway essentially begins to realize that everything they do will be the last time they ever do it
 together..
+
+## Point 5 (Chazz, later the same day, verbatim)
+
+Also. I want the only time Hannah to go to Laurel Park is with Fairway to the step. I want to make it subtle but
+clear that no one from Flat Rock leaves because Flat rock is "better" than everyone else and is like a tiny kingdom
+they wouldnt be caught leaving.. so these moments with fairway not only shows hes beyond that social bullshit but
+gives us hillside manner and the readers path and a tad of laurel park...
