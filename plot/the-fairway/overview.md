@@ -206,3 +206,6 @@ ruling 156 (delegated). Tag `fairway-draft-3.0`.
 
 ## Draft 3.1 (2026-12-20)
 Cover v4b (ruling 157) and the text brought to it: on party nights the house is lit on every floor with the roof crowded and Fairway's window the one dark pane; the show on the slope (wire-walker, acrobats, torch-jugglers, dancers in silks, a lit balloon, rockets before the band's boat); coloured lanterns, the first colour Hannah sees on that water after dark. Chapters 1, 2, 3, 4, 5, 9, 10 touched. Tag `fairway-draft-3.1`.
+
+## Draft 3.3 (2026-12-20)
+Chazz's short edit pass on the 3.0 PDF (`source-draft-3-edit-pass.md`): no train is ever late before the last line. Ch 7 retitled **What the Mail Brought**: the February train comes at its hour, the mail-boat sits at Tuxedo till dusk and her mother's letter is not in the bag; ch 10's October train on time, the bag thinner, Nell aboard. Recess sentence ends at "because he was talking"; two explaining sentences cut (ch 2, ch 8). Anchors untouched: Will and the footprints, the dock disagreement, breakfast and the Drowned Cat at the station, the last line. Tag `fairway-draft-3.3`.

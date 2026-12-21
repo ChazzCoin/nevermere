@@ -75,7 +75,7 @@ Kept whole or nearly: ch 1 (two additions), ch 2, the winter of 1887-88, the aut
 | **Part Two: My Seventeenth Year: Friendship** | | | | |
 | 5 | The Tune | 23, evening | new/rework of 1.0 ch 4: the village landing, the hum, the cornet, the laugh he stays for; the rehearsals; the breakfasts; the swims; Panorama's boat; the dark-night boats; the storm; Tom | 4,800 |
 | 6 | What the Water Said | 24, morning | 1.0 ch 5 first half: three accounts, the workboat story half true, the family, the Red Bricks; close by the end of the year through time spent; "my friend" | 3,200 |
-| 7 | The Train Was Late | 24, evening | 1.0 ch 6 plus the gallery afternoons: what they have in common; the letter that answers nothing; the train late; the mother's sentences; the Limerock house | 2,600 |
+| 7 | What the Mail Brought (retitled Draft 3.3) | 24, evening | 1.0 ch 6 plus the gallery afternoons: what they have in common; the letter that answers nothing; the train late; the mother's sentences; the Limerock house | 2,600 |
 | **Part Three: My Eighteenth Year: Love** | | | | |
 | 8 | The Door | 25, morning | new: the man at the arch; the drowned man; the Board's finding; the season it costs; the grey launch at the landing after; "a girl from over the mountain"; a house built for someone not yet born | 4,000 |
 | 9 | The Stars | 25, evening | new/rework of 1.0 ch 5 second half: ordinary pleasures and a disagreement; things she knows better; the night of the stars; the one opening; the pretending; her name | 4,000 |
