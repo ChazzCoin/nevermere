@@ -34,5 +34,5 @@ plates (as with The Fairway). Series rule applied: camera distance = narrator di
 - **v1c the table**: Laurel's table under the sash window, the closed journal under his left hand, the pen in his right,
   frost on the panes, and across the water the wall with its one red window. The frame of the book itself.
   `visual/prompts/cover-book-4-v1c-the-table.md`.
-Renders: `visual/renders/covers/cover-book-4-v1{a,b,c}-*.png`. Lettering, when chosen: `tools/media/letter-cover.py`
+Renders: `visual/renders/covers/cover-book-4-v1{a,b,c}-*.png`. Draft 1.0 ships with **v1a, lettered** (`cover-book-4-v1a-lettered.png`, title in the mist band between the cities, `--y 0.40 --size 92`) as the lead's recommendation; Chazz's choice overrides. Lettering, as done: `tools/media/letter-cover.py`
 with "THE BOOK OF THE ETERNAL" / "NEVERMERE · BOOK FOUR", Didot, cream, as the Fairway's.

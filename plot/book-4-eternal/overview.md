@@ -48,7 +48,7 @@ With a voice that is philosophical." Voice file `voice/hark-voice.md`; measured 
 hark` and `tools/shapes.py`. Ch 1 written by the lead as the benchmark; ch 2-21 drafted in parallel to
 `drafting-brief.md` (the decisions of ruling 158, the walls, the cites) and measured to the same targets. Plates and
 gallery: `tools/pdf/assets-book4.py`; builder index 5 in `tools/pdf/build-book.py`. Covers: three concepts
-(`visual/covers/README.md` § Book 4). Tag `book4-draft-1.0`; row in `notes/versioning.md`.
+(`visual/covers/README.md` § Book 4). Tag `book4-draft-1.0` (2d1c1f5, 2026-12-20): 21 chapters, 59,573 words, 188 pages; row in `notes/versioning.md`. Cover v1a the two cities recommended and lettered; v1b and v1c stand as plates until Chazz chooses. Cite conflicts the drafters met: `notes/inconsistencies.md` § Book 4 Draft 1.0.
 
 Open for Chazz after 1.0: every line of ruling 158 (addressee, place of writing, the check point reconciled as a place,
 the twin city's years, the mechanism's depth, Hannah's nature, rule 7, the cover).
