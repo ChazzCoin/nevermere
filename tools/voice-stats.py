@@ -4,8 +4,8 @@
 With --targets, marks rows that miss the Book 2 target with '!'."""
 import sys,re,pathlib,statistics
 files=[a for a in sys.argv[1:] if not a.startswith('--')]; T='--targets' in sys.argv
-NARR='sophie' if '--narrator' in sys.argv and sys.argv[sys.argv.index('--narrator')+1]=='sophie' else 'lamar'
-files=[f for f in files if f!='sophie' and f!='lamar']
+NARR=sys.argv[sys.argv.index('--narrator')+1] if '--narrator' in sys.argv and sys.argv[sys.argv.index('--narrator')+1] in ('sophie','hannah') else 'lamar'
+files=[f for f in files if f not in ('sophie','lamar','hannah')]
 def narration(t):
     t=re.sub(r'<!--.*?-->','',t,flags=re.S); t=re.sub(r'^#.*$','',t,flags=re.M)
     return t
@@ -61,6 +61,25 @@ if NARR=='sophie':
     # Sophie targets differ on a few shared rows
     SOPH_T={'mean sentence':lambda v:14<=v<=18,'sentences 60+ words':lambda v:v<=5,'"I" openers %':lambda v:18<=v<=30,'", and" per 1k':lambda v:v<=32,'refusal (I will not / I am not going to)':lambda v:v<=2,'"I have told you"':lambda v:v<=1,'"I want that/you to" meta':lambda v:v==0,'smell as knowledge':lambda v:v==0,'durations (minutes/hours/seconds with a number)':lambda v:v<=2}
     R=[(n,f,SOPH_T.get(n,ok)) for n,f,ok in R]
+
+if NARR=='hannah':
+    # Hannah (voice/hannah-voice.md § Checkable rules): the long composed sentence, the stranger addressed, nothing of the other three.
+    HANNAH_ROWS=[
+     ('short sentences (<=6 words) per 1k',lambda t,S:round(1000*sum(len(s.split())<=6 for s in S)/max(1,len(t.split())),1),lambda v:v<=2),
+     ('reader "you"',lambda t,S:len(re.findall(r'\b[Yy]ou\b',t)),lambda v:2<=v<=4),
+     ('"dear reader" / "you who"',lambda t,S:len(re.findall(r'\bdear reader\b|\byou who\b',t,flags=re.I)),lambda v:v==0),
+     ('em dashes',lambda t,S:t.count('\u2014'),lambda v:v==0),
+     ('other narrators (sniff/column/Joel/the Thursday/clock/I knew/second time)',lambda t,S:len(re.findall(r"\b(sniff\w*|column|Joel|the (Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day|\d{1,2}:\d{2}|I knew|the second time of)\b",t)),lambda v:v==0),
+     ('withholding flourish (I cannot tell you / there are things / you will learn)',lambda t,S:len(re.findall(r"\bI cannot tell you\b|\bthere are things\b|\byou will (learn|see|understand)\b",t)),lambda v:v==0),
+     ('the train mentioned',lambda t,S:len(re.findall(r'\btrain\b',t)),lambda v:v==1),
+     ('"as if"',lambda t,S:len(re.findall(r'\bas if\b',t)),lambda v:v<=4),
+     ('summary sentences (paragraph-final general present) per 1k',lambda t,S:round(1000*sum(1 for para in re.split(r'\n\s*\n',t) for last in [sents(para)[-1:]] if last and re.search(r'\b(is|are|has|have|do|does)\b',last[0]) and not re.search(r'\b(I|he|she|we|they|you)\b',last[0]))/max(1,len(t.split())),1),lambda v:v<=1),
+     ('own feelings stated (I felt / I was afraid / I loved / I wanted)',lambda t,S:len(re.findall(r"\bI (felt|was afraid|loved|wanted|hated|was happy|was glad)\b",t)),lambda v:v<=2),
+    ]
+    keep=('words','mean sentence','sentences 60+ words','"I" openers %','three "I" sentences in a row','", and" per 1k','smell as knowledge','"I have told you"','refusal (I will not / I am not going to)')
+    R=[r for r in R if r[0] in keep]+HANNAH_ROWS
+    HAN_T={'mean sentence':lambda v:20<=v<=26,'sentences 60+ words':lambda v:v<=8,'"I" openers %':lambda v:v<=12,'", and" per 1k':None,'smell as knowledge':lambda v:v==0,'"I have told you"':lambda v:v==0,'refusal (I will not / I am not going to)':lambda v:v<=1}
+    R=[(n,f,HAN_T.get(n,ok)) for n,f,ok in R]
 hdr=['measure']+[pathlib.Path(f).stem[:14] for f in files]
 rows=[]
 for name,fn,ok in R:
