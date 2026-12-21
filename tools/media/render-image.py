@@ -6,7 +6,7 @@ src,out=pathlib.Path(sys.argv[1]),pathlib.Path(sys.argv[2]); size=sys.argv[3] if
 t=src.read_text(); m=re.search(r'## Main prompt.*?\n\n(.*?)\n\n## ',t,re.S) or re.search(r'## Main prompt.*?\n\n(.*)',t,re.S)
 prompt=re.sub(r'\s+',' ',m.group(1)).strip()
 req=out.with_suffix('.req.json'); req.write_text(json.dumps({"model":"gpt-image-2.6-sunburst","prompt":prompt,"size":size,"quality":"high","n":1}))
-r=subprocess.run(["curl","-s","https://api.openai.com/v1/images/generations","-H","Authorization: Bearer "+os.environ["OPENAI_API_KEY"],"-H","Content-Type: application/json","-d","@"+str(req)],capture_output=True,text=True,timeout=600)
+r=subprocess.run(["curl","-s","--http1.1","--retry","2","https://api.openai.com/v1/images/generations","-H","Authorization: Bearer "+os.environ["OPENAI_API_KEY"],"-H","Content-Type: application/json","-d","@"+str(req)],capture_output=True,text=True,timeout=600)
 try: j=json.loads(r.stdout)
 except json.JSONDecodeError: sys.exit(f"{out.name}: non-JSON response (curl rc {r.returncode}): {r.stdout[:200]!r} {r.stderr[:200]!r}")
 req.unlink()
