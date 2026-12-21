@@ -92,3 +92,5 @@ the next Book 1 build every scene header ("Scene 3", "Cold Open", "Coda") render
 drafters' "*End scene.*" markers are dropped; the day entries (Episode N, the date) are the only headings. The
 manuscript files keep their headers for the drafters.
 
+| fairway-draft-4.0 | 2026-12-21 | (tag) | **Draft 4: the house, the Reader's Path, Flat Rock only, Fairway knows.** Chazz's four points (`notes/briefs/2026-12-21-the-fairway-draft-4-brief.md`; rulings 160-162): the Limerock house is Hillside Manor before the dock, dead and old, described once (ch 6) and passed once (ch 11), never named; the Step as Fairway's reading shelf, trips up the Limerock in 1887, 1888 (twice) and 1889; on the last climb "This is the Reader's Path", bare; the whole story in Flat Rock, Laurel Park never written, other places names only; Fairway's knowledge as gesture, never stated. Plan `plot/the-fairway/draft-4-plan.md`, audit, applied notes A/B and seams under `notes/the-fairway-draft-4-*.md`. 38,900 words (from 39,252). Cover: the series-lettered v4b |
+
