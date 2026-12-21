@@ -64,4 +64,4 @@ This account has been written in the seven days since, at the Harrows' table and
 
 The sun is over the Park, and I can see it from here, across the whole of the water, with every window in it lit by the morning. The slope below the house showing green where the frost has not reached, and the post standing up out of the lake off the end of the grounds with a bird on it. The mail-boat's man has come up on to the planks and is looking at the woods with his hands in his pockets, as men stand who own the water they look at. Tom has got out of the launch, and the woman at the Tuxedo house has come to her door. Nobody has said anything, and nobody on the whole of that bright water behind me has looked up from their docks toward the woods, since nobody on the water has ever counted. I am counting, as I have counted every week for three years, with the book on my knee and the ink slow and the grass white to the edge of the trees.
 
-The train is late. It has never been late. 
+The train is late, and it's never been late.
