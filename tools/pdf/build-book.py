@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""build-book.py <1|2|3> <out.pdf>  — designed reader PDF of one Nevermere book (6x9in, Hoefler Text, cover, front matter)."""
+"""build-book.py <1|2|3|4> <out.pdf>  (4 = The Fairway, the spin-off)  — designed reader PDF of one Nevermere book (6x9in, Hoefler Text, cover, front matter)."""
 import sys,re,glob,pathlib,subprocess,datetime,html
 import os
 WT=pathlib.Path(os.environ.get('NEVERMERE_WT', pathlib.Path(__file__).resolve().parents[2])); F=pathlib.Path(os.environ.get('NEVERMERE_FILES','/Users/chazzromeo/rAI/galt-crews/finish-the-full-rough-a124/files'))
@@ -78,6 +78,7 @@ PLATES={
    21:[('flat-rock-the-fairway-01','The Fairway, where it ended and started.')]},
 }
 PLATES[3].pop(4)
+PLATES[4]={}
 _man=os.environ.get('NEVERMERE_MANIFEST'); GALLERY=[]; GALLERY_TITLE='The People and the Places'
 if _man:
     _ns={}; exec(pathlib.Path(_man).read_text(), _ns); PLATES[N]=_ns['PLATES']; GALLERY=_ns.get('GALLERY',[]); GALLERY_TITLE=_ns.get('GALLERY_TITLE',GALLERY_TITLE)
@@ -149,35 +150,41 @@ if N==1:
         chapters.append(cur); last=None
     chapters=[re.sub(r'<div class="text">\n\n(.*?)\n\n</div>',lambda m:'<div class="text">\n\n'+finish(m.group(1))+'\n\n</div>',c,flags=re.S) for c in chapters]
 else:
-    if N==2: title='The Book of Entropy'; book='Book Two'; sub='The confession of Lamar Artare, to Clay'; d='book-2-entropy'
-    else: title='The Book of Silence'; book='Book Three'; sub="Sophie Laswell's account, to Laurel"; d='book-3-silence'
+    if N==2: title='The Book of Entropy'; book='Book Two'; sub='The confession of Lamar Artare, to Clay'; d='book-2-entropy'; PARTS={1:('Movement One',''),8:('Movement Two',''),15:('Movement Three','')}
+    elif N==3: title='The Book of Silence'; book='Book Three'; sub="Sophie Laswell's account, to Laurel"; d='book-3-silence'; PARTS={1:('Movement One',''),8:('Movement Two',''),15:('Movement Three','')}
+    else: title='The Fairway'; book='A Nevermere story'; sub="Hannah's account, written at Flat Rock in 1889, for the shelf"; d='the-fairway'; PARTS={1:('Part One','Summer, 1886'),3:('Winter',''),4:('Part Two','Summer, 1887'),6:('Winter',''),7:('Part Three','Summer, 1888'),8:('Winter',''),9:('Part Four','Summer, 1889')}
     chapters=[]; toc=[]
     files=sorted(p for p in glob.glob(str(WT/'manuscript'/d/'*.md')) if not p.endswith('README.md'))
     for i,f in enumerate(files,1):
-        if i in (1,8,15):
-            m={1:'Movement One',8:'Movement Two',15:'Movement Three'}[i]; toc.append(('part',m,'')); chapters.append(f'<section class="part"><p class="partnum">{m}</p></section>\n')
+        if i in PARTS:
+            m,mt=PARTS[i]; toc.append(('part',m,mt)); chapters.append(f'<section class="part"><p class="partnum">{m}</p>'+(f'<h1>{html.escape(mt)}</h1>' if mt else '')+'</section>\n')
         t=clean(pathlib.Path(f).read_text()); h=re.search(r'^# (.+)$',t,re.M); ct=h.group(1).replace('*','') if h else pathlib.Path(f).stem[3:].replace('-',' ').title()
         toc.append(('ch',WORDS[i],ct))
         if i in PLATES[N]: chapters.append(plate_html(PLATES[N][i]))
         chapters.append(chapter(f'<p class="chnum">{WORDS[i]}</p><h2>{html.escape(ct)}</h2>',finish(body_md(t))))
-chapters.append(gallery_html(GALLERY))
+if GALLERY: chapters.append(gallery_html(GALLERY))
 def _version(n):
     v=os.environ.get('NEVERMERE_VERSION')
     if v: return v
-    r=subprocess.run(['git','-C',str(WT),'describe','--tags','--match',f'book{n}-draft-*'],capture_output=True,text=True).stdout.strip()
+    pre='fairway' if n==4 else f'book{n}'
+    r=subprocess.run(['git','-C',str(WT),'describe','--tags','--match',f'{pre}-draft-*'],capture_output=True,text=True).stdout.strip()
     if not r: return 'untagged'
-    m=re.match(rf'book{n}-draft-(\S+?)(?:-(\d+)-g[0-9a-f]+)?$',r)
+    m=re.match(rf'{pre}-draft-(\S+?)(?:-(\d+)-g[0-9a-f]+)?$',r)
     if not m: return r
     if not m.group(2): return f'Draft {m.group(1)}'
     mm=re.match(r'(\d+)\.(\d+)$',m.group(1)); nxt=f'{mm.group(1)}.{int(mm.group(2))+1}' if mm else m.group(1)+'+'
     return f'Draft {nxt} working ({m.group(2)} commits past {m.group(1)})'
 import datetime; version=_version(N); built=datetime.date.today().strftime('%B %Y')
+if N==4:
+    notice=f'<p>This is a working draft of <i>{html.escape(title)}</i>, a story of <i>Nevermere</i> set beside the three books. It is written in Flat Rock in September 1889, over seven days, by a girl the water takes for nineteen, and tells the three summers before. Open canon questions are kept in the project\'s notes and do not appear in this reading copy.</p><p>Set in Hoefler Text and Didot. Cover: the slope from across the water.</p>'
+else:
+    notice=f'<p>This is a working draft of <i>{html.escape(title)}</i>, {book.lower()} of <i>Nevermere</i>. The story runs from Sunday, December 1, to Sunday, December 22, 2002, in the canal city of Nevermere. Open canon questions are kept in the project\'s notes and do not appear in this reading copy.</p><p>Set in Hoefler Text and Didot. Cover: the register of the city, 1888.</p>'
 cover_src=pathlib.Path(os.environ.get('NEVERMERE_COVER', str(F/'covers'/f'book{N}.png'))); cover=(F/'covers'/f'book{N}-used.jpg'); subprocess.run(['sips','-s','format','jpeg','-s','formatOptions',os.environ.get('NEVERMERE_COVER_Q','82'),str(cover_src),'--out',str(cover)],capture_output=True)
 toc_html=''.join((f'<p class="tpart">{html.escape(a)}{(": "+html.escape(b)) if b else ""}</p>' if k=='part' else f'<p class="tch"><span>{html.escape(a)}</span> {html.escape(b)}</p>') for k,a,b in toc)
 front=f'''<section class="cover"><img src="{cover}"></section>
 <section class="half"><p class="series">Nevermere</p></section>
 {plate_html(PLATES[N].get(0,[]), front=True)}<section class="title"><p class="series">Nevermere</p><p class="booknum">{book}</p><h1>{html.escape(title)}</h1><p class="rule">❦</p><p class="sub">{html.escape(sub)}</p><p class="imprint">Official rough draft · {version} · {built}</p></section>
-<section class="notice"><p>This is a working draft of <i>{html.escape(title)}</i>, {book.lower()} of <i>Nevermere</i>. The story runs from Sunday, December 1, to Sunday, December 22, 2002, in the canal city of Nevermere. Open canon questions are kept in the project's notes and do not appear in this reading copy.</p><p>Set in Hoefler Text and Didot. Cover: the register of the city, 1888.</p></section>
+<section class="notice">{notice}</section>
 <section class="toc"><p class="chnum">Contents</p>{toc_html}</section>
 '''
 md=f'---\ntitle: "{title}"\n---\n\n'+front+'\n'+''.join(chapters)
