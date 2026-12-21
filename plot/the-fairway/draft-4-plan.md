@@ -140,10 +140,11 @@ discussed once or twice. Audit of every place in the text: `notes/the-fairway-ge
 - **Touch 2 (ch 7, from the school boat) is withdrawn.** The school moves to Flat Rock (below), so no school boat
   passes the house. Ch 7 keeps the mother's letter ("a house for a family") with nothing to look at; the phrase now
   echoes forward to nothing the reader has seen yet, which is better.
-- **The house is seen on the Step trips only, which are the Limerock trips.** The bible has the Limerock as the main
-  canal through the Park and Book 1 puts the Step at its north end with the Manor at its mouth (`world.md:289`,
-  p1/01:19, 100-126): a boat from Flat Rock goes in under the arch, passes the house first, and runs north up the
-  channel to the cut. Hannah describes the house **once**, on the first trip (ch 6, August 1887): grey stone older
+- **The house is seen on the Step trips only, which are the Limerock trips.** Ruling 160 (Chazz, 2026-12-21): the
+  Limerock is the oldest channel, running from Laurel Park through Flat Rock into Plantation Walk, each suburb using
+  its own reach; so Flat Rock's water is already the Limerock, and a Step trip is simply going up it, out of the
+  Flat Rock reach into the Park reach under the arch, past the house, north to the cut (`bible/world.md` § Canals;
+  p1/01:19, 100-126). Hannah describes the house **once**, on the first trip (ch 6, August 1887): grey stone older
   and darker than anything round it, a roofline of another century, shutters long shut, moss on the porch steps, a
   sapling in the cut where a dock might one day go, "a house for a family" with nobody on its porch; Fairway says it
   is the oldest house on the water and nobody's, and nothing more. She **mentions** it once more, on the last trip

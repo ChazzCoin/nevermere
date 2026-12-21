@@ -286,9 +286,18 @@ node is consistent with that.
 
 ## Canals and coves
 
-- **Limerock Channel** — the main canal through the heart of Laurel Park.
-  Beautiful, wealthy, lined with weeping willows that drape the water.
-  Clay's regular route home.
+- **Limerock Channel** — the oldest channel on the water, the first one
+  built. It runs from Laurel Park through Flat Rock into Plantation
+  Walk: the one canal that connects the three old suburbs, and each of
+  the three uses its own reach of it internally as its main water
+  (Chazz, 2026-12-21, ruling 160; internal canon, no story has to say
+  it). In Laurel Park it is the main canal through the heart of the
+  suburb, beautiful, wealthy, lined with weeping willows that drape the
+  water, and Clay's regular route home; Hillside Manor stands on it.
+  In Flat Rock the Harrows' reach and the Fairway's water are off it.
+  A boat from Flat Rock going "up the Limerock" into the Park passes
+  the Manor first and ends at the north end, where the Reader's Path
+  landing is (B1 p1/01; The Fairway Draft 4 plan).
 - **Panorama Cove** — Kennedy Votolato's home dock.
 - **South Cove** — Rachel Snyder's home dock. **Sophie's hilltop fortress
   sits at the edge of Laurel Park on the South Cove side**, hidden in
