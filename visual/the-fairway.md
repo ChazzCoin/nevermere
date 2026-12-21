@@ -62,3 +62,25 @@ Second direction the same day: "more entertainment going on. more show. more exc
 
 A fourth, not drawn: the post at dusk with a bird on it, two swimmers a length apart (Part Three, the grief and the
 love in one mark). Renders: `renders/portraits/fairway-*-01.png`, `renders/covers/cover-the-fairway-v2*.png`.
+
+## Plates and gallery (2026-12-20)
+
+Chazz: a set of images for the book like the other books', using nothing from any image of the 2002 timeline. Sixteen
+places rendered from the text (`prompts/fairway-place-*.md`, renders `renders/places/fairway-place-*.png`), plus the
+three unused cover concepts as plates (the ballroom, ch 3; the recess, ch 9; the platform, ch 11) and v1 the slope in
+the gallery. Manifest with captions in Hannah's voice: `tools/pdf/assets-fairway.py` (build with NEVERMERE_MANIFEST).
+
+| plate | chapter | source |
+|---|---|---|
+| the lake from the last cut; Tuxedo platform 1886 | 1 | 01:13, 01:19 |
+| the patio over English Rock | 2 | 02:63-65 |
+| the boathouse ballroom (cover v2a) | 3 | 03 |
+| the school and the rings; the workboat at dawn | 4 | 04:17, 04:35-41 |
+| the band at the chandler's landing; the post at dusk | 5 | 05:19, 05:55 |
+| the Red Bricks | 6 | 06:25 |
+| the dead water in January; the gallery at English Rock | 7 | 07:11, 07:17 |
+| the arch at night, no party | 8 | 08:11-27 |
+| the recess (cover v2b) | 9 | 09 |
+| the house lit in December | 10 | 10:35 |
+| the platform (cover v2c) | 11 | 11 |
+| gallery only: the Harrows' water-room, the slope by daylight, the grey launch, the Limerock house in snow, v1 the slope | | 01:37, 02:57, 05:51, 07:39 |
