@@ -56,10 +56,8 @@ think, which had done what I am good at and then had not.
 "Don't," I said.
 
 She looked back at the fire. She did not say *before what*. She
-did not say anything else for the rest of the forty minutes. I knew that a girl I had
-carried had said *read it* and I had said *don't* in my mother's
-front room, and that Rachel had heard me, and had not uncrossed her
-arms.
+did not say anything else for the rest of the forty minutes.
+Rachel had heard me. Her arms stayed crossed.
 
 ---
 

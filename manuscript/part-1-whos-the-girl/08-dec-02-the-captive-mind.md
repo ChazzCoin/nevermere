@@ -90,7 +90,7 @@ It is metal, all of it, floor to ceiling and wall to wall, so that the corridor 
 
 It was not cold. Everything else down there was cold, the stone, the whole mountain, and the lanterns were all the warmth in a quarter mile of it. I put my hand flat on the metal as the old woman had put her hands flat on the table, and it was the temperature of a hand.
 
-I leaned in and put my nose an inch off it, once, with five boys and five lanterns watching the President of the Machine smell a door. I do not care. You verify a thing before you name it, or you are only guessing with confidence. Iron. The way the Cup smells in December, the Step too: iron under cold air, almost of blood. Three places now. I put them side by side in my head and did not draw the line between them.
+I leaned in and put my nose an inch off it, once, with five boys and five lanterns watching the President of the Machine smell a door. I do not care. Iron. The way the Cup smells in December, the Step too: iron under cold air, almost of blood. Three places now. I put them side by side in my head and did not draw the line between them.
 
 ---
 

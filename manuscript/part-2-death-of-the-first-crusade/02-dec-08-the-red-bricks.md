@@ -319,39 +319,33 @@ is the only place you are.
 
 "You can talk now," she said.
 
-I had been silent for two miles. I had the whole of what she had
-said in my chest in her voice, and the thaw running off the pines
-onto both of us, and Flat Rock below with its lamps on, and Rule
-Number One in me somewhere, not adjourned, and here is what I did
-with the first word I had been allowed in two miles.
+I did not, and she waited, and then she asked it, in the plain
+voice, looking at the line where the red stopped.
+
+"Do you have anything. From anyone. Anything at all."
+
+I had half an inch of paper in a bag on a chair by my door, with
+her name on the tab, four days old, and a boy from the Board's
+*hours* on a shelf beside it, and the thaw running off the pines
+onto both of us, and the first word I had been allowed in two miles.
 
 I did not use it.
 
 I stood on the last brick and I looked at her and I did not tell
 her she was wrong. I did not defend Lamar. I did not say *you're
-grieving*. I did not say she was right either. I stood there like
-the wall and I gave Rachel Snyder, on the morning after her
-brother, exactly what the wall had given me in the hole.
+grieving*. I did not say she was right. I gave Rachel Snyder, on
+the morning after her brother, what the wall had given me in the
+hole.
 
 Nothing.
 
-She waited. She waited longer than I would have. Then she looked
-down at the line where the red stopped, and she said, in her own
+She waited longer than I would have. Then she said, in her own
 plain voice, the word I had said to her in her kitchen:
 
 "Okay."
 
 And she stepped off the last brick onto the granite, and went down
 to the water.
-
----
-
-I had walked them, finally, after seventeen years of watching other
-people go in at the hole and come back out changed. I had walked
-the Park's one confession from end to end with a girl laying hers
-down beside me, and when the custom turned to me at the end and
-said *now you*, I had nothing to confess. Not because I was clean.
-Because I had not opened the shelf.
 
 ---
 
@@ -370,9 +364,6 @@ made on the first of the month with Pete behind her, and Page
 Pinker on the last piling lifted two fingers, and I lifted two.
 
 Then I went home.
-
-The Bricks, then. I have given them to you against the fourth
-rule, and I would do it again.
 
 ---
 

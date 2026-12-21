@@ -164,8 +164,7 @@ she had closed for me.
 
 The ring stayed on the mirror.
 
-The whole of the first of December: the jump, the dock, the
-channel, the room. The sun is up now on the day I am writing from,
+The sun is up now on the day I am writing from,
 too — a year on, and a different sun over a colder water.
 
 Goodnight, Joel. I mean it the way she meant it. Wait until you're

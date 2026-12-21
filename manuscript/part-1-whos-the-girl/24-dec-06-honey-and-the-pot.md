@@ -104,8 +104,7 @@ I was happy. I had a
 folder in a bag on a chair at home that I had not opened and a
 wall of chalk on a hill I could not read and a boy at the end of my
 dock I had not gone back to, and I had a cup of honey and fire in
-my hand on a rock in the lake with every friend I had, and I was
-happy, and I was a fucking fool.
+my hand on a rock in the lake with every friend I had, and I was happy.
 
 ---
 

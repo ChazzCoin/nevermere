@@ -279,8 +279,7 @@ Kennedy's father in a dark shop and a man in a chair saying *she was
 ours*, I sat on the edge of my bed and took the bag onto my knees and
 put my thumb under the band and this time it came off.
 
-Here is what I knew that I had not known on the fourth, and it is
-the whole of why I could. The folder had come to me from the fifth
+Here is what I knew that I had not known on the fourth. The folder had come to me from the fifth
 man in what I built, the one who asked through Huron not to be
 met, the one whose name a boy from the Board had said on my boat on
 the second with no face to put to it. On Friday, in the old man's
@@ -324,10 +323,7 @@ Vance had said as much on my boat on the second. *The Board has
 never been able to find the before.* I had put it on a shelf, and on
 the fourth my own people put it in my hand and I put it in a bag, and
 on the fifteenth I read it off a half sheet in the hand of a man five
-thousand years old, as it turned out. I did not burn it. I
-thought about it a long time, and left it whole, because Rule Number One
-does not permit a man to burn the part of the study he does not
-like. The band went back around the folder and the folder went back
+thousand years old, as it turned out. I did not burn it. The band went back around the folder and the folder went back
 in the bag. Not this week.
 
 She had tied up under my spillway in a boat registered in June in a

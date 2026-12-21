@@ -103,8 +103,7 @@ two fingers on his shoulder and kept whatever the four words were,
 which for Rachel Snyder is a gift. It was hers. A girl
 who had come up my water to hunt sat at a table at seven in the
 morning on the second of December and did her job, and the Park walked
-through it on the twenty-first and it was beautiful, and I did not
-look up, and that is the once and I have turned around.
+through it on the twenty-first and it was beautiful, and I did not look up.
 
 ---
 
@@ -241,8 +240,7 @@ asking.
 
 "Now," I said.
 
-Not *tomorrow*. Not *tonight*. Not hers. Mine. I had had the fact
-since the morning and the mile to carry it, and the inch closed on
+Not *tomorrow*. Not *tonight*. Not hers. Mine. The inch closed on
 that word, and I watched her hear that it was mine and not hers, and
 she said nothing at all, the most I have ever seen her say.
 

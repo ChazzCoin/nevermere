@@ -140,9 +140,7 @@ was here first. They came and sat down next to it."
 
 "Which face."
 
-"You're allowed," she said, before I could say it. "It's a wall." She could read
-me with the reading I give a wall, and faster, and I never once minded it.
-She took the hand back. "When you come here without me, sit on this
+"You're allowed," she said, before I could say it. "It's a wall." She took the hand back. "When you come here without me, sit on this
 side. The wall's warmer."
 
 I laughed. I thought she meant *when you skip school alone*, which

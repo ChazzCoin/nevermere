@@ -26,9 +26,7 @@ It was beautiful. The boy in the boat thought it and I am not making
 him take it back. A canal of grey water a mile long with lanterns going
 up on both sides of it in a cold that made your teeth hurt, and a
 thousand people who had buried three that morning putting up lights
-for a party. Three weeks I have been trying to say what this water
-is, and that is the sentence: *they buried three and hung
-the lanterns*.
+for a party. They buried three and hung the lanterns.
 
 Rachel said it from the stern, to nobody. "They light them tonight.
 All of them. To find the dead ones." She meant the lanterns. She
@@ -87,7 +85,7 @@ and did not walk up my own bank to my own house, because there was a
 man in my mother's front room carrying her chairs out under a sheet
 and I had said on Thursday that I was going to burn every one of
 them, and he was doing it for me, and I could not watch a
-stranger do what I had promised myself, and I did not want
+stranger do what I had promised myself, and did not want
 to stop him either. I stood on my dock with my back to my house. I
 have not been in the front room since the nineteenth. I said I never
 would again and I have kept it, and I am not proud of how it was
@@ -212,7 +210,7 @@ nothing on it for the rest of us to carry.
 
 "Ron's dead. Somebody went into his room. I was in Fake's."
 
-That is Matt's. The two of us who were standing on English Lane
+Matt's, that one. The two of us who were standing on English Lane
 with our hands at our sides when the sound went into the stone, and
 on the twentieth one of us had been down a corridor from it with a
 door shut, and had come up a canal to tell the other one, and that

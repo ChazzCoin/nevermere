@@ -223,6 +223,15 @@ and he said "Sir," and he did not go, and I realized he was waiting
 to see what I did with it, because fifteen-year-olds carry things
 down canals in the dark and they want to know what it was for.
 
+What it was for, if the band came off at that bench, was plain
+enough. By the morning bell every rep on the water would have it
+that the president had been handed a folder on his girl at the
+Captive Mind and had read it where he stood, and the Machine would
+do what the Machine does with a name it has been given: look at it
+from seven suburbs at once until the person under it cannot
+breathe. The Board had one name it should not have. My own
+people were not getting a second one with hers on the tab.
+
 I did not open it.
 
 The rubber band was doubled. My thumb went under
@@ -266,16 +275,6 @@ hours and the reason.
 I carried it. Half an inch of paper behind my chemistry book, flat,
 with a grey rubber band on, in a bag I opened six times a day for
 other things.
-
-I have had eleven months to find a word for the man who does that
-and all I have found is the one Rule Number One does not
-let me use, so I will use the other one. I was *fucking afraid*,
-Joel. Not of what was in it. Of the morning after I knew what was
-in it, whatever it was, and had to go downstairs to a kitchen and
-eat eggs.
-
-She had told me on Sunday to wait until I was ready. I was not
-ready. I knew it with my thumb under the band. So I waited.
 
 ---
 

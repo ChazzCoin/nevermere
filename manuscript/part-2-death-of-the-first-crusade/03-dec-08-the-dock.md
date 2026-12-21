@@ -234,9 +234,7 @@ I did not read her. I had been handed, that morning, by a girl I
 have known since the seventh grade, two miles of reasons to look at
 the woman beside me, and I sat with her against my side at my own
 fire and looked at the fire. I drank the chicory. I let her be warm
-against my arm and made nothing of any of it. If you
-want to know what a man looks like who is choosing, and does not
-know he is choosing, you are looking at him. He is drinking coffee.
+against my arm and made nothing of any of it.
 
 ---
 

@@ -73,6 +73,17 @@ Matt did not look at her.
 She took the hair out of her mouth. "Huron's boy says he hasn't gone
 yet. He always goes at four."
 
+Rachel came past the canal side on her circuit and did not look at
+either of us.
+
+"It's an inboard," Kennedy said. "Rachel had the engine. She's heard
+it go up toward the Cove at four on Sundays since the fall, and she
+didn't know whose, and I did." The hair went back in. "She told me
+Thursday."
+
+Thursday. A wardrobe, a letter, her fingers folding mine over a
+page. She had had the engine then.
+
 A quarter past one by my watch.
 
 "We'll be there," I said.

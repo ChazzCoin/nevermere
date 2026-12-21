@@ -210,11 +210,6 @@ and low and even, and she watched it the whole way until the dark
 took it, and she said, quiet, to nobody, "Water," before Pete
 could.
 
-A girl hitting a golf ball off her boyfriend's dock in his father's
-stance, and calling the water before anyone else could, her call
-on everything, a half second ahead of the rest of us, so that
-you never once caught Mar guessing. I loved that about her.
-
 Then Pete, who goes last so he can say *we're still here*, who hit
 his the same as he does everything, with no weight on the front and
 the smile on the back, and said, when the splash did not come,
@@ -239,9 +234,6 @@ sentence Pete has said to me more than any other sentence
 since we were thirteen, and I said, "Yeah," the sentence I
 have said back. He nodded at the coals. He was satisfied with the
 fire.
-
-I want that on the page. Pete Mart, on the sixth of December,
-satisfied with the fire.
 
 The other thing was Rachel. She had come round the bench on her
 fourth or fifth lap and stopped, which she does not do, in front

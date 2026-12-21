@@ -231,8 +231,7 @@ feel lied to. I felt *held*. As I had on Rabbit Island with the
 light climbing her. She had known on Saturday night that she was
 leaving, and she had given me Monday anyway, all of it, nine places,
 and I sat there and was grateful to her for it, with Rachel Snyder
-standing behind me whose brother had died the night this was
-written, and I knew what I was feeling was wrong, and I felt it.
+standing behind me whose brother had died the night this was written.
 
 ---
 
@@ -267,8 +266,7 @@ I put the letter in my shirt, against the ring.
 It is where it has been every day since. The picture: a boy
 at a writing table in a room with a girl's name on the door, with a
 ring on his chest from his dead parents and a letter on top of it
-from the girl who watched him put the ring on, and both of them warm, and both of them from hands I had never once
-asked a second question of.
+from the girl who watched him put the ring on, and both of them warm.
 
 Then I put the lamp back.
 

@@ -106,7 +106,7 @@ The Machine carried her. Six boys from the table, because somebody
 had to, and I had been asked that morning, by Evan, carefully, and I
 had said no.
 
-I am not going to defend that. I stood in the front where nobody
+I stood in the front where nobody
 else was standing and let six boys I command carry the girl I had
 loved for three years to a hole in the ground, and I did not help.
 

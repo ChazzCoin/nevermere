@@ -34,9 +34,7 @@ night Page told her I had not come back, and I stood in that room on
 the seventeenth with the bucket by the door and the pale streaks
 drying down the black and had the smell of it. Slate. A thing
 being put away. I had that page. And on the twentieth I sat under
-the same black wall in lamplight and called it chalk because I
-wanted there to be something left on it I had not read, so that I
-could be the one who chose not to.
+the same black wall in lamplight and called it chalk because I wanted there to be something left on it I had not read.
 
 I read it on the twenty-first, in the grey that comes in under a
 door in the rock, lying still so as not to wake her. A black wall
@@ -266,17 +264,10 @@ I got up. Not to the boat. To the rail, with my back to her, and I
 stood there with the sun on the lake and the knife gone off it and
 the fact she had handed me in both hands, saying nothing for a time
 I did not count. Three years and a half. The back of
-every room. I had trusted her silence more than anything
-on this water, and that night on the rail I laid Lamar Artare at the
-door of it, unjustly, with nothing else to hand, and it had also
-kept me alive when nothing else would have, and both
-of those were true on the rail at once and neither one cancelled the
-other. I did not forgive her there. I did not leave. I sat back down,
+every room. I did not forgive her there. I did not leave. I sat back down,
 not as close, and she saw the inch and did not close it.
 
-I let it stand. I said what I have to say about Lamar Artare with
-the voice I had on the twentieth, and I am not using it on the
-twenty-first. On the twenty-first I had been told that the girl who
+On the twenty-first I had been told that the girl who
 slept against my chest for three years had come up my water to hunt
 the small girl beside me and had found the boy in the bed instead,
 and had not known it, and it did not make me angry. I had been angry
@@ -357,8 +348,7 @@ I did.
 
 ---
 
-I did not ask the things I did not ask. They are here so that the
-shape of what is missing is.
+What I did not ask.
 
 What ended. She shook her head once, small. "Nobody who knows says
 it. It's the one rule all of us keep. You'll keep it too." I have.

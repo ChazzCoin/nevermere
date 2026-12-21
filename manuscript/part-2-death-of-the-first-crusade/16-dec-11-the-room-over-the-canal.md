@@ -81,9 +81,7 @@ drive. And I understood, with my coat on, that every one of them was
 a place she had taken *me*. I did not know one place of hers that
 she had not shown me first. Three years. I did not know where she
 slept when she was not in my house. I did not know what water she
-came down at three in the morning when Rachel heard her engine. I
-had never asked, because she had never needed me to, and I had
-called that love, and I had been proud of it.
+came down at three in the morning when Rachel heard her engine. I had never asked, because she had never needed me to.
 
 I did not have a where.
 
@@ -172,12 +170,7 @@ mountain saying* murdered.
 
 I had it in a column. For the first time. Her, in a column, with the
 other things, in the hand I use for everything else. And I lay there
-and looked at it with my eyes shut and I hated it. I felt like a boy
-fresh from doing to the one person on the water he had never
-counted what he does to everyone, and had found that he was
-good at it, and had found that he could not stop once he had
-started, and had found that the column did not say anything he did
-not already have, it only put it in a row.
+and looked at it with my eyes shut and I hated it.
 
 I put the Pinker's sentence at the bottom of the row.
 
@@ -223,8 +216,6 @@ sentence, set down. A hand on my wrist that was not hers. Sleep.
 
 Thursday has the dead in it. All of them, in a row, in the
 Park's fashion.
-
-I am going to go and look at what the column says in daylight.
 
 Goodnight, Joel.
 

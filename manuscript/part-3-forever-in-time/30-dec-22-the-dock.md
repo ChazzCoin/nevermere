@@ -99,8 +99,7 @@ And me.
 
 Nine on the dock, none in the house, nobody on the bank, nobody at
 the mouth of my water with her hand in her coat. The emptiest it had
-ever been and the fullest, and I had both numbers, and for the first
-time on these pages I did not do anything with them.
+ever been and the fullest, and I had both numbers.
 
 ---
 

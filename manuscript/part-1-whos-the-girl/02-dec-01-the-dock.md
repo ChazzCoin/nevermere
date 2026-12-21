@@ -244,8 +244,6 @@ straight to the fire, and the first thing he did
 was put both his hands over the flames. He did not say hello. He
 did not look at Rachel. He warmed his fingers.
 
-I should have known then.
-
 He looked up across the fire. He found me. Only me.
 
 He said:
