@@ -88,3 +88,9 @@ Whole sentences or clauses removed, verbatim, with a two-word reason.
 | 04 The Water Dies | 2951 | 2786 | -5.6% |
 
 Chapters 2 and 4 are already tight (ch 4's workboat and ch 2's dock speech are protected and carry most of their length); ch 1 is held back by the benchmark and the protected arrival.
+
+## Restored in 4.5 (Chazz, 2026-12-21)
+
+- ch 1 the lamps sentence ("...it would be strange if they were lit"): the fact she is telling herself; pays off at the station.
+- ch 1 the parasol over the trombone: the one cut he felt; the city as somewhere people spend a Sunday.
+

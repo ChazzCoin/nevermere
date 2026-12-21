@@ -102,3 +102,5 @@ manuscript files keep their headers for the drafters.
 
 | fairway-draft-4.4 | 2026-12-21 | (tag) | **The tightening pass.** Chazz: "tighten up little sentences that dont add any value, every sentence needs to move the story further." Three editors, one test per sentence (a fact used later, a turn, a gesture that works, a line of his, a beat of rhythm; else cut), set pieces protected, every cut logged verbatim with a reason (`notes/the-fairway-draft-4-4-log-{A,B,C}.md`); the lead restored two cuts (ch 5 "very nearly enough", ch 9 "A word is for the things..."). 38,582 to 36,098 words (-6.4%) |
 
+| fairway-draft-4.5 | 2026-12-21 | (tag) | Chazz's read of 4.4: two cuts restored (ch 1 the dark-lamps excuse, "it would be strange if they were lit"; ch 1 the parasol over the trombone) and one typo fixed (ch 9 "dusk,."). His pick for a fresh reader; no further cuts before that read. |
+
