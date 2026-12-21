@@ -1,4 +1,4 @@
-# The Fairway, Draft 4: the Limerock house and the Reader's Path (plan, 2026-12-21)
+# The Fairway, Draft 4: the Limerock house, the Reader's Path, and the story kept in Flat Rock (plan, 2026-12-21, revised for point 3)
 
 Chazz's brief, verbatim: `notes/briefs/2026-12-21-the-fairway-draft-4-brief.md`. Draft 3.6 is the locked text
 (`fairway-draft-3.6`). This plan names every passage that changes, what goes, what comes, and the seams. Nothing is
@@ -123,3 +123,71 @@ Out about 600, in about 740. Net about +140 on 39,252.
   Hannah carries it to Book 1 as her own naming (p1/01:27 stands as written: Clay believes it was hers).
 - The landing at the foot of the cut: a ring in the rock (B1's four granite steps are left unconfirmed; p1/01:105
   carries a CANON? on them already).
+
+## Revision for point 3 (Chazz, later the same day): the story stays in Flat Rock
+
+Brief (verbatim in `notes/briefs/2026-12-21-the-fairway-draft-4-brief.md` § Point 3): the whole story in Flat Rock,
+an exclusive wealthy lake town; other places mentioned, never visited or described; Laurel Park entered seldom, by the
+Limerock channel, for a specific thing to do or pick up, and only then the house seen; the house never named,
+discussed once or twice. Audit of every place in the text: `notes/the-fairway-geography-audit.md`.
+
+### What this changes in the touches above
+
+- **Touch 1 (ch 1, the first afternoon) is withdrawn.** The arrival launch passes the Limerock mouth and does not go
+  in; the house is not seen on day one. Ch 1:33's Plantation Walk shore (120 words of lawns and chairs) becomes one
+  mention; the girl in the yellow dress with her feet in the lake and the woman holding her shoes move to a Flat Rock
+  dock, since they are the book's first image of the water's ease and should not be lost.
+- **Touch 2 (ch 7, from the school boat) is withdrawn.** The school moves to Flat Rock (below), so no school boat
+  passes the house. Ch 7 keeps the mother's letter ("a house for a family") with nothing to look at; the phrase now
+  echoes forward to nothing the reader has seen yet, which is better.
+- **The house is seen on the Step trips only, which are the Limerock trips.** The bible has the Limerock as the main
+  canal through the Park and Book 1 puts the Step at its north end with the Manor at its mouth (`world.md:289`,
+  p1/01:19, 100-126): a boat from Flat Rock goes in under the arch, passes the house first, and runs north up the
+  channel to the cut. Hannah describes the house **once**, on the first trip (ch 6, August 1887): grey stone older
+  and darker than anything round it, a roofline of another century, shutters long shut, moss on the porch steps, a
+  sapling in the cut where a dock might one day go, "a house for a family" with nobody on its porch; Fairway says it
+  is the oldest house on the water and nobody's, and nothing more. She **mentions** it once more, on the last trip
+  (ch 11, July 1889): the shutters as they had been, in one clause, as they go by. The second-summer trips (ch 9)
+  pass it without a word. The dam engineer's drawn dock (ch 11) stays as a mention, not a sighting. The name is
+  never said.
+- **The water of the Park is not given.** Going up the channel she passes the Village cove and the school water in
+  one clause and says, once, in her way, that she will not give the Park, since it is not her water. The Step and
+  the cut are the only Park places described, and they are described as rock, trees and the lake below, not as the
+  Park.
+
+### The moves the audit found (scenes and descriptions now outside Flat Rock)
+
+| ch:line | now | becomes |
+|---|---|---|
+| 1:19-21, 11:7, 11:49-65 | the Tuxedo platform, arrival and the last train | **kept as the book's two exceptions**: the train is its frame (r148, "the train is late"); 1:19 trimmed from about 300 to about 120 words, 11:49 loses "roofs now, and a street" |
+| 1:65-75 | the wood off English Lane, "Laurel Park shore" | "the Lane", a Flat Rock path (the text already says a bare "the Lane" seven times); the shore is "the far end of the Lane shore" |
+| 2:57, 2:67 | "the stone fronts of Laurel Park"; English Rock village and coffee house described | "the far shore"; the cliff and the sound of boats, nothing more |
+| 4:17-19 | the school "on the Laurel Park shore", "the Park's wall"; the school boat | the school at the edge of Flat Rock Village; the wall cut; "the village boat" |
+| 4:11, 5:7, 7:27 | the Park's fronts and smoke seen from the dock | "the far shore"; 10:49 keeps its one line |
+| 6:29 | the Red Bricks "between Laurel Park and Flat Rock, from the back of English Rock" | told from the Fairway end: the brick path going up from the top of the grounds into the woods; no Park end named |
+| 7:15-17 | the gallery at English Rock (winter afternoons) | the gallery over the Village landing; "the Village had decided" |
+| 8:11 | the Park's chairs along Plantation Walk | Flat Rock's chairs along our whole reach |
+| 11:15, 11:27 | the Board's house by the school | "the Board's house across the water", lights in its high windows: a mention |
+| 1:15 | her unnamed home water | kept: not a Nevermere place, and it is the book's one wall against Melancholia |
+
+The five full "Laurel Park" in her narration (1:67, 2:57, 2:67, 4:17, 6:29) all go with the rows above. The bare "the
+Park" stays where it is a direction or a people ("the Park side", "the Park mothers", "the Park band": about 50 of
+64); the views of it from the dock go. The errands (4:19, 7:23, 9:61) are one-line mentions and stay; 9:61's "in the
+Park" becomes "my errand" with no place.
+
+### Decisions (my recommendation on each; Chazz's word overrides)
+
+1. The Tuxedo platform stays, twice, as the frame.
+2. No invented errand on arrival day; the first sight of the house is the first Step trip.
+3. The school moves to Flat Rock Village's edge (CANON?: Book 1's school on the Park shore is 2002's; Flat Rock had
+   its own in 1886).
+4. "The Lane" is a Flat Rock path, bare, distinct from Book 1's English Lane in the Park (CANON?).
+5. The Board's house is mentioned across the water and never placed.
+6. "Never say the name" is read as Hillside Manor; "Laurel Park" is also never said in full, and "the Park" survives
+   only as a direction or a people.
+
+### Size
+
+The point-3 moves are net negative (about 400 words of Park description out). With the touches: about 1,000 out,
+about 700 in, net about −300 on 39,252.
+
