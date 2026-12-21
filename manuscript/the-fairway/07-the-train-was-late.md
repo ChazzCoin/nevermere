@@ -2,7 +2,7 @@
 
 # The Train Was Late
 
-*The twenty-fifth of September, morning.*
+*The twenty-fourth of September, evening.*
 
 Frost on the dock this morning, the first, a grey bloom on the planks that my shoe went through to the wet wood, and gone by the time the sun was over the Park. Amos was right, then, and will say so at dinner. The house across the water had its chimneys going at last, two of them, the kitchen and one other. I watched the smoke go up straight into the still air and decided that Sir Page has the maids airing the rooms against the damp, as he does at this season, so that his master shall not come home to a cold house. The lake had nobody on it at all, and one of the lanterns was left behind in the big oak at the top of the slope, missed by the gardeners, and it hung there unlit with the light coming through its glass, and I could see it from our dock, and I looked at it for longer than it deserved.
 

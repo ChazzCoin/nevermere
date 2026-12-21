@@ -2,7 +2,7 @@
 
 # What the Water Said
 
-*The twenty-fourth of September.*
+*The twenty-fourth of September, morning.*
 
 The cook has gone to her sister's at Zirconia, Tom says, as she does when the house has nobody to cook for, and that accounts for the kitchen chimney, which has not smoked for three days. The house stands as a house stands with its people away: shut, swept, waiting. My coffee I had on the dock at the hour, and a barge of my uncle's went out toward the new shores with its stone under canvas, and the men on it did not sing, as they do in summer, and the lake took the wake and flattened it. There is a chill in the mornings now that is not yet cold. It is the week when the water decides.
 
