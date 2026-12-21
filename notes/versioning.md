@@ -76,4 +76,5 @@ Tag after the last commit of the revision, before the build, so the imprint is e
 | fairway-draft-3.3 | 2026-12-20 | 0c6a8ae | **Chazz's edit pass on 3.0.** No train late before the last line: ch 7 retitled What the Mail Brought (train on time, mail-boat late, her letter missing); October train on time, the bag thinner; recess sentence ends at "because he was talking"; two explaining sentences cut. Lettered v4b cover |
 | fairway-draft-3.4 | 2026-12-20 | 0041717 | **Cover title raised into the grey streak of the water and rippled** (Chazz); text as 3.3 |
 | fairway-draft-3.5 | 2026-12-20 | 8403204 | **Cover lettering straight, in the grey streak mid-water** (Chazz: not a fan of the wavy); text as 3.3 |
+| fairway-draft-3.6 | 2026-12-20 | a4c00f9 | **Plates and gallery.** Sixteen places rendered from the text plus the three unused covers as plates; People (12) and Places (16) gallery, captions in Hannah's voice; nothing from the 2002 timeline (Chazz). 130 pages, 3.3 MB. Text as 3.3 |
 
