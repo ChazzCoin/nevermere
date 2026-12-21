@@ -19,7 +19,7 @@ Alternates kept: `book2-v3a-the-suite-window.png`, `book2-v3c-the-letter.png` (B
 ## The Fairway (spin-off), 2026-12-20
 Hannah's distance is a mile of water for the whole of Part One, so the cover is the slope seen from the Harrows' dock. v1 (the slope, near-monochrome) carried Drafts 1.0-3.0; **v4b "the slope with rockets"** (Chazz, ruling 157) carries 3.1 on: the party at Gatsby scale, the house lit on every floor with people on the roof, a lit balloon, rockets, and the series' first colour, in the paper lanterns. Rule drawn from it: Nevermere stays near-monochrome and colour is an event. Other concepts kept in `visual/prompts/cover-the-fairway-v2*-v4*.md`.
 
-Lettering (2026-12-20, Chazz: "put the text for the title and everything on the water"): set after the render with `tools/media/letter-cover.py <in> <out> "THE FAIRWAY" "A NEVERMERE STORY" --y 0.675 --size 108`, Didot Bold caps in the series cream with a letter-spaced Didot subline, raised into the grey streak across the middle of the water between the reflections, set straight. A rippled version was tried at Chazz's asking and dropped the same day ("not a fan of the wavy"); the tool keeps --wave for the record. The series' earlier covers carry model-drawn lettering; this tool is the repeatable way from here. File: `visual/renders/covers/cover-the-fairway-v4b-lettered.png`.
+Lettering (2026-12-20, Chazz: "put the text for the title and everything on the water"): set after the render with `tools/media/letter-cover.py <in> <out> "THE FAIRWAY" "A NEVERMERE STORY" --y 0.675 --size 108` (re-set 2026-12-21 to the series measure, title kept at the same height on the water: `--y 0.6875 --size 76 --squeeze 0.75 --fit 0.89 --subgap 1.30 --subtrack 0.29`), Didot Bold caps in the series cream with a letter-spaced Didot subline, raised into the grey streak across the middle of the water between the reflections, set straight. A rippled version was tried at Chazz's asking and dropped the same day ("not a fan of the wavy"); the tool keeps --wave for the record. The series' earlier covers carry model-drawn lettering; this tool is the repeatable way from here. File: `visual/renders/covers/cover-the-fairway-v4b-lettered.png`.
 
 ## Book 4, The Book of the Eternal (2026-12-20)
 
@@ -34,5 +34,16 @@ plates (as with The Fairway). Series rule applied: camera distance = narrator di
 - **v1c the table**: Laurel's table under the sash window, the closed journal under his left hand, the pen in his right,
   frost on the panes, and across the water the wall with its one red window. The frame of the book itself.
   `visual/prompts/cover-book-4-v1c-the-table.md`.
-Renders: `visual/renders/covers/cover-book-4-v1{a,b,c}-*.png`. Draft 1.0 ships with **v1a, lettered** (`cover-book-4-v1a-lettered.png`, title in the mist band between the cities, `--y 0.40 --size 92`) as the lead's recommendation; Chazz's choice overrides. Lettering, as done: `tools/media/letter-cover.py`
+Renders: `visual/renders/covers/cover-book-4-v1{a,b,c}-*.png`. Draft 1.0 ships with **v1a, lettered** (`cover-book-4-v1a-lettered.png`, title moved 2026-12-21 from the mist band to the top, at the measure of Books 1-3: `--y 0.016 --size 76 --squeeze 0.75 --fit 0.89 --subgap 1.30 --subtrack 0.29`) as the lead's recommendation; Chazz's choice overrides. Lettering, as done: `tools/media/letter-cover.py`
 with "THE BOOK OF THE ETERNAL" / "NEVERMERE · BOOK FOUR", Didot, cream, as the Fairway's.
+
+## Uniform lettering (2026-12-21)
+
+Chazz: the Book 4 lettering must match Books 1-3; The Fairway gets the same text style with its title kept where it was.
+Measured on the three model-lettered covers (1024x1536): title caps 54-60 px tall with the cap top at 0.026-0.034 H,
+running 0.875-0.888 W; subline caps 14-15 px, 0.52-0.62 W wide, about 30 px below the title. Didot at that cap height
+runs 18% wider than the face the model drew, so the tool now takes `--squeeze` (0.75), and the subline is sized from
+`--size` rather than the fitted title so it stays one size on every cover. Series setting, from here:
+`--size 76 --squeeze 0.75 --fit 0.89 --subgap 1.30 --subtrack 0.29`, with `--y 0.016` for a top title. Corpus copies:
+`Official/Covers/Nevermere-cover-book-4-the-book-of-the-eternal.png`, `Official/Covers/Nevermere-cover-the-fairway.png`.
+

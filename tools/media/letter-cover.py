@@ -1,13 +1,21 @@
 """letter-cover.py <in.png> <out.png> <TITLE> <SUBLINE> [--y 0.76] [--size 118] [--wave 0] [--period 260] [--subwave 0.4]
+                [--squeeze 1.0] [--fit 0.86] [--subgap 1.08] [--subtrack 0.11]
 Sets the series lettering (Didot Bold caps, cream, letter-spaced Didot subline) on a rendered cover.
 --y is the top of the title as a fraction of height. --wave A ripples the lettering as if it lay on water: columns shift
 vertically by up to A px on two mixed sines of period P, rendered at 3x and downsampled so the edges stay smooth;
-the subline gets --subwave of the title's amplitude."""
+the subline gets --subwave of the title's amplitude.
+--squeeze narrows the glyphs horizontally (0.75 matches the condensed face the model drew on Books 1-3); --fit is the
+widest the title may run as a fraction of W; --subgap is the subline's offset below the title top in title sizes;
+--subtrack is the subline's letter-spacing as a fraction of the title size. Series setting from 2026-12-21 (measured
+on Books 1-3: caps about 0.037 W tall, cap top at 0.029 H, subline caps 0.010 W, about 0.55 W wide):
+  --y 0.016 --size 76 --squeeze 0.75 --fit 0.89 --subgap 1.30 --subtrack 0.29
+(the subline is sized from --size, not from the fitted title size, so it stays uniform across titles of any length)"""
 import sys, math
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 a=sys.argv[1:]; src,out,title,sub=a[0],a[1],a[2],a[3]
 def opt(k,d): return type(d)(a[a.index(k)+1]) if k in a else d
 y=opt('--y',0.76); size=opt('--size',118); wave=opt('--wave',0.0); period=opt('--period',260.0); subwave=opt('--subwave',0.4)
+squeeze=opt('--squeeze',1.0); fit=opt('--fit',0.86); subgap=opt('--subgap',1.08); subtrack=opt('--subtrack',0.11)
 K=3
 im=Image.open(src).convert('RGBA'); W,H=im.size; w,h=W*K,H*K
 cream=(242,230,208,255)
@@ -33,12 +41,14 @@ def ripple(L,amp,per):
         row=o.crop((0,r,ww,r+1)); o2.paste(row,(int(round(dx)),r),row)
     return o2
 def text_layer(text,f,track,top,fill):
-    L=Image.new('RGBA',(w,h),(0,0,0,0)); d=ImageDraw.Draw(L); tw=width(d,text,f,track); spaced(d,((w-tw)/2,top),text,f,fill,track); return L
+    ww=int(round(w/squeeze)); L=Image.new('RGBA',(ww,h),(0,0,0,0)); d=ImageDraw.Draw(L); tw=width(d,text,f,track)
+    spaced(d,((ww-tw)/2,top),text,f,fill,track)
+    return L if ww==w else L.resize((w,h),Image.LANCZOS)
 sz=size*K; ft=font(sz); tr=sz*0.10
 dd=ImageDraw.Draw(Image.new('RGBA',(1,1)))
-while width(dd,title,ft,tr)>w*0.86: sz-=2*K; ft=font(sz); tr=sz*0.10
-fs=font(int(sz*0.27),False); trs=sz*0.11
-ty=h*y; sy=ty+sz*1.08
+while width(dd,title,ft,tr)*squeeze>w*fit: sz-=2*K; ft=font(sz); tr=sz*0.10
+fs=font(int(size*K*0.27),False); trs=size*K*subtrack
+ty=h*y; sy=ty+size*K*subgap
 layers=[]
 for text,f,track,top,amp in [(title,ft,tr,ty,wave*K),(sub,fs,trs,sy,wave*K*subwave)]:
     halo=text_layer(text,f,track,top,(0,0,0,255)).filter(ImageFilter.GaussianBlur(sz*0.12)); halo.putalpha(halo.getchannel('A').point(lambda v:int(v*0.55)))
