@@ -18,21 +18,11 @@ Here is Friday.
 
 ---
 
-Rachel came at seven, as she said she would, in her father's coat,
-and put the kettle on in my kitchen without asking, and said, "Well?"
+Rachel came at seven, as she said she would, in her father's coat, and put the kettle on in my kitchen without asking, and said, "Well?"
 
 "I'm going to ask the Pinkers where Mr. Panorama is."
 
-She did not laugh. Any other week of our lives Rachel Snyder would
-have laughed at me for saying that sentence in a kitchen, and on
-Friday she poured the water and said, "Page's on the dock," and that
-was all.
-
-Page was on the dock. I went down in my coat, which had come back up
-the Limerock at first light in Neko's boat, folded, with nothing said,
-with the letter under it against the ring and I said to the one Pinker
-girl, who had slept on my boards three nights and had not once been
-asked to:
+She did not laugh. She poured the water and said, "Page's on the dock." I went down in my coat, which had come back up the Limerock at first light in Neko's boat, folded, with nothing said, and I said to the one Pinker girl, who had slept on my boards three nights and had not once been asked to:
 
 "I want to see Mr. Panorama. Tell Juztin."
 
@@ -42,78 +32,27 @@ Page gave me her look for a way in.
 
 ---
 
-Juztin came at nine in the launch with no light, alone, and did not
-tie up. He held the launch against my dock with one hand and said,
-"Bring your own boat. You'll want it after," and I left what
-after was unasked, and I got into the Fon Brun, and Rachel got in beside me
-without being asked, and Juztin looked at her and did not say no,
-and we went.
+Juztin came at nine in the launch with no light, alone, and did not tie up. He held the launch against my dock with one hand and said, "Bring your own boat. You'll want it after," and I got into the Fon Brun, and Rachel got in beside me without being asked, and Juztin looked at her and did not say no, and we went.
 
-Up the Limerock. Left at the mouth, north along the inside of the
-wall, with the thaw gone off it now and the stone dry and grey, and
-Juztin ahead with no wake to speak of, and I knew where we were going
-inside a minute and did not believe it.
+Up the Limerock, left at the mouth, north along the inside of the wall, with the stone dry and grey now, and I knew where we were going inside a minute and did not believe it.
 
-Panorama Cove.
-
-Kennedy lives on it. Matt's boat has waited at her dock a hundred
-nights. It is a long cove on the north side of the Park with a dozen
-docks along the near shore and the far shore nothing, pine to the
-water, and at the head of it, where the cove narrows and turns and
-you cannot see from any dock, there is a place nobody goes, and the
-reason nobody goes is the same reason nobody lifts the card off the
-Board's table. It has always been like that. You do not go to the
-head of Panorama Cove. Nobody tells you not to.
-
-We passed the Votolato dock. Kennedy was on it, with her arm, with a
-Pinkerton at the foot of it and her father's boat in the slip, and
-she saw the Fon Brun go by behind a Pinker launch toward the head of
-the cove and her hair came out of her mouth and she did not wave. She
-was on my dock by three. She had seen where we went.
+Panorama Cove. Kennedy lives on it. It is a long cove on the north side of the Park with a dozen docks along the near shore and the far shore nothing, pine to the water, and at the head of it, where the cove narrows and turns and you cannot see from any dock, there is a place nobody goes, for the same reason nobody lifts the card off the Board's table. You do not go to the head of Panorama Cove. Nobody tells you not to.
 
 ---
 
-The house.
-
-Once, and badly, as I do the things I cannot do.
-
-Stone. Not our stone; older, darker, the grey-black of the Step and
-the Cup, set without mortar that I could see, two storeys with a roof
-of slate gone green, standing back from the water at the head of the
-cove in the pine with a dock in front of it that was not a dock the
-way mine is a dock. One stone slab. A ring in it. The same ring as the
-one under the leaning pine below her window, iron, worn smooth. I had
-seen two of them now and I knew whose hand had set them before I had
-tied to it, and I tied to it.
+The house: stone, not our stone; older, darker, the grey-black of the Step and the Cup, set without mortar that I could see, two storeys with a roof of slate gone green, standing back from the water in the pine. The dock in front of it was one stone slab with a ring in it, the same iron ring as the one under the leaning pine below her window, worn smooth. I had seen two of them now and I knew whose hand had set them before I had tied to it, and I tied to it.
 
 <!-- CANON? Mr. Panorama's house: dark unmortared stone, a slate roof, a slab dock with an iron ring like the dam's and the pine landing's. No file describes it. Smallest rendering in the world's medium. -->
 
 They were on the slab.
 
-All of them. I had thought *the Pinkers* for seventeen years and I
-had meant a family as you mean a weather, and here was the
-weather standing on a stone in a row: Juztin, and three men I knew
-by shape and had never had a name for, who I am going to call by the
-names Page gave me afterward, Willason and Roytoy and Tinanthony,
-and Page herself, who had come up behind us in a boat I had not
-heard. Five Pinkers on a stone, with their coats open, not looking
-at us. Looking at the house.
+All of them. I had thought *the Pinkers* for seventeen years and meant a family as you mean a weather, and here was the weather standing on a stone in a row: Juztin, and three men I knew by shape, who I am going to call by the names Page gave me afterward, Willason and Roytoy and Tinanthony, and Page herself, who had come up behind us in a boat I had not heard. Five Pinkers on a stone, with their coats open, looking at the house.
 
 And in the door of the house, an old man.
 
 ---
 
-Old with the stone's age. Not frail. Tall once, and at some point
-decided to be less so. White hair cut short. A face
-that had been in weather for a very long time and had stopped
-remarking on it. Grey clothes, good, plain, of no year. Hands folded.
-He stood in his door, still as the Pinkers on his slab, as if the
-morning had been arranged and he was waiting for it to arrive, and
-when I came up the stone from the ring he did not come forward to
-meet me, and he did not need to.
-
-He gave me the look the old woman at Mondamin had given the
-water.
+Old with the stone's age. Not frail. Tall once, and at some point decided to be less so. White hair cut short. A face that had been in weather for a very long time and had stopped remarking on it. Grey clothes, good, plain, of no year. Hands folded. When I came up the stone from the ring he did not come forward to meet me, and he did not need to.
 
 "Clay Brun," he said.
 
@@ -131,16 +70,7 @@ He said it.
 
 I am not going to write it here, Joel.
 
-I have broken my own rule on every other page of this book and I am
-keeping it on this one. It is my parents'. My mother taught it to me
-in the kitchen when I was seven, as you teach a child what to
-say to a stranger at the door, and my father made me say it back to
-him on the dock until I had it, and they never once told me what it
-was for, and on Friday morning an old man in a door at the head of
-Panorama Cove said the first half of it to me in my mother's words,
-and I said the second half back in my father's, and I am not putting
-either half on this page. It is the one thing of theirs I have that
-nobody else has read. You will forgive me one.
+It is my parents'. My mother taught it to me in the kitchen when I was seven, as you teach a child what to say to a stranger at the door, and my father made me say it back to him on the dock until I had it, and they never once told me what it was for, and on Friday morning an old man in a door at the head of Panorama Cove said the first half of it to me in my mother's words, and I said the second half back in my father's, and I am not putting either half on this page. It is what I have of theirs that nobody else has read. You will forgive me one.
 
 I answered him.
 
@@ -154,8 +84,7 @@ door did not laugh, and did not smile, and said, over it:
 
 "They knew. They have known since before you were born. They wanted
 to see what you would do." He looked at me. "You did what your father
-did. You said it as if you meant it and you did not know what it
-meant. Come inside."
+did. You said it meaning every word and not knowing what it meant. Come inside."
 
 ---
 
@@ -168,11 +97,9 @@ crossed and the Pinkers did not come in.
 
 "You came to ask me about a sheet of paper," he said.
 
-I had not told anyone about the sheet. Not Rachel. Not Kennedy. I had
-written on the back of it at about four in the afternoon in a room
-behind a wall, and put it back on its shelf, and shut the wall, and
-the one box I had carried out was on my father's drafting table where
-I had left it.
+I had not told anyone about the sheet. Not Rachel. Not Kennedy.
+
+
 
 "How do you know about the sheet."
 
@@ -191,11 +118,7 @@ a man who is troubled by a thing looks after it. He looked after you."
 
 "Yes."
 
-I had put them side by side on a stool at eleven o'clock the night
-before and had not drawn the line, and the line drew itself in a
-room full of books before I had my coat off. I did not feel clever. I
-felt a stair that was not where my foot thought it
-was.
+I had put them side by side on a stool at eleven o'clock the night before and had not drawn the line, and the line drew itself before I had my coat off. I did not feel clever. I felt a stair that was not where my foot thought it was.
 
 "There's a name," I said. "In a legend. Pete tells it at fires."
 
@@ -206,7 +129,7 @@ was.
 The old man looked at me a long moment, and for the first time
 something moved in the face that had stopped remarking on weather,
 and it was not a smile, and on Friday I had no word for it,
-and I think now that it was a man hearing a boy say a word the boy's
+and it was, I now believe, a man hearing a boy say a word the boy's
 father had never once said to his face.
 
 "They do," he said. "We can have a beer sometime about why."
@@ -234,17 +157,9 @@ yet. You are going to find out this afternoon."
 
 <!-- CANON? Hark's words naming Sophie: the beat-out gives "tells him who the girl is. Sophie. Protect her at all costs." The rest of the speech is the drafter's; it stops short of Sophie's origin (ruling 2). -->
 
-I stood in his room.
+I had drawn a box around two words in a two-foot room and left the inside empty. Here is the inside of the box: a girl in a grey sweater who passed me a thing on a porch without looking and said *ask me something else*, and I did.
 
-I had had the name since Saturday, and the shape since a porch on a
-Thursday, and I had drawn a box around two words in a two-foot room
-and left the inside empty. Here is the inside of the box: a girl in a
-grey sweater who passed me a thing on a porch without looking and
-said *ask me something else*, and I did.
-
-I did not say anything for a while. He let me.
-
-Then I said all I had: "She didn't tell me."
+I did not say anything for a while. He let me. Then I said all I had: "She didn't tell me."
 
 "No," said the old man. "She will. Not today."
 
@@ -255,15 +170,9 @@ and *ask me something else*.
 
 "Call her," he said.
 
-I had my phone in my coat. I had had it in my coat all week and had
-not once thought of calling a girl on a hill with it, because you did
-not call Sophie; Sophie cancelled you by text and you climbed.
+I had my phone in my coat. I had not once thought of calling a girl on a hill with it, because you did not call Sophie; Sophie cancelled you by text and you climbed.
 
-I called her.
-
-I stood in a room full of books at the head of Panorama Cove with five
-Pinkers on the stone outside and Rachel in the door and an old man
-watching me with his hands folded, and I listened to it ring.
+I called her, in a room full of books with five Pinkers on the stone outside and Rachel in the door and an old man watching me with his hands folded, and I listened to it ring.
 
 It rang.
 

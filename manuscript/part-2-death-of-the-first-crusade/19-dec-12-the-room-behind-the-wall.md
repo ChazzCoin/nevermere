@@ -1,289 +1,102 @@
 # Episode 12 — *Day of Mourning / Kennedy Comes to Clay*
 
-## Scene 3 — The Room Behind the Wall
+<!-- Draft 4 (2026-12-21): receives the train coming in at Tuxedo, the noon reading of the names, Fisher's "not ours" and Rachel's "Go through your parents' things" from 18-dec-12-the-day-of-mourning.md (folded). -->
+
+## Scene 2 — The Room Behind the Wall
+
+---
+
+Page Pinker was on my dock when we came down, where she had been all night, with her back to the house and the Limerock in front of her, and she said the first thing anybody said to me on Thursday that was not in a dead girl's hand.
+
+"The train came in."
+
+I stopped on the boards.
+
+"Three this morning. Tuxedo. In the dark." She did not turn round. "Forty men, or sixty. Nobody counted. They came off the platform and onto the Board's launches and they were on the water before the Park was up. There's one at the foot of every dock on the Limerock that has a Board family on it. They don't check anything. They stand there."
+
+I looked down the Limerock. In the grey, at the foot of the Snyder dock across the water, a man in a long coat who was not Park and was not a Pinker, standing with a post's stillness. *They'll bring the train in. Tuxedo, in the dark, so nobody counts the men.* What I had thought was finished on Saturday night went on without me and put the train in, and I stood there and watched it do it.
+
+At noon the Board read the names at the school dock, and every boat in the Park was to be on the water in front of it, with lights, in daylight. Three hundred boats, Rachel said, tied off each other three and four deep across the whole width of the school water, every running light on the lake lit at noon, and I understood with the Fon Brun's light burning uselessly in the sun that this was what the Board was for, after all: not to find anyone, not to stop anything, but to tell a frightened town what to do with its hands. Eve Laswell read the names. Thomas McWaters. Margaret Smith. Whitney Taylor. Stephen Wittle. And *Samuel Lovato*, which I had heard once, the night before, across an oak table, *and Sam Lovato*, like we'd know, and nobody had known. A man had lived on this water my whole life and died on it the day before and I could not have told you what he looked like. A name read aloud over my head that I had not known belonged to anyone until it belonged to a dead man. I am leaving a space here the size of a man for whoever does.
+
+She did not read Arcadia. The Board did not read a name twice. She did not read the four from November.
+
+Fisher, the Board's president since six that morning, said, when she had folded the paper: "There are men on the water now who are not ours and who answer to no one here, and they will stay until it is finished, and it will be finished. Go home before dark. Stay there." A week to the day before, across a mahogany table, Wittle had told me those men were *ours*. I heard the change. I did not know then what had gone out of the Board's hands between the two sentences. Fisher had sat an hour with Fake that morning; I had not gone either day.
+
+Rachel said, in the bow, not turning, on the way home: "I'm going home tonight. I'm going to sit in my kitchen and read the letter again in my head, and then I'm going to come back tomorrow, and we're going to find out who *them* is. That's what I've got, Clay. Pete's gone and my brother's gone and I've got *them*."
+
+I put her off at the Snyder dock, where the man in the coat looked at the Fon Brun and at her and at me and did not check anything.
+
+"Go through your parents' things," she said from the dock, with her arms crossed. "She said you'd find things. She wasn't a girl saying a thing about that either."
 
 ---
 
 I had not been in my father's office since the ninth of May.
 
-A boy counting rooms had
-a room in his own house he would not count. It is at the back of the
-ground floor on the lake side, through the door under the stairs,
-and I had walked past that door four times a day for seven months
-as I routed my eyes around the ring, and I had not opened it,
-and nobody had asked me to.
+A boy counting rooms had a room in his own house he would not count. It is at the back of the ground floor on the lake side, through the door under the stairs, and I had walked past that door four times a day for seven months and not opened it, and nobody had asked me to.
 
 The letter asked me to. *You will find things in this house.*
 
-I stood in the hall at two with the house holding its breath and put
-my hand on the door under the stairs, and it was harder than the door
-under Flat Rock. That one had opened for me. This one I had to open.
+I stood in the hall at two with the house holding its breath and put my hand on the door under the stairs, and it was harder than the door under Flat Rock. That one had opened for me. This one I had to open.
 
 ---
 
-The office.
+My father's drafting table under the lake window, tilted, with a sheet still on it under the clips. His stool. The wall of flat drawers where the house's drawings live, every plan he ever drew of this house and the dock and the balcony and the boathouse, in his capitals, because the drawings of the house were his diary. My mother's desk against the inside wall, smaller, with the drawer she kept the Board's envelopes in. Paper, the good heavy paper he drew on, and the oil he used on the drawer runners so they would not speak.
 
-My father's drafting table under the lake window, tilted, with a
-sheet still on it under the clips. His stool. The wall of flat
-drawers where the house's drawings live, every plan he ever drew of
-this house and the dock and the balcony and the boathouse, in his
-capitals, because the drawings of the house were his diary.
-My mother's desk against the inside wall, smaller, with the drawer
-she kept the Board's envelopes in. Two chairs. The smell.
+The sheet on the drafting table was the house: the ground floor, in plan, in his hand, the drawing from the restoring, which I had seen a hundred times as a boy and never once read. I read it standing at his table with my coat on, and it took me four minutes to see it. The inside wall. The one my mother's desk stood against. On the drawing it was two feet thick.
 
-Paper, the good heavy paper he drew on. The oil he used on the drawer
-runners so they would not speak. And under it, seven months on, with
-the door shut the whole time, *them*. I did not put anything to my
-nose. I did not need to. The room had been holding it for me.
+Nothing in this house is two feet thick but the outside stone. An inside wall is a hand's width of lath and plaster. Here was the one wall I had never leaned on drawn at two feet, on a sheet he had left under the clips on the ninth of May.
 
-The sheet on the drafting table was the house.
+I moved my mother's desk. It came away from the wall on its own feet and behind it the wall was plaster, painted the green she used for the trim, and I put my hands flat on it and pushed. Nothing. I stopped pushing and did what he would have done, and looked.
 
-The ground floor, in plan, in his hand, the drawing from the
-restoring, which I had seen a hundred times as a boy and never once
-read. I read it on Thursday, standing at his table with my coat on,
-and it took me four minutes to see it.
+The green trim ran along the floor and up the corners as it does in every room, and at the corner nearest the drafting table the trim did not meet. A gap the width of a pencil. I had sat in this room a thousand hours as a boy and never seen it, and I put my finger in the gap and there was a catch in it, a small iron thing, and I pulled it, a pin on a dam, and a door the width of my shoulders that had been a wall swung in on runners he had oiled so they would not speak.
 
-The inside wall. The one my mother's desk stood against. The one
-between the office and the hall.
-
-On the drawing it was two feet thick.
-
-Nothing in this house is two feet thick but the outside stone. An
-inside wall is a hand's width of lath and plaster; I put my fist
-through one when I was nine. Here was the one wall I had never leaned
-on drawn at two feet, on a sheet he had left under the clips on the
-ninth of May.
+I had lived seventeen years in a house with a room in it and never once pushed on a wall. That is the fucking investigator I am, Joel. Weigh what I found against who found it.
 
 ---
 
-I moved my mother's desk.
+The room was narrow, the width of the wall it lived in, two feet less a hand, and as long as the office, lit when I found the switch by one bulb my father had wired himself, and lined on both long sides, floor to ceiling, with shelves full of files. I read them in order, because I promised a girl on a page I would.
 
-It was not heavy. It had never been heavy; she moved it to sweep. It
-came away from the wall on its own feet and behind it the wall was
-plaster, painted the green she used for the trim, and I put my hands
-flat on it, the old woman's hands on the table, the hands I
-had not put on the door, and I pushed.
+Boxes first. Grey, the kind the Board uses, labelled in his capitals along the spine. AURTHUR. CANOVA. FISHER. LASWELL. LEE. MART. SMITH. SNYDER. STONE. TAYLOR. VOTOLATO. WITTLE. ZANATY. Every family on the dock, at the oak, at the mahogany table. In alphabetical order, so I knew it was his and not hers, because she filed by what mattered and he filed by the letter.
 
-Nothing.
+I took down SNYDER. My parents had kept a file on Rachel's family since before Rachel was born. Deeds. Boats. Who married whom and when. Arcadia's birth, with a date, in my mother's hand. Rachel's sleepwalking, in my mother's hand, with a year beside it and the word *kitchen*. I am putting the file back, and I am not telling you what my parents' file says about Rachel's family, because Rachel has not read it and it is not mine to give you before it is hers.
 
-The boys at the door on the second had pushed too, and I had told
-them *somebody made it to be opened*, and I heard myself say it in my
-head in the voice I do not trust, and I stopped pushing and did what
-he would have done, which is look.
+I took down TAYLOR. Whitney's was different. Every other box I opened that afternoon was years deep, the paper going yellow at the back. Whitney Taylor's family had its box like the others, and then Whitney's own folder inside it, and Whitney's folder had one sheet in it, with her name at the top in my father's capitals and no date and nothing under the name. One sheet, for one girl, with nothing on it, in a room where every other person on this water had a page. My father had started a page on Whitney Taylor and had written nothing on it, and I put it back exactly where it was and stood in a two-foot room and could not breathe for a while.
 
-The trim. The green trim ran along the floor and up the corners and
-along the top of the wall as it does in every room, and at the
-corner nearest the drafting table the trim did not meet. A gap. The
-width of a pencil. I had sat in this room a thousand hours as a boy
-and the trim in the corner did not meet and I had never seen it, and
-I put my finger in the gap and there was a catch in it, a small
-iron thing, and I pulled it, a pin on a dam, and
-a door the width of my shoulders that had been a wall swung in on
-runners he had oiled so they would not speak.
+I did not take down VOTOLATO. I looked at the box, with Kennedy's hair in her mouth on the school water in my head, and I did not take it down.
 
-I had lived seventeen years in a house with a room in it and never
-once pushed on a wall. That is the kind of fucking investigator I
-am, Joel. Weigh what I found against who found it.
+There was no ARTARE. I went along the spines twice with my finger. A, and then AURTHUR, and then CANOVA. Three years in this house with her name on a door upstairs and no box in the room where he kept everyone. I knew where it was. It was in a manila folder with a grey rubber band around it in the back pocket of a school bag behind a chemistry book on the floor of my bedroom, where it had been since the fourth of December, unopened. A boy of fifteen had put it in my hand at the Captive Mind, with the name on the tab in a hand I know and have never seen attached to a wrist. The one name this house should have had on a shelf in alphabetical order, it did not have, and the copy I knew of had come to me from somebody else's hand. I did not go upstairs and get it.
 
----
-
-The room.
-
-Narrow. The width of the wall it lived in: two feet
-less a hand, and as long as the office, and lit when I found the
-switch by one bulb my father had wired himself, and lined on both
-long sides, floor to ceiling, with shelves, and the shelves were
-full, and what they were full of was files.
-
-The files in the order I read them, because I promised a girl on a
-page I would.
-
-Boxes first. Grey, the kind the Board uses, labelled in his
-capitals along the spine. AURTHUR. CANOVA. FISHER. LASWELL. LEE.
-MART. SMITH. SNYDER. STONE. TAYLOR. VOTOLATO. WITTLE. ZANATY. Every
-family on the dock. Every family at the oak. Every family at the
-mahogany table. In alphabetical order, which is how I knew it was
-his and not hers, because she filed by what mattered and he filed by
-the letter.
-
-I took down SNYDER.
-
-The shape of it: my parents had kept a file on
-Rachel's family since before Rachel was born. Deeds. Boats. Who
-married whom and when. Arcadia's birth, with a date, in my mother's
-hand. Rachel's sleepwalking, in my mother's hand, with a year beside
-it and the word *kitchen*. The year the parents — and I am stopping
-there, and I am putting the file back, and I am not telling you what
-my parents' file says about Rachel's, because Rachel has not read it
-and it is not mine to give you before it is hers.
-
-I took down TAYLOR.
-
-Whitney's was different. Every other box I opened that afternoon was
-years deep, the paper going yellow at the back. Whitney Taylor's
-family had its box like the others, deeds and boats and a marriage,
-and then Whitney's own folder inside it, and Whitney's folder had
-one sheet in it, and the sheet had her name at the top in my
-father's capitals and no date and nothing under the name.
-
-One sheet, for
-one girl, with nothing on it, in a room where every other person on
-this water had a page.
-
-I did not understand it on Thursday. I do not understand it tonight.
-My father had started a page on Whitney Taylor and had written
-nothing on it, and I put it back exactly where it was and shut the
-box and stood in a two-foot room and could not breathe for a while.
-
----
-
-I did not take down VOTOLATO. I looked at the box, with Kennedy's
-hair in her mouth on the school water in my head, and I did not take
-it down.
-
-There was no ARTARE.
-
-I looked. I went along the spines twice with my finger. A, and then
-AURTHUR, and then the box after it was CANOVA. No ARTARE on the shelf
-in my father's capitals. Three years in this house with her name on
-a door upstairs and no box in the room where he kept everyone.
-
-I knew where it was. It was in a manila folder with a grey rubber
-band around it in the back pocket of his school bag behind a
-chemistry book on the floor of my bedroom over the canal, where it
-had been since the fourth of December, unopened, because I had not
-been able to. It had not come out of this room. A boy of fifteen had
-put it in my hand at the Captive Mind, with the name on the tab in a
-hand I know and have never seen attached to a wrist, and I had put
-it in the bag myself, behind the chemistry book, and buckled it. I
-stood in his room and understood that the one name this house should
-have had on a shelf in alphabetical order, it did not have, and that
-the copy I knew of had come to me from somebody else's hand.
-
-I did not go upstairs and get it. No ARTARE, beside the east room.
-
----
-
-The far end. Not boxes. Ledgers, tall, bound in the green cloth the
-Board uses, twenty of them, and I opened one, and it was the lake.
-
-I mean that exactly. Every dock in Nevermere, by suburb, by canal,
-with the house and the family and the boats and the year the dock
-was built and the year the boat was bought, in two hands, his and
-hers, going back further than either of them had been alive, so that
-the first pages were in hands I did not know, copied, and the last
-pages were in hers, and the last entry in the last ledger was a boat
-bought in Flat Rock in the first week of May.
-
-My parents had the lake in a room. Every boat on it. Every family.
-They had been keeping it as the Machine keeps the tunnels, a
-little further each year, because somebody before them had, and
-nobody had written down why. It went under *why this house*.
+The far end was ledgers, tall, bound in the green cloth the Board uses, twenty of them, and I opened one, and it was the lake. Every dock in Nevermere, by suburb, by canal, with the house and the family and the boats and the year the dock was built and the year the boat was bought, in two hands, his and hers, going back further than either of them had been alive, and the last entry in the last ledger was a boat bought in Flat Rock in the first week of May. My parents had the lake in a room, a little further each year, because somebody before them had, and nobody had written down why. It went under *why this house*.
 
 ---
 
 Two things more.
 
-A box on the top shelf, alone, not alphabetical, not labelled with a
-family. One word on the spine in his capitals.
+A box on the top shelf, alone, not alphabetical, not labelled with a family. One word on the spine in his capitals.
 
 ROYAL.
 
-What that word was to me before Thursday: a joke. *The royals of the
-Park*, a thing people said about the Bruns, the first house in Laurel
-Park, *the royal family*, with the laugh left in, and my father had
-let them say it and never once said it himself, and I had thought that
-was modesty.
+Before Thursday it was a joke, *the royals of the Park*, a thing people said about the Bruns, and my father had let them say it and never once said it himself, and I had thought that was modesty.
 
-I took the box down. Inside it, no family. Papers in a hand I did not
-know, old, and a sheet on top in my mother's hand, newer, with a list
-of names on it that I knew and names that I did not, and a line at
-the top of the sheet above the names that I am going to give you as
-it was written, because I have it by heart.
+Inside the box, no family. Papers in a hand I did not know, old, and a sheet on top in my mother's hand, newer, with a list of names on it that I knew and names that I did not, and a line at the top above the names that I am going to give you as it was written, because I have it by heart.
 
-*Sworn to the girl. Until she is grown or until it is finished,
-whichever is first.*
+*Sworn to the girl. Until she is grown or until it is finished, whichever is first.*
 
-I stood there with it.
+An organization. Not a family. A word on a box in my father's hand that meant an oath, and the oath was to a girl, on this water, who was not grown.
 
-An organization. Not a family. Not a joke on a dock. A word on a box
-in my father's hand that meant a thing people were *sworn* to, and
-the thing they were sworn to was a girl, on this water, who was not
-grown.
+I did not write a name under *the girl*. I had a name. I had had it since Saturday night, when a drunk said it on a walk and I caught it as a shape, and the name came up in me as the voice comes, early, and I left it unwritten. I am not writing it down here either. Not because I do not have it. Because I do not know what kind of page this is, and until I do, she is a girl I have known for four years who lets the rest of us talk, and I am going to keep her that. I have drawn a box around those two words, *the girl*, and left the inside of it empty.
 
-I did not write a name under *the girl*. I had a name. I had had it
-since Saturday night, when a drunk said it on a walk and I caught it
-as a shape, and I had asked a second question about a girl on a
-porch on a Thursday and had got the form of an answer and not the
-answer, and I stood in a two-foot room with a box that said ROYAL in
-my dead father's hand and the sentence *sworn to the girl* in my dead
-mother's, and the name came up in me as the voice comes, early,
-and I left it unwritten. I am not writing it down here either.
-Not because I do not have it. Because I do not know what kind of
-page this is, and until I do, she is a girl I have known for four
-years who lets the rest of us talk, and I am going to keep her that.
-I have drawn a box around those two words, *the girl*, and left the
-inside of it empty.
+The last thing was loose, on the shelf beside the ROYAL box, not in anything. One sheet. A man.
 
----
-
-The last thing.
-
-Loose, on the shelf beside the ROYAL box, not in anything. One sheet.
-A man.
-
-No name. A description, in my father's hand, of a man seen on the
-water, and then a list, down the page, of every place my father had
-looked for him and found nothing. No deed. No boat. No dock. No birth
-in any register the Board keeps. No school. No marriage. No death.
-Seen, by my father, three times, at a distance, and by my mother
-once, and a note beside her once in her hand, the only time in that
-room she wrote a thing *about* a thing and not just the thing: *he
-knew I had seen him, and he let me.*
-
-Dead-ends, the whole length of the sheet, in his capitals, each one with
-a date, going back years. A man my father had looked for for years
-and could not find on paper, on a lake where my father had every boat
-on paper.
-
-What I thought, in the voice, which I did not trust, and wrote down
-anyway that afternoon on the back of his sheet, which I should not
-have done.
+No name. A description, in my father's hand, of a man seen on the water, and then a list, down the page, of every place my father had looked for him and found nothing. No deed. No boat. No dock. No birth in any register the Board keeps. No school. No marriage. No death. Seen, by my father, three times, at a distance, and by my mother once, and a note beside her once in her hand, the only time in that room she wrote about a fact and not just the fact: *he knew I had seen him, and he let me.*
 
 I thought: *Hark.*
 
-Pete's legend at my fire on the first, of the man who built this water and
-could not leave it; a stranger on a deck saying the name to the water
-four times; and my father's sheet about a man who did not exist on
-paper and let himself be seen. I put the legend and the sheet side by
-side, and that was the first thing. The second thing I thought, and wrote,
-and believed on the twelfth and for some days after, was that a man
-who does not exist on paper and has been on this water longer than the
-records is the man that *them* answers to. That he was the one. That
-what Ron was with and what Lamar wrote of had a man at the
-top of it, and that my father had been looking for the man, and had
-not found him, and was dead.
-
-I am leaving it as I wrote it. The man on the sheet went
-under *Hark*, where I had put nothing since the second.
+Pete's legend at my fire on the first, of the man who built this water and could not leave it; a stranger on a deck saying the name to the water four times; and my father's sheet about someone who did not exist on paper and let himself be seen. I believed on the twelfth and for some days after that whoever does not exist on paper and has been on this water longer than the records is the one *them* answers to. That what Ron was with and what Lamar wrote of had a man at the top of it, and that my father had been looking for the man, and had not found him, and was dead. I am leaving it as I wrote it. The man on the sheet went under *Hark*, where I had put nothing since the second.
 
 ---
 
-I put the sheet back where it was. I did not put the ROYAL box back.
-I carried it out and set it on the drafting table under the lamp,
-and I went back in and turned off his bulb and swung his wall shut
-on his oiled runners, and moved my mother's desk back against it,
-and the room was a room again with a two-foot wall in it that the
-drawing had told me about for seventeen years.
-
-I sat on his stool.
-
-What I had at four o'clock on the twelfth, in one place. A letter in
-my shirt with a day on it. A column with the day at the top. A lake in
-twenty ledgers. A family of boxes with one box missing and a folder
-upstairs I had not opened in its place. A sheet for a dead girl with
-nothing on it but her name in a dead man's hand. A man on a page who
-did not exist. And a word.
+I put the sheet back where it was. I did not put the ROYAL box back. I carried it out and set it on the drafting table under the lamp, and I went back in and turned off his bulb and swung his wall shut on his oiled runners, and moved my mother's desk back against it, and sat on his stool.
 
 *Royal.*
 

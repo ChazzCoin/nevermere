@@ -35,20 +35,14 @@ the ridge to the first dock lamp in Flat Rock, two miles if it is a
 foot, and nobody has ever measured it, or if they have they have
 kept the number.
 
-Granite is *found*. You go to where the mountain is and you cut it
-and you drag it and you lay it, and the mountain does not care, and
-the stone is older than the man who moved it and will be older than
-his grandchildren.
-
-Brick is *made*.
+Granite is *found*. Brick is *made*.
 
 Somebody dug the clay. Somebody shaped it, by the hundred thousand,
 and burned it, and carried it up here, and laid it with his own
 hands, in the one color no stone in this Park has. Red. In a grey
 town. On purpose.
 
-The Bricks are the only thing inside the wall that admits it was
-built by people.
+Nothing else inside the wall admits it was built by people.
 
 ---
 
@@ -114,14 +108,7 @@ one place in it that is not stone, and that place is the width of
 two people who are not speaking to each other, and it is a hundred
 feet long, and the Bricks run through it.
 
-It does not have a name.
-
-In a town that calls a cliff *the Step* and a kettle of thermal
-water *the Cup*, nobody has ever given the one way through the wall
-a soft name, or a hard one, or any name at all. You say *where it
-goes through* and people know. Put that beside *the Step*. A soft name for a hard thing
-and no name for the hardest one are the same habit, read from
-either side.
+It does not have a name. You say *where it goes through* and people know.
 
 ---
 
@@ -200,7 +187,7 @@ is a place where the pines open and you can see Flat Rock below you
 for the first time, the roofs and the water between them, far down
 and grey in the fog, with the lamps still on at the docks. She
 stopped talking there, for about forty bricks. Then she started
-again, lower, and it was the voice I think she had been using on
+again, lower, and it was the voice, I would guess, she had used on
 the end of her dock at four in the morning with her shoes in her
 hand.
 
@@ -315,7 +302,7 @@ anybody wrote it down.
 She stopped on the last brick.
 
 I stopped beside her. You are allowed to stop on the last brick. It
-is the only place you are.
+is where you are.
 
 "You can talk now," she said.
 

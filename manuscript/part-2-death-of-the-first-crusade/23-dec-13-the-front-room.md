@@ -6,47 +6,17 @@
 
 My house, at three.
 
-Rachel took Sophie up the bank with her coat on her. Page was on the
-dock already; she had got there before us, I do not know how, and she
-stood at the top of the bank and looked at Sophie coming up it and
-her face did a thing I had never seen a Pinker's face do, and then it
-stopped doing it.
+Rachel took Sophie up the bank with her coat on her. Page was on the dock already, and she looked at Sophie coming up the bank and her face did a thing I had never seen a Pinker's face do, and then it stopped doing it. Kennedy was in my kitchen, with Neko on the dock behind her looking at the water, a boy happening to pass, as Neko is for. She had seen the Fon Brun go up Panorama Cove behind a Pinker launch at nine and had put her coat on and come, and the question of how long she had been sitting in my kitchen went unasked.
 
-Kennedy was in my kitchen.
+So: the front room, the fire I had not lit in a week, lit. Sophie on my mother's couch with Rachel's brown coat still on her and a blanket over that, with her hands in her lap and the cord-marks going from red to dark, looking at the fire. Rachel on the arm of the couch with her arms crossed. Kennedy in my father's chair, which Page had carried through from the kitchen, with her hair in her mouth. Page in the door to the hall where she could see the kitchen and the stairs and the front door at once. Me standing. Juztin gone back to the cove for the old man; he had said *he'll come*, and I had not asked when.
 
-With her arm, with Neko on the dock behind her looking at the water
-a boy happening to pass, which is what Neko is for. She
-had seen the Fon Brun go up Panorama Cove behind a Pinker launch at
-nine and she had put her coat on and told her father she was going to
-Rachel's and come, and the question of how long she had been
-sitting in my kitchen went unasked, and she did not say.
+We had it like that for about forty minutes, with the lake in the window going grey toward dark, and nobody saying anything, because what there was to say was *who were they* and the person who knew was looking at the fire.
 
-So: the front room. The fire I had not lit in a week, lit. Sophie on
-my mother's couch with Rachel's coat, the brown one, still on her and a blanket over
-that, with her hands in her lap and the cord-marks going from red to
-dark, saying nothing, looking at the fire. Rachel on the arm of the
-couch with her arms crossed. Kennedy in my father's chair, which Page
-had carried through from the kitchen without asking anyone, with her
-hair in her mouth. Page in the door to the hall where she could see
-the kitchen and the stairs and the front door at once. Me standing.
-The Pinkers on the dock. Juztin gone back to the cove for the old man;
-he had said *he'll come*, and I had not asked when.
-
-Four of us and a girl I had carried, in my front room, with the lake
-in the window going grey toward dark, and nobody saying anything,
-because what there was to say was *who were they* and the person who
-knew was looking at the fire.
-
-We had it like that for about forty minutes.
-
-Once, in the forty, she spoke. Not to the room. To me, without
-turning from the fire.
+Once, in the forty, she spoke. Not to the room. To me, without turning from the fire.
 
 "Have you read it."
 
-I knew what she meant. How she knew, I could not have told you,
-and I let that go unasked as well. A folder with a name on the tab, in the back
-pocket of my father's bag, nine days unopened.
+I knew what she meant. How she knew, I could not have told you. A folder with a name on the tab, in the back pocket of my father's bag, nine days unopened.
 
 "No."
 
@@ -116,7 +86,7 @@ Here is what she said. All of it.
 "Lamar."
 
 "I killed him. Arcadia. He saw me go into a house and come out of it
-and he was going to tell you, and I could not have you told by him." She said it the way she had said *there*. A thing done, said
+and he was going to tell you, and I could not have you told by him." She said it as she had said *there*. A thing done, said
 by the one who had done it. "I am what they are. I have been theirs
 since before the dam. I was sent here. I was not sent for you."
 
@@ -180,30 +150,13 @@ closed around the place on the floor where she was, and I saw her
 hand once, on the boards, open, and then I saw four backs, and then
 I saw the hall.
 
-That is the last time I saw her.
-
-I am going to write that sentence once and not again in this book,
-and I am going to write it in the plain form, and here it is.
+I am going to write this once and not again in this book, in the plain form.
 
 That is the last time I saw Lamar Artare.
 
 ---
 
-They did not let me back into the room. What I have of it is the
-arithmetic.
-
-The hall. Juztin's hands. Rachel beside me, not crossing her arms,
-holding my wrist again, the same wrist. Kennedy in the kitchen door
-with both hands over her mouth, which I had never seen her do. Page
-at the foot of the stairs, not looking at the front room, looking at
-me.
-
-Sophie, in the door of the front room, standing, with the blanket
-gone and Rachel's coat on her, with her back to the room and her
-face to me.
-
-The front door, opening and closing. Steps on the path. Not the dock.
-The path, through the pine, which nobody uses.
+They did not let me back into the room. The hall. Juztin's hands. Rachel beside me, not crossing her arms, holding my wrist again, the same wrist. Kennedy in the kitchen door with both hands over her mouth, which I had never seen her do. Sophie, in the door of the front room, standing, with the blanket gone and Rachel's coat on her, with her back to the room and her face to me. The front door, opening and closing. Steps on the path, through the pine, which nobody uses.
 
 Then the front room was empty, and the fire was going in it, and
 there was a blanket on the floor by the couch, and nothing else on
@@ -219,21 +172,7 @@ time it was my floor.
 
 I sat on the bottom stair.
 
-What I did is what I did not do on English Lane and did not do
-at the door and did not do on the boathouse floor, and I did it on
-the bottom stair of my own house with four people watching.
-
-I did not count. I did not reach for the sentence, or the other
-sentence, or the column. I did not do the arithmetic and I did not
-refuse the arithmetic. My coat was on its hook by the door with the
-pack in it, and it stayed on the hook.
-
-I sat on the stair with my hands open on my knees, as hers had
-been open on the floor, and I looked at the front door, and Rachel
-held my wrist, and Sophie stood in the door of the front room with
-her back to where it had happened and did not come to me and did not
-look away, and the lake went dark in the window, and nobody said
-anything.
+I did what I had not done on English Lane or at the door or on the boathouse floor, and I did it with four people watching. I did not count. I did not reach for the sentence, or the column. I sat with my hands open on my knees, as hers had been open on the floor, and I looked at the front door, and Rachel held my wrist, and Sophie stood in the door of the front room with her back to where it had happened and did not come to me and did not look away, and the lake went dark in the window, and nobody said anything.
 
 Juztin said, from the door: "He's here."
 

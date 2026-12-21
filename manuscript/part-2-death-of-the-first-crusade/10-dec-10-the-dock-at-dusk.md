@@ -27,10 +27,7 @@ with her boat's line in her hand and looked back up the bank.
 
 Fake was beside her.
 
-Fake was always beside somebody. He had been standing too close to
-people for seven hours; he had stood too close to Matt and to
-Whitney and to me and to the men in grey, and now at the end of the
-dock in the grey light he was standing too close to Kennedy, four
+Fake, at the end of the dock in the grey light, was standing too close to Kennedy, four
 inches off her shoulder, telling her something about a boat.
 
 I was ten feet back. Lamar was beside me. Rachel was behind us.
@@ -46,10 +43,9 @@ and a wake before it was a boat.
 
 Page Pinker came off her piling.
 
-I remember that. I remember Page coming off the piling with her
+I remember Page coming off the piling with her
 coat open before I had understood the engine was wrong, because
-Page has Rachel's ear for engines, and this one was
-wrong, and she knew it two seconds before I did.
+Page has Rachel's ear for engines, and she knew it two seconds before I did.
 
 The boat did not slow.
 
@@ -83,20 +79,14 @@ went down because she was hit or because he had taken her with him.
 
 ---
 
-Page fired.
-
-Four times, from the piling, standing, at a boat going fifty feet
-a second in the grey, and I heard at least one of hers hit
-something that was not water. Her brothers were down the bank and
-firing before the fourth. The boat did not turn. It went on down
+Page fired, from the piling, standing, at a boat going fifty feet
+a second in the grey, and her brothers were down the bank and
+firing before she was done. The boat did not turn. It went on down
 the Limerock toward the mouth of the Park water with no light and
 its wake slapping both banks and it was a sound and then it was
 not.
 
-Nobody followed it. There was nothing to follow it in. The medical
-launch had gone. The Board launch had gone. We had Matt's boat and
-the Zanaty boat and Kennedy's and Fake's borrowed one and the Fon
-Brun and two Pinker boats, and seven of us on a dock, and two of us were on the
+Nobody followed it. The medical launch had gone and the Board launch had gone, and there were seven of us on a dock, and two of us were on the
 boards.
 
 ---
@@ -163,18 +153,11 @@ I did not ask her where she had learned it.
 
 ---
 
-Matt had come down the bank.
-
-He stood over us in his shorts in the dusk and looked at Fake on the
-boards and at Kennedy with Lamar's strip around her arm and at me
-with my hand red, and I watched Matt Smith, with his mother
+Matt had come down the bank. I watched Matt Smith, with his mother
 dead since five in the morning, find out at a quarter to five in the
-evening that the day was not finished with him, and he did not say
-anything. He got down on the boards beside Kennedy and put his arm
+evening that the day was not finished with him. He got down on the boards beside Kennedy and put his arm
 around her and she put her face in his shoulder and he looked at
 the water.
-
-Like his father.
 
 ---
 
@@ -207,7 +190,7 @@ where Fake had been, and then she went in.
 
 ---
 
-That is the dock.
+The dock is told.
 
 I said something on my knees with my hand on his chest, and the boy
 on the dock said it, and I have promised to give you him.

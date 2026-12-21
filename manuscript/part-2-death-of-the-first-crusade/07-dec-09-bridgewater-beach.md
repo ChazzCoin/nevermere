@@ -4,120 +4,19 @@
 
 ---
 
-*Six. Plantation Walk, the Cobble Way, the Ozark Gardens.*
-
-The Walk is the second suburb and knows it. The Cobble Way runs
-from the main dock down between the old houses to the Gardens,
-cobbled in the Park's grey granite, not brick, and my knees knew
-the difference from the day before. The Gardens
-in December are bones: box hedge cut square, beds turned, the
-fountains off, and a long glasshouse with the panes gone white with
-breath. She walked me through all of it at the pace of a woman
-reading. She stopped at the glasshouse door and put her hand flat
-on the glass. An hour.
-
-*Seven. Five Points, the stick boat, the village.*
-
-The second time through Five Points in a day, and the town up now,
-what there was of it. She hired a stick boat; the man poles from
-the stern and you sit in the bow on a cushion like somebody's
-grandmother, and he took us around the whole town by water for an
-hour, and she looked at every door. Late lunch on a deck over the main cut.
-Fish. Bread she tore. She did not say anything at lunch that I can
-use; she was happy, and I was, and the sun was on the cut.
+*Six. Plantation Walk, the Cobble Way, the Ozark Gardens.* The Gardens in December are bones: box hedge cut square, beds turned, the fountains off, and a long glasshouse with the panes gone white with breath. She walked me through all of it at the pace of a woman reading, and stopped at the glasshouse door and put her hand flat on the glass. *Seven. Five Points, the stick boat, the village.* A man poled us around the whole town by water for an hour while she looked at every door, and we had a late lunch on a deck over the main cut, fish, bread she tore. She did not say anything at lunch that I can use. She was happy, and I was, and the sun was on the cut.
 
 ---
 
 *Eight. Bridgewater Beach.*
 
----
+Bridgewater is not ours. A boy from Bridgewater had said a true sentence to me across the oak that I could not answer, *mine have been across the water watching you for a hundred years*, and I had it in my chest the whole way over on Monday afternoon. Bridgewater has a beach, which none of the seven has, because the seven are stone to the waterline and Bridgewater, alone on this lake, is sand: a long low curve of it on the west shore, pale sand and dune grass gone the color of rope and a wooden walk down over the dunes to the water, and nothing else. If you build a lake, you build its edges. You decide where the water stops and you put stone there to make it stop. The shore on this water that a lake made on its own is not ours. Bridgewater is the edge nobody built.
 
-Bridgewater is not ours.
+It is why she brought me there for the sun. You cannot watch the sun set from the Park; the mountains are behind you. From Bridgewater you watch the sun go down *onto the Park*. You sit across four miles of water from your own life and watch the day go out of it, window by window, and the wall go from grey to gold to grey again, and then the first lamps come on in Five Points and on the docks along the Park shore, and you are not in it. She knew that. She had known it for a week.
 
-I had a boy from Bridgewater say a true sentence to me across the
-oak that I could not answer, and I had it in my chest the whole way
-across the water on Monday afternoon. *Mine have been across the
-water watching you for a hundred years.* Bridgewater has a beach,
-which none of the seven has, because the seven are stone to the
-waterline and Bridgewater, alone on this lake, is sand.
+We tied at the Bridgewater dock a little after four, where a boy I did not know looked at the Fon Brun and then at me and went back inside, and we walked down over the dunes with the wind coming off the water cold enough to make her put her hood up, and sat on the sand with my coat under us and Mar against my chest, where she sits.
 
-A long low curve of it on the lake's west shore, facing back toward
-us. Pale sand, and dune grass gone the color of rope, and a wooden
-walk from the Bridgewater dock down over the dunes to the water,
-and nothing else. No houses on it. No dock on it.
-
-Every shore in Nevermere is stone. Seven suburbs, and every one of
-them goes down to the water in cut granite, or in the mountain
-itself, or in a wall somebody laid. Pete's legend says the whole
-place is man-made, and I was not laughing. Here is a thing I did not
-have on the dock on the first of the month and had on the sand on
-the ninth: if you build a lake, you build its edges. You decide
-where the water stops and you put stone there to make it stop. And
-the one shore on this water that is not stone, that is sand a lake
-has made on its own, over a longer time than anyone has
-been counting, is the one shore that is not ours. Bridgewater is
-the edge nobody built. I do not know what it means. I know that a
-boy from across the water told me his people had been watching mine
-for a hundred years from the natural shore of the lake, there being no other, and
-that I sat down on it with my girl to watch the sun go down on the
-thing my people built, and that I did not think of Graham Canova
-once until I was writing this page.
-
-The beach lies on the west shore of the lake, facing east across
-the whole of the water toward the Park and the wall, so that you
-sit on Bridgewater's sand and what you are looking at, across
-four miles of lake, is *home*, small and grey with the sun going
-down behind you onto it.
-
-It is why she brought me there for the sun. I did not understand
-it until I was sitting on the sand. You cannot watch the sun set
-from the Park. The mountains are behind you. From the Red Hills on
-Tuesday we had watched it go down onto the far ridge and the lake
-go silver under it, and that was the best the Park can do. From
-Bridgewater you watch the sun go down *onto the Park*. You watch
-the light leave the place you live in. You sit across the water
-from your own life and watch the day go out of it, window by
-window, and the wall go from grey to gold to grey again, and then
-the first lamps come on in Five Points and on the docks along the
-Park shore, and you are not in it. You are watching it from the one
-place on the lake that was never in it.
-
-She knew that. She had known that for a week.
-
----
-
-We came in a little after four and tied at the Bridgewater dock,
-where a boy I did not know looked at the Fon Brun and then at me
-and then went back inside, and we walked down over the dunes on the
-boards with the wind coming off the water cold enough to make her
-put her hood up, and we sat on the sand above the waterline with my
-coat under us and Mar against my chest, where she sits, and we
-watched.
-
-The colors the sky goes here are what I have given up on giving you, and
-nothing else.
-The water I can still see when I close my eyes, and the water
-is what she was looking at.
-
----
-
-The lake took the light.
-
-Not reflected it. *Took* it. I have watched a great deal of water in
-my life and I know the difference between a surface giving a thing
-back and a surface keeping it, and the lake on Monday at sundown
-kept it. The sun went down behind us onto the Park, and the whole
-four miles of water between the sand and the wall went the color of
-the sky, and then the sky let go of the color and the water did not.
-For a long minute after the sun was gone the lake held the whole
-evening on it like a thing it had been handed to keep, gold and red
-and then that color under red that has no name, and the Park stood
-at the far side of it dark already, and she was lit along one edge
-by the water and not the sky, from below, so that the light on her
-face was coming up off the lake like the lake knew her.
-
-The water held the light longer than the sky
-did. She watched the water. I watched her watch it.
+The lake took the light. Not reflected it. *Took* it. I know the difference between a surface giving a thing back and a surface keeping it, and the lake on Monday at sundown kept it. The sun went down behind us and the four miles of water between the sand and the wall went the color of the sky, and then the sky let go of the color and the water did not. She was lit along one edge by the water and not the sky, from below, and she watched the water, and I watched her watch it.
 
 ---
 
@@ -125,44 +24,27 @@ She did not say much on the sand.
 
 "Don't sell the house."
 
-I had not been thinking about the house. I had been thinking about
-her hands, which were cold, and which I had inside my coat.
+I had not been thinking about the house. I had been thinking about her hands, which were cold, and which I had inside my coat.
 
 "Why would I sell the house."
 
-"I don't know. People do. Something happens and they sell the
-house and go and live somewhere that doesn't have the thing in it."
-She did not look away from the water. "Don't. Whatever happens.
-Stay in the house."
+"I don't know. People do. Something happens and they sell the house and go and live somewhere that doesn't have the thing in it." She did not look away from the water. "Don't. Whatever happens. Stay in the house."
 
 "Nothing is going to happen to the house, Lamar."
 
-"I know. I'm just saying it." A beat. "You should be in that
-house. It's yours. It was always going to be yours. Stay in it."
+"I know. I'm just saying it." A beat. "You should be in that house. It's yours. It was always going to be yours. Stay in it."
 
-I said all right. I said it as you say all right to a thing
-that does not need the saying. I had no intention of ever living
-anywhere else and she knew that and she said it anyway, to the
-water, with the light going. It went under *why this house*, where
-the column had been waiting for a line in her voice, and now it had
-one.
+I said all right, as you say it to a thing that does not need the saying. It went under *why this house*, where the column had been waiting for a line in her voice, and now it had one.
 
 ---
 
 One more thing from the sand, and it is about me.
 
-Rachel had said, on the Bricks, *you are going to go home tonight and
-she is going to be in your bed and you are not going to look either.*
+Rachel had said, on the Bricks, *you are going to go home tonight and she is going to be in your bed and you are not going to look either.*
 
 I looked.
 
-I want that on the record. I looked at Lamar Artare for twelve hours on
-Monday the ninth of December. I looked at her on a dock before
-light and in a boat and at a counter and in a glasshouse door and
-in the bow of a stick boat and on a beach. I looked at her as hard
-as I have ever looked at a wall or a dam or a door, and I am good
-at looking, Joel, it is the one thing everybody agrees I am good
-at.
+I want that on the record. I looked at Lamar Artare for twelve hours on Monday the ninth of December: on a dock before light, in a boat, at a counter, in a glasshouse door, in the bow of a stick boat, on a beach. I looked at her as hard as I have ever looked at a wall or a dam or a door, and I am good at looking, Joel, everybody agrees it is what I am good at.
 
 And what I saw was a girl having the best day of her life.
 
@@ -170,36 +52,21 @@ It is all I saw. If it was there, she put it where I could not reach it.
 
 ---
 
-The lamps came on along the Park shore, one and then another, far
-off across the water, in their nightly order, and the first one was ours.
-I knew it by where it was. I had left it on.
+The lamps came on along the Park shore, one and then another, far off across the water, and the first one was ours. I knew it by where it was. I had left it on.
 
 "That's us," I said.
 
 "I know," she said. "I was waiting for it."
 
-"You're doing it," I said. "You're looking at it like it owes you
-money."
+"You're doing it," I said. "You're looking at it like it owes you money."
 
-She did not laugh, and she did not stop looking. "No," she said.
-"The other way."
+She did not laugh, and she did not stop looking. "No," she said. "The other way."
 
 I took it for a joke, the other way, and laughed for both of us.
 
-She did not move. The sun was gone and the water had given the last
-of it up and the lake was black between us and home with the lamps
-on it, and she sat against my chest with her hood up and her hands
-in my coat and she kept looking where the sun had gone, at the dark
-shape of the Park with the one light in it that was ours, for a long
-time after there was nothing left to see.
+She sat against my chest with her hood up and her hands in my coat and kept looking where the sun had gone, at the dark shape of the Park with the one light in it that was ours, for a long time after there was nothing left to see. I knew what she was looking at. She was looking at home.
 
-I did not ask her what she was looking at. I knew what she was
-looking at. She was looking at home.
-
----
-
-She stood up at last and shook the sand off my coat and put it
-around my shoulders instead of her own.
+She stood up at last and shook the sand off my coat and put it around my shoulders instead of her own.
 
 "Nine," she said. "One more. Then home."
 

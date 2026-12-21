@@ -10,13 +10,7 @@ Joel.
 
 I woke at six with a hand not on my wrist.
 
-I had woken once before that, at grey, with the hand still closed on
-me, and gone back under, and I am not proud of the second sleep
-either. So the twelfth begins, in that order, because for a
-breath, before I had my eyes open the second time, I thought the
-hand that was not there was hers, and I had the Monday feeling, the Suite
-feeling, and then I remembered whose hand it had been, and that it
-was gone too.
+For a breath, before I had my eyes open, I thought the hand that was not there was hers, and I had the Monday feeling, the Suite feeling, and then I remembered whose hand it had been, and that it was gone too.
 
 Rachel was not in the bed.
 
@@ -226,8 +220,7 @@ I added the day to the column.
 And I looked at the column, Joel, with the Saturday at the top of it
 for the first time, and I understood that I had spent the best day
 of my life being driven round a lake by a girl, and she had already
-written me this, and I did not feel what you would think. I did not
-feel lied to. I felt *held*. As I had on Rabbit Island with the
+written me this, and what I felt was not what you would think. Not lied to. I felt *held*. As I had on Rabbit Island with the
 light climbing her. She had known on Saturday night that she was
 leaving, and she had given me Monday anyway, all of it, nine places,
 and I sat there and was grateful to her for it, with Rachel Snyder

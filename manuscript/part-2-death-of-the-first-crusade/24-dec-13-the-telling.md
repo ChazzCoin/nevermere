@@ -32,8 +32,7 @@ second question, and I have not asked twice.
 is all I am going to say about her tonight, and you are going to hate
 me for it, and you are allowed."
 
-I hated him for it, for the length of the fire, and then I stopped,
-and I do not know when.
+I hated him for it, for the length of the fire, and then I stopped, and could not say when.
 
 *Two.*
 
@@ -189,7 +188,7 @@ rooms where things happened before and expects to again.
 
 I watched her for an hour, in my father's chair, with the fire going
 down, a girl I had carried across water that afternoon, with the
-cord-marks on her wrists gone dark. It was the only warm thing in the room besides the fire.
+cord-marks on her wrists gone dark. She was the warmest thing in the room besides the fire.
 
 ---
 
@@ -246,23 +245,7 @@ either.
 
 ---
 
-Friday is told. The middle of the book.
-
-A question I will not write down, answered in a door. Five Pinkers
-laughing on a stone. *They call him Hark.* A phone ringing out. A grey
-boat through the wall and a town of granite at thirty knots and a
-fourth man nobody counted. Her hands, and the cord on the deck. A boy
-running up a bank with a sentence I had already heard. The front
-door, which nobody uses. *Don't.* A needle that rang once. Hands
-under my arms. Eight things an old man said. A girl asleep on a couch
-in a room where a girl died. And a line, the first one, drawn in the
-dark with a coat in my hands.
-
-I am not going to say goodnight. I did not sleep, and I am not going
-to pretend on the page that the day closed, because it did not, and
-you are on the other side of the middle now, and so am I.
-
-Turn the page.
+I am not going to say goodnight. I did not sleep, and the day did not close, and you are on the other side of the middle now, and so am I. Turn the page.
 
 ---
 
