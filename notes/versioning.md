@@ -98,3 +98,5 @@ manuscript files keep their headers for the drafters.
 
 | fairway-draft-4.2 | 2026-12-21 | (tag) | **The announcing cut.** Chazz: "cut most of her saying she wont tell and let her just not say anything and move on." Twenty-one cuts and recasts across ten chapters: every "I will not give / had better be said / you shall have / must be told / a stranger will / as I have said" move gone but two (ch 6 "He was shy, and you must have that from me"; ch 11 "the hour is enough"). `notes/the-fairway-draft-4-2-applied.md`. Reader-"you" now under its floor in ch 3, 8, 9 by design. 38,580 words |
 
+| fairway-draft-4.3 | 2026-12-21 | (tag) | **One fix, Chazz's.** Ch 11: the last trip to the shelf opens "Fairway and I went up" so that, after the dam engineer's tea, the "we" cannot be misread for a beat. Chazz on 4.2: the Valley Hill letter "the best addition"; the stars cut kept; the train ending unchanged; "Then I'd put 4.2 in front of a reader who's never heard of Nevermere." No other change |
+
