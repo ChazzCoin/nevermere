@@ -26,7 +26,7 @@ Oasii was in my boat. He had been brought from the Brook with his hands tied, an
 
 "No." Pete put the tiller over. "I believe the old man does. That's not the same and I know it isn't."
 
-My family has a quarry, the bowl two hundred feet across, the water in the bottom gone the colour of a bottle, where I taught her to dive. I had gone down those steps a hundred times and never once looked at the wall under the lip. You pass the answer a thousand times and call it a field. There is an iron door there, the size of a man stooping. I had seen it from the top at nine and asked my father what it was, and he had said *a drain, Clay*, and I had believed him, because he was my father and what did I know about drains.
+My family has a quarry, the bowl two hundred feet across, the water in the bottom gone the color of a bottle, where I taught her to dive. I had gone down those steps a hundred times and never once looked at the wall under the lip. You pass the answer a thousand times and call it a field. There is an iron door there, the size of a man stooping. I had seen it from the top at nine and asked my father what it was, and he had said *a drain, Clay*, and I had believed him, because he was my father and what did I know about drains.
 
 <!-- CANON? The passage's mouth only: an iron door the size of a stooping man under the quarry lip, on the side away from the steps, which Clay's father called "a drain." The quarry itself is Ep 3's (10:297-346; world.md:154). Ep 17 left the mouth unplaced; no file places it. Restored under ruling 97 (f). -->
 
