@@ -17,6 +17,10 @@ def body_md(t, drop_h1=True):
             if not drop_h1: out.append(line)
             continue
         if s=='---': out.append(ORN); continue
+        # Chazz 2026-12-21: "take out all of the 'scene n' and 'end scene' text. this needs to be a journal."
+        # A scene header becomes a section ornament; the drafters' end-of-scene marker is dropped.
+        if N==1 and s.startswith('## '): out.append(ORN); continue   # every Book 1 scene header ("Scene 3", "Cold Open", "Coda"): the journal has days, not scenes
+        if re.match(r'^\*End scene\.?\*$',s,re.I) or re.match(r'^End scene\.?$',s,re.I): continue
         if s.startswith('## '):
             out.append(f'<p class="scene">{html.escape(s[3:].replace("*",""))}</p>'); continue
         if s.startswith('### '):
@@ -28,6 +32,7 @@ def finish(md):
     for para in md.split('\n\n'):
         q=para.strip()
         if not q: continue
+        if q==ORN and out and out[-1]==ORN: continue
         if not seen:
             if q==ORN: continue
             if not q.startswith('<p class="scene">') and not q.startswith('<p class="sub">') and not (q.startswith('**') and q.endswith('**')):

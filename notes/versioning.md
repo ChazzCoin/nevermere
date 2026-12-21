@@ -85,3 +85,8 @@ Tag after the last commit of the revision, before the build, so the imprint is e
 changed to *Stone of Entropy*, *Stone of Silence*, *Stone of the Eternal* (`visual/covers/README.md` § The Stone
 titles). The locked PDFs still carry the old titles and lettering; the next build of each book takes the new ones.
 
+2026-12-21, builder: Chazz, "take out all of the 'scene n' and 'end scene' text. this needs to be a journal." From
+the next Book 1 build every scene header ("Scene 3", "Cold Open", "Coda") renders as a section ornament and the
+drafters' "*End scene.*" markers are dropped; the day entries (Episode N, the date) are the only headings. The
+manuscript files keep their headers for the drafters.
+
