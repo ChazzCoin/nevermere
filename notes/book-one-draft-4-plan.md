@@ -74,3 +74,18 @@ Days may end up with one scene. The journal frame allows a day of two paragraphs
 - verdict: KEEP | TRIM to N (<what goes>) | FOLD into pN/NN (<what lands, where>) | CUT (<what is carried, where>)
 - words after: N
 ```
+
+## Applied (2026-12-21): Draft 4.0
+
+Three triage ledgers, three appliers, three seam readers (`notes/book-one-draft-4-ledger-part-{1,2,3}.md`,
+`notes/book-one-draft-4-seams-part-{1,2,3}.md`, `notes/book-one-draft-4-fold-map.md`). Result: **125,127 words, 68
+scenes** (from 175,487 and 87). Nineteen folds, no scene cut outright: every scene carried a line a later book quotes
+or a callback a later scene needs. Days run from 2,700 words (Dec 22) to 8,100 (Dec 1); Dec 18 is one entry. The
+4 percent over the 120k guide is lines Books 2-4 quote, kept on purpose. Shapes: every remaining OVER is in protected
+or later-book-quoted text. Later-book header cites to folded scenes point at the receiving scene per the fold map.
+
+Open for Chazz, found by the readers and older than the cuts: Pete promised "at the dark" (p1/27) never appears in the
+boathouse (p1/28); Matt Smith has no beat after Dec 11 (p2/13) and a Matt Aurthur in the Machine blurs him (p2/26);
+Bishop's body is never accounted for (p3/22 only); p3/28 "She had come up my water to hunt" reads as Rachel where
+Lamar is meant; Ron is unmentioned in the Dec 20 Fairway scene; Neko first appears in p2/20 with no Part 1 mention.
+
