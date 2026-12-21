@@ -71,10 +71,17 @@ last chapters. (Settled, ruling 152: he built the 1908 dock and balcony himself;
 "grandmother" of Clay's telling are the Board's forged paper.) That the receiving end of the line and her written record of the last transmissions were kept
 in the room behind the wall, and are the record Hark lets Sophie read in 1998. The word on her plate.
 
-## Voice quirks
+## Voice quirks (set by Draft 1.0, 2026-12-20; voice/hannah-voice.md governs)
 
-Not yet set. Candidates from the frame: she does not say where she is from and changes the subject the same way every
-time; she keeps a thing from home nobody on the water could place.
+- Hours by the light, never the clock: "at the hour the sun is over the Park", "the hour he runs".
+- Sets things down and says so: "I set that down", "it is set down fairly"; the feeling is in what she describes.
+- Gives the dark house a reason each morning, and the reasons are good ones, and she makes them well.
+- Counts: boats, lanterns, letters, weeks; "nobody on the water counted, and I was counting".
+- The stranger addressed two to four times a chapter ("you shall have what it was"); never "dear reader".
+- Her city is "home", "our water", "over the mountain", "we"; the school's back door on the water; the wall; the fog.
+- Changes the subject the same way every time: a question back ("where are you from?"), then launches.
+- Keeps a cracked brass boat's bell nobody on the water can place, in a box with his notes and the green book.
+- "My friend" for Fairway from the third summer on; his habits in the present tense in the last chapter.
 
 ## Wants / Fears / Secrets
 

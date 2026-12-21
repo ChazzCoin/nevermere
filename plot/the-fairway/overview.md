@@ -173,3 +173,13 @@ before the family became the Board's enforcers (`bible/factions.md` § The Pinke
 
 The prose treatment by part is `treatment.md`; the walls and blend points this book shares with Books 1-4 are in
 `plot/series-isolation.md`.
+
+## Draft 1.0 (2026-12-20)
+
+Nine chapters in `manuscript/the-fairway/` (about 29,800 words), written in one day under Chazz's "write the entire
+story... do it right, take your time. draft 1.0"; the working spine with the dates and the placeholder names is
+`chapter-spine.md`. Every chapter measured against `voice/hannah-voice.md` with `tools/voice-stats.py --narrator
+hannah --targets` and `tools/shapes.py`; the train is named more than once only in chapters 1 and 9, by rule 11's
+exception. Tag `fairway-draft-1.0`. Placeholders still CANON? for Chazz: the Harrows (Tom, Lettie, Mr. and Mrs.
+Harrow), Amos, Marian Pell, the Ashby sisters, Carl Dunning and Lyle Anselm, Nell Ardery, the bell, the school,
+Mr. Harrow's trade (timber and stone for the new shores), the weekly train and the dates 20 to 27 September 1889.

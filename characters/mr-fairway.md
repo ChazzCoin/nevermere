@@ -32,7 +32,13 @@ right, at the cost of him. The parties keep the grounds full so that nobody coun
 were already on the water before 1889. He answers to James Panorama across the water. The Machine house of 2002 is his
 house.
 
-## Voice quirks
+## Voice quirks (set by Draft 1.0, 2026-12-20)
 
-Not yet set. From the beats: energetic in the morning, formal with her, says sorry for things that are not his fault,
-leaves a man at a door rather than stand in it himself.
+- Out of breath on arrival, always, and apologises for it; comes up stairs two at a time and arrives pleased.
+- Speaks quickly and a little formally; says the worst thing first and plainly, and does not watch the listener while he says it.
+- Talks to the lake, and then looks at the person for the thing he means.
+- Says good night in the same voice as good evening; hands her down into the boat; does not look back.
+- The surprised laugh with the hand half-way to his face "to see what it was doing".
+- Runs at six on the Lane shore path; swims at dusk to the post and back; does his accounts on the last days of the month with Sir Page standing by to disagree; walks his slope among a thousand and is not seen.
+- Never asks where she is from after the dock in the cold; never says where he is from; came to the water in 1877 with father, mother and brother, the one of them left after three autumns.
+- The dock speech (ch 2) repeated at the end (ch 9) with one verb changed: "I was glad of your company" to "I am glad".
