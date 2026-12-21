@@ -1,90 +1,78 @@
 # Episode 19 — *The Day of Days*
 
-## Scene 2 — The Front Room
+## Scene 1 — The Front Room
+
+<!-- Draft 4 (2026-12-21): receives the passage walked the other way (Oasii unbound in the Pinker hull, the quarry door "a drain", "keeping a hinge", the peaches through the seam, "No." to the gun, Kennedy's hand stopping halfway) from p3/18, the Dec 19 cold open. CANON? tag on the quarry door travels with it. The "forty boys" of p3/18 is reconciled to p3/17's nineteen. -->
 
 ---
 
-The room. My mother's front room a third time, with a man sitting in
-one of the chairs, and then never again, because after the
-nineteenth it is not a room I have.
+**Thursday, December 19, 2002.**
+
+Joel.
+
+The passage, walked the other way. I have dreaded this day more than the white room and less than the seventeenth.
 
 ---
 
-The cellar first, because it was first.
+I did not sleep. At four we went down through the black wood behind the Hill girls' lantern, twenty boys and three Pinkers and a man, nobody talking, and out of the mouth of the creek onto grey water with hulls on it that had not been there on Wednesday, low and dark and even, men in long coats with the coats open. The Pinkers had answered.
 
-The racks were down. I had known it through the door and I knew it
-again with my boots in it: glass and syrup and the labels in her
-hand face up and face down, *peach, August*, *fig*, *the good
-tomatoes*, gone sweet and wrong in the cold. Juztin went through it
-without looking down. I looked down. Nothing in the room after it
-made me look down again.
+Oasii was in my boat. He had been brought from the Brook with his hands tied, and on the morning of the nineteenth he got into a Pinker hull beside me with his hands *not* tied, in his good dark coat, and nobody stopped him. Juztin, who had hit the water with his brother's name two days before, looked at him across the boat for a long time and then looked at the open lake.
 
-Up the stair. Pete with the lantern shuttered to nothing and his
-free hand back, flat, which meant *wait*. The kitchen door at the
-top, open. My mother's kitchen with the cove window broken and a
-board over it and the radio gone off the sill, and nobody in it.
+"Whose idea," I said. Low. To Pete.
 
-Nobody.
+"His." Pete did not look at me. "He says you'll need someone who knows how they stand in a room."
 
-A house taken two days before by men in a line, held, slept in, and we
-came up out of its cellar at the end of the night and there was
-*nobody in the kitchen*. No man at the window. No boots in the hall.
-Pete stood in the kitchen door with his head turned and I watched him
-not like it.
+"And you believe him."
 
-"Too easy," Tinanthony said. The first thing I had ever heard
-Tinanthony Pinker say. He was right.
+"No." Pete put the tiller over. "I believe the old man does. That's not the same and I know it isn't."
+
+My family has a quarry, the bowl two hundred feet across, the water in the bottom gone the colour of a bottle, where I taught her to dive. I had gone down those steps a hundred times and never once looked at the wall under the lip. You pass the answer a thousand times and call it a field. There is an iron door there, the size of a man stooping. I had seen it from the top at nine and asked my father what it was, and he had said *a drain, Clay*, and I had believed him, because he was my father and what did I know about drains.
+
+<!-- CANON? The passage's mouth only: an iron door the size of a stooping man under the quarry lip, on the side away from the steps, which Clay's father called "a drain." The quarry itself is Ep 3's (10:297-346; world.md:154). Ep 17 left the mouth unplaced; no file places it. Restored under ruling 97 (f). -->
+
+The drain is the door. Pete went first, because Pete goes first now, then Juztin and Tinanthony, then Oasii, who stopped at the iron and looked at it as he had looked at the other door, and did not touch this one. Then me. The others went the other way, out of my sight. Kennedy was in the second boat with Matt and Roytoy, and when I looked for her face across the dark water she was looking at the Park, and her hand went up to her hair and stopped halfway and came down, and that is all I have of Kennedy Votolato before the house.
+
+Pete had tried once more, at the landing, with a gun held out to me butt first, like a tool.
+
+"No."
+
+"Clay."
+
+"I said it in my mother's house on Tuesday and I am saying it in my father's quarry on Thursday. No."
+
+He looked at me a while in the slit of the lantern. Then he put it away, and said, "Then you stay behind me, and when I say down you are down before I finish the word," and I said yes.
+
+The passage was a slot cut through the living rock, straight as a rule from my quarry to my cellar. I let the smell through my nose once in the dark behind Juztin's coat: stone, iron, the cold under everything here. I had been smelling one thing my whole life in a dozen places and calling it a dozen things.
+
+You come to the wall from behind. My father's cellar wall, that I had put my palm on a hundred times from the preserves side, is from the passage side a *door*: iron, and a frame, and the stone worked round it so neat that I understood why a man would spend ten years of Saturdays on his knees with a trowel in a cellar that did not need him. He was not restoring joints. He was keeping a hinge.
+
+I got the ring out from under my shirt. It was warm. It is always warm now. Before I put it to the iron I put my face to the seam of the door and breathed in.
+
+My house, through a quarter inch of iron, and it was *wrong*. Smoke, the wrong smoke. Men, two nights of them, in chairs that were not theirs. Oil, the gun kind. And under it, faint, from the cellar floor on the other side, sweet, gone off: peaches. They had broken her preserves. *Peach, August* in her hand on the floor of my cellar with their boots in it, and that was the moment on the nineteenth when I stopped being afraid. I am not proud of what replaced it.
+
+I put the ring to the iron. It went in with no sound, and the dark of my own cellar was in front of me with a grey smear at the top of the stair where the kitchen was starting to be morning. Pete went through. I went through behind him into my father's cellar with nothing in my hands and the smell of broken peaches coming up off the stone.
 
 ---
 
-The hall.
+The room. My mother's front room a third time, with a man sitting in one of the chairs, and then never again, because after the nineteenth it is not a room I have.
 
-Through the kitchen, past the dining room door, shut, which it never
-is. Along my own hall in the grey with my hand out along the wall, in
-a house I do not need the hand for, and I needed it. Past the post.
-The fourth step, where Pete's hand had come down on my coat on
-Tuesday.
+The racks were down, glass and syrup and the labels in her hand face up and face down, gone sweet and wrong in the cold. Juztin went through it without looking down. I looked down. Nothing in the room after it made me look down again.
 
-And the front room, with the light coming grey off the cove through
-the windows nobody had boarded, and the chairs.
+Up the stair, Pete with the lantern shuttered and his free hand back, flat, which meant *wait*. My mother's kitchen with the cove window boarded and *nobody in it*. A house taken two days before by men in a line, and no man at the window, no boots in the hall. "Too easy," Tinanthony said, the first thing I had ever heard him say. He was right.
+
+Through the dining room door, shut, which it never is, and along my own hall in the grey with my hand out along the wall, in a house I do not need the hand for. And the front room, with the light coming grey off the cove, and the chairs.
 
 ---
 
 Somebody had put the chairs back.
 
-Not where Pete had turned them. Where my *mother* had them. The big
-chairs back on the windows, the table that had been on its side
-across the cove door up on its legs with the blanket folded on it.
-The room as it was arranged in the year I was born. Somebody had
-walked through a fight and put my mother's front room back to how
-the photograph has it, and that is the first thing I saw, and it
-frightened me more than a gun would have, because a gun wants
-something from you and a man who straightens your
-mother's chairs has already got it.
-
-The men were against the walls. Along the back wall where the
-Pinkers had stood for the vow. In the dining room door, open now. In
-the hall door behind us, where Huron had stood on Tuesday. Dark
-coats. The letters. I did not count them, because by the time I had
-seen the first of them I had seen the step.
+Not where Pete had turned them. Where my *mother* had them, the big chairs back on the windows, the table up on its legs with the blanket folded on it, the room as it was arranged in the year I was born. It frightened me more than a gun would have, because a gun wants something from you and someone who straightens your mother's chairs has already got it.
 
 ---
 
 The girls were on the step.
 
-The bottom step of my stairs, the three of them in a row, where
-Sophie had sat for the vow with her coat buttoned to the chin while
-the whole room arranged itself not to look at her. Hoods off. Hands
-behind them. Rachel on the left, with her boots moving on the floor
-in front of her, two inches and back, because Rachel Snyder cannot
-sit still with her hands tied in a house with twenty men in it, and I
-loved her for that on the step as I have at every fire of my
-life. Page in the middle, very straight, with her right hand wrapped
-in a dish towel of my mother's and her face doing what a Pinker's
-face does, which is weather. And on the right, nearest the post, nearest
-me, with her coat still buttoned to the chin as it had been at six
-in the morning on a mountain two days before and at noon on this
-step and in the door of a dead girl's room:
+The bottom step of my stairs, the three of them in a row, where Sophie had sat for the vow. Hoods off. Hands behind them. Rachel on the left, her boots moving on the floor in front of her, two inches and back, because Rachel Snyder cannot sit still with her hands tied in a house with twenty men in it. Page in the middle, very straight, with her right hand wrapped in a dish towel of my mother's and her face doing what a Pinker's face does: weather. And on the right, nearest the post, nearest me, with her coat still buttoned to the chin:
 
 Sophie.
 
@@ -93,38 +81,13 @@ at the step. At the hall door, where I was going to be, before I
 was in it. And when I was in it her face did what it does, and what
 it said was *there you are*. Not relief. A girl checking a clock.
 
-I wanted her off that step more than I wanted to be out of that
-room.
-
 ---
 
 Pete said, "Down," and nobody went down, because there was nowhere.
 
-There was the trap. I had thought a trap was a thing that
-closed. This one had been *open* the whole quarter mile, a house with
-the kitchen empty and the chairs put back, and we had walked up out
-of my father's cellar into the middle of it, and nothing moved but
-the cellar door behind us, shutting, with a man's hand on
-it, so that the five of us stood in the hall door with the girls on
-the step in front of us and twenty men against the walls and nothing
-at our backs but a shut door and a quarter mile of stone.
-
-Juztin had his out. Tinanthony. Pete, on one knee in my mother's hall.
-Three, and the men against the walls did not raise anything, and that
-is how I knew we were not going to be shot in the door. They had not
-put the chairs back for that.
-
 Oasii walked past me.
 
-Mr. Oasii, in his good coat with his collar down
-and his hands loose, walked past Pete on his knee and past me, across
-my mother's front room, between the men, to the dining room door, and
-stood beside it, where a man stands who belongs to the room, and
-turned round, and looked at me with the face from the chair, and I
-knew. I had stopped a boy and his
-wrench from hitting that man, and fed him, and brought him up my own
-passage, and he had crossed my mother's room to stand at the right
-hand of whoever was coming through that door.
+Mr. Oasii, in his good coat with his collar down and his hands loose, walked past Pete on his knee and past me, across my mother's front room, between the men, to the dining room door, and stood beside it, where a man stands who belongs to the room, and turned round, and looked at me with the face from the chair, and I knew. I had stopped a boy and his wrench from hitting that man, and fed him, and brought him up my own passage, and he had crossed my mother's room to stand at the right hand of whoever was coming through that door.
 
 ---
 
@@ -138,29 +101,11 @@ alive has had.
 
 Nothing.
 
-The first word, and I am leaving it. A man of sixty, or a good
-fifty, in a dark suit without a coat over it, in December, in a house
-with the windows out, as though cold were a thing that happened to
-other people. Grey. Not tall. A face that sits at the end of
-a mahogany table on a Thursday and passes you the water. He could have
-been on my Board. I had expected, God help me, something. A mark. What
-you read about in the eyes. There was nothing. There was a
-calm man in my mother's chair with his hands on his knees, and that is
-what the war had looked like all along, and I had been looking past it
-for a month because I had read the wrong books.
+The first word, and I am leaving it. A man of sixty, or a good fifty, in a dark suit without a coat over it, in a house with the windows out, as though cold were a thing that happened to other people. Grey. Not tall. A face that sits at the end of a mahogany table on a Thursday and passes you the water. I had expected, God help me, a mark. What you read about in the eyes. There was a calm man in my mother's chair with his hands on his knees, and that is what the war had looked like all along.
 
 He looked at her first.
 
-Before me, before the Pinkers, before Pete
-on his knee, the man in my mother's chair looked past all of us at
-the right-hand end of my stairs, at a small girl in a buttoned coat,
-for a long time, the look for a thing you have crossed water
-for. *He has wanted to see her for a very long time*, Oasii had said
-at a table on the Hill. He looked. She looked back at him and gave
-him nothing, and he nodded, a little, as though that were what he had
-come for.
-
-Then me, Oasii's look from the chair, reading the face.
+Before me, before the Pinkers, before Pete on his knee, the man in my mother's chair looked past all of us at the right-hand end of my stairs, at a small girl in a buttoned coat, for a long time, the look for a thing you have crossed water for. She looked back at him and gave him nothing, and he nodded, a little, as though that were what he had come for.
 
 "Mr. Brun," he said. "Sit down. You've been standing in doorways for
 a month."
@@ -179,11 +124,7 @@ it."
 
 ---
 
-I had him for perhaps a quarter of an hour, and the quarter hour was
-his; he talked with the ease of a man never once interrupted and
-not expecting to begin. Seven lines have come back
-to me since, in order. I had more and have let them go, because they
-were the same seven said again.
+I had him for perhaps a quarter of an hour, and the quarter hour was his. Four lines have come back to me since, in order. I had more and have let them go, because they were the same four said again.
 
 ---
 
@@ -202,39 +143,6 @@ had just finished it for me.
 
 The second.
 
-"You would put your hands on a thing no man should touch. Not
-because you are wicked. Because you are young, and it is beautiful,
-and it is *there*."
-
-I did not know what thing. I had a ring on a chain and a door under
-a mountain and a word I had not written, and I could not tell which of
-them he meant or whether he meant all three, and he watched me not
-know, and nodded, as though I had answered.
-
----
-
-The third.
-
-"The destiny of men is not to live forever, Mr. Brun. It is not a
-miracle for life. Those are a child's wishes and your people were
-children about it, every one, for a very long time."
-
----
-
-The fourth.
-
-"There was a verdict. It was earned. I did not give it. I have only
-read it, which is more than anyone on this water has troubled to
-do."
-
-I did not know what
-verdict. I did not know on what. He said it in the voice a man uses
-in a church, and I heard the church in it and nothing else.
-
----
-
-The fifth.
-
 "Every man who goes back along the line to mend what was judged is
 spitting at the one who judged it. Your old man has been spitting for
 five thousand years. He has made a religion of it. This is playing
@@ -244,7 +152,7 @@ The first time he used my name.
 
 ---
 
-The sixth.
+The third.
 
 "You are not saviors. Neither of you. I want you to hear that from
 someone who is not trying to keep you alive. You are *loopholes*."
@@ -259,7 +167,7 @@ find the lie. Now there were three.
 
 ---
 
-Then the seventh.
+Then the last.
 
 He leaned forward in my mother's chair with his hands on his knees,
 and he said it to me kindly, Joel. The kindness is what I cannot write
@@ -273,15 +181,7 @@ that destroyed it."
 
 I did not know what world.
 
-I did not know what world and I did not know what crime. I heard *your
-parents* and *destroyed* in one sentence out of the mouth of the man
-whose men had slept two nights in my mother's chairs, and the rest was
-a riddle, the kind a man sets you before he kills you so that you die
-working it. A threat with a shape in it I could not read. The boy in the door
-heard a man tell him his mother and father had done a thing so large
-he did not have the word for it, and did not believe him, and did not
-*not* believe him, and stood in his mother's hall with nothing in his
-hands and nothing on the shelf and was *shaken*.
+I did not know what world and I did not know what crime. I heard *your parents* and *destroyed* in one sentence out of the mouth of the man whose men had slept two nights in my mother's chairs, and the rest was a riddle, the kind a man sets you before he kills you so that you die working it. The boy in the door did not believe him, and did not *not* believe him, and stood in his mother's hall with nothing in his hands and nothing on the shelf and was *shaken*.
 
 ---
 
@@ -294,14 +194,7 @@ about the two of us, and she did not say one word back, not then
 and not the next day, and when she did say it, it was not to answer
 him.
 
-She looked at me. The long look. Through the whole of the seventh and
-after it. And the air did the thing. In my mother's front room
-with twenty men against the walls and a man in her chair telling me
-what I was, the air between the hall door and the right-hand end of
-the step went quiet, my parents' feet over again, the quiet that
-has only ever come for the two of us, and I did not know what it was
-and I knew that he did, and that he had just spent a quarter of an
-hour telling me it was the end of the world, and I wanted her hand.
+She looked at me. The long look. Through the whole of the last and after it. In my mother's front room with twenty men against the walls and a man in her chair telling me what I was, the air between the hall door and the right-hand end of the step went quiet, my parents' feet over again, the quiet that has only ever come for the two of us, and I knew that he knew what it was, and that he had just spent a quarter of an hour telling me it was the end of the world, and I wanted her hand.
 
 ---
 

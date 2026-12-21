@@ -1,6 +1,6 @@
 # Episode 19 — *The Day of Days*
 
-## Scene 3 — Kennedy
+## Scene 2 — Kennedy
 
 ---
 
@@ -10,18 +10,9 @@ Short. The acts and not the rest, because the rest is hers.
 
 The boot on the balcony.
 
-The only vain thing the old man ever built was the way in. I wrote
-that on Tuesday with the house coming down the stairs behind me, and
-on Thursday it was the way in again, and this time it was ours.
+The one vain work of the old man's was the balcony. On Tuesday it was their way in, and on Thursday it was ours.
 
-They had gone up the Snyder bank, the others' route, in the dark,
-under the willows. Kennedy and Matt and Roytoy and Billy Pond and Mr.
-Taylor with the shotgun, and the twins, and boys from Bridgewater and
-the Walk and the Park whose faces I did not see until after. Up the
-bank. Up the iron rail my great-grandfather hung in 1908. Through my
-bedroom door, that I had slept under for seventeen years. Onto the
-landing, at the fork, where Lamar had turned her head a quarter turn
-on the third of December and looked down a hall at a time.
+They had gone up the Snyder bank, the others' route, in the dark, under the willows: Kennedy and Matt and Roytoy and Billy Pond and Mr. Taylor with the shotgun, and the twins, and boys from Bridgewater and the Walk and the Park. Up the iron rail my great-grandfather hung in 1908, through my bedroom door, onto the landing at the fork.
 
 I did not see them come up. I heard one boot on iron and then I was
 on the floor of my mother's hall with Pete's whole arm across my
@@ -37,14 +28,7 @@ it on purpose.
 
 From the floor.
 
-What I had was a slice of a room an inch off the boards between the
-post of my own stairs and Pete's elbow.
-
-The men against the walls turning. All of them. Toward the stairs,
-toward the sound over their heads, the whole dock turning when
-an engine comes round the willows, and in the turning what
-I had not seen until then, because he had been standing where a man
-stands who belongs to the step.
+The men against the walls turning, all of them, toward the stairs, toward the sound over their heads, and in the turning what I had not seen until then, because he had been standing where a man stands who belongs to the step.
 
 Mr. Votolato. At the foot of my stairs. Beside the girls. With his
 hat off and the letters on his chest and his hand up, flat, palm out,
@@ -63,27 +47,13 @@ toward the landing went *down*, under Oasii, as Page had
 gone under two, and did not get up, and Oasii had it out of
 his hands before I had understood whose hands it had been in.
 
-So the stairs were clear. He had crossed my mother's room to stand
-at the right hand of the man in her chair, and when the boot came
-down on the iron he cleared the stairs. They do not sit.
-
 ---
 
 Then Kennedy came down my stairs.
 
 ---
 
-Not running. I have the sound of it before the sight, and the sound
-was a girl coming down a staircase at
-the pace you come down to breakfast. The fifth step. The fourth. The
-one that gives. Then I had her, from the floor, from the knees down
-and then the whole of her: Kennedy Votolato, fifteen, in Rachel's
-sweater still, with what Pete had given her on Tuesday in both
-hands, Pete's teaching in the hold, coming down the stairs of my house
-into a room of twenty men with her hair out of her mouth, and Matt
-one step behind her, no coat, the cold off the balcony coming down
-over him and finding nothing to take hold of, and his hand *not* on
-her.
+Not running. I have the sound of it before the sight, and the sound was a girl coming down a staircase at the pace you come down to breakfast. The fifth step. The fourth. The one that gives. Then I had the whole of her: Kennedy Votolato, fifteen, in Rachel's sweater still, with what Pete had given her on Tuesday in both hands, coming down the stairs of my house into a room of twenty men with her hair out of her mouth, and Matt one step behind her, no coat, and his hand *not* on her.
 
 Her father turned round.
 
@@ -117,23 +87,13 @@ Once.
 
 ---
 
-I am giving what I saw and nothing I did not, and what I saw was his
-hat on the floor, because it was on the floor already, and
-it moved, when he did, and then he was on my mother's floor at the
-foot of my stairs with his face toward the cove, and his daughter was
-standing on the third step above him with the gun still up and her
-face doing nothing, the furniture face, the one I taught three
-boys to wear in a projection booth, and she had not needed teaching.
+I am giving what I saw and nothing I did not, and what I saw was his hat on the floor, and then he was on my mother's floor at the foot of my stairs with his face toward the cove, and his daughter was standing on the third step above him with the gun still up and her face doing nothing, the furniture face, the one I taught three boys to wear in a projection booth, and she had not needed teaching.
 
 Then she turned.
 
 ---
 
-Not fast. I keep saying that about her and it is what I cannot
-get past. She turned on the step, a turn to see who has
-come in, and she looked across my mother's front room, over twenty
-men who had not yet moved because it had happened too plainly
-to be believed, at the man in the chair.
+Not fast. I keep saying that about her and it is what I cannot get past. She turned on the step, a turn to see who has come in, and she looked across my mother's front room, over twenty men who had not yet moved because it had happened too plainly to be believed, at the man in the chair.
 
 He was looking at her.
 
@@ -152,25 +112,9 @@ Two. I have the number. I am not writing anything under it.
 
 ---
 
-Then the room went, and the room going is the same each time: the
-noise I will not describe, from the hall door and the
-cove windows and the balcony stair at once, Mr. Taylor's gun from the
-landing so that the plaster came down on me on the floor, the Pinkers
-*answering*, men in dark coats going for the dining room and the
-kitchen and finding Bridgewater in one door and the Hill in the other
-and the twins' wrench, and Pete's arm coming off my back and Pete up
-and gone into it. It did not last. A room of twenty men whose two
-reasons for standing in it were down, one on the floor and one in the
-chair, and it did not last.
+Then the room went, and the room going is the same each time: the noise I will not describe, from the hall door and the cove windows and the balcony stair at once, Mr. Taylor's gun from the landing so that the plaster came down on me on the floor, the Pinkers *answering*, Bridgewater in one door and the Hill in the other, and Pete's arm coming off my back and Pete up and gone into it. It did not last. A room of twenty men whose two reasons for standing in it were down, one on the floor and one in the chair.
 
-I lay on my face on my mother's boards with my cheek on the wood and
-my eyes on the step.
-
-The girls had not moved. They could not; they were tied. Rachel had
-her head down. Page had her head up. Sophie was looking at me, from
-the right-hand end of the step, across the floor, at a boy lying on
-it with nothing in his hands, and the air did the thing, in that,
-through that, and I am leaving it there.
+The girls had not moved. They could not; they were tied. Rachel had her head down. Page had her head up. Sophie was looking at me, from the right-hand end of the step, across the floor, at a boy lying on it with nothing in his hands, and the air went quiet in that, through that, and I am leaving it there.
 
 ---
 
@@ -195,7 +139,7 @@ down.
 And Matt put his hand on her back. Flat. And she did not
 turn round, and she did not make a sound, and she let him.
 
-That is Kennedy's, Joel. The acts. The rest is in a
+Those are Kennedy's, Joel, the acts. The rest is in a
 room I have not been in and am not going in, and if you are who I
 think you are, you have been, and you can tell her for me what I
 could not say to her on the step.

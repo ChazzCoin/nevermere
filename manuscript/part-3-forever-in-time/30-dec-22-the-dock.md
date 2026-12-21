@@ -26,46 +26,17 @@ is Ron, and the Park went down to the boats, and so did we.
 The dock, again, as I wrote it on the first of December, to see
 whether it is the same dock.
 
-A stone shelf at the south end of my parents' property that my
-great-grandfather built into the bank in 1908, inside the wall,
-thirteen years after the Machine. Forty feet out into the canal,
-granite, set in courses you can read like rings on a tree. An iron
-basket at the seaward end with three feet of clearance under it for
-the wind. A low bench round it. No roof. There has never been a
-roof. A man who needs a roof on his own dock has lost the argument.
-
-It is the most beautiful place I have ever stood. I wrote that line
-on the first and said I would not take it back, and I have had
-twenty-two days and a room under a mountain to take it back in. It is
-the same dock and I am not the same boy, and the dock does not mind.
-
-I looked at it a long time from the Fon Brun before I came in, with
-the pack out of my pocket from habit, and I put the pack back.
-
-The house behind it with its windows boarded and no men on it,
-because it was Sunday. I did not go up.
+A stone shelf at the south end of my parents' property that my great-grandfather built into the bank in 1908, inside the wall, thirteen years after the Machine. Forty feet out into the canal, granite, set in courses you can read like rings on a tree. It is the most beautiful place I have ever stood. I wrote that line on the first and said I would not take it back, and I have had twenty-two days and a room under a mountain to take it back in, and the dock does not mind.
 
 ---
 
-I came in on the Fon Brun, with Fake in the cabin door in his chair
-and Matt behind me in the grey runabout, and the water at my canal
-was glass,
-and the fire was already going on my dock, and I had not lit it, and
-this time I knew who had.
-
-Pete. The priest back at the fire. He handed me the stick before I
-had got Fake onto the stone.
+Pete had the fire going, the priest back at it, and he handed me the stick before I had got Fake onto the stone.
 
 "You're late, Mr. President."
 
 "I walked back the long way."
 
 "Of course you did."
-
-No weight on the front and the smile on the back. I tossed the stick
-in the fire and it went where I aimed it and he clapped me on the
-shoulder, and the old Pete was in it for the length of three lines,
-and I did not wait to see if he stayed. I took what there was.
 
 ---
 
@@ -74,20 +45,9 @@ The count. The last one.
 Nine. The whole roster, because Simone would have counted it and
 because the first Sunday was seven.
 
-Pete at the fire, on the bench, with the stick. Rachel walking the
-perimeter with her arms crossed and not once looking up the
-Limerock; I watched for it. Matt at the end of the dock in shorts
-with the cold coming off the water onto his bare legs and not
-touching him. Kennedy beside him. *Beside.* On the boards with her
-boots over the water and the front of her hair in her mouth, and
-Matt a foot off her and not a yard, the first time since the
-seventeenth, and nobody arranged it.
+Pete at the fire, on the bench, with the stick. Rachel walking the perimeter with her arms crossed and not once looking up the Limerock. Matt at the end of the dock in shorts with the cold coming off the water onto his bare legs and not touching him. Kennedy beside him, on the boards with her boots over the water and the front of her hair in her mouth, and Matt a foot off her and not a yard, the first time since the seventeenth, and nobody arranged it.
 
-Page Pinker on the dock. Not at the top of it with her back to the
-house where she had stood for two weeks. On it, on the bench, across
-the fire from Pete, with her sling, and Billy Pond beside her, and
-no brothers on the bank, because nobody was on the bank. There was
-nobody to keep.
+Page Pinker on the dock. Not at the top of it with her back to the house where she had stood for two weeks. On the bench, across the fire from Pete, with her sling, and Billy Pond beside her, and no brothers on the bank, because nobody was on the bank. There was nobody to keep.
 
 Fake in his chair at the basket with a towel from my boathouse over
 his knees in place of the blanket, which he lost twice.
@@ -108,11 +68,7 @@ The stories.
 Nobody said *let's tell stories*. Rachel started it, walking, and Rachel
 starts everything, with the one nobody else would have.
 
-"Arcadia built that engine out of two dead ones. Sophomore year. In
-our boathouse with the door shut, because he didn't want anyone to
-hear it until it sounded right." Past the canal side, past the fire.
-"It sounded like a cat. A ninety-horse. He was so proud of that cat
-I could have killed him."
+"Arcadia built that engine out of two dead ones. Sophomore year. In our boathouse with the door shut, because he didn't want anyone to hear it until it sounded right." Past the canal side, past the fire. "It sounded like a cat. A ninety-horse."
 
 She heard it. She did not take it back. She walked.
 
@@ -122,36 +78,23 @@ Smith with nothing on his face for the second time in my sight, and
 Kennedy's hand came out of her lap and went flat on his knee and
 stayed, and his face came back.
 
-Pete said, "She was new at this." In Simone's voice. He had it the
-way the old man had it, and I understood that it is not a thing the
-old man does. It is a thing you do when you have carried someone.
-"She said so, in the boat. Like it was a thing I'd hold against
-her." He turned the stick. "I didn't."
+Pete said, "She was new at this." In Simone's voice. He had it as the old man had it, and I understood that it is not a thing the old man does. It is a thing you do when you have carried someone. "She said so, in the corridor. Like it was a thing I'd hold against her." He turned the stick. "I didn't."
 
-Page said, with her hand in her coat, "Willason laid this fire on the
-fifteenth. Badly." Nothing else about her brother, and Billy did not
-touch her, and that was a Pinker's story.
+Page said, with her hand in her coat, "Willason laid this fire on the fifteenth. Badly." Nothing else about her brother, and that was a Pinker's story.
 
-Fake said, from the chair, "He asked the nurse was Clay in the
-building. Every day. I could hear it down the corridor." He did not
-reach. I have not seen Fake Wittle not reach before or since.
-"I'm not telling it to make you feel anything. It's the one I've got."
+Fake said, from the chair, "He asked the nurse was Clay in the building. Every day. I could hear it down the corridor." He did not reach. I have not seen Fake Wittle not reach before or since. "I'm not telling it to make you feel anything. It's the one I've got."
 
 "I know."
 
 "Okay."
 
-Kennedy did not tell one. Nobody asked her. Nobody is ever going to,
-and the silence where hers should have been was the loudest thing on
-my dock, and it should not have been light, and it was not, and she
-sat in it with Matt's knee under her hand and did not look up the
-Limerock toward Panorama Cove once all afternoon, and I counted.
+Kennedy did not tell one. Nobody asked her. The silence where hers should have been was the loudest thing on my dock, and she sat in it with Matt's knee under her hand and did not look up the Limerock toward Panorama Cove once all afternoon, and I counted.
 
 Sophie did not tell one. She had told me hers on a mountain the day
 before and said she would not say them again, and nobody asked her,
 because nobody on my dock knew she had any. Alone on that
 water in having buried a city, she sat and let the rest of us tell her about
-ours, and listened to every one as if it were the first.
+ours, and heard every one as the first.
 
 ---
 
@@ -175,7 +118,7 @@ fingers came off Pete's shoulder for one pass and touched mine, and
 went back, and that is a thing Rachel Snyder does not do without a
 reason, and I am not reading it.
 
-That is Lamar. That is the last of her on these pages. I said it
+Lamar. The last of her on these pages. I said it
 once, and she is in the ground on a slope inside the wall, and I was
 seventeen, and I am leaving all three sentences where they are. Mar.
 Once more, and not again.
@@ -186,35 +129,25 @@ The clubs.
 
 Pete went into the boathouse and came back with the bucket, the
 green one from the Fairway, with its sixty-odd scuffed balls hit by
-other people first, and across the top of it, like a spoon on a
+other people first, and across the top of it, a spoon on a
 bowl, his father's seven-iron with the wooden shaft and the grip gone
 black with hands. He warmed his hands over the fire, everyone's first act
 at it. He looked round the ring of us, a man looking round a
 room he has decided is his.
 
-"Alright. Who's hit the school?"
-
-Nobody had hit the school. Nobody ever has.
-
-"Rule is," he said, to Fake, who had heard it a hundred times, and to
-Page, who had not, "nobody leaves this dock till somebody's hit the
-school. We've never left. We're still here. Who's up."
-
-It was not a game night. The school was unlit on its hill across a
-mile and a quarter of grey water with nothing to aim at. Nobody said
-so.
+"Rule is," he said, to Fake, who had heard it a hundred times, and to Page, who had not, "nobody leaves this dock till somebody's hit the school. We've never left. We're still here. Who's up."
 
 Rachel first, because Whitney was not there to go first and get it
 over with. Three, fast, and did not watch them, and handed the club
 to Matt. Matt, clean and bored, and did not watch it go.
 
 Kennedy would not. "Absolutely not." The same two words, in the same
-voice, the first thing she had said in a week that sounded like the
+voice, the first thing she had said in a week that sounded of the
 sixth of December, and every one of us heard it and nobody looked at her, and it
 was the kindest thing nine people have ever done.
 
 Page took the club in her left hand. One-handed, with the sling,
-feet set like a Pinker, and hit it low and flat and far and did not
+feet set in a Pinker's stance, and hit it low and flat and far and did not
 watch it, and handed the club to Billy, and Billy hit one badly and
 watched it the whole way and said, "Water," before Pete could, and
 Pete looked at him a long second and said, "He'll do."
@@ -223,7 +156,7 @@ Fake, from the chair. Pete and Matt wheeled him to the end and he
 swung sitting down with his face set, and missed, and swung again,
 and it went off the toe and struck the iron basket and *rang*, the
 way it had on the sixth, the ring going round the dock in the
-cold like a struck bell, and nobody said anything for a second, and
+cold, a struck bell, and nobody said anything for a second, and
 then everybody said something, and Fake sat with the club across his
 knees and the towel gone off them into the canal and his face doing
 what it had done in the hospital, standing aside for what
@@ -242,12 +175,12 @@ whose it was. She did not know she was doing it.
 
 Then she hit it, and it went where the others went, and the ring,
 and she watched the ring go out to the last of it until the water was
-glass, as she had on the fifteenth, and I know now what she is
+glass, as she had on the fifteenth, and I know what she is
 watching. I am not writing it. It is in the twenty-two days or it is
 not.
 
 She handed the club back and sat down and buttoned the top button of
-her coat, which was done.
+her coat, done.
 
 Pete last, so he could say it. No weight on the front and the smile
 on the back, and the splash did not come, and he said, "Still here,"
@@ -293,8 +226,7 @@ I do not know.
 
 Joel.
 
-That is the twenty-second, and that is the twenty-two days, and this
-is the last page of them, and I want to say the end plainly, as
+The twenty-second, the twenty-two days, and the last page of them, and I want to say the end plainly, as
 she would.
 
 I was asked to put all of this down, in my own hand, in order, and I
@@ -320,7 +252,7 @@ the Board does.
 I am going to stop now. Not because I am done. Because on that bench I
 was seventeen and it was a Sunday in December and she was beside me
 with her coat buttoned to the chin, and the fire was going, and Pete
-had the stick, and the thing I was sitting in is the thing this whole
+had the stick, and what I was sitting in is what this whole
 notebook has been trying to describe, and from this desk, eleven
 months off, I would rather leave myself sitting in it than describe
 it.

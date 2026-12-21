@@ -10,14 +10,7 @@ were standing.
 
 ---
 
-We came up my water a little after seven and the dock was not a dock.
-It was a landing. Boats tied three deep off the stone, as they
-had been at the Snyder house on the eighth, except that these were
-not the Park come to sit in a kitchen. These were the boats
-that come to a house when the house is about to be a different kind
-of place. Two Pinker hulls, low and dark. Mr. Taylor's. A Board
-launch, grey, canopy down, that I had never once seen tied at a
-private dock in my life. Three I did not know.
+We came up my water a little after seven and the dock was a landing, boats tied three deep off the stone, two low dark Pinker hulls, Mr. Taylor's, and a grey Board launch with its canopy down that I had never once seen tied at a private dock in my life.
 
 Page said, from the bow, "They've started."
 
@@ -27,15 +20,7 @@ Page said, from the bow, "They've started."
 
 ---
 
-The Pinkers first, because they were on the bank before the boat
-touched. All four brothers. I had had three on my bank since Saturday
-and had seen the fourth once, on the slab at Panorama Cove on the
-thirteenth, one of three men I knew by shape until Page gave me their
-names afterward, and there he was again, Willason, the one between
-Juztin and the young ones, the one who looks the most like their
-father, with his coat open and the shape under it and a face like a
-man checking the weather. He nodded to me. I had never spoken to him.
-He went back to looking at the mouth of the water.
+The Pinkers were on the bank before the boat touched. Willason was there, the fourth brother, whom I had seen once on the slab at Panorama Cove and never spoken to, the one who looks the most like their father, with his coat open and a face like a man checking the weather. He nodded to me. He went back to looking at the mouth of the water.
 
 <!-- CANON? Willason Pinker rendered as the brother "who looks the most like their father," with the weather face; seen once before, unnamed, on the slab at Panorama Cove Dec 13 (Ep 13 21:98-106), named by Page afterward; characters/supporting.md:55-56 gives his name and his death today and nothing else. -->
 
@@ -55,73 +40,23 @@ With me," and Sophie said, "All right," and that was how it was
 decided that Sophie Laswell would sleep in the room with Lamar's name
 painted on the door.
 
-The Artare Suite. On the seventeenth of December I stood on my own
-dock and watched Rachel
-Snyder carry Sophie's bag up my stairs toward the right-hand hall,
-and I thought, in words, *of course*, and I could not tell whether I
-meant it as Pete says it or the other way, and I let it go,
-because the house was filling and I had a Board launch at my dock.
-
 ---
 
 The house.
 
-A list. I made one that morning in my head, standing in my own front
-hall, and I have gone back to it since as you go back to a
-photograph of a room before a fire.
+A list. I made one that morning in my head, standing in my own front hall, and I have gone back to it since as you go back to a photograph of a room before a fire.
 
-*The dock and the bank.* Four Pinker brothers. Mr. Taylor with the
-shotgun, in the same coat. Huron, who had come up the Limerock at
-some hour in the night and had not said how, and who stood at the
-boathouse door with his hands in his pockets and his eyes on the
-willows. He is sixteen.
+*The kitchen.* Kennedy, in Rachel's sweater still, making coffee for people who had not asked, Whitney's job, and I saw her know it was Whitney's job while she did it. Huron at the boathouse door, sixteen, with his eyes on the willows.
 
-*The kitchen.* Kennedy, in Rachel's sweater still, making coffee for
-people who had not asked, Whitney's job, and I saw her
-know it was Whitney's job while she did it. Matt beside her in long
-pants, not touching her, his eyes on the cove window.
-
-*The front room.* Pete. He had moved the furniture. I came in from
-the dock and the front room my mother had
-arranged in the year I was born was arranged differently, the big
-chairs pulled off the windows and turned, a table on its side across
-the cove door with a blanket over it so you would not see what it was
-for, and Pete standing in the middle of it with a thing in his hands
-he was loading, looking at the room with the look he gave a
-field before a game, and he said, without turning round, "Your
-mother'd kill me," and I said, "Yes," and he said, "Good. Means
-she'd've been here."
+*The front room.* Pete. He had moved the furniture. The big chairs my mother had arranged the year I was born were pulled off the windows and turned, a table on its side across the cove door with a blanket over it, and Pete in the middle of it loading a gun, looking at the room with the look he gave a field before a game, and he said, without turning round, "Your mother'd kill me," and I said, "Yes," and he said, "Good. Means she'd've been here."
 
 *The dining room.* The Royals.
 
 ---
 
-The word, as I had it on the seventeenth: half of it.
+*The dining room.* Five grown people sat at my mother's table at seven in the morning who had come to my house because a girl was coming to it and who had not been asked by me. I had a word for them since Thursday, and I stood in the door and said it in my head and did not say it to them, and they looked up.
 
-On the twelfth I found a room in my parents' house that I had not
-known was there. In it there were papers. Some of the papers used a
-word about my family that I had not heard before that night, and in my
-parents' hand it was a *name*. The name of a thing you could belong
-to. And on the thirteenth the old man had used it in his house, with
-the Pinkers in a ring, and had used another word beside it that was my
-parents', and had not said much more.
-
-So when I say *the Royals* were in my dining room, I mean this: there
-were five grown people sitting at my mother's table at seven in the
-morning who had come to my house because a girl was coming to it, and
-who had not been asked by me, and who I had a word for since Thursday
-and had not said out loud, and I stood in the door and said it in my
-head and did not say it to them, and they looked up.
-
-Mr. Fisher, the Board's president since the twelfth, who breathes
-through his mouth, who had read three names on a slope on Sunday. He
-stood up when I came in. I do not know why he stood up.
-
-Mr. Bruce, with the assembly face, who had had the key.
-
-Two I did not know. A woman my mother's age in a coat I had seen on
-the slope. The second had a Flat Rock look to him and did not meet my eye.
-I am not going to invent them.
+Mr. Fisher, the Board's president since the twelfth, who had read three names on a slope on Sunday, stood up when I came in. Mr. Bruce, with the assembly face, who had had the key. Two I did not know, and I am not going to invent them.
 
 And at the end of my mother's table, in my mother's chair, with her
 hands folded on the wood and her reading glasses pushed up into her
@@ -139,53 +74,29 @@ assume you had a reason."
 "The old man said to."
 
 "Then you have a reason." She took the glasses out of her hair and
-folded them. "Say it short. You look like a boy who hasn't slept in
-three days and is about to make a speech."
-
-I sat down anyway. I was. I did not ask what
-Sophie's aunt was doing in my dining room with five people I had a
-word for. I had a word for her too and did not use it.
+folded them. "Say it short. You look like you haven't slept in
+three days and are about to make a speech."
 
 ---
 
-Mr. Bruce said his piece about the house, and it is the one decision
-of the day I do not regret.
+Mr. Bruce said his piece about the house, and it is the one decision of the day I do not regret.
 
 "The Captive Mind," he said. "Your younger members. The ones who
 can't be here. They should be below, at the house, from today. The
 room under the bunks."
 
-The Bunker. We have one. Every Machine boy knows we have one as
-you know your grandmother has a cellar: you have never been down and
-you could not say what is in it. It had not been opened in my
-presidency or my father's.
+The Bunker. Every Machine boy knows we have one as you know your grandmother has a cellar: you have never been down and you could not say what is in it. It had not been opened in my presidency or my father's.
 
 "Open it," I said. "Shin has the key. Everyone under sixteen. Huron
 sends the word."
 
-And that is how the Captive Mind's Bunker came to be opened for the
-first time in anyone's memory, by a sentence at a breakfast table, from
-a boy a day past moving the Machine out of its own house
-and now sending its children into the floor of it. I am not
-proud of it. It was right.
+So the Bunker was opened for the first time in anyone's memory, by a sentence at a breakfast table. I am not proud of it. It was right.
 
 ---
 
 The vow.
 
-Here it is. I have given speeches on rocks and at tables under
-mountains and I had never given one in my own house, in the front
-room, with my mother's chairs turned the wrong way and a table on its
-side across the door.
-
-Noon. Everyone who was in the house was in that room or in the door
-of it. The Pinkers along the back wall with their coats open. The
-Royals in my mother's chairs, which I noticed. Pete by the cove door
-with his hands empty for once. Matt and Kennedy on the stairs, three
-steps up, Kennedy with the front of her hair in her mouth. Rachel
-standing, walking, two steps and back, two steps and back, in the
-only space the furniture had left her. Huron in the hall door. Page
-at the foot of the stairs with her back to them.
+Noon. Everyone who was in the house was in that room or in the door of it. The Pinkers along the back wall with their coats open. The Royals in my mother's chairs. Pete by the cove door with his hands empty for once. Matt and Kennedy on the stairs, Kennedy with the front of her hair in her mouth. Rachel walking, two steps and back, in the one space the furniture had left her.
 
 And Sophie, on the bottom step, with her coat still buttoned, where
 Rachel had put her, with everyone in the room having arranged
@@ -213,40 +124,20 @@ with her coat buttoned to the chin and I said it to her.
 
 "At all costs."
 
-She looked back at me. The long look. And she nodded, once, the way
-you nod at a thing you have heard before and were waiting to hear
+She looked back at me. The long look. And she nodded, once, a nod for
+what you have heard before and were waiting to hear
 again, and that is what I have thought about more than the speech:
 not that she agreed. That she was *checking*.
 
 ---
 
-Nobody said *we swear*. This is not that kind of water. Pete said,
-"Hear him," low, as he had said it at the table in Five Points on
-the fourth, and the Pinkers along the wall did not move, which from
-Pinkers is the oath, and Eve Laswell looked at me from my mother's
-chair with the glasses folded in her hand and said nothing at all, and
-her face did a thing: it was *proud*. Not of me. I do not know of
-whom.
-
-Then we went to our places, because Pete had given everyone a place,
-and I understood that my best friend had come back from ten days
-somewhere knowing how to give a house full of people places, and I
-did not ask him where he had learned it, because he had said no.
+Nobody said *we swear*. This is not that kind of water. Pete said, "Hear him," low, as he had said it at the table in Five Points on the fourth, and the Pinkers along the wall did not move, which from Pinkers is the oath, and Eve Laswell looked at me from my mother's chair with the glasses folded in her hand and said nothing at all, and her face was *proud*. Not of me. I do not know of whom.
 
 ---
 
 The afternoon.
 
-The waiting, in one breath, because that is what it was.
-
-Grey. The fog gone and the sky come down to take its place. The cove
-flat and the Limerock flat and nothing on either. The Pinkers in
-pairs, two on the bank and two walking the perimeter of the house the
-way Rachel walks a bench. Mr. Taylor on my balcony with the shotgun
-across his knees in my father's chair, which I let him have. Kennedy
-making coffee nobody drank. Matt not leaving her. Rachel upstairs with
-Sophie in the room with the name on the door, and I did not go up,
-and I am not going to tell you how many times I did not go up.
+The afternoon was grey, the fog gone and the sky come down to take its place, the cove flat and the Limerock flat and nothing on either. Mr. Taylor sat on my balcony with the shotgun across his knees in my father's chair, which I let him have. Rachel was upstairs with Sophie, and I stayed down. I will not tell you how many times I started up the stairs.
 
 Sophie came down once. Three o'clock. She stood in the kitchen door
 and looked at the room and at me and said, "Clay. Where's your
@@ -264,11 +155,7 @@ water, and I came out onto the dock, and I heard it.
 
 An engine. On the Limerock. Coming down.
 
-Not a school boat; there were no school boats. Not a Board launch; the
-Board's launch was at my dock with its canopy down. Not Evan's walk
-boat, not Matt's grey runabout, not any of the forty hulls I know by
-sound now, Rachel's trick. Something middling. Something that
-could have been anyone's.
+Not a school boat; there were no school boats. Not a Board launch; the Board's launch was at my dock with its canopy down. Something middling. Something that could have been anyone's.
 
 I had heard that engine before. Behind me. At the bend. Matching.
 

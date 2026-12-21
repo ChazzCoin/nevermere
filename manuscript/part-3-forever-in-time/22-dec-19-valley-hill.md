@@ -1,6 +1,6 @@
 # Episode 19 — *The Day of Days*
 
-## Scene 5 — Valley Hill
+## Scene 4 — Valley Hill
 
 ---
 
@@ -11,20 +11,9 @@ and a stair, and a hand.
 
 We went back to the house that was ready for us.
 
-We came up through the bare wood in the last of the light with Illene
-and Laila ahead of us, two Valley girls who had walked thirteen
-strangers into the trees on Wednesday and walked a small army back
-out of them on Thursday with three girls in it raw at the wrists, and
-did not ask one question, and the house looked dead from the outside
-and was not, and somebody had lit every lamp in it.
+We came up through the bare wood in the last of the light with Illene and Laila ahead of us, two Valley girls who had walked thirteen strangers into the trees on Wednesday and walked a small army back out of them on Thursday with three girls in it raw at the wrists, and the house looked dead from the outside and was not, and somebody had lit every lamp in it.
 
-Eve Laswell was at the end of the long table, where she had been,
-with her glasses on, and Sophie went to her, and I stayed where I was.
-
-Wax. Polish. The right smoke. I took the air at the
-door, as I had let my own house through an iron seam at dawn,
-and it was a house somebody had been keeping for a day like this one,
-and I asked nobody whose, and I am not asking now.
+Eve Laswell was at the end of the long table, where she had been, with her glasses on, and Sophie went to her, and I stayed where I was. Wax. Polish. The right smoke. I took the air at the door as I had let my own house through an iron seam at dawn: a house somebody had been keeping for a day like this one, and I asked nobody whose.
 
 ---
 
@@ -42,40 +31,6 @@ And two across the water in beds, Fake with a hole in him from the
 tenth and Ron with a hole in him from the eleventh, and I thought, in
 the lit hall of a stranger's house with the door shut on the woods,
 *they are the safe ones*.
-
----
-
-Kennedy.
-
-A stair. Not the main one; a back stair, narrow, that went up from a
-pantry to nowhere I had been, and she was sitting on the third step
-of it with her back to the wall and her knees up and her hands
-between them, and Matt was sitting on the floor of the pantry below
-her with his back against the bottom post and his bald head against
-her boot, not looking at her, looking at the door, and neither of
-them had said anything for as long as I stood in it.
-
-I did not go in. I stood in a pantry door for the length of a breath
-and looked at a sophomore on a stair who had done two things that
-morning that I will not do in my life, and not one word I had to
-give her was worth the breath, and I have thought since of
-several, and they are all mine and none of them are hers.
-
-Her hand came up to her hair. Stopped halfway. Came down.
-
-She saw me. She looked at me from the stair with the look from across
-a lit street with her father in a dark shop, and she said
-all she said to me that night, flat, in the voice from
-the kitchen window:
-
-"Don't."
-
-"I wasn't going to."
-
-"I know. Don't anyway."
-
-I did not. I went out. Matt did not look up, and his head stayed
-against her boot.
 
 ---
 
@@ -107,7 +62,7 @@ clean that Laila had found, and her hair down.
 We did not say anything for a long time. The house went on round us,
 lamps and low voices and a kettle and the Pinkers walking the porch
 as they walk a bank, and the two of us sat on the floor of a
-stranger's hall and the air did the thing it does, and I had stopped
+stranger's hall and the air went quiet as it does for the two of us, and I had stopped
 pretending I did not know what to call the quiet, and I called
 it nothing.
 

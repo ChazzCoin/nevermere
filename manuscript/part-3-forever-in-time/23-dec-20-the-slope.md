@@ -10,129 +10,37 @@ Joel.
 
 I slept.
 
-Four hours, on a floor in Valley Hill, with my back
-against a wall and a girl's hand in mine until one of us moved, and
-I do not know which. When I woke the hand was gone and there was a
-blanket over me that I had not put there and the lamps were out and
-the house was grey and I lay there a minute with the ring warm on my
-chest and did not know what day it was.
-
-Friday. The twentieth. A week to the day.
-
-I counted it, lying on a stranger's floor, before I counted anything
-else, and the counting sat wrong with me, and I got up.
+Four hours, on a floor in Valley Hill, with a girl's hand in mine until one of us moved. I do not know which. When I woke the hand was gone and there was a blanket over me that I had not put there. Friday. The twentieth. A week to the day.
 
 ---
 
-The Board buries on Sundays. The fifteenth's lesson.
-Friday's, on the same slope: the Board buries on Sundays unless it
-has a reason, and then it buries when it likes.
-
-It buried on a Friday.
-
-Three on a Friday, with the Walk on Saturday, so that the Park
-could stand on a cold hill in the morning and hang its lanterns by
-dark. Nobody said so. Nobody had to. I did the arithmetic, my habit,
-and the arithmetic was: *they wanted them down before the Walk*.
-Not out of cruelty. Out of what the Board has instead of
-cruelty: a calendar. Two of the Board's rules now that had
-turned out to be the Board's habits.
+The Board buries on Sundays unless it has a reason, and then it buries when it likes. Three on a Friday, with the Walk on Saturday, so that the Park could stand on a cold hill in the morning and hang its lanterns by dark. Nobody said so. I did the arithmetic, my habit: *they wanted them down before the Walk*. Not out of cruelty. Out of what the Board has instead of cruelty: a calendar.
 
 ---
 
 The water.
 
-Across the lake from the Hill in the grey, the long way again, the
-farm boats and the Pinker hulls and Dash's six and Evan's, a flotilla
-going to a funeral at a walking pace with nobody talking in it. No
-wall for an hour. Then the wall. On Friday I watched her instead of
-it.
-
-She was in my boat. In the cabin door, where everyone stands, with
-her coat buttoned again against the water and her wrists wrapped
-under the sleeves, and when the wall came up grey on the right she
-gave it the half-beat, the head turning and stopping and coming
-back, and then she did a thing she has never done in my sight. She
-turned round and looked at me watching her do it.
-
-Not the long look. A short one. *I know you saw that.* And then she
-looked at the water.
-
-It is the first time she has ever let me see her see me.
+Across the lake from the Hill in the grey, a flotilla going to a funeral at a walking pace with nobody talking in it. She was in my boat, in the cabin door, with her coat buttoned again against the water, and when the wall came up grey on the right she gave it the half-beat, and then she did what she has never done in my sight. She turned round and looked at me watching her do it. It is the first time she has ever let me see her see me.
 
 ---
 
 The slope.
 
-The Limerock past the school water, the last dock, the willows giving
-out, the grass going up on the right inside a wall that is not *the*
-wall. The same thousand people, or near enough, in the same dark
-coats on the same cold grass, five days later, so that I had the two
-burying days in my head at once and could not keep them apart.
+The Limerock past the school water, the last dock, the willows giving out, the grass going up inside the low wall. The same thousand people in the same dark coats on the same cold grass, five days later, so that I had the two burying days in my head at once and could not keep them apart.
 
-The difference is the whole of the morning.
+On Sunday there was a fourth cut open at the end of the new row, with its cloth on, *for nobody yet*. I wrote that down and I underlined *yet*, and my own hand doing it was hard to watch.
 
-On Sunday there was a fourth cut open at the end of the new row,
-with its cloth on, *for nobody yet*. I wrote that down and I
-underlined *yet*, and my own hand doing it was hard to watch.
-
-On Friday the fourth cut had a name. And there were two more beside
-it, cut Thursday by men I did not see while I was in my mother's
-front room with a man in her chair, so that the row the Board
-started in November had three new holes at the end of it and a
-fourth, beyond those, with its cloth on.
+On Friday the fourth cut had a name, and there were two more beside it, cut Thursday by men I did not see while I was in my mother's front room with a man in her chair, so that the row had three new holes at the end of it and a fourth, beyond those, with its cloth on.
 
 ---
 
-Three boxes. The order the Board said them, not the order
-they died.
-
-Simone Westgrey. Monday night, on a shore, in my arms.
-
-Mr. Fisher. Tuesday, under my window.
-
-Willason Pinker. Tuesday, on my dock, in the same wave as Mr. Fisher
-and before him, and carried into my boathouse by his brother.
-
-The Board put its own man before the Pinker, and the Pinkers did not
-remark on it, standing in a line at the third cut
-with their coats open and their faces doing weather. I remarked on
-it. Nobody else on that slope did, and that is a fact about this
-water I had been standing on top of for seventeen years, and it was
-not the largest thing I knew by Friday, and I am letting it go.
-
-Mr. Bruce read. Not Mr. Fisher, who had read on Sunday with Mr.
-Votolato at his shoulder, because Mr. Fisher was the second box. Mr.
-Bruce, in his hat, which he took off to read and put back on after,
-and who had carried the news of the second box to the Board on
-Wednesday night from a haunted house on the Hill and had not been
-seen by me since. Eve Laswell apart, where she had stood on Sunday,
-with her hands in her coat. Mr. Taylor beside the second box with
-his shotgun not with him for the first time in four days and his
-hands not knowing where to go without it.
-
-I did not count the Pinkers. There were more of them on that slope
-than I had ever seen in one place, in a line from the third cut
-halfway to the gate, and the Park had left a yard of grass between
-itself and that line on both sides without anyone deciding to. Page
-at the front of it with her right hand in a sling now, a proper one,
-and Billy Pond one step behind her and not touching her, Matt's
-station one step behind Kennedy on my stairs.
+Three boxes: Simone Westgrey, Monday night, on a shore, in my arms; Mr. Fisher; Willason Pinker, whom the Board put after its own man, and the Pinkers did not remark on it, standing in a line at the third cut with their faces doing weather. Mr. Bruce read, in his hat, which he took off to read and put back on after. Eve Laswell stood apart, where she had stood on Sunday, with her hands in her coat. Page was at the front of the Pinkers with her right hand in a sling now, a proper one, and Billy Pond one step behind her and not touching her, Matt's station one step behind Kennedy on my stairs.
 
 ---
 
 The first box had nobody.
 
-I had it on Sunday too, and on Sunday I was on the other side of it.
-
-A box at the front of a crescent of a thousand people, and the
-square of grass in front of it *empty*. No mother. No father. No
-one from away. A girl of Park vowels who had been dead four days
-and had been in my notebook for one hour of her life, and not one
-grown person on that slope had the right to stand at the front of
-her grave, and I looked at the empty grass, and I knew the shape of
-it, because I had made that shape myself five days before, for a
-girl I had loved for three years, by saying no to Evan on a dock.
+A box at the front of a crescent of a thousand people, and the square of grass in front of it *empty*. No mother. No father. No one from away. A girl of Park vowels who had been dead four days and in my notebook for one hour of her life, and not one grown person on that slope had the right to stand at the front of her grave, and I knew the shape of it, because I had made that shape myself five days before, for a girl I had loved for three years, by saying no to Evan on a dock.
 
 I did not say no on Friday. Nobody asked me. I walked.
 
@@ -140,14 +48,7 @@ Across the trampled grass in front of a thousand people to the
 front of a box with a stranger in it and stood there. And Sophie
 came with me.
 
-Beside me. Not a step behind and a
-half step left, where she had stood for Lamar, where I could feel
-her and not see her. *Beside*. Her shoulder an inch off mine in the
-cold, where I could see her without turning, and she did not look
-at me and I did not look at her and we stood at the front of
-Simone Westgrey's grave like two people who had the right, and I do
-not know what gave it to us, and nobody on the slope said we did
-not have it.
+Beside me. Not a step behind and a half step left, where she had stood for Lamar, where I could feel her and not see her. *Beside*. Her shoulder an inch off mine in the cold, where I could see her without turning, and she looked at nothing and I looked at nothing and we stood at the front of Simone Westgrey's grave like two people who had the right, and nobody on the slope said we did not have it.
 
 Then Pete came and stood on my other side. Then Rachel, with her
 arms crossed. Then Kennedy, with her hair out of her mouth and
@@ -155,48 +56,29 @@ Matt a step behind her, bare-headed. Then the Pinkers moved, the
 whole line, a yard, so that the yard of grass the Park had left
 them was between them and the Park and not between them and us.
 
-That is who stood for Simone Westgrey. The whole roster, because she
-would have counted it.
+So the whole roster stood for Simone Westgrey. The whole roster, because she would have counted it.
 
 ---
 
 I carried.
 
-On Friday I took a corner. Pete
-took the one across from me, and Mr. Taylor the one behind him, who
-had taken her shoulders on a shore in the dark, and Juztin the fourth,
-who had not known her, and did it because it was a thing to do with
-his hands on a morning when his brother was in the next box.
+On Friday I took a corner. Pete took the one across from me, and Mr. Taylor the one behind him, who had taken her shoulders on a shore in the dark, and Juztin the fourth, who had not known her, and did it because it was something to do with his hands on a morning when his brother was in the next box.
 
 She did not weigh anything. I carried her forty feet on Monday and I
 carried her forty feet on Friday and the second forty was lighter
 than the first.
 
 The green cloth came off the earth. The earth went in. I did not
-look away. I had looked away on Sunday from the lid and I did not
-look away on Friday from the clay going onto the lid, and I am not
+look away. I had looked away on Sunday from the lid. On Friday I watched the clay going onto it, and I am not
 reading the difference.
 
 ---
 
 The old man was at the wall.
 
-Not the wall. The ground's wall, the low one, the one that is older
-than it has any right to be. Up at the top of the slope where the
-grass stops and the stone starts, an old man in grey, with his hands
-folded, standing with the Pinkers' stance on his slab, as if the
-morning had been arranged and he was waiting for the rest of it.
+Not the wall. The ground's wall, the low one. Up at the top of the slope where the grass stops and the stone starts, an old man in grey, with his hands folded, standing like a man for whom the morning had been arranged, waiting for the rest of it. Nobody looked at him. This water is made of that sentence. A thousand people on a slope, and the one man every one of them had heard of all their lives and none of them had seen, standing in plain sight at the top of it, and not one head turned. Not because they did not see him. Because the Park has arranged, over a hundred years, not to.
 
-Nobody looked at him. This water is made of that sentence. A
-thousand people on a slope, and the one man every one of them had
-heard of all their lives and none of them had seen, standing in plain
-sight at the top of it with the wall at his back, and not one head
-turned. Not because they did not see him. Because the Park has
-arranged, over a hundred years, not to. I have watched what Sophie
-can do in a crowd. I watched a thousand people do it to him instead.
-
-I looked. I had been in his door. I had the right. The Park does not
-see Mr. Panorama.
+I looked. I had been in his door. I had the right.
 
 ---
 
@@ -248,9 +130,6 @@ on Friday I watched him remember.
 
 "I have buried a great many people, Mr. Brun," he said. "I have not
 got good at it. I would like that known by someone."
-
-I did not say anything. There was nothing on the shelf for it, and
-I have stopped reaching for the shelf when it is bare.
 
 ---
 
@@ -304,13 +183,12 @@ Four years, Joel, and that is the first question she has ever asked
 me about him.
 
 "That she was new at it. That you were beside me." I did not give
-her the third. I am not sure why. I think I wanted one thing of his that
+her the third. I am not sure why. I wanted one thing of his that
 was mine first. "He said *good*."
 
 She nodded, once, and we went down to the boats, and the Park went
 down ahead of us to hang its lanterns, and the fourth cut at the end
-of the row had its cloth on in the wind, and I did not look at it
-going past, and I was wrong by one.
+of the row had its cloth on in the wind. I looked past it going by, and I was wrong by one.
 
 ---
 

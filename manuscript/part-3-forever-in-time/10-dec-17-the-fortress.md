@@ -10,21 +10,13 @@ Joel.
 
 I should have left her there. Here is the fetching.
 
-It is the day in this notebook I would most like to have back and do
-differently, and I have gone over it enough times to know that I
-would do every piece of it the same. Both of those are true. I have
-stopped trying to make them not be.
+It is the day in this notebook I would most like to have back and do differently, and I would do every piece of it the same. Both of those are true.
 
 ---
 
 I did not sleep. Three nights, now.
 
-At five I was on the dock in boots I had found in the boathouse, my
-father's, a size too big, with the Fon Brun warming under me, because
-I was going to be carrying someone and the rule is the rule even when
-the little boat is at the bottom of the lake or in somebody else's
-boathouse with a folder under her boards. Page came down the dock with
-her coat buttoned to the throat and stood over me.
+At five I was on the dock in boots I had found in the boathouse, my father's, a size too big, with the Fon Brun warming under me, because I was going to be carrying someone and the rule is the rule. Page came down the dock with her coat buttoned to the throat and stood over me.
 
 "You're going up the hill."
 
@@ -42,27 +34,11 @@ understand that it is how she decides whether to let a thing happen.
 
 ---
 
-South Cove at first light with the fog on it.
-
-The wall going with you on your left, grey and wet. The cove opening
-right. The Snyder dock, dark, with Arcadia's cat-engine never going to
-tie off there again. The woods coming down black to the water on the
-far side, and the top of the hill where you cannot see it for fog, and
-I looked for the top of the hill this time, against the other two
-times I had not.
-
-The leaning pine. The five steps into the water. The iron ring, worn
-to a shine by the old man's hand, whose age I now knew. I tied the Fon
-Brun to it and she sat there in the cove like a house tied to a fence
-post, and Page stayed in her with her hand in her coat, and I went up.
+South Cove at first light with the fog on it: the wall going with you on your left, grey and wet, the cove opening right, the leaning pine and the five steps into the water. I tied the Fon Brun to the iron ring, and Page stayed in her with her hand in her coat, and I went up.
 
 ---
 
-The path straight up through the needles. My palm hitting the wall
-from inside, cold, smelling of nothing, as on the fifth.
-Fifty yards of it under my hand with the fog so thick that the wall
-was the only thing in the world. Then the rock, and the steps, and
-the worn rail, and the window.
+The path straight up through the needles, my palm on the wall from inside, cold, smelling of nothing, with the fog so thick that the wall was all there was of the world. Then the rock, and the steps, and the worn rail, and the window.
 
 Lit. The maroon lamp, on, in the fog, at six in the morning, so that
 the whole face of the rock above me was the color of the inside of
@@ -137,7 +113,7 @@ about the show anyway."
 
 She said that as she had said it on the fifth, and it was not
 true, and it had not been true on the fifth either, and we both stood
-there knowing it, and I did not ask the second question, because you
+there knowing it. I did not ask the second question, because you
 ask Sophie once. I had no column for the washed wall. I started one.
 
 <!-- CANON? Sophie washes the chalk wall clean the night of Dec 16 before leaving the fortress; characters/sophie-laswell.md:189 gives the wall as a recurring visual and nothing about its end. Reversible. -->
@@ -156,8 +132,7 @@ And the lamp. She turned the lamp off.
 
 The maroon window that the whole Park has looked at for four years
 and nobody climbed to, went dark, with me standing in the room, and I
-felt it go the way you feel a boat leave a dock when you are in the
-boat.
+felt it go, a boat leaving a dock with me in it.
 
 "Leave it," I said. I do not know why.
 
@@ -169,7 +144,7 @@ seam in the rock. "Let them think I'm somewhere else."
 Down.
 
 She went first. She knows the path blind. I do not. Her hand came
-back for mine on the steep part the way Lamar's used to in the
+back for mine on the steep part, as Lamar's used to in the
 passage, and I took it, and I noticed whose hand I was thinking of
 while I held it, and I made myself stop, and the stopping was not
 hard.
@@ -182,7 +157,7 @@ boots and did not give it the half-beat once.
 
 The leaning pine. The steps. Page in the Fon Brun with her hand in
 her coat, who looked at Sophie and said, "Morning," and Sophie said,
-"Morning, Page," as if they were meeting on a school dock.
+"Morning, Page," like girls meeting on a school dock.
 
 I untied from the iron ring.
 
@@ -215,7 +190,7 @@ with the fog coming off the water around her, and I was *glad*, Joel.
 I was glad in a way I had not been since the Limerock on the first
 of December under the willows with somebody else in that doorway,
 and I knew exactly which night I was thinking of while I was glad,
-and I did not make myself stop that time.
+and that time I let it run.
 
 I had her for twelve hours.
 

@@ -26,11 +26,7 @@ the present tense, and I am going to go on doing it on this page.
 
 And two who were not at the first fire. Sophie, on the bench with
 her coat buttoned to the chin, smaller than the bench. And Page
-Pinker, who does not sit, at the top of the dock with her back to
-the house and her eyes on the mouth of our water, where she had
-been standing for a week. Her brothers along the bank above us,
-three of them, coats open in the cold with the shapes under the
-coats that are the reason the Board keeps Pinkers.
+Pinker, who does not sit, at the top of the dock with her eyes on the mouth of our water, her brothers along the bank above us with their coats open in the cold.
 
 Six on the dock. Nine on the property. The most people who have ever
 been on my water on a Sunday, and the emptiest it has ever been.
@@ -39,21 +35,11 @@ been on my water on a Sunday, and the emptiest it has ever been.
 
 Nobody told the legend. Nobody has told it since the first.
 
-Rachel walked. Round the bench and round again with her arms
+Rachel walked, round the bench and round again with her arms
 crossed, and every time she came past the canal side she looked up
-the Limerock, and she was not listening for a boat this time. She
-was looking at the water the way you look at a road somebody has
-gone down. She had buried nobody that morning and stood for two,
-without the boy who should have been holding her up, and what I
-would carry out of a fire about Rachel Snyder is this: she has
-never once said *I told you*. Not on the Bricks. Not
-on the fifteenth, with me at the fire and the girl she had been
-right about in the ground. She walked, and nothing more.
+the Limerock, at the water as at a road somebody has gone down. She has never once said *I told you*. Not on the Bricks, and not on the fifteenth, with the girl she had been right about in the ground.
 
-Matt had gone home from the slope and come back in shorts. He stood at the end of the dock with his
-bare legs and the cold coming off the water and he alone of us
-it was not touching, and I have begun to think that is not a
-thing about his skin.
+Matt had gone home from the slope and come back in shorts, and stood at the end of the dock with the cold coming off the water not touching him.
 
 Kennedy sat with the front of her hair in her mouth and did not
 chew it. Held it. Every so often her eyes went off to the left, past
@@ -104,13 +90,8 @@ two hundred yards out on a good night, and everyone watches the ring
 it makes if there is light enough to see it and listens if there is
 not, and the next one goes.
 
-It was not a game night. There was no rule that said we had to. Pete
-was not there to say *who's up*.
-
-Nobody has ever come near the school. The ritual is the miss.
-
 Matt hit first. He did not want to. He stood at the end with a club
-in his hands like a man holding somebody else's child and hit it
+in his hands, somebody else's child, and hit it
 badly and it went forty yards and dropped, and he handed the club to
 Rachel without a word.
 
@@ -122,8 +103,7 @@ Kennedy would not. Rachel did not ask twice.
 I hit two. I am not going to tell you where they went.
 
 And then Sophie stood up off the bench and came to the end of the
-dock in her buttoned coat and held her hand out for the club, and I
-had never seen her hold anything like that. She held it like a
+dock in her buttoned coat and held her hand out for the club, and I had never seen her hold anything like that. She held it like a
 cup, carefully, with the whole of her attention on the end
 of it. She put a ball down. She looked up the Limerock a long time,
 at the bend and the willows and the grey of the wall past them, and
@@ -145,7 +125,7 @@ my balcony on the second of December.
 I sat on the bench beside her after and our coats touched at the
 shoulder, and that was all, and it was the warmest I had been since
 Friday. I had buried Lamar three hours before. A coat touched mine
-and I felt it in my chest like a hand.
+and I felt it in my chest, flat, a hand.
 
 ---
 
@@ -181,10 +161,6 @@ wake slapping both banks of a canal that has not had a wake in it in
 my lifetime, and he cut it hard and late against the outside of the
 Fon Brun with a sound my father would have had words for, and he was
 standing up before it stopped.
-
-Evan does not come in fast. Evan looks at his watch and then does
-not look at it. I had never once seen Evan Stone do a thing with a
-boat that another man would have to notice.
 
 "Clay."
 

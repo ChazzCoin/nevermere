@@ -4,10 +4,7 @@
 
 ---
 
-Huron ran me back in the Brook's own boat, which I am not describing
-either, and put me on my dock at a quarter to four with the light
-already going out of the sky as it goes in the third week of
-December, early and all at once, as though somebody had decided.
+Huron ran me back in the Brook's own boat, which I am not describing either, and put me on my dock at a quarter to four with the light already going out of the sky.
 
 They were waiting. Kennedy on the end of the dock with her coat
 buttoned wrong and the hair in her mouth. Matt behind her in long
@@ -23,28 +20,17 @@ My brothers have the house. I'm coming."
 Sophie was in the house. I did not go up.
 
 I had been gone two hours with a man's voice in my head saying
-*where is she* and *good*, and I stood on my own dock and did not go
+*where is she* and *good*, and I did not go
 up the bank to look at her, because if I went up I would not have
-come down, and Kennedy had her father at four.
+come down.
 
 ---
 
 Matt's boat.
 
-Not mine. The Fon Brun is the most recognizable hull in Laurel Park
-and the dinghy is the second, and Mr. Votolato had sat at a table
-with me on the fifth and nodded to me like a father, and he knew
-both my boats by sound. Matt's is a grey runabout that could belong
-to anyone and runs without a light, and I sat in the bow of it with
-the Pinkers' only girl behind me and Kennedy in the stern beside the
-boy who loved her, and went out the mouth of my water in a hull that
-was not mine for the third time in one day.
+Mr. Votolato had sat at a table with me on the fifth and knew both my boats by sound, so I sat in the bow of Matt's grey runabout, which could belong to anyone and ran without a light, with Page behind me and Kennedy in the stern beside the boy who loved her.
 
-Huron's boy had him. A kid from the Walk whose name you are not
-getting, in a jon boat with a rod he was not using, on the Votolato
-dock since noon by my order, who met us at the Flat Rock fuel dock
-with the rod over his shoulder and said, to me and not to Kennedy,
-"He bought gas. He's in the Village. He's walking."
+Huron's boy had him: a kid from the Walk in a jon boat on the Votolato dock since noon by my order, who met us at the Flat Rock fuel dock and said, to me and not to Kennedy, "He bought gas. He's in the Village. He's walking."
 
 Kennedy said, "He always buys gas
 on Sundays. He never needs it."
@@ -53,17 +39,7 @@ on Sundays. He never needs it."
 
 Flat Rock Village.
 
-Melancholia Village is stone and blue at noon. Five Points is a city
-with its chairs up. Flat Rock Village is neither. Alone on this water,
-it looks like somewhere else: a street, an actual
-paved street, a quarter mile of it running up from the Village
-landing between shops with glass fronts, as though a town from
-the other side of the mountains had been set down on the Flat Rock
-shore and told to behave. On the third Sunday of December with
-Christmas ten days off every window on it was lit and the street had
-people on it with their collars up, the first crowd I had seen on this
-water since the chairs went up in Five Points that was not standing on
-a slope.
+Flat Rock Village looks like somewhere else: a paved street, a quarter mile of it running up from the landing between shops with glass fronts, every window lit on the third Sunday of December and people on it with their collars up.
 
 We tied at the bottom of it among forty other boats and walked up it
 with everyone else, four kids with their
@@ -71,25 +47,9 @@ collars up, and nobody looked at us, and that was the point.
 
 ---
 
-The innocuous places. A list, because they were a list, and because
-Kennedy was reading it off her father's back the whole way up the
-street with her face doing a thing I am not going to describe.
+The innocuous places, a list, and Kennedy read it off her father's back the whole way up the street. The tobacconist, where he came out with nothing. A bench outside the bookseller's, where he sat eleven minutes with a Sunday paper from somewhere else and did not turn a page.
 
-The tobacconist. Four minutes. He came out with nothing.
-
-A bench under the lamp outside the bookseller's, where he sat with
-a Sunday paper from somewhere else, the size of a city's paper and
-not ours, for eleven minutes by Matt's watch, with his hat on and
-his collar up, and did not turn a page.
-
-The cafe at the top of the street, the one with the window onto the
-Village water, where he took a table by the glass and ordered
-something and did not drink it, and the four of us stood in the
-dark of a doorway across the street and watched a man not drink
-coffee through a lit window while the radio inside played the one
-everyone's mother had bought that year, the slow one, the girl at
-the piano, and Kennedy said, around the hair, so quiet I almost did
-not get it:
+The cafe at the top of the street, the one with the window onto the Village water, where he took a table by the glass and ordered something and did not drink it, and the four of us stood in the dark of a doorway across the street and watched a man not drink coffee through a lit window, and Kennedy said, around the hair, so quiet I almost did not get it:
 
 "He doesn't drink coffee."
 
@@ -99,28 +59,14 @@ I looked at her.
 can't sleep." The hair came out of her mouth. "What's he doing,
 Clay."
 
-I had a man in a chair across the water who had said *we've been on
-this water longer than your friend's legend*, and a Board member in a
-window holding a cup he did not want, and his daughter beside me
-asking the question, and I did what I do, nothing with my face,
-and said, "Wait."
-
-You can always tell from the small ones. Somebody had told me that
-on a mountain, and it went past me until a girl said it to me in a
-doorway.
+I had a man in a chair across the water saying *good* in my head, and his daughter beside me asking the question, and I did what I do, nothing with my face, and said, "Wait."
 
 ---
 
 The figure.
 
-I did not see much, and what I did see I have been tempted since to
-see better than I did.
-
 A man came up the street from the landing. Long coat. Hat. Nothing
-else I can give you with my hand on this notebook: not his height,
-because the street slopes and he was below us; not his face, because
-the hat and the collar and the lamp behind him took it; not his age,
-because the walk had been decided on, and he walked it. He went
+else I can give you with my hand on this notebook: not his height, not his face, not his age, because the walk had been decided on, and he walked it. He went
 past our doorway without looking at it. He went into the cafe. He
 did not go to the counter. He went to the table by the window and
 stood beside it, and did not sit down, and Mr. Votolato did not
@@ -128,16 +74,7 @@ look up at him, and they spoke.
 
 Four minutes. Matt had his watch out.
 
-I could not hear a word. Glass and a street and a radio. I watched a
-man in a hat stand beside a man in a window and speak for four
-minutes with neither of them looking at the other, two men who
-have done it before and do not need the faces, and then the
-man in the hat put one hand flat on the table beside the cup — flat,
-the old woman's hand on the deck at Mondamin, my hand on the
-door — and lifted it, and went out, and up the
-street past the top of it where the shops stop and the dark starts,
-and I sent nobody after him, because I had three people and
-one of them was the daughter, and I would make that choice again.
+I could not hear a word. Glass and a street and a radio. A man in a hat stood beside a man in a window and spoke for four minutes with neither looking at the other, and then put one hand flat on the table beside the cup (the old woman's hand on the deck at Mondamin, my hand on the door) and lifted it, and went out and up the street to where the shops stop and the dark starts. I sent nobody after him, because I had three people and one of them was the daughter, and I would make that choice again.
 
 Page said, very low, behind me, "I know the walk."
 
@@ -156,26 +93,13 @@ our doorway close enough that I could have said his name, and he did
 not look at us, and he smelled of cold wool and the pipe tobacco he
 had not bought, and under it nothing. No coffee.
 
-He went four doors down. A clothier's. Men's. The kind with one good
-coat in the window on a form with no head and a brass rail inside
-and a tailor with his mouth full of pins. Lit. A wreath
-on the door. He opened the door and the bell on it went and he
-stepped in and the door shut behind him and the bell went again.
+He went four doors down to a clothier's, men's, one good coat in the window on a form with no head, lit, a wreath on the door. The bell on it went and he stepped in and the door shut behind him.
 
 Six minutes past five. Matt had the watch.
 
 ---
 
 We waited.
-
-Four kids in a doorway across a lit street in December watching a
-shop. Kennedy with her eyes on the door,
-not chewing, not moving, a sophomore in a coat buttoned wrong
-watching the door her father had gone through. Matt beside her not
-touching her and not looking anywhere else. Page behind us with her
-back to the street, watching the other way, because somebody has to.
-Me with my hands in my pockets and the ring cold against my chest
-through the shirt and the man in the chair saying *good* in my head.
 
 Ten minutes. A woman went into the clothier's with a box and came
 out without it. Twenty. A boy went in and came out with a bag.
@@ -184,32 +108,11 @@ Thirty. Nobody.
 "He's being fitted," Matt said, once, around forty minutes, and
 nobody answered him, and he did not say it again.
 
-At a quarter to six the lights in the other windows began to go. The
-bookseller. The tobacconist. The cafe, last, with the radio off
-first and then the lamps, so that the street went dark from the top
-down toward us like a thing being closed.
+At six the clothier's lights went off: the coat on the form going from lit to a shape, the brass rail, the wreath. The door did not open. Nobody came out before the lights and nobody came out after, and we watched a dark shop for ten more minutes by Matt's watch.
 
-At six the clothier's lights went off.
+Page went across the street and put her hand on the door and it was locked, and her face to the window, and came back and said, "Nothing. No light. No back I can see from the front."
 
-The window first: the coat on the form going from lit to a shape.
-Then the inside, the brass rail, the back. Then the wreath, which had
-a small light in it, out. The door did not open. The bell did not
-go. Nobody came out. Nobody came out before the lights and
-nobody came out after, and we stood in the doorway and watched a
-dark shop with a wreath on it for ten more minutes by Matt's watch,
-and nobody came out.
-
-Page went across the street. I did not tell her to. She put her hand
-on the door and it was locked. She put her face to the window with
-her hand over her eyes and stood there a long time, and came back,
-and said, "Nothing. No light. No back I can see from the front."
-
-There was an alley. Page and I went down it. Trash cans, a bicycle
-with no front wheel, a door with no handle on the outside, and I put
-my hand flat on it and it was cold, cold as everything in this
-town is cold except the things that should not be, and I put my nose
-to the crack of it once and got nothing. Cold wood. Wet brick.
-No pipe tobacco. No wool.
+There was an alley. Page and I went down it. Trash cans, a bicycle with no front wheel, a door with no handle on the outside, and I put my hand flat on it and it was cold, and I put my nose to the crack of it once and got nothing. Cold wood. Wet brick. No pipe tobacco. No wool.
 
 We went back round to the street. Kennedy had not moved.
 
@@ -222,8 +125,7 @@ looking into a dark shop with a headless coat in it, and she did not
 say anything, and she did not cry, and her breath went white on the
 glass and came back and went again, and she was fifteen years old,
 and I stood on the far side of a lit street watching Kennedy
-Votolato look for her father in a dark window, and I did not go to
-her, because Matt did, and because it was not mine to.
+Votolato look for her father in a dark window. Matt went to her. It was not mine to.
 
 He put his hand on her back. She did not turn around.
 
@@ -251,18 +153,10 @@ being the point.
 
 The house.
 
-Lit. The Pinker brothers on the bank, three shapes with their coats
-open. Rachel in the kitchen with the radio on the sill turned down
-to nothing, my mother's setting, and she looked at Kennedy's
-face when we came in and did not ask one question, and took her
-upstairs. Sophie in the chair by the window in the front room with a
-book she was not reading and the lamp off, and when I came through
-the door she looked up, the long look, and I said, "He's gone," and
-she said, "Yes," as if I had told her the time.
+Lit. Rachel in the kitchen with the radio on the sill turned down to nothing, and she looked at Kennedy's face when we came in and did not ask one question, and took her upstairs. Sophie in the chair by the window in the front room with a book she was not reading and the lamp off, and when I came through the door she looked up, the long look, and I said, "He's gone," and she said, "Yes," and that was the whole conversation.
 
 I had wanted her hand at my parents' feet that morning and I had her
-face in the dark of my front room that night and I did not go to her
-then either, and I went up the stairs alone, and turned left.
+face in the dark of my front room that night, and I went up the stairs alone, and turned left.
 
 ---
 
@@ -337,7 +231,7 @@ sat there and listened to it tell her, and then she stayed three
 years.
 
 I do not know what to do with that. I am seventeen and I am angry
-and the only person who could tell me what the water said to her is
+and the girl who could tell me what the water said to her is
 in the ground up the Limerock under a stone I would not read, and
 there is no before.
 

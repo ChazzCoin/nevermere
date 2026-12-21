@@ -52,38 +52,18 @@ Three boxes. Three holes at the end of a row that already had new
 stones in it, cut Saturday by men I did not see, with the earth
 beside each one under a square of green cloth so that nobody would
 have to look at what the earth was. Three names, in the order the
-Board said them, which was the order they died in. Mrs. Smith.
+Board said them, the order they died in. Mrs. Smith.
 Whitney Taylor.
 
 And last.
 
-The whole Park came. Whatever I think of the Board, and I think a
-great deal, the Board stood a thousand people on a cold slope in
-December and said three names and nobody left before the third. Mr.
-Fisher read. Mr. Votolato stood at his shoulder with his hat in his
-hands. Eve Laswell stood apart from both of them with her hands in her
-coat and did not read anything and did not need to.
+The whole Park came, a thousand people on a cold slope in December, and nobody left before the third name.
 
-Mr. Smith buried his wife with Matt beside him, and Matt did not
-look at me once, or at Kennedy, and stood in a dark suit with his
-bald head bare to the cold and was alone on the slope in not
-shivering.
+Mr. Smith buried his wife with Matt beside him, and Matt did not look at me once.
 
-Ron was in a bed in a hospital with a hole in him, and Whitney Taylor
-went into the ground without him, and nobody stood where Ron would
-have stood, because nobody knew where that was. He had loved her from
-a corner for four years. There is no place at a graveside for a
-corner. He had told me a thing on Wednesday, flat on the stone in
-English Lane with his hand on my wrist, that I am not going to write
-twice, and I stood on the slope with it in me and watched them lower
-the reason he had told it.
+Ron was in a bed in a hospital with a hole in him, and Whitney Taylor went into the ground without him. He had loved her from a corner for four years. There is no place at a graveside for a corner.
 
-Rachel stood on the slope without Pete. Her brother was already in
-the ground a row over, and she stood for Whitney and for Mrs. Smith
-with her arms crossed and nobody's arm around her. Pete was
-somewhere. I am going to keep writing it that way until it stops
-being true. How long it took is not tonight's, because the girl on
-the slope did not know, and neither did the boy beside her.
+Rachel stood for Whitney and for Mrs. Smith with her arms crossed and nobody's arm around her. Pete was somewhere.
 
 ---
 
@@ -108,7 +88,7 @@ had said no.
 
 I stood in the front where nobody
 else was standing and let six boys I command carry the girl I had
-loved for three years to a hole in the ground, and I did not help.
+loved for three years to a hole in the ground. I did not help.
 
 The box was closed.
 
@@ -117,12 +97,6 @@ the floor and I have not seen her face since,
 and on Sunday a box went by me at the height of six boys' shoulders
 with her in it, and the lid was down, and nobody said why, and I did
 not ask.
-
-It was not grief, the not asking. I stood there with the lid going
-past and I thought, in words, *I am not going to ask*, a boy
-deciding not to open a door he has been told is unlocked. I had
-opened every door in my parents' house since June. I did not open
-that one.
 
 ---
 
@@ -135,14 +109,6 @@ not move when the Park broke up and went down the slope to the boats
 in the long slow way a crowd goes when it has stopped being a crowd.
 
 She stayed where she was. So I did.
-
-Twice during the two hours I lost her. She was a step behind me the
-whole time; I mean that twice I turned my head a quarter inch to
-check she was there and my eye went *past* her, a small girl in a
-dark coat in a thousand dark coats, and found her coming back,
-a word found on a page you have already read. She had not
-moved. She had done something I do not have the mechanism to
-describe, and then undone it.
 
 When the slope was ours she said, "Walk with me," and I flinched.
 Rachel had said it to me a week before in a dead boy's kitchen and
@@ -171,8 +137,8 @@ I am not going to write the second one. You know it.
 I am not going to write the first one either. A week ago I would
 have put it down and underlined it, as I underline dates, and
 started a column. On Sunday I read it four times and did not believe
-it. I do not *know* that it is a lie. I know that I do not know that
-it is true. On the first of December those were the same sentence to
+it. I do not *know* that it is a lie. I do not know that
+it is true either. On the first of December those were the same sentence to
 me. On the fifteenth they were not, and the distance between them is
 what she did.
 
@@ -182,37 +148,24 @@ One thing, to her, and once. Then I turn around.
 
 You knew.
 
-You stood at my window on the third of December with the whole
-canal in the room and you let me think *I am going to remember this
-one*. You sat on the dam with your hand flat on the granite and told
+You sat on the dam with your hand flat on the granite and told
 me it had told you you would sit there with me, and I wrote that
 down like it was a gift. You held my face on the hill with both your
 hands, which you had never done, and said *yes* to a question I had
-been afraid of for three years, and I went home and lay in the dark
-and counted what I had. You stood against my back on the first of
-December and told me to stop looking at my own house like it owed
-me money, and I have not been able to look at it any other way
-since, and there is nobody on the dock to tell me to stop.
+been afraid of for three years.
 
 You let me write the dam, Lamar. You fucking let me.
 
-I know what you were. You told me yourself, on the floor, with the
-thing falling out of your hand. I know what you did to a boy in his
-sister's coat who warmed his fingers at my fire.
-
 I do not know why you held my face.
 
-That is the one I cannot put down. Everything else goes in a column.
+I cannot put that one down. Everything else goes in a column.
 That one goes nowhere. You were lying to me for three years with
 your whole body, and on the Red Hills with the sun going you took my
 face in both your cold hands and said *it changes what you are*, and
 I have read that page twenty times since Friday looking for the lie
-in it, and it is the one place in three years I cannot find one.
+in it, and nowhere else in three years have I failed to find one.
 
-So I am angry at you for the dam, and angry at you for the hill, and
-angriest for the one place where I cannot be, and I stood in front
-of your stone and said none of it out loud, because the girl behind
-me had buried enough people for one morning.
+I stood in front of your stone and said none of it out loud, because the girl behind me had buried enough people for one morning.
 
 I turned around.
 
@@ -220,36 +173,11 @@ I turned around.
 
 The row.
 
-Whitney's stone was next to hers, the order they died in
-and nobody's cruelty, and I stood in front of it and could not think
-of a single thing I had ever done for Whitney Taylor that she had
-not done for me first. She had asked me where Lamar was on a
-Wednesday at a door, the back-room door at Five Points, on the
-fourth, with her hand on the frame beside my head. *Junior Board,*
-I told her. I had told her the lie I had been told.
+Whitney's stone was next to hers, the order they died in and nobody's cruelty.
 
 Sophie put her hand on the top of Whitney's stone. Flat. A hand
 put on a thing to feel whether it is warm. She did not say
 anything and I left unasked why that stone and not the others.
-
-Mrs. Smith, with the green cloth already off the earth beside her and
-the earth going back in, two men with shovels working slow because the
-Park was still on the slope and shovels are a sound. Then the ones
-from earlier in the week, put in on a day the Board chose and nobody
-announced, with the clay already settling on them. Mr. Wittle, who had
-told me across a mahogany table that the Board had done this before,
-and whose son was in a bed with a hole in him and had not seen the
-stone. Sam Lovato, whom I had never met. Arcadia, at the end of the
-new row, nearest the gate, with the hands that had warmed themselves
-at my fire two weeks before under the clay.
-
-And behind the new row the old one, with a name on it I knew from
-the second day of this notebook, and behind that one four more I did
-not stop at. I did not know their names in November. I know them
-now. I am not giving them to you. They have people.
-
-Three, and three, and one, and four. I had the number for every week
-since October and I had never once seen them in a line.
 
 ---
 

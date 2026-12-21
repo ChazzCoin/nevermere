@@ -6,14 +6,11 @@
 
 I am not going to tell you where the Brook is.
 
-I have kept things from you before and told you I would come back to
-them, and this is not that. This one I am keeping. This notebook is
-for you, and I believe you are who I think you are, and I also
+This notebook is
+for you, and I believe you are who you seem to be, and I also
 believe a book can be read by someone it was not written for, and
-the Brook is still used. So: forty minutes in Evan's boat at a speed
-Evan had never run a boat at in his life, and the cold off the open
-lake so hard my face stopped being mine, and a shore, and a door.
-There is your chart, all of it.
+the Brook is still used. Forty minutes in Evan's boat, the cold off the open
+lake so hard my face stopped being mine, a shore, and a door. The chart ends there.
 
 <!-- CANON? Q15.2 (a): the Brook is unplaced; Clay gives the boat time only and withholds the suburb on purpose (notes/open-questions.md:69-73). Restored under ruling 97 (f). -->
 
@@ -24,56 +21,11 @@ that has mostly meant paper. On the fifteenth it meant a man.
 
 ---
 
-Evan talked the whole run over, because Evan talks when he is frightened,
-in short sentences, like a man reading a list.
-
-The twins had gone down at seven that morning. Kango and Kongo, from
-the Hill, the two loud boys who had got the door open the night before
-with a boat battery and a coil and the one cold square on the whole
-door, gone back down before church to look at what they had done, with
-the lanterns and a wrench the size of a leg.
-
-And at the end of the corridor, at the door, with the door open the
-way they had left it and the dark of the room beyond, a man. Not in
-the room. At the threshold. Standing in the warm place at the bottom
-of the mountain with both his hands flat on the metal, in the place I had
-put mine on the second of the month.
-
-"He didn't run," Evan said. "Kongo said he looked round at them like
-they were late. And he took his hands off it and put them up and
-said, *Take me to your president.*"
-
-"He said that."
-
-"He said that. Kango wanted to hit him with the wrench. Kongo
-wouldn't let him. They walked him up. He walked. The whole way up,
-Clay, a quarter mile of corridor and two boys with a wrench, and he
-walked in front of them and didn't look back once."
-
-I have turned that over more than anything the man said after. A
-grown man alone a quarter mile under a mountain, with the one door
-on this water that matters *open* in front of him and two boys
-behind him who had never held a prisoner in their lives, and he put
-his hands up and asked for me by my title. I did not understand it
-then.
+The twins had gone down at seven that morning to look at what they had done to the door, and at the end of the corridor, with the door open the way they had left it, they found a man standing at the threshold with both hands flat on the metal, in the place I had put mine on the second of the month. He had not run. He had put his hands up and walked in front of two boys with a wrench, a quarter mile of corridor, and not looked back once. I did not understand it then.
 
 ---
 
-The room has a chair.
-
-It is what to know about the Brook, and I would say it the
-same way about the Interrogation Room at the Captive Mind, which I
-have been in four times in three years and hated all four: it is a
-room built around a chair, and you cannot stand in it without being
-on one side of the chair or the other. I say things well. In a room
-like that, saying things well is the
-whole weapon, and I know what I am when I pick it up.
-
-Huron was there. Of course he was. Evan. The twins against the wall,
-Kango with the wrench still, Kongo with his arms folded and a look on
-him I had not seen on a farm boy before: *shame*. And one of
-the Pinker brothers by the door, the one who does not talk, with his
-coat open.
+Huron was there, and Evan, and the twins against the wall, Kongo with a look I had not seen on a farm boy before: *shame*. One of the Pinker brothers stood by the door with his coat open.
 
 And the man in the chair.
 
@@ -88,8 +40,7 @@ wood, palms up, showing a man you have nothing in them.
 
 Somebody had hit him. Before I got there. His mouth was cut at the
 corner and there was blood on his collar that had dried and he had
-not asked anyone to wipe it. He looked at me when I came in like a
-man at a boat he has been waiting on.
+not asked anyone to wipe it. He looked at me when I came in, a boat he had been waiting on.
 
 "Mr. Brun," he said.
 
@@ -117,9 +68,8 @@ way. I hear you were."
 
 I had him in that chair the better part of an hour, and most of it
 was a boy asking the same question four ways and a man declining it
-four ways with the same patience. Not the transcript. Seven lines
-have come back to me since, in the order they began to recur, and
-what I did with each one, mostly nothing.
+four ways with the same patience. Not the transcript. Six lines
+have come back to me since, in the order they began to recur.
 
 ---
 
@@ -132,16 +82,9 @@ not my eyes, reading a chart.
 Somebody's said the letters to you, and not long ago. You've still
 got the shape of them in your mouth."
 
-I had. A man in a house had said three letters to me on Friday,
-among a great many other things I am not giving you in this entry,
-and I had said them once since, on Saturday, at my own table, to
-people who were mine, and to nobody else, and this man in a chair
-read them off my face like a date off a stone.
+I had. A man in a house had said three letters to me on Friday, and I had said them once since, on Saturday, at my own table, to people who were mine, and this man in a chair read them off my face like a date off a stone.
 
 "Then we can skip the part where I spell it," he said.
-
-Who else had been reading my face? I
-had been so proud of it.
 
 ---
 
@@ -171,12 +114,10 @@ the back of a chair.
 
 The third.
 
-He asked *me* a question, and he asked no other.
-
 "Where is she?"
 
-Not *the girl*. Not a name. *She*, as if there were only one on the
-whole water and we both knew it, and I stood there and did what
+Not *the girl*. Not a name. *She*, one on the
+whole water, and we both knew which, and I stood there and did what
 I have been good at too long, nothing with my face, and he
 watched me do it, and nodded, slowly, as though I had answered.
 
@@ -194,17 +135,7 @@ The fourth.
 
 I asked him about Bishop.
 
-I had the name since Friday, with the three letters. The front room
-had it, Saturday, and nobody outside that room did. I said it to him,
-and the room changed. Not the man. The *room*. The twins came off the
-wall half an inch. The Pinker by the door turned his head.
-
-"You've heard the name," Oasii said. "Then hear this with it. He's
-not a story. He's not an old man in a house that nobody sees. He is
-closer to you than you'd like and he has been close for longer than
-you've been alive, and he does not need to find the girl himself,
-because he has people for that, and I am one of them, and I am the
-one who sits nearest."
+Oasii said, "You've heard the name. Then hear this with it. He's not a story. He is closer to you than you'd like, and he does not need to find the girl himself, because he has people for that, and I am one of them, and I am the one who sits nearest."
 
 "Then why are you in a chair."
 
@@ -215,16 +146,11 @@ You're the president."
 
 The fifth.
 
-I asked him why. Why these. Why a principal and a woman in her own
-kitchen and a girl who sang. I had said it
-at my own table on the fourth, in the chair at the end of the oak,
-with twenty-five frightened boys along the wall: *they are not
-shopping for us*. I had said it well. I asked him why these, and he
-told me.
+I asked him why these: a principal, a woman in her own
+kitchen, the girl who sang. My own table had heard it from me on the fourth, twenty-five frightened boys along the wall: *they are not
+shopping for us*. He told me.
 
-"Nobody on this water died by accident," he said. "Not one. Not the
-man at your school. Not the woman in her kitchen. Not the girl who
-sang on your boat with the sound down." He let that sit. "You've got
+"Nobody on this water died by accident," he said. "Not one. You've got
 the list, son. You say it at your fires. You've been saying it for a
 hundred years and calling it a legend. Who do you think wrote it
 down first?"
@@ -234,13 +160,6 @@ I did not answer. He did not need me to.
 "You told your table they weren't shopping for you," he said.
 "That was true. They were never shopping. They were *reading*."
 
-He stopped there. What I had on the fifteenth, and not what I have
-since, was five names from a legend on my dock, and three of them
-with a stone in the ground, and a man in a chair telling me
-the legend was a list, and I understood that I had been counting the
-dead by the week for seven weeks and they had been counting them by
-*name*.
-
 I did not understand what the list was *for*. He did not say, and I
 asked, and he looked at me with
 something on his face that I did not have a word for, and said:
@@ -249,24 +168,7 @@ something on his face that I did not have a word for, and said:
 
 ---
 
-The sixth.
-
-I asked him what he had wanted in the room at the end of the tunnel.
-
-"Same as you did," he said. "To see if it was true."
-
-"And was it."
-
-"You've been in there. You tell me." He turned his hands over on the
-arms of the chair, palms down, the first time he had moved them.
-"You've seen what's behind that door and you don't know what it's
-for, and I do, and I'm not going to tell you, because you'd do
-something stupid with it, and you're going to need to not do
-anything stupid for a while yet."
-
----
-
-The seventh.
+The last.
 
 Near the end. I had stopped asking. I was standing at the wall with
 the twins and he was looking at the floor between his boots, and he
@@ -286,9 +188,9 @@ anyway."
 
 ---
 
-That is the line.
+The line.
 
-That is the one, Joel. Not the list. Not *reading*. Not Bishop
+It is the one, Joel. Not the list. Not *reading*. Not Bishop
 closer than I would like. I had an enemy tied to a chair with dock
 line who had just told me the woman I loved had been his for longer
 than she had been mine, and then he said he was sorry, and he said
