@@ -203,3 +203,6 @@ of the head moved into the party at sixteen; the recess under the terrace at eig
 lit, the Drowned Cat let go by because he was talking); the "set down once" announcements cut to a handful; one
 explaining sentence cut after each image where it told what was shown. No lore added. Canon proposals decided under
 ruling 156 (delegated). Tag `fairway-draft-3.0`.
+
+## Draft 3.1 (2026-12-20)
+Cover v4b (ruling 157) and the text brought to it: on party nights the house is lit on every floor with the roof crowded and Fairway's window the one dark pane; the show on the slope (wire-walker, acrobats, torch-jugglers, dancers in silks, a lit balloon, rockets before the band's boat); coloured lanterns, the first colour Hannah sees on that water after dark. Chapters 1, 2, 3, 4, 5, 9, 10 touched. Tag `fairway-draft-3.1`.

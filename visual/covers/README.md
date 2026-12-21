@@ -15,3 +15,6 @@ Rules that follow from it:
 - The person on the cover is the narrator, never shown full-face; Clay is one of six, Lamar is alone, Sophie is alone and above.
 
 Alternates kept: `book2-v3a-the-suite-window.png`, `book2-v3c-the-letter.png` (Book 2 round of 2026-12-19); `book1-v4b`, `book1-v4c`, `book1-v5b` (Book 1 rounds). Prompts: `visual/prompts/cover-book-*`.
+
+## The Fairway (spin-off), 2026-12-20
+Hannah's distance is a mile of water for the whole of Part One, so the cover is the slope seen from the Harrows' dock. v1 (the slope, near-monochrome) carried Drafts 1.0-3.0; **v4b "the slope with rockets"** (Chazz, ruling 157) carries 3.1 on: the party at Gatsby scale, the house lit on every floor with people on the roof, a lit balloon, rockets, and the series' first colour, in the paper lanterns. Rule drawn from it: Nevermere stays near-monochrome and colour is an event. Other concepts kept in `visual/prompts/cover-the-fairway-v2*-v4*.md`.
