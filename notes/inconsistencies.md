@@ -2250,3 +2250,60 @@ Machine's meeting house as the old dark home in Flat Rock with the tunnels under
 Board's. Off the page in The Fairway; for Chazz.
 
 **Resolved (ruling 156, delegated, 2026-12-20):** Fairway's house is the Machine's Flat Rock house; "Vestavia" in the brief is the writer-side handle. The Board's mansion keeps the nickname. Reversible.
+
+## Book 4, *The Book of the Eternal*, Draft 1.0 (2026-12-20)
+
+Conflicts the chapter drafters met between cites and wrote round under ruling 158's decisions (`plot/book-4-eternal/
+drafting-brief.md`). None is resolved here; each names the page that chose. For Chazz.
+
+- **Mirror cities "built at the same time, by Hark himself"** (`bible/melancholia.md` § Mirror cities) vs the twin
+  raised after Laurel's death from the journal, 1810s to 1865 (ruling 158; B4 ch 7, 9). Ch 7 has Nevermere built in
+  her sight and Melancholia from the book, both walls closed in 1865.
+- **Russia 1989 vs 1888.** `characters/laurel-lay.md` and one `characters/hark.md` line keep 1989 and "182 years
+  hunting"; the lock (Chazz 2026-12-20) is 1888, before the Fall. B4 ch 6, 11 use 1888; the two files need the edit.
+- **Laurel's origin.** `characters/laurel-lay.md`: saved by Andrew from a massacre about AD 3,000, sent back to find
+  Hark. `bible/mythology.md` and `bible/22-travelers.md`: born 1264 Rome, found by Hark. B4 ch 3 and 6 say only
+  "found in Rome in 1264", never "born".
+- **The check point: 400 BC vs 243 BC.** Reconciled as a place not a date (ruling 158); neither file changed.
+- **Who found the ruin.** mythology § The aligned village (Hark finds it destroyed) vs § The Oust (Hark arrives just in
+  time) vs B3 ch 3 (Bishop already there holding the children). B4 ch 4 follows B3 ch 3.
+- **The dose before the village.** mythology has the children studied first and the state transferred into Hark; ch 1
+  has Hark dosed in 1472 before he ever reaches 3,000 BC. B4 ch 4 states it once as a loop and leaves it.
+- **The Bruns as Royals.** mythology § Bishop's plan ("the boy to two Royals, the Bruns") vs Mr. Brun as Hark's man
+  sent to Hannah about 1908 (hannah.md; B4 ch 17). B4 ch 5 gives the boy to "two travellers the water later knew as
+  Royals" without the surname.
+- **Two Royals.** mythology § The Royals (a corrupted line descended from the girl sold the gene and sent Hark to
+  3,000 BC) vs § The Oust (Bishop did). B4 ch 5 gives the corrupted account one paragraph as a rival record.
+- **Stripped travel vs later doors.** The Oust strips his travel; he later sets doors (1754, the island; Flat Rock
+  before 1889). B4 ch 5 closes the company's doors and machine to his hand; ch 9: "the setting I have, the working I
+  do not."
+- **Laurel's wooden room.** B3 ch 2 (all wood except the sill) vs `bible/world.md` § Visual register (stone houses, no
+  wood walls). B4 ch 8 proposes an oak-lined room inside a stone house.
+- **The Machine's date.** `bible/factions.md` § The Machine still says 1895 with nine men; ruling 144 and
+  the treatment say 1888 with the teens of 1889 as first members. B4 ch 12 uses 1888; factions.md needs the edit.
+- **Who founded the Board.** `bible/factions.md` ~312 (the Poinsettias founded the Board and the Machine) is not in B4.
+- **"Never a Board" in Melancholia** (ruling 80; B4 ch 7, 9) vs B3 ch 7's boards and the treatment's "first Board
+  coming in". B4 ch 12 reads it as a head set from outside on the headless table.
+- **Notes of ages only** over the line after 1881 (B4 ch 9) vs Aretha's six words in 1888 (B4 ch 12): ch 9 needs a
+  clause.
+- **Where Hannah was dosed.** The brief says at the school; ch 9 and `bible/melancholia.md` keep Hark out of
+  Melancholia 1865-1889. B4 ch 10 has her cross by the paired door to the island for the needle and go back the same
+  night.
+- **Hannah "at a hundred and thirty"** (`characters/hannah.md`) implies born about 1872, which does not fit the school
+  in 1881 and "not sixteen" in 1886. B4 withholds the number and the dose year.
+- **Who told Bishop.** B4 ch 5 plants "two people knew"; ch 11 answers with Hark's own log entry, copied by the second
+  assassin. If a human betrayer is wanted, ch 11 is the place.
+- **1829 to 1851.** `laurel-lay.md`'s 182-year hunt vs the treatment's 1851-1888 for the second man; the gap is
+  building (ch 9) and nothing else.
+- **Sophie crossed "alone"** (B3 ch 10; P-21) vs Hark behind her at the door (ruling 144/158). B4 ch 13 puts him forty
+  paces behind in the street and a count behind in the Flat Rock dark, never in her dark at Melancholia. B3 2.2 note.
+- **The second dark and the autumn between** (B4 ch 14) vs B3 10:99's single sentence: B3 2.2 note, as planned.
+- **Calvin's number.** B4 ch 3 calls Calvin the traveller born 978 BC; `characters/supporting.md` has him as Rodney
+  Taylor (#14). Same man; B4 ch 13 uses neither number.
+- **Hannah on the line after 1889** (`characters/hannah.md`) vs Ilene Stork on the receiving end during the Fall (B4
+  ch 13). Not contradictory; the handover is unwritten.
+- **Rule 1 and "Dale Plackers".** Ch 1 says all kept rule 1; Book 2 and the brief print Dale Plackers. B4 ch 3: Bishop
+  put it on the record himself when he ran Lamar's training under his own name; Hark cannot say whether it is his
+  birth name.
+- **Oasii's finder.** `bible/22-travelers.md` says TBD in the roster and "recruited by Hark and Howl" in the note. B4
+  ch 3 uses the note.

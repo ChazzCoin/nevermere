@@ -14,7 +14,8 @@ def FL(n): return R('places',f'fairway-place-{n}.png')
 LP='Laurel Park'; FR='Flat Rock'
 PLATES={
  0:[(PO('hark-01'),'Taken in 2002 by a boy with a camera he was not meant to have. I let him.')],
- 1:[(PL('tuxedo-train-track'),'The visible end of a line. Where it goes, Books 1 to 3 leave to this one.')],
+ 1:[(R('covers','cover-book-4-v1b-the-door.png'),'A door in a Roman cellar, 1472. The gesture is the same at every door I have stood at since.'),
+    (PL('tuxedo-train-track'),'The visible end of a line. Where it goes, Books 1 to 3 leave to this one.')],
  7:[(O(LP,'Melancholia village-cove-aerial-with-mouth.png'),'Her drawing, built. The second time it was built it was smaller and I am not going to show you where.')],
  8:[(PL('laurels-house-lay-estate'),'The house, 1758. I am writing at the table behind the second window from the left.')],
  9:[(PL('the-wall-from-the-park'),'The Stone of Melancholia. Its twin was called the Stone of Nevermere. Each wall said: there is another.')],
@@ -26,8 +27,9 @@ PLATES={
  15:[(O(LP,'Laurel Park-Limerock.png'),'The path, first frost, 1998. She went up it. I went the other way, to the hill.')],
  17:[(FL('limerock-house-in-snow'),'The house on the Limerock. A woman of my choosing lived on this water a hundred and sixteen years, and I am not giving you the number she kept.')],
  18:[(O(LP,'Nevermere-boats-board-launch.png'),'Grey boats, December 2002. I counted them from the hill. So did she, and her count was better.')],
- 19:[(O(LP,'Laurel Park-Standing-Water-Tunnel.png'),'The way under the Park. He went down it with his hand on the wall. I had built it for that hand.')],
- 21:[(PL('the-library-shelf'),'The shelf by the door. Hers is the room. Theirs are the three. This one goes last.')],
+ 19:[(O(LP,'Laurel Park-Standing-Water-Tunnel.png'),'The way down under Flat Rock. He went along it with his hand on the wall. I had built it for that hand.')],
+ 21:[(R('covers','cover-book-4-v1c-the-table.png'),'Her table, her lamp, her journal closed. The hand is mine. The window looks at the wall.'),
+     (PL('the-library-shelf'),'The shelf by the door. Hers is the room. Theirs are the three. This one goes last.')],
 }
 
 GALLERY_TITLE='The People and the Places'
