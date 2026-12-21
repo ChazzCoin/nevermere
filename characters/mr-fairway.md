@@ -1,0 +1,51 @@
+# Character — Mr. Fairway
+
+Spin-off *The Fairway* (`plot/the-fairway/overview.md`). Given by Chazz 2026-12-20; proposals marked.
+
+## Identity
+
+- **Canonical spelling:** Mr. Fairway; "Fairway" to the water. First name unsaid.
+- **Role:** the Gatsby figure: the host who is a rumour.
+- **Age:** twenty-nine in autumn 1886; thirty-two when he takes the last train in 1889.
+- **Place:** the richest man in Flat Rock; the house above the open slope that keeps his name in 2002 (`bible/world.md`
+  § The Fairway; proposed: the Machine house of 2002 is his house).
+
+## What Chazz gave
+
+Known for having no family: all died in mysterious ways over the years, leaving him alone. Throws the greatest parties
+ever thrown and is never seen at them; the grounds are so large that not seeing anyone is normal. Runs. Comes on the
+boys in the woods and is called an old man. Carries the girl home, has the maids change her, leaves a man at her door
+with the choice of breakfast or home. Breakfast on the main patio over English Rock; takes her home in his FonFon;
+refuses to see her again: too old, she too young, people would not see it right. Later writes her a letter at school.
+
+## Canon (Chazz, 2026-12-20)
+
+The keeper of the door: Hark's man in Flat Rock, the house over the door under Flat Rock. He and Hannah fall in love;
+she pretends she no longer loves him; Hark cannot tell him who she is. He goes back to Melancholia to help in the
+events leading to its fall, on the very last train out, with Hannah watching from the Tuxedo platform; he dies there
+and never comes home. The book ends before she knows. (Supersedes "stay life long friends", same day.)
+
+## Proposed (CANON? for Chazz)
+
+Why he goes: for her city, knowing her only as "a girl from over the mountain"; his going is what sets the accident
+right, at the cost of him. The parties keep the grounds full so that nobody counts the boats at night. His family died because the ETA's scouts
+were already on the water before 1889. He answers to James Panorama across the water. The Machine house of 2002 is his
+house.
+
+## Voice quirks (set by Draft 1.0, 2026-12-20)
+
+- Out of breath on arrival, always, and apologises for it; comes up stairs two at a time and arrives pleased.
+- Speaks quickly and a little formally; says the worst thing first and plainly, and does not watch the listener while he says it.
+- Talks to the lake, and then looks at the person for the thing he means.
+- Says good night in the same voice as good evening; hands her down into the boat; does not look back.
+- The surprised laugh with the hand half-way to his face "to see what it was doing".
+- Runs at six on the Lane shore path; swims at dusk to the post and back; does his accounts on the last days of the month with Sir Page standing by to disagree; walks his slope among a thousand and is not seen.
+- **The loss (ruling 156):** his younger brother Will, nineteen, drowned the third autumn on the water (1879) from the launch; the post off the landing is Will's mark and the dusk swim to it his habit since; Will whistled a tune wrong all one summer, Mr. Cole the bandmaster took it down, and the band has played it at every party since June 1880 under its own name for it, "the Drowned Cat", never told why. The one thing he says he misses, said once: Will's wet footprints on the landing stone drying before he reached the house. He is vain of his swimming and cannot tie a boat.
+- Never asks where she is from after the dock in the cold; never says where he is from; came to the water in 1877 with father, mother and brother, the one of them left after three autumns.
+- The dock speech (ch 2) repeated at the end (ch 9) with one verb changed: "I was glad of your company" to "I am glad".
+
+## Look (portrait Choices, 2026-12-20; not canon until Chazz rules)
+Canon: Fairway 02:29-31 (middle height; dark hair going early to grey at the sides; a face older than the rest of him
+that does not do much; thirty or forty-five; good hands; shirtsleeves, collar open, hair wet and pushed back; looks at
+a point above your head). Choices (`visual/prompts/characters/fairway-mr-fairway.md`): clean-shaven, grey eyes, a
+swimmer's shoulders. Render: visual/renders/portraits/fairway-mr-fairway-01.png.

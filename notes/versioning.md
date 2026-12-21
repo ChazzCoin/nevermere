@@ -1,0 +1,74 @@
+# Rough draft versioning (Chazz, 2026-12-19)
+
+Every rough draft Chazz reads gets a git tag, and the PDF carries the tag on its title page and in its filename, so a
+note he writes against a draft can always be matched to the text it was written against.
+
+## Scheme
+
+`book<N>-draft-<major>.<minor>` as an annotated tag on the commit the PDF was built from.
+
+- **major** = a rough-draft pass. Draft 1 was the first full rough; Draft 2 began 2026-12-19 (new opener, Sophie
+  through-line, cover on the Manor master). A new major starts when the plan file for the pass is opened
+  (`notes/book-one-draft-2-plan.md` and its successors).
+- **minor** = a delivered revision inside the pass: each time a PDF goes to Chazz after changes, bump it. `.0` is the
+  first PDF of the pass.
+- The tag message lists what changed since the previous tag, in a few lines, so `git tag -n9` is the release history.
+- Books 2 and 3 use the same shape (`book2-draft-1.0` ...). The whole-series tag `rough-draft-v1` (2026-12-10) and
+  `book1-draft-1` (the Draft 1 freeze, 2026-12-19) are kept as they are; `book1-draft-1` is Draft 1.0 in this scheme.
+
+## The loop (Chazz, 2026-12-19)
+
+"We work on things with tiny files, then official it, lock that tagged version, bump and start over."
+
+1. **Work.** Edits land on the branch. The working version is the locked minor plus one (after `book1-draft-2.1` is
+   locked, work is `Draft 2.2 working`). Every delivery during work is **plain text, small**: `tools/wip-text.py 1
+   <outbox>` writes `Nevermere-Book-1-draft-2.2-wip.md`, the full text of only the scenes changed since the lock,
+   comments stripped, each changed paragraph marked `§ changed`, with the commit list in the header (`--excerpt` for only the changed paragraphs with a paragraph of context either side, the tiny form; `--split` for one
+   file per scene). No designed PDF, no plates, no cover during work.
+2. **Official.** When Chazz says the words, cut the tag. He may ask for a **lightweight** render instead of the designed one: `tools/pdf/build-text-only.py` over a merged copy of the three Part folders (see 2.2), filename `...-draft-N.N-light.pdf`. Either kind locks the tag (`git tag -a book1-draft-2.2 -m "..."`), build the designed
+   PDF with plates and cover, deliver it as `Nevermere-Book-1-Stone-of-Melancholia-draft-2.2.pdf`.
+3. **Lock.** A tagged official version is never rebuilt, re-tagged or moved. Notes Chazz writes against it cite it by
+   tag. Mark it locked in § History.
+4. **Bump and start over.** The next edit is `Draft 2.3 working`; back to step 1. A new major opens with a new plan
+   file (a new rough-draft pass).
+
+## How the PDF knows its version
+
+`tools/pdf/build-book.py` reads `NEVERMERE_VERSION` if set, else `git describe --tags --match 'book<N>-draft-*'`.
+An exact tag prints as `Draft 2.1`; a build past the tag prints as `Draft 2.2 working (3 commits past 2.1)`, so an
+untagged interim PDF is visibly interim (interim deliveries are normally the wip text, not a PDF). The imprint reads `Official rough draft · Draft 2.1 · December 2026`, and
+the recommended filename is `Nevermere-Book-1-Stone-of-Melancholia-draft-2.1.pdf`.
+
+## Cutting a version
+
+```
+git tag -a book1-draft-2.1 -m "Book 1 Draft 2.1: <what changed>"
+git push origin book1-draft-2.1
+NEVERMERE_MANIFEST=tools/pdf/assets-book1.py NEVERMERE_COVER=visual/covers/book1-v5a-dock-master.png \
+NEVERMERE_PLATE_PX=720 NEVERMERE_PLATE_Q=56 NEVERMERE_COVER_Q=58 \
+python3 tools/pdf/build-book.py 1 <outbox>/Nevermere-Book-1-Stone-of-Melancholia-draft-2.1.pdf
+```
+
+Tag after the last commit of the revision, before the build, so the imprint is exact.
+
+## History
+
+| tag | date | commit | what |
+|---|---|---|---|
+| rough-draft-v1 | 2026-12-10 | 8bba032 | whole-series first rough |
+| book1-draft-1 | 2026-12-19 | 4b37f6e | Book 1 Draft 1 freeze before Draft 2 began |
+| book1-draft-2.0 | 2026-12-19 | f8a8360 | new Ep 1 opener, Sophie Tracks A/B, five establishing shots, Official corpus plates, cover v5a on the Manor master. Superseded the same day by 2.1 |
+| book1-draft-2.1 | 2026-12-19 | ba76da8 | **LOCKED.** Clay/Lamar running joke (8 moves); the cigarette as Clay's arithmetic tell (9 beats); versioning scheme. Official PDF delivered. Superseded by 2.2 |
+| book1-draft-2.2 | 2026-12-19 | 72b86c2 | **LOCKED.** Character audit applied in full (ruling 138); Chazz's review of 2.1 applied. Delivered as a lightweight text-only PDF at his request (no plates or cover). Work continues as Draft 2.3 working |
+| book1-draft-2.3 | 2026-12-19 | 0e2b89a | **LOCKED.** Continuity pass (18 fixes: Ep 1 count, burying days, stick and seven-iron, Kennedy's arm, Fon Brun in the slip, the brown coat, the lighter) and restraint pass (A-rank cuts in all 87 scenes, about 11k words; payoffs restored). Chazz: 'take the book one continuity and restraint pass, update the latest draft, keep the same cover and render a new fully formatted pdf.' Official PDF on cover v5a delivered. B-rank cuts still his call. Work continues as Draft 2.4 working |
+| book3-draft-1 | 2026-12-20 | 259d611 | Book 3 Draft 1 freeze: the crew text of 2026-12-10 with later fixes, 88,284 words with headers; the text the Book 3 review was written against |
+| book3-draft-2.0 | 2026-12-20 | 7a058e5 | **LOCKED.** Re-draft of all 21 chapters in Sophie's corrected voice under 16 checkable rules; sync with Book 1 Draft 2.3 and Book 2 Draft 2.0 (18 breaks); the new direction (ruling 141: mirror cities, Born Curious and time travel named, Hark on the page); cover "the red window" (ruling 142); plate manifest. Official PDF delivered. Work continues as Draft 2.1 working |
+| book2-draft-1 | 2026-12-19 | eafd915 | Book 2 Draft 1 freeze: the crew text of 2026-12-10 with later fixes, 106,993 words with headers; the text the Book 2 review was written against |
+| book2-draft-2.0 | 2026-12-19 | ed9563a | **LOCKED.** Voice re-draft of all 21 chapters under the checkable rules (ruling 140); Book 1 cross-reference fixes (Marmar, Hark's coat, the joke and the pack from her side, headers re-pointed); cover "the seventh" (ruling 139); plate manifest. Official PDF delivered. Work continues as Draft 2.1 working |
+| book1-draft-2.4 | 2026-12-20 | cfadf2f | **LOCKED.** No text change from 2.3. Back-matter gallery: the people (24) and the places (34) with captions in Clay's voice; Eve's portrait re-rendered (grey hair cut short). Cover v5a unchanged |
+| book2-draft-2.1 | 2026-12-20 | cfadf2f | **LOCKED.** No text change from 2.0. Back-matter gallery: the people (16) and the places (15) in Lamar's voice. Cover "the seventh" unchanged |
+| book3-draft-2.1 | 2026-12-20 | cfadf2f | **LOCKED.** No text change from 2.0. Cover A "the porch" (ruling 142 overturned by Chazz); back-matter gallery: the people (14) and the places (21) in Sophie's voice; frontispiece caption fixed |
+| fairway-draft-1.0 | 2026-12-20 | 7e13368 | **The Fairway, first complete draft.** Nine chapters, about 29,800 words, Hannah's account; parts by summer; cover v1 "the slope"; `build-book.py 4`. Spin-off tags use the prefix `fairway-draft-` so Book 4 (Hark) keeps `book4-draft-`. Placeholders (the Harrows, Marian Pell, the Ashbys, the boys, Nell Ardery, the bell, the dates) CANON? for Chazz |
+| fairway-draft-2.0 | 2026-12-20 | f7422e9 | **Rebuilt on Chazz's Draft 2 direction (ruling 155).** Eleven chapters in four parts by her age: the party at sixteen, the workboat at dawn, the friendship begun over the tune at seventeen, the door at the midpoint, the one opening about his brother at eighteen, the departure with what he thinks he can save. Ending unchanged. Cover v1 kept |
+| fairway-draft-3.0 | 2026-12-20 | 4f185f9 | **Prose pass on Chazz's Draft 3 direction.** Hannah notices the visible thing, then who steers, who is handed down, whose line is taken first, who is looked through; Marian's turn of the head in the party at sixteen; the recess under the terrace at eighteen; "set down once" announcements cut; explaining sentences after images cut. Canon proposals decided (ruling 156). Cover v1 kept |
+

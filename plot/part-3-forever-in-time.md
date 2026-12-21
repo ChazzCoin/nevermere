@@ -1,6 +1,6 @@
 # Book 3 — *Forever, in Time*
 
-**Dec 15–22, 2002. One week. Eight episodes. War, then quiet.**
+**Dec 15–22, 2002. One week. Seven episodes. War, then quiet.**
 
 ### Tone discipline (Week 3)
 
@@ -70,8 +70,10 @@ See `bible/macro.md` for the full escalation curve.
   this is when **Mr. Votolato reveals himself as ETA**, devastating
   Kennedy.
 - The ETA takes the house. Captures **Sophie and a couple of other
-  girls** — they don't know which is the real one, so they take
-  several. The defenders escape through a secret passage. A few die.
+  girls** (**Rachel** and **Page Pinker**) — they don't know which is
+  the real one, so they take several. The defenders escape through a
+  secret passage. A few die, among them **Mr. Fisher** and **Willason
+  Pinker** (R1 §26).
 
 ---
 
@@ -118,7 +120,9 @@ This is the climax. Treat it that way.
 - The survivors prepare for **Park Walk** — they all know it's what
   the dead would have wanted.
 - They attend the **Sunset Arrival** ceremonies. Enjoy the view
-  together. Quiet relief that it's over.
+  together. Quiet relief that it's over. *(Moved to Sat Dec 21 per R1
+  §8: Park Walk and Sunset Arrival are both Dec 21; Dec 20 keeps the
+  preparations and the Fairway kiss. See the Week 3 spine 20-A.)*
 - **Clay and Sophie** linger off together around the **Fairway in
   Flat Rock.** They find their love for one another and have their
   first kiss. Clay realizes she isn't who he thought she was — she is
@@ -134,6 +138,8 @@ This is the climax. Treat it that way.
 - **Sophie unleashes the big idea.** Tells Clay how she knew who he was,
   what's been going on, her side of the story. *Clay finally finds out
   who he is in this entire ordeal.*
+- **Park Walk** and the **Sunset Arrival** ceremonies, moved here from
+  Dec 20 (R1 §8).
 
 ---
 
@@ -169,7 +175,8 @@ The student closes the book. Sets it down. Looks up at the shelves
 around them.
 
 The camera lifts. **Other volumes are visible** on those shelves —
-spines passing through frame: ***The Book of Entropy*** (Mar), ***The
+spines passing through frame: ***The Book of Entropy*** (Artare; R1
+§27), ***The
 Book of the Eternal*** (Hark), ***The Book of Silence*** (Laswell),
 ***The Book of Return*** (Mart). Other volumes whose authors are
 half-readable, debated, rumored. The library extends beyond the

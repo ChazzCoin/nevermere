@@ -90,12 +90,19 @@ keepers of Howl's design** for Nevermere (see
 
 ### History
 
-Started in **1888** by **Hark**, drawing on ideas from **Howl** (his
-wife — by then publicly remembered as **Laurel Lay**, killed by ETA
-assassins in 1807). Founded in her memory. The Poinsettias are the
-keeper-class for the **outer principles** of Howl's design — they
-guard the city's matriarchal architecture even though the journal
-itself stays with Hark.
+**Founded in 1888 by Hannah, Mrs. Brun, who was its first leader** (Chazz, 2026-12-20, ruling 151;
+`characters/hannah.md`). She believed, alongside Laurel's ideas as Hark carried them, that the women and the men needed
+secret societies: a tighter-knit social life between people on the water, and underground networks set up for better
+communication. It was her response to the fall of Melancholia as she watched it begin from Flat Rock, on what she had
+witnessed in her own city, and the start of preparing Nevermere for the war she knew was coming. **Hark named it**, for a
+flower, in Howl's memory (publicly Laurel Lay, killed 1807), and the water credits the founding to him; Hannah's name is
+on nothing, as with everything she did (B3 6:21, "He has named it for a flower", stands: he named it). The Machine, the
+men's society, was founded the same year on the same belief, with Hark's name on it.
+
+The Poinsettias are the keeper-class for the **outer principles** of Howl's design: they guard the city's
+matriarchal architecture even though the journal itself stays with Hark. The title the leader holds (The Howl; earlier
+drafts *The Joel*) was Hannah's first and is Sophie's in 2002: the first and the last leaders were the two girls of
+Melancholia, and neither knew the other for what she was (`bible/melancholia.md` § Hidden in each city).
 
 Unlike the Machine, the Poinsettias have **only one central location**.
 You can be a member for life — **age does not matter.** It is not slotted
@@ -167,7 +174,8 @@ people went underground — they become the present-day **Royals** and
 
 ## The ETA
 
-What BC became after Bishop's takeover. Same name retained for
+**Estimated Time of Aberration** (the expansion, from *The Back Story of Laymeer*; canon 2026-12-20; the
+name Bishop's followers gave themselves). What BC became after Bishop's takeover. Same name retained for
 operational continuity; goals flipped. Find the aligned boy and
 girl (Clay and Sophie) and kill them both before the prophecy fulfills.
 
@@ -188,6 +196,7 @@ girl (Clay and Sophie) and kill them both before the prophecy fulfills.
 - **Mr. Oasii** — doubles as an ETA agent and Bishop's right-hand man.
   **Reveal:** he is actually a **Godrick** all along, doubling as ETA.
 - **Bishop** (Dale Plackers) leads ETA. President and CEO.
+- How the ETA works on the water in 2002 (reports, the call, the lists): `bible/eta.md`.
 
 ## The Royal Godricks — a Sacred Society
 
@@ -248,10 +257,19 @@ though they belong to specific wings.
 
 ## The Board
 
+**The Board keeps the paper** (ruling 152): for every long-lived household on the water it forges the family record,
+so that generations seem to have passed and people seem to have died who never were. The Bruns' tree (a
+great-grandfather of 1908, a grandmother) is the Board's work; so was the one death of 1889.
+
 The lake-wide governing body. All seven suburbs feed into it. Run by
 the ancient families. Has its own teen rep who comes to check in on
 Clay after his parents' deaths. Its mansion sits next to the high
 school — sometimes called *Vestavia*.
+
+**Roster (R1 §6).** **Mr. Wittle**, president. **Mr. Fisher**, vice
+president. **Eve Laswell**, Treasurer. **Mr. Votolato** sits at the
+table. **Mr. Bruce** chairs the **Laurel Park Board**, a separate
+body (`characters/supporting.md`).
 
 ### The Junior Board
 
@@ -273,9 +291,14 @@ when it comes to fucking shit up. Operate under The Board's hand.
 Long-standing alliance with Hark.
 
 Clay calls on them on **Dec 19** for the Day of Days. The Pinkers are
-the ones who end up killing everyone around the ETA Estate in
-Plantation Walk, helping Clay and Oasii get out of the house alive.
+the ones who end up killing everyone around **Clay's house in Laurel
+Park**, which the ETA has held since Dec 17 (R1 §27), helping Clay and
+Oasii get out of the house alive.
 They personally escort Clay home at the end.
+
+Dress (ruling 102, CANON? for Chazz): the Pinkers wear **long grey coats**; the Board's men wear shorter grey
+(p1/26:28-29). The two greys are never conflated. The Pinkers followed Lamar on Dec 7 (ruling 19), so Book 2 calls her
+followers "the long grey coats", never "the Board's grey coats".
 
 Named members:
 - **Juztin Pinker** — oldest male. Goes with Clay to Hark's house Fri

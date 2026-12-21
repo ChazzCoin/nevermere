@@ -40,3 +40,7 @@ trail.
   Ron, and Clay.
 - It's one of the first deaths inside the inner circle — the moment
   Part II's "no one is safe" theme actually lands.
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+Chestnut hair, long, down her back; no hat, no coat on the water, "the singing doing the coat's work" (p1/22:54); dark eyes (portrait only); guitar case; among the prettiest when she sings. Portrait: visual/characters/_index.md.

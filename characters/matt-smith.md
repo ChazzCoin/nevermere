@@ -23,3 +23,7 @@ center of attention when he wants to be. Enjoys being admired.
 - **Wed Dec 11** — he is part of the English Lane group jumped after
   Cherokee Bend, when Whitney and Ron are murdered. He survives.
 - **Sun Dec 22** — present on the closing dock.
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+Bald, brows kept; dark eyes (portrait only); square jaw; fleece and shorts in snow; the cold never reaches him. Prose formula "bald head bare ... not shivering" is now used twice in Part 3 (p3/01, p3/24) and varied elsewhere; do not add more. Portrait: visual/characters/_index.md.

@@ -12,7 +12,7 @@ One file per character. Update these as canon evolves.
 
 ## Core Five Girls
 
-- [Sophie Laswell](sophie-laswell.md) — the girl in the purple window
+- [Sophie Laswell](sophie-laswell.md) — the girl in the maroon window
 - [Lamar Artare](lamar-artare.md) — Clay's girlfriend, ETA infiltrator
 - [Rachel Snyder](rachel-snyder.md) — Pete's girlfriend, Arcadia's sister
 - [Kennedy Votolato](kennedy-votolato.md) — sophomore, ETA-adjacent father
@@ -39,3 +39,12 @@ One file per character. Update these as canon evolves.
 Many present-day characters are descendants/incarnations of original
 BC travelers. See [bible/22-travelers.md](../bible/22-travelers.md)
 for the full canonical roster.
+
+## The 1880s (Book 4 and the spin-off *The Fairway*)
+
+- [Supporting cast § The people of 1889](supporting.md) — the teens of 1889 Nevermere and the dead of Melancholia
+- [Hannah](hannah.md) — of Melancholia, over on the train in the mid-1880s; the silent survivor
+- [Mr. Fairway](mr-fairway.md) — the host nobody sees; the slope keeps his name
+- [Sir Page](sir-page.md) — the butler
+- Hark as James Panorama: [hark.md](hark.md)
+

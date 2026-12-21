@@ -1,0 +1,23 @@
+# Melancholia, a street and its water, in the morning fog (sources: manuscript/book-3-silence/05-the-other-wall.md:23-25,47-51,55,73-77,109,115-125,145; bible/melancholia.md:113-134 (mirror cities), 374-388 (cadence rules 3-5))
+
+## Canon
+- "Fog sat in our street most mornings, and from our door you went up. The house was at the water and the city went up from the water in stone, street over street, with the water coming down between the houses to meet it. The streets were laid stone, worn down in the middle where the feet went, wet most mornings from rain or fog or the water itself" (b3/05:47).
+- "The water showing between houses at the bottom of every street that went down, and the wall showing at the top of every street that went up, grey, its top in the fog on the mornings there was fog, and most mornings there was" (05:49).
+- "The water lay in that city in long reaches, lakes the children called them, and went through it in cuts between the houses, and there were no wheels. Everything went by water. People went on it standing with a pole or sitting with oars, the families in long dark boats with two men to row them" (05:51).
+- The school: a long stone house with its back door on the water, half the children coming by boat and tying up under the windows (05:55). The old ground inside the wall, which they called the Park (05:107). The wall at the bottom of the street coming down into the water on the right (05:123).
+- The lamp: in a window that looked at the water, a red glass, lit at dusk; "still red in the window" in the morning fog when she went up to school (05:23, 77); from a boat coming home at dusk, "a red point low on the water among the dark houses" (05:73).
+- "I read it back and it is this one... as this, with the names changed" (05:107-109): the picture must read as Nevermere. Cadence: no map, direction, distance, terrain, climate, language, route, year, stone origin or train (bible/melancholia.md:187-189; rules 3-5); nothing visible that says which city it is.
+
+## Choices
+- Looking up from the foot of the street, from a low boat on the cut: tiers of tall narrow grey stone houses with slate roofs climb both sides of a laid-stone street with a worn dip down its middle, lit by a few oil lanterns and one red-glass lamp low in a window at the water; the wall plain at the top of the street, its upper edge lost in fog.
+- A single long dark wooden boat with two rowers seen small and from behind in plain dark coats on the cut. Reversible: no boat.
+- Clothing and period: none shown that dates; no faces.
+- No snow, no frost, no bare or leafy tree, no flag, no sign: nothing that fixes climate or region. Reversible: a few bare winter branches would date the season only.
+- The red lamp is canon but identifies the house for a reader of ch 9; kept. Reversible: omit.
+- The Nevermere palette (grey stone, dark wood, black water, fog, flame orange) is used; no snow.
+
+## Main prompt
+
+Photorealistic wide shot, American Gilded Age gaslit stone city, all light fire, boats dark wood, palette grey stone, dark wood, fog, black water, flame orange and one red the only colour: seen from a low boat on a narrow black canal at the foot of a street at early morning, a canal cutting between tall narrow houses of old grey ashlar with slate roofs that climb away in tiers, street over street, up a hillside, the water coming down between them to meet the stairs and quays. The street straight ahead is laid stone worn smooth in a dip down the middle, wet and dark, running up between the houses into fog, with deep stone doorways, shuttered upper windows, iron mooring rings at the foot of each stair and a few oil lanterns still burning small orange flames on iron brackets in the mist. Low in one window at the water's edge hangs a single lamp glowing a deep red, the only red in the picture. At the very top of the street, where the fog thins for a moment, a great plain wall of the same grey stone rises, unbroken, flat-topped, no towers, no battlements, no gate, no windows, no ornament, its upper edge dissolving into grey cloud. On the black water a long low dark wooden boat with a lantern at its bow carries two rowers seen small and from behind in plain dark coats, a quiet wake behind it. Silent, no wheels, no cars, no signs, nothing to say what country or year. No faces. No legible lettering anywhere. Medium-format film, 35mm, slight haze, overcast fog light and flame light only.
+
+Avoid: electric light, bulbs, neon, chrome, white boats, modern outboards, snow, palm trees, pines, flags, signs, legible lettering, cars, roads, wheels, power lines, phones, people's faces, any date, any map or landmark, anything that names a region or climate, towers or battlements or gates on the great wall.

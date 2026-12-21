@@ -27,7 +27,7 @@ them.
 3. **Laurel Lay** (1264 AD, Rome) → **Howl**
    *Found by:* Hark. Hark's wife. Killed 1807 AD.
 
-4. **Sylvie Shaman** (1756 AD) → **Lamar Artare** *(a.k.a. Mar)*
+4. **Sylvie Shaman** (about 1767 AD (was 1756; moved so that a girl found in the Revolutionary War is a child and her body is fourteen in 1999 under M83 that slows but does not reverse; Book 2 ruling 62, CANON? for Chazz)) → **Lamar Artare** *(a.k.a. Mar)*
    *Found by:* Andrew. Revolutionary War orphan. Given experimental
    M83 to slow her aging. Trained for hundreds of years under Andrew
    and Hark; one of the very best travelers. Brainwashed by **Dale
@@ -135,3 +135,6 @@ death is a *traveler-kin* event, not just a romantic one.
   draft drift, collapsed back into Dale Plackers. Drop on sight;
   replace with **Dale Plackers** wherever it appears in narrative
   context describing the brainwasher specifically.
+- **Older roster** (*Story of Potent Bishop*, read 2026-12-20): #2 "Duston Plackers" (so "Dunston" was only Bishop's
+  older first name, never a separate handler), #5 Kaitlin Kee "Toad", #7 Erin Bon, #15 Emily Stone with Matt and
+  Audrey. The Characters sheet's roster above is the later one and stands.

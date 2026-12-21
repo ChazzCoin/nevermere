@@ -98,9 +98,15 @@ confirms. Hark holds the discipline even in his own testimony.
 
 ### The Book of Silence — *Sophie Laswell*
 
-Rare. Short. Hard to read because of the pain. The volume where
-**Melancholia** is named and described — the Fall, who she lost, what
-was done to her. Sophie's core register is **faith maintained through
+Hard to read because of the pain. The volume where **Melancholia** is
+named and described — the Fall, who she lost, what was done to her.
+**Chazz (2026-12-10):** this is Book 3, after Lamar's, and it is the
+deeper backstory of Nevermere and how things got there: a girl's story
+of struggle and pain, trying to find the boy who would apparently
+protect her, building up and into the events of Clay's story. So it is
+not short as a book; it is quiet. The brevity below is her register,
+sentence by sentence, not the volume's length. Voice seed:
+`voice/sophie-voice.md`. Sophie's core register is **faith maintained through
 suffering**: she watched the worst happen and kept waiting for the
 prophecy she trusted. She never lost faith.
 
@@ -112,6 +118,14 @@ the same time.
 
 She **knew Howl and Hark personally before Howl's death in 1807.**
 Her volume is the only one that can speak to Howl from inside love.
+
+**Chazz (2026-12-20), the Draft 2 weighting:** the bridge volume between Clay's timeline and Hark's. Less of Clay's
+story, more of the underlying build-up and backstory of how Nevermere got to 2002; Melancholia told so that it resembles
+Nevermere (mirror cities, `bible/melancholia.md` § Mirror cities); time travel opened plainly without mechanics; what
+Born Curious was doing and how she was involved; the prophecy touched, not given; a great deal of Hark, preparing the
+reader for *The Book of the Eternal* (Book 4). Her register: softer, quieter, calmer, been through more, knows too much,
+sweet, in search of peace. And the revision priority of Chazz's 2026-12-20 notes: show what she tried to change, where
+her judgment failed, and why she finally gave Clay enough truth to refuse her; Book 1 stays Clay's complete story.
 
 ### The Book of Return — *Pete Mart*
 

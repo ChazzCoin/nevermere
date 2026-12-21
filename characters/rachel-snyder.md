@@ -4,6 +4,25 @@
 family.
 **Relationships:** Dating Pete Mart. Sister of Arcadia Snyder.
 
+## Look (canon, Chazz 2026-12-19; portrait `visual/renders/portraits/portrait-rachel-snyder-04a.png`, reference `visual/references/rachel-poster-crop-2026-12-19.png`)
+
+- Bright copper-red hair, worn up in a loose knot, wisps fallen at the
+  temple and nape (hair pulled back: p2/01:291).
+- Pale skin, heavy freckles across the nose, cheeks and brow. No makeup.
+- Light green-grey eyes under strong brows; a straight nose; a soft
+  closed mouth.
+- An athlete's shoulders. Boots.
+- Her father's long heavy brown wool coat, worn soft, with a deep
+  turned-up shawl collar, worn to every cold thing since she was
+  fifteen (p2/01:290; "canvas" changed to "brown wool" 2026-12-19,
+  ruling 136). She gives it to Sophie on Dec 13 (p2/22:220).
+- The stance: arms crossed hard (p1/16:198, p2/17:275), weight
+  shifting, never still for long (p1/02:70). The look is calm, level,
+  a little wry, given sidelong with the head turned a quarter back
+  toward you; "her face doing nothing, which is how Rachel's face does
+  everything" (p3/09:43). Not a glare.
+- She does not chew her hair. That is Kennedy.
+
 ## Surface
 
 Fiery. Stands up for herself. Won't be talked over. Determined when she

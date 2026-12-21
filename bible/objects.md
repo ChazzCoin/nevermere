@@ -181,6 +181,10 @@ finale's mythic climax.
 
 ## The "Other" Time Machines
 
+Why a second machine exists at all (*Story of Potent Bishop*; 2026-12-20): Bishop took the only machine ever built
+so that Hark could not travel; with Andrew's help a second was built under the waters of the lake, and that is what
+keeps the Godricks travelling alongside the ETA. It is the chamber under Flat Rock above.
+
 Bishop holds a time machine of his own — but it was conceptually
 invented by Andrew, which is what makes Andrew's continued existence
 load-bearing for Bishop's. Only time machines that exist independently
@@ -204,9 +208,42 @@ Clay has two:
   suburbs without bringing attention. This is what he actually uses
   most of the time.
 
+**Usage rule:** Clay runs the **dinghy** when he is **alone** — which
+is most of the time — and takes the **Fon Brun** when he is carrying
+**anyone else**.
+
 Naming convention going forward: **the Fon Brun** when referring to the
 specific boat. **a FonFon** when referring to the brand. **the dinghy**
 for the small one.
+
+### What a FonFon is (Chazz, 2026-12-17: canon)
+
+The boats carry all the technology Nevermere allows itself (`bible/world.md` § Technology: the unspoken power).
+A FonFon is the top of that: custom-built, one to an owner, and it looks like a long covered launch of the 1880s,
+dark varnished wood, brass fittings, an oil lantern at the bow that is a real flame. What it does is not 1880s:
+
+- **It settles.** On command the hull takes on water and sinks to its gunwales, so the cabin rides below the
+  waterline with its ports looking out into the lake, lit from inside. It rises again as quietly. This is what
+  "submerge half its body" means on the water.
+- **It is quiet.** No engine note at idle; under way, a low hum felt more than heard. The water goes flat around it
+  before it moves. There is no propeller or rudder anyone has seen.
+- **It holds.** It will keep a position in current or wind with nobody at the wheel.
+- **Inside** it is a small apartment: cabin, bathroom, kitchenette, satellite television, heat. Below the
+  waterline the hull is black glass; above it, wood.
+- **Tells, when it shows:** a thin brass seam along the gunwale that is not decoration; a dial on the helm with no
+  numbers; the lantern flame that streams straight back at speed and never goes out.
+
+The other tiers, same rule (wood outside, the rest unspoken):
+
+- **Board launches:** long, grey, inboard, twin screws, "an engine note that costs somebody a great deal of money to
+  make that quiet" (p1/05:63). Two men in grey. They can match any boat on the water.
+- **Clay's dinghy:** eight feet of weathered wood with a tiller outboard that looks fifty years old and is not;
+  near 100 mph; the wake hits both walls of a small canal before the boat is out of it (p2). Built to go unnoticed.
+- **Students' boats:** skiffs and small outboards, some of them more than they look; Matt's engine known by ear.
+- **Five Points water taxis and sandoli:** punted by habit, powered underneath; the punter is for show and for
+  tradition.
+- **What nobody has:** anything that looks modern. Chrome, fibreglass, white hulls and running lights do not exist
+  on this water (the prose's "running lights" are lanterns).
 
 ## Files in Clay's parents' secret room
 
@@ -223,8 +260,11 @@ office. Contains:
 
 ## Lamar's letter
 
-Found by Clay and Rachel together on Thursday Dec 12 — written before
-Lamar killed herself the night before. Includes:
+Found by Clay and Rachel together on Thursday Dec 12 — written by Lamar
+on Sat Dec 7, ahead of her Fri Dec 13 death, and planted as part of
+Hark's exit-cover arrangement (R1 §31; `notes/inconsistencies.md §
+Lamar's letter timing`). It reads as a farewell, not a confession
+(R1 §1). Includes:
 
 - Small details about what's going on.
 - An account of the night Clay's parents died.

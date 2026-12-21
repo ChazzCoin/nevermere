@@ -4,7 +4,8 @@ The arc the murder spree is the surface of. Most of this is not
 revealed until Season 3. Hold it close.
 
 > **Authoritative sources:** *THE CHARACTERS* PDF + *Plot Overview*
-> PDF + the user's ark/Alignment direction. The 22 Original Travelers
+> PDF + the user's ark/Alignment direction; *The Back Story of Laymeer* and *Story of Potent Bishop* (the oldest
+> documents; read 2026-12-20, `notes/audits/2026-12-20-backstory-documents-fit.md`) where they do not conflict. The 22 Original Travelers
 > list lives in `bible/22-travelers.md`. Alignment is defined in
 > `bible/alignment.md`. The ark mythology is in `bible/melancholia.md`.
 
@@ -178,7 +179,7 @@ given a traveler codename. The full canonical list lives in
 - **#1 Francis Chap** (1453 AD Rome) → **Hark**
 - **#2 Dale Plackers** (2365 AD) → **Bishop** (later *Potent Bishop*)
 - **#3 Laurel Lay** (1264 AD Rome) → **Howl**
-- **#4 Sylvie Shaman** (1756 AD) → **Lamar Artare** (a.k.a. *Mar*)
+- **#4 Sylvie Shaman** (about 1767 AD (was 1756; moved so that a girl found in the Revolutionary War is a child and her body is fourteen in 1999 under M83 that slows but does not reverse; Book 2 ruling 62, CANON? for Chazz)) → **Lamar Artare** (a.k.a. *Mar*)
 - **#17 Brandon Lavoie** (1980 BC) → **Mr. Bruce**
 - **#19 Wazu Ozark** (328 AD) → **Oasii**
 
@@ -248,7 +249,8 @@ and has been building from it ever since.
 
 **Sophie is closest to it next** — the natural inheritor, when she
 is ready. She does not yet hold it in 2002. The Poinsettias —
-founded by Hark in 1888 *in Howl's memory, drawing on her ideas* —
+founded in 1888 by Hannah, Mrs. Brun, on Howl's ideas as Hark carried them, named by Hark in Howl's memory and
+credited to him on the water (ruling 151) —
 are the standing keepers of the design's outer principles, even
 though they do not possess the journal itself.
 
@@ -259,10 +261,9 @@ Every milestone in Hark's history that follows Howl's death is
 not building a city; he is building **her**.
 
 - **1865** — develops Laurel Park (her plan).
-- **1888** — founds the Poinsettias (her ideas, named in her memory).
-- **1895** — founds the Machine (post-Fall extension of her
-  defensive layer).
-- **1992 →** — embedded as Mr. Panorama, watching the design hold.
+- **1888** — the Poinsettias founded by Hannah on Howl's ideas; Hark names them in her memory and takes the credit
+  so that Hannah's name stays on nothing; the Machine the same year (ruling 151; Machine moved from 1895, ruling 144).
+- **1998 →** — back on the water as Mr. Panorama, watching the design hold.
 
 Hark is the man who knows exactly how to build every aspect of his
 dead wife's dream. The brilliance everyone attributes to him is real
@@ -273,7 +274,8 @@ genius is hers.
 
 Founded in 1888 "in Howl's memory drawing on her ideas" now reads
 literally: founded as **standing keepers of the architect's
-outline.** Sophie's title — **The Howl** (see below; was previously
+outline**, by the one woman on the water who had watched the other
+ark begin to fail (Hannah; ruling 151). Sophie's title — **The Howl** (see below; was previously
 *The Joel*) — is the keeper-of-the-design title, named directly for
 the woman whose design the city is. The Poinsettias are matriarchal
 because the design is matriarchal. *(See `bible/factions.md`.)*
@@ -336,7 +338,8 @@ Hark hides each child:
   era — eventually placing him in **1990s Nevermere** as **Clay Brun**.
 - The **girl** he takes to **Howl**, who hides the baby in the past as
   **Sophie Laswell** — eventually with a travel guardian named
-  **Aretha** (a fellow BC traveler) who keeps Sophie safe across time.
+  **Aretha** (of Andrew's pre-cycle cohort, never a BC traveler) who
+  keeps Sophie safe across time.
 
 When Hark goes back to tell Andrew what is happening, Bishop captures
 him — strips him of his traveling — and ports him back to the day the
@@ -385,19 +388,19 @@ working back to the present.
   the Lay Estate land.
 - **1880s–1890s** — Laurel Park takes hold and grows into a full city,
   named for **Laurel Lay**.
-- **1888 AD** — Hark founds the **Poinsettias** in Howl's memory.
-- **1895 AD** — Hark founds the **Machine** off the Poinsettias'
-  template (see `bible/factions.md`).
-- **1951 AD** — Hark moves to Russia to hunt the second ETA assassin.
-- **1989 AD** — Kills the second man in Russia. Before killing him,
-  spends years extracting everything the man knows. From him, Hark
-  finally pieces together that **Clay/Andrew had nothing to do with the
-  betrayal — the Oust did.** All these centuries of belief: wrong.
-- **1992 AD** — Hark has effectively survived **5,000 years** from his
-  3,000 BC starting point and arrives in the modern era.
-- **2002 AD** — Hark is back in Laurel Park as **Mr. Panorama**,
-  embedded long enough to have built Sophie's hilltop fortress in
-  waiting and watched Clay grow up.
+- **1888 AD** — **Hannah founds the Poinsettias** and leads them (ruling 151); Hark names them for a flower in Howl's
+  memory and the water credits him; the **Machine** the same year (moved from 1895, ruling 144). Their first members
+  are the teens of 1889.
+- **before 1889** — the hunt for the second ETA assassin (formerly 1951-1989 in Russia) ends; from him Hark pieces
+  together that **Clay/Andrew had nothing to do with the betrayal — the Oust did.** He comes home knowing it.
+  The second man died in 1888 (locked, Chazz 2026-12-20).
+- **1889 AD** — Melancholia falls. Hark goes to it as it falls and comes out with Sophie: the only two survivors. They
+  come through to **1889 Nevermere**; the ETA follows; the war of 1889 (the "one death"). At its end the two go forward
+  together from the warm room under Flat Rock.
+- **1998 AD** — they arrive in the modern era, autumn; Sophie up the path to Eve, thirteen; Hark back on the water as
+  **Mr. Panorama**, the room on the hill already built. (Formerly "1992: arrives the long way" and "watched Clay grow
+  up": the watching was Eve's and the Godricks'.) Autumn 1998 confirmed by Chazz 2026-12-20.
+- **2002 AD** — Hark in Laurel Park as Mr. Panorama; Sophie in the fortress four years; December.
 
 > Hark has been alive ~3,500+ years from his 1453 birth, ~5,000 years
 > from his 3,000 BC arrival in deep past, ~4,000+ years total
@@ -429,7 +432,8 @@ idea of any of it.
 
 He has:
 - **Full natural Alignment** (see `bible/alignment.md`).
-- No conscious knowledge of any of it until Fri Dec 13.
+- No conscious knowledge of who he is until Sat Dec 21, from Sophie
+  (R1 §2).
 
 > The "Clay = young Andrew Copeland's alternate self" framing still
 > lands as a final-reveal layer — Clay is, in this sense, also
@@ -445,13 +449,14 @@ is more complicated than Clay's because she was raised **inside
 Melancholia** — Nevermere's paired ark — under the protection of two
 **Royal** guardians (her wing of the Sacred Society):
 
-- **Aretha** — original BC Royal-side guardian.
+- **Aretha** — original Royal-side guardian; of Andrew's pre-cycle
+  cohort, not BC.
 - **Alicia** — Sophie's second Royal guardian.
 
 **Melancholia fell to Bishop.** Both of Sophie's Royal guardians
 **died during the Fall, sacrificing themselves so she could escape
 forward.** She traveled ahead to **~1998 Nevermere**, embedded as
-the Laswell family's daughter, and found Clay there.
+the Laswell girl (Eve's niece, ruling 103, M2-10), and found Clay there.
 
 She is **Subject S-01** in Melancholia's final transmissions:
 *"the girl is through."*
@@ -479,6 +484,21 @@ Melancholia *was* until Season 3.
 > dropped. The escape from Melancholia **is** the escape into
 > Nevermere.*
 
+### Sophie and Hark, 1998 to 2002 (Chazz, 2026-12-20; canon)
+
+*"shes been kind of the one whos been through everything already and knows whats going on, she always seems to know whats
+coming before it comes. partly because she and hark worked hand and hand together after she escaped Melancholia."* From
+her arrival in autumn 1998 Sophie and Hark worked together: he taught her to embed and to read the water; she read it for
+him and told him what she saw; he told her what it was the second time of. That is why her account of December 2002 lands
+each turn a half-beat before Clay's. It does not make her the hand behind the Board, the Machine or the ETA (Movement III
+P-30 stands: she gave almost no orders); it makes her Hark's partner in watching, and the only one of the three narrators
+who knew, before December, what the shape of a fall looks like. **Book 3 is where the reader gets a great deal of Hark**,
+seen by someone who loves him, and it prepares the reader for Book 4, *The Book of the Eternal*, Hark's own volume.
+
+**Book 3 is the bridge** between Clay's December and Hark's deep story: it gives less of Clay's story and more of the
+build-up underneath it (how Nevermere came to be what it was in 2002), opens the story to time travel without mechanics,
+and has Sophie say plainly what Born Curious was doing and how she was involved in it. The prophecy is tapped, not given.
+
 ## Eve Laswell — Sophie's adult self
 
 **Eve Laswell** is Sophie's adult self come back through time to
@@ -496,16 +516,44 @@ Aunt-niece is the public framing.)
 ## The 1990s–2002 setup
 
 - Hark places **Clay** in **1990s Nevermere** with the **Brun family**.
-- Clay grows up unaware. Mr. and Mrs. Brun are **Royals**, sworn to
+- Clay grows up unaware. Mr. and Mrs. Brun are **Godricks**, sworn to
   protect him. They are murdered inside their own home on **May 9th,
-  2002** by Lamar and other ETA agents. Clay tells everyone they died
-  in a car accident — only he knows the truth.
+  2002** by Lamar and other ETA agents. The water's story is that they
+  died in a car (Book 3 ch 17:19-21; ruling 126); only Clay knows the
+  truth. *(Was "Clay tells everyone they died in a car accident.")*
 - **Sophie** has been nearby since her 1998 arrival, embedded as the
   quiet senior at Laurel Park.
-- By **August 2002**, the murders begin: prominent people across the
-  lake. By October, multiple deaths.
+- About a **month before Dec 1, 2002**, the killing on the water begins:
+  one, then two, three, four in successive weeks (p1/01:31; ruling 123).
+  The summer and autumn before it are composure, not deaths. *(Was
+  "By August 2002, the murders begin ... By October, multiple deaths.")*
 - **December 2002** is when Clay finally catches a break. Where the
   story begins.
+
+## The Travellers' Handbook (*Story of Potent Bishop*; canon 2026-12-20)
+
+The rules Andrew and Francis wrote over their centuries together, as the document gives them. Seven numbered; the
+seventh is blank in the source and stays blank until Chazz fills it.
+
+1. One shall never speak of one's real name, birthday or birthplace, nor one's family.
+2. One shall never speak of where one goes, where one has been, nor what one does on arrival.
+3. One shall not tamper with the line: never disrupt the natural flow of what has happened and is to happen.
+4. One must never travel to the same exact place and time twice.
+5. One shall never speak about the future.
+6. One shall never kill.
+7. (blank in the source)
+
+Use: these are the rules Sophie means by "the one rule all of us keep" (B3 ch 1) and the rules Lamar was trained
+under before the Oust; Bishop's ETA breaks 3, 5 and 6 as policy. Rule 1 is why every traveller has a travel name.
+
+## Bishop's plan needs both (*Story of Potent Bishop*; canon 2026-12-20)
+
+Hark split the babies on purpose: the girl to Howl, the boy to two Royals, the Bruns, so that Bishop would hunt
+longer than if they were together. Both Hark and Bishop understood that a child of the two would be beyond either of
+them alone; Bishop's plan has always needed both, not one. For a thousand years Hark let Bishop find traces of him to
+keep the hunt on himself; the break came when an agent found the girl on the lake in the late 1990s, and Lamar was
+sent. Hark, steps ahead, had been drawing Bishop to the lake where the ground for his death was laid. Sits under
+`bible/alignment.md` (the deeper threshold opens to both, present, in resonance).
 
 ## Bishop's ideology
 

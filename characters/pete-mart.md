@@ -49,3 +49,7 @@ into the fight.
 - **Mon Dec 16** — returns with Mr. Taylor, Mr. Bruce, and a couple of
   Pinkers to break Clay out of the white room.
 - **Sun Dec 22** — present on the dock for the closing scene.
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+Six-three (p1/02, first beat); light brown hair cut short "enough for his mother" (p1/02); hazel eyes (portrait only); warmth in the eyes, not a grin; worn wool coat, boots. After the Bricks: thinner in the face, ten days of beard (p3/08). Portrait: visual/characters/_index.md.

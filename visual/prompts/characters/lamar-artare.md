@@ -1,0 +1,9 @@
+# Portrait prompt: Lamar Artare, 17 by the body (Book 2's narrator)
+
+Written 2026-12-13 for Chazz ("Can we create profile images of Clay, Lamar, Rachel and Pete"). Canon: 'Blonde, skinny, gorgeous, one of the most southern-looking girls but also one of the most beautiful' (characters/lamar-artare.md:10); seventeen in the body, far older behind the eyes (born about 1767, ruling 62); elegance worn like a coat; counts and times things; a head under Clay. No canon eye colour. **Choices:** long straight pale blonde hair worn down; pale blue-grey eyes; fine features, a high forehead; a stillness in the face that is older than seventeen.
+
+## Main prompt
+
+Photorealistic portrait photograph, head and shoulders, December 2002 in an 1880s gaslit stone city. Lit by a single gas lamp or oil lantern just out of frame, warm flame light on one side of the face, cold grey dusk on the other; behind, out of focus, old grey granite and black still water with a point or two of fire. Medium format film, 85mm, shallow depth of field, natural skin, no retouching, no studio look. Clothes muted and period-correct to 2002: wool, scarf, a letter jacket at most. No legible lettering. No jewellery unless named. The sitter looks just past the camera, not posed, caught. A seventeen-year-old girl from the old American South, skinny and very beautiful in a quiet way, long straight pale blonde hair worn down over a dark wool coat, pale blue-grey eyes, fine features and a high forehead. Her face is still, composed, and older than her years, as if she has already counted how long this moment will last. The faintest smile, kept back. A thin chain at the collar, nothing on it visible. The flame light makes the hair almost white on one side.
+
+Avoid: studio backdrop, ring light, electric light, modern haircuts, logos, lettering, jewellery not named, smiling for the camera, HDR, retouching.

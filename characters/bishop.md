@@ -80,3 +80,7 @@ The *Plot Overview* PDF refers to him as "Allen Bishop." The
 *Characters* PDF gives his birth name as **Dale Plackers**.
 Standardizing on **Dale Plackers** per the more recent Characters PDF.
 "Allen Bishop" treated as draft drift.
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+Sixty, or a good fifty; thinning grey hair; grey eyes (portrait only); clean-shaven; not tall; a dark suit without a coat over it in December; a face with nothing in it (p3/19:142-150). Portrait: visual/characters/_index.md.

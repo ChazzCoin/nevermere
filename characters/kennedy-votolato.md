@@ -35,7 +35,8 @@ and pushes through when she shouldn't be able to.
 
 - **Sun Dec 1** — dock cold-open. Mentions needing to be home before her
   parents catch her gone.
-- **Tue Dec 10** — shot alongside Fake. Hospitalized.
+- **Tue Dec 10** — Fake takes the bullet meant for her. Her wound is
+  light; she is seen to and home the same night, not hospitalized (R1 §12).
 - **Thu Dec 12** — comes to Clay with evidence about her father. Clay
   has her followed and takes her on a scout mission.
 - **Sun Dec 15** — Votolato investigation. They tail him; he disappears
@@ -52,3 +53,7 @@ and pushes through when she shouldn't be able to.
 This is one of the heaviest arcs in the book — a teenage girl killing her
 own father to save her friends. Don't soften it. Don't moralize it. Let
 it cost her. Her presence on the closing dock should not feel light.
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+Small and square-built; light brown hair to the collarbone, the front piece in her mouth (p1/02:80); green-brown eyes (portrait only); coat to her ankles, later buttoned wrong; the sling from Dec 10. Portrait: visual/characters/_index.md.

@@ -59,14 +59,18 @@ Closed 2026-05-04:
   brick cobble stone path between Laurel Park and Flat Rock — the
   historic dispute-resolution route. To be "red bricked" = taken to
   the path and made to face the truth. See `bible/world.md`.
-- **The 1913 murder spree.** Established in Sun Dec 1 dialogue. Who did
+- **The 1913 murder spree.** Established Thu Dec 5 (Ep 5, Mr. Wittle at
+  Vestavia, `17-dec-05-vestavia.md:226-260`); Ep 1-4 do not have it. Who did
   it? Was that the ETA's previous attempt? Should there be a fragment of
   it in the secret room?
 - **The dam where Clay and Lamar first met.** Worth a detail-rich beat
   on Dec 3 even though it's nostalgia, not active.
 - **Vestavia.** Resolved as the Board's mansion next to the high
   school. Used Thu Dec 5.
-- **The Brook.** Where Oasii is held. Inside which suburb?
+- **The Brook.** Where Oasii is held. Inside which suburb? Unplaced
+  for now (Week 3 spine Q15.2 (a), R1 §33): drafters flag `<!-- CANON?
+  where the Brook is -->` and give only the boat time; the lead may
+  place it at a fold.
 
 ## Society
 
@@ -124,3 +128,7 @@ Closed 2026-05-04:
   `plot/part-3-forever-in-time.md`.
 - **The waterfall.** The whole city ends at one. Does it appear in this
   book or is it being saved?
+
+## From the character audit (2026-12-19)
+- p3/29:276 has Sophie humming "the tune a dead woman hummed on a loveseat on a mountain". No dead woman hums on the loveseat anywhere in Book 1; the only loveseat hum is now Sophie's own three notes (p1/20, added 2026-12-19). Who is the dead woman? Settle in Track C when ch 20/21 are re-pointed.
+- Dev Lavoie is absent from all of Part 3, including the burying ground. Intended?

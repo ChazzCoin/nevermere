@@ -80,19 +80,26 @@ past survival from 3,000 BC forward, plus his pre-Oust travel time).
   home; takes the public name **James Panorama**.
 - **1829 AD** — kills the first ETA assassin.
 - **1865 AD** — formally develops the **Laurel Park** suburb.
-- **1888 AD** — founds the **Poinsettias** in Howl's memory.
-- **1895 AD** — founds the **Machine** off the Poinsettias' template.
-- **1951 AD** — moves to Russia to hunt the second assassin.
-- **1989 AD** — kills the second man. Through years of getting close
-  to him, finally learns Andrew/Clay never betrayed him. The Oust did.
-- **1992 AD** — effectively arrives in the modern era, embedded as
-  Mr. Panorama in Laurel Park.
-- **2002 AD** — present day. Building Sophie's fortress, watching
-  Clay grow up, waiting.
+- **1888 AD** — founds the **Poinsettias** in Howl's memory, and the **Machine** beside them (moved from 1895;
+  Chazz 2026-12-20). Their first members are the teens of 1889.
+- **before 1889** — kills the second assassin (formerly 1951-1989, Russia) and from him learns Andrew/Clay never
+  betrayed him; the Oust did. 1888 (locked, Chazz 2026-12-20).
+- **1889 AD** — goes to Melancholia as it falls; comes out with Sophie, the only two survivors; through to 1889
+  Nevermere; the war of 1889 that the Board later calls "one death"; at its end goes forward with her from the warm
+  room under Flat Rock. Not on the water between 1889 and 1998. (`bible/melancholia.md` § The 1889 event.)
+- **1998 AD** — arrives in the modern era with her, autumn; back on the water as **Mr. Panorama**; the room on the hill
+  built before he left. (Autumn 1998 confirmed by Chazz 2026-12-20.)
+- **2002 AD** — present day. Sophie four years in the fortress; December.
+
+## Book 4, *The Book of the Eternal* (Chazz, 2026-12-20)
+
+Hark's own volume talks about the 1880s: the collapse of Melancholia, the crossing, the war of 1889 in Nevermere and
+its teens, and the going-forward. Cast and premise: `plot/book-4-eternal/overview.md`.
 
 ## What he is waiting for
 
-To live long enough to reach **2,540 AD** again — where ETA began —
+To live long enough to reach **2,829 AD** again — where BC began, the
+company the Oust turned into ETA —
 and finish the story he was a part of from the beginning. Time is, to
 him, the only god.
 
@@ -182,7 +189,10 @@ viewing.
 - **Bishop** — once Hark's protégé and travel partner. The break is
   ideological: full Alignment as gift versus weapon.
 - **Sophie** — built her fortress, taught her to embed, has watched
-  over her since infancy in this timeline.
+  over her since infancy in this timeline. **Chazz (2026-12-20):** after she
+  came through in 1998 they worked hand in hand; she is the one narrator
+  who shows him from inside trust, and Book 3 is where the reader gets
+  him in quantity before his own volume.
 - **Clay** — described as "a protector of Clay's spirit." Has been
   for a very long time.
 - **The Pinkers** — appear with him at the Friday Dec 13 reveal.
@@ -198,9 +208,17 @@ viewing.
 - **Mon Dec 2** — episode is titled *Oh Hark!* The old woman at Cafe
   Mondamin whispering *"Hark"* before her seizure is the on-page
   introduction of the name to the audience. Plant, don't explain.
-- **Fri Dec 13** — full reveal. Clay and Juztin go to his house. The
+- **Fri Dec 13** — partial reveal (R1 §2). Clay and Juztin go to his house. The
   Pinker family is already there. Hark greets Clay with a "safe
   question" Clay's parents had taught him; Clay confirms. The Pinkers
   laugh; they already knew. Hark tells Clay Sophie is the girl. Then
-  he gives Clay his real history, timeline, and backstory. Long,
-  philosophical, unhurried.
+  he speaks of time, the Alignment and the Oust, in fragments Clay
+  pulls, and stops short of Melancholia, the ark and who Clay is (that
+  lands Sat Dec 21, from Sophie). Long, philosophical, unhurried.
+
+> *Hark and the child Sophie in the house years (he works the stone outside; he never heard the tune; he never visits
+> Melancholia): `bible/melancholia.md` § Sophie's early life (ruled 2026-12-10, CANON? for Chazz; R1 rulings 75-76, 80).*
+
+## Look (canon, ruling 138, Chazz 2026-12-19)
+
+White hair cut short (p2/21:109 and now p2/22:139, under a grey cap); tall once and decided to be less so, so "not tall" now; clean-shaven; pale weathered eyes (portrait only); grey clothes of no year; hands folded; stone dust on the knuckles. Portrait: visual/characters/_index.md.

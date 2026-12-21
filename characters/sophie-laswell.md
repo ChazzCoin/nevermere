@@ -23,6 +23,12 @@ name, and stops. The shortness is a discipline, not a lack. The only
 volume that can speak to Howl from inside love (see below). (See
 `bible/book-of-alignment.md`.)
 
+> *On the water (the title, Lamar, May 9, Dec 1-22): `bible/melancholia.md` § Sophie on the water (ruled 2026-12-10, CANON?
+> for Chazz; R1 ruling 110).*
+
+> *Early life (time chain, the small house, Aretha, Alicia, the red lamp): `bible/melancholia.md` § Sophie's early life
+> (ruled 2026-12-10, CANON? for Chazz; R1 rulings 74-86).*
+
 ## Identity (the layered version)
 
 A girl who, at age 2, was rescued by Hark from her destroyed aligned
@@ -41,7 +47,7 @@ Sacred Society):
 **Melancholia fell to Bishop.** Both of Sophie's Royal guardians
 **died during the Fall, sacrificing themselves so she could escape
 forward.** She traveled ahead to **~1998 Nevermere**, embedded as
-the Laswell family's daughter, found Clay, and has been near him
+the Laswell girl (Eve's niece; ruling 103, M2-10, CANON? for Chazz), found Clay, and has been near him
 ever since.
 
 She is **Subject S-01** in Melancholia's final transmissions:
@@ -49,7 +55,7 @@ She is **Subject S-01** in Melancholia's final transmissions:
 
 She **knew Howl and Hark personally before Howl's death in 1807** —
 not as distant elders but as a presence in her early life. The
-architects of her ark visited her there. Howl was real to Sophie in
+architects of her ark were present in her early life. Howl was real to Sophie in
 a way she has been real to no one else still alive. Sophie's volume
 of the Book of Alignment (***The Book of Silence***) is the only
 testimony in the archive that can speak to Howl from inside love.
@@ -114,7 +120,9 @@ Sophie sees Laurel Park's wall, she is looking at her dead home. The
 wall is *visible from most of Nevermere*. This means **she is
 triggered constantly** — at the dock, on boats, walking school paths,
 on her own hilltop. Every wide shot in Season 1 is, for Sophie, a
-ghost shot.
+ghost shot. *(Said to Clay on Sat Dec 21, not earlier (R1 §27). She
+says the walls are the same; the stone's origin is never confirmed,
+`bible/melancholia.md` § 5.)*
 
 Drafting cue: in scenes where the wall is on-screen and Sophie is
 present, give her a half-beat of stillness, a held breath, a slight
@@ -166,6 +174,30 @@ watching Melancholia haunt her in plain sight the entire time.
 She is the prophecy-girl. Without her, the unchosen one (Bishop)
 destroys time.
 
+## Look (canon, Chazz 2026-12-19; portrait `visual/renders/portraits/portrait-sophie-laswell-03b.png`)
+
+- Small (p1/19:22). Reads as a young woman of seventeen going on
+  eighteen, not a girl: fine, well-made features, high cheekbones
+  softened by youth, a straight nose, a small composed mouth, a clear
+  brow. Quietly beautiful without glamour; still "the cutest, not the
+  hottest", wholesome, pure.
+- Dark hair worn down and not done, straight and fine, past the
+  shoulders; a strand across the eye or temple (p1/19:23, B3 ch20).
+  Up, with boots, only from the morning of Dec 17 (p3/10:79).
+- No makeup (p1/19:24).
+- Eye colour is never named and stays unreadable on the page: people
+  "could not tell you the colour of my eyes" (B3 ch4:75-79). Dark in
+  any light. Do not give it a colour in prose or in prompts.
+- The smile lives in the eyes and goes almost before it arrives, kept
+  for about three people (p1/19:32, p1/20:110). Her eyes rest on
+  something past you (p1/20:253).
+- At home: a grey wool sweater several sizes too big, bare feet on the
+  stone floor (p1/19:22). Out: a dark coat buttoned to the chin
+  (p3/19:76, p3/27:318). A thin gold chain at the throat going under
+  the sweater; the ring on it does not show (p1/19:27, p1/26:138-142).
+- At the sill: one hand flat on the stone with the fingers spread,
+  face to the glass, humming (B3 ch2:83, 115).
+
 ## Surface presentation
 
 - Quiet. Doesn't smile often — only when around Clay.
@@ -198,7 +230,8 @@ destroys time.
 
 - Sophie knows everything from the start.
 - Clay knows nothing.
-- She has to keep all of it from him until Hark tells him directly.
+- She has to keep all of it from him until she tells him herself, Sat
+  Dec 21 on her back patio (R1 §2).
 
 This is one of the most important things in the show: the texture of
 their early scenes is *her holding back*. **Drafting rule for Season
@@ -211,11 +244,18 @@ asset.
   First kiss at the Fairway in Flat Rock on Dec 20.
 - **Hark** — her guardian, hidden architect of her life. The fortress
   is his work. The skill of disappearing is his teaching.
+  **Chazz (2026-12-20):** from 1998 to 2002 they worked hand in hand: he
+  taught her to read the water, she read it for him; that is why she
+  seems to know what is coming before it comes. Book 3 carries much of
+  Hark through her eyes and sets up Book 4 (*The Book of the Eternal*).
+  See `bible/mythology.md` § Sophie and Hark, 1998 to 2002.
 - **Aretha** — her travel guardian. Has kept Sophie alive across
   time.
 - **Eve Laswell** — her adult self come back to support her. (Public
   framing: aunt.)
-- **The Poinsettias** — she leads. Ball is December 7.
+- **The Poinsettias** — she leads. Ball is December 7. The first to hold the title was Hannah, Mrs. Brun, who
+  founded them in 1888 (ruling 151); the girl Sophie knew briefly at the school on the water in Melancholia, and the
+  dead mother of the boy on the hill below her. Sophie never learns this on any page of Books 1-3.
 
 ## Across the show
 

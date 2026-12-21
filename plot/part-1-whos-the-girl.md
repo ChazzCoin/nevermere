@@ -223,8 +223,8 @@ Pinkerton Law arrival.
 
 - **The Board** summons Clay. He walks to the mansion next to the high
   school — sometimes called **Vestavia** — and meets with **Mr. Wittle,
-  Mr. Fisher, Mr. Laswell, Mr. Smith, and both Taylors.** They tell
-  him security is escalating: Pinkers are taking over martial law for
+  Mr. Fisher, Eve Laswell, Mr. Votolato, Mr. Smith, and both Taylors**
+  (roster per R1 §6). They tell him security is escalating: Pinkers are taking over martial law for
   Laurel Park, and Flat Rock and the major three are doing the same.
   A train full of soldiers will be arriving soon.
 - **Then** — for the first time in the story — he goes to **Sophie.**
