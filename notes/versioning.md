@@ -96,3 +96,5 @@ manuscript files keep their headers for the drafters.
 
 | fairway-draft-4.1 | 2026-12-21 | (tag) | **Restraint and the kingdom.** The lead's assessment of Chazz's voice brief: the stars defence cut from seven sentences to three; ch 6 and 9 announcing moves cut; one worked inference from a girl's letter in ch 10; the Tuxedo crossing unnamed. Point 5 (Chazz, verbatim in the brief): Hannah's only Park trips are the Step with Fairway; the errands placeless; three touches of Flat Rock as a place nobody leaves (ch 1, 6, 9), nothing stated. `notes/the-fairway-draft-4-1-applied.md`. 38,824 words |
 
+| fairway-draft-4.2 | 2026-12-21 | (tag) | **The announcing cut.** Chazz: "cut most of her saying she wont tell and let her just not say anything and move on." Twenty-one cuts and recasts across ten chapters: every "I will not give / had better be said / you shall have / must be told / a stranger will / as I have said" move gone but two (ch 6 "He was shy, and you must have that from me"; ch 11 "the hour is enough"). `notes/the-fairway-draft-4-2-applied.md`. Reader-"you" now under its floor in ch 3, 8, 9 by design. 38,580 words |
+

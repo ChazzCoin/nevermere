@@ -162,3 +162,11 @@ Measured on the benchmark with `tools/voice-stats.py --narrator hannah --targets
 no marker of the other narrators. The short-sentence rate is high on 300 words because the three boats are named in
 fragments on purpose; over a chapter the rule holds. The train is named three times because chapter 1 arrives by it
 (rule 11's exception).
+
+## Draft 4.2 rule (Chazz, 2026-12-21): she does not announce what she will not tell
+
+"Lets cut most of her saying she wont tell and let her just not say anything and move on in those moments." So: no
+"I will not give it", "had better be said", "you shall have it short", "must be told", "a stranger will need", "as I
+have said". Where she withholds, she withholds by moving on. Two survive by choice: ch 6 "He was shy, and you must
+have that from me" and ch 11 "the hour is enough". The reader-"you" floor in the targets table yields to this rule.
+
