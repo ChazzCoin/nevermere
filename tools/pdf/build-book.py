@@ -151,9 +151,9 @@ if N==1:
         chapters.append(cur); last=None
     chapters=[re.sub(r'<div class="text">\n\n(.*?)\n\n</div>',lambda m:'<div class="text">\n\n'+finish(m.group(1))+'\n\n</div>',c,flags=re.S) for c in chapters]
 else:
-    if N==2: title='The Book of Entropy'; book='Book Two'; sub='The confession of Lamar Artare, to Clay'; d='book-2-entropy'; PARTS={1:('Movement One',''),8:('Movement Two',''),15:('Movement Three','')}
-    elif N==3: title='The Book of Silence'; book='Book Three'; sub="Sophie Laswell's account, to Laurel"; d='book-3-silence'; PARTS={1:('Movement One',''),8:('Movement Two',''),15:('Movement Three','')}
-    elif N==5: title='The Book of the Eternal'; book='Book Four'; sub="Hark's account, written at Laurel's house in 2003, for the two of them"; d='book-4-eternal'; PARTS={1:('Movement One','Before the Water, 1453 to 1754'),8:('Movement Two','The Two Cities, 1754 to 1889'),15:('Movement Three','The Water, from the Other Side, 1998 to 2003')}
+    if N==2: title='Stone of Entropy'; book='Book Two'; sub='The confession of Lamar Artare, to Clay'; d='book-2-entropy'; PARTS={1:('Movement One',''),8:('Movement Two',''),15:('Movement Three','')}
+    elif N==3: title='Stone of Silence'; book='Book Three'; sub="Sophie Laswell's account, to Laurel"; d='book-3-silence'; PARTS={1:('Movement One',''),8:('Movement Two',''),15:('Movement Three','')}
+    elif N==5: title='Stone of the Eternal'; book='Book Four'; sub="Hark's account, written at Laurel's house in 2003, for the two of them"; d='book-4-eternal'; PARTS={1:('Movement One','Before the Water, 1453 to 1754'),8:('Movement Two','The Two Cities, 1754 to 1889'),15:('Movement Three','The Water, from the Other Side, 1998 to 2003')}
     else: title='The Fairway'; book='A Nevermere story'; sub="Hannah's account, written at Flat Rock in 1889, for the shelf"; d='the-fairway'; PARTS={1:('Part One','My Sixteenth Year: Watching'),5:('Part Two','My Seventeenth Year: Friendship'),8:('Part Three','My Eighteenth Year: Love'),11:('Part Four','Entering My Nineteenth Year: Departure')}
     chapters=[]; toc=[]
     files=sorted(p for p in glob.glob(str(WT/'manuscript'/d/'*.md')) if not p.endswith('README.md'))

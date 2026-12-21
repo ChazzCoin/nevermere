@@ -29,6 +29,12 @@ Dec 22) — the closing dock scene caps the finale.
   origin is itself a mystery, said to come from a place called
   Melancholia. The Season 1 title points at the wall, the village
   (Melancholia Village), and Sophie's hidden fortress.
+- **Books 2, 3, 4 titles (Chazz, 2026-12-21):** **Stone of Entropy**, **Stone
+  of Silence**, **Stone of the Eternal**. Every volume of the main story
+  (Clay and the 2002 events) is "Stone of"; earlier material said *The
+  Book of Entropy / Silence / the Eternal*. **The Fairway** keeps its name.
+  Whether the in-world names of the written accounts (the shelf in
+  p3/31) follow the published titles is open: see `notes/inconsistencies.md`.
 - **City inside the story:** **Nevermere**. Used for both the city and the
   river. Earlier draft material used "Nevermeer" — slip; drop it.
 - **Format:** **TV show.** 3 seasons. **7 episodes per season.** Each

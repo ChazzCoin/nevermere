@@ -2307,3 +2307,14 @@ drafting-brief.md`). None is resolved here; each names the page that chose. For 
   birth name.
 - **Oasii's finder.** `bible/22-travelers.md` says TBD in the roster and "recruited by Hark and Howl" in the note. B4
   ch 3 uses the note.
+
+## Published titles vs in-world names (2026-12-21)
+
+Chazz renamed the published volumes *Stone of Entropy*, *Stone of Silence*, *Stone of the Eternal* (covers and
+`tools/pdf/build-book.py` updated; *The Fairway* unchanged). Inside the story the accounts are still called *The Book
+of Entropy*, *The Book of the Eternal*, *The Book of Silence*: the library shelf in p3/31, the Book 2/3/4 READMEs and
+header comments, `bible/book-of-alignment.md` (the volumes named for alignment states), B4 ch 1, 20, 21, B3 ch 21.
+CANON?: do the in-world names follow (Clay reads "Stone of Entropy" on the spine), or does the published title differ
+from the shelf's (the series is "Stone of"; the archive keeps "the Book of")? Nothing in the manuscript changed on
+the rename; one decision and a grep settle it.
+
