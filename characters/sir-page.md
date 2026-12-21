@@ -13,7 +13,7 @@ Spin-off *The Fairway* (`plot/the-fairway/overview.md`). Given by Chazz 2026-12-
 Notices she is awake, says good afternoon, says he will call on Mr. Fairway. Escorts her to the main patio over
 English Rock for breakfast.
 
-## Proposed (CANON? for Chazz)
+## Canon (ruling 156, 2026-12-20; was proposed)
 
 The first of the Pinker line on the water: the house's guard before the family became the Board's enforcers
 (`bible/factions.md` § The Pinkers; Page Pinker of 2002 carries the name). In the frame he is the one who knows what the

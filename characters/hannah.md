@@ -10,6 +10,7 @@ event, "Before the event"). Given by Chazz 2026-12-20; proposals marked.
   officially falls, to nobody, for the shelf in the library (Chazz, 2026-12-20). Fairway is dead as she writes; she
   does not know. Her last words are that the train is late for the first time.
   Never written or spoken of in Books 1-4: Hark's most secret operative.
+- **Birthday:** early June (ruling 156); she turns the water's sixteen a few days before the arrival.
 - **Age:** presents as sixteen at her arrival in early summer 1886; nineteen to the water by the fall in autumn 1889. She is
   not sixteen. She dies by the sixteen-year-old's life. (`plot/the-fairway/timeline.md`.)
 - **Faction(s):** Hark's, chosen by him; of Melancholia; the Brun line by the man sent to her.

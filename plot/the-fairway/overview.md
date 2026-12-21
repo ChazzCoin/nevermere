@@ -85,7 +85,7 @@ page: the hint is a thing she does or notices, never a thing she explains.
 | Fairway is dead as she writes | She keeps his breakfast hour; she writes of him in the present tense to the last line; the grounds have been dark for days and she gives the darkness a reason each day |
 | The prophecy | Never named. Once, a sentence of Panorama's reported without comment: that a house can be built for someone not yet born |
 | Her death by the sixteen-year-old's life | The first sentence of the book is "I was sixteen when I came," and by the last entry the reader knows it is the one lie in it. The man sent to her has called twice; she writes his name without comment; the reader of Book 1 knows the dock he will build and the boy they will raise, and the morning of May 9, 2002 |
-| The last line | "The train is late. It has never been late." Nothing after it. The reader knows the train is not late |
+| The last line | "The train is late, and it's never been late." (Chazz's wording, Draft 2 brief.) Nothing after it. The reader knows the train is not late |
 
 ## Where it sits in canon
 
@@ -93,7 +93,7 @@ page: the hint is a thing she does or notices, never a thing she explains.
   Village, where Clay and Sophie first kiss on Dec 20 (`bible/world.md:228, 273`). **Proposed canon:** the slope is the
   lawn of Mr. Fairway's grounds and keeps his name; the house above it that shows only a roofline from the canal (the
   Machine house of 2002, `visual/places/flat-rock.md`) is his house. The tunnels under Flat Rock, the Captive Mind and
-  the warm room are under his lawn. <!-- CANON? -->
+  the warm room are under his lawn. (Ruling 156: canon; "Vestavia" in the Draft 2 brief read as the writer-side handle.)
 - **Time.** Mid-1880s, after Laurel Park has taken hold (1865 on), before the Poinsettias and the Machine (1888) and
   the collapse (1889). Hark is on the water as James Panorama. The train runs regularly to Tuxedo, the only suburb the
   track reaches; it is the only way in or out (`bible/world.md:306`; `bible/melancholia.md` § The 1889 event, "Before
@@ -192,3 +192,14 @@ New: The Lights (the party at sixteen), the workboat at dawn in The Water Dies, 
 the Drowned Cat), The Door (the midpoint), The Stars (the small things, the quarrel, the one opening about his brother
 Will, CANON?). Kept: the arrival, the rescue morning, the second winter, the flower, the ending. CANON? for Chazz:
 everything in the plan's proposals list, and "Vestavia" (notes/inconsistencies.md).
+
+## Draft 3.0 (2026-12-20)
+
+Prose pass on Chazz's Draft 3 direction (`source-draft-3-direction.md`): Hannah's governing habit (the visible thing,
+then the behaviour round it, then a conclusion, sometimes wrong) in every beautiful scene (Tuxedo: who comes down to
+the train; the party: who is waved up from the landing, who is put where, the six men at the stair, the gardener with
+the taper, the supper boat's poler; the school rings; the gallery's second cup; the ball's mothers); Marian Pell's turn
+of the head moved into the party at sixteen; the recess under the terrace at eighteen (two cane chairs, a lamp not
+lit, the Drowned Cat let go by because he was talking); the "set down once" announcements cut to a handful; one
+explaining sentence cut after each image where it told what was shown. No lore added. Canon proposals decided under
+ruling 156 (delegated). Tag `fairway-draft-3.0`.

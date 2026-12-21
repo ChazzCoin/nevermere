@@ -2248,3 +2248,5 @@ Canon has Vestavia as the Board's mansion beside the high school (`bible/world.m
 Machine's meeting house as the old dark home in Flat Rock with the tunnels under it (§ Flat Rock), proposed on
 2026-12-20 as Fairway's house. Either the Machine's Flat Rock house is also called Vestavia, or the brief means the
 Board's. Off the page in The Fairway; for Chazz.
+
+**Resolved (ruling 156, delegated, 2026-12-20):** Fairway's house is the Machine's Flat Rock house; "Vestavia" in the brief is the writer-side handle. The Board's mansion keeps the nickname. Reversible.

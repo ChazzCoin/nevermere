@@ -22,7 +22,7 @@ is kept verbatim where it can be; the rest is rebuilt.
 
 Kept whole or nearly: ch 1 (two additions), ch 2, the winter of 1887-88, the autumn and winter of 1888-89, the ending.
 
-## Proposals the brief leaves to the writer (CANON? for Chazz)
+## Proposals the brief left to the writer (decided under ruling 156, 2026-12-20; delegated)
 
 - **Her birthday**: early June, a few days before the arrival, so the water's count runs 16/17/18/19 by the summers
   of 1886-89 and the departure in September 1889 is three months into her nineteenth year. (Open in the brief.)
@@ -36,7 +36,7 @@ Kept whole or nearly: ch 1 (two additions), ch 2, the winter of 1887-88, the aut
   new one "from somewhere". Half true.
 - **The tune**: the tune the band plays at every party, whose end never reaches the Harrows' dock. At the party she
   hears it finish when the far landing's band picks it up. At seventeen she hums it at the village landing where the
-  band is unloading; he guesses a name; the cornet says they are both wrong and gives the title. **The loss (proposed)**:
+  band is unloading; he guesses a name; the cornet says they are both wrong and gives the title. **The loss (ruling 156: the brother, not a child)**:
   the tune is his younger brother's, who whistled it wrong all one summer; the brother, nineteen, was the one who went
   out in the launch and did not come back (the third autumn). Fairway has had the band play it at every party since
   and has never told the band why. The ordinary thing he misses, said once in the one opening: the brother's wet
