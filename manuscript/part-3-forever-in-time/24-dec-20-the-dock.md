@@ -28,7 +28,7 @@ On the second of December at seven in the morning a girl turned her mug upside d
 
 I did not know what the theme was. I do not know now. It is going up on every dock in the Park and I am going to walk under it tomorrow with a girl beside me and I am not going to look up. What was going up on the docks was hers and what was in the first box was Simone's, and I had stood for one and not the other.
 
-I put the Fon Brun in the slip and did not walk up my own bank, because there was a man in my mother's front room carrying her chairs out under a sheet, and I had said on Thursday that I would burn every one of them, and he was doing it for me, and I could not watch a stranger do what I had promised myself. I stood on my dock with my back to my house.
+I put the Fon Brun in the slip and did not walk up my own bank, because there was a man in my mother's front room carrying her chairs out under a sheet, and I had thought on Thursday, on this dock with Pete's knife still in my hand, that I would burn every one of them, and he was doing it for me, and I could not watch a stranger do what I had promised myself. I stood on my dock with my back to my house.
 
 The slip where Willason had lain was washed down, by somebody. Pete's father's seven-iron lay across the bucket where we had laid it back on the fifteenth. I did not touch it.
 

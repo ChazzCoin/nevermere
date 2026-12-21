@@ -52,7 +52,7 @@ Eve Laswell put her glasses on in the hall and looked down it at the lamps as yo
 
 I counted them in the morning, in a stranger's hall. Here: thirteen, and then more. Not here, and alive, and in my house: Sophie. Rachel. Page. Not here: Willason Pinker, in the slip. Mr. Fisher, under the window. And Simone Westgrey, whom I left off the first list I made, the day after she died in my arms. I am putting her back on it with my own hand and telling you that I left her off.
 
-Mr. Bruce left at nine with the two from the slope to tell the Board its president was dead. The Flat Rock man went last, and at the door he turned and said the one sentence he said in two days in my company.
+Mr. Bruce left at nine with the two I did not know, a woman from the slope and a man with a Flat Rock look to him, to tell the Board its president was dead. The Flat Rock man went last, and at the door he turned and said the one sentence he said in two days in my company.
 
 "Your father'd have done the same."
 
@@ -148,7 +148,7 @@ I did not answer that. He looked at the lit shutters a moment longer and I watch
 
 ---
 
-The long room, from the door, for the length of a breath. The reps at the table. Eve Laswell at the far end, and nobody asked her who she was. The Pinkers along the wall with the space where the fourth would have stood, and Billy Pond in it, because somebody had to. Pete by the window with the door in his eye. Kennedy on the stairs with Matt below her. The twins with butcher's paper and a pencil. Nineteen boys from the Park round the walls with the leaves on their boots. And at the foot of the table, with his hands tied in front of him on the wood, palms up, in a chair somebody had put a cushion on, Oasii.
+The long room, from the door, for the length of a breath. The reps at the table. Eve Laswell at the far end, and nobody asked her who she was. The Pinkers along the wall with the space where the fourth would have stood, and Billy Pond in it, because somebody had to. Pete by the window with the door in his eye. Kennedy on the stairs with Matt below her. The twins with butcher's paper and a pencil, down off the Hill since noon. Nineteen boys from the Park round the walls with the leaves on their boots. And at the foot of the table, with his hands tied in front of him on the wood, palms up, in a chair somebody had put a cushion on, Oasii.
 
 I sat down at the head. I did not make a speech. I said: "You know what happened at my house. You know what we're going to do. I'm going to ask, once, by suburb, and then we're going to draw it."
 
@@ -172,7 +172,7 @@ Matt Aurthur straightened his tie. "Five Points."
 
 Ben Lee unfolded his hands and put them flat on the table, palms down, and said, "You're sitting in the answer, Mr. President," and folded them again.
 
-I did not ask the Park. And Pete, from the window, with his eyes on the door, said what he had said in my mother's front room on Tuesday, and at a table in Five Points on the fourth.
+I did not ask the Park. And Pete, from the window, with his eyes on the door, said what he had said in my mother's front room on Tuesday, and on the Fon Brun on the fourth.
 
 "Hear him."
 

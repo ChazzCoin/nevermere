@@ -57,7 +57,7 @@ Whitney Taylor.
 
 And last.
 
-The whole Park came, a thousand people on a cold slope in December, and nobody left before the third name.
+The whole Park came, a thousand people on a cold slope in December, and nobody left before the third name. Mr. Fisher read. Mr. Votolato stood at his shoulder with his hat in his hands, and Eve Laswell stood apart from both of them with her hands in her coat.
 
 Mr. Smith buried his wife with Matt beside him, and Matt did not look at me once.
 

@@ -5,7 +5,7 @@
 ---
 
 The last of the nineteenth. A house in the woods that is not mine,
-and a stair, and a hand.
+and a floor, and a hand.
 
 ---
 
@@ -71,8 +71,7 @@ Then she put her hand in mine.
 Not a hand taken. A thing put down where it
 goes. Her left in my right on the floor between us, cold still, the
 ring on its chain under my shirt and hers under her coat, and she
-did not look at me when she did it, she looked at the door, where
-Matt had looked, and I looked at the door, and we sat there with our hands
+did not look at me when she did it, she looked at the door, and I looked at the door, and we sat there with our hands
 on a floor in Valley Hill like two people who had agreed about
 something without being told what.
 
