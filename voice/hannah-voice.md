@@ -70,7 +70,7 @@ No "there are things I cannot tell you." No trailers. If she will not say a thin
 
 - The summarising sentence at a paragraph's end, once a page at most; never two paragraphs running.
 - The reader addressed, two to four times a chapter.
-- "My friend" for Fairway from the third summer on, and the word carrying more each time.
+- "My friend" for Fairway from the end of the second summer on (declared at ch 6:37, September 1887; "Fairway" or "he" before it), and the word carrying more each time.
 - The train heard: a sentence about the train in every chapter, never more than one, until the last entry.
 - A thing from home nobody on the water could place, mentioned and not explained.
 - Hours by the light, not the clock ("the hour he used to come down", "when the lamps went on along the Village").
@@ -169,4 +169,15 @@ fragments on purpose; over a chapter the rule holds. The train is named three ti
 "I will not give it", "had better be said", "you shall have it short", "must be told", "a stranger will need", "as I
 have said". Where she withholds, she withholds by moving on. Two survive by choice: ch 6 "He was shy, and you must
 have that from me" and ch 11 "the hour is enough". The reader-"you" floor in the targets table yields to this rule.
+
+## Draft 4.6 voice-integrity pass (2026-12-21)
+
+Three readers against this file; 75 fixes applied, all logged in `notes/the-fairway-draft-4-6-voice-log.md`. The
+recurring faults were (a) seams from the 4.4 cuts: a dangling "and that" in reported speech, a pronoun whose
+antecedent was cut, a reported-speech fragment that lost its verb; (b) announcing lines the 4.2 pass missed ("You
+shall have the rules", "What was said I will give", "I give it in pieces"); (c) inverted openers used to dodge an
+"I" opener ("Lonely I was", "Over I rowed"), which ruling 125 forbids; two "Him I..." openers kept as the loud ones;
+(d) four continuity slips (seen vs carried out of the wood; her age in Feb 1888; the house dark "every night" vs the
+one light in ch 9; the master's book before the school). Left by choice: the one-sentence paragraphs (Chazz's pacing
+call) and the reported-speech "That..." fragments, which are her device when the verb is clear.
 
