@@ -79,6 +79,7 @@ PLATES={
 }
 PLATES[3].pop(4)
 PLATES[4]={}
+PLATES[5]={}
 _man=os.environ.get('NEVERMERE_MANIFEST'); GALLERY=[]; GALLERY_TITLE='The People and the Places'
 if _man:
     _ns={}; exec(pathlib.Path(_man).read_text(), _ns); PLATES[N]=_ns['PLATES']; GALLERY=_ns.get('GALLERY',[]); GALLERY_TITLE=_ns.get('GALLERY_TITLE',GALLERY_TITLE)
@@ -152,6 +153,7 @@ if N==1:
 else:
     if N==2: title='The Book of Entropy'; book='Book Two'; sub='The confession of Lamar Artare, to Clay'; d='book-2-entropy'; PARTS={1:('Movement One',''),8:('Movement Two',''),15:('Movement Three','')}
     elif N==3: title='The Book of Silence'; book='Book Three'; sub="Sophie Laswell's account, to Laurel"; d='book-3-silence'; PARTS={1:('Movement One',''),8:('Movement Two',''),15:('Movement Three','')}
+    elif N==5: title='The Book of the Eternal'; book='Book Four'; sub="Hark's account, written at Laurel's house in 2003, for the two of them"; d='book-4-eternal'; PARTS={1:('Movement One','Before the Water, 1453 to 1754'),8:('Movement Two','The Two Cities, 1754 to 1889'),15:('Movement Three','The Water, from the Other Side, 1998 to 2003')}
     else: title='The Fairway'; book='A Nevermere story'; sub="Hannah's account, written at Flat Rock in 1889, for the shelf"; d='the-fairway'; PARTS={1:('Part One','My Sixteenth Year: Watching'),5:('Part Two','My Seventeenth Year: Friendship'),8:('Part Three','My Eighteenth Year: Love'),11:('Part Four','Entering My Nineteenth Year: Departure')}
     chapters=[]; toc=[]
     files=sorted(p for p in glob.glob(str(WT/'manuscript'/d/'*.md')) if not p.endswith('README.md'))
@@ -166,7 +168,7 @@ if GALLERY: chapters.append(gallery_html(GALLERY))
 def _version(n):
     v=os.environ.get('NEVERMERE_VERSION')
     if v: return v
-    pre='fairway' if n==4 else f'book{n}'
+    pre='fairway' if n==4 else ('book4' if n==5 else f'book{n}')
     r=subprocess.run(['git','-C',str(WT),'describe','--tags','--match',f'{pre}-draft-*'],capture_output=True,text=True).stdout.strip()
     if not r: return 'untagged'
     m=re.match(rf'{pre}-draft-(\S+?)(?:-(\d+)-g[0-9a-f]+)?$',r)
@@ -177,6 +179,8 @@ def _version(n):
 import datetime; version=_version(N); built=datetime.date.today().strftime('%B %Y')
 if N==4:
     notice=f'<p>This is a working draft of <i>{html.escape(title)}</i>, a story of <i>Nevermere</i> set beside the three books. It is written in Flat Rock in September 1889, over seven days, by a girl the water takes for nineteen, and tells the three summers before. Open canon questions are kept in the project\'s notes and do not appear in this reading copy.</p><p>Set in Hoefler Text and Didot. Cover: the slope from across the water, a party night. The plates and the gallery were made for this story from its own pages; nothing in them is from the three books\' time.</p>'
+elif N==5:
+    notice=f'<p>This is a working draft of <i>{html.escape(title)}</i>, {book.lower()} of <i>Nevermere</i> and the last of the four. It is written in 2003 by the man the water calls Mr. Panorama, at a table on the island, and runs from Rome in 1453 to the winter of 2002 and once beyond it. Open canon questions are kept in the project\'s notes and do not appear in this reading copy.</p><p>Set in Hoefler Text and Didot. Cover: made for this volume from its own pages.</p>'
 else:
     notice=f'<p>This is a working draft of <i>{html.escape(title)}</i>, {book.lower()} of <i>Nevermere</i>. The story runs from Sunday, December 1, to Sunday, December 22, 2002, in the canal city of Nevermere. Open canon questions are kept in the project\'s notes and do not appear in this reading copy.</p><p>Set in Hoefler Text and Didot. Cover: the register of the city, 1888.</p>'
 cover_src=pathlib.Path(os.environ.get('NEVERMERE_COVER', str(F/'covers'/f'book{N}.png'))); cover=(F/'covers'/f'book{N}-used.jpg'); subprocess.run(['sips','-s','format','jpeg','-s','formatOptions',os.environ.get('NEVERMERE_COVER_Q','82'),str(cover_src),'--out',str(cover)],capture_output=True)

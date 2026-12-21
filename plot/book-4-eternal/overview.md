@@ -40,3 +40,15 @@ why the book is signed Hark and not Francis Chap.
 
 The chapter-by-chapter treatment and consolidated timeline are in `treatment.md`; the series walls and blend points
 in `plot/series-isolation.md`.
+
+## Draft 1.0 (2026-12-20; ruling 158)
+
+Chazz: "lets go ahead and create a 1.0 draft of harks book of eternal with 3 cover options based on the story itself.
+With a voice that is philosophical." Voice file `voice/hark-voice.md`; measured by `tools/voice-stats.py --narrator
+hark` and `tools/shapes.py`. Ch 1 written by the lead as the benchmark; ch 2-21 drafted in parallel to
+`drafting-brief.md` (the decisions of ruling 158, the walls, the cites) and measured to the same targets. Plates and
+gallery: `tools/pdf/assets-book4.py`; builder index 5 in `tools/pdf/build-book.py`. Covers: three concepts
+(`visual/covers/README.md` § Book 4). Tag `book4-draft-1.0`; row in `notes/versioning.md`.
+
+Open for Chazz after 1.0: every line of ruling 158 (addressee, place of writing, the check point reconciled as a place,
+the twin city's years, the mechanism's depth, Hannah's nature, rule 7, the cover).

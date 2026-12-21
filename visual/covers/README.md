@@ -20,3 +20,19 @@ Alternates kept: `book2-v3a-the-suite-window.png`, `book2-v3c-the-letter.png` (B
 Hannah's distance is a mile of water for the whole of Part One, so the cover is the slope seen from the Harrows' dock. v1 (the slope, near-monochrome) carried Drafts 1.0-3.0; **v4b "the slope with rockets"** (Chazz, ruling 157) carries 3.1 on: the party at Gatsby scale, the house lit on every floor with people on the roof, a lit balloon, rockets, and the series' first colour, in the paper lanterns. Rule drawn from it: Nevermere stays near-monochrome and colour is an event. Other concepts kept in `visual/prompts/cover-the-fairway-v2*-v4*.md`.
 
 Lettering (2026-12-20, Chazz: "put the text for the title and everything on the water"): set after the render with `tools/media/letter-cover.py <in> <out> "THE FAIRWAY" "A NEVERMERE STORY" --y 0.675 --size 108`, Didot Bold caps in the series cream with a letter-spaced Didot subline, raised into the grey streak across the middle of the water between the reflections, set straight. A rippled version was tried at Chazz's asking and dropped the same day ("not a fan of the wavy"); the tool keeps --wave for the record. The series' earlier covers carry model-drawn lettering; this tool is the repeatable way from here. File: `visual/renders/covers/cover-the-fairway-v4b-lettered.png`.
+
+## Book 4, The Book of the Eternal (2026-12-20)
+
+Three concepts from the story, rendered for Draft 1.0 (ruling 158), all unlettered; Chazz chooses, the other two become
+plates (as with The Fairway). Series rule applied: camera distance = narrator distance, and Hark's distance is time.
+- **v1a the two cities**: from above the mountains at dusk, Nevermere gaslit in its basin and, beyond the ridges, the
+  smaller twin of the same plan, entirely dark. The wall and the red window a ring and a pinprick.
+  `visual/prompts/cover-book-4-v1a-the-two-cities.md`.
+- **v1b the door**: a plain slab door in older stone, an old man's hand flat on it, one oil lamp, the gap black. The one
+  cover in the series close enough to touch; the wall and red window absent (departure, flagged).
+  `visual/prompts/cover-book-4-v1b-the-door.md`.
+- **v1c the table**: Laurel's table under the sash window, the closed journal under his left hand, the pen in his right,
+  frost on the panes, and across the water the wall with its one red window. The frame of the book itself.
+  `visual/prompts/cover-book-4-v1c-the-table.md`.
+Renders: `visual/renders/covers/cover-book-4-v1{a,b,c}-*.png`. Lettering, when chosen: `tools/media/letter-cover.py`
+with "THE BOOK OF THE ETERNAL" / "NEVERMERE · BOOK FOUR", Didot, cream, as the Fairway's.
