@@ -1,37 +1,32 @@
 # Episode 5 — *Board Meeting, Meet Sophie*
 
-## Scene 3 — The Maroon Window
+## Scene 2 — The Maroon Window
 
 ---
+
+Everybody in Laurel Park knows the window. You see it from the water, from the Limerock, from my own balcony on a clear night if you know where to look: high up on the south edge, in the black of the trees where no house should be, one window, lit, and the light is maroon, dark red, the color of the inside of something. It has been there since I was thirteen. Sophie Laswell lives on the hill with her aunt, and the aunt bought the hill when they came onto the water, and the window is the house. The whole Park has been looking at that window for four years and not one of us has asked the second question. The first one is allowed here. The second one is where Nevermere keeps everything.
+
+I went down South Cove at idle with no light and my hood up and the bag on my shoulder, past the Snyder dock with Rachel's window lit, and kept my eyes off it, because I did not want to explain the hill to Rachel. The leaning pine is the last tree before the rock. It comes out of the bank at an angle a tree should not survive and lies out over the water, and under it there is a stair: five stone steps going down into the water, and an iron ring set in the rock. I put my hand on the ring before I tied to it, and it was worn where a line goes, worn smooth, the handle of my father's lantern where his thumb went. Somebody had been tying a boat to that ring for a long time. Longer than four years.
+
+The path goes straight up. It does not switch back. It goes at the mountain as the passage at English Rock does, as though whoever made it did not believe in going around things. It took me forty minutes. Halfway up my hand hit stone, and the stone was not the mountain. It was cut. It was *the* wall, and I had come at it from inside, in the dark, through the trees, and hit it with my palm. At the Step the iron off the Cup gets into everything and you would swear it was the wall. Here it smelled of nothing. The iron is not the stone's. The iron is something the stone is *near*. The path went along the wall for fifty yards, and I understood that whoever made it had used the wall as a rail.
+
+Then the trees stopped, and I was standing at the bottom of a rock face about as high as my house, and at the top of it was the window. Close, it is not maroon. It is a bedroom lamp, a curtain half across, and past the curtain a black matte surface with pale marks on it that could have been writing or could have been light falling on chalk. There were steps cut in the rock, and an iron rail bolted to the stone, worn smooth where a hand goes. I stood on the ledge under the sill with the whole of Laurel Park below me in the dark, my own water dark, and put my hand flat on the glass. It was warm. I knocked, twice, a window's knock, not a door's. The curtain moved.
 
 She opened the window from the bottom, the old way, with both hands
 on the sash, and stood back, and I came in over the sill with my
 boots first and the bag after me and stood up in Sophie Laswell's
 bedroom with pine needles on my coat.
 
-Sophie. I had known her four years and had never once seen her
-anywhere that was *hers*, and I had not, until Thursday, thought
-very hard about what she is like. She had not been in school since
-the first of the month, and I had noticed and had not asked after
-her. I had Mar. I had Pete and the dock and the Machine. Sophie was
-in the corner of my eye for four years and I let her stay there,
-and I am not proud of that, and she did not seem to mind it, and I
-have come to think the not-minding was the most deliberate thing
-about her.
+Sophie. I had known her four years and had never once seen her anywhere that was *hers*. She had not been in school since the first of the month, and I had noticed and had not asked after her. Sophie was in the corner of my eye for four years and I let her stay there, and I am not proud of that, and she did not seem to mind it.
 
 She was small. Smaller than I remembered, in a grey sweater too big
 for her and bare feet on a stone floor in December. Dark hair down,
 not done. No makeup, or none I could see. Not the prettiest girl in
-the Park — Lamar is that, and Audrey Stone, and Whitney when she
-sings — but a face you would pick out of fifty as the one that was
+the Park, but a face you would pick out of fifty as the one that was
 *listening*. And a chain at her throat, thin, gold, going down under
 the sweater to something I could not see.
 
-She did not smile. Sophie does not smile at most people. She looked
-at me, in her room, with needles on my coat, for what felt like a
-long time, and then she did — a small one, mostly in the eyes, the
-kind I have since learned she keeps for about three people — and
-said:
+She did not smile. Sophie does not smile at most people. She looked at me, in her room, with needles on my coat, for what felt like a long time, and then she did, a small one, mostly in the eyes, which I have since learned she keeps for about three people, and said:
 
 "You found the pine."
 
@@ -45,33 +40,11 @@ It was. Stone, and warm under my socks, from somewhere.
 
 ---
 
-The room went into me like a key into a lock I had not known was
-there.
+The room went into me, a key into a lock I had not known was there.
 
-Small. Low. Cut into the mountain so that the back wall was rock,
-living rock, grey and dry, and the other three were plaster the
-color of a shell. The window on the lake side with its lamp — the
-lamp, the maroon one, a floor lamp with a shade the dark red of a
-church, that I had been looking at from my balcony for four years
-and that was, up close, a lamp. A bed, low, against the rock wall,
-with the covers thrown back where she had been in it. A small
-television on a chair at the foot of the bed, on, with the sound
-almost off, a blue light going on the ceiling.
+Small. Low. Cut into the mountain so that the back wall was rock, living rock, grey and dry, and the other three were plaster the color of a shell. The window on the lake side with its lamp, the maroon one, a floor lamp with a shade the dark red of a church, that I had been looking at from my balcony for four years and that was, up close, a lamp. A bed, low, against the rock wall, with the covers thrown back where she had been in it. A small television on a chair at the foot of the bed, on, with the sound almost off, a blue light going on the ceiling.
 
-A girl in her bed. A little set at the foot of it, low. The light
-of it on the ceiling.
-
-I had the feeling you
-get on the water when you have turned down a canal you know and the
-houses are on the wrong side. I did not go to the bed. I stood
-where I was.
-
-I let the room through my nose once, and it was chalk. The whole room was chalk, dry
-and mineral and school-smelling, and under the chalk something
-burnt and sweet I would place in an hour on a porch, and under that,
-faint, the lavender I had smelled across a mahogany table at eleven
-that morning. The aunt had been in this room; of course she had, it
-was her house.
+I let the room through my nose once, and it was chalk, dry and mineral and school-smelling, and under the chalk something burnt and sweet I would place in an hour on a porch, and under that, faint, the lavender I had smelled across a mahogany table at eleven that morning. The aunt had been in this room; it was her house.
 
 ---
 
@@ -107,19 +80,9 @@ The show.
 
 *Enemies.*
 
-It is a television show, and no more than that. An hour, once a week,
-on one of the channels you only get if you have the dish, about —
-I am going to do this badly — about two families in a town who
-have been at war for so long that nobody in either family remembers
-why, and every week something small happens, a dinner, a sale of
-land, a girl from one house walking a boy from the other to his
-boat, and the small thing turns out to be the whole war. It is not
-good, exactly. It is slow. Whitney tried it and gave it up. Pete
-calls it *the one where nothing happens*.
+It is a television show, and no more than that. An hour, once a week, on one of the channels you only get if you have the dish, about two families in a town who have been at war for so long that nobody in either family remembers why, and every week something small happens, a dinner, a sale of land, a girl from one house walking a boy from the other to his boat, and the small thing turns out to be the whole war. It is slow. Whitney tried it and gave it up. Pete calls it *the one where nothing happens*.
 
-Sophie has watched every episode of it more than once. She told me
-that on Thursday as though it were a confession, and I think it
-was.
+Sophie has watched every episode of it more than once. She told me that as a confession, and it was one.
 
 She got back into her bed — under the covers, against the rock
 wall, where she had been — and turned the sound up one notch,
@@ -155,8 +118,7 @@ a cup set down for yourself.
 
 "He turned the handle. He's never done that before. Four seasons.
 He has set a cup down in that kitchen eleven times and the handle
-has been toward him every time, because he's a man who sets a cup
-down for himself and lets you reach. This is the first one he's
+has been toward him every time, because he sets a cup down for himself and lets you reach. This is the first one he's
 turned." She ran it back again. The hand, the cup, the handle, the
 door. "That's the whole war, Clay. That's the end of it. They don't
 know yet. The writers might not know yet. But the cup knows. In a
@@ -177,23 +139,9 @@ watches the small ones."
 
 ---
 
-We watched the rest of the episode. Nothing happened in it, exactly as Pete says, and Sophie
-narrated the nothing to me from her bed in a low voice — *watch
-where he stands; see, she didn't take the chair he pulled out;
-that's the third time they've shown that boat and it's never had
-anybody in it* — and I sat in my coat in the one chair with the bag
-between my feet and the blue light on the ceiling and the maroon
-lamp on the sill. My attention was in the room. Mostly.
+We watched the rest of the episode. Nothing happened in it, exactly as Pete says, and Sophie narrated the nothing to me from her bed in a low voice, *watch where he stands; see, she didn't take the chair he pulled out*, and I sat in my coat in the one chair with the bag between my feet and the blue light on the ceiling.
 
-It went to the window twice. Not to the view — to the glass, to the
-lake past it, to the dark down there where my own house was with no
-light in it. It went there, a hand going to a pocket to
-check a thing you know is in the pocket. I did not take my phone
-out. There was nothing on it. I knew there was nothing on it. I
-checked the window instead, twice, for a light that was not going
-to be there because I had not left one, and then I brought my
-attention back to a girl explaining a television show, and it
-stayed, mostly.
+My attention went to the window twice, to the dark down there where my own house was with no light in it, and I brought it back to a girl explaining a television show, and it stayed, mostly.
 
 ---
 

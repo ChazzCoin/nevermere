@@ -17,99 +17,32 @@ made my own coffee. I ate standing up.
 
 Vance brought the summons.
 
-He was at my dock at seven-forty, dropped by the same grey launch
-that backed away before his second foot was down, and he had an
-envelope, and the envelope was the Board's grey with the Board's
-seal on the flap — the wall, in wax, unchanged since
-before anyone's grandfather — and inside it one card, and on the
-card in a secretary's hand:
+He was at my dock at seven-forty, dropped by the same grey launch, with an envelope in the Board's grey with the seal on the flap, the wall in wax, and inside it one card, and on the card in a secretary's hand:
 
 *The Board requests Mr. Clay Brun at Vestavia at eleven o'clock
 this morning. A monitor will excuse you from class.*
 
-*Requests.* The Board does not request. The Board sends a boy in a grey launch with a card
-that says *requests* and a monitor to make sure you heard it.
-
-"Do you know what it's about," I said to Vance, on the dock.
-
-"No sir." He looked at the card in my hand and not at me. "They
-didn't tell the liaison office. They don't, when it's the whole
-table."
-
-"The whole table."
-
-"Yes sir. All of them. That's what I heard the launch man say."
-
-I ran him in on the Fon Brun, because the rule is the rule, and he
-said nothing the whole way, and I let him say it.
+Vance had no idea what it was about. They don't tell the liaison office when it's the whole table. I ran him in on the Fon Brun, because the rule is the rule, and he said nothing the whole way, and I let him say it.
 
 ---
 
-The monitor came for me in third period. One of the fourteen. Grey
-coat, hands behind his back, in the doorway, not speaking, until
-the teacher looked up and saw him and said, "Mr. Brun," without
-being asked anything, and I got my bag and went.
+The monitor came for me in third period, one of the fourteen, grey coat, hands behind his back, in the doorway, not speaking, until the teacher looked up and said, "Mr. Brun," without being asked anything, and I got my bag and went. I had walked that way a thousand times and had never once done it under escort.
 
-I had walked it a thousand times and had never once done it under
-escort.
-
-Vestavia is next door, and that is the whole of the geography. You come
-out of the school's west door under the flags and there is the
-stone apron, and at the end of the apron a hedge, and a gate in the
-hedge, and through the gate a lawn going up to the biggest house in
-Laurel Park, which is the Board's, and which everybody calls
-Vestavia and nobody can tell you why. White. Three storeys. Columns
-again — this town cannot build a thing without columns. It looks
-down on the school, a parent over a crib.
-
-I had been through the gate a hundred times as a boy, for
-receptions, for the Christmas thing, for my father's hand on my
-shoulder steering me toward men I was supposed to shake hands with.
-I had never been inside the house. I had never been through the gate
-alone with a man in a grey coat two
-steps behind me, and the lawn was longer that way. I had never once
-thought about which of the two buildings was built first. 1914 for
-the school. Nobody has ever told me a year for the house.
+Vestavia is next door: out of the school's west door under the flags, across the stone apron, through a gate in a hedge, and a lawn goes up to the biggest house in Laurel Park, white, three storeys, columns again, which everybody calls Vestavia and nobody can tell you why. It looks down on the school, a parent over a crib. I had been through the gate a hundred times as a boy, for receptions, my father's hand on my shoulder steering me toward men I was supposed to shake hands with. I had never been through it alone with a man in a grey coat two steps behind me. 1914 for the school. Nobody has ever told me a year for the house.
 
 ---
 
 The room.
 
-Second floor, the back, over the lake. A long table, mahogany,
-dark, with the wall's shape inlaid down the middle of it in a
-lighter wood so that you eat and sign and argue across a map of
-your own perimeter. Seven chairs on the far side. One chair on the
-near side, alone, pulled out.
-
-I knew which one was mine.
-
-I let the room through my nose before I sat, because my mother
-taught me, and it was cigar and floor wax and the cold-ash smell of
-a fireplace laid and not yet lit, and under that, faintly,
-something I did not place for an hour and then did. Lavender. One of
-them wore lavender.
+Second floor, the back, over the lake. A long table, mahogany, with the wall's shape inlaid down the middle of it in a lighter wood, so that you sign and argue across a map of your own perimeter. Seven chairs on the far side. One on the near side, alone, pulled out. I knew which one was mine. I let the room through my nose before I sat, because my mother taught me: cigar and floor wax and the cold-ash smell of a fireplace laid and not yet lit, and under that, faintly, lavender. One of them wore lavender.
 
 ---
 
 The table, left to right, as I read it before anyone spoke.
 
-Mr. Wittle, in the center. Fake's father. President of the Board,
-and before that President of the Machine, a long time ago, in the
-chair I sit in now. He is everything Fake is not: still, exact, a
-man who has never lost a key in his life. He had a single sheet of
-paper in front of him and his hands flat on either side of it.
+Mr. Wittle, in the center. Fake's father. President of the Board, and before that President of the Machine, in the chair I sit in now. He is everything Fake is not: still, exact, never having lost a key in his life, with a single sheet of paper in front of him and his hands flat on either side of it.
 
-Mr. Fisher to his right. Vice President. A heavy man who breathes
-through his mouth and watches you while he does it.
-
-To Wittle's left, a woman I knew by sight and had never been
-introduced to.
-Gray hair cut short. Forty-five by the hair and younger by the rest
-of her, sitting as straight as the chair.
-No jewelry. Reading glasses pushed up. She alone
-at the table looked *amused*, in the way a
-person is amused who has read the last page. Treasurer, the card at
-her place said. *E. Laswell.*
+To Wittle's left, a woman I knew by sight and had never been introduced to. Gray hair cut short. Forty-five by the hair and younger by the rest of her, sitting as straight as the chair. Reading glasses pushed up. She alone at the table looked *amused*, as a person is amused who has read the last page. Treasurer, the card at her place said. *E. Laswell.*
 
 Sophie's aunt. I knew that. Everybody in the Park knows the Laswell
 aunt who came onto the water with the girl four years ago and bought
@@ -117,44 +50,23 @@ the hill. I had never been in a room with her.
 
 The lavender was hers.
 
-Mr. Smith. Matt's father. Polished with Matt's polish, and
-cold with the cold Matt does not feel, and he did not look at me
-once in the hour, which I noted, and have not resolved.
+Mr. Fisher, Vice President, a heavy man who breathes through his mouth. Mr. Smith, Matt's father, who did not look at me once in the hour.
 
-Mr. and Mrs. Taylor, together, at the end. Whitney's parents. He
-with his hands folded, she with hers in her lap, both in the good
-black the old families wear to a table like this one. And I looked
-at Mrs. Taylor, and I knew — because Whitney had told me in
-a back room in Five Points the night before — that this composed
-woman in black had stood on her own dock on Tuesday night in her
-coat over her nightgown with a light until her daughter came home,
-because she could not sit in the house.
-
-She did not look like a woman who had done that. That is the
-Board. The whole Board, in one woman's hands in her lap.
+Mr. and Mrs. Taylor, together, at the end, in the good black the old families wear to a table like this one. I knew, because Whitney had told me on my own boat the night before, that this composed woman had stood on her own dock on Tuesday night in her coat over her nightgown with a light until her daughter came home. She did not look it. This is the Board: the whole Board, in one woman's hands in her lap.
 
 And at the far right, the seventh chair.
 
 Mr. Votolato.
 
-Kennedy's father. Whom a boy from the Board had told me on Monday
-the Board could not put anywhere for three nights in November. Whom
-the Board had on a list.
+Kennedy's father, whom a boy from the Board had told me on Monday the Board could not put anywhere for three nights in November, sitting at the Board's table.
 
-Sitting at the Board's table.
-
-I did not let my face do anything. I sat down in the one chair on my side of the
-map and I put my bag at my feet with a folder in it that said
-*ARTARE*, in a room with a man in it who was on the same list, and
-I folded my hands.
+I did not let my face do anything. I put my bag at my feet with a folder in it that said *ARTARE*, in a room with a man in it who was on the same list, and I folded my hands.
 
 ---
 
 Mr. Wittle spoke. Nobody else did, for a long time.
 
 "Clay. Thank you for coming."
-
-I had not been asked. I said, "Sir."
 
 "We'll be brief, because you have a school day and we have a long
 one. You know why you're here."
@@ -190,8 +102,6 @@ father sat at this table. I had forgotten that until the word.
 a dock, not in a boat, not sitting down in his hull past the mouth
 of the Limerock with his running light off."
 
-I did not move.
-
 "Two: the Machine's eyes are the Board's eyes until this is over.
 Whatever the Hill sees, whatever Flat Rock sees, whatever your boys
 on the walls see, the Board sees it the same hour, through your
@@ -204,17 +114,14 @@ Board has kept it that way before."
 
 "1913," I said.
 
-Mr. Fisher stopped breathing through his mouth for a moment.
-
 Mr. Wittle inclined his head. "You know your history."
 
-"My father told me. The only time outside law ever stood in the
-Park. A few months. One death."
+"My father told me. Outside law stood in the Park once. A few months. One death."
 
 "One death," Mr. Wittle agreed. "And the Board brought in the law
 for it, and the law stood here until the Board was satisfied, and
 then it left, and the Park was the Park again. We have done this
-before. That is what I want your boys to carry out of this room.
+before. It is what I want your boys to carry out of this room.
 *We have done this before.*"
 
 ---
@@ -236,9 +143,7 @@ know that, and I kept it from him.
 
 ---
 
-Then the Treasurer spoke, and nobody else did in the
-hour, and I have turned it over since more than anything Mr. Wittle
-said.
+Then the Treasurer spoke, and I have turned it over since more than anything Mr. Wittle said.
 
 "Mr. Brun." Dry. Amused. The reading glasses came down. "May I ask
 you something the rest of the table has been too polite to?"
@@ -256,16 +161,7 @@ under a house in Flat Rock every Wednesday and they talk, and you
 sit at the end of it and listen, and you are not a stupid young
 man. So. Who does the Machine think is doing this?"
 
-Nobody at that table had ever asked me a question I did not have an
-answer ready for. I had the answer. I had said it twice in two
-days. *Not from here. Came onto the water in the fall. The one thing
-that does not belong.*
-
-I looked at her and I did not say it.
-
-Why, I am not sure I can say. Something in how she asked. Not a trap. The opposite. It was the question you put to a boy
-when you already know his answer and are curious whether
-he will have the sense not to give it to this particular room.
+Nobody at that table had ever asked me a question I did not have an answer ready for. I had said it twice in two days: *Not from here. Came onto the water in the fall.* I looked at her and I did not say it. It was the question you put to a boy when you already know his answer and are curious whether he will have the sense not to give it to this particular room.
 
 "The Machine thinks what the Board tells it to think, ma'am," I
 said. "That's what it's for."
@@ -280,30 +176,15 @@ and that was the end of her part in it.
 
 ---
 
-The hour was over. Mr. Wittle said the Board would be grateful if I
-would speak to the reps before Friday's game. I said I would. Mrs.
-Taylor said, as I stood, "Give Whitney our love," which is a thing
-you say, and which landed on me like a hand, because I knew about
-the light and she did not know I knew. Mr. Smith did not look up.
-Votolato nodded to me, once, a father's nod, the nod of a man whose
-daughter has been on your boat, and I nodded back, and I have
-thought about that nod more than I would like.
+The hour was over. Mr. Wittle said the Board would be grateful if I would speak to the reps before Friday's game. Mrs. Taylor said, as I stood, "Give Whitney our love," which landed on me like a hand, because I knew about the light and she did not know I knew. Votolato nodded to me, once, a father's nod, and I nodded back.
 
-The monitor was outside the door. He walked me back across the long
-lawn and through the gate in the hedge and left me under the flags,
-and I stood there a minute with the bag on my shoulder and
-the whole school going on behind the granite without me, and I
-thought about the seventh chair.
+The monitor walked me back across the long lawn and left me under the flags, and I thought about the seventh chair.
 
 Not Votolato's.
 
 The one that was *not there*.
 
-Seven on the far side of the table. I had counted them. Wittle,
-Fisher, Laswell, Smith, Taylor, Taylor, Votolato. Seven. And at the
-far left, past Mrs. Taylor, where an eighth would have gone, the
-table ran on another yard with the inlaid wall going down it, and
-there was no chair, and there was a card.
+Seven on the far side, I had counted them. And at the far left, past Mrs. Taylor, where an eighth would have gone, the table ran on another yard with the inlaid wall going down it, and there was no chair, and there was a card.
 
 I had seen the card when I sat. I had not read it. I read it now, in
 my head, from the lawn, a thing read after the fact.
@@ -312,14 +193,7 @@ my head, from the lawn, a thing read after the fact.
 
 A place at the table with a name and no chair.
 
-I did not know what it meant. I knew the name, and everybody in
-the Park knows it the same — the cove, the old island nobody lands on, a
-family that was ancient when the founding families were young and
-that nobody has seen in my lifetime. A name you say about land.
-*The Panorama place.* Not a person — though the Park, when it says
-the name at all, says it the old way, a man's title,
-*Mr. Panorama*, and I had never once asked why a cove needed a
-title.
+I did not know what it meant. I knew the name, and everybody in the Park knows it the same: the cove, the old island nobody lands on, a family that was ancient when the founding families were young. The Park, when it says the name at all, says it the old way, a man's title, *Mr. Panorama*, and I had never once asked why a cove needed a title.
 
 But somebody had set a card for one. I meant to ask somebody about
 it, and I knew who.
@@ -331,7 +205,7 @@ My phone went at a quarter to three, at the wall.
 *tonight. come up. the window — you know which. the stair under
 the leaning pine, then straight up. dont bring the big boat. —S*
 
-That is the summons I obeyed, Joel. Not the Board's.
+The summons I obeyed, Joel, was that one. Not the Board's.
 
 ---
 

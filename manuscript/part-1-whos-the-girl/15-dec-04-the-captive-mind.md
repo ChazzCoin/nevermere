@@ -1,6 +1,6 @@
 # Episode 4 — *Machine Meeting*
 
-## Scene 3 — The Captive Mind
+## Scene 2 — The Captive Mind
 
 ---
 
@@ -11,46 +11,15 @@ and nothing else for an hour.
 
 ---
 
-The boathouse door was open. The lamps were lit on the water under
-the house. I put the dinghy in the slip with no suburb on it and
-went up, and lost a hallway I was sure of going to the
-Basement Table, my habit every time since I was fourteen in
-that house. I used to think
-I was bad at the house. I have begun to think the house is good at
-me.
+The boathouse door was open. The lamps were lit on the water under the house. I put the dinghy in the slip with no suburb on it and went up, and lost a hallway I was sure of going to the Basement Table. I used to think I was bad at the house. I have begun to think the house is good at me.
 
-They were all there. All six chairs, and the Seat Member's empty
-at the far end as it is most Wednesdays, and for the first time
-since I had taken the President's chair, the room was
-*full* — not the chairs, the *room*. Boys along the walls. The
-Avatars, the scouts, the ones who are not Machine and want to be
-and do the watching for us. Twenty of them. Twenty-five. They had
-come without being called, the projection
-booth on Monday over again, and they stood along the old stone with their
-hands in their coats and waited to be told something.
+They were all there, all six chairs and the Seat Member's empty at the far end, and for the first time since I had taken the President's chair the room was *full*. Boys along the walls, the Avatars, the scouts, the ones who are not Machine and want to be and do the watching for us. Twenty of them. Twenty-five. They had come without being called, the projection booth on Monday over again, and they stood along the old stone with their hands in their coats and waited to be told something.
 
 ---
 
-The agenda first, because we did it, and because a thing like the
-Machine lives or dies by doing the agenda when the room is full of
-frightened boys.
+The agenda went first, because a thing like the Machine lives or dies by doing the agenda when the room is full of frightened boys. Bridgewater, and the knee; Honey and the Pot, if we won. Then Shin Fisher on the state of the house. The Radio Room had been picking up something on the band the older members tell us to listen to, three nights running, at the same hour. Not a voice. Not weather. What the boy on shift wrote down was *a carrier, then a pattern in the static, then nothing*. We filed it, as the Machine has filed shaped static since there was a Radio Room. Nobody has ever asked who we are listening for. I have started to.
 
-Bridgewater, and the knee. Graham had new word: the Dawson kid had
-been seen icing it behind the field house. *We run at it. It holds
-to the fourth. We know.* Honey and the Pot, if we won. The dock
-fund. Shin Fisher, as host, on the state of the house — the Radio
-Room had been picking up something on the band the older members
-tell us to listen to, three nights running, at the same hour. Not a
-voice. Not weather. The boy on shift had done what he is told to do,
-write down what he hears, and what he had written down was
-a description, because there were no words in it to write: *a
-carrier, then a pattern in the static, then nothing*. Shin read the
-description out. It was static. It had a shape. We filed it, the
-way the Machine has filed shaped static since there was a Radio
-Room. Nobody has ever asked who we are listening for. I have
-started to.
-
-Then the thing.
+Then the matter itself.
 
 ---
 
@@ -59,8 +28,7 @@ docks and the most water between neighbors on the lake.
 
 "My people want to arm."
 
-He said it flat, Valley Hill's one register. Nobody at the
-table laughed.
+He said it flat, Valley Hill's one register.
 
 "With what," Evan said.
 
@@ -75,64 +43,29 @@ water have moved into one house. Pulled their boats. They're
 sleeping in shifts. That's not a rumor. I helped carry the
 mattresses."
 
-Matt Aurthur, from Five Points, in his suit: "Half the decks in the
-Points were dark tonight. You saw it, Clay, you came through. Doyle
-told me the fish market's going to close at four from tomorrow. The
-*fish market*. It's been open till dark since my great-grandfather."
+Matt Aurthur, from Five Points, in his suit: "Half the decks in the Points were dark tonight. You saw it, Clay, you came through."
 
 Shin, for Flat Rock: "The Board's launches have been on our water
 every night since Sunday. Grey, no lights. They go up the shore and
 they go down it and they don't stop anywhere. People watch them
 from the windows. Nobody knows what they're looking for."
 
-Graham, from Bridgewater, quietly, as always: "Outside the wall
-we've had the chairs up since November, Clay. You're just seeing
-it now because it's reached the Park."
-
-That one landed. I let it.
-
 ---
 
-I said my piece. I had said it an hour before to six people who
-loved me and it had held, mostly, until Rachel. I said it to six
-people who answered to me and twenty-five who watched, and I said
-it better, because I say things better in that chair, and I am not
-proud of that.
+I said my piece, and I said it better than I had said it anywhere, because I say things better in that chair, and I am not proud of that.
 
-*Nobody our age has been touched.* Five weeks, every name an adult,
-every name a chair. *They are not shopping for us.* The Machine does
-not arm; the Machine *knows*; the Hill keeps its guns over its
-doors where they have always been and the Machine puts eyes on
-every dock in Valley Hill by Friday, and the eyes are the boys
-along this wall, and that is what they are for. *Appear normal.
-Nobody raises anything.*
+*Nobody our age has been touched.* Five weeks, every name an adult, every name a chair. *They are not shopping for us.* The Machine does not arm; the Machine *knows*; the Hill keeps its guns over its doors where they have always been and the Machine puts eyes on every dock in Valley Hill by Friday, and the eyes are the boys along this wall. *Appear normal. Nobody raises anything.*
 
-And then the other half, which I had not said in the back room,
-because the back room did not need it and the table did.
+And then the other half, the Monday half, again: whoever was doing this had come onto the water in the fall, and the Pinkertons would find it, because it would be what did not belong.
 
-"And I'll tell you what I think, because you'll take it home either
-way. Whoever is doing this came onto the water in the fall. I said
-it Monday and I'll say it tonight. This lake does not do this to
-itself. Something is *here* that was not here in August, and when
-the Pinkertons get off that train they are going to find it,
-because it is the only thing on this water that does not belong,
-and that is a thing you can find."
-
-Graham Canova did not say *or it has always been here*. He had said
-it Monday. He did not need to say it twice. He looked at Ben Lee,
-and Ben Lee looked at the table, and Shin Fisher looked at his
-hands.
+Graham Canova did not say *or it has always been here*. He had said it Monday. He looked at Ben Lee, and Ben Lee looked at the table, and Shin Fisher looked at his hands.
 
 Three of six.
 
 
 ---
 
-We closed the table at half past eight. The boys along the wall
-went up to the lounge and the kitchen and the sound of the house
-changed, got younger. Evan stayed a moment and said, "You did well,"
-as I had said it to Vance on Monday, and I heard how it
-sounded from the other side, and did not like it.
+We closed the table at half past eight. Evan stayed a moment and said, "You did well," as I had said it to Vance on Monday, and I heard how it sounded from the other side, and did not like it.
 
 I went to the Tech Room.
 

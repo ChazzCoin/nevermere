@@ -36,14 +36,7 @@ day.*
 
 ---
 
-The ring hung on the corner of the dresser mirror where it had
-hung on its chain since they went in the ground, seven months of me
-routing my eyes around it, giving it the room you give a grave
-in a churchyard. That night my eyes landed there, on
-the stripe of moon the canal throws through the blinds
-when the water is glass, and it found the ring and left it
-out for me. The house leaves out everything I am not ready
-for and then waits.
+The ring hung on the corner of the dresser mirror where it had hung on its chain since they went in the ground, seven months of me routing my eyes around it, giving it the room you give a grave in a churchyard. That night my eyes landed there, on the stripe of moon the canal throws through the blinds, and found the ring.
 
 I picked it up. It had the cold only metal gets, colder
 than the air around it. I put it to my nose, my
@@ -61,15 +54,7 @@ Her voice, off the pillow, without the pretend in it anymore, and
 without turning over. Not *why don't you.* Just the fact, set down
 on a table she trusted to be there.
 
-I had held that same ring up to seven freshmen not thirteen hours
-before, on the Step, in the snow, and said out loud, in the voice
-the rock pulls out of me, that it was the key to it all — and then
-asked them, as though I already knew the answer and
-was only being generous with the question, *what is it all.* I had
-said it well. I say most things well, and that is the whole fucking
-trouble with me. And I did not know, until she asked me the small
-version of it in the dark with her back still turned, that I had
-never once heard my own sentence.  She made me carry it.
+I had stood on the Step not thirteen hours before, in the snow, and told seven boys never to lie to themselves, in the voice the rock pulls out of me. I had said it well. I say most things well, and that is the whole fucking trouble with me. I had never once heard my own sentence, I learned, until she asked me the small version of it in the dark with her back still turned. She made me carry it.
 
 ---
 
@@ -123,15 +108,7 @@ me to wait.
 
 ---
 
-Then she got up. She crossed to the window and closed the blinds
-against the sun that was coming up off the water, a book closed
-on someone else so they can sleep. Coming back she
-stopped at the dresser. I saw her hand go still above the ring.
-Just above it. Not on it — an inch off the metal, fingers open, a palm
-held over a fire to test the heat without
-committing to it. A held breath of a moment. Then she drew the hand
-back and squared the sheets instead, corner by corner, some order
-she carries that the rest of us do not have.
+Then she got up. She crossed to the window and closed the blinds against the sun that was coming up off the water. Coming back she stopped at the dresser. I saw her hand go still above the ring. Not on it, an inch off the metal, fingers open, a palm held over a fire to test the heat without committing to it. Then she drew the hand back and squared the sheets instead, corner by corner.
 
 I thought
 nothing of it that night; a hand goes where a hand goes. I have
@@ -140,19 +117,9 @@ not gotten anywhere with it.
 
 ---
 
-She turned on the little set at the foot of the bed, low, and
-found one of the scary ones — the kind that were everywhere that
-winter, all long black hair and water and a girl coming toward the
-camera slow. She kept the sound almost off. She liked the light of
-them more than the fright of them. She always had.
+She turned on the little set at the foot of the bed, low, and found one of the scary ones that were everywhere that winter, all long black hair and water, and kept the sound almost off. She liked the light of them more than the fright of them.
 
-We got out of our clothes. She fit her back against my chest, and
-the last thing I have of it clean is this: she was lit along one
-edge by that first grey coming off the water — one line of her,
-shoulder to hip, drawn in the cold light like the horizon draws
-itself, so that for a second I could not tell where she ended and
-the morning on the lake began. She was the most beautiful thing in
-a room that had my whole family's dead furniture in it.
+We got out of our clothes. She fit her back against my chest, and the last thing I have of it clean is this: she was lit along one edge by that first grey coming off the water, one line of her, shoulder to hip, drawn in the cold light like the horizon, so that for a second I could not tell where she ended and the morning on the lake began.
 
 The sun was coming, and she was in front of it, and I loved her,
 and I felt her go heavy on the exhale — really gone this time, the
@@ -167,7 +134,7 @@ The ring stayed on the mirror.
 The sun is up now on the day I am writing from,
 too — a year on, and a different sun over a colder water.
 
-Goodnight, Joel. I mean it the way she meant it. Wait until you're
+Goodnight, Joel. She meant it, and so do I. Wait until you're
 ready.
 
 ---

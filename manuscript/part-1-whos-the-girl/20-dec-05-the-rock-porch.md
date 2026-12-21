@@ -1,35 +1,20 @@
 # Episode 5 — *Board Meeting, Meet Sophie*
 
-## Scene 4 — The Rock Porch
+## Scene 3 — The Rock Porch
 
 ---
 
 The door in the rock opens onto a shelf.
 
-A ledge of the mountain, natural, the size of my dock, with a low
-stone wall at the lip of it that somebody built and the sky past
-the wall. A fire pit in the middle — a ring of the grey-and-black
-granite, our granite, set in the rock — with a fire already laid
-and going. A loveseat facing it, old, leather gone soft, with a
-blanket on the back. Two chairs nobody sat in. The whole thing
-roofed by nothing. My grandfather would have approved.
+A ledge of the mountain, the size of my dock, with a low stone wall at the lip of it that somebody built and the sky past the wall. A fire pit in the middle, a ring of our grey-and-black granite set in the rock, with a fire already laid and going. A loveseat facing it, old, leather gone soft, with a blanket on the back. Two chairs nobody sat in. The whole thing roofed by nothing. My grandfather would have approved.
 
 And past the wall, the lake.
 
 All of it.
 
-I have stood on the Red Hills and seen the Park. I have stood on
-the Step and seen the Cup. I had never stood anywhere and seen
-*Nevermere* — the whole of it, every suburb, the seven of
-them, laid out on black water with their lamps on, from the Park at
-my feet to Five Points' lit stone in the middle to the far shore
-where Bridgewater sits outside everything with its chairs up. And
-the wall. You could see the wall from there. Not a stretch of
-it. The *shape* of it, the whole perimeter, grey in the dark, a
-ring on the water with the Park inside it like a thing being kept.
+I have stood on the Red Hills and seen the Park. I have stood on the Step and seen the Cup. I had never stood anywhere and seen *Nevermere*, every suburb, the seven of them, laid out on black water with their lamps on, from the Park at my feet to Five Points' lit stone in the middle to the far shore where Bridgewater sits outside everything with its chairs up. And the wall. Not a stretch of it. The *shape* of it, the whole perimeter, grey in the dark, a ring on the water with the Park inside it like a thing being kept.
 
-I had never seen the shape before. Nobody sees the shape. You live
-inside it.
+I had never seen the shape before. Nobody sees the shape. You live inside it.
 
 I stood at the low wall with my hands on it and did not say
 anything for a long time, and she let me. It is not a circle. I had
@@ -38,17 +23,7 @@ you and the line will not come out right.
 
 ---
 
-She sat on the loveseat with the blanket over her knees, humming the
-three notes from earlier, low, and lit
-something, and the burnt-sweet smell from the room was explained,
-and she held it out to me without looking, as Mar holds out
-bread, and I took it, and we smoked. It was 2002. We were seventeen. It was a
-Thursday with a curfew on and the Pinkers in the Park and we were
-on a mountain nobody could get to, and we smoked, and the lake did
-not mind.
-
-I sat down beside her because there was nowhere else to sit that
-was not a chair nobody sat in.
+She sat on the loveseat with the blanket over her knees, humming the three notes from earlier, and lit something, and the burnt-sweet smell from the room was explained, and she held it out to me without looking, as Mar holds out bread, and I took it. We were seventeen, on a Thursday with a curfew on and the Pinkers in the Park, on a mountain nobody could get to, and the lake did not mind.
 
 ---
 
@@ -56,7 +31,7 @@ I started with the easy one.
 
 "Why aren't you in school?"
 
-She took the thing back from me and looked at the fire. "I was
+She took it back from me and looked at the fire. "I was
 asked not to be."
 
 "By your aunt."
@@ -108,16 +83,7 @@ it."
 
 "That's not an answer either."
 
-"No." The small Sophie smile, the eye one, gone almost before it
-came. "It's the one everybody has. Ask Pete. Ask Mr. Wittle. Ask
-anyone on this water who Mr. Panorama is and they'll tell you
-nobody sees him, and they'll all be telling you the truth, and
-you'll know exactly as much as you knew." She passed it back
-to me. "There's a family. Old. Older than the five your friend
-Pete lists at fires. There's land — the cove, the island nobody
-lands on, the name on half the old deeds in the Park. There's a
-card at the Board's table. And there's a man, or there isn't, and
-if there is he's old, and nobody sees him."
+"No." The small Sophie smile, gone almost before it came. "It's the one everybody has. Ask anyone on this water who Mr. Panorama is and they'll tell you nobody sees him, and they'll all be telling you the truth, and you'll know exactly as much as you knew." She passed it back to me. "There's a family. Old. Older than the five your friend Pete lists at fires. There's land, the cove, the island nobody lands on. There's a card at the Board's table. And there's a man, or there isn't, and if there is he's old, and nobody sees him."
 
 "Do you?"
 
@@ -133,17 +99,7 @@ And I did, God help me. I asked her something else.
 
 "The Poinsettias," I said. "What do they think?"
 
-The Poinsettias are the girls' Machine. The boys say it like
-that, and I had said it like that for four years. A society for senior
-girls, old as the Park, with a Ball every December where two or
-five of the fifty who walk are *taken in*, and nobody knows which
-until it happens, and nobody who is taken in ever says a word about
-it after. Every girl in Laurel Park knows more about the
-Poinsettias than any boy, and every boy knows that, and most of us
-have made our peace with it. The Ball was Saturday. Sophie was a
-senior. She would walk, or she would not. I asked her what the
-Poinsettias thought about the water in the voice I would have used
-on Rachel.
+The Poinsettias are the girls' Machine, a society for senior girls, old as the Park, with a Ball every December where two or five of the fifty who walk are *taken in*, and nobody who is taken in ever says a word about it after. The Ball was Saturday. Sophie was a senior. I asked her what the Poinsettias thought about the water in the voice I would have used on Rachel.
 
 She took a long time with it.
 
@@ -151,7 +107,7 @@ She took a long time with it.
 handled before." She turned the stick in the fire. "That's not the
 same as thinking it'll be handled again. That's what people miss
 about old women. They don't think the old way works. They think
-the old way is the only one anybody remembers how to do."
+the old way is the one anybody remembers how to do."
 
 "That's what Mr. Wittle said. *We've done this before.*"
 
@@ -171,7 +127,7 @@ about the table. I had not told her I had *been* at the table.
 "She told you what I said."
 
 "She tells me everything. She's my aunt." A pause. The choosing
-one. "And you're the only person who's ever found the pine, and I
+one. "And nobody has ever found the pine but you, and I
 wanted to know what you'd say when you were sitting in a room full
 of people who could make you say anything. You said the smart
 thing. I was glad."
@@ -209,13 +165,7 @@ things end. You can always tell from the small ones."
 
 ---
 
-Four years, and I had not once asked myself a second question about
-her. Where she came from. Why the hill. Why the window was always
-lit. Why, able to watch eleven seconds of a bad show and
-tell you the end of it, she sat in the back of every room in Laurel Park
-and let the rest of us talk. On the porch, with the thing burning
-down between us and the wall's shape on the water, I asked it. Not
-out loud. *Who is this.*
+Four years, and I had not once asked myself a second question about her. Where she came from. Why the hill. Why the window was always lit. Why, able to watch eleven seconds of a bad show and tell you the end of it, she sat in the back of every room in Laurel Park and let the rest of us talk. On the porch, with the wall's shape on the water, I asked it. Not out loud. *Who is this.*
 
 ---
 
@@ -261,21 +211,11 @@ maroon back on the water.
 
 I do not know what that was. A hand on a switch.
 
-I ran home up South Cove at idle past the Snyder dock, dark now, and
-up the Limerock under the willows, and the Pinkers held the Park and
-I did not see one, and I came up my own water to a house with no
-light in it and went in and did not turn one on.
+I ran home up South Cove at idle past the Snyder dock, dark now, and up the Limerock under the willows, and the Pinkers held the Park and I saw none of them. I came up my own water to a house with no light in it and went in and did not turn one on.
 
 The bed was made. Nobody in it.
 
-I put the bag on the chair. I did not open it. I lay down in my
-clothes, which I never do, and I lay there with the blinds up and
-the canal grey and the chalk still in my nose and a girl's voice in
-my head saying *you can always tell from the small ones*, and I
-thought about a cup with its handle turned, and I thought about a
-card with no chair, and I thought about a window that went out and
-came back, and I did not think about the thing I was not thinking
-about, and I slept.
+I put the bag on the chair. I did not open it. I lay down in my clothes, which I never do, with the blinds up and the chalk still in my nose and a girl's voice in my head saying *you can always tell from the small ones*, and I thought about a cup with its handle turned, and a card with no chair, and a window that went out and came back, and I slept.
 
 Friday has a football game in it. I am going to try to let it.
 

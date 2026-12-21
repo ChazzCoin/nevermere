@@ -1,6 +1,6 @@
 # Episode 2 — *Oh Hark!*
 
-## Scene 3 — Cafe Mondamin
+## Scene 2 — Cafe Mondamin
 
 ---
 
@@ -10,11 +10,11 @@ I did not go upstairs. I got the key and I went.
 
 ---
 
-Cafe Mondamin is in Melancholia Village, the oldest corner of Laurel Park, and the Village has a front and a back. The front is the cove I ran past on Sunday night, the ring of shops and the lamps and the docks standing out on the water. The back is a knot of stone alleys climbing toward the mountain where the houses lean in so close that in December the snow on the roofs meets in the middle and the alley goes blue at noon, and you come at the back by water too, through a slough off the Limerock where the willows give out and the cattails start and the water goes brown and slow and smells of cold mud and other people's chimneys. The cafe sits on that slough with its feet in it. A stone stair comes down out of the back of the building straight into the water, nine steps, and you tie your boat to an iron ring at the bottom and climb. The deck at the top hangs a yard above the surface. In winter they put a brazier on it, and nobody uses it but me and the old people, because Mondamin is church to the old people of the Park.
+Cafe Mondamin is in Melancholia Village, at the back of it, where the stone alleys climb toward the mountain and the houses lean in so close that in December the snow on the roofs meets in the middle. You come at the back by water, through a slough off the Limerock where the willows give out and the cattails start and the water goes brown and slow and smells of cold mud and other people's chimneys. The cafe sits on that slough with its feet in it. A stone stair comes down out of the back of the building straight into the water, nine steps, and you tie your boat to an iron ring at the bottom and climb. In winter they put a brazier on the deck, and nobody uses it but me and the old people, because Mondamin is church to the old people of the Park.
 
 I liked it that day because I had been looked at by eight hundred people since eight in the morning and wanted to be looked at by nobody.
 
-I got there first. I ordered what I always order, black, no chicory, Mondamin does not keep it, and took the corner table on the upper deck with my back to the wall and the slough in front of me. It was a quarter to five and the light was going out of the sky but not yet out of the water, so that the slough was the brightest thing in the village, a long pewter tongue laid between the stone houses, holding the last of the day a little while after the sky had let it go. Mondamin does that to me. I let it.
+I got there first. I ordered what I always order, black, no chicory, Mondamin does not keep it, and took the corner table on the upper deck with my back to the wall. It was a quarter to five and the light was going out of the sky but not yet out of the water, so that the slough was the brightest thing in the village, a long pewter tongue laid between the stone houses.
 
 ---
 
@@ -30,7 +30,7 @@ She was looking at the slough. She said a word, and I missed it. I thought she h
 
 "*Hark.*"
 
-Twenty hours before, at my own fire, Pete had told a sophomore a legend about a man, five thousand years gone, who built this water and could not leave it, and he had given the man a name. *They call him Hark. We can have a beer sometime about why.* Now here was the name again, in the mouth of a stranger, on a deck above a slough, with no legend around it and no Pete and no fire. Just the word, said to the water.
+Twenty hours before, at my own fire, Pete had told a sophomore a legend about a man, five thousand years gone, who built this water and could not leave it. *They call him Hark. We can have a beer sometime about why.* Now here was the name again, in the mouth of a stranger, on a deck above a slough, with no Pete and no fire. Just the word, said to the water.
 
 A third time, louder, so that the boy who runs the deck looked up from the brazier.
 
@@ -44,7 +44,7 @@ Her hands were not flat on the table anymore.
 
 ---
 
-It was a seizure. I know what one looks like; my grandfather had them the last year. She went rigid, and then she went the other way, and the cup went off the table and did not break because the deck is wood. The boy from the brazier got to her before I did and got his coat under her head. I knelt on the other side and held her shoulder and said the useless things you say. Under my hand she was still saying it, not with her mouth anymore, her mouth was doing other things, but with her breath. The shape of the word was in the breath going in and out of her. I could feel it in her shoulder, one syllable, over and over. I would not swear to that in front of anyone but you, Joel.
+It was a seizure. I know what one looks like; my grandfather had them the last year. She went rigid, and then she went the other way, and the cup went off the table and did not break because the deck is wood. The boy from the brazier got to her before I did and got his coat under her head. I knelt on the other side and held her shoulder and said the useless things you say. Under my hand she was still saying it, not with her mouth anymore but with her breath, one syllable, over and over. I would not swear to that in front of anyone but you, Joel.
 
 The medical launch was in the slough in six minutes. I do not know who called it. I did not, and the boy never left her. It came up the brown water with its light turning, and two men in white came up the nine steps with a board and took her down them, and she was still breathing the word on the board, quieter, going down.
 
@@ -63,4 +63,3 @@ No more than that. No reason. Sophie did not give reasons. I had known her long 
 I left the cold coffee next to the wet circle the old woman's cup had made on the wood, and I went down the nine steps to my boat.
 
 I untied from the iron ring and started the dinghy and went out of the slough into the Limerock and south toward open water and Flat Rock, the village going dark behind me and the brazier the last red thing in it. Alone in the boat I said the word once, out loud, to see if I still knew it.
-

@@ -85,60 +85,17 @@ and her hands on my face. It was the floor I was standing on.
 
 The daylight part.
 
-School. The dinghy to my slot, alone, by the rule. The
-same fourteen men at the same seven doors. The hall quieter than
-Monday; a dead man is news for one day and furniture by the third.
-The word going down the stairs was not *McWaters* anymore. It was
-*train*. A Zirconia boy on the second-floor landing swore to a
-circle of freshmen that he had heard it in the night, up in the
-cut above Tuxedo, a long way off, and that his father had gone out
-on the porch to listen and come back in without saying anything. I
-did not believe him; Zirconia boys will say anything to freshmen. I
-wrote it down anyway.
+School. The dinghy to my slot, alone, by the rule. The same fourteen men at the same seven doors. A dead man is news for one day and furniture by the third, and the word going down the stairs was not *McWaters* anymore. It was *train*. A Zirconia boy swore to a circle of freshmen that he had heard one in the night, up in the cut above Tuxedo, a long way off.
 
-Chemistry, with the gas jets that do not work. The teacher did not
-look at me. Nobody mentioned Monday.
+Lamar, twice, in the halls, at a distance, once on the stairs with two Junior Board girls and a roll of paper under her arm, once alone at the end of the long hall, looking at something in a trophy case I could not see from where I was. She did not see me either time. I did not go to her. You do not, in that building, if you are who we were; the building watches.
 
-Lamar, twice, in the halls, at a distance — once on the stairs with
-two Junior Board girls and a roll of paper under her arm, once at
-the end of the long hall by the trophy cases, alone, standing
-still, looking at something in a case I could not see from where I
-was. She did not see me either time. I did not go to her. You do
-not, in that building, if you are who we were; the building
-watches.
+The wall at three. Pete up on it hollering at the field crew. Matt in shorts. Fake with his arms around whoever was nearest, Ron, who allowed it, because Ron allows everything. Whitney Taylor, a Taylor of the Taylors in Pete's legend, the one of us everybody likes, who sings as a condition of being in a room, sitting on the wall with her boots crossed, singing something under her breath that nobody but Ron was listening to, and Ron listening with his earphones in and nothing in them, his whole head turned a quarter toward her, a plant turning. Ron was in love with Whitney, and everybody knew it but Whitney.
 
-The wall at three. The usual. Pete up on it hollering at the field
-crew, who had re-chalked the hashes Monday and were being told to
-do it again. Matt in shorts. Fake with his arms around whoever was
-nearest, Ron, who allowed it, because Ron allows
-everything. Whitney Taylor, a Taylor of the Taylors in Pete's
-legend, the one of us everybody likes: the friendly one, the one
-who lends a hand, kind in the old sense, who sings as a condition
-of being in a room and whom people listen to when she sings out.
-Sitting on the wall with her boots crossed, singing something under
-her breath that nobody but Ron was listening to, and Ron listening with his earphones in and
-nothing in them, his eyes on the field and his whole head turned a
-quarter toward her, a plant turning.
-
-Bridgewater talk. The Dawson kid's knee had become, in two days,
-the most discussed joint in Laurel Park.
-
-Nobody said *curfew*. Nobody said *five*. Nobody said *Board*. Page
-Pinker was not on the gate, and I noticed that, and had no idea
-what to do with it.
+Nobody said *curfew*. Nobody said *five*. Nobody said *Board*. Page Pinker was not on the gate, and I noticed that, and had no idea what to do with it.
 
 ---
 
-We split at the senior dock as we always did on a Wednesday —
-*Five Points, six o'clock, the back room* — and they went to their
-boats and I went to mine, alone, and I sat in the dinghy a minute
-before I started her, with my hands on the tiller, and I did what
-I had told myself I would not do: I thought about
-Tuesday on purpose.
-
-It held. I sat in a small boat in the
-cold and put my weight on the day before and it held, a
-dam, and I started the engine and went to Five Points.
+We split at the senior dock as we always did on a Wednesday, and they went to their boats and I went to mine, and I sat in the dinghy a minute before I started her and did what I had told myself I would not do: I thought about Tuesday on purpose. It held. I put my weight on the day before and it held, a dam, and I started the engine and went to the table by way of Five Points, as I do on Wednesdays. The decks were empty. Three days of curfew, and the city on the lake had put its chairs up.
 
 ---
 
