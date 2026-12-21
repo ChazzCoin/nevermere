@@ -17,7 +17,7 @@ They were all there, all six chairs and the Seat Member's empty at the far end, 
 
 ---
 
-The agenda went first, because a thing like the Machine lives or dies by doing the agenda when the room is full of frightened boys. Bridgewater, and the knee; Honey and the Pot, if we won. Then Shin Fisher on the state of the house. The Radio Room had been picking up something on the band the older members tell us to listen to, three nights running, at the same hour. Not a voice. Not weather. What the boy on shift wrote down was *a carrier, then a pattern in the static, then nothing*. We filed it, as the Machine has filed shaped static since there was a Radio Room. Nobody has ever asked who we are listening for. I have started to.
+The agenda went first, because a thing like the Machine lives or dies by doing the agenda when the room is full of frightened boys. Bridgewater; Honey and the Pot, if we won. Then Shin Fisher on the state of the house. The Radio Room had been picking up something on the band the older members tell us to listen to, three nights running, at the same hour. Not a voice. Not weather. What the boy on shift wrote down was *a carrier, then a pattern in the static, then nothing*. We filed it, as the Machine has filed shaped static since there was a Radio Room. Nobody has ever asked who we are listening for. I have started to.
 
 Then the matter itself.
 
@@ -71,9 +71,9 @@ I went to the Tech Room.
 
 ---
 
-Now what I have not told you. On Monday I said I had built
-something and was not ready to put it in the notebook. The folder
-makes no sense without it, and the folder is what this week
+Now what I have not told you. On Monday I said I would not say yet
+how I knew the name Van Buuren. The folder
+makes no sense without the answer, and the folder is what this week
 was actually about, under the football and the eggs.
 
 After my parents died, I built a thing I call the Abyss.
