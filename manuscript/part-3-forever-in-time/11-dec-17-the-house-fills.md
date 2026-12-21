@@ -131,7 +131,7 @@ not that she agreed. That she was *checking*.
 
 ---
 
-Nobody said *we swear*. This is not that kind of water. Pete said, "Hear him," low, as he had said it at the table in Five Points on the fourth, and the Pinkers along the wall did not move, which from Pinkers is the oath, and Eve Laswell looked at me from my mother's chair with the glasses folded in her hand and said nothing at all, and her face was *proud*. Not of me. I do not know of whom.
+Nobody said *we swear*. This is not that kind of water. Pete said, "Hear him," low, as he had said it on the Fon Brun on the fourth, and the Pinkers along the wall did not move, which from Pinkers is the oath, and Eve Laswell looked at me from my mother's chair with the glasses folded in her hand and said nothing at all, and her face was *proud*. Not of me. I do not know of whom.
 
 ---
 
