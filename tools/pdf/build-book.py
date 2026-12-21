@@ -152,7 +152,7 @@ if N==1:
 else:
     if N==2: title='The Book of Entropy'; book='Book Two'; sub='The confession of Lamar Artare, to Clay'; d='book-2-entropy'; PARTS={1:('Movement One',''),8:('Movement Two',''),15:('Movement Three','')}
     elif N==3: title='The Book of Silence'; book='Book Three'; sub="Sophie Laswell's account, to Laurel"; d='book-3-silence'; PARTS={1:('Movement One',''),8:('Movement Two',''),15:('Movement Three','')}
-    else: title='The Fairway'; book='A Nevermere story'; sub="Hannah's account, written at Flat Rock in 1889, for the shelf"; d='the-fairway'; PARTS={1:('Part One','Summer, 1886'),3:('Winter',''),4:('Part Two','Summer, 1887'),6:('Winter',''),7:('Part Three','Summer, 1888'),8:('Winter',''),9:('Part Four','Summer, 1889')}
+    else: title='The Fairway'; book='A Nevermere story'; sub="Hannah's account, written at Flat Rock in 1889, for the shelf"; d='the-fairway'; PARTS={1:('Part One','My Sixteenth Year: Watching'),5:('Part Two','My Seventeenth Year: Friendship'),8:('Part Three','My Eighteenth Year: Love'),11:('Part Four','Entering My Nineteenth Year: Departure')}
     chapters=[]; toc=[]
     files=sorted(p for p in glob.glob(str(WT/'manuscript'/d/'*.md')) if not p.endswith('README.md'))
     for i,f in enumerate(files,1):

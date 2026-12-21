@@ -183,3 +183,12 @@ hannah --targets` and `tools/shapes.py`; the train is named more than once only 
 exception. Tag `fairway-draft-1.0`. Placeholders still CANON? for Chazz: the Harrows (Tom, Lettie, Mr. and Mrs.
 Harrow), Amos, Marian Pell, the Ashby sisters, Carl Dunning and Lyle Anselm, Nell Ardery, the bell, the school,
 Mr. Harrow's trade (timber and stone for the new shores), the weekly train and the dates 20 to 27 September 1889.
+
+## Draft 2.0 (2026-12-20)
+
+Rebuilt the same day on Chazz's direction (`source-draft-2-direction.md`, ruling 155; plan and the writer's proposals
+in `draft-2-plan.md`): eleven chapters in four parts by her age, in `manuscript/the-fairway/`. Tag `fairway-draft-2.0`.
+New: The Lights (the party at sixteen), the workboat at dawn in The Water Dies, The Tune (the friendship begun over
+the Drowned Cat), The Door (the midpoint), The Stars (the small things, the quarrel, the one opening about his brother
+Will, CANON?). Kept: the arrival, the rescue morning, the second winter, the flower, the ending. CANON? for Chazz:
+everything in the plan's proposals list, and "Vestavia" (notes/inconsistencies.md).
