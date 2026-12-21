@@ -165,7 +165,7 @@ discussed once or twice. Audit of every place in the text: `notes/the-fairway-ge
 | 2:57, 2:67 | "the stone fronts of Laurel Park"; English Rock village and coffee house described | "the far shore"; the cliff and the sound of boats, nothing more |
 | 4:17-19 | the school "on the Laurel Park shore", "the Park's wall"; the school boat | the school at the edge of Flat Rock Village; the wall cut; "the village boat" |
 | 4:11, 5:7, 7:27 | the Park's fronts and smoke seen from the dock | "the far shore"; 10:49 keeps its one line |
-| 6:29 | the Red Bricks "between Laurel Park and Flat Rock, from the back of English Rock" | told from the Fairway end: the brick path going up from the top of the grounds into the woods; no Park end named |
+| 6:29 | the Red Bricks "between Laurel Park and Flat Rock, from the back of English Rock" | told as Flat Rock's reach of it (ruling 162: the Bricks run Laurel Park through Flat Rock into Plantation Walk, red brick always, the surroundings the suburb's): the brick path coming out of the woods at the top of the grounds and going on through Flat Rock's green; no ends named; "nobody on the water can say who laid it" stays |
 | 7:15-17 | the gallery at English Rock (winter afternoons) | the gallery over the Village landing; "the Village had decided" |
 | 8:11 | the Park's chairs along Plantation Walk | Flat Rock's chairs along our whole reach |
 | 11:15, 11:27 | the Board's house by the school | "the Board's house across the water", lights in its high windows: a mention |

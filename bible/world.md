@@ -272,8 +272,14 @@ node is consistent with that.
 - **The Dam** — where Clay and Lamar first met years ago.
 - **The Fairway** — Flat Rock. Where Clay and Sophie first kiss. Named, by proposal (2026-12-20, CANON?), for Mr.
   Fairway, whose lawn it was in the mid-1880s; the spin-off *The Fairway* (`plot/the-fairway/overview.md`).
-- **The Red Bricks** — a red-brick cobble stone path running between
-  **Laurel Park and Flat Rock**. Historically the place where
+- **The Red Bricks** — the walkway twin of the Limerock (Chazz,
+  2026-12-21, ruling 162): the only path that spans the three old
+  suburbs, running from **Laurel Park through Flat Rock into Plantation
+  Walk**, as the Limerock does by water. The ground is always red brick;
+  the surrounding environment changes with the suburb it is passing
+  through (the Park's willows and stone fronts, Flat Rock's woods and
+  green, Plantation Walk's lawns). Internal canon; no story has to say
+  it, and each book sees only its own reach. Historically the place where
   Nevermere people went to **lay down the truth and handle disputes**
   — face-to-face confrontations resolved on foot, walking the path.
   The phrase **"to be red bricked"** comes from the path: "you'll be
