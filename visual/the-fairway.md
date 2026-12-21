@@ -43,12 +43,17 @@ the man at the arch (no face by design); Will (never seen).
 
 ## Covers
 
+Chazz's direction (2026-12-20) after v2a-c: the v1 idea, Hannah looking across, but grander, the Gatsby film party, "an adult circus party", and for the first time in the series pops of colour, "a soft glow of color that just captures people". The colour is carried by the paper lanterns (period, a Choice); everything else stays the series' near-monochrome.
+
 | | concept | part | distance | prompt |
 |---|---|---|---|---|
 | v1 | the slope from the Harrows' dock | One | a mile | `prompts/cover-the-fairway-v1-the-slope.md` (rendered, on the PDF) |
 | v2a | the boathouse ballroom from the bow | One | inside the crowd | `prompts/cover-the-fairway-v2a-the-ballroom.md` |
 | v2b | the recess under the terrace, two chairs, lamp unlit | Three | the second chair | `prompts/cover-the-fairway-v2b-the-recess.md` |
 | v2c | the Tuxedo platform, the book on the bench, no smoke | Four | the bench | `prompts/cover-the-fairway-v2c-the-platform.md` |
+| v3a | the slope grand: v1's vantage, the party at Gatsby scale, coloured lanterns | One | a mile | `prompts/cover-the-fairway-v3a-the-slope-grand.md` |
+| v3b | the watcher: Hannah from behind on the dock, the grand slope beyond | One | a mile, with her in frame | `prompts/cover-the-fairway-v3b-the-watcher.md` |
+| v3c | arriving: from among the boats, the band's launch passing, the slope towering | One | a hundred yards | `prompts/cover-the-fairway-v3c-arriving.md` |
 
 A fourth, not drawn: the post at dusk with a bird on it, two swimmers a length apart (Part Three, the grief and the
 love in one mark). Renders: `renders/portraits/fairway-*-01.png`, `renders/covers/cover-the-fairway-v2*.png`.
