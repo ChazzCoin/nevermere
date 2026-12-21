@@ -352,7 +352,10 @@ from 1880s nevermere when they arrived."*
   May 9, 2002, found only because Lamar fell in love with the boy and wrote the house for three years (ruling 150), and
   who founded the Poinsettias in 1888 as the first preparation for the war (ruling 151). The
   keeper of the door in Flat Rock, Mr. Fairway, loved her, was never told what she was, went back to Melancholia on
-  the last train that ever ran to help in the events leading to its fall, and died there. The two survivors of the
+  the last train that ever ran to help in the events leading to its fall, and died there: he was a top guardian of
+  Hark's, had been told he would die of it, and during the fall destroyed the line completely to stop Bishop reaching
+  the train, cutting off his own way out and saving Nevermere whole (Chazz, 2026-12-21, ruling 161; the key scene of
+  the Fall book, `plot/the-fall-of-melancholia/treatment.md`; never known in *The Fairway*). The two survivors of the
   collapse itself remain Hark and Sophie. The last train ran from Tuxedo toward Melancholia and did not come back;
   the Board's later "stopping" of the train was the sealing of a line already dead.
 - **Hidden in each city, in different times (Chazz, 2026-12-20).** Hark hid each of them in each city in a different

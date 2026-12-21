@@ -25,6 +25,21 @@ she pretends she no longer loves him; Hark cannot tell him who she is. He goes b
 events leading to its fall, on the very last train out, with Hannah watching from the Tuxedo platform; he dies there
 and never comes home. The book ends before she knows. (Supersedes "stay life long friends", same day.)
 
+## Canon (Chazz, 2026-12-21, ruling 161): what he knows
+
+A top guardian of Hark's under the surface, and he has already been told he will die of what is coming. He is the one
+who, during the fall of Melancholia, stops Bishop from reaching the train by destroying the line completely, cutting
+off his own way out, and so saves Nevermere whole. That is the key scene and the arc of the book about the fall
+(`plot/the-fall-of-melancholia/treatment.md`); in *The Fairway* nobody knows it happened. He just never comes back.
+
+So through the whole of *The Fairway* he knows what is coming and holds it, and that is why he keeps Hannah at an
+emotional distance: staying buys him more time with her and kills everyone eventually; leaving saves her and everyone.
+A mini Hark, playing the long game. In the last summer he begins to understand that everything they do is the last
+time they will do it together. Hannah never knows any of this and the book never states it: his knowledge shows only
+as behaviour (the line he drew on the dock and kept; "sorry he could not say"; the look of a man counting; the name he
+gives the cut on the last climb so that she will have it), and the reader of the Fall book reads *The Fairway* a
+second time.
+
 ## Proposed (CANON? for Chazz)
 
 Why he goes: for her city, knowing her only as "a girl from over the mountain"; his going is what sets the accident

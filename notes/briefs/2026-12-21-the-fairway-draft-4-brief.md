@@ -17,3 +17,16 @@ Rock and we really want the entire story to feel like this is some exclusive wea
 other places but never go there, never describe them. Laurel Park is the only place hannah goes for a specific thing
 they need to do or pick up to incorporate hillside manner. She should never say the name and only discuss it once or
 twice the entire story.
+
+## Point 4 (Chazz, later the same day, verbatim)
+
+I think in the fairway, fairway himself knows whats coming.. he's a top guardian of hark under the surface and has
+already been told he will die from this. As part of internal canon, hes the one who stops bishop from getting to the
+train in melancholia during the fall by destroying the line completely, cutting himself off from getting out, saving
+Nevermere completely. I want to write another story about the fall of Melancholia and Fairway saving nevermere
+becomes a key scene and character arc for him without anyone knowing in this book it happen. He just never comes
+back. BUT. that means, during this entire books events, he knows whats coming and has this secret hes holding and why
+he keeps hannah at an emotional distance. He knows that staying buys him more time with her, but kills everyone
+eventually, but by leaving, he can save her and everyone. -> Fairway is like a mini hark, hes playing 4D chess. So
+that last summer, fairway essentially begins to realize that everything they do will be the last time they ever do it
+together..

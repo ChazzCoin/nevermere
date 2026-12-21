@@ -192,3 +192,54 @@ Park" becomes "my errand" with no place.
 The point-3 moves are net negative (about 400 words of Park description out). With the touches: about 1,000 out,
 about 700 in, net about −300 on 39,252.
 
+## Point 4 (Chazz, later the same day): Fairway knows
+
+Brief verbatim: `notes/briefs/2026-12-21-the-fairway-draft-4-brief.md` § Point 4; canon in `characters/mr-fairway.md`
+§ Canon (ruling 161) and `bible/melancholia.md`. He is a top guardian of Hark's, told he will die of what is coming;
+in the fall he destroys the line to stop Bishop and saves Nevermere; nobody in this book knows; he keeps Hannah at a
+distance because staying kills everyone and leaving saves her; in the last summer everything is the last time.
+
+### The rule for this pass
+
+Hannah never knows and never says it. She writes in September 1889 as a woman who watched a man leave and does not
+know he is dead. So his knowledge is **behaviour she recorded without understanding**, and the pass changes no fact,
+adds no explanation, and plants nothing a first reader would call a hint. A reader of the Fall book, reading *The
+Fairway* a second time, finds it everywhere. Hannah's rule 147 (she pretends; nothing stated) now has its mirror: he
+pretends too, better than she does, and she half sees it and gives it another name.
+
+### Where it already is (no change)
+
+- Ch 2: the line he draws on the dock the first evening ("too old, too young, people would not see it right"): the
+  surface reason, which he gives and keeps. Stays as written.
+- Ch 9: the parties quarrel: "sorry he could not tell me why"; "a reason one could not give"; "the sole kind he had
+  ever had that was worth anything"; "he did not know how right he was, and could not be told." Stays as written:
+  both of them holding a thing the other cannot be told.
+- Ch 9: "He kept his word to himself, and to me." Stays.
+- Ch 11: the dock, "a year ago he would not have gone... he had now, and that this was the reason he was going and
+  not the reverse." Stays: the whole of point 4 is already in that sentence from his side.
+
+### The touches (small, inside existing scenes)
+
+1. **Ch 5, the first breakfasts (5:49).** One clause to the "different man in the mornings" paragraph: he asked his
+   questions, she notices, as a man asks who is filling something, and she gave it the only reason a girl of
+   seventeen had.
+2. **Ch 8, after the door (the night in July).** On the landing after the grey launch: one sentence of what his face
+   did when he looked at her, which she read as a man deciding where to put a thing he had been told, and which the
+   text already has in ch 11 ("the look he had worn on the landing the night of the grey launch"): make the ch 8
+   instance the first, in her words, with no gloss.
+3. **Ch 9, the shelf (touch 4 above).** When he wakes and knows she kept his watch, he looks at her for a count she
+   gives as "longer than the thing wanted," and says nothing. Already planned; the register is the point.
+4. **Ch 11, the last summer.** This is the pass's weight, and it is done by rhythm, not statement. Each ordinary
+   thing of that summer (the breakfast, the swim to the post, the rehearsal, the Step) gets, once, the small sign of a
+   man doing it as a last thing: he swims to the post and stops at it, a hand on it, which he had never done; at
+   breakfast he asks for the cherries out of season and eats them slowly; at the rehearsal he lets the band play the
+   tune through to its end and does not stop it; on the climb he goes up behind her instead of ahead. Hannah records
+   each and explains none. Then the name on the climb ("This is the Reader's Path"): the bequest, said so that she
+   will have it. Then the dock. Nothing added to the dock.
+5. **The last line of the account (11:63-65)** stays exactly as it is; she does not know.
+
+### Size
+
+About 180 words in, none out beyond point 3's cuts. Nothing stated; every touch is a gesture with Hannah's wrong or
+partial reading beside it or no reading at all.
+

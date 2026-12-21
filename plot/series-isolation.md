@@ -15,6 +15,7 @@ Where this file and a locked text disagree, the locked text wins and the disagre
 | **3. The Book of Silence** | Sophie Laswell, 17 | Howl (Laurel Lay, dead) | 2003, the fortress on the hill | the mirror cities, the Fall as a child saw it, the crossing as a dark and a warm room, four years in Nevermere; not what Hannah was; not the mechanism | forward-running, 1880s to Dec 2002 |
 | **4. The Book of the Eternal** | Hark (Francis Chap) | proposed: the boy and the girl; or Andrew <!-- CANON? --> | 2003, last; the Lay Estate <!-- CANON? --> | everything, including what the others never learned; he chooses what to leave unmarked | 1453 to 2003 and forward to 2,829 |
 | **The Fairway** | Hannah, "sixteen" | nobody; the shelf | the days after the last train, autumn 1889, Flat Rock | what she was trained for and never says; Melancholia as home; the Poinsettias as hers; not that Fairway is dead | 1886 to the last dated day |
+| **The Fall of Melancholia** (opened 2026-12-21, ruling 161; narrator and frame open) | <!-- CANON? --> | | autumn 1889, Melancholia | the fall from inside: Bishop, the line, the train; Fairway as a guardian of Hark's who knows he will die, and destroys the line to stop Bishop reaching it, saving Nevermere; Hark and Sophie's crossing seen from the city side | |
 
 The shelf: every volume is a first-person account kept on the low shelf by the door in the library under the park
 (B3 21:181, 21:195). Hannah's is the first on it. The order of writing is Fairway (1889), then Entropy, Melancholia,
