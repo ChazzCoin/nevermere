@@ -74,4 +74,5 @@ Tag after the last commit of the revision, before the build, so the imprint is e
 | fairway-draft-3.1 | 2026-12-20 | fabcdc7 | **Cover v4b, "the slope with rockets" (Chazz, ruling 157).** Text brought to the cover: the house lit on every floor on party nights with the roof crowded and his window the one dark pane; the show on the slope; coloured lanterns, the series' first colour |
 | fairway-draft-3.2 | 2026-12-20 | 0836ea4 | **Cover lettered on the water** (Chazz): THE FAIRWAY · A NEVERMERE STORY in Didot over the dark band of the lake; no text change from 3.1 |
 | fairway-draft-3.3 | 2026-12-20 | 0c6a8ae | **Chazz's edit pass on 3.0.** No train late before the last line: ch 7 retitled What the Mail Brought (train on time, mail-boat late, her letter missing); October train on time, the bag thinner; recess sentence ends at "because he was talking"; two explaining sentences cut. Lettered v4b cover |
+| fairway-draft-3.4 | 2026-12-20 | 0041717 | **Cover title raised into the grey streak of the water and rippled** (Chazz); text as 3.3 |
 
