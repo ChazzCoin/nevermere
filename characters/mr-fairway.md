@@ -43,3 +43,9 @@ house.
 - **The loss (ruling 156):** his younger brother Will, nineteen, drowned the third autumn on the water (1879) from the launch; the post off the landing is Will's mark and the dusk swim to it his habit since; Will whistled a tune wrong all one summer, Mr. Cole the bandmaster took it down, and the band has played it at every party since June 1880 under its own name for it, "the Drowned Cat", never told why. The one thing he says he misses, said once: Will's wet footprints on the landing stone drying before he reached the house. He is vain of his swimming and cannot tie a boat.
 - Never asks where she is from after the dock in the cold; never says where he is from; came to the water in 1877 with father, mother and brother, the one of them left after three autumns.
 - The dock speech (ch 2) repeated at the end (ch 9) with one verb changed: "I was glad of your company" to "I am glad".
+
+## Look (portrait Choices, 2026-12-20; not canon until Chazz rules)
+Canon: Fairway 02:29-31 (middle height; dark hair going early to grey at the sides; a face older than the rest of him
+that does not do much; thirty or forty-five; good hands; shirtsleeves, collar open, hair wet and pushed back; looks at
+a point above your head). Choices (`visual/prompts/characters/fairway-mr-fairway.md`): clean-shaven, grey eyes, a
+swimmer's shoulders. Render: visual/renders/portraits/fairway-mr-fairway-01.png.

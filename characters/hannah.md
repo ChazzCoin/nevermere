@@ -88,3 +88,8 @@ in the room behind the wall, and are the record Hark lets Sophie read in 1998. T
 
 In 1886-89: wants to be seen as there; fears being sent back, being asked why she came; the secret is where she is
 from. In 2002: wants nothing the water can see; fears for the boy; the secret is everything above.
+
+## Look (portrait Choices, 2026-12-20; not canon until Chazz rules)
+Canon: taller than her aunt expected (Fairway 01:23); dark hair (Book 1 p1/02:97, "his mother's dark hair"). Choices in
+`visual/prompts/characters/fairway-hannah.md`: dark eyes, hair up plainly by her own hands, a stillness older than the
+face, no jewellery, the green sash. Render: visual/renders/portraits/fairway-hannah-01.png.

@@ -27,3 +27,8 @@ grounds are for and says nothing; if the narrator is not Hannah's cousin, he is 
 - Carries the coffee pot as a thing entrusted by a court; conveys, by no means anyone can describe, that the house is glad of its guests and its master is not at home.
 - Never heard to laugh; never called anything but Sir Page; stood a quarter-hour in a storm door because his master was on the water and he had not been told to shut it.
 - Came to the platform on the twentieth of September 1889 and inclined his head by the width of a finding.
+
+## Look (portrait Choices, 2026-12-20; not canon until Chazz rules)
+Canon: Fairway 02:15-17 (no particular age; grey hair cut close; long upper lip; black; a face in which nothing moves;
+the doorway the better part of the room). Choices (`visual/prompts/characters/fairway-sir-page.md`): tall and spare,
+pale still eyes. Render: visual/renders/portraits/fairway-sir-page-01.png.

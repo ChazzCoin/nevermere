@@ -62,3 +62,7 @@ Prompts in `visual/prompts/characters/`; each file's `## Choices` lists what the
 | Aretha | does not age; the doorway look; the busy hand; "a face is something a person makes" (B3) | grey eyes; dark hair going grey; apparent 40-50; shawl |
 | Alicia | younger than Aretha; of Melancholia; the red lamp; a laugh that takes her whole face (B3) | early thirties; dark hair; an apron at a stove |
 
+## The Fairway, 1886-89 (2026-12-20)
+Twelve portraits and three cover concepts built from the Draft 3.0 text; cites, Choices and the motif analysis in
+`visual/the-fairway.md` and `visual/prompts/characters/fairway-*.md`. Mr. Panorama uses Hark's confirmed look (r138)
+unchanged. All faces are Choices until Chazz rules.
