@@ -73,7 +73,7 @@ arm of the couch.
 Sophie did not move. Sophie Laswell sat on my mother's couch with a
 blanket over Rachel's coat and watched Lamar Artare come into the
 room, and her face did nothing, and Lamar looked at her once, the
-length of a breath.
+length of a breath, and at Rachel the same.
 
 Then Lamar looked at me.
 

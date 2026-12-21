@@ -25,8 +25,8 @@ The door to my room was open.
 
 She was standing at the fork.
 
-It was the second time that month she had walked and the first time
-I saw it. The landing at the top of my stairs, grey, six in the
+It was the third time that month she had walked and the first time
+I saw her go anywhere. The landing at the top of my stairs, grey, six in the
 morning, and Rachel Snyder standing in the middle of it in her
 clothes and her socks, perfectly still, with her arms at her sides
 and not crossed, the first thing I had ever seen her do with
