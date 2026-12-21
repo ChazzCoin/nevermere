@@ -18,3 +18,5 @@ Alternates kept: `book2-v3a-the-suite-window.png`, `book2-v3c-the-letter.png` (B
 
 ## The Fairway (spin-off), 2026-12-20
 Hannah's distance is a mile of water for the whole of Part One, so the cover is the slope seen from the Harrows' dock. v1 (the slope, near-monochrome) carried Drafts 1.0-3.0; **v4b "the slope with rockets"** (Chazz, ruling 157) carries 3.1 on: the party at Gatsby scale, the house lit on every floor with people on the roof, a lit balloon, rockets, and the series' first colour, in the paper lanterns. Rule drawn from it: Nevermere stays near-monochrome and colour is an event. Other concepts kept in `visual/prompts/cover-the-fairway-v2*-v4*.md`.
+
+Lettering (2026-12-20, Chazz: "put the text for the title and everything on the water"): set after the render with `tools/media/letter-cover.py <in> <out> "THE FAIRWAY" "A NEVERMERE STORY" --y 0.74 --size 108`, Didot Bold caps in the series cream with a letter-spaced Didot subline, on the dark band of water above the dock. The series' earlier covers carry model-drawn lettering; this tool is the repeatable way from here. File: `visual/renders/covers/cover-the-fairway-v4b-lettered.png`.
