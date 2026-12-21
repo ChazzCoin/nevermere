@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""voice-stats.py <file.md>... [--targets]  — per-file narrator statistics for the Lamar voice rules
+"""voice-stats.py <file.md>... [--targets] [--narrator lamar|sophie|hannah|hark]  — per-file narrator statistics (Lamar default)
 (voice/lamar-voice.md § Checkable rules). Header comments stripped; quoted speech stripped for the sentence rows.
 With --targets, marks rows that miss the Book 2 target with '!'."""
 import sys,re,pathlib,statistics
 files=[a for a in sys.argv[1:] if not a.startswith('--')]; T='--targets' in sys.argv
-NARR=sys.argv[sys.argv.index('--narrator')+1] if '--narrator' in sys.argv and sys.argv[sys.argv.index('--narrator')+1] in ('sophie','hannah') else 'lamar'
-files=[f for f in files if f not in ('sophie','lamar','hannah')]
+NARR=sys.argv[sys.argv.index('--narrator')+1] if '--narrator' in sys.argv and sys.argv[sys.argv.index('--narrator')+1] in ('sophie','hannah','hark') else 'lamar'
+files=[f for f in files if f not in ('sophie','lamar','hannah','hark')]
 def narration(t):
     t=re.sub(r'<!--.*?-->','',t,flags=re.S); t=re.sub(r'^#.*$','',t,flags=re.M)
     return t
@@ -80,6 +80,34 @@ if NARR=='hannah':
     R=[r for r in R if r[0] in keep]+HANNAH_ROWS
     HAN_T={'mean sentence':lambda v:20<=v<=26,'sentences 60+ words':lambda v:v<=8,'"I" openers %':lambda v:v<=12,'", and" per 1k':None,'smell as knowledge':lambda v:v==0,'"I have told you"':lambda v:v==0,'refusal (I will not / I am not going to)':lambda v:v<=1}
     R=[(n,f,HAN_T.get(n,ok)) for n,f,ok in R]
+if NARR=='hark':
+    # Hark (voice/hark-voice.md § Checkable rules): principle, instance, correction; never raises his voice, never asks forgiveness.
+    def maxims(t,S):
+        n=0
+        for para in re.split(r'\n\s*\n',t):
+            last=sents(para)[-1:]
+            if last and re.search(r'\b(is|are|has|have|does|do|keeps|wins|lasts|costs)\b',last[0]) and not re.search(r'\b(I|he|she|we|they|you|him|her|them|me|us|my|his|hers|their|our)\b',last[0]) and not re.search(r'\b1\d{3}\b|\b2\d{3}\b',last[0]): n+=1
+        return round(1000*n/max(1,len(t.split())),1)
+    HARK_ROWS=[
+     ('exclamation marks',lambda t,S:t.count('!'),lambda v:v==0),
+     ('em dashes',lambda t,S:t.count('\u2014'),lambda v:v==0),
+     ('asks forgiveness (forgive me/I am sorry/apologise/I regret)',lambda t,S:len(re.findall(r'\bforgive me\b|\bI am sorry\b|\bI apologi[sz]e\b|\bI regret\b',t,flags=re.I)),lambda v:v==0),
+     ('"I remember/recall"',lambda t,S:len(re.findall(r'\bI (remember|recall|recalled|remembered)\b',t)),lambda v:v==0),
+     ('"I have it" (recall stated)',lambda t,S:len(re.findall(r'\bI have (it|that|all of it|them)\b(?! (from|in|on|by))',t)),lambda v:v<=2),
+     ('refusal (I am not going to / I will not give|say|tell|write)',lambda t,S:len(re.findall(r'\bI (am not going to|will not (give|say|tell|write|mark|name))\b',t)),lambda v:v<=2),
+     ('maxims per 1k (para-final general present, no person)',maxims,lambda v:v<=4),
+     ('rhetorical questions',lambda t,S:t.count('?'),lambda v:v<=3),
+     ('address (you two / the two of you)',lambda t,S:len(re.findall(r'\byou two\b|\bthe two of you\b|\bboth of you\b',t,flags=re.I)),lambda v:v<=3),
+     ('other "you" (outside quotes)',lambda t,S:len(re.findall(r'\b[Yy]ou\b',re.sub(r'"[^"]*"|“[^”]*”','',t)))-len(re.findall(r'\byou two\b|\bthe two of you\b|\bboth of you\b',t,flags=re.I)),lambda v:v<=12),
+     ('"god"',lambda t,S:len(re.findall(r'\bgod\b',t,flags=re.I)),None),
+     ('quotation marks',lambda t,S:len(re.findall(r'["“”]',t)),lambda v:v<=8),
+     ('other narrators (sniff/column/Joel/the Thursday/clock/I knew/second time of/set it down/how things work)',lambda t,S:len(re.findall(r"\b(sniff\w*|column|Joel|the (Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day|\d{1,2}:\d{2}|I knew|the second time of|set it down|how things work|dear reader)\b",t)),lambda v:v==0),
+     ('years as digits',lambda t,S:len(re.findall(r'\b(1\d{3}|2\d{3}|\d,\d{3})\b',t)),None),
+    ]
+    keep=('words','mean sentence','sentences 60+ words','"I" openers %','three "I" sentences in a row','", and" per 1k','smell as knowledge','"I have told you"','"the way ..." comparison','"That is/was" opener','"which is/was"')
+    R=[r for r in R if r[0] in keep]+HARK_ROWS
+    HARK_T={'mean sentence':lambda v:14<=v<=20,'sentences 60+ words':lambda v:v<=3,'"I" openers %':lambda v:v<=20,'", and" per 1k':None,'smell as knowledge':None,'"I have told you"':lambda v:v==0}
+    R=[(n,f,HARK_T.get(n,ok)) for n,f,ok in R]
 hdr=['measure']+[pathlib.Path(f).stem[:14] for f in files]
 rows=[]
 for name,fn,ok in R:
