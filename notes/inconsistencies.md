@@ -2239,4 +2239,4 @@ Book 1 sentence changes.
 
 `characters/hark.md:70` and `bible/mythology.md:372` have Hark finding Howl at the Check Point in Rome, 400 BC;
 `characters/laurel-lay.md:17` has her finding him in Rome, 243 BC. Both are canon files. Book 4 ch 6 needs one
-number. Neither locked Book 1-3 text gives the date (grep "243\|400 BC" in manuscript/ returns nothing). For Chazz.
+number. Neither locked Book 1-3 text gives the date (the only manuscript hits for either number are header-comment citations, not prose). For Chazz.
