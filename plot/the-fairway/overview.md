@@ -116,31 +116,28 @@ page: the hint is a thing she does or notices, never a thing she explains.
   and the family tree Clay believes in is the Board's paper; the record of the last transmissions was kept in the
   room behind the wall. <!-- CANON? -->
 
-## Structure: the Gatsby frame, nine chapters over three years
+## Structure: three summers, and the winters between (Chazz, 2026-12-20)
 
-Chazz (2026-12-20): the events run three years. Hannah arrives in autumn 1886, has three years with Fairway, and the
-fall comes in autumn 1889. Three chapters to a year; the dated timeline with Melancholia and Hark alongside is
-`timeline.md`.
+Chazz: the story should centre on summer and the warm months on Nevermere; winter is where the quicker, smaller
+events happen, and the book should show how dead the city is in winter and how alive in summer: everyone on their
+docks, out swimming and boating. Book 1 is Clay's December, the dead season, grey stone and snow; this book is the
+same water alive. Three years with Fairway, summer 1886 to summer 1889, then the fall in the autumn.
 
-*The Great Gatsby* is told by a narrator who is the loved woman's cousin and the rich man's neighbour, arriving for one
-season, leaving after the funeral. Fitzgerald's nine chapters, mapped:
+| part | season | chapters | what happens |
+|---|---|---|---|
+| I | **Summer 1886** | 1-2 | Early summer: Hannah off the LRC train at Tuxedo, the whole water out on its docks. The cousins' house, rich and poor at once. The teenagers take her up; swimming off the Flat Rock docks; the stories of Fairway's parties across the water. The keg in the woods off English Lane on a hot night; the drink; the two boys; the man on his run; blackout. The big bed, the balcony, the drapes in the warm wind; Sir Page; Fairway in his shirtsleeves; breakfast over English Rock; the FonFon home across water full of boats; sixteen and twenty-nine |
+| winter | **Winter 1886-87** | 3 (short) | The city dead: docks empty, boats under covers, the canals grey. The school on the water. A couple of weeks become a routine. They meet again, in the cold, almost nobody about: "lonely"; "the only one who has treated me like I'm there"; "why are you here at all?" The letter in her coat-hook; the meeting after school; what they have in common. Christmas; a letter from home |
+| II | **Summer 1887** | 4-5 | The water wakes. The first season of parties she watches from the cousins' dock; the slope lit every weekend; the FonFon; swimming at dusk. The friendship kept in daylight. What the water says Fairway is; the family deaths told three ways. They fall in love and do not say so; she begins to pretend and is not yet good at it. Panorama's boat picked out of forty |
+| winter | **Winter 1887-88** | 6 (short) | Dead water. One errand a month she does not describe. A letter from home that answers nothing she asked. The train late once, in the snow, and nobody but her counts |
+| III | **Summer 1888** | 7 | The one party she goes to as a guest: the grounds full, the lake full of boats at night, the host not seen until he is; James Panorama across the water, seen for the first time in the book; "a girl from over the mountain." The hottest summer anyone remembers. The word about the flower will go over the line in the autumn |
+| winter | **Autumn and winter 1888-89** | 8 (short) | Autumn: she founds a society of the girls at the school and he names it for a flower; the train late, then on time. Winter: the first Ball, in December, in a dead city with one lit house; Panorama comes to the Fairway grounds in daylight for the first time anyone remembers; after it, the letters come to the house and are about nothing. The year turns |
+| IV | **Summer 1889, into the autumn** | 9 | The last summer: everyone on the docks as if nothing; the man "over for the dam works" comes to call, and again; word over the mountain; Fairway decides to go; the last meeting written as the first was, with one verb changed. The Tuxedo platform at summer's end; the last train; she watches him leave. Then the dated days into autumn: the grounds dark, the water going quiet for the year, the first frost. "The train is late. It has never been late." |
 
-| # | Gatsby | The Fairway |
-|---|---|---|
-| 1 | Nick arrives; dinner at the Buchanans; the green light | Autumn 1886. Her cousins meet her off the LRC train at Tuxedo; the cousins' house in Flat Rock, rich and poor at once; across the water the lights of a party on the slope |
-| 2 | The valley of ashes; Tom's other woman | The teenagers take Hannah up; the woods off English Lane; the keg in the trees; what the boys plan |
-| 3 | Gatsby's party; Nick meets him | The woods; the man on the run; blackout. The big bed, the balcony, Sir Page; "Mr. Fairway"; breakfast over English Rock; the FonFon home; "too old, too young" |
-| 4 | Gatsby's history (Wolfsheim); Jordan tells the Daisy story | Year two, 1887-88. A year on the water; the routine; what the water says Fairway is and what the family deaths were; the second meeting ("the only one who has treated her like she just isn't there") |
-| 5 | The tea; Gatsby and Daisy reunited | The letter in the school locker; the meeting after school; what they have in common: both are from somewhere they do not say |
-| 6 | Gatsby's real past; Daisy at the party | The one party Hannah goes to as a guest; Panorama across the water; the first word from Melancholia that is wrong |
-| 7 | The hotel room; the heat; Myrtle killed | Year three, autumn 1888. The train late; a letter unanswered; the cousins' quarrel over her; the boys again; the night something is done on the water that the Board will handle |
-| 8 | Gatsby's last day; the pool | The day Panorama comes to the grounds in daylight; what she is not told; the man sent over for the dam works comes to call; word over the mountain; Fairway decides to go. The last meeting written as the first was, with one verb changed |
-| 9 | The funeral nobody comes to; Nick leaves | The Tuxedo platform; the last train out; she watches him leave. Then the days, each dated, as they pass: the grounds dark, the Brun man's second call, the cousins, the water saying nothing, the first frost. "The train is late. It has never been late." End |
-
-The model's rules carried over: a narrator who tells everything but the one thing; the host who is a rumour; a
-season-shape stretched over three years, each with its summer of parties; the host's death, which here happens off the page, over the mountain, and has not reached the
-narrator when the book ends; a last page that widens, by what the reader knows and she does not. The register is Nevermere's (grey stone, fire
-light, dark boats, the FonFon already on the water as the finest launch of its day).
+The Gatsby frame kept inside this: Fitzgerald's one summer becomes three, each with its parties and its heat, and
+his autumn ending becomes the autumn the water goes dead for good. The winters are where the small quick things land
+(a letter, a meeting in the cold, the Ball, Panorama in daylight) and where the book can be short. The register for
+the summers is not yet in the visual bible, which was drawn for December (`visual/register.md`): green water, heat
+on stone, lanterns on the docks, boats everywhere, bare feet; a to-do for `visual/` before any render.
 
 ## Register notes on the beats
 

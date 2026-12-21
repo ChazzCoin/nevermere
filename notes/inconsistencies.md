@@ -2230,5 +2230,7 @@ paper ("altered family histories", `bible/melancholia.md` § The "one death" lie
 and Clay believes what he was raised to believe; no Book 1 sentence needs to change, because every one of them is his
 belief. The hair is a coincidence or a choice of Hark's. Also to weigh: "extremely low profile" (Chazz) against the
 Bruns' standing in Book 1 (the first home in Laurel Park, the Fon Brun, the Board's envelopes in her drawer): the house
-is prominent, the people were quiet. CANON? for Chazz.
+is prominent, the people were quiet. **Resolved (ruling 152, Chazz 2026-12-20):** the Board forges the documents so
+that generations seem to have passed and people seem to have died who never were; the 1908 builder is Mr. Brun; no
+Book 1 sentence changes.
 

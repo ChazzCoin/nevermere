@@ -10,7 +10,7 @@ event, "Before the event"). Given by Chazz 2026-12-20; proposals marked.
   officially falls, to nobody, for the shelf in the library (Chazz, 2026-12-20). Fairway is dead as she writes; she
   does not know. Her last words are that the train is late for the first time.
   Never written or spoken of in Books 1-4: Hark's most secret operative.
-- **Age:** presents as sixteen at her arrival in autumn 1886; nineteen to the water by the fall in autumn 1889. She is
+- **Age:** presents as sixteen at her arrival in early summer 1886; nineteen to the water by the fall in autumn 1889. She is
   not sixteen. She dies by the sixteen-year-old's life. (`plot/the-fairway/timeline.md`.)
 - **Faction(s):** Hark's, chosen by him; of Melancholia; the Brun line by the man sent to her.
 
@@ -67,9 +67,8 @@ his is hers (p1/02:95). A woman who reads, keeps things low, keeps paper. All of
 ## Proposed (CANON? for Chazz)
 
 Why she came in 1886: sent by Hark to blend in early. Mr. Brun as the man "over for the dam works" who calls in the
-last chapters; that he built the 1908 dock and balcony himself and that the "great-grandfather" and "grandmother" of
-Clay's telling (p1/02:8, p1/05:17, p1/10:15) are the Board's paper (altered family histories, `bible/melancholia.md`
-§ The "one death" lie). That the receiving end of the line and her written record of the last transmissions were kept
+last chapters. (Settled, ruling 152: he built the 1908 dock and balcony himself; the "great-grandfather" and
+"grandmother" of Clay's telling are the Board's forged paper.) That the receiving end of the line and her written record of the last transmissions were kept
 in the room behind the wall, and are the record Hark lets Sophie read in 1998. The word on her plate.
 
 ## Voice quirks

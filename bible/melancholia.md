@@ -388,7 +388,10 @@ This explains the architecture of present-day Nevermere:
 - Police-less control.
 - The Pinkers as enforcement.
 - Youth societies as intelligence systems.
-- Altered family histories.
+- Altered family histories: **the Board forges the paper** so that generations appear to have passed and people
+  appear to have died who never lived (Chazz, 2026-12-20, ruling 152). The long-lived on the water (the Bruns, the
+  Panorama line, any guardian of Hark's) have a tree on file: births, marriages, deaths, a great-grandfather who built a
+  dock. Clay's family history is this paper; he believes it; no page of Book 1 has to change.
 - Inherited trauma hidden as tradition.
 
 The current 2002 murder spree is **symbolically powerful** because

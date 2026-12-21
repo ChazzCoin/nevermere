@@ -257,6 +257,10 @@ though they belong to specific wings.
 
 ## The Board
 
+**The Board keeps the paper** (ruling 152): for every long-lived household on the water it forges the family record,
+so that generations seem to have passed and people seem to have died who never were. The Bruns' tree (a
+great-grandfather of 1908, a grandmother) is the Board's work; so was the one death of 1889.
+
 The lake-wide governing body. All seven suburbs feed into it. Run by
 the ancient families. Has its own teen rep who comes to check in on
 Clay after his parents' deaths. Its mansion sits next to the high

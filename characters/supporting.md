@@ -135,8 +135,10 @@ weight.
   Clay's guardians fell on May 9; Sophie's when Melancholia fell. Both children lose their guardians; Hark engineers
   each handoff.
 
-  *(Open: Mr. Brun's name and origin; how their bodies kept their count; the family tree Clay believes in
-  (great-grandfather 1908, a grandmother) as the Board's paper: see `notes/inconsistencies.md`.)*
+  The family tree Clay believes in (a great-grandfather of 1908, a grandmother who died) is the Board's forged paper
+  (ruling 152); Mr. Brun built the dock and the balcony himself.
+
+  *(Open: Mr. Brun's name and origin; how their bodies kept their count.)*
 - **Mr. Mart & Mrs. Mart** — Pete's parents. Both deceased pre-show.
 - **Mr. Taylor & Mrs. Taylor** — Whitney's parents.
 - **Mrs. Ozark** — Emily Ozark's mother.

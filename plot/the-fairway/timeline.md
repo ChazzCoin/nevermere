@@ -1,7 +1,8 @@
 # The Fairway — timeline (opened 2026-12-20)
 
 Chazz: "The events of the fairway story should be 3 years. Hannah arrives, spends 3 years with fairway and then the
-fall happens." Three autumns, then the fall: **autumn 1886 to autumn 1889.** The book is written in the last days of
+fall happens." Three summers with him, then the fall: **early summer 1886 to autumn 1889** (Chazz, 2026-12-20: the book centres on
+the warm months; winters are short and the city is dead in them). The book is written in the last days of
 it. Columns: what happens in the book (Flat Rock, Nevermere), what is happening over the mountain (Melancholia, as Book
 3 has it), and what Hark is doing. Sources: C = Chazz's beats or direction (`source-fairway-structure.md`, rulings
 146-148); B3 = Book 3 as locked (chapter:line); canon = the bible; P = lead's proposal, CANON? until he rules.
@@ -23,37 +24,45 @@ Dates inside a year are placings, not canon, unless marked. The month of the fal
 timeline puts it in **autumn 1889** because the Nevermere war was "one autumn" (r144), Book 3's run to the fall goes
 autumn 1888 into 1889, and Sophie comes out into frost 109 years on. The day is the last entry's date: Chazz's call.
 
-### Year one: autumn 1886 to summer 1887 (chapters 1-3)
+### Year one: summer 1886 to winter 1886-87 (part I, chapters 1-3)
 
 | when | the book | over the mountain | Hark |
 |---|---|---|---|
-| early autumn 1886 | **Hannah, "sixteen", arrives at Tuxedo on the LRC train, the only way in or out** (C). Met by her cousins of Flat Rock, rich and poor at once. From the train, the house on the Limerock she looks at and says nothing of (P). Across the water at night: the lights of a party on the slope | quiet. Letters come on the train each week (P) | has placed her (C, r147). Does not come near her |
-| autumn 1886 | the Flat Rock teenagers take her up; the stories of Fairway's parties, the man nobody sees, the family all dead in mysterious ways (C) | | |
-| late autumn 1886 | **the keg party in the woods off English Lane; the drink; the two boys; the man on his run; "old man"; blackout** (C) | | |
+| early summer 1886 | **Hannah, "sixteen", arrives at Tuxedo on the LRC train, the only way in or out** (C); the whole water on its docks. Met by her cousins of Flat Rock, rich and poor at once. From the train, the house on the Limerock she looks at and says nothing of (P). Across the water at night: the lights of a party on the slope | quiet. Letters come on the train each week (P) | has placed her (C, r147). Does not come near her |
+| summer 1886 | the Flat Rock teenagers take her up; swimming off the docks; the stories of Fairway's parties, the man nobody sees, the family all dead in mysterious ways (C) | | |
+| high summer 1886 | **the keg party in the woods off English Lane, a hot night; the drink; the two boys; the man on his run; "old man"; blackout** (C) | | |
 | the next day | **the big bed, the balcony, Sir Page; Mr. Fairway in his shirtsleeves; "the maids changed you"; breakfast on the patio over English Rock; the FonFon home; sixteen and twenty-nine; "people wouldn't see it right"** (C) | | |
-| winter 1886-87 | a couple of weeks; her routine made (C): the school on the water, the cousins' table, the dock. **They meet again; she asks; "lonely"; "the only one who has treated me like I'm there"; "why are you here at all?"; she will not say** (C) | | |
-| late winter 1887 | **the letter in her coat-hook at school; the meeting after school; what they have in common: both from somewhere they do not say** (C) | | |
-| spring-summer 1887 | the first season of parties she watches from the cousins' dock and does not go to. One errand a month she does not describe (P). Panorama's boat picked out of forty (P) | | the room on the hill not yet built; the Lay Estate across the water |
+| autumn-winter 1886-87 | the city dead (C). A couple of weeks; her routine made: the school on the water, the cousins' table, the dock under cover. **They meet again, in the cold; she asks; "lonely"; "the only one who has treated me like I'm there"; "why are you here at all?"; she will not say** (C) | | |
+| winter 1887 | **the letter in her coat-hook at school; the meeting after school; what they have in common: both from somewhere they do not say** (C) | | |
 
-### Year two: autumn 1887 to summer 1888 (chapters 4-6)
-
-| when | the book | over the mountain | Hark |
-|---|---|---|---|
-| autumn 1887 | a year on the water. What the water says Fairway is; what the family deaths were, told three ways and none of them right (C/P). The friendship kept in daylight: breakfasts, the FonFon, the slope | letters shorter (P) | |
-| winter 1887-88 | **they fall in love and do not say so** (C, r147). She knows a man will be sent to her (C). She begins to pretend, and is not yet good at it | | |
-| spring 1888 | **the one party she goes to as a guest** (P): the grounds, the people, the host not seen until he is; **Panorama across the water, seen for the first time in the book**; Fairway asks him about her in her hearing: "a girl from over the mountain" (P, r147: Hark cannot tell him) | | founds the Poinsettias and the Machine (canon, 1888) |
-| summer 1888 | the first word from home that is wrong: a letter that answers nothing she asked (P). "The second summer after I came" | **one evening: the word about the flower comes over the line** (B3 ch 6: a society of girls, in her name, named for a flower) | abroad: the hunt for the second assassin ends this year (r145) |
-
-### Year three: autumn 1888 to autumn 1889 (chapters 7-9)
+### Year two: summer 1887 to winter 1887-88 (part II, chapters 4-6)
 
 | when | the book | over the mountain | Hark |
 |---|---|---|---|
+| summer 1887 | the water wakes (C). The first season of parties she watches from the cousins' dock; the slope lit every weekend; swimming at dusk; the FonFon. Panorama's boat picked out of forty (P). **They fall in love and do not say so** (C, r147); she begins to pretend | | the Lay Estate across the water |
+
+| when | the book | over the mountain | Hark |
+|---|---|---|---|
+| late summer 1887 | what the water says Fairway is; the family deaths told three ways and none of them right (C/P). The friendship kept in daylight | letters shorter (P) | |
+| winter 1887-88 (short) | dead water. One errand a month she does not describe (P). A letter from home that answers nothing she asked (P). The train late once, in the snow (P). She knows a man will be sent to her (C) | | |
+
+### Year three: summer 1888 to winter 1888-89 (part III, chapters 7-8)
+
+| when | the book | over the mountain | Hark |
+|---|---|---|---|
+| summer 1888 | **the one party she goes to as a guest** (P): the grounds full, the lake full of boats at night, the host not seen until he is; **Panorama across the water, seen for the first time in the book**; Fairway asks him about her in her hearing: "a girl from over the mountain" (P, r147: Hark cannot tell him). The hottest summer anyone remembers | **one evening: the word about the flower comes over the line** (B3 ch 6) follows in the autumn | abroad: the hunt for the second assassin ends this year (r145) |
+
 | autumn 1888 | **Hannah founds the Poinsettias and leads them** (C, r151): a society of the girls, begun at the school on the water as a social thing and, underneath, the first of her networks; Hark names it for a flower and the water says he founded it; the word goes over the line (B3 ch 6: Sophie hears of "a society of girls, in her name" and never learns whose). The Machine the same year, the men's. **The train late, then on time again** (C: rumours start). A cousin's friend who came over and will not go back (P). A new word for the wall heard in Flat Rock and not repeated (P). The cousins quarrel over her; the boys of English Lane again (P) | **the first Board comes in on the water one morning in the autumn; two of the old names dead, called accidents; the leaves left on the landing at the bottom of Sophie's street** (B3 7:19-71) | comes home knowing the truth (r145) |
-| winter 1888-89 | the grounds busiest on nights with no party (P). The one room in his house she is never shown (P). She hears the train at night when it does not run (P) | **the year turns: 1889. Sophie twelve** (B3 7:59). The chapter stops at the door, before any wall goes down | |
-| spring 1889 | **the day Panorama comes to the Fairway grounds in daylight, the first time anyone remembers; she is not told what was said; after it the letters stop coming to the school and start coming to the house, and are about nothing** (P, r147: the accident set right) | **the first wall goes** (B3 ch 8) | sets the accident right (C): what he says to Fairway is never on any page |
-| summer 1889 | **the man sent over "for the dam works" comes to call: a Brun** (C/P). His second call. Word over the mountain that things are bad (C). **Fairway decides to go** (C); the last meeting written as the first was, with one verb changed (P) | the fragments begin: *lower walls compromised*; *archive seal failure* (canon § Possible final-transmission fragments; B3 ch 8) | |
-| early autumn 1889, day 0 | **the Tuxedo platform. The very last train out. She watches him leave** (C, r148) | | |
-| days 1 to N | **she writes the book**, an entry a day, dated, to nobody, for the room under the grounds (C, r147-148). The grounds dark; a reason for it each day. The Brun man again. The water saying nothing. She keeps his breakfast hour; writes of him in the present tense | **the last day: Alicia stays with the lamp lit; Aretha takes the child to the last door; Sophie through** (B3 ch 9; canon P-19). *Subject S-01 ready for passage. The girl is through. Do not open return access. If this reaches you, we failed.* **Fairway dies in the city** (C, r148); the day unknown to her | goes to Melancholia as it falls; comes out with Sophie; through the twin door to **1889 Nevermere** (r144) |
+| winter 1888-89 (short) | the city dead with one lit house: **the first Ball, in December** (the Poinsettias' first; canon has the Ball in December in 2002). **The day Panorama comes to the Fairway grounds in daylight, the first time anyone remembers; she is not told what was said; after it the letters come to the house and are about nothing** (P, r147: the accident set right). The grounds busiest on nights with no party (P). The one room in his house she is never shown (P). She hears the train at night when it does not run (P) | **the year turns: 1889. Sophie twelve** (B3 7:59). The chapter stops at the door, before any wall goes down | |
+
+### The last summer: 1889 into the autumn (part IV, chapter 9)
+
+| when | the book | over the mountain | Hark |
+|---|---|---|---|
+| spring 1889 | the water waking for the last time she will see it whole | **the first wall goes** (B3 ch 8) | sets the accident right (C): what he says to Fairway is never on any page |
+| summer 1889 | everyone on the docks as if nothing (C). **The man sent over "for the dam works" comes to call: a Brun** (C/P). His second call. Word over the mountain that things are bad (C). **Fairway decides to go** (C); the last meeting written as the first was, with one verb changed (P) | the fragments begin: *lower walls compromised*; *archive seal failure* (canon § Possible final-transmission fragments; B3 ch 8) | |
+| summer's end 1889, day 0 | **the Tuxedo platform. The very last train out. She watches him leave** (C, r148) | | |
+| days 1 to N, into the autumn | **she writes the book**, an entry a day, dated, to nobody, for the room under the grounds (C, r147-148). The grounds dark; a reason for it each day; the water going quiet for the year. The Brun man again. The water saying nothing. She keeps his breakfast hour; writes of him in the present tense | **the last day: Alicia stays with the lamp lit; Aretha takes the child to the last door; Sophie through** (B3 ch 9; canon P-19). *Subject S-01 ready for passage. The girl is through. Do not open return access. If this reaches you, we failed.* **Fairway dies in the city** (C, r148); the day unknown to her | goes to Melancholia as it falls; comes out with Sophie; through the twin door to **1889 Nevermere** (r144) |
 | day N, the last entry | **first frost on the grass at the platform. "The train is late. It has never been late."** End of the book (C, r148). The date of this entry is the day the city fell (CANON? the day) | the city falls | the ETA follows through the line; the war of 1889 begins in Nevermere (r144) |
 
 ## After the book (canon, for the reader who knows)
@@ -83,8 +92,6 @@ autumn 1888 into 1889, and Sophie comes out into frost 109 years on. The day is 
 ## Open (CANON? for Chazz)
 
 - The day of the month of the last entry (the day Melancholia fell).
-- The month of her arrival in 1886 (early autumn placed here so that the three years run autumn to autumn).
-- Whether the three years are three seasons of parties or one long season with two quiet years; the chapter map above
-  gives each year three chapters.
+- The month of her arrival in 1886 (early summer placed here, Chazz 2026-12-20: the book centres on the summers).
 - How her body kept its count from 1886 to 2002 (what she is); Mr. Brun's name and origin.
 - Everything marked P above.
