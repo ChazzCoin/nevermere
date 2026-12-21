@@ -21,7 +21,7 @@ It is a decent way to recruit. It spares the recruit the fiction that nothing is
 
 ---
 
-I was first, in 1461, and that has been told. The second was Bishop.
+I was first, in 1472, and that has been told. The second was Bishop.
 
 We went for him together, Andrew and I, to his own century, 2365, four hundred and sixty-four years before the machine existed. The company's grammar made that sentence ordinary. He was brilliant. I put it in plain words and leave it there, because nothing else in this account has any use if it is not believed: he was the best mind I have worked beside in five thousand years, and the nearest to me in kind. He took a language in a season. He read a room before he was through its door, and the people in it, and what each wanted from the others. In the first year he asked better questions than I did, and I heard them as curiosity. They were also an audit. He was learning what the company was made of and what it would bear, from the two people best placed to tell him that it would bear very little.
 
