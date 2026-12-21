@@ -33,7 +33,7 @@ Nevermere until her death, and is someone important to the 2002 story that nobod
 **Hannah is Mrs. Brun: Clay's guardian mother, killed by the ETA on May 9, 2002.** Chosen by Hark; his most secret
 operative, never written or spoken of in Books 1-4. Trained and learned in Melancholia, where she knew Sophie briefly,
 as a small girl at the school on the water, and knew nothing of her importance (ruling 150). Came over on the train in
-autumn 1886 at "sixteen". Loved Mr. Fairway, the keeper of the door, who was never told what she was; watched him take
+early summer 1886 at "sixteen" (r152). Loved Mr. Fairway, the keeper of the door, who was never told what she was; watched him take
 the last train back to Melancholia in autumn 1889; wrote her book in the days before the city fell, not knowing he was
 dead. **Mr. Brun is another guardian sent by Hark**; they marry and keep an extremely low profile for a century, and
 most of her low profile is sadness: the person she truly loved, kept to herself ever since she learned he died and her

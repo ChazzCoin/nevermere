@@ -13,7 +13,7 @@ it. Columns: what happens in the book (Flat Rock, Nevermere), what is happening 
 |---|---|---|---|
 | 1865 | Laurel Park formally developed on the Lay Estate land | | |
 | 1881-82 | | Sophie arrives, about six, by water at night, through a door (B3 ch 5). **Hannah is already there, training and learning** (r150); she knows the small girl at the school on the water briefly, and not what she is | |
-| 1886 | **Hannah arrives (autumn)** | the city whole; the train runs regularly | James Panorama on the Lay Estate |
+| 1886 | **Hannah arrives (early summer, r152)** | the city whole; the train runs regularly | James Panorama on the Lay Estate |
 | 1888 | the Poinsettias and the Machine founded (canon; Machine moved from 1895, r144) | the word about the flower comes over the line, one evening (B3 ch 6); in the autumn, the first Board comes in on the water; two of the old names dead in one autumn, called accidents; the leaves left on the landing (B3 7:19-71) | kills the second assassin; learns the Oust, not Andrew, betrayed him; comes home knowing (r145) |
 | 1889 | **the fall; the war of 1889; the one death (James Panorama)** | the year turns; Sophie twelve (B3 7:59); the first wall goes (B3 ch 8); the fragments sent; the last day (B3 ch 9) | goes to Melancholia as it falls; comes out with Sophie; through to 1889 Nevermere; forward with her at the end of the autumn (r144) |
 | 1998 | | | arrives in the modern era with Sophie, autumn, first frost (B3 11:53) |

@@ -129,6 +129,14 @@ them and is hidden in the mountains somewhere else."*
   than where Nevermere looks for it; the track into the Tuxedo woods is the visible end of it. Sophie may say, in Book 3,
   what the train was for, as she was told it in Melancholia. She never rode it, never saw its far end, and does not know
   the route; Clay's book never confirms it (rule 4 amended below).
+- **The larger twin (Chazz, 2026-12-20; canon, ruling 154).** *"Nevermere is really a larger more bustling place than
+  melancholia."* One plan, two sizes: Melancholia stayed at the plan, one lake inside its wall, the school on the
+  water, a town that kept still; Nevermere kept building. By the mid-1880s it had the three old suburbs full and
+  was staking out the four more it added as its population grew (`bible/world.md`: Tuxedo, Zirconia, Valley Hill,
+  Five Points, "late 1800s"), with a lake several times the size of its twin's and a summer life lived on the docks
+  and the water. Proposed reading: the same drawing, and only one city given the people and the money to go on
+  drawing it. In *The Fairway* Hannah arrives from the small quiet one into the large loud one and the book opens on
+  the difference, without naming her city. <!-- CANON? the reading; "three times the size" is her estimate on the page -->
 - **Hark in Melancholia.** He built it; he was not there in her years (ruling 80 stands for the page: no visit during
   1881-1889) until the last day: he came as it fell and came out with her (§ The 1889 event in Nevermere; Chazz,
   2026-12-20). What she knows of his building it she was told, by the women and later by him.
