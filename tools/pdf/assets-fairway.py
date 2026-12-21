@@ -17,7 +17,7 @@ PLATES={
  5:[(PL('chandlers-landing-band'),'The band at the chandler\'s. I had a parcel under my arm and a tune in my head.'),
     (PL('the-post-at-dusk'),'The post. He did not wait for me, and did not look back to see whether I was there.')],
  6:[(PL('red-bricks-path'),'The Bricks. Whatever is said on them is settled by the far end.')],
- 7:[(PL('dead-water-january'),'The dead water. The village boat broke it going out, with a sound like a plate.'),
+ 7:[(PL('dead-water-january'),'The dead water. The school boat broke it going out, with a sound like a plate.'),
     (PL('gallery-english-rock-december'),'The gallery in December. Two cups, on his account.')],
  8:[(PL('the-arch-at-night'),'The landing, a night with no party. Nobody goes through.')],
  9:[(R('covers','cover-the-fairway-v2b-the-recess.png'),'Two chairs and a lamp he did not light. The whole of what happened there is that.')],
