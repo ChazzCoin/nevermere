@@ -12,7 +12,8 @@ event, "Before the event"). Given by Chazz 2026-12-20; proposals marked.
   Never written or spoken of in Books 1-4: Hark's most secret operative.
 - **Birthday:** early June (ruling 156); she turns the water's sixteen a few days before the arrival.
 - **Age:** presents as sixteen at her arrival in early summer 1886; nineteen to the water by the fall in autumn 1889. She is
-  not sixteen. She dies by the sixteen-year-old's life. (`plot/the-fairway/timeline.md`.)
+  not sixteen. She dies by the sixteen-year-old's life. (`plot/the-fairway/timeline.md`.) Her true age is withheld on
+  the page: Book 4 10:7, "Her true age is mine to know, and the book withholds the number" (ruling 158). No file gives it.
 - **Faction(s):** Hark's, chosen by him; of Melancholia; the Brun line by the man sent to her.
 
 ## What Chazz gave
@@ -63,7 +64,7 @@ The radio on the kitchen sill turned so low the forecast is only a man's voice (
 the house she named the Reader's Path (p1/01:27); the east guest room made up in the fifth week and the card in her
 green, "your friend", not girlfriend (p1/12:35-57; B2 4:83); her desk against the inside wall of the office with the
 drawer she kept the Board's envelopes in (p2/19:31); the hall door the ETA came in by; dark hair, by Clay's claim that
-his is hers (p1/02:95). A woman who reads, keeps things low, keeps paper. All of it is Hannah at a hundred and thirty.
+his is hers (p1/02:95). A woman who reads, keeps things low, keeps paper. All of it is Hannah, at the age Book 4 withholds (10:7).
 
 ## Proposed (CANON? for Chazz)
 

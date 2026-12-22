@@ -329,7 +329,9 @@ slaughter, he convinces himself that with the alignment state he could
 ### The kidnap and the Barq (the Oust)
 
 When Hark realizes Bishop is going to attack the village, he gets there
-just in time. Bishop is loading the **two-year-old boy and girl** into
+to find the village already burned and Bishop already at the ruin, come
+ahead of him by the company's survey (Book 3 03:27-33; Book 4 04:49,
+"Bishop was already there."). Bishop is loading the **two-year-old boy and girl** into
 his time machine to take back as test subjects. Hark intercepts, takes
 both babies, travels off before Bishop can follow.
 
@@ -548,7 +550,8 @@ under before the Oust; Bishop's ETA breaks 3, 5 and 6 as policy. Rule 1 is why e
 
 ## Bishop's plan needs both (*Story of Potent Bishop*; canon 2026-12-20)
 
-Hark split the babies on purpose: the girl to Howl, the boy to two Royals, the Bruns, so that Bishop would hunt
+Hark split the babies on purpose: the girl to Howl, the boy to two travellers the water later knew as Royals, who carried him,
+and then to the Bruns, who kept him and were Royals "in the sense that matters they were: sworn" (Book 4 17:29), so that Bishop would hunt
 longer than if they were together. Both Hark and Bishop understood that a child of the two would be beyond either of
 them alone; Bishop's plan has always needed both, not one. For a thousand years Hark let Bishop find traces of him to
 keep the hunt on himself; the break came when an agent found the girl on the lake in the late 1990s, and Lamar was

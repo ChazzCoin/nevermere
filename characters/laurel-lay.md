@@ -19,7 +19,7 @@ mission. She found him in **Rome, 243 BC**.
 She believed she was rescuing both of them at Andrew's order. Hark
 believed Andrew had sent him to die. Both wrong about Andrew, in opposite
 directions. Neither learned the truth in her lifetime — Hark only put it
-together in 1989.
+together in 1888.
 
 Roamed the world with Hark from **244 BC to 1754 AD** — nearly two
 thousand years together. Settled with him at the **Lay Estate** in the
@@ -30,8 +30,9 @@ a mansion on the estate in 1758 — it still stands.
 
 Killed in **1807** by ETA assassins sent back from the future. They
 believed Hark was already dead. They were wrong. Hark abandoned the home
-shortly after and spent the next 182 years hunting them — killing the
-first in 1829 and the second in Russia in 1989.
+shortly after and spent the next 81 years hunting them — killing the
+first in 1829 and the second in Russia in 1888, at the end of a
+thirty-seven-year hunt begun from a coin in 1851.
 
 ## In the present
 

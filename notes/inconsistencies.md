@@ -1902,7 +1902,113 @@ old wording kept as a note.
 
 ---
 
+## Closed (resolved 2026-12-22)
+
+### Book 2 Draft 3 options (2026-12-22)
+
+**Resolved 2026-12-22 (R1 ruling 171, lead; canon-editor; CANON? for Chazz):** open were the questions of the Book 2
+audit (`rAI/galt-crews/continue-nevermere/files/R1-book-auditor-book2.md` § 7). Decided: Q3(a) Lamar's spoken list
+names eight and she kept the fourth (one clause at Book 2 10:85, "I said eight. The fourth I kept."); Book 1 p2/05
+stands, Clay heard eight; the Dec 9 entry below is corrected. Q4(a) Book 2 06:9 "one of the oldest houses in the Park"
+(ruling 169). Q5(a) ch 7 closes on 07:175. Q6(a) ch 8 closes on "and I was." Q7(a) `voice/lamar-voice.md` rule 6: a
+break is where the control fails, never manufactured. Q8(a) 19:123 dropped. Q9(a) 15:105 cut. Ch 20: 20:181 kept,
+20:179 to four sentences. Held: Q1 and Q2 (the ring), under Open.
+
+**Binds:** the Book 2 Draft 3 appliers; Book 1 p2/05 is not renumbered.
+
+### Book 3 Draft 3 options (2026-12-22)
+
+**Resolved 2026-12-22 (R1 ruling 172, lead; canon-editor; CANON? for Chazz):** open were the questions of the Book 3
+audit (`files/R1-book-auditor-book3.md` § 7). Decided: Q1(a) the Wait rhyme stays (03:33, 07:77, ch 17 once). Q2(a)
+Sophie's crossing stands as written (10:99, 10:117); Book 4 is Hark's side. Q3(b) 20:13 "the house his boys meet in
+across the water": the Walk is not a Machine name, and `bible/captive-mind.md` § Origin now says so. Q4(a) "the head of
+the cove" at 18:113, 18:121. Q5 21:39 "along the Bricks" (ruling 165). Q6(a) Sophie never knew Mrs. Brun was Hannah.
+Held: Q7 Laurel's wooden room, under Open.
+
+**Binds:** the Book 3 Draft 3 appliers; items 19 and 20 of the Book 4 list below are Book 4's side, no Book 3 change.
+
+### Book 4 Draft 2 options (2026-12-22)
+
+**Resolved 2026-12-22 (R1 ruling 173, lead; canon-editor; CANON? for Chazz):** open were the canon table and questions
+of the Book 4 audit (`files/R1-book-auditor-book4.md` § 3, § 7). Decided: rulings 161 and 168 applied in Book 4 (every
+"could not be told" narrowed to Hannah, what she was; 10:67 the night Fairway was told; 13:36-38 Hark from the last car
+sees Fairway stop at Hannah and put something in her hand, and does not hear what was said); the Captive Mind joined to
+Fairway's house at 19:45; Q5(a) Hillside Manor undated at 17:13 ("raised in the first years at the cove"), "nothing on
+the water is older than the two" stays; Q6(c) no year on the key (14:74, 21:61); the door under Flat Rock set in 1888
+(14:72 stands, 15:14 agrees); the telegram order follows Book 3 11:177-191; arithmetic (mother d. 1472, 02:18 five
+hundred and thirty-one, header 1470/1470/1472; 11:59 count cut; 11:21 four words; 09:5 restated; 19:59 count dropped;
+19:71 "the dock his father built"; 20:65 "in three sentences" dropped; five "set down" kin recast). Held: Q1, Q2, Q4,
+Q7, Q8, under Open.
+
+**Binds:** the Book 4 Draft 2 appliers. Canon files brought into line the same day (ruling 158 and the Book 4 page
+cited): `characters/laurel-lay.md` and `characters/hark.md` Russia 1888, not 1989 (B4 02:60, 11:17); the hunt for the
+second man 1851-1888 from the coin, 81 years from 1807 (B4 11:7-13); `characters/hannah.md` age withheld (B4 10:7);
+`bible/mythology.md` § The Oust, Bishop already at the ruin (B3 03:27-33, B4 04:49), § Bishop's plan, the Bruns sworn
+Royals (B4 17:29); `bible/22-travelers.md` Oasii found by Howl and Hark together (B4 03:56). Not touched, held:
+`bible/factions.md` 1895, `bible/objects.md` ring history. Log: `notes/books-2-4-canon-edits-2026-12-22.md`.
+
+---
+
 ## Open
+
+### The ring before May 8: drawer or neck (opened 2026-12-22, held by ruling 171 Q1)
+
+Book 2 06:67 has Mr. Brun wearing the ring on his neck for three years ("For three years I had seen it worn, on your
+father's neck ... I had seen your mother do its clasp"); `bible/objects.md` § The Ring has it in Hannah's dressing-table
+drawer for a century; Book 1 p1/04:43-44 "the drawer in her dressing table where it had lived my whole childhood", but
+p2/17:145 "Your mother took it off his neck at the table". Options: (a) drawer through Clay's childhood, Mr. Brun wore
+it the last three years (Book 2 stands; one line in objects.md); (b) 06:67 to "that last spring"; (c) drawer only, the
+neck only at the May 8 table, the worn years cut from 06:67 and 20:179. **HELD for Chazz.** `bible/objects.md` not touched.
+
+### Hark asked Lamar for the ring (opened 2026-12-22, held by ruling 171 Q2)
+
+Book 2 20:179 "asked me, in that room, in the dark, to bring the ring to him": a fact in no bible file. Options: (a)
+keep, and write it into `bible/objects.md`; (b) cut the asking, keep "the finding out would be done". **HELD for Chazz.**
+
+### Laurel's wooden room (opened 2026-12-22, held by ruling 172 Q7; Book 4 list item 10)
+
+Book 3 02:49 "All wood, the floor and the walls and the table, except for the sill"; Book 4 08:5 "Everything else was
+cut from oak"; `bible/world.md` § Visual register has stone houses, no wood walls. Options: (a) keep wood as the one
+wooden room (Book 4's oak-lined room inside a stone house); (b) panelled at Book 3 02:49; (c) stone with a wooden table.
+**HELD for Chazz.**
+
+### The last train and the day of the Fall (opened 2026-12-22, held by ruling 173 Q1)
+
+Book 4 13:32 "The last train ran at summer's end, and I rode it."; 13:44 weeks in a cellar after; the Fall treatment has
+Hannah on the platform on 20 Sept 1889, "the day the city fell" (`plot/book-4-eternal/treatment.md`:17-18). Options:
+(a) Hark crossed earlier by the door, and Fairway's train is the last, on the day of the Fall; (b) Hark and Fairway ride
+the same last train and the Fall is that night, the cellar weeks shrink to a day; (c) the Fairway date moves to late
+summer. **HELD for Chazz.**
+
+### The line after Fairway (opened 2026-12-22, held by ruling 173 Q2)
+
+Ruling 161: Fairway destroys the line to stop Bishop reaching the train. Book 4 14:24-26 (and `bible/melancholia.md`
+§ The 1889 event, "the ETA came through the hidden line") have the ETA reach Nevermere by the rails through a hidden
+cut under English Rock; 14:56 the Board closes "a line that had been dead since the last train". Options: (a) Fairway
+destroys the mountain tunnel after an ETA party is already through, the war of 1889 is that party cut off (14:54
+"Nobody who had come up it went back down" fits); (b) the ETA came another way and the cut is never used; (c) the
+destruction stops Bishop himself, and "He did not come to either city" (14:26) becomes the reason. **HELD for Chazz.**
+
+### Why 1895 (opened 2026-12-22, held by ruling 173 Q4; Book 4 list item 11)
+
+Book 1 p1/01:21 "a set of rules it has kept since 1895, and nobody will tell you why 1895"; `bible/factions.md` § The
+Machine 1895; Book 4 12:13 founds the Machine in 1888 (rulings 144, 158) and 19:47 "a hundred and seven years" = 1895.
+Options: (a) 1895 is the year the rules were written down, after the war and the Board's silence, one sentence in Book 4
+ch 14 after 14:60; (b) Book 4 stays silent and 19:47 becomes a hundred and fourteen years; (c) Book 4 moves to 1895 (not
+recommended: r144, r151). **HELD for Chazz.** `bible/factions.md` 1895 not touched.
+
+### Ilene Stork under rule 1 (opened 2026-12-22, held by ruling 173 Q7)
+
+Book 4 03:6 says no roster name "is the name its owner was born to"; the book prints Ilene Stork (12:33, 13:12,
+14:12-18), whom `bible/22-travelers.md` gives as the person behind DragonFly. Options: (a) Ilene Stork is her Nevermere
+name, said in a clause at 14:18; (b) she broke rule 1, as Bishop did; (c) the book calls her DragonFly only. **HELD for
+Chazz.**
+
+### Book 4 list items 1, 10, 15 (held by ruling 173 Q8, still open from ruling 158)
+
+The twin raised after 1807 (B4 07:53) vs the mirror cities built at the same time; Laurel's oak room (B4 08:5; see the
+wooden-room entry above); where Hannah was dosed (B4 10:31). Drafters wrote round them; the entries stand in the Book 4
+list below. **HELD for Chazz.**
 
 ### How the aunt knew May 9 within the hour (opened 2026-12-10)
 
@@ -2260,18 +2366,22 @@ drafting-brief.md`). None is resolved here; each names the page that chose. For 
   raised after Laurel's death from the journal, 1810s to 1865 (ruling 158; B4 ch 7, 9). Ch 7 has Nevermere built in
   her sight and Melancholia from the book, both walls closed in 1865.
 - **Russia 1989 vs 1888.** `characters/laurel-lay.md` and one `characters/hark.md` line keep 1989 and "182 years
-  hunting"; the lock (Chazz 2026-12-20) is 1888, before the Fall. B4 ch 6, 11 use 1888; the two files need the edit.
+  hunting"; the lock (Chazz 2026-12-20) is 1888, before the Fall. B4 ch 6, 11 use 1888; the two files need the edit. **Resolved 2026-12-22 (ruling 158; canon-editor):** both files now 1888 (B4 02:60 "the second in Russia in 1888"; 11:17).
 - **Laurel's origin.** `characters/laurel-lay.md`: saved by Andrew from a massacre about AD 3,000, sent back to find
   Hark. `bible/mythology.md` and `bible/22-travelers.md`: born 1264 Rome, found by Hark. B4 ch 3 and 6 say only
   "found in Rome in 1264", never "born".
-- **The check point: 400 BC vs 243 BC.** Reconciled as a place not a date (ruling 158); neither file changed.
+- **The check point: 400 BC vs 243 BC.** Reconciled as a place not a date (ruling 158); neither file changed. **Resolved 2026-12-22 (ruling 158; canon-editor):** reconciled in Book 4's text, 06:24, 06:28; no file change.
 - **Who found the ruin.** mythology § The aligned village (Hark finds it destroyed) vs § The Oust (Hark arrives just in
-  time) vs B3 ch 3 (Bishop already there holding the children). B4 ch 4 follows B3 ch 3.
+  time) vs B3 ch 3 (Bishop already there holding the children). B4 ch 4 follows B3 ch 3. **Resolved 2026-12-22 (canon-editor):** § The
+  Oust now has Bishop already at the ruin (B4 04:49 "Bishop was already there."; B3 03:27-33). § The aligned village
+  (Hark finds the village destroyed, the children in the rubble) agrees and is not touched.
 - **The dose before the village.** mythology has the children studied first and the state transferred into Hark; ch 1
   has Hark dosed in 1472 before he ever reaches 3,000 BC. B4 ch 4 states it once as a loop and leaves it.
 - **The Bruns as Royals.** mythology § Bishop's plan ("the boy to two Royals, the Bruns") vs Mr. Brun as Hark's man
   sent to Hannah about 1908 (hannah.md; B4 ch 17). B4 ch 5 gives the boy to "two travellers the water later knew as
-  Royals" without the surname.
+  Royals" without the surname. **Resolved 2026-12-22 (ruling 173; canon-editor):** B4 17:29 "The water calls the Bruns Royals as
+  well, and in the sense that matters they were: sworn." The carriers (05:19) and the keepers are two pairs of hands;
+  mythology § Bishop's plan now says so.
 - **Two Royals.** mythology § The Royals (a corrupted line descended from the girl sold the gene and sent Hark to
   3,000 BC) vs § The Oust (Bishop did). B4 ch 5 gives the corrupted account one paragraph as a rival record.
 - **Stripped travel vs later doors.** The Oust strips his travel; he later sets doors (1754, the island; Flat Rock
@@ -2283,30 +2393,37 @@ drafting-brief.md`). None is resolved here; each names the page that chose. For 
   the treatment say 1888 with the teens of 1889 as first members. B4 ch 12 uses 1888; factions.md needs the edit.
 - **Who founded the Board.** `bible/factions.md` ~312 (the Poinsettias founded the Board and the Machine) is not in B4.
 - **"Never a Board" in Melancholia** (ruling 80; B4 ch 7, 9) vs B3 ch 7's boards and the treatment's "first Board
-  coming in". B4 ch 12 reads it as a head set from outside on the headless table.
+  coming in". B4 ch 12 reads it as a head set from outside on the headless table. **Resolved 2026-12-22 (ruling 173; canon-editor):** reconciled as a head
+  brought in, B4 07:55, 09:27, 12:53-61; no file change.
 - **Notes of ages only** over the line after 1881 (B4 ch 9) vs Aretha's six words in 1888 (B4 ch 12): ch 9 needs a
   clause.
 - **Where Hannah was dosed.** The brief says at the school; ch 9 and `bible/melancholia.md` keep Hark out of
   Melancholia 1865-1889. B4 ch 10 has her cross by the paired door to the island for the needle and go back the same
   night.
 - **Hannah "at a hundred and thirty"** (`characters/hannah.md`) implies born about 1872, which does not fit the school
-  in 1881 and "not sixteen" in 1886. B4 withholds the number and the dose year.
+  in 1881 and "not sixteen" in 1886. B4 withholds the number and the dose year. **Resolved 2026-12-22 (ruling 158; canon-editor):** hannah.md now
+  says the age is withheld (B4 10:7 "Her true age is mine to know, and the book withholds the number").
 - **Who told Bishop.** B4 ch 5 plants "two people knew"; ch 11 answers with Hark's own log entry, copied by the second
-  assassin. If a human betrayer is wanted, ch 11 is the place.
+  assassin. If a human betrayer is wanted, ch 11 is the place. **Resolved 2026-12-22 (ruling 173; canon-editor):** B4 11:35 "The third was a sheet of
+  paper in my handwriting." Reopen only if Chazz wants a human betrayer.
 - **1829 to 1851.** `laurel-lay.md`'s 182-year hunt vs the treatment's 1851-1888 for the second man; the gap is
-  building (ch 9) and nothing else.
+  building (ch 9) and nothing else. **Resolved 2026-12-22 (ruling 158; canon-editor):** laurel-lay.md now 81 years, the second hunt
+  1851-1888 from the coin (B4 11:7 "The hunt for him took thirty-seven years"; 11:13 "In the spring of 1851").
 - **Sophie crossed "alone"** (B3 ch 10; P-21) vs Hark behind her at the door (ruling 144/158). B4 ch 13 puts him forty
   paces behind in the street and a count behind in the Flat Rock dark, never in her dark at Melancholia. B3 2.2 note.
 - **The second dark and the autumn between** (B4 ch 14) vs B3 10:99's single sentence: B3 2.2 note, as planned.
 - **Calvin's number.** B4 ch 3 calls Calvin the traveller born 978 BC; `characters/supporting.md` has him as Rodney
-  Taylor (#14). Same man; B4 ch 13 uses neither number.
+  Taylor (#14). Same man; B4 ch 13 uses neither number. **Resolved 2026-12-22 (ruling 173; canon-editor):** the log was stale; B4 13:14
+  "Calvin was born in 978 BC" agrees with `bible/22-travelers.md` (Rodney Taylor, 978 BC → Calvin) and
+  `characters/supporting.md`.
 - **Hannah on the line after 1889** (`characters/hannah.md`) vs Ilene Stork on the receiving end during the Fall (B4
   ch 13). Not contradictory; the handover is unwritten.
 - **Rule 1 and "Dale Plackers".** Ch 1 says all kept rule 1; Book 2 and the brief print Dale Plackers. B4 ch 3: Bishop
   put it on the record himself when he ran Lamar's training under his own name; Hark cannot say whether it is his
   birth name.
 - **Oasii's finder.** `bible/22-travelers.md` says TBD in the roster and "recruited by Hark and Howl" in the note. B4
-  ch 3 uses the note.
+  ch 3 uses the note. **Resolved 2026-12-22 (canon-editor):** the roster now reads Howl and Hark together (B4 03:56 "Howl and I
+  found Oasii together").
 
 ## Published titles vs in-world names (2026-12-21)
 
@@ -2332,3 +2449,9 @@ We've done one." on the dock). A stop between the Rock (four) and the Walk
 "Nine. One more. Then home." (p2/07:71), so Book 1's numerals were left as
 they are. Fix options for Chazz: name a fifth stop in both lists (CANON?), or
 count "Home" at the end as the ninth and renumber the markers in both books.
+
+**Corrected 2026-12-22 (R1 ruling 171 Q3(a), lead; canon-editor; CANON? for Chazz):** the entry above misread Book 2.
+Book 2 10:121-123 already withholds a stop: "Four. / Four is mine. I am keeping it. Hot water, and the Rock an hour
+later than I had meant." Four is hers, between Home and the Rock; Book 2 counts nine with Four withheld, matching Book
+1's numerals. Fix: one clause at Book 2 10:85, "I said eight. The fourth I kept." Book 1 p2/05 stands: Clay heard
+eight. No fifth stop is named and nothing is renumbered.

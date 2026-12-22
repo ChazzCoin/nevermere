@@ -84,7 +84,8 @@ them.
     *Found by:* (TBD)
 
 19. **Wazu Ozark** (328 AD) → **Oasii**
-    *Found by:* (TBD). Originally **"Spittin Jeffery"** — a quick-
+    *Found by:* Howl and Hark together (Book 4 03:56, "Howl and I found
+    Oasii together"). Originally **"Spittin Jeffery"** — a quick-
     shooting wild west rebel recruited by Hark and Howl to become a
     Godrick. Spent hundreds of years traveling with them. Doubles as
     an ETA agent in the present, Bishop's right hand. Reveal: he is

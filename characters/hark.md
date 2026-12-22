@@ -183,7 +183,7 @@ viewing.
 
 - **Andrew Copeland** — oldest friend, original recruiter. Co-
   coordinator across time. Hark spent millennia believing Andrew had
-  betrayed him; in 1989 he finally learned otherwise.
+  betrayed him; in 1888 he finally learned otherwise.
 - **Howl / Laurel Lay** — his wife. Roamed the world with him for
   ~2,000 years. Killed 1807 AD.
 - **Bishop** — once Hark's protégé and travel partner. The break is
