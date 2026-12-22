@@ -4,7 +4,7 @@
 
 ---
 
-Kennedy came at dusk, alone, in the Votolatos' small boat, the outboard that lives behind their launch, with one arm, and tied up at my dock with her teeth. Eleven stitches and the sleeve pinned, a boat her father did not know she had taken, up the Limerock past a Pinkerton at every Board dock on the day the Board had asked the lake to be home before dark.
+Kennedy came at dusk, alone, in the Votolatos' small boat, with one arm, and tied up at my dock with her teeth. Eleven stitches and the sleeve pinned, up the Limerock past a Pinkerton at every Board dock on the day the Board had asked the lake to be home before dark.
 
 "I need you to find something out," she said.
 
@@ -26,7 +26,7 @@ So we did it on the dock, in the cold, with the water going from pewter to black
 
 A square of card. Stiff, cream, with a printer's border. A clothier's ticket, the kind you get when you leave a coat to be altered, with the shop's name at the top in script and a number, and under the number a date and a time written in by hand. The shop was in Flat Rock Village. The date was the tenth. The time was a quarter past eleven at night.
 
-"Nobody leaves a coat at eleven at night," Kennedy said. "It was in his coat. I went through his pockets at six this morning while he was on the dock with the Pinkerton, and I'm not sorry, and I'm not going to be."
+"Nobody leaves a coat at eleven at night," Kennedy said. "It was in his coat. I went through his pockets at six this morning while he was on the dock with the Pinkerton, and I'm not sorry."
 
 I turned the card over. Nothing on the back. I put it to my nose once, because it is what I do, and it was cedar, the smell a good clothier's gives a coat, and under it, faint, the cold lake smell she had meant.
 
@@ -52,7 +52,7 @@ The hair came out. "On *him*."
 
 ---
 
-We sat under a willow on the far side of the canal from the Votolato dock with the running light on, because the Board had said *with lights*, Kennedy in the stern under my coat with her hood up, Page a hundred yards back in the Pinkers' launch, not asked, not refused. At a quarter to seven Mr. Votolato came down his own dock in a coat and got into his boat, past a Pinkerton who did not check anything, and turned up the Limerock. We followed him to Vestavia. He was inside two hours with Fisher and the others, in the room with the wall inlaid in the table, and at a quarter to nine he came out and went home, and his kitchen light came on.
+We sat under a willow on the far side of the canal from the Votolato dock with the running light on, because the Board had said *with lights*, Kennedy in the stern under my coat with her hood up, Page a hundred yards back in the Pinkers' launch, not asked, not refused. At a quarter to seven Mr. Votolato came down his own dock in a coat and got into his boat, past a Pinkerton who did not check anything, and turned up the Limerock. We followed him to Vestavia. He was inside two hours with Fisher and the others, in the room with the wall inlaid in the table, and at a quarter to nine he came out and went home.
 
 He had gone to the Board. On the night I followed him, Mr. Votolato went exactly where he had told his daughter he was going on the night he had not.
 
@@ -68,7 +68,7 @@ He had gone to the Board. On the night I followed him, Mr. Votolato went exactly
 
 "Probably."
 
-I put her off at her own dock under the Pinkerton's eye with my coat still on her, because I wanted something of mine on her when she went in that house, and she went up the dock with one arm and did not look back and the kitchen door opened before she reached it, and her father stood in the light of it, and looked past her at the Fon Brun on the water, and at me, and did not check anything, and shut the door.
+I put her off at her own dock under the Pinkerton's eye with my coat still on her, because I wanted something of mine on her when she went in that house, and she went up the dock with one arm and did not look back and the kitchen door opened before she reached it, and her father stood in the light of it, and looked past her at the Fon Brun on the water, and at me, and shut the door.
 
 ---
 
@@ -78,7 +78,7 @@ I will open the box tomorrow. I am writing that so that you can hold me to it.
 
 I went to the office and sat on my father's stool with the ROYAL box on the drafting table under the lamp, and left it shut. What I kept turning over was two men on this water nobody sees. *Mr. Panorama*, a card at the Board's table with a place and no chair, since before the Board was the Board. And a sheet in my father's hand about someone who did not exist on paper and had let himself be seen. I am not saying they are the same. At eleven o'clock on the twelfth I was done putting things with the same shape side by side. I was going to ask the one I could ask, the one with a cove with his name on it.
 
-I slept in my own bed with the letter and the ring on my chest, and nobody's hand on my wrist, and slept badly, and I am glad of that.
+I slept in my own bed with the letter and the ring on my chest, and nobody's hand on my wrist, and slept badly.
 
 Friday I am going to find Mr. Panorama.
 

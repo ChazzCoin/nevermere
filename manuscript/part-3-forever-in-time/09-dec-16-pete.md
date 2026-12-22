@@ -11,7 +11,7 @@ part, and I can write it at all for that reason and no other.
 
 We came up my own water a little after ten with no light on the boat. I knew it was my water by the smell before I saw the house, willow and cold mud and the woodsmoke off my own chimney: somebody was in my house keeping it warm against my not coming back.
 
-The Pinker brothers were on the bank with their coats open, and Page was at the end of the dock. When the boat touched the stone she looked down into it, at me, at what was beside me, and then at Pete at the tiller for a long time, and said, "Captain."
+The Pinker brothers were on the bank, and Page was at the end of the dock. When the boat touched the stone she looked down into it, at me, at what was beside me, and then at Pete at the tiller for a long time, and said, "Captain."
 
 ---
 
@@ -56,9 +56,9 @@ I had been in a white room all day and had not given her up, and I wanted her in
 
 Pete.
 
-He came in from the dock after a while without Rachel and sat down at my mother's table across from me in a coat I did not know, and Kennedy put coffee in front of him without asking, and he put both his hands around it and did not drink.
+He came in from the dock after a while without Rachel and sat down at my mother's table across from me in a coat I did not know, and Kennedy put coffee in front of him, and he put both hands around it and did not drink.
 
-He told it looking at the coffee, in pieces, with the smile left off the back of every one, and he stopped in places and did not start again until he had decided to, and I had never once seen Pete Mart decide whether to say a thing.
+He told it looking at the coffee, in pieces, with the smile left off the back of every one, and I had never once seen Pete Mart decide whether to say a thing.
 
 ---
 
@@ -88,7 +88,7 @@ Step."
 
 "No."
 
-Not *I can't*. Not *later*. *No.* Pete Mart said no to me across my mother's table, and he had never said it to me about anything, not a boat, not a girl, not a dare off the rock at fourteen.
+Not *I can't*. Not *later*. *No.* Pete Mart said no to me across my mother's table, and he had never said it to me about anything, not a dare off the rock at fourteen.
 
 "Then what."
 
@@ -108,11 +108,11 @@ Pete looked at me.
 
 ---
 
-I heard it as a job. On Friday the old man had told me *protect her at all costs*, and here was Pete with the same order from a different man and my own name on the front of it, a name on a guard roster. Of course it was on it. It was my house.
+I heard it as a job. On Friday the old man had told me *protect her at all costs*, and here was Pete with the same order from a different man and my own name on the front of it.
 
 And the woman.
 
-That afternoon, against a pole, the woman with the thumb had asked me about a boy Lamar had been looking for, and said *possibly Pete*. Twelve hours later Pete walked into my kitchen having been taken by a man in a white suit who taught him things and sent him back, and I sat across my mother's table from him and thought, in words, *so that's the boy*.
+That afternoon, against a pole, the woman with the thumb had asked me about a boy Lamar had been looking for, and said *possibly Pete*. Twelve hours later Pete walked into my kitchen having been taken by a man in a white suit and I sat across my mother's table from him and thought, in words, *so that's the boy*.
 
 Pete. Whatever Lamar had been looking for on this water besides the girl, it had been sitting on my bench every Sunday telling a legend, and the question was closed.
 
@@ -123,7 +123,7 @@ and did not notice.
 
 I did not ask him the other things: what Andrew Copeland looked like under the suit, whether he had said anything about my parents, whether he had seen Lamar.
 
-I have a guess why, and the guess is not flattering, and I am not writing it. It would have cost one breath. I did not spend it, and I went up to bed.
+I have a guess why, and I am not writing it. It would have cost one breath. I did not spend it, and I went up to bed.
 
 ---
 

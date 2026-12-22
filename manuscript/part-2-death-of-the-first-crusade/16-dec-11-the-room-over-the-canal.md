@@ -4,7 +4,7 @@
 
 ---
 
-The place at my dock where her boat had been was empty, as it had been in my socks, and there was a light in the kitchen.
+The place at my dock where her boat had been was empty, and there was a light in the kitchen.
 
 I thought *she came back*. My chest did what it had done in the
 Suite on Monday when she said *there*, and I was up the bank and
@@ -20,8 +20,7 @@ Rachel Snyder, at my mother's table, in her father's brown wool coat, with both 
 
 "Whitney made me a cup of coffee on Sunday. In my kitchen. When
 nobody was making anything." Her hands did not move on the cup.
-"That's what I've got, Clay. That's the whole thing I've got about
-Wednesday. She made me a coffee on Sunday and I didn't drink it
+"That's what I've got, Clay. She made me a coffee on Sunday and I didn't drink it
 either."
 
 I sat down across from her, in my father's chair, with my coat on.
@@ -30,7 +29,7 @@ I sat down across from her, in my father's chair, with my coat on.
 
 "Rachel —"
 
-"I know what you're going to do. Page knows. I've been sitting here four hours knowing you'd come up that dock and go looking for her." She looked at me. "You've got your coat on. You never took it off."
+"I know what you're going to do. Page knows. I know you'd come up that dock and go looking for her." She looked at me. "You've got your coat on. You never took it off."
 
 "I'm going to find her."
 
@@ -61,7 +60,7 @@ She got up. She came round the table and took my coat off me, one sleeve and the
 
 ---
 
-My room. Not the Suite. I did not go right at the fork. The door at the end of the short hall with her name on it was shut, and I went left, with Rachel's hand on my wrist, to the room over the canal where I grew up.
+My room. Not the Suite. The door at the end of the short hall with her name on it was shut, and I went left, with Rachel's hand on my wrist, to the room over the canal where I grew up.
 
 She sat me down on the bed and took my boots off, which nobody had done for me since I was small, and took her own off and her father's coat, and got in on the other side, on top of the blankets, in her clothes, and lay on her side facing me and took my wrist again.
 
@@ -99,7 +98,7 @@ mountain saying* murdered.
 
 I had her in a column, for the first time, with the other things, in the hand I use for everything else. I looked at it with my eyes shut and I hated it.
 
-I put the Pinker's sentence at the bottom of the row, where I keep the papers. Not believed. Not refused. Kept, in the back pocket of a bag, behind a chemistry book, with a grey rubber band around it, for a morning when I could hold a pencil steady.
+I put the Pinker's sentence at the bottom of the row, where I keep the papers. Not believed. Not refused. Kept, in the back pocket of a bag, behind a chemistry book, for a morning when I could hold a pencil steady.
 
 I did not finish the column.
 

@@ -12,7 +12,7 @@ Four hours, on a floor in Valley Hill, with a girl's hand in mine until one of u
 
 ---
 
-The Board buries on Sundays unless it has a reason, and then it buries when it likes. Three on a Friday, with the Walk on Saturday, so that the Park could stand on a cold hill in the morning and hang its lanterns by dark. Nobody said so. I did the arithmetic, my habit: *they wanted them down before the Walk*. Not out of cruelty. Out of what the Board has instead of cruelty: a calendar.
+Three on a Friday, with the Walk on Saturday, so that the Park could stand on a cold hill in the morning and hang its lanterns by dark. Nobody said so. I did the arithmetic, my habit: *they wanted them down before the Walk*. Not out of cruelty. Out of what the Board has instead of cruelty: a calendar.
 
 ---
 
@@ -24,13 +24,13 @@ Across the lake in the grey, a flotilla going to a funeral at a walking pace wit
 
 The slope.
 
-The Limerock past the school water, the last dock, the willows giving out, the grass going up inside the low wall. The same thousand people in the same dark coats on the same cold grass, five days later, so that I had the two burying days in my head at once and could not keep them apart.
+The same thousand people in the same dark coats on the same cold grass, five days later, so that I had the two burying days in my head at once and could not keep them apart.
 
 On Sunday there had been a fourth cut open at the end of the new row, with its cloth on, *for nobody yet*. On Friday it had a name, and there were two more beside it, cut Thursday by men I did not see, and a fourth beyond those, with its cloth on.
 
 ---
 
-Three boxes: Simone Westgrey, Monday night, on a shore, in my arms; Mr. Fisher; Willason Pinker, whom the Board put after its own man, and the Pinkers did not remark on it, standing in a line at the third cut with their faces doing weather. Mr. Bruce read, in his hat, which he took off to read and put back on after. Eve Laswell stood apart, where she had stood on Sunday, with her hands in her coat. Page was at the front of the Pinkers with her right hand in a sling now, a proper one, and Billy Pond one step behind her and not touching her.
+Three boxes: Simone Westgrey, Monday night, on a shore, in my arms; Mr. Fisher; Willason Pinker, whom the Board put after its own man, and the Pinkers did not remark on it, standing in a line at the third cut with their faces doing weather. Mr. Bruce read, in his hat. Eve Laswell stood apart. Page was at the front of the Pinkers with her right hand in a sling now, a proper one, and Billy Pond one step behind her and not touching her.
 
 ---
 
@@ -44,7 +44,7 @@ Across the trampled grass in front of a thousand people to the
 front of a box with a stranger in it and stood there. And Sophie
 came with me.
 
-Beside me. Not a step behind and a half step left, where she had stood for Lamar, where I could feel her and not see her. *Beside*. Her shoulder an inch off mine in the cold, where I could see her without turning, and she looked at nothing and I looked at nothing and we stood at the front of Simone Westgrey's grave like two people who had the right, and nobody on the slope said we did not have it.
+Beside me. Not a step behind and a half step left, where she had stood for Lamar, where I could feel her and not see her. *Beside*. Her shoulder an inch off mine in the cold, and we stood at the front of Simone Westgrey's grave like two people who had the right, and nobody on the slope said we did not have it.
 
 Then Pete came and stood on my other side. Then Rachel, with her
 arms crossed. Then Kennedy, with her hair out of her mouth and
@@ -72,7 +72,7 @@ reading the difference.
 
 The old man was at the wall.
 
-Not the wall. The ground's wall, the low one. Up at the top of the slope where the grass stops and the stone starts, an old man in grey, with his hands folded, standing like a man for whom the morning had been arranged, waiting for the rest of it. Nobody looked at him. This water is made of that sentence. A thousand people on a slope, and the one man every one of them had heard of all their lives and none of them had seen, standing in plain sight at the top of it, and not one head turned. Not because they did not see him. Because the Park has arranged, over a hundred years, not to.
+Not the wall. The ground's wall, the low one. Up at the top of the slope where the grass stops and the stone starts, an old man in grey, with his hands folded, standing like a man for whom the morning had been arranged. Nobody looked at him. This water is made of that sentence. The one man every one of them had heard of all their lives and none had seen stood in plain sight at the top of the slope, and not one head turned. Not because they did not see him. Because the Park has arranged, over a hundred years, not to.
 
 I looked. I had been in his door. I had the right.
 
@@ -98,7 +98,7 @@ He said it to the slope, not to me. Her own saying of it in the
 dark, *I'm new at this*, as a fact about herself that she expected
 to be held against her and was not going to apologize for. He had
 her voice in his mouth as he had had Pete's on the thirteenth,
-word for word, and I understood, coming up the last of the grass,
+word for word, and I understood,
 that he does that. That he has everyone's.
 
 "She said so," I said.
@@ -111,10 +111,9 @@ The second.
 
 His face first, because I had read it wrong on the thirteenth.
 
-In his door at the head of Panorama Cove I had read the stillness as knowing the shape of the morning before it came. On Friday, with a girl of his going into the clay a hundred feet below him, it was not the same thing. It was a man long used to standing at these, and no more than that.
+In his door at the head of Panorama Cove I had read the stillness as knowing the shape of the morning before it came. On Friday, with a girl of his going into the clay a hundred feet below him, it was not the same thing.
 Not one who did not mind. One who had learned how to stand, as
-you learn to stand in a boat, and had been standing so
-for so long that he had forgotten it was a thing he was doing, and
+you learn to stand in a boat, and had stood so long he had forgotten it was a thing he was doing, and
 on Friday I watched him remember.
 
 "I have buried a great many people, Mr. Brun," he said. "I have not
@@ -154,17 +153,14 @@ the gate where nobody was.
 "Good."
 
 Nothing after that. He went along the wall with his hands behind his back
-like a man walking a garden, and nobody on the slope watched him go,
-and I did, and at the gate he was not there.
+like a man walking a garden, and I watched him go, and at the gate he was not there.
 
 ---
 
 I went back down to her.
 
-She was where she had stood, with Rachel, with her hands in her
-coat and her face turned up the slope to where I had been and not
-to where I was, and when I got to her she looked at me, the short
-look again, the second in one morning, and said:
+She was where she had stood, with her hands in her coat and her face turned up the slope to where I had been and not
+to where I was, and when I got to her she looked at me, the short look again, and said:
 
 "What did he say."
 

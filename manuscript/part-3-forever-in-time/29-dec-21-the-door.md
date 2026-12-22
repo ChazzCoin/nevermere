@@ -32,8 +32,8 @@ block, rougher block, and then the mountain, with the tool marks in
 it that are not any tool I know. I counted them this time, and at
 the third I stopped and put the lantern to the marks, and she stopped
 beside me and did not ask, and I let the stone through my nose an
-inch off, and it smelled of nothing. The wall's smell, warm now, a quarter mile under Flat Rock. I looked at her, and she said, "Yes," and that was the whole of
-it. The air got warmer, as it had on the second.
+inch off, and it smelled of nothing. The wall's smell, warm now, I looked at her, and she said, "Yes," and that was the whole of
+it.
 
 ---
 
@@ -45,8 +45,7 @@ into the mountain in its pieces, and the room beyond, and the warmth
 coming out of the room onto my face like a stove across a kitchen.
 
 I stopped at the threshold, the eleventh's stop, a yard
-from the same warm dark. I had gone in on the fourteenth, with Rachel
-barefoot and Evan behind me, and come out.
+from the same warm dark. I had gone in on the fourteenth, and come out.
 
 She put her hand in mine. Where it goes.
 
@@ -87,8 +86,7 @@ I went up to it alone first.
 Not because I doubted her. Because I am who I am and I had to know,
 and because I had opened one door with my hands in my pockets and I
 wanted to see what this one did with a boy on his own. A yard off,
-hands in my coat, with her twenty feet back by the machine with her
-lantern.
+hands in my coat, her twenty feet back by the machine.
 
 Nothing. No sound. No seam. The ring on my chest, warm from the
 room, lay there and did not move. I took a hand out of my coat and
@@ -101,17 +99,14 @@ the fourteenth, and it was the temperature of a hand, and it was a wall.
 
 "Try."
 
-She stood where I had stood, alone, a small girl in a buttoned coat
-a yard off a door with a lantern in her hand, and nothing happened,
+She stood where I had stood, alone, and nothing happened,
 and she stood there a breath longer than she had to, and I
 understood she was giving me the nothing on purpose, so that I would
 have it in a column. I have it.
 
 Then I walked up and stood beside her. The
 preposition. Her shoulder
-an inch off mine, Friday's inch at the front of a grave, and
-neither of us touched the door, and we stood there with
-our hands at our sides.
+an inch off mine, Friday's inch at the front of a grave, and neither of us touched the door.
 
 ---
 
@@ -148,8 +143,7 @@ the other side, and it was lit.
 
 I am not going to give you the room. Not the promise; nobody told me
 anything in that room. I am not giving it to you because I stood in
-it for an hour and could not *see* it, any more than you can see the
-lake from the middle of it, and anything I gave you would be a list,
+it for an hour and could not *see* it, and anything I gave you would be a list,
 and it is the opposite of a list.
 
 Not treasure. The Machine has told itself for a hundred years that
@@ -229,8 +223,8 @@ We left it open. I do not know how you would close it. I do not
 think you are meant to.
 
 Back out past the sleeping animal with our lanterns, and up the
-quarter mile with the stone changing three times under our boots,
-and out through the hall and the door I had opened with a key, and
+quarter mile,
+and out through the hall and
 Flat Rock lit and empty and the Park across the water a mile of
 small lights going up to a column of them on a wall, and I stood on
 the slip and let the cold through my nose, iron under everything,

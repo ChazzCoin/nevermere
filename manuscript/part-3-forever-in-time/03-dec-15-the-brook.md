@@ -30,8 +30,7 @@ And the man in the chair.
 
 Fifty, or near it. A good coat, dark, the kind the Board wears, with
 the collar turned down neat as though he had dressed for the chair.
-Grey in his hair at the sides and none on top. A face that had been
-out of doors. His hands were tied to the arms of the chair with
+Grey in his hair at the sides and none on top. His hands were tied to the arms of the chair with
 dock line, all we had, and he sat with them open on the
 wood, palms up, showing a man you have nothing in them.
 
@@ -49,7 +48,7 @@ how.
 
 "Who hit him."
 
-The Pinker did not move. Kango looked at the floor. Kongo said, "It
+Kongo said, "It
 was before you —"
 
 "That stops," I said. "Now. Whoever he is, that stops."
@@ -65,7 +64,7 @@ way. I hear you were."
 
 I had him in that chair the better part of an hour, and most of it
 was a boy asking the same question four ways and a man declining it
-four ways with the same patience. Not the transcript. Six lines
+four ways with the same patience. Six lines
 have come back to me since, in the order they began to recur.
 
 ---
@@ -79,7 +78,7 @@ not my eyes, reading a chart.
 Somebody's said the letters to you, and not long ago. You've still
 got the shape of them in your mouth."
 
-I had. A man in a house had said three letters to me on Friday, and I had said them once since, on Saturday, at my own table, to people who were mine, and this man in a chair read them off my face like a date off a stone.
+I had. A man in a house had said three letters to me on Friday, and I had said them once since, on Saturday, at my own table, and this man in a chair read them off my face like a date off a stone.
 
 "Then we can skip the part where I spell it," he said.
 
@@ -116,7 +115,7 @@ The third.
 Not *the girl*. Not a name. *She*, one on the
 whole water, and we both knew which, and I stood there and did what
 I have been good at too long, nothing with my face, and he
-watched me do it, and nodded, slowly, as though I had answered.
+watched me do it, and nodded as though I had answered.
 
 "No," he said. "I didn't think so. Good."
 
@@ -152,14 +151,12 @@ the list, son. You say it at your fires. You've been saying it for a
 hundred years and calling it a legend. Who do you think wrote it
 down first?"
 
-I did not answer. He did not need me to.
+
 
 "You told your table they weren't shopping for you," he said.
 "That was true. They were never shopping. They were *reading*."
 
-I did not understand what the list was *for*. He did not say, and I
-asked, and he looked at me with
-something on his face that I did not have a word for, and said:
+I did not understand what the list was *for*. I asked, and he looked at me with something on his face I had no word for, and said:
 
 "That's above the chair I'm in."
 
@@ -167,8 +164,7 @@ something on his face that I did not have a word for, and said:
 
 The last.
 
-Near the end. I had stopped asking. I was standing at the wall with
-the twins and he was looking at the floor between his boots, and he
+Near the end. I had stopped asking. He was looking at the floor between his boots, and he
 said it to the floor, not to me, as the old woman at Mondamin
 had said a name to the water.
 
@@ -187,8 +183,7 @@ anyway."
 
 The line.
 
-It is the one. Not the list. Not *reading*. Not Bishop
-closer than I would like. I had an enemy tied to a chair with dock
+It is the one. Not the list. Not *reading*. I had an enemy tied to a chair with dock
 line who had just told me the woman I loved had been his for longer
 than she had been mine, and then he said he was sorry, and he said
 it like a man at a graveside, and I could not find the lie in it.
@@ -197,9 +192,7 @@ There was one place on the hill where I could not find the lie. Now
 there were two, and the second was in the mouth of the
 man who had sent her.
 
-I did not say anything to him. I stood at the wall and the twins
-looked at me and Evan looked at his watch and did not look at it,
-and I said, to the room, "Hold him. Nobody touches him. Somebody
+I said, to the room, "Hold him. Nobody touches him. Somebody
 feed him," and went out into the cold and stood with my back against
 the outside of the Brook with my eyes shut until my face was mine
 again.

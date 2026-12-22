@@ -38,14 +38,12 @@ Rachel walked, round the bench and round again with her arms
 crossed, and every time she came past the canal side she looked up
 the Limerock, at the water as at a road somebody has gone down. She has never once said *I told you*. Not on the Bricks, and not on the fifteenth, with the girl she had been right about in the ground.
 
-Matt had gone home from the slope and come back in shorts, and stood at the end of the dock with the cold coming off the water not touching him.
+Matt had gone home from the slope and come back in shorts, and stood at the end of the dock with the cold not touching him.
 
 Kennedy sat with the front of her hair in her mouth and did not
-chew it. Held it. Every so often her eyes went off to the left, past
-Page, up the Limerock toward where Panorama Cove is, where her
-father had gone after he put his hat back on, and came back.
+chew it. Held it. Every so often her eyes went off up the Limerock toward Panorama Cove, where her father had gone after he put his hat back on, and came back.
 
-She had come to me on Thursday with her father's lie.
+
 
 "He goes out Sundays," she said, to the fire, around the hair. "Four
 o'clock. He says it's the Board."
@@ -58,8 +56,7 @@ Matt did not look at her.
 She took the hair out of her mouth. "Huron's boy says he hasn't gone
 yet. He always goes at four."
 
-Rachel came past the canal side on her circuit and did not look at
-either of us.
+
 
 "It's an inboard," Kennedy said. "Rachel had the engine. She's heard
 it go up toward the Cove at four on Sundays since the fall, and she
@@ -149,7 +146,7 @@ their coats came open.
 Page did not move. She said, not loud, with her hand inside her
 coat, "Walk boat. One man. Stone."
 
-She knew it by the engine. Of course she did.
+She knew it by the engine.
 
 Evan Stone's boat came round the willows with its bow up and its
 wake slapping both banks of a canal that has not had a wake in it in

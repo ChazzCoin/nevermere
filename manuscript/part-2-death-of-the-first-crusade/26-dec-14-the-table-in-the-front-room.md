@@ -12,7 +12,7 @@ I had not slept. I sat in my father's chair until the window went grey and then 
 
 Sophie was already in the kitchen.
 
-It was the first time. She was at my mother's table in Rachel's coat with her hair back and the cord-marks on her wrists gone the color of a bruise, and she had the coffee on already, in my mother's pot, and two mugs out, and she did not look up when I came in. She pushed a mug across the table to the place where I sit, without looking, and I sat down in front of it.
+It was the first time. She was at my mother's table in Rachel's coat with her hair back and the cord-marks on her wrists gone the color of a bruise, and she had the coffee on already, in my mother's pot, and two mugs out. She pushed a mug across the table to the place where I sit, without looking, and I sat down in front of it.
 
 "You didn't sleep," she said.
 
@@ -22,7 +22,7 @@ It was the first time. She was at my mother's table in Rachel's coat with her ha
 
 *After.* I did not ask after what. I was learning.
 
-I put my face over the mug and let it through my nose, the chicory from the tin behind the flour, in my mother's pot, made by a girl I had carried across water the day before, and it smelled like coffee, the last ordinary thing in the house, and I breathed it unsure whether I would be allowed another. Rooms with her in them are quieter than empty rooms. I said it about a porch, and it was true of my mother's kitchen.
+I put my face over the mug and let it through my nose, the chicory from the tin behind the flour, the last ordinary thing in the house, and I breathed it unsure whether I would be allowed another. Rooms with her in them are quieter than empty rooms. I said it about a porch, and it was true of my mother's kitchen.
 
 Rachel came down at seven with Kennedy behind her, and the kitchen stopped being quiet, and I was glad. Kennedy said, "I have to go home," and I said no, because her father thought she was at Rachel's and Rachel's was a house with nobody in it. "Neko's not going to follow you home today because you're not going to be anywhere he has to follow you to." Kennedy's hair went into her mouth. She looked at Sophie, who had not looked up, and said, around the hair: "Fine."
 
@@ -48,11 +48,11 @@ I rang Evan. I said, "My house. Noon. The table. All of it. Tell Shin to bring t
 
 ---
 
-The Machine in my front room at noon on a Saturday, in the room where a girl had died at four o'clock the day before, with the blanket folded on the arm of the couch and the fire going and the Pinkers on the dock.
+The Machine in my front room at noon on a Saturday, in the room where a girl had died at four o'clock the day before, with the blanket folded on the arm of the couch.
 
 Five chairs, and the sixth was mine. The table had not got smaller. It had moved. Huron by the window where the old man's partner had stood the night before. Kango and Kongo, the twins from the Tech Room, in the same coat in two sizes, in the door to the hall because the Abyss has never once stood at a table. On the couch, under the folded blanket, Sophie Laswell, who had not been asked to leave the room and had not offered to. Rachel and Kennedy in the kitchen door.
 
-I did not do the agenda. I stood in front of the fire where the old man had sat and I said what I had decided to say on the bottom stair the night before with my hands open on my knees, in the ordinary voice.
+I did not do the agenda. I stood in front of the fire and said what I had decided to say on the bottom stair, in the ordinary voice.
 
 "Lamar Artare is dead. She died in this room yesterday afternoon. She told me first that she was one of the people who have been killing us since November and that she killed Arcadia Snyder, and then she died, and I don't know where they took her." Nobody moved. In the kitchen door Rachel's hand went to the frame and closed on it, and I kept my eyes off her until I had finished. "I'm telling you because you'd hear it by tonight anyway and I'd rather you heard it from the chair. I'm telling you the rest because I need you to do something with it."
 
@@ -68,7 +68,7 @@ I did not give them Sophie. I did not say *the girl*. She sat on the couch six f
 
 "It shut," Evan said.
 
-I had not asked. He gave it to me as the old man had given me the sheet: a thing he knew I would want before I knew to want it.
+I had not asked. He gave it to me before I knew to want it.
 
 "Twenty minutes after you went up on Wednesday. We were standing at it with the lantern, and it made the sound again, the one that comes back, and the pieces went together along the grey lines and it was a door again. The chalk's still on it. It's hand-warm and it's shut and it does not care." He looked at me. "It opened for you. It shut when you'd gone. I'm telling you what it did."
 
@@ -94,7 +94,7 @@ Graham Canova said it.
 
 I had not known. I had been in a two-foot room and a canal in Flat Rock and a front room with a dead girl in it.
 
-"The Midnight Ball," Graham said. "Tonight. The Club. The Board's hosting, the old families, all seven suburbs. Fisher announced it at the Mourning, after you'd gone. Midnight, in the clothes, with the Pinkertons at the doors. They're calling it closing ranks. Every family with a chair is to be in the room. Yours has a chair."
+"The Midnight Ball," Graham said. "Tonight. The Club. The Board's hosting, the old families. Fisher announced it at the Mourning, after you'd gone. Midnight, in the clothes. They're calling it closing ranks. Every family with a chair is to be in the room. Yours has a chair."
 
 *They'll hold the Ball Saturday. They'll make a point of holding the Ball, because the Ball is what the old families do when they're frightened. They put on the dresses.* A girl on a porch had not predicted a week. She had described a *habit*.
 

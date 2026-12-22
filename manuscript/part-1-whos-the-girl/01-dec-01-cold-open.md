@@ -10,27 +10,27 @@ Joel.
 
 The first link I can verify is not the night my parents were killed, and it is not the morning I found them. It is a Sunday a year ago this week, on a granite shelf above the Cup, with seven boys waiting to step off the lip of it and fog so thick it had gotten into my thinking.
 
-I was on the Step. I was supposed to give a speech. I gave it. The speech turned out, in places, to be more accurate than I meant it to be, and I have not stopped turning it over since. This is where it starts.
+I was on the Step to give a speech, and I gave it. The speech turned out, in places, to be more accurate than I meant it to be, and I have not stopped turning it over since. This is where it starts.
 
 ---
 
 You should know where you are, since so much of this happens on rock, and I will give you only what I had that night.
 
-At the north end of Laurel Park the mountain comes down to the water, and where the mountain meets the great wall there is a kettle of hot spring water the locals call the Cup, and over the Cup, sixty feet up, a granite shelf that has been called the Step since before the Civil War. <!-- CANON? the Step and the Cup are placed at the north end of Laurel Park where the wall meets the mountain (ledger: "wall near the Cup"; the route home runs south down the Limerock); Chazz to confirm --> On any other night you would see the town from up there. That night there was fog, and wet stone under my boots, and seven boys, and the sound of water I could not see. Nevermere has a habit of giving hard things soft names. *The Step* is a fourteen-year-old's word for *the cliff*.
+At the north end of Laurel Park the mountain comes down to the water, and where the mountain meets the great wall there is a kettle of hot spring water the locals call the Cup, and over the Cup, sixty feet up, a granite shelf that has been called the Step since before the Civil War. <!-- CANON? the Step and the Cup are placed at the north end of Laurel Park where the wall meets the mountain (ledger: "wall near the Cup"; the route home runs south down the Limerock); Chazz to confirm --> That night there was fog, and wet stone under my boots, and seven boys, and the sound of water I could not see. Nevermere has a habit of giving hard things soft names. *The Step* is a fourteen-year-old's word for *the cliff*.
 
-Every December the Machine takes its new freshmen up there in the dark and they jump. The Machine is the boys' secret society, run by boys, lake-wide, the one every boy in town wants into and only some get. It has a president, a table, and a set of rules it has kept since 1895, and nobody will tell you why 1895. I was the president. I had been since I was a sophomore, which any grown man in this town will tell you over bourbon should not have been allowed to happen.
+Every December the Machine takes its new freshmen up there in the dark and they jump. The Machine is the boys' secret society, run by boys, lake-wide, the one every boy in town wants into and only some get. It has a president, a table, and a set of rules it has kept since 1895, and nobody will tell you why 1895. I was the president. I had been since I was a sophomore,
 
-From above, in summer, the Cup looks like an eye: warm blue at the iris, dark and slow at the pupil, ringed in pine the color of an old uniform. In December the springs under the lake wake up and the Cup throws a fog so dense it will hold the shape of a bird passing through it for most of a second. I have stood on the Step and watched it do that. The bird was a heron. I still do not know what a heron was doing there in December.
+From above, in summer, the Cup looks like an eye: warm blue at the iris, dark and slow at the pupil, ringed in pine the color of an old uniform. In December the springs under the lake wake up and the Cup throws a fog so dense it will hold the shape of a bird passing through it for most of a second. I have stood on the Step and watched it do that. The bird was a heron.
 
 ---
 
-I had walked up alone, the long way, through the cut my mother called the Reader's Path because the trees grow close enough on either side that you can pretend you are inside a sentence. The Step is where you go to read, and to watch the city. Every president since 1895 walks it alone his first time on the Jump. Nobody wrote that down. You simply do. A priest does not write down where he stands during a homily.
+I had walked up alone, the long way, through the cut my mother called the Reader's Path because the trees grow close enough on either side that you can pretend you are inside a sentence. The Step is where you go to read, and to watch the city. Every president since 1895 walks it alone his first time on the Jump. Nobody wrote that down. You simply do.
 
-I wanted the walk. There are two reasons, and I will give you both, because the second one is the one I got wrong.
+I wanted the walk for two reasons, and the second is the one I got wrong.
 
 The first was arithmetic. I had a cigarette going before the second bend; I do not smoke for the taste, and the walk up was a column. A month before, a man had been killed on the water. The week after that, a second. The week after that, a third. The week after that, a fourth. I had been keeping the count, a count you are praying will break its own pattern, and I was still short the number for that week. I would have it before the night was out, at my own fire pit, from a boy in his sister's coat.
 
-What I should have read was not the count. It was the silence around it. The Board runs this town. It is the old families' men, drawn from all seven suburbs, sitting in a mansion next to the high school, and it has run Nevermere for as long as there has been a Nevermere, and it has never in my lifetime gone quiet about a death. One drowning and there is a statement, a name read out at the Club, a boat sent. Four dead in a month and nothing. No statement. No names. I noticed it. I did not draw the line through it. It is the first thing I am ashamed of in this notebook and it will not be the last.
+What I should have read was not the count. It was the silence around it. The Board runs this town. It is the old families' men, drawn from all seven suburbs, sitting in a mansion next to the high school, and it has never in my lifetime gone quiet about a death. One drowning and there is a statement, a name read out at the Club, a boat sent. Four dead in a month and nothing. No statement. No names. I noticed it. I did not draw the line through it. It is the first thing I am ashamed of in this notebook and it will not be the last.
 
 The second reason was Lamar.
 
@@ -42,9 +42,9 @@ She had been doing it more that week. Three or four times in seven days, each ti
 
 The Step was empty when I came over the lip of the cut. Then it was not.
 
-Billy Pond had gotten them there ahead of me, lined up six inches between their heels, eyes forward at nothing, because there was nothing yet to look at but fog. Snow had started. The light was the silver on pewter this place gives you in the first hour after dusk in December.
+Billy Pond had gotten them there ahead of me, lined up six inches between their heels, eyes forward at nothing. Snow had started. The light was the silver on pewter this place gives you in the first hour after dusk in December.
 
-I stood behind them a moment with snow on the fur of my collar, and I did what I always do on the Step. I let the air in through my nose, once, slowly. My mother taught me to check a thing before I named it, and this is the check. Steam off the Cup. Thermal water carries iron, and iron under cold air smells almost of blood. They chose this rock, whoever they were, and I doubt they chose it for the view or for the fall. They chose it for the smell, I would bet, and there is a reason, and the reason is older than the Step. I did not know that then. I only smelled it.
+I stood behind them a moment with snow on the fur of my collar, and I did what I always do on the Step. I let the air in through my nose, once, slowly. My mother taught me to check a thing before I named it, and this is the check. Steam off the Cup. Thermal water carries iron, and iron under cold air smells almost of blood. They chose this rock for the smell, I would bet, and the reason is older than the Step. I did not know that then. I only smelled it.
 
 I cleared my throat. They turned together, all seven, no light between the motions.
 
@@ -52,7 +52,7 @@ I cleared my throat. They turned together, all seven, no light between the motio
 
 ---
 
-I will not give you the whole speech. You did not open this notebook to be lectured by a teenage cleric. But five lines of it have kept coming back to me since, and I am giving them to you in the order they recur, because they sit closer to the chain than anything else I said that month.
+I will not give you the whole speech. You did not open this notebook to be lectured by a teenage cleric. But five lines of it have kept coming back to me since, in the order they recur.
 
 *Rule Number One, fellas. Never lie to yourself.*
 
@@ -78,7 +78,7 @@ The other six went without my saying anything else. I stood and listened to all 
 
 Then the Step was mine again. Snow falling. Lantern at my feet.
 
-I would like to tell you I felt clean. I cannot and have this notebook be honest with you in its first entry. What I felt on the empty rock, and it took me an hour of walking back down to give it a shape, was the form of a question. Not the question. The form of one, like the outline of a building you cannot see yet in fog.
+I would like to tell you I felt clean. I cannot and have this notebook be honest with you in its first entry. What I felt on the empty rock was the form of a question. Not the question. The form of one, like the outline of a building you cannot see yet in fog.
 
 ---
 
@@ -100,11 +100,11 @@ The fog stayed where it was.
 
 The Reader's Path comes down off the mountain in the dark in about forty minutes if you know it, and I know it. Pine, then wet stone, then the first cold breath of the lake coming up through the trees before you can see it. The path ends at four granite steps and an iron ring, and the dinghy was where I had left her, eight feet of grey wood that looks like something a man would not bother to steal, with snow on her seat. <!-- CANON? a landing with steps and ring at the foot of the Reader's Path, inside the wall --> I brushed the seat with my sleeve, set the lantern in the bow, and took her out onto the black.
 
-Inside the wall the water runs along the foot of the stone for a quarter mile before the first houses, and on that stretch the wall is the whole world. A hundred feet of grey block going up into fog on your left, dry even in snow, giving off nothing. No moss on it. No smell. I have put my nose to it and there is nothing there, which is not true of any other stone in this town. 
+Inside the wall the water runs along the foot of the stone for a quarter mile before the first houses, and on that stretch the wall is the whole world. A hundred feet of grey block going up into fog on your left, dry even in snow. No moss on it. No smell. I have put my nose to it and there is nothing there, which is not true of any other stone in this town. 
 
 Then the first lamp.
 
-Gas, on an iron post at the corner of a stone quay, a live flame behind glass with the snow coming down through its light. From there you can see the shape of the place for the first time: the lamps going away along the water in a long slow curve, as far as the fog allows, with the dark of the canals opening between them; ahead and low, one warm smear where the Village is; and over all of it, on the left, the wall, running round and out of sight. No roads. No cars. A boy here grows up in a boat; the first thing I learned to tie was a bowline.
+Gas, on an iron post at the corner of a stone quay, a live flame behind glass with the snow coming down through its light. From there you can see the shape of the place for the first time: the lamps going away along the water in a long slow curve, as far as the fog allows, with the dark of the canals opening between them; ahead and low, one warm smear where the Village is; and over all of it, on the left, the wall, running round and out of sight. No roads. No cars.
 
 The houses come at you one at a time, stone, granite and brownstone gone dark with a hundred winters, round towers with slate hats, deep porches arched like the undersides of bridges, every one of them facing the water, and under each one, at the waterline, a wide stone arch with a timber door.
 
@@ -112,10 +112,10 @@ A launch came up behind me there and went by. There is no sound. A long covered 
 
 Then the Village.
 
-The water opens on the left into a ring of light and I slowed the dinghy there without deciding to, as I have done all my life. A round cove under the wall, the whole rim of it one unbroken ring of stone shops with firelit windows, and through a high arch with a lamp burning on each pier the middle of the cove is lamps on lamps: stone docks joined by walkways, braziers going on the big square dock, a bell on a post, boats tied two deep, and beside every dock a warm glow coming up through the black water itself. The smell of the braziers came out to me, pine and something sweeter. Melancholia Village, the oldest corner of the Park. I did not go in. I never go in on a Sunday night. I sat at idle in the mouth of it for the length of a breath, took it in through my nose, slowly, and then I put the tiller over and ran on down the Limerock, the oldest water on the lake. <!-- CANON? Dec 1 passes the mouth of the Village cove on the run home: places the cove off the Limerock between the north end and the school water; Chazz to confirm -->
+The water opens on the left into a ring of light and I slowed the dinghy there without deciding to, as I have done all my life. A round cove under the wall, the whole rim of it one unbroken ring of stone shops with firelit windows, and through a high arch with a lamp burning on each pier the middle of the cove is lamps on lamps: stone docks joined by walkways, braziers going on the big square dock, a bell on a post, boats tied two deep, and beside every dock a warm glow coming up through the black water itself. Melancholia Village, the oldest corner of the Park. I did not go in. I never go in on a Sunday night. I sat at idle in the mouth of it for the length of a breath, took it in through my nose, slowly, and then I put the tiller over and ran on down the Limerock, the oldest water on the lake. <!-- CANON? Dec 1 passes the mouth of the Village cove on the run home: places the cove off the Limerock between the north end and the school water; Chazz to confirm -->
 
 The school water went by, the four grey stories of the high school dark on a Sunday, and next to it, darker, the Board's mansion with one window lit upstairs at the back. I did not slow for that either. Then a mile of houses and willows bare to the water, the cold itself smelling of iron and pine.
 
 Then the willows thinned on the right and the water turned into my family's water, and the house came up the bank.
 
-I will give you Hillside Manor whole another day, in daylight, when I left it for a reason. That night I had it as you have your own house coming home, a shape before it was a building: stone the color of a biscuit, the round tower on the corner with its slate cone white, the balcony outside my room and the one light I had left on behind it, and at the water our own arch and the timber door standing open with lamplight on the slip. And out on the dock at the end of our water, forty feet of granite with an iron basket at the end of it, the fire was already going, and there were boats tied along it that were not mine.
+I had Hillside Manor that night as you have your own house coming home, a shape before it was a building: stone the color of a biscuit, the round tower on the corner with its slate cone white, the balcony outside my room and the one light I had left on behind it, and at the water our own arch and the timber door standing open with lamplight on the slip. And out on the dock at the end of our water, forty feet of granite with an iron basket at the end of it, the fire was already going, and there were boats tied along it that were not mine.

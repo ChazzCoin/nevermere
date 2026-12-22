@@ -22,8 +22,7 @@ Pretending is the correct word. Three years — you learn a person's
 real sleep, a tide you learn by watching it. Her real sleep is heavier on
 the exhale; she goes somewhere on the exhale and does not come back
 until she needs the next breath. This was the other thing. Her
-shoulder was too still. A sleeping person is never that composed;
-only a waking one manages it. What she was doing was the sleep she
+shoulder was too still. What she was doing was the sleep she
 performs for me when she wants me to come to bed without being
 asked to — even, patient, a half-beat too regular. A metronome
 doing an impression of a river.
@@ -72,9 +71,6 @@ it. You don't get told which one is the last one. That's the whole
 cruelty of it. You spend the ordinary ones like they'll always be
 coming."
 
-The room did what rooms do when you have finally said a true
-thing in them. It got very still and very large.
-
 "And if I put it on," I said, "then it's the last thing. Then it's
 over and I wore it and that's the end of them handing me anything.
 But if I leave it on the mirror, then it's still — it's still the
@@ -86,6 +82,9 @@ of theirs on loan. And I can't. I can't sign that."
 I have never said that to another living person. I said it to her
 in the dark, and I have said it to you, and that is the entire
 list.
+
+The room did what rooms do when you have finally said a true
+thing in them. It got very still and very large.
 
 ---
 
@@ -112,8 +111,7 @@ Then she got up. She crossed to the window and closed the blinds against the sun
 
 I thought
 nothing of it that night; a hand goes where a hand goes. I have
-thought about it since, more than I have told anyone, and I have
-not gotten anywhere with it.
+thought about it since, more than I have told anyone.
 
 ---
 

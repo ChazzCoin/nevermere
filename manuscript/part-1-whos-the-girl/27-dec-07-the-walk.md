@@ -31,7 +31,7 @@ the floor to the top table.
 
 Nobody beside her.
 
-The room did not do for her what it had done for Rachel. It did not know to. I did not know what stood behind Lamar. I had never asked. I had a girl in my bed for three years whose family was a name on a boat and a suite in my house, and I had never once asked her who would walk beside her at the Ball, and she walked the floor alone with her chin exactly where Rachel's had been, and the old women looked at her, and Lamar turned, and walked back, and did not look at me as she passed. It is on me. They are all on me tonight.
+The room did not do for her what it had done for Rachel. It did not know to. I did not know what stood behind Lamar. I had a girl in my bed for three years whose family was a name on a boat and a suite in my house, and I had never once asked who would walk beside her at the Ball, and she walked the floor alone with her chin exactly where Rachel's had been, and the old women looked at her, and Lamar turned, and walked back, and did not look at me as she passed. It is on me. They are all on me tonight.
 
 ---
 

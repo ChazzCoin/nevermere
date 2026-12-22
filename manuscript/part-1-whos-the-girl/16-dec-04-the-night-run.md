@@ -15,7 +15,7 @@ I went up for the Fon Brun's key and the blankets and warmed the big boat for se
 The pickups: the Sunday list run backward.
 
 South Cove. Pete and Rachel, on her dock with a bag of something
-that clinked. Pete tied us off himself. Rachel came aboard and went
+that clinked. Rachel came aboard and went
 straight to the bow and stood there with her arms crossed and
 stayed there for most of the night.
 
@@ -39,7 +39,7 @@ Then Fake, who had said *the Wittle dock, nine-thirty* and was found by Pete wit
 
 Seven. And me. Eight on a boat built for ten.
 
-Nobody said her name at the pickups. Every one of them came over the rail and looked at the cabin door and saw it was dark and looked at me and did not say it. Seven people who had never once in three years come onto that boat on a Wednesday without her in the cabin doorway with a blanket, and who each separately decided not to ask. They must have been asking each other on the docks, before I came, and agreed on something.
+Nobody said her name at the pickups. Every one of them came over the rail and looked at the cabin door and saw it was dark and looked at me and did not say it. Seven people who had never once in three years come onto that boat on a Wednesday without her in the cabin doorway with a blanket, and who each separately decided not to ask.
 
 ---
 
@@ -49,13 +49,13 @@ The Fon Brun can take water into her lower hull and sit down in it, so that from
 
 So we sat her down, out past the mouth of the Limerock where the Park's water opens into the lake, and I killed everything but the little running light that the law here does not require and that my father did, and we drifted.
 
-Nobody on the water. I have run that lake at night a hundred times and there is *always* somebody. Wednesday there was nothing, black glass to the mountains, and eight kids sat down in our own hull under one small light, and the whole of Nevermere dark around us with its chairs stacked.
+Nobody on the water. I have run that lake at night a hundred times and there is *always* somebody. Wednesday there was nothing, and eight kids sat down in our own hull under one small light, and the whole of Nevermere dark around us with its chairs stacked.
 
 Pete opened the bag that clinked. Rachel came back from the bow for one drink and went forward again. Kennedy looked at her watch every ten minutes and chewed her hair between looks. Matt lay on the cabin roof in his shorts looking at the stars as though the cold were a rumor. Ron sat with his back to the cabin and his earphones in and Whitney beside him, and Whitney got the guitar out.
 
 ---
 
-She did not sing *out*. There was a curfew and sound goes a mile on a lake at night. She sang under her breath, with the guitar barely touched, something old that she knew all the words to. It was slow. It had water in it.
+She did not sing *out*; sound goes a mile on a lake at night. She sang under her breath, with the guitar barely touched, something old that she knew all the words to. It was slow. It had water in it.
 
 Ron did not look at her. Ron looked at the lake with his dead earphones in and his head turned a quarter toward her, his whole face doing what my father's did in the cellar, looking at a lintel he had decided was original.
 
@@ -93,7 +93,7 @@ I had his name on a list in my head from Monday morning, first on the list, and 
 
 Rachel asked.
 
-Of course it was Rachel. Rachel is the one who asks.
+Rachel is the one who asks.
 
 She came back from the bow a second time, around eleven, and did not take a drink, and stood in front of me where I was sitting on the engine box with the bag between my boots, and said, not low, with the whole boat hearing:
 
@@ -105,7 +105,7 @@ She came back from the bow a second time, around eleven, and did not take a drin
 
 "That's what she said."
 
-Rachel looked at me. Whitney looks a second too long because she is giving you room, and Rachel looks a second too long because she is *taking* it. I had a folder between my boots with the name she was asking about on the tab, and she did not know that. I did not tell her.
+Rachel looked at me. Whitney looks a second too long because she is giving you room, and Rachel looks a second too long because she is *taking* it. I had a folder between my boots with the name she was asking about on the tab. I did not tell her.
 
 "Okay," Rachel said.
 
@@ -128,8 +128,7 @@ I brought her up out of the water and ran home through the Limerock with the wil
 The house was dark.
 
 Not the dark I had left it in. The same dark. No light had been
-turned on and turned off. The mug was on the drainboard. The chart
-was on its nail. The kitchen was the kitchen I had stood in at a
+turned on and turned off. The kitchen was the kitchen I had stood in at a
 quarter past nine, exactly, and it was half past one, and all
 that had changed in it was me.
 

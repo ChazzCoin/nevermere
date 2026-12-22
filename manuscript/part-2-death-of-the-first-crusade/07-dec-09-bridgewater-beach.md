@@ -4,17 +4,17 @@
 
 ---
 
-*Six. Plantation Walk, the Cobble Way, the Ozark Gardens.* The Gardens in December are bones: box hedge cut square, beds turned, the fountains off, and a long glasshouse with the panes gone white with breath. She walked me through all of it at the pace of a woman reading, and stopped at the glasshouse door and put her hand flat on the glass. *Seven. Five Points, the stick boat, the village.* A man poled us around the whole town by water for an hour while she looked at every door, and we had a late lunch on a deck over the main cut, fish, bread she tore. She did not say anything at lunch that I can use. She was happy, and I was, and the sun was on the cut.
+*Six. Plantation Walk, the Cobble Way, the Ozark Gardens.* The Gardens in December are bones: box hedge cut square, the fountains off, and a long glasshouse with the panes gone white with breath. She stopped at the glasshouse door and put her hand flat on the glass. *Seven. Five Points, the stick boat, the village.* A man poled us around the whole town by water for an hour while she looked at every door, and we had a late lunch on a deck over the main cut, fish, bread she tore. She did not say anything at lunch that I can use.
 
 ---
 
 *Eight. Bridgewater Beach.*
 
-Bridgewater is not ours. A boy from Bridgewater had said a true sentence to me across the oak that I could not answer, *mine have been across the water watching you for a hundred years*, and I had it in my chest the whole way over. Bridgewater has a beach, which none of the seven has, because the seven are stone to the waterline and Bridgewater, alone on this lake, is sand: pale sand and dune grass gone the color of rope and a wooden walk down over the dunes to the water, and nothing else. Bridgewater is the edge nobody built.
+Bridgewater is not ours. A boy from Bridgewater had said a true sentence to me across the oak that I could not answer, *mine have been across the water watching you for a hundred years*, and I had it in my chest the whole way over. Bridgewater has a beach, which none of the seven has, because the seven are stone to the waterline and Bridgewater, alone on this lake, is sand: pale sand and dune grass gone the color of rope and a wooden walk down over the dunes to the water. Bridgewater is the edge nobody built.
 
-It is why she brought me there for the sun. You cannot watch the sun set from the Park; the mountains are behind you. From Bridgewater you watch the sun go down *onto the Park*. You sit across four miles of water from your own life and watch the day go out of it, window by window, and the wall go from grey to gold to grey again, and then the first lamps come on in Five Points and on the docks along the Park shore, and you are not in it. She knew that. She had known it for a week.
+It is why she brought me there for the sun. You cannot watch the sun set from the Park; the mountains are behind you. From Bridgewater you watch the sun go down *onto the Park*. You sit across four miles of water from your own life and watch the day go out of it, window by window, and the wall go from grey to gold to grey again, and then the first lamps come on in Five Points and on the docks along the Park shore, and you are not in it. She knew that.
 
-We tied at the Bridgewater dock a little after four and walked down over the dunes with the wind coming off the water cold enough to make her put her hood up, and sat on the sand with my coat under us and Mar against my chest, where she sits.
+We tied at the Bridgewater dock a little after four and walked down over the dunes, and sat on the sand with my coat under us and Mar against my chest, where she sits.
 
 The lake took the light. Not reflected it: *took* it. The sun went down behind us and the four miles of water between the sand and the wall went the color of the sky, and then the sky let go of the color and the water did not. She was lit along one edge by the water and not the sky, from below, and she watched the water, and I watched her watch it.
 
@@ -44,7 +44,7 @@ Rachel had said, on the Bricks, *you are going to go home tonight and she is goi
 
 I looked.
 
-I want that on the record. I looked at Lamar Artare for twelve hours on Monday the ninth of December, from a dock before light to a beach after dark. I looked at her as hard as I have ever looked at a wall or a dam or a door, and I am good at looking, everybody agrees it is what I am good at.
+I want that on the record. I looked at Lamar Artare for twelve hours on Monday the ninth of December, from a dock before light to a beach after dark. I looked at her as hard as I have ever looked at a wall or a dam or a door, and it is what I am good at.
 
 And what I saw was a girl having the best day of her life.
 

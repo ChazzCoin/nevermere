@@ -8,8 +8,7 @@
 
 Joel.
 
-Ron first, in one paragraph. The Board buries on Sundays. It buried on
-Sunday. The fourth cut at the end of the row had its cloth off at ten
+Ron first, in one paragraph. The fourth cut at the end of the row had its cloth off at ten
 in the morning and Ron Zanaty went into it with the nine of us at the
 front of it and the Park behind us, and Mr. Bruce read the one name,
 and Fake sat in his chair at the edge of the grass with the arm that
@@ -42,13 +41,13 @@ The count. The last one.
 Nine. The whole roster, because Simone would have counted it and
 because the first Sunday was seven.
 
-Pete at the fire, on the bench, with the stick. Rachel walking the perimeter with her arms crossed and not once looking up the Limerock. Matt at the end of the dock in shorts with the cold coming off the water onto his bare legs and not touching him. Kennedy beside him, on the boards with her boots over the water and the front of her hair in her mouth, and Matt a foot off her and not a yard, the first time since the seventeenth, and nobody arranged it.
+Pete at the fire, on the bench, with the stick. Rachel walking the perimeter with her arms crossed and not once looking up the Limerock. Matt at the end of the dock in shorts, the cold not touching him. Kennedy beside him, on the boards with her boots over the water and the front of her hair in her mouth, and Matt a foot off her and not a yard, the first time since the seventeenth, and nobody arranged it.
 
-Page on the bench, across the fire from Pete, with her sling, and Billy Pond beside her, and no brothers on the bank, because nobody was on the bank. There was nobody to keep.
+Page on the bench, across the fire from Pete, with her sling, and Billy Pond beside her, and no brothers on the bank. There was nobody to keep.
 
 Fake in his chair at the basket with a towel from my boathouse over
 his knees.
- 
+
 
 Sophie on the bench beside me, at the fire, with the rest, where she
 had sat once before, on the fifteenth.
@@ -126,11 +125,8 @@ Once more, and not again.
 The clubs.
 
 Pete went into the boathouse and came back with the bucket, the
-green one from the Fairway, with its sixty-odd scuffed balls hit by
-other people first, and across the top of it, a spoon on a
-bowl, his father's seven-iron with the wooden shaft and the grip gone
-black with hands. He warmed his hands over the fire, everyone's first act
-at it. He looked round the ring of us, a man looking round a
+green one from the Fairway, his father's seven-iron laid across the top of it, the wooden shaft and the grip gone
+black with hands. He looked round the ring of us, a man looking round a
 room he has decided is his.
 
 "Rule is," he said, to Fake, who had heard it a hundred times, and to Page, who had not, "nobody leaves this dock till somebody's hit the school. We've never left. We're still here. Who's up."
@@ -216,7 +212,7 @@ the lake.
 One more thing, because I promised you on the eighth to record where
 things were. The box with the Votolatos' name on it, the one I said
 on the twelfth I would open tomorrow: I never did. It is where it was,
-and I never put a hand on it. I have had eleven months of tomorrows
+ I have had eleven months of tomorrows
 and I have not opened it, and I am not going to tell you why, because
 I do not know.
 

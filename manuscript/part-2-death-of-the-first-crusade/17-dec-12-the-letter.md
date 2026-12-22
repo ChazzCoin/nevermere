@@ -29,8 +29,7 @@ It was the third time that month she had walked and the first time
 I saw her go anywhere. The landing at the top of my stairs, grey, six in the
 morning, and Rachel Snyder standing in the middle of it in her
 clothes and her socks, perfectly still, with her arms at her sides
-and not crossed, the first thing I had ever seen her do with
-her arms, and her face turned right. Down the short hall. Toward the
+ and not crossed, and her face turned right. Down the short hall. Toward the
 one door with the painted sign on it.
 
 Her eyes were open.
@@ -47,10 +46,7 @@ on the door of the Artare Suite and pushed it, and it went, and she
 went in.
 
 I have asked her since whether she remembers any of it. She does
-not. On the Sunday, on her own dock at four in the morning with her
-shoes in her hand, she had been looking for Pete's boat, and Dev had
-found her. This time there was nobody to tell me. I was the one
-awake.
+not. This time there was nobody to tell me. I was the one awake.
 
 She was going to the wardrobe.
 
@@ -210,8 +206,7 @@ I put the day at the top of the column. *Saturday. Wrote this.*
 I looked at the column with the Saturday at the top of it
 for the first time, and I understood that I had spent the best day
 of my life being driven round a lake by a girl, and she had already
-written me this, and what I felt was not what you would think. Not lied to. I felt *held*. As I had on Rabbit Island with the
-light climbing her. She had known on Saturday night that she was
+written me this, and what I felt was not what you would think. Not lied to. I felt *held*. She had known on Saturday night that she was
 leaving, and she had given me Monday anyway, all of it, nine places,
 and I sat there and was grateful to her for it, with Rachel Snyder
 standing behind me whose brother had died the night this was written.
@@ -246,7 +241,7 @@ folded my fingers over the ring.
 
 I put the letter in my shirt, against the ring.
 
-It is where it has been every day since. The picture: a boy
+It is where it has been every day since: a boy
 at a writing table in a room with a girl's name on the door, with a
 ring on his chest from his dead parents and a letter on top of it
 from the girl who watched him put the ring on, and both of them warm.

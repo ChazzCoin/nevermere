@@ -8,11 +8,11 @@
 
 I slept on the launch, and it did not help.
 
-I had never once been inside the hospital. My parents did not go there. I had passed it a hundred times in a boat, a grey thing on the shore that handles what you would rather not: a long low building with its feet in the lake, a corridor the length of our dock three times over lit the color of skimmed milk, and a smell, something sharp that was supposed to cover something and did not quite, and under it, faint, iron. I noticed it and I turned my face from it, and those are two different things.
+I had never once been inside the hospital. I had passed it a hundred times in a boat, a grey thing on the shore that handles what you would rather not: a long low building with its feet in the lake, a corridor the length of our dock three times over lit the color of skimmed milk, and a smell, something sharp that was supposed to cover something and did not quite, and under it, faint, iron. I noticed it and turned my face from it.
 
 They took Fake through a door we could not follow him through. They took Kennedy through a different door, and Rachel went with her because Rachel does not ask whether she is allowed.
 
-That left five of us in the corridor. Lamar. Matt, in his shorts, who had come in the launch because nobody could make him stay on his own dock. Whitney. Ron. Me, with Fake's blood dried brown to the wrist and nobody yet having told me where to wash it.
+That left five of us in the corridor. Lamar. Matt, in his shorts, who had come in the launch because nobody could make him stay. Whitney. Ron. Me, with Fake's blood dried brown to the wrist and nobody yet having told me where to wash it.
 
 Lamar told me where to wash it.
 
@@ -24,7 +24,7 @@ I counted. I sat with my hands in warm water and counted the things she had done
 
 A woman in white came out of Fake's door at twenty past six and asked for his family.
 
-Nobody answered. Fake's family was a father at the Board's table and a name none of us had ever once said in front of him, and the woman looked at five teenagers' worth of silence and said, "Then who is with him," and I said, "I am," because that is what the chair at the end of the table is for.
+Nobody answered. Fake's family was a father at the Board's table and a name none of us had ever once said in front of him, and the woman looked at us and said, "Then who is with him," and I said, "I am," because that is what the chair at the end of the table is for.
 
 She told me, short. Through, high on the right side, in and out. A lung. A great deal of blood. They had him. He was going to live.
 
@@ -36,11 +36,11 @@ Kennedy came out at a quarter to seven on her own feet with her arm in a sling a
 
 "Through and through," Rachel said, before anyone could ask. "The outside of the arm. Eleven stitches. She's going home."
 
-Her parents were coming through the doors. Kennedy Votolato had said on my dock, every Sunday I had known her, that she had to be home before her parents noticed she was gone, and her parents came through the hospital doors with their coats open and their faces undone. Her father stopped a yard short and looked at the sling, and then at me, and nodded. He did not ask what had happened. He put his hand on his daughter's good shoulder and said, "We're going home," and she went, with her hair nowhere near her mouth, for once in her life with her parents knowing exactly where she had been.
+Her parents were coming through the doors. Kennedy Votolato had said on my dock, every Sunday I had known her, that she had to be home before her parents noticed she was gone, and her parents came through the hospital doors with their coats open and their faces undone. Her father stopped a yard short and looked at the sling, and then at me, and nodded. He put his hand on his daughter's good shoulder and said, "We're going home," and she went, with her hair nowhere near her mouth, for once in her life with her parents knowing exactly where she had been.
 
 ---
 
-Mr. Wittle came at seven, by the Board's launch. Five days before I had sat across from him at a table with a wall inlaid in it. He came down the corridor still and exact, a tall man in a dark coat who had never lost a key, and went past the five of us as though we were the furniture, and through Fake's door. He was in there twenty minutes. When he came out he stopped in front of me. Not the others. Me.
+Mr. Wittle came at seven, by the Board's launch. Five days before I had sat across from him at a table with a wall inlaid in it. He came down the corridor still and exact, a tall man in a dark coat who had never lost a key, and went past the five of us as though we were the furniture, and through Fake's door. He was in there twenty minutes. He stopped in front of me. Not the others. Me.
 
 "Mr. Brun."
 
@@ -68,7 +68,7 @@ It is the last day I can say that about.
 
 ---
 
-Rachel came and stood in front of the bench at ten. She had walked that corridor for three hours, end to end, arms crossed, in her father's coat, looking at us every time she came past, all of us, counting, and she stopped in front of the bench and said:
+Rachel came and stood in front of the bench at ten. She had walked that corridor for three hours, arms crossed, in her father's coat, looking at us every time she came past, all of us, counting, and she stopped in front of the bench and said:
 
 "Where's Pete?"
 
@@ -82,7 +82,7 @@ The corridor was five people discovering at the same moment that they had each b
 
 Ron took his earphones out.
 
-I had seen him take out both exactly once, three nights before, on a boathouse floor, with the cord hanging out of his fist. He held them in his fist, and said, in the kindest voice in the Park:
+I had seen him take out both exactly once, three nights before, on a boathouse floor. He held them in his fist, and said, in the kindest voice in the Park:
 
 "I haven't seen Pete since Friday."
 
@@ -90,7 +90,7 @@ I had seen him take out both exactly once, three nights before, on a boathouse f
 
 Four days, and nobody on this water said his name as a question. I had him at the start of Friday, laughing, the Captain, before I went looking for one quiet minute of my own, and then I did not. On Monday I was on the water from half past four in the morning until eleven at night and thought of Pete Mart not once. Nine places and he is not in one of them.
 
-Pete has nobody at his house. His parents are dead. He lives in the Mart house alone, at seventeen, with nobody at a kitchen table to look up when he does not come through the door. We each decided he was with somebody else, and the somebody else decided he was with us. I count things. I had counted boats on a dock and bricks on a path and I had not counted my best friend.
+His parents are dead. He lives in the Mart house alone, at seventeen, with nobody at a kitchen table to look up when he does not come through the door. We each decided he was with somebody else, and the somebody else decided he was with us. I count things. I had counted boats on a dock and bricks on a path and I had not counted my best friend.
 
 Rachel did not cry. She walked, to the end of the corridor and back, arms crossed, and every time she came past the bench she said one thing, flat, to the floor.
 
@@ -108,11 +108,11 @@ Back.
 
 "I *told* Clay he was giving me room."
 
-She stopped in front of me on that one. I had nothing to say that was not worse than nothing. She gave me the look from the last brick, waiting for the word I was allowed, and I had no word then either, and she said, very quietly, "Okay," as she had said it on the last brick, and walked.
+She stopped in front of me on that one. I had nothing to say that was not worse than nothing. She gave me the look from the last brick, waiting for the word I was allowed, and I had no word then either, and she said, very quietly, "Okay," and walked.
 
 ---
 
-I sent Whitney and Ron to the Mart house in the Zanaty boat, with one of Page's brothers, because I was not going to have two of my friends go up a dark dock alone that night for anything. They were back inside the hour. The house was dark. The boat was not in the slip. Nothing was wrong in it except that nobody had been in it since Friday morning; the Friday coffee was still in the pot.
+I sent Whitney and Ron to the Mart house in the Zanaty boat, with one of Page's brothers, because I was not going to have two of my friends go up a dark dock alone that night. They were back inside the hour. The house was dark. The boat was not in the slip. Nothing was wrong in it except that nobody had been in it since Friday morning; the Friday coffee was still in the pot.
 
 I went to the telephone at the end of the corridor and called Huron, at his house, at eleven at night, and I said four words to him, *Pete Mart. Since Friday*, and he said *yes sir* and hung up.
 

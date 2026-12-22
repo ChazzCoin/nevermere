@@ -10,7 +10,7 @@ Out of Panorama Cove and down the channel, fast. The Fon Brun does not go fast i
 
 A boat was leaving the step.
 
-Long. Low. Grey, the grey the Board's launches are, so that for one breath I thought it *was* the Board's, and then I saw that it had no name on it and no flag and that the three men in it were not in long coats, and that it was already moving, off the step, out into South Cove, with its bow coming round toward the mouth of the Limerock and the gap in the wall where the water goes out beyond that.
+Long. Low. Grey, the grey the Board's launches are, so that for one breath I thought it *was* the Board's, and then I saw that it had no name on it and no flag and that the three men in it were not in long coats, and that it was already moving, off the step, out into South Cove, its bow coming round toward the gap in the wall.
 
 Three men. Standing. One at the wheel.
 
@@ -22,9 +22,9 @@ Juztin saw it when I saw it. He did not say *Sophie*. He said, "Go," and I went.
 
 What the Fon Brun can do, my father never told anyone: it can run flat out with its lower hull flooded so that it sits down in the water and does not pound. It was built so that a boy could get home quiet. I used it to run a grey boat down, and my father's quiet boat caught a boat built to run.
 
-Out of South Cove, the Pinkers' launch beside me and then behind me, down the Limerock with the willows going over, through the gap in the wall where the Limerock goes out, the grey boat through it without slowing and me through it without slowing and Rachel in the stern with both hands on the rail and not a sound out of her. Then we were out of Laurel Park and the water changed.
+Out of South Cove, the Pinkers' launch beside me and then behind me, down the Limerock, through the gap in the wall where the Limerock goes out, the grey boat through it without slowing and me through it without slowing and Rachel in the stern with both hands on the rail. Then we were out of Laurel Park and the water changed.
 
-Flat Rock, from the water, at thirty knots. The canals are cut, not dug, and there is no bank, there is a wall and then water and then a wall, and the sound of the Fon Brun came back off both walls at once. The grey boat went left. I went left. Right. Right. A boathouse door open ahead and a man in it with a mop who did not have time to be surprised. I stayed on it because Juztin, at my shoulder, was saying the turns a half-second before the boat ahead made them. Of course he knew the route. Flat Rock does not leave Flat Rock, and Juztin had, and it was still his water before it was anyone's.
+Flat Rock, from the water, at thirty knots. The canals are cut, not dug, and there is no bank, there is a wall and then water and then a wall. The grey boat went left. I went left. Right. Right. A boathouse door open ahead and a man in it with a mop who did not have time to be surprised. I stayed on it because Juztin, at my shoulder, was saying the turns a half-second before the boat ahead made them. Of course he knew the route. Flat Rock does not leave Flat Rock, and Juztin had, and it was still his water before it was anyone's.
 
 ---
 
@@ -48,9 +48,9 @@ Sophie.
 
 Her hands tied in front of her with cord, her mouth taped, her grey sweater, her hair over her face, her weight. I took her weight across the water, and his hand, letting go of her, closed once on the right shoulder of my coat and was gone, and she came into the Fon Brun against my chest and I got her down onto the deck in the stern beside Rachel, and when I looked up the grey man was not in the grey boat.
 
-He was not in the water that I could see. He was not on the barge. Juztin was in the grey boat with the man with his hands up and the man in the bottom and did not look round for him, and I understood that Juztin was not going to look round for him. The fourth man: nobody counted him onto the boat and nobody saw him off it.
+He was not in the water that I could see. He was not on the barge. Juztin was in the grey boat with the man with his hands up and the man in the bottom and did not look round for him. The fourth man: nobody counted him onto the boat and nobody saw him off it.
 
-I cut her hands free with my father's knife, the one that lives in the Fon Brun's cabin for line, away from the hands, as you cut a line under load, and she brought them up and took the tape off her own mouth, slowly, as she does everything.
+I cut her hands free with my father's knife, the one that lives in the Fon Brun's cabin for line, away from the hands, and she brought them up and took the tape off her own mouth, slowly, as she does everything.
 
 She looked at me. The long look, the one from the sill, the one from the porch, a foot from my face in the stern of my father's boat in a Flat Rock canal with a dead man in the next boat. Not fear. Not relief. Neither of the two things that should have been in her face, and I could not read what was there instead.
 

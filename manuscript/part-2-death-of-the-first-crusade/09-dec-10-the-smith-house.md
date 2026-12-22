@@ -8,13 +8,13 @@
 
 An engine.
 
-Not hers. I knew that in my sleep. Hers I know as I know a voice; this one I knew as you know a neighbor's dog. Inboard, run hard, no care in it, coming down the Limerock too fast for the Limerock and turning in at the mouth of our water without slowing, so that the wake hit our dock before the boat did and I heard the dinghy knock against the granite twice.
+Not hers. I knew that in my sleep. Hers I know as I know a voice; this one I knew as you know a neighbor's dog. Inboard, run hard, no care in it, coming down the Limerock too fast for the Limerock and turning in at the mouth of our water without slowing, so that the wake hit our dock before the boat did.
 
-I was in the east room. I had never woken in the east room. The light comes straight in off the open lake on that side, and I came up out of the first real sleep I had had since Saturday into a room full of light with a weight on my chest that was not her head.
+I was in the east room. I had never woken in the east room. I came up out of the first real sleep I had had since Saturday into a room full of light with a weight on my chest that was not her head.
 
 The ring.
 
-For the length of a breath I had forgotten I had put it on, and then I had my hand flat on it through my shirt and I remembered the whole of Monday at once, and the boat was at my dock, and she was already up.
+For a breath I had forgotten I had put it on, and then my hand was flat on it through my shirt and I remembered the whole of Monday at once, and the boat was at my dock, and she was already up.
 
 She was at the window with the quilt around her, looking down at the dock, and she said, without turning around, in the voice she uses for things that matter:
 
@@ -38,7 +38,7 @@ I went down without a coat. He did not move, and my hands had nothing to do, so 
 
 "Here," I said. "Here's where."
 
-Then Lamar was on the dock behind us with his boat's line in her hand, because somebody had to tie it off properly and cut the engine, and she had done both, and she had my coat over her arm, and she put the coat on me as you put a coat on a child, and then she took Matt's two hands in hers and held them, and did not say anything, and he looked at her and his face did what it had not done for me.
+Then Lamar was on the dock behind us with his boat's line in her hand, the boat tied off properly and the engine cut, and she had my coat over her arm, and she put the coat on me as you put a coat on a child, and then she took Matt's two hands in hers and held them, and did not say anything, and he looked at her and his face did what it had not done for me.
 
 I am going to leave his face alone.
 
@@ -56,17 +56,17 @@ You will have noticed who is not in that count. A boy in a white shirt on a boat
 
 ---
 
-Lamar drove us to the Smith house in the Fon Brun, with Matt beside her in the cabin doorway, and I sat in the stern, because there was nothing to do and she knew that before I did.
+Lamar drove us to the Smith house in the Fon Brun, with Matt beside her in the cabin doorway, and I sat in the stern, because there was nothing to do.
 
 The Smith house is a square stone house on the Limerock, north, past the school water, and its dock that morning held the Board's grey launch, two Pinker boats and a medical launch with its light off, and Page Pinker on the end piling with her back to the house. The second dead house in three days, and the Pinkers were at both.
 
-They had the kitchen closed, two men in grey in the door of it and a sheet over something on the far side of the table that I did not look at and am not going to make you look at. Everybody else was in the front room with the lake in the windows, and the smell in the house was coffee and cold and, under it, what I had smelled once before, in May, in my own house. I breathed through my mouth like a boy and I am not ashamed of it.
+They had the kitchen closed, two men in grey in the door of it and a sheet over something on the far side of the table that I did not look at and am not going to make you look at. Everybody else was in the front room with the lake in the windows, and the smell in the house was coffee and cold and, under it, what I had smelled once before, in May, in my own house. I breathed through my mouth like a boy.
 
-Mr. Smith was in a chair by the window with his back to the room. He had not looked at me once across the Board's table on Thursday. He did not look at me on Tuesday either, or at Matt, or at the grey coats in his kitchen door. He sat with his hands on his knees and looked at the lake, and I understood for the first time that the not-looking was not about me. It was how the man was, and his wife was under a sheet in the next room, and he looked at the lake.
+Mr. Smith was in a chair by the window with his back to the room. He had not looked at me once across the Board's table on Thursday. He did not look at me on Tuesday either. He sat with his hands on his knees and looked at the lake, and I understood for the first time that the not-looking was not about me. It was how the man was.
 
 ---
 
-They came through the morning one boat at a time. Kennedy first, at eight, her hair dry for once and not in her mouth, who went straight to Matt and put both arms around his middle. Fake, in a borrowed boat, having lost his own keys again or still, who hugged Matt the whole length of him and then stood four inches from Matt's face for the rest of the morning, which Matt let him do. Whitney and Ron with a loaf of Mrs. Zanaty's bread in a cloth, Ron out on the dock beside Page, earphones in, nothing in them. Rachel last, at ten, in her father's brown wool coat, who did not look at me or at Lamar, and went to Matt, and held him. Her own dead was three days old and still wherever they take everybody, and she came to the Smith house and held Matt Smith.
+They came through the morning one boat at a time. Kennedy first, at eight, her hair dry for once and not in her mouth, who went straight to Matt and put both arms around his middle. Fake, in a borrowed boat, having lost his own keys again or still, who hugged Matt the whole length of him and then stood four inches from Matt's face for the rest of the morning, which Matt let him do. Whitney and Ron, Ron out on the dock beside Page, earphones in, nothing in them. Rachel last, at ten, in her father's brown wool coat, who did not look at me or at Lamar, and went to Matt, and held him. Her own dead was three days old and still wherever they take everybody, and she came to the Smith house and held Matt Smith.
 
 Eight of us, then, by ten in the morning, in a dead woman's front room with the lake in the windows and her husband looking at it.
 

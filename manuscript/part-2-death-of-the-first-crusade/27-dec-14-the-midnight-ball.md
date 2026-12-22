@@ -6,7 +6,7 @@
 
 The Club, a week later. The same long white building on its point with the columns down the water face and a lantern on every third piling, and not the same boy.
 
-No dresses in the bows. The boats came in to the Club dock at half past eleven with their lights on because the Board had said *with lights* on Thursday and had not unsaid it, and the people in them were in black, and the girls who had walked a week before in white were in their mothers' black, and nobody talked going in. Pinkertons at the doors, two to a door, in the long coats; five Pinker launches off the point with no lights. The old families had called their ball for midnight, two days after their own Board had told the whole town *home before dark*, and I understood on the dock with Rachel's arm through mine that the hour was the point. You hold a ball at midnight when you want it known that you are not afraid of the dark, and you only want that known when you are.
+No dresses in the bows. The boats came in to the Club dock at half past eleven with their lights on because the Board had said *with lights* on Thursday and had not unsaid it, and the people in them were in black, and the girls who had walked a week before in white were in their mothers' black, and nobody talked going in. Pinkertons at the doors, two to a door; five Pinker launches off the point with no lights. The old families had called their ball for midnight, two days after their own Board had told the whole town *home before dark*, and I understood on the dock with Rachel's arm through mine that the hour was the point. You hold a ball at midnight when you want it known that you are not afraid of the dark, and you only want that known when you are.
 
 ---
 
@@ -34,11 +34,11 @@ I counted the fucking dresses.
 
 ---
 
-Nobody danced with me. We stood at the lake-side windows with the black water behind us and the old families went round the floor in twos, slowly, the dance of people dancing to be seen, and not one of them came to the window, and not one of them looked away either. They *looked*, the look you give a chair that has been pulled out from a table and left, once each, coming round the floor, at the boy at the window in his father's jacket with the Snyder girl on his arm, and then at their partner again, and said something, and went on.
+Nobody danced with me. We stood at the lake-side windows with the black water behind us and the old families went round the floor in twos, slowly, the dance of people dancing to be seen, and not one of them came to the window, and not one of them looked away either. They *looked*, the look you give a chair that has been pulled out from a table and left, at the boy at the window in his father's jacket with the Snyder girl on his arm, and then at their partner again, and went on.
 
 Fisher came, once. He stood in front of me in the dinner jacket and said, "Mr. Brun," and I said, "Sir," and he said, "The Board is glad you came," and I said, "The chair came," and he looked at me a long moment, and he said, "Yes. I see that it did," and went back to the far end, and that was the Board's whole conversation with the Machine on the fourteenth of December.
 
-Rachel, at the window, at one in the morning, with her arm still through mine because I had not let go, said it to the black water and not to me, and no other way would have let her say it.
+Rachel, at the window, at one in the morning, with her arm still through mine because I had not let go, said it to the black water and not to me.
 
 "She looked at me."
 
@@ -62,7 +62,7 @@ The runner came at half past one, a boy of fourteen from the wall at the Captive
 
 "Evan says come now. The twins have got it open."
 
-I looked at the room. Two hundred people in black who had looked at me once each and gone on dancing, and Fisher at the far end, and Eve Laswell with her hand at her collar, and the Snyder girl on my arm in her mother's dress. I did not say goodnight to any of them.
+I looked at the room. Two hundred people in black who had looked at me once each and gone on dancing, and the Snyder girl on my arm in her mother's dress. I did not say goodnight to any of them.
 
 "Rachel."
 
@@ -70,7 +70,7 @@ I looked at the room. Two hundred people in black who had looked at me once each
 
 I had said that.
 
-We went out through the lit doors past the long coats who did not check us and down the dock between the lanterns to the Fon Brun, and the old families of Nevermere went on dancing behind us in their black at one in the morning, slowly, to be seen, with the lights on against the dark.
+We went out through the lit doors past the long coats who did not check us and down the dock between the lanterns to the Fon Brun, and the old families of Nevermere went on dancing behind us in their black, slowly, to be seen.
 
 ---
 

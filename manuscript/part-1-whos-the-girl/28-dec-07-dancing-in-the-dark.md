@@ -14,7 +14,7 @@ There is no light in there but what the lake gives through the open doors, and y
 
 We went down the stair together. I had Mar's hand.
 
-The last time I had her hand before any of it was the stone stair down to the boathouse at a few minutes past midnight on the eighth of December by the clock and the seventh by the Park, which does not change the day until you have slept. I had her in the dark at the foot of the stair, against me, with the lake grey in the doors behind her and the music coming off the water a half beat late, and she put her face against my neck, which she does when she is going somewhere on the exhale, and we danced like that, not moving much, for what I would have told you was a long time.
+The last time I had her hand before any of it was the stone stair down to the boathouse at a few minutes past midnight on the eighth of December by the clock and the seventh by the Park, which does not change the day until you have slept. I had her in the dark at the foot of the stair, against me, with the lake grey in the doors behind her, and she put her face against my neck, which she does when she is going somewhere on the exhale, and we danced like that, not moving much, for what I would have told you was a long time.
 
 Then I did not have her.
 
@@ -29,7 +29,7 @@ minute. There is her, and then there is Ron saying my name.
 
 Ron does not say my name.
 
-Ron Zanaty has stood at the edge of every room I have been in since the eighth grade, and I can count on one hand the times he has said my name without being spoken to first. He watches. He had not come down the stair to be in the dark; he had come down to watch four hundred people be in it, and he had gone where he always goes, to the back, the last slip on the left, where the planks meet the stone and the lake door does not reach, and he had stood there with his earphones in, and then he had taken them out. Both. I know because I heard the cord.
+Ron Zanaty has stood at the edge of every room I have been in since the eighth grade, and I can count on one hand the times he has said my name without being spoken to first. He watches. He had not come down the stair to be in the dark; he had come down to watch four hundred people be in it, and he had gone where he always goes, to the back, the last slip on the left, and he had stood there with his earphones in, and then he had taken them out. Both. I know because I heard the cord.
 
 "Clay."
 
@@ -77,7 +77,7 @@ Rachel.
 
 She was at the doors, at the lake end, where the light had been. The whole length of the boathouse, through the still people, in white, and I saw her face change across sixty feet of planks in the time it takes to say a name. I saw her understand it from the far end of the room, before she could have seen him, from nothing but a boy on his knees and where he was kneeling, and she came down the room through four hundred people who parted for her, a lantern path, and I got up off my knees to meet her because somebody had to be standing, and she hit me.
 
-Not a blow. Her whole weight, all at once, a dock taking a boat that has come in too fast, the hull, then the slack, then the whole mass of it against you and nothing you can do but hold the line. I held the line. I had her against me with her face in my father's jacket and her two hands in fists on my back and the sound she was making was not a sound I am going to write down, and we went down. My knees went and hers went and we were on the planks, with Arcadia a yard off and the lights white and flat, I held her on a floor. I did not let go.
+Not a blow. Her whole weight, all at once, a dock taking a boat that has come in too fast, the hull, then the slack, then the whole mass of it against you and nothing you can do but hold the line. I held the line. I had her against me with her face in my father's jacket and her two hands in fists on my back and the sound she was making was not a sound I am going to write down, and we went down, with Arcadia a yard off and the lights white and flat. I held her on a floor. I did not let go.
 
 Dev was standing over us. In Arcadia's coat, the sister's coat, the one he had come onto my dock in on the first of the month, too big across her shoulders with the sleeves down over her hands. She had come to the Ball in it over her dress, alone, because he had not come to her dock at six to bring her. She was standing in it looking down at him and at us, not making a sound. She put one hand on Rachel's hair. It is what I have from her that night, and it is enough.
 
@@ -85,7 +85,7 @@ Dev was standing over us. In Arcadia's coat, the sister's coat, the one he had c
 
 The Pinkers came down the stair. Of course they did; they had been on the dock. Six of them in the long coats, and behind them two of the Board's men in the short grey, and behind *them*, in a dinner jacket, breathing through his mouth, Mr. Fisher.
 
-They did not ask anyone anything. Six men came down a stone stair into a room with four hundred witnesses and a dead boy and did not ask one question. Two of them knelt where I had knelt. One of them said something to Fisher that I could not hear, and Fisher looked at the boy on the floor for the length of a breath and then he looked at the room and said, in the voice a man uses when he has been handed a sentence and told to say it:
+Six men came down a stone stair into a room with four hundred witnesses and a dead boy and did not ask one question. Two of them knelt where I had knelt. One of them said something to Fisher that I could not hear, and Fisher looked at the boy on the floor for the length of a breath and then he looked at the room and said, in the voice a man uses when he has been handed a sentence and told to say it:
 
 "This is unprecedented."
 

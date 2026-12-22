@@ -8,7 +8,7 @@
 
 I ran the dinghy to Flat Rock with Whitney's blood on my coat and Ron's earphones in the pocket of it, alone, after dark, against a Board president's word. It was Wednesday, and the table was the room in Nevermere where I knew what I was for. I did not know what I was for on English Lane. I went to be the chair.
 
-The room was full again, forty boys along the wall, and they had heard. The Seat Member's chair at the far end was empty, as it is most Wednesdays. I did not look at it when I sat down. Evan looked at it, Evan Stone, who says *you did well* and means it, and then he looked at me, and I knew. Not what. That.
+The room was full again, forty boys along the wall, and they had heard. The Seat Member's chair at the far end was empty, as it is most Wednesdays. Evan looked at it, Evan Stone, who says *you did well* and means it, and then he looked at me, and I knew. Not what. That.
 
 "Say it," I said.
 
@@ -30,7 +30,7 @@ Then Dev. She was standing at the bottom of the basement stairs in a coat too bi
 
 "I need Clay," she said.
 
-I walked the length of the room with forty boys watching the President of the Machine leave the agenda for a girl. In the Machine's kitchen she stood with her back to the counter and her hands in the pockets and said what she had come to say in the order she had decided to say it on the water.
+I walked the length of the room with forty boys watching the President of the Machine leave the agenda for a girl. In the Machine's kitchen she stood with her back to the counter and her hands in the pockets and said what she had come to say.
 
 "He told me something. In October. After he started looking at things. He said, *if anything happens to me, Dev, you don't go to the Board and you don't go to my sister and you don't go to your father.* He said that about my *father*, Clay." She did not look away from me. "He said, *you go to Clay Brun. Only Clay. He's the only one on this water who'll hear it and not already know what he thinks about it.*"
 
@@ -62,7 +62,7 @@ The corridor stopped, and we were standing in front of it.
 
 They had chalked it. Four boys with a stethoscope out of the Lab and a carpenter's chalk had drawn on it a grid, white on the dark metal, a hundred squares, and in every one an *H*. Hand-warm. A hundred *H*s on a thing that had stood at the bottom of a mountain since before anyone cut the Park's wall.
 
-I was not angry at a freshman. I was angry at the chalk, and I knew while I was angry that if I had been down here nine nights with a stethoscope instead of out on the lake with her, I would have chalked it too.
+I was not angry at a freshman. I was angry at the chalk, and I knew that if I had been down here nine nights with a stethoscope instead of out on the lake with her, I would have chalked it too.
 
 I breathed it in. Iron, and under the iron, this time, old oil, and something warm: what a boat engine leaves in a closed boathouse an hour after it has been run. Something had been run.
 
@@ -78,7 +78,7 @@ The sound first. Not a hum. On the second a freshman had knocked and the knock h
 
 Then seams, lines in the metal where the chalk grid was not, and the lines went a grey light, the lake at six in the morning, and the freshman's chalk letters sat on the dark squares between them, a child's writing on a church.
 
-And the door went in. Not swung. Not slid. Went *in*, the whole face of it, a hand's width, with a sound of breath let out, and then the face broke along the grey lines into pieces each the size of a man, and the pieces went back and away from each other into the mountain in an order I could not follow, and there was a room on the other side.
+And the door went in. Not swung. Not slid. Went *in*, the whole face of it, a hand's width, with a sound of breath let out, and then the face broke along the grey lines into pieces each the size of a man, and the pieces went back and away from each other into the mountain, and there was a room on the other side.
 
 Nobody behind me made a sound. None of them remembers breathing.
 
@@ -114,7 +114,7 @@ Nobody asked who.
 
 Then the Pinker.
 
-Nobody heard him come. A man came down a quarter mile of corridor under Flat Rock in boots and nobody heard him until he was behind Dev and said my name. Juztin Pinker, the oldest of them, with a gun under his coat. He looked past me into the room once, the length of a breath, and his face did not do anything, and that is what I remember best about the whole night, and then he looked at me.
+Nobody heard him come. A man came down a quarter mile of corridor in boots and nobody heard him until he was behind Dev and said my name. Juztin Pinker, the oldest of them, with a gun under his coat. He looked past me into the room once, the length of a breath, and his face did not do anything, and that is what I remember best about the whole night. Then he looked at me.
 
 "Clay. We need to talk."
 

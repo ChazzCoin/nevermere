@@ -30,7 +30,7 @@ We won by a touchdown. Then the word went down the bowl, and it was *Honey and t
 
 "I'm coming." She looked at me under the lantern on the last post. "Save me the rock."
 
-I did not know which rock. I knew which rock. The one at the far end where the lanterns give out. I said I would. She went with Whitney and three senior girls onto a boat, and I went aboard the pontoon, and Matt took us out onto a lake that was two hundred red-and-green lights going the same direction at the same speed, except that the direction now was the island.
+I did not know which rock. I knew which rock. The one at the far end where the lanterns give out. I said I would. She went with Whitney and three senior girls onto a boat, and I went aboard the pontoon, and Matt took us out onto a lake of red and green lights all going one way, and the way now was the island.
 
 I did not count us going aboard. You do not count at a win.
 
@@ -38,7 +38,7 @@ I did not count us going aboard. You do not count at a win.
 
 The island has no name.
 
-I want to be exact: it has no name on any chart I have seen, and no owner on any paper the Park has ever produced, and it sits out on the lake a mile past our canal mouth, a low wooded rock about an acre across with a stone beach on the lee side, and some year before my grandfather was born the boys and girls of Laurel Park decided it was theirs, and nobody has ever argued. The party is called Honey and the Pot, and it follows every Bridgewater win.
+It has no name on any chart I have seen, and no owner on any paper the Park has ever produced, and it sits out on the lake a mile past our canal mouth, a low wooded rock about an acre across with a stone beach on the lee side, and some year before my grandfather was born the boys and girls of Laurel Park decided it was theirs, and nobody has ever argued. The party is called Honey and the Pot, and it follows every Bridgewater win.
 
 You come onto the beach and there are fire rings in the stone older than the fire rings at my dock, and on a win night every one of them is lit, and the boats raft off the beach three and four deep, and the whole island is lit from inside like a lantern somebody set down on the water.
 
@@ -97,13 +97,13 @@ it came apart.
 
 I do not mean anything happened. I mean what always happens: the pallet fire got away from whoever had it and somebody put a bucket of lake on it and the steam came across the beach like a wall; a Pinker launch came round the island, slow, twice, with the light going across the beach and the faces, and the music went down while it passed and came back up when it had gone; and the boats began to go.
 
-Rachel went with her brother. She came across the beach with her father's coat round her, the brown one, and said, "Clay. Tell him I went with Arc," and I said I would, and she went out across the raft to the cat and did not look back at the fire. She never did tell me who *him* was. I knew who. Pete stays. Pete has stayed on that island with the center fire after every Bridgewater win since we were fourteen, until it is down to a bed, because he cannot leave a fire badly tended, and everyone who has ever been to Honey and the Pot knows that you do not wait for Pete. So nobody waited for Pete. Nobody ever does.
+Rachel went with her brother. She came across the beach with her father's coat round her, the brown one, and said, "Clay. Tell him I went with Arc," and I said I would, and she went out across the raft to the cat and did not look back at the fire. She never did tell me who *him* was. I knew who. Pete stays. Pete has stayed on that island with the center fire after every Bridgewater win since we were fourteen, until it is down to a bed, because he cannot leave a fire badly tended, and you do not wait for Pete. So nobody waited for Pete.
 
 There was somebody on the back path when we went down to the boats. A pale coat at the edge of the pine, standing as a man stands who is waiting for a boat, and I took him for one of the Smiths' people and did not look twice. I have looked twice since.
 
 ---
 
-The pontoon went about one, Matt at the wheel, bare-headed, Kennedy asleep against the roof post, Fake beside me going through his coat for the lighter that was not mine, Ron on the stern facing back toward the island, watching it get smaller with the big fire still going in the center of it, alone on the lake and lit from inside. I sat at the rail where I had stood with her hand in my pocket six hours before.
+The pontoon went about one, Matt at the wheel, bare-headed, Kennedy asleep against the roof post, Fake beside me going through his coat for the lighter that was not mine, Ron on the stern facing back toward the island, watching it get smaller with the big fire still going in the center of it. I sat at the rail where I had stood with her hand in my pocket six hours before.
 
 Matt put me on my dock at twenty past one. The coals Pete had banked were still warm under their two splits. The house was dark. The bed was made and nobody was in it, and I got in with my clothes off this time and slept as I had not slept since the fall.
 

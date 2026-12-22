@@ -4,7 +4,7 @@
 
 ---
 
-I put the Fon Brun in the slip and went up for the dinghy key, which hangs in the kitchen on my mother's nail. The house was empty. Not dark-and-held, its night self. Empty, in daylight, a house whose one other person is somewhere else and has not said where. Her mug from the morning was upside down on the drainboard. The chicory tin was back behind the flour.
+I put the Fon Brun in the slip and went up for the dinghy key, which hangs in the kitchen on my mother's nail. The house was empty. Not dark-and-held. Empty, in daylight, a house whose one other person is somewhere else and has not said where. Her mug from the morning was upside down on the drainboard. The chicory tin was back behind the flour.
 
 I did not go upstairs. I got the key and I went.
 
@@ -16,7 +16,7 @@ I got there first, after eight hundred people had looked at me since eight in th
 
 ---
 
-I was waiting for Sophie. Sophie Laswell, a senior, and my friend: four years of it, and my trust in her is the trust I put in the floor of my own house. She is the quiet one in the back of every room she has ever been in. She had not been at school that day. I had noticed and had not asked, because I meant to ask at Mondamin, where she had told me to meet her. Five o'clock. She had asked. I do not remember her ever having asked before.
+I was waiting for Sophie. Sophie Laswell, a senior, and my friend: four years of it, and my trust in her is the trust I put in the floor of my own house. She is the quiet one in the back of every room she has ever been in. She had not been at school that day. I had noticed and had not asked, because she had asked me to meet her at Mondamin at five, something I do not remember her ever doing before.
 
 I had the coffee half down.
 
@@ -28,7 +28,7 @@ She was looking at the slough. She said a word, and I missed it. I thought she h
 
 "*Hark.*"
 
-Twenty hours before, at my own fire, Pete had told a sophomore a legend about a man, five thousand years gone, who built this water and could not leave it. *They call him Hark. We can have a beer sometime about why.* Now here was the name again, in the mouth of a stranger, on a deck above a slough, with no Pete and no fire. Just the word, said to the water.
+Twenty hours before, at my own fire, Pete had told a sophomore a legend about a man, five thousand years gone, who built this water and could not leave it. *They call him Hark. We can have a beer sometime about why.* Now here was the name again, in the mouth of a stranger, on a deck above a slough, with no Pete and no fire.
 
 A third time, louder, so that the boy who runs the deck looked up from the brazier.
 
@@ -52,11 +52,11 @@ I asked the boy who she was. He did not know. She came Mondays, always sat there
 
 I sat back down. The coffee was cold. The slough had let go of the light while I was on my knees and was just brown now.
 
-My phone went in my coat. It was not the kind that does anything; nobody in the Park had one that did yet. It did one thing: it put a line of grey letters on a green screen, and the line said:
+My phone went in my coat. It was not the kind that does anything. It did one thing: it put a line of grey letters on a green screen, and the line said:
 
 *cant make it tonight. im sorry. another day. —S*
 
-No more than that. No reason. Sophie did not give reasons. I had known her long enough to know that and not long enough to know why.
+No reason. Sophie did not give reasons. I had known her long enough to know that and not long enough to know why.
 
 I left the cold coffee next to the wet circle the old woman's cup had made on the wood, and I went down the nine steps to my boat.
 

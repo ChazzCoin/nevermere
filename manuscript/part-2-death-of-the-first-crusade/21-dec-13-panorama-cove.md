@@ -32,19 +32,19 @@ Kennedy lives on it. It is a long cove inside the wall with a dozen docks along 
 
 ---
 
-The house: stone, not our stone; older, darker, the grey-black of the Step and the Cup, set without mortar that I could see, two stories with a roof of slate gone green, standing back from the water in the pine, with the red of the Bricks going by behind it. There are two houses on this water that old, and I had lived in the other. The dock in front of it was one stone slab with a ring in it, the same iron ring as the one under the leaning pine below her window, worn smooth. I had seen two of them now and I knew whose hand had set them before I had tied to it, and I tied to it.
+The house: stone, not our stone; older, darker, the grey-black of the Step and the Cup, set without mortar that I could see, two stories with a roof of slate gone green, standing back from the water in the pine, with the red of the Bricks going by behind it. There are two houses on this water that old, and I had lived in the other. The dock in front of it was one stone slab with a ring in it, the same iron ring as the one under the leaning pine below her window, worn smooth. I had seen two of them now. I knew whose hand had set them, and I tied to it.
 
 <!-- CANON? Mr. Panorama's house: dark unmortared stone, a slate roof, a slab dock with an iron ring like the dam's and the pine landing's. No file describes it. Smallest rendering in the world's medium. -->
 
 They were on the slab.
 
-All of them. I had thought *the Pinkers* for seventeen years and meant a family as you mean a weather, and here was the weather standing on a stone in a row: Juztin, and three men I knew by shape, who I am going to call by the names Page gave me afterward, Willason and Roytoy and Tinanthony, and Page herself, who had come up behind us in a boat I had not heard. Five Pinkers on a stone, with their coats open, looking at the house.
+All of them. I had thought *the Pinkers* for seventeen years and meant a family as you mean a weather, and here was the weather standing on a stone in a row: Juztin, and three men I knew by shape, who I am going to call by the names Page gave me afterward, Willason and Roytoy and Tinanthony, and Page herself. Five Pinkers on a stone, with their coats open, looking at the house.
 
 And in the door of the house, an old man.
 
 ---
 
-Old with the stone's age. Not frail. Tall once, and at some point decided to be less so. White hair cut short. A face that had been in weather for a very long time and had stopped remarking on it. Grey clothes, good, plain, of no year. Hands folded. When I came up the stone from the ring he did not come forward to meet me, and he did not need to.
+Old with the stone's age. Not frail. Tall once. White hair cut short. A face that had been in weather for a very long time and had stopped remarking on it. Grey clothes, good, plain, of no year. Hands folded. When I came up the stone from the ring he did not come forward to meet me.
 
 "Clay Brun," he said.
 
@@ -66,7 +66,7 @@ I answered him.
 
 And the Pinkers laughed.
 
-Five of them, on a stone, in a row, with their coats open, laughing.
+Five of them, on a stone, laughing.
 Not at me. I knew that even then. Men laughing at a thing they
 have bet on and won. Juztin put his head back. Page put her hand
 over her mouth. And the old man in the
@@ -115,8 +115,7 @@ I had put them side by side on a stool at eleven o'clock the night before and ha
 
 The old man looked at me a long moment, and for the first time
 something moved in the face that had stopped remarking on weather,
-and it was not a smile, and on Friday I had no word for it,
-and it was, I now believe, a man hearing a boy say a word the boy's
+ and it was not a smile, and it was, I now believe, a man hearing a boy say a word the boy's
 father had never once said to his face.
 
 "They do," he said. "We can have a beer sometime about why."
@@ -133,8 +132,7 @@ because I know what he was. The box says Royal. You have read it.
 There is a line on a sheet in your mother's hand, and the line says
 *sworn to the girl*, and you have stood in a two-foot room with it
 in your hands and not written her name, and that is to your credit,
-and it is over." He did not raise his voice. He had not raised it
-once. "The girl is Sophie Laswell. You have known her four years.
+and it is over." He did not raise his voice. "The girl is Sophie Laswell. You have known her four years.
 You climbed to her window eight nights ago. She is the thing on
 this water that every one of the dead died near, and she is the thing
 *they* are here for, and she has known it every day of her life, and
@@ -159,7 +157,7 @@ and *ask me something else*.
 
 I had my phone in my coat. I had not once thought of calling a girl on a hill with it, because you did not call Sophie; Sophie cancelled you by text and you climbed.
 
-I called her, in a room full of books with five Pinkers on the stone outside and Rachel in the door and an old man watching me with his hands folded, and I listened to it ring.
+I called her, in a room full of books with an old man watching me with his hands folded, and I listened to it ring.
 
 It rang.
 

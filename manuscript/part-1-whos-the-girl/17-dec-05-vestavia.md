@@ -9,20 +9,20 @@
 Joel.
 
 I woke up alone. The blinds were up because she had left them up on
-Tuesday. The bag was on the chair. Her mug was still on the
+Tuesday. Her mug was still on the
 drainboard when I went down, and I washed it, and put it away. I
-made my own coffee. I ate standing up.
+made my own coffee.
 
 ---
 
 Vance brought the summons.
 
-He was at my dock at seven-forty, dropped by the same grey launch, with an envelope in the Board's grey with the seal on the flap, the wall in wax, and inside it one card, and on the card in a secretary's hand:
+He was at my dock at seven-forty, dropped by the same grey launch, with an envelope in the Board's grey with the seal on the flap, the wall in wax, and inside it one card in a secretary's hand:
 
 *The Board requests Mr. Clay Brun at Vestavia at eleven o'clock
 this morning. A monitor will excuse you from class.*
 
-Vance had no idea what it was about. They don't tell the liaison office when it's the whole table. I ran him in on the Fon Brun, because the rule is the rule, and he said nothing the whole way, and I let him say it.
+Vance had no idea what it was about. They don't tell the liaison office when it's the whole table. I ran him in on the Fon Brun, because the rule is the rule, and he said nothing the whole way, and I let him.
 
 ---
 
@@ -40,7 +40,7 @@ The table, left to right, as I read it before anyone spoke.
 
 Mr. Wittle, in the center. Fake's father. President of the Board, and before that President of the Machine, in the chair I sit in now. He is everything Fake is not: still, exact, never having lost a key in his life, with a single sheet of paper in front of him and his hands flat on either side of it.
 
-To Wittle's left, a woman I knew by sight and had never been introduced to. Grey hair cut short. Forty-five by the hair and younger by the rest of her, sitting as straight as the chair. Reading glasses pushed up. She alone at the table looked *amused*, as a person is amused who has read the last page. Treasurer, the card at her place said. *E. Laswell.*
+To Wittle's left, a woman I knew by sight and had never been introduced to. Grey hair cut short. Forty-five by the hair and younger by the rest of her. Reading glasses pushed up. She alone at the table looked *amused*, as a person is amused who has read the last page. Treasurer, the card at her place said. *E. Laswell.*
 
 Sophie's aunt. I knew that. Everybody in the Park knows the Laswell
 aunt who came onto the water with the girl four years ago and bought
@@ -124,7 +124,7 @@ before. It is what I want your boys to carry out of this room.
 
 ---
 
-I kept *one death* off my face. In 1913 the Board brought outside law into Laurel Park for one death. In 2002 it let four people die on the water in a month and brought outside law in on the fifth. Both of those cannot be the same Board. Either the Board of 1913 was frightened of one death, or 1913 was not one death, or this is not five. I sat across a map of my own wall from seven of the most powerful people on the water and listened to the President of the Board offer me *we have done this before* as a comfort, and it was the least comforting sentence I had heard all week, and I kept that from him.
+I kept *one death* off my face. In 1913 the Board brought outside law into Laurel Park for one death. In 2002 it let four people die on the water in a month and brought outside law in on the fifth. Both of those cannot be the same Board. Either the Board of 1913 was frightened of one death, or 1913 was not one death, or this is not five. I sat across a map of my own wall and heard the President of the Board offer me *we have done this before* as a comfort, the least comforting sentence I had heard all week, and I kept that from him.
 
 ---
 
@@ -172,7 +172,7 @@ The one that was *not there*.
 Seven on the far side, I had counted them. And at the far left, past Mrs. Taylor, where an eighth would have gone, the table ran on another yard with the inlaid wall going down it, and there was no chair, and there was a card.
 
 I had seen the card when I sat. I had not read it. I read it now, in
-my head, from the lawn, a thing read after the fact.
+my head, from the lawn.
 
 *Panorama.*
 

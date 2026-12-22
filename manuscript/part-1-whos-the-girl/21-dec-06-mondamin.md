@@ -98,7 +98,7 @@ She went back to the slough. The person she trusts more than the Board is a pers
 ---
 
 Coffee, mine. Steam off hers, sweet and something like
-hay. The brazier, pine. The slough, mud. And on the sleeve of the
+hay. And on the sleeve of the
 grey sweater where it came out of her coat, when she lifted the
 cup — I put the air of it to my nose and did not pretend I
 was doing anything else — chalk.

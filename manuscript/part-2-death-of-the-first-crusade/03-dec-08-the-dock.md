@@ -6,15 +6,15 @@
 
 ---
 
-The house was empty when I got back from South Cove. Her boat was not at the foot of the bank. I went up the stairs and turned left, with my eyes off the right-hand hall, and I changed out of the coat I had slept in, and the bag was on the chair where I drop it, with the papers in it that had been in it since Wednesday and that I had not opened. I gave the bag the look you give a bag, and I went back downstairs.
+The house was empty when I got back from South Cove. Her boat was not at the foot of the bank. I went up the stairs and turned left, with my eyes off the right-hand hall, and I changed out of the coat I had slept in, and the bag was on the chair where I drop it, with the papers in it that had been in it since Wednesday and that I had not opened. I went back downstairs.
 
 ---
 
-The thaw went out of the day at about four. The wind came down off the mountains and the whole Park went hard in an hour, and the canal went black and still and lay there like it had been poured. By dusk the stars were out over the wall for the first time in a week, and it was colder than it had been with the snow on, and I laid the fire.
+The thaw went out of the day at about four. The wind came down off the mountains and the whole Park went hard in an hour, and the canal went black and still. By dusk the stars were out over the wall for the first time in a week, and I laid the fire.
 
 Sunday is the dock. Nobody decided it. Nobody ever has to.
 
-Matt's boat came first, a little after five, out of the dark of the Limerock with no running light because Matt does not believe in them. Matt Smith at the wheel in a fleece and shorts, on the eighth of December, bare-legged, his bald head pink and the cold not touching him. Kennedy behind him with a tin under her arm and the front piece of her hair already in her mouth, chewing it slow, looking at the fire and not at anything.
+Matt's boat came first, a little after five, out of the dark of the Limerock with no running light because Matt does not believe in them. Matt Smith at the wheel in a fleece and shorts, on the eighth of December, his bald head pink and the cold not touching him. Kennedy behind him with a tin under her arm and the front piece of her hair already in her mouth, chewing it slow.
 
 And Rachel.
 
@@ -28,7 +28,7 @@ Kennedy put the tin on the bench beside me.
 
 "My mother," she said, around the hair. "She made them this morning. She didn't know him. She just made them."
 
-Shortbread. The smell of it came up warm through the cold, butter and sugar and the burnt edge of a kitchen that bakes with the oven door cracked.
+Shortbread. The smell of it came up warm through the cold, butter and sugar and a burnt edge.
 
 "Tell her thank you."
 
@@ -48,7 +48,7 @@ I did not know. Seventeen years on this water without knowing where it put its d
 
 ---
 
-Rachel walked the ring of the light, arms crossed, and every time she came round to the canal side she looked out at the mouth of our water, listening for a boat as Ron had on her dock that morning.
+Rachel walked the ring of the light, arms crossed, and every time she came round to the canal side she looked out at the mouth of our water, listening for a boat.
 
 Kennedy said, "I have to be home before my parents notice I'm gone."
 
@@ -56,7 +56,7 @@ It was a quarter past six. On every other Sunday of her life on my dock she had 
 
 Then an engine, out on the Limerock, coming down, small, and I knew it, a voice in another room.
 
-I heard her come down the Limerock at idle, and clear the willows, and turn in at the mouth of our water, and in all of that I never once let myself count the strokes. I shut my ears to the third one with the hand that had shut the shelf on the Bricks.
+I heard her come down the Limerock at idle, and turn in at the mouth of our water, and in all of that I never once let myself count the strokes. I shut my ears to the third one with the hand that had shut the shelf on the Bricks.
 
 Rachel stopped walking. She stopped on the canal side of the bench and stood still, which Rachel does not do, and she listened to the whole of that engine come in, and I watched her listen to it. I could not.
 
@@ -64,7 +64,7 @@ Rachel stopped walking. She stopped on the canal side of the bench and stood sti
 
 Lamar tied up at the inside of the dinghy and came up onto the dock with a thermos in both hands and her hood up and her face in the firelight.
 
-The dock rearranged itself. Not the people. The *dock*. The fire drew better; it had been sulking in the wet wood and it stood up when she came up the granite. Matt's shoulders came down off his ears. Kennedy put the lid back on the tin, as though company had come and the room should be straight. And the whole cold day, the cove with its eleven boats and its dead boy, seemed for the length of a breath to have been waiting for exactly this, and I was going to tell you that is what she does to a place, I had the sentence —
+The dock rearranged itself. Not the people. The *dock*. The fire drew better; it had been sulking in the wet wood and it stood up when she came up the granite. Matt's shoulders came down off his ears. Kennedy put the lid back on the tin. And the whole cold day, the cove with its eleven boats and its dead boy, seemed for the length of a breath to have been waiting for exactly this, and I was going to tell you that is what she does to a place, I had the sentence —
 
 I have just read that back. The dock did not do any of it. I did.
 
@@ -78,15 +78,15 @@ Rachel stood it. She did not uncross her arms or step back or hit her. She looke
 
 "Thank you."
 
-Lamar let go of her arms. She picked up the thermos. She came round the fire and sat down against my side and opened it, and the smell came up, chicory, from behind my mother's flour, in my mother's thermos, so she had been in my house that day after all, at some hour I had not been. She poured me a cup and put it in my hands and said, "You're cold," and that was all.
+Lamar let go of her arms. She picked up the thermos. She came round the fire and sat down against my side and opened it, and the smell came up, chicory, from behind my mother's flour, in my mother's thermos, so she had been in my house that day after all, at some hour I had not been. She poured me a cup and put it in my hands and said, "You're cold."
 
 ---
 
-She sat against my side with her hood up and looked at the people around the fire, each of them a beat too long, and drank from the thermos lid and said almost nothing, and the dock was better for her being on it, and nobody said so.
+She sat against my side with her hood up and looked at the people around the fire, each of them a beat too long, and the dock was better for her being on it, and nobody said so.
 
 I did not read her. I had been handed that morning two miles of reasons to look at the woman beside me, and I sat at my own fire and looked at the fire.
 
-Rachel asked Matt to take her home at seven, not me. At the edge of the dock she turned and looked back at the fire, not at me, at the fire, the bench and the light and the two of us on it, as you look at a room you are leaving and expect to see different the next time you walk into it.
+Rachel asked Matt to take her home at seven, not me. At the edge of the dock she turned and looked back at the fire, the bench and the light and the two of us on it, as you look at a room you are leaving and expect to see different the next time you walk into it.
 
 The boat went out the mouth of our water with no light on it and was a sound and then was not, and the fire was down to a bed, and it was the two of us.
 
@@ -98,21 +98,21 @@ She did not say *not tonight*, as she had the first Sunday, in the channel. She 
 
 Not permission. Just the weather.
 
-I banked the fire as Pete does it, which took longer than it should have because my hands were cold, and I followed her up the bank toward the light I had left on.
+I banked the fire as Pete does it, and I followed her up the bank toward the light I had left on.
 
 ---
 
 We came up the stairs in the dark, her one at a time and me two, so that I caught her at the landing, and at the fork we went left. I did not look right. If her head turned toward the other hall by a quarter inch I did not see it, because I was not looking.
 
-She had her coat off and nowhere to put it, so I picked the bag up by the strap and set it on the floor against the wall under the window, and she laid her coat on the chair. My hands did it without my asking them to. It is a bag on a floor.
+She had her coat off and nowhere to put it, so I picked the bag up by the strap and set it on the floor against the wall under the window, and she laid her coat on the chair. It is a bag on a floor.
 
-The ring hung on the corner of the mirror in the dark with no moon to find it, and it had nothing to say to me that night, and I had nothing to say to it.
+The ring hung on the corner of the mirror in the dark, and it had nothing to say to me that night.
 
-She did the sheets, corner by corner, the order she carries, and got out of her clothes in the dark and got in against me, her back to my chest, and we lay there.
+She did the sheets, corner by corner, and got out of her clothes in the dark and got in against me, her back to my chest, and we lay there.
 
 "How is she," she said.
 
-Not *how was it*. Not *where did you go*. I had been gone from nine until past noon and she had not asked where, and now she asked after Rachel, in the dark, in the plain voice she used for things that mattered.
+Not *how was it*. Not *where did you go*. I had been gone from nine until past noon and she had not asked where, and now she asked after Rachel, in the dark.
 
 "She walked," I said. "She needed to walk."
 

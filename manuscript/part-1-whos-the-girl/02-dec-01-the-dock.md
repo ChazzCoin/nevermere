@@ -25,7 +25,7 @@ From the water the house is above you and the fire is level with you, and that i
 
 They were already there.
 
-Lamar in my old fleece, three sizes too big on her, hood up, a thermos in both hands. Lamar Artare is my girlfriend, and had been for three years that December, which at seventeen is most of the life you can remember choosing. Pete, six-three of him, light brown hair cut short enough for his mother, standing closest to the fire with a stick he had been throwing back into it and pulling out and throwing back in. Pete Mart is my best friend, the Captain of Laurel Park, the boy the other boys stand near without being asked to. He is Rachel's. Rachel on her feet, the fire in the copper of her hair, walking the perimeter of the bench, because Rachel Snyder cannot sit still and has not been able to since the seventh grade; she is a Snyder, and the one of us who will not be talked over. Matt Smith in a fleece *and* shorts, his bald head bare to the snow, looking warmer than any of the rest of us; the cold has never once reached him. He is Kennedy's. Kennedy Votolato, small and square-built, with the front piece of her own light brown hair in her mouth, chewing it slow, gone somewhere behind her eyes; a sophomore, two years under the rest of us, who keeps up with the lot of us without appearing to try. Six of us, no Arcadia yet.
+Lamar in my old fleece, three sizes too big on her, hood up, a thermos in both hands. Lamar Artare is my girlfriend, and had been for three years that December, which at seventeen is most of the life you can remember choosing. Pete, six-three of him, standing closest to the fire with a stick he had been throwing back into it and pulling out and throwing back in. Pete Mart is my best friend, the Captain of Laurel Park, the boy the other boys stand near without being asked to. He is Rachel's. Rachel on her feet, the fire in the copper of her hair, walking the perimeter of the bench, because Rachel Snyder cannot sit still and has not been able to since the seventh grade; she is a Snyder, and the one of us who will not be talked over. Matt Smith in a fleece *and* shorts, his bald head bare to the snow, looking warmer than any of the rest of us. He is Kennedy's. Kennedy Votolato, small and square-built, with the front piece of her own light brown hair in her mouth, chewing it slow, gone somewhere behind her eyes; a sophomore, two years under the rest of us. Six of us, no Arcadia yet.
 
 Lamar saw me first, while the dinghy was still twenty feet out and I
 was nothing to them but a lantern on the water. She always saw me
@@ -33,7 +33,7 @@ first.
 
 "There he is," she said.
 
-Nothing more. *There he is.* Two words I have heard her say a
+*There he is.* Two words I have heard her say a
 hundred times.
 
 I came up off the boat and onto the dock, a long thin boy in a long coat with his mother's dark hair gone past the length the Board likes and snow in the fur of his collar, and Pete handed me the stick.
@@ -44,7 +44,7 @@ I came up off the boat and onto the dock, a long thin boy in a long coat with hi
 
 "Of course you did."
 
-I tossed the stick in the fire. It went where I aimed it. He
+I tossed the stick in the fire. He
 clapped me on the shoulder. The dock is the dock again.
 
 ---
@@ -89,8 +89,6 @@ five thousand years ago, where they came from, and why Nevermere
 has stayed so undocumented to the rest of the country for so long.
 That part, my friend, is the unsolved part. That is why the
 legend does the work the documents won't."
-
-He shifted his stick to the other hand.
 
 "The legend says one man came to this place five thousand years ago
 and built the foundation. Some people will tell you he is *still*
@@ -151,7 +149,7 @@ She had not taken her hood off. I had not noticed yet.
 
 Arcadia came in then.
 
-You could hear his outboard a quarter mile out. Arcadia Snyder is Rachel's kid brother, a sophomore, and he ran a tuned little Mercury he had built himself out of two donor engines; nobody else on our water could make a 90-horse sound like a small, well-fed cat. The cat noise tied off. The cat noise stepped out onto the dock in his older sister's coat, the Snyder red cut short and his sister's chin, and walked straight to the fire, and the first thing he did was put both his hands over the flames. He did not say hello. He did not look at Rachel.
+You could hear his outboard a quarter mile out. Arcadia Snyder is Rachel's kid brother, a sophomore, and he ran a tuned little Mercury he had built himself out of two donor engines; nobody else on our water could make a 90-horse sound like a small, well-fed cat. The cat noise tied off. The cat noise stepped out onto the dock in his older sister's coat, the Snyder red cut short and his sister's chin, and walked straight to the fire, and the first thing he did was put both his hands over the flames. He did not look at Rachel.
 
 He looked up across the fire. He found me. Only me.
 
@@ -163,9 +161,8 @@ The fire kept doing what fires do.
 
 Pete's stick stopped moving.
 
-Rachel was the first one to speak after him, and she spoke to her
-brother in the voice you use on a person you are about to ask whether
-they are joking and you already know the answer.
+Rachel spoke first, to her
+brother, in the voice you use on a person you already know is not joking.
 
 "Arcadia."
 
@@ -196,8 +193,7 @@ Not at Arcadia. Not at the fire. Not at the announcement.
 
 She looked at *me*.
 
-I am writing this down in November and I do not know what to do
-with it. The look was not surprise. I am willing to swear to you, on this notebook and on whatever is left of my mother's
+The look was not surprise. I am willing to swear to you, on this notebook and on whatever is left of my mother's
 house, that the look on Lamar's face when Arcadia delivered the
 news was not the face of somebody who had just heard new news.
 
@@ -209,7 +205,7 @@ Kennedy was the one who said it.
 
 "I have to be home before my parents notice I am gone."
 
-She said it as she had said it every Sunday I had ever known her on the dock, a sophomore saying a thing she does not want a senior boyfriend to think is a big deal. The difference is that on every previous Sunday the sentence had been about her parents not knowing she was *out*, and on this Sunday it said something about what *was* out.
+She said it as she had said it every Sunday I had ever known her on the dock. The difference is that on every previous Sunday the sentence had been about her parents not knowing she was *out*, and on this Sunday it said something about what *was* out.
 
 She did not look at Matt when she said it.
 
@@ -223,7 +219,7 @@ Pete put the fire down to a low bed of coals, and we divided up as we always did
 
 I knew I was going to take it again. The long way home with Mar was the part of my life I had been most willing to defend up until that night. I still am.
 
-We left the dinghy tied at my dock and loaded the Fon Brun, the boat my parents had made me: a FonFon, the best boat this water builds, each one custom to the hand that owns it, with a cabin you could live in. I do not like to take her out. She is a boat people look at. But a night with all of us in it has always been a Fon Brun night. The fire went down. Arcadia stayed at the dock alone, hands over what was left of the heat, holding the look he had been holding since he hit the dock, watching us pull out of our own canal.
+We left the dinghy tied at my dock and loaded the Fon Brun, the boat my parents had made me: a FonFon, the best boat this water builds, each one custom to the hand that owns it, with a cabin you could live in. I do not like to take her out. She is a boat people look at. But a night with all of us in it has always been a Fon Brun night. Arcadia stayed at the dock alone, hands over what was left of the heat, holding the look he had been holding since he hit the dock, watching us pull out of our own canal.
 
 ---
 

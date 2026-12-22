@@ -10,7 +10,7 @@ I went down South Cove at idle with no light and my hood up, past the Snyder doc
 
 The path goes straight up. It does not switch back. It took me forty minutes. Halfway up my hand hit stone, and the stone was not the mountain. It was cut. It was *the* wall, and I had come at it from inside, in the dark, through the trees, and hit it with my palm. At the Step the iron off the Cup gets into everything and you would swear it was the wall. Here it smelled of nothing. The iron is not the stone's. The iron is something the stone is *near*. The path went along the wall for fifty yards, and whoever made it had used the wall as a rail.
 
-Then the trees stopped, and I was standing at the bottom of a rock face about as high as my house, and at the top of it was the window. Close, it is not maroon. It is a bedroom lamp, a curtain half across, and past the curtain a black matte surface with pale marks on it that could have been writing or could have been light falling on chalk. There were steps cut in the rock, and an iron rail bolted to the stone, worn smooth where a hand goes. I stood on the ledge under the sill with the whole of Laurel Park below me in the dark, my own water dark, and put my hand flat on the glass. It was warm. I knocked, twice, a window's knock, not a door's. The curtain moved.
+Then the trees stopped, and I was standing at the bottom of a rock face about as high as my house, and at the top of it was the window. Close, it is not maroon. It is a bedroom lamp, a curtain half across, and past the curtain a black matte surface with pale marks on it that could have been writing or could have been light falling on chalk. There were steps cut in the rock, and an iron rail bolted to the stone, worn smooth where a hand goes. I stood on the ledge under the sill with the whole of Laurel Park below me in the dark and put my hand flat on the glass. It was warm. I knocked, twice, a window's knock, not a door's. The curtain moved.
 
 She opened the window from the bottom, the old way, with both hands
 on the sash, and stood back, and I came in over the sill with my
@@ -26,7 +26,7 @@ the Park, but a face you would pick out of fifty as the one that was
 *listening*. And a chain at her throat, thin, gold, going down under
 the sweater to something I could not see.
 
-She did not smile. Sophie does not smile at most people. She looked at me, in her room, with needles on my coat, for a long time, and then she did, a small one, mostly in the eyes, which I have since learned she keeps for about three people, and said:
+She did not smile. Sophie does not smile at most people. She looked at me for a long time, and then she did, a small one, mostly in the eyes, which I have since learned she keeps for about three people, and said:
 
 "You found the pine."
 
@@ -44,7 +44,7 @@ The room went into me, a key into a lock I had not known was there.
 
 Small. Low. Cut into the mountain so that the back wall was rock, living rock, grey and dry, and the other three were plaster the color of a shell. The window on the lake side with its lamp, the maroon one, a floor lamp with a shade the dark red of a church, that I had been looking at from my balcony for four years and that was, up close, a lamp. A bed, low, against the rock wall, with the covers thrown back where she had been in it. A small television on a chair at the foot of the bed, on, with the sound almost off, a blue light going on the ceiling.
 
-I let the room through my nose once, and it was chalk, dry and mineral and school-smelling, and under the chalk something burnt and sweet I would place in an hour on a porch, and under that, faint, the lavender I had smelled across a mahogany table at eleven that morning. The aunt had been in this room; it was her house.
+I let the room through my nose once, and it was chalk, dry and mineral and school-smelling, and under the chalk something burnt and sweet I would place in an hour on a porch, and under that, faint, the lavender I had smelled across a mahogany table at eleven that morning. The aunt had been in this room.
 
 ---
 

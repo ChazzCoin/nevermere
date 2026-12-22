@@ -6,7 +6,7 @@
 
 **Tuesday, December 3, 2002.**
 
-Nothing went wrong on Tuesday. If you asked me what I was defending, this is the day I would hand you. I said that about the channel. Tuesday is the whole case for the defense.
+Nothing went wrong on Tuesday. If you asked me what I was defending, this is the day I would hand you. Tuesday is the whole case for the defense.
 
 She woke me with her mouth at my ear. "We're not going."
 
@@ -88,15 +88,14 @@ and the spillway going.
 
 She came out of the dark in a boat.
 
-A little aluminum thing with a hand light clipped to the bow, the boat you have when you have been on the water a month and nobody has yet told you what to buy. She brought it right in under the spillway, too close, and killed the engine and looked up at me, thirty feet above her on the lip, with the light under her chin.
+A little aluminum thing with a hand light clipped to the bow, the boat you have when you have been on the water a month and nobody has yet told you what to buy. She brought it right in under the spillway, too close, and killed the engine and looked up at me with the light under her chin.
 
 "What are you doing?"
 
 "Listening," I said.
 
 She did not laugh. She put a line around the iron pin at the foot
-of the dam stair, the one that has been there longer than either of
-us, and she came up the stair cut in the face of the dam and sat
+of the dam stair, and she came up the stair cut in the face of the dam and sat
 down beside me on the lip with her legs over the drop, a stranger,
 and she listened.
 
@@ -162,7 +161,7 @@ Only that. I have not felt it since.
 
 ---
 
-The Brun quarry is a mile up the back cut from the dam, on land my family has held longer than the Trust has held the house. It is where the dock came from, and the balcony: a bowl cut down into the grey, two hundred feet across, with a hundred years of rain in the bottom of it gone the color of a bottle, and granite steps down one side. Nobody has worked it since before my father. It is where we swim in summer, and where she taught me to stay under longer than I thought I could. The walls take the sound.
+The Brun quarry is a mile up the back cut from the dam, on land my family has held longer than the Trust has held the house. It is where the dock came from, and the balcony: a bowl cut down into the grey, two hundred feet across, with a hundred years of rain in the bottom of it gone the color of a bottle, and granite steps down one side. Nobody has worked it since before my father. It is where we swim in summer, and where she taught me to stay under longer than I thought I could.
 
 We went down the steps. She went first. She always went first on the quarry steps, and I have never asked her why. At the bottom she did not swim, it was December, the water had skin on it, but she took her shoes off and stood on the lowest step with her feet in it up to the ankle, and stood there until I said her name.
 

@@ -8,13 +8,13 @@
 
 Lanterns.
 
-Every dock on the Limerock, both banks, from the school water to the mouth, with men on them in the cold putting up lanterns on the posts and running line between the posts for more lanterns, so that by dark the canal would be a street. 
+Every dock on the Limerock, both banks, from the school water to the mouth, with men on them in the cold putting up lanterns on the posts and running line between the posts for more lanterns, so that by dark the canal would be a street.
 
 It was beautiful. The boy in the boat thought it and I am not making
 him take it back. A canal of grey water a mile long with lanterns going
-up on both sides of it in a cold that made your teeth hurt, and a
+up on both sides of it, and a
 thousand people who had buried three that morning putting up lights
-for a party. They buried three and hung the lanterns.
+for a party.
 
 Rachel said it from the stern, to nobody. "They light them tonight.
 All of them. To find the dead ones." She meant the lanterns. She
@@ -38,8 +38,7 @@ The count, Friday's. Pete on the bench with his stick in his hand, not seeming t
 
 Rachel said it, walking, without stopping. "Whitney made coffee for forty people the day after Mrs. Smith. Out of borrowed thermoses." Two fingers on Pete's shoulder, and past. "I'm going. I'm going to walk the whole thing and I'm going to look at every one of their lanterns and I'm not going to cry at any of it, and if any of you isn't coming you can tell me now and I'll think less of you."
 
-Pete turned his stick over in his hands and said, "Hear her," which
-is what he says, and it was the first time since the sixth I had
+Pete turned his stick over in his hands and said, "Hear her," and it was the first time since the sixth I had
 heard him say it about anything that was not a plan to go into a
 house, and I heard the old Pete in it for the length of two words
 and then did not.
@@ -51,29 +50,27 @@ dock with her boots over the water chewing her hair, looking at Panorama Cove, a
 
 Page said, "We'll walk the bank." A Pinker's yes.
 
-Sophie said nothing and did not need to, because she had sat down
-on my mother's bench, and I understood that that was her yes to
-more than the Walk, and I let it stand unasked.
+Sophie said nothing, and I understood that her sitting on my mother's bench was her yes to more than the Walk, and I let it stand unasked.
 
 ---
 
 Then Matt.
 
-He had gone across the water at two in his grey runabout, alone, and Kennedy had told me with her hair in her mouth: "The hospital. He hasn't been since the eleventh. You've been once." I sat with it on my own dock for two and a half hours while the lanterns went up on the far bank, and did not get in a boat. I had the earphones in my coat, and had had them there nine days, and I was going to go tomorrow, after the Walk, when I had a sentence to go with it.
+He had gone across the water at two in his grey runabout, alone, and Kennedy had told me with her hair in her mouth: "The hospital. He hasn't been since the eleventh. You've been once." I sat with it on my own dock for two and a half hours while the lanterns went up on the far bank, and did not get in a boat. I had the earphones in my coat, and I was going to go tomorrow, after the Walk, when I had a sentence to go with it.
 
 ---
 
 The engine, half past four, with the light going as it goes in the Park in December, not down but *out*, and the first lanterns coming on across the water on the Snyder side, one and then three, being tried.
 
-I knew the engine. Matt's grey runabout coming up the Limerock not fast, and the not fast was what I had, because Matt comes up the Limerock fast or not at all, and Kennedy stood up on the end of the dock with her hair falling out of her mouth before the boat had made the turn into my water. She knew from the sound and none of the rest of us did, and her hand went flat against her own coat over her stomach, where she had put it on Ron on English Lane, and stayed there.
+I knew the engine. Matt's grey runabout coming up the Limerock not fast, and the not fast was what I had, because Matt comes up the Limerock fast or not at all, and Kennedy stood up on the end of the dock with her hair falling out of her mouth before the boat had made the turn into my water. Her hand went flat against her own coat over her stomach, where she had put it on Ron on English Lane, and stayed there.
 
-Matt tied off. He did not do it well. He came up the dock with his bald head bare and no coat, past Page, past Kennedy, who did not reach for him, to where I was standing at the boathouse door with Sophie on the bench behind me, and he stopped a yard off, and I had never once in ten years seen Matt Smith's face with nothing on it for the rest of us to carry.
+Matt tied off. He did not do it well. He came up the dock bare-headed, past Page, past Kennedy, who did not reach for him, to where I was standing at the boathouse door with Sophie on the bench behind me, and he stopped a yard off, and I had never once in ten years seen Matt Smith's face with nothing on it for the rest of us to carry.
 
 ---
 
 "Ron's dead. Somebody went into his room. I was in Fake's."
 
-Matt's, that one. I was told it on my dock by a boy, nothing on his face.
+Matt's, that one. I was told it on my dock by a boy.
 
 I did not say anything. I put my hand in my coat.
 
@@ -86,13 +83,13 @@ I went. In Matt's boat, because he turned round and went back down the dock to i
 
 ---
 
-The side door was the one I had stood outside on the eleventh for twenty minutes and not gone through. I went through it on Friday with Matt ahead of me, and let the corridor through my nose at the door, sharp over something and iron under both, and this time I kept my face in it. Six days. I went once, the fourteenth, and stood in Ron's door and did not go in, because there was nothing to go in for, I said, and went home. The number is six, and it is mine.
+The side door was the one I had stood outside on the eleventh for twenty minutes and not gone through. I went through it on Friday with Matt ahead of me, and let the corridor through my nose at the door, sharp over something and iron under both, and this time I kept my face in it. I went once, the fourteenth, and stood in Ron's door and did not go in, because there was nothing to go in for, I said, and went home. The number is six, and it is mine.
 
-Matt stopped at Fake's door and looked at me, and I understood that he had done his part of the day and that the rest of the corridor was mine. A woman in white at the end of it looked at us and did not stop us, her face already decided not to tell anyone anything, and I knew that face. I have taught it. What I was told, and then I stop asking: a woman in white went in with a tray at four, the nurse said, and came out without it, and nobody knew her, and nobody knows her now. They came for him because of what he told me on a street, quietly, as they do. I have known what the ETA is since a gutter on the eleventh and I knew it again in a door on the twentieth, and knowing it twice did not make it smaller.
+Matt stopped at Fake's door and looked at me, and I understood that he had done his part of the day and that the rest of the corridor was mine. A woman in white at the end of it looked at us and did not stop us, her face already decided not to tell anyone anything, and I knew that face. I have taught it. What I was told, and then I stop asking: a woman in white went in with a tray at four, the nurse said, and came out without it, and nobody knew her, and nobody knows her now. They came for him because of what he told me on a street, quietly, as they do. I have known what the ETA is since a gutter on the eleventh, and knowing it did not make it smaller.
 
-The bed. A sheet to his chin, which somebody had done, and his face above it turned a little toward the window, which gave onto the lake and the lights coming on across it on the Park side. His eyes shut. His hair wrong, combed by someone who had not known how he wore it. I stood by the bed with my hands at my sides, my English Lane stance, and looked at his face for I do not know how long, and could not tell you one thing about it that I did not already know. Kennedy said a thing on a wall on the eleventh that I did not understand then: there is nothing in a face. Ron was never in the face. He was in the corner, listening, and the corner was empty.
+The bed. A sheet to his chin, which somebody had done, and his face above it turned a little toward the window. His eyes shut. His hair wrong, combed by someone who had not known how he wore it. I stood by the bed with my hands at my sides, my English Lane stance, and looked at his face for I do not know how long, and could not tell you one thing about it that I did not already know. Kennedy said a thing on a wall on the eleventh that I did not understand then: there is nothing in a face. Ron was never in the face. He was in the corner, listening, and the corner was empty.
 
-I took the earphones out of my coat. I had carried them from coat to coat for nine days, a key going pocket to pocket, and I had come across the water to hand them back to him, with a sentence, and I had no sentence. He told me on the stone, with his hand on my wrist: *I had them in the whole time. I heard everything anybody said. All of you. For years.* Ron was not the one who listened to you. He was the one who heard you. I put them down on the table by the bed where a cup was, and looked at them there with the cord over the edge, and picked them up again. I know why. They are in the drawer of this desk, where I said on the eleventh they were, and I have taken them out while writing this and put them back, and there is nothing in them, and I am going to leave it there.
+I took the earphones out of my coat. I had carried them from coat to coat for nine days, and I had come across the water to hand them back to him, with a sentence, and I had no sentence. He told me on the stone, with his hand on my wrist: *I had them in the whole time. I heard everything anybody said. All of you. For years.* Ron was not the one who listened to you. He was the one who heard you. I put them down on the table by the bed and looked at them there, and picked them up again. I know why. They are in the drawer of this desk, where I said on the eleventh they were, and I have taken them out while writing this and put them back, and there is nothing in them, and I am going to leave it there.
 
 Fake was awake. Propped, grey, thinner, and he saw me in the door past Matt's shoulder and his hand came off the sheet and reached across six feet of hospital air, Fake's reach, too close from a bed, and I went and let him have my wrist. "Where's my —" he said, and stopped, because it was what he says and he heard it, and his face stood aside for what was behind it.
 
@@ -106,7 +103,7 @@ I had come when I had something to say, and the sentence had been found for me a
 
 "Then carry me." I said yes to something I had no idea how to do.
 
-The Board buries on Sundays, or when it likes, and will not get to him until the twenty-second, a day I am not going to think about tonight.
+The Board will not get to him until the twenty-second, a day I am not going to think about tonight.
 
 ---
 

@@ -14,7 +14,7 @@ I should not have gone alone.
 
 The meeting was at nine, on Plantation Walk, not in the Machine's house. A man in a Board coat had walked a quarter mile of our corridor on Sunday morning and put his palms on the one door under this water that matters, and nobody had seen him go in, so on the sixteenth the President of the Machine would not hold his table in the Machine's own house. I moved it to the second place, the one on the Walk we keep for when the first cannot be used.
 
-Alone, so the dinghy; the rule is my father's. She started on the first pull and I put my nose down to the cowling out of habit, hot oil and cold water and nothing else, and went out into the Limerock at the speed the Limerock allows. It was empty, the willows black and dripping. At the bend an engine came up behind me at idle, matching mine. Not a school boat, not a Board launch. Something middling. Something that could have been anyone's, which on this water is the most frightening thing a boat can be. I opened the throttle a quarter and it opened a quarter behind me.
+Alone, so the dinghy; the rule is my father's. She started on the first pull and I put my nose down to the cowling out of habit, hot oil and cold water and nothing else, and went out into the Limerock at the speed the Limerock allows. It was empty, the willows black and dripping. At the bend an engine came up behind me at idle, matching mine. Not a school boat, not a Board launch. Something that could have been anyone's, which on this water is the most frightening thing a boat can be. I opened the throttle a quarter and it opened a quarter behind me.
 
 I did what you do and went to Five Points, and lost it in the cuts and the back basin by the fish market, and came out the back way with the Walk a mile ahead and nothing behind me at all. I felt good. Thirty seconds.
 
@@ -37,12 +37,10 @@ White.
 I came up out of the hood into white and thought for a moment that I
 had died and that this was what they had not told us about it. Walls
 white. Floor white, a hard white, painted stone or something like
-it. Ceiling white with lights in it that were not lamps and were not
-the tubes they put in the school ceilings in the sixties; they were
+it. Ceiling white with lights in it that were not lamps; they were
 *panels*, flat, the whole ceiling giving light as the sky
 gives it, from everywhere, so that nothing in the room had a
-shadow. I had never seen a room with no shadows. I did not know a
-room could be built that way.
+shadow. I had never seen a room with no shadows.
 
 The chair, wooden, plain. My arms behind me, tied to each other around something cold and round at my back that went from the floor to the ceiling. A pole. They had left me my coat and taken my boots, and I understood the boots within the hour: you do not run far on a stone floor in December in your socks, and you think about your feet instead of the door.
 
@@ -52,8 +50,7 @@ The first man did not have a face.
 
 I mean that he had one, and I looked at it for two hours, and I cannot give it to you. Forty, fifty, a jaw. A face you are built not to remember, as Sophie's is one you are built to look past.
 
-He asked two questions. He asked them for two hours, and the two
-hours were the questions.
+He asked two questions, for two hours.
 
 "Where is the old man."
 
@@ -61,7 +58,7 @@ hours were the questions.
 
 ---
 
-I knew a house. I had sat in it on Friday with the Pinkers in a ring and an old man in his door. I did not give it to him. I say things well; in that room I said nothing at all. I had decided it on the water with the hood coming down: whatever they asked, there was one answer, and the answer was my face doing what it does. The furniture face. I wore it.
+I knew a house. I had sat in it on Friday with the Pinkers in a ring and an old man in his door. I did not give it to him. I say things well; in that room I said nothing at all. I had decided it on the water with the hood coming down: whatever they asked, there was one answer, and the answer was my face doing what it does. The furniture face.
 
 He hit me for it, with his open hand across the face, and then again, and after a while not with his hand. He did not enjoy it. The worst of him was that. You can hate enjoyment. He did it as Mr. Fisher read names on a slope: a thing that had to be got through, in order.
 
@@ -75,7 +72,7 @@ Nothing.
 
 ---
 
-I thought about my father's rule. *You do not carry a passenger in a boat that is only big enough for your own mistakes.* I was in a white room with my arms around a pole because I had run a boat that size alone across the widest water on the lake, a day after a man in a chair told me how many they were. I was so fucking *sure* of myself. Thirty seconds of it, and the room was the cost.
+I thought about my father's rule. *You do not carry a passenger in a boat that is only big enough for your own mistakes.* I was in a white room with my arms around a pole because I had run a boat that size alone a day after a man in a chair told me how many they were. I was so fucking *sure* of myself. Thirty seconds of it, and the room was the cost.
 
 ---
 
@@ -83,7 +80,7 @@ Then the woman.
 
 I heard her before I saw her, heels on the stone behind me, a sound no man in dark clothes makes, and she let me not see her for a while. Then she came round. She *wanted* to be seen, and he did not.
 
-Fifty, or past it. Grey hair worn long and pinned up hard. A dark coat, buttoned. A face that had been handsome and had let it go without regret, and eyes with Rachel's trick, that *take* the second instead of giving it.
+Fifty, or past it. Grey hair worn long and pinned up hard. A face that had been handsome and had let it go without regret, and eyes with Rachel's trick, that *take* the second instead of giving it.
 
 "He hit you," she said. Not a question. Not sorry.
 
@@ -91,8 +88,7 @@ I did not say anything.
 
 "He asks the wrong questions. He always has. He asks where things
 are. Things move." She took one hand out of her coat and she wiped
-the blood off my chin with her thumb. Like a mother. Like a
-woman checking a child's face before church. Then she wiped her thumb
+the blood off my chin with her thumb. Like a mother. Then she wiped her thumb
 on a handkerchief and put the handkerchief away. "I ask who. Who
 doesn't move."
 
@@ -122,13 +118,13 @@ told you."
 
 *A boy.*
 
-I did not know what she meant. The boy against the pole heard *a boy* and had nothing. Lamar had been looking for a boy, for years, under the dam and the hill and the eggs, and had not told the people who sent her, and this woman wanted to know if she had told me.
+I did not know what she meant. Lamar had been looking for a boy, for years, under the dam and the hill and the eggs, and had not told the people who sent her, and this woman wanted to know if she had told me.
 
 She had not. She had told me *it changes what you are* and *ask the dam* and not one word about a boy, and I sat there with my mouth bleeding and the whole of three years going through me looking for a boy in it, and there was no boy. There was me and her and the dam.
 
 "I don't know what you're talking about," I said.
 
-The first words I had said in that room. Two hours of a man hitting me for a house and a girl and I said nothing, and a woman asked me about a boy I had never heard of and I *answered her*, because it was true.
+The first words I had said in that room. A woman asked me about a boy I had never heard of and I *answered her*, because it was true.
 
 She looked at me a long time.
 

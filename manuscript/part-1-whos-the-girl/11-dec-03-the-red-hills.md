@@ -31,7 +31,7 @@ back and found my hand without looking.
 
 I had not been going to.
 
-We stood there in the dark cut in the mountain holding hands, and I could hear the water somewhere, you can always hear the water in the Park, and I could hear her, and that was all there was.
+We stood there in the dark cut in the mountain holding hands, and I could hear the water somewhere, and I could hear her, and that was all there was.
 
 "Okay," she said after a while. "Okay."
 
@@ -41,7 +41,7 @@ And we went up.
 
 The Red Hills.
 
-You come out of the passage onto open ground, and the ground is red. Bare clay and low grass and three humps of hill, and from the top of the middle one you can see the whole of Laurel Park laid out under you like a chart of itself, the wall running around it grey, and past the wall the lake going out silver, and past the lake the mountains, and past the mountains, at sundown, nothing, just the sky going the colors the sky goes here.
+You come out of the passage onto open ground, and the ground is red. Bare clay and low grass and three humps of hill, and from the top of the middle one you can see the whole of Laurel Park laid out under you like a chart of itself, the wall running around it grey, and past the wall the lake going out silver, and past the lake the mountains, and past the mountains, at sundown, nothing.
 
 The sun was on the lip of the far ridge when we got to the top.
 
@@ -49,7 +49,7 @@ Rust first, off the clay itself. Then a band between copper and the inside of a 
 
 And she stood up on the clay in front of all of it with her hood back and her hands in my coat pockets from the front, her face a foot from mine, and the colors went over her face in the same order they went over the lake, so that I watched the sunset twice, once over her shoulder and once on her, and the second was the one I kept.
 
-We sat on the clay. It was cold through my coat. Mar pulled my arm
+We sat on the clay. Mar pulled my arm
 around her and leaned back into me and we watched it go.
 
 ---
@@ -58,7 +58,7 @@ I started it.
 
 "Why even go to school anymore," I said.
 
-Not a question. She heard that it was not a question.
+Not a question, and she heard that.
 
 "Say it," she said.
 
@@ -129,8 +129,7 @@ things. Ask the dam."
 "The one you're not saying. You've got a question behind the
 question. You always do. Say it."
 
-I did not want to. It was the one question I had been afraid to ask her in three years, and I asked it on a hill in the cold with the sun
-nearly gone because she had asked me to and because I have never
+I did not want to. It was the one question I had been afraid to ask her in three years, and I asked it on a hill because she had asked me to and because I have never
 in my life been able to refuse her a true thing.
 
 "What kind of person could you be loved into being," I said. "If
@@ -182,7 +181,7 @@ We came up the stairs as we always came up them, her one at a time and me two, s
 
 A guest room in my parents' house has my girlfriend's name on it because of the first winter. She had been on the water since summer and had started staying late, and the somebody who ran her home at one in the morning through the Limerock was my father, four nights out of seven, without once failing to mention it at breakfast. The fifth week my mother made up the east guest room, and said without turning around, "Your friend can have the east room when it's late." My father put an index card on the door that weekend, in his draftsman's capitals: THE ARTARE SUITE. Lamar stood in front of it a long time. "Thank you, Mr. Brun," she said, very formally, and my father said, "It's a guest room, Lamar," and she said, "No sir. It has my name on it," and went in and shut the door. The card stayed up a year. Then one Saturday my mother took it down and painted the words on the door herself, in the green she used for the trim, and did not mention it. <!-- CANON? The Artare Suite's naming: the east guest room made up by Clay's mother the first winter (Dec 1999), the index card by his father, the painted sign by his mother a year later. Canon gives only that the parents named the suite for her. -->
 
-She stopped at the fork. Not at the sign; she had walked under her own name a thousand times. She stood there in the dark with my hand in hers and I felt her weigh it. Her head turned right. A quarter turn. Toward the hall with the one door. It stayed there for the length of a breath. Then she turned left, and pulled me after her, and said, "Your room," and that was all. I thought nothing of it. A head goes where a head goes.
+She stopped at the fork. Not at the sign; she had walked under her own name a thousand times. I felt her weigh it. Her head turned right. A quarter turn. Toward the hall with the one door. It stayed there for the length of a breath. Then she turned left, and pulled me after her, and said, "Your room," and that was all. I thought nothing of it. A head goes where a head goes.
 
 "Thank you for the day," she said, before she slept, and I said something back, something like *there'll be more*. I had never had to count them.
 

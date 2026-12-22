@@ -92,7 +92,7 @@ Ron, with one earphone out, long and loose and perfect, and the ball went so far
 "That one's in the end zone," Pete said. He says that for Ron
 every time. "Next."
 
-Fake missed the ball. Hit it on the second swing. It went off the toe and struck the iron basket and rang, and the ring went round the dock in the cold like a struck bell.
+Fake missed the ball, then hit it on the second swing, off the toe, into the iron basket, and it rang round the dock in the cold like a struck bell.
 
 Kennedy would not. She took her hair out of her mouth long enough to say, "Absolutely not," and put it back.
 
@@ -126,11 +126,11 @@ Lamar, from inside the hood: "Here and there."
 
 I said, "Rach," in the voice for it, and Rachel looked at me, not at Lamar, and said, "I'm asking her, Clay," and Whitney, from the bench, began to sing, something low, with no words, and Rachel let it go, and went back to walking.
 
-I stepped between them. I was asked a plain question by a friend about where my girlfriend had been. I did not know the answer. I stepped between them anyway. I did not do it for Lamar. I did it because I did not want to hear her answer in front of Rachel Snyder. There is a difference and it is not to my credit.
+I stepped between them. I was asked a plain question by a friend about where my girlfriend had been. I did not know the answer. I did not do it for Lamar. I did it because I did not want to hear her answer in front of Rachel Snyder. There is a difference and it is not to my credit.
 
 ---
 
-We loaded. Nine on the pontoon: me, Lamar, Pete, Rachel, Matt at the wheel, Kennedy, Fake, Ron, Whitney. Arcadia would follow in the cat with Dev; he said so, from the house end, and it was all he said on my dock that night. I lit one off the basket, Fake having lost my lighter, and counted us as we went aboard, because a girl had told me that afternoon to count us home. Nine.
+We loaded. Nine on the pontoon: me, Lamar, Pete, Rachel, Matt at the wheel, Kennedy, Fake, Ron, Whitney. Arcadia would follow in the cat with Dev; it was all he said on my dock that night. I lit one off the basket, Fake having lost my lighter, and counted us as we went aboard, because a girl had told me that afternoon to count us home. Nine.
 
 Lamar stood at the rail beside me with her hand in my coat pocket, which she had not done since the alleys on Tuesday, and the pontoon came off my dock with the coals banked behind us and the house dark behind the coals, and the cold came over the bow and nobody minded it.
 

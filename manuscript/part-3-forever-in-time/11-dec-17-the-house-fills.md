@@ -14,7 +14,7 @@ Page said, from the bow, "They've started."
 
 ---
 
-The Pinkers were on the bank before the boat touched. Willason was there, the fourth brother, whom I had seen once on the slab at Panorama Cove and never spoken to, the one who looks the most like their father, with his coat open and a face like a man checking the weather. He nodded to me. He went back to looking at the mouth of the water.
+The Pinkers were on the bank before the boat touched. Willason was there, the fourth brother, whom I had seen once on the slab at Panorama Cove and never spoken to, the one who looks the most like their father, with his coat open and a face like a man checking the weather. He nodded and went back to watching the mouth of the water.
 
 <!-- CANON? Willason Pinker rendered as the brother "who looks the most like their father," with the weather face; seen once before, unnamed, on the slab at Panorama Cove Dec 13 (Ep 13 21:98-106), named by Page afterward; characters/supporting.md:55-56 gives his name and his death today and nothing else. -->
 
@@ -38,11 +38,11 @@ painted on the door.
 
 The house.
 
-A list. I made one that morning in my head, standing in my own front hall, and I have gone back to it since as you go back to a photograph of a room before a fire.
+A list. I made one that morning in my head, standing in my own front hall.
 
 *The kitchen.* Kennedy, in Rachel's sweater still, making coffee for people who had not asked, Whitney's job, and I saw her know it was Whitney's job while she did it. Huron at the boathouse door, sixteen, with his eyes on the willows.
 
-*The front room.* Pete. He had moved the furniture. The big chairs my mother had arranged the year I was born were pulled off the windows and turned, a table on its side across the cove door with a blanket over it, and Pete in the middle of it loading a gun, looking at the room with the look he gave a field before a game, and he said, without turning round, "Your mother'd kill me," and I said, "Yes," and he said, "Good. Means she'd've been here."
+*The front room.* Pete. He had moved the furniture. The big chairs my mother had arranged the year I was born were pulled off the windows and turned, a table on its side across the cove door with a blanket over it, and Pete in the middle of it loading a gun, and he said, without turning round, "Your mother'd kill me," and I said, "Yes," and he said, "Good. Means she'd've been here."
 
 *The dining room.* The Royals.
 
@@ -90,7 +90,7 @@ So the Bunker was opened for the first time in anyone's memory, by a sentence at
 
 The vow.
 
-Noon. Everyone who was in the house was in that room or in the door of it. The Pinkers along the back wall with their coats open. The Royals in my mother's chairs. Pete by the cove door with his hands empty for once. Matt and Kennedy on the stairs, Kennedy with the front of her hair in her mouth. Rachel walking, two steps and back, in the one space the furniture had left her.
+Noon. Everyone who was in the house was in that room or in the door of it. The Royals in my mother's chairs. Pete by the cove door with his hands empty for once. Matt and Kennedy on the stairs, Kennedy with the front of her hair in her mouth. Rachel walking, two steps and back.
 
 And Sophie, on the bottom step, with her coat still buttoned, where
 Rachel had put her, with everyone in the room having arranged
@@ -101,7 +101,7 @@ did not need more.
 
 "You know why she's here."
 
-Nobody said anything, and the answer was in that.
+Nobody said anything.
 
 "They've been killing this water for seven weeks to find her. They
 have taken one of us already and given him back
@@ -114,7 +114,7 @@ then we are here a long time."
 
 Then the third, and I said it to her, not to the room. I looked
 down the length of my mother's front room at a small girl on a step
-with her coat buttoned to the chin and I said it to her.
+with her coat buttoned to the chin.
 
 "At all costs."
 
@@ -131,17 +131,17 @@ Nobody said *we swear*. This is not that kind of water. Pete said, "Hear him," l
 
 The afternoon.
 
-The afternoon was grey. Mr. Taylor sat on my balcony with the shotgun across his knees in my father's chair, which I let him have. I will not tell you how many times I started up the stairs.
+Mr. Taylor sat on my balcony with the shotgun across his knees in my father's chair, which I let him have. I will not tell you how many times I started up the stairs.
 
-A quarter past four. The light going out early, as it does.
+A quarter past four. The light going out early.
+
 
 Huron, at the boathouse door, said one word up the bank, not loud,
-and Willason Pinker turned his weather face toward the mouth of our
-water, and I came out onto the dock, and I heard it.
+and Willason Pinker turned toward the mouth of our water, and I came out onto the dock, and I heard it.
 
 An engine. On the Limerock. Coming down.
 
-Not a school boat, not a Board launch. Something middling. Something that could have been anyone's.
+Not a school boat, not a Board launch. Something that could have been anyone's.
 
 I had heard that engine before. Behind me. At the bend. Matching.
 

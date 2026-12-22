@@ -32,7 +32,7 @@ South Cove at first light with the fog on it: the wall going with you on your le
 
 ---
 
-The path straight up through the needles, my palm on the wall from inside, cold, smelling of nothing, with the fog so thick that the wall was all there was of the world. Then the rock, and the steps, and the worn rail, and the window.
+The path straight up through the needles, my palm on the wall from inside, cold, smelling of nothing, with the fog so thick that the wall was all there was of the world. Then the rock, the steps, the rail, the window.
 
 Lit. The maroon lamp, on, in the fog, at six in the morning, so that
 the whole face of the rock above me was the color of the inside of
@@ -62,8 +62,7 @@ to come."
 "I know what you told her."
 
 She looked at my face a while longer, at the mouth, at the side of
-the head, and she did not ask. She has never once asked me about my
-face. She put two fingers on the cut at the corner of my mouth, very
+the head, and she did not ask. She put two fingers on the cut at the corner of my mouth, very
 light, a touch to see if a thing is still wet, and took
 them away.
 
@@ -87,12 +86,10 @@ with words I could half read and marks I could not, the dates without
 years, the bird's foot that came back and back, was black. Wet black.
 She had taken a cloth to the whole of it, four years of it, and the
 water had run down and dried in long pale streaks like a thing that
-had been crying, and the chalk was in a bucket by the door, and the
-cloth was over the side of the bucket, and the room smelled of wet
+had been crying, and the chalk was in a bucket by the door, and the room smelled of wet
 slate and nothing else. No burnt sweet. No lavender. Slate.
 
-I let it through my nose once and I knew what it was. It was the
-smell of a thing being put away.
+I let it through my nose once. It was the smell of a thing being put away.
 
 "When," I said.
 
@@ -106,9 +103,8 @@ to leave them a wall to read." She picked up the bag. "Most of it was
 about the show anyway."
 
 She said that as she had said it on the fifth, and it was not
-true, and it had not been true on the fifth either, and we both stood
-there knowing it. I did not ask the second question, because you
-ask Sophie once. I had no column for the washed wall. I started one.
+true then either, and we both stood
+there knowing it. I did not ask the second question, because you ask Sophie once. I started a column for the washed wall.
 
 <!-- CANON? Sophie washes the chalk wall clean the night of Dec 16 before leaving the fortress; characters/sophie-laswell.md:189 gives the wall as a recurring visual and nothing about its end. Reversible. -->
 
@@ -117,16 +113,14 @@ ask Sophie once. I had no column for the washed wall. I started one.
 She did one more thing and then we went.
 
 She went to the rock wall, the living one, the one the bed is
-against, and she put her hand flat on it. She stood with
-her hand on the mountain for the length of a breath with her eyes
-shut, and then she took it off and turned round and her face was the
+against, and she put her hand flat on it. She stood a breath with her eyes shut, and then took it off and turned round and her face was the
 face, the one that gives you nothing, and she said, "All right."
 
 And the lamp. She turned the lamp off.
 
 The maroon window that the whole Park has looked at for four years
 and nobody climbed to, went dark, with me standing in the room, and I
-felt it go, a boat leaving a dock with me in it.
+felt it go.
 
 "Leave it," I said. I do not know why.
 
@@ -156,11 +150,8 @@ I untied from the iron ring.
 She looked back once.
 
 I had the Fon Brun turned and idling out of the cove with the wall on
-my right now and the fog beginning to come up off the water as
-it does when the sun gets over the Hill, and Sophie was standing in
-the cabin doorway where everyone stands, with her bag at her feet,
-and she turned her head and looked back up the cove at the hill, at
-where the window was, at the dark place in the rock where there had
+my right now and the fog beginning to come up off the water, and Sophie was standing in the cabin doorway, with her bag at her feet,
+and she turned her head and looked back up the cove at the hill, at the dark place in the rock where there had
 been a maroon light every night for four years and was not.
 
 Not a long look. The length of a breath. The half-beat she gives the
@@ -176,7 +167,7 @@ I felt that I had her.
 That she was in my boat and in my keeping and nobody was going to
 take her out of either, and that the whole of the week since Friday
 had been for this, a girl in a dark coat in the doorway of my cabin
-with the fog coming off the water around her, and I was *glad*.
+ and I was *glad*.
 I was glad in a way I had not been since the Limerock on the first
 of December under the willows with somebody else in that doorway,
 and I knew exactly which night I was thinking of while I was glad,

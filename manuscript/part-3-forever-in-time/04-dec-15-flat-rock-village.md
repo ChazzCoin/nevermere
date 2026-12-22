@@ -20,8 +20,7 @@ My brothers have the house. I'm coming."
 Sophie was in the house. I did not go up.
 
 I had been gone two hours with a man's voice in my head saying
-*where is she* and *good*, and I did not go
-up the bank to look at her, because if I went up I would not have
+*where is she* and *good*, and I stayed down on the dock, because if I went up I would not have
 come down.
 
 ---
@@ -47,7 +46,7 @@ collars up, and nobody looked at us, and that was the point.
 
 ---
 
-Kennedy read the innocuous places off her father's back the whole way up: a tobacconist where he came out with nothing, a bench outside the bookseller's where he sat eleven minutes with a Sunday paper and did not turn a page.
+Kennedy read the innocuous places off her father's back the whole way up: a tobacconist where he came out with nothing.
 
 The cafe at the top of the street, the one with the window onto the Village water, where he took a table by the glass and ordered something and did not drink it, and the four of us stood in the dark of a doorway across the street and watched a man not drink coffee through a lit window, and Kennedy said, around the hair, so quiet I almost did not get it:
 
@@ -66,15 +65,12 @@ I had a man in a chair across the water saying *good* in my head, and his daught
 The figure.
 
 A man came up the street from the landing. Long coat. Hat. Nothing
-else I can give you with my hand on this notebook: not his height, not his face, not his age, because the walk had been decided on, and he walked it. He went
-past our doorway without looking at it. He went into the cafe. He
-did not go to the counter. He went to the table by the window and
-stood beside it, and did not sit down, and Mr. Votolato did not
+else I can give you with my hand on this notebook: not his height, not his face, not his age, because the walk had been decided on, and he walked it. He went past our doorway without looking at it, into the cafe, to the table by the window, and stood beside it and did not sit, and Mr. Votolato did not
 look up at him, and they spoke.
 
 Four minutes. Matt had his watch out.
 
-I could not hear a word. Glass and a street and a radio. A man in a hat stood beside a man in a window and spoke for four minutes with neither looking at the other, and then put one hand flat on the table beside the cup (the old woman's hand on the deck at Mondamin, my hand on the door) and lifted it, and went out and up the street to where the shops stop and the dark starts. I sent nobody after him, because I had three people and one of them was the daughter, and I would make that choice again.
+I could not hear a word. Glass and a street and a radio. The man in the hat put one hand flat on the table beside the cup (the old woman's hand on the deck at Mondamin, my hand on the door) and lifted it, and went out and up the street to where the shops stop and the dark starts. I sent nobody after him, because I had three people and one of them was the daughter, and I would make that choice again.
 
 Page said, very low, behind me, "I know the walk."
 
@@ -85,8 +81,7 @@ did not ask.
 
 ---
 
-Then Mr. Votolato stood up, and left money on the table beside the
-cup he had not touched, and put his hat on, and came down the street
+Then Mr. Votolato stood up, and left money on the table, and put his hat on, and came down the street
 toward us, toward the landing, and Kennedy went so still beside me
 that I put my hand on her arm without deciding to, and he went past
 our doorway close enough that I could have said his name, and he did
@@ -95,7 +90,8 @@ had not bought, and under it nothing. No coffee.
 
 He went four doors down to a clothier's, men's, one good coat in the window on a form with no head, lit, a wreath on the door. The bell on it went and he stepped in and the door shut behind him.
 
-Six minutes past five. Matt had the watch.
+Six minutes past five.
+
 
 ---
 
@@ -106,7 +102,7 @@ Thirty minutes of strangers in and out, and none of them him.
 "He's being fitted," Matt said, once, around forty minutes, and
 nobody answered him, and he did not say it again.
 
-At six the clothier's lights went off: the coat on the form going from lit to a shape, the brass rail, the wreath. The door did not open. Nobody came out before the lights and nobody came out after, and we watched a dark shop for ten more minutes by Matt's watch.
+At six the clothier's lights went off: the coat on the form going from lit to a shape. The door did not open. Nobody came out before the lights or after, and we watched a dark shop ten more minutes.
 
 Page went across the street and put her hand on the door and it was locked, and her face to the window, and came back and said, "Nothing. No light. No back I can see from the front."
 
@@ -117,10 +113,8 @@ We went back round to the street. Kennedy had not moved.
 ---
 
 She went across the street to the window of the clothier's, where
-Page had been, and she put both her hands flat on the glass, not
-over her eyes, flat, and her face between them, and she stood there
-looking into a dark shop with a headless coat in it, and she did not
-say anything, and she did not cry, and her breath went white on the
+Page had been, and she put both her hands flat on the glass, and her face between them, and she stood there
+looking into a dark shop with a headless coat in it, and she did not cry, and her breath went white on the
 glass and came back and went again, and she was fifteen years old,
 and I stood on the far side of a lit street watching Kennedy
 Votolato look for her father in a dark window. Matt went to her. It was not mine to.

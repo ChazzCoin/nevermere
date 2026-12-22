@@ -22,19 +22,19 @@ First light. A shore on the Valley side of the lake, where the land stops being 
 
 "We were."
 
-She looked at me a second, then at Pete, at Kennedy with the gun in her hand, at Mr. Taylor with the shotgun, and I watched her add it up, Rachel's arithmetic on a room, and not say the sum.
+She looked at me a second, then at Pete, Kennedy with the gun, Mr. Taylor with the shotgun, and I watched her add it up and not say the sum.
 
 "All right," she said. "Sit low."
 
 <!-- CANON? Illene and Laila rendered: Valley Hill girls of about Clay's age, farm boats, barn coats; Laila speaks, Illene does not; sent by Ben Lee on Huron's word. characters/supporting.md:30-31 gives the names and that they lead the group to the house. -->
 
-A creek, a tractor track, and an hour through a hardwood wood with no path in it, Illene first and never once looking at the ground. And the air was air. I walked an hour through a strange wood and it did not do what it does, and I had not known until it did not that I had been counting on it to.
+A creek, a tractor track, and an hour through a hardwood wood with no path in it, Illene first and never once looking at the ground. And the air was air. It did not do what it does, and I had not known until then that I had been counting on it to.
 
 The house is at the top of a slope of grey grass, against a white sky: three stories of brick gone black, a porch with the roof come down at one end, every window shuttered. "Every kid on the Hill knows this house," Laila said, walking up without slowing. "Nobody comes up here. It's haunted." Illene put her hand on the door, which did not stick, and it opened.
 
-I had it before I saw it. Nose first, as always. Beeswax, the kind my mother used on the dining-room table twice a year on her knees. Lemon polish. Woodsmoke, *fresh*. Bread. And under all of it no dust. I stood on the porch of a house that had been dead from the outside for fifty years and smelled a house my mother would have let me into without wiping my feet. Inside, oil lamps lit at eight in the morning for people who had not been expected until five, a table long enough for twenty with food under cloths. Fourteen beds made up, Laila said, upstairs. Someone had already made the fourteenth.
+I had it before I saw it. Nose first, as always. Beeswax, the kind my mother used on the dining-room table twice a year on her knees. Woodsmoke, *fresh*. Bread. And under all of it no dust. I stood on the porch of a house that had been dead from the outside for fifty years and smelled a house my mother would have let me into without wiping my feet. Inside, oil lamps lit at eight in the morning for people who had not been expected until five, a table long enough for twenty with food under cloths. Fourteen beds made up, Laila said, upstairs. Someone had already made the fourteenth.
 
-Eve Laswell put her glasses on in the hall and looked down it at the lamps, and went into the long room, and sat at the end of the table in the chair pulled out furthest, and folded her hands on the wood. She knew the house.
+Eve Laswell put her glasses on in the hall, and went into the long room, and sat at the end of the table in the chair pulled out furthest, and folded her hands on the wood. She knew the house.
 
 "Who keeps it," I said to Laila.
 
@@ -52,15 +52,15 @@ Mr. Bruce left at nine with the two I did not know, a woman from the slope and a
 
 "Your father'd have done the same."
 
-I did not ask him what he meant. You ask once. Same as what. Opening the wall. Leaving the house. I do not know.
+I did not ask him what he meant. You ask once. Same as what. I do not know.
 
-Pete walked the house before he ate, every floor and door, and then carried a chair to the window that looked down the slope and set it facing the door and sat in it with the gun across his knees for nine hours. He said *corner*, and *door*, and *who's that*, and *eat something*, and never Rachel. I did not say it to him either. The face in that chair was not sad. It was *gone*.
+Pete walked the house before he ate, every floor and door, and then carried a chair to the window that looked down the slope facing the door, and sat in it with the gun across his knees for nine hours. He said *corner*, and *door*, and *who's that*, and *eat something*, and never Rachel. I did not say it to him either. The face in that chair was not sad. It was *gone*.
 
 Billy Pond came at eleven, the first Park boy, in his father's skiff with Neko at the tiller, his face blue from cold, and the first thing out of his mouth was:
 
 "Where's Page?"
 
-I told him. The landing, the hoods, her going down *fighting*, which I gave him because it was true. I did not give him the boot on her hand. He stood in the hall and took it with his hands hanging at the ends of his arms.
+I told him. The landing, the hoods, her going down *fighting*, which I gave him because it was true. I did not give him the boot on her hand. He stood in the hall and took it.
 
 "Tomorrow."
 
@@ -74,7 +74,7 @@ I told him. The landing, the hoods, her going down *fighting*, which I gave him 
 
 Neko stood in the door. "Clay. It's all over the school. They came to the President's house and took the girl." *The girl.* Not Sophie. The whole water had been reading the same page I had and had simply not told me they could read.
 
-They had come up the Snyder bank through the pines where nobody comes. Lamar knew the bank. She came up it from the water a hundred times, and slept under that roof more nights than I am going to count with her name on a door my mother painted, and she knew where every board in it gave. I have a notebook full of not knowing what she told them. I know she told them the girl was here, and that she is in the ground, and that I wanted to drag her out of it and make her tell me which of those nights she was counting the boards. She slept in my house. She fucking *slept* in it.
+They had come up the Snyder bank through the pines where nobody comes. Lamar knew the bank. She came up it a hundred times, slept under that roof more nights than I am going to count with her name on a door my mother painted, and knew where every board in it gave. I know she told them the girl was here, and that she is in the ground, and that I wanted to drag her out of it and make her tell me which of those nights she was counting the boards. She slept in my house. She fucking *slept* in it.
 
 At noon I made them say the names, once, out loud, in the long room, with the two Hill girls in the door. "Then we don't say them again until it's done."
 
@@ -86,19 +86,19 @@ At noon I made them say the names, once, out loud, in the long room, with the tw
 
 "Rachel Snyder."
 
-Nobody. I looked at the chair by the window. Pete's mouth did not move, and the room waited with me, and then Kennedy said it, from the stairs, flat, with the hair out of her mouth.
+Nobody. I looked at the chair by the window. Pete's mouth did not move, and then Kennedy said it, from the stairs, flat, with the hair out of her mouth.
 
 "Rachel Snyder."
 
 Pete's eyes came off the door, to Kennedy, and went back.
 
-"Sophie Laswell." I said that one twice. The first time nobody said it after me, because nobody in that room had the standing, and they were leaving it to me.
+"Sophie Laswell." I said that one twice. The first time nobody said it after me, because nobody in that room had the standing.
 
 ---
 
-Dusk on the Hill. Matt had told me, in the voice he uses for weather, "She's out back. She wants you. Not me," and had gone and sat where he could see the back door and not the porch.
+Dusk on the Hill. Matt had told me, in the voice he uses for weather, "She's out back. She wants you. Not me."
 
-Kennedy sat on the second step with the gun across her knees, both hands on it, the hold you give a cat that is not yours. The front of her hair was down by her mouth where it always is. It was not in her mouth. I sat on the step above her, and the sun went down into the far swell of the field like a coin into a slot.
+Kennedy sat on the second step with the gun across her knees, both hands on it, the hold you give a cat that is not yours. The front of her hair was down by her mouth where it always is. It was not in her mouth. I sat on the step above her, and the sun went down into the far swell of the field.
 
 "He taught me to fish."
 
@@ -116,7 +116,7 @@ And stopped an inch off. Held there.
 
 I watched her find her own hand in front of her face, and look at it as at something a stranger was doing, and put the hair down against her cheek. She did not look at me.
 
-"Tomorrow. When we go in. I'm going in by the other way. Not where they'll be looking. There's going to be a way they're not watching, and that's mine." She turned round on the step. "I'm not asking. I'm telling you where I'll be so you don't go looking for me where I'm not. And I'm asking you one thing, and it's the only thing I'm going to ask you, this whole time, ever, so you'll know it's the one."
+"Tomorrow. When we go in. I'm going in by the other way. Not where they'll be looking. There's going to be a way they're not watching, and that's mine." She turned round on the step. "I'm not asking. I'm telling you where I'll be so you don't go looking for me where I'm not. And I'm asking you one thing, the only thing I'm going to ask you, ever, so you'll know it's the one."
 
 "Say it."
 
@@ -130,7 +130,7 @@ Matt came out when the light was gone and sat on the step below hers with his ba
 
 The Machine met that night in a house on the Hill that nobody keeps.
 
-They came up from the railroad ties through the wood in parties behind Illene's lantern. Dash first, before dark, with nineteen boys from the Park in six boats on a school night. Then the reps. Ben Lee, in the house since noon with his farm hands folded on the kitchen table: "The Hill's yours." Matt Aurthur, Five Points, in a suit, up an hour of wood in city shoes with his tie on. Shin Fisher, Flat Rock, who had opened the Bunker on Tuesday on my word and came to tell me so: eleven below, every member under sixteen, the door shut on them. He did not say a word about the other Fisher, and I said none to him. Graham Canova, Bridgewater, two hours across the open lake, who came up the porch steps with the spray frozen on his coat and said, "Clay. Sorry about the house." Evan Stone last, who talks when he is frightened and did not talk, because he was not alone.
+They came up from the railroad ties through the wood in parties behind Illene's lantern. Dash first, before dark, with nineteen boys from the Park in six boats on a school night. Then the reps. Ben Lee, in the house since noon with his farm hands folded on the kitchen table: "The Hill's yours." Matt Aurthur, Five Points, in a suit and city shoes. Shin Fisher, Flat Rock, who had opened the Bunker on Tuesday on my word and came to tell me so: eleven below, every member under sixteen, the door shut on them. He did not say a word about the other Fisher, and I said none to him. Graham Canova, Bridgewater, two hours across the open lake, who came up the porch steps with the spray frozen on his coat and said, "Clay. Sorry about the house." Evan Stone last, who talks when he is frightened and did not talk, because he was not alone.
 
 And Oasii. Evan had brought him from the Brook with his hands tied, and I watched a man I had sat across a chair from on Sunday come up out of the trees behind a lantern with his good coat buttoned and his face turned up to the house.
 
@@ -144,7 +144,7 @@ I did not answer that. He looked at the lit shutters a moment longer and I watch
 
 ---
 
-The long room, from the door. The reps at the table. Eve Laswell at the far end, and nobody asked her who she was. Pete by the window with the door in his eye. Kennedy on the stairs with Matt below her. The twins with butcher's paper and a pencil. Nineteen boys from the Park round the walls with the leaves on their boots. And at the foot of the table, with his hands tied in front of him on the wood, palms up, in a chair somebody had put a cushion on, Oasii.
+The long room, from the door. Eve Laswell at the far end, and nobody asked her who she was. Pete by the window with the door in his eye. The twins with butcher's paper and a pencil. Nineteen boys from the Park round the walls with the leaves on their boots. And at the foot of the table, with his hands tied in front of him on the wood, palms up, in a chair somebody had put a cushion on, Oasii. The room did not move, which from that room was the oath.
 
 I sat down at the head. I did not make a speech. I asked once, by suburb, and then we were going to draw it. Evan said, "The Walk," and his voice did not shake. Canova said, "Bridgewater's two hours out, and it's here." Shin said, "Flat Rock. And the Brook. And the eleven under the floor, when they're old enough to be told you asked." Ben Lee put his hands flat on the table and said, "You're sitting in the answer, Mr. President," and folded them again.
 
@@ -152,15 +152,15 @@ I did not ask the Park. And Pete, from the window, with his eyes on the door, sa
 
 "Hear him."
 
-The room did not move, which from that room was the oath.
+
 
 ---
 
-Kongo drew my house on the butcher's paper, the dock and the bank and the cove side and the balcony and the pines, from what I told him, in pencil, and I thought: *so that is what it is to be on the other side of the drawing*. It is not better. It is the same house.
+Kongo drew my house on the butcher's paper, the dock, the bank, the balcony, the pines, from what I told him, in pencil, and I thought: *so that is what it is to be on the other side of the drawing*. It is not better. It is the same house.
 
 "Where are they," I said, to the foot of the table.
 
-Oasii looked at the drawing a long time, though he had not been in my house, a chart of water he had sailed.
+Oasii looked at the drawing a long time a chart of water he had sailed.
 
 "In it."
 
@@ -170,7 +170,7 @@ Oasii looked at the drawing a long time, though he had not been in my house, a c
 
 "Which door."
 
-He looked at me then, at my face and not my eyes, reading a chart, his tied hands turned over on the wood, palms down.
+He looked at me then, his tied hands turned over on the wood, palms down.
 
 "You know a way into your own house they don't. Use it."
 
@@ -180,13 +180,13 @@ He looked at me then, at my face and not my eyes, reading a chart, his tied hand
 
 No more. He turned his hands back over, palms up, nothing in them, and did not say another word for the rest of the night. Nobody in that room had Bishop's face, and the one man who might have was tied to a chair telling us where our girls were.
 
-We drew it. Two ways into my house, the one they used and the one they do not know about, and who goes by which, and the twins' pencil going, and Juztin at the wall saying one sentence: "You'll ask in the morning. They'll answer." Kennedy did not come to the table. She stayed on the stairs with Matt below her, and when Kongo's pencil went to the second way she watched it go, and that is all I am going to say about where the pencil went.
+We drew it. Two ways into my house, the one they used and the one they do not know about, and who goes by which, and Juztin at the wall saying one sentence: "You'll ask in the morning. They'll answer." Kennedy did not come to the table. She stayed on the stairs with Matt below her, and when Kongo's pencil went to the second way she watched it go, and that is all I am going to say about where the pencil went.
 
-I sat at the head of a stranger's table with nineteen boys who had come on a school night and five reps who had crossed a lake and a man tied to a chair and a sophomore on the stairs who had asked me for one thing, and I understood for the first time what I had been President of. It was not an office, and it was not a table under a mountain. It was the people who would go back into my house with me. That was the whole of the Machine. I said nothing, because I had learned that much.
+I sat at the head of a stranger's table with nineteen boys, five reps, a man tied to a chair and a sophomore on the stairs, and I understood for the first time what I had been President of. It was not an office, and it was not a table under a mountain. It was the people who would go back into my house with me. I said nothing, because I had learned that much.
 
 ---
 
-Pete said the hour from the window, with his eyes on the door, and I let him have it, because it was his to have.
+Pete said the hour from the window, and I let him have it, because it was his to have.
 
 "Four."
 

@@ -38,8 +38,7 @@ said, not turning:
 
 "I know. I watched you read it anyway."
 
-I let the room through my nose once. Slate, still. Wool from the
-coat on the chair. Her hair, the smell from the fifth I
+I let the room through my nose once. Slate, still. Her hair, the smell from the fifth I
 have never had a word for and have stopped reaching for. And the
 burnt-sweet, faint, coming in under the door with the grey.
 
@@ -71,9 +70,7 @@ she said the first thing.
 
 I did not say anything. For most of the morning I did not, and it
 was not the shelf being bare. It was that I had understood by the
-third sentence that if I spoke she would stop to answer me, and
-every stop was a thing she would have to start again, and I have
-watched her start things. So I pulled when I had to and otherwise I
+third sentence that if I spoke she would stop to answer me, and I have watched her start things. So I pulled when I had to and otherwise I
 let her go.
 
 "The same stone," she said. "The same hundred feet of it through. I
@@ -89,8 +86,7 @@ it going down the hill. It smelled of nothing there either."
 The boy on the loveseat stopped here.
 
 I have had the word my whole life. There is a village with it on the
-sign, past the Bricks, and a wall with it in the name. It was a place name, with no more weight in my
-mouth than *Flat Rock*, and on the twenty-first of December a girl
+sign, past the Bricks, and a wall with it in the name. It had no more weight in my mouth than *Flat Rock*, and on the twenty-first of December a girl
 said it to me on a mountain and it was not the village and it was
 not the wall and I heard it for the first time.
 
@@ -233,8 +229,7 @@ off this loveseat and go down to your boat I will understand that
 better than you think."
 
 I got up. Not to the boat. To the rail, with my back to her, and I
-stood there with the sun on the lake and the knife gone off it and
-the fact she had handed me in both hands, saying nothing for a time
+stood there with the fact she had handed me in both hands, saying nothing for a time
 I did not count. Three years and a half. The back of
 every room. I did not forgive her there. I did not leave. I sat back down,
 not as close, and she saw the inch and did not close it.
@@ -287,8 +282,7 @@ which side of the contract we're on."
 
 ---
 
-The second pull, and the last, because by then the sun was over the
-mountain and the knife had gone off the lake.
+The second pull, and the last, because by then the sun was over the mountain.
 
 "Why today. You've had four years."
 
@@ -339,8 +333,7 @@ it. There is no space under it.
 
 ---
 
-She put out what she had lit on the granite. She folded the blanket and put
-it on the back of the loveseat where it lives, and she stood up, a
+She put out what she had lit on the granite. She stood up, a
 small girl in a buttoned coat on a rock at eight in the morning with
 a city under her feet that had been built to hold the boy sitting
 behind her, and I gave her the look I had given my hands, to

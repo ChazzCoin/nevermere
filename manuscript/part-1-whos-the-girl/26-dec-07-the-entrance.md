@@ -8,7 +8,7 @@
 
 I woke with two fires in my hair and honey still in my mouth. The girls had gone from the island for the fitting at eight, at the Club, where the Park puts its daughters in white once a year; no boy has ever seen one. I fuelled the Fon Brun, because you do not take a girl to the Ball on a quarter tank, and I looked at the folder in the bag on the kitchen chair and did not touch it, for the fourth day.
 
-I had told myself on Friday, with Arcadia forty feet off at the house end of my dock looking down the length of it, that I would go to him. South Cove is twelve minutes from my dock at idle. I did not go. The real reason: Arcadia had looked at me on Sunday as though he knew something about me I did not, and I was not going to row twelve minutes to be looked at like that before a dance. I put a boy off until Sunday.
+I had told myself on Friday, with Arcadia forty feet off at the house end of my dock looking down the length of it, that I would go to him. I did not go. The real reason: Arcadia had looked at me on Sunday as though he knew something about me I did not, and I was not going to be looked at like that before a dance. I put a boy off until Sunday.
 
 I was home from Flat Rock at five, the light going amber on the canal, with one light on in the house. Upstairs. Mine. She was on the end of my bed in the dress.
 
@@ -54,7 +54,7 @@ The dress went straight down from her shoulders and she went straight up the doc
 
 She was not from here, and on the Club dock it was the plainest thing about her and the best. She had tied up at my dam at fourteen in an aluminum boat and in three years had made herself more of this Park than any of us, and she went up that dock in white like she had built it, and the Park made room for her, the room the lantern path makes for Pete.
 
-At the top of the dock, where the stair goes up to the doors, she stopped, and I thought it was the shoes. It was not the shoes. She turned round, with her back to the Club and the lit doors, and looked back down the dock we had come up, at the boats, the water, the lanterns going down to the Fon Brun at the end, and she breathed in once, through her nose, slow, taking in a thing she meant to keep, and she said, "Alright," to herself, not to me, and turned, and we went in.
+At the top of the dock, where the stair goes up to the doors, she stopped, and I thought it was the shoes. It was not the shoes. She turned round and looked back down the dock we had come up, at the boats, the water, the lanterns going down to the Fon Brun at the end, and she breathed in once, through her nose, slow, taking in a thing she meant to keep, and she said, "Alright," to herself, not to me, and turned, and we went in.
 
 ---
 
@@ -107,11 +107,10 @@ The chord again. The band stopped on it, the same one, held, and
 the room stopped with it, and four hundred people stood still on
 a pale floor and the music was gone and I looked down.
 
-You look down when the music stops. Everyone does; it is what a
-stopped room does with its eyes. And the floor, with the dancers
+You look down when the music stops. Everyone does. And the floor, with the dancers
 standing still on it instead of moving, had a pattern in it I had
 been dancing on my whole life and never seen, pale wood on paler,
-going out from the center under the star in a shape I had never seen. A woman at the top table had stood up, and the walk was
+going out from the center under the star. A woman at the top table had stood up, and the walk was
 beginning.
 
 ---

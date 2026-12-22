@@ -6,7 +6,7 @@
 
 **Wednesday, December 4, 2002.**
 
-Wednesday was a working day, and I will give it to you as one.
+Wednesday was a working day.
 
 ---
 
@@ -89,7 +89,7 @@ Nobody said *curfew*. Nobody said *five*. Nobody said *Board*. Page Pinker was n
 
 ---
 
-We split at the senior dock as we always did on a Wednesday, and they went to their boats and I went to mine, and I sat in the dinghy a minute before I started her and did what I had told myself I would not do: I thought about Tuesday on purpose. It held. I put my weight on the day before and it held, a dam, and I started the engine and went to the table by way of Five Points, as I do on Wednesdays. The decks were empty. Three days of curfew, and the city on the lake had put its chairs up.
+We split at the senior dock as we always did on a Wednesday, and they went to their boats and I went to mine, and I sat in the dinghy a minute before I started her and did what I had told myself I would not do: I thought about Tuesday on purpose. It held. It held, a dam, and I started the engine and went to the table by way of Five Points, as I do on Wednesdays. The decks were empty. Three days of curfew, and the city on the lake had put its chairs up.
 
 ---
 

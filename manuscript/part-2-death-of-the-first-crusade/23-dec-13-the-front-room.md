@@ -33,8 +33,7 @@ Rachel had heard me. Her arms stayed crossed.
 
 Huron.
 
-He came up the bank running. I heard him on the dock, I heard Page
-say his name, I heard the front door, and he was in the room with his
+He came up the bank running. I heard him on the dock, I heard Page say his name, I heard the front door, and he was in the room with his
 coat open and his breath going and he looked at me and did not see
 Sophie and did not see anyone, and he said what he had run up the
 bank to say, as he had run into a chemistry class on the second
@@ -59,9 +58,7 @@ I had heard the sentence before. Forty-four hours before, under a mountain, from
 She walked in.
 
 The front door. Not the dock; she had not come by the water, or Page
-would have had her. The front door of my house, which nobody uses,
-which opens onto the path and the pine and not the lake, and which
-she had never once in three years come through, because she came by
+would have had her. The front door of my house, which nobody uses, which opens onto the path and the pine and not the lake, and which she had never once in three years come through, because she came by
 water, because everybody does.
 
 Lamar came through the front door.
@@ -100,8 +97,7 @@ Her right hand was closed.
 I saw it, and did not know what I was seeing, as I had not known
 what I was seeing at the fork on Thursday morning. Her right hand,
 closed, at her side, her hold on a thing she is about to give
-you. I thought she had something for me. I thought she had brought me something, as she brought
-bread.
+you. I thought she had brought me something, as she brought bread.
 
 "Don't —" she said.
 
@@ -137,13 +133,11 @@ path through the pine and not the water, and who came into my front
 room with the ease of men sent for who knew the house, and Page did
 not stop them and her hand came out of her coat empty.
 
-Juztin was behind me. I had not heard him come either. He had me
-under the arms.
+ Juztin was behind me. He had me under the arms.
 
 "Let them," he said. In my ear. *Let them.* "Clay. Let them. Come away."
 
-I did not let them. I held on to her, and Juztin Pinker, who is the
-oldest of them and the strongest, lifted me off the floor of my own
+I did not let them. I held on to her, and Juztin Pinker lifted me off the floor of my own
 front room with my hands still reaching, and turned me, and walked
 me backward out of the room into the hall, and the men in no coats
 closed around the place on the floor where she was, and I saw her
@@ -159,8 +153,7 @@ That is the last time I saw Lamar Artare.
 The hall. Juztin's hands. Rachel beside me, not crossing her arms, holding my wrist again. Kennedy in the kitchen door with both hands over her mouth, which I had never seen her do. Sophie in the door of the front room, the blanket gone and Rachel's coat on her, her back to the room and her face to me. The front door, opening and closing. Steps on the path, through the pine.
 
 Then the front room was empty, and the fire was going in it, and
-there was a blanket on the floor by the couch, and nothing else on
-the floor, nothing, not a mark on the boards, and my mother's
+there was a blanket on the floor by the couch, and nothing else on the floor, not a mark on the boards, and my mother's
 needle-tin was on the mantel where it had been since May and the
 needle that had rung on the floor was not anywhere.
 

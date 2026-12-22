@@ -10,7 +10,7 @@ She was gone when I woke, because I had slept after all, somewhere past four, wi
 
 The east room. Grey in the window, the lake flat, no sun yet. The quilt on her side turned back, not thrown back; turned, as you turn a quilt when you are leaving a bed and mean the bed to be all right about it. Her boots gone from the foot of it. Her coat gone from the chair. The lamp on the writing table on the far side again, the side it had not been on for three years until Monday, and I had moved it back Monday night, and it had moved again.
 
-The ring was on my chest, warm. The house was holding its breath, its habit, and it was holding it for nobody.
+The ring was on my chest, warm. The house was holding its breath, and it was holding it for nobody.
 
 I went down onto the dock in my socks. The Fon Brun where she had put it at midnight. Her boat, the small one, not there. I looked at the water where it was not and I thought: *the eighth, gone before I woke. The ninth, there all day. The tenth, there all day. The eleventh, gone before I woke.* I was counting her, in my socks, and I had not decided to.
 
@@ -20,9 +20,9 @@ The morning had nothing in it; the nothing is what there is to tell. I waited fo
 
 Cherokee Bend is a stone landing on the Limerock side, south of the school, built before the Board was the Board, where the Park's young have gathered since before any of us, for no reason anyone wrote down. A landing, a wall to sit on, a stand of bare oaks, and the water. There is nothing there to be anyone else's, and so it is ours.
 
-On Wednesday it was for Mrs. Smith. Nobody called it. Matt would not be in the Smith house with the Board's men in the kitchen, so Matt was at the Bend, and where Matt was, we were, and by three o'clock forty of us were, in coats, with thermoses and nothing to say, because there is nothing to say to any boy the day after his mother has gone under a sheet, and the Park's young know that better than the Park's old.
+On Wednesday it was for Mrs. Smith. Nobody called it. Matt would not be in the Smith house with the Board's men in the kitchen, so Matt was at the Bend, and where Matt was, we were, and by three o'clock forty of us were, in coats, with thermoses and nothing to say, because there is nothing to say to any boy the day after his mother has gone under a sheet.
 
-Matt on the wall, bareheaded, in a coat for once, because Whitney had put it on him. Kennedy, her right arm in a sling under her coat, who had told her parents she was going to school. Ron, earphones in, standing where he could see the water. Whitney, who had made coffee for forty people out of the Zanaty thermoses and two she had borrowed, moving along the wall with the last of it, a hand on the back of a neck here and a shoulder there.
+Matt on the wall, bareheaded, in a coat for once, because Whitney had put it on him. Kennedy, her right arm in a sling under her coat, who had told her parents she was going to school. Ron, earphones in, standing where he could see the water. Whitney, who had made coffee for forty people out of the Zanaty thermoses and two she had borrowed, moving along the wall with the last of it.
 
 Lamar was not there, and nobody asked. Forty people who had all seen her drive the Fon Brun to a dead woman's house the day before did not ask me where she was, and I noticed that I was glad.
 
@@ -76,7 +76,7 @@ Ron Zanaty, who allows everything, who says *mine too* and puts his mother to be
 
 The second sound.
 
-Ron turned halfway round, a boy hearing his name called, and went down on his knees in the gutter, and then onto his side, and his earphones came out and lay on the stone with the cord between them.
+ Ron turned halfway round, a boy hearing his name called, and went down on his knees in the gutter, and then onto his side, and his earphones came out and lay on the stone with the cord between them.
 
 Kennedy had Matt by the collar with her one hand and was pulling, and Matt was not coming, because Matt had Whitney, and I was —
 
@@ -84,11 +84,11 @@ I was standing on the house side of English Lane with my hands at my sides.
 
 I did not step. I did not count. I watched three men look at the five of us, and I watched them decide.
 
-They did not finish it. Doors were opening in the mountain; lights coming into the street from the kitchens; a woman's voice from one of them. The three men looked at the lights and at us and went, not running, up the Lane toward the passage, into the dark cut I had gone up holding a girl's hand eight days before, and the dark took them. The Park had *Night of the Red Hills* for it by Thursday morning; I did not choose the name. We never got there. It is the right name anyway.
+They did not finish it. Doors were opening in the mountain; lights coming into the street from the kitchens. The three men looked at the lights and at us and went, not running, up the Lane toward the passage, into the dark cut I had gone up holding a girl's hand eight days before, and the dark took them. The Park had *Night of the Red Hills* for it by Thursday morning; I did not choose the name. We never got there. It is the right name anyway.
 
 ---
 
-I went to Whitney first, and it was wrong. Ron was alive and Whitney was not, and I knew it before I had moved, and I went to Whitney anyway, because Matt was making a sound I will not write down, and because I did not know where else to go.
+I went to Whitney first, and it was wrong. Ron was alive and Whitney was not, and I knew it before I had moved, and I went to Whitney anyway, because Matt was making a sound I will not write down.
 
 She was on her back on the shine of the stone with her head in Matt's lap and her eyes open and the thermoses still hooked on the fingers of her left hand. I took them off her fingers, one at a time, and set them on the stone in a row. I do not know why.
 
@@ -98,7 +98,7 @@ Kennedy was at Ron. Kennedy, with one arm, had got him onto his back in the gutt
 
 I went. Ron was breathing, with a catch in it. I put my hand where hers had been and she shook hers out and put it back on top of mine. The stone under him was going dark. He was looking at me.
 
-What Ron said, as near as I can. He said it in pieces, with the catch between the pieces, and his eyes going past me to where Matt was and coming back.
+What Ron said, as near as I can. He said it in pieces, with the catch between them.
 
 "Clay."
 
@@ -128,7 +128,7 @@ I did not think one thought about it, not one, until I was a quarter mile under 
 
 The launch came. Somebody in a kitchen had a radio, or ran. They took Ron, two men in white and a board, and I took my hand off him when they told me to without anybody having to lift it. They took Whitney after. A different way. I am not going to give you the different way.
 
-Matt went on the launch, because Kennedy told him to, and Kennedy went with Matt. I stood on English Lane with four thermoses in a row on the stone and a pair of earphones with the cord between them, and a neighbor in an apron looking at me, and I picked up the earphones and put them in my coat.
+Matt went on the launch, because Kennedy told him to, and Kennedy went with Matt. I stood on English Lane with four thermoses in a row on the stone and a pair of earphones with the cord between them, and I picked up the earphones and put them in my coat.
 
 I have them. They are in the drawer of this desk. There has never been anything in them.
 

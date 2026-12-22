@@ -6,7 +6,7 @@
 
 The door in the rock opens onto a shelf.
 
-A ledge of the mountain, the size of my dock, with a low stone wall at the lip of it that somebody built and the sky past the wall. A fire pit in the middle, a ring of our grey-and-black granite set in the rock, with a fire already laid and going. A loveseat facing it, old, leather gone soft, with a blanket on the back. Two chairs nobody sat in. The whole thing roofed by nothing. My grandfather would have approved.
+A ledge of the mountain, the size of my dock, with a low stone wall at the lip of it that somebody built and the sky past the wall. A fire pit in the middle, a ring of our grey-and-black granite set in the rock, with a fire already laid and going. A loveseat facing it, old, leather gone soft, with a blanket on the back. The whole thing roofed by nothing. My grandfather would have approved.
 
 And past the wall, the lake.
 
@@ -14,7 +14,7 @@ All of it.
 
 I have stood on the Red Hills and seen the Park. I have stood on the Step and seen the Cup. I had never stood anywhere and seen *Nevermere*, every suburb, the seven of them, laid out on black water with their lamps on, from the Park at my feet to Five Points' lit stone in the middle to the far shore where Bridgewater sits outside everything with its chairs up. And the wall. Not a stretch of it. The *shape* of it, the whole perimeter, grey in the dark, a ring on the water with the Park inside it like a thing being kept.
 
-I had never seen the shape before. Nobody sees the shape. You live inside it.
+Nobody sees the shape. You live inside it.
 
 I stood at the low wall with my hands on it and did not say
 anything for a long time, and she let me. It is not a circle. I had
@@ -64,10 +64,9 @@ Then I asked the one I had carried up the mountain.
 
 She did not move. She had been reaching toward
 the fire with a stick, Pete's habit, and the stick stopped in
-the air, and then went on, and poked the fire, and came back, and
-she said, "Where did you hear that name today?"
+the air, and she said, "Where did you hear that name today?"
 
-*Today.* Not *where did you hear that name.* Today.
+*Today.* Not *where did you hear that name.*
 
 "The Board. There's a card on the table with it. A place, and no
 chair."
@@ -87,9 +86,7 @@ it."
 
 "Do you?"
 
-She looked at the lake.
-
-She did not answer. She looked at the lake for the length of a breath, and then she said:
+She looked at the lake for the length of a breath, and then she said:
 
 "Ask me something else."
 
@@ -121,8 +118,8 @@ tells it to think.* She told me. She liked it. She said it was the
 first sensible thing a Machine president had said at that table in
 thirty years."
 
-I had been on the hill for two hours and I had not told her a word
-about the table. I had not told her I had *been* at the table.
+I had not told her a word
+about the table, not even that I had *been* at it.
 
 "She told you what I said."
 
@@ -151,8 +148,6 @@ they'll mean it, and it won't be." She said it flat. Not frightened.
 She said it as a thing she had watched happen. "And then somebody
 our age will die, and they'll say *unprecedented*, and it won't be
 that either."
-
-I did not say anything for a while.
 
 The fire went. The lake lay there with the whole of Nevermere on
 it and the wall around the Park like a ring somebody had set down

@@ -14,13 +14,13 @@ The second week.
 
 Saturday night is in the entry before this one, and I cannot carry it twice. The hours after it I can count.
 
-I got Rachel to South Cove a little after three. Dev was with us, in the stern, not speaking. I tied the Fon Brun at the Snyder dock myself, badly, because my hands were doing what hands do, and I got the two of them up the dock and into the house and stopped at the door. I did not look for Lamar. From the minute I had Rachel in my arms on a floor to that dock I did not once turn my head to find her, and I have tried since to find the minute she went out of the frame of that night and I cannot.
+I got Rachel to South Cove a little after three. Dev was with us, in the stern, not speaking. I tied the Fon Brun at the Snyder dock myself, badly, and got the two of them up the dock and into the house and stopped at the door. I did not look for Lamar. From the minute I had Rachel in my arms on a floor to that dock I did not once turn my head to find her, and I have tried since to find the minute she went out of the frame of that night and I cannot.
 
 ---
 
 I ran home alone in the Fon Brun, against the rule. The house was dark and held. I came up without the lights.
 
-Her side of the bed was cold. Not cool. Cold, the cold of a thing that has not had anybody in it for hours. Her boat was not at the foot of the bank. I stood in my own doorway and knew those two facts and did not do anything with them. I did not go back down and look at the water. I did not go down the right-hand hall and try the door with her name on it; the hall was hers.
+Her side of the bed was cold. Not cool. Cold, the cold of a thing that has not had anybody in it for hours. Her boat was not at the foot of the bank. I stood in my own doorway and knew those two facts and did not do anything with them. I did not go down the right-hand hall and try the door with her name on it; the hall was hers.
 
 I lay down in my clothes. I slept maybe two hours.
 
@@ -28,13 +28,13 @@ I lay down in my clothes. I slept maybe two hours.
 
 I woke to water running off the roof. A thaw: a grey morning that comes in warm off the lake and takes the snow off everything at once, so that the whole Park drips and the fog sits on the water at the height of a man's chest. My father called them *false springs*.
 
-I took the Fon Brun to South Cove and did not ask myself why. There was a dead boy's house across the water with his sister in it, and it was Sunday morning, and you go.
+I took the Fon Brun to South Cove. There was a dead boy's house across the water with his sister in it, and it was Sunday morning, and you go.
 
 I reached for the sentence I used to have for her face, watching the thaw run down the wall in a thousand small lines, and it did not come. A wall does not weep. A wall drains.
 
 The Snyder dock had eleven boats on it, tied off each other two and three deep, as you tie up at a house that has had a death. I had looked down at my own dock from my own window in May and seen that shape and not understood yet that it was for me.
 
-A grey launch was backing off the end of the dock as I came in. Board grey, Board canopy, the engine note that costs money to make quiet. Two men in grey coats in the stern with a leather folder between them, not looking at the house they had come out of. One of them looked at the Fon Brun, and at me alone in it, and looked away. The launch went up the cove into the fog and was a sound and then was not.
+A grey launch was backing off the end of the dock as I came in. Board grey, Board canopy, the engine note that costs money to make quiet. Two men in grey coats in the stern with a leather folder between them, not looking at the house they had come out of. One of them looked at the Fon Brun, and at me alone in it, and looked away.
 
 They had come to my house too, in May, with a folder. I have never known anyone who signed one to tell me what was in it.
 
@@ -42,13 +42,13 @@ They had come to my house too, in May, with a folder. I have never known anyone 
 
 ---
 
-Page Pinker was on the dock, standing, with her back to the last piling and her coat buttoned to the throat and her eyes on the mouth of the cove, so that she saw me before I saw her. She lifted two fingers. I lifted two back. I climbed across three boats to the dock, and when I came past her she said, not turning her head, "She's up. She hasn't been down."
+Page Pinker was on the dock, standing, with her back to the last piling and her coat buttoned to the throat and her eyes on the mouth of the cove. She lifted two fingers. I lifted two back. I climbed across three boats to the dock, and when I came past her she said, not turning her head, "She's up. She hasn't been down."
 
 "Who's with her."
 
 "Dev was. Dev's in the kitchen now." A beat. "She walked last night."
 
-I knew what she meant. Rachel walks in her sleep. She has done it since she was small, and she does it worse when something is wrong, and when something is very wrong she does it with her eyes open and will answer you if you speak to her and will not remember in the morning that you did.
+I knew what she meant. Rachel walks in her sleep. She has done it since she was small, worse when something is wrong, and when it is very wrong she does it with her eyes open and will answer you and not remember.
 
 "Where."
 
@@ -58,15 +58,15 @@ There was nothing to put against that. I went up.
 
 ---
 
-The Snyder kitchen is big and old and faces the cove, and that morning it had nine people in it and none of them were Snyders. Women from the Park I knew by their boats and not their names, finding where everything was kept and putting it somewhere better. Mrs. Zanaty at the stove with three loaves out on the board, yeast and the cold-mud thaw through a cracked window, the smell of the morning after that I knew from my own house.
+The Snyder kitchen is big and old and faces the cove, and that morning it had nine people in it and none of them were Snyders. Mrs. Zanaty at the stove with three loaves out on the board, yeast and the cold-mud thaw through a cracked window, the smell of a morning after.
 
 Dev was at the end of the long table where the light did not reach, in his coat, too big across the shoulders, the sleeves down over her hands, with a cup in front of her she was not drinking. She looked up at me and did not say anything and did not have to. We had been in a boat together at three in the morning.
 
-Whitney was making coffee for people who had not asked for it, and she was not singing; I have never been in a kitchen with Whitney Taylor when she was not at least humming. She put a cup in my hand.
+Whitney was making coffee for people who had not asked for it, and she was not humming, which I had never seen in a kitchen. She put a cup in my hand.
 
 Ron was out on the far end of the dock, away from the boats, on his heels with his hands in his pockets and his earphones in, with nothing in them. He was turned toward the fog where the Board launch had gone, and his head moved very slightly, a man following a sound none of the rest of us could hear. Ron does not want to be gone out to. He wants to be let listen.
 
-I thought about Pete. He had probably been here at dawn and gone again, to an engine, to something he could take apart and put back right. I left it at that.
+I thought about Pete. He had probably been here at dawn and gone again, to an engine, to something he could take apart and put back right.
 
 Nobody in that kitchen said *Arcadia*. They said *she*. They said *upstairs*. They said *the Board came* and *who's bringing the ham*. They had put his name away where the south wall of the stadium had put McWaters on the second of the month, and I had been the one who taught them how, and I stood there proud of us and ashamed of it and could not tell the two apart.
 
@@ -74,7 +74,7 @@ Nobody in that kitchen said *Arcadia*. They said *she*. They said *upstairs*. Th
 
 Rachel came down at twenty past nine.
 
-I heard her before I saw her. Rachel does not come down a stair, she comes *through* one, two at a time and then three, so that you brace for her to arrive before she has. Mrs. Zanaty's spoon stopped.
+I heard her before I saw her. Rachel does not come down a stair, she comes *through* one, two at a time and then three. Mrs. Zanaty's spoon stopped.
 
 She came in dressed to go out. Boots. Her father's old brown wool coat. Her hair pulled back wet. Her face was the color a face goes after six hours of crying, and her eyes were dry, and they went around the kitchen once and found me.
 
@@ -102,7 +102,7 @@ Nobody in three years had told me to walk. My best friend's girl did it, in her 
 
 ---
 
-She went past me and out the cove door without her gloves, and I heard her on the dock, fast, already going, and I put my cup down beside Dev's hands and went after her.
+She went past me and out the cove door without her gloves, and I put my cup down beside Dev's hands and went after her.
 
 Ron was coming up the dock from the far end, earphones in. He stepped aside for her without a word, and said to me as I went by, not stopping me, "She walked last night. I'll sit up tonight." That is the kindest voice in the Park, and that is what it says when it says anything.
 

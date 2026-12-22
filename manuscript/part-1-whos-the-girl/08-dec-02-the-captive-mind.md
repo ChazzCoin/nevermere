@@ -4,7 +4,7 @@
 
 ---
 
-The Captive Mind is the Machine's house, and you cannot find it from the water unless you already know where it is. It sits on the Flat Rock shore, set back behind two other houses so that from the canal you only see a roofline, and the rest of it goes down and back into the hill further than a house has any right to. It is where the Machine keeps its table, its records and its tunnels. It was a rich man's house of the 1880s, built above the one open slope in Flat Rock that still carries his name, the Fairway, and the slips were cut for his guests' launches. The Machine has had it since a year nobody at the table can name.
+The Captive Mind is the Machine's house, and you cannot find it from the water unless you already know where it is. It sits on the Flat Rock shore, set back behind two other houses so that from the canal you only see a roofline, and the rest of it goes down and back into the hill further than a house has any right to. It is where the Machine keeps its table, its records and its tunnels. It was a rich man's house of the 1880s, built above the one open slope in Flat Rock that still carries his name, the Fairway. The Machine has had it since a year nobody at the table can name.
 
 Under the roofline is a boathouse door that looks like every other boathouse door in Flat Rock. It is always open for me.
 
@@ -18,13 +18,13 @@ The Basement Table is long, with one seat for each of the seven suburbs. The Pre
 
 They had been waiting since half past six, because I had said half past six. At half past five I had been on my knees on a deck in the Park holding an old woman's shoulder, and I told them none of that.
 
-Evan Stone, my vice president, Plantation Walk, to my right, looking at his watch and then not looking at it. Shin Fisher for Flat Rock, who is host in that house and sits like it. Flat Rock does not leave Flat Rock, and holds itself better than the rest of the water; Shin leaves it for the table and for nothing else. Ben Lee, Valley Hill, farm hands folded on the oak. Matt Aurthur for Five Points, in a suit. Graham Canova down from Bridgewater, two hours of open water each way for a meeting called on a Monday.
+Evan Stone, my vice president, Plantation Walk, to my right, looking at his watch and then not looking at it. Shin Fisher for Flat Rock, who is host in that house and sits like it. Flat Rock does not leave Flat Rock; Shin leaves it for the table and for nothing else. Ben Lee, Valley Hill, farm hands folded on the oak. Matt Aurthur for Five Points, in a suit. Graham Canova down from Bridgewater, two hours of open water each way for a meeting called on a Monday.
 
 "Gentlemen," I said. "I'm late. I know."
 
 Nobody said anything about it. The chair at the end of the table is for that.
 
-The business was fast, and it got done: Bridgewater on Friday, the dock fund, the Poinsettia Ball on Saturday, not ours, never ours, but we are expected to be there and to be good. A principal was dead and a train was coming and six boys under a house did the agenda.
+The business was fast, and it got done: Bridgewater on Friday, the dock fund, the Poinsettia Ball on Saturday, not ours. A principal was dead and a train was coming and six boys under a house did the agenda.
 
 Then the business everybody had come for.
 
@@ -34,7 +34,7 @@ Shin Fisher said it, because it was his house.
 
 "Five weeks."
 
-Nobody needed it explained. The whole lake had been bracing for five since Thanksgiving.
+The whole lake had been bracing for five since Thanksgiving.
 
 "One so far," Evan said.
 
@@ -48,7 +48,7 @@ Ben Lee said, "My people want to know what we're doing."
 
 So I told them. I do not know yet whether it was right, but I said it, and I have to live beside it.
 
-"Nobody at this table is from outside this water," I said. "Nobody at this table's father is. Nobody at this table's grandfather is. And I will tell you what I believe, and you can take it back to your suburbs or not. Whoever is doing this is *not from here*. I do not believe this water does this to itself. I do not believe it. Something came onto the lake in the fall, and it is doing this, and when the Pinkertons get here they are going to find it, because it will be what does not belong here, and that can be found."
+"Nobody at this table is from outside this water," I said. "Nobody at this table's father is. Nobody at this table's grandfather is. And I will tell you what I believe, and you can take it back to your suburbs or not. Whoever is doing this is *not from here*. I do not believe this water does this to itself. Something came onto the lake in the fall, and it is doing this, and when the Pinkertons get here they are going to find it, because it will be what does not belong here, and that can be found."
 
 Graham Canova, from Bridgewater, not inside the wall and never done forgetting it, said quietly: "Or it's always been here."
 
@@ -56,7 +56,7 @@ Graham Canova, from Bridgewater, not inside the wall and never done forgetting i
 
 "Would we." He did not make it a question. "Clay, your people have been here a hundred years. Mine have been across the water watching you for a hundred years. From where I sit, nobody who has always been here has ever once known what was always here."
 
-A boy from Bridgewater said a true sentence to me across the oak and I had none to put back. I still don't. From outside, or always here. I wanted both on the table, and I wanted them there for a long time.
+A boy from Bridgewater said a true sentence to me across the oak and I had none to put back. I still don't. From outside, or always here.
 
 ---
 
@@ -80,11 +80,11 @@ Six of us went down with him, four more freshmen waiting at the first turn with 
 
 Then the corridor stopped, and we were standing in front of it.
 
-It is metal, all of it, floor to ceiling and wall to wall, so that the corridor does not so much end at it as become it. I call it a door because the freshmen called it a door and there is nothing else to call a thing that stands where a way forward should be. I saw no handle, no hinge, no seam I could have fit a knife into, and I looked. I put the lantern to every edge of it.
+It is metal, all of it, floor to ceiling and wall to wall, so that the corridor does not so much end at it as become it. I call it a door because the freshmen called it a door and there is nothing else to call a thing that stands where a way forward should be. I saw no handle, no hinge, no seam I could have fit a knife into, though I put the lantern to every edge of it.
 
 <!-- CANON? The door's surface as read by Clay on Dec 2: unbroken metal, no visible handle, hinge, lock or seam. bible/objects.md and bible/captive-mind.md give "giant metal door" only. -->
 
-It was not cold. Everything else down there was cold, the stone, the whole mountain, and the lanterns were all the warmth in a quarter mile of it. I put my hand flat on the metal as the old woman had put her hands flat on the table, and it was the temperature of a hand.
+It was not cold. Everything else down there was cold. I put my hand flat on the metal as the old woman had put her hands flat on the table, and it was the temperature of a hand.
 
 I leaned in and put my nose an inch off it, once, with five boys and five lanterns watching the President of the Machine smell a door. I do not care. Iron. The Cup in December, the Step too: iron under cold air, almost of blood. Three places now. I put them side by side in my head and did not draw the line between them.
 
@@ -114,7 +114,7 @@ We went up.
 
 The house was dark and held. I came up without the lights.
 
-She was in my bed, and this time she was sleeping. The real kind, heavy on the exhale, gone somewhere and not coming back until she needed the breath. I stood in the door and listened to it. I did not wake her. I did not ask her where she had been since a quarter to eight that morning. I did not think to.
+She was in my bed, and this time she was sleeping. The real kind, heavy on the exhale. I stood in the door and listened to it. I did not wake her. I did not ask her where she had been since a quarter to eight that morning. I did not think to.
 
 I got in beside her. She turned toward me in her sleep and put her face against my neck, the porch and the toast again, and stayed there.
 

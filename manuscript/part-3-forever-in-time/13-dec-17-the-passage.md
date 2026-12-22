@@ -10,17 +10,17 @@ The boats, fast and in pieces, because if I slow it down I start to see things i
 
 ---
 
-One engine on the Limerock, then three, then hulls, round the willows into the mouth of my water in a line that was a line, which nothing on this water has ever been, low and dark and even, six of them, and more behind on the cove side, so that they came at the house from both the ways a boat can come at it. Somebody had drawn my house on a piece of paper and this was the drawing. Page said, "Inside," and I went inside. Willason did not. He stood on the end of the dock with his coat open and his weather face to the mouth of the water, Juztin beside him, and the boats came on.
+One engine on the Limerock, then three, then hulls, round the willows into the mouth of my water in a line that was a line, which nothing on this water has ever been, low and dark and even, six of them, and more behind on the cove side. Somebody had drawn my house on paper and this was the drawing. Page said, "Inside," and I went inside. Willason did not. He stood on the end of the dock with his coat open and his weather face to the mouth of the water, Juztin beside him, and the boats came on.
 
-The first of it was a light, white and hard, from the lead boat onto the dock. I was at the front room window behind Pete's turned chair and saw it find the two Pinkers, and saw them not move. Then the noise, and the dock stones jumping, and Juztin and Willason going flat on the granite and answering from flat, and Mr. Taylor's gun from the balcony shaking plaster down onto my mother's turned chairs. It held. The lead boat turned off, and a man went over the side of the third into my canal and did not come up. Then they sat out on the dark water with their engines idling, and in the quiet I heard the willows dripping.
+The first of it was a light, white and hard, from the lead boat onto the dock. I was at the front room window behind Pete's turned chair and saw it find the two Pinkers, and saw them not move. Then the noise, and the dock stones jumping, and Juztin and Willason flat on the granite, answering, and Mr. Taylor's gun from the balcony shaking plaster down. It held. The lead boat turned off, and a man went over the side of the third into my canal and did not come up. Then they sat out on the dark water with their engines idling, and in the quiet I heard the willows dripping.
 
-In the pause Juztin dragged a man up the dock by the collar, one of theirs, who had come over the gunwale onto my stone and been met there, and left him on the gravel below the side door. Huron turned him over with his boot. I went down two steps to be sure. Dark clothes, and across the chest three white letters, stitched, not painted, the size of a hand. I had never once seen them *written*. They were just letters on a dark coat, what you would put on a uniform if you wanted the people you were killing to know whose idea it was. I am not going to write them here either. You know them. The war had a uniform, and I had been counting it as weather.
+In the pause Juztin dragged a man up the dock by the collar, one of theirs, who had come over the gunwale onto my stone and been met there, and left him on the gravel below the side door. Huron turned him over with his boot. Dark clothes, and across the chest three white letters, stitched, not painted, the size of a hand. I had never once seen them *written*. They were what you would put on a uniform if you wanted the people you were killing to know whose idea it was. I am not going to write them here either. You know them. The war had a uniform, and I had been counting it as weather.
 
 Then the second wave, and Willason. I heard Juztin say his brother's name once, not loud, and I came round the corner of the house onto the bank. Juztin had him by the front of the coat, dragging him up the granite with both hands and his back to the water, Willason's weather face turned up to the sky with the weather gone out of it. Page took her brother's legs, and the two of them put him in the boathouse on the floor of the slip where the dinghy should have been, and Juztin closed his eyes with his thumb, and Page went back out to the bank with her hand in her coat and has not said his name to me since.
 
 Mr. Fisher was in the dining room. What I have is what Mr. Bruce told me, in the door, with the assembly face gone off him at last: the second wave had come at the cove window, and Mr. Fisher had stood at it with a pistol I did not know he owned, a Board man at a Pinker's work, and done it long enough, and then not. Eve Laswell stood at the end of my mother's table with her glasses folded in her hand and said, to me in the door, "He read the names on Sunday."
 
-Kennedy was at the kitchen window on the cove side, standing still, and Kennedy does not stand still. The lead boat on that side had come into the edge of its own light, a man in the bow with his legs apart, in the dark coat with the three letters on it, and no hat. I had seen him on a slope on Sunday with his hat in his hands, and through a cafe window, and going through a door with a bell on it and not coming out. Now he stood in the bow with his head bare and his hand up, flat, palm out, holding the boats behind him *off*. Mr. Votolato.
+Kennedy was at the kitchen window on the cove side, standing still, and Kennedy does not stand still. The lead boat on that side had come into the edge of its own light, a man in the bow with his legs apart, in the dark coat with the three letters on it, and no hat. I had seen him on a slope on Sunday with his hat in his hands, and through a cafe window, and going through a door with a bell on it and not coming out. Now he stood in the bow with his hand up, flat, palm out, holding the boats behind him *off*. Mr. Votolato.
 
 She took the front piece of her hair out of her mouth with two fingers, slowly, and did not put it back. She looked at her father for the length of time it takes a boat to drift ten feet, and then she said, flat, to the glass, in the voice she had used on the Flat Rock street: "Okay." Then she turned and said to Matt, "Give me one," and held out her hand, and Matt looked at Pete across the kitchen, and Pete looked at a sophomore with her hand out and did not say no. He gave her one.
 
@@ -28,7 +28,7 @@ She took the front piece of her hair out of her mouth with two fingers, slowly, 
 
 Full dark, a little after six.
 
-They did not come at the dock the third time. Two Pinkers flat on granite and a shotgun on a balcony had made the mouth of my water a place a boat did not want to be, and so the boats on the dock side sat out on the dark water with their lights off and *waited*, and we watched the mouth of the water, all of us, because that is where the boats were.
+They did not come at the dock the third time. Two Pinkers flat on granite and a shotgun on a balcony had made the mouth of my water a place a boat did not want to be, and so the boats on the dock side sat out on the dark water with their lights off, *waiting*, and we watched them, because that is where the boats were.
 
 They came up the bank.
 
@@ -48,13 +48,13 @@ run my hand over it a hundred times as a boy and it was a wall.
 
 ---
 
-The house fell in order. The cove side first, the kitchen window and then the kitchen door, Roytoy and Tinanthony coming back through the house firing behind them, Matt with Kennedy by the arm. The dining room emptying toward the cellar stair, Eve Laswell last, walking, who stopped in the hall as she passed me and looked up the stairs toward the right-hand hall and said, quiet, to nobody, "Not yet." Then boots that were not ours: the balcony my great-grandfather built to look at his canal has a door into my room, and men had come up the rail of it while we held the bottom.
+The house fell in order. The cove side first, the kitchen window and then the kitchen door, Roytoy and Tinanthony coming back through the house firing behind them. The dining room emptying toward the cellar stair, Eve Laswell last, walking, who stopped in the hall as she passed me and looked up the stairs toward the right-hand hall and said, quiet, to nobody, "Not yet." Then boots that were not ours: the balcony my great-grandfather built to look at his canal has a door into my room, and men had come up the rail of it while we held the bottom.
 
 ---
 
 The stairs.
 
-The girls were upstairs, Rachel and Sophie in the east room with the name on the door and Page beside them, and Pete's plan was that they came down on his word and went through the cellar first.
+The girls were upstairs, Rachel and Sophie in the east room and Page beside them, and Pete's plan was that they came down on his word and went through the cellar first.
 
 Pete said the word up the stairs, *down, now*, and I was at the foot with my hand on the post and heard the door at the end of the right-hand hall open, and Page say *go*, and Rachel's boots, and then the
 other boots, from the left, from my room, on
@@ -83,19 +83,18 @@ Rachel behind her at a run, through it, a man's arm, her feet off the floor, Rac
 
 And Sophie.
 
-In the door of the Artare Suite, under the name my mother painted green, with her coat still buttoned to the chin and her bag on the floor of the room behind her and her hands at her sides.
+In the door of the Artare Suite, under the name my mother painted green, with her coat still buttoned to the chin and her bag on the floor of the room behind her.
 
 She did not fight. Page fought and Rachel fought
 and Sophie Laswell stood in the door of a dead girl's room with her
 hands at her sides and let a man in a dark coat take her by the arm,
-and she did not look at him. She looked down the landing, past the
-fork, down four steps, at me.
+and she did not look at him. She looked down the landing, down four steps, at me.
 
 The long look, from the sill and the bench and the bottom step at noon when I said *at all costs* and she checked. She did not call my name.
 
-I have gone back to that more than the white room. More than the shore. A man had her by the arm in my house and she had one breath to spend before the hood and she did not spend it on my name. She spent it on looking at me, and it was *not surprise*. It was the face of a girl watching a boy see a thing she had already seen.
+I have gone back to that more than the white room. A man had her by the arm in my house and she had one breath to spend before the hood and she did not spend it on my name. She spent it on looking at me, and it was *not surprise*. It was the face of a girl watching a boy see a thing she had already seen.
 
-Then the hood. They had the three of them, Page and Rachel and her, three girls in dark hoods on my landing, and they did not stop to tell them apart. They did not know her face. Simone had said so in the dark. They had come into my house for one girl and found three and could not tell, and so they took the room.
+Then the hood, on all three, Page and Rachel and her, and they did not stop to tell them apart. They did not know her face; Simone had said so in the dark. They had come for one girl and found three, and so they took the room.
 
 Pete said, "*Clay.*"
 
@@ -120,7 +119,7 @@ I did not understand him.
 
 "Clay. The *ring*. Your father's wall. He said you'd have the ring."
 
-*He said.* I did not ask who. My best friend, back from ten days somewhere, standing in my cellar with twelve people behind him and the house coming down the stairs, knew that the wall my father spent a decade in front of would open, and knew I would have the ring on me, and I had never told him I wore it. Nobody had.
+*He said.* I did not ask who. My best friend, back from ten days somewhere, standing in my cellar, knew that the wall my father spent a decade in front of would open, and knew I would have the ring on me, and I had never told him I wore it. Nobody had.
 
 I got it out from under my shirt on its chain. I put it to the wall.
 
@@ -131,16 +130,15 @@ for six boys pushing, and there was cold behind it and a smell I
 knew, stone and iron and the dark, and Pete said, "*Go*," and they
 went.
 
-Roytoy and Tinanthony first, backward, firing up the cellar stair. Mr. Bruce with the two I did not know. Eve Laswell, walking, who looked at the opened wall as she went into it and did not look at me. Huron, white in the face, sixteen. Matt, with Kennedy by the arm, and Kennedy going without being pulled, with the gun in her hand and the hair out of her mouth. Mr. Taylor, last of the grown men, his coat torn and nothing on his face. Juztin, who stopped on the stair and looked back up it toward the slip where his brother was on the floor, and Pete said his name, once, and Juztin came.
+Roytoy and Tinanthony first, backward, firing up the cellar stair. Mr. Bruce. Eve Laswell, walking, who looked at the opened wall as she went into it and did not look at me. Huron, white in the face. Matt, with Kennedy by the arm, and Kennedy going without being pulled, with the gun in her hand and the hair out of her mouth. Mr. Taylor, last of the grown men. Juztin, who stopped on the stair and looked back up it toward the slip where his brother was on the floor, and Pete said his name, once, and Juztin came.
 
 Then Pete. Then me.
 
 ---
 
-I stopped in the wall, and it was not courage. I had said *at all costs* to her face in my mother's front room, and twelve hours later she was going out my bedroom door in a hood with two others and I was going out my cellar wall with twelve, and the costs were two dead men and a house, and she was the cost I had said *all* about, and I had not paid it. I stood in my father's wall with the dark in front of me and my house behind me and did not know how to go through.
+I stopped in the wall, and it was not courage. I had said *at all costs* to her face in my mother's front room, and twelve hours later she was going out my bedroom door in a hood and I was going out my cellar wall with twelve, and the costs were two dead men and a house, and she was the cost I had said *all* about, and I had not paid it. I stood in my father's wall and did not know how to go through.
 
-Pete did not pull me this time. He stood in the dark on the other
-side and he said, very low, so the others would not hear it:
+Pete stood in the dark on the other side and said, low:
 
 "You can't get her from the stairs, Clay. You get her from the other
 side. That's what this is for."

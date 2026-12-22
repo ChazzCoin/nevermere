@@ -14,7 +14,7 @@ The passage, walked the other way. I have dreaded this day more than the white r
 
 I did not sleep. At four we went down through the black wood behind the Hill girls' lantern, twenty boys and three Pinkers and a man, nobody talking, and out of the mouth of the creek onto grey water with hulls on it that had not been there on Wednesday, low and dark and even, men in long coats with the coats open. The Pinkers had answered.
 
-Oasii was in my boat. He had been brought from the Brook with his hands tied, and on the morning of the nineteenth he got into a Pinker hull beside me with his hands *not* tied, in his good dark coat, and nobody stopped him. Juztin, who had hit the water with his brother's name two days before, looked at him across the boat for a long time and then looked at the open lake.
+Oasii was in my boat. He got into a Pinker hull beside me with his hands *not* tied, in his good dark coat, and nobody stopped him. Juztin, who had hit the water with his brother's name two days before, looked at him across the boat for a long time and then looked at the open lake.
 
 "Whose idea," I said. Low. To Pete.
 
@@ -28,7 +28,7 @@ My family has a quarry, the bowl two hundred feet across, where I taught her to 
 
 <!-- CANON? The passage's mouth only: an iron door the size of a stooping man under the quarry lip, on the side away from the steps, which Clay's father called "a drain." The quarry itself is Ep 3's (10:297-346; world.md:154). Ep 17 left the mouth unplaced; no file places it. Restored under ruling 97 (f). -->
 
-The drain is the door. Pete went first, because Pete goes first now, then Juztin and Tinanthony, then Oasii, who stopped at the iron and looked at it as he had looked at the other door, and did not touch this one. Then me. The others went the other way, out of my sight. Kennedy was in the second boat with Matt and Roytoy, and when I looked for her face across the dark water she was looking at the Park, and her hand went up to her hair and stopped halfway and came down, and that is all I have of Kennedy Votolato before the house.
+The drain is the door. Pete went first, because Pete goes first now, then Juztin and Tinanthony, then Oasii, who stopped at the iron and looked at it as he had looked at the other door, and did not touch this one. Then me. The others went the other way. Kennedy was in the second boat with Matt and Roytoy, and when I looked for her face across the dark water she was looking at the Park, and her hand went up to her hair and stopped halfway and came down, and that is all I have of Kennedy Votolato before the house.
 
 Pete had tried once more, at the landing, with a gun held out to me butt first, like a tool.
 
@@ -40,7 +40,7 @@ Pete had tried once more, at the landing, with a gun held out to me butt first, 
 
 He put it away and said, "Then you stay behind me, and when I say down you are down before I finish the word," and I said yes.
 
-The passage was a slot cut through the living rock, straight as a rule from my quarry to my cellar. I let the smell through my nose once in the dark behind Juztin's coat: stone, iron, the cold under everything here. 
+The passage was a slot cut through the living rock, straight as a rule from my quarry to my cellar.
 
 You come to the wall from behind. My father's cellar wall, that I had put my palm on a hundred times from the preserves side, is from the passage side a *door*: iron, and a frame, and the stone worked round it so neat that I understood why a man would spend ten years of Saturdays on his knees with a trowel in a cellar that did not need him. He was not restoring joints. He was keeping a hinge.
 
@@ -48,17 +48,17 @@ I got the ring out from under my shirt. It was warm. It is always warm now. Befo
 
 My house, through a quarter inch of iron, and it was *wrong*. Smoke, the wrong smoke. Men, two nights of them, in chairs that were not theirs. Oil, the gun kind. And under it, faint, from the cellar floor on the other side, sweet, gone off: peaches. They had broken her preserves. *Peach, August* in her hand on the floor of my cellar with their boots in it, and that was the moment on the nineteenth when I stopped being afraid. I am not proud of what replaced it.
 
-I put the ring to the iron. It went in with no sound, and Pete went through, and I behind him into my father's cellar with nothing in my hands and the smell of broken peaches coming up off the stone.
+I put the ring to the iron. It went in with no sound, and Pete went through, and I behind him into my father's cellar with nothing in my hands.
 
 ---
 
 The room. My mother's front room a third time, with a man sitting in one of the chairs, and then never again, because after the nineteenth it is not a room I have.
 
-The racks were down, glass and syrup and the labels in her hand face up and face down. Juztin went through it without looking down. I looked down.
+Juztin went through the glass without looking down. I looked down.
 
 Up the stair, Pete with the lantern shuttered and his free hand back, flat, which meant *wait*. My mother's kitchen with the cove window boarded and *nobody in it*. A house taken two days before by men in a line, and no man at the window, no boots in the hall. "Too easy," Tinanthony said, the first thing I had ever heard him say. He was right.
 
-Through the dining room door, shut, which it never is, and along my own hall in the grey with my hand out along the wall, in a house I do not need the hand for. And the front room, with the light coming grey off the cove, and the chairs.
+Through the dining room door, shut, which it never is, and along my own hall in the grey with my hand out along the wall, in a house I do not need the hand for. And the front room, and the chairs.
 
 ---
 
@@ -70,12 +70,11 @@ Not where Pete had turned them. Where my *mother* had them, the big chairs back 
 
 The girls were on the step.
 
-The bottom step of my stairs, the three of them in a row, where Sophie had sat for the vow. Hoods off. Hands behind them. Rachel on the left, her boots moving on the floor in front of her, two inches and back, because Rachel Snyder cannot sit still with her hands tied in a house with twenty men in it. Page in the middle, very straight, with her right hand wrapped in a dish towel of my mother's and her face doing what a Pinker's face does: weather. And on the right, nearest the post, nearest me, with her coat still buttoned to the chin:
+The bottom step of my stairs, the three of them in a row, where Sophie had sat for the vow. Hoods off. Hands behind them. Rachel on the left, her boots moving on the floor in front of her, two inches and back, because Rachel Snyder cannot sit still. Page in the middle, very straight, with her right hand wrapped in a dish towel of my mother's and her face doing what a Pinker's face does: weather. And on the right, nearest the post, nearest me, with her coat still buttoned to the chin:
 
 Sophie.
 
-She was looking at the door I had come in by. Not at the men. Not
-at the step. At the hall door, where I was going to be, before I
+She was looking at the door I had come in by. Not at the men. At the hall door, where I was going to be, before I
 was in it. And when I was in it her face did what it does, and what
 it said was *there you are*. Not relief. A girl checking a clock.
 
@@ -85,7 +84,7 @@ Pete said, "Down," and nobody went down, because there was nowhere.
 
 Oasii walked past me.
 
-Mr. Oasii, in his good coat with his collar down and his hands loose, walked past Pete on his knee and past me, across my mother's front room, between the men, to the dining room door, and stood beside it, where a man stands who belongs to the room, and turned round, and looked at me with the face from the chair, and I knew. I had stopped a boy and his wrench from hitting that man, and fed him, and brought him up my own passage, and he had crossed my mother's room to stand at the right hand of whoever was coming through that door.
+Mr. Oasii, hands loose, walked past Pete on his knee and past me to the dining room door, and stood beside it, where a man stands who belongs to the room, and turned round, and looked at me with the face from the chair, and I knew. I had stopped a boy and his wrench from hitting that man, and fed him, and brought him up my own passage, and he had crossed my mother's room to stand at the right hand of whoever was coming through that door.
 
 ---
 
@@ -122,7 +121,7 @@ it."
 
 ---
 
-I had him for perhaps a quarter of an hour, and the quarter hour was his. Four lines have come back to me since, in order. I had more and have let them go, because they were the same four said again.
+I had him for perhaps a quarter of an hour, and the quarter hour was his. Four lines have come back to me since, in order.
 
 ---
 
@@ -156,9 +155,7 @@ The third.
 someone who is not trying to keep you alive. You are *loopholes*."
 
 Pete said, from his knee, very low, "Clay, don't," and I have never
-known what he thought I was going to do, and I have thought since that he
-knew better than I did, because I was listening. God forgive me, I
-was *listening*. I know what a voice is when I pick one up, and this
+known what he thought I was going to do. God forgive me, I was *listening*. I know what a voice is when I pick one up, and this
 was the best one I had ever heard, calm, certain, and I could not find
 the lie in it. There were two places on this water where I could not
 find the lie. Now there were three.
@@ -179,7 +176,7 @@ that destroyed it."
 
 I did not know what world.
 
-I heard *your parents* and *destroyed* in one sentence out of the mouth of the man whose men had slept two nights in my mother's chairs, and the rest was a riddle. The boy in the door did not believe him, and did not *not* believe him, and stood in his mother's hall with nothing in his hands and nothing on the shelf and was *shaken*.
+I heard *your parents* and *destroyed* in one sentence out of the mouth of the man whose men had slept two nights in my mother's chairs, and the rest was a riddle. The boy in the door did not believe him, and did not *not* believe him, and stood in his mother's hall with nothing on the shelf and was *shaken*.
 
 ---
 
@@ -192,7 +189,7 @@ about the two of us, and she did not say one word back, not then
 and not the next day, and when she did say it, it was not to answer
 him.
 
-She looked at me. The long look. Through the whole of the last and after it. The air between the hall door and the right-hand end of the step went quiet, the quiet that has only ever come for the two of us, and I knew that he knew what it was, and that he had just spent a quarter of an hour telling me it was the end of the world, and I wanted her hand.
+She looked at me. The long look. Through the whole of the last and after it. The air went quiet, the quiet that has only ever come for the two of us, and I knew that he knew what it was, and that he had just spent a quarter of an hour telling me it was the end of the world, and I wanted her hand.
 
 ---
 

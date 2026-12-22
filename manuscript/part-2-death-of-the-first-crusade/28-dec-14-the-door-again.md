@@ -10,13 +10,13 @@ Evan at the far end of the Basement Table with a lantern lit. Shin. Two of the f
 
 "The twins are down," Evan said. "They wouldn't come up. They've been down since nine."
 
-The walk, the third time, with Rachel's heels on the stone behind me, six of us with lanterns, one in a dress. And the smell, which had changed a third time. Iron, as always. Oil under it, as on Wednesday. And over both, new, sharp, the smell a wire gives off when it has been made to carry more than it should, which I knew from the Tech Room and from a boat battery I had once shorted on my own dock. I knew before the corridor turned what the twins had done, and knowing it was the last thing I wanted.
+The walk, the third time, with Rachel's heels on the stone behind me, six of us with lanterns, one in a dress. And the smell, which had changed a third time. Iron, as always. Oil under it, as on Wednesday. And over both, new, sharp, the smell a wire gives off when it has been made to carry more than it should, which I knew from the Tech Room. I knew before the corridor turned what the twins had done, and knowing it was the last thing I wanted.
 
 ---
 
 It was open.
 
-Not the sound. There had been no sound that came back, Evan said; the twins had been at it an hour with what they had brought down and the door had not made the sound. It had gone *in*, a hand's width, and had broken along the grey lines into the man-sized pieces, and the pieces had gone back into the mountain, slowly, Shin said, and unwillingly, if a door can be unwilling, with a sound like a boat dragging its keel, and the grey light in the lines had not come on. The lines were dark. The pieces were gone. The room was there.
+Not the sound. There had been no sound that came back, Evan said; the twins had been at it an hour with what they had brought down and the door had not made the sound. It had gone *in*, a hand's width, and had broken along the grey lines into the man-sized pieces, and the pieces had gone back into the mountain, slowly, Shin said, with a sound like a boat dragging its keel, and the grey light in the lines had not come on. The lines were dark. The pieces were gone. The room was there.
 
 And on the stone floor of the corridor in front of the threshold, where I had stood a yard off with my hands in my pockets, a boat battery, the big kind, with two leads off it going to two of the seams in the door's frame, and Kango and Kongo sitting on the floor either side of it in their two sizes of the same coat, their faces black to the eyebrows, looking at me.
 
@@ -24,7 +24,7 @@ And on the stone floor of the corridor in front of the threshold, where I had st
 
 "Finally," the other one said. Or the same one. "We've been at these tunnels since we were twelve. *Finally.*"
 
-I stood a yard from it with my hands in my pockets, where I had stood on Wednesday, and nothing moved on my chest. On Wednesday a sound had come up through the floor into the ring and it had turned against me once, a compass needle near a knife. On Saturday night the door stood open on a boat battery and the ring lay under a dead girl's letter and did nothing, warm as it had been all week.
+I stood a yard from it with my hands in my pockets, where I had stood on Wednesday, and nothing moved on my chest. On Wednesday a sound had come up through the floor into the ring and it had turned against me once. On Saturday night the door stood open on a boat battery and the ring lay under a dead girl's letter and did nothing, warm as it had been all week.
 
 *It did not move.* One thing under *Alignment*, which I had said would stay by itself. One, and I stopped there.
 
@@ -34,11 +34,11 @@ I went in.
 
 Rachel came with me. Evan came. The twins did not; they had opened it and they sat on the floor by their battery with their black faces and let the Machine go into what they had opened.
 
-The room, as on Wednesday, but we were inside. Our lanterns went up the curve of it and did not find the top of it. The warmth came off it onto the side of my face, a stove's warmth. The floor under us was stone and then, ten paces in, was not stone, was the same dark metal as the door, and it rang under Rachel's heels, once, the needle's ring, and she stopped, and took her shoes off, and carried them, and went on in her stockings on the warm metal floor of a room under a mountain in her mother's dress.
+The room, as on Wednesday, but we were inside. Our lanterns went up the curve of it and did not find the top of it. The warmth came off it onto the side of my face. The floor under us was stone and then, ten paces in, was not stone, was the same dark metal as the door, and it rang under Rachel's heels, once, the needle's ring, and she stopped, and took her shoes off, and carried them, and went on in her stockings in her mother's dress.
 
 We walked round it with our hands not touching it, as you walk along a sleeping animal, and we came round to where the pipes went into the far wall under the vent, and past the pipes, past where the lanterns reached, there was dark.
 
-Not a wall. Not a door. I want to be exact, because I know what you want me to have seen and I saw nothing of the kind. Dark. The room went on past the machine into the mountain further than six lanterns could follow, and the air moving in the vent came from somewhere in it, and I stood at the edge of the light with Rachel barefoot beside me and Evan behind us, and what came was the opposite of a voice: a *not yet*, plain, in no words, the door's own voice, that had said *not you* to a battery and *yes* to a boy, hands in his pockets.
+Not a wall. Not a door. I want to be exact, because I know what you want me to have seen and I saw nothing of the kind. Dark. The room went on past the machine into the mountain further than six lanterns could follow, and the air moving in the vent came from somewhere in it, and I stood at the edge of the light with Rachel barefoot beside me, and what came was the opposite of a voice: a *not yet*, plain, in no words, the door's own voice, that had said *not you* to a battery and *yes* to a boy, hands in his pockets.
 
 I did not go in.
 

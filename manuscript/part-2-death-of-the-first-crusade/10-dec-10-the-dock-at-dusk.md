@@ -7,8 +7,7 @@
 Dusk. The Smith dock. A quarter to five.
 
 The grey had never lifted. The lake was the color of the
-sky and the sky was the color of nothing, and the
-Limerock lay flat and pale between the banks like a thing waiting.
+sky and the sky was the color of nothing.
 
 We were leaving.
 
@@ -26,7 +25,7 @@ with her boat's line in her hand and looked back up the bank.
 
 Fake was beside her.
 
-Fake, at the end of the dock in the grey light, was standing too close to Kennedy, four
+Fake, at the end of the dock, was standing too close to Kennedy, four
 inches off her shoulder, telling her something about a boat.
 
 I was ten feet back, Lamar beside me, Rachel behind us.
@@ -42,7 +41,7 @@ and a wake before it was a boat.
 
 Page Pinker came off her piling.
 
-I remember Page coming off the piling with her
+Page came off the piling with her
 coat open before I had understood the engine was wrong, because
 Page has Rachel's ear for engines, and she knew it two seconds before I did.
 
@@ -54,7 +53,7 @@ I saw a shape stand up in it.
 
 Fake moved.
 
-Fake was four inches from Kennedy's shoulder, talking. The boat was
+The boat was
 sixty feet out and closing. The shape stood up. And Fake, who loses
 his keys, who loses his lighter and his hat and his dock, who stands
 too close to everyone because he does not know where the edge of
@@ -63,8 +62,7 @@ another person is —
 Fake knew where the edge of Kennedy was.
 
 He turned. He put himself between her and the water. He did not
-push her down. He did not shout. He stepped, once, the way you step
-to block a draft, and he was in front of her.
+push her down. He did not shout. He stepped, once, to block a draft, and he was in front of her.
 
 Two shots.
 
@@ -85,7 +83,7 @@ the Limerock toward the mouth of the Park water with no light and
 its wake slapping both banks and it was a sound and then it was
 not.
 
-Nobody followed it. The medical launch had gone and the Board launch had gone, and there were seven of us on a dock, and two of us were on the
+Nobody followed it. There were seven of us on a dock, and two of us were on the
 boards.
 
 ---
@@ -110,8 +108,7 @@ is about to pat himself down for it.
 He did not finish it. I am glad he did not finish it. I do not know
 what he was going to say he dropped.
 
-Behind him Kennedy was sitting up. Sitting up. Rachel had her,
-Rachel was already there with both hands on her, and Kennedy had
+Behind him Kennedy was sitting up. Rachel was already there with both hands on her, and Kennedy had
 her left hand clamped over her right arm above the elbow and there
 was blood coming through her fingers and she was looking at Fake
 and she was saying, over and over, in a voice I had never heard out

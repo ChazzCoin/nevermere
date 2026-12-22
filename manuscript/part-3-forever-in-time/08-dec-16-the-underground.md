@@ -16,7 +16,7 @@ Dark. Wet stone under my socks, the iron door shut at my back, and after the whi
 
 A girl's voice, from my left, low, through a gap in the stone. "Don't say your name. They listen. I know who you are; I've been watching you for a month. Sit down before you fall down. There's a wall behind you."
 
-I sat down. "Simone," she said. "Westgrey. You can say mine; they already have it. I came in after you. That was the plan; the plan was not to get caught doing it. I'm new at this. Don't tell him."
+I sat down. "Simone," she said. "Westgrey. I came in after you. The plan was not to get caught doing it. I'm new at this. Don't tell him."
 
 "Tell who."
 
@@ -36,7 +36,7 @@ Then Lamar, because I did not ask and she offered. "She was good. She was the be
 
 "Yes."
 
-She hummed after that, not a tune, a hum to tell the dark you are still in it. Then footsteps, careful, several, coming *down*, and under them a voice I could not believe I knew, a big man trying to be quiet on stone and failing, his failure on my dock every Sunday of my life. Simone, very low: "There."
+She hummed after that, not a tune, a hum to tell the dark you are still in it. Then footsteps, careful, several, coming *down*, and under them a big man trying to be quiet on stone and failing, his failure on my dock every Sunday of my life. Simone, very low: "There."
 
 ---
 
@@ -64,8 +64,7 @@ had said on my dock on the first of December, and his voice did not have the smi
 
 Behind him, in the corridor, in the shaking light: Mr. Taylor, with
 a shotgun, in the coat he had worn on the slope the morning before to
-bury his daughter. Mr. Bruce, the superintendent of our schools, the man who signs
-the paper that says you have graduated, with a ring of keys in one
+bury his daughter. Mr. Bruce, the superintendent of our schools, with a ring of keys in one
 hand and a pistol in the other, and his face was the face he wears at assemblies.
 And two Pinkers, Juztin and the young one, Tinanthony, with their
 coats open and the shapes out of the coats and in their hands.
@@ -110,7 +109,7 @@ socks, with Simone's hand flat between my shoulders pushing, a boat
 pushed off a dock. Mr. Taylor. The Pinkers, walking backward
 half the time.
 
-Cold. Wet. *Outside.* Lake water in December, the smell of my whole life, coming down a stone throat toward seven people climbing up it, and I nearly wept at the smell of the lake.
+Cold. Wet. *Outside.* Lake water in December, the smell of my whole life, and I nearly wept at the smell of it.
 
 ---
 
@@ -160,8 +159,7 @@ She hit me.
 
 Not pushed. *Hit*, the whole of her, from my right, a boat
 taking you off a dock, and I went
-down on the stones with her on top of me and my head rang off the
-shore, and I thought *she's knocked me down to get me down*, and I was
+down on the stones with her on top of me and I thought *she's knocked me down to get me down*, and I was
 grateful, and I started to say so.
 
 She did not get up.
@@ -187,9 +185,7 @@ where. Enough that I knew, by the sound the ground made, as you know a dam has g
 She said something. I do not know what it was. I have tried. I have
 lain in the dark in a house with no one in it and tried to hear it
 again, and what I have is her mouth moving and the shape of two words,
-maybe three, and no sound, because my ears were still full of Mr.
-Taylor's gun and because she did not have the breath to put behind
-them.
+maybe three, and no sound, because she did not have the breath to put behind them.
 
 I have decided what they were. I am not going to tell you. It is the
 one thing in this notebook I have decided instead of recorded, and I
@@ -208,15 +204,13 @@ bringing her, but up, *now*."
 We brought her. That comes before anything else about the boat. Mr.
 Taylor took her shoulders and I took the rest and we
 carried Simone Westgrey forty feet across a shore in the dark to a
-boat I did not know, and Mr. Bruce had the line, and Juztin was at
-the water with his coat open facing the bank and not moving, and we
+boat I did not know, and we
 put her in the bottom of the boat on somebody's coat and I got in
 beside her and sat on the boards with my wet socks against her side
-and my hand on her face, and Tinanthony pushed us off, and the shore
-went, and the door in the bank went, and the light that had gone out
-stayed out, and the engine came up, and Pete had the tiller.
+and my hand on her face, and Tinanthony pushed us off, and the shore went, and the light that had gone out
+stayed out, and the engine came up.
 
-Pete had the tiller, his hand steady and nothing on his face at all, and I did not know him.
+Pete had the tiller, his hand steady and nothing on his face at all. I did not know him.
 
 He looked down at me once. "She the one who got you down?"
 

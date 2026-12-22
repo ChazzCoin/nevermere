@@ -12,7 +12,7 @@ When I opened my eyes the room was the color a room gets when the light has come
 
 The balcony door was open a hand's width. I could hear engines.
 
-My room has a balcony. My great-grandfather put it on in 1908, the same year as the dock, and my father said it was the one vain thing the old man ever built, a stone shelf for standing on to look at your own canal. From it you can see the whole mouth of our water, and past the mouth the Limerock, the main channel through Laurel Park.
+My room has a balcony. My great-grandfather put it on in 1908, the same year as the dock, and my father said it was the one vain thing the old man ever built. From it you can see the whole mouth of our water, and past the mouth the Limerock, the main channel through Laurel Park.
 
 She was out there in my fleece with her bare feet on the stone and a mug in each hand.
 
@@ -44,15 +44,13 @@ She had, Friday at the Rock Cafe, and I had nodded, and it had gone wherever the
 
 "Take the dinghy if you want," I said.
 
-"I have my boat." She said it kindly. She always said it kindly. "You'll have company anyway. The Board's sending somebody by."
+"I have my boat." She said it kindly. "You'll have company anyway. The Board's sending somebody by."
 
 "How do you know that?"
 
 "Because they told the Junior Board, Clay. They tell us everything. That's the whole point of us." She kissed me, not long, cold mouth with warm coffee behind it. "Be nice to him. He's a freshman."
 
 Then she went in, and I heard her on the stairs, two at a time, and a small outboard turning over at the foot of the bank. I watched her turn up the Limerock against the last of the school traffic. She did not look back at the balcony. She never did.
-
-I finished my coffee and went in.
 
 ---
 
@@ -142,7 +140,7 @@ He stopped there. "That's four," I said.
 
 "Yes sir."
 
-"You said names. You've been building to something. You don't stop at Van Buuren. Nobody stops on a name with no face."
+"You said names. You've been building to something. Nobody stops on a name with no face."
 
 "Vance."
 
@@ -196,7 +194,7 @@ Then we walked in.
 
 ---
 
-Under the flags, at every door, stood the Board's monitors, men in grey coats, two to a door, hands behind their backs. They check nothing and stop no one. My father called them the furniture. I stood on the senior dock and counted: fourteen, seven doors, the same as any Monday. After a water-wide curfew, with the Pinkertons on a train somewhere, the Board had put the same fourteen men on the same seven doors it put there in September. The Board does not change the furniture for one death.
+Under the flags, at every door, stood the Board's monitors, men in grey coats, two to a door, hands behind their backs. They check nothing and stop no one. My father called them the furniture. I stood on the senior dock and counted: fourteen men, seven doors. After a water-wide curfew, with the Pinkertons on a train somewhere, the Board had changed nothing since September. The Board does not change the furniture for one death.
 
 Ron Zanaty went by me on the stairs, long and loose in a navy coat, with his earphones in and both hands in his pockets, nodding to something. There was no music in them. There never is. He has worn dead earphones since the eighth grade so people will say things near him they would not say near somebody who can hear. I have never told him I know. I thought of his mother on the Board's list and was a little ashamed of myself for letting her name go by.
 

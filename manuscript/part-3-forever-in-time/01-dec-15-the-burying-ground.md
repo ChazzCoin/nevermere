@@ -14,17 +14,13 @@ I read the third day again last night. You will hear it when I write her name th
 
 ---
 
-Sunday. The Board buries on Sundays. Or when it likes: three of that
-week's dead had gone in on a day it did not announce. The rule is
-Sunday.
+Sunday. The Board buries on Sundays. Or when it likes: three of that week's dead had gone in on a day it did not announce.
 
 I did not know that. Seventeen years inside the wall and I had never
 learned what day of the week the Park put its dead in the ground, or
 what ground. I had my parents in May and I remember a boat, and a
 man's hand on my shoulder that I did not shake off, and the rest is
-a white room in my head with the furniture taken out. The
-whole of May is that room. I could not have told you in November where the boat
-went. The field came on Sunday morning, seven months late, from Page
+a white room in my head with the furniture taken out. The whole of May is that room. I could not have told you in November where the boat went. The field came on Sunday morning, seven months late, from Page
 Pinker at my kitchen table, who thought I knew.
 
 So the fifteenth was the first funeral I have ever attended with my
@@ -35,10 +31,7 @@ Limerock past the school water and you keep going, past the last dock
 you have ever had a reason to tie at, and the willows give out, and
 the Park's ground comes up on the right in a long grass slope with a
 stone wall around it that is not *the* wall and is older than it has
-any right to be. I had passed it a thousand times in a boat and called
-it a field.
-
-You pass the answer a thousand times
+any right to be. You pass the answer a thousand times
 and call it a field.
 
 ---
@@ -64,11 +57,7 @@ The third.
 
 Nobody stood for her.
 
-Hear that as I heard it. Two boxes, and for each one a family
-in the front with their coats buttoned and their faces doing the
-thing, and the Park behind them in a crescent. And then the third
-box, and the front was *empty*. A square of trampled grass with
-nobody on it. No mother. No father. No aunt from away who had come
+ Two boxes, each with a family in front, coats buttoned, faces set. Then the third box, and the front was *empty*. No mother. No father. No aunt from away who had come
 in on the train. She had been on this water three and a half years
 and in my bed for three of them and there was not one grown person
 on that slope who had the right to stand at the front of her grave,
@@ -87,7 +76,7 @@ The box was closed.
 
 I saw her fall on Friday. I was pulled out of the room with her on
 the floor and I have not seen her face since,
-and on Sunday a box went by me at the height of six boys' shoulders
+and on Sunday a box went by me on six boys' shoulders
 with her in it, and the lid was down, and nobody said why, and I did
 not ask.
 
@@ -151,7 +140,7 @@ You let me write the dam, Lamar. You fucking let me.
 
 I do not know why you held my face.
 
-I cannot put that one down. Everything else goes in a column.
+Everything else goes in a column.
 That one goes nowhere. You were lying to me for three years with
 your whole body, and on the Red Hills with the sun going you took my
 face in both your cold hands and said *it changes what you are*, and
@@ -168,17 +157,14 @@ The row.
 
 Whitney's stone was next to hers, the order they died in and nobody's cruelty.
 
-Sophie put her hand on the top of Whitney's stone. Flat. A hand
-put on a thing to feel whether it is warm. She did not say
-anything and I left unasked why that stone and not the others.
+Sophie put her hand on the top of Whitney's stone. Flat. A hand put on a thing to feel whether it is warm. She did not say anything and I left unasked why that stone and not the others.
 
 ---
 
 The ground was open at the end where the new row stopped, a fourth
 cut, for nobody yet, with its cloth on. The smell of it came up off
 the raw clay as we passed, cold and sweet and mineral, with the iron
-under it that is under everything here, and I took the whole of it
-in once and held it and let it go.
+under it that is under everything here, and I took it in once and let it go.
 
 The wall was over us the whole time. I did not look at it. She did, once, going past Arcadia's stone, her head turning toward it and coming back, a boat checking on a line.
 
@@ -196,23 +182,21 @@ were in.
 
 I stood there.
 
-Sophie stopped a step behind me and a half step to my left, where
+Sophie stopped a step behind me, where
 she had stood for the third box, and she did not come forward, and the air did what it does when it is the two of us and nobody else. Quieter. Not silent, the Limerock going behind us and a man still shoveling, but quieter.
 
 I did not say anything to them. I stood at my parents' graves with
 the ring they handed me on a chain against my chest, the first time
-I had ever stood there wearing it, and I said not one word to
-them, out loud or in my head. Not *I found the room*. Not what
+I had ever stood there wearing it, and said not one word, out loud or in my head. Not *I found the room*. Not what
 I have most wanted to say to them since Friday: *what did
 you know, and when were you going to tell me*. I was empty of all of
-it. There was nothing on the shelf. The shelf was gone.
+it. The shelf was gone.
 
 I wanted her hand.
 
 I wanted Sophie Laswell to come the
 step forward and put her hand in mine. I did not turn around. I did
-not ask. She did not do it. She stood where she stood and I stood
-where I stood and the air was quiet between us, and I wanted it the
+not ask. She did not do it. The air was quiet between us, and I wanted it the
 way you want water.
 
 I do not know what that is. I am seventeen and I buried a girl

@@ -13,9 +13,7 @@ back. Then the willows took him.
 
 ---
 
-The Fon Brun is a stupid boat to creep a canal in. My father would have said so. She is built for the open lake and the
-deep water and a night you want a cabin and a place to be
-warm on; she is not built for creeping the Limerock at idle. But there
+The Fon Brun is a stupid boat to creep a canal in. My father would have said so. She is built for the open lake and a night you want a cabin on, not for creeping the Limerock at idle. But there
 were six of us and the cold had teeth by then. So we crept.
 
 ---

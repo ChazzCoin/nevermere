@@ -5,7 +5,7 @@
 ---
 
 The table, and then the folder. I have been putting off the folder
-since the first page of this notebook, and found tonight that I had written the date and nothing else for an hour.
+since the first page of this notebook.
 
 ---
 
@@ -43,7 +43,7 @@ Matt Aurthur said half the decks in the Points were dark tonight, and Shin said 
 
 ---
 
-I said my piece, and I said it better than I had said it anywhere, because I say things better in that chair, and I am not proud of that.
+I said my piece better than I had said it anywhere, because I say things better in that chair, and I am not proud of that.
 
 *Nobody our age has been touched.* Five weeks, every name an adult, every name a chair. *They are not shopping for us.* The Machine does not arm; the Machine *knows*; the Hill keeps its guns over its doors where they have always been and the Machine puts eyes on every dock in Valley Hill by Friday, and the eyes are the boys along this wall. *Appear normal. Nobody raises anything.*
 
@@ -59,15 +59,13 @@ I went to the Tech Room.
 
 ---
 
-Now what I have not told you. On Monday I said I would not say yet
-how I knew the name Van Buuren. The folder
-makes no sense without the answer, and the folder is what this week
+Now what I have not told you. The folder
+makes no sense without how I knew the name Van Buuren, and the folder is what this week
 was actually about, under the football and the eggs.
 
 After my parents died, I built a thing I call the Abyss.
 
-I do not know why I called it that. I reached for a name and that
-was the name that was there, as though it had been left out for me,
+I do not know why I called it that; the name was just there, as though it had been left out for me,
 and I have wondered since where I got it.
 
 It is five people. It is all I have ever kept
@@ -75,7 +73,7 @@ from Lamar, and I kept it from her the way you keep a weapon from a
 child: not because she would use it, because she would ask what it
 was for, and I could not say the words *my parents* and
 *whoever* in the same sentence to her. The five of them find things
-out. The whole of the description. They do not go to school with
+out. They do not go to school with
 me, most of them. They do not come to the dock. They are paid out
 of the Machine's money by a route I made that the Machine does not
 see, and they report to me and to no one else, and I have never
