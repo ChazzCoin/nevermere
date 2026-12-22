@@ -110,3 +110,6 @@ manuscript files keep their headers for the drafters.
 
 | fairway-draft-4.8 | 2026-12-21 | (tag) | Rulings 164, 168, 169 applied: the belles (Flat Rock's coming-out under the first Poinsettia ball; men's arms; Lettie kept), Fairway's ring planted (ch 2) and given on the platform (ch 11, "keep it protected"), Mr. Panorama off the island to the old house up the Limerock in the Park ("the old man up the channel"). 36,008 words. `notes/the-fairway-draft-4-8-applied.md` |
 
+| book3-draft-2.2 | 2026-12-21 | (tag) | Ruling 169 (no island): ch 18 the aunt goes "up the Limerock to the cove" after the Ball; the man's sentence comes "from the cove". Ruling 164 (ch 18:111, Sophie walks with nobody at her side, the aunt left at the table). `notes/books-2-4-canon-sweep-2026-12-21.md` |
+| book4-draft-1.1 | 2026-12-21 | (tag) | Rulings 166, 169: ch 08 retitled *The House at the Head of the Cove* (file renamed); Laurel's 1758 house and Panorama's land are the cove head in what became Laurel Park, no island anywhere in the book; ch 17 Hillside Manor the second house, the water calling it first; ch 19 Flat Rock lit, every door shut, nobody abroad but the Machine's men. Same sweep note. |
+

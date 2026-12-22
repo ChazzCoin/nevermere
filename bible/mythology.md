@@ -376,8 +376,8 @@ working back to the present.
 - **803 AD** — Hark founds **Stiftskeller St. Peter** in Salzburg,
   Austria. He continues to inherit it from himself across his returns.
 - **1754 AD** — they settle in the Nevermere area at another check-
-  marked rendezvous. Hark builds **Panorama Island**, the central
-  island, which becomes the **Lay Estate**.
+  marked rendezvous. Hark builds the house at the head of **Panorama Cove** (what becomes Laurel Park, off the
+  Limerock), which becomes the **Lay Estate** (ruling 169, 2026-12-21: no island).
 - **1758 AD** — Hark builds Howl a mansion on the Lay Estate that
   still stands.
 - **1807 AD** — ETA assassins find Howl on the Lay Estate and kill her,

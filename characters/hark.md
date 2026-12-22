@@ -73,8 +73,8 @@ past survival from 3,000 BC forward, plus his pre-Oust travel time).
 - **803 AD** — founds **Stiftskeller St. Peter** in Salzburg. Inherits
   it from himself across his returns.
 - **1754 AD** — settles with Howl in the future Nevermere area at
-  another check-marked rendezvous. Builds **Panorama Island** — the
-  central island, which becomes the **Lay Estate**.
+  another check-marked rendezvous. Builds the house at the head of **Panorama Cove** in what becomes Laurel Park, off the
+  Limerock, which becomes the **Lay Estate** (ruling 169, 2026-12-21: no island).
 - **1758 AD** — builds Howl a mansion on the Lay Estate.
 - **1807 AD** — Howl is killed by ETA assassins. Hark abandons the
   home; takes the public name **James Panorama**.

@@ -134,7 +134,7 @@ to meet new attacks. Hark composes the response.
 | Move | Year | Coherence function |
 |---|---|---|
 | Founding Stiftskeller St. Peter | 803 AD | Test-build of group-coherence ritual ahead of Nevermere |
-| Building Panorama Island / the Lay Estate | 1754 | Geometric centering of the city |
+| Building the Panorama Cove house / the Lay Estate | 1754 | Geometric centering of the city |
 | Building Howl's mansion | 1758 | Architect's seat — the design's home |
 | Developing Laurel Park | 1865 | Stone perimeter + suburb geometry |
 | The Poinsettias founded (by Hannah; Hark names and is credited) | 1888 | Group-coherence engine #1 — *anticipatory*, as the other ark began to fail (ruling 151) |
