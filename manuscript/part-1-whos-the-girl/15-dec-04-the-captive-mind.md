@@ -66,9 +66,9 @@ After my parents died, I built a thing I call the Abyss.
 I do not know why I called it that; the name was just there, as though it had been left out for me,
 and I have wondered since where I got it.
 
-It is five people. It is all I have ever kept
-from Lamar, and I kept it from her the way you keep a weapon from a
-child: not because she would use it, because she would ask what it
+It is five people. It is all I kept from
+Lamar Artare in three years, and I kept it the way you keep a weapon
+from a child: not because she would use it, because she would ask what it
 was for, and I could not say the words *my parents* and
 *whoever* in the same sentence to her. The five of them find things
 out. They do not go to school with

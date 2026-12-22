@@ -131,9 +131,9 @@ been looking at it since the willows thinned.
 
 "That isn't how money works, Clay."
 
-She kissed the side of my jaw and went in ahead of me. She does
-not like to watch me tie up — she says I make a ceremony of it, and
-she is right, I do. So she went up the bank toward the house and
+She kissed the side of my jaw and went in ahead of me. She did
+not like to watch me tie up — she said I made a ceremony of it, and
+she was right, I do. So she went up the bank toward the house and
 the one light, and I stayed out on the water a minute longer with
 the engine off and the willows behind me full of snow, and I let
 the cold have me for as long as I could stand it. Then I took her in

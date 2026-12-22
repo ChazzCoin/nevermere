@@ -36,6 +36,22 @@ the reader. He rants, and the rant is the evidence.
 | **2** | **Care that keeps catching on something.** He writes a line about her and it comes out warmer than he meant; he notices, names it as strange, and moves on. He does not understand it and does not try to. | One such catch per episode where she is on the page, rising to two by Dec 13-14. He never explains it. |
 | **3** | **Romantic, and he knows it, and he does not know why.** The warmth is unmistakable to the reader and admitted by him in plain words, with no theory attached. After Dec 20 (the Fairway) he stops pretending not to know. On Dec 21 he learns why and does not need to say it. | "I don't know what this is. I am writing it down anyway." The Lamar anger and the Sophie warmth sit in the same entries and he does not reconcile them. |
 
+## Naming Lamar (R2, Chazz Romeo, 2026-12-21)
+
+**The writer's directive, verbatim:**
+
+> in book 1. we need to talk about lamar in the past or in a way that evades time. Like "Lamar Artare, the girl I
+> deeply loved in this world of lies and deceit." or something like this, which shows they are together but also
+> brings irony in that lamar is lying and deceitful.
+
+The rule. Clay never speaks of Lamar in the narrator's present. Not *Lamar Artare is my girlfriend*, not *she has a
+sentence for everything*. Past tense, or a phrasing that evades time (*the girl I loved*, *the only person I have ever
+known*). The man writing in November 2003 is allowed the irony of what he knows, carried in
+the frame around her name and never as a fact from a later day: *the girl I loved in a town built on lies* says
+nothing Week 1 Clay could not have written about Nevermere, and everything the reader will hear on a second read.
+The Week 1 rant is untouched; this is the undertow line of § The principle given a form. At most one framed naming
+per entry, each one different; a framing that repeats is a tic and comes out. Dialogue keeps its tense.
+
 ## What this does not change
 
 - The knowledge curve (`notes/inconsistencies.md § Journal frame`): feeling follows the date; facts still do. A

@@ -25,7 +25,7 @@ From the water the house is above you and the fire is level with you, and that i
 
 They were already there.
 
-Lamar in my old fleece, three sizes too big on her, hood up, a thermos in both hands. Lamar Artare is my girlfriend, and had been for three years that December, which at seventeen is most of the life you can remember choosing. Pete, six-three of him, standing closest to the fire with a stick he had been throwing back into it and pulling out and throwing back in. Pete Mart is my best friend, the Captain of Laurel Park, the boy the other boys stand near without being asked to. He is Rachel's. Rachel on her feet, the fire in the copper of her hair, walking the perimeter of the bench, because Rachel Snyder cannot sit still and has not been able to since the seventh grade; she is a Snyder, and the one of us who will not be talked over. Matt Smith in a fleece *and* shorts, his bald head bare to the snow, looking warmer than any of the rest of us. He is Kennedy's. Kennedy Votolato, small and square-built, with the front piece of her own light brown hair in her mouth, chewing it slow, gone somewhere behind her eyes; a sophomore, two years under the rest of us. Six of us, no Arcadia yet.
+Lamar in my old fleece, three sizes too big on her, hood up, a thermos in both hands. Lamar Artare, the girl I loved in a town built on lies, and had loved for three years by that December, which at seventeen is most of the life you can remember choosing. Pete, six-three of him, standing closest to the fire with a stick he had been throwing back into it and pulling out and throwing back in. Pete Mart is my best friend, the Captain of Laurel Park, the boy the other boys stand near without being asked to. He is Rachel's. Rachel on her feet, the fire in the copper of her hair, walking the perimeter of the bench, because Rachel Snyder cannot sit still and has not been able to since the seventh grade; she is a Snyder, and the one of us who will not be talked over. Matt Smith in a fleece *and* shorts, his bald head bare to the snow, looking warmer than any of the rest of us. He is Kennedy's. Kennedy Votolato, small and square-built, with the front piece of her own light brown hair in her mouth, chewing it slow, gone somewhere behind her eyes; a sophomore, two years under the rest of us. Six of us, no Arcadia yet.
 
 Lamar saw me first, while the dinghy was still twenty feet out and I
 was nothing to them but a lantern on the water. She always saw me
@@ -140,8 +140,8 @@ Pete: "Anyone else ready for Honey and the Pot Friday?"
 
 Pete, to no one in particular: "We will."
 
-Lamar, in the small voice she uses when she is voting for the
-person she loves: "We will."
+Lamar, in the small voice she used when she was voting for the
+person she loved: "We will."
 
 She had not taken her hood off. I had not noticed yet.
 
@@ -215,7 +215,7 @@ Matt did not look at her.
 
 We did not stay long after that.
 
-Pete put the fire down to a low bed of coals, and we divided up as we always did. Kennedy and Matt to Panorama Cove. Pete and Rachel to South Cove. Me and Lamar back to my parents' house through the Limerock Channel, the long way.
+Pete put the fire down to a low bed of coals, and we divided up as we always did. Kennedy and Matt to Panorama Cove. Pete and Rachel to South Cove. Then Lamar and me back to the Manor, once everybody was home, the long way round through the Limerock.
 
 I knew I was going to take it again. The long way home with Mar was the part of my life I had been most willing to defend up until that night. I still am.
 

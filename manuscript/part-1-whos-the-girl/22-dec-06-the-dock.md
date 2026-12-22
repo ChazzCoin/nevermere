@@ -126,7 +126,7 @@ Lamar, from inside the hood: "Here and there."
 
 I said, "Rach," in the voice for it, and Rachel looked at me, not at Lamar, and said, "I'm asking her, Clay," and Whitney, from the bench, began to sing, something low, with no words, and Rachel let it go, and went back to walking.
 
-I stepped between them. I was asked a plain question by a friend about where my girlfriend had been. I did not know the answer. I did not do it for Lamar. I did it because I did not want to hear her answer in front of Rachel Snyder. There is a difference and it is not to my credit.
+I stepped between them. I was asked a plain question by a friend about where the girl I loved had been. I did not know the answer. I did not do it for Lamar. I did it because I did not want to hear her answer in front of Rachel Snyder. There is a difference and it is not to my credit.
 
 ---
 

@@ -86,7 +86,7 @@ The room, once. A room the size of a church cut out of the mountain, full of *a*
 
 I did not go in, and nobody behind me went in either, eleven people and their lanterns at the open door of a room that had been shut since before the Park had a wall.
 
-Lamar Artare never asked. She has a sentence for everything that matters and stops short of the ones that matter most. She had known for three years that the Machine walks downhill and had never once asked me what toward, and I had not told her about the door in nine days, and I noticed both a yard from the metal, before it opened.
+Lamar Artare never asked. She had a sentence for everything that mattered and stopped short of the ones that mattered most. She had known for three years that the Machine walks downhill and had never once asked me what toward, and I had not told her about the door in nine days, and I noticed both a yard from the metal, before it opened.
 
 ---
 

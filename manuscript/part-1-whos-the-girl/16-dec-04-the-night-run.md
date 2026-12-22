@@ -135,7 +135,7 @@ that had changed in it was me.
 I went up. The bed was made, as she had made it Tuesday
 night, corner by corner. Nobody in it.
 
-I stood and looked at it. She makes a bed and it is the dam: built for someone checking in a hundred years. My mother made a bed like that and nobody else I have ever known did, until a girl in a bad boat came up my stairs at fourteen and started doing it without being asked, and I have slept in that work for three years and never once said thank you for it, and I am saying it here, to a made bed with nobody in it, at half past one in the morning.
+I stood and looked at it. She made a bed and it was the dam: built for someone checking in a hundred years. My mother made a bed like that and nobody else I have ever known did, until a girl in a bad boat came up my stairs at fourteen and started doing it without being asked, and I have slept in that work for three years and never once said thank you for it, and I am saying it here, to a made bed with nobody in it, at half past one in the morning.
 
 I put the bag on the chair by the door. I did not take the folder
 out. A new pack, from the Village that morning, was in the coat on the

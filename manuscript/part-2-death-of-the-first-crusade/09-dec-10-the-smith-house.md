@@ -16,7 +16,7 @@ The ring.
 
 For a breath I had forgotten I had put it on, and then my hand was flat on it through my shirt and I remembered the whole of Monday at once, and the boat was at my dock, and she was already up.
 
-She was at the window with the quilt around her, looking down at the dock, and she said, without turning around, in the voice she uses for things that matter:
+She was at the window with the quilt around her, looking down at the dock, and she said, without turning around, in the voice she used for things that mattered:
 
 "It's Matt."
 

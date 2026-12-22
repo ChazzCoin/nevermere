@@ -98,7 +98,7 @@ standing there holding it and not knowing why my hand moved.
 
 A boy at the back of the Ball had just told two other boys, as a love story, the exact thing I had been telling five reps for a week as a theory. *Not from here. Showed up in the fall. Nobody knew from where.* I had said it about men on a train. He said it about a girl, with his glass going and his whole face soft, about the girl who had sat across a brazier from me thirty hours before and told me I could stop keeping score.
 
-It did not go on the shelf I had built for Lamar's name. It is not hers. The question it left in me was *who else in that room caught it.*
+It did not go on the shelf I had built for Lamar's name. It was not hers. The question it left in me was *who else in that room caught it.*
 
 ---
 

@@ -19,11 +19,11 @@ kind enough not to say. I came up without the lights.
 Lamar was in my bed with her back to me, pretending to sleep.
 
 Pretending is the correct word. Three years — you learn a person's
-real sleep, a tide you learn by watching it. Her real sleep is heavier on
-the exhale; she goes somewhere on the exhale and does not come back
-until she needs the next breath. This was the other thing. Her
+real sleep, a tide you learn by watching it. Her real sleep was heavier on
+the exhale; she went somewhere on the exhale and did not come back
+until she needed the next breath. This was the other thing. Her
 shoulder was too still. What she was doing was the sleep she
-performs for me when she wants me to come to bed without being
+performed for me when she wanted me to come to bed without being
 asked to — even, patient, a half-beat too regular. A metronome
 doing an impression of a river.
 

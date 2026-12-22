@@ -34,7 +34,7 @@ What I should have read was not the count. It was the silence around it. The Boa
 
 The second reason was Lamar.
 
-She had pressed her forehead against the side of my neck for fifteen minutes that morning, on the porch, with the toast going cold beside us, and not said a word. She is the only person I have ever known whose silence is water's: present in every direction at once, going somewhere even when she looks still.
+She had pressed her forehead against the side of my neck for fifteen minutes that morning, on the porch, with the toast going cold beside us, and not said a word. She was the only person I have ever known whose silence was water's: present in every direction at once, going somewhere even when she looked still.
 
 She had been doing it more that week. Three or four times in seven days, each time longer than the last. I noticed the third. I noticed the fourth. I did not think there was a line to draw. I took it for a kind of charm, when it was a kind of inventory.
 

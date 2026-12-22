@@ -16,7 +16,7 @@ Nobody added to it. Whitney had stopped singing when the light hit us, and Lamar
 
 ---
 
-Lanterns on posts, up the hill through the pines from the game dock. At the gates the Pinkers watched our faces, every face that went past them, as men off a train learn a town. Lamar had the hood down. The lanterns were on her and she let them be on her, her face up into the light, so that her breath went up white into each lantern as we passed under it and hung there a second after we had gone. She was talking to Whitney about dresses, and laughing, and she was *loud*, which she never is, and happy, and lit every ten feet. She was exactly the girl who sat down beside me at the dam. Same girl.
+Lanterns on posts, up the hill through the pines from the game dock. At the gates the Pinkers watched our faces, every face that went past them, as men off a train learn a town. Lamar had the hood down. The lanterns were on her and she let them be on her, her face up into the light, so that her breath went up white into each lantern as we passed under it and hung there a second after we had gone. She was talking to Whitney about dresses, and laughing, and she was *loud*, which she never was, and happy, and lit every ten feet. She was exactly the girl who sat down beside me at the dam. Same girl.
 
 Across the field, in the Bridgewater block, I found Graham Canova at the rail of his own section. He touched two fingers to his temple, to a hat he was not wearing, and I did the same back.
 

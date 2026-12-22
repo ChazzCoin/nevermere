@@ -36,7 +36,7 @@ I thought she was only watching. I am less sure now.
 
 "School isn't for forty minutes."
 
-"Project meeting. Junior Board. We're doing the Park Walk theme and Mrs. Taylor wants it by Thursday and nobody has anything." The Junior Board is the Board's teenage wing, seniors picked to shadow the grown members. Lamar is one of them. She turned her mug upside down over the rail and watched the last of it fall two stories into the canal. "I told you Friday."
+"Project meeting. Junior Board. We're doing the Park Walk theme and Mrs. Taylor wants it by Thursday and nobody has anything." The Junior Board is the Board's teenage wing, seniors picked to shadow the grown members. Lamar was one of them, and in three years I had never once asked her what got said in that room. She turned her mug upside down over the rail and watched the last of it fall two stories into the canal. "I told you Friday."
 
 <!-- CANON? Mrs. Taylor (Whitney's mother, Board-adjacent) as the adult advising the Junior Board's Park Walk committee. -->
 
