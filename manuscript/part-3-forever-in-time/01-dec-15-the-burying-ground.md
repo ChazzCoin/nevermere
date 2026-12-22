@@ -10,11 +10,7 @@ Joel.
 
 The third week.
 
-I read the third day again last night before I sat down to this.
-The dam. The hill. You are going to hear it when I write her
-name this week, and I would rather you knew where the sound was
-coming from. I am not taking any of it back. But I am not the boy
-who wrote it, and I am done pretending I can get back into his coat.
+I read the third day again last night. You will hear it when I write her name this week. I am not taking any of it back, and I am not the boy who wrote it.
 
 ---
 
@@ -34,8 +30,7 @@ Pinker at my kitchen table, who thought I knew.
 So the fifteenth was the first funeral I have ever attended with my
 eyes open, and there were three of them.
 
-I had asked on the second where they take everybody, and on the
-seventh, and again on the thirteenth. Here it is. You go up the
+Here is where they take everybody. You go up the
 Limerock past the school water and you keep going, past the last dock
 you have ever had a reason to tie at, and the willows give out, and
 the Park's ground comes up on the right in a long grass slope with a
@@ -62,8 +57,6 @@ The whole Park came, a thousand people on a cold slope in December, and nobody l
 Mr. Smith buried his wife with Matt beside him, and Matt did not look at me once.
 
 Ron was in a bed in a hospital with a hole in him, and Whitney Taylor went into the ground without him. He had loved her from a corner for four years. There is no place at a graveside for a corner.
-
-Rachel stood for Whitney and for Mrs. Smith with her arms crossed and nobody's arm around her. Pete was somewhere.
 
 ---
 
@@ -187,12 +180,7 @@ the raw clay as we passed, cold and sweet and mineral, with the iron
 under it that is under everything here, and I took the whole of it
 in once and held it and let it go.
 
-The wall was over us the whole time. You can see it from the ground.
-You can see it from everywhere. I did not look at it; I have looked
-at it enough for one notebook. She did. Once. A half-beat, going
-past Arcadia's stone, her head turning toward it and stopping and
-coming back, a boat checking on a line. Then she had her eyes
-on the grass again.
+The wall was over us the whole time. I did not look at it. She did, once, going past Arcadia's stone, her head turning toward it and coming back, a boat checking on a line.
 
 ---
 
@@ -209,12 +197,7 @@ were in.
 I stood there.
 
 Sophie stopped a step behind me and a half step to my left, where
-she had stood for the third box, and she did not come forward, and
-she did not say anything, and the air did what it does when it
-is the two of us and nobody else. Quieter. Not silent — the Limerock
-was going behind us and a man was still shoveling — but *quieter*,
-a room gone quieter because somebody has turned off a thing you
-did not know was running.
+she had stood for the third box, and she did not come forward, and the air did what it does when it is the two of us and nobody else. Quieter. Not silent, the Limerock going behind us and a man still shoveling, but quieter.
 
 I did not say anything to them. I stood at my parents' graves with
 the ring they handed me on a chain against my chest, the first time
@@ -226,15 +209,13 @@ it. There was nothing on the shelf. The shelf was gone.
 
 I wanted her hand.
 
-At my parents' graves, with Lamar's stone a hundred yards behind me
-not two hours in the ground, with the whole of this week in my
-chest like a swallowed stone, I wanted Sophie Laswell to come the
+I wanted Sophie Laswell to come the
 step forward and put her hand in mine. I did not turn around. I did
 not ask. She did not do it. She stood where she stood and I stood
 where I stood and the air was quiet between us, and I wanted it the
 way you want water.
 
-I do not know what that is, Joel. I am seventeen and I buried a girl
+I do not know what that is. I am seventeen and I buried a girl
 on Sunday and I wanted another girl's hand before the earth was in.
 I am not going to make it better than it was or worse.
 

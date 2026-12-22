@@ -6,15 +6,13 @@
 
 The Walk as a list a boy carried, because that is how I carried it. I had been told at eight in the morning what I was and at noon I had a boy to fetch from a hospital, and being told what you are fetches nobody. You still have to get in the boat.
 
-In order.
-
 ---
 
 Fake.
 
 The Fon Brun, because I was carrying someone. Matt in his own hull behind me as far as the hospital, and I let the corridor through my nose at the side door and did not stop for it. Fake was dressed, a hole in his right side and a shirt somebody had buttoned over the shape under it, in a chair with wheels the woman in white had found from somewhere and was not going to tell anyone she had found, his face the color of the sheet, grinning. "You say a lot of things, Mr. President." He got my wrist, and then reached past me with the same hand and got Matt's. "Where's my —"
 
-He stopped and looked round. The hospital's grey blanket that had been over his knees was on the floor behind the chair; he had lost it sitting still. Matt picked it up and put it back without a word, and I nearly laughed, and it was the first time since the sixteenth that anything had got that near. We got the chair into the Fon Brun and went up the Limerock with Fake in the cabin door where everyone stands, and he lost the blanket again at the mouth of my water, into the canal. He watched it go under and said, "Well," and nobody went back for it.
+We got the chair into the Fon Brun and went up the Limerock with Fake in the cabin door where everyone stands.
 
 ---
 
@@ -25,11 +23,11 @@ inside every one, a boy inside a house. On the twenty-first I
 came up my own canal with a boy in a chair in the cabin door and the
 Park was *out*.
 
-Both banks of the Limerock, every dock, every path between the docks, the lawns going up to the houses with their doors open, and people on all of it, in coats, walking. From the water gate to the school water and back, past every dock, and the docks have their lanterns on the posts and their doors open, and you look at every one of them, and the people on the docks look back, and nobody says what it is for because everyone knows. Once a year on the shortest day the Park goes out of its houses and walks past itself and sees that it is still there.
+Both banks of the Limerock, every dock, every path between the docks, the lawns going up to the houses with their doors open, and people on all of it, in coats, walking. You look at every dock, and the people on the docks look back, and nobody says what it is for because everyone knows. Once a year on the shortest day the Park goes out of its houses and walks past itself and sees that it is still there.
 
 <!-- CANON? The form of Park Walk (bible/world.md:194-195 gives the date and that it is a celebration; coherence.md:94-95 a citywide coherence event): rendered as the whole Park walking both banks of the Limerock past every lanterned dock through the afternoon, with the lake's suburbs come in to walk it. The smallest form that lets the day move. -->
 
-They had come in from the whole lake to walk it. Flat Rock. The Hill. Tuxedo. Farm boats tied three deep at the public docks. The Pinkers on the bank in a line that did not move while everything else did. Mr. Taylor without his shotgun for the second day. Eve Laswell on the Board's dock below the mansion with her hands in her coat, who gave the Fon Brun a nod coming up the water, small, the nod for a hull you know. I tied up at the Board's dock and we walked from there.
+They had come in from the whole lake to walk it. The Hill. Tuxedo. Flat Rock had sent its Machine men and nobody else, Flat Rock all over. Farm boats tied three deep at the public docks. The Pinkers on the bank in a line that did not move while everything else did. Mr. Taylor without his shotgun for the second day. Eve Laswell on the Board's dock below the mansion with her hands in her coat, who gave the Fon Brun a nod coming up the water, small, the nod for a hull you know. I tied up at the Board's dock and we walked from there.
 
 I did not look for the old man at the gate. I knew where he was:
 everywhere a thousand people had agreed not to see, and I
@@ -49,11 +47,7 @@ Rachel told me. Walking, two fingers on Pete's shoulder, going past: "You want t
 
 ---
 
-The count. The Walk's.
-
-Pete at the front, because the Park makes a space in front of him, with the stick, and Rachel's two fingers on his shoulder every third step. Kennedy a yard off Matt with her hair in her mouth and her eyes going up the Limerock toward Panorama Cove and coming back, every dock. Page at the back with her sling and Billy Pond one step behind her, and the Pinkers' line on the bank moving when Page moved.
-
-Fake in the chair. Pete and Matt carried him up every set of dock steps, chair and all, and he got most of the people who came near him by the wrist, and they let him, because it was Fake.
+Pete in front, the stick, Rachel's two fingers on his shoulder; Kennedy a yard off Matt with her eyes going up the Limerock toward Panorama Cove and coming back, every dock; Page at the back with her sling and Billy Pond a step behind her. Fake in the chair, carried up every set of dock steps, getting most of the people who came near him by the wrist, and they let him, because it was Fake.
 
 And Sophie, beside me. The preposition stands.
 
@@ -149,15 +143,9 @@ Pete stood at the foot of the wall with his stick and the light on
 his face and said, to the water, "Still here," what he says
 when the splash does not come.
 
-Rachel did not cry at any of it. She had said she would not. When the
-last boat passed the gate she stopped walking, which she does not do,
-and stood with her hand on Pete's shoulder for the length of a breath,
-and then walked again.
+Rachel did not cry at any of it. When the last boat passed the gate she stopped walking, which she does not do, for the length of a breath.
 
-Kennedy took her hair out of her mouth and looked at the column on
-the wall a long time, at one lantern in it or another; I do not know
-which and nobody will ask. Then she said, "Okay," the Snyder word,
-to the wall, and put the hair back.
+Kennedy took her hair out of her mouth, looked at the column on the wall a long time, said "Okay," the Snyder word, to the wall, and put the hair back.
 
 Fake had hold of Billy Pond's wrist and Billy was letting him.
 
@@ -176,8 +164,7 @@ she said nothing at all, the most I have ever seen her say.
 
 I did not say anything to the others. Pete looked at the two of us
 and said, "Boats," to nobody, his word for it, and the Fon
-Brun was at the Board's dock where I had left her with a grey blanket
-gone out of her, and we went down to her through a thousand people,
+Brun was at the Board's dock where I had left her, and we went down to her through a thousand people,
 and not one of them saw the girl go, and every one of them saw me.
 
 ---

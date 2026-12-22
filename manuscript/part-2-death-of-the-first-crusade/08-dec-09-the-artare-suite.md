@@ -1,12 +1,12 @@
 # Episode 9 — *Clay and Lamar's Last Real Day Together*
 
-## Scene 4 — The Artare Suite
+## Scene 3 — The Artare Suite
 
 ---
 
 *Nine. The Tuxedo drive-in.*
 
-We call it the drive-in. Nobody has ever driven to it. There has never been a car on this water, and the drive-in is a screen on tall posts at the back of a shallow lagoon, and you bring your boat in and tie to one of forty mooring buoys, and cut your engine, and sit in the dark with the sound coming out of a horn on the post in front of you. We tied in the back row, low. The picture was the one about the man who stops believing and the shapes cut in the field and the water in the glasses, the one set Tuxedo had, and she watched it with the thermos lid in both hands and her shoulder against mine, and I watched her, and of the end of the picture I remember nothing at all.
+Nobody has ever driven to it. It is a screen on tall posts at the back of a shallow lagoon, and you tie to one of forty mooring buoys and cut your engine and sit in the dark with the sound coming out of a horn on the post in front of you. We tied in the back row, low. The picture was the one about the man who stops believing and the shapes cut in the field and the water in the glasses, the one set Tuxedo had, and she watched it with the thermos lid in both hands and her shoulder against mine, and I watched her, and of the end of the picture I remember nothing at all.
 
 Then home, across the black lake, low, with nobody on it.
 
@@ -30,7 +30,7 @@ Twice on these pages she had come up to that landing and gone left, and when her
 
 I had never slept in the Artare Suite. I had been in it a thousand times, as a boy, when it was the east guest room and my grandmother slept in it at Christmas, and not once since it was hers. It was not a room you slept in. It was a room with her name on it.
 
-The east room. A window on the lake side, so that in the morning the light comes straight in off the open water. My mother's good quilt, the blue one. A writing table under the window with a lamp on it. A chair. A wardrobe with nothing of hers in it. Three years with her name on the door and not one thing of hers in the wardrobe. The room was hers by use and by everybody knowing, a seat in church, and not by anything left in it.
+The east room. A window on the lake side, so that in the morning the light comes straight in off the open water. My mother's good quilt, the blue one. A writing table under the window with a lamp on it. A wardrobe with nothing of hers in it. Three years with her name on the door and not one thing of hers in the wardrobe. The room was hers by use and by everybody knowing, a seat in church, and not by anything left in it.
 
 The lamp was on the other side of the table from where it had always been. I noticed it with the notice you give furniture. I moved it back.
 
@@ -66,11 +66,9 @@ She slept first. The real one, heavy on the exhale, in the room they made her, w
 
 I did not sleep. I lay in the Artare Suite with my parents' ring on for the first time and the woman they had made the room for asleep against it, and I left the arithmetic alone. I lay in the dark and let it be the last good day for as long as it would hold, and it held until the light.
 
-I am going to stop here.
+I know what the next entry has in it. You do not. You can have one more night of not knowing, as I had one. It is all I have left from Monday that is still whole.
 
-I know what the next entry has in it. You do not. I am going to let you have one more night of not knowing, just as I had one. It is all that I have left to give you from Monday that is still whole.
-
-Goodnight, brother. Sleep in the east room with us. It is warm.
+Sleep in the east room with us. It is warm.
 
 ---
 

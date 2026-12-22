@@ -6,9 +6,9 @@
 
 ---
 
-I ran the dinghy to Flat Rock with Whitney's blood on my coat and Ron's earphones in the pocket of it, alone, after dark, against a Board president's word. It was Wednesday. The table is Wednesday, and it was the room in Nevermere where I knew what I was for. I did not know what I was for on English Lane. I went to the table to be the chair.
+I ran the dinghy to Flat Rock with Whitney's blood on my coat and Ron's earphones in the pocket of it, alone, after dark, against a Board president's word. It was Wednesday, and the table was the room in Nevermere where I knew what I was for. I did not know what I was for on English Lane. I went to be the chair.
 
-The room was full again, forty boys along the wall, and they had heard. The wall went quiet from one end to the other as the news that I was in the room went along it. The Seat Member's chair at the far end was empty, as it is most Wednesdays. I did not look at it when I sat down. Evan looked at it, Evan Stone, who says *you did well* and means it, and then he looked at me, and I knew. Not what. That.
+The room was full again, forty boys along the wall, and they had heard. The Seat Member's chair at the far end was empty, as it is most Wednesdays. I did not look at it when I sat down. Evan looked at it, Evan Stone, who says *you did well* and means it, and then he looked at me, and I knew. Not what. That.
 
 "Say it," I said.
 
@@ -56,13 +56,13 @@ I put my hand flat on my own chest, over my shirt, where the ring was. I did not
 
 ---
 
-The walk down was the same walk as the second, cut block, then the mountain itself, cold, and then, at the place I had marked on the second, warm. Eleven of us with lanterns: Evan, Shin, Graham, the four freshmen who found it, two more who had come down since, me, and at the back, because I had turned at the top of the stairs and said *you can come or you can sit in the kitchen*, Dev Lavoie in her dead boy's sister's coat. I took her down against my own word on the second, *not to a girl*, because I did not want her alone in a kitchen on the night she had said *only Clay* to me. I thought: *she comes.* The voice that arrives early.
+Eleven of us went down with lanterns, cut block, then the mountain itself, cold, and then, at the place I had marked on the second, warm: Evan, Shin, Graham, the four freshmen who found it, two more, me, and at the back, because I had turned at the top of the stairs and said *you can come or you can sit in the kitchen*, Dev Lavoie in her dead boy's sister's coat. I took her against my own word on the second, *not to a girl*, because I did not want her alone in a kitchen on the night she had said *only Clay* to me.
 
 The corridor stopped, and we were standing in front of it.
 
 They had chalked it. Four boys with a stethoscope out of the Lab and a carpenter's chalk had drawn on it a grid, white on the dark metal, a hundred squares, and in every one an *H*. Hand-warm. A hundred *H*s on a thing that had stood at the bottom of a mountain since before anyone cut the Park's wall.
 
-I was not angry at a freshman. I was angry at the chalk, and I knew while I was angry that if I had been down here nine nights with a stethoscope instead of on Rabbit Island and in the Rock Cafe and at a drive-in with no drive, I would have chalked it too.
+I was not angry at a freshman. I was angry at the chalk, and I knew while I was angry that if I had been down here nine nights with a stethoscope instead of out on the lake with her, I would have chalked it too.
 
 I breathed it in. Iron, and under the iron, this time, old oil, and something warm: what a boat engine leaves in a closed boathouse an hour after it has been run. Something had been run.
 
@@ -70,9 +70,7 @@ I breathed it in. Iron, and under the iron, this time, old oil, and something wa
 
 I walked up to it.
 
-I did not put my hand out. Every boy in the corridor has told it since with my hand out, flat, and it is wrong. I walked up with my hands in my coat pockets, the left one closed on Ron's earphones, the ring under my shirt, warm, and I was thinking *not without her*, again, and it stopped me.
-
-I stopped a yard from it with my hands in my pockets.
+I did not put my hand out. Every boy in the corridor has told it since with my hand out, flat, and it is wrong. I walked up with my hands in my coat pockets, the left one closed on Ron's earphones, the ring under my shirt, warm, and I was thinking *not without her*, again, and it stopped me, a yard from it.
 
 And it opened.
 
@@ -86,9 +84,9 @@ Nobody behind me made a sound. None of them remembers breathing.
 
 The room, once. A room the size of a church cut out of the mountain, full of *a* thing, filling it as water fills a cup. Metal, dark, the color of the door, curved where you expected flat, with pipes as thick as my body going from it into the floor and the walls and up into the dark. Nothing moving. Nothing lit. Hand-warm; I could feel it on my face from the threshold. And on the far side, high, a round hole in the rock the size of a door, with air moving in it.
 
-I did not go in. I stood on the threshold with my hands in my pockets and nobody behind me went in either, eleven people and their lanterns at the open door of a room that had been shut since before the Park had a wall.
+I did not go in, and nobody behind me went in either, eleven people and their lanterns at the open door of a room that had been shut since before the Park had a wall.
 
-I did not want to go in without her. And this is the one, Joel: she never asked. Lamar Artare, who has a sentence for everything that matters and stops short of the ones that matter most, had known for three years that the Machine walks downhill and had never once asked me what toward, and I had not told her about the door in nine days, and I noticed both a yard from the metal, and then the metal opened.
+She never asked. Lamar Artare, who has a sentence for everything that matters and stops short of the ones that matter most, had known for three years that the Machine walks downhill and had never once asked me what toward, and I had not told her about the door in nine days, and I noticed both a yard from the metal, and then the metal opened.
 
 ---
 
@@ -104,7 +102,7 @@ Evan said, behind me, very quietly, "Clay."
 
 "All the way." I heard what it meant and did not take it back. "On the second I had my hand flat on it and my shoulder in it with five of you. Tonight I never touched it."
 
-Nobody said *the ring*. I had a ring my parents handed me the night before they died, that I had worn two days, and a door that had not opened for six boys with their shoulders in it and opened for one boy with his hands in his pockets.
+Nobody said *the ring*. A door that had not opened for six boys with their shoulders in it had opened for one boy with his hands in his pockets.
 
 Dev said, from the back, her one sentence under the mountain:
 
@@ -142,7 +140,7 @@ Dev Lavoie was six feet from a man saying Arcadia had been followed to his death
 
 ---
 
-Five hours before, with my hand inside him, Ron Zanaty had told me he had been with *them* since the summer. A boy I had known since the first grade and a girl I had known since the dam, and in one night two people had told me what they were, and I did the same thing with both. I set them down, too hot to hold, on the nearest flat place, without looking where they landed. And I turned to the man and said, in the voice that arrives early, the one I do not trust and the Machine does:
+In one night two people had told me what they were, a boy I had known since the first grade and a girl I had known since the dam, and I did the same thing with both. I set them down, too hot to hold, on the nearest flat place, without looking where they landed. And I turned to the man and said, in the voice that arrives early, the one I do not trust and the Machine does:
 
 "Where is she."
 

@@ -20,9 +20,7 @@ Stone under us, worn to a shine in the middle by a hundred and some years of fee
 
 The English Rock passage is a cut.
 
-Somebody, at some point, took a slot out of the mountain the width of two people and ran it back and up for a quarter of a mile, with steps where it had to have steps, and nobody in the Park has ever told me who or when, and on Tuesday, for the first time in my life, going into it with her, I did not ask.
-
-It is dark in the passage even at noon. At four in December it is night. You go up by feel and by the grey slot of sky at the top, and the stone is dry in there, always. I have never understood it.
+Somebody, at some point, took a slot out of the mountain the width of two people and ran it back and up for a quarter of a mile, with steps where it had to have steps, and nobody in the Park has ever told me who or when. At four in December it is night in there. You go up by feel and by the grey slot of sky at the top, and the stone is dry, always.
 
 She went ahead of me. I could hear her breathing on the steps and
 see the shape of her against the slot of light and nothing else.
@@ -174,23 +172,19 @@ way she had on the porch on Sunday with the toast going cold, and
 she stayed there, and I did not count it. I had learned to count
 that week, and on the hill I did not, and it was long.
 
-I held her on a hill and the cold came up through the clay and I thought *I am the luckiest man who has ever lived in this town*, and I was not wrong about that, Joel. Whatever else this notebook finds out.
+I held her on a hill and the cold came up through the clay and I thought *I am the luckiest man who has ever lived in this town*, and I was not wrong about that, whatever else this notebook finds out.
 
 ---
 
-We came down the passage in the full dark with her hand back for mine on the steps, and ran the Fon Brun home under the curfew with nobody on the water, and the promise still had an hour left in it.
+We came down the passage in the full dark with her hand back for mine on the steps, and the promise still had an hour left in it.
 
 We came up the stairs as we always came up them, her one at a time and me two, so that I caught her at the landing. The landing goes two ways. Left is my room, at the end, over the canal. Right is a short hall with one door at the end of it, and on the door, at the height of a tall woman's eye, a painted sign: *The Artare Suite.*
 
-A guest room in my parents' house has my girlfriend's name on it because of the first winter. She had been on the water since summer and had started staying late, so that somebody had to run her home at one in the morning through the Limerock in the cold, and the somebody was my father, four nights out of seven, without once failing to mention it at breakfast. The fifth week of it my mother made up the east guest room. She did not announce it. She said, without turning around, "Your friend can stop making your father drive the canal at one in the morning. She can have the east room when it's late." My father put an index card on the door that weekend, in his draftsman's capitals: THE ARTARE SUITE. It was a joke of his kind, dry, with the laugh left out for you to supply. Lamar stood in front of it a long time. "Thank you, Mr. Brun," she said, very formally, and my father said, "It's a guest room, Lamar," and she said, "No sir. It has my name on it," and went in and shut the door. The card stayed up a year. Then one Saturday my mother took it down and painted the words on the door herself, in the green she used for the trim, and did not mention it. <!-- CANON? The Artare Suite's naming: the east guest room made up by Clay's mother the first winter (Dec 1999), the index card by his father, the painted sign by his mother a year later. Canon gives only that the parents named the suite for her. -->
-
-My father, who read me as a question he had been asked too early, never once looked at her that way. He looked at her as he looked at a well-cut stone.
+A guest room in my parents' house has my girlfriend's name on it because of the first winter. She had been on the water since summer and had started staying late, and the somebody who ran her home at one in the morning through the Limerock was my father, four nights out of seven, without once failing to mention it at breakfast. The fifth week my mother made up the east guest room, and said without turning around, "Your friend can have the east room when it's late." My father put an index card on the door that weekend, in his draftsman's capitals: THE ARTARE SUITE. Lamar stood in front of it a long time. "Thank you, Mr. Brun," she said, very formally, and my father said, "It's a guest room, Lamar," and she said, "No sir. It has my name on it," and went in and shut the door. The card stayed up a year. Then one Saturday my mother took it down and painted the words on the door herself, in the green she used for the trim, and did not mention it. <!-- CANON? The Artare Suite's naming: the east guest room made up by Clay's mother the first winter (Dec 1999), the index card by his father, the painted sign by his mother a year later. Canon gives only that the parents named the suite for her. -->
 
 She stopped at the fork. Not at the sign; she had walked under her own name a thousand times. She stood there in the dark with my hand in hers and I felt her weigh it. Her head turned right. A quarter turn. Toward the hall with the one door. It stayed there for the length of a breath. Then she turned left, and pulled me after her, and said, "Your room," and that was all. I thought nothing of it. A head goes where a head goes.
 
 "Thank you for the day," she said, before she slept, and I said something back, something like *there'll be more*. I had never had to count them.
-
-Goodnight, Joel. Wednesday has the Machine in it, and the Machine can wait until I have slept.
 
 ---
 

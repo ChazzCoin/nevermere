@@ -23,9 +23,6 @@ is Ron, and the Park went down to the boats, and so did we.
 
 ---
 
-The dock, again, as I wrote it on the first of December, to see
-whether it is the same dock.
-
 A stone shelf at the south end of my parents' property that my great-grandfather built into the bank in 1908, inside the wall, thirteen years after the Machine. Forty feet out into the canal, granite, set in courses you can read like rings on a tree. It is the most beautiful place I have ever stood. I wrote that line on the first and said I would not take it back, and I have had twenty-two days and a room under a mountain to take it back in, and the dock does not mind.
 
 ---
@@ -47,10 +44,11 @@ because the first Sunday was seven.
 
 Pete at the fire, on the bench, with the stick. Rachel walking the perimeter with her arms crossed and not once looking up the Limerock. Matt at the end of the dock in shorts with the cold coming off the water onto his bare legs and not touching him. Kennedy beside him, on the boards with her boots over the water and the front of her hair in her mouth, and Matt a foot off her and not a yard, the first time since the seventeenth, and nobody arranged it.
 
-Page Pinker on the dock. Not at the top of it with her back to the house where she had stood for two weeks. On the bench, across the fire from Pete, with her sling, and Billy Pond beside her, and no brothers on the bank, because nobody was on the bank. There was nobody to keep.
+Page on the bench, across the fire from Pete, with her sling, and Billy Pond beside her, and no brothers on the bank, because nobody was on the bank. There was nobody to keep.
 
 Fake in his chair at the basket with a towel from my boathouse over
-his knees in place of the blanket, which he lost twice.
+his knees.
+ 
 
 Sophie on the bench beside me, at the fire, with the rest, where she
 had sat once before, on the fifteenth.
@@ -82,7 +80,7 @@ Pete said, "She was new at this." In Simone's voice. He had it as the old man ha
 
 Page said, with her hand in her coat, "Willason laid this fire on the fifteenth. Badly." Nothing else about her brother, and that was a Pinker's story.
 
-Fake said, from the chair, "He asked the nurse was Clay in the building. Every day. I could hear it down the corridor." He did not reach. I have not seen Fake Wittle not reach before or since. "I'm not telling it to make you feel anything. It's the one I've got."
+Fake said, from the chair, "He asked for you. Every day." He did not reach. I have not seen Fake Wittle not reach before or since. "I'm not telling it to make you feel anything. It's the one I've got."
 
 "I know."
 
@@ -224,8 +222,6 @@ I do not know.
 
 ---
 
-Joel.
-
 The twenty-second, the twenty-two days, and the last page of them, and I want to say the end plainly, as
 she would.
 
@@ -257,7 +253,7 @@ notebook has been trying to describe, and from this desk, eleven
 months off, I would rather leave myself sitting in it than describe
 it.
 
-Goodnight, Joel.
+Goodnight.
 
 Thank you for reading it.
 

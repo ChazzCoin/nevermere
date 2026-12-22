@@ -47,7 +47,7 @@ collars up, and nobody looked at us, and that was the point.
 
 ---
 
-The innocuous places, a list, and Kennedy read it off her father's back the whole way up the street. The tobacconist, where he came out with nothing. A bench outside the bookseller's, where he sat eleven minutes with a Sunday paper from somewhere else and did not turn a page.
+Kennedy read the innocuous places off her father's back the whole way up: a tobacconist where he came out with nothing, a bench outside the bookseller's where he sat eleven minutes with a Sunday paper and did not turn a page.
 
 The cafe at the top of the street, the one with the window onto the Village water, where he took a table by the glass and ordered something and did not drink it, and the four of us stood in the dark of a doorway across the street and watched a man not drink coffee through a lit window, and Kennedy said, around the hair, so quiet I almost did not get it:
 
@@ -101,9 +101,7 @@ Six minutes past five. Matt had the watch.
 
 We waited.
 
-Ten minutes. A woman went into the clothier's with a box and came
-out without it. Twenty. A boy went in and came out with a bag.
-Thirty. Nobody.
+Thirty minutes of strangers in and out, and none of them him.
 
 "He's being fitted," Matt said, once, around forty minutes, and
 nobody answered him, and he did not say it again.
@@ -173,15 +171,7 @@ Kennedy's father in a dark shop and a man in a chair saying *she was
 ours*, I sat on the edge of my bed and took the bag onto my knees and
 put my thumb under the band and this time it came off.
 
-Here is what I knew that I had not known on the fourth. The folder had come to me from the fifth
-man in what I built, the one who asked through Huron not to be
-met, the one whose name a boy from the Board had said on my boat on
-the second with no face to put to it. On Friday, in the old man's
-stone house at the head of Panorama Cove, I had been given the face. It was old, and it was
-the face of a man a legend on my dock says cannot leave this water,
-and he had sent me a folder about my girlfriend on the fourth, in my
-hand, and I had carried it unopened for eleven days. I knew whose it
-was, and so I could open it.
+The folder had come from the fifth man in what I built, the one who asked through Huron not to be met. On Friday, in the old man's stone house at the head of Panorama Cove, I had been given his face, the face of a man a legend on my dock says cannot leave this water. He had sent me a folder about my girlfriend and I had carried it unopened for eleven days. I knew whose it was, and so I could open it.
 
 ---
 
@@ -213,11 +203,7 @@ THERE IS NO BEFORE.
 
 ---
 
-Vance had said as much on my boat on the second. *The Board has
-never been able to find the before.* I had put it on a shelf, and on
-the fourth my own people put it in my hand and I put it in a bag, and
-on the fifteenth I read it off a half sheet in the hand of a man five
-thousand years old, as it turned out. I did not burn it. The band went back around the folder and the folder went back
+I did not burn it. The band went back around the folder and the folder went back
 in the bag. Not this week.
 
 She had tied up under my spillway in a boat registered in June in a
@@ -226,7 +212,7 @@ face of the dam and sat down beside a boy she had been sent to look
 past, and torn a piece of bread in half, and said *it sounds like it
 knows something*.
 
-And it did, Joel. It knew the whole thing, and it told her, and she
+And it did. It knew the whole thing, and it told her, and she
 sat there and listened to it tell her, and then she stayed three
 years.
 

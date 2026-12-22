@@ -8,7 +8,7 @@
 
 I slept on the launch, and it did not help.
 
-In seventeen years on this water I had never once been inside the hospital. My parents did not go there. I had passed it a hundred times in a boat and it had been, to me, what the Board is to most people: a grey thing on the shore that handles what you would rather not. A long low building with its feet in the lake, a corridor the length of our dock three times over lit the color of skimmed milk, and a smell, something sharp that was supposed to cover something and did not quite, and under it, faint, iron. I noticed it and I turned my face from it, and those are two different things.
+I had never once been inside the hospital. My parents did not go there. I had passed it a hundred times in a boat, a grey thing on the shore that handles what you would rather not: a long low building with its feet in the lake, a corridor the length of our dock three times over lit the color of skimmed milk, and a smell, something sharp that was supposed to cover something and did not quite, and under it, faint, iron. I noticed it and I turned my face from it, and those are two different things.
 
 They took Fake through a door we could not follow him through. They took Kennedy through a different door, and Rachel went with her because Rachel does not ask whether she is allowed.
 
@@ -16,9 +16,9 @@ That left five of us in the corridor. Lamar. Matt, in his shorts, who had come i
 
 Lamar told me where to wash it.
 
-She had never been in the building either. She knew where the sink was and which door the nurse would come out of, and she had a chair for Whitney and a cup of water for Matt before either of them knew they wanted one, and she sat me at the sink and ran the water warm and put my hands under it, and Mar washed Fake off me herself, finger by finger, as my mother washed clay off me when I was small, and did not say anything, and I watched her do it.
+She had never been in the building either. She knew where the sink was and which door the nurse would come out of, and she had a chair for Whitney and a cup of water for Matt before either of them knew they wanted one, and she sat me at the sink and ran the water warm and put my hands under it, and Mar washed Fake off me herself, finger by finger, as my mother washed clay off me when I was small, and did not say anything.
 
-I counted. I sat with my hands in warm water and counted the things she had done since ten past seven that morning that none of the rest of us would have known how to do, and I got to eleven before she turned the water off, and I put the number in the column under *where did she learn it*.
+I counted. I sat with my hands in warm water and counted the things she had done since ten past seven that morning that none of the rest of us would have known how to do, and I got to eleven before she turned the water off.
 
 ---
 
@@ -36,7 +36,7 @@ Kennedy came out at a quarter to seven on her own feet with her arm in a sling a
 
 "Through and through," Rachel said, before anyone could ask. "The outside of the arm. Eleven stitches. She's going home."
 
-Her parents were coming through the doors. Kennedy Votolato had said on my dock, every Sunday I had known her, that she had to be home before her parents noticed she was gone, and her parents came through the hospital doors with their coats open and their faces undone. Her father stopped a yard short and looked at the sling, and then at me, and gave me the nod he had given me across the Board's table on Thursday. He did not ask what had happened. He did not ask who. He put his hand on his daughter's good shoulder and said, "We're going home," and she went, with her hair nowhere near her mouth, for once in her life with her parents knowing exactly where she had been.
+Her parents were coming through the doors. Kennedy Votolato had said on my dock, every Sunday I had known her, that she had to be home before her parents noticed she was gone, and her parents came through the hospital doors with their coats open and their faces undone. Her father stopped a yard short and looked at the sling, and then at me, and nodded. He did not ask what had happened. He put his hand on his daughter's good shoulder and said, "We're going home," and she went, with her hair nowhere near her mouth, for once in her life with her parents knowing exactly where she had been.
 
 ---
 
@@ -54,7 +54,7 @@ He looked at Lamar. It was a short look.
 
 "This is unprecedented," he said. To me. In the voice from the table. "On a dock, in the Park, under our hand. The Board will be saying so tonight. I wanted you to hear it from me first."
 
-*Unprecedented.* I had heard that word before he said it. On Saturday night, from Mr. Fisher over Arcadia on the boathouse floor. And before that, from a girl on a rock porch with a blanket around her, who had told me the Board would bring the train in and hold the Ball as a point and then, when somebody our age died, say *unprecedented*, and that it would not be that either. What I felt was not vindication and not fear. I wanted her there, Sophie, on the spot, with the blanket, for about the length of a breath, so that she could hear him say it.
+*Unprecedented.* I had heard that word before he said it. On Saturday night, from Mr. Fisher over Arcadia on the boathouse floor. And before that, from a girl on a rock porch with a blanket around her, who had told me the Board would bring the train in and hold the Ball as a point and then, when somebody our age died, say *unprecedented*, and that it would not be that either. I wanted her there, Sophie, on the spot, with the blanket, so that she could hear him say it.
 
 "Yes sir," I said.
 
@@ -68,7 +68,7 @@ It is the last day I can say that about.
 
 ---
 
-Rachel came and stood in front of the bench at ten. She had walked that corridor for three hours, end to end, arms crossed, in her father's coat, looking at us every time she came past, all of us, counting, and she stopped in front of me and Lamar and Matt and Whitney and Ron and she said:
+Rachel came and stood in front of the bench at ten. She had walked that corridor for three hours, end to end, arms crossed, in her father's coat, looking at us every time she came past, all of us, counting, and she stopped in front of the bench and said:
 
 "Where's Pete?"
 
@@ -88,9 +88,9 @@ I had seen him take out both exactly once, three nights before, on a boathouse f
 
 ---
 
-The count, as we made it on the bench, because the count is the chain. *Friday.* The game, and the island after. Everybody had Pete there; I had him at the beginning of the night, laughing, the Captain, before I went looking for one quiet minute of my own. After that nobody had him. Nobody, on a drunk island, had thought *where did Pete go*, because Pete goes where he goes and comes back with a reason. *Saturday.* The Ball. He did not come, and Rachel had thought, *with somebody else*, and then her brother was on a floor. *Sunday.* I had stood in her kitchen and thought *he's fixing a boat, he'll be back by noon with grease to the elbow and a reason*. On the Bricks she had said *Pete's giving me room*, and I had nodded, and he was not at the dock. *Monday.* I was on the water from half past four in the morning until eleven at night and I thought of Pete Mart not once. Not once, Joel. Nine places and he is not in one of them. *Tuesday.* A dead woman's front room, and I wrote *eight of us*, and read it back, and it was correct.
+Four days, and nobody on this water said his name as a question. I had him at the start of Friday, laughing, the Captain, before I went looking for one quiet minute of my own, and then I did not. On Monday I was on the water from half past four in the morning until eleven at night and thought of Pete Mart not once. Nine places and he is not in one of them.
 
-Pete has nobody at his house. His parents are dead. He lives in the Mart house alone, at seventeen, with nobody at a kitchen table to look up when he does not come through the door. We each decided he was with somebody else, and the somebody else decided he was with us, and a boy went four days without a single person on this water saying his name as a question. I am the President of the Machine. I count things. I had counted boats on a dock and bricks on a path and I had not counted my best friend.
+Pete has nobody at his house. His parents are dead. He lives in the Mart house alone, at seventeen, with nobody at a kitchen table to look up when he does not come through the door. We each decided he was with somebody else, and the somebody else decided he was with us. I count things. I had counted boats on a dock and bricks on a path and I had not counted my best friend.
 
 Rachel did not cry. She walked, to the end of the corridor and back, arms crossed, and every time she came past the bench she said one thing, flat, to the floor.
 
@@ -108,11 +108,11 @@ Back.
 
 "I *told* Clay he was giving me room."
 
-She stopped in front of me on that one. I had nothing to say that was not worse than nothing. She gave me the look from the last brick, waiting for the word I was allowed, and I did not have it then either, and she said, very quietly, "Okay," as she had said it on the last brick, and walked.
+She stopped in front of me on that one. I had nothing to say that was not worse than nothing. She gave me the look from the last brick, waiting for the word I was allowed, and I had no word then either, and she said, very quietly, "Okay," as she had said it on the last brick, and walked.
 
 ---
 
-It was fast, and it is the part of the night where I was any use. I sent Whitney and Ron to the Mart house in the Zanaty boat, with one of Page's brothers, because I was not going to have two of my friends go up a dark dock alone that night for anything. They were back inside the hour. The house was dark. The boat was not in the slip. Nothing was wrong in it except that nobody had been in it since Friday morning; the Friday coffee was still in the pot.
+I sent Whitney and Ron to the Mart house in the Zanaty boat, with one of Page's brothers, because I was not going to have two of my friends go up a dark dock alone that night for anything. They were back inside the hour. The house was dark. The boat was not in the slip. Nothing was wrong in it except that nobody had been in it since Friday morning; the Friday coffee was still in the pot.
 
 I went to the telephone at the end of the corridor and called Huron, at his house, at eleven at night, and I said four words to him, *Pete Mart. Since Friday*, and he said *yes sir* and hung up.
 
@@ -122,11 +122,11 @@ Matt said, from the bench, to nobody: "He'd have been at my house. Today. If he 
 
 I went home at midnight with the ring under my shirt and Fake's blood still in the creases of my knuckles where the sink had not got it, and lay in the east room with her face in my neck, not sleeping, not counting, because the numbers had not helped anybody.
 
-I have drawn a line across the page under that sentence, and you are going to turn the page and find the other side of it. Everything above the line, I could still have told myself a story about. Adults with chairs, and a dead boy kept out of the count so the chairs would hold. Something from outside the water that the Pinkers would find. Someone good in a crisis. A friend giving his girl room. I had the story and it held, right up until a corridor at ten o'clock on the tenth of December.
+Everything above that sentence I could still have told myself a story about. Adults with chairs, and a dead boy kept out of the count so the chairs would hold. Something from outside the water that the Pinkers would find. Someone good in a crisis. A friend giving his girl room. The story held, right up until a corridor at ten o'clock on the tenth of December.
 
-Everything below the line, I could not.
+Everything after it, I could not.
 
-Goodnight, brother. Turn the page slowly. I did not get to.
+Turn the page slowly. I did not get to.
 
 ---
 

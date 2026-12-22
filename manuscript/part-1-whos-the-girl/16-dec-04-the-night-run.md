@@ -4,19 +4,11 @@
 
 ---
 
-The boat, and the end of Wednesday.
-
----
-
 The house first.
 
-I came up our water at a quarter past nine with the curfew on and nobody to enforce it, and the house was dark. Not the one light I leave. Dark. She had left in the morning before me, and I had left after her, and neither of us had turned a lamp on for the night, because neither of us had expected the other to come home to a dark house.
+I came up our water at a quarter past nine with the curfew on, and the house was dark. Not the one light I leave. Dark. I stood in the kitchen a minute with the bag on my shoulder and the folder in the bag and the chart on its nail and her mug on the drainboard from the morning. I did not turn on a light. *She said late.* A boy's arithmetic does not need a lamp.
 
-I tied the dinghy and went up for the Fon Brun's key and the blankets. I stood in the kitchen a minute with the bag on my shoulder and the folder in the bag and the chart on its nail and her mug on the drainboard from the morning. I did not turn on a light.
-
-I thought: *she said late.* I had a folder with her name on it against my back and a dark house, and she had told me she would be late, and it was late. A boy's arithmetic does not need a lamp.
-
-I warmed the big boat for seven people and left the house dark behind me so she would have a light to turn on when she came in.
+I went up for the Fon Brun's key and the blankets and warmed the big boat for seven people and left the house dark behind me so she would have a light to turn on when she came in.
 
 ---
 
@@ -41,11 +33,7 @@ Then Whitney, from the Taylor dock at the end of the long cut, in the door of th
 
 "Junior Board. Park Walk's due tomorrow."
 
-"On a Wednesday night."
-
-"That's what she said."
-
-She looked at me a second longer than the sentence needed. She has a way of doing that. Then she said, "Okay," and "Don't fall in," what everybody says to me on a Wednesday, and came aboard and took Rachel's spare coat without asking, because that is the arrangement.
+She looked at me a second longer than the sentence needed. Then she said, "Don't fall in," what everybody says to me on a Wednesday, and came aboard and took Rachel's spare coat without asking, because that is the arrangement.
 
 Then Fake, who had said *the Wittle dock, nine-thirty* and was found by Pete with a flashlight sitting on the wrong dock two houses down, having lost, in order, his lighter, his hat, and the dock, and who came aboard and hugged Kennedy, whom he had seen six hours before, as though she had come back from the war.
 
@@ -57,11 +45,11 @@ Nobody said her name at the pickups. Every one of them came over the rail and lo
 
 The run.
 
-The Fon Brun can take water into her lower hull and sit down in it, so that her deck is a foot off the surface and her cabin roof is lower than a dock lamp, and from any distance at all in the dark she is not a boat. She is a low thing on the water that could be a log or nothing. My parents built it in for weather. I use it for curfews. They would have laughed. They would not have been surprised.
+The Fon Brun can take water into her lower hull and sit down in it, so that from any distance at all in the dark she is not a boat but a low thing on the water that could be a log. My parents built it in for weather. I use it for curfews.
 
 So we sat her down, out past the mouth of the Limerock where the Park's water opens into the lake, and I killed everything but the little running light that the law here does not require and that my father did, and we drifted.
 
-Nobody on the water. I have run that lake at night a hundred times and there is *always* somebody, a Zirconia boat with its music going, a Board launch grey and silent going somewhere. Wednesday there was nothing. The lake was black glass to the mountains and we were sat down in our own hull under one small light, eight kids on a raft that cost more than a house, and the whole of Nevermere dark around us with its chairs stacked.
+Nobody on the water. I have run that lake at night a hundred times and there is *always* somebody. Wednesday there was nothing, black glass to the mountains, and eight kids sat down in our own hull under one small light, and the whole of Nevermere dark around us with its chairs stacked.
 
 Pete opened the bag that clinked. Rachel came back from the bow for one drink and went forward again. Kennedy looked at her watch every ten minutes and chewed her hair between looks. Matt lay on the cabin roof in his shorts looking at the stars as though the cold were a rumor. Ron sat with his back to the cabin and his earphones in and Whitney beside him, and Whitney got the guitar out.
 
@@ -69,7 +57,7 @@ Pete opened the bag that clinked. Rachel came back from the bow for one drink an
 
 She did not sing *out*. There was a curfew and sound goes a mile on a lake at night. She sang under her breath, with the guitar barely touched, something old that she knew all the words to. It was slow. It had water in it.
 
-Ron did not look at her. Ron looked at the lake with his dead earphones in and his head turned a quarter toward her and his whole face doing something I have only otherwise seen on my father, in the cellar, looking at a lintel he had decided was original.
+Ron did not look at her. Ron looked at the lake with his dead earphones in and his head turned a quarter toward her, his whole face doing what my father's did in the cellar, looking at a lintel he had decided was original.
 
 Whitney sang. Ron listened. When it was done nobody clapped, because clapping would have carried, and Pete said, very low, "Hear her," and that was the applause.
 
@@ -83,7 +71,7 @@ Nobody said anything. Then Ron, from the corner of the cabin, and it is all I re
 
 Mrs. Zanaty, on the Board's list for asking questions, standing on a dock with a light. So that was who was asleep.
 
-I stood up. I had said it at the table two hours before, and now I said it to eight people who loved me, to see if it would hold. "Nobody our age has been touched. Five weeks, and every name is a grown man or a grown woman, somebody with their name on a dock, somebody with a *chair*. Whoever this is, they are not shopping for us. Your mothers are standing on docks with lights because they are mothers. That's what the light is for. It's not for you."
+I stood up and said it to eight people who loved me, to see if it would hold. "Nobody our age has been touched. Five weeks, and every name is somebody with a *chair*. Whoever this is, they are not shopping for us. Your mothers are standing on docks with lights because they are mothers. That's what the light is for. It's not for you."
 
 "Hear him," Pete said.
 
@@ -93,7 +81,7 @@ Rachel, at the bow, with her back to me: "Somebody with a chair. That's your com
 
 "Your parents had chairs, Clay."
 
-The boat did it again, harder. Rachel does not say things to be cruel, and it was not cruel. I let it land.
+I let it land.
 
 "Yes," I said. "They did."
 
@@ -125,11 +113,11 @@ She went back to the bow.
 
 Pete said, "Rach," to her back, soft, and she did not turn around.
 
-Three, Joel. A boy on a boat, a girl at a door, a girl on a bow.
+Three. A boy on a boat, a girl at a door, a girl on a bow.
 
 ---
 
-Kennedy was home by one. Twelve fifty-two, by her watch, which she showed me. Matt went over the rail after her at Panorama Cove and did not look back and she did not look back and that is them. Ron and Whitney at the Taylor dock together, because Ron said he would walk her up, and Whitney said she did not need walking up, and Ron said he knew that, and walked her up. Fake at the right dock this time, by Pete's flashlight. Pete and Rachel at South Cove; Rachel went up her dock ahead of him with her arms crossed, and this time she stopped at the top and turned around and looked back at my boat, not at me, at the dark cabin door, and then went in.
+Kennedy was home by one. Twelve fifty-two, by her watch, which she showed me. Ron walked Whitney up the Taylor dock because he said he would, and Whitney said she did not need walking up, and Ron said he knew that. Fake at the right dock this time, by Pete's flashlight. Pete and Rachel at South Cove; Rachel went up her dock ahead of him with her arms crossed, and this time she stopped at the top and turned around and looked back at my boat, at the dark cabin door, and then went in.
 
 Then it was me, and the Fon Brun, and the bag.
 
@@ -148,7 +136,7 @@ that had changed in it was me.
 I went up. The bed was made, as she had made it Tuesday
 night, corner by corner. Nobody in it.
 
-I stood and looked at it. She makes a bed and it is the dam: built for someone checking in a hundred years. The sheet pulled so the fold runs true the whole edge. The blanket squared at the foot. My mother made a bed like that and nobody else I have ever known did, until a girl in a bad boat came up my stairs at fourteen and started doing it without being asked, and I have slept in that work for three years and never once said thank you for it, and I am saying it here, to a made bed with nobody in it, at half past one in the morning.
+I stood and looked at it. She makes a bed and it is the dam: built for someone checking in a hundred years. My mother made a bed like that and nobody else I have ever known did, until a girl in a bad boat came up my stairs at fourteen and started doing it without being asked, and I have slept in that work for three years and never once said thank you for it, and I am saying it here, to a made bed with nobody in it, at half past one in the morning.
 
 I put the bag on the chair by the door. I did not take the folder
 out. A new pack, from the Village that morning, was in the coat on the
@@ -161,12 +149,6 @@ I slept. Not well, and not soon, but I slept, with the bag on the chair six
 feet away and her name in it, and none of it came into my sleep.
 I dreamed about the dam.
 
----
-
-That is Wednesday, Joel.
-
-Thursday I am alone, and I go to a house I have never been in, and
-I will need to have slept. Goodnight.
 
 ---
 

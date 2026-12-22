@@ -6,9 +6,9 @@
 
 Everybody in Laurel Park knows the window. You see it from the water, from the Limerock, from my own balcony on a clear night if you know where to look: high up on the south edge, in the black of the trees where no house should be, one window, lit, and the light is maroon, dark red, the color of the inside of something. It has been there since I was thirteen. Sophie Laswell lives on the hill with her aunt, and the aunt bought the hill when they came onto the water, and the window is the house. The whole Park has been looking at that window for four years and not one of us has asked the second question. The first one is allowed here. The second one is where Nevermere keeps everything.
 
-I went down South Cove at idle with no light and my hood up and the bag on my shoulder, past the Snyder dock with Rachel's window lit, and kept my eyes off it, because I did not want to explain the hill to Rachel. The leaning pine is the last tree before the rock. It comes out of the bank at an angle a tree should not survive and lies out over the water, and under it there is a stair: five stone steps going down into the water, and an iron ring set in the rock. I put my hand on the ring before I tied to it, and it was worn where a line goes, worn smooth, the handle of my father's lantern where his thumb went. Somebody had been tying a boat to that ring for a long time. Longer than four years.
+I went down South Cove at idle with no light and my hood up, past the Snyder dock with Rachel's window lit, and kept my eyes off it. The leaning pine is the last tree before the rock. It comes out of the bank at an angle a tree should not survive, and under it there is a stair of five stone steps going down into the water and an iron ring set in the rock, worn smooth where a line goes, my father's lantern handle in iron. Somebody had been tying a boat to that ring for a long time. Longer than four years.
 
-The path goes straight up. It does not switch back. It goes at the mountain as the passage at English Rock does, as though whoever made it did not believe in going around things. It took me forty minutes. Halfway up my hand hit stone, and the stone was not the mountain. It was cut. It was *the* wall, and I had come at it from inside, in the dark, through the trees, and hit it with my palm. At the Step the iron off the Cup gets into everything and you would swear it was the wall. Here it smelled of nothing. The iron is not the stone's. The iron is something the stone is *near*. The path went along the wall for fifty yards, and I understood that whoever made it had used the wall as a rail.
+The path goes straight up. It does not switch back. It took me forty minutes. Halfway up my hand hit stone, and the stone was not the mountain. It was cut. It was *the* wall, and I had come at it from inside, in the dark, through the trees, and hit it with my palm. At the Step the iron off the Cup gets into everything and you would swear it was the wall. Here it smelled of nothing. The iron is not the stone's. The iron is something the stone is *near*. The path went along the wall for fifty yards, and whoever made it had used the wall as a rail.
 
 Then the trees stopped, and I was standing at the bottom of a rock face about as high as my house, and at the top of it was the window. Close, it is not maroon. It is a bedroom lamp, a curtain half across, and past the curtain a black matte surface with pale marks on it that could have been writing or could have been light falling on chalk. There were steps cut in the rock, and an iron rail bolted to the stone, worn smooth where a hand goes. I stood on the ledge under the sill with the whole of Laurel Park below me in the dark, my own water dark, and put my hand flat on the glass. It was warm. I knocked, twice, a window's knock, not a door's. The curtain moved.
 
@@ -26,7 +26,7 @@ the Park, but a face you would pick out of fifty as the one that was
 *listening*. And a chain at her throat, thin, gold, going down under
 the sweater to something I could not see.
 
-She did not smile. Sophie does not smile at most people. She looked at me, in her room, with needles on my coat, for what felt like a long time, and then she did, a small one, mostly in the eyes, which I have since learned she keeps for about three people, and said:
+She did not smile. Sophie does not smile at most people. She looked at me, in her room, with needles on my coat, for a long time, and then she did, a small one, mostly in the eyes, which I have since learned she keeps for about three people, and said:
 
 "You found the pine."
 
@@ -136,12 +136,6 @@ in a show where nothing happens.
 She did not look away from the screen. "Because I've seen how
 things end. You can always tell from the small ones. Nobody ever
 watches the small ones."
-
----
-
-We watched the rest of the episode. Nothing happened in it, exactly as Pete says, and Sophie narrated the nothing to me from her bed in a low voice, *watch where he stands; see, she didn't take the chair he pulled out*, and I sat in my coat in the one chair with the bag between my feet and the blue light on the ceiling.
-
-My attention went to the window twice, to the dark down there where my own house was with no light in it, and I brought it back to a girl explaining a television show, and it stayed, mostly.
 
 ---
 

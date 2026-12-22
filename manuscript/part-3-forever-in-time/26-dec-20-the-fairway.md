@@ -4,25 +4,21 @@
 
 ---
 
-Joel.
-
 I kissed her. On a golf course. In the dark, in December, above
 the place where I caught a grey boat a week before to the day
 with her in the bottom of it.
-
-Now the evening, in order.
 
 ---
 
 Flat Rock.
 
-At seven on Friday night I went into the stone under the Captive Mind with Evan and Shin behind me, to a small door Shin had shut on Tuesday on my word, and Shin opened it. Eleven faces in lamp light turned up a stair at once. I did not make a speech. I said, "It's done. Go home. Your people are on the dock," and that was the whole of it. They went up past Tinanthony Pinker into a Flat Rock lit for a party, and I came up last and stood on the slip in the cold and did not want to get back in the boat.
+At seven I went down into the stone under the Captive Mind with Evan and Shin to a small door Shin had shut on Tuesday on my word. Eleven faces turned up a stair. I said, "It's done. Go home. Your people are on the dock," and they went up past Tinanthony Pinker into a Flat Rock lit for a party, and I came up last and stood on the slip in the cold and did not want to get back in the boat.
 
 ---
 
 The Fairway.
 
-Up from the Captive Mind's water the canal goes out of the stone into a wider reach, and on the right the ground opens and goes up: grass, brown in December, a quarter mile of it rolling to a dark line of pines, with a range at the near end and a long low clubhouse shut for the winter. I had stopped the Fon Brun at the bend below it on the thirteenth with a grey boat's bow against hers and a dead man in the bottom of it. I had not thought I would be back. We walked up, all of us, because Rachel said she wanted to see the lanterns from somewhere that was not a dock.
+Up from the Captive Mind's water the canal goes out of the stone into a wider reach, and on the right the ground opens and goes up: grass, brown in December, a quarter mile of it rolling to a dark line of pines, and at the head of it the dark house that is the Captive Mind, on a slope that still carries the name of the man whose house it was. At the near end a range and a long low clubhouse, shut for the winter. I had stopped the Fon Brun at the bend below it on the thirteenth with a grey boat's bow against hers and a dead man in the bottom of it. I had not thought I would be back. We walked up, all of us, because Rachel said she wanted to see the lanterns from somewhere that was not a dock.
 
 From the top of the first rise you can see the Park.
 
@@ -38,9 +34,9 @@ I had.
 
 They left us.
 
-Rachel walked, because Rachel always walks, and Pete went with her, with the stick, along the top of the rise toward the pines. Kennedy sat down on the frost with her boots out in front of her and Matt sat down a yard off. Page and Billy were a shape at the edge of the range. And then the others were forty yards off and further, and nobody had said a word about it, and the air went quiet.
+Rachel walked, because Rachel always walks, and Pete went with her, with the stick, along the top of the rise toward the pines. Kennedy sat down on the frost with her boots out in front of her and Matt sat down a yard off. Page and Billy were a shape at the edge of the range. And then the others were forty yards off and further, and nobody had said a word about it.
 
-Quieter. The lake behind us and the town behind that and a thousand lanterns across the water and all of it a room away, as it has only ever gone for the two of us, and I turned round, and she was already looking at me.
+The air went quiet. The lake behind us and the town behind that and a thousand lanterns across the water and all of it a room away, as it has only ever gone for the two of us, and I turned round, and she was already looking at me.
 
 ---
 
@@ -82,9 +78,9 @@ look, the third of the day, and said, "Okay."
 
 I had thought I knew what she was.
 
-An old man in a door at the head of a cove had said *the girl is Sophie Laswell* and *she is what they are here for*, and I had carried her across water and put her on a step and lost her and walked a quarter mile of stone to get her back, and all of that time I had thought I knew what she was, because I had been told.
+An old man in a door at the head of a cove had said *the girl is Sophie Laswell* and *she is what they are here for*, and all that time I had thought I knew what she was, because I had been told.
 
-On a golf course in Flat Rock with her mouth a half step off mine I understood that I had been told what she was *to them*, and that nobody had told me what she was, and that it was larger than the word. It was the air, and the ring warm against my chest under her flat hand, and the plain physical knowledge, the kind you have about a boat under you, that what stood in front of me on the frost was the largest thing on this water, larger than the wall, larger than the old man, and had been standing beside me for four years with its coat buttoned to the chin, *waiting*, and that I had been what it was waiting for, and that together we were going to be —
+On a golf course in Flat Rock with her mouth a half step off mine I understood that I had been told what she was *to them*, and that nobody had told me what she was, and that it was larger than the word. It was the air, and the ring warm against my chest under her flat hand, and the plain physical knowledge, the kind you have about a boat under you, that what stood in front of me on the frost was the largest thing on this water, larger than the wall, larger than the old man, and had been standing beside me for four years with its coat buttoned to the chin, *waiting*, and that together we were going to be —
 
 I had a word. I had it on the Fairway and I have it now and I am not going to write it. It is a big word and the boy did not earn it. He felt it. It frightened him more than Bishop had, and he did not step back.
 
@@ -108,7 +104,7 @@ South Cove, past the Snyder dock dark, to where the pine comes down to the water
 
 The window. From below, maroon. Up close, a lamp.
 
-Her room, from the fifth: the lamp, the low bed against the rock, the chalk wall. I sat on the edge of her bed in my coat with my father's boots on her warm stone floor and looked at a wall of chalk I could have read in ten minutes. It was the last night I left it unread. She put music on. She sleeps with music on; I had not known that. Low. Something old, with a woman's voice in it and a piano, that I did not know and have not looked for. She took my coat off me one sleeve and then the other, and hung it on the one chair, with the earphones in the pocket, and I let her.
+Her room, from the fifth: the lamp, the low bed against the rock, the wall she had washed black. I sat on the edge of her bed in my coat with my father's boots on her warm stone floor and looked at the pale streaks the water had left. She put music on. She sleeps with music on; I had not known that. Low. Something old, with a woman's voice in it and a piano, that I did not know and have not looked for. She took my coat off me one sleeve and then the other, and hung it on the one chair, with the earphones in the pocket, and I let her.
 
 The rest of the room is the hour I am keeping. I slept, the second night in a row, and I woke once in the dark with the music still going and the ring warm and her back against my chest, another back in another room on the second of December with a different sun coming, and I lay there and had the two rooms side by side in my head, and for the first time in this notebook I did nothing with it because there was nothing to do. They were two rooms. One of them I had been in and one of them I was in.
 

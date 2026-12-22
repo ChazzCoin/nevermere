@@ -4,10 +4,6 @@
 
 ---
 
-Friday night, Joel. I have sat with the pen over this page longer than I sat over the Captive Mind, and that is strange, because it was a party. I am going to give it to you as a party, because that is what the boy on the rock saw.
-
----
-
 The lake first, because you cross it. Every boat in the Park was on the water, because on game night, and on no other, the Board lets its own curfew go, lit and escorted, and from the pontoon's rail the lake was two hundred pairs of red and green going the same direction at the same speed, less a crowd than a current.
 
 A Pinker launch came through it. Grey, low, no name, a light on the bow. It came up our port side at twice our speed and put the light across us, bow to stern, Matt's bare head to Pete in the stern, and held it there for a count of three, and then the light went off us and onto the next boat.
@@ -20,7 +16,7 @@ Nobody answered him. Whitney had stopped singing when the light hit us, and Lama
 
 ---
 
-Lanterns on posts, up the hill through the pines from the game dock. At the gates the Pinkers watched our faces, every face that went past them, as men off a train learn a town. Lamar had the hood down. The lanterns were on her and she let them be on her, her face up into the light, so that her breath went up white into each lantern as we passed under it and hung there a second after we had gone, a small cloud of her left on every post up the hill, signing the path. She was talking to Whitney about dresses, and laughing, and she was *loud*, which she never is, and happy, and lit every ten feet. She was exactly the girl I had tied up at the dam for. The girl in the aluminum boat who tore the bread without asking. The girl on the clay with the colors on her face. Same girl.
+Lanterns on posts, up the hill through the pines from the game dock. At the gates the Pinkers watched our faces, every face that went past them, as men off a train learn a town. Lamar had the hood down. The lanterns were on her and she let them be on her, her face up into the light, so that her breath went up white into each lantern as we passed under it and hung there a second after we had gone. She was talking to Whitney about dresses, and laughing, and she was *loud*, which she never is, and happy, and lit every ten feet. She was exactly the girl I had tied up at the dam for. Same girl.
 
 Across the field, in the Bridgewater block, I found Graham Canova at the rail of his own section. He touched two fingers to his temple, to a hat he was not wearing, and I did the same back.
 
@@ -58,7 +54,7 @@ The big fire is the one in the center ring, and whoever holds it holds the islan
 
 ---
 
-Fake found me and told me he had found his lighter, and showed me, and it was not my lighter, and he had no idea whose it was. Ron sat on the stern of a Flat Rock boat with both earphones in, watching the fire, a television he could not hear, and when I sat down by him he took one out and said, "Good night for it," and put it back in. Matt stood in the lake to his knees in his shorts because somebody had said he would not, and Kennedy stood on the stone with her hair in her mouth and watched him not be cold, a girl about to say a thing she had been not-saying all week, and she did not say it.
+Ron sat on the stern of a Flat Rock boat with both earphones in, watching the fire, a television he could not hear, and when I sat down by him he took one out and said, "Good night for it," and put it back in. Kennedy stood on the stone with her hair in her mouth, watching Matt stand in the lake to his knees, a girl about to say a thing she had been not-saying all week, and she did not say it.
 
 Arcadia and Dev came in the cat about ten and tied to the outside of the raft and did not come ashore. I saw them once, sitting in the boat with the engine off, the sister's coat over both of them, Arcadia's face turned toward the beach. I raised my cup. He did not see it, or did not raise his.
 
@@ -107,19 +103,15 @@ There was somebody on the back path when we went down to the boats. A pale coat 
 
 ---
 
-The pontoon went about one, Matt at the wheel, bare-headed, Kennedy asleep against the roof post, Fake beside me going through his coat for the lighter that was not mine, Ron on the stern facing back toward the island, watching it get smaller with the big fire still going in the center of it, alone on the lake and lit from inside. I sat at the rail where I had stood with her hand in my pocket six hours before. I had sat on a cold rock with a girl who had told me I was good.
+The pontoon went about one, Matt at the wheel, bare-headed, Kennedy asleep against the roof post, Fake beside me going through his coat for the lighter that was not mine, Ron on the stern facing back toward the island, watching it get smaller with the big fire still going in the center of it, alone on the lake and lit from inside. I sat at the rail where I had stood with her hand in my pocket six hours before.
 
 Matt put me on my dock at twenty past one. The coals Pete had banked were still warm under their two splits. The house was dark. The bed was made and nobody was in it, and I got in with my clothes off this time and slept as I had not slept since the fall.
 
 ---
 
-Friday, Joel. The cafe in daylight. The dock. The game. The island.
-
-We won. I was happy. A girl in a cafe told me to count us home and I counted us out, and I have not forgiven myself the difference. A girl on a rock told me I was good and I believed her.
+A girl in a cafe told me to count us home and I counted us out, and I have not forgiven myself the difference. A girl on a rock told me I was good and I believed her.
 
 Saturday is the Ball.
-
-Goodnight. We won.
 
 ---
 

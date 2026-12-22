@@ -1,6 +1,38 @@
 # Episode 7 — *The Poinsettia Ball / Dancing in the Dark*
 
-## Scene 2 — The Entrance
+## Scene 1 — The Entrance
+
+---
+
+**Saturday, December 7, 2002.**
+
+I woke with two fires in my hair and honey still in my mouth. The girls had gone from the island for the fitting at eight, at the Club, where the Park puts its daughters in white once a year; no boy has ever seen one. I fuelled the Fon Brun, because you do not take a girl to the Ball on a quarter tank, and I looked at the folder in the bag on the kitchen chair and did not touch it, for the fourth day.
+
+I had told myself on Friday, with Arcadia forty feet off at the house end of my dock looking down the length of it, that I would go to him. South Cove is twelve minutes from my dock at idle. I did not go. The real reason: Arcadia had looked at me on Sunday as though he knew something about me I did not, and I was not going to row twelve minutes to be looked at like that before a dance. I put a boy off until Sunday.
+
+I was home from Flat Rock at five, the light going amber on the canal, with one light on in the house. Upstairs. Mine. She was on the end of my bed in the dress.
+
+White. They are all white, the walking dresses. Hers was plain, and that was her, the cloth going straight down from the shoulder to the floor, water down a wall, her hair up already, her hands in her lap, her shoes off beside her on my floor. She always had something going, a foot, a hand in her hair. Now nothing, the stillest I ever saw her, and I looked at the back of her neck, bare, and thought, this is the whole of what I thought, *she is nervous about the walk.*
+
+"You're here," I said, because it was the sentence we had.
+
+She turned then. Her face arrived all at once, already arranged, the pale blue-grey eyes last, so that you never see her choose what to show you.
+
+"Where else." She looked at me in the door with my coat on and the cold on me, and I was looking at her, I suppose, as I look at a house, because she said, "I don't owe you anything, Clay. Stop it," and smiled, and then did not. "You smell like the boathouse."
+
+"I was at the boathouse."
+
+"I know you were at the boathouse. Come here."
+
+I went. She stood up off the bed, barefoot, in the white, a head under me, as always, and put her hands flat on the front of my coat, where they had been on the game dock and the rock, and did not say anything for a second. Then she said:
+
+"Zip me."
+
+She was zipped. She knew she was zipped. I put my hands on the back of the dress and left them there anyway, over the bones of her back, and the canal went from amber to grey in the window behind her, and neither of us moved.
+
+My father's dinner jacket fit everywhere but the sleeves. My mother had taken them up for him in 1989 and I had let them down that morning with her scissors, and the line of the old hem showed, a shade darker, a half inch above the cuff. Lamar saw it when I came down and said nothing and put her thumb on it once, on the left sleeve, and took her thumb away.
+
+I ran us down the Limerock in the last of the light with her hand in my coat pocket, and I was happy: I was taking Mar, the most beautiful girl in Laurel Park, to the Ball in the boat my parents made me, and I had a Sunday to spend on a boy's strange face, and the world was in order.
 
 ---
 
@@ -8,7 +40,7 @@ The Club.
 
 The Club sits on its own point on the lake side of the Park, a long white building with columns down the water face, and on the night of the Ball every window in it is lit and the dock has a lantern on every third piling, so that from the water it looks like a thing that has come up out of the lake to be looked at.
 
-Every boat in the Park was on the water again, by the Board's own say-so, red and green in one current, and this time the current was dresses. White, every boat, with their coats over their shoulders and their mothers behind them, and nobody singing. Nobody sings going to the Ball. Whitney did not sing. The Pinkers were at the dock, two to a door, reading faces. I was not going to spend the Ball counting the furniture.
+Every boat in the Park was on the water again, by the Board's own say-so, red and green in one current, and this time the current was dresses. White, every boat, and nobody singing. Nobody sings going to the Ball. The Pinkers were at the dock, two to a door, reading faces.
 
 ---
 
@@ -20,7 +52,7 @@ Her walk was water coming up a stone stair.
 
 The dress went straight down from her shoulders and she went straight up the dock inside it and the lanterns took her one at a time, so that she was lit, then not, then lit, and each time the light came back onto her it found something I had not seen the time before, the line of her jaw with the hair up off it, the long tendon at the side of her neck. It was like being handed the same girl eleven times and finding her new eleven times. The whole Park was on that dock and I saw none of them.
 
-She was not from here. I had made a flag out of it and put it on a shelf and been a boy about it for a week. On the Club dock it was the plainest thing about her and the best. Everything on that dock had been born inside the wall and been walking up to that door since it could walk. She had tied up at my dam at fourteen in an aluminum boat and in three years had made herself more of this Park than any of us, and she went up that dock in white like she had built it, and the Park made room for her, the room the lantern path makes for Pete.
+She was not from here, and on the Club dock it was the plainest thing about her and the best. She had tied up at my dam at fourteen in an aluminum boat and in three years had made herself more of this Park than any of us, and she went up that dock in white like she had built it, and the Park made room for her, the room the lantern path makes for Pete.
 
 At the top of the dock, where the stair goes up to the doors, she stopped, and I thought it was the shoes. It was not the shoes. She turned round, with her back to the Club and the lit doors, and looked back down the dock we had come up, at the boats, the water, the lanterns going down to the Fon Brun at the end, and she breathed in once, through her nose, slow, taking in a thing she meant to keep, and she said, "Alright," to herself, not to me, and turned, and we went in.
 
@@ -52,7 +84,7 @@ between us all night.
 
 The band started on a chord.
 
-The Club has a piano older than the building and a band that comes every year and plays the same opening, and the opening is one chord, held, on the piano alone, and the room stops, four hundred people who have been talking stop talking inside the one second it takes to hear it, and then the band comes in under it and the Ball has begun. I have heard that chord every December of my life. I had never once wondered what it was.
+The opening is one chord, held, on the piano alone, and the room stops, four hundred people who have been talking stop talking inside the one second it takes to hear it, and then the band comes in under it and the Ball has begun. I have heard that chord every December of my life. I had never once wondered what it was.
 
 Whitney, across the room with her mother, heard it and her mouth moved. Not singing. Her mouth went to the shape of it, and I thought: *she always lands there.* When Whitney sings coming up the canal, with no words in it, that is the note she comes to rest on, and I had known that for ten years without knowing I knew it until a piano in a candlelit room played it on purpose.
 

@@ -4,17 +4,13 @@
 
 ---
 
-The last of the second day, Joel. Then sleep.
-
----
-
-The Captive Mind is the Machine's house, and you cannot find it from the water unless you already know where it is. It sits on the Flat Rock shore, set back behind two other houses so that from the canal you only see a roofline, and the rest of it goes down and back into the hill further than a house has any right to. It is where the Machine keeps its table, its records and its tunnels.
+The Captive Mind is the Machine's house, and you cannot find it from the water unless you already know where it is. It sits on the Flat Rock shore, set back behind two other houses so that from the canal you only see a roofline, and the rest of it goes down and back into the hill further than a house has any right to. It is where the Machine keeps its table, its records and its tunnels. It was a rich man's house of the 1880s, built above the one open slope in Flat Rock that still carries his name, the Fairway, and the slips were cut for his guests' launches. The Machine has had it since a year nobody at the table can name.
 
 Under the roofline is a boathouse door that looks like every other boathouse door in Flat Rock. It is always open for me.
 
 Inside the boathouse the canal keeps going, a stone channel forty feet long lit by lamps in iron cages, with slips cut into either wall and a brass plate over each slip with a suburb on it. At the end, under the lowest lamp, is the one with no suburb. Mine. My father tied up in it. His father tied up in it before the plates were brass.
 
-I brought the dinghy in at idle, shut the engine off early and let her drift the rest, Pete's trick, which works in a church. Then I went up.
+I brought the dinghy in at idle and let her drift the rest. Then I went up.
 
 ---
 
@@ -22,7 +18,7 @@ The Basement Table is long, with one seat for each of the seven suburbs. The Pre
 
 They had been waiting since half past six, because I had said half past six. At half past five I had been on my knees on a deck in the Park holding an old woman's shoulder, and I told them none of that.
 
-Evan Stone, my vice president, Plantation Walk, to my right, looking at his watch and then not looking at it. Shin Fisher for Flat Rock, who is host in that house and sits like it. Ben Lee, Valley Hill, farm hands folded on the oak. Matt Aurthur for Five Points, in a suit. Graham Canova down from Bridgewater, two hours of open water each way for a meeting called on a Monday.
+Evan Stone, my vice president, Plantation Walk, to my right, looking at his watch and then not looking at it. Shin Fisher for Flat Rock, who is host in that house and sits like it. Flat Rock does not leave Flat Rock, and holds itself better than the rest of the water; Shin leaves it for the table and for nothing else. Ben Lee, Valley Hill, farm hands folded on the oak. Matt Aurthur for Five Points, in a suit. Graham Canova down from Bridgewater, two hours of open water each way for a meeting called on a Monday.
 
 "Gentlemen," I said. "I'm late. I know."
 
@@ -106,27 +102,21 @@ Evan said, "There's nothing. There's no mechanism."
 
 "Because somebody made it to be opened. Nobody builds a wall and calls it a door."
 
-I did not know what I meant by that. It came out of me in the voice the Step pulls out of me, the one that arrives early. I did not trust it, and the boys did, and that is the whole trouble.
-
 Nobody wanted to say *go back up*, so I did.
 
 "Nobody comes down here alone," I said. "Nobody comes down here without telling the table. And nobody —" to the freshmen, with their faces — "*nobody* says a word about this past the boathouse door. Not to a brother. Not to a girl. You found it. It's yours. Keep it yours."
 
 They nodded. They would have nodded at anything I said in that corridor. It is the voice I am afraid of.
 
-We went up. The air went cold again at the same place it had gone warm.
+We went up.
 
 ---
-
-I ran the dinghy home through the dark, with the curfew on the water and nobody on it but me.
 
 The house was dark and held. I came up without the lights.
 
 She was in my bed, and this time she was sleeping. The real kind, heavy on the exhale, gone somewhere and not coming back until she needed the breath. I stood in the door and listened to it. I did not wake her. I did not ask her where she had been since a quarter to eight that morning. I did not think to.
 
 I got in beside her. She turned toward me in her sleep and put her face against my neck, the porch and the toast again, and stayed there.
-
-Goodnight, Joel.
 
 ---
 

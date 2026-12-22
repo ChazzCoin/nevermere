@@ -50,7 +50,7 @@ tell you she'd be where you could find her."
 
 *Where you could find her.*
 
-I had been in a white room all day and had not given her up, and I had come home with a dead girl in the boat, and I wanted her in that house so badly I had to put my hand on the back of a chair. I did not know what that was. I am still saying that.
+I had been in a white room all day and had not given her up, and I wanted her in that house so badly I had to put my hand on the back of a chair. I did not know what that was. I am still saying that.
 
 ---
 
@@ -108,8 +108,6 @@ Pete looked at me.
 
 ---
 
-Joel.
-
 I heard it as a job. On Friday the old man had told me *protect her at all costs*, and here was Pete with the same order from a different man and my own name on the front of it, a name on a guard roster. Of course it was on it. It was my house.
 
 And the woman.
@@ -123,7 +121,7 @@ and did not notice.
 
 ---
 
-I did not ask him the other things. I did not ask what Andrew Copeland looked like under the suit, or whether he had said anything about my parents. I did not ask whether, wherever he had been, he had seen Lamar.
+I did not ask him the other things: what Andrew Copeland looked like under the suit, whether he had said anything about my parents, whether he had seen Lamar.
 
 I have a guess why, and the guess is not flattering, and I am not writing it. It would have cost one breath. I did not spend it, and I went up to bed.
 
@@ -131,7 +129,7 @@ I have a guess why, and the guess is not flattering, and I am not writing it. It
 
 Pete slept in the Artare Suite. Rachel took him up. I stood at the fork at the top of the stairs where Lamar had turned her head a quarter turn on the third of December, and I turned left.
 
-The ring on its chain. The blinds up. The canal grey. The folder under the floorboards of a boat I will never see again, in the middle of the widest water on the lake, and it did not cross my mind once that night.
+The folder under the floorboards of a boat I will never see again, in the middle of the widest water on the lake, and it did not cross my mind once that night.
 
 Tomorrow I went and found her. I should have left her there.
 

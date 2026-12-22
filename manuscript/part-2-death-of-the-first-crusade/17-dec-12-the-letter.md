@@ -205,19 +205,9 @@ I did not set this down. I could not. This was a page. In her hand. With
 a day on it. It did not go in the back pocket of a bag. I sat at
 the writing table in the room they made her with the page in both
 hands and I did what I knew how to do with it, and nothing else:
-I added the day to the column.
+I put the day at the top of the column. *Saturday. Wrote this.*
 
-*Saturday. Wrote this.*
-
-*Sunday. Gone before I woke. Back by dusk.*
-
-*Monday. Nine places. There.*
-
-*Tuesday. Eleven things.*
-
-*Wednesday. Gone at a quarter to five.*
-
-And I looked at the column, Joel, with the Saturday at the top of it
+I looked at the column with the Saturday at the top of it
 for the first time, and I understood that I had spent the best day
 of my life being driven round a lake by a girl, and she had already
 written me this, and what I felt was not what you would think. Not lied to. I felt *held*. As I had on Rabbit Island with the

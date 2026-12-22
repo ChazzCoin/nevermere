@@ -6,8 +6,6 @@
 
 **Monday, December 2, 2002.**
 
-Joel.
-
 I slept maybe two hours.
 
 When I opened my eyes the room was the color a room gets when the light has come off snow and then off water and then through blinds: white, then gold, then striped. Her side of the bed was cool, a stone's cool an hour after the fire goes out of it.
@@ -140,15 +138,11 @@ I kept my face. I am good at that, and I have been good at it too long. I will n
 
 "No sir."
 
-He stopped there. The school came up over the trees, the flags first, and I waited, because the names had been rising and the rising had not finished.
-
-"That's four," I said.
+He stopped there. "That's four," I said.
 
 "Yes sir."
 
 "You said names. You've been building to something. You don't stop at Van Buuren. Nobody stops on a name with no face."
-
-He had both hands on the satchel strap again.
 
 "Vance."
 
@@ -159,8 +153,6 @@ He had both hands on the satchel strap again.
 He thought about that. "They wanted to see if you'd ask."
 
 "I'm asking."
-
-He looked at the water, not at me, the look of a man about to say a thing he will not be able to take back.
 
 "Lamar Artare."
 
@@ -182,7 +174,7 @@ The senior dock was coming up, the slot with my name on it that my father paid f
 
 "Yes sir."
 
-I set it aside. I did not argue and I did not defend her. I did not ask who saw her, which nights, what the before meant. I neither believed him nor disbelieved him. I took the last name and put it on a shelf in myself where I keep the things I am not yet willing to carry, and I closed the shelf. The third thing, neither believing nor disbelieving, is what I have spent eleven months trying to understand about myself.
+I did not argue and I did not defend her. I did not ask who saw her, which nights, what the before meant. I took the last name and put it on a shelf in myself where I keep the things I am not yet willing to carry, and I closed the shelf. Neither believing him nor disbelieving him is what I have spent eleven months trying to understand about myself.
 
 ---
 
@@ -204,11 +196,9 @@ Then we walked in.
 
 ---
 
-The rest of the school day I have as a short list of moments with a great deal of hallway between.
-
 Under the flags, at every door, stood the Board's monitors, men in grey coats, two to a door, hands behind their backs. They check nothing and stop no one. My father called them the furniture. I stood on the senior dock and counted: fourteen, seven doors, the same as any Monday. After a water-wide curfew, with the Pinkertons on a train somewhere, the Board had put the same fourteen men on the same seven doors it put there in September. The Board does not change the furniture for one death.
 
-Ron Zanaty went by me on the stairs, long and loose in a navy coat, with his earphones in and both hands in his pockets, nodding to something. There was no music in them. There never is. He has worn dead earphones since the eighth grade so people will say things near him they would not say near somebody who can hear. I have never told him I know. I thought of his mother on the Board's list from the boat, and was ashamed of the Board for it, and a little ashamed of myself for letting her name go by.
+Ron Zanaty went by me on the stairs, long and loose in a navy coat, with his earphones in and both hands in his pockets, nodding to something. There was no music in them. There never is. He has worn dead earphones since the eighth grade so people will say things near him they would not say near somebody who can hear. I have never told him I know. I thought of his mother on the Board's list and was a little ashamed of myself for letting her name go by.
 
 First period was chemistry, and I had my pen uncapped when the door hit the wall. Huron is from the Park, a year younger, and Huron does not come through doors like that. He found me, and he said it to me, and the room got it for free.
 
@@ -216,7 +206,7 @@ First period was chemistry, and I had my pen uncapped when the door hit the wall
 
 The room did what rooms do. I did not. What went through me was not grief. It was arithmetic. Arcadia had told me at my fire pit before nine on Sunday night. The Board had a curfew signed before nine on Sunday night. And the man's own house did not find him until Monday morning. Who finds a man dead eleven hours before his house does?
 
-Every Machine order has a back room. Ours is behind the auditorium, through a door marked PROJECTION that has not had a projector behind it since my father's time. They were already there. Nobody had called anybody; that is what the Machine is for. Billy, arms folded like a man twice his age. Neko at the little window. Dash, who talks. And Vance in the doorway with his satchel on. I did not ask how he knew where to go.
+The Machine's back room is behind the auditorium, through a door marked PROJECTION that has not had a projector behind it since my father's time. Nobody had called anybody; that is what the Machine is for. Billy, arms folded like a man twice his age. Neko at the little window. Dash, who talks. And Vance in the doorway with his satchel on. I did not ask how he knew where to go.
 
 Dash started before I had the door shut. "Was it the same as the others. Because if it's the same as the others then it's five and five is the number everybody's been saying and—"
 
@@ -224,9 +214,9 @@ Dash started before I had the door shut. "Was it the same as the others. Because
 
 The day before I had stood on a rock and told seven boys *show me action*. Now my action was to be furniture.
 
-At three the stadium was only where we went, the low wall above the home tunnel where the sun hits last. Pete was up on the wall with his boots hanging over. Matt beside him in a fleece and shorts, his bald head pink with cold he did not feel. Fake hugged me the second I was through the gate and stood four inches from my face patting his own coat down with both hands. "My lighter. It's here. It's—hang on." It was not there. It is never there. Up on the gate behind us stood Page Pinker, the only girl of the Board's enforcing family, tall as her brothers, hair tied back hard. She does not sit. She stands where she can see who comes in, and if you ask why she says *habit*.
+At three we met at the low wall above the home tunnel, where the sun hits last. Pete up on it with his boots hanging over; Matt beside him in a fleece and shorts. Fake hugged me the second I was through the gate and stood four inches from my face patting his own coat down with both hands. "My lighter. It's here. It's—hang on." It was not there. It is never there. Up on the gate behind us stood Page Pinker, of the Board's enforcing family, a girl among brothers and tall as any of them, hair tied back hard. She does not sit. She stands where she can see who comes in, and if you ask why she says *habit*.
 
-Nobody said McWaters, not once in forty minutes. Beside the list from the boat, that said something I had not let myself think before: the Board knows the way we know. They stand at the doors and listen and put people on lists. The Board is the Machine with grey coats and no sense of humor. I did it too, Joel. I talked about Bridgewater in the last of the sun while the man who had shaken my hand at my parents' funeral lay in a house across the water, and I did it well, because I had told three boys in a projection booth that morning to do exactly that.
+Nobody said McWaters, not once in forty minutes. I talked about Bridgewater in the last of the sun while the man who had shaken my hand at my parents' funeral lay in a house across the water, and I did it well, because I had told three boys in a projection booth that morning to do exactly that.
 
 I had somewhere to be at five, and I had been looking forward to it all day, under everything else, without once letting myself notice.
 

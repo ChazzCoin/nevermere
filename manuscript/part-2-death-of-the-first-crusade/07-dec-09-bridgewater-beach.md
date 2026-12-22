@@ -1,6 +1,6 @@
 # Episode 9 — *Clay and Lamar's Last Real Day Together*
 
-## Scene 3 — Bridgewater Beach
+## Scene 2 — Bridgewater Beach
 
 ---
 
@@ -10,13 +10,13 @@
 
 *Eight. Bridgewater Beach.*
 
-Bridgewater is not ours. A boy from Bridgewater had said a true sentence to me across the oak that I could not answer, *mine have been across the water watching you for a hundred years*, and I had it in my chest the whole way over on Monday afternoon. Bridgewater has a beach, which none of the seven has, because the seven are stone to the waterline and Bridgewater, alone on this lake, is sand: a long low curve of it on the west shore, pale sand and dune grass gone the color of rope and a wooden walk down over the dunes to the water, and nothing else. If you build a lake, you build its edges. You decide where the water stops and you put stone there to make it stop. The shore on this water that a lake made on its own is not ours. Bridgewater is the edge nobody built.
+Bridgewater is not ours. A boy from Bridgewater had said a true sentence to me across the oak that I could not answer, *mine have been across the water watching you for a hundred years*, and I had it in my chest the whole way over. Bridgewater has a beach, which none of the seven has, because the seven are stone to the waterline and Bridgewater, alone on this lake, is sand: pale sand and dune grass gone the color of rope and a wooden walk down over the dunes to the water, and nothing else. Bridgewater is the edge nobody built.
 
 It is why she brought me there for the sun. You cannot watch the sun set from the Park; the mountains are behind you. From Bridgewater you watch the sun go down *onto the Park*. You sit across four miles of water from your own life and watch the day go out of it, window by window, and the wall go from grey to gold to grey again, and then the first lamps come on in Five Points and on the docks along the Park shore, and you are not in it. She knew that. She had known it for a week.
 
-We tied at the Bridgewater dock a little after four, where a boy I did not know looked at the Fon Brun and then at me and went back inside, and we walked down over the dunes with the wind coming off the water cold enough to make her put her hood up, and sat on the sand with my coat under us and Mar against my chest, where she sits.
+We tied at the Bridgewater dock a little after four and walked down over the dunes with the wind coming off the water cold enough to make her put her hood up, and sat on the sand with my coat under us and Mar against my chest, where she sits.
 
-The lake took the light. Not reflected it. *Took* it. I know the difference between a surface giving a thing back and a surface keeping it, and the lake on Monday at sundown kept it. The sun went down behind us and the four miles of water between the sand and the wall went the color of the sky, and then the sky let go of the color and the water did not. She was lit along one edge by the water and not the sky, from below, and she watched the water, and I watched her watch it.
+The lake took the light. Not reflected it: *took* it. The sun went down behind us and the four miles of water between the sand and the wall went the color of the sky, and then the sky let go of the color and the water did not. She was lit along one edge by the water and not the sky, from below, and she watched the water, and I watched her watch it.
 
 ---
 
@@ -44,7 +44,7 @@ Rachel had said, on the Bricks, *you are going to go home tonight and she is goi
 
 I looked.
 
-I want that on the record. I looked at Lamar Artare for twelve hours on Monday the ninth of December: on a dock before light, in a boat, at a counter, in a glasshouse door, in the bow of a stick boat, on a beach. I looked at her as hard as I have ever looked at a wall or a dam or a door, and I am good at looking, Joel, everybody agrees it is what I am good at.
+I want that on the record. I looked at Lamar Artare for twelve hours on Monday the ninth of December, from a dock before light to a beach after dark. I looked at her as hard as I have ever looked at a wall or a dam or a door, and I am good at looking, everybody agrees it is what I am good at.
 
 And what I saw was a girl having the best day of her life.
 
@@ -58,7 +58,7 @@ The lamps came on along the Park shore, one and then another, far off across the
 
 "I know," she said. "I was waiting for it."
 
-"You're doing it," I said. "You're looking at it like it owes you money."
+"You're looking at it like it owes you money," I said.
 
 She did not laugh, and she did not stop looking. "No," she said. "The other way."
 

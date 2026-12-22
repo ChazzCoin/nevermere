@@ -6,8 +6,6 @@
 
 **Saturday, December 21, 2002.**
 
-Joel.
-
 I said I would need a day to write this and I have taken three. She
 said it in one morning, and she had four years to find hers and I
 have had eleven months.
@@ -22,21 +20,7 @@ That is the twenty-first. The rest of this is how.
 
 ---
 
-The wall. Not that one. Hers. A page to correct first.
-
-On the twentieth I wrote that I sat on the edge of her bed and looked
-at a wall of chalk I could have read in ten minutes and did not read,
-and that it was the last night I did not. I was wrong, my standing error
-about her: I wrote down what I expected to see.
-
-There was no chalk on that wall. She washed it on the sixteenth, the
-night Page told her I had not come back, and I stood in that room on
-the seventeenth with the bucket by the door and the pale streaks
-drying down the black and had the smell of it. Slate. A thing
-being put away. I had that page. And on the twentieth I sat under
-the same black wall in lamplight and called it chalk because I wanted there to be something left on it I had not read.
-
-I read it on the twenty-first, in the grey that comes in under a
+The wall. Hers. I read it on the twenty-first, in the grey that comes in under a
 door in the rock, lying still so as not to wake her. A black wall
 with the marks of water going down it. Four years of her, in a hand
 I could not read, wiped off so that nobody who came for me would
@@ -63,11 +47,7 @@ burnt-sweet, faint, coming in under the door with the grey.
 
 ---
 
-The porch, from the fifth. Only the light, because the light was the
-difference. On the fifth I saw the
-shape of Nevermere laid on black water with its lamps on. On the
-twenty-first I stood at that low wall at seven in the morning on the
-shortest day of the year with the sun not up and the whole lake the
+The porch, from the fifth, and the light the difference. At seven in the morning on the shortest day of the year I stood at that low wall with the sun not up and the whole lake the
 color of a knife,
 and the Park at my feet with a thousand lanterns on its docks, dead,
 waiting for dark, and the wall. The shape of it. Grey on grey. Not a
@@ -109,10 +89,7 @@ it going down the hill. It smelled of nothing there either."
 The boy on the loveseat stopped here.
 
 I have had the word my whole life. There is a village with it on the
-sign, past the Bricks, where the Cafe is, and I have eaten eggs
-under it. There is a wall with it in the name that I have been
-trying to write one sentence about since the first of December. It
-was a place name. It was where I lived. It had no more weight in my
+sign, past the Bricks, and a wall with it in the name. It was a place name, with no more weight in my
 mouth than *Flat Rock*, and on the twenty-first of December a girl
 said it to me on a mountain and it was not the village and it was
 not the wall and I heard it for the first time.
@@ -227,12 +204,7 @@ yours, and they were the backs of my hands with the cold on them and
 a scar on the left from a cleat when I was nine, and I put them back
 on my knees.
 
-What went through me was a woman with grey hair against a pole
-saying *a boy*, and me with my mouth bleeding and nothing. And then
-Pete at my mother's table with a cup, and me thinking *so that's the
-boy*, and putting it on the shelf. The woman had asked me
-*where is the boy* and I had told her the truth, I did not know, and
-the boy she was asking about was the one against the pole with his
+A woman with grey hair against a pole had asked me *where is the boy* and I had told her the truth, I did not know, and the boy she was asking about was the one against the pole with his
 mouth open.
 
 "She found me," I said. "Lamar. She was looking for you and she
@@ -267,10 +239,7 @@ I did not count. Three years and a half. The back of
 every room. I did not forgive her there. I did not leave. I sat back down,
 not as close, and she saw the inch and did not close it.
 
-On the twenty-first I had been told that the girl who
-slept against my chest for three years had come up my water to hunt
-the small girl beside me and had found the boy in the bed instead,
-and had not known it, and it did not make me angry. I had been angry
+I had been angry
 for a week. On the twenty-first it was a fact about a room I had
 been in, and I put it beside the other room, and there they are.
 

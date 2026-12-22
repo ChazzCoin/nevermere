@@ -6,17 +6,15 @@
 
 **Tuesday, December 10, 2002.**
 
-Joel.
-
 An engine.
 
 Not hers. I knew that in my sleep. Hers I know as I know a voice; this one I knew as you know a neighbor's dog. Inboard, run hard, no care in it, coming down the Limerock too fast for the Limerock and turning in at the mouth of our water without slowing, so that the wake hit our dock before the boat did and I heard the dinghy knock against the granite twice.
 
-I was in the east room. I had never woken in the east room. The light comes straight in off the open lake on that side and there is nothing to close against it, and I came up out of the first real sleep I had had since Saturday into a room full of light with a weight on my chest that was not her head.
+I was in the east room. I had never woken in the east room. The light comes straight in off the open lake on that side, and I came up out of the first real sleep I had had since Saturday into a room full of light with a weight on my chest that was not her head.
 
 The ring.
 
-For about the length of a breath I had forgotten I had put it on, and then I had my hand flat on it through my shirt and I remembered the whole of Monday at once, and the boat was at my dock, and she was already up.
+For the length of a breath I had forgotten I had put it on, and then I had my hand flat on it through my shirt and I remembered the whole of Monday at once, and the boat was at my dock, and she was already up.
 
 She was at the window with the quilt around her, looking down at the dock, and she said, without turning around, in the voice she uses for things that matter:
 
@@ -24,7 +22,7 @@ She was at the window with the quilt around her, looking down at the dock, and s
 
 ---
 
-Ten past seven on the tenth of December. He was in the fleece and the shorts he had worn to my fire on Sunday, and this was the morning the joke had been for. His boat was tied to my dock by one line with the engine still running, which Matt does not do, and he was standing at the top of my bank with his bald head bare and the breath going up off it in the cold, and he was not shivering. Frost thick on the grass and a boy in shorts on it, with his arms at his sides and his hands open, looking at my door.
+Ten past seven. He was in the fleece and the shorts he had worn to my fire on Sunday, and this was the morning the joke had been for. His boat was tied to my dock by one line with the engine still running, which Matt does not do, and he stood at the top of my bank with his bald head bare and the breath going up off it in the cold, not shivering. Frost thick on the grass and a boy in shorts on it, with his hands open, looking at my door.
 
 I came out onto the balcony in my shirt with the ring under it. He looked up.
 
@@ -58,9 +56,9 @@ You will have noticed who is not in that count. A boy in a white shirt on a boat
 
 ---
 
-We went to the Smith house in the Fon Brun, and Lamar drove, with Matt beside her in the cabin doorway, and I sat in the stern, because there was nothing to do and she knew that before I did.
+Lamar drove us to the Smith house in the Fon Brun, with Matt beside her in the cabin doorway, and I sat in the stern, because there was nothing to do and she knew that before I did.
 
-The Smith house is a big square stone house on the Limerock, north, past the school water, with a dock that holds six, and that morning it held the Board's grey launch, two Pinker boats and a medical launch with its light off, and Page Pinker on the end piling with her back to the house. The second dead house I had come to in three days, and the Pinkers were at both.
+The Smith house is a square stone house on the Limerock, north, past the school water, and its dock that morning held the Board's grey launch, two Pinker boats and a medical launch with its light off, and Page Pinker on the end piling with her back to the house. The second dead house in three days, and the Pinkers were at both.
 
 They had the kitchen closed, two men in grey in the door of it and a sheet over something on the far side of the table that I did not look at and am not going to make you look at. Everybody else was in the front room with the lake in the windows, and the smell in the house was coffee and cold and, under it, what I had smelled once before, in May, in my own house. I breathed through my mouth like a boy and I am not ashamed of it.
 
@@ -68,13 +66,9 @@ Mr. Smith was in a chair by the window with his back to the room. He had not loo
 
 ---
 
-They came through the morning as the Park comes to anything, one boat at a time. Kennedy first, at eight, with her hair dry for once and not in her mouth, who went straight to Matt and put both arms around his middle. Fake, in a borrowed boat, having lost his own keys again or still, who hugged Matt the whole length of him and then stood four inches from Matt's face for the rest of the morning, which Matt let him do. Whitney and Ron with a loaf of Mrs. Zanaty's bread in a cloth, and Ron out on the dock beside Page, earphones in, nothing in them. Rachel last, at ten, with her arms crossed and her father's brown wool coat on, who did not look at me and did not look at Lamar, and went to Matt, and held him. Her own dead was three days old and still wherever they take everybody, and she came to the Smith house and held Matt Smith.
+They came through the morning one boat at a time. Kennedy first, at eight, her hair dry for once and not in her mouth, who went straight to Matt and put both arms around his middle. Fake, in a borrowed boat, having lost his own keys again or still, who hugged Matt the whole length of him and then stood four inches from Matt's face for the rest of the morning, which Matt let him do. Whitney and Ron with a loaf of Mrs. Zanaty's bread in a cloth, Ron out on the dock beside Page, earphones in, nothing in them. Rachel last, at ten, in her father's brown wool coat, who did not look at me or at Lamar, and went to Matt, and held him. Her own dead was three days old and still wherever they take everybody, and she came to the Smith house and held Matt Smith.
 
 Eight of us, then, by ten in the morning, in a dead woman's front room with the lake in the windows and her husband looking at it.
-
-I have just written *eight of us*. I wrote it with the hand of the boy in the room, who counted the people in front of him because he counts things. Eight. Clay, Lamar, Matt, Kennedy, Fake, Whitney, Ron, Rachel. It is correct.
-
-I am going to leave the number where it is.
 
 ---
 

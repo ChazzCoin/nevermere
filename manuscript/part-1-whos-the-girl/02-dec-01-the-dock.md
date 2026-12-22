@@ -17,7 +17,7 @@ A dock here is not where you keep a boat; the boat lives under the house. The do
 
 ---
 
-I cut the engine fifty feet out and let her drift the last of it, as Pete taught me when we were thirteen. I had been home a thousand nights. This is the one I remember arriving.
+I had been home a thousand nights. This is the one I remember arriving.
 
 From the water the house is above you and the fire is level with you, and that is the right order. The canal that night was black glass, and the fire left a yellow streak on it clear out to my hull. The boat stops feeling like a boat. It feels like a sentence somebody else is finishing.
 
@@ -124,9 +124,9 @@ were ahead by enough that someone had to be hiding it."
 
 ---
 
-While Pete talked I did nothing. I tossed a second stick into the fire. I nodded at Kennedy when she looked over to see whether she was allowed to find this funny, and I made the face Pete and I have been making at each other since the eighth grade, the *did you really just say that out loud* face, and let him see me make it. He was performing for Kennedy. He was also performing for me, and for our great-great-grandfathers, who built this dock and carved a fire pit into it in 1908 and never wrote down a single sentence about why.
+I tossed a second stick into the fire and made the face Pete and I have been making at each other since the eighth grade, the *did you really just say that out loud* face, and let him see me make it. He was performing for Kennedy. He was also performing for me, and for our great-great-grandfathers, who built this dock and carved a fire pit into it in 1908 and never wrote down a single sentence about why.
 
-I had heard Pete tell that legend nine times before that night, and laughed at it eight of them. I did not even smile that night.
+I did not smile that night.
 
 Five names, though. Snyder. Stone. Zanaty. Wittle. Taylor. Only one
 of those names was at the fire that night, and it was there twice:
@@ -197,8 +197,7 @@ Not at Arcadia. Not at the fire. Not at the announcement.
 She looked at *me*.
 
 I am writing this down in November and I do not know what to do
-with it. The look was not surprise. I am willing to swear to you,
-Joel, on this notebook and on whatever is left of my mother's
+with it. The look was not surprise. I am willing to swear to you, on this notebook and on whatever is left of my mother's
 house, that the look on Lamar's face when Arcadia delivered the
 news was not the face of somebody who had just heard new news.
 
@@ -225,8 +224,6 @@ Pete put the fire down to a low bed of coals, and we divided up as we always did
 I knew I was going to take it again. The long way home with Mar was the part of my life I had been most willing to defend up until that night. I still am.
 
 We left the dinghy tied at my dock and loaded the Fon Brun, the boat my parents had made me: a FonFon, the best boat this water builds, each one custom to the hand that owns it, with a cabin you could live in. I do not like to take her out. She is a boat people look at. But a night with all of us in it has always been a Fon Brun night. The fire went down. Arcadia stayed at the dock alone, hands over what was left of the heat, holding the look he had been holding since he hit the dock, watching us pull out of our own canal.
-
-We pick up in the channel.
 
 ---
 

@@ -6,13 +6,7 @@
 
 **Friday, December 6, 2002.**
 
-Joel.
-
-Friday. I said it had a football game in it and I was going to try to let it.
-
----
-
-I woke in my clothes with the blinds up and the canal the color of a knife. Nobody had come in. I went downstairs and there was my mug from Thursday where I had left it, and nothing beside it. I washed it. I put the bag on the kitchen table and did not open it and took it with me to school, because I had stopped liking the house with things in it I had not read. I took the dinghy.
+I woke in my clothes with the blinds up and the canal the color of a knife. Nobody had come in. I washed my mug from Thursday and took the bag to school without opening it, because I had stopped liking the house with things in it I had not read.
 
 ---
 
@@ -28,7 +22,7 @@ The school was open. She had said that too.
 
 I did the Board's business before second period, from the telephone in the office they let the President use, with a monitor outside the glass. Three sentences, the Board's, not mine. I said them to Evan Stone and Shin and Ben Lee, and all three said yes, the yes you give the weather.
 
-I had carried them to the Machine without changing a word, a day after telling the Treasurer, in that room, that the Machine thinks what the Board tells it to think. I had meant it as a thing to say. On Friday morning it was a thing I had done. I noticed. I did not stop. It is the truest sentence I have about myself in the first week of December, and I would like you to hold it against me.
+I had carried them to the Machine without changing a word, a day after telling the Treasurer that the Machine thinks what the Board tells it to think. I had meant it as a thing to say. On Friday morning it was a thing I had done, and I would like you to hold it against me.
 
 ---
 
@@ -49,7 +43,7 @@ This is for you."
 
 ---
 
-She was smaller than I had let myself remember from Thursday, and in daylight her eyes had a color in them the maroon lamp had not shown. I have tried three times on this page to name it and crossed it out three times. She did not take her coat off. She was not going to speak until I did, because she did not need to.
+In daylight her eyes had a color in them the maroon lamp had not shown. I have tried three times on this page to name it and crossed it out three times. She did not take her coat off, and she was not going to speak until I did.
 
 "They came," I said. "The men. On the water this morning. At the
 school doors."
@@ -177,7 +171,7 @@ The old people at the brazier watched her go down the alley into the blue. The w
 
 ---
 
-I had a dock to light and a game to not play in, and the whole ordinary machinery of a Friday in December was coming up the canal toward me in nine boats, and I let it come. I had said I would try to let the day be a football game. It was. For about five hours, it was.
+I had a dock to light and a game to not play in, and the whole ordinary machinery of a Friday in December was coming up the canal toward me in nine boats, and I let it come. For about five hours, it was a football game.
 
 ---
 

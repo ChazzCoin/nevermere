@@ -52,9 +52,7 @@ The hair came out. "On *him*."
 
 ---
 
-The Fon Brun, low, with the running light on because the Board had said *with lights*, Kennedy in the stern under my coat with her hood up, Page in the Pinkers' launch a hundred yards back, not asked, not refused. We tied up on the far side of the canal from the Votolato dock under a willow and sat. At a quarter to seven his kitchen light went off and his dock light came on and Mr. Votolato came down his own dock in a coat and got into his boat, and the Pinkerton at the foot of the dock did not check anything, and he turned up the Limerock, north, toward the school water.
-
-We followed. He went to Vestavia. He tied up at the Board's landing beside the school, and went in by the side door, and the lamps were lit in the room with the wall inlaid in the table, and he was in there two hours with Fisher and the others, and at a quarter to nine he came out, and got into his boat, and went home, and his kitchen light came on, and that was all.
+We sat under a willow on the far side of the canal from the Votolato dock with the running light on, because the Board had said *with lights*, Kennedy in the stern under my coat with her hood up, Page a hundred yards back in the Pinkers' launch, not asked, not refused. At a quarter to seven Mr. Votolato came down his own dock in a coat and got into his boat, past a Pinkerton who did not check anything, and turned up the Limerock. We followed him to Vestavia. He was inside two hours with Fisher and the others, in the room with the wall inlaid in the table, and at a quarter to nine he came out and went home, and his kitchen light came on.
 
 He had gone to the Board. On the night I followed him, Mr. Votolato went exactly where he had told his daughter he was going on the night he had not.
 
@@ -78,9 +76,9 @@ I did not tell Kennedy about the room. It is not a good reason, and I have had t
 
 I will open the box tomorrow. I am writing that so that you can hold me to it.
 
-I went to the office and sat on my father's stool with the ROYAL box on the drafting table under the lamp, and left it shut. What I kept turning over, because I was tired, was two men on this water nobody sees. *Mr. Panorama*, a card at the Board's table with a place and no chair, since before the Board was the Board. And a sheet in my father's hand about someone who did not exist on paper and had let himself be seen. I am not saying they are the same. I had spent a week putting things with the same shape side by side and not drawing the line, and at eleven o'clock on the twelfth I was done with that. I was going to ask the one I could ask, the one with a cove with his name on it.
+I went to the office and sat on my father's stool with the ROYAL box on the drafting table under the lamp, and left it shut. What I kept turning over was two men on this water nobody sees. *Mr. Panorama*, a card at the Board's table with a place and no chair, since before the Board was the Board. And a sheet in my father's hand about someone who did not exist on paper and had let himself be seen. I am not saying they are the same. At eleven o'clock on the twelfth I was done putting things with the same shape side by side. I was going to ask the one I could ask, the one with a cove with his name on it.
 
-I slept in my own bed with the letter and the ring on my chest, and nobody's hand on my wrist, and slept badly, and I am glad of that, Joel.
+I slept in my own bed with the letter and the ring on my chest, and nobody's hand on my wrist, and slept badly, and I am glad of that.
 
 Friday I am going to find Mr. Panorama.
 

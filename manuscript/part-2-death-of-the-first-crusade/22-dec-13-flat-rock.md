@@ -6,7 +6,7 @@
 
 The Fon Brun, Juztin aboard, Rachel in the stern. The Pinkers' launch ahead with three in it. Page behind in hers.
 
-Out of Panorama Cove, south along the inside of the wall, fast. The Fon Brun does not go fast inside the Park; my father built it to be quiet. Juztin did not tell me where. There is one hill in Laurel Park with a maroon window in it. South Cove. The Snyder dock with its Pinkerton. The woods coming down black to the water on the far side, and the leaning pine, the last tree before the rock, and under it the step and the ring.
+Out of Panorama Cove and down the channel, fast. The Fon Brun does not go fast inside the Park; my father built it to be quiet. Juztin did not tell me where. There is one hill in Laurel Park with a maroon window in it. South Cove. The Snyder dock with its Pinkerton. The woods coming down black to the water on the far side, and the leaning pine, the last tree before the rock, and under it the step and the ring.
 
 A boat was leaving the step.
 
@@ -20,17 +20,17 @@ Juztin saw it when I saw it. He did not say *Sophie*. He said, "Go," and I went.
 
 ---
 
-What the Fon Brun can do, my father never once told anyone, and on Friday I found out. It can run flat out with its lower hull flooded so that it sits down in the water and does not pound. It was built so that a boy could get home quiet. I used it to run a grey boat down, and my father's quiet boat caught a boat built to run.
+What the Fon Brun can do, my father never told anyone: it can run flat out with its lower hull flooded so that it sits down in the water and does not pound. It was built so that a boy could get home quiet. I used it to run a grey boat down, and my father's quiet boat caught a boat built to run.
 
 Out of South Cove, the Pinkers' launch beside me and then behind me, down the Limerock with the willows going over, through the gap in the wall where the Limerock goes out, the grey boat through it without slowing and me through it without slowing and Rachel in the stern with both hands on the rail and not a sound out of her. Then we were out of Laurel Park and the water changed.
 
-Flat Rock, from the water, at thirty knots. The canals are cut, not dug, and there is no bank, there is a wall and then water and then a wall, and the sound of the Fon Brun came back off both walls at once. The grey boat went left. I went left. Right. Right. A boathouse door open ahead and a man in it with a mop who did not have time to be surprised. I stayed on it because Juztin, at my shoulder, was saying the turns a half-second before the boat ahead made them. Of course he knew the route; it is his water before it is anyone's.
+Flat Rock, from the water, at thirty knots. The canals are cut, not dug, and there is no bank, there is a wall and then water and then a wall, and the sound of the Fon Brun came back off both walls at once. The grey boat went left. I went left. Right. Right. A boathouse door open ahead and a man in it with a mop who did not have time to be surprised. I stayed on it because Juztin, at my shoulder, was saying the turns a half-second before the boat ahead made them. Of course he knew the route. Flat Rock does not leave Flat Rock, and Juztin had, and it was still his water before it was anyone's.
 
 ---
 
 I stopped it at the bend below the Fairway.
 
-I did not decide to. The canal came out of the granite into a wider reach with the open ground of the Fairway going up on the right, brown grass and the sky, and the grey boat had to come round a moored barge, and the Fon Brun did not have to, and I put her bow across its bow, a hand across a door, and the grey boat hit us. Not hard. Rachel went down in the stern and came up. Juztin was already over the side.
+I did not decide to. The canal came out of the granite into a wider reach with the open ground of the Fairway going up on the right, brown grass and the sky, and at the head of the slope the Captive Mind, dark, and the grey boat had to come round a moored barge, and the Fon Brun did not have to, and I put her bow across its bow, a hand across a door, and the grey boat hit us. Not hard. Rachel went down in the stern and came up. Juztin was already over the side.
 
 A man in the water, off the far side of the grey boat, not swimming. A man at the wheel with his hands up. And a fourth man.
 
@@ -74,7 +74,7 @@ Rachel, beside her, uncrossed her arms and put her coat over Sophie's shoulders.
 
 I took us home.
 
-Her weight. Across the water, between two boats, in a grey man's hands and then in mine. I had never carried Sophie Laswell anywhere, in four years, had never once had my hands on her except to take a thing she passed me without looking, and I had her whole weight for the length of a breath, and all I have is that it was *right*, a word's rightness, a line's when the stone sits true. *Right*, beside *wanted* from the corridor.
+I had never carried Sophie Laswell anywhere, in four years, had never once had my hands on her except to take a thing she passed me without looking, and I had her whole weight for the length of a breath, and all I have is that it was *right*, a word's rightness, a line's when the stone sits true. *Right*, beside *wanted* from the corridor.
 
 ---
 

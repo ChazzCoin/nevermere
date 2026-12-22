@@ -6,12 +6,6 @@
 
 **Wednesday, December 11, 2002.**
 
-Joel.
-
-I drew a line at the bottom of the last page and told you to turn it slowly. You have turned it. Here is what is on this side.
-
----
-
 She was gone when I woke, because I had slept after all, somewhere past four, without deciding to.
 
 The east room. Grey in the window, the lake flat, no sun yet. The quilt on her side turned back, not thrown back; turned, as you turn a quilt when you are leaving a bed and mean the bed to be all right about it. Her boots gone from the foot of it. Her coat gone from the chair. The lamp on the writing table on the far side again, the side it had not been on for three years until Monday, and I had moved it back Monday night, and it had moved again.
@@ -24,19 +18,17 @@ The morning had nothing in it; the nothing is what there is to tell. I waited fo
 
 ---
 
-Cherokee Bend is a bend of the Park water on the Limerock side, south of the school, where the bank comes down easy to a stone landing somebody built before the Board was the Board, and the Park's young have gathered since before any of us, for no reason anyone wrote down. A landing, a wall to sit on, a stand of bare oaks, and the water. There is nothing there to be anyone else's, and so it is ours.
+Cherokee Bend is a stone landing on the Limerock side, south of the school, built before the Board was the Board, where the Park's young have gathered since before any of us, for no reason anyone wrote down. A landing, a wall to sit on, a stand of bare oaks, and the water. There is nothing there to be anyone else's, and so it is ours.
 
 On Wednesday it was for Mrs. Smith. Nobody called it. Matt would not be in the Smith house with the Board's men in the kitchen, so Matt was at the Bend, and where Matt was, we were, and by three o'clock forty of us were, in coats, with thermoses and nothing to say, because there is nothing to say to any boy the day after his mother has gone under a sheet, and the Park's young know that better than the Park's old.
 
-The five of us, because the five of us are the day. Matt on the wall, bareheaded, in a coat for once, because Whitney had put it on him. Kennedy, her right arm in a sling under her coat, who had told her parents she was going to school. Ron, earphones in, standing where he could see the water. Whitney, who had made coffee for forty people out of the Zanaty thermoses and two she had borrowed, moving along the wall with the last of it, a hand on the back of a neck here and a shoulder there. That is what she did.
+Matt on the wall, bareheaded, in a coat for once, because Whitney had put it on him. Kennedy, her right arm in a sling under her coat, who had told her parents she was going to school. Ron, earphones in, standing where he could see the water. Whitney, who had made coffee for forty people out of the Zanaty thermoses and two she had borrowed, moving along the wall with the last of it, a hand on the back of a neck here and a shoulder there.
 
-Lamar was not there, and nobody asked. On the eighth Rachel had asked. On the eleventh, forty people who had all seen her drive the Fon Brun to a dead woman's house the day before did not ask me where she was, and nobody asked, and I noticed that I was glad.
+Lamar was not there, and nobody asked. Forty people who had all seen her drive the Fon Brun to a dead woman's house the day before did not ask me where she was, and I noticed that I was glad.
 
 Kennedy, on the wall, with her one arm, said, "I'm done waiting for people to notice me. I noticed him. That's what I've got." Her good hand came up toward her hair and went down again. She got up and went and stood by Matt, and neither of them said anything.
 
 ---
-
-Whitney's idea. I have heard it told three ways since and in two of them it was mine.
 
 Coming up on four, the light going as it goes in the Park in December, not down but *out*, the forty going home by twos and threes. Whitney came back along the wall with the empty thermoses hanging off her fingers by the handles and said, to the five of us:
 
@@ -48,13 +40,13 @@ Coming up on four, the light going as it goes in the Park in December, not down 
 
 Matt got up off the wall.
 
-I did not want to go without her. Then I thought, here it is, Joel, here is the eleventh, *where is she, then, that I would have to*.
+I did not want to go without her. Then I thought, here is the eleventh, *where is she, then, that I would have to*.
 
 I got up off the wall. "All right. The Hills."
 
 ---
 
-English Lane at dusk, in the cold, the stone worn to a shine in the middle, the mountain on one side with its doors and the lights behind the doors, every light a kitchen, onions and woodsmoke and the cold mineral smell the stone gives off in December. It was the same as the Tuesday. The street did not know.
+English Lane at dusk, the mountain on one side with its doors and the lights behind the doors, every light a kitchen, onions and woodsmoke and the cold mineral smell the stone gives off in December. The street did not know.
 
 Whitney and Matt ahead, her arm through his. Kennedy behind them, alone in the middle of the street. Ron at my shoulder on the mountain side, earphones in, watching the doors. Me last, looking at the back of one girl's head and thinking about another.
 
@@ -146,7 +138,7 @@ Whitney.
 
 I have left her for last because I do not have her. I have Fake's *where's my* and Ron's corner and Kennedy's hair and Matt's shorts in the frost. For Whitney I have the singing, the low thing with no words, coming up a canal not for anyone, and I cannot write it down. It does not go on a page. It was hers.
 
-She had put a coat on Matt because he had not thought to. She had made coffee for forty people out of borrowed thermoses. She had been moving along a wall with a hand on the back of people's necks. This is the last day of her, and the whole of her, and the Park buried the rest.
+This is the last day of her, and the whole of her, and the Park buried the rest.
 
 It was Wednesday, and I am the chair at the end of the table, and I went.
 

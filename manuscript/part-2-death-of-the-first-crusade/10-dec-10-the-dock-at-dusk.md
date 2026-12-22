@@ -6,16 +6,15 @@
 
 Dusk. The Smith dock. A quarter to five.
 
-The grey had never lifted all day. The lake was the color of the
-sky and the sky was the color of nothing, so that the water did not
-reflect anything because there was nothing to reflect, and the
+The grey had never lifted. The lake was the color of the
+sky and the sky was the color of nothing, and the
 Limerock lay flat and pale between the banks like a thing waiting.
 
 We were leaving.
 
-Nothing more than that was happening. Eight people who had sat in a
+Eight people who had sat in a
 front room for seven hours were going down a dock to their boats
-in the last of the light, as people do, in a loose line, with the
+in the last of the light, in a loose line, with the
 Pinkers at the top of the bank and Page on her piling and the Board
 launch gone and the medical launch gone and the sheet gone with it.
 
@@ -30,7 +29,7 @@ Fake was beside her.
 Fake, at the end of the dock in the grey light, was standing too close to Kennedy, four
 inches off her shoulder, telling her something about a boat.
 
-I was ten feet back. Lamar was beside me. Rachel was behind us.
+I was ten feet back, Lamar beside me, Rachel behind us.
 Whitney and Ron were at the Zanaty boat.
 
 ---

@@ -1,24 +1,20 @@
 # Episode 7 — *The Poinsettia Ball / Dancing in the Dark*
 
-## Scene 3 — The Walk
+## Scene 2 — The Walk
 
 ---
 
-The walk, then. The floor is cleared. A woman at the top table stands, and she is never the same woman two years running and she is never young, and she says nothing, and the first girl comes through the doors at the far end in white with a woman of her family one step behind her, and walks the length of the floor to the top table, and stops, and the old women look at her, and she turns, and walks back. Nothing more. Fifty times. The band plays one thing, slow, under all of it, and the room does not speak.
-
-I have watched it every year since I was six. I have never, until I
-sat down to write this page, asked myself what the old women are
-looking *at*.
+The walk, then. The floor is cleared. A woman at the top table stands, and she is never the same woman two years running and she is never young, and she says nothing, and the first girl comes through the doors at the far end in white on the arm of a man in evening dress, and walks the length of the floor to the top table, and stops, and the old women look at her, and she turns, and walks back. Nothing more. Fifty times. The band plays one thing, slow, under all of it, and the room does not speak.
 
 ---
 
-Whitney came fourth, with Mrs. Taylor a step behind her in the black she had worn to Vestavia, and Mrs. Taylor's face did nothing.
+Whitney came fourth, on her father's arm, and Mrs. Taylor watched from the side in the black she had worn to Vestavia, and her face did nothing.
 
 Kennedy did not walk; she is a sophomore. She stood at the side with Matt's arm round her and her hair in her mouth.
 
 Rachel walked alone.
 
-Rachel Snyder came through the doors in white with nobody behind her, and walked the floor to the top table with nobody behind her, and stopped, and the old women looked at her, and the room, which does not speak, did something under the not-speaking that I have no word for; a thing a room does with four hundred breaths when a girl walks fifty yards of pale wood with nobody's hand near her back, and the room knows why, and does not say. She did not fidget. Rachel, who cannot sit, who walked the dock bench every Sunday of my life, stood dead still in front of eleven old women with her chin up and her hands at her sides and let them look at a Snyder with no Snyders behind her, and then she turned, and walked back, and did not run.
+Rachel Snyder came through the doors in white with no man beside her, and walked the floor to the top table with no arm under her hand, and stopped, and the old women looked at her, and the room, which does not speak, did something under the not-speaking that I have no word for; a thing a room does with four hundred breaths when a girl walks fifty yards of pale wood with no arm under her hand, and the room knows why, and does not say. She did not fidget. Rachel, who cannot sit, who walked the dock bench every Sunday of my life, stood dead still in front of eleven old women with her chin up and her hands at her sides and let them look at a Snyder with no man beside her, and then she turned, and walked back, and did not run.
 
 I have never been prouder of anyone.
 
@@ -27,22 +23,21 @@ I have never been prouder of anyone.
 Then Lamar.
 
 I had not thought about it. I want to confess that first. In three
-years I had never once thought about who would walk behind Lamar
+years I had never once thought about who would walk beside Lamar
 Artare at the Ball, because the Ball was a thing that happened to
-other girls' families and Lamar was a thing that happened to me,
-and the two had not met in my head. She came through the doors in
+other girls' families and Lamar was a thing that happened to me. She came through the doors in
 the plain white with her hair up off the long neck and she walked
 the floor to the top table.
 
-Nobody behind her.
+Nobody beside her.
 
-The room did not do for her what it had done for Rachel. It did not know to. I did not know what stood behind Lamar. I had never asked. I had a girl in my bed for three years whose family was a name on a boat and a suite in my house, and I had never once asked her who would stand behind her at the Ball, and she walked the floor alone with her chin exactly where Rachel's had been, and the old women looked at her, and Lamar turned, and walked back, and did not look at me as she passed. It is on me. They are all on me tonight.
+The room did not do for her what it had done for Rachel. It did not know to. I did not know what stood behind Lamar. I had never asked. I had a girl in my bed for three years whose family was a name on a boat and a suite in my house, and I had never once asked her who would walk beside her at the Ball, and she walked the floor alone with her chin exactly where Rachel's had been, and the old women looked at her, and Lamar turned, and walked back, and did not look at me as she passed. It is on me. They are all on me tonight.
 
 ---
 
 Sophie walked last.
 
-From the top table, not the doors, she stood up out of her place at her aunt's right hand and came down off the dais and walked the floor the *wrong way*, toward the doors, with Eve Laswell a step behind her in her reading glasses and her lavender, and turned at the doors, and walked back up to the old women, and they looked at her. I noticed that she walked last and from the wrong end and that nobody in the room seemed to find that strange, and I noticed that I found it strange.
+From the top table, not the doors, she stood up out of her place at her aunt's right hand and came down off the dais and walked the floor the *wrong way*, toward the doors, with nobody at her side and Eve Laswell left at the top table in her reading glasses and her lavender, and turned at the doors, and walked back up to the old women, and they looked at her. I noticed that she walked last and from the wrong end and that nobody in the room seemed to find that strange, and I noticed that I found it strange.
 
 She passed within six feet of me going back. She did not look. She
 had told me on Friday not to look for her and I had taken it to
@@ -58,7 +53,7 @@ you — stood again when the last girl had walked, and the band
 stopped, and she read four names off nothing, off the air, in a
 voice that did not carry and that every person in the room heard.
 
-Four. Of fifty. The four came up the floor again, alone this time, no mothers, and were given something I could not see from where I stood, small, red, held low, and went back to the sides, and nobody clapped, because you do not clap. The Park's secret society was inducting its daughters in front of four hundred people with the candles going, and I had watched it every year of my life and thought it was a dance.
+Four. Of fifty. The four came up the floor again, alone this time, no men on their arms, and were given something I could not see from where I stood, small, red, held low, and went back to the sides, and nobody clapped, because you do not clap. The Park's secret society was inducting its daughters in front of four hundred people with the candles going, and I had watched it every year of my life and thought it was a dance.
 
 Whitney was the second name.
 
@@ -103,9 +98,9 @@ I caught it, a glass gone off a table —
 without deciding to, with the hand that was nearest, and then
 standing there holding it and not knowing why your hand moved.
 
-I did not catch a fact. What I caught was a *shape*. A boy at the back of the Ball had just told two other boys, as a love story, the exact thing I had been telling five reps and a mahogany table for a week as a theory. *Not from here. Showed up in the fall. Nobody knew from where.* I had said it about men on a train. He said it about a girl, with his glass going and his whole face soft, about the girl who had sat across a brazier from me thirty hours before and told me I could stop keeping score.
+A boy at the back of the Ball had just told two other boys, as a love story, the exact thing I had been telling five reps and a mahogany table for a week as a theory. *Not from here. Showed up in the fall. Nobody knew from where.* I had said it about men on a train. He said it about a girl, with his glass going and his whole face soft, about the girl who had sat across a brazier from me thirty hours before and told me I could stop keeping score.
 
-I did not do anything with it. It did not go on the shelf I had built for Lamar's name. It is not hers. It went somewhere I had not built yet, and I have been building it since. The question it left in me was *who else in that room caught it.*
+It did not go on the shelf I had built for Lamar's name. It is not hers. The question it left in me was *who else in that room caught it.*
 
 ---
 

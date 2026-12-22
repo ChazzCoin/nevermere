@@ -4,7 +4,7 @@
 
 ---
 
-The dock, then. Friday, going on four, the light amber and the snow on the bench gone to glass. I lit the fire early, before anyone could have been expected, because the house was dark behind me and I wanted out of it, with pine my father had split last winter, still his pine, resin and cold when it caught.
+Friday, going on four, the light amber and the snow on the bench gone to glass. I lit the fire early, because the house was dark behind me and I wanted out of it, with pine my father had split last winter, resin and cold when it caught.
 
 ---
 
@@ -27,15 +27,15 @@ She had the hood up.
 They came one engine at a time out of the cold, as
 always.
 
-Whitney first, and you heard Whitney before you saw her. She sings coming up a canal, and the singing is her running light, not for anyone, just because the water is there and it carries. The Zanaty runabout came round the bend with Ron at the wheel and Whitney standing in front of him with one hand on the windscreen and no coat, the singing doing the coat's work. She came up the dock and kissed Lamar on the cheek and me on the other one, and I said, "Your parents send their love," because I had been told to, and she said, "They would," and took the bench nearest the fire and did not sing again for a while.
+Whitney first, singing up the canal in the Zanaty runabout with Ron at the wheel and no coat on her. She kissed Lamar on the cheek and me on the other one, and I said, "Your parents send their love," because I had been told to, and she said, "They would," and took the bench nearest the fire and did not sing again for a while.
 
-Fake, standing on the bow before the boat had stopped, so that the boat stopped and he did not, and he caught himself on the iron basket's post and said, "Mr. President," and put his arms around me and held on a second longer than a man holds on. Then he patted his coat, both sides, twice.
+Fake came off the bow before the boat had stopped, so that the boat stopped and he did not, and put his arms around me and held on a second longer than a man holds on. Then he patted his coat, both sides, twice.
 
 "Lost your lighter," he said.
 
 "That was Monday."
 
-"I know it was Monday. I'm telling you I've lost it." He hugged Lamar. He hugged Whitney, who he has known since she was six. He stood close enough to Ron that Ron took one earphone out.
+"I know it was Monday. I'm telling you I've lost it." He stood close enough to Ron that Ron took one earphone out.
 
 ---
 
@@ -52,7 +52,7 @@ saw nothing in it. A girl stands where the fire is warm.
 
 And the pontoon.
 
-You hear a pontoon before anything, because a pontoon is not a boat so much as a porch somebody has pushed into the water, and the Smiths' is twenty-four feet of porch with a roof on it and a bar under the roof. Matt drove it, in shorts, in December, with his hand resting on the throttle as on a dog. Kennedy beside him in a coat to her ankles with the front piece of her hair already in her mouth. And in the stern, standing, with one hand on the roof post and the other round a bucket—
+You hear the pontoon before anything, the Smiths', twenty-four feet of porch with a roof on it and a bar under the roof. Matt drove it, in shorts, in December. Kennedy beside him in a coat to her ankles with the front piece of her hair already in her mouth. And in the stern, standing, with one hand on the roof post and the other round a bucket—
 
 "*Captain!*" Fake, from the fire, both arms up.
 
@@ -76,7 +76,7 @@ The bucket.
 
 A green plastic range bucket, from the Fairway over in Flat Rock, with sixty-odd scuffed balls in it that had been hit by other people first, and across the top of it a seven-iron with a wooden shaft and a leather grip gone black with hands. Pete's father's. Mr. Mart has been in the ground longer than my parents and Pete does not talk about him, and every game night since we were fourteen Pete has brought his father's seven-iron to my dock in a bucket of somebody else's golf balls and made every one of us hit one at the school.
 
-You cannot hit the school, and that is the point of it. From the seaward end of my dock you look across a mile and a quarter of open black water to the stadium on its hill, lit on a game night, four towers of it. A ball off that dock carries two hundred yards on a good night and goes into the canal and that is the end of the ball.
+You cannot hit the school, and that is the point of it: a mile and a quarter of black water to the stadium on its hill, and a ball off that dock carries two hundred yards on a good night and goes into the canal.
 
 "Rule is," Pete said, as he says every time, to whoever is new,
 and this time it was Dev, forty feet off, who could not hear him,
@@ -130,9 +130,9 @@ I stepped between them. I was asked a plain question by a friend about where my 
 
 ---
 
-We loaded. Nine on the pontoon: me, Lamar, Pete, Rachel, Matt at the wheel, Kennedy, Fake, Ron, Whitney. Arcadia would follow in the cat with Dev; he said so, from the house end, and it was all he said on my dock that night. I lit one off the basket, Fake having lost my lighter, and counted us as we went aboard, because a girl had told me that afternoon to count us home and I meant to have the first number ready for the second. Nine.
+We loaded. Nine on the pontoon: me, Lamar, Pete, Rachel, Matt at the wheel, Kennedy, Fake, Ron, Whitney. Arcadia would follow in the cat with Dev; he said so, from the house end, and it was all he said on my dock that night. I lit one off the basket, Fake having lost my lighter, and counted us as we went aboard, because a girl had told me that afternoon to count us home. Nine.
 
-Lamar stood at the rail beside me with her hand in my coat pocket, which she had not done since the alleys on Tuesday, and the pontoon came off my dock with the coals banked behind us and the house dark behind the coals and went down our canal toward the mouth, toward the lights, and the cold came over the bow and nobody minded it.
+Lamar stood at the rail beside me with her hand in my coat pocket, which she had not done since the alleys on Tuesday, and the pontoon came off my dock with the coals banked behind us and the house dark behind the coals, and the cold came over the bow and nobody minded it.
 
 Whitney sang. Properly this time, with the words in. Fake said, over it, "Did anybody see where I put my ticket." Nobody had. "Fine," Fake said, and stood a little closer to me, and we went out onto the lake.
 

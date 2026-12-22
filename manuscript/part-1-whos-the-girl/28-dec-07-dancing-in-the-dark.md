@@ -1,11 +1,6 @@
 # Episode 7 — *The Poinsettia Ball / Dancing in the Dark*
 
-## Scene 4 — Dancing in the Dark
-
----
-
-The boathouse. I have put it off for four scenes and a month. The
-room first, because the room is all of it I can do slowly.
+## Scene 3 — Dancing in the Dark
 
 ---
 
@@ -68,7 +63,7 @@ He had been dead for hours.
 
 I had put him off until Sunday for a tank of fuel.
 
-I had a free Saturday and a boat and twelve minutes of water between me and Arcadia, who had looked at me on my own dock twice with something to tell me, and I had spent the day on my father's sleeves, and I had told myself Sunday, and he had been lying on these planks going cold through the walk and the names and the first dance and the second, under the floor I was dancing on, under the star, the whole fucking time I was the luckiest man on the water. That is the order of it. I danced on him. I am not going to dress that. He did not die at the dark. He died in the day. I am going to need that. I do not want it.
+I had a free Saturday and a boat and twelve minutes of water between me and Arcadia, who had looked at me on my own dock twice with something to tell me, and I had spent the day on my father's sleeves, and I had told myself Sunday, and he had been lying on these planks going cold through the walk and the names and the first dance and the second, under the floor I was dancing on, under the star, the whole fucking time I was the luckiest man on the water. I danced on him. I am not going to dress that. He did not die at the dark. He died in the day. I am going to need that. I do not want it.
 
 ---
 
@@ -84,7 +79,7 @@ She was at the doors, at the lake end, where the light had been. The whole lengt
 
 Not a blow. Her whole weight, all at once, a dock taking a boat that has come in too fast, the hull, then the slack, then the whole mass of it against you and nothing you can do but hold the line. I held the line. I had her against me with her face in my father's jacket and her two hands in fists on my back and the sound she was making was not a sound I am going to write down, and we went down. My knees went and hers went and we were on the planks, with Arcadia a yard off and the lights white and flat, I held her on a floor. I did not let go.
 
-Dev was standing over us. In his coat, the sister's coat, the one he had come onto my dock in on the first of the month, too big across her shoulders with the sleeves down over her hands. He had put it over the two of them in the cat on Friday night and she had gone home in it, and she had come to the Ball in it over her dress, alone, because he had not come to her dock at six to bring her, and nobody had thought anything of that, because he was a sophomore and sophomores do not come when they say. She was standing in it looking down at him and at us, not making a sound. She put one hand on Rachel's hair. It is what I have from her that night, and it is enough.
+Dev was standing over us. In Arcadia's coat, the sister's coat, the one he had come onto my dock in on the first of the month, too big across her shoulders with the sleeves down over her hands. She had come to the Ball in it over her dress, alone, because he had not come to her dock at six to bring her. She was standing in it looking down at him and at us, not making a sound. She put one hand on Rachel's hair. It is what I have from her that night, and it is enough.
 
 ---
 
@@ -111,15 +106,7 @@ Four of the long coats, one at each corner of him, a boat being carried, and out
 
 The launch went off the dock without a light on it. The room was white and still and four hundred people stood in it not knowing how to be in a lit boathouse, and the Board's men began, very quietly, to send people home.
 
----
-
-I am going to leave it there, Joel. On the floor.
-
-The next hours are arithmetic: who went in what boat, and when, and who did not. They belong to the entry after this one, and that entry is going to be written by a different kind of boy.
-
-This page is the first week, and the first week ends on the oiled planks of a boathouse with the lights just come on, with Rachel Snyder's whole weight against me and her brother a yard off, still ours for one more minute before the stair filled with grey, and Dev's hand on her hair, and Ron against the stone with the cord in his fist and nothing in his ears, and Fake with a lighter that was nobody's still burning in his hand because nobody had told him he could put it out.
-
-Goodnight.
+Fake stood with the lighter that was nobody's still burning in his hand, because nobody had told him he could put it out.
 
 ---
 

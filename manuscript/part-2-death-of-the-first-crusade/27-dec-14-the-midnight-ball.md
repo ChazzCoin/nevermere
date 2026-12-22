@@ -6,7 +6,7 @@
 
 The Club, a week later. The same long white building on its point with the columns down the water face and a lantern on every third piling, and not the same boy.
 
-No dresses in the bows. The boats came in to the Club dock at half past eleven with their lights on because the Board had said *with lights* on Thursday and had not unsaid it, and the people in them were in black, all of them, and the girls who had walked a week before in white were in black too, in their mothers' black, and nobody talked going in. Pinkertons at the doors, two to a door, in the long coats. The Pinkers were on the water; I counted five launches off the point with no lights. The Poinsettia Ball begins in the evening, when the girls can still be girls in it. The old families had called theirs for midnight, two days after their own Board had told the whole town *home before dark*, and I understood on the dock with Rachel's arm through mine that the hour was the point. You hold a ball at midnight when you want it known that you are not afraid of the dark, and you only want that known when you are.
+No dresses in the bows. The boats came in to the Club dock at half past eleven with their lights on because the Board had said *with lights* on Thursday and had not unsaid it, and the people in them were in black, and the girls who had walked a week before in white were in their mothers' black, and nobody talked going in. Pinkertons at the doors, two to a door, in the long coats; five Pinker launches off the point with no lights. The old families had called their ball for midnight, two days after their own Board had told the whole town *home before dark*, and I understood on the dock with Rachel's arm through mine that the hour was the point. You hold a ball at midnight when you want it known that you are not afraid of the dark, and you only want that known when you are.
 
 ---
 
@@ -28,13 +28,13 @@ No Smith. No Wittle. No Snyder but the one on my arm. No Brun but me.
 
 Three of the five.
 
-I set five names down with you on the first of December, under Pete's legend, and wrote *four of the five* under them, and I stood in the Club at midnight on the fourteenth and counted the founding families' chairs and it was three. The counting had got me a column and a line, and the column was finished and the line was drawn and the girl was dead on my floor, and I stood in a ballroom and counted the old families of Nevermere out of habit, Joel, as you route your eyes around a grave, and here is what I did at the Midnight Ball on the night after.
+On the first of December I set five names down under Pete's legend and wrote *four of the five* under them. In the Club on the fourteenth it was three. The column was finished and the line was drawn and the girl was dead on my floor, and I stood in a ballroom and counted the old families of Nevermere out of habit, as you route your eyes around a grave.
 
 I counted the fucking dresses.
 
 ---
 
-Nobody danced with me. I had known they would not and Rachel had said they would not and they did not. We stood at the lake-side windows with the black water behind us and the old families of Nevermere went round the floor in their black in twos, slowly, the dance of people dancing to be seen, and not one of them came to the window, and not one of them looked away either. They *looked*, the look you give a chair that has been pulled out from a table and left, every one of them, coming round the floor, looking once at the boy at the window in his father's jacket with the Snyder girl on his arm, and then looking at their partner again, and saying something, and going on.
+Nobody danced with me. We stood at the lake-side windows with the black water behind us and the old families went round the floor in twos, slowly, the dance of people dancing to be seen, and not one of them came to the window, and not one of them looked away either. They *looked*, the look you give a chair that has been pulled out from a table and left, once each, coming round the floor, at the boy at the window in his father's jacket with the Snyder girl on his arm, and then at their partner again, and said something, and went on.
 
 Fisher came, once. He stood in front of me in the dinner jacket and said, "Mr. Brun," and I said, "Sir," and he said, "The Board is glad you came," and I said, "The chair came," and he looked at me a long moment, and he said, "Yes. I see that it did," and went back to the far end, and that was the Board's whole conversation with the Machine on the fourteenth of December.
 
@@ -58,11 +58,11 @@ She put her head against my shoulder. Rachel Snyder. Once, for the length of a b
 
 ---
 
-The runner came at half past one. A boy I knew by face from the wall at the Captive Mind, fourteen, in a coat too big for him, who had run the Club dock between the lanterns with a Pinkerton at either end of it and had not been stopped, and who stood in the ballroom door in the Board's black with the whole of the old families turning to look at him, and did not care, because he had a thing to say to the chair and he was Machine. He came across the floor between the dancers. They moved for him. He said it in my ear.
+The runner came at half past one, a boy of fourteen from the wall at the Captive Mind in a coat too big for him, who had run the Club dock between two Pinkertons without being stopped and came across the floor between the dancers, who moved for him. He said it in my ear.
 
 "Evan says come now. The twins have got it open."
 
-I looked at the room. Two hundred people in black, who had looked at me once each and gone on dancing, and Fisher at the far end, and Eve Laswell with her hand at her collar, and the music on the boat outside, and the Snyder girl on my arm in her mother's dress. I did not say goodnight to any of them.
+I looked at the room. Two hundred people in black who had looked at me once each and gone on dancing, and Fisher at the far end, and Eve Laswell with her hand at her collar, and the Snyder girl on my arm in her mother's dress. I did not say goodnight to any of them.
 
 "Rachel."
 

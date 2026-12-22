@@ -4,12 +4,6 @@
 
 ---
 
-The house. Every room of it, and who was in it, because by the end of
-the day some of them were not, and I want them counted while they
-were standing.
-
----
-
 We came up my water a little after seven and the dock was a landing, boats tied three deep off the stone, two low dark Pinker hulls, Mr. Taylor's, and a grey Board launch with its canopy down that I had never once seen tied at a private dock in my life.
 
 Page said, from the bow, "They've started."
@@ -137,15 +131,7 @@ Nobody said *we swear*. This is not that kind of water. Pete said, "Hear him," l
 
 The afternoon.
 
-The afternoon was grey, the fog gone and the sky come down to take its place, the cove flat and the Limerock flat and nothing on either. Mr. Taylor sat on my balcony with the shotgun across his knees in my father's chair, which I let him have. Rachel was upstairs with Sophie, and I stayed down. I will not tell you how many times I started up the stairs.
-
-Sophie came down once. Three o'clock. She stood in the kitchen door
-and looked at the room and at me and said, "Clay. Where's your
-boat," and I said the Fon Brun was in the slip, and she said, "The
-other one," and I told her, the open channel, dead, Monday, and she
-nodded, and went back up.
-
----
+The afternoon was grey. Mr. Taylor sat on my balcony with the shotgun across his knees in my father's chair, which I let him have. I will not tell you how many times I started up the stairs.
 
 A quarter past four. The light going out early, as it does.
 
@@ -155,7 +141,7 @@ water, and I came out onto the dock, and I heard it.
 
 An engine. On the Limerock. Coming down.
 
-Not a school boat; there were no school boats. Not a Board launch; the Board's launch was at my dock with its canopy down. Something middling. Something that could have been anyone's.
+Not a school boat, not a Board launch. Something middling. Something that could have been anyone's.
 
 I had heard that engine before. Behind me. At the bend. Matching.
 

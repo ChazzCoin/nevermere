@@ -4,18 +4,14 @@
 
 ---
 
-The telling, not as a transcript; I could not take one. I was a boy
-on a stair who had just been carried out of a room. The lines I
-pulled out of it then and have turned over since, in the order I have
-them and not the order he said them, eight of them, because the voice
-would like to give you forty and the voice is not in charge of this
-page.
+I could not take a transcript; I was a boy on a stair who had just been
+carried out of a room. These are the eight lines I pulled out of it then and have turned over since, in the order I have
+them and not the order he said them.
 
 The front room. The fire. The blanket picked up off the floor by
 Kennedy and folded over the arm of the couch, because that is what
 you do with your hands. Sophie back on the couch, in Rachel's coat.
-Rachel and Kennedy in the two chairs. Page in the door. The Pinkers
-on the dock. Me standing where I had stood.
+Rachel and Kennedy in the two chairs. Page in the door. Me standing where I had stood.
 
 And the old man, in my father's chair, with his hands folded.
 
@@ -212,7 +208,7 @@ Woodsmoke and old paper and the stone. The old man's room. The grey
 man's hand. The same.
 
 I stood in my front room with my coat in my hands and I did what
-I have not done in this book, Joel, not once, not for the Step or the
+I have not done in this book, not once, not for the Step or the
 Cup or the door or the dam or the eighth beside the eleventh. I did
 not put two things side by side.
 
@@ -233,11 +229,7 @@ coat across my knees and the line drawn, and I looked at the girl
 asleep on my mother's couch who had said *he said you would* and had
 not said who, and I understood that she had known the line before I
 drew it, and that she had let me draw it myself, and that this was
-going to be how it was with her. It had not always been going to be; I
-understand that now. She had tried the other way once, that afternoon, three
-words to the fire, and watched what they did to my face, and she had
-put that way down, as she puts things down. How long for, I did not
-know. I drew the line
+going to be how it was with her. I drew the line
 because she had stopped drawing it for me. I did not thank her for
 either.
 

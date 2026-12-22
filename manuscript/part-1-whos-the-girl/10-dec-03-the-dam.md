@@ -6,8 +6,6 @@
 
 **Tuesday, December 3, 2002.**
 
-Joel.
-
 Nothing went wrong on Tuesday. If you asked me what I was defending, this is the day I would hand you. I said that about the channel. Tuesday is the whole case for the defense.
 
 She woke me with her mouth at my ear. "We're not going."
@@ -22,7 +20,7 @@ She was up and across the room before I had my eyes open, and put the blinds up,
 
 She had my father's lake chart out on the table, the old one, linen-backed, with his pencil on it in a hundred places. "Here," she said, and put her finger down, and down again, and again, seven times, quick, docks counted going by. "Take the big one. I want the cabin."
 
-From the water, going out, you see the house whole. There is a brass plate on the gatepost: *Hillside Manor*, and under it *Laurel Park Historical Trust*, and under that a space where a date would go, and there is no date. The Park has a year for the dock and a year for the school, and for the house it has *first*, and *first* is not a year. It is a position in a line. My parents *restored* it, the whole of my childhood, ten years of my father on his knees in the cellar with a trowel, and I have been through every drawer in it since June and found not one page that says *why this house*.
+From the water, going out, you see the house whole. There is a brass plate on the gatepost: *Hillside Manor*, and under it *Laurel Park Historical Trust*, and under that a space where a date would go, and there is no date. The Park has a year for the dock and a year for the school, and for the house it has *first*, and *first* is not a year. It is a position in a line. The house stood shut and dead for the better part of a century before my parents, with no family in it. They *restored* it, the whole of my childhood, ten years of my father on his knees in the cellar with a trowel, and I have been through every drawer in it since June and found not one page that says *why this house*.
 
 She saw me looking back at it from the wheel. "You're looking at it like it owes you money."
 
@@ -35,7 +33,7 @@ She put her chin on my shoulder. "It's just a house, Clay. Today it's just a hou
 Her finger had gone down on my father's chart seven times. The first
 three were not places. They were *houses*.
 
-We ran the Limerock north, and she had me idle at houses. Not ours. The Fisher boathouse with its copper roof gone the green of a drowned penny. The old Carrow place on the bend, shuttered since the grandmother died. A small white house up a cut I did not know she knew, with a rope swing over the canal and nobody in it. At each one she looked a long time. I thought it was the light.
+We ran the Limerock north, and she had me idle at houses. Not ours. The Fisher boathouse with its copper roof gone the green of a drowned penny. The old Carrow place on the bend, shuttered. A small white house up a cut I did not know she knew, nobody in it. At each one she looked a long time. I thought it was the light.
 
 ---
 
@@ -71,10 +69,9 @@ A people who hold water up on a shelf before they build the wall have *decided w
 So I kept it behind my teeth.
 
 I let the smell of the dam through my nose —
-wet granite and cold and the iron under it, the same iron, the
-Step and the Cup and the door and now the dam.
+wet granite and cold and the iron under it. Four places now.
 
-The sentence I have been afraid of for a week, Joel, is not about the stone. It is *I said nothing.* I stood on the answer and held her
+The sentence I have been afraid of for a week is not about the stone. It is *I said nothing.* I stood on the answer and held her
 hand and let it be a day, and I am fucking certain I would do it
 again. I do not know what that makes me.
 
@@ -161,13 +158,11 @@ and what I felt was not investigation.
 
 I felt that I had been handed a thing to carry and that I could carry it.
 
-Only that. I have not felt it since, and I am writing this page in part to find out whether I can feel it again by remembering it. A little. Not enough.
+Only that. I have not felt it since.
 
 ---
 
-The Brun quarry is a mile up the back cut from the dam, inside the wall, on land my family has held longer than the Trust has held the house. It is where the dock came from, and the balcony: a bowl cut down into the grey, two hundred feet across, with a hundred years of rain in the bottom of it gone the color of a bottle, and granite steps down one side.
-
-Nobody has worked it since before my father. It is where we swim in summer, and where I taught her to dive, and where she taught me to stay under longer than I thought I could. The walls take the sound.
+The Brun quarry is a mile up the back cut from the dam, on land my family has held longer than the Trust has held the house. It is where the dock came from, and the balcony: a bowl cut down into the grey, two hundred feet across, with a hundred years of rain in the bottom of it gone the color of a bottle, and granite steps down one side. Nobody has worked it since before my father. It is where we swim in summer, and where she taught me to stay under longer than I thought I could. The walls take the sound.
 
 We went down the steps. She went first. She always went first on the quarry steps, and I have never asked her why. At the bottom she did not swim, it was December, the water had skin on it, but she took her shoes off and stood on the lowest step with her feet in it up to the ankle, and stood there until I said her name.
 

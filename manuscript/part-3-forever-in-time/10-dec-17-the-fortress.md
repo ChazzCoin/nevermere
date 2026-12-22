@@ -6,15 +6,11 @@
 
 **Tuesday, December 17, 2002.**
 
-Joel.
-
-I should have left her there. Here is the fetching.
+I should have left her there.
 
 It is the day in this notebook I would most like to have back and do differently, and I would do every piece of it the same. Both of those are true.
 
 ---
-
-I did not sleep. Three nights, now.
 
 At five I was on the dock in boots I had found in the boathouse, my father's, a size too big, with the Fon Brun warming under me, because I was going to be carrying someone and the rule is the rule. Page came down the dock with her coat buttoned to the throat and stood over me.
 
@@ -26,9 +22,7 @@ At five I was on the dock in boots I had found in the boathouse, my father's, a 
 
 "No."
 
-She looked at me a long time. Page has looked at me a long time more
-in the last week than in the four years before it, and I have come to
-understand that it is how she decides whether to let a thing happen.
+She looked at me a long time.
 
 "Then I'm in the boat," she said, and got in the boat.
 
@@ -149,11 +143,7 @@ passage, and I took it, and I noticed whose hand I was thinking of
 while I held it, and I made myself stop, and the stopping was not
 hard.
 
-The wall under her left hand going down, under my right. Fifty yards.
-It smelled of nothing and she did not look at it once, which I
-noticed, because she looks at it, the half-beat I saw on Sunday. She
-went down fifty yards of it with her hand on it and her eyes on her
-boots and did not give it the half-beat once.
+The wall under her left hand going down, under my right, fifty yards of it. It smelled of nothing, and she did not give it the half-beat once.
 
 The leaning pine. The steps. Page in the Fon Brun with her hand in
 her coat, who looked at Sophie and said, "Morning," and Sophie said,
@@ -186,7 +176,7 @@ I felt that I had her.
 That she was in my boat and in my keeping and nobody was going to
 take her out of either, and that the whole of the week since Friday
 had been for this, a girl in a dark coat in the doorway of my cabin
-with the fog coming off the water around her, and I was *glad*, Joel.
+with the fog coming off the water around her, and I was *glad*.
 I was glad in a way I had not been since the Limerock on the first
 of December under the willows with somebody else in that doorway,
 and I knew exactly which night I was thinking of while I was glad,

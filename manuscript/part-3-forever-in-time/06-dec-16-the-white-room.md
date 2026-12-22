@@ -8,9 +8,7 @@
 
 **Monday, December 16, 2002.**
 
-Joel.
-
-I should not have gone alone. Here is the going.
+I should not have gone alone.
 
 ---
 
@@ -77,9 +75,7 @@ Nothing.
 
 ---
 
-What I thought about was not the house and not the girl.
-
-I thought about my father's rule. *You do not carry a passenger in a boat that is only big enough for your own mistakes.* I had been so proud of that rule, and on the sixteenth of December I was in a white room with my arms around a pole because I had run a boat that size alone across the widest water on the lake, a day after a man in a chair told me to my face how many they were. I was so fucking *sure* of myself. Thirty seconds of it, and the room was the cost.
+I thought about my father's rule. *You do not carry a passenger in a boat that is only big enough for your own mistakes.* I was in a white room with my arms around a pole because I had run a boat that size alone across the widest water on the lake, a day after a man in a chair told me how many they were. I was so fucking *sure* of myself. Thirty seconds of it, and the room was the cost.
 
 ---
 
@@ -161,7 +157,7 @@ She turned and went behind me, heels on the stone, and I heard the door, and she
 
 ---
 
-And on the sixteenth the woman in the white room asked me about a boy, and about Pete, and I had *nothing*. Not the form of an answer. She knew more about what the girl I had slept beside for three years had been looking at than I did.
+I had *nothing*. Not the form of an answer. She knew more about what the girl I had slept beside for three years had been looking at than I did.
 
 They came for me after that. Two men. They cut the line off the pole and put the hood back on and walked me in my socks down a corridor that went down, and down, and the air got cold and then wet, and a door opened that was iron and not white, and they put me through it and shut it, and I was in the dark for the first time since the channel, and I have never been so glad of anything.
 

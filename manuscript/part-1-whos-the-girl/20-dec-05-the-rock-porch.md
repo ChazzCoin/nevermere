@@ -83,7 +83,7 @@ it."
 
 "That's not an answer either."
 
-"No." The small Sophie smile, gone almost before it came. "It's the one everybody has. Ask anyone on this water who Mr. Panorama is and they'll tell you nobody sees him, and they'll all be telling you the truth, and you'll know exactly as much as you knew." She passed it back to me. "There's a family. Old. Older than the five your friend Pete lists at fires. There's land, the cove, the island nobody lands on. There's a card at the Board's table. And there's a man, or there isn't, and if there is he's old, and nobody sees him."
+"No." The small Sophie smile, gone almost before it came. "It's the one everybody has. Ask anyone on this water who Mr. Panorama is and they'll tell you nobody sees him, and they'll all be telling you the truth, and you'll know exactly as much as you knew." She passed it back to me. "There's a family. Old. Older than the five your friend Pete lists at fires. There's land, the cove, the old house at the head of it that nobody calls at. There's a card at the Board's table. And there's a man, or there isn't, and if there is he's old, and nobody sees him."
 
 "Do you?"
 
@@ -165,7 +165,7 @@ things end. You can always tell from the small ones."
 
 ---
 
-Four years, and I had not once asked myself a second question about her. Where she came from. Why the hill. Why the window was always lit. Why, able to watch eleven seconds of a bad show and tell you the end of it, she sat in the back of every room in Laurel Park and let the rest of us talk. On the porch, with the wall's shape on the water, I asked it. Not out loud. *Who is this.*
+Four years, and I had not once asked myself a second question about her. On the porch, with the wall's shape on the water, I asked it. Not out loud. *Who is this.*
 
 ---
 
@@ -198,28 +198,14 @@ to know if I was right about that. Before."
 
 ---
 
-I kept the wall on my left going down. Fifty yards of it under my
-hand in the dark, cold and smelling of nothing, and then it left
-me and I went down through the pine with my light on the ground
-and found the leaning tree and the ring and the boat, and I sat in
-the boat a minute at the bottom of a mountain under a window the
-whole Park has been looking at for four years without climbing to,
-and the window went out.
+I kept the wall on my left going down, fifty yards of it under my hand in the dark, and found the leaning tree and the ring and the boat, and sat in the boat a minute under a window the whole Park has been looking at for four years without climbing to. The window went out.
 
 Just once. The lamp. Off, and after a few seconds on again, the
 maroon back on the water.
 
 I do not know what that was. A hand on a switch.
 
-I ran home up South Cove at idle past the Snyder dock, dark now, and up the Limerock under the willows, and the Pinkers held the Park and I saw none of them. I came up my own water to a house with no light in it and went in and did not turn one on.
-
-The bed was made. Nobody in it.
-
-I put the bag on the chair. I did not open it. I lay down in my clothes, which I never do, with the blinds up and the chalk still in my nose and a girl's voice in my head saying *you can always tell from the small ones*, and I thought about a cup with its handle turned, and a card with no chair, and a window that went out and came back, and I slept.
-
-Friday has a football game in it. I am going to try to let it.
-
-Goodnight, Joel.
+I ran home through the dark, and the Pinkers held the Park and I saw none of them. I came up my own water to a house with no light in it. I put the bag on the chair and did not open it. I lay down in my clothes, which I never do, with the blinds up and the chalk still in my nose and a girl's voice in my head saying *you can always tell from the small ones*, and I thought about a cup with its handle turned, and a card with no chair, and a window that went out and came back, and I slept.
 
 ---
 

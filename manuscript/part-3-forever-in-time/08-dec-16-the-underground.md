@@ -40,10 +40,6 @@ She hummed after that, not a tune, a hum to tell the dark you are still in it. T
 
 ---
 
-I have put the rest off for two nights, and I am going to do it in the shortest pieces I have, because that is all I can carry it in.
-
----
-
 The door opened and there was a light in it and behind the light a
 shape I would know in a dark room full of strangers, and it said:
 
@@ -107,7 +103,7 @@ Then to Pete, in the voice for someone known for years: "Which way out."
 
 Up.
 
-The corridor went up as the one under Flat Rock goes down. Wet stone, then dry,
+Wet stone, then dry,
 then cut stone with marks in it I did not stop to read. Mr. Bruce in
 front with the keys. Pete with the light down on the floor. Me in my
 socks, with Simone's hand flat between my shoulders pushing, a boat
@@ -118,7 +114,7 @@ Cold. Wet. *Outside.* Lake water in December, the smell of my whole life, coming
 
 ---
 
-The mouth of it was a door in a bank, and past the door a strip of shore in the dark with the water black beyond it and a boat on the water with its engine running and nobody in it, left as only Pinkers know how.
+Past the door in the bank, a strip of shore in the dark with the water black beyond it and a boat on the water with its engine running and nobody in it, left as only Pinkers know how.
 
 Mr. Bruce went out first. Then Pete, with the light off, who turned
 and put his hand back for me as Lamar used to on the passage
@@ -220,12 +216,7 @@ and my hand on her face, and Tinanthony pushed us off, and the shore
 went, and the door in the bank went, and the light that had gone out
 stayed out, and the engine came up, and Pete had the tiller.
 
-Pete had the tiller. I noticed that. On the first of December he had
-sat on my bench and told a legend with the smile on the back of every
-line, and on the sixteenth he brought a boat full of men and a dead
-girl off a shore in the dark with his hand steady on the tiller and
-his eyes on the water and nothing on his face at all, and I did not
-know him, Joel.
+Pete had the tiller, his hand steady and nothing on his face at all, and I did not know him.
 
 He looked down at me once. "She the one who got you down?"
 

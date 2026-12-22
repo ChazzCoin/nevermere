@@ -6,8 +6,6 @@
 
 **Friday, December 20, 2002.**
 
-Joel.
-
 I slept.
 
 Four hours, on a floor in Valley Hill, with a girl's hand in mine until one of us moved. I do not know which. When I woke the hand was gone and there was a blanket over me that I had not put there. Friday. The twentieth. A week to the day.
@@ -20,7 +18,7 @@ The Board buries on Sundays unless it has a reason, and then it buries when it l
 
 The water.
 
-Across the lake from the Hill in the grey, a flotilla going to a funeral at a walking pace with nobody talking in it. She was in my boat, in the cabin door, with her coat buttoned again against the water, and when the wall came up grey on the right she gave it the half-beat, and then she did what she has never done in my sight. She turned round and looked at me watching her do it. It is the first time she has ever let me see her see me.
+Across the lake in the grey, a flotilla going to a funeral at a walking pace with nobody talking in it. She was in my boat, in the cabin door, and when the wall came up grey on the right she gave it the half-beat, and then she turned round and looked at me watching her do it. It is the first time she has ever let me see her see me.
 
 ---
 
@@ -28,13 +26,11 @@ The slope.
 
 The Limerock past the school water, the last dock, the willows giving out, the grass going up inside the low wall. The same thousand people in the same dark coats on the same cold grass, five days later, so that I had the two burying days in my head at once and could not keep them apart.
 
-On Sunday there was a fourth cut open at the end of the new row, with its cloth on, *for nobody yet*. I wrote that down and I underlined *yet*, and my own hand doing it was hard to watch.
-
-On Friday the fourth cut had a name, and there were two more beside it, cut Thursday by men I did not see while I was in my mother's front room with a man in her chair, so that the row had three new holes at the end of it and a fourth, beyond those, with its cloth on.
+On Sunday there had been a fourth cut open at the end of the new row, with its cloth on, *for nobody yet*. On Friday it had a name, and there were two more beside it, cut Thursday by men I did not see, and a fourth beyond those, with its cloth on.
 
 ---
 
-Three boxes: Simone Westgrey, Monday night, on a shore, in my arms; Mr. Fisher; Willason Pinker, whom the Board put after its own man, and the Pinkers did not remark on it, standing in a line at the third cut with their faces doing weather. Mr. Bruce read, in his hat, which he took off to read and put back on after. Eve Laswell stood apart, where she had stood on Sunday, with her hands in her coat. Page was at the front of the Pinkers with her right hand in a sling now, a proper one, and Billy Pond one step behind her and not touching her, Matt's station one step behind Kennedy on my stairs.
+Three boxes: Simone Westgrey, Monday night, on a shore, in my arms; Mr. Fisher; Willason Pinker, whom the Board put after its own man, and the Pinkers did not remark on it, standing in a line at the third cut with their faces doing weather. Mr. Bruce read, in his hat, which he took off to read and put back on after. Eve Laswell stood apart, where she had stood on Sunday, with her hands in her coat. Page was at the front of the Pinkers with her right hand in a sling now, a proper one, and Billy Pond one step behind her and not touching her.
 
 ---
 
@@ -115,14 +111,7 @@ The second.
 
 His face first, because I had read it wrong on the thirteenth.
 
-In his door at the head of Panorama Cove I had seen a man past
-remarking on weather, and I had read the stillness as knowing the
-shape of the morning before it came. On Friday, at the
-top of a burying ground with a girl of his going into the clay a
-hundred feet below him, he had the same stillness, exactly, and I
-read it again, and it was not the same thing.
-
-It was a man long used to standing at these, and no more than that.
+In his door at the head of Panorama Cove I had read the stillness as knowing the shape of the morning before it came. On Friday, with a girl of his going into the clay a hundred feet below him, it was not the same thing. It was a man long used to standing at these, and no more than that.
 Not one who did not mind. One who had learned how to stand, as
 you learn to stand in a boat, and had been standing so
 for so long that he had forgotten it was a thing he was doing, and
@@ -179,7 +168,7 @@ look again, the second in one morning, and said:
 
 "What did he say."
 
-Four years, Joel, and that is the first question she has ever asked
+Four years, and that is the first question she has ever asked
 me about him.
 
 "That she was new at it. That you were beside me." I did not give

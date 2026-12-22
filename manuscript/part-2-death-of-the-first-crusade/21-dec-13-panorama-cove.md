@@ -6,23 +6,15 @@
 
 **Friday, December 13, 2002.**
 
-Joel.
-
-This is the middle of the book.
-
-I have counted the pages on both sides of this one. Everything before
-it I have given you as the boy who did not know. Everything after it I
-am going to have to give you as the boy who did.
-
-Here is Friday.
+This is the middle of the book. Everything before it I gave you as the boy who did not know. Everything after it I have to give you as the boy who did.
 
 ---
 
-Rachel came at seven, as she said she would, in her father's coat, and put the kettle on in my kitchen without asking, and said, "Well?"
+Rachel came at seven, in her father's coat, and put the kettle on in my kitchen without asking, and said, "Well?"
 
 "I'm going to ask the Pinkers where Mr. Panorama is."
 
-She did not laugh. She poured the water and said, "Page's on the dock." I went down in my coat, which had come back up the Limerock at first light in Neko's boat, folded, with nothing said, and I said to the one Pinker girl, who had slept on my boards three nights and had not once been asked to:
+She did not laugh. She poured the water and said, "Page's on the dock." I went down and said to the one Pinker girl, who had slept on my boards three nights and had not once been asked to:
 
 "I want to see Mr. Panorama. Tell Juztin."
 
@@ -32,15 +24,15 @@ Page gave me her look for a way in.
 
 ---
 
-Juztin came at nine in the launch with no light, alone, and did not tie up. He held the launch against my dock with one hand and said, "Bring your own boat. You'll want it after," and I got into the Fon Brun, and Rachel got in beside me without being asked, and Juztin looked at her and did not say no, and we went.
+Juztin came at nine in the launch with no light, alone, and did not tie up. He held the launch against my dock with one hand and said, "Bring your own boat. You'll want it after," and I got into the Fon Brun, and Rachel got in beside me without being asked, and Juztin did not say no, and we went.
 
-Up the Limerock, left at the mouth, north along the inside of the wall, with the stone dry and grey now, and I knew where we were going inside a minute and did not believe it.
+Up the Limerock, past the Manor, and into Panorama Cove, which opens off the channel, and I knew where we were going inside a minute and did not believe it.
 
-Panorama Cove. Kennedy lives on it. It is a long cove on the north side of the Park with a dozen docks along the near shore and the far shore nothing, pine to the water, and at the head of it, where the cove narrows and turns and you cannot see from any dock, there is a place nobody goes, for the same reason nobody lifts the card off the Board's table. You do not go to the head of Panorama Cove. Nobody tells you not to.
+Kennedy lives on it. It is a long cove inside the wall with a dozen docks along the near shore and the far shore nothing, pine to the water, and at the head of it, where the cove narrows and turns and you cannot see from any dock, there is a place nobody goes, for the same reason nobody lifts the card off the Board's table. You do not go to the head of Panorama Cove. Nobody tells you not to.
 
 ---
 
-The house: stone, not our stone; older, darker, the grey-black of the Step and the Cup, set without mortar that I could see, two stories with a roof of slate gone green, standing back from the water in the pine. The dock in front of it was one stone slab with a ring in it, the same iron ring as the one under the leaning pine below her window, worn smooth. I had seen two of them now and I knew whose hand had set them before I had tied to it, and I tied to it.
+The house: stone, not our stone; older, darker, the grey-black of the Step and the Cup, set without mortar that I could see, two stories with a roof of slate gone green, standing back from the water in the pine, with the red of the Bricks going by behind it. There are two houses on this water that old, and I had lived in the other. The dock in front of it was one stone slab with a ring in it, the same iron ring as the one under the leaning pine below her window, worn smooth. I had seen two of them now and I knew whose hand had set them before I had tied to it, and I tied to it.
 
 <!-- CANON? Mr. Panorama's house: dark unmortared stone, a slate roof, a slab dock with an iron ring like the dam's and the pine landing's. No file describes it. Smallest rendering in the world's medium. -->
 
@@ -68,9 +60,7 @@ are going to answer it, and then we will know where we are."
 
 He said it.
 
-I am not going to write it here, Joel.
-
-It is my parents'. My mother taught it to me in the kitchen when I was seven, as you teach a child what to say to a stranger at the door, and my father made me say it back to him on the dock until I had it, and they never once told me what it was for, and on Friday morning an old man in a door at the head of Panorama Cove said the first half of it to me in my mother's words, and I said the second half back in my father's, and I am not putting either half on this page. It is what I have of theirs that nobody else has read. You will forgive me one.
+I am not going to write it here. It is my parents'. My mother taught it to me in the kitchen when I was seven, as you teach a child what to say to a stranger at the door, and my father made me say it back to him on the dock until I had it, and they never once told me what it was for, and on Friday morning an old man in a door at the head of Panorama Cove said the first half of it to me in my mother's words, and I said the second half back in my father's, and I am not putting either half on this page. It is what I have of theirs that nobody else has read. You will forgive me one.
 
 I answered him.
 
@@ -88,9 +78,8 @@ did. You said it meaning every word and not knowing what it meant. Come inside."
 
 ---
 
-The room, in one line. Books to the ceiling. A fire. Paper. The smell
-of a place where paper has been kept warm for a very long time:
-woodsmoke and old paper.
+Books to the ceiling. A fire. The smell
+of a place where paper has been kept warm for a very long time: woodsmoke and old paper.
 
 He did not sit. I did not. Rachel stood in the door with her arms
 crossed and the Pinkers did not come in.
@@ -98,8 +87,6 @@ crossed and the Pinkers did not come in.
 "You came to ask me about a sheet of paper," he said.
 
 I had not told anyone about the sheet. Not Rachel. Not Kennedy.
-
-
 
 "How do you know about the sheet."
 

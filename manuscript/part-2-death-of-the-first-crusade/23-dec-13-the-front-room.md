@@ -6,9 +6,9 @@
 
 My house, at three.
 
-Rachel took Sophie up the bank with her coat on her. Page was on the dock already, and she looked at Sophie coming up the bank and her face did a thing I had never seen a Pinker's face do, and then it stopped doing it. Kennedy was in my kitchen, with Neko on the dock behind her looking at the water, a boy happening to pass, as Neko is for. She had seen the Fon Brun go up Panorama Cove behind a Pinker launch at nine and had put her coat on and come, and the question of how long she had been sitting in my kitchen went unasked.
+Rachel took Sophie up the bank with her coat on her. Page was on the dock already, and she looked at Sophie coming up the bank and her face did a thing I had never seen a Pinker's face do, and then it stopped doing it. Kennedy was in my kitchen, with Neko on the dock behind her looking at the water, a boy happening to pass, as Neko is for. She had seen the Fon Brun go up Panorama Cove behind a Pinker launch at nine and had put her coat on and come.
 
-So: the front room, the fire I had not lit in a week, lit. Sophie on my mother's couch with Rachel's brown coat still on her and a blanket over that, with her hands in her lap and the cord-marks going from red to dark, looking at the fire. Rachel on the arm of the couch with her arms crossed. Kennedy in my father's chair, which Page had carried through from the kitchen, with her hair in her mouth. Page in the door to the hall where she could see the kitchen and the stairs and the front door at once. Me standing. Juztin gone back to the cove for the old man; he had said *he'll come*, and I had not asked when.
+The front room, the fire I had not lit in a week, lit. Sophie on my mother's couch with Rachel's brown coat still on her and a blanket over that, her hands in her lap, the cord-marks going from red to dark, looking at the fire. Rachel on the arm of the couch with her arms crossed. Kennedy in my father's chair with her hair in her mouth. Page in the door to the hall where she could see the stairs and the front door at once. Me standing. Juztin gone back to the cove for the old man; he had said *he'll come*, and I had not asked when.
 
 We had it like that for about forty minutes, with the lake in the window going grey toward dark, and nobody saying anything, because what there was to say was *who were they* and the person who knew was looking at the fire.
 
@@ -156,7 +156,7 @@ That is the last time I saw Lamar Artare.
 
 ---
 
-They did not let me back into the room. The hall. Juztin's hands. Rachel beside me, not crossing her arms, holding my wrist again, the same wrist. Kennedy in the kitchen door with both hands over her mouth, which I had never seen her do. Sophie, in the door of the front room, standing, with the blanket gone and Rachel's coat on her, with her back to the room and her face to me. The front door, opening and closing. Steps on the path, through the pine, which nobody uses.
+The hall. Juztin's hands. Rachel beside me, not crossing her arms, holding my wrist again. Kennedy in the kitchen door with both hands over her mouth, which I had never seen her do. Sophie in the door of the front room, the blanket gone and Rachel's coat on her, her back to the room and her face to me. The front door, opening and closing. Steps on the path, through the pine.
 
 Then the front room was empty, and the fire was going in it, and
 there was a blanket on the floor by the couch, and nothing else on

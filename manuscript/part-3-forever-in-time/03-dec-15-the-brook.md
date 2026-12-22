@@ -6,10 +6,7 @@
 
 I am not going to tell you where the Brook is.
 
-This notebook is
-for you, and I believe you are who you seem to be, and I also
-believe a book can be read by someone it was not written for, and
-the Brook is still used. Forty minutes in Evan's boat, the cold off the open
+It is still used. Forty minutes in Evan's boat, the cold off the open
 lake so hard my face stopped being mine, a shore, and a door. The chart ends there.
 
 <!-- CANON? Q15.2 (a): the Brook is unplaced; Clay gives the boat time only and withholds the suburb on purpose (notes/open-questions.md:69-73). Restored under ruling 97 (f). -->
@@ -21,7 +18,7 @@ that has mostly meant paper. On the fifteenth it meant a man.
 
 ---
 
-The twins had gone down at seven that morning to look at what they had done to the door, and at the end of the corridor, with the door open the way they had left it, they found a man standing at the threshold with both hands flat on the metal, in the place I had put mine on the second of the month. He had not run. He had put his hands up and walked in front of two boys with a wrench, a quarter mile of corridor, and not looked back once. I did not understand it then.
+The twins had gone down at seven that morning to look at what they had done to the door, and at the end of the corridor, with the door open as they had left it, they found a man standing at the threshold with both hands flat on the metal, in the place I had put mine on the second of the month. He had not run. He had put his hands up and walked in front of two boys with a wrench, a quarter mile of corridor, and not looked back once. I did not understand it then.
 
 ---
 
@@ -190,7 +187,7 @@ anyway."
 
 The line.
 
-It is the one, Joel. Not the list. Not *reading*. Not Bishop
+It is the one. Not the list. Not *reading*. Not Bishop
 closer than I would like. I had an enemy tied to a chair with dock
 line who had just told me the woman I loved had been his for longer
 than she had been mine, and then he said he was sorry, and he said
@@ -207,8 +204,7 @@ feed him," and went out into the cold and stood with my back against
 the outside of the Brook with my eyes shut until my face was mine
 again.
 
-Huron came out after a minute and stood beside me and did not say
-anything, Huron all over.
+Huron came out.
 
 "Who was at the fire on the first," I said, with my eyes shut.
 
@@ -217,12 +213,6 @@ anything, Huron all over.
 "Nothing. Get me home. Kennedy has her father at four."
 
 ---
-
-He was still saying it when I went back through the room to the
-boat. Not out loud. He was sitting with his hands open on the arms
-of the chair and his eyes on the floor and his mouth not moving, and
-I could hear it anyway, a thing said in a room still there
-after the room is quiet.
 
 *I'm sorry about the girl.*
 

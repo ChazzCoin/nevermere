@@ -134,7 +134,7 @@ The ring stayed on the mirror.
 The sun is up now on the day I am writing from,
 too — a year on, and a different sun over a colder water.
 
-Goodnight, Joel. She meant it, and so do I. Wait until you're
+Goodnight. She meant it, and so do I. Wait until you're
 ready.
 
 ---

@@ -4,16 +4,11 @@
 
 ---
 
-I have been walking downhill toward this for three weeks on these
-pages and four years before them, and the Machine for a hundred and
-seven, and on the night of the twenty-first I got there. Once, badly,
-with my hand flat on it, as I wrote the wall on the first of
-December.
+On the night of the twenty-first I got to the door.
 
 ---
 
-Flat Rock, lit, and empty. Every lantern in the town on and every
-person in the town in the Park, so that the Fon Brun came up a street
+Flat Rock, lit, and empty. Every lantern on and every door shut, Flat Rock's answer to a Walk it does not go to, so that the Fon Brun came up a street
 of light with nobody on it and tied at the Captive Mind's slip, and I
 went round to the front steps with my key in my hand. The president
 has one. I have never used it, because the house is never shut, and on
@@ -34,20 +29,11 @@ hooks.
 
 The corridor. The stone changes three times under your feet: cut
 block, rougher block, and then the mountain, with the tool marks in
-it that are not any tool I know. On the second I felt the three
-changes and said nothing. On the twenty-first I counted them, and at
+it that are not any tool I know. I counted them this time, and at
 the third I stopped and put the lantern to the marks, and she stopped
 beside me and did not ask, and I let the stone through my nose an
-inch off, and it smelled of nothing.
-
-Nothing. The wall's smell. I had had it under my hand on the hill
-three times in two weeks, cold, smelling of nothing, and I had it in
-a corridor a quarter mile under Flat Rock, warm, smelling of nothing,
-and I looked at her, and she said, "Yes," and that was the whole of
-it.
-
-The air got warmer. It had on the second too, and I had said I would
-not think about why. On the twenty-first I did not have to.
+inch off, and it smelled of nothing. The wall's smell, warm now, a quarter mile under Flat Rock. I looked at her, and she said, "Yes," and that was the whole of
+it. The air got warmer, as it had on the second.
 
 ---
 
@@ -58,17 +44,13 @@ a boat battery across the one cold square: the face of it gone back
 into the mountain in its pieces, and the room beyond, and the warmth
 coming out of the room onto my face like a stove across a kitchen.
 
-I stopped at the threshold, the eleventh's stop, with the
-same boots on the same stone a yard
+I stopped at the threshold, the eleventh's stop, a yard
 from the same warm dark. I had gone in on the fourteenth, with Rachel
-barefoot and Evan behind me, and walked the machine round, and stood at
-the edge of the light where the dark said *not yet*, and come out.
+barefoot and Evan behind me, and come out.
 
 She put her hand in mine. Where it goes.
 
-We went in together. The first step I had ever taken into that room
-with her. I had not wanted to on the eleventh, and had not been meant
-to on the fourteenth, and both times I had been right.
+We went in together, the first step I had ever taken into that room with her.
 
 ---
 
@@ -92,9 +74,8 @@ I put the sentence under those and let it be the size it was.
 The back of it.
 
 Past the machine, where the pipes go into the rock, I had stood on the
-fourteenth at the edge of six lanterns' light and seen dark, and the
-dark had said *not yet*, and I had written that down and nothing under
-it. On the twenty-first we walked into the dark with two lanterns.
+fourteenth at the edge of the light and seen dark, and the
+dark had said *not yet*. On the twenty-first we walked into it with two lanterns.
 Between two of the pipes, where they go into the
 mountain a body's width apart, there is a face of the same dark metal
 the door is made of, the size of a house door, with no seam in it, and
@@ -126,8 +107,7 @@ and she stood there a breath longer than she had to, and I
 understood she was giving me the nothing on purpose, so that I would
 have it in a column. I have it.
 
-Then I walked up and stood beside her, with the morning's fact in my
-pocket where my hands were, having had the whole day to not. The
+Then I walked up and stood beside her. The
 preposition. Her shoulder
 an inch off mine, Friday's inch at the front of a grave, and
 neither of us touched the door, and we stood there with
@@ -165,12 +145,6 @@ the other side, and it was lit.
 <!-- CANON? The second threshold (bible/objects.md:168-180; alignment.md:66-74): rendered as a seamless face of the door's metal between the machine's pipes at the back of the chamber, answering neither of them alone and both together, with the ring's movement and the first door's sound and seams. No file gives its look. -->
 
 ---
-
-Joel.
-
-I have been trying to write the next part for three days, and I am
-going to write it now, and then I am going to stop, because she told
-me to and she is right.
 
 I am not going to give you the room. Not the promise; nobody told me
 anything in that room. I am not giving it to you because I stood in

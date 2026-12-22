@@ -6,11 +6,7 @@
 
 **Wednesday, December 4, 2002.**
 
-Joel.
-
-Wednesday. After Tuesday, a Wednesday. There is nothing in it to
-defend. It is a working day. I am going to give it to you as one,
-and try not to make it mean more than it meant.
+Wednesday was a working day, and I will give it to you as one.
 
 ---
 
@@ -83,11 +79,9 @@ and her hands on my face. It was the floor I was standing on.
 
 ---
 
-The daylight part.
-
 School. The dinghy to my slot, alone, by the rule. The same fourteen men at the same seven doors. A dead man is news for one day and furniture by the third, and the word going down the stairs was not *McWaters* anymore. It was *train*. A Zirconia boy swore to a circle of freshmen that he had heard one in the night, up in the cut above Tuxedo, a long way off.
 
-Lamar, twice, in the halls, at a distance, once on the stairs with two Junior Board girls and a roll of paper under her arm, once alone at the end of the long hall, looking at something in a trophy case I could not see from where I was. She did not see me either time. I did not go to her. You do not, in that building, if you are who we were; the building watches.
+Lamar, twice, in the halls, at a distance, once alone at the end of the long hall, looking at something in a trophy case I could not see from where I was. She did not see me. I did not go to her. You do not, in that building, if you are who we were; the building watches.
 
 The wall at three. Pete up on it hollering at the field crew. Matt in shorts. Fake with his arms around whoever was nearest, Ron, who allowed it, because Ron allows everything. Whitney Taylor, a Taylor of the Taylors in Pete's legend, the one of us everybody likes, who sings as a condition of being in a room, sitting on the wall with her boots crossed, singing something under her breath that nobody but Ron was listening to, and Ron listening with his earphones in and nothing in them, his whole head turned a quarter toward her, a plant turning. Ron was in love with Whitney, and everybody knew it but Whitney.
 

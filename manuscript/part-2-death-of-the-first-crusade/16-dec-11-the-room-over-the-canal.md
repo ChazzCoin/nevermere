@@ -4,9 +4,7 @@
 
 ---
 
-We came up the Limerock at eleven with no light, the Pinkers' launch behind us, and the Park had men on every dock I passed and not one of them stopped us. The empty place at my dock where her boat had been was the same as it had been in my socks.
-
-There was a light in the kitchen.
+The place at my dock where her boat had been was empty, as it had been in my socks, and there was a light in the kitchen.
 
 I thought *she came back*. My chest did what it had done in the
 Suite on Monday when she said *there*, and I was up the bank and
@@ -38,7 +36,7 @@ I sat down across from her, in my father's chair, with my coat on.
 
 "Where."
 
-I went through the places I knew to look for Lamar Artare, in a row, as I have everything: the dam; the hill; the Step; Rabbit Island; the back booth at the Rock Cafe; the ninth place with no drive. And I understood, with my coat on, that every one of them was a place she had taken *me*. I did not know where she slept when she was not in my house. I did not know what water she came down at three in the morning when Rachel heard her engine. I had never asked, because she had never needed me to.
+I went through the places I knew to look for Lamar Artare, in a row, as I have everything, and understood, with my coat on, that every one of them was a place she had taken *me*. I did not know where she slept when she was not in my house. I did not know what water she came down at three in the morning when Rachel heard her engine. I had never asked, because she had never needed me to.
 
 I did not have a where.
 
@@ -48,9 +46,8 @@ I did not have a where.
 
 "She'll come here. She comes here."
 
-"She left here." Rachel said it quietly. It was the cruelest thing
-anyone said to me in December and she said it quietly, with her
-hands around a cold cup. "At a quarter to five. Page's brother told
+"She left here." Quietly. It was the cruelest thing
+anyone said to me in December. "At a quarter to five. Page's brother told
 Page. She left here, Clay, in the dark, with no light, the morning
 after she slept in the room with her name on it, and you waited
 eight hours for an engine, and Whitney's dead, and Arcadia's dead,
@@ -83,7 +80,7 @@ I lay in my bed with Rachel Snyder's hand on my wrist and the ring on my chest a
 
 I did the flags.
 
-Not the column of her small sentences, which I had kept as you keep a girl's letters. What I do to rooms and tables and dead men. I laid her out on the page in my head as I had laid out the Step and the Cup and the door. Here are the first lines of it.
+What I do to rooms and tables and dead men. I laid her out on the page in my head as I had laid out the Step and the Cup and the door. Here are the first lines of it.
 
 *The eighth. Gone before I woke. Back by dusk. Did not say where.*
 
@@ -111,8 +108,6 @@ I did not finish the column.
 I fell asleep. I did not lie awake until the light as I had lain awake in the Suite on Monday because I could not bear to lose a minute of her. Once in the night I came up out of it and Rachel was standing at the window over the canal with her eyes open, and I said her name, and she said, "The cat's not in," to the glass, and got back under the blanket, and in the morning she did not know she had been up. I had slept six hours on the night a man told me she was a murderer.
 
 Thursday has the dead in it. All of them, in a row, in the Park's fashion.
-
-Goodnight, Joel.
 
 ---
 

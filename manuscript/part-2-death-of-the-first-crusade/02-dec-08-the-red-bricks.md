@@ -6,19 +6,16 @@
 
 The Bricks.
 
-I have started this entry three times tonight and turned back
-twice. You are not supposed to turn back on the Bricks.
+You are not supposed to turn back on the Bricks.
 
 ---
 
 Everything in Laurel Park is granite.
 
-The dock: granite. The balcony: granite. The school, the stadium,
-the Trust's first house, the steps down into the quarry, the dam my
-girl tied up at when we were fourteen. Grey with the black fleck in
+The dock, the school, the stadium, the steps down into the quarry,
+the dam my girl tied up at when we were fourteen. Grey with the black fleck in
 it, cut and laid and left, so that if you were dropped into the
-Park blind and put your hand on the first made thing you touched,
-you would know where you were by the stone.
+Park blind you would know where you were by the stone.
 
 Everything but the wall. The wall is not our granite but something
 else, and nobody in this town will say what. Set it aside. It is
@@ -28,12 +25,11 @@ And then there is one path.
 
 And it is brick.
 
-Red brick. Fired clay, the size of a man's hand, a hundred thousand
-of them if there are not more, laid edge-up in a herringbone a yard
-and a half wide and running from the wall of Laurel Park down over
-the ridge to the first dock lamp in Flat Rock, two miles if it is a
-foot, and nobody has ever measured it, or if they have they have
-kept the number.
+Red brick. Fired clay, the size of a man's hand, laid edge-up in a
+herringbone a yard and a half wide. It starts at the dam in Laurel
+Park and runs the whole of the three old suburbs, out over the ridge and down along the water
+to the garden village of Plantation Walk. Nobody has ever measured it,
+or if they have they have kept the number.
 
 Granite is *found*. Brick is *made*.
 
@@ -80,16 +76,10 @@ that, it is the least of what I am going to have to answer for.
 
 ---
 
-The Bricks begin at the wall.
+I took her there in the Fon Brun, and we did not speak in the boat.
+The fog had come up another foot and the Park was a grey room with no ceiling.
 
-I took her there in the Fon Brun from South Cove, because the rule
-about the dinghy is the rule, and we did not speak in the boat. She
-stood in the cabin doorway where everyone stands and looked at the
-wall going by on the port hand with the thaw running down it, and I
-looked at the water, and the fog had come up another foot and the
-Park was a grey room with no ceiling.
-
-There is a landing at the foot of the wall on the Flat Rock side of
+You get on them at the wall. There is a landing at its foot on the Flat Rock side of
 the Park, old granite, four steps down to the water, that is not on
 any chart my father owned and that every boat on this water knows.
 You tie there. You go up the four steps. You are standing on red
@@ -123,8 +113,7 @@ either end gives out before the middle and there are maybe thirty
 paces where you are walking on brick you cannot see, with your hand
 out to the side, and your hand finds the wall, and the wall is wet.
 
-I put my nose to it once. I stood in the middle of the hole in
-the wall with my palm flat on the stone and my face an inch from it
+In the middle of the hole I put my palm flat on the stone and my face an inch from it
 and I breathed in.
 
 Nothing.
@@ -143,9 +132,7 @@ the wall and caught up.
 She did not speak until we were through.
 
 A hundred feet of dark with her brother dead and the whole of what
-she had come to say in her, and she walked it in silence, because
-the Bricks inside the hole are something else, and she knew the
-difference, the knowing that keeps you quiet in a church. We came out
+she had come to say in her, and she walked it in silence, the knowing that keeps you quiet in a church. We came out
 into the thaw and the grey light, and the path went down ahead of
 us red and wet between the pines with the snow going off it in the
 warm, and she said the first thing on the first brick that had sky
@@ -157,10 +144,10 @@ over it.
 
 What she said I have as near to her words as I can get it, with
 the Bricks between, because I cannot give you one without the
-other. She talked the path's course: downhill, in
+other. She talked downhill, in
 sections, with level places where she got her breath, and I walked
 on the right in silence. You are going to have to be the one
-who answers her, Joel. I could not and did not.
+who answers her. I could not and did not.
 
 "He'd been looking at her since the fall because I asked him to. He
 told everybody it was nothing, he and Dev, nothing. I had gone to
@@ -168,8 +155,7 @@ him in the fall and I had said, *something is wrong with Clay's
 girl and nobody on this water will look at it with me*, and he
 said, *I'll look*, and he looked."
 
-The bricks under the pines were almost dry. Herringbone, laid
-tight, every one of them the same red, and I was counting them, by
+The bricks under the pines were almost dry, every one of them the same red, and I was counting them, by
 tens from the first one.
 
 "Don't," she said. "I know what you're doing with your mouth. You
@@ -217,11 +203,6 @@ the morning on a Monday and there never has been and you *know*
 that, you've known the Junior Board since you were fourteen, and
 you let her tell you *project meeting* and you nodded."
 
-Park Walk is the Park's festival, a major day on the water's
-calendar, and it was two weeks off. The Junior Board plans the
-theme for it. I knew the Junior Board. I had known it since I was
-fourteen, as she said.
-
 A boy from the Board had said *hours* to me on my own boat on the
 second of the month. A girl from South Cove was saying *hours* to
 me on the Bricks on the eighth. They did not know each other had
@@ -244,8 +225,7 @@ Then:
 me."
 
 I nodded. That is not allowed, and I did it, and she did not stop
-me. Pete does know her. I thought, *he'll be at the dock tonight
-with grease to the elbow*, and I kept walking.
+me. Pete does know her. I kept walking.
 
 ---
 
@@ -289,14 +269,14 @@ is going to be in your bed and you are not going to look either."
 
 ---
 
-The Bricks end.
+The Park's part of the Bricks ends.
 
-They do not fade. They end in a line, a straight edge of red across
-the path, and on the far side of the line is granite again, Flat
-Rock granite, grey and wet and ordinary, laid in a landing that
-goes down to the water where the first dock lamp was still burning
-in the fog at eleven in the morning. The brick stops at that line
-as though somebody had said *this far* and been obeyed since before
+It does not fade. It ends in a line, a straight edge across
+the path, and beside the line is a landing of Flat Rock granite,
+grey and wet and ordinary, going down to the water where a dock lamp was still burning
+in the fog at eleven in the morning. The red does not stop. It goes on along the water,
+through Flat Rock and out of sight toward Plantation Walk. What stops at the line is
+the Park's reach, as though somebody had said *this far* and been obeyed since before
 anybody wrote it down.
 
 She stopped on the last brick.
@@ -307,7 +287,7 @@ is where you are.
 "You can talk now," she said.
 
 I did not, and she waited, and then she asked it, in the plain
-voice, looking at the line where the red stopped.
+voice, looking at the line.
 
 "Do you have anything. From anyone. Anything at all."
 
@@ -336,13 +316,9 @@ to the water.
 
 ---
 
-We walked back.
-
-The Bricks only run one way. Going back up them you are two people
-on a path, and that is the mercy of them. She went ahead of me on
-the stair with her arms crossed, and I came behind, not
-counting. We went through the hole without speaking and came out at
-the landing, and the fog had begun, at last, to lift off the water
+Going back up the stair we were two people
+on a path, and that is the mercy of the Bricks. She went ahead of me with her arms crossed, and I came behind, not
+counting. At the landing the fog had begun, at last, to lift off the water
 in long pieces like a sheet being taken off furniture.
 
 I ran her home to South Cove. Eleven boats had become fourteen. She

@@ -12,7 +12,7 @@ The boot on the balcony.
 
 The one vain work of the old man's was the balcony. On Tuesday it was their way in, and on Thursday it was ours.
 
-They had gone up the Snyder bank, the others' route, in the dark, under the willows: Kennedy and Matt and Roytoy and Billy Pond and Mr. Taylor with the shotgun, and the twins, and boys from Bridgewater and the Walk and the Park. Up the iron rail my great-grandfather hung in 1908, through my bedroom door, onto the landing at the fork.
+They had gone up the Snyder bank in the dark, under the willows: Kennedy and Matt and Roytoy and Billy Pond and Mr. Taylor with the shotgun, and the twins, and boys from Bridgewater and the Walk and the Park. Up the iron rail my great-grandfather hung in 1908, through my bedroom door, onto the landing at the fork.
 
 I did not see them come up. I heard one boot on iron and then I was
 on the floor of my mother's hall with Pete's whole arm across my
@@ -61,7 +61,7 @@ Her father turned round.
 
 Face to face. A man at the foot of a staircase with his
 hat off and his hand up, and his daughter on the third step above
-him with a gun in both hands, the right one stiff, close enough that if either of them
+him with a gun in both hands, close enough that if either of them
 had reached out they would have had the other by the coat.
 
 He said her name.
@@ -78,8 +78,6 @@ that had held boats off my dock and men off a step came down open at
 his side, and I have no idea what for and I will not guess.
 
 She did not say anything.
-
-On Thursday morning on the third step of my stairs there was nothing left to say and she did not say it.
 
 ---
 
@@ -112,9 +110,9 @@ Two. I have the number. I am not writing anything under it.
 
 ---
 
-Then the room went, and the room going is the same each time: the noise I will not describe, from the hall door and the cove windows and the balcony stair at once, Mr. Taylor's gun from the landing so that the plaster came down on me on the floor, the Pinkers *answering*, Bridgewater in one door and the Hill in the other, and Pete's arm coming off my back and Pete up and gone into it. It did not last. A room of twenty men whose two reasons for standing in it were down, one on the floor and one in the chair.
+Then the room went: the noise I will not describe, from the hall door and the cove windows and the balcony stair at once, the Pinkers *answering*, Bridgewater in one door and the Hill in the other, and Pete up and gone into it. It did not last. A room of twenty men whose two reasons for standing in it were down, one on the floor and one in the chair.
 
-The girls had not moved. They could not; they were tied. Rachel had her head down. Page had her head up. Sophie was looking at me, from the right-hand end of the step, across the floor, at a boy lying on it with nothing in his hands, and the air went quiet in that, through that, and I am leaving it there.
+The girls had not moved. They could not; they were tied. Rachel had her head down. Page had her head up. Sophie was looking at me, from the right-hand end of the step, across the floor, at a boy lying on it with nothing in his hands, and I am leaving it there.
 
 ---
 
@@ -139,7 +137,7 @@ down.
 And Matt put his hand on her back. Flat. And she did not
 turn round, and she did not make a sound, and she let him.
 
-Those are Kennedy's, Joel, the acts. The rest is in a
+Those are Kennedy's, the acts. The rest is in a
 room I have not been in and am not going in, and if you are who I
 think you are, you have been, and you can tell her for me what I
 could not say to her on the step.

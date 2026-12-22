@@ -7,8 +7,7 @@
 Sunday is the dock. Nobody decided it. On the fifteenth I came down
 the Limerock from a field with three new stones in it, in the Pinkers'
 launch with Page at the wheel, because Page had said one boat and I
-had not argued, and my own two hulls were at the dock where they had
-sat since Saturday, and the fire was already going on my dock, and I
+had not argued, and the fire was already going on my dock, and I
 had not laid it. The Pinkers had. They had been in my house a week and
 had learned that Sunday is the fire, and one of the brothers had gone
 down at noon and done it, badly, since nobody but Pete does it well.
@@ -67,8 +66,7 @@ it go up toward the Cove at four on Sundays since the fall, and she
 didn't know whose, and I did." The hair went back in. "She told me
 Thursday."
 
-Thursday. A wardrobe, a letter, her fingers folding mine over a
-page. She had had the engine then.
+Thursday. She had had the engine then.
 
 A quarter past one by my watch.
 
@@ -116,9 +114,7 @@ She watched the ring go out until the water was glass
 again, and then she handed the club back and sat down and buttoned
 the top button of her coat that had come undone, and that was all.
 
-Nobody watches the ring. You watch the splash. She watched the water
-heal, as the Limerock had healed behind the school boats under
-my balcony on the second of December.
+Nobody watches the ring. You watch the splash. She watched the water heal.
 
 ---
 
@@ -131,8 +127,7 @@ and I felt it in my chest, flat, a hand.
 
 Pete.
 
-Nobody said his name at the fire. We have not since the tenth. But
-the stick he used to throw in the coals and pull out and throw back
+The stick he used to throw in the coals and pull out and throw back
 in was still on the bench where he left it on the first — nobody has
 moved it; nobody will — and Rachel touched it going past, every
 circuit, with two fingers, without looking, a hand on a
@@ -195,10 +190,7 @@ seen on her before and am not going to guess at here.
 "I have them. Go."
 
 I said "Four o'clock" to Kennedy, and she nodded without looking at
-me, and I went over the rail into Evan's boat. The second hull that
-day not my own, and the first since this notebook began that I had
-gone anywhere in by my own choice; the morning had been Page's call.
-The rule is the rule and I broke it, and Evan took us out the mouth
+me, and I went over the rail into Evan's boat. The rule is the rule and I broke it, and Evan took us out the mouth
 of our water as fast as he had come in.
 
 ---

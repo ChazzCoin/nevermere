@@ -5,9 +5,7 @@
 ---
 
 The table, and then the folder. I have been putting off the folder
-since the first page of this notebook, and had not known I was
-doing it until I sat down tonight and found I had written the date
-and nothing else for an hour.
+since the first page of this notebook, and found tonight that I had written the date and nothing else for an hour.
 
 ---
 
@@ -28,8 +26,6 @@ docks and the most water between neighbors on the lake.
 
 "My people want to arm."
 
-He said it flat, Valley Hill's one register.
-
 "With what," Evan said.
 
 "With what they've got. Every house in the Hill has something over
@@ -43,12 +39,7 @@ water have moved into one house. Pulled their boats. They're
 sleeping in shifts. That's not a rumor. I helped carry the
 mattresses."
 
-Matt Aurthur, from Five Points, in his suit: "Half the decks in the Points were dark tonight. You saw it, Clay, you came through."
-
-Shin, for Flat Rock: "The Board's launches have been on our water
-every night since Sunday. Grey, no lights. They go up the shore and
-they go down it and they don't stop anywhere. People watch them
-from the windows. Nobody knows what they're looking for."
+Matt Aurthur said half the decks in the Points were dark tonight, and Shin said the Board's launches had been on the Flat Rock water every night since Sunday, grey, no lights, up the shore and down it and stopping nowhere.
 
 ---
 
@@ -56,12 +47,9 @@ I said my piece, and I said it better than I had said it anywhere, because I say
 
 *Nobody our age has been touched.* Five weeks, every name an adult, every name a chair. *They are not shopping for us.* The Machine does not arm; the Machine *knows*; the Hill keeps its guns over its doors where they have always been and the Machine puts eyes on every dock in Valley Hill by Friday, and the eyes are the boys along this wall. *Appear normal. Nobody raises anything.*
 
-And then the other half, the Monday half, again: whoever was doing this had come onto the water in the fall, and the Pinkertons would find it, because it would be what did not belong.
-
-Graham Canova did not say *or it has always been here*. He had said it Monday. He looked at Ben Lee, and Ben Lee looked at the table, and Shin Fisher looked at his hands.
+And then the Monday half, again: whoever was doing this had come onto the water in the fall. Graham Canova did not say *or it has always been here*. He had said it Monday. Ben Lee looked at the table, and Shin Fisher looked at his hands.
 
 Three of six.
-
 
 ---
 
@@ -85,7 +73,7 @@ and I have wondered since where I got it.
 It is five people. It is all I have ever kept
 from Lamar, and I kept it from her the way you keep a weapon from a
 child: not because she would use it, because she would ask what it
-was for, and I did not want to say the words *my parents* and
+was for, and I could not say the words *my parents* and
 *whoever* in the same sentence to her. The five of them find things
 out. The whole of the description. They do not go to school with
 me, most of them. They do not come to the dock. They are paid out
@@ -168,8 +156,7 @@ people were not getting a second one with hers on the tab.
 I did not open it.
 
 The rubber band was doubled. My thumb went under
-it. I felt the band give — that small stretch, the give of a thing
-that is about to come off — and I felt the edge of the manila under
+it. I felt the band give — that small stretch, the give of a thing that is about to come off — and I felt the edge of the manila under
 the band, and the edge of the paper inside the manila, a quarter
 inch of edge, and I could have had it off and the folder open in
 one motion, and I had done that motion a hundred times at that
@@ -177,7 +164,7 @@ bench with a hundred folders, and my thumb *stopped*.
 
 It stopped under the band.
 
-I held it there. I looked at the one word on the tab. I lifted the
+I held it there. I looked at the word on the tab. I lifted the
 folder and put my nose to the edge of it, once, where the paper showed, as I
 do, and it smelled of nothing. Manila and cold and the boy's coat.
 No cedar. No her. Nothing in it that had ever been in a room with
@@ -194,31 +181,11 @@ with the rubber band still on. I closed the bag. I buckled it.
 
 ---
 
-Here is what I did not do, in order.
-
-I did not open it. I did not ask the boy what was in it. I did not
-ask Huron, the next day or any day that week, what Van Buuren had
-been doing on Lamar Artare and why, and who had told him to, and
-what *and her family* meant when all the family of hers I had ever
-heard of was a name on a boat. I did not take it out on the dock
-that night. I did not take it out at home. I did not take it out
-Thursday, when she was gone all day and I had the house and the
-hours and the reason.
+I did not ask Huron, the next day or any day that week, what *and her family* meant when all the family of hers I had ever heard of was a name on a boat. I did not take it out Thursday, when she was gone all day and I had the house and the hours and the reason.
 
 I carried it. Half an inch of paper behind my chemistry book, flat,
 with a grey rubber band on, in a bag I opened six times a day for
 other things.
-
----
-
-I went up through the house and out through the boathouse and sat
-in the dinghy in the slip with the lamps going on the water and the
-bag on the thwart in front of me, buckled, and did not open it
-there either.
-
-Then I ran home to get the Fon Brun, because it was Wednesday, and
-there were seven people waiting on docks in the cold for me to sneak
-them out onto a lake under curfew, and that is what I was for.
 
 ---
 

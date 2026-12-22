@@ -26,9 +26,7 @@ Vance had no idea what it was about. They don't tell the liaison office when it'
 
 ---
 
-The monitor came for me in third period, one of the fourteen, grey coat, hands behind his back, in the doorway, not speaking, until the teacher looked up and said, "Mr. Brun," without being asked anything, and I got my bag and went. I had walked that way a thousand times and had never once done it under escort.
-
-Vestavia is next door: out of the school's west door under the flags, across the stone apron, through a gate in a hedge, and a lawn goes up to the biggest house in Laurel Park, white, three stories, columns again, which everybody calls Vestavia and nobody can tell you why. It looks down on the school, a parent over a crib. I had been through the gate a hundred times as a boy, for receptions, my father's hand on my shoulder steering me toward men I was supposed to shake hands with. I had never been through it alone with a man in a grey coat two steps behind me. 1914 for the school. Nobody has ever told me a year for the house.
+A monitor came for me in third period, grey coat, hands behind his back, in the doorway, not speaking. I had never once walked that way under escort. Vestavia is next door, out of the school's west door and through a gate in a hedge, a lawn going up to the biggest house in Laurel Park, white, three stories, columns again, which everybody calls Vestavia and nobody can tell you why. I had been through the gate a hundred times as a boy, my father's hand on my shoulder steering me toward men I was supposed to shake hands with. 1914 for the school. Nobody has ever told me a year for the house.
 
 ---
 
@@ -126,20 +124,7 @@ before. It is what I want your boys to carry out of this room.
 
 ---
 
-Something went through me when he said *one death* and I kept it
-off my face. The Board does not go quiet for one death; I have built
-half this notebook on it. In 1913, Mr. Wittle told me, the Board
-brought outside law into Laurel Park for *one death*. In 2002 the
-Board let four people die on the water in a month, every name a
-grown man or a grown woman, and brought outside law in on the
-fifth. Both of those cannot be the same Board. Either the Board of
-1913 was a different animal, frightened of one death, a town
-frightened before it has learned to count, or 1913 was not one
-death. Or this is not five. I sat across a map of my own wall from seven of the most
-powerful people on the water and listened to the President of the
-Board offer me *we have done this before* as a comfort, and it was
-the least comforting sentence I had heard all week, and he did not
-know that, and I kept it from him.
+I kept *one death* off my face. In 1913 the Board brought outside law into Laurel Park for one death. In 2002 it let four people die on the water in a month and brought outside law in on the fifth. Both of those cannot be the same Board. Either the Board of 1913 was frightened of one death, or 1913 was not one death, or this is not five. I sat across a map of my own wall from seven of the most powerful people on the water and listened to the President of the Board offer me *we have done this before* as a comfort, and it was the least comforting sentence I had heard all week, and I kept that from him.
 
 ---
 
@@ -161,7 +146,7 @@ under a house in Flat Rock every Wednesday and they talk, and you
 sit at the end of it and listen, and you are not a stupid young
 man. So. Who does the Machine think is doing this?"
 
-Nobody at that table had ever asked me a question I did not have an answer ready for. I had said it twice in two days: *Not from here. Came onto the water in the fall.* I looked at her and I did not say it. It was the question you put to a boy when you already know his answer and are curious whether he will have the sense not to give it to this particular room.
+Nobody at that table had ever asked me a question I did not have an answer ready for. I had said it twice in two days: *Not from here. Came onto the water in the fall.* I looked at her. I did not say it. It was the question you put to a boy when you already know his answer and are curious whether he will have the sense not to give it to this particular room.
 
 "The Machine thinks what the Board tells it to think, ma'am," I
 said. "That's what it's for."
@@ -193,7 +178,7 @@ my head, from the lawn, a thing read after the fact.
 
 A place at the table with a name and no chair.
 
-I did not know what it meant. I knew the name, and everybody in the Park knows it the same: the cove, the old island nobody lands on, a family that was ancient when the founding families were young. The Park, when it says the name at all, says it the old way, a man's title, *Mr. Panorama*, and I had never once asked why a cove needed a title.
+I did not know what it meant. I knew the name, and everybody in the Park knows it the same: the cove, the old house at the head of it that nobody calls at, a family that was ancient when the founding families were young. The Park, when it says the name at all, says it the old way, a man's title, *Mr. Panorama*, and I had never once asked why a cove needed a title.
 
 But somebody had set a card for one. I meant to ask somebody about
 it, and I knew who.
@@ -205,7 +190,7 @@ My phone went at a quarter to three, at the wall.
 *tonight. come up. the window — you know which. the stair under
 the leaning pine, then straight up. dont bring the big boat. —S*
 
-The summons I obeyed, Joel, was that one. Not the Board's.
+The summons I obeyed was that one. Not the Board's.
 
 ---
 

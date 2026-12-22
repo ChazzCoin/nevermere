@@ -10,11 +10,9 @@ I did not go upstairs. I got the key and I went.
 
 ---
 
-Cafe Mondamin is in Melancholia Village, at the back of it, where the stone alleys climb toward the mountain and the houses lean in so close that in December the snow on the roofs meets in the middle. You come at the back by water, through a slough off the Limerock where the willows give out and the cattails start and the water goes brown and slow and smells of cold mud and other people's chimneys. The cafe sits on that slough with its feet in it. A stone stair comes down out of the back of the building straight into the water, nine steps, and you tie your boat to an iron ring at the bottom and climb. In winter they put a brazier on the deck, and nobody uses it but me and the old people, because Mondamin is church to the old people of the Park.
+Cafe Mondamin is at the back of Melancholia Village, on a slough off the Limerock where the willows give out and the cattails start and the water goes brown and slow and smells of cold mud and other people's chimneys. A stone stair comes down out of the building into the water, nine steps, and you tie your boat to an iron ring at the bottom and climb. In winter there is a brazier on the deck that nobody uses but me and the old people, because Mondamin is church to the old people of the Park.
 
-I liked it that day because I had been looked at by eight hundred people since eight in the morning and wanted to be looked at by nobody.
-
-I got there first. I ordered what I always order, black, no chicory, Mondamin does not keep it, and took the corner table on the upper deck with my back to the wall. It was a quarter to five and the light was going out of the sky but not yet out of the water, so that the slough was the brightest thing in the village, a long pewter tongue laid between the stone houses.
+I got there first, after eight hundred people had looked at me since eight in the morning. I ordered what I always order, black, no chicory, Mondamin does not keep it, and took the corner table on the upper deck with my back to the wall. It was a quarter to five and the light was going out of the sky but not yet out of the water, so that the slough was the brightest thing in the village, a long pewter tongue laid between the stone houses.
 
 ---
 
@@ -44,7 +42,7 @@ Her hands were not flat on the table anymore.
 
 ---
 
-It was a seizure. I know what one looks like; my grandfather had them the last year. She went rigid, and then she went the other way, and the cup went off the table and did not break because the deck is wood. The boy from the brazier got to her before I did and got his coat under her head. I knelt on the other side and held her shoulder and said the useless things you say. Under my hand she was still saying it, not with her mouth anymore but with her breath, one syllable, over and over. I would not swear to that in front of anyone but you, Joel.
+It was a seizure. I know what one looks like; my grandfather had them the last year. She went rigid, and then she went the other way, and the cup went off the table and did not break because the deck is wood. The boy from the brazier got to her before I did and got his coat under her head. I knelt on the other side and held her shoulder and said the useless things you say. Under my hand she was still saying it, not with her mouth anymore but with her breath, one syllable, over and over. I would not swear to that in front of anyone but you.
 
 The medical launch was in the slough in six minutes. I do not know who called it. I did not, and the boy never left her. It came up the brown water with its light turning, and two men in white came up the nine steps with a board and took her down them, and she was still breathing the word on the board, quieter, going down.
 
