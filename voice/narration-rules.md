@@ -16,9 +16,10 @@ Canon for every revision pass. Chazz's words, verbatim:
 
 ## Working rules
 
-1. **Joel is spent, not sprinkled.** Name him only where the address carries weight: a confession, a thing Clay
-   could not say to anyone in the story, the opening or closing of an entry, a turn he needs a witness for. Target:
-   a handful per episode, not a handful per scene. The rough draft averages 1.6 per 1,000 words (Ep 1: 2.8); the
+1. **Joel is spent, not sprinkled.** Ruling 163 (Chazz, 2026-12-21): "Only at the beginning of a entry and only a
+   couple of times a week." Joel is named only in the opening paragraph of a day's entry, in no more than two or
+   three entries a week (Draft 5: Dec 1, 5, 8, 12, 15, 18, 22). The reader-"you" stays; it is the journal's grammar.
+   Earlier target, superseded: a handful per episode, not a handful per scene. The rough draft averages 1.6 per 1,000 words (Ep 1: 2.8); the
    revised target is under 0.5. A reference that only says "you know how it is" goes.
 2. **Flow, then pause.** The default mode is forward motion: what happened, in order, at the speed it happened.
    Clay stops for one of two reasons only: to detail a moment that matters (make the reader see it) or to analyze

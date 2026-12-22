@@ -4,6 +4,12 @@ Items and artifacts with their own gravity in the story.
 
 ## The Ring
 
+**Lineage (Chazz, 2026-12-21, ruling 168):** the ring was Mr. Fairway's. He wore it in Flat Rock in the 1880s and
+gave it to Hannah on the Tuxedo platform the morning he left for Melancholia, telling her to keep it protected
+(*The Fairway* ch 11). She kept it in her dressing-table drawer for a century and it came to Clay as his
+mother's ring (p1/04: iron, on a chain, cedar and her hands). It opens the doors to the library under the
+tunnels (p3/29).
+
 Clay wears a ring around his neck. It functions as a key to secret passages
 and to the time machine — including the giant vault door beneath the
 Captive Mind in Flat Rock.

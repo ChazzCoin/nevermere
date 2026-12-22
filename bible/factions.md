@@ -86,7 +86,10 @@ keepers of Howl's design** for Nevermere (see
 - The **Poinsettia Ball** is the coming-of-age event for prominent senior
   girls. Each suburb has its own ball; Laurel Park's is at the LP Country
   Club House. Two to five of the ~50 girls per night are inducted into the
-  society.
+  society. **Each girl walks in white on the arm of a man in evening dress**
+  (Chazz, 2026-12-21, ruling 164: "girls are escorted by tux. not their
+  mothers"). The form is Flat Rock's older coming-out, which the first
+  Poinsettia ball of December 1888 took over (`notes/the-fairway-belles-plan.md`).
 
 ### History
 

@@ -64,3 +64,12 @@ Canon: Fairway 02:29-31 (middle height; dark hair going early to grey at the sid
 that does not do much; thirty or forty-five; good hands; shirtsleeves, collar open, hair wet and pushed back; looks at
 a point above your head). Choices (`visual/prompts/characters/fairway-mr-fairway.md`): clean-shaven, grey eyes, a
 swimmer's shoulders. Render: visual/renders/portraits/fairway-mr-fairway-01.png.
+
+## Canon (Chazz, 2026-12-21, rulings 167-169)
+
+- His house above the slope becomes **the Captive Mind**, the Machine's house, shortly after the fall of 1889; the
+  boathouse basin is the Machine's slip channel. He never knows; the book never says.
+- He wears **a ring** of dark metal that does not shine, and gives it to Hannah on the Tuxedo platform the morning he
+  leaves, with the charge to keep it protected. It is Clay's ring in 2002 (`bible/objects.md` § The Ring).
+- Mr. Panorama, whom he serves, lives not on an island but in the old house at the head of Panorama Cove in Laurel
+  Park, up the Limerock; in *The Fairway* he is "the old man up the channel".

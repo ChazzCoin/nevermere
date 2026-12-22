@@ -93,3 +93,9 @@ from. In 2002: wants nothing the water can see; fears for the boy; the secret is
 Canon: taller than her aunt expected (Fairway 01:23); dark hair (Book 1 p1/02:97, "his mother's dark hair"). Choices in
 `visual/prompts/characters/fairway-hannah.md`: dark eyes, hair up plainly by her own hands, a stillness older than the
 face, no jewellery, the green sash. Render: visual/renders/portraits/fairway-hannah-01.png.
+
+## The ring (Chazz, 2026-12-21, ruling 168)
+
+Fairway gives her his ring on the Tuxedo platform the morning he leaves and tells her to keep it protected. She
+keeps it a century in her dressing-table drawer; it is Clay's ring (p1/04), and it opens the library door (p3/29).
+The Fairway ch 11 carries the gift in a few sentences and she says nothing of what it is.

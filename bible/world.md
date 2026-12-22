@@ -225,7 +225,11 @@ population grew in the late 1800s.
    layered canopies, moss on the stone, the canals running under them like tunnels of green and grey. The
    neighbourhood is knit together by **little centralised villages**: small clusters at canal junctions, a few
    docks and sunken shops and a brazier, each serving its own reach of canals, rather than one great village.
-   Flat Rock Village is the largest of them. The Fairway is the one open slope.
+   Flat Rock Village is the largest of them. The Fairway is the one open slope; the house above it is the
+   Captive Mind (ruling 167). **The stigma (Chazz, 2026-12-21, ruling 166):** Flat Rock does not leave Flat
+   Rock, in any era. Its people hold their suburb better than the rest of the water and would not be caught out
+   of it; anyone who leaves has an important reason, the Machine's Step or table being the model. On the night
+   of the Park Walk Flat Rock lights every lantern, shuts every door, and does not come.
 
 Added late 1800s:
 
@@ -274,8 +278,11 @@ node is consistent with that.
   Fairway, whose lawn it was in the mid-1880s; the spin-off *The Fairway* (`plot/the-fairway/overview.md`).
 - **The Red Bricks** — the walkway twin of the Limerock (Chazz,
   2026-12-21, ruling 162): the only path that spans the three old
-  suburbs, running from **Laurel Park through Flat Rock into Plantation
-  Walk**, as the Limerock does by water. The ground is always red brick;
+  suburbs, running from **the dam in Laurel Park through Flat Rock to
+  Plantation Walk's garden village** (Chazz, 2026-12-21, ruling 165; the
+  village's name is open, CANON?), as the Limerock does by water. It does
+  not end at Flat Rock's first dock lamp; it passes the landing and goes
+  on. The ground is always red brick;
   the surrounding environment changes with the suburb it is passing
   through (the Park's willows and stone fronts, Flat Rock's woods and
   green, Plantation Walk's lawns). Internal canon; no story has to say
@@ -304,7 +311,9 @@ node is consistent with that.
   A boat from Flat Rock going "up the Limerock" into the Park passes
   the Manor first and ends at the north end, where the Reader's Path
   landing is (B1 p1/01; The Fairway Draft 4 plan).
-- **Panorama Cove** — Kennedy Votolato's home dock.
+- **Panorama Cove** — Kennedy Votolato's home dock. Opens off the Limerock in Laurel Park; at its head, where
+  the Red Bricks pass behind, stands **Mr. Panorama's house** (Chazz, 2026-12-21, ruling 169): in the Park, not
+  Flat Rock; no island; one of the two oldest houses on the water with Hillside Manor (Book 4: built 1758).
 - **South Cove** — Rachel Snyder's home dock. **Sophie's hilltop fortress
   sits at the edge of Laurel Park on the South Cove side**, hidden in
   the woods above the water; Sophie travels in and out by hidden boat

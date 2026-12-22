@@ -1,5 +1,12 @@
 # The Captive Mind — the Machine's house
 
+**Origin (Chazz, 2026-12-21, ruling 167):** the house is Mr. Fairway's house of the 1880s, above the one open
+slope in Flat Rock that still carries his name (*The Fairway*). Its boathouse channel with the slips is his
+boathouse basin, where launches came in under the arch on party nights; the one high window on the lake side is
+his. The Machine took it shortly after the fall of Melancholia in 1889 and has had it since. Nobody at the table
+knows whose house it was; the Machine's name for it is the only name the water uses. The Fairway says nothing of
+this. By 2002 two houses stand in front of it on the shore and the slope has a range and a clubhouse at its foot.
+
 The Machine's headquarters. An old dark home buried back in a
 **Flat Rock** neighborhood, almost invisible from the canal. Inside,
 it sprawls: room after room, level after level, tunnels stretching
