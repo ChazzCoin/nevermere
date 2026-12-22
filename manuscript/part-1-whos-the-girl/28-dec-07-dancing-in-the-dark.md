@@ -33,7 +33,7 @@ Ron Zanaty has stood at the edge of every room I have been in since the eighth g
 
 "Clay."
 
-Not loud. He said my name at the volume you say a name across a table, and I heard it from thirty feet, your own name carrying in a room.
+Not loud. He said my name at the volume you say a name across a table, and I heard it from thirty feet, my own name carrying in a room.
 
 "*Clay.*"
 

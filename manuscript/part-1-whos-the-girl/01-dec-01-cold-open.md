@@ -18,7 +18,7 @@ You should know where you are, since so much of this happens on rock, and I will
 
 At the north end of Laurel Park the mountain comes down to the water, and where the mountain meets the great wall there is a kettle of hot spring water the locals call the Cup, and over the Cup, sixty feet up, a granite shelf that has been called the Step since before the Civil War. <!-- CANON? the Step and the Cup are placed at the north end of Laurel Park where the wall meets the mountain (ledger: "wall near the Cup"; the route home runs south down the Limerock); Chazz to confirm --> That night there was fog, and wet stone under my boots, and seven boys, and the sound of water I could not see. Nevermere has a habit of giving hard things soft names. *The Step* is a fourteen-year-old's word for *the cliff*.
 
-Every December the Machine takes its new freshmen up there in the dark and they jump. The Machine is the boys' secret society, run by boys, lake-wide, the one every boy in town wants into and only some get. It has a president, a table, and a set of rules it has kept since 1895, and nobody will tell you why 1895. I was the president. I had been since I was a sophomore,
+Every December the Machine takes its new freshmen up there in the dark and they jump. The Machine is the boys' secret society, run by boys, lake-wide, the one every boy in town wants into and only some get. It has a president, a table, and a set of rules it has kept since 1895, and nobody will tell you why 1895. I was the president. I had been since I was a sophomore.
 
 From above, in summer, the Cup looks like an eye: warm blue at the iris, dark and slow at the pupil, ringed in pine the color of an old uniform. In December the springs under the lake wake up and the Cup throws a fog so dense it will hold the shape of a bird passing through it for most of a second. I have stood on the Step and watched it do that. The bird was a heron.
 
@@ -34,7 +34,7 @@ What I should have read was not the count. It was the silence around it. The Boa
 
 The second reason was Lamar.
 
-She had pressed her forehead against the side of my neck for fifteen minutes that morning, on the porch, with the toast going cold beside us, and not said a word. She is the only person I have ever known whose silence is water's: present in every direction at once, going somewhere even when she looks still. I know it is not investigation. It is what comes out of me when I write her name in the dark. Let it stand once.
+She had pressed her forehead against the side of my neck for fifteen minutes that morning, on the porch, with the toast going cold beside us, and not said a word. She is the only person I have ever known whose silence is water's: present in every direction at once, going somewhere even when she looks still.
 
 She had been doing it more that week. Three or four times in seven days, each time longer than the last. I noticed the third. I noticed the fourth. I did not think there was a line to draw. I took it for a kind of charm, when it was a kind of inventory.
 
@@ -100,7 +100,7 @@ The fog stayed where it was.
 
 The Reader's Path comes down off the mountain in the dark in about forty minutes if you know it, and I know it. Pine, then wet stone, then the first cold breath of the lake coming up through the trees before you can see it. The path ends at four granite steps and an iron ring, and the dinghy was where I had left her, eight feet of grey wood that looks like something a man would not bother to steal, with snow on her seat. <!-- CANON? a landing with steps and ring at the foot of the Reader's Path, inside the wall --> I brushed the seat with my sleeve, set the lantern in the bow, and took her out onto the black.
 
-Inside the wall the water runs along the foot of the stone for a quarter mile before the first houses, and on that stretch the wall is the whole world. A hundred feet of grey block going up into fog on your left, dry even in snow. No moss on it. No smell. I have put my nose to it and there is nothing there, which is not true of any other stone in this town. 
+Inside the wall the water runs along the foot of the stone for a quarter mile before the first houses, and on that stretch the wall is the whole world. A hundred feet of grey block going up into fog on your left, dry even in snow. No moss on it. No smell. I have put my nose to it and there is nothing there, which is not true of any other stone in this town.
 
 Then the first lamp.
 

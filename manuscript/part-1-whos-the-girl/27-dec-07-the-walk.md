@@ -59,9 +59,7 @@ Whitney was the second name.
 
 Mrs. Taylor's face did nothing. Whitney's did, and what was on it when she came back to the side with the red thing held low in her two hands was not joy and was not fear and was, as near as I can put it, the face of someone handed a note in class and told not to open it until she is home. She did not look at her mother. She looked at Ron, who was standing where he always stands, at the edge of things, with the earphones in, and Ron took one out.
 
-The other three names I knew and am not going to give you; they
-have their own volumes. Not Rachel. Not Lamar. I noticed the two
-who were not read, and the rule is that I write what I noticed.
+The other three names I knew and am not going to give you. Not Rachel. Not Lamar. I noticed the two who were not read.
 
 ---
 
@@ -96,9 +94,9 @@ off.
 
 I caught it, a glass gone off a table —
 without deciding to, with the hand that was nearest, and then
-standing there holding it and not knowing why your hand moved.
+standing there holding it and not knowing why my hand moved.
 
-A boy at the back of the Ball had just told two other boys, as a love story, the exact thing I had been telling five reps and a mahogany table for a week as a theory. *Not from here. Showed up in the fall. Nobody knew from where.* I had said it about men on a train. He said it about a girl, with his glass going and his whole face soft, about the girl who had sat across a brazier from me thirty hours before and told me I could stop keeping score.
+A boy at the back of the Ball had just told two other boys, as a love story, the exact thing I had been telling five reps for a week as a theory. *Not from here. Showed up in the fall. Nobody knew from where.* I had said it about men on a train. He said it about a girl, with his glass going and his whole face soft, about the girl who had sat across a brazier from me thirty hours before and told me I could stop keeping score.
 
 It did not go on the shelf I had built for Lamar's name. It is not hers. The question it left in me was *who else in that room caught it.*
 

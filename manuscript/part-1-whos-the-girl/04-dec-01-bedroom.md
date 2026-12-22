@@ -99,7 +99,7 @@ and you'll do the clasp without thinking, and you won't cry, and
 that's the morning. Not before. Waiting isn't the same as being
 afraid. Some things you're supposed to wait for."
 
-I had stood on a rock thirteen hours earlier and told seven boys
+The night before I had stood on a rock and told seven boys
 the exact opposite. *Don't wait until you're ready. You may never
 be ready.* I believed it when I said it. And the girl who never
 waited for anything in her life looked at me in my own bed and told
@@ -117,7 +117,7 @@ thought about it since, more than I have told anyone.
 
 She turned on the little set at the foot of the bed, low, and found one of the scary ones that were everywhere that winter, all long black hair and water, and kept the sound almost off. She liked the light of them more than the fright of them.
 
-We got out of our clothes. She fit her back against my chest, and the last thing I have of it clean is this: she was lit along one edge by that first grey coming off the water, one line of her, shoulder to hip, drawn in the cold light like the horizon, so that for a second I could not tell where she ended and the morning on the lake began.
+We got out of our clothes. She fit her back against my chest, and the last thing I have of it clean is this: she was lit along one edge by the grey at the blind's edge, one line of her, shoulder to hip, drawn in the cold light like the horizon, so that for a second I could not tell where she ended and the morning on the lake began.
 
 The sun was coming, and she was in front of it, and I loved her,
 and I felt her go heavy on the exhale — really gone this time, the

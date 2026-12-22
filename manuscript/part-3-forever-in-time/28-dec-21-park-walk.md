@@ -43,7 +43,7 @@ Rachel told me. Walking, two fingers on Pete's shoulder, going past: "You want t
 
 "No."
 
-"I'm telling you anyway." And she did not. She went on past and kept whatever the four words were, a gift, for Rachel Snyder. She had come up my water to hunt, and sat at a table at seven in the morning on the second of December and did her job, and the Park walked through it on the twenty-first and it was beautiful. I did not look up.
+"I'm telling you anyway." And she did not. She went on past and kept whatever the theme was, a gift, for Rachel Snyder. She had come up my water to hunt, and stood at my rail at seven in the morning on the second of December and did her job, and the Park walked through it on the twenty-first and it was beautiful. I did not look up.
 
 ---
 
@@ -61,7 +61,7 @@ it to her and in what city. Once, at the Snyder dock, she looked up
 at me looking at them not look at her. The short one. She knew I
 knew. The whole of our conversation on the Walk, because the other
 conversation, the one from the porch, was still open, and she was
-letting it bewith the inch
+letting it be with the inch
 still in it, and did not once look at me to see which way I was
 going to close it.
 
@@ -96,7 +96,7 @@ half-beat is gone, and she does not need it in front of me now.
 
 ---
 
-Sunset Arrival.
+The sunset.
 
 What I had seen seventeen times and never understood I was
 seeing. Once, plainly. What it is for, nobody on this water will

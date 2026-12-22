@@ -200,7 +200,7 @@ yours, and they were the backs of my hands with the cold on them and
 a scar on the left from a cleat when I was nine, and I put them back
 on my knees.
 
-A woman with grey hair against a pole had asked me *where is the boy* and I had told her the truth, I did not know, and the boy she was asking about was the one against the pole with his
+A woman with grey hair had asked me *where is the boy* and I had told her the truth: I did not know. The boy she was asking about was the one against the pole with his
 mouth open.
 
 "She found me," I said. "Lamar. She was looking for you and she
@@ -305,7 +305,7 @@ you come, come after the Walk. If you don't, it stays a wall, and I
 will have told you the truth and kept a wall, and I can live in that
 city. I've lived in worse."
 
-She did not say *tonight*. She had said it the day before, on the
+She did not say *tonight*. She had said *tomorrow* the day before, on the
 Fairway, when I did not have the fact. She would not say it now that
 I did.
 
@@ -348,7 +348,7 @@ hums, and buttons buttons that are done.
 
 "What's my name."
 
-I think I wanted to hear whether it was still mine.
+I wanted to hear whether it was still mine.
 
 The eye smile, the one that is gone before it comes.
 

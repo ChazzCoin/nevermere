@@ -52,7 +52,7 @@ The hair came out. "On *him*."
 
 ---
 
-We sat under a willow on the far side of the canal from the Votolato dock with the running light on, because the Board had said *with lights*, Kennedy in the stern under my coat with her hood up, Page a hundred yards back in the Pinkers' launch, not asked, not refused. At a quarter to seven Mr. Votolato came down his own dock in a coat and got into his boat, past a Pinkerton who did not check anything, and turned up the Limerock. We followed him to Vestavia. He was inside two hours with Fisher and the others, in the room with the wall inlaid in the table, and at a quarter to nine he came out and went home.
+We sat under a willow on the far side of the cove from the Votolato dock with the running light on, because the Board had said *with lights*, Kennedy in the stern under my coat with her hood up, Page a hundred yards back in the Pinkers' launch, not asked, not refused. At a quarter to seven Mr. Votolato came down his own dock in a coat and got into his boat, past a Pinkerton who did not check anything, and turned up the Limerock. We followed him to Vestavia. He was inside two hours with Fisher and the others, in the room with the wall inlaid in the table, and at a quarter to nine he came out and went home.
 
 He had gone to the Board. On the night I followed him, Mr. Votolato went exactly where he had told his daughter he was going on the night he had not.
 
@@ -72,7 +72,7 @@ I put her off at her own dock under the Pinkerton's eye with my coat still on he
 
 ---
 
-I did not tell Kennedy about the room. It is not a good reason, and I have had two nights to find a better one. The room had a box with her name on it. VOTOLATO, in my father's capitals, years deep, between TAYLOR and WITTLE, and I had stood in front of it at three in the afternoon and not taken it down, and I could not tell a girl, eleven stitches in her arm, that my parents had kept a file on her family for longer than she had been alive without her asking me what was in it, and I had no answer.
+I did not tell Kennedy about the room. It is not a good reason, and I have had since three this afternoon to find a better one. The room had a box with her name on it. VOTOLATO, in my father's capitals, years deep, between TAYLOR and WITTLE, and I had stood in front of it at three in the afternoon and not taken it down, and I could not tell a girl, eleven stitches in her arm, that my parents had kept a file on her family for longer than she had been alive without her asking me what was in it, and I had no answer.
 
 I will open the box tomorrow. I am writing that so that you can hold me to it.
 

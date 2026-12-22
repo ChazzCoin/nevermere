@@ -54,15 +54,15 @@ I had lived seventeen years in a house with a room in it and never once pushed o
 
 ---
 
-The room was narrow, the width of the wall it lived in, two feet less a hand, lit when I found the switch by one bulb my father had wired himself, and lined on both long sides, floor to ceiling, with shelves full of files. I read them in order, because I promised a girl on a page I would.
+The room was narrow, the width of the wall it lived in, two feet less a hand, lit when I found the switch by one bulb my father had wired himself, and lined on both long sides, floor to ceiling, with shelves full of files. I read them in order, because the letter asked me to.
 
 Boxes first. Grey, the kind the Board uses, labelled in his capitals along the spine. AURTHUR. CANOVA. FISHER. On down the alphabet to ZANATY. Every family on the dock, at the oak, at the mahogany table. In alphabetical order, so I knew it was his and not hers, because she filed by what mattered and he filed by the letter.
 
-I took down SNYDER. My parents had kept a file on Rachel's family since before Rachel was born. Deeds. Boats. Who married whom and when. Arcadia's birth, with a date, in my mother's hand. Rachel's sleepwalking, in my mother's hand, with a year beside it and the word *kitchen*. I am putting the file back, and I am not telling you what my parents' file says about Rachel's family, because Rachel has not read it and it is not mine to give you before it is hers.
+I took down SNYDER. My parents had kept a file on Rachel's family since before Rachel was born. Deeds. Boats. Who married whom and when. Arcadia's birth, with a date, in my mother's hand. Rachel's sleepwalking, in my mother's hand, with a year beside it and the word *kitchen*. I put the file back, and I am not telling you what my parents' file says about Rachel's family, because Rachel has not read it and it is not mine to give you before it is hers.
 
 I took down TAYLOR. Whitney's was different. The Taylors had their box like the others, and Whitney's own folder inside it, and the folder had one sheet in it, with her name at the top in my father's capitals and no date and nothing under the name. One sheet, for one girl, with nothing on it, in a room where every other person on this water had a page. My father had started a page on Whitney Taylor and had written nothing on it, and I put it back exactly where it was and stood in a two-foot room and could not breathe for a while.
 
-I did not take down VOTOLATO. I looked at the box, with Kennedy's hair in her mouth on the school water in my head, and I did not take it down.
+I did not take down VOTOLATO. I looked at the box, with Kennedy, her hair in her mouth, in my head, and I did not take it down.
 
 There was no ARTARE. I went along the spines twice with my finger. Three years in this house with her name on a door upstairs and no box in the room where he kept everyone. I knew where it was. It was in a manila folder with a grey rubber band around it in the back pocket of a school bag behind a chemistry book on the floor of my bedroom, where it had been since the fourth of December, unopened. I did not go upstairs and get it.
 
@@ -84,7 +84,7 @@ Inside the box, no family. Papers in a hand I did not know, old, and a sheet on 
 
 An organization. Not a family. A word on a box in my father's hand that meant an oath, and the oath was to a girl, on this water, who was not grown.
 
-I did not write a name under *the girl*. I had a name. I had had it since Saturday night, when a drunk said it on a walk and I caught it as a shape, and the name came up in me and I left it unwritten. I am not writing it down here either. Not because I do not have it. Because I do not know what kind of page this is, and until I do, she is a girl I have known for four years who lets the rest of us talk, and I am going to keep her that. I have drawn a box around those two words, *the girl*, and left the inside of it empty.
+I did not write a name under *the girl*. I had a name. I had had it since Saturday night, when a drunk said it in the back of a room and I caught it as a shape, and the name came up in me and I left it unwritten. I am not writing it down here either. Not because I do not have it. Because I do not know what kind of page this is, and until I do, she is a girl I have known for four years who lets the rest of us talk, and I am going to keep her that. I have drawn a box around those two words, *the girl*, and left the inside of it empty.
 
 The last thing was loose, on the shelf beside the ROYAL box, not in anything. One sheet. A man.
 

@@ -166,8 +166,8 @@ cove and not to me:
 I felt that I had her.
 That she was in my boat and in my keeping and nobody was going to
 take her out of either, and that the whole of the week since Friday
-had been for this, a girl in a dark coat in the doorway of my cabin
- and I was *glad*.
+had been for this, a girl in a dark coat in the doorway of my cabin,
+and I was *glad*.
 I was glad in a way I had not been since the Limerock on the first
 of December under the willows with somebody else in that doorway,
 and I knew exactly which night I was thinking of while I was glad,

@@ -24,17 +24,17 @@ What the Fon Brun can do, my father never told anyone: it can run flat out with 
 
 Out of South Cove, the Pinkers' launch beside me and then behind me, down the Limerock, through the gap in the wall where the Limerock goes out, the grey boat through it without slowing and me through it without slowing and Rachel in the stern with both hands on the rail. Then we were out of Laurel Park and the water changed.
 
-Flat Rock, from the water, at thirty knots. The canals are cut, not dug, and there is no bank, there is a wall and then water and then a wall. The grey boat went left. I went left. Right. Right. A boathouse door open ahead and a man in it with a mop who did not have time to be surprised. I stayed on it because Juztin, at my shoulder, was saying the turns a half-second before the boat ahead made them. Of course he knew the route. Flat Rock does not leave Flat Rock, and Juztin had, and it was still his water before it was anyone's.
+Flat Rock, from the water, at thirty knots. The canals are cut, not dug, and there is no bank, there is a wall and then water and then a wall. The grey boat went left. I went left. Right. Right. A boathouse door open ahead and a man in it with a mop who did not have time to be surprised. I stayed on it because Juztin, at my shoulder, was saying the turns a half-second before the boat ahead made them. Flat Rock does not leave Flat Rock, and Juztin had, and it was still his water before it was anyone's.
 
 ---
 
 I stopped it at the bend below the Fairway.
 
-I did not decide to. The canal came out of the granite into a wider reach with the open ground of the Fairway going up on the right, brown grass and the sky, and at the head of the slope the Captive Mind, dark, and the grey boat had to come round a moored barge, and the Fon Brun did not have to, and I put her bow across its bow, a hand across a door, and the grey boat hit us. Not hard. Rachel went down in the stern and came up. Juztin was already over the side.
+I did not decide to. The canal came out of the granite into a wider reach with the open ground of the Fairway going up on the right, brown grass and the sky, and at the head of the slope the roofline I knew for the Captive Mind, and the grey boat had to come round a moored barge, and the Fon Brun did not have to, and I put her bow across its bow, a hand across a door, and the grey boat hit us. Not hard. Rachel went down in the stern and came up. Juztin was already over the side.
 
 A man in the water, off the far side of the grey boat, not swimming. A man at the wheel with his hands up. And a fourth man.
 
-I had counted three. I had counted three on the step and three down the Limerock and three through every turn of Flat Rock, and there were four men in the grey boat, and the fourth had the third by the hair from behind with a forearm across his throat, and the third was not fighting, had stopped fighting, and the fourth man let him go and he went down into the bottom of the boat like a coat sliding off a chair, and the fourth man looked up at me.
+I had counted three. I had counted three on the step and three down the Limerock and three through every turn of Flat Rock, and there were four men with the grey boat, and the fourth had the third by the hair from behind with a forearm across his throat, and the third was not fighting, had stopped fighting, and the fourth man let him go and he went down into the bottom of the boat without a sound, and the fourth man looked up at me.
 
 His face. A man of no age. Grey, like the boat; grey coat, a grey cap pulled down with white hair cut short under it, a face that could have been fifty and could have been seventy and had been arranged, I thought even then, to be neither. Not tall. Nothing you would see twice. I have it, every line, and I am not going to describe it further than that, because I have learned since what it costs the man to be seen and I am not going to spend it for him on a page.
 

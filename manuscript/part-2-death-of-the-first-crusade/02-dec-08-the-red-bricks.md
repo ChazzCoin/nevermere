@@ -79,7 +79,7 @@ that, it is the least of what I am going to have to answer for.
 I took her there in the Fon Brun, and we did not speak in the boat.
 The fog had come up another foot and the Park was a grey room with no ceiling.
 
-You get on them at the wall. There is a landing at its foot on the Flat Rock side of
+You can get on them at the wall. There is a landing at its foot on the Flat Rock side of
 the Park, old granite, four steps down to the water, that is not on
 any chart my father owned and that every boat on this water knows.
 You tie there. You go up the four steps. You are standing on red
@@ -132,7 +132,7 @@ the wall and caught up.
 She did not speak until we were through.
 
 A hundred feet of dark with her brother dead and the whole of what
-she had come to say in her, and she walked it in silence, the knowing that keeps you quiet in a church. We came out
+she had come to say in her, and she walked it in silence. We came out
 into the thaw and the grey light, and the path went down ahead of
 us red and wet between the pines with the snow going off it in the
 warm, and she said the first thing on the first brick that had sky
@@ -221,7 +221,7 @@ She was quiet along the flat.
 
 Then:
 
-"Pete's giving me room. He does that. He knows I can't — he knows
+"Pete's been giving me room. He does that. He knows I can't — he knows
 me."
 
 I nodded. That is not allowed, and I did it, and she did not stop
@@ -275,9 +275,7 @@ It does not fade. It ends in a line, a straight edge across
 the path, and beside the line is a landing of Flat Rock granite,
 grey and wet and ordinary, going down to the water where a dock lamp was still burning
 in the fog at eleven in the morning. The red does not stop. It goes on along the water,
-through Flat Rock and out of sight toward Plantation Walk. What stops at the line is
-the Park's reach, as though somebody had said *this far* and been obeyed since before
-anybody wrote it down.
+through Flat Rock and out of sight toward Plantation Walk. 
 
 She stopped on the last brick.
 
@@ -316,8 +314,7 @@ to the water.
 
 ---
 
-Going back up the stair we were two people
-on a path, and that is the mercy of the Bricks. She went ahead of me with her arms crossed, and I came behind, not
+Going back up the stair and through the wall we were two people on a path. She went ahead of me with her arms crossed, and I came behind, not
 counting. At the landing the fog had begun, at last, to lift off the water
 in long pieces like a sheet being taken off furniture.
 

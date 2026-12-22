@@ -9,7 +9,7 @@ since the first page of this notebook.
 
 ---
 
-The boathouse door was open. The lamps were lit on the water under the house. I put the dinghy in the slip with no suburb on it and went up, and lost a hallway I was sure of going to the Basement Table. I used to think I was bad at the house. I have begun to think the house is good at me.
+The boathouse door was open. The lamps were lit on the water under the house. I put the dinghy in the slip with no suburb on it and went up, and lost the hallway I was sure of between the slip and the Basement Table. I used to think I was bad at the house. I have begun to think the house is good at me.
 
 They were all there, all six chairs and the Seat Member's empty at the far end, and for the first time since I had taken the President's chair the room was *full*. Boys along the walls, the Avatars, the scouts, the ones who are not Machine and want to be and do the watching for us. Twenty of them. Twenty-five. They had come without being called, the projection booth on Monday over again, and they stood along the old stone with their hands in their coats and waited to be told something.
 
@@ -59,9 +59,7 @@ I went to the Tech Room.
 
 ---
 
-Now what I have not told you. The folder
-makes no sense without how I knew the name Van Buuren, and the folder is what this week
-was actually about, under the football and the eggs.
+Now what I have not told you. The folder makes no sense without the Abyss.
 
 After my parents died, I built a thing I call the Abyss.
 

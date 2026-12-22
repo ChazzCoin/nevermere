@@ -40,7 +40,7 @@ I went back across the landing to my room.
 
 I do not remember deciding to. I remember my own room, dark, and two things in it. The bag on the floor under the window, with the folder in the back pocket behind the chemistry book, with her name on the tab, unopened since Wednesday. And the ring on the corner of the mirror.
 
-One from my parents. One from a hand I know and have never seen attached to a wrist. One I had never been able to put on. One I had never been able to open. I stood between them in the dark for I do not know how long. My hand went to the mirror.
+The ring from my parents. The folder from a hand I know and have never seen attached to a wrist. I had never been able to put on the one or open the other. I stood between them in the dark for I do not know how long. My hand went to the mirror.
 
 The ring had the cold only metal gets. I crossed the landing with it in my hand and came back into the east room where she was sitting on the edge of the bed with the lake behind her, and I stood in front of her, and I put the chain around my neck, and I did the clasp.
 

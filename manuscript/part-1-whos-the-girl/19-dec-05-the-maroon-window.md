@@ -17,7 +17,7 @@ on the sash, and stood back, and I came in over the sill with my
 boots first and the bag after me and stood up in Sophie Laswell's
 bedroom with pine needles on my coat.
 
-Sophie. I had known her four years and had never once seen her anywhere that was *hers*. She had not been in school since the first of the month, and I had noticed and had not asked after her. Sophie was in the corner of my eye for four years and I let her stay there, and I am not proud of that, and she did not seem to mind it.
+Sophie. I had known her four years and had never once seen her anywhere that was *hers*. She had not been in school all week, and I had noticed and had not asked after her. Sophie was in the corner of my eye for four years and I let her stay there, and I am not proud of that, and she did not seem to mind it.
 
 She was small. Smaller than I remembered, in a grey sweater too big
 for her and bare feet on a stone floor in December. Dark hair down,

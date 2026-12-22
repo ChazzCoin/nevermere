@@ -119,7 +119,7 @@ watched me do it, and nodded as though I had answered.
 
 "No," he said. "I didn't think so. Good."
 
-*Good.* I have turned that word over for a week. A man tied to a
+*Good.* I have turned that word over ever since. A man tied to a
 chair asks me where the girl is that his people have been killing a
 city to find, and I give him nothing, and he says *good*, in my
 father's voice for a knot tied right. I boxed it. I did not know

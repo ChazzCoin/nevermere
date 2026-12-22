@@ -18,13 +18,13 @@ At seven I went down into the stone under the Captive Mind with Evan and Shin to
 
 The Fairway.
 
-Up from the Captive Mind's water the canal goes out of the stone into a wider reach, and on the right the ground opens and goes up: grass, brown in December, a quarter mile of it rolling to a dark line of pines, and at the head of it the dark house that is the Captive Mind, on a slope that still carries the name of the man whose house it was. At the near end a range and a long low clubhouse, shut for the winter. I had stopped the Fon Brun at the bend below it on the thirteenth with a grey boat's bow against hers and a dead man in the bottom of it. We walked up, all of us, because Rachel said she wanted to see the lanterns from somewhere that was not a dock.
+Up from the Captive Mind's water the canal goes out of the stone into a wider reach, and on the right the ground opens and goes up: grass, brown in December, a quarter mile of it rolling to a dark line of pines, and at the head of it the dark house that is the Captive Mind, The slope still keeps the name of the man whose house it was; the Machine kept the house. At the near end a range and a long low clubhouse, shut for the winter. I had stopped the Fon Brun at the bend below it on the thirteenth with a grey boat's bow against hers and a dead man in the bottom of it. We walked up, all of us, because Rachel said she wanted to see the lanterns from somewhere that was not a dock.
 
 From the top of the first rise you can see the Park.
 
 Across the lake, the whole of it: the Limerock's mile, lit, both banks, a street of lanterns laid on black water with the willows bare over them, and the school on its hill lit, and the wall, a hundred feet of dark stone with a line of small lights at its foot, candles at the foot of a thing in a church. I had never once seen the Park from outside with its lights on, because I had always been inside it, being the light.
 
-She gave it the half-beat. I watched her do it from a yard away in
+Sophie gave it the half-beat. I watched her do it from a yard away in
 the dark, and this time she did not turn to see me see it. I had seen it. We both knew
 I had.
 

@@ -29,15 +29,14 @@ It was the third time that month she had walked and the first time
 I saw her go anywhere. The landing at the top of my stairs, grey, six in the
 morning, and Rachel Snyder standing in the middle of it in her
 clothes and her socks, perfectly still, with her arms at her sides
- and not crossed, and her face turned right. Down the short hall. Toward the
+and not crossed, and her face turned right. Down the short hall. Toward the
 one door with the painted sign on it.
 
 Her eyes were open.
 
 "Rachel."
 
-She did not turn. Page had said on Sunday that when it is very wrong
-she will answer you if you speak to her. She did not answer me. I
+She did not turn. I knew from Sunday that when it is very wrong she will answer you if you speak to her. She did not answer me. I
 said her name again, and she walked.
 
 Not toward me. Right. Down the short hall, in her socks, without a

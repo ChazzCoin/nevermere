@@ -23,9 +23,7 @@ with his father behind him in the lit window not looking.
 Kennedy did not want to leave him. She stood at the end of the dock
 with her boat's line in her hand and looked back up the bank.
 
-Fake was beside her.
-
-Fake, at the end of the dock, was standing too close to Kennedy, four
+Fake was standing too close to Kennedy, four
 inches off her shoulder, telling her something about a boat.
 
 I was ten feet back, Lamar beside me, Rachel behind us.
@@ -38,8 +36,6 @@ An engine.
 Out on the Limerock. Coming down from the north at speed with no
 light on it, in the grey, so that it was a sound and a pale shape
 and a wake before it was a boat.
-
-Page Pinker came off her piling.
 
 Page came off the piling with her
 coat open before I had understood the engine was wrong, because
@@ -185,11 +181,6 @@ mouth. She looked back at the dock once, at the place on the boards
 where Fake had been, and then she went in.
 
 ---
-
-The dock is told.
-
-I said something on my knees with my hand on his chest, and the boy
-on the dock said it, and I have promised to give you him.
 
 I said, "Fake, you —"
 

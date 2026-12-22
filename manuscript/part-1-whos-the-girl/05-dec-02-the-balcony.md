@@ -172,7 +172,7 @@ The senior dock was coming up, the slot with my name on it that my father paid f
 
 "Yes sir."
 
-I did not argue and I did not defend her. I did not ask who saw her, which nights, what the before meant. I took the last name and put it on a shelf in myself where I keep the things I am not yet willing to carry, and I closed the shelf. Neither believing him nor disbelieving him is what I have spent eleven months trying to understand about myself.
+I did not argue and I did not defend her. I did not ask who saw her, which nights, what the before meant. I took the last name and put it on a shelf in myself where I keep the things I am not yet willing to carry, and I closed the shelf. What I have spent eleven months trying to understand is that I neither believed him nor disbelieved him.
 
 ---
 

@@ -12,7 +12,7 @@ I had not slept. I sat in my father's chair until the window went grey and then 
 
 Sophie was already in the kitchen.
 
-It was the first time. She was at my mother's table in Rachel's coat with her hair back and the cord-marks on her wrists gone the color of a bruise, and she had the coffee on already, in my mother's pot, and two mugs out. She pushed a mug across the table to the place where I sit, without looking, and I sat down in front of it.
+She was at my mother's table in Rachel's coat with her hair back and the cord-marks on her wrists gone the color of a bruise, and she had the coffee on already, in my mother's pot, and two mugs out. She pushed a mug across the table to the place where I sit, without looking, and I sat down in front of it.
 
 "You didn't sleep," she said.
 
@@ -42,7 +42,7 @@ Ron was not awake. Ron was in a bed at the far end of the corridor with a Pinker
 
 "I'm going to tell them you're done," I said to a boy past hearing me. "I don't know who they are yet. When I do."
 
-Then I called the Machine to me instead of going to them, the one decision on the fourteenth that I made like the President and not like a boy. The Captive Mind is the safest building in Nevermere, and I had watched a Pinker walk into it on Wednesday night, and my house had been walked into on Friday by four men in no coats whom I could not have stopped. There was no safe building. There were two girls under a blanket and a coat in my front room, protected at all costs by a man five thousand years old, and handed to me across a canal by the same man in a different coat, and I was not going to put them in a boat.
+Then I called the Machine to me instead of going to them, the one decision on the fourteenth that I made like the President and not like a boy. The Captive Mind is the safest building in Nevermere, and I had watched a Pinker walk into it on Wednesday night, and my house had been walked into on Friday by four men in no coats whom I could not have stopped. There was no safe building. There was a girl under a blanket and a coat in my front room, protected at all costs by a man five thousand years old, and handed to me across a canal by the same man in a different coat, and I was not going to put them in a boat.
 
 I rang Evan. I said, "My house. Noon. The table. All of it. Tell Shin to bring the keys to the bunk rooms, and tell Huron I want the twins."
 

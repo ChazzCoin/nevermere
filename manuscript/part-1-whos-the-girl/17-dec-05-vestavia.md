@@ -163,9 +163,7 @@ and that was the end of her part in it.
 
 The hour was over. Mr. Wittle said the Board would be grateful if I would speak to the reps before Friday's game. Mrs. Taylor said, as I stood, "Give Whitney our love," which landed on me like a hand, because I knew about the light and she did not know I knew. Votolato nodded to me, once, a father's nod, and I nodded back.
 
-The monitor walked me back across the long lawn and left me under the flags, and I thought about the seventh chair.
-
-Not Votolato's.
+The monitor walked me back across the long lawn and left me under the flags, and I thought about the eighth chair.
 
 The one that was *not there*.
 

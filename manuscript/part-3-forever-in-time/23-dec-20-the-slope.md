@@ -12,13 +12,13 @@ Four hours, on a floor in Valley Hill, with a girl's hand in mine until one of u
 
 ---
 
-Three on a Friday, with the Walk on Saturday, so that the Park could stand on a cold hill in the morning and hang its lanterns by dark. Nobody said so. I did the arithmetic, my habit: *they wanted them down before the Walk*. Not out of cruelty. Out of what the Board has instead of cruelty: a calendar.
+The Board buried three on a Friday, with the Walk on Saturday, so that the Park could stand on a cold hill in the morning and hang its lanterns by dark. Nobody said so. I did the arithmetic, my habit: *they wanted them down before the Walk*. Not out of cruelty. Out of what the Board has instead of cruelty: a calendar.
 
 ---
 
 The water.
 
-Across the lake in the grey, a flotilla going to a funeral at a walking pace with nobody talking in it. She was in my boat, in the cabin door, and when the wall came up grey on the right she gave it the half-beat, and then she turned round and looked at me watching her do it. It is the first time she has ever let me see her see me.
+Across the lake in the grey, a flotilla going to a funeral at a walking pace with nobody talking in it. Sophie was in my boat, in the cabin door, and when the wall came up grey on the right she gave it the half-beat, and then she turned round and looked at me watching her do it. It is the first time she has ever let me see her see me.
 
 ---
 
@@ -98,7 +98,7 @@ He said it to the slope, not to me. Her own saying of it in the
 dark, *I'm new at this*, as a fact about herself that she expected
 to be held against her and was not going to apologize for. He had
 her voice in his mouth as he had had Pete's on the thirteenth,
-word for word, and I understood,
+word for word, and I understood
 that he does that. That he has everyone's.
 
 "She said so," I said.

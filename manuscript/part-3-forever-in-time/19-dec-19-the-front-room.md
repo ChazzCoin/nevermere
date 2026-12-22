@@ -14,7 +14,7 @@ The passage, walked the other way. I have dreaded this day more than the white r
 
 I did not sleep. At four we went down through the black wood behind the Hill girls' lantern, twenty boys and three Pinkers and a man, nobody talking, and out of the mouth of the creek onto grey water with hulls on it that had not been there on Wednesday, low and dark and even, men in long coats with the coats open. The Pinkers had answered.
 
-Oasii was in my boat. He got into a Pinker hull beside me with his hands *not* tied, in his good dark coat, and nobody stopped him. Juztin, who had hit the water with his brother's name two days before, looked at him across the boat for a long time and then looked at the open lake.
+Oasii was in the next boat, a Pinker hull beside mine, with his hands *not* tied, in his good dark coat, and nobody stopped him. Juztin, who had hit the water with his brother's name two days before, looked at him across the water for a long time and then looked at the open lake.
 
 "Whose idea," I said. Low. To Pete.
 
@@ -24,7 +24,7 @@ Oasii was in my boat. He got into a Pinker hull beside me with his hands *not* t
 
 "No." Pete put the tiller over. "I believe the old man does. That's not the same and I know it isn't."
 
-My family has a quarry, the bowl two hundred feet across, where I taught her to dive. There is an iron door under the lip, the size of a man stooping. I had seen it from the top at nine and asked my father what it was, and he had said *a drain, Clay*, and I had believed him, because he was my father and what did I know about drains.
+My family has a quarry, the bowl two hundred feet across, where Sophie taught me to stay under. There is an iron door under the lip, the size of a man stooping. I had seen it from the top at nine and asked my father what it was, and he had said *a drain, Clay*, and I had believed him, because he was my father and what did I know about drains.
 
 <!-- CANON? The passage's mouth only: an iron door the size of a stooping man under the quarry lip, on the side away from the steps, which Clay's father called "a drain." The quarry itself is Ep 3's (10:297-346; world.md:154). Ep 17 left the mouth unplaced; no file places it. Restored under ruling 97 (f). -->
 

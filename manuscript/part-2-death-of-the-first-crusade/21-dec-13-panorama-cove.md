@@ -6,7 +6,7 @@
 
 **Friday, December 13, 2002.**
 
-This is the middle of the book. Everything before it I gave you as the boy who did not know. Everything after it I have to give you as the boy who did.
+This is the middle of the book.
 
 ---
 
@@ -26,13 +26,13 @@ Page gave me her look for a way in.
 
 Juztin came at nine in the launch with no light, alone, and did not tie up. He held the launch against my dock with one hand and said, "Bring your own boat. You'll want it after," and I got into the Fon Brun, and Rachel got in beside me without being asked, and Juztin did not say no, and we went.
 
-Up the Limerock, past the Manor, and into Panorama Cove, which opens off the channel, and I knew where we were going inside a minute and did not believe it.
+Up the Limerock, past the school water, and into Panorama Cove, which opens off the channel, and I knew where we were going inside a minute and did not believe it.
 
 Kennedy lives on it. It is a long cove inside the wall with a dozen docks along the near shore and the far shore nothing, pine to the water, and at the head of it, where the cove narrows and turns and you cannot see from any dock, there is a place nobody goes, for the same reason nobody lifts the card off the Board's table. You do not go to the head of Panorama Cove. Nobody tells you not to.
 
 ---
 
-The house: stone, not our stone; older, darker, the grey-black of the Step and the Cup, set without mortar that I could see, two stories with a roof of slate gone green, standing back from the water in the pine, with the red of the Bricks going by behind it. There are two houses on this water that old, and I had lived in the other. The dock in front of it was one stone slab with a ring in it, the same iron ring as the one under the leaning pine below her window, worn smooth. I had seen two of them now. I knew whose hand had set them, and I tied to it.
+The house: stone, not our stone; older, darker, the grey-black of the Step and the Cup, set without mortar that I could see, two stories with a roof of slate gone green, standing back from the water in the pine, with the red of the Bricks going by behind it. There are two houses on this water that old, and I live in the other. The dock in front of it was one stone slab with a ring in it, the same iron ring as the one under the leaning pine below her window, worn smooth. I had seen two of them now. I knew whose hand had set them, and I tied to it.
 
 <!-- CANON? Mr. Panorama's house: dark unmortared stone, a slate roof, a slab dock with an iron ring like the dam's and the pine landing's. No file describes it. Smallest rendering in the world's medium. -->
 
@@ -115,7 +115,7 @@ I had put them side by side on a stool at eleven o'clock the night before and ha
 
 The old man looked at me a long moment, and for the first time
 something moved in the face that had stopped remarking on weather,
- and it was not a smile, and it was, I now believe, a man hearing a boy say a word the boy's
+and it was not a smile, and it was, I now believe, a man hearing a boy say a word the boy's
 father had never once said to his face.
 
 "They do," he said. "We can have a beer sometime about why."
@@ -155,7 +155,7 @@ and *ask me something else*.
 
 "Call her," he said.
 
-I had my phone in my coat. I had not once thought of calling a girl on a hill with it, because you did not call Sophie; Sophie cancelled you by text and you climbed.
+He turned the telephone on the table toward me. I had not once thought of calling a girl on a hill, because you did not call Sophie; Sophie cancelled you by text and you climbed.
 
 I called her, in a room full of books with an old man watching me with his hands folded, and I listened to it ring.
 

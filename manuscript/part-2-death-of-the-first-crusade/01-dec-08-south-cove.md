@@ -14,7 +14,7 @@ The second week.
 
 Saturday night is in the entry before this one, and I cannot carry it twice. The hours after it I can count.
 
-I got Rachel to South Cove a little after three. Dev was with us, in the stern, not speaking. I tied the Fon Brun at the Snyder dock myself, badly, and got the two of them up the dock and into the house and stopped at the door. I did not look for Lamar. From the minute I had Rachel in my arms on a floor to that dock I did not once turn my head to find her, and I have tried since to find the minute she went out of the frame of that night and I cannot.
+I got Rachel to South Cove a little after three. Dev was with us, in the stern, not speaking. I tied the Fon Brun at the Snyder dock myself, badly, and got the two of them up the dock and into the house and stopped at the door. I did not look for Lamar. From the minute I had Rachel in my arms to the minute I tied up at that dock I did not once turn my head to find her, and I have tried since to find the minute she went out of the frame of that night and I cannot.
 
 ---
 
@@ -60,7 +60,7 @@ There was nothing to put against that. I went up.
 
 The Snyder kitchen is big and old and faces the cove, and that morning it had nine people in it and none of them were Snyders. Mrs. Zanaty at the stove with three loaves out on the board, yeast and the cold-mud thaw through a cracked window, the smell of a morning after.
 
-Dev was at the end of the long table where the light did not reach, in his coat, too big across the shoulders, the sleeves down over her hands, with a cup in front of her she was not drinking. She looked up at me and did not say anything and did not have to. We had been in a boat together at three in the morning.
+Dev was at the end of the long table where the light did not reach, in Arcadia's coat, too big across the shoulders, the sleeves down over her hands, with a cup in front of her she was not drinking. She looked up at me and did not say anything and did not have to. We had been in a boat together at three in the morning.
 
 Whitney was making coffee for people who had not asked for it, and she was not humming, which I had never seen in a kitchen. She put a cup in my hand.
 

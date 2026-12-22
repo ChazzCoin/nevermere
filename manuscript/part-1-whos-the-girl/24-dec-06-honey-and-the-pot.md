@@ -12,11 +12,11 @@ A Pinker launch came through it. Grey, low, no name, a light on the bow. It came
 
 "They're not here to be friendly," Rachel said.
 
-Nobody answered him. Whitney had stopped singing when the light hit us, and Lamar's hand in my pocket had gone still, and I watched the launch go down the current of boats with its light going bow to stern on each one, and I thought: *they are not checking anything. They are counting.*
+Nobody added to it. Whitney had stopped singing when the light hit us, and Lamar's hand in my pocket had gone still, and I watched the launch go down the current of boats with its light going bow to stern on each one, and I thought: *they are not checking anything. They are counting.*
 
 ---
 
-Lanterns on posts, up the hill through the pines from the game dock. At the gates the Pinkers watched our faces, every face that went past them, as men off a train learn a town. Lamar had the hood down. The lanterns were on her and she let them be on her, her face up into the light, so that her breath went up white into each lantern as we passed under it and hung there a second after we had gone. She was talking to Whitney about dresses, and laughing, and she was *loud*, which she never is, and happy, and lit every ten feet. She was exactly the girl I had tied up at the dam for. Same girl.
+Lanterns on posts, up the hill through the pines from the game dock. At the gates the Pinkers watched our faces, every face that went past them, as men off a train learn a town. Lamar had the hood down. The lanterns were on her and she let them be on her, her face up into the light, so that her breath went up white into each lantern as we passed under it and hung there a second after we had gone. She was talking to Whitney about dresses, and laughing, and she was *loud*, which she never is, and happy, and lit every ten feet. She was exactly the girl who sat down beside me at the dam. Same girl.
 
 Across the field, in the Bridgewater block, I found Graham Canova at the rail of his own section. He touched two fingers to his temple, to a hat he was not wearing, and I did the same back.
 
@@ -50,7 +50,9 @@ Pete had the big fire.
 
 The big fire is the one in the center ring, and whoever holds it holds the island, and Pete held it without once appearing to want to. "*Mr. President.*" He put a cup in my hand that he took out of another man's hand, and the other man let him. "You were on your feet. The whole third quarter. I saw you."
 
-"Course you did. Drink that. Don't ask what's in it." I did not ask. It was honey and something that burned. Rachel came round the fire and took his other arm and he said something into her hair that made her stop walking, and I went up the beach with my cup.
+"Course you did," I said.
+
+"Drink that. Don't ask what's in it." I did not ask. It was honey and something that burned. Rachel came round the fire and took his other arm and he said something into her hair that made her stop walking, and I went up the beach with my cup.
 
 ---
 
@@ -80,9 +82,7 @@ Then she said, "You're good, Clay. You were always good."
 "A little." She put my hand on the rock between us, flat, and put
 hers over it, and left it there.
 
-All of it.
-
-I have it. I keep it where I keep the channel.
+I have all of it. I keep it where I keep the channel.
 
 ---
 

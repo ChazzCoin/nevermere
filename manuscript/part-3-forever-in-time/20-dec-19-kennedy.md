@@ -10,9 +10,9 @@ Short. The acts and not the rest, because the rest is hers.
 
 The boot on the balcony.
 
-The one vain work of the old man's was the balcony. On Tuesday it was their way in, and on Thursday it was ours.
+The one vain work of my great-grandfather's was the balcony. On Tuesday it was their way in, and on Thursday it was ours.
 
-They had gone up the Snyder bank in the dark, under the willows: Kennedy and Matt and Roytoy and Billy Pond and Mr. Taylor with the shotgun, and the twins. Up the iron rail my great-grandfather hung in 1908, through my bedroom door, onto the landing at the fork.
+They had gone up the Snyder bank in the dark, under the willows: Kennedy and Matt and Roytoy and Billy Pond and Mr. Taylor with the shotgun, and the twins. Up the iron rail he hung in 1908, through my bedroom door, onto the landing at the fork.
 
 I did not see them come up. I heard one boot on iron and then I was
 on the floor of my mother's hall with Pete's whole arm across my
@@ -81,7 +81,7 @@ Once.
 
 ---
 
-I am giving what I saw and nothing I did not, and what I saw was his hat on the floor, and then he was on my mother's floor at the foot of my stairs with his face toward the cove, and his daughter was standing on the third step above him with the gun still up and her face doing nothing, the furniture face, the one I taught three boys to wear in a projection booth, and she had not needed teaching.
+What I saw was his hat on the floor, and then he was on my mother's floor at the foot of my stairs with his face toward the cove, and his daughter was standing on the third step above him with the gun still up and her face doing nothing, the furniture face, the one I taught three boys to wear in a projection booth, and she had not needed teaching.
 
 Then she turned.
 

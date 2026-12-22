@@ -10,7 +10,7 @@ I woke with two fires in my hair and honey still in my mouth. The girls had gone
 
 I had told myself on Friday, with Arcadia forty feet off at the house end of my dock looking down the length of it, that I would go to him. I did not go. The real reason: Arcadia had looked at me on Sunday as though he knew something about me I did not, and I was not going to be looked at like that before a dance. I put a boy off until Sunday.
 
-I was home from Flat Rock at five, the light going amber on the canal, with one light on in the house. Upstairs. Mine. She was on the end of my bed in the dress.
+I was home at five, the light going amber on the canal, with one light on in the house. Upstairs. Mine. She was on the end of my bed in the dress.
 
 White. They are all white, the walking dresses. Hers was plain, and that was her, the cloth going straight down from the shoulder to the floor, water down a wall, her hair up already, her hands in her lap, her shoes off beside her on my floor. She always had something going, a foot, a hand in her hair. Now nothing, the stillest I ever saw her, and I looked at the back of her neck, bare, and thought, this is the whole of what I thought, *she is nervous about the walk.*
 
@@ -97,7 +97,7 @@ She put her hand on my shoulder where my mother's hem showed and her other hand 
 
 I looked up once. The gilt square over the center of the floor is bigger than the others and the figure in it is a star, five points, worked into the coffer in a line that goes in and over and under itself without a break, and I had been under it my whole life and saw it for the first time and thought *that is one line*, and she said, into my collar, "Look at me, not the ceiling," and I looked at her.
 
-I looked at her. The floor was going round, and the girl I had tied up at my dam for was looking at me from a foot away with her chin up and the whole gold room turning behind her, and there was nothing in her face. I mean that as the highest thing I know how to say. There was nothing arranged in it. Three years of her arriving already decided what to show me and on that floor, for the length of one song, she showed me nothing and let me look. I have had that face in front of me every night since. It is the one I keep.
+I looked at her. The floor was going round, and the girl from the dam was looking at me from a foot away with her chin up and the whole gold room turning behind her, and there was nothing in her face. I mean that as the highest thing I know how to say. There was nothing arranged in it. Three years of her arriving already decided what to show me and on that floor, for the length of one song, she showed me nothing and let me look. I have had that face in front of me every night since. It is the one I keep.
 
 The dance is given. I was happy. I loved her.
 

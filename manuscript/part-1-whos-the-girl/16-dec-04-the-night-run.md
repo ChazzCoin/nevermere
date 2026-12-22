@@ -113,7 +113,7 @@ She went back to the bow.
 
 Pete said, "Rach," to her back, soft, and she did not turn around.
 
-Three. A boy on a boat, a girl at a door, a girl on a bow.
+Three who had asked: a boy on a boat, a girl at a door, a girl on a bow.
 
 ---
 
@@ -147,7 +147,6 @@ boy does: *she said late.*
 I slept. Not well, and not soon, but I slept, with the bag on the chair six
 feet away and her name in it, and none of it came into my sleep.
 I dreamed about the dam.
-
 
 ---
 

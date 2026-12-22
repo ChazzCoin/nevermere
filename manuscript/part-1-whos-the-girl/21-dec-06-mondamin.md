@@ -104,9 +104,7 @@ cup — I put the air of it to my nose and did not pretend I
 was doing anything else — chalk.
 
 She saw me do it. She did not say anything about it. She pushed
-the sleeve back down over her wrist with two fingers, covering a
-bruise you were not ashamed of but did not care to
-discuss, and that was all.
+the sleeve back down over her wrist with two fingers, and that was all.
 
 ---
 

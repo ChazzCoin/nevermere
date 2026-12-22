@@ -57,7 +57,7 @@ The third.
 
 Nobody stood for her.
 
- Two boxes, each with a family in front, coats buttoned, faces set. Then the third box, and the front was *empty*. No mother. No father. No aunt from away who had come
+Two boxes, each with a family in front, coats buttoned, faces set. Then the third box, and the front was *empty*. No mother. No father. No aunt from away who had come
 in on the train. She had been on this water three and a half years
 and in my bed for three of them and there was not one grown person
 on that slope who had the right to stand at the front of her grave,

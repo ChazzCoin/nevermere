@@ -16,8 +16,7 @@ works over his eyes, and Pete and Matt and I carried, and Kennedy, stitched arm 
 not in the box. They were in my coat on a chair on a mountain, and
 they are in the drawer of this desk, and I have said all I am going to
 say about them. I was wrong by one on the twentieth, and here is the
-one I owe you: I looked at that cloth on Friday and put her under it,
-and it was him. On the twenty-second I was not wrong by anything, and that
+one I owe you: I looked at that cloth on Friday and put someone under it, and it was him. On the twenty-second I was not wrong by anything, and that
 is Ron, and the Park went down to the boats, and so did we.
 
 ---
@@ -26,7 +25,7 @@ A stone shelf at the south end of my parents' property that my great-grandfather
 
 ---
 
-Pete had the fire going, the priest back at it, and he handed me the stick before I had got Fake onto the stone.
+Pete had the fire going, and he handed me the stick before I had got Fake onto the stone.
 
 "You're late, Mr. President."
 
@@ -75,7 +74,7 @@ Smith with nothing on his face for the second time in my sight, and
 Kennedy's hand came out of her lap and went flat on his knee and
 stayed, and his face came back.
 
-Pete said, "She was new at this." In Simone's voice. He had it as the old man had it, and I understood that it is not a thing the old man does. It is a thing you do when you have carried someone. "She said so, in the corridor. Like it was a thing I'd hold against her." He turned the stick. "I didn't."
+Pete said, "She was new at this." In Simone's voice. "She said so, in the corridor. Like it was a thing I'd hold against her." He turned the stick. "I didn't."
 
 Page said, with her hand in her coat, "Willason laid this fire on the fifteenth. Badly." Nothing else about her brother, and that was a Pinker's story.
 
@@ -211,15 +210,14 @@ the lake.
 
 One more thing, because I promised you on the eighth to record where
 things were. The box with the Votolatos' name on it, the one I said
-on the twelfth I would open tomorrow: I never did. It is where it was,
- I have had eleven months of tomorrows
+on the twelfth I would open tomorrow: I never did. It is where it was.
+I have had eleven months of tomorrows
 and I have not opened it, and I am not going to tell you why, because
 I do not know.
 
 ---
 
-The twenty-second, the twenty-two days, and the last page of them, and I want to say the end plainly, as
-she would.
+The twenty-second, the twenty-two days, and the last page of them.
 
 I was asked to put all of this down, in my own hand, in order, and I
 have. I have not put down what I did not see. I have not put down

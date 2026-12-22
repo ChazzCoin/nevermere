@@ -76,7 +76,7 @@ Ron Zanaty, who allows everything, who says *mine too* and puts his mother to be
 
 The second sound.
 
- Ron turned halfway round, a boy hearing his name called, and went down on his knees in the gutter, and then onto his side, and his earphones came out and lay on the stone with the cord between them.
+Ron turned halfway round, a boy hearing his name called, and went down on his knees in the gutter, and then onto his side, and his earphones came out and lay on the stone with the cord between them.
 
 Kennedy had Matt by the collar with her one hand and was pulling, and Matt was not coming, because Matt had Whitney, and I was —
 

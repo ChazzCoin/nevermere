@@ -58,7 +58,7 @@ yet. He always goes at four."
 
 
 
-"It's an inboard," Kennedy said. "Rachel had the engine. She's heard
+"His boat's an inboard," Kennedy said. "Rachel had the engine. She's heard
 it go up toward the Cove at four on Sundays since the fall, and she
 didn't know whose, and I did." The hair went back in. "She told me
 Thursday."
@@ -81,8 +81,7 @@ back for it. You stand at the seaward end. You take a dead man's
 club. You hit a ball down the last hundred yards of our canal and out
 across a mile and a quarter of black water at the school on its hill,
 and nobody has ever hit the school, and the ball goes into the canal
-two hundred yards out on a good night, and everyone watches the ring
-it makes if there is light enough to see it and listens if there is
+two hundred yards out on a good night, and everyone watches for the splash if there is light enough to see it and listens if there is
 not, and the next one goes.
 
 Matt hit first. He did not want to. He stood at the end with a club

@@ -31,7 +31,7 @@ Her hands came round. I took them. It is the plainest thing I did
 all day. Two days of dock line had left their marks on her wrists,
 raw, and her hands
 were cold, the ring's cold, and I held them in both of mine
- with a dead man at the foot of the stairs, and I held them longer than it takes to cut a line, and she let me.
+with a dead man at the foot of the stairs, and I held them longer than it takes to cut a line, and she let me.
 
 She did not say *you came yourself*. She had said that on a
 mountain. She looked down at my hands on her hands and then up, the
@@ -108,7 +108,7 @@ Godrick.
 
 My father was one. I have no better authority on this water, and I am not going to look for one.
 
-"Mister," he said, "if you were raised that way."
+"Mister," Oasii said, "if you were raised that way."
 
 ---
 
@@ -145,7 +145,7 @@ tenth and Ron with a hole in him from the eleventh, and I thought,
 
 ---
 
-The boy on the floor went over the dam. In his head, on a floor in Valley Hill with his
+That night the boy on the floor went over the dam. In his head, on a floor in Valley Hill with his
 back to a wall, the lip and the pin and *it sounds like it knows
 something* and a girl's hand flat on the granite, a letter from
 someone you have buried gone over again, and he was not angry.
@@ -175,8 +175,8 @@ Then she put her hand in mine.
 
 Not a hand taken. A thing put down where it
 goes. Her left in my right on the floor between us, the ring on its chain under my shirt and hers under her coat, and she
-did not look at me when she did it, she looked at the door, and I looked at the door, and we sat there with our hands
- like two people who had agreed about
+did not look at me when she did it, she looked at the door, and I looked at the door, and we sat there with our hands together,
+like two people who had agreed about
 something without being told what.
 
 I don't know what this is. I am writing it down anyway. It comes to
@@ -184,7 +184,7 @@ that, the whole of the discipline I have left.
 
 ---
 
-The dead are tomorrow. I will be on the slope.
+The dead were tomorrow. I would be on the slope.
 
 Goodnight.
 

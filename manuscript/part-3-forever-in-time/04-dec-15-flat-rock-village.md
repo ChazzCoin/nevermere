@@ -104,7 +104,7 @@ nobody answered him, and he did not say it again.
 
 At six the clothier's lights went off: the coat on the form going from lit to a shape. The door did not open. Nobody came out before the lights or after, and we watched a dark shop ten more minutes.
 
-Page went across the street and put her hand on the door and it was locked, and her face to the window, and came back and said, "Nothing. No light. No back I can see from the front."
+Page went across the street and put her hand on the door and it was locked, and put her face to the window, and came back and said, "Nothing. No light. No back I can see from the front."
 
 There was an alley. Page and I went down it. Trash cans, a bicycle with no front wheel, a door with no handle on the outside, and I put my hand flat on it and it was cold, and I put my nose to the crack of it once and got nothing. Cold wood. Wet brick. No pipe tobacco. No wool.
 

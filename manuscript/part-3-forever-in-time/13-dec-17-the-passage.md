@@ -6,7 +6,7 @@
 
 ---
 
-The boats, fast and in pieces, because if I slow it down I start to see things in it that I did not see at the time.
+The boats, fast and in pieces.
 
 ---
 
@@ -136,7 +136,7 @@ Then Pete. Then me.
 
 ---
 
-I stopped in the wall, and it was not courage. I had said *at all costs* to her face in my mother's front room, and twelve hours later she was going out my bedroom door in a hood and I was going out my cellar wall with twelve, and the costs were two dead men and a house, and she was the cost I had said *all* about, and I had not paid it. I stood in my father's wall and did not know how to go through.
+I stopped in the wall, and it was not courage. I had said *at all costs* to her face in my mother's front room, and twelve hours later she was going out my bedroom door in a hood and I was going out my cellar wall with ten behind me, and the costs were two dead men and a house, and she was the cost I had said *all* about, and I had not paid it. I stood in my father's wall and did not know how to go through.
 
 Pete stood in the dark on the other side and said, low:
 

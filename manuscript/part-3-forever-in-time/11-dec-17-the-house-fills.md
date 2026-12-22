@@ -42,11 +42,7 @@ A list. I made one that morning in my head, standing in my own front hall.
 
 *The kitchen.* Kennedy, in Rachel's sweater still, making coffee for people who had not asked, Whitney's job, and I saw her know it was Whitney's job while she did it. Huron at the boathouse door, sixteen, with his eyes on the willows.
 
-*The front room.* Pete. He had moved the furniture. The big chairs my mother had arranged the year I was born were pulled off the windows and turned, a table on its side across the cove door with a blanket over it, and Pete in the middle of it loading a gun, and he said, without turning round, "Your mother'd kill me," and I said, "Yes," and he said, "Good. Means she'd've been here."
-
-*The dining room.* The Royals.
-
----
+*The front room.* Pete. He had moved the furniture. The big chairs my mother had arranged the year I was born were pulled off the windows and turned, a table on its side across the cove door with a blanket over it, and Pete in the middle of it loading a gun, and he said, without turning round, "Your mother'd kill me," and I said, "Yes," and he said, "Good. Means she'd've been here." He held out another, butt first. I said no. He laid it on the blanket and went back to loading.
 
 *The dining room.* Five grown people sat at my mother's table at seven in the morning who had come to my house because a girl was coming to it and who had not been asked by me. I had a word for them since Thursday, and I stood in the door and said it in my head and did not say it to them, and they looked up.
 
@@ -75,7 +71,7 @@ three days and are about to make a speech."
 
 Mr. Bruce said his piece about the house, and it is the one decision of the day I do not regret.
 
-"The Captive Mind," he said. "Your younger members. The ones who
+"The Machine," he said. "Your younger members. The ones who
 can't be here. They should be below, at the house, from today. The
 room under the bunks."
 

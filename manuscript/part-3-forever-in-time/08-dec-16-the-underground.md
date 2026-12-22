@@ -22,7 +22,7 @@ I sat down. "Simone," she said. "Westgrey. I came in after you. The plan was not
 
 "The old man."
 
-She said it in the voice you use for a teacher you are fond of and frightened of, and I understood whose she was. He had sent her to get me out. She talked for most of the hour, and six sentences stayed. *This is their house.* "Theirs. Not a place they're using. Don't learn the corridors; it won't help you." *They don't know her face.* "They know there's a girl. They know she's here. They've never once seen her and known it was her, and that's the old man's doing, and it's why she's alive." And Bishop, who was not always the other side: the old man's student, his partner, "and they broke, over one word. The old man thought it was a *gift*. Something you protect and pass on and don't touch. Bishop thought it was a weapon. That's all the war is, under everything. Two men who loved each other once and disagreed about what to do with a miracle."
+She said it in the voice you use for a teacher you are fond of and frightened of, and I understood whose she was. He had sent her to get me out. She talked for most of the hour, and a few sentences stayed. *This is their house.* "Theirs. Not a place they're using. Don't learn the corridors; it won't help you." *They don't know her face.* "They know there's a girl. They know she's here. They've never once seen her and known it was her, and that's the old man's doing, and it's why she's alive." And Bishop, who was not always the other side: the old man's student, his partner, "and they broke, over one word. The old man thought it was a *gift*. Something you protect and pass on and don't touch. Bishop thought it was a weapon. That's all the war is, under everything. Two men who loved each other once and disagreed about what to do with a miracle."
 
 Then Lamar, because I did not ask and she offered. "She was good. She was the best I ever saw at being two things at once." Quieter, not for the people who listen: "I'm sorry. For what it's worth from a stranger in a hole." An enemy and a friend in two days, both sorry about the girl, and me with a folder under the floorboards of a dead boat that said THERE IS NO BEFORE.
 
@@ -157,8 +157,8 @@ I was standing. I should not have been. Everyone who knew what they were doing w
 
 She hit me.
 
-Not pushed. *Hit*, the whole of her, from my right, a boat
-taking you off a dock, and I went
+Not pushed. *Hit*, the whole of her, from my right, a hull
+coming hard into a slip, and I went
 down on the stones with her on top of me and I thought *she's knocked me down to get me down*, and I was
 grateful, and I started to say so.
 
@@ -187,8 +187,7 @@ lain in the dark in a house with no one in it and tried to hear it
 again, and what I have is her mouth moving and the shape of two words,
 maybe three, and no sound, because she did not have the breath to put behind them.
 
-I have decided what they were. I am not going to tell you. It is the
-one thing in this notebook I have decided instead of recorded, and I
+I have decided what they were. I am not going to tell you. Nothing else in this notebook have I decided instead of recorded, and I
 know what that makes it, and I am keeping it.
 
 Then her hand, the one on the stones, closed on my sleeve. Once.

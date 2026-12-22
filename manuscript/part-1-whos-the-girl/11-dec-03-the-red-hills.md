@@ -175,7 +175,7 @@ I held her on a hill and the cold came up through the clay and I thought *I am t
 
 ---
 
-We came down the passage in the full dark with her hand back for mine on the steps, and the promise still had an hour left in it.
+We came down the passage in the full dark with her hand back for mine on the steps, and the day still had an hour left in it.
 
 We came up the stairs as we always came up them, her one at a time and me two, so that I caught her at the landing. The landing goes two ways. Left is my room, at the end, over the canal. Right is a short hall with one door at the end of it, and on the door, at the height of a tall woman's eye, a painted sign: *The Artare Suite.*
 

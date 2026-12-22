@@ -6,7 +6,7 @@
 
 My house, at three.
 
-Rachel took Sophie up the bank with her coat on her. Page was on the dock already, and she looked at Sophie coming up the bank and her face did a thing I had never seen a Pinker's face do, and then it stopped doing it. Kennedy was in my kitchen, with Neko on the dock behind her looking at the water, a boy happening to pass, as Neko is for. She had seen the Fon Brun go up Panorama Cove behind a Pinker launch at nine and had put her coat on and come.
+Rachel took Sophie up the bank with her coat on her. Page was on the dock already, and she looked at Sophie coming up the bank and her face did a thing I had never seen a Pinker's face do, and then it stopped doing it. Kennedy was in my kitchen, with Neko on the dock behind her looking at the water, a boy happening to pass, as Neko is paid to look. She had seen the Fon Brun go up Panorama Cove behind a Pinker launch at nine and had put her coat on and come.
 
 The front room, the fire I had not lit in a week, lit. Sophie on my mother's couch with Rachel's brown coat still on her and a blanket over that, her hands in her lap, the cord-marks going from red to dark, looking at the fire. Rachel on the arm of the couch with her arms crossed. Kennedy in my father's chair with her hair in her mouth. Page in the door to the hall where she could see the stairs and the front door at once. Me standing. Juztin gone back to the cove for the old man; he had said *he'll come*, and I had not asked when.
 
@@ -16,7 +16,7 @@ Once, in the forty, she spoke. Not to the room. To me, without turning from the 
 
 "Have you read it."
 
-I knew what she meant. How she knew, I could not have told you. A folder with a name on the tab, in the back pocket of my father's bag, nine days unopened.
+I knew what she meant. How she knew, I could not have told you. A folder with a name on the tab, in the back pocket of my school bag, nine days unopened.
 
 "No."
 
@@ -133,7 +133,7 @@ path through the pine and not the water, and who came into my front
 room with the ease of men sent for who knew the house, and Page did
 not stop them and her hand came out of her coat empty.
 
- Juztin was behind me. He had me under the arms.
+Juztin was behind me. He had me under the arms.
 
 "Let them," he said. In my ear. *Let them.* "Clay. Let them. Come away."
 

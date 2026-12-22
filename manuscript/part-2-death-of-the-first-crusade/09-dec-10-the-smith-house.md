@@ -22,7 +22,7 @@ She was at the window with the quilt around her, looking down at the dock, and s
 
 ---
 
-Ten past seven. He was in the fleece and the shorts he had worn to my fire on Sunday, and this was the morning the joke had been for. His boat was tied to my dock by one line with the engine still running, which Matt does not do, and he stood at the top of my bank with his bald head bare and the breath going up off it in the cold, not shivering. Frost thick on the grass and a boy in shorts on it, with his hands open, looking at my door.
+Ten past seven. He was in the fleece and the shorts he had worn to my fire on Sunday. His boat was tied to my dock by one line with the engine still running, which Matt does not do, and he stood at the top of my bank with his bald head bare and the breath going up off it in the cold, not shivering. Frost thick on the grass and a boy in shorts on it, with his hands open, looking at my door.
 
 I came out onto the balcony in my shirt with the ring under it. He looked up.
 

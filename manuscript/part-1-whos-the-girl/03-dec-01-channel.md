@@ -69,14 +69,11 @@ and watched the willows go over.
 The light was behind her and the snow was in front of her, so that
 she was the one dark shape in a canal made of two kinds of white —
 the snow on the willow roof and the yellow room the cabin lamp laid
-out on the glass — and the shape was her, and I knew it the way you
+out on the glass — and the shape was her, and I knew it as you
 know your own dock in fog, by the set of it, not by seeing it. The
 blanket was my father's. It had sat on his chair for twenty years
 and gone the color of nothing, and on her shoulders it was a thing
-a queen would have asked for. It is not a figure of speech. I am
-telling you that a dead man's blanket became a different object
-when she put it on, and that I watched it happen, and that I have
-watched it happen to a hundred things — my fleece, the Fon Brun,
+a queen would have asked for. A dead man's blanket became a different object when she put it on. I have watched it happen to a hundred things — my fleece, the Fon Brun,
 the kitchen, the word *we* — and never once got used to it.
 
 She was the warm thing the whole cold night had been arranged
@@ -84,9 +81,7 @@ around. The willows had been planted a hundred years before so that
 they would hold snow over her head on the first of December in
 2002. The canal had gone to glass so the lamp could lay a road out
 ahead of her. The cold was there so that I would know, by the one
-patch of it that was not cold, where she was. I knew that was not
-true. I knew that in the place where I know the lake is not really holding
-the lights for you. I let it be true for the length of the channel
+patch of it that was not cold, where she was. I let it be true for the length of the channel
 anyway.
 
 ---

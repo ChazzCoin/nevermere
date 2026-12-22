@@ -36,7 +36,6 @@ I knew the sentence. She had said it to me six days before, in the same bed, wit
 
 I did not have an answer to *where*.
 
-
 "I want a day," she said. "Not the Park. All of it. Everything on the water, in one day, before the light and after it. I've had it in my head for a week. Get up."
 
 "Everything."

@@ -15,8 +15,7 @@ Rachel and Kennedy in the two chairs. Page in the door. Me standing where I had 
 
 And the old man, in my father's chair, with his hands folded.
 
-And a second man, behind him, by the window where the light was not. He did not sit. He did not speak. He was there, the
-dark side of the room. I have asked since who he was and
+And a second man, behind him, by the window where the light was not. He did not sit. He did not speak. He was there, on the dark side of the room. I have asked since who he was and
 I have been told *a partner*, in the voice that does not take a
 second question, and I have not asked twice.
 
@@ -127,8 +126,7 @@ you have felt it once."
 
 *Alignment.* I wrote it on the back of my hand that night so that I
 would have it in the morning. I did not need to write it. It is on a
-page by itself, with nothing under it. He said not to, and for once I
-did what I was told.
+page by itself, with nothing under it. 
 
 *Eight.*
 
@@ -237,7 +235,7 @@ either.
 
 ---
 
-I am not going to say goodnight. I did not sleep, and the day did not close, and you are on the other side of the middle now, and so am I. Turn the page.
+I am not going to say goodnight. I did not sleep, and the day did not close, and you are on the other side of the middle now, and so am I.
 
 ---
 

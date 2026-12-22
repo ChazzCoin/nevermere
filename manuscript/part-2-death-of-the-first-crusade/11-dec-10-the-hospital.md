@@ -116,7 +116,7 @@ I sent Whitney and Ron to the Mart house in the Zanaty boat, with one of Page's 
 
 I went to the telephone at the end of the corridor and called Huron, at his house, at eleven at night, and I said four words to him, *Pete Mart. Since Friday*, and he said *yes sir* and hung up.
 
-There are no police in Nevermere. A fact about where we live, and here is what it costs: when a boy goes missing in this town, the people who go looking for him are the people who did not notice he was gone.
+There are no police in Nevermere. When a boy goes missing in this town, the people who go looking for him are the people who did not notice he was gone.
 
 Matt said, from the bench, to nobody: "He'd have been at my house. Today. If he was anywhere. He'd have been the first one up the bank."
 

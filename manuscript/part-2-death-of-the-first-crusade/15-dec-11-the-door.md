@@ -12,7 +12,7 @@ The room was full again, forty boys along the wall, and they had heard. The Seat
 
 "Say it," I said.
 
-"Mr. Wittle," Evan said. "This afternoon. The Board's men found him at four." Nobody along the wall moved. "Someone was with him. Sam Lovato. They haven't said who he is to us either. They said *and Sam Lovato* like we'd know, and nobody at this table knows."
+"Mr. Wittle," Evan said. "This afternoon. The Board's men found him at four." Nobody along the wall moved. "Someone was with him. Sam Lovato. They haven't said who he is to us. They said *and Sam Lovato* like we'd know, and nobody at this table knows."
 
 I sat with it. Stephen Wittle had stood in a corridor the color of milk the night before and told me to go home, and he was dead, and I was not. I had counted him among the safe, because he had a chair and was from here.
 
@@ -56,7 +56,7 @@ I put my hand flat on my own chest, over my shirt, where the ring was. I did not
 
 ---
 
-Eleven of us went down with lanterns, cut block, then the mountain itself, cold, and then, at the place I had marked on the second, warm: Evan, Shin, Graham, the four freshmen who found it, two more, me, and at the back, because I had turned at the top of the stairs and said *you can come or you can sit in the kitchen*, Dev Lavoie in her dead boy's sister's coat. I took her against my own word on the second, *not to a girl*, because I did not want her alone in a kitchen on the night she had said *only Clay* to me.
+Eleven of us went down with lanterns, cut block, then the mountain itself, cold, and then, at the place I had marked on the second, warm: Evan, Shin, Graham, the four freshmen who found it, two more, me, and at the back, because I had turned at the top of the stairs and said *you can come or you can sit in the kitchen*, Dev Lavoie in her dead boy's coat. I took her against my own word on the second, *not to a girl*, because I did not want her alone in a kitchen on the night she had said *only Clay* to me.
 
 The corridor stopped, and we were standing in front of it.
 
@@ -86,7 +86,7 @@ The room, once. A room the size of a church cut out of the mountain, full of *a*
 
 I did not go in, and nobody behind me went in either, eleven people and their lanterns at the open door of a room that had been shut since before the Park had a wall.
 
-She never asked. Lamar Artare, who has a sentence for everything that matters and stops short of the ones that matter most, had known for three years that the Machine walks downhill and had never once asked me what toward, and I had not told her about the door in nine days, and I noticed both a yard from the metal, and then the metal opened.
+Lamar Artare never asked. She has a sentence for everything that matters and stops short of the ones that matter most. She had known for three years that the Machine walks downhill and had never once asked me what toward, and I had not told her about the door in nine days, and I noticed both a yard from the metal, before it opened.
 
 ---
 

@@ -10,7 +10,7 @@
 
 Joel.
 
-I am keeping the passage. The night was one paragraph, and the eighteenth is the day in this notebook with the least in it and the most under it.
+I am keeping the passage. The night was one paragraph.
 
 ---
 
@@ -74,9 +74,9 @@ I told him. The landing, the hoods, her going down *fighting*, which I gave him 
 
 Neko stood in the door. "Clay. It's all over the school. They came to the President's house and took the girl." *The girl.* Not Sophie. The whole water had been reading the same page I had and had simply not told me they could read.
 
-They had come up the Snyder bank through the pines where nobody comes. Lamar knew the bank. She came up it a hundred times, slept under that roof more nights than I am going to count with her name on a door my mother painted, and knew where every board in it gave. I know she told them the girl was here, and that she is in the ground, and that I wanted to drag her out of it and make her tell me which of those nights she was counting the boards. She slept in my house. She fucking *slept* in it.
+They had come up the Snyder bank through the pines where nobody comes. Lamar knew the bank. She came up it a hundred times, slept under that roof more nights than I am going to count with her name on a door my mother painted, and knew where every board in it gave. I know she told them the girl was here. She is in the ground, and I wanted to drag her out of it and make her tell me which of those nights she was counting the boards. She slept in my house. She fucking *slept* in it.
 
-At noon I made them say the names, once, out loud, in the long room, with the two Hill girls in the door. "Then we don't say them again until it's done."
+At noon I made them say the names, once, out loud, in the long room, with the two Hill girls in the door. "We don't say them again until it's done."
 
 "Willason Pinker." Juztin said it after me. Roytoy lifted his chin, a Pinker saying a name.
 
@@ -96,7 +96,7 @@ Pete's eyes came off the door, to Kennedy, and went back.
 
 ---
 
-Dusk on the Hill. Matt had told me, in the voice he uses for weather, "She's out back. She wants you. Not me."
+Dusk on the Hill. Matt had told me, in the voice he uses for weather, "Kennedy's out back. She wants you. Not me."
 
 Kennedy sat on the second step with the gun across her knees, both hands on it, the hold you give a cat that is not yours. The front of her hair was down by her mouth where it always is. It was not in her mouth. I sat on the step above her, and the sun went down into the far swell of the field.
 
@@ -160,7 +160,7 @@ Kongo drew my house on the butcher's paper, the dock, the bank, the balcony, the
 
 "Where are they," I said, to the foot of the table.
 
-Oasii looked at the drawing a long time a chart of water he had sailed.
+Oasii looked at the drawing a long time, a chart of water he had sailed.
 
 "In it."
 

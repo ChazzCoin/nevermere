@@ -24,7 +24,7 @@ Rachel in black. Her mother's dress, she said, and did not say more about her mo
 
 The ballroom was the long room on the lake side with the windows full of black water. Perhaps two hundred in it on Saturday, all in black, and all old. Not the girls who had walked; a dozen of them, at the edges, with their mothers. The *families*. Every man and woman in Nevermere with a seat at any table that mattered, in one room, at midnight, with the music going, and I stood in the door of it in my father's jacket with Rachel on my arm and I counted. Fisher at the far end in the dinner jacket, receiving. Eve Laswell beside him in grey, alone in the room out of black, with one hand at her collar. Mr. Votolato with his hands behind him, and I knew where Kennedy was and he did not, and I held that, a card held close. Mrs. Zanaty, alone, with no bread. Whitney's parents, who had come.
 
-No Smith. No Wittle. No Snyder but the one on my arm. No Brun but me.
+No Wittle. No Stone. No Snyder but the one on my arm.
 
 Three of the five.
 

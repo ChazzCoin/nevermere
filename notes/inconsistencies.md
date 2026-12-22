@@ -2318,3 +2318,17 @@ CANON?: do the in-world names follow (Clay reads "Stone of Entropy" on the spine
 from the shelf's (the series is "Stone of"; the archive keeps "the Book of")? Nothing in the manuscript changed on
 the rename; one decision and a grep settle it.
 
+
+## Dec 9: the nine places count eight (logged 2026-12-21, Book 1 Draft 5)
+
+Lamar's spoken list (p2/05:80; Book 2 ch 10:85 gives the same list in her
+words) names eight places and then "Home": Here, Five Points on foot, Home
+for breakfast, the Rock, the Walk and the Gardens, Five Points by stick boat,
+Bridgewater, Tuxedo. The scene markers count them as nine with Tuxedo ninth
+(p2/07 *Six* Walk, *Seven* Five Points, *Eight* Bridgewater; p2/08 *Nine*
+Tuxedo; Book 2 ch 10 "Four." for the Rock and "Nine." for Tuxedo, and "Nine.
+We've done one." on the dock). A stop between the Rock (four) and the Walk
+(six) is never named in either book. Book 2 is locked at draft 2.1 and quotes
+"Nine. One more. Then home." (p2/07:71), so Book 1's numerals were left as
+they are. Fix options for Chazz: name a fifth stop in both lists (CANON?), or
+count "Home" at the end as the ninth and renumber the markers in both books.

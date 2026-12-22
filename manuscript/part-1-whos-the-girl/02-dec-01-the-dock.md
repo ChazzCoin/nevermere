@@ -122,7 +122,7 @@ were ahead by enough that someone had to be hiding it."
 
 ---
 
-I tossed a second stick into the fire and made the face Pete and I have been making at each other since the eighth grade, the *did you really just say that out loud* face, and let him see me make it. He was performing for Kennedy. He was also performing for me, and for our great-great-grandfathers, who built this dock and carved a fire pit into it in 1908 and never wrote down a single sentence about why.
+I tossed a second stick into the fire and made the face Pete and I have been making at each other since the eighth grade, the *did you really just say that out loud* face, and let him see me make it. He was performing for Kennedy. He was also performing for me, and for our great-grandfathers, who built this dock and carved a fire pit into it in 1908 and never wrote down a single sentence about why.
 
 I did not smile that night.
 
@@ -147,7 +147,7 @@ She had not taken her hood off. I had not noticed yet.
 
 ---
 
-Arcadia came in then.
+Arcadia came in a little before nine.
 
 You could hear his outboard a quarter mile out. Arcadia Snyder is Rachel's kid brother, a sophomore, and he ran a tuned little Mercury he had built himself out of two donor engines; nobody else on our water could make a 90-horse sound like a small, well-fed cat. The cat noise tied off. The cat noise stepped out onto the dock in his older sister's coat, the Snyder red cut short and his sister's chin, and walked straight to the fire, and the first thing he did was put both his hands over the flames. He did not look at Rachel.
 

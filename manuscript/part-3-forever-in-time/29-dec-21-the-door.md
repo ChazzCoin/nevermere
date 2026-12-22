@@ -17,8 +17,7 @@ of a thing an old man built to keep me, and she came in behind me, and
 the air in the Machine's own front hall did what it does, never once
 done there before, because she had never been in it.
 
-Two girls had come into that house in one month, by the boathouse
-steps. This one came in by the front door, in a
+One girl had come into that house in a month, Rachel, by the boathouse steps. This one came in by the front door, in a
 buttoned coat, without looking round, and the house let her.
 
 Down. The table, long, with nobody at it and the chairs pushed in,
@@ -32,7 +31,7 @@ block, rougher block, and then the mountain, with the tool marks in
 it that are not any tool I know. I counted them this time, and at
 the third I stopped and put the lantern to the marks, and she stopped
 beside me and did not ask, and I let the stone through my nose an
-inch off, and it smelled of nothing. The wall's smell, warm now, I looked at her, and she said, "Yes," and that was the whole of
+inch off, and it smelled of nothing. The wall's smell, warm now. I looked at her, and she said, "Yes," and that was the whole of
 it.
 
 ---
@@ -124,13 +123,10 @@ long enough, and it did not come through the floor. It came through
 *her*, and through me, through the inch of air between our
 shoulders, so that I felt it in the side of my body nearest her
 before I felt it in my feet, and I am not reading it, because I do
-not have to; he gave me the word on the thirteenth and I wrote it on
+not have to; the old man gave me the word on the thirteenth and I wrote it on
 my hand.
 
-Once, and then put away. The door opened on Alignment. It is not a
-thing you have. It is a thing two people are, standing a yard off a
-wall with the worst of each other told and walked up anyway; the
-wall does not decide it. The wall reads it.
+Once, and then put away. The door opened on Alignment.
 
 The seams went grey, the lake at six in the morning, and the face of
 it went in and broke along the lines and folded back into the mountain,
@@ -175,8 +171,7 @@ and had not been able to read then either.
 
 She was looking at it too.
 
-"Hers," she said. "The woman who drew this. I learned it off her the
-way I learned the humming. I used to put it on the wall when I was
+"Hers," she said. "The woman who drew this. I learned it off her as I learned the humming. I used to put it on the wall when I was
 frightened. It means a thing I don't have an English word for."
 She looked at me. "Something like *still here*."
 
@@ -228,8 +223,7 @@ and out through the hall and
 Flat Rock lit and empty and the Park across the water a mile of
 small lights going up to a column of them on a wall, and I stood on
 the slip and let the cold through my nose, iron under everything,
-and I was glad of it. I came up out of the one room in the world
-that did not smell of this water and I was glad to have the smell
+and I was glad of it. I came up out of the room that did not smell of this water and I was glad to have the smell
 back.
 
 She was humming. Low. The tune a dead woman hummed on a loveseat on
