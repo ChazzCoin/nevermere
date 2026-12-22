@@ -3,39 +3,107 @@
 
 Prose = the text after every HTML comment (<!-- ... -->, including comments that span lines) and every line that
 starts with '#' (a header) is removed; words = whitespace-separated tokens of what is left. This is the one counter:
-editors' logs, audits and plans quote this number, so nobody rewrites it in /tmp.
+editors' logs, audits and plans quote this number, and frozen.py and passlog.py import prose_lines() from here, so
+nobody rewrites it in /tmp. A '<!--' with no '-->' runs to the end of the file, as in HTML; the counter says so on
+stderr, because the rest of that file is then not counted.
 
 Usage: python3 tools/count.py <file-or-folder ...> [--at <git-ref>] [--json]
   A folder stands for its chapter files (NN-slug.md, sorted; a README is not prose). --at reads each path from a
-  git ref (a tag, a commit) instead of the working tree, so a log's 'before' column can be reproduced."""
+  git ref (a tag, a commit) instead of the working tree, so a log's 'before' column can be reproduced. Paths may be
+  given from any directory inside the repo: git refs are resolved against the repo root, and --at prints paths from
+  the root."""
 import argparse, json, os, re, subprocess, sys
 
-COMMENT = re.compile(r'<!--.*?-->', re.S)
 CHAPTER = re.compile(r'^\d{2}-.*\.md$')
+_root = None
+
+
+def git(*args):
+    """stdout of a git command run at the repo root; RuntimeError with git's stderr on failure."""
+    out = subprocess.run(['git', '-C', root(), *args], capture_output=True, text=True)
+    if out.returncode:
+        raise RuntimeError(f'git {" ".join(args)}: {out.stderr.strip()}')
+    return out.stdout
+
+
+def root():
+    global _root
+    if _root is None:
+        out = subprocess.run(['git', 'rev-parse', '--show-toplevel'], capture_output=True, text=True)
+        _root = out.stdout.strip() if out.returncode == 0 else os.getcwd()
+    return _root
+
+
+def repo_path(p):
+    """A path as git names it: relative to the repo root, forward slashes, no trailing slash."""
+    return os.path.relpath(os.path.abspath(p), root()).replace(os.sep, '/').rstrip('/')
+
+
+def prose_lines(text):
+    """[(lineno, text)] of the prose lines: 1-based line numbers of the original file, each line stripped, with
+    comments (including ones that span lines) and '#' header lines removed. Blank lines are not returned."""
+    out, depth = [], 0
+    for n, line in enumerate(text.split('\n'), 1):
+        kept = []
+        i = 0
+        while i < len(line):
+            if depth:
+                j = line.find('-->', i)
+                if j < 0:
+                    i = len(line); break
+                depth, i = 0, j + 3
+            else:
+                j = line.find('<!--', i)
+                if j < 0:
+                    kept.append(line[i:]); break
+                kept.append(line[i:j]); depth, i = 1, j + 4
+        s = ''.join(kept).strip()
+        if s and not s.startswith('#'):
+            out.append((n, s))
+    return out
 
 
 def prose(text):
-    """Return the prose of a manuscript file as one string (comments and header lines removed)."""
-    text = COMMENT.sub('', text)
-    return '\n'.join(l for l in text.splitlines() if not l.startswith('#'))
+    """The prose of a manuscript file as one string, one prose line per line."""
+    return '\n'.join(l for _, l in prose_lines(text))
 
 
 def count(text):
     return len(prose(text).split())
 
 
+def unterminated(text):
+    """Line number of a '<!--' that no '-->' closes, or None."""
+    depth, where = 0, None
+    for n, line in enumerate(text.split('\n'), 1):
+        i = 0
+        while True:
+            j = line.find('-->' if depth else '<!--', i)
+            if j < 0:
+                break
+            depth, where, i = (0, None, j + 3) if depth else (1, n, j + 4)
+    return where
+
+
 def read(path, ref=None):
+    """The text of a file in the working tree (path from any directory), or at a git ref (path from the repo root,
+    as expand() names them)."""
     if ref is None:
         with open(path, encoding='utf-8') as fh:
-            return fh.read()
-    out = subprocess.run(['git', 'show', f'{ref}:{path}'], capture_output=True, text=True)
-    if out.returncode:
-        raise FileNotFoundError(f'{ref}:{path}: {out.stderr.strip()}')
-    return out.stdout
+            text = fh.read()
+    else:
+        try:
+            text = git('show', f'{ref}:{path}')
+        except RuntimeError as e:
+            raise FileNotFoundError(f'{ref}:{path}: {e}')
+    n = unterminated(text)
+    if n is not None:
+        print(f'count.py: {path}: <!-- at line {n} is never closed; the rest of the file is not counted', file=sys.stderr)
+    return text
 
 
 def expand(paths, ref=None):
-    """Folders become their chapter files (at the ref when given); files pass through."""
+    """Folders become their chapter files (at the ref when given, named from the repo root); files pass through."""
     files = []
     for p in paths:
         p = p.rstrip('/')
@@ -45,9 +113,13 @@ def expand(paths, ref=None):
             else:
                 files.append(p)
         else:
-            out = subprocess.run(['git', 'ls-tree', '--name-only', ref, '--', p + '/'], capture_output=True, text=True)
-            names = [n for n in out.stdout.split('\n') if CHAPTER.match(os.path.basename(n))]
-            files += sorted(names) if names else [p]
+            rp = repo_path(p)
+            try:
+                listed = git('ls-tree', '--name-only', ref, '--', rp + '/').split('\n')
+            except RuntimeError:
+                listed = []
+            names = [n for n in listed if CHAPTER.match(os.path.basename(n))]
+            files += sorted(names) if names else [rp]
     return files
 
 

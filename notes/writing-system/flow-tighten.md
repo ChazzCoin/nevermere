@@ -18,11 +18,11 @@ tag and checked by text), `tools/passlog.py` (validates a log and totals its num
 | audit | auditor(s) | the audit file in the card's eight sections | the lead re-reads every contradiction claim in the text (one in five is wrong) |
 | rulings | Chazz or lead under delegation | numbered rulings; CANON? where delegated | no edit before the rulings are written down |
 | plan | lead | `notes/<book>-draft-<n>-plan.md`: words, base tag, numbers, protected, rulings, people | the frozen file exists for the base tag |
-| apply | one editor per book or Part | the files; the log | `passlog.py` clean; `frozen.py check` clean or every miss named under For the lead with the ruling that allows it; shapes and grammar clean |
+| apply | one editor per book or Part | the files; the log | `passlog.py` clean; `frozen.py check` clean or every miss named under For the lead with the ruling that allows it; shapes and grammar clean (`shapes.py` and `grammar-sweep.py` by hand: § 4.4 says `style.py check`, which Phase 1 has not built yet) |
 | read | one reader per book | `notes/reviews/<book>-<date>-<member>.md`, report only | every finding re-read in place before it is written |
 | fix | the editor, or a fixer | the files; the fixes log | each claim verified in the file before it is applied or declined |
 | verify | lead | restores; the numbers in the plan | `passlog.py --at <pass commit> --before <base tag>` agrees; `frozen.py check` on every chapter |
-| tag and build | lead | the tag, the `notes/versioning.md` row, the PDF | the row exists before the build |
+| tag and build | lead | the tag, the `notes/versioning.md` row, the PDF | the row exists and says **LOCKED** before the build |
 | canon propagation | canon-editor | `bible/`, `characters/`, `voice/`, `notes/inconsistencies.md` from the pass's CANON list | closed rulings only |
 | memory | lead | lessons as rules in the cards, not only in memory files | none |
 

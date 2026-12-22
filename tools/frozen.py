@@ -2,11 +2,15 @@
 """The frozen set of a Nevermere book: the lines an editing pass must not change, built once from the base tag and
 checked by text (not by line number) after the pass.
 
-  python3 tools/frozen.py build <book-folder ...> <base-tag> [--out PATH] [--window 6] [--json]
-      Reads the book's chapter files at the git tag and writes notes/frozen/<book>-<tag>.md with four sections:
-        Quoted by another book   every span of the book that another manuscript folder at the same tag repeats,
-                                 found by sliding a six-word window (--window) over every prose line and looking
-                                 it up in the other books; overlapping windows are merged into one span
+  python3 tools/frozen.py build <book-folder ...> <base-tag> [--others-at HEAD] [--out PATH] [--window 6] [--json]
+      Reads the book's chapter files at the git tag and writes notes/frozen/<book>-<tag>.md with these sections:
+        Quoted by another book   every span of the book that another manuscript folder repeats, found by sliding a
+                                 six-word window (--window) over every prose line and looking it up in the other
+                                 books; overlapping windows are merged into one span. The other books are read at
+                                 --others-at (default HEAD, the books as they stand now), not at the base tag: a
+                                 base tag can be days and three drafts behind, with scenes folded and renamed
+                                 since, and a line Book 1 has quoted from this book since the tag is frozen too.
+                                 The cites on these entries are line numbers at --others-at.
         Chapter closes           the last prose line of every chapter
         Dialogue                 every line that carries speech ("..." or `said: ...`): the anchor is the first six
                                  words of the speech, so a trim of the narration round it passes and a change to the
@@ -22,11 +26,13 @@ checked by text (not by line number) after the pass.
       For each file, every entry of the frozen set for it is searched in the file's current text (whitespace
       normalised). Exit 1 and name each anchor no longer present.
 
-Editors ran this grep by hand on every pass (book-editor card); this is the one place it is done."""
-import argparse, datetime, json, os, re, subprocess, sys
+Editors ran this grep by hand on every pass (book-editor card); this is the one place it is done. Prose lines come
+from tools/count.py (the one counter), so what this freezes is what that counts. Run from any directory in the repo."""
+import argparse, datetime, json, os, re, sys
 
-COMMENT = re.compile(r'<!--.*?-->', re.S)
-CHAPTER = re.compile(r'^\d{2}-.*\.md$')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import count
+
 TOKEN = re.compile(r"[A-Za-z0-9]+(?:['’][A-Za-z]+)?")
 QUOTED = re.compile(r'"([^"]+)"|“([^”]+)”')
 SAID = re.compile(r'\b(?:said|says|say|asked|asks|answered|answers|wrote|whispered|shouted|called|told (?:him|her|me|you|them))'
@@ -36,40 +42,25 @@ ENTRY = re.compile(r'^- (\S+?):(\d+) \[([^\]]*)\]')
 
 
 def git(*args):
-    out = subprocess.run(['git', *args], capture_output=True, text=True)
-    if out.returncode:
-        sys.exit(f'frozen.py: git {" ".join(args)}: {out.stderr.strip()}')
-    return out.stdout
+    try:
+        return count.git(*args)
+    except RuntimeError as e:
+        sys.exit(f'frozen.py: {e}')
 
 
-def chapters_at(tag, folder):
-    names = [n for n in git('ls-tree', '--name-only', tag, '--', folder.rstrip('/') + '/').split('\n')
-             if CHAPTER.match(os.path.basename(n))]
-    return sorted(names)
+def show(path, ref):
+    try:
+        return count.read(path, ref)
+    except FileNotFoundError as e:
+        sys.exit(f'frozen.py: {e}')
 
 
-def prose_lines(text):
-    """[(lineno, text)] of the prose lines, 1-based line numbers of the original file; comments (including ones that
-    span lines) and '#' header lines removed."""
-    out, depth = [], 0
-    for n, line in enumerate(text.split('\n'), 1):
-        kept = []
-        i = 0
-        while i < len(line):
-            if depth:
-                j = line.find('-->', i)
-                if j < 0:
-                    i = len(line); break
-                depth, i = 0, j + 3
-            else:
-                j = line.find('<!--', i)
-                if j < 0:
-                    kept.append(line[i:]); break
-                kept.append(line[i:j]); depth, i = 1, j + 4
-        s = ''.join(kept).strip()
-        if s and not s.startswith('#'):
-            out.append((n, s))
-    return out
+def chapters_at(ref, folders):
+    """Chapter files (repo-root paths) under the folders at the ref."""
+    return [p for p in count.expand(folders, ref) if count.CHAPTER.match(os.path.basename(p))]
+
+
+prose_lines = count.prose_lines
 
 
 def norm(s):
@@ -87,11 +78,11 @@ def rel(path):
     return path[len('manuscript/'):] if path.startswith('manuscript/') else path
 
 
-def quoted_spans(book_files, other_files, tag, window, min_words):
-    """Spans of the book's prose that another folder repeats, by six-word (window) lookup."""
+def quoted_spans(book_files, other_files, ref, window, min_words):
+    """Spans of the book's prose that another folder (read at ref) repeats, by six-word (window) lookup."""
     index = {}
     for path in other_files:
-        for n, line in prose_lines(git('show', f'{tag}:{path}')):
+        for n, line in prose_lines(show(path, ref)):
             toks = [t.lower().replace('’', "'") for t in TOKEN.findall(line)]
             for i in range(len(toks) - window + 1):
                 index.setdefault(tuple(toks[i:i + window]), []).append(f'{rel(path)}:{n}')
@@ -160,6 +151,7 @@ def dialogue(book_files, window):
 def restores(book_files, short, versioning='notes/versioning.md'):
     """Lines Chazz restored by name: quoted strings after 'restored' in versioning History rows for this book."""
     found, missing = [], []
+    versioning = os.path.join(count.root(), versioning)
     if not os.path.exists(versioning):
         return found, missing
     for row in open(versioning, encoding='utf-8'):
@@ -210,15 +202,16 @@ def held(book_files, holds):
 def build(a):
     tag = a.tag
     commit = git('rev-parse', '--short', tag).strip()
-    folders = [f.rstrip('/') for f in a.folders]
+    others_commit = git('rev-parse', '--short', a.others_at).strip()
+    folders = [count.repo_path(f) for f in a.folders]
     short = book_short(folders)
-    book_paths = [p for f in folders for p in chapters_at(tag, f)]
+    book_paths = chapters_at(tag, a.folders)
     if not book_paths:
         sys.exit(f'frozen.py: no chapter files under {folders} at {tag}')
-    book_files = {p: git('show', f'{tag}:{p}') for p in book_paths}
-    others = [n for n in git('ls-tree', '-r', '--name-only', tag, '--', 'manuscript/').split('\n')
-              if CHAPTER.match(os.path.basename(n)) and os.path.dirname(n) not in folders]
-    sections = [('Quoted by another book', quoted_spans(book_files, others, tag, a.window, a.min_words)),
+    book_files = {p: show(p, tag) for p in book_paths}
+    others = [n for n in git('ls-tree', '-r', '--name-only', a.others_at, '--', 'manuscript/').split('\n')
+              if count.CHAPTER.match(os.path.basename(n)) and os.path.dirname(n) not in folders]
+    sections = [('Quoted by another book', quoted_spans(book_files, others, a.others_at, a.window, a.min_words)),
                 ('Chapter closes', closes(book_files)),
                 ('Dialogue', dialogue(book_files, a.window))]
     found, missing = restores(book_files, short)
@@ -227,13 +220,14 @@ def build(a):
         sections.append(('Held by ruling or plan', held(book_files, a.hold)))
     out = a.out or f'notes/frozen/{short}-{tag}.md'
     if a.json:
-        print(json.dumps({'book': short, 'tag': tag, 'commit': commit, 'out': out,
+        print(json.dumps({'book': short, 'tag': tag, 'commit': commit, 'others_at': a.others_at, 'others_commit': others_commit, 'out': out,
                           'sections': {name: [{'file': f, 'line': n, 'kind': k, 'anchor': t} for f, n, k, t in rows]
                                        for name, rows in sections},
                           'restores_not_found': [{'tag': t, 'text': q} for t, q in missing]}, indent=1))
     lines = [f'# Frozen lines: {short} at {tag}', '',
-             f'Built {datetime.date.today().isoformat()} by `tools/frozen.py build {" ".join(folders)} {tag}` from the files at '
-             f'tag `{tag}` (commit {commit}); window {a.window} words, spans of {a.min_words}+ words kept'
+             f'Built {datetime.date.today().isoformat()} by `tools/frozen.py build {" ".join(folders)} {tag} --others-at {a.others_at}` '
+             f'from the files at tag `{tag}` (commit {commit}); the other books read at `{a.others_at}` (commit {others_commit}), '
+             f'whose line numbers the "quoted by" cites carry; window {a.window} words, spans of {a.min_words}+ words kept'
              + (f'; held: {", ".join(a.hold)}' if a.hold else '') + '. Each entry is a text anchor at the tag\'s line '
              f'number; `python3 tools/frozen.py check <file> {out}` fails naming any anchor no longer in the file. '
              'Dialogue anchors are the first six words of the speech, not of the line. Generic six-word matches under '
@@ -299,6 +293,8 @@ def main(argv=None):
     sub = ap.add_subparsers(dest='cmd', required=True)
     b = sub.add_parser('build', help='build notes/frozen/<book>-<tag>.md from the book at a tag')
     b.add_argument('folders', nargs='+', help='book folder(s) under manuscript/, then the base tag')
+    b.add_argument('--others-at', default='HEAD', metavar='REF',
+                   help='read the OTHER books at this ref for the cross-book grep (default HEAD, not the base tag)')
     b.add_argument('--out', help='output path (default notes/frozen/<book>-<tag>.md)')
     b.add_argument('--window', type=int, default=6, help='words per window for the cross-book grep (default 6)')
     b.add_argument('--min-words', type=int, default=6, help='keep only quoted spans of at least this many words (default 6)')

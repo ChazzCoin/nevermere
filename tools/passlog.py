@@ -16,15 +16,18 @@ them:
     - new: "..."
 
 Sections by heading: `## Numbers` holds the tables; a heading with "declin" holds declines (counted, not validated);
-`## Chapter N ...`, `### NN-slug.md ...` and `## Applied ...` hold entries; every other heading is informational and
-its bullets are neither counted nor validated (listed with -v).
+`## Chapter N ...`, `### NN-slug.md ...` and any heading that says applied, fixed or fixes (`## Applied`, `## Also
+fixed`, `## Ruling 172 and the canon fixes (all applied)`) hold entries; every other heading is informational and its
+bullets are neither counted nor validated (listed with -v). Inside an entry a blank line or another sub-bullet
+(`- source:`, `- reason:`) does not end it; the next top-level line does.
 
-Numbers: in every table under Numbers, a row whose first filled cell starts with a two-digit chapter number is a chapter row
+Numbers: in every table under Numbers, a row whose first filled cell starts with a chapter number is a chapter row
 (first numeric cell = before, second = after, third = cut if present); a row whose first cell says Book or total is
-the total row. Checked: cut = before - after; totals = the column sums; and the after column against
-`tools/count.py` on the book's chapter files (--book, or inferred from "Book N" in the title; --at REF counts them at
-a git ref, normally the commit the pass landed in; --before REF also checks the before column). Exit 1 on any
-malformed entry or any number that does not agree."""
+the total row. A chapter number is `NN`, or `pN/NN` for Book 1, whose three Parts each restart at 01: a bare `NN` in a
+Book 1 table is reported as ambiguous. Checked: cut = before - after; totals = the column sums; and the after column
+against `tools/count.py` on the book's chapter files (--book, or inferred from "Book N" / "Book One" in the title;
+--at REF counts them at a git ref, normally the commit the pass landed in; --before REF also checks the before
+column). Exit 1 on any malformed entry or any number that does not agree. Run from any directory in the repo."""
 import argparse, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -36,6 +39,9 @@ FIELD = re.compile(r'^\s+- (old|new):\s*(.*)$')
 QUOTE = re.compile(r'"[^"]*"')
 BOOKS = {'1': ['manuscript/part-1-whos-the-girl', 'manuscript/part-2-death-of-the-first-crusade', 'manuscript/part-3-forever-in-time'],
          '2': ['manuscript/book-2-entropy'], '3': ['manuscript/book-3-silence'], '4': ['manuscript/book-4-eternal']}
+BOOK_WORDS = {'one': '1', 'two': '2', 'three': '3', 'four': '4'}
+PART = re.compile(r'part-(\d)')
+CHAPTER_CELL = re.compile(r'^((?:p\d/)?\d{2})\b')
 
 
 def section_kind(heading):
@@ -44,7 +50,7 @@ def section_kind(heading):
         return 'numbers'
     if 'declin' in h:
         return 'declined'
-    if re.match(r'(chapter \d|\d{2}[\w-]*\.md|\d{2}-|applied)', h):
+    if re.match(r'(chapter \d|\d{2}[\w-]*\.md|\d{2}-)', h) or re.search(r'\b(applied|fixed|fixes)\b', h):
         return 'entries'
     return 'other'
 
@@ -83,9 +89,14 @@ def parse_log(path):
         f = FIELD.match(line)
         if f and cur is not None:
             cur[f.group(1)] = f.group(2).strip(); cur['field'] = f.group(1)
+        elif cur is not None and re.match(r'^\s+- ', line):
+            cur['field'] = None  # another sub-bullet (source:, reason:): kept out of old/new
         elif cur is not None and line.startswith('  ') and line.strip() and cur['field']:
             cur[cur['field']] += ' ' + line.strip()  # a wrapped old/new string
-        elif not line.strip() or not line.startswith(' '):
+        elif not line.strip():
+            if cur is not None:
+                cur['field'] = None  # a blank line inside an entry: the entry goes on, the wrap does not
+        elif not line.startswith(' '):
             cur = None
     return title, entries, declined, other, tables
 
@@ -130,7 +141,7 @@ def numeric(cell):
 
 
 def check_numbers(tables, files_after, files_before):
-    """Return (problems, chapter rows seen). files_*: {two-digit prefix: words} or None."""
+    """Return (problems, chapter rows seen). files_*: {chapter key: [(path, words)]} from book_files(), or None."""
     problems, seen = [], 0
     for t in tables:
         chapters, total = [], None
@@ -140,7 +151,7 @@ def check_numbers(tables, files_after, files_before):
                 continue
             nums = [x for x in (numeric(c) for c in cells[1:]) if x is not None]
             first = cells[0].strip('* ')
-            cm = re.match(r'^(\d{2})\b', first)
+            cm = CHAPTER_CELL.match(first)
             if cm and len(nums) >= 2:
                 chapters.append((n, cm.group(1), first, nums))
             elif re.search(r'\bbook\b|\btotal\b', first, re.I) and len(nums) >= 2:
@@ -152,14 +163,19 @@ def check_numbers(tables, files_after, files_before):
             before, after = nums[0], nums[1]
             if len(nums) >= 3 and abs(nums[2]) != abs(before - after):
                 problems.append(f'line {n}: {name}: cut {nums[2]} but before - after = {before - after}')
-            if files_after is not None:
-                got = files_after.get(ch)
-                if got is None:
-                    problems.append(f'line {n}: {name}: no chapter file with prefix {ch}')
-                elif got != after:
-                    problems.append(f'line {n}: {name}: after {after:,} but count.py says {got:,} ({got - after:+,})')
-            if files_before is not None and files_before.get(ch) not in (None, before):
-                problems.append(f'line {n}: {name}: before {before:,} but count.py says {files_before[ch]:,} ({files_before[ch] - before:+,})')
+            for files, col, want in ((files_after, 'after', after), (files_before, 'before', before)):
+                if files is None:
+                    continue
+                hits = files.get(ch, [])
+                if len(hits) > 1:
+                    problems.append(f'line {n}: {name}: chapter {ch} is in {len(hits)} Parts ('
+                                    + ', '.join(part_key(p) for p, _ in hits) + f'): write it as pN/{ch}')
+                elif not hits:
+                    if col == 'after':
+                        problems.append(f'line {n}: {name}: no chapter file with prefix {ch}')
+                elif hits[0][1] != want:
+                    got = hits[0][1]
+                    problems.append(f'line {n}: {name}: {col} {want:,} but count.py says {got:,} ({got - want:+,})')
         if total:
             n, nums = total
             sb, sa = sum(c[3][0] for c in chapters), sum(c[3][1] for c in chapters)
@@ -170,10 +186,22 @@ def check_numbers(tables, files_after, files_before):
     return problems, seen
 
 
+def part_key(path):
+    """'p2/03' for manuscript/part-2-.../03-dec-08-the-dock.md; '03' for a chapter outside a Part folder."""
+    m = PART.search(os.path.basename(os.path.dirname(path)))
+    nn = os.path.basename(path)[:2]
+    return f'p{m.group(1)}/{nn}' if m else nn
+
+
 def book_files(folders, ref):
+    """{chapter key: [(path, words)]}: every chapter under both its bare 'NN' and, inside a Part, its 'pN/NN'. A bare
+    key that two Parts share lists both, and check_numbers reports the row as ambiguous instead of guessing."""
     out = {}
     for f, w in count.count_files(folders, ref):
-        out[os.path.basename(f)[:2]] = w
+        key = part_key(f)
+        out.setdefault(key, []).append((f, w))
+        if '/' in key:
+            out.setdefault(key.split('/')[1], []).append((f, w))
     return out
 
 
@@ -191,8 +219,10 @@ def main(argv=None):
     bad = validate(entries)
     folders = a.book
     if not folders and not a.no_count:
-        m = re.search(r'\bBook (\d)\b', title)
-        folders = BOOKS.get(m.group(1)) if m else None
+        m = re.search(r'\bBook (\d|One|Two|Three|Four)\b', title, re.I)
+        folders = BOOKS.get(BOOK_WORDS.get(m.group(1).lower(), m.group(1))) if m else None
+        if folders:
+            folders = [os.path.join(count.root(), f) for f in folders]  # BOOKS names them from the repo root
     files_after = files_before = None
     note = None
     if tables and not a.no_count:

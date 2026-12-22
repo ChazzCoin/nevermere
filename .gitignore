@@ -17,6 +17,9 @@ Thumbs.db
 # Local scratch — anything in a folder named _scratch is ignored
 _scratch/
 
+# Python bytecode (passlog.py and frozen.py import tools/count.py)
+__pycache__/
+
 # Exports / builds
 build/
 out/
