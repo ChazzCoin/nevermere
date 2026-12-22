@@ -96,7 +96,7 @@ Paths are `manuscript/part-1-whos-the-girl/`.
 - Drop-offs: Panorama Cove (Kennedy's home; Matt crosses to his own
   boat), then South Cove (Rachel's home; Pete and Rachel get off;
   Pete's own dock). [`03-dec-01-the-fire.md:32-47`]
-- The Limerock Channel at idle under the willows: Clay and Lamar
+- The fire on Clay's dock after the others leave in their own boats (Draft 5.1; was the Limerock Channel ride): Clay and Lamar
   alone; "Not tonight." [`03-dec-01-the-fire.md:66-157`]
 - Brun house, Clay's bedroom at the top of the stairs: the ring
   conversation; Lamar's hand stops over the ring; blinds closed
@@ -1868,7 +1868,7 @@ Not Book 1 days: what the new chapters fix. Book 2 chapters 8-10 give Lamar's De
 
 - 1999 autumn to 2001 autumn, the Brun dock: Lamar watched Mr. Brun on "three autumns of game nights," never copied his stance while he lived (manuscript/book-2-entropy/07-rachel.md:55). Present: Lamar, Mr. Brun. [manuscript/book-2-entropy/07-rachel.md:55]
 - Autumn 2002 (nights unspecified, "more nights than I will give you"), 3 a.m., mouth of the Limerock / South Cove: Lamar's engine goes out the mouth; she knows Rachel awake at the head of the cove; home always on the oars with the engine cut far out. Present: Lamar. [manuscript/book-2-entropy/07-rachel.md:133-139]
-- Sun Dec 1, the channel: "the first Sunday of the month in the channel," Lamar said "the thing"; also the day she "decided ... to leave." Present: Lamar, Clay. [manuscript/book-2-entropy/07-rachel.md:123, manuscript/book-2-entropy/07-rachel.md:165]
+- Sun Dec 1, the fire on the dock (Draft 5.1; Book 2 ch 7 "at those same coals on the first Sunday of the month"): Lamar said "the thing"; also the day she "decided ... to leave." Present: Lamar, Clay. [manuscript/book-2-entropy/07-rachel.md:123, manuscript/book-2-entropy/07-rachel.md:165]
 - Tue Dec 3 ("the Tuesday"): last time before Dec 6 her hand was in Clay's coat pocket; the day she "gave one [look] to this lake." Present: Lamar, Clay. [manuscript/book-2-entropy/07-rachel.md:75, manuscript/book-2-entropy/07-rachel.md:163]
 - Wed Dec 4, night: Arcadia's engine behind her, no lights, a quarter mile back; she shook it in the coves. She "rehearsed" leaving that Wednesday. Present: Lamar, Arcadia (as engine). [manuscript/book-2-entropy/07-rachel.md:39, manuscript/book-2-entropy/07-rachel.md:123]
 - Thu Dec 5, the leased house: Lamar alone all day, coat on. Present: Lamar. [manuscript/book-2-entropy/07-rachel.md:67]

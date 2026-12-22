@@ -44,7 +44,7 @@ She had been told what I was. I learned that later. In seven years she never let
 
 ---
 
-Fog sat in our street most mornings, and from our door you went up. The house was at the water and the city went up from the water in stone, street over street, with the water coming down between the houses to meet it. The streets were laid stone, worn down in the middle where the feet went, wet most mornings from rain or fog or the water itself, and the first thing I learned about that city was how to walk on it without going over.
+Fog sat in our street most mornings, and from our door the street went up. The house was at the water and the city went up from the water in stone, street over street, with the water coming down between the houses to meet it. The streets were laid stone, worn down in the middle where the feet went, wet most mornings from rain or fog or the water itself, and the first thing I learned about that city was how to walk on it without going over.
 
 The city from a roof, or from a boat far enough out to see its shape, I never had. I have the water showing between houses at the bottom of every street that went down, and the wall showing at the top of every street that went up, grey, its top in the fog on the mornings there was fog, and most mornings there was.
 
@@ -70,7 +70,7 @@ She taught me to row. Facing forward, her way, at about eight, in the water belo
 
 The water was cold even in the warm part. I went into it once, by accident, out of the boat, and Alicia pulled me in by the collar without a word and rowed home facing me and said nothing until the lamp was lit, and then said, Again tomorrow, and I went again.
 
-From the boat, coming home at dusk, the lamp was the first thing you saw, a red point low on the water among the dark houses, and Alicia would say, There we are, as if the house might have moved while we were out.
+From the boat, coming home at dusk, the lamp was the first thing I saw, a red point low on the water among the dark houses, and Alicia would say, There we are, as if the house might have moved while we were out.
 
 ---
 
@@ -120,7 +120,7 @@ Another place, she said. It has a wall like this one, the same stone, put up by 
 
 I asked if it was far. She said the way between them was not a road. There was a train, she said, that went straight from one to the other and nowhere else, and its line was in the mountains, in places nobody went. She had not seen it. Nobody she knew had ridden it. I asked where it began and she laughed and said she would have to ask someone who knew, and she never did, or never told me what they said. In the years I was there it was a thing that was told, like the door under the city, and it was told the same way.
 
-My hand went on the wall every time I went down to the water. The street went down between two houses, then the houses stopped, and the wall was there on the right, going down with you into the water. I laid my hand on it where I could reach and let it run along the stone as I went. It was cold in every season. It was the same stone as this one. I say the same and nothing else of it. Nobody in that city said where it had come from in my hearing, and the women did not, and if they knew they kept it, and it went with them.
+My hand went on the wall every time I went down to the water. The street went down between two houses, then the houses stopped, and the wall was there on the right, going down with me into the water. I laid my hand on it where I could reach and let it run along the stone as I went. It was cold in every season. It was the same stone as this one. I say the same and nothing else of it. Nobody in that city said where it had come from in my hearing, and the women did not, and if they knew they kept it, and it went with them.
 
 I never saw the top. From inside, in the fog, it went up into the grey and stopped being there, and on the clear days I was a child and did not look up. The outside of it I never saw at all. I came into that city in the dark through a door at the water and left it the same way, and the wall was a thing my hand had and my eyes never had whole. I have known this one no other way either, until I stood on this porch.
 

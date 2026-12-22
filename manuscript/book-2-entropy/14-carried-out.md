@@ -4,13 +4,13 @@
 
 I woke, and the first thing I was asked, as his, was to give up the water.
 
-Not my life. I had given that on a floor, and it had been taken and handed back. Nobody asked for it a second time. The water. Three years of it. Every hull, every dock, every Monday, everything the people I wrote for had on that lake because of me, laid out in my own hand for the man who does not argue, in a room with the shutters closed. Then never to go back. I gave it. It was the first report I ever made that I wanted to make. This one was different, and the difference is most of what I am now.
+Not my life. I had given that on a floor, and it had been taken and handed back. Nobody asked for it a second time. The water. Three years of it. Every hull, every dock, every Monday, everything the people I wrote for had on that lake because of me, laid out in my own hand for the man who does not argue, in a room with the shutters closed. Then never to go back. I gave it. It was the first report I ever made that I wanted to make. The difference is most of what I am now.
 
 ---
 
 The Friday, late. Nearly midnight, I learned afterward.
 
-I came up as you come up from deep water with your eyes already open. I had been looking at something a while before I knew it. A ceiling. Boards, close, with a lamp's light on them from below and to the left, moving a little, as it does when someone has just set the lamp down. I knew the boards. I had lain under them two days. The same shutters, with no line of grey at their edge, so night. The same cover, over me this time and not under. The stove going, by the sound.
+I came up as one comes up from deep water, eyes already open. I had been looking at something a while before I knew it. A ceiling. Boards, close, with a lamp's light on them from below and to the left, moving a little, as it does when someone has just set the lamp down. I knew the boards. I had lain under them two days. The same shutters, with no line of grey at their edge, so night. The same cover, over me this time and not under. The stove going, by the sound.
 
 <!-- CANON? 14-A (a): she woke in the same unplaced room as Dec 11-12 (12-A a), late on the night of Dec 13, warm, under the cover, the shutters closed; no location canon. The hours lost (about eight, from a little before four to near midnight) are hers as told by Hark, not counted. -->
 
@@ -28,7 +28,7 @@ I knew it before I could ask it. It had been going in my head since the fingers 
 
 I said: How long.
 
-He told me. The number stays with him. It is not one I made myself. It was most of a night. From a little before four, in your front room, to a little before the day turned over, in that room. Something near eight hours. I had not counted a minute of them. Lying under those boards I understood what had been done to me: the woman who counts had been given eight hours and could not keep one second. Since then I have had them described to me in pieces. I hold them as a story and not as mine. It is the price of a floor nobody set and I never saw coming.
+He told me. The number stays with him. It is not one I made myself. It was most of a night. From a little before four, in your front room, to a little before the day turned over, in that room. Something near eight hours. I had not counted a minute of them. Lying under those boards I understood what had been done to me: the woman who counts had been given eight hours and could not keep one second. Since then I have had them described to me in pieces. I hold them as a story and not as mine. It is the price of the floor. I was told it and did not believe it until I paid it.
 
 Then the second thing.
 
@@ -44,7 +44,7 @@ The exit at the waking was a third question. What did he do. It was on my tongue
 
 The story I was told, with the teller.
 
-Hark told me that night, in the chair, when I asked. Four men came up by the pine path while my hand was opening. They went in at the front door, unlatched behind me as I had left it, and the girl in the hall doorway did not stop them, because she had been told not to and she was his. They came into that room like men who have the plan of it. They closed round me where I lay, and took me up, and carried me out by the front and down the path through the pine to the water, to a place that is not a dock. Into a hull. And the thing that fell from my hand did not stay on your mother's boards. One of them bent for it and took it with him, so that there would be nothing to find. I give it in his order. I was not there in any sense that matters. What anyone else in that room did while four men did that, I do not know. The men were not named to me, except one, and he was the one who bent.
+Hark told me that night, in the chair, without my asking. Four men came up by the pine path while my hand was opening. They went in at the front door, unlatched behind me as I had left it, and the girl in the hall doorway did not stop them, because she had been told not to and she was his. They came into that room like men who have the plan of it. They closed round me where I lay, and took me up, and carried me out by the front and down the path through the pine to the water, to a place that is not a dock. Into a hull. And the thing that fell from my hand did not stay on your mother's boards. One of them bent for it and took it with him, so that there would be nothing to find. I give it in his order. I was not there in any sense that matters. What anyone else in that room did while four men did that, I do not know. The men were not named to me, except one, and he was the one who bent.
 
 <!-- CANON? Who carried her and by what route, only as told by Hark (index § D: Andrew or Hark only, in one clause, flagged): four men in no coats, up the pine path, in at the unlatched front door past Page, out by the front and the path to a landing that is not a dock, by hull to the room; the needle taken up off the floor by one of them (p2/23 "not anywhere"). Nothing of Juztin, Clay's hands, the stair. The one who bent is the man who found her (ch 15), unnamed here; one sentence that he was there. -->
 
@@ -112,6 +112,6 @@ In the hull I did not ask to be taken past the house. On the Monday I had looked
 
 ---
 
-I gave up the water on the Saturday. After that I had nothing on it but you. You I did not give up. I was not asked to. That much of the arrangement I did not say in the Suite: he never once asked me for you. Everything else. Never that.
+I gave up the water on the Saturday. After that I had nothing on it but you. You I did not give up. I was not asked to. That much of the arrangement was never said in the Suite: he never once asked me for you. Everything else. Never that.
 
 Now the girl.

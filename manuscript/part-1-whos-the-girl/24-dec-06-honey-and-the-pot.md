@@ -82,7 +82,7 @@ Then she said, "You're good, Clay. You were always good."
 "A little." She put my hand on the rock between us, flat, and put
 hers over it, and left it there.
 
-I have all of it. I keep it where I keep the channel.
+I have all of it. I keep it where I keep the hour at the coals.
 
 ---
 

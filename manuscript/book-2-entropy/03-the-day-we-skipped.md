@@ -4,7 +4,7 @@
 
 You kept the hour. I am keeping it too.
 
-It is the one hour in three years that nobody has had but the two of us, not the people I wrote for and not the people I write for now. Take my word that I woke you, that how I woke you is mine, and that it was the first thing I had done in a long time with nobody in the room but us.
+It is the one hour in three years that nobody has had but the two of us, not the people I wrote for and not the man I answer to now. Take my word that I woke you, that how I woke you is mine, and that it was the first thing I had done in a long time with nobody in the room but us.
 
 ---
 
@@ -56,9 +56,9 @@ You said it was a long day. I said it was the only one we had. Nothing plainer h
 
 The dock, a little after breakfast.
 
-The Fon Brun, I said, because I wanted the cabin, and that was true. Under it was the doorway of the light, once more, the one I had stood in on the Sunday with your father's blanket on my shoulders. A dinghy would not give me that. So you warmed her. On your dock, with both hands round a mug, I watched my breath go up. The dinghy stayed where it was. You took us out through the mouth of your water. You looked back at the house.
+The Fon Brun, I said, because I wanted the cabin, and that was true. Under it was the cabin doorway, with the light behind me, where I stand. A dinghy would not give me that. So you warmed her. On your dock, with both hands round a mug, I watched my breath go up. The dinghy stayed where it was. You took us out through the mouth of your water. You looked back at the house.
 
-You always looked back at the house. I never did, at any house. You gave Hillside Manor from the wheel the look you gave every old thing, as if it held something you had been promised. I said you were doing the thing. You said: *What thing.* I said: The thing where you look at a house like it owes you money. You said: *It might.*
+You always looked back at the house. I never did, at any house. You gave Hillside Manor from the wheel the look you gave every old thing, as if it held something you had been promised. I said: You're looking at it like it owes you money. You said: *It might.*
 
 I came and stood against your back, my chin on your shoulder, as at the fire. I said: It's just a house, Clay. Today it's just a house. Let it be a house for one day.
 
@@ -82,7 +82,7 @@ The bakery on the corner of the second alley, the roofs nearly meeting over us, 
 
 The dam, after the bakery.
 
-You hear it a long way before you come to it. It has not stopped since before anyone living heard it start. I have stood in a great many places where the one sound stopped. My own reasons brought me to that dam the first night, and on it sat a boy, legs over the drop.
+The sound comes a long way before the dam does. It has not stopped since before anyone living heard it start. I have stood in a great many places where the one sound stopped. My own reasons brought me to that dam the first night, and on it sat a boy, legs over the drop.
 
 I went to the iron pin first. My hand went on it. It stayed there. You did not ask. I had tied to that pin the first night, the boat in too close under the spillway, because I had not yet learned what water does at the foot of a dam. After that I tied to it often and never touched it with my hand. On the Tuesday I stood with my hand on cold iron and let it be what it was: the first thing on this water I had ever made fast to. Then we went up the stair in the dam's face and sat where we had sat.
 
@@ -118,7 +118,7 @@ My feet were white and the quarry walls went up all round us. No part of that se
 
 English Rock, a little after four, my hand in your pocket, round yours.
 
-The Rock Cafe went by. I said: Not today. Today we walk. The Rock Cafe was where I had sat across from you on the Friday and said *Monday, project meeting* between two other things. At that table, on the day I had decided not to be the woman who said it, I would not sit with you. I walked you past the best coffee on the water for a reason three days old. There are smaller reasons under more of my day than you know, and most are that size.
+The Rock Cafe went by. I said: Not today. Today we walk. The Rock Cafe was where I had sat across from you on the Friday and said *Monday, project meeting* between two other things. At that table, on the day I had decided not to be the woman who said it, I would not sit with you. I walked you past the best coffee on the water for a reason four days old. There are smaller reasons under more of my day than you know, and most are that size.
 
 ---
 
@@ -130,7 +130,7 @@ Halfway up I stopped. Your hand was in mine without my looking. I said: Don't sa
 
 You could not see my face and I could not see yours. The first sentence was in my mouth, all of it, in order, as it had been all autumn. Halfway up a cut in a mountain, nobody on the water, a day behind us that owed nobody anything, I came as close as I ever have to giving it to you. What stopped me was not fear and it was not the people I wrote for. One place was left on your father's chart. I wanted it. I wanted the hill. The hill and the truth could not both be had, and I would not trade the hill. In the dark I knew that about myself, and said *okay* twice, once to the sentence and once to the hill, and we went up.
 
-I am ashamed of that one alone. It was not taken for your sake. It was taken for mine.
+Of what I did not say that day, that is the one I am ashamed of. I kept it back for my sake, not yours.
 
 ---
 
@@ -154,9 +154,9 @@ The third of the four. It was not a lie. It is the shortest true sentence I have
 
 Then it turned, as our talks turned, and you asked why it felt as it did. Why nothing in you had said *stranger*.
 
-I said I did not know. It is true. In rooms you have not seen I have turned it over, and I still do not know. I had been trained to have nothing in me say anything. A boy sat down on a dam. Nothing in me said anything. I took that for the training. It was not the training.
+I said some people are built to recognize each other. It was the nearest I could come. In rooms you have not seen I have turned it over since, and I still do not know. I had been trained to have nothing in me say anything. A boy sat down on a dam. Nothing in me said anything. I took that for the training. It was not the training.
 
-I said pattern. Then I said recognition was a bigger word than I had been giving it. Built, I said. A lock and a key. Not romance. Engineering. You asked who made us. I laughed and told you to ask the dam.
+Not fate, I said. Built. A lock and a key. Not romance. Engineering. You asked who made us. I said I did not know, and laughed, and told you to ask the dam.
 
 *Engineering* was the truest word I had. You heard a figure. The plain version was a door I was not opening on your father's hill.
 
@@ -196,7 +196,7 @@ I did not count it. You know I count. On the hill there was no count. I have no 
 
 The same night, home through the curfew.
 
-Down the passage in the full dark, my hand back for yours on the steps. English Lane under the lit doors in the mountain. The Fon Brun home with the lake empty. I stood in the cabin door with the light behind me, where I always stand. I had had it twice in one week. Hillside Manor came up the bank. I did not look at it. I would bet you did not either, because you had promised. Your promises hold for the hour they were made for and a little past it, every time. I have loved that in you. I have also counted on it.
+Down the passage in the full dark, my hand back for yours on the steps. English Lane under the lit doors in the mountain. The Fon Brun home with the lake empty. I stood in the cabin door with the light behind me, where I always stand. I had had it twice in one day. Hillside Manor came up the bank. I did not look at it. I would bet you did not either, because you had promised. Your promises hold for the hour they were made for and a little past it, every time. I have loved that in you. I have also counted on it.
 
 ---
 

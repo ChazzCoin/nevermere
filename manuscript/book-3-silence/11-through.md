@@ -50,7 +50,7 @@ The grass at the mouth had frost on it, and I came out on my hands into it. The 
 
 I got up with the bag. My coat and my dress had been right for a dusk in a city with a lamp lit, and they were wrong for a mountainside in frost, and I was shaking. For a while I could not tell the cold from the other thing. Then I could, and it was both.
 
-Behind me the hole breathed its warm air into the cold, so that a little fog stood at the mouth of it, going up. I gave it the look I had given the dark where the woman in the door was. Then I turned round, because that is the first thing I ever learned, and in front of me there was a path.
+Behind me the hole breathed its warm air into the cold, so that a little fog stood at the mouth of it, going up. I gave it the look I had given the dark where the woman in the door was. Then I turned round, as I turn in every door, and in front of me there was a path.
 
 ---
 
@@ -126,7 +126,7 @@ The name.
 
 I saw this one before I was told it.
 
-The woman took me out in a boat. This water has boats too. The last boat had been the night of the lamp. I sat in the back with the bag between my feet and she rowed along the water inside the wall, past the docks and the houses, with the stone of the wall going by on my right, grey. I kept my eyes off it, and looked at it.
+The woman took me out in a boat. This water has boats too. I sat in the back with the bag between my feet and she rowed along the water inside the wall, past the docks and the houses, with the stone of the wall going by on my right, grey. I kept my eyes off it, and looked at it.
 
 There was a sign. On a stone alley going up from the water, in the oldest corner of the Park, where the stone was worn down the middle as our street was, a painted name. I read it from the boat. It was the name of my city.
 

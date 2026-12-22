@@ -46,7 +46,7 @@ skipped the part where you find out. We were on the far side of
 it, at seventeen, in a kitchen.
 
 I thought that was luck. I still do. I would take that
-kitchen over the hill, over the channel, over every lit room I have
+kitchen over the hill, over the first night's fire, over every lit room I have
 given you and every one I have not, and I would take it knowing
 everything.
 

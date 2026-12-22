@@ -74,7 +74,7 @@ She called it being the chair. You sit in a room so that a person coming into it
 
 We practised it in the small house in the last of the house years. She would go out and come back in, and stop in the door, and look, and if she looked at me and went on looking, I had done it. I did not do it for a long time. Then I did it, once, and she stood in the door and looked at the whole room, slowly, and said my name, as a question, to the room. I did not answer. She said it again and I let the next one go by too, and then I breathed, and she looked straight at me and her mouth did what it did instead of smiling.
 
-It is his, by way of her, and I use it every day. There are people on this water who have been in a room with me a hundred times and could not tell you the colour of my eyes.
+It is his, by way of her, and I use it every day. There are people on this water who have been in a room with me a hundred times and could not say the colour of my eyes.
 
 ---
 
@@ -146,7 +146,7 @@ Asleep, she said.
 
 One word, the whole of what she ever gave me of it. Nobody has given me more since, and I stopped asking.
 
-She told me the year that night, in the boat. She gave it to me as you give a child the name of a town you are passing, so that she will have heard it. I did not know what a year was. The number has never been in my mouth and it is not on this page.
+She told me the year that night, in the boat. She gave it to me as a child is given the name of a town on the way past, so that she will have heard it. I did not know what a year was. The number has never been in my mouth and it is not on this page.
 
 ---
 

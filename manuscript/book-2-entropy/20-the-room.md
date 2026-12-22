@@ -42,7 +42,7 @@ When I got up from your table on the eighth and said I was going down to the boa
 
 Then the door. I came back along the hall to say goodnight. The goodnight went unsaid. Your mother was taking the ring from your father's neck at the table and closing it into your hand. I stood in the door and watched a family at a table, with a latch, just lifted, behind me. There was no knock. I went down to my boat, went home to the house I was given, sat in it, and waited for the hull.
 
-Back down the hall, into the office, the latch put down: eleven seconds. Your mother had turned back to the stove, your father was looking at you, and you were looking at your hand. I stood in the door and counted the seconds it would have taken, and did not take them.
+The other way out was eleven seconds: back down the hall, into the office, the latch put down. Your mother had turned back to the stove, your father was looking at you, and you were looking at your hand. I stood in the door and counted the seconds it would have taken, and did not take them.
 
 ---
 
@@ -114,7 +114,7 @@ Not one word of the letter was false. It told you what I saw at six and left out
 
 The summer, in one paragraph.
 
-From the ninth I slept in your bed most nights, because you asked me to and because I would not have left you in that house alone. The eggs were mine to make. School was the two of us, and the exams, and you not going into the room under the stairs. Mondays I wrote the house on Mondays as I had for three years, with one fewer paragraph under it and then two. The men on the water went on being on the water. Through the summer what had come onto the lake in March did not yet kill. It went quiet at tables and took a name off the Club and a family off the water. The dying began about a month before December. You have those dead from your side and I had them from mine.
+From the ninth I slept in your bed most nights, because you asked me to and because I would not have left you in that house alone. The eggs were mine to make. School was the two of us, and the exams, and you not going into the room under the stairs. Mondays I wrote the house as I had for three years, with one fewer paragraph under it and then two. The men on the water went on being on the water. Through the summer what had come onto the lake in March did not yet kill. It went quiet at tables and took a name off the Club and a family off the water. The dying began about a month before December. You have those dead from your side and I had them from mine.
 
 The paper lay in a drawer in the leased house and stayed there. Not once that summer did I take it out. It was there as a stair is there in the dark. Once a week I went to that house for my own clothes and stood in the room with the drawer and did not open it. What I was waiting for I could not have told you. I do not always know. I wait anyway.
 
@@ -156,13 +156,13 @@ What else he said is not coming here. He said other things about the house. The 
 
 <!-- CANON? Ch 1:37 and ch 6:89 kept: Hark told her Clay is the boy, in the office, in October; what else he said is given as "the house, the people I wrote for, what would come", not quoted (p2/24 reader-side; nothing of Godricks, Royals, the lineage, Andrew, Sophie). The lever (her reports and the Bruns) is Dec 8's (ch 9), not October's: her guess that he knew and let her go. -->
 
-The exit in that room was to report him. It is named for what it was: the man the people I wrote for wanted more than anything on that water, sitting in a chair in a house they had been through in May, with a Monday coming and a page, and a line would have done it. The line went unwritten. This is the third thing I kept, and it cannot be read two ways. A paper you can keep without knowing why. A man you cannot. I kept him.
+The exit in that room was to report him. It is named for what it was: the man the people I wrote for wanted more than anything on that water, sitting in a chair in a house they had been through in May, with a Monday coming and a page, and a line would have done it. The line went unwritten. This is the third thing I kept, and it cannot be read two ways. A paper can be kept without knowing why. A man cannot. I kept him.
 
 I went out of that room knowing where he had been. The water was handed in on the Monday with your house under it in paragraphs, as always, and a boy in it who was now what I had been sent for. Not one word of him, and not one word of the man. The first report to leave you out came in December. In October I did something before that: I left out the single fact the people I wrote for had sent me across the years to find. I had found it. It went nowhere.
 
 <!-- CANON? 20-H (a): she did not report Hark, nor that Clay is the boy; the third thing kept (after the yellow square and the May paper), and the reason the Dec 2 report that left Clay out was possible (ruling 13). -->
 
-I went out of that room by the door, my first time through it. He let me. Up the stair into your room, where you had not woken. I did not lie down beside you. Out again by the landing and down the back way to my boat, and down the Limerock in the dark to the leased house. I sat on the floor of it, as I sit on floors, and how long is mine. Back before light. The eggs made.
+I went out of that room by the door, not the window. He let me. Up the stair into your room, where you had not woken. I did not lie down beside you. Out again by the landing and down the back way to my boat, and back along the Limerock in the dark to the leased house. I sat on the floor of it, as I sit on floors, and how long is mine. Back before light. The eggs made.
 
 In the week after I packed a bag and put it in the bottom of the wardrobe in the room that bore my name. What had packed it you have only now. It was that room. It was a man in a chair telling me what you were. My knowing, as I stood there, that I would have to leave you or leave them, and that leaving was what I was made for.
 

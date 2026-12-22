@@ -20,7 +20,7 @@ At the foot of the rock, under the window, where the path meets the cove and a b
 
 Into the cove came a boat. Long and low and grey, with no name on it, and three men upright in it, none of them a face from this water or any other. I have no hour for it, and was not watching the sky.
 
-Three men came off a boat onto a step with a girl on it, and the girl let herself be taken. She did not fight, because a street in another city had taught me what fighting does to the people standing near it. The pine and the step and the window were not going to have that. I put my wrists where they were wanted, together. Cord went round them and tape across my mouth. They laid me in the bottom of the boat on my side with my hair across my eyes, and the cove slid away.
+Three men came off a boat onto a step with a girl on it, and the girl let herself be taken. She did not fight. A street in another city had taught me what fighting does to the people standing near it. The pine and the step and the window were not going to have that. I put my wrists where they were wanted, together. Cord went round them and tape across my mouth. They laid me in the bottom of the boat on my side with my hair across my eyes, and the cove slid away.
 
 Boots, and legs above the boots, and one pair at the wheel. The cove went by upside down over the edge of the hull, then the long water inside the wall, then turning, and turning.
 
@@ -48,7 +48,7 @@ The front room.
 
 At the top of the bank a tall girl stood waiting, and her face moved as I came up it, and then did not. In the kitchen a smaller one stood with her arm bound to the elbow. She looked at me, and her mouth stayed shut.
 
-A couch that had been his mother's. A fire, lit for me. Her coat on me and a blanket over the coat, the cord's print going from red toward purple on my wrists, my hands quiet in my lap, my eyes on the fire. Nothing was mine to say in that room, and I was waiting.
+A couch that had been his mother's. A fire, lit for me. Her coat on me and a blanket over the coat, the cord's print going from red toward purple on my wrists, my hands quiet in my lap, my eyes on the fire. I had nothing to say in that room, and I was waiting.
 
 I had never been inside his house. Years of watching it from the hill, and now the inside, from a couch, and I kept my eyes off it and on the fire.
 
@@ -132,9 +132,9 @@ He left the after where it lay, and I watched him leave it.
 
 ---
 
-Three in the morning, the next night. He came in from the water in his father's jacket, and found me awake. He said three things. That it had been open. That it had not been opened for him. That there was a dark past it and he had not gone in. I said yes to the first two. To the third I said Good.
+Late, the next night, with the house dark. He came in from the water in his father's jacket, and found me awake. He said three things. That it had been open. That it had not been opened for him. That there was a dark past it and he had not gone in. I said yes to the first two. To the third I said Good.
 
-He sat down on the floor with his back to the couch. I put my palm on the top of his head, once, to know he was there and whole, and took it away. It wanted no more than that.
+He sat down on the floor with his back to the couch, and I put my palm on the top of his head, once, to know he was there and whole, and took it away. It wanted no more than that.
 
 ---
 

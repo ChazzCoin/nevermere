@@ -26,7 +26,7 @@ The first. A child, by the body, of about thirteen. It is as near a number as th
 
 The dose from inside.
 
-It is time running slower in the body than in the room. No more than that. You sit at a table with the dose in you and the people round it live at one pace and you live at another, a little under it. You do not feel it as a drag or a dream. You feel calm. The calm is not yours. Hunger comes late. Sleep comes late and goes early. A cut takes a day longer than it should, and I learned to allow for it. The hands and feet are cold, always, because the body has decided it need not spend on the ends of itself. Nothing warms them for long, not a fire, not a boy's two hands on a dock. You knew that and held them anyway, and I never told you why. The years go over you and do not land. It is not a magic and I never thought of it as one. It was a thing put in my arm that made my body late for its own life, on purpose, to make me of use.
+It is time running slower in the body than in the room. No more than that. I sat at tables with the dose in me and the people round them lived at one pace and I lived at another, a little under it. Not a drag, not a dream. Calm. The calm was not mine. Hunger comes late. Sleep comes late and goes early. A cut takes a day longer than it should, and I learned to allow for it. The hands and feet are cold, always, because the body has decided it need not spend on the ends of itself. Nothing warms them for long, not a fire, not a boy's two hands on a dock. You knew that and held them anyway, and I never told you why. The years went over me and did not land. It is not a magic and I never thought of it as one. It was a thing put in my arm that made my body late for its own life, on purpose, to make me of use.
 
 I loved it. The rest will make it sound like a thing done to me, and it was, and I loved it. Both. Slow in a fast room, I loved that. Nothing could hurry me. Knowing what time it was in my body when nobody else at the table knew it in theirs, I loved that too. On your floor I said I had been theirs since before the dam. The rest of it: I have been somebody's since that needle. The somebody changed. The needle did not. For most of those years I was glad to be somebody's, and you have had enough of my pretending that I was not.
 
@@ -34,13 +34,13 @@ I loved it. The rest will make it sound like a thing done to me, and it was, and
 
 The name, the first season.
 
-They gave me the name you knew. How it was chosen I do not know. I asked once and was told it was mine now and a name needed to be no more. The name I took. The other I had let go on a road and had nothing to put in its place, and they put something. Inside a day I answered to it. I have answered to it since in a great many places, and in your mouth, in two shapes, the only two of it I ever loved.
+They gave me the name you knew. How it was chosen I do not know. I asked once and was told it was mine now and a name needed to be no more. The name I took. The other I had let go across a fire and had nothing to put in its place, and they put something. Inside a day I answered to it. I have answered to it since in a great many places, and in your mouth, in two shapes, the only two of it I ever loved.
 
 <!-- CANON? 16-G (light): the name Lamar Artare was the company's to give (LA: "Traveler codename"); she does not know how it was chosen and was told it was hers now. Nothing of who chose it. -->
 
 Then the years, and what they were for.
 
-A traveler is for the journey, and the journey is time and people, and nothing else. I was told it in one sentence and have never found better. Not the places. Not the things. You go to a time and live among its people until you can tell their time by their faces. You come back and say what you saw. It was the whole of the work and the whole of the pleasure. I was made for it, a boat for water. I knew it the first week, and I was right.
+A traveler is for the journey, and the journey is time and people, and nothing else. I was told it in one sentence and have never found better. Not the places. Not the things. A traveler goes to a time and lives among its people until she can tell their time by their faces. She comes back and says what she saw. It was the whole of the work and the whole of the pleasure. I was made for it, a boat for water. I knew it the first week, and I was right.
 
 The training was how to watch.
 
@@ -48,7 +48,7 @@ It was a list, and you have had every item on it used on you. How to come into a
 
 And the hands. The woman at the lintel gave me a leg tied off above the knee. The company gave me the rest: what to press and how hard, what to tie and what to leave, how to tell by the colour of a thing whether there was time, how to say to a boy whose hands were on a wound to press harder than that, and have him do it. I was taught on the dead first and the living after. I was good at it because I was slow and could not be hurried, and because I knew to the half minute how long a thing had been bleeding, which is most of what a wound wants to know about you.
 
-The exit in those years was the simplest I ever had. I could have been bad at it. Answer wrong on purpose for a year and you are sent to do something else. I answered right every time. I had no wish to do something else.
+The exit in those years was the simplest I ever had. I could have been bad at it. A year of wrong answers on purpose and a traveler is sent to do something else. I answered right every time. I had no wish to do something else.
 
 ---
 
@@ -90,7 +90,7 @@ Then your water. The people who held it by then let me come off it. The man in t
 
 Not all at once. Over a winter. The hands warmed, a little, never wholly. Hunger came when it should. I slept like a girl. A cut on my thumb from your mother's bread knife closed in the time a cut is supposed to close. I stood in your kitchen looking at it longer than a thumb deserves, and your mother asked what was wrong. I said nothing was wrong. Nothing was. Then, in your house, a cake, on the day my paper said was mine. The number on it was fifteen. By the years I had been fifteen more times than I could tell you, and never once by the body. A number had never arrived in me before. It arrived. Upstairs I went and sat on a bed for eleven minutes and did not cry, because I do not, and came down and ate the cake. The birthdays in your house were the first I ever felt. Three of them. Your mother made every one. I never told her what they were. She is who I would have told. Nobody else.
 
-The girl who said eighteen on a dam by mistake had a body that had felt three birthdays in its whole life and had no idea what number it was supposed to be. The last dose you have had from me already. When he laid it on the table I knew it for what had been in my arm all my life and never in my hand. The knowing is why I could pick it up.
+The girl who said eighteen on a dam by mistake had a body that had felt three birthdays in its whole life, and on that dam the number that came up was not the body's. The last dose you have had from me already. When I laid it on his table I knew it for what had been in my arm all my life and never in my hand. The knowing is why I could pick it up.
 
 ---
 
@@ -112,8 +112,8 @@ In the kitchen I could have looked away first. His eyes I held the whole minute,
 
 It was not known to me that it was the last. I have known the last of most things in my life while they were happening, and not this one. The not knowing is the measure of how safe I was. In a kitchen, with my teacher at the table and the dose in my arm and the work done right. Never had I been happier. That it could be taken I had no idea. I thought it was what I was.
 
-We went home from that journey to a house that had changed. I end on the minute. A woman with her hands in a basin. A man at a table with both hands flat on it. The look. The count. Nothing in the room yet that was going to happen.
+The house I went home to from that journey had changed. I end on the minute. A woman with her hands in a basin. A man at a table with both hands flat on it. The look. The count. Nothing in the room yet that was going to happen.
 
-On the quarry steps, on the Tuesday, with my shoes in my hand, I told you that if I could keep one day of all of them I would keep that one. It was true. If I could keep one minute of all the years before you, it is this one.
+On the quarry steps, on the Tuesday, with my shoes in my hand, I told you that if I could keep one day of all of them I would keep that one. It was true. If I could keep one minute of all the years before you, it would be this one.
 
 <!-- CANON? 16-I (light): three birthdays in the Brun house on the cover paper's date, cakes made by Clay's mother; the first she had ever felt arrive (E-4, ruling 38: "the birthdays in his house were the first she had felt"). No Book 1 page gives her birthday; the date is not given here. -->

@@ -4,7 +4,7 @@
 
 I am alive, and you think I am in the ground, and I was asked to write this by the man who put me there, and I have written it to the one person it is forbidden to reach.
 
-I began with the first of those and said I would leave it alone for a while. The while is over. After this I stop, because a letter has to stop, and this has been a letter the whole time, however long it ran.
+I began with the second of those and said I would leave it alone for a while. The while is over. After this I stop, because a letter has to stop, and this has been a letter the whole time, however long it ran.
 
 ---
 
@@ -68,7 +68,7 @@ I cannot tell you that I will see you again. Here I could give you comfort. I do
 
 The spring, the same room, Hark.
 
-Hark asked, after the three words about the Walk and the girl. He said he was asking the people who had been there to write down what they had seen. He gave no why. I asked for none. This once I would have liked to. I let it go, because whatever the why is, it is his and old and not for me. He said: An account. Not a report.
+Hark asked, after the Walk and the girl. He said he was asking the people who had been there to write down what they had seen. He gave no why. I asked for none. This once I would have liked to. I let it go, because whatever the why is, it is his and old and not for me. He said: An account. Not a report.
 
 The difference was in the room. Reports have been my whole life. The man who had read every one of mine without correcting a line sat in this room and asked me for the other thing. He did not say to whom, or how long, or in what order. Then he went away.
 

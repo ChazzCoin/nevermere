@@ -60,4 +60,4 @@ No reason. Sophie did not give reasons. I had known her long enough to know that
 
 I left the cold coffee next to the wet circle the old woman's cup had made on the wood, and I went down the nine steps to my boat.
 
-I untied from the iron ring and started the dinghy and went out of the slough into the Limerock and south toward open water and Flat Rock, the village going dark behind me and the brazier the last red thing in it. Alone in the boat I said the word once, out loud, to see if I still knew it.
+I untied from the iron ring, lit my father's lantern and set it in the bow, and started the dinghy and went out of the slough into the Limerock and south toward open water and Flat Rock, the village going dark behind me and the brazier the last red thing in it. Alone in the boat I said the word once, out loud, to see if I still knew it.

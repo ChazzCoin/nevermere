@@ -20,7 +20,7 @@ He said: Not Monday. Not yet with him.
 
 No reason came with it, and none was asked for. That day, the first I was not at school, I stood on this porch and watched the Park go to school without me. At dusk, with the lamp lit, the grey letters went down to him again and took it back. I gave him none. A reason of mine is a door into a city, and those do not open by telephone.
 
-That Monday was the day after the water learned what the boats had been for, and the hill had me.
+That day was the day after the water learned what the boats had been for, and the hill had me.
 
 I had two days after that which were not mine. I lit the lamp at dusk on both, and the days went on the wall.
 
@@ -30,7 +30,7 @@ Midday, and the aunt came in from the table where she sits, which had met in the
 
 Then I went down to the man.
 
-I argued with him, a thing I had never done, standing, for some time, and I won. When it was won he gave me one more thing, as I turned to go, with no weight on it. He had put a folder in the boy's father's bag the night before, and he told me whose name was on the tab. He did not say what was in it. I did not ask.
+I argued with him, a thing I had never done, standing, for some time, and I won. When it was won he gave me one more thing, as I turned to go, with no weight on it. He had sent the boy a folder the night before, and he told me whose name was on the tab. He did not say what was in it. I did not ask.
 
 I came back up the hill and sat at this table, and in the afternoon the grey letters went down to the boy and told him which window, and which tree, and which boat not to bring.
 

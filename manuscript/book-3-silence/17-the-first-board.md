@@ -9,7 +9,7 @@ The first board in the other city I missed, as you know. This one I saw come, in
 
 March.
 
-The first thaw, and the lake still black at night. I stood on the porch after midnight with the lamp lit behind me, and there were hulls on the water I did not know.
+The first thaw, and the lake still black at night. I stood on the porch in the middle of the night with the lamp lit behind me, and there were hulls on the water I did not know.
 
 Long, low, no lights. They came out of the mouth of the Limerock and went along the far shore at a walking pace and back before light. I could tell they had men in them by how they sat. Nobody on any dock looked up. The water was asleep on its docks, and these went by under it like a thought that is not yet anyone's.
 

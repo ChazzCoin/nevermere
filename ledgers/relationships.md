@@ -83,7 +83,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   - Ep 2 / Balcony: coffee from his mother's chicory tin, her shoulder
     in his, the boats named (`05:29-35`). She leaves for a "project
     meeting" and "did not perform leaving" (`05:39-57`).
-  - Ep 2 / Fon Brun: the Board names her last on its list; he shelves
+  - Ep 2 / Fon Brun (Dec 1 now at the fire, Draft 5.1): the Board names her last on its list; he shelves
     it and tells no one (`05:169-189`). He does not defend her and does
     not disbelieve.
   - Ep 2 / Night: she is in real sleep in his bed; he does not ask
@@ -386,7 +386,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
   his sophomore year (`02:215-217`).
 - **Trajectory:**
   - Ep 1 / Dock, Channel: the look, held.
-  - Ep 2 / Fon Brun: Vance names Arcadia first on the Board's list: he
+  - Ep 2 / Fon Brun (Dec 1 now at the fire, Draft 5.1): Vance names Arcadia first on the Board's list: he
     had the curfew before it was signed; he "came back onto the water in
     the fall" (Vance's claim, `05:103`). "*So do I*, I did not say"
     (`05:105`).
@@ -423,7 +423,7 @@ Ep 8 entries (Sun Dec 8; Season 2 opens) cite `manuscript/part-2-death-of-the-fi
 - **History:** None before Dec 2. Not one of Sunday's seven
   (`05:67`).
 - **Trajectory:**
-  - Ep 2 / Fon Brun: the list; "the names stay on the boat"; "I don't
+  - Ep 2 / Fon Brun (Dec 1 now at the fire, Draft 5.1): the list; "the names stay on the boat"; "I don't
     talk" (`05:103-205`).
   - Ep 2 / School: at Clay's side through the day; left by a Board
     launch that "had not been there at three" (`06:153`).

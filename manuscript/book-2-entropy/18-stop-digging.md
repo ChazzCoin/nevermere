@@ -58,7 +58,7 @@ I left it on the folder. I stood with the drawer open and read the two words a d
 
 Somebody did. The paper said no more than that. I had it in that minute, and I have kept it. Somebody on your lake knew what I was looking for. They knew I had come to that drawer or would, and they had got there first. They left two words and no name. They had not stopped me any other way, though there were a dozen other ways, and they used none of them. They had asked. In capitals, in a hard hand, but asked. Why anyone would ask a thing like me instead of ending it was not known to me then.
 
-The paper said stop. The exit at the drawer was to shut it. I could have put the folder back unopened, taken the key to the window, gone to the next class and written on the Monday that I had looked where I had not looked before and found nothing. The girl under the paper would have stayed under it. A great deal that happened on your water would not have happened. At the time I knew as much of that as a person could: whoever wrote the words had a reason, the reason was almost certainly the girl, and stopping is what a person stops for. I went on. Then I lifted the paper by its edge and read what was under it.
+The paper said stop. The exit at the drawer was to shut it. I could have put the folder back unopened, taken the key to the window, gone to the next class and written on the Monday that I had looked where I had not looked before and found nothing. The girl under the paper would have stayed under it. A great deal that happened on your water would not have happened. At the time I knew as much of that as a person could: whoever wrote the words had a reason, the reason was almost certainly the girl. I went on. Then I lifted the paper by its edge and read what was under it.
 
 ---
 
@@ -78,7 +78,7 @@ The digging is not the confession. The digging was theirs. They had asked when. 
 
 The key, the drawer, the folder, the square lifted by its edge and off. The folder put back bare, the drawer shut. The square went into the inside pocket of the fleece you had lent me my first winter and never asked for back, flat against my ribs, through the next class and the boat home. I did not take it in order to keep it. Nothing else in that room said somebody knew, and a thing like me does not leave that on a folder for the next person with a key. I took it because I was made to take it. The keeping was the other thing.
 
-The house I was given has one drawer with nothing in it. A house I keep packed. I took the square out of the fleece and folded it once and then again, so the words were inside. I stood in that house holding it for a length I did not time. Then I put it in the empty drawer and shut the drawer. It was alone there for a year.
+The house I was given had one drawer with nothing in it. A house I kept packed. I took the square out of the fleece and folded it once and then again, so the words were inside. I stood in that house holding it for a length I did not time. Then I put it in the empty drawer and shut the drawer. It was alone there for a year.
 
 <!-- CANON? 18-D (a): she took the square on the Thursday and kept it, folded twice, in the one empty drawer of the leased house (not the Suite, p2/08; not the boat); she never reported it. The untimed length is hers (ruling 98: an untimed beat, no "only"). -->
 
@@ -90,7 +90,7 @@ The pages were good. The water. The Board. Your house, with paragraphs under it.
 
 The pages did not say there was a record in a drawer in that school with no name and no before, or that a paper had been on it, or that somebody on the water knew what I was. The record went in with its name in the winter, when I had the name. That autumn nothing went in.
 
-A woman read line by line in a room until she wrote nothing a reader would stop at sat in a boat above the Park with the find that bore on the work more than any she had made, folded twice in a drawer in a house a mile behind her, and handed over none of it. Two sentences were in my mouth, the record's and the paper's. The longer was fourteen words. It stayed in my mouth. He read the pages and was pleased. I went home.
+A woman read line by line in a room, until she wrote nothing a reader would stop at, sat in a boat above the Park with the find that bore on the work more than any she had made, folded twice in a drawer in a house a mile behind her, and handed over none of it. Two sentences were in my mouth, the record's and the paper's. The longer was fourteen words. It stayed in my mouth. He read the pages and was pleased. I went home.
 
 The exit on the Monday was the sentences. I am not sure even now that I left it. It may have left me. I sat in the boat and the sentences did not come. I let them not come. It is the nearest I can bring you to it.
 
@@ -98,11 +98,11 @@ The exit on the Monday was the sentences. I am not sure even now that I left it.
 
 A year on, the same two sides.
 
-Why. Here are the two sides, so that you do not try for me.
+Why. I have tried both. Here they are, so that you do not try for me.
 
 The first side is that it was theirs. A thing made to find a girl, told in writing by the girl's side to stop, does not report the writing or the drawer. Reporting either would bring the people above the boat down onto the lake in a month with their own hands. It would be taken off the water and the finding done by others. It had been made to be the one that found. On that side I kept the paper so that I could go on being what I was. It is a good side. I made it to myself in a drawer with the door shut. It held for longer than a minute.
 
-The second side is that it was mine. In two years and a season she had never kept a thing back. Then she found a thing that said somebody knew what she was, and kept it, and did not know why. The not knowing is the point. Everything I had done on that water I had known the why of, and this I did not, and a thing you do without knowing why is the first thing you have done that nobody put in you. On that side I kept the paper because somebody had asked me a thing instead of ending me, and some part of me that was not in the account wanted to see who. It is a good side too. I would like it to be the true one. A year of wanting that has not made it so. I do not argue in this book. I will not argue this.
+The second side is that it was mine. In two years and a season she had never kept a thing back. Then she found a thing that said somebody knew what she was, and kept it, and did not know why. The not knowing is the point. Everything I had done on that water I had known the why of, and this I did not, and a thing done without knowing why is the first thing in me that nobody put there. On that side I kept the paper because somebody had asked me a thing instead of ending me, and some part of me that was not in the account wanted to see who. It is a good side too. I would like it to be the true one. A year of wanting that has not made it so. I do not argue in this book. I will not argue this.
 
 In the third autumn I kept a paper and a drawer, and the Monday report stayed silent. In the spring I kept another paper. The autumn after that I kept a man. On the first Monday of December in my fourth year I wrote the word *quiet* under your house. The turning started in a drawer, in the third autumn, with a square of paper that asked me to stop. I did not stop, and I did not report it. It is no accident that the first thing I ever kept was that.
 

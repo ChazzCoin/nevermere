@@ -20,7 +20,7 @@ It came in on the water one morning in the autumn after the word about the flowe
 
 A man from one of the old families had gone out in it the evening before and had not come back. They found him later, in the water. The table said it was an accident, and the city said it after the table. Men drown in a city with water in it. The families went to the house with the dead in it and came out again, and the boat was taken from our landing, and I forgot it.
 
-It is the one first wrong thing I have seen and not known. I have not forgotten one since.
+It is the first wrong thing I saw and did not know. I have not forgotten one since.
 
 ---
 
@@ -118,7 +118,7 @@ I knew only the back of her head. She sat in the row in front of me at the schoo
 
 From the table, nothing. No paper on the doors. Two of the old names had got a paper, and the water men had got one twice, and a girl my age got nothing. It was the third wrong thing and the largest. The table had nothing to say. It found something later, when it was too late for anything, and there was nobody left to say it to who did not already know.
 
-Home from the school, I passed the doors at the water with no new paper on them and the men beside them. I looked at nobody, and went past our door without stopping in it, for the first time in my life, because there was no need. I knew from the street what was wrong in the room before I was in it.
+Home from the school, I passed the doors at the water with no new paper on them and the men beside them. I looked at nobody, and came to our door, and did not need to stop in it. I knew from the street what was wrong in the room before I was in it.
 
 ---
 

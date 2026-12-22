@@ -22,7 +22,7 @@ Not flat. Not your way, nor mine at the end of a day. He let it run. His fingers
 
 He had no face for me yet, and no name. I knew him by the hand. Every morning in the other city I had gone down a street with my hand on a wall of that stone, let run, not looking, and I had never seen anyone else do it, in that city or in this one. Here was a boy doing it my way, on the same stone, going down to the water. I had been told to find a boy and not told how I would know him. Nobody had needed to say.
 
-I did not go after him. I stayed until he was a shape among shapes at the docks. Then I went down to where the wall was, and did the third thing.
+I did not go after him. I stayed until he was a shape among shapes at the docks. Then I went down to where the wall was.
 
 ---
 
@@ -64,7 +64,7 @@ He never climbed to it. Four people were told about the pine, and he was not one
 
 The springs. Every spring a boy went out onto the water in a boat he had been given, with a light on the front of it, down the canals and out into the open lake, and sat there with the light off, a long way from any dock, and thought.
 
-I could see him. From the porch, in the last of the light, a small boat with no lamp on it, sitting still. He did not know anyone could. He thought the dark was his, and I let him. A boy needs somewhere to sit in the dark, and he had chosen the water, and I had been given a window over it.
+I could see him. From the porch, in the last of the light, a small boat with no lamp on it, sitting still. He did not look up at the hill, and I let him have the dark. A boy needs somewhere to sit in the dark, and he had chosen the water, and I had been given a window over it.
 
 ---
 
@@ -110,9 +110,9 @@ Cold. The lamp lit. I had come out with a coat on and stood at the low wall with
 
 The Park. The wall round it, grey, the shape of it, with the last of the light on the far side. The docks with their lamps coming on one by one. His dock, with its light, found without looking, as a front door is found. And out past the docks, on the open water, a long way from anything, a small boat sitting still with no light on it. It had no business being there at that hour in that month, with what had been happening on this water since the summer.
 
-The boat was his. From here I could always see him when he thought the dark was his.
+The boat was his. From here I could always see him when the light was off.
 
-For a long time I stood and looked at it with my hands on the stone. The light went. The lamps came on along every dock until the Park was a ring of small lights inside a ring of grey. The boat did not move and nor did I, and the lamp was red behind me in the window. At eight, at a table, a woman had told me what he was, both her hands still. I had found him at thirteen, by his hand, at the foot of a path, and stood near him and not told him, and none of that had been hard. The hard part was going to start now. The boards had begun again on this water in the summer, and what came after the boards I could see from here, and he was sitting in the dark with the light off, thinking the dark was his.
+For a long time I stood and looked at it with my hands on the stone. The light went. The lamps came on along every dock until the Park was a ring of small lights inside a ring of grey. The boat did not move and nor did I, and the lamp was red behind me in the window. At eight, at a table, a woman had told me what he was, both her hands still. I had found him at thirteen, by his hand, at the foot of a path, and stood near him and not told him, and none of that had been hard. The hard part was going to start now. The boards had begun again on this water in the summer, and what came after the boards I could see from here, and he was sitting in the dark with the light off.
 
 Then the boat's light came on, small, a long way out, and it turned, and came in.
 

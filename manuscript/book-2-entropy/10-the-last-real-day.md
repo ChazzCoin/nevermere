@@ -22,7 +22,7 @@ On the Monday I said the same three words in the full dark. This time I was payi
 
 Half past four.
 
-From your side of the bed the shape of it is a girl sleeping beside you and waking you. So it was. It was also so that I had been up since a little after three, and downstairs an hour and a quarter, barefoot. Your mother's pantry open. A cloth over the table on the balcony. Two mugs poured. The key of the Fon Brun in the pocket of a coat I had not yet put on. Your father's chart I did not take down. The whole water I carried in my head, every reach of it, as I had for three years. Knowing it was my work. Nothing was coming down off a wall in that house. Not that week.
+From your side of the bed the shape of it is a girl sleeping beside you and waking you. So it was. It was also so that I had been up since a little after three, and downstairs an hour and a quarter, barefoot. Your mother's pantry open. A cloth over the table on the balcony. Two mugs poured. The key of the Fon Brun in the pocket of a coat I had not yet put on. Your father's chart I did not take down. The whole water I carried in my head, every reach of it, as I had for three years, because knowing it was my work. Nothing was coming down off a wall in that house. Not that week.
 
 Then up the stairs. On top of the quilt, with my clothes on, I lay down and laid my palm on your chest. I waited for you to come up out of it.
 
@@ -64,7 +64,7 @@ In every house I have left, in a life with more houses in it than I have told yo
 
 <!-- CANON? The woman at the lintel: a memory from Sylvie Shaman's childhood, before Andrew found her (ruling 62: born about 1767, found as a child in the Revolutionary War). No name, no place, no year; the first of her pre-Nevermere memories to reach the page. Not texture: new backstory. Movement III may place it or strike it. -->
 
-The one window on that island was lit, as it always is at that hour. I had come alone more times than you know of, on mornings when I needed something warm on top of a night. The man behind the counter had never asked where I had been. I had never told him my name. When we came in he said yours, your first name and nothing after it. Then he set down two cups. I liked him for that word as much as I have liked anyone for anything.
+The one window on that island was lit, as it always is at that hour. I had come alone more times than you know of, on mornings when I needed something warm on top of a night. The man behind the counter had never asked where I had been. I had never told him my name. When we came in he said yours, your last name and nothing before it. Then he set down two cups. I liked him for that word as much as I have liked anyone for anything.
 
 We ate nothing. Breakfast was done and under a cloth at the other end of the lake. I would not spoil it with his bacon, though his bacon is good.
 
@@ -76,7 +76,7 @@ The end of the dock, as the light came.
 
 My eyes were not on the light. They were on what it was coming to.
 
-The morning did what it does from that dock, and I let it. The far side first. The wall, which from there is a grey thread with the Park laid out behind it. Five Points, where the night's lamps were going out as the day took their work. Bridgewater, low and pale on the west. The black trees of Tuxedo behind us, standing in the water. I went round the whole of it once with my eyes, slowly, as you look at a house from the gate with the bag already on your shoulder. The door is locked behind you and the key is in your pocket and you are not going back in for anything. You look anyway, every window, so that you can say you looked.
+The morning did what it does from that dock, and I let it. The far side first. The wall, which from there is a grey thread with the Park laid out behind it. Five Points, where the night's lamps were going out as the day took their work. Bridgewater, low and pale on the west. The black trees of Tuxedo behind us, standing in the water. I went round the whole of it once with my eyes, slowly, as a woman looks at a house from the gate with the bag already on her shoulder. The door is locked behind her and the key is in her pocket and she is not going back in for anything. She looks anyway, every window, so that she can say she looked.
 
 Three years of that water. I had reported on the houses along it. I had put the people in those houses into sentences on a Monday and handed the sentences across a gunwale to a man whose face does not deserve the ink. And I had never once sat down and looked at the whole of it as a thing I loved. Both are true.
 
@@ -108,7 +108,7 @@ At a door I stopped you. An iron ring hung beside it and my palm went on the rin
 
 Home, at nine. The balcony.
 
-It was done, as I had said on the dock. It had been done since before four, under a cloth on the stone table on the lake side, laid in the dark and uncovered with the sun on it. Nothing hot. Bread, the ham, and the fig preserve your mother had put up, from the back of the pantry, behind the flour, where she kept what she was saving. I knew where because I had lived in her kitchen three years with my eyes open.
+It was done, as I had said on the dock. It had been done since before four, under a cloth on the stone table on the balcony, laid in the dark and uncovered with the sun on it. Nothing hot. Bread, the ham, and the fig preserve your mother had put up, from the back of the pantry, behind the flour, where she kept what she was saving. I knew where because I had lived in her kitchen three years with my eyes open.
 
 I said: Sit.
 
@@ -130,11 +130,11 @@ The man who keeps it said my name. Miss Artare. He said nothing to you. I saw yo
 
 I laid my palm on the rock.
 
-It was warm. It is always warm. I said so. You said it was always warm. I said I knew, and that I liked that about it. Then I said my piece about the dock and the wall and your house: somebody decided and then there it was. This was here first. They came and sat down next to it. I said it to the wall and not to you. Everything on that water, somebody put there. The wall. The dock. Your house. The suburbs in their order. The woman at your table with her hand on the stone. I had been decided on and placed. There I was, three years. Of everything in Nevermere, this alone had not been carried in. My palm was on it and it was warm from underneath.
+It was warm. It is always warm. I said so, and that I liked that about it. Then I said my piece about the dock and the wall and your house: somebody decided and then there it was. This was here first. They came and sat down next to it. I said it to the wall and not to you. Everything on that water, somebody put there. The wall. The dock. Your house. The suburbs in their order. The woman at your table with her hand on the stone. I had been decided on and placed. There I was, three years. Of everything in Nevermere, this alone had not been carried in. My palm was on it and it was warm from underneath.
 
 You said that was what you had been thinking. It was not what I was thinking. I said I knew, and that you had the face.
 
-You asked which face. You were about to say you were allowed, so I said it first. You're allowed. It's a wall. It was the face you turn on a wall or a dam or a door, the face that reads. I meant it as leave. Read me, I meant, as you read a wall. It was the nearest I could come to asking. You took it for a remark about stone.
+It was the face you turn on a wall or a dam or a door, the face that reads. I meant it as leave. Read me, I meant, as you read a wall. It was the nearest I could come to asking. You took it for a remark about stone.
 
 Then I said the other thing. When you come here without me, sit on this side. The wall's warmer.
 
@@ -194,7 +194,7 @@ Then the lamps.
 
 They come on along the Park shore at that hour one house at a time. I had known all afternoon which window I was waiting for. You had left a lamp lit in the house. From the time the sun touched the water I watched the dark shape across the lake for that one point to come up in it first. It did. You said that was us, and I said I knew. I said I was waiting for it.
 
-You said I was doing it. You said I was looking at it like it owed me money. You had the line from me, off the Limerock, eight days old, which I had used myself on a bakery. Now you turned it on me, lightly, and laughed.
+You said I was doing it. You said I was looking at it like it owed me money. You had the line from me, at the fire, eight days old, which I had used myself on a bakery. Now you turned it on me, lightly, and laughed.
 
 I said: No. The other way.
 

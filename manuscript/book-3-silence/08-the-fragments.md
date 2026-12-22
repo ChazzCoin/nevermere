@@ -36,7 +36,7 @@ I stood there until the woman with the lamp came down the street for me, which s
 
 ---
 
-The third who did not know the tune was the man with the boat, the one who had looked at me in the street and then at the water, who had said my name once on our step, the whole of it. In the winter before all this I asked him, at that landing, with my hand on the wall, and hummed it for him. He listened. He said he had never heard it. After him I stopped asking. You were the one left to ask, Laurel, and you were gone. The landing he stood on to not know it was under the water now, with the wall in pieces round it, and he was not anywhere I could see.
+The third who did not know the tune was the man with the boat, the one who had looked at me in the street and then at the water, who had said my name once, the whole of it, when he put me out of his boat. In the winter before all this I asked him, at that landing, with my hand on the wall, and hummed it for him. He listened. He said he had never heard it. After him I stopped asking. You were the one left to ask, Laurel, and you were gone. The landing he stood on to not know it was under the water now, with the wall in pieces round it, and he was not anywhere I could see.
 
 ---
 

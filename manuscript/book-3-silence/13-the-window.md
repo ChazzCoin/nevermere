@@ -40,7 +40,7 @@ The bed.
 
 Low, against the rock. Not against the plaster, the colour of the inside of a shell on the three walls that were walls. Against the stone, so that a person in it would have the mountain at her back and the room in front of her and the window to one side.
 
-For seven years I had slept in a bed under the slope of a roof, with the roof a hand's width from my face, a thing over me and a thing at my back. Here was a bed put where I would have put it, by someone who had never asked me where I slept. Whoever put it there had known me from outside, in a way the aunt had not, and the whoever was plain. He had put a bed against a stone for me.
+For seven years I had slept in a bed under the slope of a roof, with the roof a hand's width from my face, a thing over me and a thing at my back. Here was a bed put where I would have put it, by someone who had never asked me where I slept. Whoever put it there had known me from outside, in a way the aunt had not, and who it was, was plain. He had put a bed against a stone for me.
 
 ---
 

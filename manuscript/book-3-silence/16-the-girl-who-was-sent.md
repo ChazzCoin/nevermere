@@ -41,7 +41,7 @@ So when a girl came up the water and looked at rooms for a shape, and the shape 
 
 And she had found him first.
 
-She had come up the water for a girl and found a boy. Standing beside him, she stood a foot from what she had been sent for every day of every school year, and did not turn her head. The girl was a chair at the back of the room, and the boy was at her side, and the boy was what she looked at. She walked past me in halls and did not see me, in plain sight, in my own year, with my hair down. Whether that was her, or something done to her, I cannot say.
+She had come up the water for a girl and found a boy. Standing beside him, she stood a foot from what she had been sent for every day of every school year, and did not turn her head. I was a chair at the back of the room, and the boy was at her side, and the boy was what she looked at. She walked past me in halls and did not see me, in plain sight, in my own year, with my hair down. Whether that was her, or something done to her, I cannot say.
 
 I said it once, to the aunt, at this table, in the first autumn the girl was here. I said: There is a girl at his side who is looking for me. The aunt looked at me across the table. She said: I know.
 

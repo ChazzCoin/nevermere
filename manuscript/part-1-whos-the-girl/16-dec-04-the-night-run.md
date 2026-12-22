@@ -121,7 +121,7 @@ Kennedy was home by one. Twelve fifty-two, by her watch, which she showed me. Ro
 
 Then it was me, and the Fon Brun, and the bag.
 
-I brought her up out of the water and ran home through the Limerock with the willows black and nothing on the water, and I skipped the long way. It was the first time that week I had.
+I brought her up out of the water and ran home through the Limerock with the willows black and nothing on the water, and I took the short way home. There was nobody aboard to take the long one for.
 
 ---
 

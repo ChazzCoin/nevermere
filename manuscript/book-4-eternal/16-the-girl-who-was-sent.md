@@ -50,7 +50,7 @@ She went on. I had expected it. Asking is not hope, and I will not claim it was.
 
 In May a paper lay in the desk in the office at the back of the Bruns' house.
 
-It was in my hand, in a language she could not read, among the house's papers. Whose hands laid it there I come to. It was for her. A made thing that is given a paper in a hand it recognises and cannot read will report it or keep it. She kept it. She told no one, and for five months it lay in a drawer in a house she leased, which she says she stood in front of every week and did not open. That was the answer, and it was all the paper had been written to obtain. What it said I am not going to give. It was addressed to her, and she has written that she has made her peace with not knowing, and I will not unmake that.
+It was in my hand, in a language she could not read, among the house's papers. It was for her. A made thing that is given a paper in a hand it recognises and cannot read will report it or keep it. She kept it. She told no one, and for five months it lay in a drawer in a house she leased, which she says she stood in front of every week and did not open. That was the answer, and it was all the paper had been written to obtain. What it said I am not going to give. It was addressed to her, and she has written that she has made her peace with not knowing, and I will not unmake that.
 
 In October I sat in the second chair.
 

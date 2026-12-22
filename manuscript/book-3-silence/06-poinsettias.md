@@ -80,7 +80,7 @@ She said: It is sooner than I was told.
 
 Nothing more. She did not say what was sooner, or who had told her. I asked nothing. She said it to the table. Then the woman who carried me got up and lit the lamp herself, the other's to do and nobody else's, and the woman with the lamp let her. It was the second wrong thing in the room. I had never found two before.
 
-She asked the other, later, whether we were to have one. The answer was no. She asked why not, and seldom did she ask why. The woman who carried me said: Because he is not here.
+She asked the other, later, whether we were to have one. The answer was no. She asked why not. She did not often ask why. The woman who carried me said: Because he is not here.
 
 ---
 

@@ -2,7 +2,7 @@
 
 # The Oust
 
-The thirty yards took about twenty seconds, and in them Bishop said one word. He said it quietly and once, as one says it to somebody about to cross a road, and Sophie has it in her book. *Wait.* Nothing else was said by either of us. Looking back over five thousand years at a man I had travelled beside for several hundred, I find that this is what I would want a stranger to know of him: at the worst hour of his life and mine, he chose the voice of a man asking a favour.
+The thirty yards took about twenty seconds, and in them Bishop said one word. He said it quietly and once, as one says it to somebody about to cross a road, and Sophie has it in her book. *Wait.* Nothing else was said by either of us. Looking back over five thousand years at a man I had travelled beside for most of two centuries, I find that this is what I would want a stranger to know of him: at the worst hour of his life and mine, he chose the voice of a man asking a favour.
 
 The machine stood at the edge of the burned ground with its door open. It was a doorway of the company's making, tall enough for two men, and it had been put down on the slope like a cart, on the flat, near the work. He was at it with a child on each arm. The boy was awake. The girl was not.
 
@@ -26,7 +26,7 @@ From Laurel I went back to the company. Bishop had taken two children by force f
 
 The corridor was grey. It was the corridor I had first walked into at nineteen, with the light in the ceiling and the clean sharp smell, and it was empty. In all the centuries I had known it, it had never been empty. I walked down it for the length of a long breath before I understood that nobody in it had been called off. They had gone to wait.
 
-The Oust, as the word is used, was an afternoon. There was no fight. Bishop was my own recruit, and the people with him in that building had been recruited by the two of us over centuries. Some were mine: of the six who came out of a side room and stood across the corridor, three had been trained by my hands. I will not name them. They were quiet, and one of them was sorry, and none of it changed what they did. Organisations do not turn. They turn out, in a single afternoon, as what they already were. For five centuries I had taken the company for a family I had helped make, and it was a number of individuals waiting, each for a reason of his own, for somebody else to go first.
+The Oust, as the word is used, was an afternoon. There was no fight. Bishop was my own recruit, and the people with him in that building had been recruited by the two of us over centuries. Some were mine: of the six who came out of a side room and stood across the corridor, three had been trained by my hands. I will not name them. They were quiet, and one of them was sorry, and none of it changed what they did. Organisations do not turn. They turn out, in a single afternoon, as what they already were. For two centuries I had taken the company for a family I had helped make, and it was a number of individuals waiting, each for a reason of his own, for somebody else to go first.
 
 Bishop was at the end of the corridor when I reached it. He had come on ahead by another door while I was with Laurel, the move I had not seen. The company behind him was his, and had been since before I reached the stair. What I saw at the time was a figure with his hands behind his back in a corridor of my own making, in no hurry, and the stance was not his. It was Andrew's, and Bishop had taken it from him as I had.
 

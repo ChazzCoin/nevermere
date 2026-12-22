@@ -24,13 +24,13 @@ The man was good at it. Whether they cared for one another is a fact I do not ha
 
 ---
 
-In 1985 I brought her the boy.
+In 1985 the boy was brought to her.
 
 He was two. Two travellers had carried him from the hill, by their count less than a year, and the water would know them later as Royals. The water calls the Bruns Royals as well, and in the sense that matters they were: sworn. I put the carrying and the keeping into two pairs of hands on purpose, so that nobody who found the first would find the second. The carriers had finished by his second year, as the plan had always said.
 
-It was an evening in the autumn, and I brought him to the water door of the house myself. She opened it. She had had the first third of the work in the room under this house, and the second in a letter the year before, which said that a child was coming and not what he was. On the step she had the whole of the second third in about four minutes. She was told that the boy was hers, that nothing about him was to be said to him or to anyone, and that no one on the water would be told he was the boy. The last third she was never given.
+It was an evening in the autumn, and Mr. Brun brought him across the water to the door of the house, by an arrangement I had made before 1889 and could not be on the water to see. She opened it. She had had the first third of the work in the room under this house, and the second in a letter the year before, which said that a child was coming and not what he was. On the step she had the whole of the second third in about four minutes, in my words and his voice. She was told that the boy was hers, that nothing about him was to be said to him or to anyone, and that no one on the water would be told he was the boy. The last third she was never given.
 
-She looked at the child and not at me. In 1886 she had looked at a needle in just that fashion, and I had not expected to see it a second time. He had been in a coat in a boat for an hour and had not made a sound. She asked what he was afraid of. I said I did not know. She said they would find out, and took him in, and shut the door on me, rightly.
+She looked at the child and not at the man, as in 1886 she had looked at a needle and not at me. He had been in a coat in a boat for an hour and had not made a sound. She asked what he was afraid of. Mr. Brun said he did not know. She said they would find out, and took him in, and shut the door. I have the step from her letter of that week, and the four minutes are her count.
 
 He grew in a house with a wall in it two feet thick and never leaned on it. His own page says that he lived seventeen years there and never once pushed on a wall. I count that as her work and his father's, and it is the highest compliment I can pay a keeper: for seventeen years the secret stayed where it had been put, and the child was loved in front of it. A hidden thing is usually hidden at the child's expense. They hid it at their own.
 
@@ -42,7 +42,7 @@ I drew it. Mr. Brun built it, at the restoring, to a plan he was given in one sh
 
 A city's record kept by the Board belongs to the Board, and a record that is an instrument will in time be used as one. I wanted a second copy of the water that was kept by people for whom it was not a tool. A record kept for love is accurate in a different way: it contains what a family is, and not what it is for.
 
-The sentence at the head of her list is hers. She had no wording from me. I would have written a rule, and she wrote a vow with two ends, *until she is grown or until it is finished*, and the second end is mine and the first is hers. She had known the girl small, at the school on the water, as a counter of things who slept over her books. She put her own end on it.
+The sentence at the head of her list is hers. She had no wording from me. I would have written a rule, and she wrote a vow with two ends, *until she is grown or until it is finished*, and the second end is mine and the first is hers. She had known the girl small, at the school on the water: she the counter of things, the girl a child who slept over her books. She put her own end on it.
 
 One more sheet in that room was made with my leave. It is a page in his capitals, about a man seen three times on the water, with a list of the places he had looked for him and found nothing. I never asked for it. He looked and I let him fail, for the reason I gave the boy at my own door: what troubles a person is what that person looks after. *He looked after you.* Clay has the words from the thirteenth. Under it there is a note in her hand: *he knew I had seen him, and he let me.* The note is true. It is the whole of what passed between us face to face in the years of that house.
 

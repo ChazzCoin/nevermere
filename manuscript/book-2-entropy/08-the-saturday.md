@@ -20,7 +20,7 @@ The Saturday began there, on your dock, with my back to a boy at the landward en
 
 The fitting at eight, the Club ballroom.
 
-The chairs are pushed back against the walls and the floor is bare and the morning comes in off the lake through the long windows. Fifty girls in white stand in a room that will be candlelit by evening and is, at eight, a large cold room with a good floor. A woman kneels with pins in her mouth. She does not speak with them in. She goes round your hem on her knees with her head down, and you stand still. The girl beside you stands still. Nobody says much. The Ball is a thing the Park does not talk about even to itself, least of all in the morning in a bare room.
+The chairs are pushed back against the walls and the floor is bare and the morning comes in off the lake through the long windows. Fifty girls in white stand in a room that will be candlelit by evening and is, at eight, a large cold room with a good floor. A woman kneels with pins in her mouth. She does not speak with them in. She goes round my hem on her knees with her head down, and I stand still. The girl beside me stands still. Nobody says much. The Ball is a thing the Park does not talk about even to itself, least of all in the morning in a bare room.
 
 I stood still. It was the last ordinary hour I had on this water, and I knew it for one while it was happening, a rare thing. In a plain white dress, with a woman's hands at my ankles, I let it be ordinary. Whitney stood on my left with no song in her. Nobody sings at a fitting. She held her chin up, as she does for anything being done to her. Once, when the woman moved from my hem to hers, she looked across at me and I looked back. It was all, and I have kept it.
 
@@ -34,7 +34,7 @@ You had better have it from me than from anyone. The house on the water that you
 
 <!-- CANON? The house Arcadia saw her enter and leave on Dec 7 is the leased house (ruling 18; p3/04, the lease in a name that was nobody's). Kept on the page as "the house I lease"; the Board's paper and who gathered it are ch 18's and ruling 71's. -->
 
-The Monday had put me there. Not in words. In three years no one had come to me on land. The water was where I was spoken to, in a boat, on a Monday, by a man whose face I knew and whose name I did not want. The rule was so old in me that I had stopped hearing it as a rule. On the Monday before, in the boat, the man had said one more thing after the three. At the house, on the Saturday morning, I was to wait. It came to me as a floor gives under you. Nobody waits at a house for the water. The water comes to you on the water. If they were sending someone to a door, what they had to say could not be said in a boat. In three years I had never heard of a thing that could not be said in a boat.
+The Monday had put me there. Not in words. In three years no one had come to me on land. The water was where I was spoken to, in a boat, on a Monday, by a man whose face I knew and whose name I did not want. The rule was so old in me that I had stopped hearing it as a rule. On the Monday before, in the boat, the man had said one more thing after the three. At the house, on the Saturday morning, I was to wait. It came to me as a floor gives. Nobody waits at a house for the water. The water comes to a woman on the water. If they were sending someone to a door, what they had to say could not be said in a boat. In three years I had never heard of a thing that could not be said in a boat.
 
 So up from the Club dock in my own boat, and down the Limerock under the willows with the morning on them. At the house I tied up, went in, and waited. Forty minutes. The house with another name on the lease was as quiet as on the Thursday. I sat in a chair by the window where I could see the water. My coat stayed on.
 
@@ -56,7 +56,7 @@ He said the Brun boy as you would say the Taylor girl or the Snyder boy. The las
 
 Then he went down to his boat, untied it, and went back up the Limerock in daylight, past docks I knew every name on. I stood in the doorway and watched him go. It was a quarter to eleven on a Saturday morning. I had just been shown how far they had come since May. The measure of it was a man on my dock.
 
-The exit in the house was the word no. I had never said it to them. Once that winter I had told them not yet, about a girl, and it had cost me a week of silence and nothing else. From that I had learned what a small lie costs. I never tried the large one. I could have said it to the man in my door. He would have gone up the Limerock either way. The next man would not have come to a door. I left it unsaid. My answer was only that I understood. It was true. The training held, and he went.
+The exit in the house was the word no. I had never said it to them. Every Monday I had told them not yet, about a girl, and it had cost me their kindness and nothing else. From that I had learned what a small lie costs. I never tried the large one. I could have said it to the man in my door. He would have gone up the Limerock either way. The next man would not have come to a door. I left it unsaid. My answer was only that I understood. It was true. The training held, and he went.
 
 ---
 

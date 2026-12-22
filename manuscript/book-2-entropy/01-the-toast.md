@@ -10,7 +10,7 @@ That sentence stays where it is for a while. I have been told I may not undo it 
 
 The porch, the first Sunday, a little after eight.
 
-Your mother's porch faces the water. The water in December faces nothing, so in the mornings the whole house looks out at a grey sheet with the far bank drawn on it in pencil. You made the toast. You always made the toast and I always made the coffee. That morning there was no coffee. I sat down next to you on the top step with the plate between us. My forehead went against the side of your neck, under your ear, where the collar of the coat ends. It stayed there.
+Your mother's porch faces the water. The water in December faces nothing, so in the mornings the whole house looks out at a grey sheet with the far bank drawn on it in pencil. You made the toast. You always made the toast and I always made the coffee. That morning there was no coffee. You sat down next to me on the top step with the plate between us. My forehead went against the side of your neck, under your ear, where the collar of the coat ends. It stayed there.
 
 Fourteen minutes and some seconds. Counted. I count everything. You knew that about me without knowing you knew it. This was the counting I do when I am not sure I will be allowed to do a thing again.
 
@@ -24,7 +24,7 @@ Not a Monday leaving. My boat down the Limerock before you came downstairs, with
 
 <!-- CANON? A packed bag kept in the Artare Suite from October 2002 (Lamar's contingency, Book 2 only). Book 1 shows the Suite's wardrobe empty on Dec 9, "A wardrobe with nothing of hers in it ... not one thing of hers in the wardrobe" (p2/08): the bag is gone by then: Ch 4's rehearsal of leaving takes it out on the night of Dec 4 and it never comes back to the wardrobe (ruling 42). -->
 
-Then your step on the stairs. You came out with the plate and sat down the owner of the step, generous with the rest of the porch. My head went against your neck. The leaving did not happen.
+Then your step on the stairs. You came out with the plate and sat down, the owner of the step, generous with the rest of the porch. My head went against your neck. The leaving did not happen.
 
 The rest of the day is what it looked like from inside the woman who had decided to go and did not.
 
@@ -34,7 +34,7 @@ The why. Some of it. There are things I owe you in an order. Out of their order 
 
 By that Sunday I knew who you were.
 
-Not your name. Your name I had three summers before, on a dam, with your feet over the edge and a look on your face like a boy doing arithmetic on the drop. The other thing. The other half of what I was sent here to find, the half nobody had told me existed. A man I had been taught to hate sat waiting for me in a room I had no business being in, in the autumn, and told me.
+Not your name. Your face I had three summers before, on a dam, with your feet over the edge and a look on your face like a boy doing arithmetic on the drop. The other thing. The other half of what I was sent here to find, the half nobody had told me existed. A man I had been taught to hate sat waiting for me in a room I had no business being in, in the autumn, and told me.
 
 So on the first of December I had known for some weeks what you were, and what the people I worked for would do about it once they knew it too. A report was due on the Monday morning.
 
@@ -42,7 +42,7 @@ You counted the dead that month. You kept the number on your fingers under the t
 
 <!-- CANON? Lamar has advance knowledge, via the ETA, of the November and Dec 1 killings and of the Board's Pinkerton Law declaration before Arcadia announces it (consistent with Book 1's Ep 1 flag "was not the face of somebody who had just heard new news", p1/02; the channel of her knowledge is for the Movement I spine). -->
 
-If you know what is coming to a house, and love the boy in it, and have one more report to write, you leave or you stay. There is no third thing. I had run that morning in my head eleven times, down to the hour Rachel would ask where I was. Nothing I did that day was carelessness. I was made not to be.
+A woman who knows what is coming to a house, and loves the boy in it, and has one more report to write, leaves or stays. There is no third thing. I had run that morning in my head eleven times, down to the hour Rachel would ask where I was. Nothing I did that day was carelessness. I was made not to be.
 
 ---
 

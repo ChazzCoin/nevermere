@@ -23,7 +23,7 @@ A room, then. Old. Wood. A table with women at it, and chairs round the walls wi
 
 I stopped in it. I looked at the room, at each thing in turn, as a woman had looked at every room of my childhood, and what was wrong in it was that not one of them was looking at me. A girl of fifteen in a door, and every woman in the room looking at the table, or at her own hands, or at the woman beside her, and every one of them knowing where I stood to the inch. It lay on my back like a stove. I have been in that room many times since and have never been looked at in it, and never been unknown.
 
-The aunt did not look either. Alone in that room she looked ready to laugh. She did not, and I have never seen her do it.
+The aunt did not look either. She alone in that room looked ready to laugh. She did not, and I have never seen her do it.
 
 I went in. I sat where there was a chair, at the back by the wall, and nobody moved and nobody spoke to me, and the business went on. It was small that day. Who was to do what in a month. Whose daughter. A house. Money, once, said quietly. After a time the oldest of them, who was so old her head did not come up when she spoke and did not need to, said my name.
 

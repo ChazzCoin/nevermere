@@ -12,7 +12,7 @@ I did not do the correct thing. I sat down on the bench beside her at what was l
 
 The canal had gone back to black glass with the engines off it. The coals laid a red room on the granite, and the snow came down into it and went out one flake at a time.
 
-My father's blanket was on the bench, where somebody had brought it down from his chair and nobody had carried it back up. It had sat on that chair for twenty years and gone the color of nothing. She pulled it round her shoulders without looking at it, and on her it was a thing a queen would have asked for. A dead man's blanket became a different object when she put it on. I have watched it happen to a hundred things, my fleece, the kitchen, the word *we*, and never once got used to it.
+The blanket off my father's chair was on the bench, where somebody had brought it down and nobody had carried it back up. It had sat on that chair for twenty years and gone the color of nothing. She pulled it round her shoulders without looking at it, and on her it was a thing a queen would have asked for. My father's blanket became a different object when she put it on. I have watched it happen to a hundred things: my fleece, the kitchen, the word *we*. I never once got used to it.
 
 She put her chin on my shoulder and did not ask me how I was.
 
@@ -38,7 +38,7 @@ The coals went grey too soon. They always do. She stood, and I stood, and I had 
 
 "That isn't how money works, Clay."
 
-She kissed the side of my jaw and went up the bank ahead of me, toward the house and the one light. She did not like to watch me put a fire to bed; she said I made a ceremony of it, and she was right, I do. I stayed out on the dock a minute longer and let the cold have me for as long as I could stand it. Then I banked what was left, ash over the red, as Pete had taught me, and made the ceremony of it with nobody watching.
+She kissed the side of my jaw and went up the bank ahead of me, toward the house and the one light. She did not like to watch me put a fire to bed; she said I made a ceremony of it, and she was right, I do. I stayed out on the dock a minute longer and let the cold have me for as long as I could stand it. Then I banked what was left, ash over the last of the heat, as Pete had taught me, and made the ceremony of it with nobody watching.
 
 Then I went up.
 

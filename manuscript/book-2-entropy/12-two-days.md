@@ -10,7 +10,7 @@ I was for dying, believed, in front of the person I loved, and then I was for hi
 
 A quarter to five. The open water.
 
-I rowed out of the Limerock past the man on the dock and never looked at him. I kept rowing until the wall was a dark line behind me and the canal mouth was lost in it. Then I shipped the oars and sat, because I had been told to sit. I timed the waiting. Nineteen minutes. The lake does not get lighter at that hour in December. It only gets greyer. I sat in the grey with my boots wet and my hands in my sleeves and nothing on the water anywhere that I could hear.
+I rowed out of the Limerock past the man on the dock and did not look back at him. I kept rowing until the wall was a dark line behind me and the canal mouth was lost in it. Then I shipped the oars and sat, because I had been told to sit. I timed the waiting. Nineteen minutes. The lake does not get lighter at that hour in December. It only gets greyer. I sat in the grey with my boots wet and my hands in my sleeves and nothing on the water anywhere that I could hear.
 
 Then a hull. No light on it either. I heard it before I saw it: an engine at idle, deep, a boat with weight in it. The engine was strange to me. Knowing engines was the whole of my work, and this one I had never heard on that water. Sitting still through it cost me. It came alongside without a bump. A stranger took my line without a word and I stepped across. My boat went off behind us on the end of a rope in the dark. I never saw her again. Where she is I cannot tell you.
 
@@ -18,7 +18,7 @@ Then a hull. No light on it either. I heard it before I saw it: an engine at idl
 
 Where, who, how: I asked none of them. That stands for the whole of the two days. I had asked the people I wrote for nothing in three years and taken a soldier's pride in it, pride in a thing that is not a virtue. Sitting in the stern of a strange hull in the dark with my boots wet, I found that I was going to keep this habit of theirs and none of the rest. It is a good habit for a dead woman. I have it still.
 
-Nineteen minutes with the oars in my hands, the mouth of the Limerock behind me, your house up it with a lamp out in one window and you asleep under the quilt I had folded back. I sat.
+Nineteen minutes with the oars shipped, the mouth of the Limerock behind me, your house up it with a lamp out in one window and you asleep under the quilt I had folded back. I sat.
 
 ---
 
@@ -36,7 +36,7 @@ Hark, that night.
 
 He came. His is the name I had been taught longest to say as an enemy's.
 
-What I had been made into, in one line: I had been taught that he was the enemy. Not shown. Taught, as a child is taught a table of sums, by one who read my own account of myself back to me and corrected it until it was his. When it was done I knew Hark was the enemy as you know the shape of a wall you have never touched. The man himself I had known before that, for longer than this page has room for, and the knowing had been corrected too. In your parents' office in the autumn I sat with the real man in front of me and the corrected one in my head. I could not make them meet. In the Suite on the Sunday morning they met for one second, over a stack of my own reports. In the room with the shutters they sat down in front of me and stayed met.
+What I had been made into, in one line: I had been taught that he was the enemy. Not shown. Taught, as a child is taught a table of sums, by one who read my own account of myself back to me and corrected it until it was his. When it was done I knew Hark was the enemy as a child knows the shape of a wall it has never touched. The man himself I had known before that, for longer than this page has room for, and the knowing had been corrected too. In your parents' office in the autumn I sat with the real man in front of me and the corrected one in my head. I could not make them meet. In the Suite on the Sunday morning they met for one second, over a stack of my own reports. In the room with the shutters they sat down in front of me and stayed met.
 
 It was like being very tired and finding the chair had been there all along.
 
@@ -100,9 +100,9 @@ The Thursday night. What I carried.
 
 In the Suite he had told me what it would do and when. On the Thursday night, at the table, with the stove going and the shutters dark, he told me how. The how you will have from me entire, because you were on the floor with me for the part of it you could see and you have had only that part.
 
-I knew what it was when he laid it on the table between us. I had met it before, long before this water, under another man's hand. Knowing did not make my own hand steadier when I picked it up.
+Out of my coat, where it had been since the Suite, I laid it on the table between us. What it was I knew. I had met it before, long before this water, under another man's hand. Knowing did not make my hand steadier when I took it up again.
 
-What it does, at the dose he had drawn, is stop a body as a hand stops a clock. Not break it. Stop it. The heart goes to a beat you cannot find with your fingers at a wrist or a throat. The breath goes to a thing you cannot see in the chest or feel on your palm. The eyes stay open and do not close. They look at wherever they were looking when it took. The body keeps its warmth a long time, hours, longer than a dying body should, so that a boy, his hands on it, will think for one second that he is wrong, and then will not think it. There is no mark on the floor. There is no blood. There is nothing to clean. And no one comes back from it who is not held afterward, for a long time, by hands that know what they are doing. So it had to be arranged that I would be carried out, fast, by people who knew. It had been arranged. He told me who would come up the path and how many. You saw them, so I need not.
+What it does, at the dose he had drawn, is stop a body as a hand stops a clock. Not break it. Stop it. The heart goes to a beat no finger finds at a wrist or a throat. The breath goes to a thing no eye sees in the chest and no palm feels. The eyes stay open and do not close. They look at wherever they were looking when it took. The body keeps its warmth a long time, hours, longer than a dying body should, so that a boy, his hands on it, will think for one second that he is wrong, and then will not think it. There is no mark on the floor. There is no blood. There is nothing to clean. And no one comes back from it who is not held afterward, for a long time, by hands that know what they are doing. So it had to be arranged that I would be carried out, fast, by people who knew. It had been arranged. He told me who would come up the path and how many. You saw them, so I need not.
 
 He said it had to fall from my hand. The whole of the staging, said as plainly as that. Not be found on me. Not be found after. Fall, from my hand, open, in front of the room, so that the room would see that the doing was mine and not done to me. The people I had written for would hear that their agent had opened her own hand in the Brun boy's front room. They would read her as burned, her orders as dead, and start again from outside, which takes time. He did not say how much. The Board, which had my name on a list of its own, would hear that the girl they could not place had placed herself. And you would see it. He said that last, looking at me. He did not soften it, and I did not want it softened. You had to see it, because a house with a dead agent in its front room is a house the order has gone out of, and the boy who has seen it will do what the letter told him to do. Three rooms of people who had to believe one death, and the third was you. He put it to me in that order. I have kept the order.
 

@@ -38,7 +38,7 @@ The third of the three things I was handed that morning, in the plain words it w
 
 The Board had a list, and my name was on it.
 
-They did not tell you what to do. They told you what was true and left you to be the one who knew. What the Board had on me came in the Board's own words, as near as made no difference. My hours: three nights in November when I had left the Park after midnight and come back before light, which the Board had, and had right. A meeting that very morning on no calendar the Junior Board kept. And that I had come onto this water at fourteen from nowhere anyone could find. The Board had been looking for the nowhere and had not found it.
+They did not tell me what to do. They told me what was true and left me to be the one who knew. What the Board had on me came in the Board's own words, as near as made no difference. My hours: three nights in November when I had left the Park after midnight and come back before light, which the Board had, and had right. A meeting that very morning on no calendar the Junior Board kept. And that I had come onto this water at fourteen from nowhere anyone could find. The Board had been looking for the nowhere and had not found it.
 
 I asked how they knew what the Board said in its own rooms. They heard what the Board said, I was told. I did not ask again. Asking twice was not in me. I knew by then that there were people on this water who sat where I did not. Their names I wanted no more than I wanted them to have mine.
 
@@ -142,7 +142,7 @@ I said: Where else.
 
 There was no more. You did not ask where I had been: not the Thursday, not the night, not how I had come to be behind you on your own dock. Whatever you had decided about asking me things, you kept to it. I stood at your fire in your fleece, my hands in the sleeves, and let you keep to it. I was grateful, and ashamed of being grateful. The fire took the silence.
 
-*Where else* was the truest two words I said that week. You took them as a girl being fond.
+*Where else* were the truest two words I said that week. You took them as a girl being fond.
 
 You said *you're here* as though it were the plain fact of the afternoon. I said *where else*, meaning it as the answer to a question I had asked myself since the Sunday on the porch. A boat, a house, a bag, people who would have taken me in on any water in the world, and there was nowhere else. I had found that out by going to look.
 

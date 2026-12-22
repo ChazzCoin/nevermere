@@ -2,7 +2,7 @@
 
 # Junior Board
 
-Go back to the mug still in my hand on the balcony, before it went over the rail. The last ordinary second before a lie is the one nobody gets to see.
+Go back to the mug still in my hand on the balcony, before I turned it over the rail. The last ordinary second before a lie is the one nobody gets to see.
 
 ---
 
@@ -28,9 +28,9 @@ A Monday, then, in order. A hundred and seventy-some of them on this water.
 
 The Rock Cafe, the Friday before.
 
-The day after a night I will come to. Back on the water an hour before light, in your bed before you woke. By the time we had coffee at the Rock I had picked the Monday sentence and said it, between a thing about Pete and a thing about Kennedy, so that it would be three days old when I used it. You do not make the lie on the morning. You plant it on a day when nothing is happening. On the morning you only say *I told you*, and the other person reaches back and finds it there and nods. You nodded. It went into you somewhere, and I knew the somewhere.
+The day after a night I will come to. Back on the water an hour before light, in your bed before you woke. By the time we had coffee at the Rock I had picked the Monday sentence and said it, between a thing about Pete and a thing about Kennedy, so that it would be three days old when I used it. A lie is not made on the morning. It is planted on a day when nothing is happening. On the morning there is only *I told you*, and the other person reaches back and finds it there and nods. You nodded. It went into you somewhere, and I knew the somewhere.
 
-I am not sorry I knew you that well. I am sorry what I did with it.
+I am not sorry I knew you that well. I am sorry for what I did with it.
 
 ---
 
@@ -50,7 +50,7 @@ Up the Limerock on a Monday, to where the willows give out.
 
 Against the school boats, past the last of the Park's docks, to where the water opens and the Park stops being the Park. A boat waiting. A man in it.
 
-He never gave me a name, so I have none for him. The same man for three years. Ask me the colour of his eyes and I cannot say. You come alongside. You put a hand on his gunwale so the two hulls do not knock. You hand the pages across. He reads them there, on the water, while you hold the boats together and wait. My wrist did it as a keelboatman's would, no weight in it. Twelve minutes, most Mondays. I counted the willows on the near bank while he read. It was never a different number.
+He never gave me a name, so I have none for him. The same man for three years. Ask me the colour of his eyes and I cannot say. I came alongside. A hand on his gunwale so the two hulls did not knock. The pages across. He read them there, on the water, while I held the boats together and waited. My wrist did it as a keelboatman's would, no weight in it. Twelve minutes, most Mondays. I counted the willows on the near bank while he read. It was never a different number.
 
 Then his questions, and my answers, and what he gave back so that I would not be surprised that week. It went in my pocket where the pages had been. I let go of his gunwale. The boats drifted apart. On an ordinary Monday I went to school.
 
@@ -118,7 +118,7 @@ There were three in November. Three is the right number. The first came the week
 
 <!-- CANON? Thanksgiving 2002 (Thu Nov 28) at the Brun table, Lamar and Clay, the first since May 9; the third November call that night. Book 1 has only "bracing for five since Thanksgiving" (p1/08) and the Board's three November departures (p1/05). Smallest reversible: if Chazz puts Thanksgiving elsewhere, the third call moves off the holiday with one clause. -->
 
-A boat does not have to answer a hull. You can see the thing out of its place and go to bed. Nobody would have known for a day. I never did. Whether that was loyalty, or only that I had nothing to go to bed for that was stronger than the call, I could not say. By that Thursday I did. I went anyway. Back before light, I lay down next to you cold to the bone, and you turned toward me without waking, and I let your heat come into me and thought: this is the last time I do that. It was not the last time.
+A boat does not have to answer a hull. You can see the thing out of its place and go to bed. Nobody would have known for a day. I never did. Whether that was loyalty, or only that I had nothing to go to bed for that was stronger than the call, I could not say. By that Thursday I had something to go to bed for, and went to the call anyway. Back before light, I lay down next to you cold to the bone, and you turned toward me without waking, and I let your heat come into me and thought: this is the last time I do that. It was not the last time.
 
 ---
 

@@ -52,7 +52,7 @@ The back wall was down. A girl could leave by it. I could have been in the trees
 
 He came to the door and stopped where the woman had stood, and looked at the bed and the floor and me, as she had. Then he did what she had not. He came in. He crossed the room, not fast, and got down on his heels, right down, so that his face was below mine where I sat, which no grown person had done since my father. He put out both hands and took my two, and he said nothing at all.
 
-His face is not here. It has its own page, and the page is the last one. It is the older face that a man's look across a table brought back in the Suite, and what came back in the Suite was not the features. It was being looked at like that. The hands were warm, when nothing in that valley had been for a month. Dry, still. They held mine without pressing, the hold you give a thing you are afraid of startling. His voice came low, with no hurry in it. It asked everything as a question and waited for the whole of the answer, however long the whole took. You have seen those hands. On the Tuesday, on your own dock, a boy's two hands held and not pressed. They were mine. I had them from him. Your face asked me where. This is where. He is also the one who bent, on your mother's boards, for what fell out of my hand. I was told that one of the four bent, and did not need the name.
+His face is not here. It has its own page, and the page is the last one. It is the older face that a man's look across a table brought back in the Suite, and what came back in the Suite was not the features. It was being looked at like that. The hands were warm, when nothing in that valley had been for a month. Dry, still. They held mine without pressing, the hold you give a thing you are afraid of startling. His voice came low, with no hurry in it. It asked everything as a question and waited for the whole of the answer, however long the whole took. You have seen those hands. On the Tuesday, on your own dock, a boy's two hands held and not pressed. They were mine. I had them from him. Your face asked me where. This is where. He is also the one who bent, on your mother's boards, for what fell out of my hand. His was the one name of the four I was given, and I did not need it.
 
 A little under a quarter of an hour. I knew it then and he knew it. It was the first thing we ever did together. A house with half a roof, the light going, a man on his heels and a girl on the floor and nobody speaking. It was the longest anyone had looked at me since the spring. I never looked away. When it was done he spoke. The first thing he said was not his name and not mine.
 
@@ -62,7 +62,7 @@ I said thirteen days. A third of the fourteenth.
 
 He said: How do you know?
 
-I said I knew. He asked if there was a clock. I said there had never been one. He asked whether I had counted, with marks or with stones or with anything. I said no. Then he asked. His voice went very careful, how long his hands had been on mine before he spoke. I told him. He let go of one hand and reached into his coat for a watch, and opened it, and looked, and closed it, and put it back. He did not say whether I was right. He took my hand again. I knew I was right. I had always been right. It was the first time anyone had checked.
+I said I knew. He asked if there was a clock. I said there had never been one. He asked whether I had counted, with marks or with stones or with anything. I said no. Then, his voice gone very careful, he asked how long his hands had been on mine before he spoke. I told him. He let go of one hand and reached into his coat for a watch, and opened it, and looked, and closed it, and put it back. He did not say whether I was right. He took my hand again. I knew I was right. I had always been right. It was the first time anyone had checked.
 
 ---
 
@@ -88,7 +88,7 @@ What he wanted me for did not matter to me. A girl on a floor. A man had come ac
 
 The fourth day. We were leaving.
 
-He asked my name first. Then not before. Four days in the house and he had not asked, nor I his. I took it for manners. Now it seems to me he wanted to know what I could do before he knew what I was called, because the one would stay with me a long time and the other would not. I told him. He said it once back to me, checking the sound, and never said it again in all the years I was his. I have never missed it. He told me his.
+He asked my name then, and not before. Four days in the house and he had not asked, nor I his. I took it for manners. Now it seems to me he wanted to know what I could do before he knew what I was called, because the one would stay with me a long time and the other would not. I told him. He said it once back to me, checking the sound, and never said it again in all the years I was his. I have never missed it. He told me his.
 
 Andrew.
 
@@ -132,7 +132,7 @@ Wait.
 
 He nodded once. He did not smile. He said that was right. That I should say it to myself when there was nothing else to say. I would find there was nearly always something else to say. The word was for the times there was not. It would be enough. He was wrong about very little in all the years I knew him and he was not wrong in that.
 
-A girl on a floor in a war. One who came across a room when a woman had not, and got down on his heels, and gave her a word, and heard her say it back to show she had it. I had it. I have it. In a room they took everything else out of me, and put other things in, and corrected me line by line until the account was theirs. When they were done, I was turned loose onto your water as what they had made, I woke every morning and said the word that was mine. For three years I did not know whose it was or where I had got it. Then I turned over in your bed on a Sunday in the dark and heard it come out of my mouth, to you, about some things you are supposed to wait for. It came out in the girl's voice. Then I knew whose it was. Nearly, I came apart. I did not.
+A girl on a floor in a war. One who came across a room when a woman had not, and got down on his heels, and gave her a word, and heard her say it back to show she had it. I had it. I have it. In a room they took everything else out of me, and put other things in, and corrected me line by line until the account was theirs. When they were done and I was turned loose onto your water as what they had made, I woke every morning and said the word that was mine. For three years I did not know whose it was or where I had got it. Then I turned over in your bed on a Sunday in the dark and heard it come out of my mouth, to you, about some things you are supposed to wait for. It came out in the girl's voice. Then I knew whose it was. Nearly, I came apart. I did not.
 
 At the fire I could have said my own name instead. He had asked for the word back and I could have given him the name, the one you have had once, and kept the word, and been the last thing in that house with a name. I gave the name up and kept the word. Every morning from then I have had it. It was not the better bargain. The word has cost me more than the name ever would have.
 

@@ -53,7 +53,7 @@ On the morning, Eve came up the hill at noon, with the girl left at a table belo
 
 Her page says the colour is unexplained. In 1881 a woman called Alicia lit a red lamp in a window of the other city so that a girl arriving in the night would find the right room. The second red lamp did come from me, copied. Why Alicia chose red I have never learned, and a builder copies what has worked once without needing the reason.
 
-One more piece of work I did that afternoon. At the left end of the stone sill I broke off a chip the size of a thumbnail with a mason's hammer, and left it where she would find it. No other message went into the room. For four years in the first house I had put chips of stone into a child's hand and closed her fingers on them and gone up the path. She would know the hand. She writes that the chip is there still.
+One more piece of work I did that afternoon. At the left end of the stone sill I broke off a chip the size of a thumbnail with a mason's hammer, and left it where she would find it. No other message went into the room. For three years in the first house I had put chips of stone into a child's hand and closed her fingers on them and gone up the path. She would know the hand. She writes that the chip is there still.
 
 ---
 

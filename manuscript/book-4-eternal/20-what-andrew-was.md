@@ -22,7 +22,7 @@ No needle ever went into him in my sight. His hand held one, and I felt it go in
 
 The stone round the first door I went through was older than the cellar, and a stonecutter's son noticed something besides. The marks on it were of no trade I had met. By fifteen every yard in Rome had seen me, and I could name a chisel from the scar it leaves, and that one I could not name. It proves nothing. Stone is old in many ways, and someone who carries a tool he cannot make has not necessarily made the tool.
 
-Aretha was his before she was anyone's. She spoke to me as to a person with whom a point was settled long ago, and what the point was I never learned. Where she came from I never asked her. Once I began, and she asked after my mother, and I understood that the question had been answered by being put aside.
+Aretha was his before she was anyone's. Where she came from I never asked her. Once I began, and she asked after my mother, and I understood that the question had been answered by being put aside.
 
 And there is the first rule. It would explain every silence. Whoever keeps the Handbook as Andrew kept all seven gives out no name, no birthday and no place, and an empty place on every map is then the rule doing its work. For five centuries I have held that reading, and it fits. It fits the other reading as well, the one the sentence leans on, and in all that time the two have never come apart on a single fact I own. This is the whole position. Anything beyond it would be a wish.
 

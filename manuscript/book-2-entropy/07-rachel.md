@@ -6,7 +6,7 @@ The Sunday, a quarter past six, the Limerock.
 
 I came down it slow, on purpose, with the engine barely turning. The engine got to your dock before I did. I had sent it ahead. One person on that dock had been learning my engine for three years without ever being invited to. She was the one I was coming for. She got every stroke of it, long and slow, the whole length under the willows, so there would be no moment on that dock when I arrived as a surprise. The eighth was no sneaking in on Rachel Snyder. I was giving notice.
 
-Then your canal, and the boat tucked in behind the dinghy where it lives. Up the stone I came, the thermos carried before me in both hands and the hood up. Four of you sat at a small fire. You were not the one I looked for.
+Then your canal, and the boat tucked in behind the dinghy where it lives. Up the stone I came, the thermos carried before me in both hands and the hood up. Four of you at a small fire. You were not the one I looked for.
 
 She had stopped. You know she does not stop. She stood at the bench on the water side like a post, arms folded. In three years I could have counted on one hand the times I had seen that girl hold still. I knew what had stopped her. My engine had. I had known it would. On the water above the willows, where I settle things, I had settled what I would do.
 
@@ -24,7 +24,7 @@ Rachel looked.
 
 The whole of Rachel, for me, in one word. You never looked. You had three years of me in your house and never looked as she did. I do not say that against you. It is the reason you had me for three years. People who look do not get kept.
 
-She started the first autumn. There is an attention a person gives you when she has decided you are a question. I had been trained to shut it down before it finished forming, with a face that answers first. It worked on this whole water for three years, except for one girl, because she did not take the face. She waited. Every time she waited a beat past the answer and watched what the answer did when it was left alone. I felt that beat for three years. It was like having one boat on the lake you cannot account for. You go on with your day and do your work. You know where it is at all times, and you never let it get behind you.
+She started the first autumn. There is an attention a person gives a girl when she has decided the girl is a question. I had been trained to shut it down before it finished forming, with a face that answers first. It worked on this whole water for three years, except for one girl, because she did not take the face. She waited. Every time she waited a beat past the answer and watched what the answer did when it was left alone. I felt that beat for three years. It was like having one boat on the lake you cannot account for. A woman goes on with her day and does her work. She knows where it is at all times, and never lets it get behind her.
 
 In three years I never let Rachel Snyder get behind me. Her brother I turned my back on all evening.
 
@@ -38,7 +38,7 @@ The others came as always. Whitney put her mouth to my cheek and I turned my hea
 
 Her brother. He stopped at the far end, up by the house, a long way from the fire, with a girl beside him in his sister's coat. He stayed there.
 
-My eyes stayed off him. Not fear. That same engine had sat behind me on the Wednesday night, no lights, a quarter mile back and matching me. I turned into the coves and shook it. On the Friday I came back knowing a sophomore with a boat he had built with his own hands had followed a girl out of the Park in a curfew, gone home, and said nothing that reached me. A boy that age who has something and says nothing is saving it for someone. So I knew there was a person at the far end of your dock holding something, and roughly what it was near. I gave him my back for as long as he stood there, because a back is what a boy that age cannot read. My face he could have read. He had been studying it from a distance for a while, I think, with his sister's eyes. The back of a borrowed fleece he could do nothing with.
+My eyes stayed off him. Not fear. That same engine had sat behind me on the Wednesday night, no lights, a quarter mile back and matching me. I turned into the coves and shook it. On the Friday I came back knowing a sophomore with an engine he had built with his own hands had followed a girl out of the Park in a curfew, gone home, and said nothing that reached me. A boy that age who has something and says nothing is saving it for someone. So I knew there was a person at the far end of your dock holding something, and roughly what it was near. I gave him my back for as long as he stood there, because a back is what a boy that age cannot read. My face he could have read. He had been studying it from a distance for a while, I think, with his sister's eyes. The back of a borrowed fleece he could do nothing with.
 
 <!-- CANON? She kept her back to Arcadia on Dec 6 because she knew he had followed her out of the Limerock on the night of Dec 4 (ch 4's rehearsal, CANON? there) and had kept it from her; the spine's reading of S1:372-377 (already inside the awareness that exposure is close). Book 1 shows only the back (p1/22). What Arcadia had and whom he told (Rachel at the house end that night, p2/02; Dev, characters/supporting.md:13-14) she never learns; nothing of it is claimed here. -->
 
@@ -48,7 +48,7 @@ The exit at the fire was to turn and face him. To look up the length of the dock
 
 The fire, then Pete, the bucket, the rule.
 
-The club had a grip gone black. I love the rule. Nothing of mine was underneath it. Nobody leaves on a game night until the school has been hit. It never has been. Nobody has ever left. It is the truest thing on that dock. Pete made it at fourteen out of his dead father's club and a bucket of other people's lost balls. On the Friday I stood in the ring of it, hooded. For as long as the bucket lasted I was one of nine people not going anywhere.
+The club had a grip gone black. I love the rule. It was the one thing on that dock I was not doing something under. Nobody leaves on a game night until the school has been hit. It never has been. Nobody has ever left. It is the truest thing on that dock. Pete made it at fourteen out of his dead father's club and a bucket of other people's lost balls. On the Friday I stood in the ring of it, hooded. For as long as the bucket lasted I was one of nine people not going anywhere.
 
 Rachel went through three balls quick, without watching one, and held the club out to me without turning her head. It was the first thing she did to me that night. I took it.
 
@@ -152,7 +152,7 @@ So I held her above the elbows with both hands, the hold you use on a mare that 
 
 They were hers. Everything else I said that month you have had, every lie in its order. These I keep: written down they become yours, and they were not yours. If you have guessed, you have guessed wrong. Do not guess now.
 
-She let me. She did not pull away. Her arms stayed folded. She did not do the other thing, which I had left room for and would have taken. She looked at me from a hand's width, with the fire lighting one side of each of our faces, for the length of one breath. The breath was timed. It was the longest thing I have ever timed, and it was one breath. I let her look. My face did nothing. Not the face I give. Not the stillness I had held for you in the east room. Nothing at all. A girl whose brother I had taken from her looked at what had done it, from a hand's width, and I held her up while she did, because that is what the hands were for.
+She let me. She did not pull away. Her arms stayed folded. She did not do the other thing, which I had left room for and would have taken. She looked at me from a hand's width, with the fire lighting one side of each of our faces, for the length of one breath. The breath was timed. It was the longest thing I have ever timed, and it was one breath. I let her look. My face did nothing. Not the face I give. Not the stillness I would hold for you in the east room the next night. Nothing at all. A girl whose brother I had taken from her looked at what had done it, from a hand's width, and I held her up while she did, because that is what the hands were for.
 
 And she thanked me.
 

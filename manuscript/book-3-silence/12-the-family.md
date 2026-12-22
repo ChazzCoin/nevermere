@@ -18,7 +18,7 @@ She said: That is who you are here. Say it.
 
 I said it. It was strange in my mouth, and it is not strange now. I have answered to it on docks and in rooms and at a table with eleven old women, and it has never felt like mine, and I have not minded. It was never meant to be mine. It was meant to be hers, put over me, as the coat was.
 
-Her name was Eve. I say it once. The name after mine is hers, and the family it has on this water is the two of us.
+Her name was Eve. I write it here, and after this she is the aunt. The name after mine is hers, and the family it has on this water is the two of us.
 
 ---
 

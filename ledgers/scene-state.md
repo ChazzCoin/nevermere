@@ -101,7 +101,7 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   plainly. Her hand stops over the ring (`04:131-137`).
 - **Physical state:** Unremarked. Wore Clay's old fleece with the hood
   up all night at the dock (`02:43, 207`), and a blanket from his
-  father's chair in the channel (`03:69-70`).
+  father's chair at the fire on the dock (p1/03, Draft 5.1).
 - **Knowledge update:** see ledgers/knowledge.md — K-1201-05 (told the
   ring's meaning), K-1201-02 (McWaters, as heard on the page)
 - **Pending decision:** none on the page.

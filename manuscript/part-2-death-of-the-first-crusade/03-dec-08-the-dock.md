@@ -92,7 +92,7 @@ The boat went out the mouth of our water with no light on it and was a sound and
 
 ---
 
-She did not say *not tonight*, as she had the first Sunday, in the channel. She sat against me with the thermos empty between her knees a while longer, and then she stood and put her hand out for mine, and she said:
+She did not say *not tonight*, as she had the first Sunday, at this same fire. She sat against me with the thermos empty between her knees a while longer, and then she stood and put her hand out for mine, and she said:
 
 "Come in. It's cold."
 

@@ -68,7 +68,7 @@ I came to this water at thirteen. I was given a family and a name and a window o
 
 You taught the two women to look, and they taught me, and you should know what became of it.
 
-There is a television show I watch. Its name does not matter. I give it the look the woman in the doorway gave a room. In any scene there is one thing that is wrong, one thing a person does a breath before they should or a breath after, one cup set down on the wrong side of a plate, and if you find that thing you know the whole scene, and if you know the scene you know the show. Half an hour comes out of three seconds of it. The boy's friends think it is a joke I make about myself. It is not a joke. I do not know how to do anything else.
+There is a television show I watch. Its name does not matter. I give it the look the woman in the doorway gave a room. In any scene there is one thing that is wrong, one thing a person does a breath before they should or a breath after, one cup set down on the wrong side of a plate, and find that thing and the whole scene is known, and the scene gives the show. Half an hour comes out of three seconds of it. The boy's friends think it is a joke I make about myself. It is not a joke. I do not know how to do anything else.
 
 I learned it watching a city come apart. On the first of December I saw it on this water, from this porch, before dark. I had seen it before.
 

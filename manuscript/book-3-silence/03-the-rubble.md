@@ -28,7 +28,7 @@ He had found the two children alive in what was left. He was holding them, one i
 
 The man who told me got to the door before it closed.
 
-The other said, Wait. Once, quietly, as you say it to someone crossing a road. The man who told me said he heard it, and that it was all the other man said. He did not wait. He took the two children out of the other man's hands and went.
+The other said, Wait. Once, quietly, as it is said to someone crossing a road. The man who told me said he heard it, and that it was all the other man said. He did not wait. He took the two children out of the other man's hands and went.
 
 I have never heard him say the other man's name. I know it. He did not give it to me in that room and it is not mine to give.
 
@@ -44,7 +44,7 @@ He had one word for what he was, and for the woman who kept me, and for the man 
 
 It was how he told it that I saw with my own eyes.
 
-He did not look at me. He looked at a point on the wall above my head, where he looks when he is reading something that is not in front of him, and his face did not move and his hands did not move, and when he came to the door he said door in the voice he had said hill. I was thirteen and had been on this water a few weeks. In that room stood a man I had last seen crouched at the edge of the water with grey coming off his hands, and he looked the same, and he told me where I came from in the voice you use for directions to the next street.
+He did not look at me. He looked at a point on the wall above my head, where he looks when he is reading something that is not in front of him, and his face did not move and his hands did not move, and when he came to the door he said door in the voice he had said hill. I was thirteen and had been on this water a few weeks. In that room stood a man I had last seen crouched at the edge of the water with grey coming off his hands, and he looked the same, and he told me where I came from in the voice for directions to the next street.
 
 If he had let one word of it have something in it, I would have had to carry that too, and he would hand me nothing more to carry than I had. So he handed it to me cold, in order, once. I have tried to do the same for one person since and could not. One word of mine had something in it.
 

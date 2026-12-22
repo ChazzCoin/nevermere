@@ -2,7 +2,7 @@
 
 # A Quarter to Five
 
-I never left your side for seventeen hours on the Tuesday. On purpose.
+You were not out of my sight for seventeen hours on the Tuesday. On purpose.
 
 From ten past seven in the morning, when I said a boy's name at a window, to a few minutes after midnight, when my face found the hollow of your neck above the ring and I slept, there is not an hour of me you could not place. I know you count, Clay. I wanted you to have one day with no holes in it. Then I rose before light and went out past the men on the docks in a boat that showed no lamp. One of them watched me go.
 
@@ -82,15 +82,15 @@ Page fired from the piling, standing, four times. One of hers struck something t
 
 The boards, the first minute.
 
-Your coat came off you. You never felt it go. Walking, I folded it, four folds, to a square. On my knees I put the square under his head. Your hand I took and set over his where it lay high on the right of his chest, and mine over both, and bore down hard. I said, low: Keep it there. Harder than that. Don't let him move his hand.
+Your coat came off you. You never felt it go. Standing, I folded it, four folds, to a square. On my knees I put the square under his head. Your hand I took and set over his where it lay high on the right of his chest, and mine over both, and bore down hard. I said, low: Keep it there. Harder than that. Don't let him move his hand.
 
 Up the slope. The brothers were at the top with their guns out and their faces turned the wrong way, down the canal after a boat they were never going to catch. To them I said what one says to armed men who have stopped being useful. I said: You. The boat. The hospital landing, now, and bring the launch back with you if it is there. You. The radio. Tell them two down. Tell them a chest. No please, and not in the voice I had used in that house for three years. They went.
 
 <!-- CANON? 11-A (b): her words to the Pinkers at the top of the Smith bank (p2/10, "a tone I did not know she had", words not given; B19 unruled): a short order, one brother to the boat for the launch, the other to the radio, "two down", "a chest". Book 1 has one brother running for the Pinker boat and the other with a radio out, so the order fits what they did. Whether the Pinkers, told to watch her, obeyed her is not shown in Book 1 either way. -->
 
-A blanket off the back of a bench at the top of the slope, where there is always one in a house on that water. Down the dock. Over him from the chest down. Then Kennedy, who sat up with her hand clamped to her arm, saying the same three words again and again. Her sleeve I had down off the arm and, before Rachel had got her name out, the cord from my own hood pulled tight above the wound. I said: It went through. Look at me. It went through the outside of your arm and out. You're going to be fine. Look at me, Kennedy. You're going to be fine.
+A blanket off the back of a bench at the top of the slope, where there is always one in a house on that water. Down the dock. Over him from the chest down. Then Kennedy, who sat up with her hand clamped to her arm, saying the same two words again and again. Her sleeve I had down off the arm and, before Rachel had got her name out, the cord from my own hood pulled tight above the wound. I said: It went through. Look at me. It went through the outside of your arm and out. You're going to be fine. Look at me, Kennedy. You're going to be fine.
 
-It was true. I said it because it was. Both holes I could see, and the colour of what came from them, and I knew what it was and what it was not. A girl saying three words over and over wants a different sentence put into her hands, so that she has something to hold that is not the three words. I gave her one. Her eyes came to me. She stopped.
+It was true. I said it because it was. Both holes I could see, and the colour of what came from them, and I knew what it was and what it was not. A girl saying two words over and over wants a different sentence put into her hands, so that she has something to hold that is not the two words. I gave her one. Her eyes came to me. She stopped.
 
 Kneeling there I knew only that I knew, and that nobody else on those boards did. A boy's blood was welling warm through your fingers. Mine were the only steady hands on the dock. I have never been so sorry to be the one.
 
@@ -122,7 +122,7 @@ My eleven. The line. The engine. The coat. His hands. The wheel. The square unde
 
 Twenty past six: a nurse out of his door asking for family, and the five of us looking at one another. You said that you were, because somebody had to and you were the one who stood. I was proud of you for it. High on the right side, through, and out. The lung. A great deal lost. He would live. My nod came once. I had known since the dock. The two holes, the colour, eleven minutes for the launch: if they had him inside in under fifteen he would live. They had. I nodded at a thing I had held in my head an hour and a half, arriving where I had set it down. It was not calm. It was the end of holding something.
 
-Kennedy, at a quarter to seven, walking, with the arm slung and her face the colour of the walls. Her parents came in through the doors with their coats open, her mother first, her father stopping a pace short, arms hanging, to look at the sling and then at you. He nodded. He did not ask how, and he did not ask who. I saw him not ask. Here they are what I saw: a father who did not ask, and a boy on a dock who said a number aloud.
+Kennedy, at a quarter to seven, walking, with the arm slung and her face the colour of the walls. Her parents came in through the doors with their coats open, her mother first, her father stopping a pace short, arms hanging, to look at the sling and then at you. He nodded. He did not ask how, and he did not ask who. I saw him not ask. What I saw was a father who did not ask, and a boy on a dock who said a number aloud.
 
 Mr. Wittle at seven, off the Board's launch, down the corridor as though he had never in his life dropped anything, past us like benches, in through his son's door. Twenty minutes. Then out. He stopped at you and not at the others. You have what he said. His son had told him your hand had stayed where it was. You told him I had shown you where.
 

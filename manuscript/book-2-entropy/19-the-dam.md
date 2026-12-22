@@ -52,7 +52,7 @@ The stair, and the lip.
 
 The pin took my line. I tied the knot a cook's boy ties to hang a ham, the one I had been taught in a kitchen a long way from there. My hands did it without me. The rest of me was already going up.
 
-The steps are cut into the stone, and there are more than you would think from the water. They were wet. The spray came through my coat on the fourth step. By the ninth I had stopped noticing the cold. I had the count, and the count was all I had room for. At the top the stone levels and the sound changes, because you are above the fall and not under it. The whole spillway was going past my boots in the dark. You had not moved. Your head had not turned. An arm's length from you was the place I chose: nearer would have been a question and further would have been an answer. My legs went over the drop as yours were. The water had my ears, because that was what you had said you were doing, and I wanted to know what it was.
+The steps are cut into the stone, and there are more than you would think from the water. They were wet. The spray came through my coat on the fourth step. By the ninth I had stopped noticing the cold. I had the count, and the count was all I had room for. At the top the stone levels and the sound changes, because the top is above the fall and not under it. The whole spillway was going past my boots in the dark. You had not moved. Your head had not turned. An arm's length from you was the place I chose: nearer would have been a question and further would have been an answer. My legs went over the drop as yours were. The water had my ears, because that was what you had said you were doing, and I wanted to know what it was.
 
 You were waiting.
 

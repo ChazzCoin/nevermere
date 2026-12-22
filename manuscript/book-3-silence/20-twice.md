@@ -68,7 +68,7 @@ He cut me loose himself when it was over. My hands came free and he took them, b
 
 I came to a house in a wood that belonged to neither of us, with every lamp in it burning, and two girls of that valley who had walked a small army out of the trees. They asked nobody anything. The aunt sat at the far end of a long table with her glasses on, where she had been all along. I went to her. What passed between us at that table is hers.
 
-Then the hall. He was on the floor against a wall, and I sat down on the same wall, not facing him, with a foot of boards between us. I sat with my coat open for the first time since the mountain in the morning, because nothing in that house needed a door shut against it. I had my wrists wrapped by a girl of the valley. My hair was down for the first time since the day they took me.
+Then the hall. He was on the floor against a wall, and I sat down on the same wall, not facing him, with a foot of boards between us. I sat with my coat open for the first time since I came down off the mountain, because nothing in that house needed a door shut against it. I had my wrists wrapped by a girl of the valley. My hair was down for the first time since the day they took me.
 
 We sat while the house went about itself around us. Then I put my left hand into his right, on the boards between us, to stay. I kept my eyes on the door while I did it, and so did he. That was where the night ended: a thing agreed between two people on a floor, and no words spent on it.
 
