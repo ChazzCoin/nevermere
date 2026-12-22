@@ -108,3 +108,5 @@ manuscript files keep their headers for the drafters.
 
 | fairway-draft-4.7 | 2026-12-21 | (tag) | Chazz's read of 4.6: restored ch 9 "He kept his word to himself, and to me." and the contraction in the last line ("it's never been late"). No other change. |
 
+| fairway-draft-4.8 | 2026-12-21 | (tag) | Rulings 164, 168, 169 applied: the belles (Flat Rock's coming-out under the first Poinsettia ball; men's arms; Lettie kept), Fairway's ring planted (ch 2) and given on the platform (ch 11, "keep it protected"), Mr. Panorama off the island to the old house up the Limerock in the Park ("the old man up the channel"). 36,008 words. `notes/the-fairway-draft-4-8-applied.md` |
+
