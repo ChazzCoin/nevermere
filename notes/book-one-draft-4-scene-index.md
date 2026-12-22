@@ -6,7 +6,7 @@ Who cites each scene by `pN/NN` in header comments and ledgers. B2/B3/B4/FW = la
 |---|---|---|---|---|---|---|---|---|
 | p1/01 | 01-dec-01-cold-open.md | 3543 |  | 16,17 | 15 |  |  | 17 |
 | p1/02 | 02-dec-01-the-dock.md | 2822 | 01,04 | 17 | 17 |  |  | 16 |
-| p1/03 | 03-dec-01-channel.md | 1288 |  |  |  |  |  | 3 |
+| p1/03 | 03-dec-01-the-fire.md | 1288 |  |  |  |  |  | 3 |
 | p1/04 | 04-dec-01-bedroom.md | 1468 | 06,15,20,21 |  |  |  |  | 18 |
 | p1/05 | 05-dec-02-the-balcony.md | 2184 | 02,04 |  | 17 |  |  | 17 |
 | p1/06 | 06-dec-02-the-school.md | 2077 | 02 |  |  |  |  | 4  FOLDED into p1/05 (Draft 4/5); cites point at p1/05 |

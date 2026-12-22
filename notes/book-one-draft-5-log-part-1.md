@@ -92,7 +92,7 @@ Untouched.
   - old: "We pick up in the channel. ⏎  ⏎ --- ⏎  ⏎ *End scene.*"
   - new: "--- ⏎  ⏎ *End scene.*"
 
-### 03-dec-01-channel.md: 1288 → 1288
+### 03-dec-01-the-fire.md: 1288 → 1288
 
 Untouched.
 

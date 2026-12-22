@@ -315,7 +315,7 @@ Manuscript paths are `manuscript/part-1-whos-the-girl/`.
 - **Why it matters:** `04-dec-01-bedroom.md:14-15` places the room at
   "the last hour of December the first and the first hour of the
   second". But they leave the dock "a little past midnight"
-  (`03-dec-01-channel.md:13`), and the scene ends with Lamar closing
+  (`03-dec-01-the-fire.md:13`), and the scene ends with Lamar closing
   the blinds "against the sun that was coming up off the water" and
   sleeping into sunrise (`04:128-130, 159-163`; canon:
   `plot/part-1-whos-the-girl.md:109`). In the same scene the Step

@@ -20,6 +20,8 @@ She was up and across the room before I had my eyes open, and put the blinds up,
 
 She had my father's lake chart out on the table, the old one, linen-backed, with his pencil on it in a hundred places. "Here," she said, and put her finger down, and down again, and again, seven times, quick, docks counted going by. "Take the big one. I want the cabin."
 
+The big one was the Fon Brun, the boat my parents had made me: a FonFon, the best boat this water builds, each one custom to the hand that owns it, with a cabin you could live in. I do not like to take her out. She is a boat people look at. But she wanted the cabin, and it was Tuesday, and I went down under the house and got her warm.
+
 From the water, going out, you see the house whole. There is a brass plate on the gatepost: *Hillside Manor*, and under it *Laurel Park Historical Trust*, and under that a space where a date would go, and there is no date. The Park has a year for the dock and a year for the school, and for the house it has *first*, and *first* is not a year. It is a position in a line. The house stood shut and dead for the better part of a century before my parents, with no family in it. They *restored* it, the whole of my childhood, ten years of my father on his knees in the cellar with a trowel, and I have been through every drawer in it since June and found not one page that says *why this house*.
 
 She saw me looking back at it from the wheel. "You're looking at it like it owes you money."

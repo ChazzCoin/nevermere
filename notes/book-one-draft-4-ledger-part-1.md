@@ -26,7 +26,7 @@ Day shape after the pass: Dec 1 four scenes (7.7k), Dec 2 three (5.1k), Dec 3 tw
 - verdict: TRIM to 2100 (cut the dock-as-front-porch paragraph and the approach-by-water paragraph to a sentence each since p1/01 just did the water; thin the cast roster to a clause each but keep Kennedy's hair, Matt's shorts, Rachel's walking, Pete's stick; cut the "I had heard Pete tell that legend nine separate times" paragraph to two sentences; keep Pete's legend speech and Arcadia's entrance whole).
 - words after: 2100
 
-### p1/03  03-dec-01-channel.md  (1288 words)
+### p1/03  03-dec-01-the-fire.md  (1288 words)
 - what it changes: Clay chooses the long way: "Some hours you are allowed to keep"; Lamar's "Not tonight." He sets the news down for the length of the Limerock.
 - what it repeats: the willows and canal of p1/01's Way Home (which gives way to this).
 - carries (unique): "Not tonight."; "Looking at it like it owes you money." / "That isn't how money works, Clay." (re-used p1/09:180 and p1/10:50, the bakery); the blanket of his father's chair becoming "a different object"; Marmar; the ceremony of the lines; the dropping-off order (Panorama Cove then South Cove).

@@ -68,8 +68,8 @@ Rachel, Sophie, Kennedy, Whitney, Page or the Fon Brun.
 | p1/02-dec-01-the-dock.md:190 | keep (past tense) | Lamar looked at me. |
 | p1/02-dec-01-the-dock.md:197 | keep (past tense) | house, that the look on Lamar's face when Arcadia delivered the |
 | p1/02-dec-01-the-dock.md:218 | keep (past tense) | Pete put the fire down to a low bed of coals, and we divided up as we always did. Kenne... |
-| p1/03-dec-01-channel.md:47 | keep (past tense) | Lamar home and go sit with my father's maps until the sun came up |
-| p1/03-dec-01-channel.md:65 | keep (past tense) | Lamar had come up from the cabin with a blanket off my father's |
+| p1/03-dec-01-the-fire.md:47 | keep (past tense) | Lamar home and go sit with my father's maps until the sun came up |
+| p1/03-dec-01-the-fire.md:65 | keep (past tense) | Lamar had come up from the cabin with a blanket off my father's |
 | p1/04-dec-01-bedroom.md:19 | keep (past tense) | Lamar was in my bed with her back to me, pretending to sleep. |
 | p1/05-dec-02-the-balcony.md:39 | CHANGED (framing Dec 2) | "Project meeting. Junior Board. We're doing the Park Walk theme and Mrs. Taylor wants i... |
 | p1/05-dec-02-the-balcony.md:155 | keep (dialogue, frozen) | "Lamar Artare." |

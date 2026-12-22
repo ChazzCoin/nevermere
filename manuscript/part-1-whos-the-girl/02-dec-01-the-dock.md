@@ -215,11 +215,15 @@ Matt did not look at her.
 
 We did not stay long after that.
 
-Pete put the fire down to a low bed of coals, and we divided up as we always did. Kennedy and Matt to Panorama Cove. Pete and Rachel to South Cove. Then Lamar and me back to the Manor, once everybody was home, the long way round through the Limerock.
+Pete put the fire down to a low bed of coals, and we went to the boats as we always did, two by two, into the dark.
 
-I knew I was going to take it again. The long way home with Mar was the part of my life I had been most willing to defend up until that night. I still am.
+Matt and Kennedy first. Matt stepped down into his boat as he does everything, certain the water would hold, and Kennedy went down after him and then turned, in the stern, with the front of her hair in her mouth, and looked up at me on the dock. She said goodnight to me and not to anyone else, quiet, and Matt took them out toward Panorama Cove without a light.
 
-We left the dinghy tied at my dock and loaded the Fon Brun, the boat my parents had made me: a FonFon, the best boat this water builds, each one custom to the hand that owns it, with a cabin you could live in. I do not like to take her out. She is a boat people look at. But a night with all of us in it has always been a Fon Brun night. Arcadia stayed at the dock alone, hands over what was left of the heat, holding the look he had been holding since he hit the dock, watching us pull out of our own canal.
+Then Pete and Rachel. Pete put his hand flat on my shoulder a moment before he went down, and took my pulse with it. "Get some sleep, Mr. President," he said. Rachel did not say anything. Rachel had not said much since her brother spoke. She went down into the boat ahead of Pete with her arms crossed and sat facing the house, not us.
+
+Arcadia last. He had not moved from the coals since he hit the dock, and he did not say goodbye to anybody. He went down to the Mercury and the cat noise started on the first pull, and at the mouth of our water he lifted two fingers off the tiller, goodbye between men who grew up on the same water. I lifted two back. Then the willows took him.
+
+The engines went away up the canal one at a time until I could not tell them from the cold, and the dock was quiet, and the coals had it.
 
 ---
 

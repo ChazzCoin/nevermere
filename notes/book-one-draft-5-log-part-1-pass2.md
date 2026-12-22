@@ -73,7 +73,7 @@ with it. The look was not surprise."
   - old: " The fire went down. Arcadia stayed"
   - new: " Arcadia stayed"
 
-### 03-dec-01-channel.md: 1288 -> 1276 (0.9%)
+### 03-dec-01-the-fire.md: 1288 -> 1276 (0.9%)
 
 - CHANGE (tightened):
   - old: "She is built for the open lake and the

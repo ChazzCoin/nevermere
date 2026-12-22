@@ -4,9 +4,9 @@
 
 ---
 
-I put the Fon Brun in the slip and went up for the dinghy key, which hangs in the kitchen on my mother's nail. The house was empty. Not dark-and-held. Empty, in daylight, a house whose one other person is somewhere else and has not said where. Her mug from the morning was upside down on the drainboard. The chicory tin was back behind the flour.
+I tied the dinghy at my dock and went up to the house for my father's lantern. The house was empty. Not dark-and-held. Empty, in daylight, a house whose one other person is somewhere else and has not said where. Her mug from the morning was upside down on the drainboard. The chicory tin was back behind the flour.
 
-I did not go upstairs. I got the key and I went.
+I did not go upstairs. I got the lantern and I went.
 
 ---
 

@@ -22,7 +22,7 @@ He was at my dock at seven-forty, dropped by the same grey launch, with an envel
 *The Board requests Mr. Clay Brun at Vestavia at eleven o'clock
 this morning. A monitor will excuse you from class.*
 
-Vance had no idea what it was about. They don't tell the liaison office when it's the whole table. I ran him in on the Fon Brun, because the rule is the rule, and he said nothing the whole way, and I let him.
+Vance had no idea what it was about. They don't tell the liaison office when it's the whole table. I ran him in on the Fon Brun this time, because the rule is the rule, and he said nothing the whole way, and I let him.
 
 ---
 

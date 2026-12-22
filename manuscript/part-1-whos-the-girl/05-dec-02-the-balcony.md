@@ -72,11 +72,11 @@ Nobody calls me that. My father was Mr. Brun.
 
 He said that last plainly, and looked at me when he said it. Grown men had not been able to get through it without looking at their shoes. I liked him for it.
 
-"The Fon Brun," I said. "Give me a minute to get her warm."
+"Give me a minute," I said. "I'll get the dinghy warm."
 
 ---
 
-I run the dinghy alone, my father's rule. So I warmed the Fon Brun, our FonFon, for a freshman, which she thought was beneath her, and ran him out the Limerock toward the school with the sun on the snow so hard it hurt to look at the banks.
+I run the dinghy alone, my father's rule. I broke it that morning for a freshman with a satchel, the first time I had, and ran him out the Limerock toward the school with the sun on the snow so hard it hurt to look at the banks.
 
 When we were clear of the willows he said, "They asked me to tell you what we have."
 

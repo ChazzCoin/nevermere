@@ -38,7 +38,7 @@ Real-world calendar: **Sun Dec 1 – Sun Dec 22, 2002**, Nevermere (a
 canal city in the Carolina mountains, `01-dec-01-cold-open.md:597`).
 One episode per day; Ep 21 covers Dec 21 + Dec 22. Writing vantage:
 Clay writes every entry in **November 2003** ("last December",
-`01-dec-01-cold-open.md:21`; "a year on", `03-dec-01-channel.md:71`).
+`01-dec-01-cold-open.md:21`; "a year on", `03-dec-01-the-fire.md:71`).
 Episode N = Dec N for Ep 1-20. Ep 21 (drafted; `p3/27`-`p3/31`) carries Dec 21 and Dec 22 (Day 21, Day 22 below).
 
 ## Timeline
@@ -92,12 +92,12 @@ Paths are `manuscript/part-1-whos-the-girl/`.
   parents notice. [`02-dec-01-the-dock.md:251-346`]
 - A little past midnight (so early Mon Dec 2): the six leave in the
   Fon Brun; dinghy left tied at the dock; Arcadia stays alone at the
-  fire. [`02-dec-01-the-dock.md:387-390`; `03-dec-01-channel.md:13-18`]
+  fire. [`02-dec-01-the-dock.md:387-390`; `03-dec-01-the-fire.md:13-18`]
 - Drop-offs: Panorama Cove (Kennedy's home; Matt crosses to his own
   boat), then South Cove (Rachel's home; Pete and Rachel get off;
-  Pete's own dock). [`03-dec-01-channel.md:32-47`]
+  Pete's own dock). [`03-dec-01-the-fire.md:32-47`]
 - The Limerock Channel at idle under the willows: Clay and Lamar
-  alone; "Not tonight." [`03-dec-01-channel.md:66-157`]
+  alone; "Not tonight." [`03-dec-01-the-fire.md:66-157`]
 - Brun house, Clay's bedroom at the top of the stairs: the ring
   conversation; Lamar's hand stops over the ring; blinds closed
   against the sunrise; a scary movie, sound almost off; they sleep.
