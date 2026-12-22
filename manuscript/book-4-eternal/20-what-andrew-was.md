@@ -2,9 +2,9 @@
 
 # What Andrew Was
 
-The sentence is twenty words long, and here it is whole: *Andrew was already old when he found me, and he was not from anywhere I could find on a map.* The first chapter spent its second half as a last line and promised the rest to this one, so that nobody would read toward the twentieth chapter as toward a door. Nothing follows the sentence that confirms it. What follows is the reason I stop there, and the reason is the matter of the chapter.
+The sentence is twenty words long, and here it is whole: *Andrew was already old when he found me, and he was not from anywhere I could find on a map.* Nothing follows the sentence that confirms it. What follows is the reason I stop there.
 
-There are two halves, and I stand behind one. The second is a report of a search. The maps I have been shown are many, taken in the order they were drawn, from the Roman itineraries of my boyhood to the sheets the company kept on the walls of its corridor in 2832, and every one of them is in me, coast by coast, with the names in their own hands. He is on none of them. The fact belongs to me and my maps, and I can check it at any hour by going through them, which I have done more often than I will say. The result has never changed.
+There are two halves, and I stand behind one. The second is a report of a search. The maps I have been shown are many, taken in the order they were drawn, from the Roman itineraries of my boyhood to the sheets the company kept on the walls of its corridor in 2832, and I have every one of them, coast by coast, with the names in their own hands. He is on none of them. The fact belongs to me and my maps, and I can check it at any hour by going through them, which I have done more often than I will say. The result has never changed.
 
 The first half I cannot stand behind. *Old* is a measurement, and I never had an instrument. What I had was a face. It looked fifty to me in 1465, and fifty in 1472, and fifty on the last day I stood in a room with him, and a face that holds still across so long a span cannot be dated by it. He seemed old because he behaved like someone who has finished being surprised. It is an impression, and an exact one. It is not an age.
 
@@ -12,27 +12,27 @@ So the sentence stays as it was written, with its half of evidence and its half 
 
 ---
 
-A gap in what is known about a person does not stay empty. Whoever is looking fills it with what he wishes, or fears. This one I filled for five thousand years with a hatred that was exact in every figure but one, and Laurel filled it for two thousand with trust, and she was as wrong as I was, in the other direction. We had the same facts. Neither of us had a fact that was not also a part of the gap. The lesson of Russia is narrow and I have kept it narrow: where I do not know, I leave the place empty and say that it is empty. This chapter applies it to the man it cost most.
+A gap in what is known about a person does not stay empty. Whoever is looking fills it with what he wishes, or fears. This one I filled for five thousand years with a hatred that was exact in every figure but one, and Laurel filled it for two thousand with trust, and she was as wrong as I was, in the other direction. We had the same facts. Neither of us had a fact that was not also a part of the gap. The lesson of Russia is narrow and I have kept it narrow: where I do not know, I leave the place empty and say that it is empty.
 
 Here is what I have of him, in the order I can weigh it.
 
 He gave one answer. When I was nineteen and asked where he came from, he said a long way off, as a fact and not as a door closing. In 1999 I asked again, and he gave the same answer in the same words, with the stress on the same syllable. The two answers lie side by side in me. Whoever says one thing across five thousand years is telling the truth or lying with a perfection I have met in nobody else, and from outside the two cannot be told apart. Attempts have failed.
 
-No needle ever went into him in my sight. His hand held one, and I felt it go into my arm. In two hundred years at his side, in the company's corridors and through doors without number, I saw him at table and asleep, ill once with a fever he sat out in a chair, and angry twice, and never at the receiving end of what he gave to others. This is a negative and is given as one. A man can take a dose in a room I was not in.
+No needle ever went into him in my sight. His hand held one, and I felt it go into my arm. In two hundred years at his side, in the company's corridors and through doors without number, I saw him at table and asleep, ill once with a fever he sat out in a chair, and angry twice, and never at the receiving end of what he gave to others. A man can take a dose in a room I was not in.
 
-The stone round the first door I went through was older than the cellar. The first chapter said so and gave no more; here is what a stonecutter's son noticed besides. The marks on it were of no trade I had met. By fifteen every yard in Rome had seen me, and I could name a chisel from the scar it leaves, and that one I could not name. It proves nothing. Stone is old in many ways, and someone who carries a tool he cannot make has not necessarily made the tool.
+The stone round the first door I went through was older than the cellar, and a stonecutter's son noticed something besides. The marks on it were of no trade I had met. By fifteen every yard in Rome had seen me, and I could name a chisel from the scar it leaves, and that one I could not name. It proves nothing. Stone is old in many ways, and someone who carries a tool he cannot make has not necessarily made the tool.
 
-Aretha was his before she was anyone's. The eighth chapter has it: she spoke to me as to a person with whom a point was settled long ago, and what the point was I never learned. Where she came from I never asked her. Once I began, and she asked after my mother, and I understood that the question had been answered by being put aside.
+Aretha was his before she was anyone's. She spoke to me as to a person with whom a point was settled long ago, and what the point was I never learned. Where she came from I never asked her. Once I began, and she asked after my mother, and I understood that the question had been answered by being put aside.
 
 And there is the first rule. It would explain every silence. Whoever keeps the Handbook as Andrew kept all seven gives out no name, no birthday and no place, and an empty place on every map is then the rule doing its work. For five centuries I have held that reading, and it fits. It fits the other reading as well, the one the sentence leans on, and in all that time the two have never come apart on a single fact I own. This is the whole position. Anything beyond it would be a wish.
 
-The third chapter left a sentence unfinished, about the few of the twenty-two who were found for a use Andrew never named. It stays so. It is as near as this book comes to the edge of him, and the edge is where the book stops.
+The sentence about the few of the twenty-two who were found for a use Andrew never named stays unfinished. It is as near as this book comes to the edge of him, and the edge is where the book stops.
 
 ---
 
 We met once after Russia.
 
-In 1888 I did not go to him, and the eleventh chapter gave my two reasons, the one I could defend and the one I could not. He came to me instead. It was the spring of 1999, in the boathouse below this house, on a night without a moon, and I had his step on the planks before he reached the door. He wore the white suit. He told me later that he wore it so that I would see him as the boy would, and I have not decided whether that was kindness or method. He sat down on an upturned boat and put his hands on his knees.
+In 1888 I did not go to him. He came to me instead. It was the spring of 1999, in the boathouse below this house, on a night without a moon, and I had his step on the planks before he reached the door. He wore the white suit. He told me later that he wore it so that I would see him as the boy would, and I have not decided whether that was kindness or method. He sat down on an upturned boat and put his hands on his knees.
 
 My words came first, and plain. I told him I had hated him for five thousand years on a sum in which one figure was mine, and I gave him the corridor, the page, the clerk with ink on his finger. Taking it from me was not asked of him. He heard it as he had heard my plan to carry my father across the river, to the end and without comment, and when I finished he did not say that it was all right. He said that he had known since the afternoon of the Oust that I would think it of him, because the arithmetic was the arithmetic, and that he had not corrected me.
 
@@ -44,13 +44,13 @@ He asked about the boy. My answer was that the boy had bitten my thumb at two, i
 
 He left by a door I did not see him open.
 
-The dose I owe a line to here. In the tenth chapter I said that the weaker form came to me through a hand that sends me what I cannot make. The hand was his. It sent the needle without a word of how, each time I had need of one, and I have never learned what is in it or where it is made. Each year of not asking has made the question larger. Someone can be your oldest friend and your teacher, and put the first needle in your arm, and still be a person whose back you have never seen.
+The weaker form of the dose came to me through a hand that sends me what I cannot make, and the hand was his. It sent the needle without a word of how, each time I had need of one, and I have never learned what is in it or where it is made. Each year of not asking has made the question larger. Someone can be your oldest friend and your teacher, and put the first needle in your arm, and still be a person whose back you have never seen.
 
 ---
 
 The prophecy I was given in pieces.
 
-Andrew had it from a woman of a tribe he went back to over many years, a tribe that is in no record because it did not last. He did not believe her at first. He told me so himself, in the second century of our work, without shame, as one gives the date of a mistake. Then he gave me the first piece, and the rest came over the next hundred years, each when there was something to be built that wanted it. They are in me as he spoke them. Three I give as I had them, with the shape of a fourth, and the reason the fourth is missing comes after.
+Andrew had it from a woman of a tribe he went back to over many years, a tribe that is in no record because it did not last. He did not believe her at first. He told me so himself, in the second century of our work, without shame, as one gives the date of a mistake. Then he gave me the first piece, and the rest came over the next hundred years, each when there was something to be built that wanted it. I have them as he spoke them. Three I give as I had them, with the shape of a fourth.
 
 The first was that his people would not last in time and that he would. It sounded like the grief of a lonely man, and I treated it so. The second was that the one who lasted was not the man standing in front of her; there was another self, and the other was the one who mattered. Andrew told me that in a corridor. What he meant went unasked. It is plain now, since the boy has been told. The third was that the one who mattered was fated to keep alive a girl able to open everything, and that if he failed, the one who was not chosen would end it. Not a city. Time. Once, to Andrew, I said that I could not think of time as something that could be ended, and he answered that this was why I would be of use.
 
@@ -62,7 +62,7 @@ My reason for giving it in pieces is Andrew's, and it is a good one. A prophecy 
 
 ---
 
-What the two of you are I say once, in three sentences, and then not again.
+What the two of you are I say once, and then not again.
 
 The village was making something. It made it slowly, over six hundred years to a life, with no wall round it, and it had two children of two years left when the fire came. What was put into my arm in Rome was a copy of what those children carried from birth: made by people who did not understand what they copied, and taken in me, by luck, whole. In the two of you it is no copy. You are what the village was becoming.
 
@@ -74,6 +74,6 @@ Of what you are, that is all I will say.
 
 ---
 
-The chapter began on a sentence and it ends on a refusal, and the second is not a failure of the first. What I have of him is given. His account of himself is his to give, and if he ever comes for it, this page is where it is owed. No other answer is in me, and I would sooner hold none than hold one wished into being.
+The refusal to go further is not a failure of the sentence. What I have of him is given. His account of himself is his to give, and if he ever comes for it, this page is where it is owed. I have no other answer, and I would sooner hold none than hold one wished into being.
 
 The sentence stands. Andrew was already old when he found me, and he was not from anywhere I could find on a map. The half I can stand behind is the search, and the half I cannot is the age, and between them sits a man on an upturned boat with his hands on his knees, who told me that he would have bitten me too. He is the Andrew I have, and no map would buy him from me.

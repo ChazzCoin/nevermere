@@ -3,13 +3,13 @@
 
 Dusk. The lamp is lit, and the window behind me has gone red, and the Park under me is lighting its docks one by one. You used to come down at this light, Laurel, to see who had come in on the water. I have come out to the porch with the cold coming up off the lake, because dusk is when I saw her most, and from here.
 
-What I have of her is the outside. I saw her from a foot off the boy and from the back of rooms, and in all that time she did not see me. We did not speak. I never heard her say my name. What she was inside, what she was made of and by whom and what it cost her, she has not given me. I do not make it up to fill the shape. I have the doors she looked at and how she stood, and that is a great deal, and it is all.
+What I have of her is the outside. I saw her from a foot off the boy and from the back of rooms, and in all that time she did not see me. We did not speak. I never heard her say my name. What she was inside, what she was made of and by whom and what it cost her, she has not given me. I have the doors she looked at and how she stood.
 
 ---
 
 The first summer.
 
-Most of a year on this water by then. The boy was found, and a winter and a spring had gone by at the back of his rooms, and when the school let out I went on watching from the porch at dusk, with the lamp beside me: his dock, his boat, the light on the front of it going out and coming back.
+Most of a year on this water by then, and when the school let out I went on watching from the porch at dusk, with the lamp beside me: his dock, his boat, the light on the front of it going out and coming back.
 
 One evening the boat came in with two in it.
 
@@ -27,7 +27,7 @@ The school came back, and I went down to the boat and across and up from the doc
 
 I gave her what I give a room, one thing at a time, from the door. She looked at the doors.
 
-Not at the room. At the doors. She came in, and before she sat she had found every door in it and the windows that would open, and she had done it without moving her head. Then she took the seat beside him and her eyes did not go to them again. The look was mine. Since a morning under a table I had done it in every room of my life, for another reason, to find the wrong thing. She was not looking for the wrong thing. She was looking for a door out. Anyone who looks for a door out of every room has been somewhere she needed one.
+Not at the room. At the doors. She came in, and before she sat she had found every door in it and the windows that would open, and she had done it without moving her head. Then she took the seat beside him and her eyes did not go to them again. The look was mine, for another reason. She was not looking for the wrong thing. She was looking for a door out. Anyone who looks for a door out of every room has been somewhere she needed one.
 
 And she looked through the room for something. Not at what was in it. Through it, for a shape she had been given and had not found, and when the shape was not there she let the room go and turned back to him. I had seen that once before, on men in a street, in the last weeks of another city. People who have been sent look at a place for what they came for and not at the place.
 
@@ -35,19 +35,19 @@ I went in and sat at the back by the window and was a chair. In all the years af
 
 ---
 
-The lamp in my window was there so that a man in a boat would go to it and not somewhere else. A house that can be found is a house somebody will come to. From my first winter on this water I understood that someone would come looking, and that I would know them by how they looked at rooms.
+The lamp in my window was there so that a man in a boat would go to it and not somewhere else. From my first winter on this water I understood that someone would come looking, and that I would know them by how they looked at rooms.
 
 So when a girl came up the water and looked at rooms for a shape, and the shape was a girl, it was mine. She had been sent for me.
 
 And she had found him first.
 
-She had come up the water for a girl and found a boy. Standing beside him, she stood a foot from what she had been sent for every day of every school year, and did not turn her head. The girl was a chair at the back of the room, and the boy was at her side, and the boy was what she looked at. She walked past me in halls and did not see me. I was not hiding. I sat at the back by the window, in plain sight, in my own year, with my hair down, and she walked through rooms I was in and did not see me in them. Whether that was her, or something done to her, I cannot say.
+She had come up the water for a girl and found a boy. Standing beside him, she stood a foot from what she had been sent for every day of every school year, and did not turn her head. The girl was a chair at the back of the room, and the boy was at her side, and the boy was what she looked at. She walked past me in halls and did not see me, in plain sight, in my own year, with my hair down. Whether that was her, or something done to her, I cannot say.
 
-I said it once, to the aunt, at this table, in the first autumn the girl was here. I said: There is a girl at his side who is looking for me. The aunt looked at me across the table for as long as it takes to say a name. She said: I know.
+I said it once, to the aunt, at this table, in the first autumn the girl was here. I said: There is a girl at his side who is looking for me. The aunt looked at me across the table. She said: I know.
 
 We did not speak of it again. She gave me nothing to do.
 
-The next evening he sent for me, and at his window I said what was wrong on the water, as always. Before I had finished he said one sentence, to the glass, in the voice he uses to give directions to the next street. He said: He is to come to it himself. Then he said Wait. Of the girl he said nothing else in all the years after: not her name, not what she was for, not whether she was to be spoken to. My once with him was spent, and I asked nothing.
+The next evening he sent for me, and at his window I said what was wrong on the water, as always. Before I had finished he said one sentence, to the glass. He said: He is to come to it himself. Then he said Wait. Of the girl he said nothing else in all the years after: not her name, not what she was for, not whether she was to be spoken to.
 
 ---
 
@@ -59,13 +59,13 @@ She stood at his side, a half step nearer than anyone else stood to him, turned 
 
 The halls. She passed me in one most days, near enough to touch, with her eyes on the far end where the doors were. Each time I looked at her face, and each time it was looking for something ahead of it and not finding it. Once I was standing at a hall window when she came by, and her eyes went to the window, because a window is a way out, and crossed mine as they would have crossed glass, and went on to the far doors. I stood at the window some time after. Nothing had happened. I have been looked through before, and that was the cleanest. She was looking for a door the whole of those years, and there was one, and it was me, and she did not know a door when she was looking through it.
 
-From the hill, at dusk, I saw them on his dock. Many evenings. He sat on the end of it and she sat against him with her head on his shoulder, and they did not move for a long time, and the dock lamp came on over them, and I lit mine. Those years were a long cold clear day, and on many evenings of that day there were two shapes on a dock a long way down. I could see them. I was not allowed to touch anything and had no wish to.
+From the hill, at dusk, I saw them on his dock, many evenings, two shapes a long way down. I was not allowed to touch anything and had no wish to.
 
 From the hill I saw his house with two lights in it, most nights, where before there had been one. His, late, low in the house, and another, higher, earlier, that went out first. The higher one was hers. The lake between that house and this hill had nothing on it, and my eyes stayed on that. The lamp stayed lit on my side, the two lights on theirs, and nobody crossed.
 
 I did not want her place. I was afraid for her.
 
-She stood a foot from what men come for in boats and did not know it, and the day she knew it the knowing would cost her. She was not for what she had been sent for. She had only been sent, and a person sent for something is spent when it is found. Once I saw that in another place. She leaned on a boy she loved, and I believe she loved him as a boy, with nothing under it. That is my reading and I give it as mine. Every day I was afraid for her, as you are afraid for a person on a roof who has not yet looked down.
+She stood a foot from what men come for in boats and did not know it, and the day she knew it the knowing would cost her. She was not for what she had been sent for. She had only been sent, and a person sent for something is spent when it is found. Once I saw that in another place. She leaned on a boy she loved, and I believe she loved him as a boy, with nothing under it. Every day I was afraid for her, as one is afraid for a person on a roof who has not yet looked down.
 
 ---
 
@@ -77,15 +77,13 @@ It was a choice. I made it in a hall, at a window, in the first autumn she was h
 
 At fourteen, and afraid. The fear was of what moving would do to what I had been given to keep. A boy was to come to what he was himself, and a plan was standing on that, and a plan that has stood a long time is a frightening thing to put a hand against. So I chose it. Not once. Every morning at the door of the room I looked at her and chose it again, and called it the rule.
 
-Nobody told me to. He had said one sentence about the boy and none about her. The choice was mine, and the fear it was made in. I did not call it fear then.
+Nobody told me to. He had said one sentence about the boy and none about her. The choice was mine, and the fear it was made in.
 
 He stood between us for most of four years with his back to one of us and did not know there were two. He knows now.
 
 ---
 
 December.
-
-One line of it here, and the rest where it falls.
 
 In December, in a room, she looked at me. Once. Not past me and not through me. At me.
 
@@ -95,15 +93,13 @@ What I was told.
 
 After the middle of December, when his house had had me in it some days, the man who tells me things once told me three things about her, standing, in one telling. I asked nothing, and he has not spoken of her since.
 
-He said: It was you she came for. I had read it off her from a door on a school morning in her first autumn, and I let him tell me. What you read off a face and what you are told by someone who knows are two different things to hold, and I wanted to hold it both ways once.
+He said: It was you she came for. I had read it off her from a door on a school morning in her first autumn, and I let him tell me.
 
 He said she had written the boy a letter.
 
 He said what week.
 
-Three things. What was in the letter I do not have. He gave nothing more, and I have not asked the boy. It is his and hers. When she knew what she had found, I cannot say. The not knowing went on in her a long time. Then came a week in December when she was not to be seen, and then the room, and the look, and whatever happened in her between the not knowing and the look is hers. What she had of me on paper, or whether she ever had my name, I was not told. She did not have my face. I am sure of that much from the halls.
-
-So I have the outside of her, from a foot off a boy, and three sentences from a man, standing.
+What was in the letter I do not have. He gave nothing more, and I have not asked the boy. When she knew what she had found, I cannot say. The not knowing went on in her a long time. Then came a week in December when she was not to be seen, and then the room, and the look, and whatever happened in her between the not knowing and the look is hers. What she had of me on paper, or whether she ever had my name, I was not told. She did not have my face. I am sure of that much from the halls.
 
 She is not on this water now.
 

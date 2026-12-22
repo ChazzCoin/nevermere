@@ -2,17 +2,17 @@
 
 # The Girl from the School on the Water
 
-Nobody else will write her down, so what is left out of her will be left out by me. A name written by one man who had the whole of it is safer than a name written by five who each had a corner. Her name was Hannah. It will come up again in the chapters that need it, and it appears in no other volume of the four. This page holds her name and her work together, and nowhere else do they stand side by side.
+Nobody else will write her down, so what is left out of her will be left out by me. A name written by one man who had the whole of it is safer than a name written by five who each had a corner. Her name was Hannah. It appears in no other volume of the four.
 
-I have to say what she was, and I will say it once. She was a girl at the school on the water in Melancholia, whom I chose and to whom I gave the dose in its weaker form, so that her count ran slow. She was put on the train in the early summer of 1886 as a girl of sixteen. She was not sixteen. Her true age is mine to know, and the book withholds the number, since the number is the single fact about her a hunter could use. Of everyone I ever sent anywhere she was the most secret, and she was so because nobody was ever told she existed.
+She was a girl at the school on the water in Melancholia, whom I chose and to whom I gave the dose in its weaker form, so that her count ran slow. She was put on the train in the early summer of 1886 as a girl of sixteen. She was not sixteen. Her true age is mine to know, and the book withholds the number, since the number is the single fact about her a hunter could use. Of everyone I ever sent anywhere she was the most secret, and she was so because nobody was ever told she existed.
 
 ---
 
-The school stood on the lake inside the second wall. I never saw it. The last chapter told how I closed that wall in 1865 and stayed away, and her choosing follows from the staying away, so the order of the two should be plain. Whoever will not enter a city cannot pick a girl by looking at her. He needs another way to learn who is in it.
+The school stood on the lake inside the second wall. I never saw it. I had closed that wall in 1865 and stayed away, and her choosing follows from the staying away. Whoever will not enter a city cannot pick a girl by looking at her. He needs another way to learn who is in it.
 
 The women of the Royals' house sent a list over the line once a year, in the autumn. It named the girls of the school who were quick and gave each a line, as short as the note on a parcel. *Good with the lake. Slow to speak. Will not be hurried.* Most of the entries could have gone on any school's roll in any country. I read each list at this table under her lamp and had every line by heart before I laid the sheet down, and every year the sheet went into the drawer with the others, because I had no use yet for what they said.
 
-The line I chose from said that she counted. It did not say what. Someone who counts everything and keeps the total to herself has been left alone with her own attention and has made something of it. She was no traveller's child. Nothing in her ran back to any of the old families I had seeded, and there lay her use. A person of a traveller's line is a person the other side may know. A child of no line, born inside the wall of a city that is not on any map, is a name nobody has. I wanted that more than I wanted any quality in her. The quality makes the story easier to tell, and so I state the order here: the want came first.
+The line I chose from said that she counted. It did not say what. Someone who counts everything and keeps the total to herself has been left alone with her own attention and has made something of it. She was no traveller's child. Nothing in her ran back to any of the old families I had seeded, and there lay her use. A person of a traveller's line is a person the other side may know. A child of no line, born inside the wall of a city that is not on any map, is a name nobody has. I wanted that more than I wanted any quality in her. The want came first.
 
 ---
 
@@ -20,13 +20,13 @@ Why a person at all? The work I had in mind was beyond what a door can do.
 
 I could see a good way ahead by then. The two children had been placed, one to a city. I had a fair idea of the shape of what would come for the spare city, and a less exact one of what would come for the other. And I had a problem that Laurel's journal does not solve and five thousand years had not taught me to solve. A plan can put a stone in a place in a given year. It cannot put a person there without letting her live through every year between. Time is the material I cannot cut. Stone I can quarry in the morning and set in the afternoon. A woman can only be set down early, and kept, and let the years pass over her, and trusted.
 
-So the design was this. Someone would be on the water long before she was wanted, in place, with a name and a household and neighbours who had known her for years, and she would be quiet. She would keep paper and hold a position that nobody looked at. What she was for, in the end, belongs to two later chapters, the twelfth and the seventeenth. Here it is enough that a person cannot be set down at the right moment by a plan like this one. She has to have been standing there already.
+So the design was this. Someone would be on the water long before she was wanted, in place, with a name and a household and neighbours who had known her for years, and she would be quiet. She would keep paper and hold a position that nobody looked at. A person cannot be set down at the right moment by a plan like this one. She has to have been standing there already.
 
 That meant a dose, and the dose meant a slow count.
 
 ---
 
-The dose was not mine. I have never made one. I have given the needle to others and say so as I would say I had carried a letter. This one reached me in a weaker form than my own, through the hand that sends me what I cannot make, and the book keeps him for his own chapter. The weaker form does not keep a person for ever. It keeps her a long time and slows her count and leaves the end of it to be found out. A later century gave it a name that I did not choose.
+The dose was not mine. I have never made one. I have given the needle to others, as one carries a letter. This one reached me in a weaker form than my own, through the hand that sends me what I cannot make. The weaker form does not keep a person for ever. It keeps her a long time and slows her count and leaves the end of it to be found out. A later century gave it a name that I did not choose.
 
 I could not go into the city to give it. The wall had a price, and this was it. So I used what the door allows. Mine was set to open on its twin, and a count of twenty is the length of the crossing. I asked the women of the house to send a girl through on a winter night, and gave them a reason that served and was not true. She came up out of the dark into the room under this house, of old stone, with a lamp, a table and a door at its far end. She did not know where she was. She had counted twenty. She had counted the steps up as well, I suspect.
 
@@ -48,40 +48,36 @@ She went in the early summer of 1886, by the morning train. I was at the cove, i
 
 ---
 
-The keeper of the door in Flat Rock was a Mr. Fairway, and he was the one man on the water who could not be told.
+The keeper of the door in Flat Rock was a Mr. Fairway, and he was the one man on the water who could not be told what she was.
 
 The ban was not carelessness. It was the arrangement, and I would make it again. A door must be kept by someone who does not know what has come into his town. Had he known, he would have had to decide something about her, and whoever has decided something about a woman can be asked.
 
 What happened next I watched from this house, without stopping it. The week she arrived was warm. The young people of Flat Rock took her up as they take up anything new, with a joke in mind, and the joke went further than anyone meant. In the middle of the summer, on a hot night, a party was held in the woods off English Lane, with a keg and a fire, and two of the boys put something in her cup. From my own dock I could see the light of the fire. I had seen such parties before, and the sight of it told me enough, and I stayed where I was.
 
-The reasoning is on the page, and I offer it as no excuse. Rule 3 says that none of us shall tamper with the line, and anyone who crosses the water to knock a cup from a girl's hand has tampered with all that comes after the cup. The nearest thing I had to a means of acting was a name sent by a messenger, and a messenger would arrive when the night was over. A runner was in the woods that night, out at his usual hour, and he had never in his life been seen at a party. I had not placed him. He came on the scene as anyone comes on a wrong thing in the dark, and he did what he did, and she woke the next morning in a bed in his house on the hill.
+I offer the reasoning as no excuse. Rule 3 forbids tampering with the line, and anyone who crosses the water to knock a cup from a girl's hand has tampered with all that comes after the cup. The nearest thing I had to a means of acting was a name sent by a messenger, and a messenger would arrive when the night was over. A runner was in the woods that night, out at his usual hour, and he had never in his life been seen at a party. I had not placed him. He came on the scene as anyone comes on a wrong thing in the dark, and he did what he did, and she woke the next morning in a bed in his house on the hill.
 
-This was the accident. I have kept the name in my own account. It was not the drug and it was not the boys, and I could have borne either. The keeper of the door took in the girl I had sent in secret, gave her breakfast on a patio above the rock, and she trusted him. Two people I had arranged never to meet had met in the first summer, by a chance no plan of mine could have made. A plan is a drawing of what ought to happen. A person is what happens.
+This was the accident. It was not the drug and it was not the boys, and I could have borne either. The keeper of the door took in the girl I had sent in secret, gave her breakfast on a patio above the rock, and she trusted him. Two people I had arranged never to meet had met in the first summer, by a chance no plan of mine could have made. A plan is a drawing of what ought to happen. A person is what happens.
 
 ---
 
-I have thought a good deal about what I owe the accident, and the debt turns out to be the argument for the plan, reversed.
-
 A plan that uses a person is only as good as its tolerance for her being one. I held that badly in 1886. I had specified everything about her but her. Her age, her line, her slow count, her cousins, her route, her silence, the hour of her train: I had them all, and I had not allowed for the quantity that cannot be written on a sheet, namely that she would come to feel something for someone. Nothing in the design said she could not. Nothing in it said she could. When it came there was no room for it, and the room had to be taken out of the design's other rooms.
 
-I set it right as far as a watcher can, and that is not far. I could not tell him what she was, since that would have broken the arrangement at the root, and I could not tell her to feel less. What I could do was shorten the accident's reach. In the winter of 1888 into 1889, with the city dead under snow and nobody about, I went once to his grounds in daylight. Anyone looking across the water would have seen the house with a visitor in it, which had not been seen in that house before. What was said is his. He is dead, and I have written it nowhere, and it will not go in this book. Afterwards there was a difference in how she looked at the water, and a difference in the letters that came to the house. Nobody said which was the cause.
+I set it right as far as a watcher can, and that is not far. I could not tell him what she was, since that would have broken the arrangement at the root, and I could not tell her to feel less. What I could do was shorten the accident's reach. In the winter of 1888 into 1889, with the city dead under snow and nobody about, I went once to his grounds in daylight. Anyone looking across the water would have seen the house with a visitor in it, which had not been seen in that house before. What was said is his. It was not what she was. It was what was coming, and he took it as a man takes a date. He is dead, and I have written it nowhere, and it will not go in this book. Afterwards there was a difference in how she looked at the water, and a difference in the letters that came to the house. Nobody said which was the cause.
 
 I do not call that a solution. A love cannot be set right. It can be moved to where it will not break something, and the moving costs the person who is moved, while the person who moves her pays nothing. She paid. She went on paying, quietly, for as long as there was a person to pay, and what she felt never entered the plan I had made. It entered the book she wrote. That book is on the low shelf by the door, in the room under the far shore, and I have read it and will not describe it. Whoever wants to know what a girl in Flat Rock understood about a man and a train can go and look. It is hers, and it is the first on the shelf.
 
 ---
 
-One crossing in all of this I did not arrange, and I record it because recording is my work.
+One crossing in all of this I did not arrange.
 
-In 1881 a small child was brought to the school at the foot of its steps, by water, at night, and put in a room with a lamp. The girl I had chosen was there already, a few years ahead of her by her body, and in the child's first months she was a girl a little way up the stair. They knew each other. They were not friends and not strangers. One of them was learning to read the lake. The other was learning what I had told her. Neither knew what the other was.
+In 1881 a small child was brought to the school by water, at night, up its steps, and put in a room with a lamp. The girl I had chosen was there already, a few years ahead of her by her body, and in the child's first months she was a girl a little way up the stair. They knew each other. They were not friends and not strangers. One of them was learning to read the lake. The other was learning what I had told her. Neither knew what the other was.
 
-Sophie has the school in her book, and the school is hers, so I stay outside it. I say only that she knew a girl, a counter of things, and has no reason to remember her, and that the girl knew a child who slept over her books and had no reason to ask. In the whole design this is a place where two people I had placed in different cities, for different reasons, stood in the same room. I did not do it. It happened because the school was small. A plan of that size is built of a great many small decisions, and a few of them will agree with each other unasked.
+Sophie has the school in her book, and I stay outside it. She knew a girl, a counter of things, and has no reason to remember her, and that the girl knew a child who slept over her books and had no reason to ask. In the whole design this is a place where two people I had placed in different cities, for different reasons, stood in the same room. I did not do it. It happened because the school was small. A plan of that size is built of a great many small decisions, and a few of them will agree with each other unasked.
 
 I cannot decide whether to call it luck. It was as near to luck as the book comes. It tells me the design has more lines in it than I drew, and some of them were drawn by what the design was for. Laurel would have said so at once. She would have called it a provision.
 
 ---
 
-Here is what the account comes to.
+She did what was asked of her for a long time. Nobody thanked her. The design forbade it, and a design that forbids thanks has to find some other means of carrying the debt.
 
-I chose a girl for her silence and her counting and her lack of a line. She was given a dose I did not make, in a room I seldom entered, through a door I had set and do not understand. She had a third of the reason. She was put on a train in a coat of somebody else's age, among kind people, and I watched across the water while something happened to her that I could have prevented by crossing it. When the matter was done I went to a house in daylight, said what I said, and came home. She did what was asked of her for a long time. Nobody thanked her. The design forbade it, and a design that forbids thanks has to find some other means of carrying the debt.
-
-This is my means. Her name is in a book that two people will read who may not see why it is here. I have written what she was, once, and no more, and her number I have given to nobody. The rest belongs to the chapters where she is next needed, and to the shelf. What I owe her I cannot pay, and I say so because an account has to carry what is owing as well as what was received. The girl who counted is on the page. The total is hers.
+This is my means. Her name is in a book that two people will read who may not see why it is here. I have written what she was, once, and her number I have given to nobody. What I owe her I cannot pay, and an account has to carry what is owing as well as what was received. The girl who counted is on the page. The total is hers.

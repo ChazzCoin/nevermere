@@ -2,9 +2,7 @@
 
 # The Door
 
-The lamp is lit and the music is off. Tonight, in one sitting, because it is one place and a short piece of time, and it should be set down slowly and be done.
-
-The glass stays in my hand for this one. It is not long enough to put down.
+The lamp is lit and the music is off.
 
 ---
 
@@ -12,19 +10,19 @@ The glass stays in my hand for this one. It is not long enough to put down.
 
 ---
 
-Those were the words sent while I was on the steps. Nothing of it reached me. How the cities spoke I never knew, only that they did. On some stairs in the dark, with a bag, I was going down, and somewhere in that city someone was saying that I was ready, in a voice I never heard, to a place I had never seen. Years later, on this water, I read it and found the hour by what I was doing in it.
+Those were the words sent while I was on the steps. Nothing of it reached me. On some stairs in the dark, with a bag, I was going down, and somewhere in that city someone was saying that I was ready, in a voice I never heard, to a place I had never seen. Years later, on this water, I read it and found the hour by what I was doing in it.
 
-S-01 is me. There was one girl on those steps. Why they gave me a letter and a number I do not know. My guess is that they did not want my name in what the cities sent. They were right, and I have been glad of it, as you are glad of a thing done for you that you would not have known to ask for.
+S-01 is me. There was one girl on those steps. Why a letter and a number, I was not told. My name was kept out of what the cities sent, and I have been glad of it.
 
 Ready was the word I turned over. I was not ready. I was twelve, on some steps, in the dark, told not to stop. The word was about the door. The door was ready, and the city said so in the one way it had left.
 
 ---
 
-The grey from the street went in a few steps, and then there was nothing. Not the dark of a room with the lamp out, where your eyes come to it. A dark with nothing in it to come to.
+The grey from the street went in a few steps, and then there was nothing. Not the dark of a room with the lamp out, which the eyes come to. A dark with nothing in it to come to.
 
 My left hand was on the wall and my right arm was round the bag. I went down with my feet, one, and the next, and the next, finding each with the front of my foot before I put my weight on it. There is no number to give. I took none.
 
-The stone under my hand was cold and wet in places and dry in others, and cut. I felt the edges where the pieces met. It is all I have of it. I could not see it, and where the stone of that city came from nobody ever told me.
+The stone under my hand was cold and wet in places and dry in others, and cut. I felt the edges where the pieces met. I could not see it, and where the stone of that city came from nobody ever told me.
 
 The last thing she said was not to stop. I kept it because she said it, and I kept it because if I stopped I would turn, and if I turned I would go up, and she would be in the door with her back to me, and I would have made her turn round. So I kept my eyes on the dark in front, where there was nothing to see, and went down.
 
@@ -34,21 +32,21 @@ The water went with me for a while. The sound of the street water came down behi
 
 I was humming.
 
-It was the first finding over again. A wooden sill in a winter, a sound in the dark, a look round to see who it was, and no round to look. It was me. It had come out on the steps without my asking, low, going along, and up at the end, and not coming down.
+It was the first finding over again, a sound in the dark and a look round to see who it was, and it was me. It had come out on the steps without my asking, low, going along, and up at the end, and not coming down.
 
-I let it. By then it had two uses, working something out and being afraid, and I was doing both. The dark had a sound in it that was mine, and that was better than the dark having none.
+I let it. The dark had a sound in it that was mine, and that was better than the dark having none.
 
 You were not in that city. You were in the first house and never after it, and I had carried you down the whole way in a thing I did without meaning to. On those steps you were the one other person there. Nobody speaks a name on steps in the dark in a city coming down. I hummed yours, and it is the same.
 
 ---
 
-The place where I would say it is here, at the bottom of some steps in the dark, in front of a door made for later. This is the later. A person who did not keep the rule would say now what the door was a way out of, and what the wall had been built against, and what the city was for from the first stone.
+The place where I would say it is here, at the bottom of some steps in the dark, in front of a door made for later. This is the later.
 
 Nobody who knows says it. I go round it, like the canal round the Park, and come back to the lake.
 
-This much is mine. The men were how the city came down. The door had been there before the men were born, waiting for a girl to be on the steps above it, and the men were only the shape the later took when it came. I had that at twelve, in the dark, with nothing else. It is as near as I go.
+This much is mine. The men were how the city came down. The door had been there before the men were born, waiting for a girl to be on the steps above it, and the men were only the shape the later took when it came. I had that at twelve, in the dark, with nothing else.
 
-The rule is kept. Once here is enough.
+I told the boy I went in at two. By my body I was older when I came to that city, asleep, in a boat. The women counted it from the morning you were given a child of two and put her in a city not yet built, and I kept their count. One count is for my body and one is for the city. They do not agree, and both are right.
 
 ---
 
@@ -66,35 +64,23 @@ Then I turned round.
 
 ---
 
-A door shutting behind me was a fear I had before anyone told me anything. A small girl in that city went through a door and stopped and turned to look at it. Whether it began there or was only proved right at this one, I cannot say.
-
-I turned at the bottom with the cold on my back and looked up the steps. There was nothing to see. The grey had gone a long way up and a long time ago. The top was gone, and the door at the top, and the woman in it. I looked anyway, as long as it takes to say a name, the look the woman with the lamp gave me on the first night and on the last afternoon, and I gave it to the dark where the other one was. Then I turned back to the cold.
+I turned at the bottom with the cold on my back and looked up the steps. There was nothing to see. The grey had gone a long way up and a long time ago. The top was gone, and the door at the top, and the woman in it. I looked anyway, the look the woman with the lamp gave me on the first night and on the last afternoon, and I gave it to the dark where the other one was. Then I turned back to the cold.
 
 The last of that city was a dark with some steps in it, going up to a woman I could not see.
 
 ---
 
-The bag was against my chest, my right arm round it. It is by the bed now. It is the same bag, and I have never unpacked it.
+The bag was against my chest, my right arm round it.
 
-And the chain. A ring, hung round my neck under my dress since my first winter in that city, when the two of them put it on me one evening at the table without a word of why. That night it still had her two fingers' touch on it, from the door above. What it was for I did not know. I had not asked, and I had taken the silence it was put on me with for the answer. The answer came later, and it is not this water's part yet. That night it was a thing on a chain that I had been told not to lose, by one who said each thing once. I did not lose it.
+And the chain, with the ring on it that the two of them had put on me one evening at the table without a word of why. That night it still had her two fingers' touch on it, from the door above. What it was for I did not know. I did not lose it.
 
 A bag and a ring. I told the boy I came out with a bag. I did not tell him about the ring. He has never asked. Not asking is what he is.
 
 ---
 
-I told him I went in at two.
-
-It is the door I went in at, so it goes here. I have said that I was older than two when I came to that city, asleep, in a boat. Both are true.
-
-The women counted it. He took a child of two out of a man's hands and gave her to you, and you put her in a city that had not been built yet, and from that morning I was its. When I asked once how long I had been in it, the woman who carried me said: Since you were two. The wall came later, and the streets. I came later, asleep. By their count I was in it from two, and I kept their count. When the boy asked on the porch where it was, and I said I did not know, and said two, it was true the way I was taught to tell it: filled, handed over, my hand taken off.
-
-One count is for my body and one is for the city. They do not agree, and both are right.
-
----
-
 Then I went through.
 
-There is nothing to give of the going. I stood in front of a cold with a dark at my back, and took one step into the cold, and another. The floor under the second was not the floor under the first. I felt it through my shoe. The cold was round me and no longer in front of me, and I was through.
+I stood in front of a cold with a dark at my back, and took one step into the cold, and another. The floor under the second was not the floor under the first. I felt it through my shoe. The cold was round me and no longer in front of me, and I was through.
 
 What I went through was time. A door, a dark, a warm room, a path, and on the far side of them a hundred and nine years. I can say no more of it than that. How, I do not know. I did not ask, and the one who does know has not said.
 
@@ -104,19 +90,13 @@ The door was shut.
 
 I did not see it shut. I did not hear it. Where a cold had been coming through an opening at my back there was nothing coming through anything, and the dark where the steps had been, where she was, somewhere, at the top, had stopped being a dark with steps in it. It was a wall. I put out my hand, the one not round the bag, and it met something that was there, and I took it back. It felt like a thing that was shut.
 
-It was open, and I went through, and I turned, and it was shut. I give it no hand and no sound, because I saw none and heard none.
+It was open, and I went through, and I turned, and it was shut.
 
-I have not let a door shut behind me since without watching it. What the watching is for I learned there. It does not stop a door shutting. It means that afterward you know it is shut and do not have to put a hand out in the dark to find out.
+I have not let a door shut behind me since without watching it. It does not stop a door shutting. It means that afterward I know it is shut and do not have to put a hand out in the dark to find out.
 
 ---
 
-I stood there.
-
-Here the city ends. The dark and what was on the other side of it come next, and they are not the city's.
-
 I stood in a cold with a bag against my chest and a ring on a chain under my dress and my hand just taken back from a shut door. Behind the door, up the steps, in the street, a woman stood in another door, facing out, with her back to me. Down the street and along the water a woman stood at a window with a red lamp beside her and one hand on the sill and her back to the room. Between the three of us there was a door that was shut, and a great deal of stone, and the whole of a city that had been coming down for weeks and was going to finish tonight. I alone of the three of us faced where I was going.
-
-That was not mine to see yet. I knew it was shut.
 
 The humming had started again. It was going on, and I let it. I turned from the door, the turn they had both made, the one to the street and the one to the water, and faced the dark I had been sent into, and went.
 

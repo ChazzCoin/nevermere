@@ -2,23 +2,23 @@
 
 # The Patio
 
-Morning, on the porch, my hand on the cold of the low wall and the Park below me at its day, and the lamp lit at my back, because I lit it again and have kept it so. This is the last part. I am writing it on the rock it happened on, with the fire pit cold beside me, and when it is done I stop.
+Morning, on the porch, my hand on the cold of the low wall and the Park below me at its day, and the lamp lit at my back, because I lit it again and have kept it so. I am writing it on the rock it happened on, with the fire pit cold beside me.
 
 ---
 
-I was awake in the grey before he knew it, my back against him and the black wall in front of us both. He lay still for my sleep. I lay still for his reading. His breath went slow along my neck, and his eyes went across a wall with nothing on it, line after line, as though four years of me were still written there.
+I was awake in the grey before he knew it, my back against him and the black wall in front of us both. He lay still for my sleep. I lay still for his reading. His breath went slow along my neck, and his eyes went across a wall with nothing on it, line after line, as though the years of me were still written there.
 
 I had washed it off myself, the night they had him, so that nobody who came would find it. I let him come to the end of the black.
 
 When he turned his head I was looking at the same wall. I said, You read it.
 
-There is nothing on it, he said.
+There's nothing on it, he said.
 
 I know, I said. I watched you read it anyway.
 
 Come outside, I said. I'm not doing it in here.
 
-A room with a bed in it and four years of me in the rock was no place for it. The porch is where I say things, to the lake, with my hand on stone.
+A room with a bed in it and the years of me in the rock was no place for it. The porch is where I say things, to the lake, with my hand on stone.
 
 ---
 
@@ -28,23 +28,23 @@ The sun was not up. The lake was the colour of pewter, and under it the Park lay
 
 I sat on the loveseat with the blanket over my knees, and lit one of mine, and held it out without turning my head. He took it and sat down beside me.
 
-Then the wall. For four years I had given it a moment and gone on. That morning I gave it all of it and did not look away, because I was about to say where I had seen that stone before, and a thing like that is said looking at the stone.
+Then the wall. Every morning I had given it a moment and gone on. That morning I gave it all of it and did not look away, because I was about to say where I had seen that stone before, and a thing like that is said looking at the stone.
 
 ---
 
 I said, The same walls were round the place I grew up in.
 
-He said almost nothing for most of that morning, and what he said was right each time. Every stop to answer him was a thing I would have had to start again.
+He said almost nothing for most of that morning, and what he said was right each time.
 
-The name cost the first real thing. He asked where, and I said it. Melancholia. It stands on a sign past the Bricks and in the name of this wall, and I said it to him as a place and not a sign. It went out over the water in my own voice for the first time on this side of the door, and the lake did not change.
+The name cost the first real thing. He asked where, and I said it. Melancholia. It stands on a sign along the Bricks and in the name of this wall, and I said it to him as a place and not a sign. It went out over the water in my own voice for the first time on this side of the door, and the lake did not change.
 
 It was a city, I said. Like this one. Built by the same hands at the same time for the same reason, with a wall like that one round it and water in it and a door under it. There were two. This one and that one. That one fell.
 
-He asked when, and I gave him two numbers. Eighteen eighty-nine, I said, and then, Four years ago. They are his now, and they are in this book in their places.
+He asked when, and I gave him two numbers. Eighteen eighty-nine, I said, and then, Four years ago.
 
 He asked why it fell. Because a man wanted it to, I said, and left his name where it was. He took it apart one board at a time, the old families first, then the people who kept the water, then the people who kept the door. The boy said the cup, on the fifth, and the small ones, and I said yes. He said I had not been talking about a television show, and I said no. I never was.
 
-The two women cost what they cost. Two names crossed the water, one each, and nothing came after them. They stand where they were said, in this book, and not here.
+The two women cost what they cost. Two names crossed the water, one each, and nothing came after them.
 
 How I came, he got plainly: the dark, a hole in a mountain, a bag, the aunt at the top of a path. He asked about her. I said, Eve is my aunt, and that is true, and what else she is belongs to her. Then I said, I'm telling you everything of mine this morning. I'm keeping one thing and it isn't mine to keep.
 
@@ -54,11 +54,11 @@ Then what he is, and that was the dearest.
 
 I went back further than the man who tells me things had gone with him. A village a long way off and a long time ago. Two children of two years old. A man holding the two of them, and another man who took them from him before the door could shut. The girl to you, and to a walled city not yet built. The boy to two people the other man trusted, and to a house on this water with a dock built for a boy not yet born.
 
-He said my name, in the voice you use to stop a thing.
+He said my name, in the voice that stops a thing.
 
 I said, You're the boy, and his name after it. It was the costliest sentence I have said, costlier than the two women, because the two women were mine to give and the boy was not. He had been the boy seventeen years and nobody had told him. The man had said not before it had happened twice, and it had happened twice.
 
-He looked down at his own two hands, backs up on his knees. A long time. What he found in them is his.
+He looked down at his own two hands, backs up on his knees. A long time.
 
 ---
 
@@ -72,13 +72,11 @@ I knew what she was the first day she walked into a room. Not who. What. She loo
 
 I'm telling you because you would never ask it, and because you should have it before tonight, and because if you get up off this loveseat and go down to your boat I will understand that better than you think.
 
-This was the second cost, and it was heavier than the names. A girl had slept against him three years and a half. I had known what she was, and he had a right to it every one of those days, and I kept it because I was afraid. Whether he would stay was not mine to know. I had said I would understand if he went, and I found, saying it, that it was true.
-
-He got up. Not to the boat. He went to the rail with his back to me and stood with his hands on it while the sun came onto the lake. It was his to do with and not mine to watch, and I sat with my hands in the blanket.
+He got up. Not to the boat. He went to the rail with his back to me and stood with his hands on it while the sun came onto the lake. I sat with my hands in the blanket.
 
 When he came back he sat down again, not as close. I saw the inch. I did not close it.
 
-He had not said he forgave me, and he had not left, and both of those were his. I did not ask which the inch was.
+He had not said he forgave me, and he had not left. I did not ask which the inch was.
 
 ---
 
@@ -104,7 +102,7 @@ What he did not ask has a shape of its own.
 
 He did not ask what ended. It is the rule, and all of us who know keep it, and I told him he would keep it too. I went round it on the porch as I have gone round it here, and he watched me go and did not put out a hand.
 
-He did not ask where the city had been, and he was told anyway. I don't know, I said. Nobody knows. It's not a secret. It's a loss.
+He did not ask where the city had been, and he was told anyway: that I did not know, that I had gone in at two and come out through a door, that nobody knows, and that it is not a secret. It is a loss.
 
 He did not ask about the train or the stone. The ones who knew are in the ground, I said, and that is no refusal of mine. I have lived inside it since I was thirteen.
 
@@ -112,7 +110,7 @@ He did not ask about the train or the stone. The ones who knew are in the ground
 
 The sun came over the mountain and the pewter went off the lake. I put mine out on the granite, and folded the blanket, and stood.
 
-He looked at me to see whether I was different. I was not. The telling had not changed my face. It had changed his, a little, round the eyes.
+He looked at me a while. I was not different. The telling had not changed my face. It had changed his, a little, round the eyes.
 
 He asked me what his name was.
 
@@ -126,7 +124,7 @@ Beside him. A mile of the Park's shore under lanterns, a thousand people on the 
 
 The talk from the porch was still open, and I let it be. The inch walked with us. I did not look at him to see which way he would close it. I had said if you come, come, and there is nothing to do with a thing you have meant but wait.
 
-The wall, where the water comes in through it. The people who decide things had put men up the stone on the Friday, and the men had set lights in the joints between the courses, one above another, one for each of the month's dead, as the girl who walks said, and he counted them. I did not. At its foot I stood by him. The stone I had touched in a city since fallen, with this city's dead climbing it in small lights, and I gave it no glance. I looked at it for as long as I wanted, which I had never once done in four years with anyone near, and then at him. The glance had been for the days when nobody was to see me look, and those days had ended on the porch that morning.
+The wall, where the water comes in through it. The people who decide things had put men up the stone on the Friday, and the men had set lights in the joints between the courses, one above another, one for each of the month's dead, as the girl who walks said. I did not count them. At its foot I stood by him. The stone I had touched in a city since fallen, with this city's dead climbing it in small lights, and I gave it no glance. I looked at it for as long as I wanted, which I had never once done in four years with anyone near, and then at him. The glance had been for the days when nobody was to see me look, and those days had ended on the porch that morning.
 
 The last of the light went off the top of the stone, and the small lights were all there was of it. He turned round. I was already looking at him, and I was not asking.
 
@@ -152,7 +150,7 @@ It was. I said, not to him, I came out of this one. He did not make it bigger th
 
 At the back of the room the other door does not look like one.
 
-He went up to it first, alone. It was his to try, and I stood back with my lantern and let him. He laid his hand on it, flat, and it was a wall.
+He went up to it first, alone. I stood back with my lantern and let him. He laid his hand on it, flat, and it was a wall.
 
 Your turn, he said.
 
@@ -160,7 +158,7 @@ It won't, I said. I've never tried. I didn't want to know.
 
 Try, he said.
 
-It was true, and it was the least of what was under it. The first door was shut to me until he came, and I was glad of the shut door. If I had faced the other one alone and nothing had happened, I would have carried back across the water the question of whether it waited for two of us or whether there would never be two. I wanted to be spared which. So I never asked the door. I walked beside this lake every day with a question I would not put to a wall. The waiting cost that. Not the years. The not asking.
+It was true, and it was the least of what was under it. If I had faced the other one alone and nothing had happened, I would have carried back across the water the question of whether it waited for two of us or whether there would never be two. So I never asked the door. The waiting cost that. Not the years. The not asking.
 
 I took his place in front of it, with the lantern, and nothing happened, and I stood a breath longer than the nothing needed, so that he would see that it was nothing, and see that I meant him to.
 
@@ -170,7 +168,7 @@ Then he came and stood by me, a shoulder's inch between us, and neither of us to
 
 The ring moved against me, once, under the coat. My hand went up to the chain and lay on it. From where his eyes were I saw that his had moved too. Then a sound, deeper than the first door had made, and not from the floor at all. It went through me, and the side of me nearest him had it first. Then the door was not a wall any more, and there was a lit room where there had been none.
 
-I do not know what it answered. Two people stood a yard off it with the worst of each told, and it may have been that, or only that we were there. I have not asked it. I do not think it would say.
+I do not know what it answered. Two people stood a yard off it with the worst of each told, and it may have been that, or only that we were there. I have not asked it.
 
 Less of that room than there was. Shelves in the rock. Bound things. Glass. A long table with maps under it, and my eyes stayed off them, because I have never known where on a map to look for what I came from.
 
@@ -186,7 +184,7 @@ We left the door open. Out past what I had come out of, and up the quarter mile 
 
 ---
 
-The dock, the day after, in one paragraph, because the dock is his to end and not mine. The bench at the fire, next to him, with the others, where I had sat once before. They told stories, as they do on that dock, and I told none. Mine had gone to one person on a mountain the day before. Once was the number. Nobody asked, because nobody on that dock knew I had one. I listened to each of theirs as though it were the first story ever told me. When the club came round I went to the end and held my hand out for it. I took it in the grip I have for a cup and set a ball down and looked a long way up the water, past the bend and the willows to the grey wall with the dead lights on it in the daylight. He told me afterward that I was humming. I hit the ball where the others had gone and watched the rings go out until there were none. I gave the club back and sat down and did up a button at my throat that needed no doing up.
+The dock, the day after, in one paragraph. The bench at the fire, next to him, with the others, where I had sat once before. They told stories, as they do on that dock, and I told none. Mine had gone to one person on a mountain the day before. Once was the number. Nobody asked, because nobody on that dock knew I had one. I listened to each of theirs as though it were the first story ever told me. When the club came round I went to the end and held my hand out for it. I took it in the grip I have for a cup and set a ball down and looked a long way up the water, past the bend and the willows to the grey wall with the dead lights on it in the daylight. He told me afterward that I was humming. I hit the ball where the others had gone and watched the rings go out until there were none. I gave the club back and sat down and did up a button at my throat that needed no doing up.
 
 ---
 

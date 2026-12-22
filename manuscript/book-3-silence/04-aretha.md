@@ -2,25 +2,19 @@
 
 # Aretha
 
-The woman in the door. I have given you her shoes and the bottom of her skirt and her hand on the frame, and called her the woman I lived with for two chapters, and she has stood at the edge of every room in this and looked at it and not come in. She can come in now.
+The woman in the door. She has stood at the edge of every room in this and looked at it and not come in. She can come in now.
 
 Her name was Aretha.
 
-It is in this part and the next and once more after that, and then it is not in the book. No one gave me that rule. It is how the name sits.
-
 ---
 
-What she was, as far as a child could see it.
+She was old. Not in her face or her back. She already knew what a room was going to do, and she was the same woman at the end of the years I knew her as in the door of the first morning.
 
-She was old. Not in her face or her back. She already knew what a room was going to do. I grew, in the years I knew her, from a child who could be carried without being asked to one who could not, and she was the same woman at the end of it as in the door of the first morning. Nothing on her moved toward being older. I did not know that was something to notice until I stood in this city among people who got older in front of me every year, and then I knew what I had been looking at.
-
-She was not his. She did not come from where he came from, and did not do things as he did, and when the two of them were in a room together, not often, they spoke like two people who agreed on something a long time ago and do not need to go over it. What they had agreed I never heard. He has never said, and I have not asked.
-
-Her hands were never both still. One of them was always doing something, a hem, a button, the edge of a table, while the other one and the rest of her did the looking. I said so already. It is what I would know her by in the dark.
+She was not his. When the two of them were in a room together, not often, they spoke like two people who agreed on something a long time ago and do not need to go over it. What they had agreed I never heard.
 
 She was not warm. I say it so the rest is believed. She did not hold me for the sake of holding. She did not say my name slowly at the door for the pleasure of it, as you did. She said it when she needed me to come. What she did instead was look at every room I was going to walk into before I walked into it, for as long as I was hers to look for. I did not know that was love until I was older and had been looked at by people who meant it and did not do that.
 
-When you came down the path she went down to the water and stood with her back to the house until you had gone up again. I understand it now. You were the one she left rooms for. She was giving me to you for an hour, whole, and taking herself out of the room so that nothing in it was hers.
+You were the one she left rooms for. She was giving me to you for an hour, whole, and taking herself out of the room so that nothing in it was hers.
 
 The night of the fever she stood inside the door with her back against it until you had gone up. Then she came to the bed and changed the cloth on my head and said nothing, and sat where you had sat, and did not hum, because that was not hers, and did not sleep. In the morning she was standing in the door looking at the room, at each thing in it, as though the fever were something that could be found in a room and taken out. It was the nearest I ever saw her come to being afraid, and she was looking for it, not feeling it.
 
@@ -28,17 +22,17 @@ The night of the fever she stood inside the door with her back against it until 
 
 She had lived in more than one year.
 
-She never said so. She did not need to. A child takes a rule as she takes the floor, and I took hers without asking what kind of person gives them. Only later did I see it. They were the rules of someone who has been wrong about a place in one year and has stood in it again in another. Every one of them had the same shape underneath, and the shape was that.
+She never said so. She did not need to. A child takes a rule as she takes the floor, and I took hers without asking what kind of person gives them. They were the rules of someone who has been wrong about a place in one year and has stood in it again in another.
 
 She did not teach, not as people teach. She did not sit me down. She did a thing in front of me until I had it, or she said a sentence once, when it was needed and not before, and did not say it again. If I had not got it the first time, it was mine to carry.
 
-There were six, and the order was the point. Each could be learned by a child the age I was when she gave it, and not before.
+There were six, and the order was the point.
 
 ---
 
 The first was the door.
 
-I did not learn it. I watched it. From under the table in your house, from the floor of ours, from her hip when she carried me, I watched every door we came to. She stopped in it. She put one hand on the frame and looked at the room, each thing in turn, slowly, as you would read a line of writing you did not trust, until she had found the one thing in it that was wrong, or found that there was nothing. Then she went in. If there was something wrong she went in anyway, but differently, and I could feel the difference through her hip before I could have said what it was.
+I did not learn it. I watched it. From under the table in your house, from the floor of ours, from her hip when she carried me, I watched every door we came to. She stopped in it. She put one hand on the frame and looked at the room, each thing in turn, slowly, until she had found what in it was wrong, or found that there was nothing. Then she went in. If there was something wrong she went in anyway, but differently, and I could feel the difference through her hip before I could have said what it was.
 
 She said it in words once, when I was about four, and only because I asked why she stood in doors. Find what is wrong, she said. If there is nothing, go in. What to do if there was something she left out. She thought I would know by then, and I did.
 
@@ -48,7 +42,7 @@ The second was the season.
 
 We do not stay anywhere past a season, she said. It was in the small house, by the stove, the winter after we came, a fact about us, no different from we do not eat that.
 
-We had been there a year by then. We stayed two more. I did not understand that until I was much older, and when I asked her she said the rule was for me. She said she had broken it twice in her life and both times for a house I loved, and that I was not to take it as permission.
+We had been there a year by then. We stayed two more. When I asked her, years on, she said the rule was for me. She said she had broken it twice in her life and both times for a house I loved, and that I was not to take it as permission.
 
 I kept it, mostly, until I came onto this water. Here I have broken it every season. I know whose permission I do it on, and it is not hers.
 
@@ -66,7 +60,7 @@ I have had one bag since. I came onto this water with it. It is by the bed now, 
 
 The fourth she taught by saying nothing.
 
-On the morning we left, the chips he had given me were on the window of the small house in their row. She did not tell me to take them and did not tell me to leave them. The lesson was in that. Own nothing you cannot leave in a room. She never said the words. She let me walk past the window with my hands empty and find out, a long way from there, what I had done, and that I could live after it.
+On the morning we left, the chips he had given me were on the window of the small house in their row. She did not tell me to take them and did not tell me to leave them. Own nothing you cannot leave in a room. She never said the words. She let me walk past the window with my hands empty and find out, a long way from there, what I had done, and that I could live after it.
 
 I have owned very little since. One thing on a chain. The rest I could walk out of this room without, tonight, and have.
 
@@ -90,7 +84,7 @@ It was in the small house, in the last of the warm part. I had come down from yo
 
 When you have to tell what happened, she said, tell it like this. She had a cup on the table and she filled it from the jug and put it into my hands, and she took her hand away and put it in her lap. Fill it. Give it. Take your hand off. Do not stand there holding the glass while they drink.
 
-I did not understand her. I do now, and I do it, and every time I feel my hand still on the glass I take it off, and that is why some of this stops where it stops.
+I do it, and every time I feel my hand still on the glass I take it off.
 
 ---
 
@@ -102,7 +96,7 @@ There was a seventh, and it was not a rule. It was an answer.
 
 It was in the other city, the first winter there, at a window that was not yours, with my hand on a sill that was wood. I was looking at nothing, and there was a sound in the room, low, going up at the end and not coming down, and I looked round to see who it was, and it was me. I stood very still. It had been in me the whole way, through the sleep, through whatever the sleep was, and it came out when there was a window and a sill and nobody else in the room. You had never let it out any other way.
 
-When I was perhaps seven I asked her what the tune was. I had found it coming out of my own mouth by then and wanted its name. She said she did not know. She had heard it from the same place I had and never anywhere else, and if it had a name the name had gone where you had gone. She was the first of the three people I asked, and the one I believed.
+Later I asked her what the tune was. I had found it coming out of my own mouth by then and wanted its name. She said she did not know. She had heard it from the same place I had and never anywhere else, and if it had a name the name had gone where you had gone. She was the first of the three people I asked, and the one I believed.
 
 ---
 
@@ -116,7 +110,7 @@ She said it once. I have a birthday now. The family that took me in on this wate
 
 I asked her what he was.
 
-It was the first winter in the other city, and I was six, perhaps. The man with the chips had been in my head, the stone going down and up outside, the grey in the water, his face on a level with mine. What he was, I asked, not who, and she did not tell me it was a strange way to ask.
+It was the first winter in the other city. The man with the chips had been in my head, the stone going down and up outside, the grey in the water, his face on a level with mine. What he was, I asked, not who, and she did not tell me it was a strange way to ask.
 
 She said: He is the first of the ones who go through.
 
@@ -124,15 +118,15 @@ Through what, I said.
 
 Years, she said.
 
-Years, I said back to her, as I had heard him say Two across your table, and she let me have it. She said no more and I asked no more. She went on with the hem. It was the whole of what she told me of him in those years, and it was enough for a child. Someone who goes through years is at home in none of them. The grass had told me, where he had knelt, and looked at me as long as he would have looked at anything, and gone up.
+Years, I said back to her, as I had heard him say Two across your table, and she let me have it. She said no more and I asked no more. She went on with the hem. Someone who goes through years is at home in none of them. The grass had told me, where he had knelt, and looked at me as long as he would have looked at anything, and gone up.
 
 ---
 
 Now the morning.
 
-I left you on the path, going up through the grass, not looking back. I left myself on the step with my hand on the stone. Then I went down the grass to her. She was standing at the water with her back to the house, as she did when you came, and when I reached her she picked up the bag and stepped down into the boat.
+I went down the grass to her. She was standing at the water with her back to the house, as she did when you came, and when I reached her she picked up the bag and stepped down into the boat.
 
-There was always a boat; it was water. It was small and it had two oars and she rowed it, with the bag between her feet and me on the seat at the back with my feet not reaching. The mist was on the water as on the mornings I have told you about, up to the grass and no further, and we went out into it and the house went into it behind us, and then there was no house. Only the oars, and the water off them, and her breathing, which did not change.
+There was always a boat; it was water. It was small and it had two oars and she rowed it, with the bag between her feet and me on the seat at the back with my feet not reaching. The mist was on the water, up to the grass and no further, and we went out into it and the house went into it behind us, and then there was no house. Only the oars, and the water off them, and her breathing, which did not change.
 
 Behind us, for a while, the stone. He had started early, as he always did, and the sound came out over the water after us, the set-down and the scrape, smaller each time, until the mist had it. It was a long time before I heard it again.
 
@@ -142,9 +136,7 @@ How long she rowed I cannot say. It was early, the boat did what a boat does, an
 
 ---
 
-That is all I have of being carried.
-
-I slept in a boat in the mist with my head on a bag and woke in a boat in the dark with my head on the same bag, and it was not the same water, and between the two there is nothing. Not a dream. Not a sound. Not a feeling of time gone by. It was the waking of an afternoon sleep, the day not finished, except that the day was, and so were a great many others.
+I slept in a boat in the mist with my head on a bag and woke in a boat in the dark with my head on the same bag, and it was not the same water, and between the two there is nothing, no dream, no sound, no feeling of time gone by. It was the waking of an afternoon sleep, the day not finished, except that the day was, and so were a great many others.
 
 The bag still had the small house in its cloth. Nothing else in the boat was from before, and I kept my face in it a while before I lifted my head, and she let me.
 
@@ -154,11 +146,11 @@ Asleep, she said.
 
 One word, the whole of what she ever gave me of it. Nobody has given me more since, and I stopped asking.
 
-She told me the year that night, in the boat. She gave it to me as you give a child the name of a town you are passing, so that she will have heard it. I did not know what a year was. Nobody had said one to me before. The number has never been in my mouth and it is not on this page. It was not a place to me then and it is not one now.
+She told me the year that night, in the boat. She gave it to me as you give a child the name of a town you are passing, so that she will have heard it. I did not know what a year was. The number has never been in my mouth and it is not on this page.
 
 ---
 
-It was night, and there was water under us, cold, the cold of water with stone near it. The oars came again, hers, going slowly, the stroke of someone who knows where she is going and does not mind the dark. Her face was not there to see. The bag was, between her feet, because my head was on it. The oars and the bag are the whole of what I saw of the coming in. I did not see a city. I saw the inside of a boat.
+It was night, and there was water under us, cold, the cold of water with stone near it. The oars came again, hers, going slowly, the stroke of someone who knows where she is going and does not mind the dark. Her face was not there to see. The bag was, between her feet, because my head was on it. I did not see a city. I saw the inside of a boat.
 
 Then the oars stopped and the boat touched something, and she stood up in it, which she had never done, and put the bag up onto a step. Stone. I knew by the sound. She lifted me up onto the step beside the bag and stepped up herself, and there were more steps going up from the water, and a door at the top of them with a line of light under it.
 
@@ -170,7 +162,7 @@ Aretha found nothing wrong. I felt it through her leg. I always had. She went in
 
 And I stopped in the door.
 
-I did not decide to. I had gone through every door of my life behind her, and now I was on my own feet in one, with my hand on the frame where hers had been, at the height I could reach, and I looked at the room. At the woman with the lamp. At the table. At the stove, not ours. At each thing in turn, slowly, as you would read a line you did not trust, not knowing what I was there to find. I found nothing. I went in.
+I did not decide to. I had gone through every door of my life behind her, and now I was on my own feet in one, with my hand on the frame where hers had been, at the height I could reach, and I looked at the room. At the woman with the lamp. At the table. At the stove, not ours. At each thing in turn, slowly, as she had, not knowing what I was there to find. I found nothing. I went in.
 
 ---
 

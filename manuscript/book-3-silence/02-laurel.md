@@ -6,17 +6,17 @@ It has rained since before light and I am inside with it. The rock at the back o
 
 Last night I wrote your name on the chalk wall to see what it looked like, and then I washed it off. It was not for the wall.
 
-This is the chapter that is yours. I have put it off a week. Not because it is hard to remember. It is easy. When I come to it I am back there with the weather it had, and the weather it had was the best I have known.
+I have put this off a week. It is not hard to remember. When I come to it I am back there with the weather it had, and the weather it had was the best I have known.
 
 ---
 
 We did not live in your house. When I say your house I mean two houses. The one I lived in was the other.
 
-It was below yours, close to the water. The grass went down from the door and stopped where the water started, and in the morning a mist stood on the water up to the bottom of the grass and no further, so that to stand in the door was to stand at the edge of a cloud. The mist is the first thing I know about the small house. The second is the floor. The boards went down a little towards the window. A cup set near the stove would slide, slowly, if you watched it, and I watched it.
+It was below yours, close to the water. The grass went down from the door and stopped where the water started, and in the morning a mist stood on the water up to the bottom of the grass and no further, so that to stand in the door was to stand at the edge of a cloud. The boards went down a little towards the window. A cup set near the stove would slide, slowly, if you watched it, and I watched it.
 
 One window, and it looked at the water. A stove. A table with two chairs and a box under it that was mine, to stand on or sit on or be. A bed in the corner behind a curtain, where I slept beside the woman who kept me and later on my own. The house was wood. The step at the door was a slab of stone, wide and flat and grey, the only stone in it.
 
-The woman I lived with is the one in the doorway. She has her own place further on. Here she stays at the edge of the room, looking at it, as she did in every one of these days. Where I do not say she was there, she was there.
+The woman I lived with is the one in the doorway. Here she stays at the edge of the room, looking at it, as she did in every one of these days. Where I do not say she was there, she was there.
 
 ---
 
@@ -26,7 +26,7 @@ I knew your shoes before I knew your face, because a child that size knows shoes
 
 You did not knock. You said my name at the door, all of it, slowly, like a question you already had the answer to, and I came out from wherever I was, and you were on the step.
 
-The woman I lived with went out when you came in. I did not think about it then. She went down the grass to the water and stood with her back to the house until you went up again. I never saw her do that for anyone else. With you in the house she stood at the water and looked at the mist.
+The woman I lived with went out when you came in. She went down the grass to the water and stood with her back to the house until you went up again. I never saw her do that for anyone else.
 
 You sat on the bench by the stove with your hands on your knees and your back straight and your feet flat on the floor that went downhill. I came and stood at your side, and after a while I leaned, and after a while longer you hummed.
 
@@ -42,19 +42,17 @@ Your name is what they call me now, on this water. I did not ask for it. It is f
 
 Some days we went up.
 
-The morning under the table is told and stays the size it is. There were other mornings in that room, and other afternoons. Those are the ones around it.
-
 The path went up through the grass. It was steep at one place, and at that place the woman I lived with picked me up without stopping, and at the top she put me down without stopping, and I walked the rest.
 
-The room with the long table was the room I was allowed in. All wood, the floor and the walls and the table, except for the sill. Even then I thought it strange, a stone shelf in a wooden room, strange the way the floor being hard was a fact.
+The room with the long table was the room I was allowed in. All wood, the floor and the walls and the table, except for the sill. Even then I thought it strange, a stone shelf in a wooden room.
 
 You worked at the table. You drew. The word came later. To me it was the sound of the pen, small and dry, like something walking on paper, and the edge of your right hand, the side the little finger is on, grey always from dragging across what you had done. I looked at that edge a great deal. The rest of you was clean, and I liked the grey, because everything else in that room was so still and so put away.
 
 The book was on the table and it was not for hands. I never wanted to touch it, strange as that is in a child. You knew. It was part of why I was let in at all. It was the water and the wall and the seven of them and what is under them, before there was any of it. Under the table that was nothing to me. It was a book with your hand near it.
 
-There was a room at the back with a door that stayed shut. I was never in it. What I saw is what I am giving you, and I never saw that.
+There was a room at the back with a door that stayed shut. I was never in it.
 
-On the up days the woman I lived with came into the long room. She stood in the door of it first, every time, and looked, and then came in and sat at the far end of the table from you with her hands round a cup. The two of you talked, low and not much, and never while the pen was moving. It was the sound grown people make over a child's head. It went over me like weather. One thing of it stayed. You laughed, once, a breath out with your fingers against your lips, at something she had said, and she did not laugh, but she looked down into her cup, and the corner of her mouth went in. It is all I have of the two of you together. I have kept it.
+On the up days the woman I lived with came into the long room. She stood in the door of it first, every time, and looked, and then came in and sat at the far end of the table from you with her hands round a cup. The two of you talked, low and not much, and never while the pen was moving. It was the sound grown people make over a child's head. One thing of it stayed. You laughed, once, a breath out with your fingers against your lips, at something she had said, and she did not laugh, but she looked down into her cup, and the corner of her mouth went in. It is all I have of the two of you together.
 
 Once he came in. He did not, as a rule, and the sound of the stone outside had stopped for him to do it. He stood at the end of the table where the drawing lay, with the dust on his sleeves, and you did not look up. You said, Two. He said, Two, and said it back to you the way a man says a sum back to be sure of it, and you went on with the pen. I was under the table with my cup. I took it for the chairs. There were two chairs.
 
@@ -72,7 +70,7 @@ I saw him close only once, and it was at the water. It was evening, from the doo
 
 Then he looked up and saw me in the door, and came up the grass, and got down. Not bent. Down on his knees, so that his face was where mine was. I had thought he would be young, from his arms. His face was a young man's, and then he looked at me and it had more in it than a face has, years that did not show in the skin or the hair and were in how long he took to look at one child. He asked which of my chips was the best. I showed him. He held it in his palm as long as he would have held anything, and shut my hand on it with his, and went up.
 
-I have looked since for a difference in his face, in these four years, and found none. He was not young then and he is no older now. He was the age the stone is.
+I have looked since for a difference in his face and found none. He was not young then and he is no older now. He was the age the stone is.
 
 The chips were pieces too small to be any use to him, broken from the edge of whatever he was setting, and now and then one came down the grass in my hand with no word. I kept them along the window of the small house in a row. They were all the same grey, no two the same shape, and I could tell every one from the others.
 
@@ -80,13 +78,13 @@ The chips were pieces too small to be any use to him, broken from the edge of wh
 
 You did not hum when he was in the house.
 
-I did not notice it then. I have put it together since, out of small things, as I put a room together.
+I have put it together since, out of small things, as I put a room together.
 
 When we were up, and the stone was going outside, you hummed at the sill with your hand on it and your face to the glass, the same tune, low and going up. When the sound outside stopped, which meant he had set the last one down and was going to the water, you stopped too. Not after. A little before his step was on the path, as though you had heard him stop before he stopped.
 
 At the small house he was never inside it. You came down when he was at the building and you went up before he was done.
 
-In all those days I never heard you do it with him in the room. Why, I have never asked him. It was yours, and it went to one person, and to go and find out from him whether he knew would be to ask him to hold something you did not hand him.
+Why, I have never asked him. It was yours, and it went to one person, and to go and find out from him whether he knew would be to ask him to hold something you did not hand him.
 
 ---
 
@@ -102,7 +100,7 @@ When the leaves came down they came down on the water and lay there, and the mis
 
 In the cold part the stove was lit all day and the window ran with water on the inside, and I drew on it with my finger and the woman I lived with wiped it off. I was sick in one of the cold parts. I was hot and then cold and could not tell which, and in the night the curtain moved and it was you. You had come down in the dark, and your hand on my forehead was cold from the path, and then it was not, and you sat at the side of the bed with it there until I slept, and you hummed. The woman I lived with stood in the door the whole time, inside it this time, with the door shut behind her and her back against the wood, and I could see the shape of her in the light from the stove. The fever was all I was afraid of in that room, and it was not much.
 
-I said that under the table I was afraid of nothing in the world. It is true of that morning. On the other days of those years I was afraid of what a child is afraid of: the dark under the bed, the water at night, black, making its sound against the grass, a dog that barked across the water once and never came. In those years I was afraid of nothing that turned out to be real.
+Otherwise I was afraid of what a child is afraid of: the dark under the bed, the water at night, black, making its sound against the grass, a dog that barked across the water once and never came. In those years I was afraid of nothing that turned out to be real.
 
 When the water came up and the path was mud, I grew. I know it by the sill. When we first went up I could not see over it and stood under it and looked at the underside of the stone and your hand coming over the edge. By the last of the mud times I could put my chin on it. I stood on my toes with my chin on the cold edge and my hands beside my chin and looked at what you looked at: grass, and the light on it, and the backs of his shoulders going down and coming up.
 
@@ -114,9 +112,9 @@ Your hand was on the stone next to my face, flat, with the fingers apart, and ha
 
 You said, Stone lasts.
 
-Nothing more. You did not say what it lasted for, or longer than what. Your hand stayed on it. You said the two words to the glass and not to me, and went on humming, I did not ask again.
+Nothing more. You did not say what it lasted for, or longer than what. Your hand stayed on it. You said the two words to the glass and not to me, and went on humming. I did not ask again.
 
-I have them now, beside the tune. Not as a thing I understood. As a thing I was given and carried and found I had. You must have said them to him too, over a long time before I was there, because he built a city out of them. The time I heard them it was to a window, with my chin on the sill beside your hand.
+I have them now, beside the tune. You must have said them to him too, over a long time before I was there, because he built a city out of them.
 
 Your house is the first of the three walls. It was built to that sentence, and the sentence was that sill.
 
@@ -132,7 +130,7 @@ Something in it was wrong, and I did not see what. You came down in the afternoo
 
 You stayed longer than you ever had. I leaned and you hummed, and when it went up at the end and did not come home you did not start it again straight away. You let it be unfinished for a while. Then you started it, and you did that more than once.
 
-When you got up to go you put your hand on my head. Flat, as you did on the sill, with the fingers apart, and you kept it there. I stood still under it. What it was for I could not have said. It was heavy and warm and it stayed a long time, or what was a long time to me, and then you took it away and went out, and laid it on the step as you passed, and went up the path.
+When you got up to go you put your hand on my head. Flat, as you did on the sill, with the fingers apart, and you kept it there. I stood still under it. It was heavy and warm and it stayed a long time, and then you took it away and went out, and laid it on the step as you passed, and went up the path.
 
 You did not look back. I stood in the door and watched you go up through the grass to the top, and you did not turn round once, and then you were over and it was grass.
 
@@ -150,15 +148,13 @@ She went out first. She stood on the grass and turned and looked at the house fr
 
 I came out after her and stopped on the step.
 
-Nobody told me to. I had seen you do it every time you came and every time you went, and I had asked you why and been told and not understood, and I bent down on the step in the dark with the mist at the bottom of the grass and put my hand on the stone. Flat. The fingers apart. The stone was cold and wet with the night, and I kept my hand there until I could feel my own hand being cold. To a small child that is how long such a thing takes.
+Nobody told me to. I had seen you do it every time you came and every time you went, and I bent down on the step in the dark with the mist at the bottom of the grass and put my hand on the stone. Flat. The fingers apart. The stone was cold and wet with the night, and I kept my hand there until I could feel my own hand being cold.
 
 She did not see. She was looking at the water. Nobody saw.
 
-Then I stood up and went down the grass to her, and what happened after is hers, and I will give it to her where she is.
+Then I stood up and went down the grass to her.
 
 ---
-
-The house below yours, then.
 
 A step is not much of a wall. It is not one of the three. But it was the first time I did it, and I have done it since on every stone I have had to leave, and when I get up from this I will do it on the rock at the back of this room, nearly dry now, and cold, and I will know which hand taught mine.
 

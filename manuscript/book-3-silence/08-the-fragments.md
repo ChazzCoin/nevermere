@@ -4,9 +4,7 @@
 
 I have said the year. It is this one.
 
-At the head of each piece I put some words that are not mine. They were sent from the city in those days, by the line the cities spoke along, which I never saw. I did not hear them sent. Years later, in a room on this water, I read them written down. They are all that city said about its own end, and each of them is about something I saw on the day it was sent, from a step or a window or a street, without knowing that anyone was saying anything.
-
-I give them as they were written, and I have not changed them to sound like me.
+At the head of each piece I put some words that are not mine. They were sent from the city in those days, by the line the cities spoke along, which I never saw. Years later, in a room on this water, I read them written down. They are all that city said about its own end, and each of them is about something I saw on the day it was sent, from a step or a window or a street, without knowing that anyone was saying anything.
 
 ---
 
@@ -28,9 +26,9 @@ In the morning I went to look.
 
 The woman with the lamp did not want me to. The woman who carried me said, Let her, and I went down the street with nothing in my hands, which I had not done at that hour since I was eight. The houses stopped where they had always stopped, and the wall was not there.
 
-I will say what was there, and not what I felt, because what I felt was nothing. At the place where my hand went every morning there was no stone for it to go on. There was a gap, from the last house to the water, and through the gap the water went on where I had never seen it go, out, with light on it, and the stone was in the water. Pieces of it, grey, the same grey, lying in the water in pieces the size of boats with the water going round them and over them. The landing was under the water now, the step I had sat on with my feet in it, and the leaves that had lain on it the morning I found it unswept were a long way from anywhere.
+What I felt was nothing. At the place where my hand went every morning there was no stone for it to go on. There was a gap, from the last house to the water, and through the gap the water went on where I had never seen it go, out, with light on it, and the stone was in the water. Pieces of it, grey, the same grey, lying in the water in pieces the size of boats with the water going round them and over them. The landing was under the water now, the step I had sat on with my feet in it, and the leaves that had lain on it the morning I found it unswept were a long way from anywhere.
 
-There were men, in boats, at the gap, doing nothing, as the men at the doors had done nothing. I saw that men had brought it down, and not how. The stone is not mine to explain. It was the same stone as this, and it was in the water, and I saw that and no more.
+There were men, in boats, at the gap, doing nothing, as the men at the doors had done nothing. I saw that men had brought it down, and not how. It was the same stone as this, and it was in the water, and I saw that and no more.
 
 I put my hand on nothing. There was nothing to put it on.
 
@@ -38,13 +36,13 @@ I stood there until the woman with the lamp came down the street for me, which s
 
 ---
 
-The third who did not know the tune was the man with the boat. I had asked two women, and he was the third: the one who had looked at me in the street and then at the water, who had said my name once on our step, the whole of it. In the winter before all this I asked him, at that landing, with my hand on the wall, and hummed it for him. He listened. He said he had never heard it. After him I stopped asking. You were the only one left to ask, Laurel, and you were gone. The landing he stood on to not know it was under the water now, with the wall in pieces round it, and he was not anywhere I could see.
+The third who did not know the tune was the man with the boat, the one who had looked at me in the street and then at the water, who had said my name once on our step, the whole of it. In the winter before all this I asked him, at that landing, with my hand on the wall, and hummed it for him. He listened. He said he had never heard it. After him I stopped asking. You were the one left to ask, Laurel, and you were gone. The landing he stood on to not know it was under the water now, with the wall in pieces round it, and he was not anywhere I could see.
 
 ---
 
-After that the city was a thing with its first piece out, and it came down. I have not every day of it. I have what I saw from the step and the window and the street between them, which was the whole of the city I was let into by then, and it is not in the order of days.
+After that the city was a thing with its first piece out, and it came down. I have what I saw from the step and the window and the street between them, the whole of the city I was let into by then.
 
-The table's houses went dark. The big houses on the water, where the dance had been and the lit boats had gone in: no lamps in them at dusk, one night, and then every night. Some of the families went out onto the water in the boats with two men to row them and did not come back. Where they went nobody knows, and I put no place on it to make it easier.
+The table's houses went dark. The big houses on the water, where the dance had been and the lit boats had gone in: no lamps in them at dusk, one night, and then every night. Some of the families went out onto the water in the boats with two men to row them and did not come back. Where they went nobody knows.
 
 The men at the doors no longer stood at the doors. They went in at them. From the window of my room, which looked up the street, I saw a door, and men going in at it and coming out, and the door left open behind them in a city where nobody left a door open. What they did inside I did not see.
 
@@ -56,7 +54,7 @@ I have to stop here for a while. It is not the wall. It is the doors left open.
 
 ---
 
-It is later. I have come in off the porch and the lamp is lit and I am at the table with my back to the rock, where I write when I do not want to see the wall while I do it.
+It is later. I have come in off the porch and the lamp is lit and I am at the table with my back to the rock.
 
 ---
 
@@ -66,9 +64,9 @@ When the girl in the row in front of me died, the table had nothing to say. It s
 
 One word, under the old words. The city was protected, it still said, and under that it said the other.
 
-I had not heard the word before. I heard it again in the first week of December, from the same kind of people about the same kind of thing, and I knew it before they had finished saying it. It does not go on this page. I gave the word of that city I meant to give, and this is not it. The city that says it is already gone, and the word is how you know.
+I had not heard the word before. I heard it again in the first week of December, from the same kind of people about the same kind of thing, and I knew it before they had finished saying it. It does not go on this page.
 
-I did not read it as a lie. The table had told the city it was protected, twice, and that had been a lie both times, and I had known it from the leaves on the landing. This was not a lie. It was the first true thing the table said, and the last, and it was the city saying in the one voice it had that there was no city. I stood on the step and read it, and the people who had decided things for the whole of my life in that place had nothing left to decide, and had said so, in one word, too late for it to be anything but what it was.
+I did not read it as a lie. The table had told the city it was protected, twice, and that had been a lie both times, and I had known it from the leaves on the landing. It was the first true thing the table said, and the last. I stood on the step and read it, and the people who had decided things for the whole of my life in that place had nothing left to decide.
 
 The woman who carried me said, from the door behind me: Come in now.
 
@@ -90,11 +88,9 @@ The woman with the lamp was at the stove. She did not turn round. She said: Is i
 
 The woman who carried me said: It is gone.
 
-Nothing more was said. I did not know what was gone. The two of them had kept one thing in the city that was theirs, and it was what the woman who carried me went to every day, and it was not there any more. She had come home without looking at the room because the room did not have in it what she needed to find.
+Nothing more was said. I did not know what was gone. The two of them had kept one thing in the city that was theirs, and it was what the woman who carried me went to every day, and it was not there any more.
 
 The woman with the lamp turned round then. She did not laugh and she did not not laugh; she had stopped being a person who did either. She came to the table and sat down across from the other and the two of them looked at each other, which they did not do. On the stairs, where I was not supposed to be, I watched them looking. The two faces gave me the whole of it, and I could not have said one thing of it.
-
-I know what the words were now. I knew the faces then. The faces were right.
 
 ---
 
@@ -102,9 +98,9 @@ The lamp.
 
 The table's houses were dark along the water, the men stood at the open doors, the wall lay in pieces at the bottom of the street and the water was loud. Every dusk of the coming down the woman with the lamp took the match from the box on the sill and lit the lamp in the window, red, and the house could be found from the water. It did not change in those weeks, and it was hers.
 
-The men must have seen it. A red light in a window at the water, in a street of dark houses, is what you see from a boat at night. She knew that, and she lit it.
+The men must have seen it. A red light in a window at the water, in a street of dark houses, is what a boat sees at night. She knew that, and she lit it.
 
-Once in those weeks I asked her why. At seven I had asked and been told so the house could be found from the water, and asked why red, and been told because the glass was red. At twelve I asked again, with the city going. She gave me the look she had given me the first night, about as long as it takes to say a name, and said: So the house can be found from the water.
+Once in those weeks I asked her why. At seven I had asked and been told so the house could be found from the water, and asked why red, and been told because the glass was red. At twelve I asked again, with the city going. She gave me the look she had given me the first night, and said: So the house can be found from the water.
 
 The same answer. It was a different answer, and I had it only later.
 
@@ -114,7 +110,7 @@ The bag moved.
 
 It had stood by the door for seven years in that house, as it had stood by the door of the small house for three. One evening it was not by the door. It was at the foot of the stairs, where I would pass it on my way down in the morning, and it had been opened, which it never was except to take one thing out and put it back, and closed again, and it was fuller than it had been.
 
-I asked nothing. At eight I had asked about the door and been told under, and the bag at the foot of the stairs was the answer. Nobody was going to say it. They did not need to.
+I asked nothing. At eight I had asked about the door and been told under, and the bag at the foot of the stairs was the answer.
 
 That night I stood in the door of my room and looked at it, at each thing in it, the chair, the window, the bed, and found nothing wrong. I went in and shut the door and turned and looked at the door. I had done that every night since I came to that city. That night I saw that I had been practising.
 
@@ -132,4 +128,4 @@ The woman who carried me said nothing to that. She put her hand on the back of m
 
 I sat on the stairs with the lamp red below me. The water was loud outside. It had been loud for weeks, since the wall, and I had got used to it. That night I heard it as I had the first night: water with nothing to turn it, loud in a street that had never heard it, round a house with a lamp in the window so that it could be found.
 
-The woman with the lamp stood at the window and looked out at the dark where the water was, with the lamp beside her, red on her face. She did not move. Neither did I. There I leave the two of us tonight. The next part has her name in it, and the other's, and I would like one more night before I say them.
+The woman with the lamp stood at the window and looked out at the dark where the water was, with the lamp beside her, red on her face. She did not move. Neither did I.

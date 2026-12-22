@@ -2,9 +2,7 @@
 
 # The Front Room
 
-Afternoon, with the door to the shelf open and the lake grey and flat and empty, and I am at the table facing the water, because this part has a room in it that is not mine.
-
-Three days, and short. He lived every minute of them and saw more of them than I did. For most of them I did nothing: I was carried, seated, stood in a doorway, slept. What was mine in them was a handful of words, most of them one word long, and a hand, twice. Those, and what was under them.
+Afternoon, with the door to the shelf open and the lake grey and flat and empty, and I am at the table facing the water.
 
 ---
 
@@ -12,7 +10,7 @@ Three days before, standing, in the dark where I find him, the man gave me one m
 
 They will come for you, he said. When they do, the boy will come after. Go with them, quietly, as far as the boy. There will be a girl at his house that day. Let her say what she has come to say.
 
-I asked nothing. The sentence went where his sentences go. I do not know how he came to have the day so exactly, or how much of it was his own work and how much only seen, and of that week it is the thing I have not asked him.
+I asked nothing. The sentence went where his sentences go. How he came to have the day so exactly, and how much of it was his own work, I have not asked him.
 
 <!-- CANON? Hark told Sophie, three days before, that a girl would be at the boy's house the day she was taken (so that "Before" on the couch was going to end "before she comes"). Smallest reversible choice for hole 1; she does not know what the girl will say or do, and never learns that Lamar wakes (P-41). -->
 
@@ -22,7 +20,7 @@ At the foot of the rock, under the window, where the path meets the cove and a b
 
 Into the cove came a boat. Long and low and grey, with no name on it, and three men upright in it, none of them a face from this water or any other. I have no hour for it, and was not watching the sky.
 
-Three men came off a boat onto a step with a girl on it, and the girl let herself be taken. She did not fight. A street in another city taught me what fighting does to the people standing near it. The pine and the step and the window were not going to have that. I put my wrists where they were wanted, together. Cord went round them and tape across my mouth. They laid me in the bottom of the boat on my side with my hair across my eyes, and the cove slid away.
+Three men came off a boat onto a step with a girl on it, and the girl let herself be taken. She did not fight, because a street in another city had taught me what fighting does to the people standing near it. The pine and the step and the window were not going to have that. I put my wrists where they were wanted, together. Cord went round them and tape across my mouth. They laid me in the bottom of the boat on my side with my hair across my eyes, and the cove slid away.
 
 Boots, and legs above the boots, and one pair at the wheel. The cove went by upside down over the edge of the hull, then the long water inside the wall, then turning, and turning.
 
@@ -36,9 +34,9 @@ Then I was passed over the water into the other boat.
 
 Across the gap between two boats, the whole of me, into his arms, the first time he had carried me a yard. Then I was on his deck beside the girl who walks. The grey boat had no grey man in it, and nobody looked for him.
 
-He cut the cord with a knife out of his boat's cabin, the blade turned from my skin, and my wrists came apart. The tape I peeled from my own mouth, at my own pace. A thing put on a girl by strangers comes off at her speed or it has not come off. He watched it come away and kept his hands to himself, and that was right.
+He cut the cord with a knife out of his boat's cabin, the blade turned from my skin, and my wrists came apart. The tape I peeled from my own mouth, at my own pace. He watched it come away and kept his hands to himself, and that was right.
 
-Then I looked at his face. It was not fear in mine, and it was not relief. I had been told for years he would come, and he had come, and I had the size of that and nothing yet to put it in. He looked back a long while. What he found in my face is his to say.
+Then I looked at his face. It was not fear in mine, and it was not relief. I had been told for years he would come, and he had come, and I had the size of that and nothing yet to put it in. He looked back a long while.
 
 I told him he had come. I told him he had been expected. He asked who had expected him and got the silence that question gets from me. I gave him the words from the porch, and he did not ask again. It was the first time he had stopped asking, and it had taken him a week.
 
@@ -50,17 +48,17 @@ The front room.
 
 At the top of the bank a tall girl stood waiting, and her face moved as I came up it, and then did not. In the kitchen a smaller one stood with her arm bound to the elbow. She looked at me, and her mouth stayed shut.
 
-A couch that had been his mother's. A fire, lit for me. Her coat on me and a blanket over the coat, the cord's print going from red toward purple on my wrists, my hands quiet in my lap, my eyes on the fire. Nothing was mine to say in that room, and I was waiting, and the what for was mine.
+A couch that had been his mother's. A fire, lit for me. Her coat on me and a blanket over the coat, the cord's print going from red toward purple on my wrists, my hands quiet in my lap, my eyes on the fire. Nothing was mine to say in that room, and I was waiting.
 
-I had never been inside his house. Years of watching it from the hill, and now the inside, from a couch, and I kept my eyes off it and on the fire. A room watched from outside is not a thing to look at when at last one is in it. It is a thing to be in.
+I had never been inside his house. Years of watching it from the hill, and now the inside, from a couch, and I kept my eyes off it and on the fire.
 
-He stood the whole of that time, never once sitting. The girl who walks sat on the arm of the couch with her arms crossed. The small one with the bound arm took his father's chair, and her hair went into her mouth. The tall one stood in the door to the hall, where she could see the kitchen and the stairs and the front door at once. The fire went down while the window greyed. Nobody said who they were, the men in the boat, because the person in the room who knew was looking at the fire.
+He stood the whole of that time. The girl who walks sat on the arm of the couch with her arms crossed. The small one with the bound arm took his father's chair, and her hair went into her mouth. The tall one stood in the door to the hall, where she could see the kitchen and the stairs and the front door at once. The fire went down while the window greyed. Nobody said who they were, the men in the boat, because the person in the room who knew was looking at the fire.
 
 Once, I spoke.
 
 Not to the room, since I had not meant to speak at all. Without turning from the fire I said, Have you read it.
 
-The man had told me of the folder on the day of the cup, in a sentence with no weight on it: that he had sent the boy a folder, in his father's bag, and whose name was on the tab. He did not say what was in it. I did not ask. I knew from the way the boy did not turn that he had not opened it.
+I knew from how the boy did not turn that he had not opened the folder.
 
 No, he said.
 
@@ -68,7 +66,7 @@ You should, I said. Before
 
 I had the rest in my mouth. It was *before she comes*. It was nearly out, and the name on that tab was one I had been given to carry and not to hand across a room. His face did what it does, which is go still, and then shut, and he said Don't, and I stopped. I would have stopped without it.
 
-The other thing I felt in the room before I could have named it. In the boat I had said He said you would, and I had watched what it did. Now the girl on the arm of the couch had heard this too, and she did not uncross her arms. A room moves a little away from anyone who knows what she should not. It had cost me a yard already. Another sentence like it would cost more, and I did not say the next one.
+In the boat I had said He said you would, and I had watched what it did. Now the girl on the arm of the couch had heard this too, and she did not uncross her arms. A room moves a little away from anyone who knows what she should not. It had cost me a yard already. Another sentence like it would cost more, and I did not say the next one.
 
 I looked back at the fire, and the quiet closed over it.
 
@@ -92,7 +90,7 @@ Her eyes came to me first, and that was what was out of place in the room. A fac
 
 Then her eyes left me and went to him, where they belonged.
 
-Every word she said to him reached me. They are his and hers. A boy was dead by her hand, she told him, and which boy. What she was, she told him, and whose. That she had been sent here, and that the sending had not been for him. Under the blanket I sat very still.
+Every word she said to him reached me. A boy was dead by her hand, she told him, and which boy. What she was, she told him, and whose. That she had been sent here, and that the sending had not been for him. Under the blanket I sat very still.
 
 Her right hand was shut. A shut hand of hers meant a thing about to be given, which I had learned from the back of rooms, and I thought, with the fire on my face, that she had brought him something. I have been wrong about her hands once, and that was the once.
 
@@ -104,17 +102,17 @@ They went past him. Over his shoulder, to a place where there was nothing. I hav
 
 Then the men came through the front door, four, from the path through the pine, in no coats I knew, as people come who know the house and have been sent for. They closed round the place on the floor. The oldest of the Pinkers took the boy from behind under the arms, with his hands still out toward her, and walked him backward into the hall, and the girl who walks went after.
 
-Back to the room. Face to him. The floor had had enough of my eyes, and I put my back to it. I turned my face to him so that one face in that house would be a face and not the floor, and he could look at it if he needed to, and neither of us crossed the room to the other, and I kept my eyes on his. Behind me the window lost the lake.
+Then back to the room, and my face to him. The floor had had enough of my eyes, and I put my back to it. I turned my face to him so that one face in that house would be a face and not the floor, and he could look at it if he needed to, and neither of us crossed the room to the other, and I kept my eyes on his. Behind me the window lost the lake.
 
 ---
 
 The couch again. The blanket, picked up and folded by the small girl and laid over the arm. The coat on me, my hands quiet, the cord's print gone dark, the room filling with his people. Then the man came in out of the dark.
 
-He sat in the chair that had been the boy's father's, with his hands quiet. Another man stood at the dark end of the room by the window. He did not sit and did not speak. I knew him, and he is not mine to give. The man in the chair told the boy eight things. They are the boy's. My eyes were on his hands through all eight, and every one reached me, and not one goes down here, because a guest on the couch does not carry the house's words out of the house.
+He sat in the chair that had been the boy's father's, with his hands quiet. Another man stood at the dark end of the room by the window. He did not sit and did not speak. I knew him. The man in the chair told the boy eight things. My eyes were on his hands through all eight, and every one reached me, and not one goes down here, because a guest on the couch does not carry the house's words out of the house.
 
 The eighth was said to me. He rose to say it, and said it to me and not to the boy: this house was where I stayed now. I held his eyes and gave him no word. He had his answer. He went out by the front door, and the other man with him.
 
-Later, when the room had emptied, the boy stood in the door and said there was a room upstairs, and did not say whose. He did not need to, having watched that window from the hill, lit and then not, and the girl whose room it was had died on the floor below it that afternoon.
+Later, when the room had emptied, the boy stood in the door and said there was a room upstairs, and did not say whose. He did not need to. I had watched that window from the hill, lit and then not, and the girl whose room it was had died on the floor below it that afternoon.
 
 No, I said. Here.
 
@@ -140,17 +138,11 @@ He sat down on the floor with his back to the couch. I put my palm on the top of
 
 ---
 
-The slope, in the cold, the Park in black and the wall over all of it. I stood behind him and a little left. When the Park had gone down to its boats I asked him to walk with me. We went along the row of stones. At one of them I laid my hand flat on the top, as I lay it on stone, and he let it go unasked. It is Whitney's. She has nobody left to keep it.
+The slope, in the cold, the Park in black and the wall over all of it. I stood behind him and a little left. When the Park had gone down to its boats I asked him to walk with me. We went along the row of stones. At one of them I laid my hand flat on the top, as I lay it on stone, and he let it go unasked. You were the first hand I saw do that. It is Whitney's. She has nobody left to keep it.
 
 At the two stones that were his I stayed behind him, with my hands to myself. After a long time I said Okay, and he said it back, and we went down.
 
-The dock, and his people round a fire. I got up off the bench and walked to the end and held out my hand for the club. I took it as I take a cup, with the whole of me on the far end of it. A ball went down on the boards. Far up the water, past the bend and the willows, was the grey.
-
-You were humming at the window, in the first thing I remember. I was humming at the end of that dock, I am told, and did not know it. He told me later, and asked which it was, the working out or the fear, and I said I did not know.
-
-Then I hit the ball. It went where the others had gone. I watched the ring go out until the water was glass, and gave the club back, and sat down, and did up the top button of my coat where it had slipped.
-
-Then a boat came into his water too fast, and I told him to go, and that I had them, and he went.
+---
 
 That night I took the chair by his front window, a book on my knee that I was not reading and the lamp off, and the house went about itself round me. He came in late. He looked at me from the door and told me a man was gone. I said Yes. He climbed the stairs alone, and at the top turned left, and I sat on in the dark.
 

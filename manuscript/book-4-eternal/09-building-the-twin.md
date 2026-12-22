@@ -2,25 +2,23 @@
 
 # Building the Twin
 
-A copy is the cheapest memory there is, and it costs a city. The second half of that sentence I did not understand until the first city had stood for a hundred and thirty years and the second for a hundred and twenty-four, and nobody had named the price. In 1807 I understood the first half. Laurel had drawn two cities on one sheet, and a design with one copy is a hope.
+A copy is the cheapest memory there is, and it costs a city. The second half of that sentence I did not understand until 1889, when the price was collected. In 1807 I understood the first half. Laurel had drawn two cities on one sheet.
 
 After she died I had a decision to make, and I made it within the week, at this table, with the journal in front of me and the chair opposite empty. I could stop at one. Having lost the person he was building for, a man owes a second city to nobody. Or I could finish what the drawing said, and I finished it, for two reasons, and both are true. The drawing said two. And it was work, and someone who cannot sit in a house needs work that will last decades and lets him sleep in a different bed each year. The second reason is why it began in the 1810s and not later. I could give the first reason alone. It would make a better sentence, and it would be false.
 
 ---
 
-The first man had a face, and the last chapter owes it.
+The first man had a face.
 
 He came back in 1829. By the count of this place it was twenty-two years after the afternoon in 1807, and by his own count I have never learned what it was. He came to the house, since people return to what they have done, and the house was where I waited. He was thirty or a little over, with a short beard, a scar through the left eyebrow, and a coat cut for another climate. For twenty-two years I had hunted him in the gaps between courses of stone, and had not found him once. In the end he walked into the place I had never stopped keeping.
 
-I killed him. The word is the right one, and I have tried to keep to the right word through all of this book. Rule 6 says that none of us shall kill, and I had kept it since the day the rule was written. I broke it in the front room of this house with my hands, and it took less time than the rule had taken to make. More of it is not given here. He was not a monster. He was a clerk of a particular kind, told where to stand and what to do when he got there, and he said so himself. He gave me nothing that led to the second man, and so the second took until 1888.
+I killed him. Rule 6 says that none of us shall kill, and I had kept it since the day the rule was written. I broke it in the front room of this house with my hands, and it took less time than the rule had taken to make. He was not a monster. He was a clerk of a particular kind, told where to stand and what to do when he got there, and he said so himself. He gave me nothing that led to the second man, and so the second took until 1888.
 
 Nothing gave way. I had expected a broken rule to go under me like a stair, and it held. I washed my hands at the water and stood a long time in the long room, and the sill was cold. The principle I had kept for centuries weighed no more broken than whole, and that finding is worth knowing, and I would rather not have known it.
 
 ---
 
-Now the second city, the matter of this chapter.
-
-It was raised from the journal, a course at a time, between the 1810s and 1865. Laurel had drawn every wall and canal, every lock and quay, in a sequence that made the place look finished at each stage, and I built the same drawing twice. The cost is easy to state. The first city I built with her alive at her table, with her hand on the sheet when I went wrong. The second I built from her paper, alone, with nobody to look up and say where the error was. Whoever has copied from a dead hand knows the difference. The copy is exact, and nobody corrects it.
+The second city was raised from the journal, a course at a time, between the 1810s and 1865. Laurel had drawn every wall and canal, every lock and quay, in a sequence that made the place look finished at each stage, and I built the same drawing twice. The first city I built with her alive at her table, with her hand on the sheet when I went wrong. The second I built from her paper, alone, with nobody to look up and say where the error was. Whoever has copied from a dead hand knows the difference. The copy is exact, and nobody corrects it.
 
 The work was a daily crossing. In the mornings I stood at the cove head in the light of the lamps and in the evenings I came back to it, and in between I went down the steps to a door that opened on the other city, and set stone there under another name. The masons knew a foreman, and a few of them knew a little more. The unspoken work was the same in both: the shops sunk below the water with their staircases rising out of the lake, the docks standing on the surface on granite, the courses laid by a method the crews had been taught and had never been told the reason for. Nobody asked how stone stands in a lake. It was old work to them from the first day, and I allowed it to be.
 
@@ -30,9 +28,9 @@ The table was first sat at in the winter of 1863, by eleven people who had been 
 
 The lake was let in during the fourth year of the work. Water in the first city had come as it comes anywhere, by the slope of the land and the patience of rivers, and Laurel had drawn a lake for the second that was to be one body, one sheet, with every canal leading to it and none leading out. I stood on the dyke on the morning the last gate was lifted. For some hours nothing seemed to happen. Then a line of dark crept along the foot of the first quay, and rose, and the lanterns on the quays had their own reflections under them, and the shops that had been dug into the lake bed, with their stairs going down to doors that were still dry, were no longer dry. It rose until it stood where the drawing said it should stand and not a hand's breadth further, and there it stayed. Some of that is craft. The rest belongs with the work no one in either city asks about, and the water has been told where to stand ever since.
 
-The school was the single part of the twin that I drew from the journal and then enlarged. Laurel had put a building on the water at the lake's north end and written beneath it, in the small upright hand she used for notes to herself, that a city is what it teaches its children it is. I gave it a hall, a dock, a library of two thousand volumes, and a rule that nobody was to be told the year by the staff. I wanted a place in which a child could be told the plan without ever being told the year. A girl will come out of that school in a later chapter. For the time being it was only a long grey building with boats at its steps and no sign over the door.
+The school was the single part of the twin that I drew from the journal and then enlarged. Laurel had put a building on the water at the lake's north end and written beneath it, in the small upright hand she used for notes to herself, that a city is what it teaches its children it is. I gave it a hall, a dock, a library of two thousand volumes, and a rule that nobody was to be told the year by the staff. I wanted a place in which a child could be told the plan without ever being told the year. For the time being it was only a long grey building with boats at its steps and no sign over the door.
 
-By the 1870s I saw the flaw. A place that does not change shows itself by not changing. Anyone looking down from the mountains at the two cities would see one with new roofs and new quays every decade and the other the same as the year before, and would ask why. I saw it, I weighed it against what the stillness bought, and I left it as it was. Whether I was right is a question the next five chapters answer, and I do not like the answer.
+By the 1870s I saw the flaw. A place that does not change shows itself by not changing. Anyone looking down from the mountains at the two cities would see one with new roofs and new quays every decade and the other the same as the year before, and would ask why. I saw it, I weighed it against what the stillness bought, and I left it as it was. Whether I was right, 1889 answered, and I do not like the answer.
 
 Its families came from the travellers' lines. A son or a daughter of each of the old houses of Nevermere, descendants of people I had brought in from other centuries, went over in the years before the last stone was set. They went by the door, in ones and twos, and were told that this was a second home and a precaution. Most were told no more. The rest was that one of the two cities was meant to fall.
 
@@ -40,15 +38,13 @@ I built them as equals in stone. Each course laid in my first city went into the
 
 A copy costs that. It asks a man to hold one of two things a little less dear, in silence, and the drawing does not say which.
 
-Where the twin stood I leave unsaid. I have kept more than one grave unmarked in five thousand years, and this is a choice and not a lapse. A place may be remembered by the people who loved it without a monument telling the next man where to dig. Whoever goes into the mountains looking for it will find mountains. Nothing in this book will help him, and nothing in the three others, and I read them for that.
-
 ---
 
 There were two doors and one line.
 
 Under each city I set a door in the old stone, as I had been shown to set one, with the stone chosen and the courses laid in an order I had from Andrew. The setting I have. The working I do not. A hand laid flat on it opens it. Behind it is a dark that smells of nothing, and a count of twenty. A door is built to open on one other door in one other year and leads nowhere else. These two I made to open on each other, in the same year. It is the single pairing in my life that costs no time, and it made either city a count of twenty from the other.
 
-The pairing is the line. The water uses the word for the train, and so do I, and I say so once, so that the two senses are not mistaken. The rails ran between the cities through the mountains, laid in the decades after the walls closed and finished before 1881. They carried what a door could not: a household's furniture, a hundred sacks of flour, a girl of sixteen who would be seen to arrive. The door was the line for the few and the track was the line for the rest. In Tuxedo the rails go into the wood and stop looking like rails, and Clay has put them on his page. That end of the line is the visible end, and it is all of the end Nevermere has been allowed. The far end is part of the same grave, and it stays unmarked.
+The pairing is the line, and so is the track. The rails ran between the cities through the mountains, laid in the decades after the walls closed and finished before 1881. They carried what a door could not: a household's furniture, a hundred sacks of flour, a girl of sixteen who would be seen to arrive. The door was the line for the few and the track was the line for the rest. In Tuxedo the rails go into the wood and stop looking like rails, and Clay has put them on his page. That end of the line is the visible end, and it is all of the end Nevermere has been allowed.
 
 ---
 
@@ -64,7 +60,7 @@ Two societies stood round the children, and I placed them one to a city.
 
 The Royals were sworn to the girl and the Godricks to the boy. The wing for the girl went with her city, where she was to be, and the wing for the boy stayed here, where he would be put. I led what was left of both, and I led them as one leads something built over centuries by the dead. They had a purpose and a rite and a fear of too many immortals, and they did what the purpose said. They did not know me as a person. They knew an instruction that came through a woman at a door. To a meeting of either I have never gone.
 
-The Royals had a house in the twin that I need to name, and two women in it. Aretha was the carrier, who had brought the girl through her sleep from this house to the year of the second city. Alicia was a Royal of that city, born inside the wall, younger than Aretha by something I will not put a number to, and waiting.
+The Royals had a house in the twin, and two women in it. Aretha was the carrier, who had brought the girl through her sleep from this house to the year of the second city. Alicia was a Royal of that city, born inside the wall, younger than Aretha, and waiting.
 
 ---
 
@@ -72,12 +68,12 @@ The girl came in 1881. Aretha and I chose the year, and the choice was the city'
 
 I was not there. My place was the cove, in this house. Word came over the line a week afterward, in Aretha's hand and Alicia's, as a single note: the girl had arrived at night by water, at the door at the top of the steps, into a room where Alicia was waiting, and she was asleep. A lamp had been set in the window of that room. I did not choose its colour. The lamp was red, and Alicia lit it. Sophie has put a lamp of the same red in a window on a hill, and she may suppose it came from me. It came from Alicia. I have the note, and it does not say why red.
 
-Here I stop, since the rest is hers. The years inside the wall, from the night of the door to the day it fell, belong to Sophie, and she has written them. I was in the city for none of them. Over the line there came notes, and they gave me her ages and nothing else: a girl of seven learning to read the lake, a girl of ten, a girl of twelve who had stopped asking what year it was. I held the wall for her and did not go in.
+The years inside the wall, from the night of the door to the day it fell, belong to Sophie, and she has written them. I was in the city for none of them. Over the line there came notes, and after that first one they gave me her ages and nothing else: a girl of seven learning to read the lake, a girl of ten, a girl of twelve who had stopped asking what year it was. I held the wall for her and did not go in.
 
 ---
 
 The drawing did not say which city was the copy.
 
-Laurel never said it, since she did not know, and the sheet is the same on both sides. I decided it, in the first week after 1807, at this table, by the plainest test there is. I chose to live in one, and the girl went to the other. For eighty-two years the choice held. In 1889 it was collected, and how it was collected is the subject of the chapters that follow.
+Laurel never said it, since she did not know, and the sheet is the same on both sides. I decided it, in the first week after 1807, at this table, by the plainest test there is. I chose to live in one, and the girl went to the other. For eighty-two years the choice held. In 1889 it was collected.
 
-It belongs on the page before the fall and not after, that I saw the cost of the choice when I made it. The date I did not see. Someone who builds a city to be lost makes one promise to it: when the loss comes he will go. I kept the promise. It is in the chapters ahead, and it is not in this one.
+I saw the cost of the choice when I made it. The date I did not see. Someone who builds a city to be lost makes one promise to it: when the loss comes he will go. I kept the promise. It is in the chapters ahead, and it is not in this one.

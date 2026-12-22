@@ -3,27 +3,25 @@
 
 Rain on the lake this afternoon, the kind this water gets in spring, that comes down straight because there is no wind. It makes the whole lake the colour of the sky, so that the Park across it is a grey thing standing in a grey thing, and the docks have nobody on them. I have come in off the porch to the aunt's table. The door in the rock is shut behind me and the lamp is not lit, because it is day, and the kettle is on, and she is out on the water, and I have the house.
 
-This part is the name. It has nothing of the boy under it, no page of his, no day. I want it set down at a table, in daylight, before the parts with him in them begin.
-
 ---
 
 The name is yours.
 
 On this water they say the Howl. It is a title, and the city uses it. Under the title is the woman. They took your name to give it to me. None of them has heard what I heard.
 
-You were at the window with your hand on the sill, humming, and I was small enough to lean on your side. That is all of it. The sound went out of you and into me and I have carried it since without once deciding to. It is not for anything I have done on this water. They use the name and have never heard the sound and never will, and they use it anyway, because the man who tells me things once told them what I was, and they are old. Old women on this water do not need to hear a thing to know that it is there. They sit with it. I have come to think that is all they do, and that it is enough.
+You were at the window with your hand on the sill, humming, and I was small enough to lean on your side. That is all of it. The sound went out of you and into me and I have carried it since without deciding to. It is not for anything I have done on this water. They use the name and have never heard the sound and never will, and they use it anyway, because the man who tells me things once told them what I was, and they are old. Old women on this water do not need to hear a thing to know that it is there. They sit with it. It is all they do, and it is enough.
 
 ---
 
 The day.
 
-It was the second spring after I came. By the paper I was fifteen, or near it. I had been on this water a year and a half. I had found the boy and put my hand to the wall and taken it off, and the aunt sat across from me most evenings telling me what the water was. Then one morning the aunt said at this table that we were going somewhere. She did not say where, and I asked nothing.
+It was the second spring after I came. By the paper I was fifteen, or near it. I had been on this water a year and a half. Then one morning the aunt said at this table that we were going somewhere. She did not say where, and I asked nothing.
 
-Where it was is theirs. I was given a name by them and not a room, and the name I give you and the room I keep.
+Where it was is theirs.
 
 A room, then. Old. Wood. A table with women at it, and chairs round the walls with more women in them, none of them young, and the aunt among them in her glasses with the ease of someone who sat there every week. I understood then that she did. And me in the door.
 
-I stopped in it. I looked at the room, at each thing in turn, as a woman had looked at every room of my childhood, and what was wrong in it was that not one of them was looking at me. A girl of fifteen in a door, and every woman in the room looking at the table, or at her own hands, or at the woman beside her, and every one of them knowing where I stood to the inch. It lay on my back like a stove. I have been in that room many times since and have not once been looked at in it, and have not once been unknown.
+I stopped in it. I looked at the room, at each thing in turn, as a woman had looked at every room of my childhood, and what was wrong in it was that not one of them was looking at me. A girl of fifteen in a door, and every woman in the room looking at the table, or at her own hands, or at the woman beside her, and every one of them knowing where I stood to the inch. It lay on my back like a stove. I have been in that room many times since and have never been looked at in it, and never been unknown.
 
 The aunt did not look either. Alone in that room she looked ready to laugh. She did not, and I have never seen her do it.
 
@@ -33,19 +31,17 @@ My first name, the one that is mine. She said it to the table, as a thing that h
 
 She did not say the other one. Every woman in the room knew whose name she meant. They had been in it since before any of them was born, and the flower it is called after stood on the table in a bowl, in spring, out of its season, and somebody had got it from under glass for that day. Nothing else in the room was done for the occasion. Then the business went on. Nobody stood. Nobody asked whether I wanted it, and I offered nothing. Some weeks later a woman in that room needed to speak to me and used it. I answered, and have answered to it since.
 
-The biggest thing the women have, given across a table in the middle of other business, without raising their heads, and the not raising them was the whole of the ceremony.
-
 ---
 
 On the water going home, in rain, the aunt rowed and I sat in the back of the boat, and she told me one thing. She said it as she tells me everything, as a reminder of something I already knew.
 
 She said: There is a walk.
 
-At the Ball, in December, when the girls come down the floor to the women at the top of the room, there is one who does not come down. She goes up. She stands at the top of the room and walks the floor the wrong way, to the doors, and turns, and comes back to the women. The women look at her as they looked at the others. Nobody who does not know what it is finds it strange, because a thing a room has always done is not strange to the room. It is the walk of the woman the name is for. She goes out. She comes back. So much the women keep of her, in a crowded room with candles and a band.
+At the Ball, in December, when the girls come down the floor, each on a man's arm, to the women at the top of the room, there is one who does not come down. She goes up. She stands at the top of the room and walks the floor the wrong way, to the doors, and turns, and comes back to the women. The women look at her as they looked at the others. Nobody who does not know what it is finds it strange, because a thing a room has always done is not strange to the room. It is the walk of the woman the name is for. She goes out. She comes back. So much the women keep of her, in a crowded room with candles and a band.
 
 The aunt said: You will do it when you are a senior.
 
-I made no answer. I did it at seventeen, once, in white, and one person in the room that night who was not one of them found it strange, and kept it. That night has its place.
+I made no answer. At seventeen I did it, once, in white.
 
 ---
 
@@ -61,7 +57,7 @@ It was not a council, he said, and it was not a court. It was a room of women wh
 
 Then he said the other thing, in the same voice. A long time ago, to a man, from one who had no business knowing it, it was said that there would be a girl, and a boy, and that a man would come.
 
-It was the second time I had heard it. The woman at the table in the other city had given it to me at eight, with both her hands still, and he gave it to me at fifteen with his folded. The same shape, from a second mouth, no longer and no clearer for it. I asked nothing. My once with him was spent. I had not asked at eight who the man would be. I did not ask again. He looked at the Park through the window for a while and said, Wait.
+It was the second time I had heard it. The woman at the table in the other city had given it to me at eight, with both her hands still, and he gave it to me at fifteen with his folded. The same shape, from a second mouth, no longer and no clearer for it. I had not asked at eight who the man would be. I did not ask again. He looked at the Park through the window for a while and said, Wait.
 
 I took that up the hill with the rest.
 
@@ -81,9 +77,9 @@ That last I confess to you, because it cost him.
 
 ---
 
-The boy thinks the old women's room is the girls' copy of the boys'. He asked me, on this porch, in December, what the old women thought. He meant them as a thing far off that had opinions, and I answered him about them as a thing far off. I said they, and it was true. I was never one of them. At fifteen I sat in a room of women of seventy, and then at sixteen, and seventeen, and I have never sat at the table in that room, only at the back. What I am is not a thing you get old into. It is a thing you were, once, in a house, and there is no more of it. It was only not all of it.
+The boy thinks the old women's room is the girls' copy of the boys'. He asked me, on this porch, in December, what the old women thought. He meant them as a thing far off that had opinions, and I answered him about them as a thing far off. I said they, and it was true. I was never one of them. At fifteen I sat in a room of women of seventy, and then at sixteen, and seventeen, and I have never sat at the table in that room, only at the back. What I am is not a thing a person gets old into. It is a thing I was, once, in a house, and there is no more of it.
 
-What I did not say was that the room came first. The boys' thing was built after it, under a house, by the man, when there was going to be a boy on this water who needed a wall round him that was not stone, and the women paid for it. I was in the room the spring it was said, quietly, once, where the money came from. I understood the year after. The boy was at the head of it and was good at it, and loved it as you love what your own hands made. It had been built round him to keep him. I let him have it four years, and I would again. He knows now what it was. I told him on a porch, in December, and he kept it.
+What I did not say was that the room came first. The boys' thing was built after it, under a house, by the man, when there was going to be a boy on this water who needed a wall round him that was not stone, and the women paid for it. I was in the room the spring it was said, quietly, once, where the money came from. I understood the year after. The boy was at the head of it and was good at it, and loved it as you love what your own hands made. It had been built round him to keep him. I let him have it four years, and I would again. I told him on a porch, in December.
 
 ---
 

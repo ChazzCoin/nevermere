@@ -2,11 +2,11 @@
 
 # The Girl Who Was Sent
 
-The first needle was asked for. Of everything that has been done to travellers in five thousand years, that is the single fact I would have the two of you keep, since the rest of this chapter is the record of how little a question can be worth.
+The first needle was asked for. Of everything that has been done to travellers in five thousand years, that is the single fact I would have the two of you keep, since what follows is the record of how little a question can be worth.
 
 Andrew sat on my father's stool and told me what he would do and what it would make of me. He offered it whole or unsaid, and I took it whole, and I said yes before he had finished the offer. For five hundred years I called it my own decision. The cost of that claim I have had to count. He had read of me in a record. He had come back four times to be sure. Whoever asks what he already knows the answer to has not left the other person free. He has made a sound that resembles freedom, and the other person pays for its quality.
 
-The first chapter says I had been the hand at the other end of a needle and would be again in this book. This is the chapter. The needle was hers, and the hand was mine, and a question stood between them, and I asked it knowing what she would say.
+The needle was hers, and the hand was mine, and a question stood between them, and I asked it knowing what she would say.
 
 ---
 
@@ -14,7 +14,7 @@ She was the fourth of the twenty-two, and Sophie has the title of this chapter i
 
 She was dry, and quick, and she looked for the second door in every room. Andrew found her in a war and Andrew and I trained her for a very long time and were proud of her. Eyes for exits are common in people who have needed them early, and rare in people who use them well. She used hers. In a corridor, in a market, in a house where a plan had gone wrong, she was the one who had already counted the ways out, and by the time the rest of us noticed we were standing in a room, she was holding the door.
 
-Bishop took her apart with his own hands. The account of it is hers, from her seventeenth chapter, and I will not stand between her and it. My own part was smaller: first the news that she was gone, and then the news that she was his. A person's account of herself read back to her and corrected until it becomes another person's: that is what she says was done, and the craft of it is Bishop's. He had been my recruit. In that, as in other matters, I had taught him what I could, and he had learned the use of it.
+Bishop took her apart with his own hands. The account of it is hers, and I will not stand between her and it. My own part was smaller: first the news that she was gone, and then the news that she was his. A person's account of herself read back to her and corrected until it becomes another person's: that is what she says was done, and the craft of it is Bishop's. He had been my recruit. In that, as in other matters, I had taught him what I could, and he had learned the use of it.
 
 ---
 
@@ -30,9 +30,9 @@ From the first autumn I had her pages. How I had them I am not going to say. A m
 
 Sophie said it to me at my window in the first autumn.
 
-She had said it first to the aunt, at a table, in a sentence she has given: There is a girl at his side who is looking for me. The aunt said: I know. The next evening, at the glass, the girl told to say what was wrong said that, and I had it before she had finished. I answered in one sentence, to the glass: "He is to come to it himself." Then I said Wait. Of the girl I said nothing in all the years after, not her name or her business or whether she was to be spoken to.
+She had said it first to the aunt, at a table: There is a girl at his side who is looking for me. The aunt said: I know. The next evening, at the glass, the girl told to say what was wrong said that, and I had it before she had finished. I answered in one sentence, to the glass: "He is to come to it himself." Then I said Wait. Of the girl I said nothing in all the years after, not her name or her business or whether she was to be spoken to.
 
-I give the arrangement as I held it. Three people stood on one water, in three rooms, each with one piece of the others. The girl at the boy's side knew what she was and did not know what he was. The girl at the back of the room knew what both were. The boy knew nothing. If the one at the back spoke, the girl at his side would report it in her next pages, and the hulls would come early. If the girl at his side were told, the boy would lose her before he had felt what he was to feel, and the whole of what a boy needs in that year would be taken from him in a week. Each of them could end the others by moving. One of them was told to wait and nobody else was told anything, and the three of them held for three years and a half.
+Three people stood on one water, in three rooms, each with one piece of the others. The girl at the boy's side knew what she was and did not know what he was. The girl at the back of the room knew what both were. The boy knew nothing. If the one at the back spoke, the girl at his side would report it in her next pages, and the hulls would come early. If the girl at his side were told, the boy would lose her before he had felt what he was to feel, and the whole of what a boy needs in that year would be taken from him in a week. Each of them could end the others by moving. One of them was told to wait and nobody else was told anything, and the three of them held for three years and a half.
 
 A board is not a household. The arrangement looked like a board and was three persons alone, at a window, on a dock, in a room with a lamp. Sophie says that she chose the plan in a hall, in fear, at fourteen, and called it the rule, and that nobody told her to. She is generous. I handed a frightened child a sentence with no door in it, and left her the fear and kept the choice. In her place I would have done as she did. In mine I did what I did. I have looked for the version in which it holds and nobody pays, and none has turned up, and all of the looking is in me.
 
@@ -40,9 +40,9 @@ A board is not a household. The arrangement looked like a board and was three pe
 
 The yellow square was my hand.
 
-In the autumn of 2001 she began to dig. The handler's word above her had changed from whether to when. She turned to the school's records, the last place she had not looked, the paper of the other girls. I wrote two words on a square of yellow, in block capitals, hard, in a hand she would not know, and put the square on the folder. The putting is not worth the telling. STOP DIGGING.
+In the autumn of 2001 she began to dig. The handler's word above her had changed from whether to when. She turned to the school's records, the last place she had not looked, the paper of the other girls. I wrote two words on a square of yellow, in block capitals, hard, in a hand she would not know, and put the square on the folder. STOP DIGGING.
 
-My reasons were older than she was. I have ended two men, and neither was asked. The first I killed in a front room, and the second I hunted for thirty-seven years and killed, and neither was offered a door. A third was more than I wanted. A person can be ended, or she can be asked, and the second costs nothing if she says no and everything if she says yes. The question put to her was the one a woman made to find things could not answer. It asked her to stop looking.
+My reasons were older than she was. I have ended two men, and neither was asked or offered a door. A third was more than I wanted. A person can be ended, or she can be asked, and the second costs nothing if she says no and everything if she says yes. The question put to her was the one a woman made to find things could not answer. It asked her to stop looking.
 
 She went on. I had expected it. Asking is not hope, and I will not claim it was. It gives the other person a decision that could be hers. She writes that she kept the square in a drawer, unreported, and that it may have been the first act on that water that nobody had put in her. I wrote the two words so that it would be.
 
@@ -50,11 +50,11 @@ She went on. I had expected it. Asking is not hope, and I will not claim it was.
 
 In May a paper lay in the desk in the office at the back of the Bruns' house.
 
-It was in my hand, in a language she could not read, among the house's papers. Whose hands laid it there is the next chapter's. For whom it lay there is this one's: it was for her. A made thing that is given a paper in a hand it recognises and cannot read will report it or keep it. She kept it. She told no one, and for five months it lay in a drawer in a house she leased, which she says she stood in front of every week and did not open. That was the answer, and it was all the paper had been written to obtain. What it said I am not going to give. It was addressed to her, and she has written that she has made her peace with not knowing, and I will not unmake that.
+It was in my hand, in a language she could not read, among the house's papers. Whose hands laid it there I come to. It was for her. A made thing that is given a paper in a hand it recognises and cannot read will report it or keep it. She kept it. She told no one, and for five months it lay in a drawer in a house she leased, which she says she stood in front of every week and did not open. That was the answer, and it was all the paper had been written to obtain. What it said I am not going to give. It was addressed to her, and she has written that she has made her peace with not knowing, and I will not unmake that.
 
 In October I sat in the second chair.
 
-It was Mrs. Brun's chair, as she writes, in the dark of the room under the stairs, with the door shut and my hands on my knees. Whose she was to me is the next chapter's too. The chair faces the door, which is why I chose it. I sat there three nights. On the first two she did not come. On the third I heard a tread I had learned in a corridor and in a house, the one that speaks on the stair, and I decided in the dark that if her hand went to her coat I would not rise. This was a calculation, and not a brave one. A creature made to read danger takes stillness for safety. She read it so, and her hand went to nothing.
+It was Mrs. Brun's chair, as she writes, in the dark of the room under the stairs, with the door shut and my hands on my knees. The chair faces the door, which is why I chose it. I sat there three nights. On the first two she did not come. On the third I heard a tread I had learned in a corridor and in a house, the one that speaks on the stair, and I decided in the dark that if her hand went to her coat I would not rise. This was a calculation, and not a brave one. A creature made to read danger takes stillness for safety. She read it so, and her hand went to nothing.
 
 I said: You have something of mine. She laid the paper in my palm. I put it into my coat unlooked at, where I put what I keep.
 
@@ -72,11 +72,11 @@ Her arm has had four hands near it. Andrew's gave the first needle, when she was
 
 And I winked.
 
-She has written that the wink was the kindest thing in the room, because it alone was not arranged. She is right that it was not arranged. I have the wink entire, down to the lid. Its reason is not in me, and I have looked for the reason as for nothing else. Of all my acts in five thousand years it stands alone in that. She keeps her account of it. Someone with everything in him is entitled to one sound he cannot place.
+She has written that the wink was the kindest thing in the room, because it alone was not arranged. She is right that it was not arranged. I have the wink entire, down to the lid. Its reason is not in me, and I have looked for the reason as for nothing else. Of all my acts it stands alone in that. Someone with everything in him is entitled to one sound he cannot place.
 
 ---
 
-Her last day is hers, and I give one paragraph of it from where I stood.
+Her last day is hers, and this is where I stood.
 
 I was not in the room. I was on the landing that is not a dock, below the pines, in a hull with its engine cut, and there I kept the count she kept. She writes that a little under five minutes lay between the needle and the boards, and that she spent the first of them standing on the path. I carried the same number in the cold. At the end of it four men came down through the pines with a weight between them, and the weight was warm. The man on the left was the one who had found her. He had bent for the needle and had it in his coat. The first thing I said afterward in the boy's house was about her, and it was one sentence, and he has it exactly. The rest of her is in her own pages.
 
@@ -84,7 +84,7 @@ I was not in the room. I was on the landing that is not a dock, below the pines,
 
 I did not tell Sophie that the girl lived.
 
-After the middle of December I gave her three things, standing, once, and nothing since. She has written that she believes the girl is off the water. The decision was not against Sophie. It was for a room. A fact held by someone the water can ask is a fact the water can find, and the girl had to be dead to every person who could be asked, and the two of you were the two most likely to be asked. So I made the two of you the people who could answer truthfully that she was gone. The grief that came to the boy in December was, in part, an instrument. I say so, and I say who paid. Neither of you had the fact until I began this book.
+After the middle of December I gave her three things, standing, once, and nothing since. She has written that she believes the girl is off the water. The decision was not against Sophie. It was for a room. A fact held by someone the water can ask is a fact the water can find, and the girl had to be dead to every person who could be asked, and the two of you were the two most likely to be asked. So I made the two of you the people who could answer truthfully that she was gone. The grief that came to the boy in December was, in part, an instrument, and the boy paid for it. Neither of you had the fact until I began this book.
 
 In the spring I asked her to write. She asked for no reason and I gave none. Here it is. In 1807 Laurel told me that a memory which cannot be corrected is a verdict. For hundreds of years my opinion of the girl from the Revolution had been one nobody could correct, since mine was the only copy. A page in her own voice would let something in my keeping be overruled.
 

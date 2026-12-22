@@ -2,9 +2,9 @@
 
 # The Cup
 
-Night, and the fire is lit in the pit on the shelf, a thing I rarely do, and I am in one of the two chairs nobody uses, with the other one empty across the fire and the lamp red in the window behind me and the Park dark below. The fire is for this part. It was lit for him once, and has not been lit since until tonight.
+Night, and the fire is lit in the pit on the shelf, a thing I rarely do, and I am in one of the two chairs nobody uses, with the other one empty across the fire and the lamp red in the window behind me and the Park dark below. It was lit for him once, and has not been lit since until tonight.
 
-This is the week I was allowed near him on purpose. He heard every word of it and so did I. What was said is his. What was under it is mine, one small thing a day, because nobody watches the small ones, and somebody did.
+This is the week I was allowed near him on purpose. What was under it is mine, one small thing a day.
 
 ---
 
@@ -12,15 +12,15 @@ The asking.
 
 In the last week of November, with the man's sentence in me, I asked the boy to meet me at the cafe on the slough on the Monday, at dusk. The asking went by the grey letters on the small screen, in few words, because my telephone does one thing, and in four years it had never been pointed at him. His yes came back in fewer.
 
-It was the first thing I ever asked for on this water. The man had told me the day was coming and had taken me out of school for it, and for four years I had stood near the boy without once being the one who moved. The week the boards reached the door was going to need me to move, and I had no idea whether my hand would do it. So I asked for a small thing first. A table, a cup, the end of the afternoon. A test of the hand.
+The man had told me the day was coming and had taken me out of school for it, and I had stood near the boy without being the one who moved. The week the boards reached the door was going to need me to move, and I had no idea whether my hand would do it. So I asked for a small thing first. A table, a cup, the end of the afternoon. A test of the hand.
 
 The hand did it. Then the man said the other thing.
 
 He said: Not Monday. Not yet with him.
 
-No reason came with it, and none was asked for. What I thought of it is the argument, and the argument is mine. That day, the first I was not at school, I stood on this porch and watched the Park go to school without me. At dusk, with the lamp lit, the grey letters went down to him again and took it back. I gave him none. A reason of mine is a door into a city, and those do not open by telephone.
+No reason came with it, and none was asked for. That day, the first I was not at school, I stood on this porch and watched the Park go to school without me. At dusk, with the lamp lit, the grey letters went down to him again and took it back. I gave him none. A reason of mine is a door into a city, and those do not open by telephone.
 
-The day before that is in its own part, with the grey boats. It was the day after the water learned what the boats had been for, and the boy spent the evening of it at a table on the slough with a cup going cold, and the hill had me.
+That Monday was the day after the water learned what the boats had been for, and the hill had me.
 
 I had two days after that which were not mine. I lit the lamp at dusk on both, and the days went on the wall.
 
@@ -30,7 +30,7 @@ Midday, and the aunt came in from the table where she sits, which had met in the
 
 Then I went down to the man.
 
-I argued with him, a thing I had never done, standing, for some time, and I won. It is all I keep in this book that is not a city's or a woman's or the man's. It is mine. When it was won he gave me one more thing, as I turned to go, with no weight on it. He had put a folder in the boy's father's bag the night before, and he told me whose name was on the tab. He did not say what was in it. I did not ask.
+I argued with him, a thing I had never done, standing, for some time, and I won. When it was won he gave me one more thing, as I turned to go, with no weight on it. He had put a folder in the boy's father's bag the night before, and he told me whose name was on the tab. He did not say what was in it. I did not ask.
 
 I came back up the hill and sat at this table, and in the afternoon the grey letters went down to the boy and told him which window, and which tree, and which boat not to bring.
 
@@ -42,9 +42,9 @@ The pine told me before the window did.
 
 A person on a tree in the dark makes a sound the tree does not make. Three times in four years I had heard it in my head, for three people who were never going to make it. That night it came once through the glass. I got up out of the bed in my bare feet on the warm floor and went to the window and opened it, and there he was on the sill, his coat full of needles, the fourth person told and the first who came.
 
-I closed the window behind him and latched it. A window a person has come in by is a door, and no door stays open behind me. For the first time on this water the rule had a person on the right side of it.
+I closed the window behind him and latched it. No door stays open behind me. For the first time on this water the rule had a person on the right side of it.
 
-He stood in the room. The room through his eyes is his, and it is the one I am sitting a wall away from now. I told him to take his boots off, because the floor was warm and because I wanted his feet on my floor, and he took them off.
+He stood in the room. I told him to take his boots off, because the floor was warm and because I wanted his feet on my floor, and he took them off.
 
 Then the chair for him, and the show.
 
@@ -56,19 +56,19 @@ I hummed under the sound as it began, two notes and a third, and if he had asked
 
 There was a scene in the show with a cup, and three times I turned it back for him. Three times he watched it with me, from the chair, in his coat, with his bag between his feet, while I told him what the cup meant for the two families and how it would end them. About the show I was right. About the show I was not talking.
 
-A cup set down on a table by a hand, with the handle turned toward the one who would drink from it. A woman at the table whose hands stayed still on the wood while the door opened at her back, because she knew who was coming through it. I had seen that. Not in a show. At a table, in a kitchen, in another city, in the last year of it, and the kitchen and the table and the two women at it stay there. The cup on the small screen was that cup. Four seasons I had watched for it, as one watches water for a boat that is coming. When it came I turned it back three times so that he would see it, and he saw it without knowing, and I let that be.
+A cup set down on a table by a hand, with the handle turned toward the one who would drink from it. A woman at the table whose hands stayed still on the wood while the door opened at her back, because she knew who was coming through it. I had seen that at a table, in a kitchen, in another city, in the last year of it, and the kitchen and the table and the two women at it stay there. The cup on the small screen was that cup. Four seasons I had watched for it, as one watches water for a boat that is coming. When it came I turned it back three times so that he would see it, and he saw it without knowing, and I let that be.
 
-I was happy. He saw that. In four years nobody had been let see it, and he was, over a cup, in that slow show of mine, from a bed, with my chin on my knees. It was the most I gave him all week, and to him it was a thing about television.
+I was happy. He saw that. Nobody had been let see it before, and he was, over a cup, in that slow show of mine, from a bed, with my chin on my knees. It was the most I gave him all week, and to him it was a thing about television.
 
 ---
 
 When the show was over I told him he sat like a guest, because he did, and that I did not know how a guest sat, nobody having been one. I got up and put my hand to the rock where the seam is. The cold came in, and the fire I had laid, and the whole of the water below us in the dark, and behind me his breath stopped for a moment. I let him have the moment, and went out.
 
-He asked me things at the fire. A name, the oldest on this water, off a card on a table with no chair. I told him what anyone would have told him, and then he asked whether I had seen the man, and he got silence. The silence is the man's, and the boy will have it from the man in his own time.
+He asked me things at the fire. A name, the oldest on this water, off a card on a table with no chair. I told him what anyone would have told him, and then he asked whether I had seen the man, and he got silence. The silence is the man's.
 
-He asked what would happen on the water that week, and I told him. He took it for foresight, and it was not. I was not telling him what would happen. I was telling him what had. Men at doors checking nothing, and the old families putting the dresses on because they are frightened, and then somebody our age. Flat, at a fire, in order. The words for the dresses were not mine. A woman said them to the water from a step, in another city, with me on the step below her, and on this porch they came out of me in nearly her words, and I knew whose they were while I said them.
+He asked what would happen on the water that week, and I told him. It was not foresight. I was not telling him what would happen. I was telling him what had. Men at doors checking nothing, and the old families putting the dresses on because they are frightened, and then somebody our age. Flat, at a fire, in order. The words for the dresses were hers, from a step in another city, and I knew whose they were while I said them.
 
-He asked how I knew. I said I had seen how things end. He took it for a manner of speaking, and I let him.
+He asked how I knew. I said I had seen how things end, and let it sound like a manner of speaking.
 
 He left before the fire was down, unasked to stay. I told him to go home with the wall on his left. From the window, with the blanket round me, I watched his light go down through the pine and come out at the bottom and go along the water, small, toward his own dock. When he was under the window in his boat, looking up, I put the lamp out, and lit it again, so that he would see it from the water.
 
@@ -76,7 +76,7 @@ He left before the fire was down, unasked to stay. I told him to go home with th
 
 Daylight on the slough, and the cafe on the upper deck.
 
-I came by the alley and not up the steps, onto the deck in the long coat with the sweater under it and the chain going down. The old people at the brazier looked up. They did not look at me as the school does. One lifted his cup an inch, and one, a woman, said my name, as a name is said to someone who belongs where she is standing. I had been coming there mornings for years, and the boy saw them do it and did not yet know what he had seen.
+I came by the alley and not up the steps, onto the deck in the long coat with the sweater under it and the chain going down. The old people at the brazier looked up. They did not look at me as the school does. One lifted his cup an inch, and one, a woman, said my name, as a name is said to someone who belongs where she is standing. I had been coming there mornings for years, and the boy saw them do it.
 
 There was a cup of the pale thing I drink. Before drinking I turned it a quarter, handle toward me, my own way with a cup, learned in another city, and he saw it. When it was finished and I had said what I had come to say, I set the cup down on the table between us with the handle toward him. On purpose. He saw it, and I saw him see it, and neither of us said anything. A cup explained is a cup with the handle toward yourself.
 
@@ -84,7 +84,7 @@ He asked why I had asked him in the first place, and got the true reason that wa
 
 Then I asked him who would be on his dock that night.
 
-He told me, name by name. Pete, and Rachel, and Matt and Kennedy, and Fake if he could find the dock, and Ron, and Whitney, and Rachel's brother and his girl. I said her name, and he said, If she comes. I said Hm. It was the whole of what I said about her to him then, and for a long time after.
+He told me, name by name. I said her name, and he said, If she comes. I said Hm. It was the whole of what I said about her to him then, and for a long time after.
 
 Then I said, Count them home.
 
@@ -94,7 +94,7 @@ There is one detail under that, and it is a landing. In the other city, in the c
 
 Which of his it would be I did not know. I knew only that the week was going to take one of them, soon.
 
-It did not do what I meant. He counted them aboard and did not count them home, because it was a win and nobody counts at a win. One of them did not come home. Pete Mart had not been seen since that night, and nobody knew it for days. I had that from the aunt, with the rest of what the table learned, and I sat on this shelf with it a long time. I had asked for one name said aloud at the right hour. It was a small thing to ask. It was what I had.
+It did not do what I meant. One of them did not come home. Pete Mart had not been seen since that night, and nobody knew it for days. I had that from the aunt, with the rest of what the table learned, and I sat on this shelf with it a long time. I had asked for one name said aloud at the right hour. It was a small thing to ask. It was what I had.
 
 I paid, and he looked at what I paid with, and I let him look.
 
@@ -102,7 +102,7 @@ I paid, and he looked at what I paid with, and I let him look.
 
 The Ball.
 
-I looked at the doors first. We came in by the dock, the aunt and I, in the launch, with every boat in the Park on the water in white. At the doors of the Club there were men: the long grey coats, two to a door, who are the Park's own, and beside them men in a shorter grey from the big house beside the school. Every one of them stood at the doors of a building with the whole Park going in and checked nothing. One of them looked at me and let me by. He looked at the aunt and let her by. He looked at everyone and let everyone by, and he was not there to stop anyone. In the other city there was a man at a door, every morning, with a paper on the door behind him. This was the door. Not the same man. The same man.
+I looked at the doors first. We came in by the dock, the aunt and I, in the launch, with every boat in the Park on the water in white. At the doors of the Club there were men, two to a door, and every one of them stood at the doors of a building with the whole Park going in and checked nothing. In the other city there was a man at a door, every morning, with a paper on the door behind him. Not the same man. The same man.
 
 I sat at the top table, at the aunt's right hand, in white, with the chain under the white and my hair loose. Among the women, none of whom looked at me and every one of whom knew where I was, I went over the room for what was wrong in it, and nothing was wrong in it yet.
 
@@ -110,7 +110,7 @@ Our eyes met at about the same moment. No smile from me. My chin came up a littl
 
 Then the girls walked, and they are his and theirs. Then I walked. Up from the aunt's right hand and down off the dais and the length of the floor against the current of the night, to the doors, with nobody at my side and the aunt left at the table, and a turn, and back up to the women. Going back I passed near him. I kept my eyes on the top table and felt him not understand it, and let him.
 
-The names were read. Then the aunt and I left, before the room got to its stories, our chairs pushed in behind us, and she put me on the hill from the launch and went on up the Limerock to the cove.
+The names were read. Then the aunt and I left, before the room got to its stories, our chairs pushed in behind us, and she put me on the hill from the launch and went on up the Limerock to the head of the cove.
 
 ---
 
@@ -118,10 +118,10 @@ The night.
 
 I lit the lamp. I put the day on the wall in my own letters, and your mark after it. You were always at the edge of the page. Then I lay down against the mountain with my eyes open, and sleep did not come.
 
-The aunt came in late from the cove. The launch first, then her on the path from the dock, then her in the house, and then she was in the door of this room in the lavender she had worn to the Ball, with her glasses still on, and she stopped in the door as she does and looked at the room and found me in the bed with the lamp lit and my eyes open.
+The aunt came in late from the head of the cove. The launch first, then her on the path from the dock, then her in the house, and then she was in the door of this room in the lavender she had worn to the Ball, with her glasses still on, and she stopped in the door as she does and looked at the room and found me in the bed with the lamp lit and my eyes open.
 
 She said a sentence. Not hers. A man's, from the cove, handed to him and said as he was told, and she set it down for me whole, every word in its place, in her flat voice, three words long. The last of them was in me before she reached it. That word I did not write in the part about the other city, and it is not written here.
 
-Somebody our age was dead. Who, I will not give. It is his to give, and the one who died has people, none of them mine to know.
+Somebody our age was dead. Who, I will not give. The one who died has people, none of them mine to know.
 
 The aunt stood in the door a while longer. Then she said it was cold, and went to her part of the house. I lay with my eyes open and the lamp red on the wall with the day written on it, and in the morning it was still lit. The fire is going out now, and I am going in.

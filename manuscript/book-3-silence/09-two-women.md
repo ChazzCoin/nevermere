@@ -2,9 +2,7 @@
 
 # Two Women
 
-I came out before the light so as to be in its weather when it came. It is cold, and the end of it is dusk, and I will have to sit through a whole day to reach it. So it should be. It was a whole day there too.
-
-A morning and a day and a dusk and a street and a door. I have carried it four years without putting it down anywhere. I put it down now and take my hand off it.
+I came out before the light so as to be in its weather when it came. It is cold, and the end of it is dusk, and I will have to sit through a whole day to reach it. It was a whole day there too.
 
 ---
 
@@ -14,7 +12,7 @@ Not the sound. I had got used to the sound. It was the light, and it was wrong. 
 
 Then I got up and stood in the door of the room and looked at it. The chair. The window. The bed with the light moving over it. Nothing was wrong in it, and I went down.
 
-The bag was at the foot of the stairs where it had been moved to. The woman who carried me stood in the door of the room below, where she stood every morning, with her hand on the frame, looking. I stopped on the stairs above her and watched her do it, because I had never once watched it from behind. She looked at the stove and the table and the window and the lamp, unlit, and the woman at the stove, and the floor, each for as long as she had always given them, no longer. Then she went in.
+The bag was at the foot of the stairs where it had been moved to. The woman who carried me stood in the door of the room below, where she stood every morning, with her hand on the frame, looking. I stopped on the stairs above her and watched her do it, because I had never watched it from behind. She looked at the stove and the table and the window and the lamp, unlit, and the woman at the stove, and the floor, each for as long as she had always given them, no longer. Then she went in.
 
 The woman with the lamp was cooking. She was talking while she did it, which she had not done in weeks. It was about nothing: the bread and the water and whether the fish boats would come, which they would not, and she knew they would not, and talked about them anyway in the voice she had used every morning of my life in that house. It was the kindness, and I saw it, and let her.
 
@@ -32,25 +30,23 @@ The woman with the lamp looked back at her and said: Aretha.
 
 There was no more to it. For seven years in that house I had never heard either of them say the other's name. There were two of them and a child, and whoever spoke was speaking to the one who was not the child. They said them that morning across the table, once each, and said nothing after, and did not touch, because they had done that once and it was done, and the names were the same thing.
 
-I leave them there, on the table, between the two of them.
-
 ---
 
 Then the woman with the lamp got up and went to the stove and stood with her back to us. She said, to the pot: Hum it.
 
-At that table, when I was perhaps nine, I had hummed it for her and asked what it was, and she had not known and had said it was mine. Now I did it again, sitting at the table with the light coming off the water onto the ceiling and let it come, the one way it comes. It went along low and went up at the end and did not come down, and I let it not.
+I had hummed it for her once at that table, and she had not known it and had said it was mine. Now I did it again, sitting at the table with the light coming off the water onto the ceiling and let it come, the one way it comes. It went along low and went up at the end and did not come down, and I let it not.
 
 She said: There.
 
-She did not turn round. She said it to the pot. I asked nothing. Since then I have thought she wanted to have heard it once more in that room, from me, before the room did not have us in it. She did not know what it was any more than she had at the start, and she had stopped needing to.
+She did not turn round. She said it to the pot. I asked nothing. Since then I have thought she wanted to have heard it once more in that room, from me, before the room did not have us in it.
 
 ---
 
-The woman who carried me went out. She stood in the door first and looked at the street, which I had never seen her do, because the street was not a room. Then she went up it, walking, with no basket and nothing in her hands, and was gone most of the morning. My guess is that she went to look at the streets we were going to walk, so as to have looked at them before she walked them with me, as she did with rooms, and found what was wrong in them. When she came back she was quicker.
+The woman who carried me went out. She stood in the door first and looked at the street, which I had never seen her do, because the street was not a room. Then she went up it, walking, with no basket and nothing in her hands, and was gone most of the morning. She had gone, it may be, to look at the streets we were going to walk, as she looked at rooms. When she came back she was quicker.
 
-I was sent up. The woman with the lamp said, from the stove, without turning: Go up and look at your room. I understood what I was being told to do, and I went up, and stood in the door of my room in the daylight and looked at it for the last time, at each thing in it in turn. I give them here because they were mine and nobody else will.
+I was sent up. The woman with the lamp said, from the stove, without turning: Go up and look at your room. I understood what I was being told to do, and I went up, and stood in the door of my room in the daylight and looked at it for the last time, at each thing in it in turn.
 
-The chair, with one leg shorter than the others. The window, with its wooden sill, where the tune had come out of me the first winter, and where I had stood every winter since with my hand on the sill, not knowing what I was waiting for. The bed under the slope of the roof. On the sill a stone from the step below our door, the shape of a boat, and a bit of blue glass from the landing, and a feather. What I owned. I looked at all of it, and nothing in it was wrong. The stone and the glass and the feather stayed. Nobody had told me to leave them. At five, with my hands empty, going past a window, I had been taught it, and needed no second lesson.
+The chair, with one leg shorter than the others. The window, with its wooden sill, where the tune had come out of me the first winter, and where I had stood every winter since with my hand on the sill, not knowing what I was waiting for. The bed under the slope of the roof. On the sill a stone from the step below our door, the shape of a boat, and a bit of blue glass from the landing, and a feather. What I owned. I looked at all of it, and nothing in it was wrong. The stone and the glass and the feather stayed. Nobody had told me to leave them. At five, with my hands empty, going past a window, I had been taught it.
 
 I went down with nothing. Nothing I own I could not walk out of a room without. This was the room.
 
@@ -70,11 +66,11 @@ It was the last time either of the two who raised me said it. I have had it said
 
 Dusk.
 
-On the step that afternoon, with the water below me, I had what the lamp was for, all at once, as you find the wrong thing in a room. So the house can be found from the water. A man in a boat in the dark, in a street of dark houses, goes to the light. While he is going to the light he is not going anywhere else. She had known it since before I came to that city. She had told me the truth of it twice, and I had taken it for an answer about a lamp.
+On the step that afternoon, with the water below me, I had what the lamp was for, all at once, as I find the wrong thing in a room. So the house can be found from the water. A man in a boat in the dark, in a street of dark houses, goes to the light. While he is going to the light he is not going anywhere else. She had known it since before I came to that city. She had told me the truth of it twice, and I had taken it for an answer about a lamp.
 
 She lit it. She took the match from the box on the sill as she had every dusk of my life. She struck it and put it to the wick. The red came up on the glass and on the table and on the woman who carried me, who stood by the bag with her coat on, and on me in my coat, and on the water outside the window.
 
-Then the woman with the lamp turned from the window and looked at the two of us. Not the look as long as a name. A longer one. She looked at the woman who carried me, and then at me, and then at the room, each thing in it, slowly, as the other did. It was not her own way, and she had done it once before in her life, on my first morning, at the door of the school, so that I would see it done. Then she turned back to the window and put one hand on the sill by the lamp. She stood with her back to us and the red on her, looking out at the water where the men would come from, and she did not turn round again.
+Then the woman with the lamp turned from the window and looked at the two of us. Not the look as long as a name. A longer one. She looked at the woman who carried me, and then at me, and then at the room, each thing in it, slowly, as the other did. It was not her own way, and she had done it once before in her life, on my first morning, at the door of the school. Then she turned back to the window and put one hand on the sill by the lamp. She stood with her back to us and the red on her, looking out at the water where the men would come from, and she did not turn round again.
 
 She stayed.
 
@@ -82,25 +78,21 @@ She stayed.
 
 The woman who carried me picked up the bag.
 
-She said nothing to the woman at the window, and the woman at the window said nothing to her, because it had been said at the table that morning. She went to the door and stopped in it, with the bag in one hand and the other on the frame, and looked at the room. The stove, not lit. The table. The two chairs and the third. The lamp, lit. The woman at the window with her back to us. The floor. Each of them, slowly, for as long as she had always given them. When she had finished she did not go in. She went out. It was the first door of my life I ever saw her stand in and then go the other way.
+She said nothing to the woman at the window, and the woman at the window said nothing to her, because it had been said at the table that morning. She went to the door and stopped in it, with the bag in one hand and the other on the frame, and looked at the room. The stove, not lit. The table. The two chairs and the third. The lamp, lit. The woman at the window with her back to us. The floor. When she had finished she did not go in. She went out. It was the first door of my life I ever saw her stand in and then go the other way.
 
 And I stopped in it.
 
-It was not a decision. My hand was on the frame at the height I could reach now, where hers had been, and I looked at the room as on the first night from the same door, when I did not know what I was there to find. Now I found it. The table. The stove. The lamp, red, lit, which would be lit all night and in the morning with nobody to put it out. The woman at the window with the red on the side of her face, not moving. What was wrong in that room was that I was in the door and she was not coming. What you did with a wrong thing in a room was go in anyway, differently. I did not go in. I went out, differently, and it was the last room of that city I stood in the door of.
+It was not a decision. My hand was on the frame at the height I could reach now, where hers had been, and I looked at the room as on the first night from the same door, when I did not know what I was there to find. Now I found it. The table. The stove. The lamp, red, lit, which would be lit all night and in the morning with nobody to put it out. The woman at the window with the red on the side of her face, not moving. What was wrong in that room was that I was in the door and she was not coming. What she did with a wrong thing in a room was go in anyway, differently. I did not go in. I went out, differently, and it was the last room of that city I stood in the door of.
 
 ---
 
-The glass stays down here until the light goes on this porch too, because the street should be done in the dark it had. All the rest of the day she is at a window in a house at the water with the lamp lit, and so am I.
-
----
-
-It is dusk here. The lamp is lit. I know what I am doing when I light it now, and I do it anyway. The window is red over my shoulder, and the Park is going dark under it dock by dock.
+It is dusk here. The lamp is lit. The window is red over my shoulder, and the Park is going dark under it dock by dock.
 
 ---
 
 The street was wet, which it always was, and dark, which it never was.
 
-There had been lamps in that city at dusk in every window going up from the water, and now there was one, below us and behind us, and I kept my eyes off it. We went up with the water loud behind us and the houses dark on both sides and the doors the men had left standing open. I could see into them as we passed, which I had never been able to do, because in that city a door was shut and you did not see in. The rooms were dark and had things in them, a table, a chair on its side. The woman who carried me walked in front with the bag and did not look at any of them.
+There had been lamps in that city at dusk in every window going up from the water, and now there was one, below us and behind us, and I kept my eyes off it. We went up with the water loud behind us and the houses dark on both sides and the doors the men had left standing open. I could see into them as we passed, which I had never been able to do, because in that city a door was shut and nobody saw in. The rooms were dark and had things in them, a table, a chair on its side. The woman who carried me walked in front with the bag and did not look at any of them.
 
 Every morning of my life there I had walked up that street. I knew the stones of it. The street itself I did not know, because the street had been a thing with people in it and lamps in it and a woman with bread at the bottom of it in the morning, and this was the stones.
 
@@ -126,7 +118,7 @@ The door.
 
 It was a house at the water, in a street I knew, where the wall ran down into the water as ours had before it went. The street went down between two houses and ended. I had passed its door a hundred times going to the landing with the basket. It was a door like every door in that city, and that was the point of it. I had never seen it open and had never wondered, because a child does not wonder about a shut door in a city of shut doors.
 
-I knew which door it was before she stopped at it. In a city where every door had been left standing open, one door was shut. You find the wrong thing in the room, and I had looked for it for seven years in rooms with nothing wrong in them, and the first time I found it in a street it was a shut door.
+I knew which door it was before she stopped at it. In a city where every door had been left standing open, one door was shut. I had looked for the wrong thing for seven years in rooms with nothing wrong in them, and the first time I found it in a street it was a shut door.
 
 She opened it. It was not locked. Whatever had been done to it had been done before we came, by whoever kept it, whom I never saw. Inside there was not a room. There were steps, stone, going down into a dark that was colder than the street, and nothing else that I could tell.
 
@@ -134,11 +126,11 @@ She put the bag into my hands. One bag. She did not say so. Her hand rested on i
 
 Then she put two fingers to the neck of my dress, where the chain went under it, and lifted the chain a little, so that I would feel what was on it against my skin, and let it fall back. She said: That is the one thing you do not lose. Everything else you can put down.
 
-I had worn it since my first winter in that city, under my dress, where the two of them had put it one evening at the table without a word about why. I had not asked, because a thing done in that house without a word was a thing you did not ask about. It is all I own. She had never touched it before.
+I had worn it since my first winter in that city, under my dress, where the two of them had put it one evening at the table without a word about why. It is all I own. She had never touched it before.
 
 She said: Go down. Do not stop on the steps.
 
-It was all she said. For four years I have thought about what else she might have said, and there is nothing. She had said each thing once, at the time it was needed, over seven years, and there were none left. So she said the one about the steps, a new one that I needed, and no more.
+It was all she said. For four years I have thought about what else she might have said, and there is nothing. She had said each thing once, at the time it was needed, over seven years, and there were none left.
 
 ---
 
@@ -156,7 +148,7 @@ Then I turned.
 
 She was in the door above me, against what grey there was from the street, a shape with one hand on the frame and the other at her side, still, both still, which I had seen three times before in my life, and her back to me, and her face to the street. She did not turn. She did not know I had turned, or she knew and let me have it. I will never know which, and I have stopped wanting to.
 
-A woman in a door. You were at the window the first time, Laurel, and she was in the door, her shoes and the hem of her skirt and her hand on the frame, and I was under the table. It is the first thing I have of her, and it is the last thing I have of her too. The whole of her lies between those two, and the two are the same, and I think she would have wanted to be kept that way. So I have kept her.
+A woman in a door. You were at the window the first time, Laurel, and she was in the door, her shoes and the hem of her skirt and her hand on the frame, and I was under the table. It is the first thing I have of her, and it is the last thing I have of her too. The whole of her lies between those two, and the two are the same. So I have kept her.
 
 I turned back to the dark and went down.
 

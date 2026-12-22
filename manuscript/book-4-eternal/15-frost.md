@@ -5,27 +5,25 @@
 
 Recall runs one way. Everything I have is behind me, whole and in order, and none of it has ever been of use against what has not yet happened. A builder turns a little of it round and sets it in front, in stone, where someone not yet arrived can find it waiting. The room on the hill is the smallest work I made on that principle. It is also the one I am least sure I should have made.
 
-Sophie has described it from inside, on a bed with her back to its rock. This chapter is the other side of the wall: what was done before she came, what was done on the morning, and what the two of us made of a room in the four years after. Each of you stood in a part of it. Neither saw the whole, and that is the reason it is here.
+Sophie has described it from inside, on a bed with her back to its rock. The other side of the wall is what was done before she came, what was done on the morning, and what the two of us made of a room in the four years after.
 
 ---
 
 The door was set before the war.
 
-A door is built to open on one other door in one other year. I made the pair in the same week of 1889. One stands under Flat Rock, in a cellar below a house whose keeper I could not tell what he kept. The other is in a hill of the same range, which I do not place. The first would take the traveller in. The second would wait in the rock for a hundred and nine years with nobody coming. Both ends are warm rooms. The warmth belongs to the working, and the working I do not have. The setting is mine: the stone, the courses, the year.
+A door is built to open on one other door in one other year. I made the pair in the same week of 1888. One stands under Flat Rock, in a cellar below a house whose keeper was not yet told what he kept. The other is in a hill of the same range, which I do not place. The first would take the traveller in. The second would wait in the rock for a hundred and nine years with nobody coming. Both ends are warm rooms. The warmth belongs to the working, and the working I do not have. The setting is mine: the stone, the courses, the year.
 
 The year came from the boy. He had been put on that water in 1985, in a house on a canal, and in 1998 he would be thirteen. A door costs the traveller nothing and the water the whole of the gap, so the girl would come out the body she went in with, twelve and nearly thirteen. Two children of an age on one water: that was the design. The year was cut like a joint, to the width that would hold.
-
-She has put the crossing in one sentence, and I quote it exactly: "A door, a dark, a warm room, a path, and on the far side of them a hundred and nine years." It is complete. What follows is what stood at each stage on my side of it.
 
 ---
 
 The dark came first.
 
-We went in one behind the other. She had the bag against her chest and I had nothing, and the rule was the old one: walk straight, count twenty, do not stop at the end. Twenty was my count. She writes that she did not keep one, and that her body kept no count of its own, and I believe her. A dark has room for one person's count. I have never found a way to bring another through it by the hand, and after five thousand years I take that for a fact about the dark and not about my hands.
+We went in one behind the other. She had the bag against her chest and I had nothing, and the rule was the old one: walk straight, count twenty, do not stop at the end. Twenty was my count. She writes that she did not keep one, and that her body kept no count of its own, and I believe her. A dark has room for one person's count, and I have never found a way to bring another through it by the hand.
 
-She writes that she hummed the whole way. The dark is entire in me and holds nothing of that. I have never heard the tune, and here is one more place where I did not.
+She writes that she hummed the whole way. I have the whole of the dark, and it holds nothing of that.
 
-She went ahead into the warm room, by plan. Her hand went once to the side of the thing the door opens from, and came away, and stayed away four years. Mine went to it that morning, once, after she had gone. What it is I have said already that I do not have.
+She went ahead into the warm room, by plan. Her hand went once to the side of the thing the door opens from, and came away, and stayed away four years. Mine went to it that morning, once, after she had gone.
 
 Then I counted a hundred, standing in the warmth, with the air going past me toward the hole. A girl alone on a path is a child the water takes in. A girl on a path with a tall man behind her is a question, and the Park asks questions for a living. She went up alone, and I stayed in the room until the count was done.
 
@@ -39,7 +37,7 @@ Of that day the frost is what I did not arrange. The door was set for an autumn,
 
 I did not follow. In the mouth of the hole, with the warm air at my back, I watched her climb until the trees closed over. Halfway up she stopped, and went on. At the top stood a shape against the sky in a long coat, still, like someone who has stood a while and expects to stand longer. I saw the girl reach her, and the coat come off and go over the girl's own, and the two of them turn together toward the light and look. The meeting gave me a long coat and two turned heads, from a hundred yards below: the whole of the most important quarter hour of my decade.
 
-Sophie writes that nothing was wrong in the woman. The woman's name was Eve. What Eve is I say once, in the twentieth chapter, and leave out of this one.
+Sophie writes that nothing was wrong in the woman. The woman's name was Eve. What Eve is has its place, and it is not here.
 
 When they had gone down the far side to a boat I went round by the high ground, on foot, to the hill, and reached it a little before noon. The Park's rolls had carried the name Panorama into the ground in 1889. I went back onto them that week as the family that never went. Nobody checks a cousin.
 
@@ -47,13 +45,13 @@ When they had gone down the far side to a boat I went round by the high ground, 
 
 The room had been cut in the autumn of 1889, in nine days, by my own hands.
 
-It is small, in the rock at the south edge of the Park above the pines, with a window on the lake side and the mountain for a back wall. I plastered three walls and painted the fourth black, in oil. Anyone who keeps what she sees needs somewhere to put it. The bed stands against the stone. In her first years she had slept under a long table with something solid above and behind her, and of where she slept in the city after I had no word, so I gave her the stone. The room lacked a lamp. The lamp I had not thought of.
+It is small, in the rock at the south edge of the Park above the pines, with a window on the lake side and the mountain for a back wall. I plastered three walls and painted the fourth black, in oil. Anyone who keeps what she sees needs somewhere to put it. The bed stands against the stone. In her first years she had slept under a long table with something solid above and behind her, and of where she slept in the city after I had no word, so I gave her the stone. The lamp I had not thought of.
 
 Then I closed it and left it dry for a hundred and nine years, and did not visit. Whatever I visit is what a hunter will look at, and a room is easy to burn.
 
 On the morning, Eve came up the hill at noon, with the girl left at a table below with something hot in her hands, and we spoke for the first time. She had a longer list than mine. She bought what could be bought in the Park that afternoon under the name Laswell: a tall lamp for the floor, a box of chalk with the paper on the sticks. The deed to the hill was hers, as it has been since. No title to anything on that water has ever stood in a name of mine that could be found. For the lamp I gave her one instruction, the colour of the shade, and she did not ask why.
 
-Her page says the colour is unexplained. In 1881 a woman called Alicia lit a red lamp in a window of the other city so that a girl arriving in the night would find the right room. The ninth chapter says Sophie might suppose the lamp came from me, and that it came from Alicia. The second red lamp did come from me, copied. Why Alicia chose red I have never learned, and a builder copies what has worked once without needing the reason. For a week I rowed out each dusk to see it lit. Each dusk it was.
+Her page says the colour is unexplained. In 1881 a woman called Alicia lit a red lamp in a window of the other city so that a girl arriving in the night would find the right room. The second red lamp did come from me, copied. Why Alicia chose red I have never learned, and a builder copies what has worked once without needing the reason.
 
 One more piece of work I did that afternoon. At the left end of the stone sill I broke off a chip the size of a thumbnail with a mason's hammer, and left it where she would find it. No other message went into the room. For four years in the first house I had put chips of stone into a child's hand and closed her fingers on them and gone up the path. She would know the hand. She writes that the chip is there still.
 
@@ -63,7 +61,7 @@ I had her in my room in the second week, and gave her the paper.
 
 I laid the paper on the table and went to the window with my back to her and watched the Park go dark until the paper was lifted. Whoever has the whole page in him cannot unread it, and so cannot stand in a room with another person reading it for the first time. There were six lines, with the name of her city at the head of the first, written out in my own hand. The hand went unnamed. When she said she had finished I took the paper and asked her nothing.
 
-A dozen nights went by first, so that she would have slept in a bed against stone before she read the end of her city. The sixth line was sent after she was through, by a man at a key whose name I had. He has his place in the chapter on the Fall. She was not given it and did not ask, having spent her one question on the track.
+A dozen nights went by first, so that she would have slept in a bed against stone before she read the end of her city. The sixth line was sent after she was through, by a man at a key whose name I had. She was not given it and did not ask, having spent her one question on the track.
 
 She asked where it went. I said: Nobody knows. It was the water's answer, given in the water's voice, and untrue, since I could have drawn every mile of it. She recognised the track for what it was and said nothing of that to me. Two people stood in a room each aware that the other was aware, and neither said so. Sophie writes that I put the track first so that her question would be spent before I gave her the sentence about the boy, that it was a kindness and a way of making sure, and that with me the two are not different. She is right. I have no defence that is not that sentence.
 
@@ -77,13 +75,13 @@ The work began that winter, at my window, in the evenings when the water went gr
 
 I stood her at the glass and told her to say what was wrong. She named what she found, one item at a time, in the order she found it: a boat tied with one line where its neighbours had two, a man on a dock looking at the water and not his hull, a lamp lit on the third dock with the house behind it dark. The third, I said, was the one. Then came what the next occasion would bring. She has written that I never name the first, and she is accurate. The first is in me and does not travel. What I gave was what comes after: what the third would be, when, and what a person at a window could do about it that does not show. Most evenings the end of it was one word.
 
-Wait is a hard word to hand a child. I gave it as often as I did because it was usually right, and it was usually right because the water moves at a pace I know and a child does not. For five thousand years I had stood where Time was going to be, and the single lesson in it I could pass to her was where to stand and how long to stay.
+Wait is a hard word to hand a child. I gave it as often as I did because it was usually right, and it was usually right because the water moves at a pace I know and a child does not. The single lesson of five thousand years I could pass to her was where to stand and how long to stay.
 
 The other half I taught from a boat with no light. I put her on a dock with nothing to carry and told her to walk to the end and back and say who looked. Nobody had. Then I told her to do it again and be seen. Being seen or not is half an inch in the shoulders and the place the eyes go first. She came back and said three had looked. Now you have both, I said. It was the craft of embedding, given to a girl whose life had been rooms with one door, and who stood at the back of every room already.
 
 What she read, I took. Which family had gone quiet. Which lamp on which dock went out and did not come back. I wrote none of it down. What she read of the show she told to a wall, and what she read of the water she brought to me, and the two never touched.
 
-The cost is what I would have the two of you read slowly. Laurel told me in 1807 that a memory that cannot be corrected is a verdict and not a witness. A room built before it is needed has the same fault. It judges a person before she arrives: here she will sleep, this is what she will see from the glass, this is what she will be given to do. Love built it, and long knowledge of her, and it was a verdict anyway, and in the first week she corrected it. She found a black wall and a box of chalk and wrote on it what she had seen that day, with no year beside it. She put music on at night against what lay under the sixth line. She lit the lamp each dusk with her own hand, so that in a year nobody asked, as I had planned, and also as a rite she kept for reasons no builder could supply. The room was mine on the first night. It was hers by the first winter, and I am glad it went that way round.
+Laurel told me in 1807 that a memory that cannot be corrected is a verdict and not a witness. A room built before it is needed has the same fault. It judges a person before she arrives: here she will sleep, this is what she will see from the glass, this is what she will be given to do. Love built it, and long knowledge of her, and it was a verdict anyway, and in the first week she corrected it. She found a black wall and a box of chalk and wrote on it what she had seen that day, with no year beside it. She put music on at night against what lay under the sixth line. She lit the lamp each dusk with her own hand, so that in a year nobody asked, as I had planned, and also as a rite she kept for reasons no builder could supply. The room was mine on the first night. It was hers by the first winter, and I am glad it went that way round.
 
 What I did not let her correct was the work. I taught a girl of thirteen to stand at the back of every room and told her to wait, and she waited. I gave her a method and a rule in a voice that did not take questions. What I made of her in those four years is my own craft, set into someone who had not asked for it. It kept her alive, and I would do it again. Both statements stand, and the page does not weigh them.
 

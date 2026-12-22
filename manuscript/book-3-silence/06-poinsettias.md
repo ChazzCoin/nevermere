@@ -4,7 +4,7 @@
 
 The Park has its afternoon look, and the wall is in the light, and I am on the porch with my back to the house.
 
-One year, then. Eighteen eighty-eight. It is the first I have written and there is one more, and after that I need no other. This water counts a thing from that year, and I have heard the number said here. I was eleven going on twelve in another city when it happened, and what had happened I did not know.
+One year, then. Eighteen eighty-eight. This water counts a thing from that year, and I have heard the number said here. I was eleven going on twelve in another city when it happened, and what had happened I did not know.
 
 ---
 
@@ -20,7 +20,7 @@ The woman with the lamp turned from the stove with the spoon in her hand.
 
 The woman in the door said: A society. Of girls. In her name. He has named it for a flower.
 
-She said the name of the flower. The people on this water say it one night in December and know it. The girl at the table did not, and I let her not know for the length of this page.
+She said the name of the flower. The people on this water say it one night in December and know it. The girl at the table did not.
 
 Girls: the girls from the school, older, in a room with the door shut. I could not see what they were for, and put it with the other things I had been given and not understood.
 
@@ -30,7 +30,7 @@ In her name. You were the her, Laurel. I thought it was some girl's.
 
 The word came over the line.
 
-The two cities spoke. There was a way, and I never saw it. A woman went to where it was that day, as she went most days, and came back with what had been said, and the woman was the one who carried me. So the word came. The promise is easy to keep here, with nothing to keep it with.
+The two cities spoke. There was a way, and I never saw it. A woman went to where it was that day, as she went most days, and came back with what had been said, and the woman was the one who carried me.
 
 What I had of him, I had from the two of them. His hands had made the city I sat in and the one the word came from. He was at the other, and not at this one, and I was not to ask when I would see him.
 
@@ -38,7 +38,7 @@ What I had of him, I had from the two of them. His hands had made the city I sat
 
 The woman with the lamp did not laugh.
 
-She laughed at news, good and bad, as some people cough. She stood with the spoon in her hand and the stove behind her, looking across at the other. She did not laugh. Nothing else in the room was wrong. I found it and could not read it. The room had changed, into what I could not say.
+She laughed at news, good and bad, as some people cough. She stood with the spoon in her hand and the stove behind her, looking across at the other. She did not laugh. Nothing else in the room was wrong. I found it and could not read it.
 
 She said: Girls.
 
@@ -56,7 +56,7 @@ The woman with the lamp had said it first when I was about seven. She said it to
 
 By eleven I understood this much.
 
-It was not a crown. The children at the school had books with crowns in them, and I had looked for us there, and we were not. It was a word for people who had been given something to keep and had agreed, and the something was me. There were others in the city who were what the women were. Not many. I met them one at a time, by how they looked at me in a street, the look you give a thing you were asked to watch and would rather not be seen watching. One had a boat. One kept a shop. One may have sat at the table, though I never knew which. They did not speak to me or come to the house. They looked once, as I passed, and then at the water, and I learned to feel the look without turning, and I can still.
+It was not a crown. The children at the school had books with crowns in them, and I had looked for us there, and we were not. It was a word for people who had been given something to keep and had agreed, and the something was me. There were others in the city who were what the women were. Not many. I met them one at a time, by how they looked at me in a street, the look of someone asked to watch a thing who would rather not be seen watching. One had a boat. One kept a shop. One may have sat at the table, though I never knew which. They did not speak to me or come to the house. They looked once, as I passed, and then at the water, and I learned to feel the look without turning, and I can still.
 
 The man with the boat took me across the water once, when the boat at our steps was being mended. He said nothing the whole way. When I stepped out onto the stone he said my name, the whole of it, slowly, as you had said it, and I knew then what he was, and he knew I knew, and neither of us said.
 
@@ -64,9 +64,9 @@ It came to that. People had agreed about me. What they had agreed I did not know
 
 She said: There is one thing, and it has two hands. One of them is this. The two of us, and the ones here you have seen look at you, and the ones before us, back further than you need. We are sworn to you. The other hand is sworn to a boy. It is far from here and you will not see it, and you are not to think about it.
 
-The thought stayed. I had been told there was a boy, and that he would keep me. I had not been told there were people who were his as the women were mine. That night I lay in bed and thought of a boy somewhere with a woman standing in his door looking at the room, and I could not tell whether to be glad. I decided to be glad, because that is a thing you decide.
+The thought stayed. I had been told there was a boy, and that he would keep me. I had not been told there were people who were his as the women were mine. That night I lay in bed and thought of a boy somewhere with a woman standing in his door looking at the room, and I could not tell whether to be glad. I decided to be glad.
 
-Royal meant that to me at eleven. It means one thing more to me now, and I will say it once. If the city went, I was what was to be got out. Nobody said that to me in that city. It was in the look the man with the boat gave the water once his eyes had left me.
+Royal meant that to me at eleven. It means one thing more to me now. If the city went, I was what was to be got out. Nobody said that to me in that city. It was in the look the man with the boat gave the water once his eyes had left me.
 
 ---
 
@@ -78,15 +78,9 @@ The woman with the lamp looked at the woman who carried me, and then at the tabl
 
 She said: It is sooner than I was told.
 
-Nothing more. She did not say what was sooner, or who had told her. I asked nothing. She said it to the table. Then the woman who carried me got up and lit the lamp herself, the other's to do and never once anyone else's, and the woman with the lamp let her. It was the second wrong thing in the room. I had never found two before.
+Nothing more. She did not say what was sooner, or who had told her. I asked nothing. She said it to the table. Then the woman who carried me got up and lit the lamp herself, the other's to do and nobody else's, and the woman with the lamp let her. It was the second wrong thing in the room. I had never found two before.
 
----
-
-No society of girls stood in Melancholia, or of anything, that a child knew of. The women held it, and the few others who looked, and the table where the old families decided things. Nothing else held the city that I ever saw.
-
-When the word society was said, the face of the woman with the lamp tried to picture something and could not. She had lived inside one wall her whole life. She had never seen a thing made for a city by someone standing outside it.
-
-She asked the other, later, whether we were to have one. The answer was no. She asked why not, and seldom did she ask why. The woman who carried me said: Because he is not here. Only once did I hear either of them say where he was not.
+She asked the other, later, whether we were to have one. The answer was no. She asked why not, and seldom did she ask why. The woman who carried me said: Because he is not here.
 
 ---
 
@@ -96,16 +90,16 @@ I lay in the bed under the roof and listened through the floor. It was not the u
 
 Then it stopped. I heard the chairs, and I heard them go to the window.
 
-I got out of bed. Only once in that house did I do what I had been told not to. I went to the top of the stairs, where I could see down into the corner of the room with the window in it, and stood in the dark being the chair, with my hands nowhere and my eyes on nothing in particular, and looked.
+I got out of bed. In that house I did what I had been told not to once, and this was it. I went to the top of the stairs, where I could see down into the corner of the room with the window in it, and stood in the dark being the chair, with my hands nowhere and my eyes on nothing in particular, and looked.
 
 The two of them were at the window. The lamp was between them on the sill, lit, red, and they were looking past it at the water, where there was nothing to see. They stood a long time. Then the woman who carried me, who did not touch people, who had not once in my life put a hand on anyone I had seen except to lift me or to stop me, put her hand on the other's arm above the elbow, and left it there.
 
-They did not touch again, before or after, that I saw. I know what it meant, and it is theirs.
+They did not touch again, before or after, that I saw.
 
 I went back to bed as I had been taught, so that nothing moved that the light could find. The woman who carried me came up later and stood in the door of my room, as she did every night, and looked longer than she ever had. I kept my eyes shut and my breathing slow. She did not say whether I had fooled her, and she went.
 
 ---
 
-The lamp was red in the window, red every night of my life in that city, and from the water, if you had been on the water that night, it would have looked like every other night. A house that could be found. Two women in the window of it, and a child who was supposed to be asleep, and a word from the new city that nobody in the house had heard before, and that I have heard said on this water more times than I can tell, in a voice that means a dress.
+The lamp was red in the window, red every night of my life in that city, and from the water that night it would have looked like every other night. A house that could be found. Two women in the window of it, and a child who was supposed to be asleep, and a word from the new city that nobody in the house had heard before, and that I have heard said on this water more times than I can tell, in a voice that means a dress.
 
 I did not know what they were looking at. I put the glass down here, with the lamp lit and the two of them at the window, because they were still standing there when I fell asleep, and in the way I have them, they are standing there still.

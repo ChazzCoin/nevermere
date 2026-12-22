@@ -4,11 +4,11 @@
 
 This is what they were looking at.
 
-Two days I sat on the porch with the wall in front of me and wrote nothing. Tonight I came in and put the music on. The woman who taught me the glass of water would say I had been standing here holding it, and she would be right.
+Two days I sat on the porch with the wall in front of me and wrote nothing. Tonight I came in and put the music on.
 
 ---
 
-The wrong thing in a room is how it starts. See it early enough and there is time to find the door. I learned that in the year of this part, and not before. I had been taught to look by the woman who did it in every door of my life, and for six years I looked, at my own door, at night, and found nothing. That was the whole of my practice. You cannot learn what wrong looks like in a city where nothing is. You can only learn the looking.
+The wrong thing in a room is how it starts. See it early enough and there is time to find the door. I learned it that year, and not before. I had been taught to look by the woman who did it in every door of my life, and for six years I looked, at my own door, at night, and found nothing. That was the whole of my practice. Nobody learns what wrong looks like in a city where nothing is. Only the looking.
 
 So the first board went by me. I was not born knowing.
 
@@ -28,7 +28,7 @@ The second was a woman, in her own house, in the big houses on the water, one of
 
 It was not the woman who had fallen. It was the bread woman looking at me. I stood on the landing with the loaf in my hands and the room had something wrong in it, and I went home and told the woman with the lamp, at the stove, that the bread woman had looked at me. She said, Did she, and did not turn round.
 
-Two in one morning, and I had never found one before. I did not like it. I do not like it now, and I am good at it, and the two have nothing to do with each other.
+Two in one morning. I did not like it. I do not like it now, and I am good at it, and the two have nothing to do with each other.
 
 ---
 
@@ -38,21 +38,21 @@ Two of the old names were dead in one autumn in ways the city called accidents, 
 
 Protected. The word had never been used of a city to me. On the door of our house I read it with the woman with the lamp standing behind me, and I asked what it meant, and she said: It means they have said so.
 
-I have heard that word since, on this water, in the same voice, from people in the same sort of room about the same sort of matter. Every time it does to me what it did on the step with the paper on the door. It is the single word of that city that crossed with me and kept its meaning.
+I have heard that word since, on this water, in the same voice, from people in the same sort of room about the same sort of matter. Every time it does to me what it did on the step with the paper on the door.
 
-The paper did not say the names of the two who were dead. I noticed that. I had learned to notice what a paper left out, from the woman in the door, who taught it without a word, by looking at a room for what was not in it.
+The paper did not say the names of the two who were dead. I noticed that.
 
 ---
 
-The families had a dance every year at the turn of the season, in the biggest of the houses on the water. The whole city knew the night. The boats went to it lit, along the water under the windows, with the women in them in the dresses, and the children of the lower streets sat on their steps and watched them go by. On that night alone the city looked like something you would make a picture of.
+The families had a dance every year at the turn of the season, in the biggest of the houses on the water. The whole city knew the night. The boats went to it lit, along the water under the windows, with the women in them in the dresses, and the children of the lower streets sat on their steps and watched them go by. On that night alone the city looked like a picture.
 
 That year they held it. The house with the dead woman in it was the house it was held in. I sat on our step in the dark and the boats came along the water, lit, and went in at the landing of a house where a woman had fallen a month before, and I watched the dresses go up the steps.
 
-Eleven, and not knowing what. It was wrong, and that it was the same wrong as the empty boat and the bread woman looking at me, and that they were one thing and not three. I sat with my hands flat on the stone on either side of me. You used to do that at the sill, Laurel, before you spoke. When the lamp was lit I stayed where I was, and nobody called me.
+Eleven, and not knowing what. Only that it was wrong, and the same wrong as the empty boat and the bread woman looking at me, and that they were one thing and not three. I sat with my hands flat on the stone on either side of me. You used to do that at the sill, Laurel, before you spoke. When the lamp was lit I stayed where I was, and nobody called me.
 
 The woman who carried me came out and stood on the step above me, and we watched the last of the boats go in. Then she said, to the water: That is what they do when they are frightened. They put the dresses on.
 
-I said it again on this water, about a night in December, in nearly her words, to the boy, who could not have said where I got it. It was hers first.
+I said it again on this water, about a night in December, in nearly her words, to the boy, who could not have said where I got it.
 
 ---
 
@@ -76,11 +76,11 @@ I asked what we should do.
 
 She said: Wait.
 
-It was not an answer. It was a way of standing, and she stood in it, and so did I. She had looked at the landing as she looked at a room and found what she was looking for, and I had found it first.
+It was not an answer. It was a way of standing, and she stood in it, and so did I.
 
 ---
 
-The men who kept the water were not seen at the water after that. One at a time, and then not one at a time. The landings went unswept and the low boats did not go along in the mornings. The water went on being the water, as it does, and nobody looked at it, and I noticed that nobody did. You can notice that, if you have been taught.
+The men who kept the water were not seen at the water after that. One at a time, and then not one at a time. The landings went unswept and the low boats did not go along in the mornings. The water went on being the water, as it does, and nobody looked at it, and I noticed that nobody did.
 
 Then there were other men.
 
@@ -94,11 +94,11 @@ I have seen that man since. Not him. A man standing at a door with nothing to do
 
 The third board was the people who kept the door.
 
-Every child in that city was told there was a door under it. Children are told such things in a certain voice: under, and for later, and nobody goes. None of us was taken to it. When it came up at the table, which was seldom, the woman who carried me looked at the floor, once, and the other went on with what she was doing.
+When the door under the city came up at the table, which was seldom, the woman who carried me looked at the floor, once, and the other went on with what she was doing.
 
 It was the few others who kept it. The ones who had looked at me in the street and then at the water: the man with the boat, the woman who kept the shop, the one from the table I could never name. I had known them as the people who had agreed about me. The agreeing had a thing in it to do, and it was the door, and when they stopped being in the streets it was the door that had lost its people, and not I.
 
-The woman who kept the shop shut it. There was no paper on it. One morning it was shut, and it was shut every morning after, and nobody said anything, and I walked past it with the basket without looking, and felt it as you feel a person who has stopped looking at you.
+The woman who kept the shop shut it. There was no paper on it. One morning it was shut, and it was shut every morning after, and nobody said anything, and I walked past it with the basket without looking, and felt it, a look gone from my back.
 
 The man with the boat was not at the landing. He had never been one of the water men. He had been at the landing anyway, most mornings, in his boat, going nowhere, and I had learned to feel him there without turning. One morning there was nothing there to feel.
 
@@ -108,15 +108,15 @@ This time I looked where she was looking. For six years I had watched her look a
 
 She saw me look and did not stop me. She said, to the woman with the lamp, not to me: She has found it.
 
-I had found nothing. I had looked at a floor. Standing in that kitchen at twelve with the basket in my hand, I saw that I had done what she did, in the order she did it, for a reason nobody had given me. The six years had been for this. They had never been a game. She had known the day would come when I would have to find the wrong thing in a room by myself, and the day had come, and it was a floor.
+I had found nothing. I had looked at a floor. Standing in that kitchen at twelve with the basket in my hand, I had done what she did, in the order she did it.
 
 ---
 
 Then the child.
 
-She is not mine to give you, and I only knew the back of her head. She sat in the row in front of me at the school, by the same window, and six years behind a person you know the back of their head. She was my age. One morning in the spring of that year her place was empty, and nobody said anything, and the woman who taught us taught us. At the end of the morning she said the girl had died. She said it as the table said things, straight, with nothing in it, and from the voice I could tell she had been told how.
+I knew only the back of her head. She sat in the row in front of me at the school, by the same window, and six years behind a person is six years of the back of her head. She was my age. One morning in the spring of that year her place was empty, and nobody said anything, and the woman who taught us taught us. At the end of the morning she said the girl had died. She said it as the table said things, straight, with nothing in it, and from the voice I could tell she had been told how.
 
-From the table, nothing. No paper on the doors. Two of the old names had got a paper, and the water men had got one twice, and a girl my age got nothing. It was the third wrong thing and the largest, because it was the first time the table had not held itself straight. It had nothing to say. It found something later, when it was too late for anything, and there was nobody left to say it to who did not already know.
+From the table, nothing. No paper on the doors. Two of the old names had got a paper, and the water men had got one twice, and a girl my age got nothing. It was the third wrong thing and the largest. The table had nothing to say. It found something later, when it was too late for anything, and there was nobody left to say it to who did not already know.
 
 Home from the school, I passed the doors at the water with no new paper on them and the men beside them. I looked at nobody, and went past our door without stopping in it, for the first time in my life, because there was no need. I knew from the street what was wrong in the room before I was in it.
 
@@ -126,9 +126,9 @@ They were at the table, both of them, and they were not talking. The lamp was no
 
 They were both looking at the floor.
 
-Not as the one had, once, briefly. Both together, at the same place on the boards, as you look at something you will have to pick up and are deciding how. In the door, with my hand on the frame where it had never been, because in that house the frame had always been hers, I looked at the room, at each thing in it in turn, slowly: the stove not lit, the lamp not lit, the two chairs, the two women, the place on the floor. I found it.
+Not as the one had, once, briefly. Both together, at the same place on the boards, as people look at something they will have to pick up and are deciding how. In the door, with my hand on the frame where it had never been, because in that house the frame had always been hers, I looked at the room, at each thing in it in turn, slowly: the stove not lit, the lamp not lit, the two chairs, the two women, the place on the floor. I found it.
 
-It was the floor. It had been the floor for six years. What was wrong in that room was that the two of them were looking at the same place, and I knew then what was under it without knowing anything. In a dark house you find the door by where the people are standing.
+It was the floor. What was wrong in that room was that the two of them were looking at the same place, and I knew then what was under it without knowing anything.
 
 I went in. I said nothing of what I had found, and there was no need. The woman who carried me looked up at me and back at the floor. The woman with the lamp reached out without looking and put her hand on my arm above the elbow, where the other's had been on hers at the window, and left it there, and the three of us looked at the place where the door was.
 
