@@ -1,0 +1,48 @@
+{
+  "name": "Under the lake",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Melancholia village-cove-underwater-shop.png",
+  "light": 1.1,
+  "snow": false,
+  "sound": "under",
+  "focus": 55,
+  "clay": false,
+  "text": "The stair starts in the snow and ends in a dry shop with a fire going.",
+  "lamps": [
+    {
+      "label": "The window",
+      "x": 72,
+      "y": 48,
+      "clay": false,
+      "text": "That is the lake on the other side of the glass, and the hull of a boat going over."
+    },
+    {
+      "label": "The counter",
+      "x": 17,
+      "y": 45,
+      "clay": false,
+      "text": "Bread, jars, candles. It is an ordinary shop. People come down with their coats on."
+    },
+    {
+      "label": "How it stays dry",
+      "x": 92,
+      "y": 66,
+      "clay": false,
+      "text": "Nobody in the Park explains it."
+    }
+  ],
+  "ways": [
+    {
+      "label": "The room with no ceiling",
+      "x": 60,
+      "y": 14,
+      "to": "ceiling"
+    },
+    {
+      "label": "Back up to the square",
+      "x": 39,
+      "y": 32,
+      "to": "square"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "The Step",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Laurel Park-Step-and-Cup.png",
+  "light": 1.75,
+  "snow": true,
+  "sound": "wind",
+  "focus": 25,
+  "clay": true,
+  "text": "Every December the Machine takes its new freshmen up there in the dark and they jump.",
+  "lamps": [
+    {
+      "label": "The lantern",
+      "x": 8.5,
+      "y": 54,
+      "clay": true,
+      "text": "Wrought iron, kerosene, my father’s. The handle had the worn place his thumb had made over twenty winters of carrying it through these woods."
+    },
+    {
+      "label": "The boys",
+      "x": 30,
+      "y": 36,
+      "clay": true,
+      "text": "The Machine is the boys’ secret society, run by boys, lake-wide, the one every boy in town wants into and only some get.",
+      "who": "Clay Brun"
+    },
+    {
+      "label": "The Cup",
+      "x": 70,
+      "y": 48,
+      "clay": true,
+      "text": "In December the springs under the lake wake up and the Cup throws a fog so dense it will hold the shape of a bird passing through it for most of a second."
+    },
+    {
+      "label": "The Reader’s Path",
+      "x": 47,
+      "y": 14,
+      "clay": true,
+      "text": "The trees grow close enough on either side that you can pretend you are inside a sentence."
+    }
+  ],
+  "ways": [
+    {
+      "label": "Down the Reader’s Path",
+      "x": 5,
+      "y": 30,
+      "to": "wall"
+    }
+  ]
+}

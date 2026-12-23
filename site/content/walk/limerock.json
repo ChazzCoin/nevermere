@@ -1,0 +1,79 @@
+{
+  "name": "The Limerock",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Laurel Park-Limerock.png",
+  "light": 1.6,
+  "snow": true,
+  "sound": "water",
+  "focus": 60,
+  "clay": true,
+  "text": "The houses come at you one at a time, stone, granite and brownstone gone dark with a hundred winters.",
+  "lamps": [
+    {
+      "label": "The houses",
+      "x": 88,
+      "y": 27,
+      "clay": true,
+      "text": "Round towers with slate hats, deep porches arched like the undersides of bridges, every one of them facing the water."
+    },
+    {
+      "label": "The boat at the dock",
+      "x": 86,
+      "y": 63,
+      "clay": true,
+      "text": "Eight feet of grey wood that looks like something a man would not bother to steal."
+    },
+    {
+      "label": "The willows",
+      "x": 42,
+      "y": 30,
+      "clay": false,
+      "text": "The Limerock is the main canal through the heart of the Park, and the willows drape the water the length of it. There are no roads here, and no cars."
+    },
+    {
+      "label": "The morning traffic",
+      "x": 53,
+      "y": 72,
+      "clay": true,
+      "text": "Everybody idling, because nobody in Laurel Park has ever been in a hurry to get to school."
+    }
+  ],
+  "ways": [
+    {
+      "label": "Melancholia Village",
+      "x": 30,
+      "y": 43,
+      "to": "mouth"
+    },
+    {
+      "label": "The school",
+      "x": 60,
+      "y": 45,
+      "to": "school"
+    },
+    {
+      "label": "Hillside Manor",
+      "x": 74,
+      "y": 34,
+      "to": "manor"
+    },
+    {
+      "label": "South Cove",
+      "x": 11,
+      "y": 45,
+      "to": "cove"
+    },
+    {
+      "label": "The dam",
+      "x": 18,
+      "y": 56,
+      "to": "dam"
+    },
+    {
+      "label": "The wall",
+      "x": 10,
+      "y": 24,
+      "to": "wall"
+    }
+  ]
+}

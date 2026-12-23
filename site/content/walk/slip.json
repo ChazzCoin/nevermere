@@ -1,0 +1,43 @@
+{
+  "name": "Under the house",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Nevermere-house-basement-slip.png",
+  "light": 1.1,
+  "snow": false,
+  "sound": "fire",
+  "focus": 50,
+  "clay": false,
+  "text": "Where another town has a driveway and a garage, the Park has this. The canal comes straight in under the house.",
+  "lamps": [
+    {
+      "label": "The boat",
+      "x": 70,
+      "y": 40,
+      "clay": false,
+      "text": "She lives indoors, up on her lift. The small boat is left out at the dock."
+    },
+    {
+      "label": "The fire",
+      "x": 5,
+      "y": 60,
+      "clay": false,
+      "text": "The rooms down here are built around the water: chairs, books, a fire, and the canal running past the rug."
+    },
+    {
+      "label": "The boy on the steps",
+      "x": 86,
+      "y": 38,
+      "clay": false,
+      "text": "Clay Brun lives here.",
+      "who": "Clay Brun"
+    }
+  ],
+  "ways": [
+    {
+      "label": "Out through the water door",
+      "x": 44,
+      "y": 36,
+      "to": "manor"
+    }
+  ]
+}

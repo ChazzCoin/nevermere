@@ -1,0 +1,48 @@
+{
+  "name": "The mouth of the cove",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Melancholia village-cove-mouth.png",
+  "light": 1.05,
+  "snow": true,
+  "sound": "water",
+  "focus": 50,
+  "clay": true,
+  "text": "Melancholia Village, the oldest corner of the Park.",
+  "lamps": [
+    {
+      "label": "The ring",
+      "x": 67,
+      "y": 10,
+      "clay": true,
+      "text": "The whole rim of it one unbroken ring of stone shops with firelit windows"
+    },
+    {
+      "label": "Your own bow",
+      "x": 48,
+      "y": 70,
+      "clay": true,
+      "text": "I slowed the dinghy there without deciding to, as I have done all my life."
+    },
+    {
+      "label": "The piers",
+      "x": 80,
+      "y": 34,
+      "clay": true,
+      "text": "Through a high arch with a lamp burning on each pier the middle of the cove is lamps on lamps"
+    }
+  ],
+  "ways": [
+    {
+      "label": "In under the arch",
+      "x": 56,
+      "y": 44,
+      "to": "square"
+    },
+    {
+      "label": "Back to the Limerock",
+      "x": 93,
+      "y": 68,
+      "to": "limerock"
+    }
+  ]
+}

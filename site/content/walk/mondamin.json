@@ -1,0 +1,56 @@
+{
+  "name": "Cafe Mondamin",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Nevermere-cafe-mondamin-the-cup.png",
+  "light": 1,
+  "snow": true,
+  "sound": "fire",
+  "focus": 45,
+  "clay": true,
+  "text": "Mondamin is church to the old people of the Park.",
+  "lamps": [
+    {
+      "label": "The brazier",
+      "x": 45,
+      "y": 42,
+      "clay": true,
+      "text": "In winter there is a brazier on the deck that nobody uses but me and the old people"
+    },
+    {
+      "label": "The stair",
+      "x": 80,
+      "y": 74,
+      "clay": true,
+      "text": "A stone stair comes down out of the building into the water, nine steps, and you tie your boat to an iron ring at the bottom and climb."
+    },
+    {
+      "label": "The slough",
+      "x": 67,
+      "y": 37,
+      "clay": true,
+      "text": "The willows give out and the cattails start and the water goes brown and slow and smells of cold mud and other people’s chimneys."
+    },
+    {
+      "label": "Clay’s order",
+      "x": 39,
+      "y": 66,
+      "clay": true,
+      "text": "I ordered what I always order, black, no chicory, Mondamin does not keep it",
+      "who": "Clay Brun"
+    }
+  ],
+  "ways": [
+    {
+      "label": "Out to the Limerock",
+      "x": 88,
+      "y": 54,
+      "to": "limerock"
+    },
+    {
+      "label": "Back to the square",
+      "x": 82,
+      "y": 17,
+      "to": "square"
+    }
+  ]
+}

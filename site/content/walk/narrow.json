@@ -1,0 +1,48 @@
+{
+  "name": "The narrow water",
+  "suburb": "Flat Rock",
+  "picture": "Flat Rock/Flat-Rock-Enclosure.png",
+  "light": 1.45,
+  "snow": false,
+  "sound": "water",
+  "focus": 60,
+  "clay": false,
+  "text": "The trees close over you, and it is darker than anywhere else on the lake.",
+  "lamps": [
+    {
+      "label": "The window",
+      "x": 15,
+      "y": 20,
+      "clay": false,
+      "text": "The houses stand low and heavy and half hidden."
+    },
+    {
+      "label": "The arch",
+      "x": 60,
+      "y": 63,
+      "clay": false,
+      "text": "Every old house has its water door. In Flat Rock they are all in shadow."
+    },
+    {
+      "label": "The steps",
+      "x": 86,
+      "y": 52,
+      "clay": false,
+      "text": "There is rock under all of it. The moss has it now."
+    }
+  ],
+  "ways": [
+    {
+      "label": "On to a little village",
+      "x": 45,
+      "y": 68,
+      "to": "little"
+    },
+    {
+      "label": "Back under the trees",
+      "x": 93,
+      "y": 80,
+      "to": "canal"
+    }
+  ]
+}

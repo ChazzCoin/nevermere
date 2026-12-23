@@ -1,0 +1,54 @@
+{
+  "name": "The square dock",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Melancholia village-cove-square.png",
+  "light": 1.08,
+  "snow": true,
+  "sound": "fire",
+  "focus": 45,
+  "clay": true,
+  "text": "Stone docks joined by walkways, braziers going on the big square dock, a bell on a post, boats tied two deep",
+  "lamps": [
+    {
+      "label": "The bell",
+      "x": 59.5,
+      "y": 31,
+      "clay": false,
+      "text": "The bell stands on the big square dock, in the middle of the cove. Everything under your feet here is standing on the lake."
+    },
+    {
+      "label": "Behind the shops",
+      "x": 85,
+      "y": 30,
+      "clay": false,
+      "text": "The shops go the whole way round, and on one side they are built into the foot of the wall. On the mountain side, small canals come down between the houses."
+    },
+    {
+      "label": "The light in the water",
+      "x": 68,
+      "y": 67,
+      "clay": true,
+      "text": "Beside every dock a warm glow coming up through the black water itself"
+    }
+  ],
+  "ways": [
+    {
+      "label": "Down the stair, under the water",
+      "x": 74,
+      "y": 79,
+      "to": "below"
+    },
+    {
+      "label": "Round the back to Cafe Mondamin",
+      "x": 25,
+      "y": 24,
+      "to": "mondamin"
+    },
+    {
+      "label": "Out through the arch",
+      "x": 93,
+      "y": 44,
+      "to": "mouth"
+    }
+  ]
+}

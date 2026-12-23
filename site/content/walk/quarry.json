@@ -1,0 +1,35 @@
+{
+  "name": "The quarry",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Nevermere-the-quarry.png",
+  "light": 1.25,
+  "snow": true,
+  "sound": "wind",
+  "focus": 60,
+  "clay": true,
+  "text": "A bowl cut down into the grey, two hundred feet across, with a hundred years of rain in the bottom of it gone the color of a bottle",
+  "lamps": [
+    {
+      "label": "The water",
+      "x": 56,
+      "y": 86,
+      "clay": true,
+      "text": "It is where we swim in summer"
+    },
+    {
+      "label": "The stone",
+      "x": 28,
+      "y": 30,
+      "clay": false,
+      "text": "The Park’s granite: the dock, the school, the steps you came down on."
+    }
+  ],
+  "ways": [
+    {
+      "label": "Back to the dam",
+      "x": 82,
+      "y": 66,
+      "to": "dam"
+    }
+  ]
+}

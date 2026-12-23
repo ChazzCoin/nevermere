@@ -1,0 +1,238 @@
+{
+  "sections": [
+    {
+      "kind": "opening",
+      "picture": "27 Canal Switchbacks and Terraces.png",
+      "title": "NEVERMERE",
+      "text": "A city on the water, high in the mountains.",
+      "hint": "Scroll down, and the day goes by."
+    },
+    {
+      "kind": "roads",
+      "text": "There are no roads here, and no cars. The mail comes by boat. So do the vegetables, and so do the children coming home from school.",
+      "one": {
+        "picture": "02 The School Boat.png"
+      },
+      "two": {
+        "picture": "10 The Covered Canal and FonFon Slip.png",
+        "quote": "A dock here is not where you keep a boat; the boat lives under the house. The dock is where you live"
+      }
+    },
+    {
+      "kind": "water",
+      "title": "The water does things here that water does not do.",
+      "steps": [
+        {
+          "picture": "16 Five Points - Crossing Waters.png",
+          "text": "In Five Points, one canal crosses over another."
+        },
+        {
+          "picture": "18 Valley Hill - Water That Climbs.png",
+          "text": "In Valley Hill, it climbs to the gardens."
+        },
+        {
+          "picture": "19 Bridgewater - The Still Line.png",
+          "text": "Off Bridgewater, a piece of it holds still while the rest of the lake goes by."
+        },
+        {
+          "picture": "13 Laurel Park - The Water Ceiling.png",
+          "text": "In Laurel Park, you can walk underneath it."
+        }
+      ],
+      "end": "Ask anyone how it works and they will talk to you about something else."
+    },
+    {
+      "kind": "suburbs",
+      "title": "Seven suburbs, and one town that is not one of them"
+    },
+    {
+      "kind": "order",
+      "quote": "There are no police in Nevermere.",
+      "groups": [
+        {
+          "name": "The Board",
+          "quote": "The Board runs this town. It is the old families’ men, drawn from all seven suburbs, sitting in a mansion next to the high school"
+        },
+        {
+          "name": "The Machine",
+          "quote": "The Machine is the boys’ secret society, run by boys, lake-wide, the one every boy in town wants into and only some get."
+        },
+        {
+          "name": "The Poinsettias",
+          "quote": "The Poinsettias are the girls’ Machine, a society for senior girls, old as the Park"
+        }
+      ]
+    },
+    {
+      "kind": "dusk",
+      "picture": "33 Blue Hour - Coming Home Up the Canal.png",
+      "lamps": [
+        [
+          14.2,
+          34.6,
+          1.5
+        ],
+        [
+          27,
+          58.5,
+          0.55
+        ],
+        [
+          34,
+          55.5,
+          0.4
+        ],
+        [
+          38,
+          60.5,
+          0.35
+        ],
+        [
+          53.8,
+          57.7,
+          0.9
+        ],
+        [
+          67.2,
+          48.8,
+          1
+        ],
+        [
+          76.6,
+          46.7,
+          0.9
+        ],
+        [
+          90.5,
+          53,
+          0.8
+        ],
+        [
+          96.5,
+          9,
+          1.1
+        ]
+      ],
+      "steps": [
+        "Evenings, the lamps come on and the boats come home.",
+        {
+          "quote": "It is the most beautiful place I have ever stood."
+        },
+        "This is December 2002."
+      ]
+    },
+    {
+      "kind": "clay",
+      "picture": "People/Nevermere-people-clay-brun.png",
+      "name": "Clay Brun",
+      "who": "clay-brun",
+      "lines": [
+        {
+          "text": "He is seventeen. He lives at Hillside Manor in Laurel Park, and he has been president of the Machine since he was a sophomore."
+        },
+        {
+          "text": "In May, his parents were killed. He was the one who found them."
+        },
+        {
+          "text": "He sniffs things. He always has."
+        },
+        {
+          "quote": "My mother taught me to check a thing before I named it, and this is the check."
+        },
+        {
+          "quote": "Lamar Artare, the girl I loved in a town built on lies, and had loved for three years by that December"
+        },
+        {
+          "quote": "She was the only person I have ever known whose silence was water’s: present in every direction at once, going somewhere even when she looked still.",
+          "link": {
+            "label": "Meet Lamar Artare",
+            "to": "people/lamar-artare"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "fire",
+      "picture": "Laurel Park/Hillside Maner Master Image.png",
+      "light": 1.25,
+      "text": "On Sunday nights his friends come to his dock and sit at the fire.",
+      "link": {
+        "label": "See who is there",
+        "to": "people"
+      }
+    },
+    {
+      "kind": "count",
+      "sentences": [
+        "A month before, a man had been killed on the water.",
+        "The week after that, a second.",
+        "The week after that, a third.",
+        "The week after that, a fourth."
+      ],
+      "end": [
+        "What I should have read was not the count. It was the silence around it.",
+        "Four dead in a month and nothing. No statement. No names."
+      ]
+    },
+    {
+      "kind": "old",
+      "title": "There are older things that nobody explains to him.",
+      "picture": "Laurel Park/Nevermere-south-cove-maroon-window.png",
+      "light": 1.2,
+      "quote": "Everybody in Laurel Park knows the window.",
+      "link": {
+        "label": "Go and look at it",
+        "to": "cove"
+      },
+      "second": {
+        "picture": "Laurel Park/Nevermere-the-wall-from-the-park.png",
+        "light": 1,
+        "quote": "I have a feeling that it was not built against an enemy. It was built against a memory.",
+        "link": {
+          "label": "Stand at the wall",
+          "to": "wall"
+        }
+      }
+    },
+    {
+      "kind": "days",
+      "cover": "Covers/Nevermere-cover-book-1-stone-of-melancholia.png",
+      "title": "Twenty-two days",
+      "text": [
+        "A year later, Clay writes it all down in a journal he calls Joel. When he writes “you,” he means whoever is reading.",
+        "The book runs from the first Sunday of December to the last one before Christmas. Four of those nights were already on the town’s calendar."
+      ],
+      "calendar": {
+        "1": "The Machine’s freshmen jump from the Step",
+        "6": "The Park plays Bridgewater",
+        "7": "The Poinsettia Ball",
+        "21": "Park Walk"
+      },
+      "after": "The rest are in the journal.",
+      "link": {
+        "label": "Read the first page",
+        "to": "book"
+      }
+    },
+    {
+      "kind": "end",
+      "picture": "Laurel Park/Laurel Park-Step-and-Cup.png",
+      "light": 1.75,
+      "text": "It starts up here, in the fog.",
+      "link": {
+        "label": "Stand on the Step",
+        "to": "step"
+      },
+      "more": [
+        {
+          "label": "Meet the people",
+          "to": "people"
+        },
+        {
+          "label": "Read the first page",
+          "to": "book"
+        }
+      ]
+    }
+  ]
+}

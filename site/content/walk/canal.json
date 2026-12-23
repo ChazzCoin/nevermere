@@ -1,0 +1,61 @@
+{
+  "name": "Under the trees",
+  "suburb": "Flat Rock",
+  "picture": "Flat Rock/Nevermere-flat-rock-canal.png",
+  "light": 1.1,
+  "snow": true,
+  "sound": "water",
+  "focus": 45,
+  "clay": true,
+  "text": "Flat Rock does not leave Flat Rock",
+  "lamps": [
+    {
+      "label": "The trees",
+      "x": 17,
+      "y": 17,
+      "clay": false,
+      "text": "Live oaks hung with moss, and willows down to the water. Even at noon it is dusk under here."
+    },
+    {
+      "label": "The man rowing",
+      "x": 47.5,
+      "y": 73,
+      "clay": false,
+      "text": "Flat Rock people hold to their own suburb harder than anyone on the lake. If you meet one outside it, there is a reason."
+    },
+    {
+      "label": "The canals",
+      "x": 31,
+      "y": 69,
+      "clay": true,
+      "text": "There is no bank, there is a wall and then water and then a wall."
+    },
+    {
+      "label": "The bridge lamp",
+      "x": 72.5,
+      "y": 55,
+      "clay": false,
+      "text": "The lamps are few here and a long way apart."
+    }
+  ],
+  "ways": [
+    {
+      "label": "Under the bridge",
+      "x": 69,
+      "y": 74,
+      "to": "little"
+    },
+    {
+      "label": "Into the narrow water",
+      "x": 8,
+      "y": 60,
+      "to": "narrow"
+    },
+    {
+      "label": "By boat, up the Limerock",
+      "x": 92,
+      "y": 72,
+      "to": "manor"
+    }
+  ]
+}

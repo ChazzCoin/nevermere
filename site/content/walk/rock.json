@@ -1,0 +1,42 @@
+{
+  "name": "The Rock Cafe",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Nevermere-rock-cafe-english-rock.png",
+  "light": 1.1,
+  "snow": false,
+  "sound": "fire",
+  "focus": 50,
+  "clay": true,
+  "text": "English Rock is the corner of the Park where the stone comes up out of the ground and the houses gave up arguing with it.",
+  "lamps": [
+    {
+      "label": "The back wall",
+      "x": 42,
+      "y": 24,
+      "clay": true,
+      "text": "Every so often the mountain has a door in it and a light behind the door, and that is somebody’s kitchen."
+    },
+    {
+      "label": "The coffee",
+      "x": 87.5,
+      "y": 42,
+      "clay": true,
+      "text": "The best coffee on the water"
+    },
+    {
+      "label": "English Lane",
+      "x": 8,
+      "y": 28,
+      "clay": true,
+      "text": "The smell of other people’s suppers coming out of the mountain, onions, woodsmoke, somebody’s bacon"
+    }
+  ],
+  "ways": [
+    {
+      "label": "Out to the dam",
+      "x": 5,
+      "y": 62,
+      "to": "dam"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Flat Rock Village",
+  "suburb": "Flat Rock",
+  "picture": "Flat Rock/Nevermere-flat-rock-village.png",
+  "light": 1.05,
+  "snow": true,
+  "sound": "fire",
+  "focus": 50,
+  "clay": false,
+  "text": "The largest of Flat Rock’s villages, on the open water.",
+  "lamps": [
+    {
+      "label": "The shop under the dock",
+      "x": 31,
+      "y": 75,
+      "clay": false,
+      "text": "You can stand on the dock and look down into somebody buying something."
+    },
+    {
+      "label": "The fire",
+      "x": 16,
+      "y": 49,
+      "clay": false,
+      "text": "In winter the braziers stay lit, and people stand at them with their coats on."
+    },
+    {
+      "label": "The launch",
+      "x": 62,
+      "y": 74,
+      "clay": false,
+      "text": "Covered boats, a lantern at the bow. Everyone comes to the Village by water."
+    }
+  ],
+  "ways": [
+    {
+      "label": "Out to the Fairway",
+      "x": 80,
+      "y": 43,
+      "to": "fairway"
+    },
+    {
+      "label": "Back into the canals",
+      "x": 47,
+      "y": 46,
+      "to": "little"
+    }
+  ]
+}

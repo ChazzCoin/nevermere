@@ -1,0 +1,204 @@
+{
+  "title": "The suburbs",
+  "suburbs": [
+    {
+      "id": "laurel-park",
+      "name": "Laurel Park",
+      "line": "The oldest, and the only one inside the wall.",
+      "picture": "01 Laurel Park - The Enclosed Village.png",
+      "facts": [
+        [
+          "The water",
+          "The Limerock, the oldest channel there is, and the small canals off it."
+        ],
+        [
+          "The houses",
+          "Stone, granite and brownstone, with a canal running in under the house to where the boat is kept."
+        ],
+        [
+          "People go for",
+          "Melancholia Village, coffee at the Rock Cafe, the dam"
+        ],
+        [
+          "You’ll meet",
+          "Clay Brun, Pete Mart, Rachel Snyder"
+        ]
+      ],
+      "walk": "limerock",
+      "december": [
+        "Laurel Park/Laurel Park-Honeycomb-Neighborhood.png"
+      ]
+    },
+    {
+      "id": "plantation-walk",
+      "name": "Plantation Walk",
+      "line": "Old stone houses with columns, and gardens all the way down to the water.",
+      "picture": "07 Plantation Walk - The Garden Suburb.png",
+      "facts": [
+        [
+          "The water",
+          "Long canals with lawns running down to them on both sides."
+        ],
+        [
+          "The houses",
+          "Old Southern plantation houses with columns and wide galleries, built in stone instead of wood."
+        ],
+        [
+          "People go for",
+          "The Walk, Cobble Way, Ozark Gardens"
+        ],
+        [
+          "You’ll meet",
+          "Evan Stone, vice president of the Machine"
+        ]
+      ],
+      "walk": null,
+      "december": [
+        "Plantation Walk/Nevermere-plantation-walk-ozark-gardens.png"
+      ]
+    },
+    {
+      "id": "flat-rock",
+      "name": "Flat Rock",
+      "line": "Flat Rock does not leave Flat Rock.",
+      "picture": "15 Flat Rock - The Houses in the Mirror.png",
+      "facts": [
+        [
+          "The water",
+          "Dark, and roofed by willows and live oaks hung with moss. The canals run under them like tunnels."
+        ],
+        [
+          "The houses",
+          "Set back in the trees. A few docks and a brazier wherever canals meet, each its own little village."
+        ],
+        [
+          "People go for",
+          "Flat Rock Village, the Fairway"
+        ],
+        [
+          "You’ll meet",
+          "Shin Fisher, and only if you go there"
+        ]
+      ],
+      "walk": "canal",
+      "december": []
+    },
+    {
+      "id": "tuxedo",
+      "name": "Tuxedo",
+      "line": "The smallest, and where the train comes in.",
+      "picture": "04 Tuxedo - Floating Homes.png",
+      "facts": [
+        [
+          "The water",
+          "Shallow and quiet, with cypress standing in it."
+        ],
+        [
+          "The houses",
+          "Wood, not stone. Some of them float."
+        ],
+        [
+          "People go for",
+          "The drive-in, which nobody has ever driven to, and coffee on Rabbit Island"
+        ]
+      ],
+      "walk": null,
+      "december": [
+        "Laurel Park/Nevermere-tuxedo-train-track.png"
+      ]
+    },
+    {
+      "id": "zirconia",
+      "name": "Zirconia",
+      "line": "The most crowded, the most modern, and the one you have to beat at football.",
+      "picture": null,
+      "facts": [
+        [
+          "What people say",
+          "It is the new one, though it has been there since the late 1800s."
+        ]
+      ],
+      "walk": null,
+      "december": []
+    },
+    {
+      "id": "valley-hill",
+      "name": "Valley Hill",
+      "line": "The largest, and nearly all of it farmland.",
+      "picture": "08 Valley Hill - Working Farms.png",
+      "facts": [
+        [
+          "The water",
+          "More of it between neighbors than anywhere else on the lake."
+        ],
+        [
+          "The houses",
+          "Farms with long dark docks, and one old mansion people say is haunted."
+        ],
+        [
+          "You’ll meet",
+          "Ben Lee"
+        ]
+      ],
+      "walk": null,
+      "december": []
+    },
+    {
+      "id": "five-points",
+      "name": "Five Points",
+      "line": "Downtown, in the middle of the lake.",
+      "picture": "16 Five Points - Crossing Waters.png",
+      "facts": [
+        [
+          "The water",
+          "Streets of it. Boats are poled along them by hand."
+        ],
+        [
+          "The houses",
+          "Shoulder to shoulder, with the front steps in the water."
+        ],
+        [
+          "People go for",
+          "The restaurants, and a stick boat around the whole town"
+        ],
+        [
+          "You’ll meet",
+          "Matt Aurthur, in a suit"
+        ]
+      ],
+      "walk": null,
+      "december": [
+        "Five Points/Nevermere-five points-little-canals.png",
+        "Five Points/Nevermere-five-points.png"
+      ]
+    },
+    {
+      "id": "bridgewater",
+      "name": "Bridgewater",
+      "line": "The next town over. It has the only beach.",
+      "picture": "09 Bridgewater - The Open Water.png",
+      "facts": [
+        [
+          "The water",
+          "Open lake. Laurel Park’s wall is four miles off, across it."
+        ],
+        [
+          "The shore",
+          "Sand, which none of the seven has."
+        ],
+        [
+          "You’ll meet",
+          "Graham Canova"
+        ]
+      ],
+      "walk": null,
+      "december": [],
+      "town": true
+    }
+  ],
+  "rest": {
+    "id": "around-the-lake",
+    "name": "Around the lake",
+    "line": "Pictures from all over the water."
+  }
+}

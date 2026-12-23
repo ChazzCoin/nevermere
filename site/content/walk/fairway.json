@@ -1,0 +1,49 @@
+{
+  "name": "The Fairway",
+  "suburb": "Flat Rock",
+  "picture": "Flat Rock/Nevermere-flat-rock-the-fairway.png",
+  "light": 1.25,
+  "snow": false,
+  "sound": "wind",
+  "focus": 55,
+  "clay": false,
+  "text": "The one open slope in Flat Rock.",
+  "lamps": [
+    {
+      "label": "The grass",
+      "x": 47,
+      "y": 71,
+      "clay": false,
+      "text": "Everywhere else the trees close over you. Here the ground opens, and there is grass down to the water."
+    },
+    {
+      "label": "The range",
+      "x": 56,
+      "y": 79,
+      "clay": true,
+      "text": "A green plastic range bucket, from the Fairway over in Flat Rock, with sixty-odd scuffed balls in it that had been hit by other people first",
+      "who": "Pete Mart"
+    },
+    {
+      "label": "Across the water",
+      "x": 80,
+      "y": 18,
+      "clay": false,
+      "text": "That is Laurel Park’s wall. This is what it looks like to everyone who doesn’t live inside it."
+    }
+  ],
+  "ways": [
+    {
+      "label": "Open Book One",
+      "x": 72,
+      "y": 58,
+      "to": "#book"
+    },
+    {
+      "label": "Back to the Village",
+      "x": 37,
+      "y": 56,
+      "to": "village"
+    }
+  ]
+}

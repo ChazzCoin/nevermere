@@ -1,0 +1,51 @@
+{
+  "name": "South Cove",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Nevermere-south-cove-maroon-window.png",
+  "top": true,
+  "light": 1.35,
+  "snow": true,
+  "sound": "water",
+  "focus": 62,
+  "clay": true,
+  "text": "Everybody in Laurel Park knows the window.",
+  "lamps": [
+    {
+      "label": "The window",
+      "x": 63.2,
+      "y": 8.6,
+      "clay": true,
+      "text": "High up on the south edge, in the black of the trees where no house should be, one window, lit, and the light is maroon, dark red, the color of the inside of something.",
+      "red": true
+    },
+    {
+      "label": "The Snyder dock",
+      "x": 87,
+      "y": 51,
+      "clay": true,
+      "text": "A fire snapping on the Snyders’ side of the cove",
+      "who": "Rachel Snyder"
+    },
+    {
+      "label": "A boat with a lantern",
+      "x": 78,
+      "y": 59,
+      "clay": true,
+      "text": "Nothing to them but a lantern on the water"
+    }
+  ],
+  "ways": [
+    {
+      "label": "Back to the Limerock",
+      "x": 30,
+      "y": 57,
+      "to": "limerock"
+    },
+    {
+      "label": "On to the dam",
+      "x": 51,
+      "y": 50,
+      "to": "dam"
+    }
+  ]
+}
