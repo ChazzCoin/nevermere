@@ -3,9 +3,10 @@ import json, os, re, sys, threading, webbrowser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qsl, urlsplit
 import nevermere as N
+import reader
 
 PORT = 8302
-FILES = re.compile(r'(home|suburbs|people|book|pictures|walk|walk/[a-z0-9-]+)$')
+FILES = re.compile(r'(home|suburbs|people|book|pictures|walk|walk/[a-z0-9-]+|journal/(0[1-9]|1\d|2[0-2]))$')
 lock = threading.Lock()
 
 
@@ -15,7 +16,7 @@ def state():
     bad, know = N.check(pics)
     return dict(
         walk=[dict(p, id=i) for i, p in N.places()],
-        pages={n: N.load(n) for n in ('home', 'suburbs', 'people', 'book', 'pictures')},
+        pages={n: N.load(n) for n in ['home', 'suburbs', 'people', 'book', 'pictures'] + [reader.day_file(n) for n in reader.DAYS]},
         all=pics.all, walked=sorted(filter(None, walked)),
         gallery=pics.gallery(), bad=bad, know=know)
 
@@ -86,6 +87,10 @@ class Studio(SimpleHTTPRequestHandler):
             d = json.loads(self.rfile.read(int(self.headers.get('Content-Length', 0))))
             if self.path == '/quote':
                 return self.reply(dict(ok=N.in_journal(d['text']) if d['text'].strip() else None))
+            if self.path == '/line':    # is this line in the journal that day, and where
+                day = N.book_one().get(d['day'], [])
+                at = reader.find(day, d['text'])
+                return self.reply(dict(ok=bool(at), text=day[at[0]][0] if at else ''))
             if self.path == '/save' and all(FILES.fullmatch(k) for k in d):
                 with lock:
                     for k, v in d.items():

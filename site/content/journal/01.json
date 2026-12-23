@@ -1,0 +1,104 @@
+{
+  "picture": "Laurel Park/Laurel Park-Step-and-Cup.png",
+  "notes": [
+    {
+      "on": "the Cup",
+      "text": "A pool of hot spring water under the cliff, sixty feet down. It steams all winter.",
+      "to": "#step",
+      "label": "Stand on the Step"
+    },
+    {
+      "on": "the Machine",
+      "text": "Boys only, and only in high school. A freshman is fourteen when he jumps."
+    },
+    {
+      "on": "The Board",
+      "text": "There are no police in Nevermere and no court. When something goes wrong, people go to the Board.",
+      "to": "#school",
+      "label": "The school and the mansion"
+    },
+    {
+      "on": "Lamar",
+      "text": "Lamar Artare, Clay’s girlfriend. They have been together since they were fourteen.",
+      "to": "#people/lamar-artare",
+      "label": "Meet Lamar",
+      "picture": "People/Nevermere-people-lamar-artare.png"
+    },
+    {
+      "on": "the seven suburbs",
+      "text": "Laurel Park, Plantation Walk, Flat Rock, Five Points, Tuxedo, Zirconia and Valley Hill. All seven stand on the same lake, and people go between them by boat.",
+      "to": "#suburbs/laurel-park",
+      "label": "See the seven suburbs"
+    },
+    {
+      "on": "a hundred feet of stacked rock",
+      "text": "The wall goes all the way around Laurel Park. The other six suburbs stand outside it.",
+      "to": "#wall",
+      "label": "Stand under the wall",
+      "picture": "Laurel Park/Nevermere-the-wall-from-the-park.png"
+    },
+    {
+      "on": "Melancholia Village",
+      "text": "Some of the shops are below the surface. A stair goes down from each dock, and the light in the water is their windows.",
+      "to": "#mouth",
+      "label": "Into the cove"
+    },
+    {
+      "on": "Pete Mart",
+      "text": "A senior from Laurel Park, and Clay’s best friend. Rachel Snyder is his girlfriend.",
+      "to": "#people/pete-mart",
+      "label": "Meet Pete",
+      "picture": "People/Nevermere-people-pete-mart.png"
+    },
+    {
+      "on": "Kennedy was the one",
+      "text": "The youngest at the fire, fifteen and a sophomore. Her dock is on Panorama Cove.",
+      "to": "#people/kennedy-votolato",
+      "label": "Meet Kennedy",
+      "picture": "People/Nevermere-people-kennedy-votolato.png"
+    },
+    {
+      "on": "McWaters",
+      "text": "Mr. McWaters was the principal of Laurel Park High School."
+    },
+    {
+      "on": "one of the scary ones",
+      "text": "The Ring, an American remake of a Japanese film, had opened in theaters that October."
+    }
+  ],
+  "pictures": [
+    {
+      "after": "The houses come at you one at a time",
+      "picture": "Laurel Park/Laurel Park-Limerock.png",
+      "caption": "The way home. Then the first lamp."
+    },
+    {
+      "after": "The water opens on the left",
+      "picture": "Laurel Park/Melancholia village-cove-mouth.png",
+      "caption": "The mouth of the cove, Melancholia Village."
+    },
+    {
+      "after": "my great-grandfather built into the bank",
+      "picture": "Laurel Park/Hillside Maner Master Image.png",
+      "caption": "Hillside Manor from the water. The dock is my great-grandfather’s, 1908."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "on a granite shelf above the Cup",
+      "sound": "wind"
+    },
+    {
+      "from": "took her out onto the black",
+      "sound": "water"
+    },
+    {
+      "from": "They were already there",
+      "sound": "fire"
+    },
+    {
+      "from": "The room at the top of the stairs",
+      "sound": "none"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "picture": "Laurel Park/Nevermere-smith-dock-quarter-to-five.png",
+  "notes": [
+    {
+      "on": "what Fake would have done",
+      "text": "Fake Wittle hugs everyone and loses whatever he is carrying. His father is President of the Board.",
+      "to": "#people/fake-wittle",
+      "label": "Meet Fake",
+      "picture": "People/Nevermere-people-fake-wittle.png"
+    },
+    {
+      "on": "only adults with chairs",
+      "back": {
+        "day": 4,
+        "line": "every name is somebody with a"
+      }
+    },
+    {
+      "on": "medical launch",
+      "text": "The lake's ambulance. One came for an old woman at Cafe Mondamin eight days before."
+    },
+    {
+      "on": "wherever they take everybody",
+      "back": {
+        "day": 2,
+        "line": "He said where they take everybody."
+      }
+    },
+    {
+      "on": "the Zanaty boat",
+      "text": "Ron's family runabout. He and Whitney came up the canal in it on Friday."
+    },
+    {
+      "on": "Where's Pete",
+      "back": {
+        "day": 6,
+        "line": "So nobody waited for Pete."
+      }
+    },
+    {
+      "on": "called Huron",
+      "text": "Huron is from the Park, a year younger than Clay. He brought the news of McWaters into the chemistry class on the second.",
+      "picture": "People/Nevermere-people-huron.png"
+    }
+  ],
+  "pictures": [
+    {
+      "after": "The Smith house is a square stone house",
+      "picture": "Laurel Park/Nevermere-boats-board-launch.png",
+      "caption": "A Board launch at a dock. You hear nothing. Then it is there."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "I was in the east room",
+      "sound": "none"
+    },
+    {
+      "from": "I went down without a coat",
+      "sound": "water"
+    },
+    {
+      "from": "They had the kitchen closed",
+      "sound": "none"
+    },
+    {
+      "from": "Dusk. The Smith dock",
+      "sound": "water"
+    },
+    {
+      "from": "I had never once been inside the hospital",
+      "sound": "none"
+    }
+  ]
+}

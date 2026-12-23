@@ -1,0 +1,89 @@
+{
+  "picture": "Flat Rock/Nevermere-flat-rock-little-village.png",
+  "notes": [
+    {
+      "on": "The Hills",
+      "text": "The Red Hills, bare red clay above the English Rock passage. From the top the whole Park is in view."
+    },
+    {
+      "on": "I heard everything anybody said",
+      "back": {
+        "day": 2,
+        "line": "so people will say things near him they would not say near somebody who can hear"
+      }
+    },
+    {
+      "on": "Mr. Wittle",
+      "text": "President of the Board, and Fake's father. Clay last saw him at the hospital on Tuesday night."
+    },
+    {
+      "on": "Then Dev",
+      "text": "Dev Lavoie, Arcadia's girl and the superintendent's daughter. She came to Clay's dock in Arcadia's boat on Friday, before the game.",
+      "picture": "People/Nevermere-people-dev.png"
+    },
+    {
+      "on": "Shin Fisher",
+      "text": "He holds Flat Rock's seat at the table. The house is in his suburb, so he is its host."
+    },
+    {
+      "on": "And it opened",
+      "back": {
+        "day": 2,
+        "line": "It did not open."
+      }
+    },
+    {
+      "on": "Juztin Pinker",
+      "text": "Page's brother. The Pinkers have held Laurel Park for the Board since last Thursday.",
+      "picture": "People/Nevermere-people-juztin-pinker.png"
+    },
+    {
+      "on": "Rachel Snyder",
+      "text": "Arcadia's older sister. On Sunday she walked Clay down the Red Bricks.",
+      "to": "#people/rachel-snyder",
+      "label": "More about Rachel",
+      "picture": "People/Nevermere-people-rachel-snyder.png"
+    },
+    {
+      "on": "The cat's not in",
+      "back": {
+        "day": 1,
+        "line": "nobody else on our water could make a 90-horse sound like a small, well-fed cat"
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "I ran the dinghy to Flat Rock",
+      "picture": "Laurel Park/Nevermere-boats-clays-dinghy.png",
+      "caption": "The dinghy."
+    },
+    {
+      "after": "The room, once",
+      "picture": "Under Nevermere/Nevermere-flat-rock-chamber.png",
+      "caption": "A quarter mile under Flat Rock."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "I went down onto the dock in my socks",
+      "sound": "water"
+    },
+    {
+      "from": "English Lane at dusk",
+      "sound": "wind"
+    },
+    {
+      "from": "The room was full again",
+      "sound": "none"
+    },
+    {
+      "from": "Eleven of us went down with lanterns",
+      "sound": "under"
+    },
+    {
+      "from": "Rachel Snyder, at my mother's table",
+      "sound": "none"
+    }
+  ]
+}

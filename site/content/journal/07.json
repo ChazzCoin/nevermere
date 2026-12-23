@@ -1,0 +1,72 @@
+{
+  "picture": "Laurel Park/Nevermere-the-club-ball-night.png",
+  "notes": [
+    {
+      "on": "the Club",
+      "text": "Laurel Park’s country club, out on its own point on the lake side."
+    },
+    {
+      "on": "Where else",
+      "back": {
+        "day": 6,
+        "line": "Where else."
+      }
+    },
+    {
+      "on": "the gardenias",
+      "text": "A white flower with a heavy sweet smell. Outdoors in the South it blooms in early summer."
+    },
+    {
+      "on": "Eve Laswell",
+      "text": "Sophie’s aunt, and the treasurer of the Board.",
+      "picture": "People/Nevermere-people-eve-laswell.png"
+    },
+    {
+      "on": "on the arm of a man",
+      "text": "An old Southern custom. A girl of good family was presented to society at a ball, in white, on a man’s arm."
+    },
+    {
+      "on": "Rachel, who cannot sit",
+      "back": {
+        "day": 1,
+        "line": "because Rachel Snyder cannot sit still"
+      }
+    },
+    {
+      "on": "Dancing in the Dark",
+      "text": "It is also the title of a song from 1931, by Arthur Schwartz and Howard Dietz."
+    },
+    {
+      "on": "This is unprecedented",
+      "back": {
+        "day": 5,
+        "line": "and they’ll say unprecedented, and it won’t be that either"
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "I ran us down the Limerock in the last",
+      "picture": "A3 Winter Canal - The Last Light.png",
+      "caption": "The Limerock, the last of the light."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "I was home at five",
+      "sound": "none"
+    },
+    {
+      "from": "I ran us down the Limerock",
+      "sound": "water"
+    },
+    {
+      "from": "The ballroom runs the length",
+      "sound": "none"
+    },
+    {
+      "from": "the big doors are opened on the lake",
+      "sound": "water"
+    }
+  ]
+}

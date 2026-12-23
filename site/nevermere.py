@@ -11,6 +11,7 @@ goes on that suburb's page by itself. Needs Python 3 and Pillow.
 """
 import base64, functools, glob, hashlib, html, json, os, re, shutil, sys
 from PIL import Image
+import reader
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 C, T, OUT = (os.path.join(HERE, d) for d in ('content', 'theme', 'out'))
@@ -112,6 +113,10 @@ def journal():
     return norm(' '.join(out))
 
 
+def book_one():
+    return reader.entries(tuple(load('settings')['manuscript']))
+
+
 def in_journal(t):
     n = norm(t)
     return n in journal() or n.rstrip('.') in journal()
@@ -149,8 +154,6 @@ def quotes():
     for p in load('people')['people']:
         for t in ([p['quote'].strip('“”')] if p['quote'] else []):
             yield 'people/' + p['id'], t
-    for t in load('book')['page']:
-        yield 'book', t
 
 
 def check(pics):
@@ -164,12 +167,12 @@ def check(pics):
         for at, t in quotes():
             if not in_journal(t):
                 bad.append('%s: not in the manuscript as Clay’s words: “%s”' % (at, t[:90]))
-    else:
-        know.append('No manuscript found, so the quotes were not checked. See content/settings.json.')
+
+    deep = dict(people=people, book=set(map(str, reader.DAYS)), suburbs={s['id'] for s in subs} | {'around-the-lake'})
 
     def link(at, to):
         a, _, b = to.lstrip('#').partition('/')
-        ok = a in live or a in ('people', 'book', 'suburbs') and (not b or b in people or b in {s['id'] for s in subs} | {'around-the-lake'})
+        ok = a in live and not b or a in deep and (not b or b in deep[a])
         if not ok:
             bad.append('%s: leads to “%s”, which is not on the site' % (at, to))
 
@@ -201,6 +204,10 @@ def check(pics):
             if not re.fullmatch('#[0-9a-fA-F]{6}', v):
                 bad.append('suburbs: %s has “%s” for the %s color. It should look like #1b2026' % (s['name'], v, k))
     keep = keep_off()
+    if journal():
+        bad += reader.problems(book_one(), load, pics.find, link, keep)
+    else:
+        bad.append('The journal has no pages, because no manuscript was found. See “manuscript” in content/settings.json')
 
     def read(o, at):
         """Every line a visitor could read."""
@@ -245,9 +252,18 @@ def check(pics):
 
 
 # ---------- the pages
+class Faces:
+    """How to crop somebody's portrait, asked for by any name the picture goes by."""
+    def __init__(self, by, pics):
+        self.by, self.pics = by, pics
+
+    def get(self, ref):
+        return self.by.get(self.pics.find(ref))
+
+
 class Site:
-    def __init__(self, pics, one_file=False, q=None):
-        self.p, self.one, self.q = pics, one_file, q
+    def __init__(self, pics, one_file=False, q=None, wide=1280):
+        self.p, self.one, self.q, self.wide = pics, one_file, q, wide
         self.shots, self.index = [], {}
 
     def shot(self, ref, crop=None, w=1672):
@@ -258,7 +274,7 @@ class Site:
             self.index[k] = len(self.shots)
             if self.one:
                 small = w <= 700
-                r = [self.p.render(f, crop, min(w, 640 if small else 1280), 'avif', self.q + (6 if small else 0))]
+                r = [self.p.render(f, crop, min(w, 640 if small else self.wide), 'avif', self.q + (6 if small else 0))]
                 self.shots.append(['data:image/avif;base64,' + base64.b64encode(open(x, 'rb').read()).decode() for x in r] * 2)
             else:
                 r = [self.p.render(f, crop, min(w, 900), 'webp', 74), self.p.render(f, crop, w, 'webp', 80)]
@@ -329,7 +345,7 @@ class Site:
 
     def h_clay(s, d):
         def line(l):
-            t = '<blockquote>%s</blockquote><p class="by">Clay’s journal</p>' % s.said(l['quote']) if 'quote' in l else '<p>%s</p>' % esc(l['text'])
+            t = '<blockquote>%s</blockquote><p class="by"%s>Clay’s journal</p>' % (s.said(l['quote']), s.cite(l['quote'])) if 'quote' in l else '<p>%s</p>' % esc(l['text'])
             return t + (s.link(l['link']) if 'link' in l else '')
         return '<section class="clay" data-tone="night"><figure>%s</figure><div class="tx"><h2>%s</h2>%s</div></section>' % (
             s.img(d['picture'], w=1024, alt=d['name'], sizes='50vw'), esc(d['name']), ''.join(map(line, d['lines'])))
@@ -337,7 +353,7 @@ class Site:
     def h_fire(s, d):
         n = len(d['steps'])
         return '<section class="pin fire" data-tone="night" data-steps="%d" style="height:%d00vh"><div class="hold"><div class="tx"><h2>%s</h2><p class="date">%s</p><div class="pass">%s</div><div class="stand">%s</div></div><div class="plate">%s</div></div></section>' % (
-            n, n + 1, esc(d['title']), esc(d['date']), ''.join('<div class="now"><blockquote>%s</blockquote><p class="by">Clay’s journal</p>%s</div>' % (s.said(x['quote']), s.link(x['link'], 'plain')) for x in d['steps']), s.stops(d),
+            n, n + 1, esc(d['title']), esc(d['date']), ''.join('<div class="now"><blockquote>%s</blockquote><p class="by"%s>Clay’s journal</p>%s</div>' % (s.said(x['quote']), s.cite(x['quote']), s.link(x['link'], 'plain')) for x in d['steps']), s.stops(d),
             ''.join('<div class="st">%s</div>' % s.img(x['picture'], x.get('crop'), sizes='60vw') for x in d['steps']))
 
     def h_count(s, d):
@@ -350,7 +366,7 @@ class Site:
             s.img(d['picture'], style='filter:brightness(%s)' % d.get('light', 1)), esc(d['title']), s.said(d['quote']), s.link(d['link']))
 
     def h_days(s, d):
-        cal = ''.join('<li%s><b>%d</b>%s</li>' % (' class="lit"' if str(n) in d['calendar'] else '', n, '<span>%s</span>' % esc(d['calendar'][str(n)]) if str(n) in d['calendar'] else '') for n in range(1, 23))
+        cal = ''.join('<li%s><b><a href="#book/%d">%d</a></b>%s</li>' % (' class="lit"' if str(n) in d['calendar'] else '', n, n, '<span>%s</span>' % esc(d['calendar'][str(n)]) if str(n) in d['calendar'] else '') for n in range(1, 23))
         return '<section class="days" data-tone="night"><h2>%s</h2><div class="tx">%s</div><ol aria-label="December 2002">%s</ol></section>' % (
             esc(d['title']), ''.join('<p>%s</p>' % esc(t) for t in d['text'] + [d['after']]), cal)
 
@@ -415,7 +431,7 @@ class Site:
             if p.get('note'):
                 c += '<p class="see">%s</p>' % esc(p['note'])
             if p['quote']:
-                c += '<blockquote>%s</blockquote><p class="by">Clay’s journal</p>' % esc(p['quote'])
+                c += '<blockquote>%s</blockquote><p class="by"%s>Clay’s journal</p>' % (esc(p['quote']), s.cite(p['quote']))
             if p['near']:
                 c += '<p class="near">Usually with %s</p>' % ' and '.join('<a href="#people/%s">%s</a>' % (g, esc(names[g])) for g in p['near'])
             out.append('<article class="p" id="p-%s"><button aria-label="%s">%s<span><b>%s</b></span></button><div class="card">%s</div></article>' % (
@@ -424,23 +440,35 @@ class Site:
 
     def book(s):
         b = load('book')
-        return '%s<div class="bk"><h1>%s</h1><p class="under">%s</p><p class="lead">%s</p><div class="pg"><p class="d">%s</p>%s</div><p class="foot"><a href="#step">Stand on the Step</a><a href="#people">Meet the people</a></p></div>' % (
-            s.img(b['cover'], w=1024, alt='The cover of ' + b['title'], sizes='46vw'), esc(b['title']), esc(b['under']), esc(b['about']), esc(b['date']), ''.join('<p>%s</p>' % esc(t) for t in b['page']))
+        cal = reader.calendar(book_one(), load, lambda p, **k: s.img(p, **k))
+        return '%s<div class="bk"><h1>%s</h1><p class="under">%s</p><p class="lead">%s</p><p><a class="go" id="start" href="#book/1">Read the first night</a></p>%s</div>' % (
+            s.img(b['cover'], w=1024, alt='The cover of ' + b['title'], sizes='36vw'), esc(b['title']), esc(b['under']), esc(b['about']), cal)
+
+    def days(s):
+        P = load('people')['people']
+        faces = {s.p.find(p['picture']): (p.get('crop'), p['face']) for p in P}
+        return reader.render(book_one(), load, lambda p, **k: s.img(p, **k), Faces(faces, s.p), {i: p['name'] for i, p in places() if not p.get('draft')})
+
+    def cite(s, quote):
+        """Where in the journal a line of Clay's is. The page only links to it once you have read that far."""
+        at = reader.page_of(book_one(), quote)
+        return ' data-at="%d/%d"' % at if at else ''
 
     def walk(s):
-        out = []
+        out, book = [], book_one()
+        at = lambda l: reader.page_of(book, l['text']) if l.get('clay') else None
         for i, p in places():
             if p.get('draft'):
                 continue
-            out.append(dict(id=i, n=p['name'], s=p['suburb'], img=s.shot(p['picture'], p.get('crop')), g=p.get('light', 1), snow=p.get('snow', False), snd=p.get('sound', 'water'), fx=p.get('focus', 50), top=p.get('top', False), q=p.get('clay', False), t=p['text'],
-                            lamps=[dict(l=l['label'], x=l['x'], y=l['y'], q=l.get('clay', False), t=l['text'], who=l.get('who'), red=l.get('red', False)) for l in p['lamps']],
+            out.append(dict(id=i, n=p['name'], s=p['suburb'], img=s.shot(p['picture'], p.get('crop')), g=p.get('light', 1), snow=p.get('snow', False), snd=p.get('sound', 'water'), fx=p.get('focus', 50), top=p.get('top', False), q=p.get('clay', False), t=p['text'], at=at(p),
+                            lamps=[dict(l=l['label'], x=l['x'], y=l['y'], q=l.get('clay', False), t=l['text'], at=at(l), who=l.get('who'), red=l.get('red', False)) for l in p['lamps']],
                             exits=[dict(l=w['label'], x=w['x'], y=w['y'], to=w['to']) for w in p['ways']]))
         return out
 
     def page(s):
         read = lambda n: open(os.path.join(T, n)).read()
         t = read('site.html')
-        parts = dict(HOME=s.home(), WALKDATA=json.dumps(s.walk(), ensure_ascii=False), SUBURBS=s.suburbs(), PEOPLE=s.people(), BOOK=s.book())
+        parts = dict(HOME=s.home(), WALKDATA=json.dumps(s.walk(), ensure_ascii=False), SUBURBS=s.suburbs(), PEOPLE=s.people(), BOOK=s.book(), READ=s.days())
         js = read('site.js').replace('@@D', parts.pop('WALKDATA')).replace('@@I', json.dumps(s.shots))
         for k, v in parts.items():
             t = t.replace('@@' + k, v)
@@ -483,13 +511,13 @@ def preview(limit=6.6e6):
     bad, _ = check(pics)
     if bad:
         return build()
-    for q in (44, 38, 33, 28, 24, 20):
-        page = Site(pics, True, q).page()
+    for q, wide in ((44, 1280), (38, 1280), (33, 1280), (28, 1200), (24, 1120), (22, 1000), (20, 900)):
+        page = Site(pics, True, q, wide).page()
         if len(page.encode()) < limit:
             break
     with open(OUT + '/Nevermere.html', 'w') as f:
         f.write(page)
-    print('Wrote site/out/Nevermere.html, %.1f MB, picture quality %d.' % (len(page.encode()) / 1e6, q))
+    print('Wrote site/out/Nevermere.html, %.1f MB, picture quality %d, %d wide.' % (len(page.encode()) / 1e6, q, wide))
 
 
 if __name__ == '__main__':

@@ -1,0 +1,97 @@
+{
+  "picture": "Plantation Walk/Nevermere-plantation-walk-canal.png",
+  "notes": [
+    {
+      "on": "Tuxedo's shore",
+      "text": "Tuxedo is the smallest of the seven suburbs, and the one the railroad track reaches.",
+      "to": "#suburbs/tuxedo",
+      "label": "See Tuxedo"
+    },
+    {
+      "on": "English Rock at eleven",
+      "back": {
+        "day": 3,
+        "line": "Not today. Today we walk."
+      }
+    },
+    {
+      "on": "Rock Cafe",
+      "text": "It opens onto English Lane, where one side of the street is houses and the other side is the mountain.",
+      "to": "#rock",
+      "label": "Go in the Rock Cafe"
+    },
+    {
+      "on": "the Ozark Gardens",
+      "text": "The Walk is one of the three oldest suburbs, with the Park and Flat Rock. Its houses have columns, and their lawns run down to the canal.",
+      "to": "#suburbs/plantation-walk",
+      "label": "See Plantation Walk"
+    },
+    {
+      "on": "Bridgewater Beach",
+      "text": "Bridgewater is the next town over, across the open lake. Its football team lost to Laurel Park on Friday.",
+      "to": "#suburbs/bridgewater",
+      "label": "See Bridgewater"
+    },
+    {
+      "on": "looking at it like it owes you money",
+      "back": {
+        "day": 1,
+        "line": "Looking at it like it owes you money."
+      }
+    },
+    {
+      "on": "the water in the glasses",
+      "text": "The film is Signs, with Mel Gibson. It came out in August 2002."
+    },
+    {
+      "on": "east guest room",
+      "text": "Clay's mother made up the room for Lamar her first winter. A year later she painted the name on the door herself, in green."
+    },
+    {
+      "on": "I did the clasp",
+      "back": {
+        "day": 1,
+        "line": "I got it halfway once, in June"
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "The back wall of the Rock Cafe",
+      "picture": "Laurel Park/Nevermere-rock-cafe-english-rock.png",
+      "caption": "The back wall of the Rock Cafe."
+    },
+    {
+      "after": "the Ozark Gardens",
+      "picture": "Plantation Walk/Nevermere-plantation-walk-ozark-gardens.png",
+      "caption": "On the Walk, in December."
+    },
+    {
+      "after": "The lamp was on the other side of the table",
+      "picture": "Laurel Park/Nevermere-artare-suite.png",
+      "caption": "The east guest room. The lamp is at the wrong end of the table."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "We went out the mouth of our water",
+      "sound": "water"
+    },
+    {
+      "from": "The back wall of the Rock Cafe",
+      "sound": "none"
+    },
+    {
+      "from": "We tied at the Bridgewater dock",
+      "sound": "wind"
+    },
+    {
+      "from": "Then home, across the black lake",
+      "sound": "water"
+    },
+    {
+      "from": "I had never slept in the Artare Suite",
+      "sound": "none"
+    }
+  ]
+}

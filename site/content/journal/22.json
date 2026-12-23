@@ -1,0 +1,65 @@
+{
+  "picture": "Laurel Park/laurel park canals - 3.PNG",
+  "notes": [
+    {
+      "on": "thirteen years after the Machine",
+      "text": "The Machine has kept the same set of rules since 1895."
+    },
+    {
+      "on": "You're late, Mr. President",
+      "back": {
+        "day": 16,
+        "line": "You're late, Mr. President."
+      }
+    },
+    {
+      "on": "The count. The last one",
+      "back": {
+        "day": 6,
+        "line": "Count your people, and count them when you get back to your dock tonight"
+      }
+    },
+    {
+      "on": "Arcadia built that engine",
+      "text": "Arcadia was Rachel's brother. He was killed on the night of the seventh.",
+      "to": "#people/rachel-snyder",
+      "label": "More about Rachel"
+    },
+    {
+      "on": "Willason laid this fire",
+      "text": "The fourth Pinker brother. He was buried on Friday, two days before."
+    },
+    {
+      "on": "his father's seven-iron",
+      "text": "Pete's father has been dead longer than Clay's parents. Pete brings the club every game night."
+    },
+    {
+      "on": "watched the ring go out",
+      "back": {
+        "day": 15,
+        "line": "She watched the water heal."
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "wall stood where it has",
+      "picture": "Laurel Park/Nevermere-the-wall-from-the-park.png",
+      "caption": "The wall, from inside the Park."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "Ron first, in one",
+      "sound": "wind"
+    },
+    {
+      "from": "Pete had the fire going",
+      "sound": "fire"
+    },
+    {
+      "from": "Stone under a lake",
+      "sound": "under"
+    }
+  ]
+}

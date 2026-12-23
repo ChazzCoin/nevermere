@@ -2,7 +2,8 @@ const D=@@D,I=@@I,$=i=>document.getElementById(i),B=document.body,calm=matchMedi
 const small=()=>innerWidth<=900,by=Object.fromEntries(D.map(d=>[d.id,d]));
 let store={};try{store=JSON.parse(localStorage.nevermere||'{}')}catch(e){}
 const seen=new Set(store.seen||[]),lit=new Set(store.lit||[]);let last_=store.last||'';
-function keep(){try{localStorage.nevermere=JSON.stringify({seen:[...seen],lit:[...lit],last:last_})}catch(e){}}
+const rd=Object.assign({at:0,pos:{},done:[],night:false,bare:false},store.rd);// the journal: the day you are on, how far into each one, the ones you finished
+function keep(){try{localStorage.nevermere=JSON.stringify({seen:[...seen],lit:[...lit],last:last_,rd})}catch(e){}}
 let cur=null,pic=null,px=0,py=0,tx=0,ty=0,busy=false;
 const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e};
 // the strand of lamps along the bottom, one for each place, in the order of walk.json
@@ -10,7 +11,7 @@ const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=nu
 $('strand').append(el('span','count'));
 const FH=()=>$('pics').clientHeight;
 // how tall and wide the text gets in this place, whichever lamp is open
-function gauge(){const c=document.querySelector('.say').cloneNode(true);c.removeAttribute('aria-live');c.style.visibility='hidden';c.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));$('walk').append(c);const[n,l,x,w]=c.children;n.textContent=cur.n;let h=0,r=0;[cur,...cur.lamps].forEach(s=>{l.textContent=s.l||'';x.textContent='“'+s.t+'”';w.hidden=!s.who;w.textContent='Meet '+s.who;h=Math.max(h,c.offsetHeight);[n,x].forEach(e=>{const g=document.createRange();g.selectNodeContents(e);r=Math.max(r,g.getBoundingClientRect().right)})});c.remove();return[h,r]}
+function gauge(){const c=document.querySelector('.say').cloneNode(true);c.removeAttribute('aria-live');c.style.visibility='hidden';c.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));$('walk').append(c);const[n,l,x,y,w]=c.children;y.textContent='Clay’s journal';n.textContent=cur.n;let h=0,r=0;[cur,...cur.lamps].forEach(s=>{l.textContent=s.l||'';x.textContent='“'+s.t+'”';w.hidden=!s.who;w.textContent='Meet '+s.who;h=Math.max(h,c.offsetHeight);[n,x].forEach(e=>{const g=document.createRange();g.selectNodeContents(e);r=Math.max(r,g.getBoundingClientRect().right)})});c.remove();return[h,r]}
 function size(){if(!pic||!$('walk').classList.contains('on'))return;const W=innerWidth,sm=small(),[th,tr]=gauge();
  if(sm){B.style.setProperty('--wh',$('ways').offsetHeight+'px');B.style.setProperty('--sh',Math.max(innerHeight*.36,th+$('ways').offsetHeight+72)+'px')}
  const H=FH(),h=Math.max(H,W/pic.ar)*(sm?1:1.07);pic.w=h*pic.ar;pic.h=h;[pic,pic.mk].forEach(e=>{e.style.width=pic.w+'px';e.style.height=h+'px'});
@@ -29,9 +30,15 @@ $('walk').addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,tx,ty
 $('walk').addEventListener('pointermove',e=>{if(!pic)return;if(small()||e.pointerType=='touch'){if(drag){const mx=(pic.w-innerWidth)/2||1;tx=px=clamp(drag.tx-(e.clientX-drag.x)/mx);place()}}else{tx=clamp((e.clientX/innerWidth*2-1)*1.05);ty=clamp((e.clientY/innerHeight*2-1)*1.05)}});
 function look(x){const mx=(pic.w-innerWidth)/2;return mx>1?clamp((x/100-.5)*pic.w/mx):0}
 function glow(){const n=cur.lamps.length,k=cur.lamps.filter((_,i)=>lit.has(cur.id+i)).length;pic.style.setProperty('--lit',n?.9+.26*k/n:1);let a=0,b=0;D.forEach(d=>d.lamps.forEach((_,i)=>{a++;if(lit.has(d.id+i))b++}));document.querySelector('.count').textContent=b?b+' of '+a+' lamps lit':''}
-function say(l){$('l').textContent=l?l.l:'';const s=l||cur;$('t').textContent=s.q?'“'+s.t+'”':s.t;const w=$('who');w.hidden=!(l&&l.who);if(l&&l.who){w.textContent='Meet '+l.who;w.href='#people/'+l.who.toLowerCase().replace(/ /g,'-')}if(pic)pic.mk.querySelectorAll('.lamp').forEach((b,i)=>b.classList.toggle('now',!!l&&cur.lamps[i]===l))}
-// the ribbon keeps your place in the walk
-function mark(){const d=by[last_];$('mark').textContent=d?'You were at '+d.n.replace(/^The /,'the '):'Not started yet';$('mark').href='#'+(d?last_:D[0].id)}mark();
+function say(l){$('l').textContent=l?l.l:'';const s=l||cur;$('t').textContent=s.q?'“'+s.t+'”':s.t;$('by').textContent=s.q?'Clay’s journal':'';cite($('by'),s.at&&s.at.join('/'));const w=$('who');w.hidden=!(l&&l.who);if(l&&l.who){w.textContent='Meet '+l.who;w.href='#people/'+l.who.toLowerCase().replace(/ /g,'-')}if(pic)pic.mk.querySelectorAll('.lamp').forEach((b,i)=>b.classList.toggle('now',!!l&&cur.lamps[i]===l))}
+// the ribbon keeps your place: in the journal once you have opened it, on the walk until then
+let look_=null;// set while you are looking something up on an earlier page
+function mark(){const d=by[last_],m=$('mark'),on=$('read').classList.contains('on');const n=look_?look_[0]:rd.at;
+ m.textContent=look_?'Back to December '+n:n?(on?'You are on':'Back to')+' December '+n:d?'You were at '+d.n.replace(/^The /,'the '):'Not started yet';m.href='#'+(n?'book/'+n:d?last_:'book/1')}
+// a line of Clay's leads to its page once you have read that far
+const been=a=>{const[d,p]=a.split('/').map(Number);return rd.pos[d]>=p||rd.done.includes(d)};
+function cite(e,a){e.classList.toggle('far',!!a&&been(a));if(a&&been(a)){const k=document.createElement('a');k.href='#book/'+a;k.textContent=e.textContent+', December '+a.split('/')[0];e.replaceChildren(k)}else e.textContent=e.textContent.split(',')[0]}
+function cites(){document.querySelectorAll('.by[data-at]').forEach(e=>cite(e,e.dataset.at))}
 async function enter(id){const d=by[id];if(cur===d&&pic)return;const old=pic;cur=d;const p=el('div','pic');p.style.setProperty('--g',d.g);const z=el('div','z'),im=new Image;im.alt='';im.draggable=false;im.src=I[d.img][innerWidth*devicePixelRatio>1000?1:0];z.append(im);p.append(z);const mk=el('div','mk');p.mk=mk;
  try{await im.decode()}catch(e){}if(cur!==d)return;
  p.ar=im.naturalWidth/im.naturalHeight;
@@ -54,7 +61,8 @@ function scrolled(){tick=0;const vh=H.clientHeight,top=H.scrollTop;
  navbg('');const c=H.querySelector('.clay');cold=c&&top>c.offsetTop-vh*.25}
 const clamp01=v=>Math.max(0,Math.min(1,v));
 // the nav steps aside going down and comes back going up
-function hush(v){let was=0;v.addEventListener('scroll',()=>{const y=v.scrollTop;if(Math.abs(y-was)<6)return;B.classList.toggle('up',y>was&&y>90);B.classList.toggle('back_',y<was&&y>90);was=y},{passive:true})}hush(H);hush($('suburbs'));
+let held=0;// a jump down the page is not a scroll: the nav stays
+function hush(v){let was=0;v.addEventListener('scroll',()=>{const y=v.scrollTop;if(Math.abs(y-was)<6)return;const stay=Date.now()<held||y<was;B.classList.toggle('up',!stay&&y>90);B.classList.toggle('back_',stay&&y>90);was=y},{passive:true})}hush(H);hush($('suburbs'));
 H.addEventListener('scroll',()=>{if(!tick)tick=requestAnimationFrame(scrolled)},{passive:true});addEventListener('resize',scrolled);
 H.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>{const s=b.closest('.pin'),n=+s.dataset.steps;H.scrollTo({top:s.offsetTop+(+b.dataset.step+.5)/n*(s.offsetHeight-H.clientHeight),behavior:calm?'auto':'smooth'})});
 // the suburbs: the page takes the color of whichever one you are on
@@ -65,16 +73,16 @@ function pick(j){subs.forEach((b,i)=>i==j?b.setAttribute('aria-current','true'):
 subs.forEach((a,i)=>['pointerenter','focus'].forEach(e=>a.addEventListener(e,()=>pick(i))));if(sb)pick(0);
 document.querySelectorAll('.sub').forEach(s=>{const b=[...s.querySelectorAll('.views button')],p=s.querySelectorAll('.st');b.forEach((x,i)=>x.onclick=()=>{b.forEach((y,k)=>y.setAttribute('aria-pressed',k==i));p.forEach((y,k)=>y.classList.toggle('on',k==i))})});
 // routes
-const views=['home','walk','suburbs','people','book'];let homeAt=0;
-function route(){const h=decodeURIComponent(location.hash.slice(1)),[a,b]=h.split('/');const v=['suburbs','people','book'].includes(a)?a:by[a]?'walk':'home';
+const views=['home','walk','suburbs','people','book','read'];let homeAt=0;
+function route(){const h=decodeURIComponent(location.hash.slice(1)),[a,b]=h.split('/');const v=a=='book'&&$('d'+b)?'read':['suburbs','people','book'].includes(a)?a:by[a]?'walk':'home';
  if($('home').classList.contains('on')&&v!='home')homeAt=H.scrollTop;
- views.forEach(x=>$(x).classList.toggle('on',x==v));B.classList.toggle('onbook',v=='book');B.classList.toggle('onhome',v=='home');B.classList.toggle('onsubs',v=='suburbs');B.classList.toggle('onwalk',v=='walk');B.dataset.tone=v=='book'?'day':v=='walk'?'pic':'night';if(v!='suburbs')navbg('');B.classList.remove('up','back_');
- document.querySelectorAll('.nav [data-n]').forEach(n=>n.dataset.n==v?n.setAttribute('aria-current','true'):n.removeAttribute('aria-current'));
+ views.forEach(x=>$(x).classList.toggle('on',x==v));B.classList.toggle('onbook',v=='book');B.classList.toggle('onread',v=='read');B.classList.toggle('onhome',v=='home');B.classList.toggle('onsubs',v=='suburbs');B.classList.toggle('onwalk',v=='walk');B.dataset.tone=v=='book'?'day':v=='walk'||v=='read'?'pic':'night';if(v!='suburbs')navbg('');B.classList.remove('up','back_');
+ document.querySelectorAll('.nav [data-n]').forEach(n=>n.dataset.n==(v=='read'?'book':v)?n.setAttribute('aria-current','true'):n.removeAttribute('aria-current'));
  let t='';if(v=='walk')t=by[a].n;if(v=='people')t='The people';if(v=='book')t='Stone of Melancholia';
- if(v=='walk')enter(a);else sound(true);
+ if(v!='read')look_=null;if(v=='walk')enter(a);else if(v!='read')sound(true);cites();
  if(v=='home'){H.scrollTop=homeAt;scrolled()}
  if(v=='suburbs'){const S=[...document.querySelectorAll('.sub')],s=S.find(s=>s.id=='s-'+b)||S[0];S.forEach(x=>x.classList.toggle('on',x==s));document.querySelectorAll('#suburbs .list a').forEach(l=>{if(l.hash=='#suburbs/'+s.id.slice(2)){l.setAttribute('aria-current','true');const[p,w,t]=tint($('suburbs'),l);B.dataset.tone=t;B.style.setProperty('--navink',w);navbg(p);if(small())l.parentNode.scrollLeft=l.offsetLeft-20}else l.removeAttribute('aria-current')});$('suburbs').scrollTop=0;t=s.getAttribute('aria-label')}
- if(v=='people')open_(Math.max(0,A.findIndex(p=>p.id=='p-'+b)));if(v=='book')$('book').scrollTop=0;
+ if(v=='people')open_(Math.max(0,A.findIndex(p=>p.id=='p-'+b)));if(v=='book'){$('book').scrollTop=0;front()}if(v=='read'){open_day(+b,h.split('/')[2]);t='December '+b}mark();
  document.title=(t?t+', ':'')+'Nevermere'}
 document.querySelector('.nav .home').onclick=()=>{homeAt=0;if(H.classList.contains('on'))H.scrollTo({top:0,behavior:calm?'auto':'smooth'})};
 addEventListener('hashchange',route);
@@ -92,6 +100,31 @@ function build(ctx,dest){const out={},brown=c=>{let l=0;for(let i=0;i<c.length;i
  const crack=(c,r)=>{let l=0;for(let i=0;i<c.length;i++){l=(l+.02*(Math.random()*2-1))/1.02;c[i]=l*.9}for(let j=0;j<c.length/r*7;j++){const p=Math.random()*c.length|0,a=.08+Math.random()**4*.6,d=r*(.001+Math.random()*.005);for(let i=0;i<d*5&&p+i<c.length;i++)c[p+i]+=(Math.random()*2-1)*a*Math.exp(-i/d)}};
  const mk=(n,fn,type,f,q,lf,dep)=>{const s=noise(ctx,9,fn),fi=ctx.createBiquadFilter(),g=ctx.createGain();fi.type=type;fi.frequency.value=f;fi.Q.value=q;g.gain.value=0;if(lf){const o=ctx.createOscillator(),d=ctx.createGain();o.frequency.value=lf;d.gain.value=dep;o.connect(d);d.connect(fi.frequency);o.start()}s.connect(fi);fi.connect(g);g.connect(dest);out[n]=g};
  mk('water',brown,'bandpass',420,.7,.17,190);mk('wind',brown,'bandpass',300,1.6,.07,170);mk('fire',crack,'highpass',140,.4);mk('under',brown,'lowpass',170,.8,.09,50);mk('fall',pink,'lowpass',1500,.3,.11,200);return out}
-function sound(quiet){if(!ac)return;const m=on&&!quiet&&cur?MIX[cur.snd]:{};for(const n in bus)bus[n].gain.setTargetAtTime(m[n]||0,ac.currentTime,.7)}
-$('snd').onclick=()=>{if(!ac){ac=new(window.AudioContext||webkitAudioContext);bus=build(ac,ac.destination)}ac.resume();on=!on;$('snd').textContent=on?'Turn the sound off':'Turn the sound on';$('snd').setAttribute('aria-pressed',on);sound()};
+let here='';function sound(quiet){if(!ac)return;const m=on&&!quiet?MIX[$('read').classList.contains('on')?here:cur?cur.snd:'']||{}:{};for(const n in bus)bus[n].gain.setTargetAtTime(m[n]||0,ac.currentTime,.7)}
+$('snd').onclick=$('hear').onclick=()=>{if(!ac){ac=new(window.AudioContext||webkitAudioContext);bus=build(ac,ac.destination)}ac.resume();on=!on;['snd','hear'].forEach(i=>{$(i).textContent=on?'Turn the sound off':'Turn the sound on';$(i).setAttribute('aria-pressed',on)});sound()};
+// the journal
+const R=$('read'),days=[...R.querySelectorAll('.j-day')];let day=null,paras=[],rt=0;
+const wide=()=>innerWidth>=1180,topOf=e=>e.getBoundingClientRect().top-R.getBoundingClientRect().top;
+function paper(){R.dataset.paper=rd.night?'night':'day';R.classList.toggle('bare',rd.bare);$('lamp').textContent=rd.night?'Read by daylight':'Read by lamplight';$('lamp').setAttribute('aria-pressed',rd.night);$('bare').textContent=rd.bare?'Show the notes':'Hide the notes';$('bare').setAttribute('aria-pressed',rd.bare)}paper();
+function stay(f){const p=paras[para()],y=p&&topOf(p);f();if(p&&y<R.clientHeight)R.scrollTop+=topOf(p)-y}
+$('lamp').onclick=()=>{rd.night=!rd.night;paper();keep();reading()};$('bare').onclick=()=>{stay(()=>{rd.bare=!rd.bare;paper()});keep()};
+// the paragraph at the top of the page
+function para(){let a=0,b=paras.length-1;while(a<b){const m=a+b+1>>1;topOf(paras[m])<R.clientHeight*.3?a=m:b=m-1}return a}
+function open_day(n,p){const d=$('d'+n),same=day===d;if(!same){days.forEach(x=>x.classList.toggle('on',x==d));day=d;paras=[...d.querySelectorAll('.j-b')];d.querySelector('header').after(document.querySelector('.j-tools'))}
+ const to=p!=null&&$('p'+n+'-'+p);if(!to){look_=null;const s=paras.find(x=>x.id=='p'+n+'-'+rd.pos[n]);if(s&&s!=paras[0]&&!rd.done.includes(n))R.scrollTop+=topOf(s)-R.clientHeight*.28;else R.scrollTop=0;rd.at=n}
+ else{R.scrollTop+=topOf(to)-R.clientHeight*.3;to.classList.remove('hit');void to.offsetWidth;to.classList.add('hit')}
+ held=Date.now()+500;B.classList.toggle('back_',R.scrollTop>90);keep();reading();stripes()}
+function reading(){rt=0;if(!day)return;const i=para(),n=+day.dataset.n,y=R.scrollTop,head=y<day.querySelector('header').offsetHeight-70;B.dataset.tone=head?'pic':rd.night?'night':'day';navbg(head?'':rd.night?'#14171cf5':'#c7cad0f5');
+ if(!look_){const pid=+paras[i].id.split('-')[1];if(y>60&&!(rd.done.includes(n)&&pid<(rd.pos[n]||0)))rd.pos[n]=pid;if(y+R.clientHeight>R.scrollHeight-260&&!rd.done.includes(n)&&y>400){rd.done.push(n);stripes()}clearTimeout(reading.t);reading.t=setTimeout(keep,400)}
+ let s='';for(let k=i;k>=0;k--)if(paras[k].dataset.s){s=paras[k].dataset.s;break}if(s!=here){here=s;sound()}
+ day.style.setProperty('--done',Math.min(1,y/Math.max(1,R.scrollHeight-R.clientHeight)))}
+R.addEventListener('scroll',()=>{if(!rt)rt=requestAnimationFrame(reading)},{passive:true});hush(R);
+function stripes(){document.querySelectorAll('.j-strip a,.j-cal a').forEach(a=>{const n=+a.dataset.n;a.classList.toggle('done',rd.done.includes(n));a.classList.toggle('here',n==rd.at);a.parentNode.className=='j-strip'&&(day&&n==+day.dataset.n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))});mark()}
+function front(){stripes();const s=$('start'),n=rd.at;s.textContent=!n?'Read the first night':rd.done.includes(n)&&n<22?'Read December '+(n+1):'Go on with December '+n;s.href='#book/'+(!n?1:rd.done.includes(n)&&n<22?n+1:n)}
+// words with a note: beside the page on a wide screen, opened under the paragraph on a small one
+R.addEventListener('click',e=>{const w=e.target.closest('.j-w');if(w)note(w);const b=e.target.closest('.j-back');if(b&&!look_)look_=[+day.dataset.n]});
+R.addEventListener('keydown',e=>{if(e.target.classList.contains('j-w')&&(e.key=='Enter'||e.key==' ')){e.preventDefault();note(e.target)}});
+function note(w){const n=$(w.getAttribute('aria-controls'));if(rd.bare){stay(()=>{rd.bare=false;paper()});keep()}if(wide()){n.classList.remove('hit');void n.offsetWidth;n.classList.add('hit');return}const o=!n.classList.contains('shown');n.classList.toggle('shown',o);w.setAttribute('aria-expanded',o)}
+R.addEventListener('pointerover',e=>{const w=e.target.closest('.j-w,.j-n');R.querySelectorAll('.lit_').forEach(x=>x.classList.remove('lit_'));if(w&&wide())w.closest('.j-b').classList.add('lit_')});
+let wasW=innerWidth;addEventListener('resize',()=>{if(innerWidth!=wasW&&day&&R.classList.contains('on')){wasW=innerWidth;const s=$('p'+day.dataset.n+'-'+rd.pos[day.dataset.n]);if(s)R.scrollTop+=topOf(s)-R.clientHeight*.28}});
 route();

@@ -1,0 +1,92 @@
+{
+  "picture": "A1 Winter Canal - Before School.png",
+  "notes": [
+    {
+      "on": "Chicory",
+      "text": "A roasted root, ground and mixed into coffee in parts of the South, New Orleans above all."
+    },
+    {
+      "on": "His name was Vance",
+      "text": "The Board keeps a student to carry messages between it and the Machine. Vance is new to the job.",
+      "picture": "People/Nevermere-people-vance.png"
+    },
+    {
+      "on": "before nine o’clock",
+      "back": {
+        "day": 1,
+        "line": "Arcadia came in a little before nine."
+      }
+    },
+    {
+      "on": "Ron Zanaty",
+      "text": "One of Clay’s oldest friends. His family is one of the five in Pete’s legend.",
+      "to": "#people/ron-zanaty",
+      "label": "Meet Ron",
+      "picture": "People/Nevermere-people-ron-zanaty.png"
+    },
+    {
+      "on": "Pete’s legend",
+      "back": {
+        "day": 1,
+        "line": "Cannot move on. Cannot leave what he made."
+      }
+    },
+    {
+      "on": "green screen",
+      "text": "Most phones in 2002 could call and send short texts, and did little else."
+    },
+    {
+      "on": "the Flat Rock shore",
+      "text": "Flat Rock is the third oldest of the suburbs. Willows and live oaks close over its canals, and it is dark there by day.",
+      "to": "#suburbs/flat-rock",
+      "label": "See Flat Rock"
+    },
+    {
+      "on": "down from Bridgewater",
+      "text": "The next town over, across the open lake. It is a separate town with its own beach.",
+      "to": "#suburbs/bridgewater",
+      "label": "See Bridgewater"
+    },
+    {
+      "on": "iron under cold air",
+      "back": {
+        "day": 1,
+        "line": "iron under cold air smells almost of blood"
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "Under the flags, at every door",
+      "picture": "Laurel Park/Nevermere-school-from-the-water.png",
+      "caption": "The school from the school water, eight in the morning. Two men to a door."
+    },
+    {
+      "after": "Inside the boathouse the canal keeps going",
+      "picture": "Flat Rock/Nevermere-flat-rock-captive-mind-channel.png",
+      "caption": "The Captive Mind. The canal keeps going under the house. The last slip has no plate."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "I could hear engines",
+      "sound": "water"
+    },
+    {
+      "from": "First period was chemistry",
+      "sound": "none"
+    },
+    {
+      "from": "In winter there is a brazier",
+      "sound": "fire"
+    },
+    {
+      "from": "The walk went down the whole way",
+      "sound": "under"
+    },
+    {
+      "from": "The house was dark and held",
+      "sound": "none"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "picture": "Laurel Park/Nevermere-cafe-mondamin-the-cup.png",
+  "notes": [
+    {
+      "on": "thinks what the Board tells it",
+      "back": {
+        "day": 5,
+        "line": "The Machine thinks what the Board tells it to think, ma’am"
+      }
+    },
+    {
+      "on": "a coot",
+      "text": "A small black water bird with a white bill, common on southern lakes in winter."
+    },
+    {
+      "on": "The Ball’s tomorrow",
+      "text": "The Poinsettia Ball, held at the Club each December. The senior girls walk in white."
+    },
+    {
+      "on": "Lost your lighter",
+      "back": {
+        "day": 2,
+        "line": "My lighter. It’s here."
+      }
+    },
+    {
+      "on": "Matt drove it",
+      "text": "Matt Smith, Kennedy’s boyfriend. He wears shorts all winter.",
+      "to": "#people/matt-smith",
+      "label": "Meet Matt",
+      "picture": "People/Nevermere-people-matt-smith.png"
+    },
+    {
+      "on": "the Fairway",
+      "text": "The one open slope in Flat Rock. People hit golf balls there.",
+      "to": "#fairway",
+      "label": "See the Fairway"
+    },
+    {
+      "on": "Where were you yesterday",
+      "back": {
+        "day": 4,
+        "line": "Where’s Lamar, Clay?"
+      }
+    },
+    {
+      "on": "the whole ten thousand",
+      "text": "The stadium is old stone, modeled on the arenas of Rome."
+    },
+    {
+      "on": "the Eminem one",
+      "text": "“Lose Yourself,” from the film 8 Mile. It was the number one song in the country that week."
+    }
+  ],
+  "pictures": [
+    {
+      "after": "the canal the color of a knife",
+      "picture": "Laurel Park/Laurel Park canals - 2.PNG",
+      "caption": "The Limerock on a grey morning."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "The Pinkers were on the water",
+      "sound": "water"
+    },
+    {
+      "from": "The brazier was going on the upper deck",
+      "sound": "fire"
+    },
+    {
+      "from": "Nine on the pontoon",
+      "sound": "water"
+    },
+    {
+      "from": "Pete had the big fire",
+      "sound": "fire"
+    },
+    {
+      "from": "Matt put me on my dock",
+      "sound": "none"
+    }
+  ]
+}

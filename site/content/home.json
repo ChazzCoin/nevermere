@@ -7,7 +7,7 @@
       "text": "Nevermere has a habit of giving hard things soft names.",
       "link": {
         "label": "Read the first night",
-        "to": "book"
+        "to": "book/1"
       }
     },
     {
@@ -256,7 +256,7 @@
         "text": "Clay Brun’s journal of twenty-two days in December.",
         "link": {
           "label": "Read the first page",
-          "to": "book"
+          "to": "book/1"
         }
       },
       "shut": [
@@ -286,7 +286,7 @@
         },
         {
           "label": "Read the first page",
-          "to": "book"
+          "to": "book/1"
         }
       ]
     }
