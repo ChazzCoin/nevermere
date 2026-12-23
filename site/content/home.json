@@ -117,8 +117,25 @@
         "Evenings, the lamps come on and the boats come home.",
         {
           "quote": "It is the most beautiful place I have ever stood."
+        }
+      ]
+    },
+    {
+      "kind": "water",
+      "title": "This is December 2002.",
+      "steps": [
+        {
+          "picture": "A1 Winter Canal - Before School.png",
+          "text": "The boat still comes before school."
         },
-        "This is December 2002."
+        {
+          "picture": "D2 Melancholia Village - The Market Island.png",
+          "text": "The market is out on the square at Melancholia Village, under the wall."
+        },
+        {
+          "picture": "A3 Winter Canal - The Last Light.png",
+          "text": "And the dark comes early."
+        }
       ]
     },
     {

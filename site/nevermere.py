@@ -28,6 +28,19 @@ def slug(s):
 
 
 # ---------- pictures
+CODE = re.compile(r'([A-Z]?)(\d+) ')  # the number at the front of a picture's name: 27, or A1
+
+
+def secret(ref):
+    """The word in a picture's filename that gives the story away, if there is one."""
+    m = keep_off(re.I).search(re.sub(r'[-_]', ' ', os.path.splitext(os.path.basename(ref))[0]))
+    return m and m[1]
+
+
+def keep_off(flags=0):
+    return re.compile(r'\b(%s)(?:s|’s)?\b' % '|'.join(map(re.escape, load('keep-off')['words'])), flags)
+
+
 class Pictures:
     def __init__(self):
         self.root = os.path.expanduser(load('settings')['pictures'])
@@ -35,9 +48,9 @@ class Pictures:
         self.suburbs = [s['name'] for s in load('suburbs')['suburbs']]
         self.all = sorted(os.path.relpath(os.path.join(d, f), self.root) for d, _, fs in os.walk(self.root) for f in fs
                           if f.lower().endswith(('.png', '.jpg', '.jpeg', '.webp')))
-        # Numbered pictures go on the site by themselves: loose ones, and ones filed under a suburb.
+        # Numbered pictures (27, A1) go on the site by themselves: loose ones, and ones filed under a suburb.
         # Anything unnumbered, or in another folder (Melancholia, Under Nevermere), stays off until a page names it.
-        self.files = sorted((f for f in self.all if re.match(r'\d+ ', os.path.basename(f)) and os.path.dirname(f) in [''] + self.suburbs), key=os.path.basename)
+        self.files = sorted((f for f in self.all if CODE.match(os.path.basename(f)) and os.path.dirname(f) in [''] + self.suburbs), key=os.path.basename)
 
     def find(self, ref):
         """The file for a reference. A picture can move to another folder, and a numbered one can be renamed."""
@@ -45,23 +58,23 @@ class Pictures:
             return ref
         name = os.path.basename(ref)
         hits = [f for f in self.all if os.path.basename(f) == name]
-        m = re.match(r'(\d+) ', name)
+        m = CODE.match(name)
         if not hits and m:
-            hits = [f for f in self.files if re.match(r'0*%d ' % int(m[1]), os.path.basename(f))]
+            hits = [f for f in self.files if re.match(r'%s0*%d ' % (m[1], int(m[2])), os.path.basename(f))]
         return hits[0] if len(hits) == 1 else None
 
     def about(self, f):
         """Title and suburb, from the folder and the filename unless pictures.json says otherwise."""
         stem = os.path.splitext(os.path.basename(f))[0]
         note = self.notes.get(stem, {})
-        s = re.sub(r'^\d+ ', '', stem)
+        s = CODE.sub('', stem)
         a, _, b = s.partition(' - ')
         sub, title = (a, b) if a in self.suburbs and b else (None, s.replace(' - ', ', '))
-        sub = os.path.dirname(f) or sub
+        sub = os.path.dirname(f) or sub or self.notes.get('places', {}).get(a)
         return dict(file=f, title=note.get('title', title), suburb=note.get('suburb', sub), hide=bool(note.get('hide')))
 
     def gallery(self):
-        return [a for a in map(self.about, self.files) if not a['hide']]
+        return [a for a in map(self.about, self.files) if not a['hide'] and not secret(a['file'])]
 
     def render(self, ref, crop, width, fmt, q):
         """A web copy, cached so a rebuild only touches what changed."""
@@ -165,6 +178,8 @@ def check(pics):
             for k, v in o.items():
                 if k in ('picture', 'cover') and v and not pics.find(v):
                     bad.append('%s: no picture called “%s”' % (at, v))
+                elif k in ('picture', 'cover') and v and secret(pics.find(v)):
+                    bad.append('%s: the picture “%s” gives something away. The list is content/keep-off.json' % (at, v))
                 elif k == 'to':
                     link(at, v)
                 else:
@@ -185,7 +200,7 @@ def check(pics):
         for f in s.get('december', []):
             if not pics.find(f):
                 bad.append('suburbs: no picture called “%s”' % f)
-    keep = re.compile(r'\b(%s)(?:s|’s)?\b' % '|'.join(map(re.escape, load('keep-off')['words'])))
+    keep = keep_off()
 
     def read(o, at):
         """Every line a visitor could read."""
@@ -215,6 +230,7 @@ def check(pics):
     for i in live:
         if i not in seen:
             know.append('walk/%s: no way leads here yet' % i)
+    know += ['Held back: “%s”. “%s” is in content/keep-off.json' % (os.path.basename(f), secret(f)) for f in pics.files if secret(f)]
     know += ['walk/%s is a draft and is not on the site' % i for i, s in P if s.get('draft')]
     g = pics.gallery()
     for s in subs:
@@ -281,7 +297,7 @@ class Site:
         n = len(d['steps'])
         return '<section class="pin water" data-tone="pic" data-steps="%d" style="height:%d00vh"><div class="hold">%s<h2>%s</h2><div class="cap">%s</div></div></section>' % (
             n, n + 1, ''.join('<div class="st">%s</div>' % s.img(x['picture']) for x in d['steps']), esc(d['title']),
-            ''.join('<p>%s%s</p>' % (esc(x['text']), '<br><em>%s</em>' % esc(d['end']) if i == n - 1 else '') for i, x in enumerate(d['steps'])))
+            ''.join('<p>%s%s</p>' % (esc(x['text']), '<br><em>%s</em>' % esc(d['end']) if i == n - 1 and d.get('end') else '') for i, x in enumerate(d['steps'])))
 
     def h_suburbs(s, d):
         S = load('suburbs')['suburbs']

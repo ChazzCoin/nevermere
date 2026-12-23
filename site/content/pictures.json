@@ -1,5 +1,9 @@
 {
-  "about": "Only for pictures that need something different from their filename. Key: the filename without .png. Give it a title, a suburb, or \"hide\": true to keep it off the site.",
+  "about": "Only for pictures that need something different from their filename. Key: the filename without .png. Give it a title, a suburb, or \"hide\": true to keep it off the site. Under \"places\", say which suburb a place is in, and every numbered picture that starts with its name goes there.",
+  "places": {
+    "Melancholia Village": "Laurel Park",
+    "Honeycomb": "Laurel Park"
+  },
   "12 The Coherent Stonemasons": {
     "title": "The stonemasons"
   },

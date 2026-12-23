@@ -4,11 +4,13 @@ Double-click **Nevermere Studio.command** to change anything. It opens in your b
 
 ## Adding a picture
 
-Name it with a number, as you do now, and save it in the pictures folder:
+Start its name with a number or a letter and number (`28`, `A4`), as you do now, and save it in the pictures folder:
 
 - `28 Zirconia - The Market.png` goes on Zirconia's page.
 - `28 The Market.png` inside the `Zirconia` folder does the same. The folder wins if the two disagree.
+- `D4 Melancholia Village - The Bell.png` goes on Laurel Park's page, because `content/pictures.json` says which suburb that place is in. Add a place there once and the rest follow.
 - `28 The Market.png` with no suburb goes on "Around the lake".
+- `E4 The Hidden Porch - Dawn.png` stays off. Any picture with a word from `content/keep-off.json` in its name is held back, and the build tells you.
 
 Then press "Look for new pictures and rebuild" in the studio, or run `python3 site/nevermere.py build`. You can move or rename a numbered picture later; pages that use it still find it by its number. Pictures without a number, or in any other folder (Melancholia, Under Nevermere), stay off the site until a page names them.
 
