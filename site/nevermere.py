@@ -197,16 +197,16 @@ def check(pics):
     for s in subs:
         if s.get('walk') and s['walk'] not in live:
             bad.append('suburbs: %s walks to “%s”, which is not on the site' % (s['name'], s['walk']))
-        for f in s.get('december', []):
-            if not pics.find(f):
-                bad.append('suburbs: no picture called “%s”' % f)
+        for k, v in s['colors'].items():
+            if not re.fullmatch('#[0-9a-fA-F]{6}', v):
+                bad.append('suburbs: %s has “%s” for the %s color. It should look like #1b2026' % (s['name'], v, k))
     keep = keep_off()
 
     def read(o, at):
         """Every line a visitor could read."""
         if isinstance(o, dict):
             for k, v in o.items():
-                if k not in ('picture', 'cover', 'to', 'id', 'kind', 'december'):
+                if k not in ('picture', 'cover', 'to', 'id', 'kind', 'colors'):
                     yield from read(v, at)
         elif isinstance(o, list):
             for v in o:
@@ -234,7 +234,7 @@ def check(pics):
     know += ['walk/%s is a draft and is not on the site' % i for i, s in P if s.get('draft')]
     g = pics.gallery()
     for s in subs:
-        if not s.get('picture') and not any(a['suburb'] == s['name'] for a in g):
+        if not s['views'] and not any(a['suburb'] == s['name'] for a in g):
             know.append('%s has no picture yet' % s['name'])
     used = os.path.join(OUT, 'seen.json')
     old = set(json.load(open(used))) if os.path.exists(used) else set()
@@ -257,7 +257,7 @@ class Site:
         if k not in self.index:
             self.index[k] = len(self.shots)
             if self.one:
-                small = w <= 700 or bool(crop)
+                small = w <= 700
                 r = [self.p.render(f, crop, min(w, 640 if small else 1280), 'avif', self.q + (6 if small else 0))]
                 self.shots.append(['data:image/avif;base64,' + base64.b64encode(open(x, 'rb').read()).decode() for x in r] * 2)
             else:
@@ -284,29 +284,38 @@ class Site:
     link = staticmethod(lambda l, c='': '<a class="go %s" href="#%s">%s</a>' % (c, l['to'], esc(l['label'])))
     said = staticmethod(lambda t: '“%s”' % esc(t))
 
+    @staticmethod
+    def light(c):
+        """Whether a page color is pale enough to need dark words."""
+        return sum(int(c[i:i + 2], 16) for i in (1, 3, 5)) > 390
+
     # the home page, one function for each kind of section
     def h_opening(s, d):
-        return '<section class="open" data-tone="pic">%s<h1>%s</h1><div class="w"><p>%s</p><p class="hint">%s</p></div></section>' % (s.img(d['picture']), esc(d['title']), esc(d['text']), esc(d['hint']))
+        return '<section class="open" data-tone="day">%s<h1>%s</h1><p>%s</p>%s</section>' % (s.img(d['picture']), esc(d['title']), esc(d['text']), s.link(d['link'], 'plain'))
 
     def h_roads(s, d):
         a, b = d['one'], d['two']
-        return '<section class="roads" data-tone="day"><h2>%s</h2><figure class="a">%s</figure><figure class="b">%s</figure><blockquote>%s</blockquote></section>' % (
-            esc(d['text']), s.img(a['picture'], sizes='80vw'), s.img(b['picture'], sizes='64vw'), s.said(b['quote']))
+        return '<section class="roads" data-tone="night"><h2>%s</h2><figure>%s</figure><figure>%s</figure><blockquote>%s</blockquote></section>' % (
+            esc(d['text']), s.img(a['picture'], sizes='60vw'), s.img(b['picture'], sizes='60vw'), s.said(b['quote']))
+
+    def stops(s, d):
+        """The buttons that go with a run of pictures. Scrolling moves through them too."""
+        return ''.join('<button data-step="%d">%s</button>' % (i, esc(x['stop'])) for i, x in enumerate(d['steps']))
 
     def h_water(s, d):
         n = len(d['steps'])
-        return '<section class="pin water" data-tone="pic" data-steps="%d" style="height:%d00vh"><div class="hold">%s<h2>%s</h2><div class="cap">%s</div></div></section>' % (
-            n, n + 1, ''.join('<div class="st">%s</div>' % s.img(x['picture']) for x in d['steps']), esc(d['title']),
-            ''.join('<p>%s%s</p>' % (esc(x['text']), '<br><em>%s</em>' % esc(d['end']) if i == n - 1 and d.get('end') else '') for i, x in enumerate(d['steps'])))
+        return '<section class="intro" data-tone="night"><h2>%s</h2></section><section class="pin water" data-tone="pic" data-steps="%d" style="height:%d00vh"><div class="hold">%s<div class="cap">%s</div><div class="route">%s</div></div></section>' % (
+            esc(d['title']), n, n + 1, ''.join('<div class="st">%s</div>' % s.img(x['picture']) for x in d['steps']),
+            ''.join('<div class="now"><h3>%s</h3><p>%s%s</p></div>' % (esc(x['stop']), esc(x['text']), ' ' + esc(d['end']) if i == n - 1 and d.get('end') else '') for i, x in enumerate(d['steps'])), s.stops(d))
 
     def h_suburbs(s, d):
         S = load('suburbs')['suburbs']
-        def pic(x):
+        def view(x):
             f = s.main(x)
-            return s.img(f, alt='') if f else '<p class="none">Nobody has painted %s yet.</p>' % esc(x['name'])
-        return '<section class="subs" data-tone="pic"><div class="back">%s</div><div class="list"><h2>%s</h2>%s</div></section>' % (
-            ''.join('<div class="st%s">%s</div>' % (' on' if i == 0 else '', pic(x)) for i, x in enumerate(S)), esc(d['title']),
-            ''.join('<a href="#suburbs/%s"%s%s><b>%s</b><span>%s</span></a>' % (x['id'], ' class="town"' if x.get('town') else '', ' aria-current="true"' if i == 0 else '', esc(x['name']), esc(x['line'])) for i, x in enumerate(S)))
+            return s.img(f, alt='', sizes='70vw') if f else '<p class="none">Nobody has painted %s yet.</p>' % esc(x['name'])
+        return '<section class="subs" data-tone="night">%s<div class="stage"><div class="plate">%s</div>%s</div></section>' % (
+            s.list(S), ''.join('<div class="st">%s</div>' % view(x) for x in S),
+            ''.join('<div class="about"><h3>%s</h3>%s</div>' % (esc(x['line']), s.link(dict(to='suburbs/' + x['id'], label='See ' + x['name']))) for x in S))
 
     def h_order(s, d):
         return '<section class="order" data-tone="day"><blockquote>%s</blockquote><dl>%s</dl></section>' % (
@@ -314,19 +323,22 @@ class Site:
 
     def h_dusk(s, d):
         n = len(d['steps'])
-        return '<section class="pin dusk" data-tone="pic" data-steps="%d" style="height:%d00vh"><div class="hold"><div class="fr">%s<i class="night"></i>%s</div><div class="cap">%s</div></div></section>' % (
+        return '<section class="pin dusk" data-tone="pic" data-steps="%d" style="height:%d00vh"><div class="hold"><div class="fr">%s<i class="pale"></i><i class="night"></i>%s</div><div class="cap">%s</div></div></section>' % (
             n, n + 1, s.img(d['picture']), ''.join('<i class="gl" style="left:%s%%;top:%s%%;--r:%s;--n:%d"></i>' % (x, y, r, k) for k, (x, y, r) in enumerate(d['lamps'])),
-            ''.join('<p>%s</p>' % (s.said(t['quote']) if isinstance(t, dict) else esc(t)) for t in d['steps']))
+            ''.join('<p class="now">%s</p>' % (s.said(t['quote']) if isinstance(t, dict) else esc(t)) for t in d['steps']))
 
     def h_clay(s, d):
         def line(l):
-            t = '<blockquote>%s</blockquote>' % s.said(l['quote']) if 'quote' in l else '<p>%s</p>' % esc(l['text'])
+            t = '<blockquote>%s</blockquote><p class="by">Clay’s journal</p>' % s.said(l['quote']) if 'quote' in l else '<p>%s</p>' % esc(l['text'])
             return t + (s.link(l['link']) if 'link' in l else '')
         return '<section class="clay" data-tone="night"><figure>%s</figure><div class="tx"><h2>%s</h2>%s</div></section>' % (
             s.img(d['picture'], w=1024, alt=d['name'], sizes='50vw'), esc(d['name']), ''.join(map(line, d['lines'])))
 
     def h_fire(s, d):
-        return '<section class="full" data-tone="pic">%s<div class="w"><p>%s</p>%s</div></section>' % (s.img(d['picture'], style='filter:brightness(%s)' % d.get('light', 1)), esc(d['text']), s.link(d['link']))
+        n = len(d['steps'])
+        return '<section class="pin fire" data-tone="night" data-steps="%d" style="height:%d00vh"><div class="hold"><div class="tx"><h2>%s</h2><p class="date">%s</p><div class="pass">%s</div><div class="stand">%s</div></div><div class="plate">%s</div></div></section>' % (
+            n, n + 1, esc(d['title']), esc(d['date']), ''.join('<div class="now"><blockquote>%s</blockquote><p class="by">Clay’s journal</p>%s</div>' % (s.said(x['quote']), s.link(x['link'], 'plain')) for x in d['steps']), s.stops(d),
+            ''.join('<div class="st">%s</div>' % s.img(x['picture'], x.get('crop'), sizes='60vw') for x in d['steps']))
 
     def h_count(s, d):
         n = len(d['sentences'])
@@ -334,46 +346,62 @@ class Site:
             n + 2, 7 * (n + 2) + 10, '<i></i>' * n, ''.join('<p>%s</p>' % esc(t) for t in d['sentences']), ''.join('<p>%s</p>' % esc(t) for t in d['end']))
 
     def h_old(s, d):
-        b = d['second']
-        f = lambda x, c, h='': '<section class="full %s" data-tone="pic">%s%s<div class="w"><blockquote>%s</blockquote>%s</div></section>' % (c, s.img(x['picture'], style='filter:brightness(%s)' % x.get('light', 1)), h, s.said(x['quote']), s.link(x['link']))
-        return f(d, 'window', '<h2>%s</h2>' % esc(d['title'])) + f(b, 'wall')
+        return '<section class="full wall" data-tone="pic">%s<h2>%s</h2><div class="w"><blockquote>%s</blockquote>%s</div></section>' % (
+            s.img(d['picture'], style='filter:brightness(%s)' % d.get('light', 1)), esc(d['title']), s.said(d['quote']), s.link(d['link']))
 
     def h_days(s, d):
         cal = ''.join('<li%s><b>%d</b>%s</li>' % (' class="lit"' if str(n) in d['calendar'] else '', n, '<span>%s</span>' % esc(d['calendar'][str(n)]) if str(n) in d['calendar'] else '') for n in range(1, 23))
-        return '<section class="days" data-tone="night"><figure>%s</figure><div class="tx"><h2>%s</h2>%s<p>%s</p>%s</div><ol aria-label="December 2002">%s</ol></section>' % (
-            s.img(d['cover'], w=1024, alt='The cover of Stone of Melancholia', sizes='40vw'), esc(d['title']), ''.join('<p>%s</p>' % esc(t) for t in d['text']), esc(d['after']), s.link(d['link']), cal)
+        return '<section class="days" data-tone="night"><h2>%s</h2><div class="tx">%s</div><ol aria-label="December 2002">%s</ol></section>' % (
+            esc(d['title']), ''.join('<p>%s</p>' % esc(t) for t in d['text'] + [d['after']]), cal)
+
+    def h_shelf(s, d):
+        a, z = d['first'], d['last']
+        return '<section class="shelf" data-tone="night"><h2>%s</h2><div class="row"><a href="#%s">%s</a><div class="blurb"><b>%s</b>%s%s</div><div class="shut">%s</div><div class="blurb"><b>%s</b>%s</div>%s</div></section>' % (
+            esc(d['title']), a['link']['to'], s.img(a['cover'], w=700, alt='The cover of Stone of Melancholia', sizes='300px'), esc(a['title']), esc(a['text']), s.link(a['link'], 'plain'),
+            ''.join('<div class="spine"><span>%s</span></div>' % esc(t) for t in d['shut']), esc(d['shut_title']), esc(d['shut_text']), s.img(z['cover'], w=700, alt='The cover of The Fairway', sizes='300px', cls='two'))
 
     def h_end(s, d):
         return '<section class="full end" data-tone="pic">%s<div class="w"><p>%s</p>%s<div class="more">%s</div></div></section>' % (
-            s.img(d['picture'], style='filter:brightness(%s)' % d.get('light', 1)), esc(d['text']), s.link(d['link'], 'big'), ''.join(s.link(l) for l in d['more']))
+            s.img(d['picture'], style='filter:brightness(%s)' % d.get('light', 1)), esc(d['text']), s.link(d['link'], 'big'), ''.join(s.link(l, 'plain') for l in d['more']))
 
     def home(s):
         return ''.join(getattr(s, 'h_' + d['kind'])(d) for d in load('home')['sections'])
 
     # the suburbs
     def main(s, x):
-        f = x.get('picture') and s.p.find(x['picture'])
-        return f or next((a['file'] for a in s.p.gallery() if a['suburb'] == x['name']), None)
+        return x['views'][0]['picture'] if x.get('views') else next((a['file'] for a in s.p.gallery() if a['suburb'] == x['name']), None)
+
+    def list(s, S):
+        """The names down the left. Each one carries the colors its page turns."""
+        out, under = '', None
+        for x in S:
+            if x.get('under') and x['under'] != under:
+                under = x['under']
+                out += '<h2>%s</h2>' % esc(under)
+            c = x['colors']
+            out += '<a href="#suburbs/%s"%s data-c="%s"><b>%s</b><span>%s</span></a>' % (
+                x['id'], '' if x.get('under') else ' class="rest"', ' '.join((c['page'], c['words'], c['small'], 'day' if s.light(c['page']) else 'night')), esc(x['name']), esc(x['line']))
+        return '<nav class="list" aria-label="Suburbs">%s</nav>' % out
 
     def suburbs(s):
         d = load('suburbs')
         out, S = [], d['suburbs']
         rest = [a for a in s.p.gallery() if a['suburb'] not in {x['name'] for x in S}]
-        for k, x in enumerate(S + [dict(d['rest'], loose=rest)]):
-            m = s.main(x) if 'loose' not in x else rest[0]['file'] if rest else None
-            g = [a for a in x.get('loose', s.p.gallery()) if ('loose' in x or a['suburb'] == x['name']) and a['file'] != m]
-            dec = [f for f in x.get('december', []) if not s.one]
-            fig = lambda f, t: '<figure>%s<figcaption>%s</figcaption></figure>' % (s.img(f, sizes='(max-width:900px) 100vw, 60vw'), esc(t))
+        for k, x in enumerate(S + ([dict(d['rest'], loose=rest)] if rest else [])):
+            g = x.get('loose') or [a for a in s.p.gallery() if a['suburb'] == x['name']]
+            views = [(s.p.find(v['picture']), v['label']) for v in x.get('views', [])] or [(a['file'], a['title']) for a in g[:1]]
+            g = [a for a in g if a['file'] not in [f for f, _ in views]]
             facts = ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (esc(a), esc(b)) for a, b in x.get('facts', []))
-            walk = '<a class="go big" href="#%s">Walk %s</a>' % (x['walk'], esc(x['name'])) if x.get('walk') else ''
             nxt = S[(k + 1) % len(S)]
-            body = '<div class="facts">%s%s</div>' % ('<dl>%s</dl>' % facts if facts else '', walk) if facts or walk else ''
-            pics = ''.join(fig(a['file'], a['title']) for a in g) + ''.join(fig(f, 'In December') for f in dec)
-            out.append('<article class="sub" id="s-%s"><header%s>%s<div class="w"><h1>%s</h1><p>%s</p></div></header>%s%s<p class="next">Next, <a href="#suburbs/%s">%s</a></p></article>' % (
-                x['id'], '' if m else ' class="bare"', s.img(m) if m else '<p class="none">Nobody has painted %s yet.</p>' % esc(x['name']), esc(x['name']), esc(x['line']), body,
-                '<div class="pics">%s</div>' % pics if pics else '', nxt['id'], esc(nxt['name'])))
-        tabs = ''.join('<a href="#suburbs/%s">%s</a>' % (x['id'], esc(x['name'])) for x in S + ([d['rest']] if rest else []))
-        return '<nav class="tabs" aria-label="Suburbs">%s</nav>%s' % (tabs, ''.join(out))
+            out.append('<article class="sub" id="s-%s" aria-label="%s"><div class="plate">%s</div>%s<h1>%s</h1>%s%s%s<p class="next">Next, <a href="#suburbs/%s">%s</a></p></article>' % (
+                x['id'], esc(x['name']),
+                ''.join('<div class="st%s">%s</div>' % ('' if i else ' on', s.img(f, alt='%s, %s' % (x['name'], t), sizes='70vw')) for i, (f, t) in enumerate(views)) or '<p class="none">Nobody has painted %s yet.</p>' % esc(x['name']),
+                '<div class="views">%s</div>' % ''.join('<button aria-pressed="%s">%s</button>' % ('false' if i else 'true', esc(t)) for i, (_, t) in enumerate(views)) if len(views) > 1 else '<div class="views"></div>',
+                esc(x['line']), '<dl class="facts">%s</dl>' % facts if facts else '',
+                '<a class="go" href="#%s">Walk %s</a>' % (x['walk'], esc(x['name'])) if x.get('walk') else '',
+                '<div class="pics">%s</div>' % ''.join('<figure>%s<figcaption>%s</figcaption></figure>' % (s.img(a['file'], sizes='(max-width:900px) 100vw, 60vw'), esc(a['title'])) for a in g) if g else '',
+                nxt['id'], esc(nxt['name'])))
+        return '%s<div class="stage">%s</div>' % (s.list(S + ([d['rest']] if rest else [])), ''.join(out))
 
     # the people and the book
     def people(s):

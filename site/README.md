@@ -30,6 +30,8 @@ The last good site stays in place until everything is fixed.
 |---|---|
 | `content/settings.json` | where the pictures and the manuscript are on this computer |
 | `content/home.json`, `suburbs.json`, `people.json`, `book.json` | the words on each page |
+| `colors` in `suburbs.json` | the color the page turns for each suburb: the page, its words, its small words |
+| `views` in `suburbs.json` | the pictures at the top of a suburb's page. With none, it says nobody has painted it yet |
 | `content/walk/` | one file for each place you can stand |
 | `content/walk.json` | their order along the bottom |
 | `theme/` | how it looks and moves |

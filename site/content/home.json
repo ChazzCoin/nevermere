@@ -2,19 +2,22 @@
   "sections": [
     {
       "kind": "opening",
-      "picture": "27 Canal Switchbacks and Terraces.png",
+      "picture": "Laurel Park/Laurel Park canals - 2.PNG",
       "title": "NEVERMERE",
-      "text": "A city on the water, high in the mountains.",
-      "hint": "Scroll down, and the day goes by."
+      "text": "Nevermere has a habit of giving hard things soft names.",
+      "link": {
+        "label": "Read the first night",
+        "to": "book"
+      }
     },
     {
       "kind": "roads",
-      "text": "There are no roads here, and no cars. The mail comes by boat. So do the vegetables, and so do the children coming home from school.",
+      "text": "Nevermere is a city on the water, high in the mountains. There are no roads here, and no cars. The mail comes by boat. So do the vegetables, and so do the children, to school and home again.",
       "one": {
-        "picture": "02 The School Boat.png"
+        "picture": "A1 Winter Canal - Before School.png"
       },
       "two": {
-        "picture": "10 The Covered Canal and FonFon Slip.png",
+        "picture": "A2 Winter Canal - The Talleyrand Dock.png",
         "quote": "A dock here is not where you keep a boat; the boat lives under the house. The dock is where you live"
       }
     },
@@ -23,27 +26,30 @@
       "title": "The water does things here that water does not do.",
       "steps": [
         {
+          "stop": "Five Points",
           "picture": "16 Five Points - Crossing Waters.png",
-          "text": "In Five Points, one canal crosses over another."
+          "text": "One canal crosses over another."
         },
         {
+          "stop": "Valley Hill",
           "picture": "18 Valley Hill - Water That Climbs.png",
-          "text": "In Valley Hill, it climbs to the gardens."
+          "text": "It climbs to the gardens."
         },
         {
+          "stop": "Bridgewater",
           "picture": "19 Bridgewater - The Still Line.png",
-          "text": "Off Bridgewater, a piece of it holds still while the rest of the lake goes by."
+          "text": "A piece of it holds still while the rest of the lake goes by."
         },
         {
+          "stop": "Laurel Park",
           "picture": "13 Laurel Park - The Water Ceiling.png",
-          "text": "In Laurel Park, you can walk underneath it."
+          "text": "You can walk underneath it."
         }
       ],
       "end": "Ask anyone how it works and they will talk to you about something else."
     },
     {
-      "kind": "suburbs",
-      "title": "Seven suburbs, and one town that is not one of them"
+      "kind": "suburbs"
     },
     {
       "kind": "order",
@@ -65,76 +71,64 @@
     },
     {
       "kind": "dusk",
-      "picture": "33 Blue Hour - Coming Home Up the Canal.png",
+      "picture": "A3 Winter Canal - The Last Light.png",
       "lamps": [
         [
-          14.2,
-          34.6,
-          1.5
+          6.3,
+          42.5,
+          1.2
         ],
         [
-          27,
-          58.5,
-          0.55
+          23.7,
+          31.3,
+          1.4
         ],
         [
-          34,
-          55.5,
-          0.4
+          29.4,
+          48.9,
+          1.2
         ],
         [
-          38,
-          60.5,
-          0.35
+          61,
+          57.9,
+          0.5
         ],
         [
-          53.8,
-          57.7,
+          68.2,
+          45.7,
+          0.7
+        ],
+        [
+          71.4,
+          46.1,
+          0.6
+        ],
+        [
+          83.6,
+          42.7,
           0.9
         ],
         [
-          67.2,
-          48.8,
-          1
+          85.9,
+          32.4,
+          0.5
         ],
         [
-          76.6,
-          46.7,
-          0.9
-        ],
-        [
-          90.5,
-          53,
+          91.1,
+          26.6,
           0.8
         ],
         [
-          96.5,
-          9,
-          1.1
+          96.8,
+          44.6,
+          0.9
         ]
       ],
       "steps": [
-        "Evenings, the lamps come on and the boats come home.",
+        "This is December 2002, and the dark comes early.",
+        "The lamps come on and the boats come home.",
         {
           "quote": "It is the most beautiful place I have ever stood."
-        }
-      ]
-    },
-    {
-      "kind": "water",
-      "title": "This is December 2002.",
-      "steps": [
-        {
-          "picture": "A1 Winter Canal - Before School.png",
-          "text": "The boat still comes before school."
-        },
-        {
-          "picture": "D2 Melancholia Village - The Market Island.png",
-          "text": "The market is out on the square at Melancholia Village, under the wall."
-        },
-        {
-          "picture": "A3 Winter Canal - The Last Light.png",
-          "text": "And the dark comes early."
         }
       ]
     },
@@ -170,13 +164,49 @@
     },
     {
       "kind": "fire",
-      "picture": "Laurel Park/Hillside Maner Master Image.png",
-      "light": 1.25,
-      "text": "On Sunday nights his friends come to his dock and sit at the fire.",
-      "link": {
-        "label": "See who is there",
-        "to": "people"
-      }
+      "title": "One night, seen from three places",
+      "date": "Sunday, December 1, 2002",
+      "steps": [
+        {
+          "stop": "Stand on the dock",
+          "picture": "Covers/Nevermere-cover-book-1-stone-of-melancholia.png",
+          "crop": [
+            0,
+            330,
+            1024,
+            1400
+          ],
+          "quote": "The canal had gone back to black glass with the engines off it. The coals laid a red room on the granite, and the snow came down into it and went out one flake at a time.",
+          "link": {
+            "label": "See who is there",
+            "to": "people"
+          }
+        },
+        {
+          "stop": "Pull back across the water",
+          "picture": "Laurel Park/Hillside Maner Master Image.png",
+          "quote": "From the water the house is above you and the fire is level with you, and that is the right order.",
+          "link": {
+            "label": "Look around the house",
+            "to": "manor"
+          }
+        },
+        {
+          "stop": "Look up from South Cove",
+          "picture": "Laurel Park/Nevermere-south-cove-maroon-window.png",
+          "crop": [
+            700,
+            0,
+            1536,
+            760
+          ],
+          "quote": "Everybody in Laurel Park knows the window.",
+          "link": {
+            "label": "Go and look at it",
+            "to": "cove"
+          }
+        }
+      ]
     },
     {
       "kind": "count",
@@ -194,26 +224,16 @@
     {
       "kind": "old",
       "title": "There are older things that nobody explains to him.",
-      "picture": "Laurel Park/Nevermere-south-cove-maroon-window.png",
-      "light": 1.2,
-      "quote": "Everybody in Laurel Park knows the window.",
+      "picture": "Laurel Park/Nevermere-the-wall-from-the-park.png",
+      "light": 1,
+      "quote": "I have a feeling that it was not built against an enemy. It was built against a memory.",
       "link": {
-        "label": "Go and look at it",
-        "to": "cove"
-      },
-      "second": {
-        "picture": "Laurel Park/Nevermere-the-wall-from-the-park.png",
-        "light": 1,
-        "quote": "I have a feeling that it was not built against an enemy. It was built against a memory.",
-        "link": {
-          "label": "Stand at the wall",
-          "to": "wall"
-        }
+        "label": "Stand at the wall",
+        "to": "wall"
       }
     },
     {
       "kind": "days",
-      "cover": "Covers/Nevermere-cover-book-1-stone-of-melancholia.png",
       "title": "Twenty-two days",
       "text": [
         "A year later, Clay writes it all down in a journal he calls Joel. When he writes “you,” he means whoever is reading.",
@@ -225,10 +245,29 @@
         "7": "The Poinsettia Ball",
         "21": "Park Walk"
       },
-      "after": "The rest are in the journal.",
-      "link": {
-        "label": "Read the first page",
-        "to": "book"
+      "after": "The rest are in the journal."
+    },
+    {
+      "kind": "shelf",
+      "title": "The shelf by the door",
+      "first": {
+        "cover": "Covers/Nevermere-cover-book-1-stone-of-melancholia.png",
+        "title": "Start here",
+        "text": "Clay Brun’s journal of twenty-two days in December.",
+        "link": {
+          "label": "Read the first page",
+          "to": "book"
+        }
+      },
+      "shut": [
+        "Book Two",
+        "Book Three",
+        "Book Four"
+      ],
+      "shut_title": "Turned to the wall",
+      "shut_text": "Each one opens when you finish the one before it. Even the titles give something away.",
+      "last": {
+        "cover": "Covers/Nevermere-cover-the-fairway.png"
       }
     },
     {
