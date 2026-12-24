@@ -1,0 +1,81 @@
+{
+  "picture": "Laurel Park/Nevermere-south-cove-maroon-window.png",
+  "notes": [
+    {
+      "on": "the Pinkers",
+      "text": "The family the Board sends when it wants something guarded. Page Pinker, who stands at the school gate, is one of them.",
+      "to": "#people/page-pinker",
+      "label": "Meet Page"
+    },
+    {
+      "on": "not sitting down in his hull",
+      "back": {
+        "day": 4,
+        "line": "So we sat her down, out past the mouth of the Limerock"
+      }
+    },
+    {
+      "on": "Not from here",
+      "back": {
+        "day": 2,
+        "line": "Whoever is doing this is not from here."
+      }
+    },
+    {
+      "on": "South Cove",
+      "text": "A quiet arm of water at the south edge of Laurel Park. Rachel’s dock is here too.",
+      "to": "#cove",
+      "label": "Into South Cove"
+    },
+    {
+      "on": "a grey sweater too big",
+      "text": "Sophie Laswell, a senior at Laurel Park. She came to Nevermere four years ago with her aunt.",
+      "picture": "People/Nevermere-people-sophie-laswell.png"
+    },
+    {
+      "on": "if you have the dish",
+      "text": "Satellite television, which in 2002 came through a dish bolted outside the house."
+    },
+    {
+      "on": "My grandfather would have approved",
+      "back": {
+        "day": 1,
+        "line": "a man needing a roof on his own dock has lost the argument"
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "A ledge of the mountain, the size of my dock",
+      "picture": "Laurel Park/Nevermere-random-porch.png",
+      "caption": "The rock porch."
+    },
+    {
+      "after": "I kept the wall on my left going down",
+      "picture": "Laurel Park/Sophies Perch.png",
+      "caption": "The window and the way down."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "He was at my dock at seven-forty",
+      "sound": "water"
+    },
+    {
+      "from": "Second floor, the back, over the lake",
+      "sound": "none"
+    },
+    {
+      "from": "The path goes straight up",
+      "sound": "wind"
+    },
+    {
+      "from": "Small. Low. Cut into the mountain",
+      "sound": "none"
+    },
+    {
+      "from": "A ledge of the mountain",
+      "sound": "fire"
+    }
+  ]
+}

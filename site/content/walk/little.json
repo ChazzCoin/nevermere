@@ -1,0 +1,54 @@
+{
+  "name": "A little village",
+  "suburb": "Flat Rock",
+  "picture": "Flat Rock/Nevermere-flat-rock-little-village.png",
+  "light": 1.12,
+  "snow": true,
+  "sound": "fire",
+  "focus": 50,
+  "clay": false,
+  "text": "Where the canals meet there is a village. Each has a few docks, a fire and a bell.",
+  "lamps": [
+    {
+      "label": "The bell",
+      "x": 49,
+      "y": 34,
+      "clay": false,
+      "text": "Every reach of the canals has a village of its own, and every village has its bell."
+    },
+    {
+      "label": "The light below",
+      "x": 37,
+      "y": 69,
+      "clay": false,
+      "text": "The stairs go down to two or three shops under the water, lit by fire."
+    },
+    {
+      "label": "The pine",
+      "x": 87,
+      "y": 29,
+      "clay": false,
+      "text": "Trained by the wind until it reaches flat over the water."
+    }
+  ],
+  "ways": [
+    {
+      "label": "Flat Rock Village",
+      "x": 92,
+      "y": 56,
+      "to": "village"
+    },
+    {
+      "label": "The narrow water",
+      "x": 9,
+      "y": 41,
+      "to": "narrow"
+    },
+    {
+      "label": "Back under the trees",
+      "x": 30,
+      "y": 45,
+      "to": "canal"
+    }
+  ]
+}

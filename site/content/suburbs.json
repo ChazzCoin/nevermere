@@ -1,0 +1,310 @@
+{
+  "title": "The suburbs",
+  "suburbs": [
+    {
+      "id": "laurel-park",
+      "name": "Laurel Park",
+      "under": "The founding three, oldest first",
+      "line": "The oldest, and the only one inside the wall.",
+      "colors": {
+        "page": "#1b2026",
+        "words": "#ece4d3",
+        "small": "#a9aeb7"
+      },
+      "views": [
+        {
+          "label": "House islands",
+          "picture": "Laurel Park/Laurel Park-Honeycomb-Neighborhood.png"
+        },
+        {
+          "label": "The canals in snow",
+          "picture": "Laurel Park/laurel park canals - 3.PNG"
+        },
+        {
+          "label": "The Village square",
+          "picture": "Laurel Park/Melancholia village-cove-square.png"
+        }
+      ],
+      "facts": [
+        [
+          "The water",
+          "The Limerock, the oldest channel there is, and the small canals off it."
+        ],
+        [
+          "The houses",
+          "Stone, granite and brownstone, with a canal running in under the house to where the boat is kept."
+        ],
+        [
+          "People go for",
+          "Melancholia Village, coffee at the Rock Cafe, the dam"
+        ],
+        [
+          "You’ll meet",
+          "Clay Brun, Pete Mart, Rachel Snyder"
+        ]
+      ],
+      "walk": "limerock"
+    },
+    {
+      "id": "plantation-walk",
+      "name": "Plantation Walk",
+      "under": "The founding three, oldest first",
+      "line": "Old stone houses with columns, and gardens all the way down to the water.",
+      "colors": {
+        "page": "#c9ccd2",
+        "words": "#191d23",
+        "small": "#474d57"
+      },
+      "views": [
+        {
+          "label": "The long canal",
+          "picture": "Plantation Walk/Nevermere-plantation-walk-canal.png"
+        },
+        {
+          "label": "The Walk",
+          "picture": "Plantation Walk/Nevermere-plantation-walk-the-walk.png"
+        },
+        {
+          "label": "Ozark Gardens",
+          "picture": "Plantation Walk/Nevermere-plantation-walk-ozark-gardens.png"
+        }
+      ],
+      "facts": [
+        [
+          "The water",
+          "Long canals with lawns running down to them on both sides."
+        ],
+        [
+          "The houses",
+          "Old Southern plantation houses with columns and wide galleries, built in stone instead of wood."
+        ],
+        [
+          "People go for",
+          "The Walk, Cobble Way, Ozark Gardens"
+        ],
+        [
+          "You’ll meet",
+          "Evan Stone, vice president of the Machine"
+        ]
+      ],
+      "walk": null
+    },
+    {
+      "id": "flat-rock",
+      "name": "Flat Rock",
+      "under": "The founding three, oldest first",
+      "line": "Flat Rock does not leave Flat Rock.",
+      "colors": {
+        "page": "#0d1411",
+        "words": "#e2dfcf",
+        "small": "#8f9a90"
+      },
+      "views": [
+        {
+          "label": "Under the trees",
+          "picture": "Flat Rock/Nevermere-flat-rock-canal.png"
+        },
+        {
+          "label": "A canal-corner village",
+          "picture": "Flat Rock/Nevermere-flat-rock-little-village.png"
+        },
+        {
+          "label": "Flat Rock Village",
+          "picture": "Flat Rock/Nevermere-flat-rock-village.png"
+        }
+      ],
+      "facts": [
+        [
+          "The water",
+          "Dark, and roofed by willows and live oaks hung with moss. The canals run under them like tunnels."
+        ],
+        [
+          "The houses",
+          "Set back in the trees. A few docks and a brazier wherever canals meet, each its own little village."
+        ],
+        [
+          "People go for",
+          "Flat Rock Village, the Fairway"
+        ],
+        [
+          "You’ll meet",
+          "Shin Fisher, and only if you go there"
+        ]
+      ],
+      "walk": "canal"
+    },
+    {
+      "id": "five-points",
+      "name": "Five Points",
+      "under": "Added in the late 1800s",
+      "line": "Downtown, in the middle of the lake.",
+      "colors": {
+        "page": "#22222b",
+        "words": "#efe3cf",
+        "small": "#a9a7b3"
+      },
+      "views": [
+        {
+          "label": "Front doors",
+          "picture": "Flat Rock/Five Points-Village-Waterfront.png"
+        },
+        {
+          "label": "The little canals",
+          "picture": "Five Points/Nevermere-five points-little-canals.png"
+        },
+        {
+          "label": "The waterfront",
+          "picture": "Five Points/Nevermere-five-points.png"
+        }
+      ],
+      "facts": [
+        [
+          "The water",
+          "Streets of it. Boats are poled along them by hand."
+        ],
+        [
+          "The houses",
+          "Shoulder to shoulder, with the front steps in the water."
+        ],
+        [
+          "People go for",
+          "The restaurants, and a stick boat around the whole town"
+        ],
+        [
+          "You’ll meet",
+          "Matt Aurthur, in a suit"
+        ]
+      ],
+      "walk": null
+    },
+    {
+      "id": "tuxedo",
+      "name": "Tuxedo",
+      "under": "Added in the late 1800s",
+      "line": "The smallest, and where the train comes in.",
+      "colors": {
+        "page": "#211e18",
+        "words": "#e9dfca",
+        "small": "#a59d8c"
+      },
+      "views": [
+        {
+          "label": "The track",
+          "picture": "Laurel Park/Nevermere-tuxedo-train-track.png"
+        },
+        {
+          "label": "Floating homes",
+          "picture": "04 Tuxedo - Floating Homes.png"
+        }
+      ],
+      "facts": [
+        [
+          "The water",
+          "Shallow and quiet, with cypress standing in it."
+        ],
+        [
+          "The houses",
+          "Wood, not stone. Some of them float."
+        ],
+        [
+          "People go for",
+          "The drive-in, which nobody has ever driven to, and coffee on Rabbit Island"
+        ]
+      ],
+      "walk": null
+    },
+    {
+      "id": "zirconia",
+      "name": "Zirconia",
+      "under": "Added in the late 1800s",
+      "line": "The most crowded, the most modern, and the one you have to beat at football.",
+      "colors": {
+        "page": "#8d939d",
+        "words": "#14171c",
+        "small": "#262b33"
+      },
+      "views": [],
+      "facts": [
+        [
+          "What people say",
+          "It is the new one, though it has been there since the late 1800s."
+        ]
+      ],
+      "walk": null
+    },
+    {
+      "id": "valley-hill",
+      "name": "Valley Hill",
+      "under": "Added in the late 1800s",
+      "line": "The largest, and nearly all of it farmland.",
+      "colors": {
+        "page": "#a3a59f",
+        "words": "#171a17",
+        "small": "#30352f"
+      },
+      "views": [
+        {
+          "label": "Working farms",
+          "picture": "08 Valley Hill - Working Farms.png"
+        }
+      ],
+      "facts": [
+        [
+          "The water",
+          "More of it between neighbors than anywhere else on the lake."
+        ],
+        [
+          "The houses",
+          "Farms with long dark docks, and one old mansion people say is haunted."
+        ],
+        [
+          "You’ll meet",
+          "Ben Lee"
+        ]
+      ],
+      "walk": null
+    },
+    {
+      "id": "bridgewater",
+      "name": "Bridgewater",
+      "under": "The next town over",
+      "line": "The next town over. It has the only beach.",
+      "colors": {
+        "page": "#39454f",
+        "words": "#ece4d3",
+        "small": "#b9c0c6"
+      },
+      "views": [
+        {
+          "label": "The open water",
+          "picture": "09 Bridgewater - The Open Water.png"
+        }
+      ],
+      "facts": [
+        [
+          "The water",
+          "Open lake. Laurel Park’s wall is four miles off, across it."
+        ],
+        [
+          "The shore",
+          "Sand, which none of the seven has."
+        ],
+        [
+          "You’ll meet",
+          "Graham Canova"
+        ]
+      ],
+      "walk": null
+    }
+  ],
+  "rest": {
+    "id": "around-the-lake",
+    "name": "Around the lake",
+    "line": "Pictures from all over the water.",
+    "colors": {
+      "page": "#1b2026",
+      "words": "#ece4d3",
+      "small": "#a9aeb7"
+    }
+  }
+}

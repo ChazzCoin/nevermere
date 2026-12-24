@@ -1,0 +1,84 @@
+{
+  "picture": "D1 Melancholia Village - Approaching the Cove.png",
+  "notes": [
+    {
+      "on": "the leaning pine",
+      "text": "The last tree before Sophie's rock. The path up to her window starts here.",
+      "to": "#cove",
+      "label": "See South Cove"
+    },
+    {
+      "on": "You came yourself",
+      "back": {
+        "day": 5,
+        "line": "You're the first one who came."
+      }
+    },
+    {
+      "on": "I've done this before",
+      "back": {
+        "day": 5,
+        "line": "We have done this before."
+      }
+    },
+    {
+      "on": "The room under the bunks",
+      "text": "The bunk rooms at the Machine's house have been open since Saturday, for any boy who should not go home."
+    },
+    {
+      "on": "a man in a chair across",
+      "text": "Mr. Oasii, held at the Brook since Sunday."
+    },
+    {
+      "on": "At all costs",
+      "back": {
+        "day": 13,
+        "line": "Protect her. At all costs."
+      }
+    },
+    {
+      "on": "three white letters",
+      "text": "E, T and A. The old man gave Clay the name on Friday."
+    },
+    {
+      "on": "the balcony my great-grandfather built",
+      "text": "It hangs off Clay's room and faces down the canal.",
+      "to": "#manor",
+      "label": "See Hillside Manor"
+    }
+  ],
+  "pictures": [
+    {
+      "after": "South Cove at first light",
+      "picture": "Laurel Park/Nevermere-south-cove-maroon-window.png",
+      "caption": "South Cove, and the window."
+    },
+    {
+      "after": "You're in the east room",
+      "picture": "Laurel Park/Nevermere-artare-suite.png",
+      "caption": "The east room."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "At five I was on the dock",
+      "sound": "water"
+    },
+    {
+      "from": "She was dressed",
+      "sound": "none"
+    },
+    {
+      "from": "I had the Fon Brun turned",
+      "sound": "water"
+    },
+    {
+      "from": "The kitchen. Kennedy",
+      "sound": "fire"
+    },
+    {
+      "from": "The Brun cellar is cut stone",
+      "sound": "under"
+    }
+  ]
+}

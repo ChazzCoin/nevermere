@@ -1,0 +1,77 @@
+{
+  "picture": "D3 Melancholia Village - The Wall at First Snow.png",
+  "notes": [
+    {
+      "on": "the tin behind the flour",
+      "back": {
+        "day": 2,
+        "line": "Everything in your mother's kitchen is behind the flour."
+      }
+    },
+    {
+      "on": "The Captive Mind",
+      "text": "The Machine's house in Flat Rock. The table is in its basement, and the tunnels start there.",
+      "to": "#suburbs/flat-rock",
+      "label": "See Flat Rock"
+    },
+    {
+      "on": "the Abyss",
+      "text": "Five people who find things out for Clay and report to no one else. He started it after his parents died, and he has seen four of them."
+    },
+    {
+      "on": "They'll hold the Ball Saturday",
+      "back": {
+        "day": 5,
+        "line": "They'll hold the Ball Saturday"
+      }
+    },
+    {
+      "on": "my father's jacket",
+      "text": "The dinner jacket from the Poinsettia Ball. His mother took the sleeves up in 1989, and Clay let them down again last Saturday."
+    },
+    {
+      "on": "at that Ball a week ago",
+      "text": "The Poinsettia Ball, where the senior girls walk in white. This one is held in the same room."
+    },
+    {
+      "on": "route your eyes around a grave",
+      "back": {
+        "day": 1,
+        "line": "giving it the room you give a grave in a churchyard"
+      }
+    },
+    {
+      "on": "the one with the stethoscope",
+      "text": "The freshmen used it to listen to the door. They chalked a square on the metal for each place they checked."
+    }
+  ],
+  "pictures": [
+    {
+      "after": "did not take a hallway from her",
+      "picture": "Flat Rock/Nevermere-flat-rock-captive-mind-channel.png",
+      "caption": "The Captive Mind. The canal keeps going under the house."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "The Machine in my front room",
+      "sound": "fire"
+    },
+    {
+      "from": "No dresses in the bows",
+      "sound": "water"
+    },
+    {
+      "from": "The ballroom was the long room",
+      "sound": "none"
+    },
+    {
+      "from": "The walk, the third time",
+      "sound": "under"
+    },
+    {
+      "from": "Sophie was awake",
+      "sound": "fire"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Hillside Manor",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Hillside Maner Master Image.png",
+  "light": 1.35,
+  "snow": true,
+  "sound": "fire",
+  "focus": 50,
+  "clay": true,
+  "text": "From the water the house is above you and the fire is level with you, and that is the right order.",
+  "lamps": [
+    {
+      "label": "The dock",
+      "x": 31,
+      "y": 70,
+      "clay": true,
+      "text": "A dock here is not where you keep a boat; the boat lives under the house. The dock is where you live"
+    },
+    {
+      "label": "The bench with no roof",
+      "x": 50,
+      "y": 61,
+      "clay": true,
+      "text": "My grandfather told my father that a man needing a roof on his own dock has lost the argument."
+    },
+    {
+      "label": "The balcony",
+      "x": 87,
+      "y": 52,
+      "clay": true,
+      "text": "My room has a balcony. My great-grandfather put it on in 1908, the same year as the dock.",
+      "who": "Clay Brun"
+    },
+    {
+      "label": "How old it is",
+      "x": 62,
+      "y": 27,
+      "clay": true,
+      "text": "The Park has a year for the dock and a year for the school, and for the house it has first, and first is not a year."
+    }
+  ],
+  "ways": [
+    {
+      "label": "In under the house",
+      "x": 16,
+      "y": 63,
+      "to": "slip"
+    },
+    {
+      "label": "Who is at the fire",
+      "x": 41,
+      "y": 67,
+      "to": "#people"
+    },
+    {
+      "label": "Back to the Limerock",
+      "x": 95,
+      "y": 72,
+      "to": "limerock"
+    }
+  ]
+}

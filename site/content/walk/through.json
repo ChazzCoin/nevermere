@@ -1,0 +1,26 @@
+{
+  "name": "Inside the wall",
+  "suburb": "The way between",
+  "picture": "Laurel Park/Nevermere-the-red-bricks.png",
+  "crop": [
+    0,
+    150,
+    470,
+    463
+  ],
+  "light": 0.42,
+  "snow": false,
+  "sound": "under",
+  "focus": 50,
+  "clay": true,
+  "text": "There are maybe thirty paces where you are walking on brick you cannot see, with your hand out to the side, and your hand finds the wall, and the wall is wet.",
+  "lamps": [],
+  "ways": [
+    {
+      "label": "Keep walking",
+      "x": 50,
+      "y": 45,
+      "to": "canal"
+    }
+  ]
+}

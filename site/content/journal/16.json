@@ -1,0 +1,90 @@
+{
+  "picture": "Five Points/Nevermere-five-points.png",
+  "notes": [
+    {
+      "on": "the rule is my father's",
+      "text": "Clay takes the dinghy when he is by himself. When he carries anyone he takes the Fon Brun."
+    },
+    {
+      "on": "went to Five Points",
+      "text": "The middle of the lake, where the town is thickest. The cuts are lanes of water between the buildings.",
+      "to": "#suburbs/five-points",
+      "label": "See Five Points"
+    },
+    {
+      "on": "missing at the island",
+      "text": "The party after the Bridgewater game, on the night of the sixth. At the hospital on the tenth Rachel asked where Pete was, and nobody could answer."
+    },
+    {
+      "on": "You're late, Mr. President",
+      "back": {
+        "day": 1,
+        "line": "You're late, Mr. President,"
+      }
+    },
+    {
+      "on": "Dark hair cut short",
+      "text": "The voice from the next cell. She gave Clay her name through the wall.",
+      "picture": "People/Nevermere-people-simone-westgrey.png"
+    },
+    {
+      "on": "The hill. Her house",
+      "text": "Sophie lives there with her aunt, who bought the hill four years ago.",
+      "to": "#cove",
+      "label": "See South Cove"
+    },
+    {
+      "on": "the brave ones off the",
+      "back": {
+        "day": 1,
+        "line": "Brave kid."
+      }
+    },
+    {
+      "on": "His name is Andrew Copeland",
+      "text": "The man in the white suit, on the path at the island.",
+      "picture": "People/Nevermere-people-andrew-copeland.png"
+    },
+    {
+      "on": "It catches on the first",
+      "back": {
+        "day": 8,
+        "line": "It catches on the third stroke, every time"
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "went to Five Points",
+      "picture": "Five Points/Nevermere-five points-little-canals.png",
+      "caption": "The cuts at Five Points."
+    },
+    {
+      "after": "We came up my own water",
+      "picture": "Laurel Park/Hillside Maner Master Image.png",
+      "caption": "Hillside Manor, from the water."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "Alone, so the dinghy",
+      "sound": "water"
+    },
+    {
+      "from": "I know rooms by what",
+      "sound": "none"
+    },
+    {
+      "from": "Dark. Wet stone under",
+      "sound": "under"
+    },
+    {
+      "from": "a strip of shore in the dark",
+      "sound": "water"
+    },
+    {
+      "from": "Rachel was in the kitchen door",
+      "sound": "fire"
+    }
+  ]
+}

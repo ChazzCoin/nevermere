@@ -1,0 +1,84 @@
+{
+  "picture": "Laurel Park/Nevermere-the-dam.png",
+  "notes": [
+    {
+      "on": "linen-backed",
+      "text": "Old charts were glued to linen so they could be folded and handled without tearing."
+    },
+    {
+      "on": "under the house",
+      "text": "The canal runs in under the house, and the big boat is kept there on a lift, out of the water.",
+      "to": "#slip",
+      "label": "Go under the house"
+    },
+    {
+      "on": "like it owes you money",
+      "back": {
+        "day": 1,
+        "line": "Looking at it like it owes you money."
+      }
+    },
+    {
+      "on": "Melancholia Village",
+      "text": "The oldest part of Laurel Park, built around a round cove with one way in by boat.",
+      "to": "#square",
+      "label": "Stand in the square"
+    },
+    {
+      "on": "a drop to a spillway",
+      "text": "A spillway is the place where a dam lets its extra water go over.",
+      "to": "#dam",
+      "label": "Sit on the dam"
+    },
+    {
+      "on": "a corridor under Flat Rock",
+      "back": {
+        "day": 2,
+        "line": "with the marks of tools in it that were not any tool I know"
+      }
+    },
+    {
+      "on": "English Rock",
+      "text": "A neighborhood inside Laurel Park, at its rocky edge. The best known door on the lane is a cafe.",
+      "to": "#rock",
+      "label": "Inside the Rock Cafe"
+    },
+    {
+      "on": "with the toast going cold",
+      "back": {
+        "day": 1,
+        "line": "with the toast going cold beside us, and not said a word"
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "We ran the Limerock north",
+      "picture": "Laurel Park/Nevermere-boats-fon-brun-at-speed.png",
+      "caption": "The Fon Brun on the Limerock. She leaves no wake. Nobody asks why."
+    },
+    {
+      "after": "The Brun quarry is a mile",
+      "picture": "Laurel Park/Nevermere-the-quarry.png",
+      "caption": "The quarry, a mile up the back cut. The sky is a grey coin."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "We ran the Limerock north",
+      "sound": "water"
+    },
+    {
+      "from": "Laurel Park keeps a shelf of water",
+      "sound": "fall"
+    },
+    {
+      "from": "The Brun quarry is a mile up",
+      "sound": "wind"
+    },
+    {
+      "from": "The landing goes two ways",
+      "sound": "none"
+    }
+  ]
+}

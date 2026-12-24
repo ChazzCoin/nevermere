@@ -1,0 +1,83 @@
+{
+  "picture": "Laurel Park/Laurel Park canals - 1.PNG",
+  "notes": [
+    {
+      "on": "the Valley side of the",
+      "text": "Farm country. The houses stand a long way apart here.",
+      "to": "#suburbs/valley-hill",
+      "label": "See Valley Hill"
+    },
+    {
+      "on": "Ben said you'd be more",
+      "text": "Ben Lee, who speaks for Valley Hill at the Machine's table."
+    },
+    {
+      "on": "Billy Pond came at eleven",
+      "text": "On the first of December he lined seven freshmen up on the Step, six inches between their heels.",
+      "to": "#step",
+      "label": "Stand on the Step"
+    },
+    {
+      "on": "a door my mother painted",
+      "back": {
+        "day": 3,
+        "line": "Your friend can have the east room when it's late."
+      }
+    },
+    {
+      "on": "Tuxedo. The swamp side",
+      "text": "Cypress water, shallow enough for a jon boat.",
+      "to": "#suburbs/tuxedo",
+      "label": "See Tuxedo"
+    },
+    {
+      "on": "before they notice",
+      "back": {
+        "day": 1,
+        "line": "I have to be home before my parents notice I am gone."
+      }
+    },
+    {
+      "on": "Graham Canova, Bridgewater",
+      "text": "Two hours of open water each way. He makes the trip for every meeting.",
+      "to": "#suburbs/bridgewater",
+      "label": "See Bridgewater"
+    },
+    {
+      "on": "the Fon Brun on the fourth",
+      "back": {
+        "day": 4,
+        "line": "Hear him,"
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "Tuxedo. The swamp side",
+      "picture": "Laurel Park/Nevermere-tuxedo-train-track.png",
+      "caption": "Tuxedo, the swamp side."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "Thirteen people in the dark",
+      "sound": "under"
+    },
+    {
+      "from": "First light. A shore",
+      "sound": "water"
+    },
+    {
+      "from": "I had it before I saw it",
+      "sound": "fire"
+    },
+    {
+      "from": "Kennedy sat on the second",
+      "sound": "wind"
+    },
+    {
+      "from": "The long room, from the",
+      "sound": "fire"
+    }
+  ]
+}

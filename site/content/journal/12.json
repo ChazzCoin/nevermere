@@ -1,0 +1,87 @@
+{
+  "picture": "Laurel Park/Laurel Park Home - 1.PNG",
+  "notes": [
+    {
+      "on": "the fork",
+      "text": "The stairs at Hillside Manor split at the top. Left is Clay's room, over the canal. Right is the short hall to the Artare Suite."
+    },
+    {
+      "on": "Do not sell the house",
+      "back": {
+        "day": 9,
+        "line": "Don't sell the house."
+      }
+    },
+    {
+      "on": "clasp without thinking",
+      "back": {
+        "day": 1,
+        "line": "you'll do the clasp without thinking, and you won't cry"
+      }
+    },
+    {
+      "on": "Eve Laswell",
+      "text": "Sophie's aunt. She has a chair at the Board's table, and on Saturday she sat at the center of the top table at the Ball.",
+      "picture": "People/Nevermere-people-eve-laswell.png"
+    },
+    {
+      "on": "those men were ours",
+      "back": {
+        "day": 5,
+        "line": "I want every boy in the Machine to know that those men are ours."
+      }
+    },
+    {
+      "on": "AURTHUR. CANOVA.",
+      "text": "Matt Aurthur of Five Points and Graham Canova of Bridgewater both have seats at Clay's own table."
+    },
+    {
+      "on": "Flat Rock Village",
+      "text": "Flat Rock has a small village wherever its canals meet. This is the biggest of them.",
+      "to": "#village",
+      "label": "See Flat Rock Village"
+    },
+    {
+      "on": "Neko",
+      "text": "Neko, Billy and Dash are Machine boys from the Park. They were in the projection room with Clay on the second, after McWaters."
+    },
+    {
+      "on": "Vestavia",
+      "text": "The Board's house, next door to the school. Clay was called there a week before."
+    }
+  ],
+  "pictures": [
+    {
+      "after": "I woke at six with a hand",
+      "picture": "Laurel Park/Laurel Park Canals - 4.png",
+      "caption": "The Artare water, six in the morning, the twelfth."
+    },
+    {
+      "after": "and turned up the Limerock",
+      "picture": "Laurel Park/Laurel Park-Limerock.png",
+      "caption": "The Limerock at night."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "I woke at six with a hand",
+      "sound": "none"
+    },
+    {
+      "from": "At noon the Board read the names",
+      "sound": "water"
+    },
+    {
+      "from": "I had not been in my father's office",
+      "sound": "none"
+    },
+    {
+      "from": "Kennedy came at dusk",
+      "sound": "water"
+    },
+    {
+      "from": "I went to the office and sat",
+      "sound": "none"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "title": "The people",
+  "intro": "Everyone here is as they were when the book opens, on Sunday, December 1, 2002. This is what anybody on the water could have told you. None of it says what happens next.",
+  "people": [
+    {
+      "id": "clay-brun",
+      "name": "Clay Brun",
+      "picture": "People/Nevermere-people-clay-brun.png",
+      "face": 50,
+      "see": "A long thin boy in a long coat, with snow in the fur of his collar.",
+      "facts": [
+        [
+          "Home",
+          "Hillside Manor, Laurel Park"
+        ],
+        [
+          "Known as",
+          "President of the Machine, the society every boy in town wants into and only some get"
+        ],
+        [
+          "You’ll notice",
+          "He sniffs things. He always has."
+        ]
+      ],
+      "quote": "“I walked back the long way,” I said.",
+      "near": [
+        "lamar-artare"
+      ]
+    },
+    {
+      "id": "lamar-artare",
+      "name": "Lamar Artare",
+      "picture": "People/Nevermere-people-lamar-artare.png",
+      "face": 52,
+      "see": "Clay’s old fleece, three sizes too big on her, and a thermos in both hands.",
+      "facts": [
+        [
+          "Known as",
+          "A member of the Junior Board"
+        ],
+        [
+          "You’ll notice",
+          "Her hair is up in a pencil"
+        ]
+      ],
+      "quote": "She always saw me first.",
+      "near": [
+        "clay-brun"
+      ]
+    },
+    {
+      "id": "pete-mart",
+      "name": "Pete Mart",
+      "picture": "People/Nevermere-people-pete-mart.png",
+      "face": 54,
+      "see": "Six-three, and standing closest to the fire.",
+      "facts": [
+        [
+          "Home",
+          "Laurel Park"
+        ],
+        [
+          "Known as",
+          "The Captain of Laurel Park, a title his classmates gave him"
+        ],
+        [
+          "You’ll notice",
+          "He sits down to tell a story as other men sit down to lay tile"
+        ]
+      ],
+      "quote": "The boy the other boys stand near without being asked to.",
+      "near": [
+        "rachel-snyder",
+        "clay-brun"
+      ]
+    },
+    {
+      "id": "rachel-snyder",
+      "name": "Rachel Snyder",
+      "picture": "People/Nevermere-people-rachel-snyder.png",
+      "face": 67,
+      "see": "Copper hair, crossed arms, and on her feet.",
+      "facts": [
+        [
+          "Home",
+          "South Cove, Laurel Park"
+        ],
+        [
+          "Known as",
+          "A Snyder, which is one of the old names"
+        ],
+        [
+          "You’ll notice",
+          "She cannot sit still and has not been able to since the seventh grade"
+        ]
+      ],
+      "quote": "The one of us who will not be talked over.",
+      "near": [
+        "pete-mart"
+      ]
+    },
+    {
+      "id": "matt-smith",
+      "name": "Matt Smith",
+      "picture": "People/Nevermere-people-matt-smith.png",
+      "face": 44,
+      "see": "A fleece and shorts, in the snow.",
+      "facts": [
+        [
+          "Known as",
+          "The best-looking of them, and he knows it"
+        ],
+        [
+          "You’ll notice",
+          "The cold does not seem to have been told about him"
+        ]
+      ],
+      "quote": "His bald head bare to the snow, looking warmer than any of the rest of us.",
+      "near": [
+        "kennedy-votolato"
+      ]
+    },
+    {
+      "id": "kennedy-votolato",
+      "name": "Kennedy Votolato",
+      "picture": "People/Nevermere-people-kennedy-votolato.png",
+      "face": 46,
+      "see": "The youngest one at the fire, and the one who asks.",
+      "facts": [
+        [
+          "At school",
+          "A sophomore"
+        ],
+        [
+          "Home",
+          "Panorama Cove"
+        ],
+        [
+          "You’ll notice",
+          "She chews the front of her hair when her mind is somewhere else"
+        ]
+      ],
+      "quote": "“Are you guys actually doing the whole ‘five-thousand-year-old man’ thing right now? On a Sunday?”",
+      "near": [
+        "matt-smith"
+      ]
+    },
+    {
+      "id": "ron-zanaty",
+      "name": "Ron Zanaty",
+      "picture": "People/Nevermere-people-ron-zanaty.png",
+      "face": 38,
+      "see": "Long and loose in a navy coat, a little apart from everyone.",
+      "facts": [
+        [
+          "Known as",
+          "A Zanaty, which is one of the old names"
+        ],
+        [
+          "You’ll notice",
+          "He has had his earphones in since the eighth grade. Ask him what he’s listening to."
+        ]
+      ],
+      "quote": "Ron allows everything.",
+      "near": [
+        "whitney-taylor"
+      ]
+    },
+    {
+      "id": "fake-wittle",
+      "name": "Fake Wittle",
+      "picture": "People/Nevermere-people-fake-wittle.png",
+      "face": 60,
+      "see": "Four inches from your face, and glad to see you.",
+      "facts": [
+        [
+          "Known as",
+          "A Wittle, which is one of the old names"
+        ],
+        [
+          "You’ll notice",
+          "He is patting his coat down. He loses his lighter, his hat, and the dock."
+        ]
+      ],
+      "quote": "“My lighter. It’s here. It’s—hang on.”",
+      "near": []
+    },
+    {
+      "id": "whitney-taylor",
+      "name": "Whitney Taylor",
+      "picture": "People/Nevermere-people-whitney-taylor.png",
+      "face": 40,
+      "see": "Boots crossed, guitar case beside her.",
+      "facts": [
+        [
+          "At school",
+          "A junior"
+        ],
+        [
+          "Home",
+          "The Taylor dock, at the end of the long cut"
+        ],
+        [
+          "You’ll notice",
+          "She sings as a condition of being in a room"
+        ]
+      ],
+      "quote": "Sitting on the wall with her boots crossed, singing something under her breath",
+      "near": [
+        "ron-zanaty"
+      ]
+    },
+    {
+      "id": "page-pinker",
+      "name": "Page Pinker",
+      "picture": "People/Nevermere-people-page-pinker.png",
+      "face": 52,
+      "see": "A girl among brothers, and tall as any of them.",
+      "facts": [
+        [
+          "Known as",
+          "A Pinker, the family the Board calls on"
+        ],
+        [
+          "You’ll notice",
+          "She does not sit"
+        ]
+      ],
+      "quote": "She stands where she can see who comes in, and if you ask why she says habit.",
+      "near": []
+    },
+    {
+      "id": "the-window",
+      "name": "One red window",
+      "picture": "Laurel Park/Nevermere-south-cove-maroon-window.png",
+      "crop": [
+        640,
+        0,
+        1158,
+        1024
+      ],
+      "face": 62,
+      "see": "High over South Cove, in the dark of the hill.",
+      "facts": [],
+      "note": "There is no name on this page. When there should be one, there will be.",
+      "quote": "",
+      "near": []
+    }
+  ]
+}

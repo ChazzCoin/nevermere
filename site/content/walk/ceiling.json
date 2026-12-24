@@ -1,0 +1,35 @@
+{
+  "name": "The room with no ceiling",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Melancholia village-held-water-ceiling.png",
+  "light": 1.15,
+  "snow": false,
+  "sound": "under",
+  "focus": 60,
+  "clay": false,
+  "text": "In a room or two, the lake itself is the ceiling.",
+  "lamps": [
+    {
+      "label": "Overhead",
+      "x": 72,
+      "y": 22,
+      "clay": false,
+      "text": "There is no glass up there. That is the underside of a boat, and the snow is landing on the water above it."
+    },
+    {
+      "label": "The tables",
+      "x": 73,
+      "y": 76,
+      "clay": false,
+      "text": "Nobody at the tables is looking up."
+    }
+  ],
+  "ways": [
+    {
+      "label": "Back up the stair",
+      "x": 28,
+      "y": 47,
+      "to": "square"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Laurel Park High School",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Nevermere-school-from-the-water.png",
+  "light": 1,
+  "snow": true,
+  "sound": "water",
+  "focus": 60,
+  "clay": true,
+  "text": "The whole of Laurel Park was going to school by boat.",
+  "lamps": [
+    {
+      "label": "The boats",
+      "x": 27,
+      "y": 70,
+      "clay": true,
+      "text": "They come down the Limerock in a line that is never quite a line."
+    },
+    {
+      "label": "The house on the hill",
+      "x": 16,
+      "y": 28,
+      "clay": true,
+      "text": "The Board runs this town. It is the old families’ men, drawn from all seven suburbs, sitting in a mansion next to the high school"
+    },
+    {
+      "label": "The men at the doors",
+      "x": 68,
+      "y": 51,
+      "clay": true,
+      "text": "They check nothing and stop no one. My father called them the furniture."
+    },
+    {
+      "label": "The senior dock",
+      "x": 56,
+      "y": 62,
+      "clay": true,
+      "text": "The slot with my name on it that my father paid for the year I was born.",
+      "who": "Clay Brun"
+    },
+    {
+      "label": "The building",
+      "x": 80,
+      "y": 22,
+      "clay": false,
+      "text": "Four stories of granite. It has been teaching the Park’s children since 1914."
+    }
+  ],
+  "ways": [
+    {
+      "label": "Back to the Limerock",
+      "x": 5,
+      "y": 60,
+      "to": "limerock"
+    }
+  ]
+}

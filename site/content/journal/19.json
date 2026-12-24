@@ -1,0 +1,90 @@
+{
+  "picture": "Laurel Park/Nevermere-the-wall-from-the-park.png",
+  "notes": [
+    {
+      "on": "My family has a quarry",
+      "text": "A mile up the back cut from the dam. The stone for Clay's dock came out of it.",
+      "to": "#quarry",
+      "label": "See the quarry"
+    },
+    {
+      "on": "He was keeping a hinge",
+      "back": {
+        "day": 17,
+        "line": "I have begun to think it was maintenance."
+      }
+    },
+    {
+      "on": "there you are",
+      "back": {
+        "day": 1,
+        "line": "She always saw me first."
+      }
+    },
+    {
+      "on": "All I can do about Bishop",
+      "text": "The old man's student once, and his partner. Simone told Clay they broke over one word.",
+      "picture": "People/Nevermere-people-bishop.png"
+    },
+    {
+      "on": "The one vain work of",
+      "text": "The balcony off Clay's room. It looks over the whole mouth of the Bruns' water.",
+      "to": "#manor",
+      "label": "See Hillside Manor"
+    },
+    {
+      "on": "and the twins",
+      "text": "Kango and Kongo, from Valley Hill. The Tech Room at the Machine's house is theirs."
+    },
+    {
+      "on": "He's a Godrick",
+      "text": "On Friday the old man named two hands of one order, Royals and Godricks. He said Clay's parents were Godricks."
+    },
+    {
+      "on": "Then she put her hand",
+      "back": {
+        "day": 15,
+        "line": "I wanted her hand."
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "My family has a quarry",
+      "picture": "Laurel Park/Nevermere-the-quarry.png",
+      "caption": "The Brun quarry."
+    },
+    {
+      "after": "Not where Pete had turned",
+      "picture": "Laurel Park/Nevermere-brun-front-room.png",
+      "caption": "The front room, as his mother had it."
+    },
+    {
+      "after": "The Fon Brun had sat",
+      "picture": "Laurel Park/Nevermere-boats-fon-brun-settled.png",
+      "caption": "The Fon Brun."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "At four we went down",
+      "sound": "water"
+    },
+    {
+      "from": "The passage was a slot",
+      "sound": "under"
+    },
+    {
+      "from": "Up the stair, Pete",
+      "sound": "none"
+    },
+    {
+      "from": "Willason came out of the",
+      "sound": "water"
+    },
+    {
+      "from": "Eve Laswell was at the",
+      "sound": "fire"
+    }
+  ]
+}

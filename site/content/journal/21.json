@@ -1,0 +1,87 @@
+{
+  "picture": "Plantation Walk/Nevermere-plantation-walk-the-walk.png",
+  "notes": [
+    {
+      "on": "the shortest day of the",
+      "text": "The winter solstice. In 2002 it fell that evening, at 8:14 Eastern time."
+    },
+    {
+      "on": "Not a circle",
+      "back": {
+        "day": 5,
+        "line": "It is not a circle."
+      }
+    },
+    {
+      "on": "The Poinsettias",
+      "text": "The girls' society, as old as the Park. Their Ball was on the seventh."
+    },
+    {
+      "on": "Board's dock below the mansion",
+      "text": "The mansion is Vestavia, the big white house next to the school, where the Board meets."
+    },
+    {
+      "on": "At the water gate",
+      "text": "Where the Limerock goes out through the wall to the open lake.",
+      "to": "#limerock",
+      "label": "See the Limerock"
+    },
+    {
+      "on": "Simone Westgrey's book",
+      "text": "She put it inside his coat on Monday, in the cell."
+    },
+    {
+      "on": "the temperature of a hand",
+      "back": {
+        "day": 2,
+        "line": "it was the temperature of a hand"
+      }
+    },
+    {
+      "on": "wrong by a preposition",
+      "back": {
+        "day": 1,
+        "line": "It was built against a memory."
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "She had laid the fire",
+      "picture": "Laurel Park/Nevermere-random-porch.png",
+      "caption": "Her porch."
+    },
+    {
+      "after": "the sleeping animal in it",
+      "picture": "Under Nevermere/Nevermere-flat-rock-chamber.png",
+      "caption": "The room behind the first door."
+    },
+    {
+      "after": "Not treasure. The Machine",
+      "picture": "Under Nevermere/Nevermere-the-library-shelf.png",
+      "caption": "Past the second door."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "The wall. Hers",
+      "sound": "none"
+    },
+    {
+      "from": "She had laid the fire",
+      "sound": "fire"
+    },
+    {
+      "from": "Both banks of the Limerock",
+      "sound": "water"
+    },
+    {
+      "from": "The stone changes three",
+      "sound": "under"
+    },
+    {
+      "from": "We left it open",
+      "sound": "water"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "order": [
+    "step",
+    "wall",
+    "limerock",
+    "mouth",
+    "square",
+    "below",
+    "ceiling",
+    "mondamin",
+    "school",
+    "manor",
+    "slip",
+    "cove",
+    "dam",
+    "quarry",
+    "rock",
+    "bricks",
+    "through",
+    "canal",
+    "narrow",
+    "little",
+    "village",
+    "fairway"
+  ]
+}

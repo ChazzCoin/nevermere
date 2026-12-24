@@ -1,0 +1,56 @@
+{
+  "name": "The Red Bricks",
+  "suburb": "The way between",
+  "picture": "Laurel Park/Nevermere-the-red-bricks.png",
+  "light": 1.1,
+  "snow": true,
+  "sound": "wind",
+  "focus": 50,
+  "clay": true,
+  "text": "You are not supposed to turn back on the Bricks.",
+  "lamps": [
+    {
+      "label": "The brick",
+      "x": 49,
+      "y": 69,
+      "clay": true,
+      "text": "Red brick. Fired clay, the size of a man’s hand, laid edge-up in a herringbone a yard and a half wide."
+    },
+    {
+      "label": "The one on the left",
+      "x": 37,
+      "y": 34,
+      "clay": true,
+      "text": "The one who calls it walks on the left. The one who calls it speaks."
+    },
+    {
+      "label": "The one on the right",
+      "x": 60,
+      "y": 30,
+      "clay": true,
+      "text": "The other does not answer. Not a word, not a sound, not a shake of the head, until the last brick."
+    },
+    {
+      "label": "What people say",
+      "x": 84,
+      "y": 41,
+      "clay": true,
+      "text": "You’ll be red bricked, people say here, and nobody has to ask what it means."
+    },
+    {
+      "label": "The way through",
+      "x": 14,
+      "y": 42,
+      "clay": true,
+      "text": "There is one hole in the wall."
+    }
+  ],
+  "ways": [
+    {
+      "label": "Walk on",
+      "x": 48,
+      "y": 43,
+      "to": "through"
+    }
+  ]
+}

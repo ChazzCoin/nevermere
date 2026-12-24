@@ -1,0 +1,81 @@
+{
+  "picture": "Laurel Park/Nevermere-boats-fon-brun-settled.png",
+  "notes": [
+    {
+      "on": "Five Points",
+      "text": "The downtown of Nevermere, in the middle of the lake. Its streets are canals, and most of the restaurants are there.",
+      "to": "#suburbs/five-points",
+      "label": "See Five Points"
+    },
+    {
+      "on": "The same fourteen men",
+      "back": {
+        "day": 2,
+        "line": "The Board does not change the furniture for one death."
+      }
+    },
+    {
+      "on": "Whitney Taylor",
+      "text": "A junior. She plays guitar, and she sings wherever she is.",
+      "to": "#people/whitney-taylor",
+      "label": "Meet Whitney",
+      "picture": "People/Nevermere-people-whitney-taylor.png"
+    },
+    {
+      "on": "a carrier, then a pattern",
+      "text": "A carrier is the plain steady signal a radio station sends before any sound is put on it."
+    },
+    {
+      "on": "met Van Buuren",
+      "back": {
+        "day": 2,
+        "line": "the name lived in exactly one place, and the place was mine"
+      }
+    },
+    {
+      "on": "I have to be back by one",
+      "back": {
+        "day": 1,
+        "line": "I have to be home before my parents notice I am gone."
+      }
+    },
+    {
+      "on": "running light",
+      "text": "The small lamps a boat shows after dark, so other boats can see it and tell which way it is going."
+    }
+  ],
+  "pictures": [
+    {
+      "after": "A Zirconia boy swore",
+      "picture": "Laurel Park/Nevermere-tuxedo-train-track.png",
+      "caption": "The track into Tuxedo."
+    },
+    {
+      "after": "I went up for the Fon Brun’s key",
+      "picture": "Laurel Park/Laurel Park-Canal-Driveway-and-Boathouse.png",
+      "caption": "Our basement. You come home by water and step onto your own floor."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "Seven in the morning",
+      "sound": "none"
+    },
+    {
+      "from": "The dinghy to my slot",
+      "sound": "water"
+    },
+    {
+      "from": "The boathouse door was open",
+      "sound": "under"
+    },
+    {
+      "from": "The pickups",
+      "sound": "water"
+    },
+    {
+      "from": "Not the dark I had left it in",
+      "sound": "none"
+    }
+  ]
+}

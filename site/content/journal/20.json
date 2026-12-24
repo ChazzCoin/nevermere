@@ -1,0 +1,89 @@
+{
+  "picture": "Flat Rock/Nevermere-flat-rock-the-fairway.png",
+  "notes": [
+    {
+      "on": "with the Walk on Saturday",
+      "text": "Park Walk. It comes once a year, on the shortest day."
+    },
+    {
+      "on": "Beside me. Not a step",
+      "back": {
+        "day": 15,
+        "line": "Not beside me. Behind."
+      }
+    },
+    {
+      "on": "The old man was at",
+      "text": "He lives at the head of Panorama Cove. The Board's table keeps a card for him and no chair."
+    },
+    {
+      "on": "on Ron on English Lane",
+      "text": "Whitney was killed there on the eleventh, and Ron was badly hurt."
+    },
+    {
+      "on": "the place where I caught",
+      "back": {
+        "day": 13,
+        "line": "Take her. Go home. Don't stop."
+      }
+    },
+    {
+      "on": "The slope still keeps",
+      "text": "The Fairway. Pete's bucket of golf balls came from the range here.",
+      "to": "#fairway",
+      "label": "Go up the Fairway"
+    },
+    {
+      "on": "The leaning pine",
+      "text": "The Snyders have the dock in this cove. The Laswells have the hill.",
+      "to": "#cove",
+      "label": "See South Cove"
+    },
+    {
+      "on": "another back in another room",
+      "back": {
+        "day": 1,
+        "line": "She fit her back against my chest"
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "The engine, half past four",
+      "picture": "A3 Winter Canal - The Last Light.png",
+      "caption": "The Limerock at the last light."
+    },
+    {
+      "after": "At seven I went down",
+      "picture": "Flat Rock/Nevermere-flat-rock-captive-mind-channel.png",
+      "caption": "Under the Captive Mind."
+    },
+    {
+      "after": "The window. From below",
+      "picture": "Laurel Park/Sophies Perch.png",
+      "caption": "Her window, from below."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "The same thousand people",
+      "sound": "wind"
+    },
+    {
+      "from": "Every dock on the Limerock",
+      "sound": "water"
+    },
+    {
+      "from": "The side door was the",
+      "sound": "none"
+    },
+    {
+      "from": "Up from the Captive Mind's",
+      "sound": "wind"
+    },
+    {
+      "from": "Her room, from the fifth",
+      "sound": "none"
+    }
+  ]
+}

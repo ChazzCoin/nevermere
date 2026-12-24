@@ -1,0 +1,81 @@
+{
+  "picture": "Flat Rock/Nevermere-flat-rock-canal.png",
+  "notes": [
+    {
+      "on": "the leaning pine",
+      "text": "The last tree before the rock in South Cove. Clay tied the dinghy under it on the night of the fifth.",
+      "to": "#cove",
+      "label": "Go down South Cove"
+    },
+    {
+      "on": "We can have a beer",
+      "back": {
+        "day": 1,
+        "line": "They call him Hark. We can have a beer sometime about why."
+      }
+    },
+    {
+      "on": "Sophie Laswell",
+      "text": "A senior, and Clay's friend. She lives with her aunt on the hill above South Cove, behind the red window.",
+      "picture": "People/Nevermere-people-sophie-laswell.png"
+    },
+    {
+      "on": "cancelled you by text",
+      "text": "In 2002 a text message held 160 characters, and most people typed them on the number keys."
+    },
+    {
+      "on": "at thirty knots",
+      "text": "About thirty-five miles an hour. Most of these canals are only a few boats wide.",
+      "to": "#narrow",
+      "label": "Go into the narrow water"
+    },
+    {
+      "on": "Ask me something else",
+      "back": {
+        "day": 5,
+        "line": "Ask me something else."
+      }
+    },
+    {
+      "on": "the boy on the Lane",
+      "back": {
+        "day": 11,
+        "line": "I was with them."
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "Flat Rock, from the water",
+      "picture": "Flat Rock/Flat-Rock-Enclosure.png",
+      "caption": "Flat Rock. The trees close over you and the light goes."
+    },
+    {
+      "after": "the fire I had not lit in a week",
+      "picture": "Laurel Park/Nevermere-brun-front-room.png",
+      "caption": "The front room at Hillside Manor."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "Rachel came at seven",
+      "sound": "none"
+    },
+    {
+      "from": "Up the Limerock, past the school water",
+      "sound": "water"
+    },
+    {
+      "from": "Books to the ceiling",
+      "sound": "fire"
+    },
+    {
+      "from": "A boat was leaving the step",
+      "sound": "water"
+    },
+    {
+      "from": "My house, at three",
+      "sound": "fire"
+    }
+  ]
+}

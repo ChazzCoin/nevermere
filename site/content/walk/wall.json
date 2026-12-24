@@ -1,0 +1,55 @@
+{
+  "name": "The wall",
+  "suburb": "Laurel Park",
+  "picture": "Laurel Park/Nevermere-the-wall-from-the-park.png",
+  "light": 1.12,
+  "snow": true,
+  "sound": "water",
+  "focus": 40,
+  "clay": true,
+  "text": "Around the whole of it there is a wall of cut stone, and the wall is about a hundred feet thick.",
+  "lamps": [
+    {
+      "label": "What it was built for",
+      "x": 50,
+      "y": 17,
+      "clay": true,
+      "text": "I have a feeling that it was not built against an enemy. It was built against a memory."
+    },
+    {
+      "label": "Up close",
+      "x": 79,
+      "y": 13,
+      "clay": true,
+      "text": "No moss on it. No smell. I have put my nose to it and there is nothing there, which is not true of any other stone in this town."
+    },
+    {
+      "label": "The first lamp",
+      "x": 13.5,
+      "y": 19,
+      "clay": true,
+      "text": "Gas, on an iron post at the corner of a stone quay, a live flame behind glass with the snow coming down through its light."
+    },
+    {
+      "label": "Whose boat that is",
+      "x": 65,
+      "y": 69,
+      "clay": true,
+      "text": "A long covered boat of dark wood, an oil lantern burning at her bow, a brass line along her rail"
+    }
+  ],
+  "ways": [
+    {
+      "label": "Down the Limerock",
+      "x": 90,
+      "y": 53,
+      "to": "limerock"
+    },
+    {
+      "label": "Back up to the Step",
+      "x": 5,
+      "y": 68,
+      "to": "step"
+    }
+  ]
+}

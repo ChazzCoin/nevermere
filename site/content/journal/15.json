@@ -1,0 +1,91 @@
+{
+  "picture": "Flat Rock/Nevermere-flat-rock-village.png",
+  "notes": [
+    {
+      "on": "Mr. Smith buried his wife",
+      "text": "Matt's father, and a member of the Board. Mrs. Smith was killed on Tuesday the tenth."
+    },
+    {
+      "on": "You let me write the dam",
+      "back": {
+        "day": 3,
+        "line": "If I could keep one day of all of them, I'd keep this one, and I'd keep it here."
+      }
+    },
+    {
+      "on": "Page at the wheel",
+      "text": "The one girl among the Pinker brothers. Her family does the Board's enforcing.",
+      "to": "#people/page-pinker",
+      "label": "More about Page"
+    },
+    {
+      "on": "Nobody told the legend",
+      "text": "Pete's story of the old man who built the water. He told it here on the first."
+    },
+    {
+      "on": "Evan Stone's boat",
+      "text": "Evan is vice president of the Machine. He comes from Plantation Walk.",
+      "to": "#suburbs/plantation-walk",
+      "label": "See Plantation Walk"
+    },
+    {
+      "on": "he said, when I asked",
+      "text": "The man the twins found that morning with both hands on the door under Flat Rock.",
+      "picture": "People/Nevermere-people-mr-oasii.png"
+    },
+    {
+      "on": "Flat Rock Village looks like",
+      "text": "Flat Rock's shopping street. People come to it by boat and tie up at the bottom.",
+      "to": "#village",
+      "label": "See the Village"
+    },
+    {
+      "on": "this time it came off",
+      "back": {
+        "day": 4,
+        "line": "I did not open it."
+      }
+    },
+    {
+      "on": "THERE IS NO BEFORE",
+      "back": {
+        "day": 2,
+        "line": "the Board has never been able to find the before"
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "after": "You go up the",
+      "picture": "Laurel Park/Laurel Park canals - 2.PNG",
+      "caption": "The Limerock in December."
+    },
+    {
+      "after": "Sophie in the chair by the window",
+      "picture": "Laurel Park/Nevermere-brun-front-room.png",
+      "caption": "The front room at Hillside Manor."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "You go up the",
+      "sound": "wind"
+    },
+    {
+      "from": "Sunday is the dock",
+      "sound": "fire"
+    },
+    {
+      "from": "The twins had gone down",
+      "sound": "none"
+    },
+    {
+      "from": "Matt's grey runabout",
+      "sound": "water"
+    },
+    {
+      "from": "I went up the stairs alone",
+      "sound": "none"
+    }
+  ]
+}

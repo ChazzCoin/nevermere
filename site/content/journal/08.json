@@ -1,0 +1,83 @@
+{
+  "picture": "Laurel Park/Nevermere-the-red-bricks.png",
+  "notes": [
+    {
+      "on": "South Cove",
+      "text": "Twelve minutes by boat from Clay's dock. The Snyders live on it, and Sophie's red window is above it.",
+      "to": "#cove",
+      "label": "Go down South Cove"
+    },
+    {
+      "on": "Page Pinker",
+      "text": "One of the Pinkers, the family that does the Board's enforcing. She is the only girl among brothers.",
+      "to": "#people/page-pinker",
+      "label": "More about Page",
+      "picture": "People/Nevermere-people-page-pinker.png"
+    },
+    {
+      "on": "McWaters",
+      "back": {
+        "day": 2,
+        "line": "Nobody said McWaters, not once in forty minutes."
+      }
+    },
+    {
+      "on": "The Red Bricks",
+      "text": "A footpath, about two miles from the wall to the Flat Rock water. It goes on from there to Plantation Walk.",
+      "to": "#bricks",
+      "label": "Walk the Red Bricks"
+    },
+    {
+      "on": "the wall is wet",
+      "back": {
+        "day": 1,
+        "line": "dry even in snow"
+      }
+    },
+    {
+      "on": "Saturday, after the ball",
+      "back": {
+        "day": 7,
+        "line": "I put a boy off until Sunday."
+      }
+    },
+    {
+      "on": "The ring hung",
+      "text": "His father's ring, on its chain. He has not been able to put it on."
+    }
+  ],
+  "pictures": [
+    {
+      "after": "The Snyder dock had eleven boats on it",
+      "picture": "Plantation Walk/Nevermere-snyder-house.png",
+      "caption": "Rachel's water."
+    },
+    {
+      "after": "Sunday is the dock",
+      "picture": "Laurel Park/Hillside Maner Master Image.png",
+      "caption": "Hillside Manor from the water."
+    }
+  ],
+  "sounds": [
+    {
+      "from": "I took the Fon Brun to South Cove",
+      "sound": "water"
+    },
+    {
+      "from": "The Snyder kitchen is big",
+      "sound": "none"
+    },
+    {
+      "from": "A hundred feet of wall is",
+      "sound": "under"
+    },
+    {
+      "from": "We came out",
+      "sound": "wind"
+    },
+    {
+      "from": "Sunday is the dock",
+      "sound": "fire"
+    }
+  ]
+}
