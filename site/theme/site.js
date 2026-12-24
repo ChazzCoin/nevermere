@@ -2,8 +2,9 @@ const D=@@D,I=@@I,$=i=>document.getElementById(i),B=document.body,calm=matchMedi
 const small=()=>innerWidth<=900,by=Object.fromEntries(D.map(d=>[d.id,d]));
 let store={};try{store=JSON.parse(localStorage.nevermere||'{}')}catch(e){}
 const seen=new Set(store.seen||[]),lit=new Set(store.lit||[]);let last_=store.last||'';
+const trips=new Set(store.trips||[]),went=new Set(store.went||[]);// voyages kept, and suburbs looked at
 const rd=Object.assign({at:0,pos:{},done:[],night:false,bare:false},store.rd);// the journal: the day you are on, how far into each one, the ones you finished
-function keep(){try{localStorage.nevermere=JSON.stringify({seen:[...seen],lit:[...lit],last:last_,rd})}catch(e){}}
+function keep(){try{localStorage.nevermere=JSON.stringify({seen:[...seen],lit:[...lit],last:last_,rd,trips:[...trips],went:[...went]})}catch(e){}}
 let cur=null,pic=null,px=0,py=0,tx=0,ty=0,busy=false;
 const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e};
 // the strand of lamps along the bottom, one for each place, in the order of walk.json
@@ -39,7 +40,7 @@ function mark(){const d=by[last_],m=$('mark'),on=$('read').classList.contains('o
 const been=a=>{const[d,p]=a.split('/').map(Number);return rd.pos[d]>=p||rd.done.includes(d)};
 function cite(e,a){e.classList.toggle('far',!!a&&been(a));if(a&&been(a)){const k=document.createElement('a');k.href='#book/'+a;k.textContent=e.textContent+', December '+a.split('/')[0];e.replaceChildren(k)}else e.textContent=e.textContent.split(',')[0]}
 function cites(){document.querySelectorAll('.by[data-at]').forEach(e=>cite(e,e.dataset.at))}
-async function enter(id){const d=by[id];if(cur===d&&pic)return;const old=pic;cur=d;const p=el('div','pic');p.style.setProperty('--g',d.g);const z=el('div','z'),im=new Image;im.alt='';im.draggable=false;im.src=I[d.img][innerWidth*devicePixelRatio>1000?1:0];z.append(im);p.append(z);const mk=el('div','mk');p.mk=mk;
+async function enter(id){const d=by[id];if(cur===d&&pic)return;const old=pic;cur=d;const p=el('div','pic');p.style.setProperty('--g',d.g);const z=el('div','z'),im=new Image;im.alt='';im.draggable=false;im.src=innerWidth*devicePixelRatio>1000&&I[d.img][1]||I[d.img][0];z.append(im);p.append(z);const mk=el('div','mk');p.mk=mk;
  try{await im.decode()}catch(e){}if(cur!==d)return;
  p.ar=im.naturalWidth/im.naturalHeight;
  d.lamps.forEach((l,i)=>{const b=el('button','lamp'+(lit.has(id+i)?' lit':''));b.d=l;if(l.red)b.classList.add('red');b.setAttribute('aria-label',l.l);b.append(el('span','',l.l));b.onclick=()=>{lit.add(id+i);keep();b.classList.add('lit');say(l);glow();if(small())tx=look(l.x)};mk.append(b)});
@@ -62,7 +63,7 @@ function scrolled(){tick=0;const vh=H.clientHeight,top=H.scrollTop;
 const clamp01=v=>Math.max(0,Math.min(1,v));
 // the nav steps aside going down and comes back going up
 let held=0;// a jump down the page is not a scroll: the nav stays
-function hush(v){let was=0;v.addEventListener('scroll',()=>{const y=v.scrollTop;if(Math.abs(y-was)<6)return;const stay=Date.now()<held||y<was;B.classList.toggle('up',!stay&&y>90);B.classList.toggle('back_',stay&&y>90);was=y},{passive:true})}hush(H);hush($('suburbs'));
+function hush(v){let was=0;v.addEventListener('scroll',()=>{const y=v.scrollTop;if(Math.abs(y-was)<6)return;const stay=Date.now()<held||y<was;B.classList.toggle('up',!stay&&y>90);B.classList.toggle('back_',stay&&y>90);was=y},{passive:true})}hush(H);hush($('suburbs'));hush($('voyages'));hush($('members'));
 H.addEventListener('scroll',()=>{if(!tick)tick=requestAnimationFrame(scrolled)},{passive:true});addEventListener('resize',scrolled);
 H.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>{const s=b.closest('.pin'),n=+s.dataset.steps;H.scrollTo({top:s.offsetTop+(+b.dataset.step+.5)/n*(s.offsetHeight-H.clientHeight),behavior:calm?'auto':'smooth'})});
 // the suburbs: the page takes the color of whichever one you are on
@@ -73,15 +74,15 @@ function pick(j){subs.forEach((b,i)=>i==j?b.setAttribute('aria-current','true'):
 subs.forEach((a,i)=>['pointerenter','focus'].forEach(e=>a.addEventListener(e,()=>pick(i))));if(sb)pick(0);
 document.querySelectorAll('.sub').forEach(s=>{const b=[...s.querySelectorAll('.views button')],p=s.querySelectorAll('.st');b.forEach((x,i)=>x.onclick=()=>{b.forEach((y,k)=>y.setAttribute('aria-pressed',k==i));p.forEach((y,k)=>y.classList.toggle('on',k==i))})});
 // routes
-const views=['home','walk','suburbs','people','book','read'];let homeAt=0;
-function route(){const h=decodeURIComponent(location.hash.slice(1)),[a,b]=h.split('/');const v=a=='book'&&$('d'+b)?'read':['suburbs','people','book'].includes(a)?a:by[a]?'walk':'home';
- if($('home').classList.contains('on')&&v!='home')homeAt=H.scrollTop;
- views.forEach(x=>$(x).classList.toggle('on',x==v));B.classList.toggle('onbook',v=='book');B.classList.toggle('onread',v=='read');B.classList.toggle('onhome',v=='home');B.classList.toggle('onsubs',v=='suburbs');B.classList.toggle('onwalk',v=='walk');B.dataset.tone=v=='book'?'day':v=='walk'||v=='read'?'pic':'night';if(v!='suburbs')navbg('');B.classList.remove('up','back_');
+const views=['home','walk','voyages','visit','suburbs','people','book','read','members'];let homeAt=0,allAt=0;
+function route(){const h=decodeURIComponent(location.hash.slice(1)),[a,b]=h.split('/');const v=a=='book'&&$('d'+b)?'read':['voyages','visit','suburbs','people','book','members'].includes(a)?a:by[a]?'walk':'home';
+ if($('home').classList.contains('on')&&v!='home')homeAt=H.scrollTop;if($('voyages').classList.contains('all'))allAt=$('voyages').scrollTop;
+ views.forEach(x=>$(x).classList.toggle('on',x==v));B.classList.toggle('onbook',v=='book');B.classList.toggle('onread',v=='read');B.classList.toggle('onhome',v=='home');B.classList.toggle('onsubs',v=='suburbs');B.classList.toggle('onwalk',v=='walk');B.classList.toggle('onvisit',v=='visit');B.classList.toggle('onmembers',v=='members');B.dataset.tone=v=='book'||v=='visit'?'day':v=='walk'||v=='read'?'pic':'night';if(v!='suburbs')navbg('');B.classList.remove('up','back_');
  document.querySelectorAll('.nav [data-n]').forEach(n=>n.dataset.n==(v=='read'?'book':v)?n.setAttribute('aria-current','true'):n.removeAttribute('aria-current'));
- let t='';if(v=='walk')t=by[a].n;if(v=='people')t='The people';if(v=='book')t='Stone of Melancholia';
+ let t='';if(v=='walk')t=by[a].n;if(v=='people')t='The people';if(v=='book')t='Stone of Melancholia';if(v=='voyages')t=voyage(b);if(v=='visit'){t='Before you come';guide(b)}if(v=='members'){t='Members';kept()}$('members').scrollTop=0;$('voyages').classList.toggle('all',v=='voyages'&&!$('v-'+b));if(small())$('home').parentNode.querySelectorAll('.v-links a[aria-current]').forEach(a=>a.parentNode.scrollLeft=a.offsetLeft-20);
  if(v!='read')look_=null;if(v=='walk')enter(a);else if(v!='read')sound(true);cites();
  if(v=='home'){H.scrollTop=homeAt;scrolled()}
- if(v=='suburbs'){const S=[...document.querySelectorAll('.sub')],s=S.find(s=>s.id=='s-'+b)||S[0];S.forEach(x=>x.classList.toggle('on',x==s));document.querySelectorAll('#suburbs .list a').forEach(l=>{if(l.hash=='#suburbs/'+s.id.slice(2)){l.setAttribute('aria-current','true');const[p,w,t]=tint($('suburbs'),l);B.dataset.tone=t;B.style.setProperty('--navink',w);navbg(p);if(small())l.parentNode.scrollLeft=l.offsetLeft-20}else l.removeAttribute('aria-current')});$('suburbs').scrollTop=0;t=s.getAttribute('aria-label')}
+ if(v=='suburbs'){const S=[...document.querySelectorAll('.sub')],s=S.find(s=>s.id=='s-'+b)||S[0];S.forEach(x=>x.classList.toggle('on',x==s));document.querySelectorAll('#suburbs .list a').forEach(l=>{if(l.hash=='#suburbs/'+s.id.slice(2)){l.setAttribute('aria-current','true');const[p,w,t]=tint($('suburbs'),l);B.dataset.tone=t;B.style.setProperty('--navink',w);navbg(p);if(small())l.parentNode.scrollLeft=l.offsetLeft-20}else l.removeAttribute('aria-current')});$('suburbs').scrollTop=0;t=s.getAttribute('aria-label');went.add(s.id.slice(2));keep()}
  if(v=='people')open_(Math.max(0,A.findIndex(p=>p.id=='p-'+b)));if(v=='book'){$('book').scrollTop=0;front()}if(v=='read'){open_day(+b,h.split('/')[2]);t='December '+b}mark();
  document.title=(t?t+', ':'')+'Nevermere'}
 document.querySelector('.nav .home').onclick=()=>{homeAt=0;if(H.classList.contains('on'))H.scrollTo({top:0,behavior:calm?'auto':'smooth'})};
@@ -102,6 +103,25 @@ function build(ctx,dest){const out={},brown=c=>{let l=0;for(let i=0;i<c.length;i
  mk('water',brown,'bandpass',420,.7,.17,190);mk('wind',brown,'bandpass',300,1.6,.07,170);mk('fire',crack,'highpass',140,.4);mk('under',brown,'lowpass',170,.8,.09,50);mk('fall',pink,'lowpass',1500,.3,.11,200);return out}
 let here='';function sound(quiet){if(!ac)return;const m=on&&!quiet?MIX[$('read').classList.contains('on')?here:cur?cur.snd:'']||{}:{};for(const n in bus)bus[n].gain.setTargetAtTime(m[n]||0,ac.currentTime,.7)}
 $('snd').onclick=$('hear').onclick=()=>{if(!ac){ac=new(window.AudioContext||webkitAudioContext);bus=build(ac,ac.destination)}ac.resume();on=!on;['snd','hear'].forEach(i=>{$(i).textContent=on?'Turn the sound off':'Turn the sound on';$(i).setAttribute('aria-pressed',on)});sound()};
+// a row of buttons that changes a picture and its words
+document.querySelectorAll('.v-swap').forEach(s=>{const b=[...s.querySelectorAll('.v-tabs button')];b.forEach((x,i)=>x.onclick=()=>{b.forEach((y,k)=>y.setAttribute('aria-pressed',k==i));['.st','.v-t'].forEach(q=>s.querySelectorAll(q).forEach((y,k)=>y.classList.toggle('on',k==i)))})});
+// voyages: a stop lights its lamp once you have been there on this site
+const V=$('voyages'),G=$('visit');
+function lamps(){document.querySelectorAll('.v-lamp').forEach(l=>{const[a,b]=l.dataset.stop.split('/');l.classList.toggle('lit',a=='suburbs'?went.has(b):seen.has(a))});
+ V.querySelectorAll('.v-keep').forEach(b=>{const on=trips.has(b.dataset.trip);b.setAttribute('aria-pressed',on);b.textContent=on?'Kept':'Keep this voyage'});V.querySelectorAll('.v-band em').forEach(e=>e.hidden=!trips.has(e.closest('a').dataset.trip))}
+function voyage(b){const o=$('v-'+b);V.querySelector('.v-all').classList.toggle('on',!o);V.querySelectorAll('.v-one').forEach(x=>x.classList.toggle('on',x==o));lamps();V.scrollTop=o?0:allAt;if(o)B.dataset.tone='pic';return o?o.getAttribute('aria-label'):'Voyages'}
+V.querySelectorAll('.v-keep').forEach(b=>b.onclick=()=>{const t=b.dataset.trip;trips.has(t)?trips.delete(t):trips.add(t);keep();lamps()});
+// before you come: the list at the side follows the page
+const parts=[...G.querySelectorAll('section')];
+function guide(b){const o=$('g-'+b);G.scrollTo({top:o?o.offsetTop-(small()?150:110):0,behavior:'auto'});follow()}
+function follow(){const y=G.scrollTop,end=y+G.clientHeight>G.scrollHeight-4,at=end?parts[parts.length-1]:parts.filter(s=>s.offsetTop<=y+G.clientHeight*.3).pop();G.querySelectorAll('.v-index a').forEach((a,i)=>{const on=parts[i]==at;if(on==(a.getAttribute('aria-current')=='true'))return;on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(on&&small())a.parentNode.scrollLeft=a.offsetLeft-20})}
+G.addEventListener('scroll',follow,{passive:true});
+// what this browser remembers
+let sure=0;function kept(){const L=$('m-list'),row=(t,...a)=>{const d=el('div'),q=el('dd');d.append(el('dt','',t),q);a.forEach(([h,s])=>{const k=el('a','',s);k.href='#'+h;q.append(k)});L.append(d)};L.textContent='';sure=0;$('m-forget').textContent='Forget everything on this device';
+ const v=[...V.querySelectorAll('.v-one')].filter(o=>trips.has(o.id.slice(2)));row('Voyages',...(v.length?v.map(o=>[ 'voyages/'+o.id.slice(2),o.getAttribute('aria-label')]):[['voyages','Choose one to keep']]));
+ const n=D.filter(d=>seen.has(d.id)).length;row('The walk',by[last_]?[last_,by[last_].n+', '+n+' of '+D.length+' places so far']:['step','Start at the Step']);
+ row('The journal',rd.at?['book/'+rd.at,'December '+rd.at]:['book/1','Read the first night']);$('m-forget').hidden=!(v.length||n||rd.at||went.size)}
+$('m-forget').onclick=()=>{if(!sure){sure=1;$('m-forget').textContent='Press again to forget all of it';return}keep=()=>{};try{localStorage.removeItem('nevermere')}catch(e){}location.reload()};
 // the journal
 const R=$('read'),days=[...R.querySelectorAll('.j-day')];let day=null,paras=[],rt=0;
 const wide=()=>innerWidth>=1180,topOf=e=>e.getBoundingClientRect().top-R.getBoundingClientRect().top;

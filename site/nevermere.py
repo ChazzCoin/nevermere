@@ -16,6 +16,7 @@ import reader
 HERE = os.path.dirname(os.path.abspath(__file__))
 C, T, OUT = (os.path.join(HERE, d) for d in ('content', 'theme', 'out'))
 NEW = OUT + '/site.new'
+PAGES = ('home', 'voyages', 'visit', 'suburbs', 'people', 'book', 'members')     # one file of words for each
 esc = lambda s: html.escape(s or '', quote=True)
 
 
@@ -151,6 +152,8 @@ def quotes():
             for v in o:
                 yield from dig(v, at)
     yield from dig(load('home'), 'home')
+    yield from dig(load('voyages'), 'voyages')
+    yield from dig(load('visit'), 'visit')
     for p in load('people')['people']:
         for t in ([p['quote'].strip('“”')] if p['quote'] else []):
             yield 'people/' + p['id'], t
@@ -168,7 +171,13 @@ def check(pics):
             if not in_journal(t):
                 bad.append('%s: not in the manuscript as Clay’s words: “%s”' % (at, t[:90]))
 
-    deep = dict(people=people, book=set(map(str, reader.DAYS)), suburbs={s['id'] for s in subs} | {'around-the-lake'})
+    trips = load('voyages')['voyages']
+    for v in trips:
+        if not v['picture'] or not v['stops']:
+            bad.append('voyages: “%s” needs a picture and at least one stop' % v['name'])
+    if len({v['id'] for v in trips}) < len(trips):
+        bad.append('voyages: two voyages have the same id')
+    deep = dict(voyages={v['id'] for v in trips}, visit={x['id'] for x in load('visit')['sections']}, members=set(), people=people, book=set(map(str, reader.DAYS)), suburbs={s['id'] for s in subs} | {'around-the-lake'})
 
     def link(at, to):
         a, _, b = to.lstrip('#').partition('/')
@@ -184,7 +193,8 @@ def check(pics):
                 elif k in ('picture', 'cover') and v and secret(pics.find(v)):
                     bad.append('%s: the picture “%s” gives something away. The list is content/keep-off.json' % (at, v))
                 elif k == 'to':
-                    link(at, v)
+                    if v or at.startswith('walk/'):     # a stop or a note can go without a link; a sign on the walk cannot
+                        link(at, v)
                 else:
                     dig(v, at)
         elif isinstance(o, list):
@@ -195,7 +205,7 @@ def check(pics):
         for l in s['lamps']:
             if l.get('who') and slug(l['who']) not in people:
                 bad.append('walk/%s: “%s” has no page under people' % (i, l['who']))
-    for n in ('home', 'suburbs', 'people', 'book'):
+    for n in PAGES:
         dig(load(n), n)
     for s in subs:
         if s.get('walk') and s['walk'] not in live:
@@ -220,7 +230,7 @@ def check(pics):
                 yield from read(v, at)
         elif isinstance(o, str):
             yield at, o
-    seen_by = [('walk/' + i, s) for i, s in live.items()] + [(n, load(n)) for n in ('home', 'suburbs', 'people', 'book')]
+    seen_by = [('walk/' + i, s) for i, s in live.items()] + [(n, load(n)) for n in PAGES]
     for at, o in seen_by + [('the picture “%s”' % a['title'], a['title']) for a in pics.gallery()]:
         for w, t in read(o, at):
             m = keep.search(t)
@@ -275,7 +285,7 @@ class Site:
             if self.one:
                 small = w <= 700
                 r = [self.p.render(f, crop, min(w, 640 if small else self.wide), 'avif', self.q + (6 if small else 0))]
-                self.shots.append(['data:image/avif;base64,' + base64.b64encode(open(x, 'rb').read()).decode() for x in r] * 2)
+                self.shots.append(['data:image/avif;base64,' + base64.b64encode(open(x, 'rb').read()).decode() for x in r])
             else:
                 r = [self.p.render(f, crop, min(w, 900), 'webp', 74), self.p.render(f, crop, w, 'webp', 80)]
                 os.makedirs(NEW + '/pictures', exist_ok=True)
@@ -308,6 +318,19 @@ class Site:
     # the home page, one function for each kind of section
     def h_opening(s, d):
         return '<section class="open" data-tone="day">%s<h1>%s</h1><p>%s</p>%s</section>' % (s.img(d['picture']), esc(d['title']), esc(d['text']), s.link(d['link'], 'plain'))
+
+    def h_find(s, d):
+        V = load('voyages')['voyages']
+        return '<section class="v-find" data-tone="pic"><h2>%s</h2>%s</section>' % (esc(d['title']), s.swap([(
+            v['length'], s.img(v['picture']), '<h3>%s</h3><p>%s</p>%s' % (esc(v['name']), esc(v['line']), s.link(dict(to='voyages/' + v['id'], label='See this voyage')))) for v in V]))
+
+    def h_plan(s, d):
+        G = load('visit')['sections']
+        return '<section class="v-plan" data-tone="day"><h2>%s</h2><ul>%s</ul></section>' % (
+            esc(d['title']), ''.join('<li><a href="#visit/%s">%s</a></li>' % (x['id'], esc(x['name'])) for x in G))
+
+    def h_turn(s, d):
+        return '<section class="v-turn" data-tone="night"><p>%s</p></section>' % esc(d['text'])
 
     def h_roads(s, d):
         a, b = d['one'], d['two']
@@ -377,11 +400,69 @@ class Site:
             ''.join('<div class="spine"><span>%s</span></div>' % esc(t) for t in d['shut']), esc(d['shut_title']), esc(d['shut_text']), s.img(z['cover'], w=700, alt='The cover of The Fairway', sizes='300px', cls='two'))
 
     def h_end(s, d):
-        return '<section class="full end" data-tone="pic">%s<div class="w"><p>%s</p>%s<div class="more">%s</div></div></section>' % (
-            s.img(d['picture'], style='filter:brightness(%s)' % d.get('light', 1)), esc(d['text']), s.link(d['link'], 'big'), ''.join(s.link(l, 'plain') for l in d['more']))
+        return '<section class="full end" data-tone="pic">%s<div class="w"><p>%s</p>%s<div class="more">%s</div><p class="v-note">%s</p></div></section>' % (
+            s.img(d['picture'], style='filter:brightness(%s)' % d.get('light', 1)), esc(d['text']), s.link(d['link'], 'big'), ''.join(s.link(l, 'plain') for l in d['more']), esc(d['note']))
 
     def home(s):
         return ''.join(getattr(s, 'h_' + d['kind'])(d) for d in load('home')['sections'])
+
+    # the voyages, what to know before you come, and the members' door
+    @staticmethod
+    def swap(items):
+        """Buttons that change a picture and the words with it: (button, picture, words) for each."""
+        on = lambda i: ' on' if not i else ''
+        return '<div class="v-swap"><div class="v-plate">%s</div><div class="v-tabs">%s</div><div class="v-says">%s</div></div>' % (
+            ''.join('<div class="st%s">%s</div>' % (on(i), p) for i, (_, p, _) in enumerate(items)),
+            ''.join('<button aria-pressed="%s">%s</button>' % ('false' if i else 'true', esc(b)) for i, (b, _, _) in enumerate(items)),
+            ''.join('<div class="v-t%s">%s</div>' % (on(i), t) for i, (_, _, t) in enumerate(items)))
+
+    def words(s, x):
+        """The words of a stop or a note: the guide's, Clay's, or both, and where they lead."""
+        return ''.join((
+            '<p>%s</p>' % esc(x['text']) if x.get('text') else '',
+            '<blockquote>%s</blockquote><p class="by"%s>Clay’s journal</p>' % (s.said(x['quote']), s.cite(x['quote'])) if x.get('quote') else '',
+            s.link(x) if x.get('to') else ''))
+
+    def voyages(s):
+        d = load('voyages')
+        V = d['voyages']
+        light = lambda x: '<i class="v-lamp" data-stop="%s"></i>' % esc(x.get('to'))
+        out = '<div class="v-all"><header><h1>%s</h1><p>%s</p></header>%s</div>' % (esc(d['title']), esc(d['intro']), ''.join(
+            '<a class="v-band" href="#voyages/%s" data-trip="%s">%s<span class="v-name"><b>%s</b><span>%s</span></span><span class="v-long"><b>%s</b><span class="v-row" aria-hidden="true">%s</span><em hidden>Kept</em></span></a>' % (
+                v['id'], v['id'], s.img(v['picture'], alt=''), esc(v['name']), esc(v['line']), esc(v['length']), ''.join(map(light, v['stops']))) for v in V))
+        for k, v in enumerate(V):
+            n = V[(k + 1) % len(V)]
+            out += '<article class="v-one" id="v-%s" aria-label="%s"><header>%s<div><h1>%s</h1><p>%s</p></div></header><div class="v-facts"><dl>%s</dl><button class="v-keep" data-trip="%s" aria-pressed="false">Keep this voyage</button></div><ol>%s</ol><p class="next">Next, <a href="#voyages/%s">%s</a></p></article>' % (
+                v['id'], esc(v['name']), s.img(v['picture']), esc(v['name']), esc(v['line']),
+                ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (a, esc(b)) for a, b in (('How long', v['length']), ('By', v['by']), ('Best', v['best']))), v['id'],
+                ''.join('<li%s>%s<div><p class="v-when">%s</p><h2>%s</h2>%s</div>%s</li>' % (
+                    '' if x['picture'] else ' class="v-bare"', light(x), esc(x['when']), esc(x['name']), s.words(x),
+                    '<figure>%s</figure>' % s.img(x['picture'], sizes='(max-width:900px) 100vw, 60vw') if x['picture'] else '') for x in v['stops']),
+                n['id'], esc(n['name']))
+        return out
+
+    def visit(s):
+        d = load('visit')
+        def part(x):
+            k = x['kind']
+            t = ''.join('<p>%s</p>' % esc(p) for p in x.get('text', []))
+            if k == 'plain':
+                return '<div class="v-side"><div>%s%s</div><figure>%s</figure></div>' % (t, s.link(x) if x.get('to') else '', s.img(x['picture'], sizes='(max-width:900px) 100vw, 50vw'))
+            if k == 'list':
+                return t + '<dl class="v-list">%s</dl>' % ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (esc(i['name']), s.words(i)) for i in x['items'])
+            return t + s.swap([(i['name'], s.img(i['picture'], sizes='(max-width:900px) 100vw, 70vw'), '<p>%s</p>' % esc(i['text'])) for i in x[k]])
+        G = d['sections']
+        return '<nav class="v-index" aria-label="%s">%s</nav><div class="v-body"><header><h1>%s</h1><p>%s</p></header>%s</div>' % (
+            esc(d['title']), ''.join('<a href="#visit/%s">%s</a>' % (x['id'], esc(x['name'])) for x in G), esc(d['title']), esc(d['intro']),
+            ''.join('<section class="v-%s" id="g-%s"><h2>%s</h2>%s</section>' % (x['kind'], x['id'], esc(x['name']), part(x)) for x in G))
+
+    def members(s):
+        d = load('members')
+        with open(os.path.join(T, 'members.html')) as f:
+            t = f.read()
+        for k in ('title', 'text', 'closed', 'kept', 'kept_text'):
+            t = t.replace('{%s}' % k, esc(d[k]))
+        return t.replace('{picture}', s.img(d['picture'], sizes='50vw'))
 
     # the suburbs
     def main(s, x):
@@ -468,11 +549,11 @@ class Site:
     def page(s):
         read = lambda n: open(os.path.join(T, n)).read()
         t = read('site.html')
-        parts = dict(HOME=s.home(), WALKDATA=json.dumps(s.walk(), ensure_ascii=False), SUBURBS=s.suburbs(), PEOPLE=s.people(), BOOK=s.book(), READ=s.days())
+        parts = dict(HOME=s.home(), WALKDATA=json.dumps(s.walk(), ensure_ascii=False), SUBURBS=s.suburbs(), PEOPLE=s.people(), BOOK=s.book(), READ=s.days(), VOYAGES=s.voyages(), VISIT=s.visit(), MEMBERS=s.members())
         js = read('site.js').replace('@@D', parts.pop('WALKDATA')).replace('@@I', json.dumps(s.shots))
         for k, v in parts.items():
             t = t.replace('@@' + k, v)
-        return t.replace('@@CSS', read('site.css')).replace('@@JS', js)
+        return t.replace('@@CSS', read('site.css')).replace('@@JS', js + read('members.js'))
 
 
 def build(again=2):

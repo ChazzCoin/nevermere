@@ -16,6 +16,26 @@ Then press "Look for new pictures and rebuild" in the studio, or run `python3 si
 
 To make a picture somewhere visitors can stand, click it in the studio under "Not in the walk yet". It starts as a draft.
 
+## Voyages and "Before you come"
+
+`content/voyages.json` holds the voyages, and `content/visit.json` holds the page about getting here, seasons, boats, coffee and manners. Both are in the studio, where you can add, reorder or remove a voyage or a stop. A new voyage needs a picture before the site will build.
+
+- A stop can have words of the guide's, a line of Clay's, or both. Clay's are checked against the manuscript. With no picture, the words are set large.
+- "Goes to" is a place on the walk (`limerock`) or a suburb (`suburbs/tuxedo`). The stop's lamp lights once the visitor has been there on the site.
+- The home page offers each voyage by how long it takes.
+
+Nothing on the site is for sale, and the last line of the home page says so.
+
+## Members
+
+The page and the form are built, and no sign-in service is connected. Until one is, the form is switched off: nobody can type into it, and nothing is stored or sent.
+
+To open it, put the service in `MEMBERS` at the top of `theme/members.js`. The five things it has to do are listed there. The "not open yet" line then stops showing by itself.
+
+**The form does not protect anything.** Whatever is built into the site can be read by anyone who has the page. Anything meant only for members has to be kept off the site and sent by the service after it has checked who is asking.
+
+What a visitor keeps (voyages, lamps, their place in the journal) is saved in their own browser, and they can clear it on the members page.
+
 ## The journal
 
 All of Book One is on the site, one page for each day. The words come from the manuscript every time the site is built, so an edit there reaches the site at the next build. Nothing here holds a copy of them.
@@ -47,7 +67,7 @@ The last good site stays in place until everything is fixed.
 | | |
 |---|---|
 | `content/settings.json` | where the pictures and the manuscript are on this computer |
-| `content/home.json`, `suburbs.json`, `people.json`, `book.json` | the words on each page |
+| `content/home.json`, `voyages.json`, `visit.json`, `suburbs.json`, `people.json`, `book.json`, `members.json` | the words on each page |
 | `colors` in `suburbs.json` | the color the page turns for each suburb: the page, its words, its small words |
 | `views` in `suburbs.json` | the pictures at the top of a suburb's page. With none, it says nobody has painted it yet |
 | `content/walk/` | one file for each place you can stand |

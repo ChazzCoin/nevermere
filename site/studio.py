@@ -6,7 +6,7 @@ import nevermere as N
 import reader
 
 PORT = 8302
-FILES = re.compile(r'(home|suburbs|people|book|pictures|walk|walk/[a-z0-9-]+|journal/(0[1-9]|1\d|2[0-2]))$')
+FILES = re.compile(r'(home|voyages|visit|suburbs|people|book|members|pictures|walk|walk/[a-z0-9-]+|journal/(0[1-9]|1\d|2[0-2]))$')
 lock = threading.Lock()
 
 
@@ -16,7 +16,7 @@ def state():
     bad, know = N.check(pics)
     return dict(
         walk=[dict(p, id=i) for i, p in N.places()],
-        pages={n: N.load(n) for n in ['home', 'suburbs', 'people', 'book', 'pictures'] + [reader.day_file(n) for n in reader.DAYS]},
+        pages={n: N.load(n) for n in list(N.PAGES) + ['pictures'] + [reader.day_file(n) for n in reader.DAYS]},
         all=pics.all, walked=sorted(filter(None, walked)),
         gallery=pics.gallery(), bad=bad, know=know)
 

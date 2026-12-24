@@ -1,0 +1,414 @@
+{
+  "title": "Voyages",
+  "intro": "Six ways to see Nevermere, from one morning to eight days. You will need a coat and a boat.",
+  "voyages": [
+    {
+      "id": "the-morning-water",
+      "length": "A morning",
+      "name": "The Morning Water",
+      "line": "Out from under a house, down the Limerock with the school boats, and in through the arch to Melancholia Village.",
+      "picture": "Laurel Park/Laurel Park-Limerock-Willow-Ceiling.png",
+      "by": "A small open boat",
+      "best": "A weekday, when there is school",
+      "stops": [
+        {
+          "when": "First light",
+          "name": "Under a house",
+          "text": "Every house in Laurel Park keeps its boat downstairs. The canal comes in, there is a fire going, and you step off the rug and into the boat.",
+          "quote": "",
+          "picture": "Laurel Park/Nevermere-house-basement-slip.png",
+          "to": "slip",
+          "label": "Stand in the water room"
+        },
+        {
+          "when": "Seven",
+          "name": "The Limerock",
+          "text": "The oldest channel on the lake. Go slowly. Everybody does, and the houses are the reason to come.",
+          "quote": "",
+          "picture": "Laurel Park/Laurel Park-Limerock.png",
+          "to": "limerock",
+          "label": "Go down the Limerock"
+        },
+        {
+          "when": "Half past seven",
+          "name": "The school run",
+          "text": "",
+          "quote": "The whole of Laurel Park was going to school by boat.",
+          "picture": "Laurel Park/Nevermere-school-from-the-water.png",
+          "to": "school",
+          "label": "See the school"
+        },
+        {
+          "when": "Nine",
+          "name": "Melancholia Village",
+          "text": "The way in is a tall stone arch with a gas lamp on each side. Keep right going in and left coming out.",
+          "quote": "",
+          "picture": "D1 Melancholia Village - Approaching the Cove.png",
+          "to": "mouth",
+          "label": "Go in through the arch"
+        },
+        {
+          "when": "Ten",
+          "name": "The shops under the lake",
+          "text": "Take the stair in the middle of a dock and keep going down. The shop at the bottom is dry, and there is a fire lit.",
+          "quote": "",
+          "picture": "Laurel Park/Melancholia village-cove-underwater-shop.png",
+          "to": "below",
+          "label": "Go down the stair"
+        },
+        {
+          "when": "Eleven",
+          "name": "Coffee at Cafe Mondamin",
+          "text": "Tie up to the iron ring and climb nine steps. The coffee is black and they do not keep chicory. Leave the chairs by the brazier to the old people.",
+          "quote": "",
+          "picture": "Laurel Park/Nevermere-cafe-mondamin-the-cup.png",
+          "to": "mondamin",
+          "label": "Climb up to Mondamin"
+        }
+      ]
+    },
+    {
+      "id": "the-red-bricks",
+      "length": "An afternoon",
+      "name": "The Red Bricks",
+      "line": "The only voyage here on foot, from the dam in Laurel Park, through the wall, to the first lamp of Flat Rock.",
+      "picture": "Laurel Park/Nevermere-the-red-bricks.png",
+      "by": "Your own two feet",
+      "best": "Any day you have something to say to somebody",
+      "stops": [
+        {
+          "when": "One",
+          "name": "The dam",
+          "text": "Laurel Park keeps a shelf of water above itself, and this is the edge of it. Say what you need to say before you get here. You will not be heard.",
+          "quote": "",
+          "picture": "Laurel Park/Nevermere-the-dam.png",
+          "to": "dam",
+          "label": "Stand at the dam"
+        },
+        {
+          "when": "Two",
+          "name": "The quarry",
+          "text": "The dock, the school and most of the houses came out of this hole. In summer it is where everybody swims.",
+          "quote": "",
+          "picture": "Laurel Park/Nevermere-the-quarry.png",
+          "to": "quarry",
+          "label": "Look into the quarry"
+        },
+        {
+          "when": "Three",
+          "name": "The first brick",
+          "text": "The path is a yard and a half wide. Whoever asked for the walk goes on the left and does the talking. The other one keeps quiet until the last brick.",
+          "quote": "",
+          "picture": "",
+          "to": "bricks",
+          "label": "Start down the Bricks"
+        },
+        {
+          "when": "Half past three",
+          "name": "Inside the wall",
+          "text": "The wall is about a hundred feet thick, and the path goes through it. For thirty paces you are walking in the dark with your hand on the stone.",
+          "quote": "",
+          "picture": "",
+          "to": "through",
+          "label": "Go into the wall"
+        },
+        {
+          "when": "Dusk",
+          "name": "Flat Rock",
+          "text": "You come out under different trees. You are not supposed to turn back on the Bricks, so plan on a boat home.",
+          "quote": "",
+          "picture": "Flat Rock/Nevermere-flat-rock-canal.png",
+          "to": "canal",
+          "label": "Come out under the trees"
+        }
+      ]
+    },
+    {
+      "id": "lamps-under-the-trees",
+      "length": "An evening",
+      "name": "Lamps Under the Trees",
+      "line": "Flat Rock by rowing boat, from the last light on the Fairway to the fires at the Village.",
+      "picture": "Flat Rock/15 Flat Rock - The Houses in the Mirror.png",
+      "by": "A rowing boat with a lantern at the bow",
+      "best": "When the lamps are lit by five",
+      "stops": [
+        {
+          "when": "Four",
+          "name": "The Fairway",
+          "text": "The one open slope in Flat Rock, with grass down to the water. Start here while there is still some sky.",
+          "quote": "",
+          "picture": "Flat Rock/Nevermere-flat-rock-the-fairway.png",
+          "to": "fairway",
+          "label": "Stand on the grass"
+        },
+        {
+          "when": "Five",
+          "name": "Into the trees",
+          "text": "Live oaks, moss and willows close over the canal. The lamps are few and a long way apart, so row toward the next one.",
+          "quote": "",
+          "picture": "Flat Rock/Nevermere-flat-rock-canal.png",
+          "to": "canal",
+          "label": "Row in under the trees"
+        },
+        {
+          "when": "Six",
+          "name": "The narrow water",
+          "text": "The houses stand back in the dark, and each has its own arch at the waterline. Look, and keep rowing.",
+          "quote": "",
+          "picture": "Flat Rock/Flat-Rock-Enclosure.png",
+          "to": "narrow",
+          "label": "Take the narrow water"
+        },
+        {
+          "when": "Seven",
+          "name": "A little village",
+          "text": "Wherever the canals meet there are a few docks, a fire and a bell. Nobody minds if you warm your hands.",
+          "quote": "",
+          "picture": "Flat Rock/Nevermere-flat-rock-little-village.png",
+          "to": "little",
+          "label": "Stop at the fire"
+        },
+        {
+          "when": "Eight",
+          "name": "Flat Rock Village",
+          "text": "The big one, out on the open water. There is a shop under the dock and people standing at the braziers with their coats on.",
+          "quote": "",
+          "picture": "Flat Rock/Nevermere-flat-rock-village.png",
+          "to": "village",
+          "label": "Tie up at the Village"
+        }
+      ]
+    },
+    {
+      "id": "the-long-day",
+      "length": "A day",
+      "name": "The Long Day",
+      "line": "Coffee before the sun is up, five suburbs, lunch on the main canal, and a picture show at night. It can be done.",
+      "picture": "Plantation Walk/Nevermere-plantation-walk-canal.png",
+      "by": "A fast boat, and then a slow one",
+      "best": "December, if you can stand the cold",
+      "stops": [
+        {
+          "when": "Before light",
+          "name": "Rabbit Island",
+          "text": "",
+          "quote": "You say Rabbit Island to anyone on this water and they know you mean the coffee.",
+          "picture": "Tuxedo/04 Tuxedo - Floating Homes.png",
+          "to": "suburbs/tuxedo",
+          "label": "See Tuxedo"
+        },
+        {
+          "when": "Sunrise",
+          "name": "Five Points on foot",
+          "text": "Forty minutes from dock to dock, before anybody is up. Iron rings by the doors, still water, and every bridge in it twice.",
+          "quote": "",
+          "picture": "Five Points/Nevermere-five points-little-canals.png",
+          "to": "suburbs/five-points",
+          "label": "See Five Points"
+        },
+        {
+          "when": "Nine",
+          "name": "The Rock Cafe",
+          "text": "The second coffee, in English Rock, behind a door in the side of the mountain.",
+          "quote": "",
+          "picture": "Laurel Park/Nevermere-rock-cafe-english-rock.png",
+          "to": "rock",
+          "label": "Find the door"
+        },
+        {
+          "when": "Eleven",
+          "name": "The Walk",
+          "text": "Plantation Walk, by way of Cobble Way. Stone houses with columns on one side and boats on the other.",
+          "quote": "",
+          "picture": "Plantation Walk/Nevermere-plantation-walk-the-walk.png",
+          "to": "suburbs/plantation-walk",
+          "label": "See Plantation Walk"
+        },
+        {
+          "when": "Noon",
+          "name": "Ozark Gardens",
+          "text": "In winter the fountains are off and the hedges are cut square. The long glasshouse is warm. Put your hand on it.",
+          "quote": "",
+          "picture": "Plantation Walk/Nevermere-plantation-walk-ozark-gardens.png",
+          "to": "suburbs/plantation-walk",
+          "label": "See the Gardens"
+        },
+        {
+          "when": "Two",
+          "name": "A stick boat and a late lunch",
+          "text": "A man with a pole will take you around the whole of Five Points in an hour. Then fish and bread, on a deck over the main canal.",
+          "quote": "",
+          "picture": "Five Points/Nevermere-five-points.png",
+          "to": "suburbs/five-points",
+          "label": "See the waterfront"
+        },
+        {
+          "when": "Sunset",
+          "name": "Bridgewater Beach",
+          "text": "",
+          "quote": "You cannot watch the sun set from the Park; the mountains are behind you. From Bridgewater you watch the sun go down onto the Park.",
+          "picture": "Bridgewater/09 Bridgewater - The Open Water.png",
+          "to": "suburbs/bridgewater",
+          "label": "See Bridgewater"
+        },
+        {
+          "when": "Nine at night",
+          "name": "The Tuxedo drive-in",
+          "text": "",
+          "quote": "It is a screen on tall posts at the back of a shallow lagoon, and you tie to one of forty mooring buoys and cut your engine and sit in the dark with the sound coming out of a horn on the post in front of you.",
+          "picture": "",
+          "to": "suburbs/tuxedo",
+          "label": "See Tuxedo"
+        }
+      ]
+    },
+    {
+      "id": "the-founding-three",
+      "length": "Three days",
+      "name": "The Founding Three",
+      "line": "Laurel Park, Plantation Walk and Flat Rock, a day and a night in each. They keep to themselves, so take your time.",
+      "picture": "Laurel Park/33 Blue Hour - Coming Home Up the Canal.png",
+      "by": "A covered launch",
+      "best": "Late spring, for the gardens",
+      "stops": [
+        {
+          "when": "Day one",
+          "name": "Laurel Park, inside the wall",
+          "text": "The oldest of the suburbs, and the wall goes all the way around it. Nobody can tell you who built it.",
+          "quote": "",
+          "picture": "Laurel Park/Nevermere-the-wall-from-the-park.png",
+          "to": "wall",
+          "label": "Stand at the wall"
+        },
+        {
+          "when": "Evening",
+          "name": "The docks after supper",
+          "text": "A dock here is a front porch. The boats go in under the houses, the chairs come out, and people talk across the canal.",
+          "quote": "",
+          "picture": "C3 Honeycomb - Evening on the Docks.png",
+          "to": "suburbs/laurel-park",
+          "label": "See Laurel Park"
+        },
+        {
+          "when": "Day two",
+          "name": "Plantation Walk",
+          "text": "Old plantation houses built in stone, with lawns that run down to the water and the most sky of anywhere on the lake.",
+          "quote": "",
+          "picture": "Plantation Walk/07 Plantation Walk - The Garden Suburb.png",
+          "to": "suburbs/plantation-walk",
+          "label": "See Plantation Walk"
+        },
+        {
+          "when": "Evening",
+          "name": "The hanging gardens",
+          "text": "Go by rowing boat. The flowers come down to the water, and in some places you have to duck.",
+          "quote": "",
+          "picture": "Plantation Walk/14 Plantation Walk - The Hanging Gardens.png",
+          "to": "suburbs/plantation-walk",
+          "label": "See the gardens"
+        },
+        {
+          "when": "Day three",
+          "name": "Flat Rock",
+          "text": "The third suburb, and the dark one. The trees meet over the water, and the houses do not wave.",
+          "quote": "",
+          "picture": "Flat Rock/03 Flat Rock - A Home by Water.png",
+          "to": "suburbs/flat-rock",
+          "label": "See Flat Rock"
+        },
+        {
+          "when": "Evening",
+          "name": "The Village bell",
+          "text": "Every reach of the canals has a village, and every village has a bell. Stay until you have heard one.",
+          "quote": "",
+          "picture": "Flat Rock/Nevermere-flat-rock-little-village.png",
+          "to": "little",
+          "label": "Hear the bell"
+        }
+      ]
+    },
+    {
+      "id": "all-the-way-round",
+      "length": "Eight days",
+      "name": "All the Way Round",
+      "line": "All seven suburbs, oldest first, and then the next town over, for the beach.",
+      "picture": "27 Canal Switchbacks and Terraces.png",
+      "by": "Whatever is going that way",
+      "best": "Summer, while the water is warm",
+      "stops": [
+        {
+          "when": "Day one",
+          "name": "Laurel Park",
+          "text": "Start where Nevermere did. The mail, the vegetables and the children all come by.",
+          "quote": "",
+          "picture": "Laurel Park/02 The School Boat.png",
+          "to": "suburbs/laurel-park",
+          "label": "See Laurel Park"
+        },
+        {
+          "when": "Day two",
+          "name": "Plantation Walk",
+          "text": "A day of gardens. One of the canals comes down the hillside past the porches, with petals on it.",
+          "quote": "",
+          "picture": "Plantation Walk/32 Plantation Walk - The Garden Slopes.png",
+          "to": "suburbs/plantation-walk",
+          "label": "See Plantation Walk"
+        },
+        {
+          "when": "Day three",
+          "name": "Flat Rock",
+          "text": "Bring a lantern, even in July.",
+          "quote": "",
+          "picture": "Flat Rock/15 Flat Rock - The Houses in the Mirror.png",
+          "to": "suburbs/flat-rock",
+          "label": "See Flat Rock"
+        },
+        {
+          "when": "Day four",
+          "name": "Tuxedo",
+          "text": "The smallest suburb. The houses are wood, some of them float, and the cypress stand in the water with their knees up.",
+          "quote": "",
+          "picture": "Tuxedo/17 Tuxedo - The Root Islands.png",
+          "to": "suburbs/tuxedo",
+          "label": "See Tuxedo"
+        },
+        {
+          "when": "Day five",
+          "name": "Zirconia",
+          "text": "The most crowded suburb and the newest looking. There is no picture of it yet. Somebody will bring up football.",
+          "quote": "",
+          "picture": "",
+          "to": "suburbs/zirconia",
+          "label": "See Zirconia"
+        },
+        {
+          "when": "Day six",
+          "name": "Valley Hill",
+          "text": "Farms with long docks, and more water between neighbors than anywhere on the lake. There is an old house on a hill that people say is haunted.",
+          "quote": "",
+          "picture": "Valley Hill/08 Valley Hill - Working Farms.png",
+          "to": "suburbs/valley-hill",
+          "label": "See Valley Hill"
+        },
+        {
+          "when": "Day seven",
+          "name": "Five Points",
+          "text": "Downtown, in the middle of the lake. Have lunch, get lost in the little canals, and watch one boat go over another.",
+          "quote": "",
+          "picture": "Five Points/16 Five Points - Crossing Waters.png",
+          "to": "suburbs/five-points",
+          "label": "See Five Points"
+        },
+        {
+          "when": "Day eight",
+          "name": "Bridgewater",
+          "text": "The next town over, and the only sand there is. Look back across four miles of water and you can see everywhere you have been.",
+          "quote": "",
+          "picture": "Bridgewater/09 Bridgewater - The Open Water.png",
+          "to": "suburbs/bridgewater",
+          "label": "See Bridgewater"
+        }
+      ]
+    }
+  ]
+}

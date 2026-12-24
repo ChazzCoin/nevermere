@@ -1,0 +1,152 @@
+{
+  "title": "Before you come",
+  "intro": "What to know about getting here, getting about, and getting asked back.",
+  "sections": [
+    {
+      "id": "getting-here",
+      "kind": "plain",
+      "name": "Getting here",
+      "text": [
+        "There are no roads in. The train track ends at Tuxedo, at the swamp end of the lake, and everything after that is by water.",
+        "If you follow the track the other way, it goes into the woods. Nobody here can tell you where it comes out."
+      ],
+      "picture": "Laurel Park/Nevermere-tuxedo-train-track.png",
+      "to": "suburbs/tuxedo",
+      "label": "See Tuxedo"
+    },
+    {
+      "id": "when-to-come",
+      "kind": "seasons",
+      "name": "When to come",
+      "seasons": [
+        {
+          "name": "Summer",
+          "text": "The chairs go down to the edge of the water, and then into it. Everyone swims at ten and is lying on the warm stone by noon. It is over by the last week of September, when the boats go up and the chairs come in.",
+          "picture": "Plantation Walk/25 Plantation Walk - The Petal Canals.png"
+        },
+        {
+          "name": "Winter",
+          "text": "Dark comes early and the lamps make up for it. There is snow on the docks, a fire wherever people stop, and somebody inside who will take your coat. December has the most going on.",
+          "picture": "Plantation Walk/Nevermere-plantation-walk-ozark-gardens.png"
+        }
+      ]
+    },
+    {
+      "id": "getting-about",
+      "kind": "boats",
+      "name": "Getting about",
+      "text": [
+        "There are no cars. You will learn the boats quickly, because everyone else already knows whose is whose."
+      ],
+      "boats": [
+        {
+          "name": "The stick boats",
+          "text": "Five Points only. Long and flat, with a man standing at the back with a pole. They will take you anywhere in town.",
+          "picture": "Five Points/Nevermere-five-points.png"
+        },
+        {
+          "name": "The covered launches",
+          "text": "A cabin, a lantern at the bow, and room for the shopping. If you are going from one suburb to another, go in one of these.",
+          "picture": "Five Points/Nevermere-five points-little-canals.png"
+        },
+        {
+          "name": "The small ones",
+          "text": "Eight feet of old wood that does not look worth tying up. Do not race one.",
+          "picture": "Laurel Park/Nevermere-boats-clays-dinghy.png"
+        },
+        {
+          "name": "The low ones",
+          "text": "Long, dark and very quiet, and they hardly leave a line on the water. The old families have them. People will tell you whose it is. They will not tell you how it works.",
+          "picture": "Laurel Park/Nevermere-boats-fon-brun-settled.png"
+        },
+        {
+          "name": "The grey ones",
+          "text": "They belong to the Board, and they do not carry a light. Let them by.",
+          "picture": "Laurel Park/Nevermere-boats-board-launch.png"
+        }
+      ]
+    },
+    {
+      "id": "at-the-door",
+      "kind": "plain",
+      "name": "At the door",
+      "text": [
+        "The front door is under the house. Slow down at the arch. If the lamp there is lit, somebody is expecting you.",
+        "There is a bell or a pull at the water door. Ring it and wait. Passing under a house is ordinary, and half the canals do it. Turning into the slip means you have come to visit."
+      ],
+      "picture": "B1 Water Room - Arriving Home.png",
+      "to": "slip",
+      "label": "Go in under a house"
+    },
+    {
+      "id": "food-and-coffee",
+      "kind": "list",
+      "name": "Food and coffee",
+      "items": [
+        {
+          "name": "The Rock Cafe",
+          "text": "In English Rock, behind a door in the mountain. The best coffee on the water. Clay Brun says so, and he does not say it about much.",
+          "quote": "",
+          "to": "rock",
+          "label": "Find the door"
+        },
+        {
+          "name": "Cafe Mondamin",
+          "text": "Up nine steps from the water, with a brazier on the deck. Black coffee, and no chicory.",
+          "quote": "",
+          "to": "mondamin",
+          "label": "Climb up"
+        },
+        {
+          "name": "Rabbit Island",
+          "text": "Off Tuxedo, with one dock and one building. The breakfast place does not have a name.",
+          "quote": "",
+          "to": "suburbs/tuxedo",
+          "label": "See Tuxedo"
+        },
+        {
+          "name": "The decks at Five Points",
+          "text": "Over the main canal. Order the fish, and tear the bread.",
+          "quote": "",
+          "to": "suburbs/five-points",
+          "label": "See Five Points"
+        }
+      ]
+    },
+    {
+      "id": "manners",
+      "kind": "list",
+      "name": "Manners",
+      "items": [
+        {
+          "name": "Ask one question",
+          "text": "",
+          "quote": "The first one is allowed here. The second one is where Nevermere keeps everything.",
+          "to": "",
+          "label": ""
+        },
+        {
+          "name": "Be careful with names",
+          "text": "",
+          "quote": "Nevermere has a habit of giving hard things soft names. The Step is a fourteen-year-old’s word for the cliff.",
+          "to": "step",
+          "label": "Stand on the Step"
+        },
+        {
+          "name": "Do not turn back on the Red Bricks",
+          "text": "If somebody asks you to walk them, they have something to say to you. Go to the end.",
+          "quote": "",
+          "to": "bricks",
+          "label": "Start down the Bricks"
+        },
+        {
+          "name": "Do not wait for Flat Rock to visit",
+          "text": "Flat Rock does not leave Flat Rock. If you meet somebody from there anywhere else, there is a reason.",
+          "quote": "",
+          "to": "canal",
+          "label": "Go to them"
+        }
+      ]
+    }
+  ]
+}
